@@ -1,7 +1,7 @@
 /* Smart check for the "One question" form (rules from the monetization brief):
    - health, death, court-case and stock-investment questions are not accepted
    - two questions in one text are split, so the visitor can keep one or pay for both
-   - the life area is guessed, so a mismatch with the chosen one can be pointed out
+   - the area of life is worked out from the words; the visitor is never asked for it
    It is a simple word-and-grammar check that runs in the browser (English, common Hinglish, and Hindi:
    Devanagari words are first turned into the Hinglish or English word the rules know, see WORDS).
    To use an AI model later, keep the same return value and replace check(). */
@@ -15,17 +15,19 @@
     ['stock', /\b(stocks?|shares|share (market|price|bazaar|bazar)|trading(?! (company|business|firm))|intraday|crypto\w*|bitcoin|nifty|sensex|mutual funds?)\b/i]
   ];
 
+  // each area: the words that name it, then words that only hint at it
   var AREAS = [
-    ['Career / Job', /\b(jobs?|career|promotion|promoted|salary|naukri|interview|boss|office|workplace|employed|employment|resign)\b/i],
-    ['Business', /\b(business|start ?up|vyapar|dhanda|entrepreneur|shop|company of my own|own company)\b/i],
-    ['Marriage', /\b(marry|married|marriage|shaadi|shadi|vivah|wedding|husband|wife|spouse|divorce)\b/i],
-    ['Relationships', /\b(relationship|boyfriend|girlfriend|love|break ?up|my ex|crush)\b/i],
-    ['Children', /\b(child|children|baby|kids?|conceive|pregnan\w*|santan|bachcha|bachche)\b/i],
-    ['Money', /\b(money|loan|debt|wealth|income|financ\w+|savings|paisa|rich)\b/i],
-    ['Education', /\b(exams?|study|studies|college|university|degree|admission|upsc|neet|jee|padhai)\b/i],
-    ['Home & property', /\b(house|home|flat|property|land|apartment|ghar|plot)\b/i],
-    ['Abroad', /\b(abroad|visa|foreign|overseas|immigration|videsh|canada|usa|australia|settle in)\b/i]
+    ['Career / Job', /\b(jobs?|career|promotions?|promoted|salary|naukri|nokri|interviews?|employed|employment|unemployed|resign|transfer|increment|profession|appraisal)\b/i, /\b(boss|office|workplace|work(ing)?|company|govt|government|sarkari|colleagues?)\b/i],
+    ['Business', /\b(business(es)?|start ?up|vyapar|vyapaar|dhandh?a|karobar|entrepreneur|shops?|dukaa?n|factory|franchise|company of my own|own company|my company)\b/i, /\b(clients?|customers?|partnership|profit|open a)\b/i],
+    ['Marriage', /\b(marry|marrying|married|marriage|remarry|shaadi|shadi|vivah|byaah|wedding|engaged|engagement|sagai|divorced?|talaq|talaak|rishta (pakka|kab))\b/i, /\b(husband|wife|spouse|pati|patni|in-?laws|sasural|kundali match\w*|manglik|rishta)\b/i],
+    ['Relationships', /\b(relationships?|boyfriend|girlfriend|break ?up|my ex|crush|patch ?up|soul ?mate)\b/i, /\b(love|loves|pyaa?r|partner|gf|bf|friends?|dating)\b/i],
+    ['Children', /\b(child|children|baby|babies|conceive|pregnan\w*|santaa?n|bachcha|bachche|bachha|bache|become (a )?(mother|father|parents?))\b/i, /\b(kids?|son|daughter|beta|beti)\b/i],
+    ['Money', /\b(money|loans?|debts?|wealth|wealthy|income|financ\w+|savings?|pais[ae]|rich|crorepati|karz|karza|dhan|emi)\b/i, /\b(earn|earning|pay(ing)? off|invest\w*|crores?|lakhs?|expenses)\b/i],
+    ['Education', /\b(exams?|study|studies|studying|college|university|degree|admission|upsc|ssc|neet|jee|gate exam|padhai|padhaai|pariksha|scholarship|education)\b/i, /\b(marks|results?|clear|school|course|phd|mba|masters|rank|topper)\b/i],
+    ['Home & property', /\b(house|flat|property|land|apartment|makaa?n|plot|zameen|jameen|real estate)\b/i, /\b(home|ghar|car|vehicle|bike|gaadi|gadi|buil(d|ding)|rent)\b/i],
+    ['Abroad', /\b(abroad|visa|foreign|overseas|immigration|videsh|green card|pr visa|passport)\b/i, /\b(canada|usa|america|australia|uk|london|germany|dubai|settle in|travel)\b/i]
   ];
+  var GENERAL = 'Life in general';               // a question none of the words above fit
 
   var ASK = '(?:when|will|would|should|shall|what|how|which|can|could|is|are|am|do|does|did|where|who|why|kab|kya|kaise|kaun|konsa|kahan|kyun|kyon)';
   var STARTS_ASK = new RegExp('^' + ASK + '\\b', 'i');
@@ -56,7 +58,25 @@
     s = s.charAt(0).toUpperCase() + s.slice(1);
     return /[?]$/.test(s) ? s : s + '?';
   }
-  function areasIn(s) { return AREAS.filter(function (a) { return a[1].test(known(s)); }).map(function (a) { return a[0]; }); }
+  function areasIn(s) { return AREAS.filter(function (a) { return a[1].test(known(s)) || a[2].test(known(s)); }).map(function (a) { return a[0]; }); }
+
+  // the area that fits best: a word that names it counts twice as much as a hint; on a tie, whichever comes first in the question
+  function bestArea(text) {
+    var s = known(text), best = null;
+    AREAS.forEach(function (a) {
+      var score = 0, first = Infinity;
+      [[a[1], 2], [a[2], 1]].forEach(function (w) {
+        var all = new RegExp(w[0].source, 'gi'), seen = {}, m;
+        while ((m = all.exec(s))) {
+          var word = m[0].toLowerCase();
+          if (!seen[word]) { seen[word] = true; score += w[1]; }
+          first = Math.min(first, m.index);
+        }
+      });
+      if (score && (!best || score > best.score || (score === best.score && first < best.first))) best = { name: a[0], score: score, first: first };
+    });
+    return best ? best.name : GENERAL;
+  }
 
   function split(text) {
     var found = [], lead = '';
@@ -85,14 +105,13 @@
   function check(text) {
     text = String(text || '').trim();
     var blocked = BLOCKED.filter(function (b) { return b[1].test(known(text)); })[0];
-    var areas = areasIn(text);
     return {
       blocked: blocked ? blocked[0] : null,         // 'health' | 'death' | 'court' | 'stock' | null
       questions: text ? split(text) : [],           // one entry per question found
-      area: areas.length === 1 ? areas[0] : null    // only when it is clear
+      area: text ? bestArea(text) : null            // always one of AREAS or GENERAL
     };
   }
 
   if (typeof module !== 'undefined' && module.exports) module.exports = { check: check };
-  else root.checkQuestion = check;
+  else { root.checkQuestion = check; root.checkQuestion.general = GENERAL; }
 })(this);

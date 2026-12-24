@@ -47,7 +47,6 @@ var tap = (function () {
     if (at.tagName === 'LABEL' && !(box && /radio|checkbox/.test(box.type))) return;      // a field to type in shows its own outline
     last = now;
     buzz();
-    if (at.closest('.chips')) at = at.querySelector('span');
     if (getComputedStyle(at).borderTopLeftRadius !== '0px') return glow(at);
     if (box) ring(box);
     shimmer(box ? box.nextElementSibling : at);
@@ -66,6 +65,31 @@ var tap = (function () {
      data-version is the layout chosen in the selector. The light/dark switch sets data-mode,
      which recolours the solid areas; the painting itself never changes (data-theme stays
      "dark"). The older planets artwork (data-art="planets") keeps its own light/dark choice. */
+  /* a short message at the top of the screen, for a change made with one tap. Shown as a popover, so it is above the open form too */
+  var toast = (function () {
+    var box = document.createElement('div'), later = 0;
+    box.className = 'toast';
+    box.setAttribute('role', 'status');
+    if (box.showPopover) box.setAttribute('popover', 'manual');
+    function hide() {
+      box.classList.remove('is-on');
+      later = setTimeout(function () { box.remove(); }, 250);
+    }
+    return function (text) {
+      clearTimeout(later);
+      // the page behind an open form is silent for screen readers, so the message belongs to the form then
+      var form = document.getElementById('consult'), place = form && form.open ? form : document.body;
+      if (box.parentNode !== place) place.appendChild(box);
+      if (box.showPopover && !box.matches(':popover-open')) box.showPopover();
+      void box.offsetWidth;                                // so it fades in, also the first time
+      box.classList.add('is-on');
+      box.textContent = text;
+      later = setTimeout(hide, 2000);
+    };
+  })();
+  window.toast = toast;
+  window.addEventListener('inkarmiq:lang', function () { toast(T('Language changed to English')); });
+
   var toggle = document.getElementById('themeToggle');
   var label = document.getElementById('themeLabel');
   var versionSelect = document.getElementById('versionSelect');
@@ -98,6 +122,7 @@ var tap = (function () {
       theme = theme === 'dark' ? 'light' : 'dark';
       try { localStorage.setItem('inkarmiq-theme', theme); } catch (e) {}
     }
+    toast(T((temple ? mode : theme) === 'dark' ? 'Dark mode on' : 'Light mode on'));
     blink();
   });
 
@@ -123,6 +148,19 @@ var tap = (function () {
     });
   }
   var running = null;
+  /* While the page fades, the browser gives every tap to the page as a whole and not to the button under the finger. So a tap ends the fade at once,
+     and is passed on to what is under it. */
+  var cut = false;
+  document.addEventListener('pointerdown', function () {
+    cut = root.classList.contains('is-blinking') && !!running;
+    if (cut) running.skipTransition();
+  }, true);
+  document.addEventListener('click', function (e) {
+    if (!cut || e.target !== root) return;
+    cut = false;
+    var under = document.elementFromPoint(e.clientX, e.clientY);
+    if (under && under !== root) under.dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true, view: window, clientX: e.clientX, clientY: e.clientY }));
+  });
   // fetch the other mode's background early, so the first switch is smooth too
   window.addEventListener('load', function () {
     if (temple) new Image().src = paintingFor(version, mode === 'dark' ? 'light' : 'dark');
@@ -199,7 +237,8 @@ var tap = (function () {
      Continuing shows a review screen where the payment step will go. Nothing is stored or sent
      anywhere yet. Prices come from the monetization brief; change them here. */
   (function () {
-    var PRICES = { kundali: 1499, first: 99, second: 79, urgentFee: 150 };   // second: each further question; urgentFee: once per order, however many questions
+    var PRICES = { kundali: 1499, first: 99, second: 79, bundle: 299, urgentFee: 150 };   // second: each further question; urgentFee: once per order, however many questions
+    var BUNDLE = 4;             // this many questions together cost PRICES.bundle; any further one costs PRICES.second again
     var MAX_QUESTIONS = 5;      // in one order
     var MIN_AGE = 18;
     var dialog = document.getElementById('consult');
@@ -210,13 +249,13 @@ var tap = (function () {
     var el = form.elements, mode = 'kundali', opener = null;
     var $ = function (id) { return document.getElementById(id); };
     var modeTabs = [$('mode-kundali'), $('mode-question')];
-    var extras = [];            // questions after the first: { block, field, areas, box, label, price }
+    var extras = [];            // questions after the first: { block, field, box, label }
 
     var COPY = {
       kundali: { title: 'Create my Kundali', intro: 'Your complete chart: 30+ pages on every area of life, with one follow-up question included.',
         note: 'Your details are used only for your chart.', ready: 'Your Kundali is ready to order',
         gets: ['30+ pages covering every area of life', 'One follow-up question included'] },
-      question: { title: 'Ask one question', intro: 'One life area, one question. An answer with dates and remedies within 48 hours.',
+      question: { title: 'Ask one question', intro: 'Ask in your own words. An answer with dates and remedies within 48 hours.',
         note: 'From abroad: $5 per question \u00B7 Your details are used only for your chart.', ready: 'Your question is ready',
         gets: ['A direct answer, in the very first line', 'A dated timeline: when to move, when to wait', 'The sutra from your chart, with the math', '3 simple remedies, no gemstones or expense'] }
     };
@@ -399,10 +438,13 @@ var tap = (function () {
 
     /* ----- price ----- */
     var COUNT = ['One question', 'Two questions'];
+    // what n questions cost, without the urgent fee, and what they would cost one by one
+    function apart(n) { return PRICES.first + (n - 1) * PRICES.second; }
+    function cost(n) { return n < BUNDLE ? apart(n) : PRICES.bundle + (n - BUNDLE) * PRICES.second; }
     function price() {
       if (mode === 'kundali') return { label: T('Full Kundali'), total: PRICES.kundali };
       var urgent = el.speed.value === 'urgent';
-      var total = PRICES.first + extras.length * PRICES.second + (urgent ? PRICES.urgentFee : 0);
+      var total = cost(extras.length + 1) + (urgent ? PRICES.urgentFee : 0);
       return { label: T(COUNT[extras.length] || '{n} questions', { n: extras.length + 1 }) + ' \u00B7 ' + T(urgent ? 'urgent' : 'standard'), total: total };
     }
     function showPrice() {
@@ -412,20 +454,20 @@ var tap = (function () {
       if (!review.hidden) showPay();
     }
     function showPay() {                                  // on the review screen
-      showCost($('reviewBreakdown'), $('reviewCount'), $('reviewTotal'));
+      showCost($('reviewBreakdown'), $('reviewCount'), $('reviewTotal'), true);
       $('payLabel').textContent = T('Pay {price}', { price: rupees(price().total) });
     }
-    function showCost(list, label, amount) {
+    function showCost(list, label, amount, always) {     // always: the parts are listed even when there is only one
       var p = price();
       // V1.4: with more than one question or the urgent fee, what each part costs, above the total
-      var urgent = el.speed.value === 'urgent', more = extras.length, split = accordion() && mode === 'question' && (more > 0 || urgent);
+      var urgent = el.speed.value === 'urgent', more = extras.length, split = always || accordion() && mode === 'question' && (more > 0 || urgent);
       list.hidden = !split;
       list.textContent = '';
-      if (split) [
-        [T(more ? 'First question' : 'One question'), PRICES.first],
-        [more === 1 ? T('Second question') : T('{n} more questions \u00D7 {price}', { n: more, price: rupees(PRICES.second) }), more * PRICES.second],
+      if (split) (mode === 'kundali' ? [[T('Full Kundali'), PRICES.kundali]] : [
+        more + 1 < BUNDLE ? [T(more ? 'First question' : 'One question'), PRICES.first] : [T('Bundle of {n} questions', { n: BUNDLE }), PRICES.bundle],
+        more + 1 >= BUNDLE ? [T('One more question'), (more + 1 - BUNDLE) * PRICES.second] : [more === 1 ? T('Second question') : T('{n} more questions \u00D7 {price}', { n: more, price: rupees(PRICES.second) }), more * PRICES.second],
         [T(more ? 'Urgent fee, all questions' : 'Urgent fee'), urgent ? PRICES.urgentFee : 0]
-      ].forEach(function (line) {
+      ]).forEach(function (line) {
         if (!line[1]) return;
         var d = list.appendChild(make('div'));
         d.appendChild(make('dt', '', line[0]));
@@ -438,21 +480,66 @@ var tap = (function () {
       if (changed && dialog.open && amount.animate) amount.animate([{ color: '#d9691f' }, { color: '#d9691f', offset: 0.4 }, { color: getComputedStyle(amount).color }], { duration: 900 });
     }
 
+    // the summary's bar shows only the total; what it is made of opens upwards over the summary, and closes with the button, a tap elsewhere or Escape
+    (function () {
+      var button = $('priceInfo'), dock = $('priceDock');
+      function set(on) { button.setAttribute('aria-expanded', on ? 'true' : 'false'); dock.classList.toggle('is-open', on); }
+      function isOpen() { return dock.classList.contains('is-open'); }
+      button.addEventListener('click', function () { set(!isOpen()); });
+      document.addEventListener('click', function (e) { if (isOpen() && !dock.contains(e.target) && e.target !== button) set(false); });
+      dialog.addEventListener('keydown', function (e) {
+        if (e.key !== 'Escape' || !isOpen()) return;
+        e.preventDefault();
+        e.stopPropagation();
+        set(false);
+        button.focus();
+      }, true);
+      dialog.addEventListener('close', function () { set(false); });
+    })();
+
     /* ----- smart check ----- */
     // every question asked, first to last: its text field and its area of life
     function questions() {
-      return [{ field: el.question, areas: el.area }].concat(extras).map(function (q) {
-        return { field: q.field, areas: q.areas, text: q.field.value.trim(), area: q.areas.value };
+      return [{ field: el.question }].concat(extras).map(function (q) {
+        var text = q.field.value.trim();
+        return { field: q.field, text: text, area: areaOf(text) };
       });
+    }
+    // The area of life is never asked for: it is a tag for InKarmiq, taken from the question itself. Empty while there is nothing to go by:
+    // no words that fit an area and the question still short, or a text that is not accepted or has to be split first
+    function areaOf(text) {
+      var result = window.checkQuestion(text);
+      if (!text || result.blocked || result.questions.length > 1) return '';
+      return result.area !== window.checkQuestion.general || /\?$/.test(text) || text.split(/\s+/).length > 4 ? result.area : '';
+    }
+    // shown under the question, with its house in the chart
+    var HOUSE = {
+      'Career / Job': 'In a Kundali, this is the 10th house: work and reputation.', 'Business': 'In a Kundali, this is the 7th house: trade and partners.',
+      'Marriage': 'In a Kundali, this is the 7th house: your life partner.', 'Relationships': 'In a Kundali, this is the 7th house: the people closest to you.',
+      'Children': 'In a Kundali, this is the 5th house: children.', 'Money': 'In a Kundali, this is the 2nd house: savings and family wealth.',
+      'Education': 'In a Kundali, this is the 4th house: home and learning.', 'Home & property': 'In a Kundali, this is the 4th house: home, land and comfort.',
+      'Abroad': 'In a Kundali, this is the 12th house: faraway places.', 'Life in general': 'In a Kundali, this is the 1st house: you and your life as a whole.'
+    };
+    function showArea(field) {
+      var p = field.parentNode.querySelector('.q-about'), area = areaOf(field.value.trim()), key = area && T.lang() + area;
+      if ((p.dataset.area || '') === key) return;
+      p.dataset.area = key;
+      p.textContent = '';
+      p.classList.remove('is-new');
+      if (!area) return;
+      p.appendChild(make('strong', '', T(area)));
+      p.appendChild(make('span', '', T(HOUSE[area])));
+      void p.offsetWidth;                                    // so the gleam starts again
+      p.classList.add('is-new');
     }
     // one more question: a copy of the first one's fields, under its own names
     var made = 1;
-    function addQuestion(text, area) {
-      var id = ++made, first = el.question.closest('.q-block'), block = make('div', 'q-block q-extra');
+    function addQuestion(text) {
+      var id = ++made, block = make('div', 'q-block q-extra');
       var head = block.appendChild(make('div', 'q-second-head')), label = head.appendChild(make('span')), remove = head.appendChild(make('button'));
-      var pick = block.appendChild(first.querySelector('.q-area').cloneNode(true));
       var field = block.appendChild(el.question.cloneNode(false));
       block.appendChild(make('p', 'field-error', T('Write your question.')));
+      block.appendChild(make('p', 'said q-about')).setAttribute('role', 'status');
       var hint = block.appendChild(make('p', 'hint q-hint'));
       hint.appendChild(make('span'));
       hint.appendChild(make('span', 'q-count'));
@@ -460,9 +547,6 @@ var tap = (function () {
       box.id = 'smartCheck' + id;
       box.setAttribute('aria-live', 'polite');
       label.id = 'questionLabel' + id;
-      pick.querySelector('.q-label').id = 'areaLabel' + id;
-      pick.querySelector('.chips').setAttribute('aria-labelledby', 'questionLabel' + id + ' areaLabel' + id);
-      Array.prototype.forEach.call(pick.querySelectorAll('input'), function (f) { f.name = 'area' + id; f.checked = f.value === area; });
       field.name = 'question' + id;
       field.rows = 2;
       field.value = (text || '').slice(0, 200);
@@ -472,7 +556,7 @@ var tap = (function () {
       remove.textContent = T('Remove');
       $('moreQuestions').appendChild(block);
       $('moreQuestions').appendChild(box);
-      var extra = { block: block, field: field, areas: el['area' + id], box: box, label: label };
+      var extra = { block: block, field: field, box: box, label: label };
       remove.addEventListener('click', function () {
         var at = extras.indexOf(extra);
         dropQuestion(extra);
@@ -495,13 +579,13 @@ var tap = (function () {
     // everything that depends on how many questions there are
     function showQuestions() {
       var n = extras.length + 1, plus = '+' + rupees(PRICES.second);
+      var bundled = n >= BUNDLE;
       $('questionLegend').textContent = T(['Your one question', 'Your two questions'][n - 1] || 'Your {n} questions', { n: n });
       extras.forEach(function (q, i) {
         q.label.textContent = T('Question {n}', { n: i + 2 }) + ' ';
-        q.label.appendChild(make('em', '', plus));
+        q.label.appendChild(make('em', '', bundled && i + 2 <= BUNDLE ? T('in the bundle') : plus));
       });
-      $('addQuestion').textContent = T('Add another question') + ' \u00B7 ' + plus;
-      $('addQuestion').hidden = n >= MAX_QUESTIONS;
+      $('addQuestion').textContent = T('Add another question') + ' \u00B7 +' + rupees(cost(n + 1) - cost(n));
       if (mode === 'question') showTitle();
       checkAll();
       showPrice();
@@ -511,14 +595,15 @@ var tap = (function () {
       var extra = addQuestion();
       showQuestions();
       form.dispatchEvent(new Event('change'));
-      extra.areas[0].focus({ preventScroll: true });
+      extra.field.focus({ preventScroll: true });
       extra.block.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
     });
 
-    function smart(field, box, area) {              // area: the question's own area of life
+    function smart(field, box) {
       var result = window.checkQuestion(field.value), n = result.questions.length;
       var count = field.parentNode.querySelector('.q-count');
       count.textContent = field.value.length + '/200';
+      showArea(field);
       field.setCustomValidity('');
       box.textContent = '';
       box.hidden = true;
@@ -537,28 +622,50 @@ var tap = (function () {
         field.setCustomValidity('blocked');
       } else if (n > 1) {
         say(T('This looks like {n} questions', { n: n }), T('So each one gets full attention, we split them:'));
+        // what was found: each question on its own line, with the area of life it is about
+        var list = box.appendChild(make('ol', 'found'));
+        result.questions.forEach(function (q) {
+          list.appendChild(make('li', '', q)).appendChild(make('small', '', T(window.checkQuestion(q).area)));
+        });
         choice(T('Keep only the first'), function () { field.value = result.questions[0]; checkAll(); field.focus(); });
         var add = Math.min(n - 1, MAX_QUESTIONS - 1 - extras.length);
+        var now = extras.length + 1;
+        // the questions found become questions of their own
+        var spread = function () {
+          field.value = result.questions[0];
+          return result.questions.slice(1, add + 1).map(addQuestion);
+        };
         if (add > 0) {
-          choice(T(add < n - 1 ? 'Ask the first {n} \u00B7 +{price}' : n === 2 ? 'Ask both \u00B7 +{price}' : 'Ask all {n} \u00B7 +{price}', { n: add + 1, price: rupees(add * PRICES.second) }), function () {
-            field.value = result.questions[0];
-            var last;
-            // the area of life is a guess from the text, and can be changed
-            result.questions.slice(1, add + 1).forEach(function (q) { last = addQuestion(q, window.checkQuestion(q).area); });
+          choice(T(add < n - 1 ? 'Ask the first {n} \u00B7 +{price}' : n === 2 ? 'Ask both \u00B7 +{price}' : 'Ask all {n} \u00B7 +{price}', { n: add + 1, price: rupees(cost(now + add) - cost(now)) }), function () {
+            var last = spread().pop();
             showQuestions();
             last.field.focus();
           }, true);
         }
+        // fewer than a bundle: offer it, with empty questions to make up the number
+        if (now + add < BUNDLE) {
+          var offer = box.appendChild(make('button', 'bundle'));
+          offer.type = 'button';
+          offer.appendChild(make('span', '', T('Ask {n} questions for {price}', { n: BUNDLE, price: rupees(PRICES.bundle) })));
+          offer.appendChild(make('em', '', T('Save {price}', { price: rupees(apart(BUNDLE) - PRICES.bundle) })));
+          offer.addEventListener('click', function () {
+            spread();
+            var empty;
+            while (extras.length + 1 < BUNDLE) { var q = addQuestion(); empty = empty || q; }
+            showQuestions();
+            form.dispatchEvent(new Event('change'));
+            empty.field.focus({ preventScroll: true });
+            empty.block.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+          });
+        }
         field.setCustomValidity('several');
-      } else if (result.area && area.value && result.area !== area.value) {
-        box.classList.add('note');
-        say(T('This sounds like {area}', { area: T(result.area) }), T('You chose {area} above.', { area: T(area.value) }));
-        choice(T('Switch to {area}', { area: T(result.area) }), function () { area.value = result.area; checkAll(); });
       }
     }
     function checkAll() {
-      smart(el.question, $('smartCheck'), el.area);
-      extras.forEach(function (q) { smart(q.field, q.box, q.areas); });
+      smart(el.question, $('smartCheck'));
+      extras.forEach(function (q) { smart(q.field, q.box); });
+      // no further question while one text still holds several: that choice comes first
+      $('addQuestion').hidden = extras.length + 1 >= MAX_QUESTIONS || questions().some(function (q) { return q.field.validationMessage === 'several'; });
       showReady();
     }
     var wait = 0;
@@ -570,7 +677,6 @@ var tap = (function () {
     [form, $('reviewSheet')].forEach(function (place) {        // the review screen borrows these fields for editing
       place.addEventListener('input', function (e) { if (/^question/.test(e.target.name)) checkSoon(e); });
       place.addEventListener('change', function (e) {
-        if (/^area/.test(e.target.name)) checkAll();
         if (e.target.name === 'speed') showPrice();
       });
     });
@@ -579,7 +685,7 @@ var tap = (function () {
     function showTitle() {
       var many = mode === 'question' && extras.length;
       $('formTitle').textContent = $('sheetTitle').textContent = T(many ? 'Ask your questions' : COPY[mode].title);
-      $('formIntro').textContent = $('sheetIntro').textContent = T(many ? 'One life area for each question. Answers with dates and remedies within 48 hours.' : COPY[mode].intro);
+      $('formIntro').textContent = $('sheetIntro').textContent = T(many ? 'Ask in your own words. Answers with dates and remedies within 48 hours.' : COPY[mode].intro);
     }
     function setMode(next, focusTab) {
       if (next !== mode) form.classList.remove('checked');
@@ -1441,30 +1547,17 @@ var tap = (function () {
         void p.offsetWidth;                                  // so the gleam starts again
         if (text) p.classList.add('is-new');
       }
-      // a short answer to a choice: the area of life with its house in the chart, and how soon the reply comes
-      var HOUSE = {
-        'Career / Job': 'In a Kundali, this is the 10th house: work and reputation.', 'Business': 'In a Kundali, this is the 7th house: trade and partners.',
-        'Marriage': 'In a Kundali, this is the 7th house: your life partner.', 'Relationships': 'In a Kundali, this is the 7th house: the people closest to you.',
-        'Children': 'In a Kundali, this is the 5th house: children.', 'Money': 'In a Kundali, this is the 2nd house: savings and family wealth.',
-        'Education': 'In a Kundali, this is the 4th house: home and learning.', 'Home & property': 'In a Kundali, this is the 4th house: home, land and comfort.',
-        'Abroad': 'In a Kundali, this is the 12th house: faraway places.'
-      };
+      // a short answer to a choice: how soon the reply comes
       var speedSaid = el.speed[0].closest('.step-card').appendChild(make('p', 'said')), speedTapped = false;
       speedSaid.setAttribute('role', 'status');
       function replies() {
-        questions().forEach(function (q) {
-          var p = q.areas[0].closest('.q-area').querySelector('.said');
-          tell(p, q.areas.value ? T(HOUSE[q.areas.value]) : '');
-        });
         var urgent = el.speed.value === 'urgent';
         tell(speedSaid, urgent ? T('We put you first. Your answer comes within 6 hours.') : speedTapped ? T('No hurry. Your answer comes within 48 hours.') : '');
       }
       document.addEventListener('change', function (e) {
         if (e.target.name === 'speed') speedTapped = true;
-        if (e.target.name === 'name' && e.target === el.name) greet();
-        if (/^(speed|area)/.test(e.target.name)) replies();
+        if (e.target.name === 'speed') replies();
       });
-      function greet() { var n = el.name.value.trim(); say('name', n ? T('Namaste, {name}.', { name: n }) : ''); }
       function dayText(options) { return new Date(el.dob.value + 'T00:00').toLocaleDateString(T.locale(), options); }
       function update() {
         for (var i = 0, open = true; i < list.length; i++) {
@@ -1480,7 +1573,6 @@ var tap = (function () {
         }
         say('tob', line || (el.tobUnsure.checked ? T("That's all right. You can leave the time empty.") : ''));
         say('pob', where.said());
-        if (by('name').querySelector('.said').textContent) greet();
         replies();
       }
       // after a choice by tap: on to the next question, if it is still open
@@ -1530,7 +1622,7 @@ var tap = (function () {
         1: '120 10 175 65 120 120 65 65', 2: '10 10 120 10 65 65', 4: '65 65 120 120 65 175 10 120', 5: '10 120 65 175 10 230',
         7: '120 120 175 175 120 230 65 175', 10: '175 65 230 120 175 175 120 120', 12: '230 10 175 65 120 10'
       };
-      var AREAS = { 'Career / Job': 10, 'Business': 7, 'Marriage': 7, 'Relationships': 7, 'Children': 5, 'Money': 2, 'Education': 4, 'Home & property': 4, 'Abroad': 12 };
+      var AREAS = { 'Career / Job': 10, 'Business': 7, 'Marriage': 7, 'Relationships': 7, 'Children': 5, 'Money': 2, 'Education': 4, 'Home & property': 4, 'Abroad': 12, 'Life in general': 1 };
       var NUMBERS = [[120, 65], [65, 28], [28, 65], [65, 120], [28, 175], [65, 212], [120, 175], [175, 212], [212, 175], [175, 120], [212, 65], [175, 28]];     // middle of each house
       var LINES = [['square', 'M10 10H230V230H10Z'], ['cross', 'M10 10 230 230M230 10 10 230'], ['diamond', 'M120 10 230 120 120 230 10 120Z']];
       function build(cls) {
@@ -1652,7 +1744,7 @@ var tap = (function () {
         questions().forEach(function (q) {
           var item = list.appendChild(make(many ? 'li' : 'div'));
           item.appendChild(make('p', '', q.text));
-          item.appendChild(make('small', '', T(q.area)));
+          item.appendChild(make('small', '', T(q.area || window.checkQuestion.general)));
         });
       } else {
         var note = el.note.value.trim();
@@ -1734,8 +1826,7 @@ var tap = (function () {
       if (editing.key === 'question') {
         clearQuestions();
         el.question.value = old[0].text;
-        el.area.value = old[0].area;
-        old.slice(1).forEach(function (q) { addQuestion(q.text, q.area); });
+        old.slice(1).forEach(function (q) { addQuestion(q.text); });
         showQuestions();
         return;
       }
@@ -1822,7 +1913,12 @@ var tap = (function () {
         text.append(line[0], make('strong', '', due.toLocaleDateString(T.locale(), { weekday: 'long', day: 'numeric', month: 'long' }) + ', ' +
           due.toLocaleTimeString(T.locale(), { hour: 'numeric', minute: '2-digit', hour12: true }).toUpperCase()), line[1]);
       } else text.append(T(sentTo('We\u2019ll send your Kundali on WhatsApp and email as soon as it is ready.')));
-      $('doneOrder').textContent = asked ? questions().map(function (q) { return '\u201C' + q.text + '\u201D'; }).join(' ') : T('Full Kundali');
+      // one question as a quote; several as a numbered list, each on its own line
+      $('doneOrder').textContent = two ? '' : asked ? '\u201C' + el.question.value.trim() + '\u201D' : T('Full Kundali');
+      if (two) {
+        var asking = $('doneOrder').appendChild(make('ol', 'done-questions'));
+        questions().forEach(function (q) { asking.appendChild(make('li', '', q.text)); });
+      }
       $('doneTrack').textContent = '';
       [(asked ? (two ? 'Questions' : 'Question') : 'Order') + ' received \u00B7 {price}', 'Building your chart',
         'Reading and review', (asked ? (two ? 'Answers' : 'Answer') : 'Kundali') + sentTo(' sent on WhatsApp and email')].forEach(function (t, i) {
@@ -2078,8 +2174,14 @@ var tap = (function () {
       }, 0);
     }
     // the light/dark switch waits for its picture, so its button follows when the page has changed
-    new MutationObserver(function () { if (!menu.hidden) showMenu(true); }).observe(document.documentElement, { attributes: true, attributeFilter: ['data-mode'] });
-    new MutationObserver(function () { if (!menu.hidden) showMenu(true); }).observe($('soundToggle'), { attributes: true, attributeFilter: ['aria-pressed'] });
+    function again() {
+      if (menu.hidden) return;
+      var key = menu.contains(document.activeElement) && document.activeElement.dataset.key;
+      showMenu(true);
+      if (key) menu.querySelector('[data-key="' + key + '"]').focus({ preventScroll: true });
+    }
+    new MutationObserver(again).observe(document.documentElement, { attributes: true, attributeFilter: ['data-mode'] });
+    new MutationObserver(again).observe($('soundToggle'), { attributes: true, attributeFilter: ['aria-pressed'] });
     // a link of the navbar, clicked while the form is open: Home and Blog leave the form (it is saved), My Kundali turns to that form
     function follow(link) {
       showMenu(false);
@@ -2087,7 +2189,7 @@ var tap = (function () {
       if (link.dataset.go !== 'kundali' || form.hidden) { close(); setTimeout(function () { link.click(); }, 0); }
       else if (mode !== 'kundali') { setMode('kundali'); resetSteps(); kundli.update(); }
     }
-    dialog.addEventListener('click', function (e) { if (!menu.hidden && e.target !== dialog && !menu.contains(e.target)) showMenu(false); });
+    dialog.addEventListener('click', function (e) { if (!menu.hidden && e.target !== dialog && e.composedPath().indexOf(menu) < 0) showMenu(false); });   // the path as it was at the tap: changing a preference redraws the menu, so the button tapped may be gone by now
     dialog.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !menu.hidden) { e.preventDefault(); showMenu(false); } });
     dialog.addEventListener('close', function () { showMenu(false); });
     dialog.addEventListener('mousedown', function (e) { if (e.target === dialog && !menu.hidden && !over(bar, e)) showMenu(false); });
@@ -2125,9 +2227,9 @@ var tap = (function () {
     var KEEP = 'inkarmiq-form', PLAIN = ['name', 'dob', 'tob', 'question', 'note', 'phone', 'email'], keepSoon = 0;
     function keep() {
       clearTimeout(keepSoon);
-      var d = { unsure: el.tobUnsure.checked, area: el.area.value, speed: el.speed.value, place: where.keep(), more: extras.map(function (q) { return [q.field.value, q.areas.value]; }) };
+      var d = { unsure: el.tobUnsure.checked, speed: el.speed.value, place: where.keep(), more: extras.map(function (q) { return [q.field.value]; }) };
       PLAIN.forEach(function (n) { d[n] = el[n].value; });
-      var some = d.place || d.area || PLAIN.some(function (n) { return d[n]; });
+      var some = d.place || PLAIN.some(function (n) { return d[n]; });
       try { if (some) sessionStorage.setItem(KEEP, JSON.stringify(d)); else sessionStorage.removeItem(KEEP); } catch (e) {}
     }
     function keepLater() { clearTimeout(keepSoon); keepSoon = setTimeout(keep, 300); }
@@ -2141,9 +2243,8 @@ var tap = (function () {
       if (!d) return;
       PLAIN.forEach(function (n) { if (d[n]) el[n].value = d[n]; });
       el.tobUnsure.checked = !!d.unsure;
-      if (d.area) el.area.value = d.area;
       if (d.speed) el.speed.value = d.speed;
-      (d.more || []).forEach(function (q) { addQuestion(q[0], q[1]); });
+      (d.more || []).forEach(function (q) { addQuestion(q[0]); });
       where.bring(d.place);
       typed.show();
       PLAIN.forEach(function (n) { if (d[n]) fire(el[n]); });
@@ -2181,9 +2282,7 @@ var tap = (function () {
       checkAge();
       typed.show();
       where.write();
-      extras.forEach(function (q) {                        // built here, so not in i18n.js's list: copy the first question's wording
-        var from = el.question.closest('.q-block').querySelectorAll('.q-label, .chips span, .q-area .field-error');
-        Array.prototype.forEach.call(q.block.querySelectorAll('.q-label, .chips span, .q-area .field-error'), function (n, i) { n.innerHTML = from[i].innerHTML; });
+      extras.forEach(function (q) {                        // built here, so not in i18n.js's list
         q.block.querySelector('.q-second-head button').textContent = T('Remove');
         q.block.querySelector('textarea ~ .field-error').textContent = T('Write your question.');
       });
@@ -2258,6 +2357,7 @@ var tap = (function () {
       try { localStorage.setItem('inkarmiq-sound', on ? 'on' : 'off'); } catch (e) {}
       if (on) start(); else stop();
       show();
+      toast(T(on ? 'Music on' : 'Music off'));
     });
     // no sound from a tab nobody is looking at
     document.addEventListener('visibilitychange', function () {
