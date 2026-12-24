@@ -1,0 +1,41 @@
+# Every push to main gets the next version tag: V1.0, V1.1, V1.2 … V1.9, V1.10 …
+# For a new major version, push a tag such as V2.0 by hand; counting goes on from there.
+name: Auto tag
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  tag:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Add the next version tag
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # two pushes at once may want the same number: then look again and take the next one
+          for try in 1 2 3 4 5; do
+            git fetch --tags --quiet origin
+            if git tag --points-at "$GITHUB_SHA" | grep -qE '^V[0-9]+\.[0-9]+$'; then
+              echo "This version already has a tag."
+              exit 0
+            fi
+            last=$(git tag --list 'V*' | grep -E '^V[0-9]+\.[0-9]+$' | sort -V | tail -n 1 || true)
+            last=${last:-V1.-1}
+            next="${last%.*}.$(( ${last##*.} + 1 ))"
+            git tag -a "$next" -m "InKarmiq design $next" "$GITHUB_SHA"
+            if git push origin "refs/tags/$next"; then
+              echo "Tagged $next"
+              exit 0
+            fi
+            git tag -d "$next"
+            sleep 2
+          done
+          exit 1
