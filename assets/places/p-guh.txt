@@ -1,0 +1,301 @@
+|Neem Ka Thana|Gohpur|Sarila|Guhagar|Patna Rural|Narayanpur|Mau|Goharganj|Jamiri Circle|Jorhat West|Sonarpur|Hajin|Beri Pattan|Babain ST|Bina|Kannauj|Auraiya|Madhogarh|Tirwa|Nising ST|Chachyot|Thunag|Pangna|Ani|Theog|Kalbog|Solan|Kandaghat|Dadahu|Thanagazi|Bilaspur|Mahwa|Shamli|Mohkhed|Sheopur|Jhadol|Ludhiana West|Hapur|Bhitarwar|Pichhore Or Dabra|Indergarh|Majalgaon|Selu|Deeg|Chhata|Kaithal|Jevargi|Patan|Etmadpur|Jasrana|Seloo|Ranjhi|Kareli|Narsimhapur|Chhapara|Aliganj|Chand|Tilhar|Shahabad|Nagina ST|Sawayajpur|Sasni|Sikandra Rao|Kasganj|Bidhuna|Akbarpur|Rath|Garautha|Gaurihar|Phulpur|Khandwa|Nasrullaganj|Bah|Porsa|Mugalsarai|Ater|Betul|Zamania|Dudhi|Bhiwapur|Mahoba|Banda|Jawa|Sirmour|Ramnagar|Devendranagar|Patti|Jaunpur|Mariahu|Handia|Aurai|Rajatalab|Mirzapur|Pindra|Koraon|Marihan|Machhlishahr|Laharpur|Biswan|Mahmudabad|Ikauna|Sadar|Chandpur|Uri|Majhgawan|Unchahara|Rae Bareli|Maharajganj|Khaga|Rajapur|Bakshi Ka Talab|Gonda|Bisalpur|Rudauli|Pratapgarh|Rampur|Manjhanpur|Mankapur|Domariyaganj|Bansi|Tarabganj|Chadoora|Sohawal|Sultanpur|Bikapur|Lambhua|Harraiya|Faizabad|Jaisinghpur|Azamgarh|Bhanpur|Tanda|Allapur|Pharenda|Nautanwa|Mehdawal|Khalilabad|Sahjanwa|Khajni|Rudrapur|Pogal Paristan|Barhaj|Vijayraghavgarh|Hiranagar|Pathankot|Chail|Bara|Soraon|Allahabad|Baglan|Hatod|Ghughari|Baihar|Kharkhoda|Sidhauli|Nakodar|Phillaur|Pukhri|Mohla|Dharwala|Nawabganj|Beawar|Nawanshahr|Hamirpur|Panjehra|Basna|Sundarnagar|Saraipali|Boden|Sinapali|Kupvi|Ronhat|Pusour|Moradabad|Loisinga|Nanpara|Mahasi|Salon|Gauriganj|Dehri|Bhikiasain|Garkha|Guthani|Meerganj|Goriakothi|Khatima|Pilibhit|Ballia|Kurtha|Jehanabad|Manatu|Ariari|Warisnagar|Mohanpur|Fatehpur|Barachatti|Meskaur|Chauparan|Holenarsipur|Hunsur|Jainagar|Phulparas|Chanan|Mysuru|Singheshwar|Sikandra|Misrikh|Tarn Taran|Chakarnagar|Ajitmal|Konch|Bodh Gaya|Goalpokhar I|Kahalgaon|Litipara|Pathna|Kako|Farakka|Dhanaau|Mohammdi|Shahjahanpur|Pranpur|Purunakot|Dasapalla|Nuagaon|Anandpur|Goilkera|Raidih|Kurdeg|Rania|Bano|Telkoi|Pandapara|Hindol|Narasinghpur|Fategarh|Chakai|Gande|Charamal|Kundheigola|Baunsuni|G. Udayagiri|Bhanjanagar
+Guwahati|608||6||गुवाहाटी|Gauhati
+Gohana|43||4
+Gohad|307||4||गोहद
+Gohouo|CI||4
+Gohlis|DE||4
+Gohyakkoku|JP||4
+Guhala|54|1|3
+Gohpur|642|2|3
+Gohand|223|3|3
+Gohparu|61||3|T
+Guhla|607||3|T
+Guhagar|79|4|2
+Gauharpur|103|5|2
+Gohda|630|6|2
+Guhisar|307|7
+Goharganj|88|8
+Gohaintan|6|9
+Gohaingaon|387|10
+Gohindapur|501|11
+Gohal Chaku|583|12
+Gauhra|87|13
+Gohan|161|14
+Gohar|73|15
+Gauhanakhera|471|16
+Gohanan|462|17
+Gohan|206|18
+Gohni|206|18
+Gohra|471|19
+Gohida|181|20
+Gohar|143|21
+Guhatan|143|22
+Gohata|143|23
+Gohas|143|23
+Guhro|163|24
+Gohech|53|25
+Gohach|53|26
+Guhall|45|27
+Gauhra|45|28
+Guhai|51|29
+Gohrhi|345|30
+Gohrabani|638|31
+Gohandi|439|32
+Goharni|699|33
+Gauharpur|699|33
+Gohjar|285|34
+Guhera|421|35
+Gohran|23|36
+Gohawar|153|37
+Gohra Alamgirpur|701|38
+Gohinda|224|39
+Gohinda|224|40
+Gohna|270|41
+Gohanthadi|297|42
+Gohegaon|106|43
+Gohana|312|44
+Guheta Dasbisa|139|45
+Guheta Tibisa|139|45
+Guheta Satbisa|139|45
+Guhna|607|46
+Gohanhalli|229|47
+Guhiari|257|48
+Gohilla|353|49
+Gauhana|470|50
+Gohada Kalan|9|51
+Gohalpur|210|52
+Gohganwari|120|53
+Gohgaonri|120|54
+Gohana|62|55
+Guhatra Khurd|250|56
+Guhatia Kalan|250|56
+Gohargaon|285|57
+Gauhapur|60|58
+Gohai|60|58
+Gauhania|220|59
+Gohana|626|60
+Gohna|220|61
+Gohana|602|62
+Gohanpur|602|63
+Goheti|612|64
+Gohchan Purwa|462|65
+Goholia ka Purwa|464|66
+Gohani|223|67
+Gohana|197|68
+Gauhani Rath|223|67
+Gauhani|773
+Gohraiya|286|69
+Gauhani|348|70
+Gohlari|253|71
+Gohan|63|72
+Guhi|353|73
+Gohadupura|131|74
+Goharpura|566|75
+Gohara|353|73
+Gohadupura|307|76
+Gohuwan|544|57
+Gohchi|315|77
+Gohada Bishunpur|236|78
+Gohra|624|79
+Goharli|481|80
+Gauhari|564|81
+Gauhari Khor|564|81
+Goharwan ka Purwa|330|82
+Gohat|78|83
+Gohata|78|83
+Gauhana|78|83
+Guhiya|78|84
+Gauhani|65|85
+Gohli|107|86
+Gauhani|97|87
+Gohda|200|88
+Gauhar|200|89
+Gauharpur|348|90
+Gauharpur Dubaha|348|90
+Goharpur|200|89
+Gohilaon|467|91
+Gauharpur|13|92
+Gauhani|135|93
+Goharpur|13|92
+Gohunra|13|94
+Gauhani|348|95
+Gohiya|135|96
+Gauhani|200|97
+Gohka|200|97
+Gauhanian|47|98
+Gohanian|47|99
+Guhli|47|100
+Gauhanian|358|101
+Gohalia Purwa|154|102
+Gohawar Hallu|301|103
+Gohawar Jait|301|103
+Gohalan|324|104
+Gohira|65|105
+Gauhari|65|106
+Gohana|92|107
+Gohhira Purwa|92|108
+Gohtipar|245|109
+Gauhani|565|110
+Gohna|154|111
+Gauhana|233|112
+Gauharpur|101|113
+Gauhana|248|114
+Gauhani Lalgarh|97|115
+Goharpur|82|116
+Gohra Maruf|558|117
+Gohanna|233|118
+Gauhanian Taj|359|119
+Gauhanian Raj|359|119
+Gauhanian|359|120
+Gohar|359|120
+Gauhani|233|121
+Gohapur|584|122
+Gauhanian Khurd|248|123
+Gauhanian Saloni|248|123
+Gauhani Dhobibhar|38|124
+Gauhani Khurd|248|125
+Gauhani Kalan|248|125
+Gauhani|38|124
+Gauhani|38|126
+Gauhania|319|127
+Gohanian|248|125
+Gauhanian|248|128
+Gauhanian|38|129
+Gohukhor|337|130
+Gohanian|319|131
+Gohania|319|127
+Gauhania|461|132
+Gauhanna|461|66
+Guhiana|461|66
+Guhraulia|337|70
+Gohila Buzurg|461|132
+Gohnarpur|461|133
+Gauhar Jot|465|134
+Gauharpur|465|135
+Guhonan|465|108
+Gohania Mafi|634|136
+Gohundila|634|137
+Gohta|231|138
+Gohli Basant|231|139
+Gohli Sital|231|139
+Gohlia|231|139
+Gohlautha|269|140
+Gohala|613|141
+Goharia|269|142
+Guhawal|543|143
+Gohra Mehthiyan|180|144
+Gohra Mandiyan|180|144
+Gohra Beldarail|180|144
+Gohla|523|145
+Gauhani|558|117
+Gauhani Kalan|558|146
+Gohar Ali ka Purwa|558|146
+Gauhani|348|147
+Gohri|348|148
+Gohti|348|149
+Gauhaniapada|482|150
+Gohan|211|151
+Gohdar|142|152
+Gohara|335|153
+Gohna|43|154
+Gauhia|47|155
+Gohir|193|156
+Guhawar|193|157
+Guhala|288|158
+Guhatola|747|159
+Gohara|288|160
+Gauhana|325|161
+Gohana|351|162
+Gohalron|522|163
+Guhl|222|164
+Gohadeo|45|165
+Gohedadar|417|166
+Gauhat|143|167
+Guhirapali|417|168
+Goherapadar|525|169
+Gohrapadar|525|170
+Guhao|53|171
+Guhao|51|172
+Gohridipa|90|173
+Gauharpur Sultanpur|132|174
+Guhiramunda|334|175
+Gauharipurwa|336|176
+Gohanian Dih|336|177
+Gohindpur|92|178
+Gauhanian Kalan|700|179
+Gauhanian Khurd|700|179
+Gohi|76|180
+Gohar|346|181
+Gauhar Basant|66|182
+Goharua|46|183
+Gohana|322|184
+Gohuan|46|185
+Gauhanian|60|58
+Gohar Patia|452|186
+Gohar|452|186
+Gauhanian|101|187
+Gauhar|101|187
+Gohinpur|332|188
+Gauhania|101|113
+Gauhara|639|189
+Goharpur|639|189
+Guhapakar|406|190
+Gauhi|110|191
+Gohda|459|192
+Gohi Bishunpur|69|193
+Gohtitola|238|194
+Gohra|238|195
+Gohi|238|196
+Gohitoli|238|196
+Guhila|119|197
+Guhuwa|218|198
+Gohalli|219|199
+Gauhalli|127|200
+Gohal|594|201
+Gohuma Bairia|152|202
+Gohri|416|203
+Gohalli|127|204
+Gohumani|372|205
+Gauharnagar|549|206
+Gauhari|47|207
+Gohilari|47|207
+Gohlwar|524|208
+Gohani|249|209
+Gohani Kalan|462|210
+Gohani Khurd|462|210
+Gauharpur|238|211
+Gohati|238|212
+Goharrah|504|213
+Gohar|314|214
+Gohanda|457|215
+Gohalbari|456|216
+Guhi Bigha|406|217
+Gohalbari|418|218
+Gohar jo Tala|321|219
+Gauhanian Sukhai|175|220
+Gauhanian Alam|175|220
+Gauhanian Taluka Tauni|60|221
+Gohalia|411|222
+Gohirapara|553|223
+Gohiriapara|555|224
+Gohiramara|555|224
+Gohirbadu|555|225
+Gohirabera|52|226
+Gohira|52|227
+Guhiajor|410|195
+Guhitoli|447|228
+Guhimalatoli|395|229
+Goharam|618|230
+Gohetangar|395|231
+Goharpal|179|232
+Gohitangir|179|233
+Gohirachhod|263|234
+Guhalsahi|277|235
+Gohirapara|555|236
+Guhia|549|237
+Gohilo|235|238
+Gohiradadar|68|239
+Gohira|599|240
+Gohirakhandi|556|241
+Gohona|402|242
+Gohiribadi|241|243

@@ -1,0 +1,77 @@
+|Rajahmundry Urban|Mahakalapada|Madhogarh|Ajitmal|Hukumpeta|Ratia|Firozpur|Kandaghat|Bhilwara|Chinour|Buhana|Muddebihal|Mukhed|Aurad|Manvi|Pichhore|Khaniyadhana|Jhansi|Chainpur|Buxar|Kalan|Purwa|Chandpur|Beerwah|Balrampur|Dooru|Mughalmaidan|Hoshiarpur|Holi|Yellapura|Phooliya Kalan|Siddhapura|Sagar|Narayanpatana|Pushkar|Nautan|Barwani|Tirthalli|Beltangady|Koppa|Sringeri|Chikmagalur|Baheri|Sakleshpur|Alur|Honavar|Sonhaula|Longleng|Malavalli|Kanakapura|Fatehpur
+Hoa Cuong|VN||5
+Hukeri|317||4||हुकेरी
+Houqiao|CN||4
+Hoxtolgay|CN||4
+Huoqiu Chengguanzhen|CN||4
+Hueckelhoven|DE||4
+Hoexter|DE||4
+Hockenheim|DE||4
+Huaquillas|EC||4
+Hucknall|GB||4
+Hokota|JP||4
+Hokuto|JP||4
+Hokuto|JP||4
+Hukkyo-ri|KP||4
+Hukumpeta|255|1|3
+Hokmali|AZ||3
+Hueckeswagen|DE||3
+Huckarde|DE||3
+Haukipudas|FI||3
+Hook|GB||3
+Hok Yuen|HK||3
+Hukitola|425|2
+Hukampura|206|3
+Hukam ka Nagla|462|4
+Hukumpeta|734|5
+Hukmanwali|572|6
+Hukumat Singhwala|244|7
+Hukal|45|8
+Hukmakhera|308|9
+Hukamgarh|224|10
+Hukma ki Dhani|196|11
+Hokrani|302|12
+Hokarna|121|13
+Hokarna|303|14
+Hukrani|91|15
+Hukampur|57|16
+Hukampur|57|17
+Hukampur|197|18
+Hukka Sarai|544|19
+Hukaha|407|20
+Hukmi Nagra|60|21
+Hukam Khera|20|22
+Hukumatpur|301|23
+Hukalitar|584|24
+Hukam Singh Dih|463|25
+Hoksar Baihk|780
+Hokur Badasgom|340|26
+Hukwas|585|27
+Hukran|215|28
+Hukra|288|29
+Huklijaddi|18|30
+Hukampura|308|31
+Hukali|18|32
+Hukar|18|32
+Hukkalu|58|33
+Hukumpeta|168|34
+Hokran Bari|351|35
+Hokran Chhoti|351|35
+Hukarwa|105|36
+Hukabadi|532|37
+Hukkalbailu|58|38
+Hokkala|276|39
+Hokalake|284|40
+Hukodu|284|41
+Hukunda|284|42
+Hokia|273|43
+Hokkehalli|219|44
+Hokkalahalli|219|45
+Hukli|18|46
+Hukligadde|18|32
+Hukli|18|32
+Hukma|314|47
+Hukpang|605|48
+Hokarhalli|140|49
+Hukkunda|495|50
+Hukapara|410|51

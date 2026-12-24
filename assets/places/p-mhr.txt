@@ -1,0 +1,681 @@
+|Mahroni|Maharajganj|Itarsi|Sawar|Shahganj|Unjha|Dhule|Bhiti|Mehrauli|Khamgaon|Rengakharkala|Joura|Narwal|Gird|Taljhari|Deori|Mandla|Bodla|Biswan|Kasdol|Krishnagiri|Rampura Phul|Shirala|Sardarshahar|Churu|Haveli|Srinagar South|Srinagar North|Kawarhama|Katra|Kupwara|Vikas Nagar|Bundi|Panipat|Narnaul|Pauri|Lansdowne|Malsisar|Chirawa|Lalitpur|Khurai|Tikamgarh|Patiyali|Dataganj|Saifai|Jaipur|Auraiya|Tirwa|Rasulabad|Derapur|Ghuwara|Chiplun|Dapoli|Midnapore|Gohana|Chachyot|Bhadra|Thana Mandi|Bagshad|Chhatri|Abohar|Muktsar|Zira|Rohru|Narag|Morni ST|Ladwa|Jagadhri|Nahan|Majra|Kotputli|Malakhera|Shalai|Tijara|Kishangarh Bas|Paonta Sahib|Lachhmangarh|Lalsot|Bijnor|Mandawa|Laksar|Kotkhawda|Niwai|Nirjharna|Barnala|Khandar|Sapotra|Shamli|Baraily|Saikheda|Bankhedi|Gadarwara|Savner|Sardhana|Moga|Muzaffarnagar|Delhi Cantonment|Defence Colony|Ghaziabad|Khekada|Meerut|Dadri|Atru|Khair|Chhuikhadan|Chinour|Pichhore Or Dabra|Buhana|Sindkhed Raja|Ghansawangi|Sengaon|Purna|Chhata|Govardhan|Kharar|Tuljapur|Sikri|Mat|Mahavan|Julana|Bulandshahr|Lohara|Gabhana|Sahaspur Lohara|Rajnandgaon|Dhamdha|Dharsiwa|Raipur|Sadabad|Fatehabad|Tundla|Etah|Adhartal|Shikohabad|Koil|Barghat|Seoni|Aliganj|Karauli|Sarmathura|Masalpur|Shankarpalle|Ramtek|Ghatigaon|Karahal|Farrukhabad|Pohri|Sawayajpur|Kolaras|Guna|Mainpuri|Sironj|Firozabad|Kasganj|Bidhuna|Bhognipur|Akbarpur|Jasrana|Maudaha|Gaurihar|Naraini|Nowgong|Chhatarpur Nagar|Charkhari|Bada Malhera|Martinganj|Lalganj|Jaunpur|Ambah|Vidisha|Gulabganj|Rajnagar|Saidpur|Sakaldiha|Sirsaganj|Ater|Mehgaon|Ron|Nasrullaganj|Hoshangabad|Jakhania|Khaniyadhana|Chandauli|Ghazipur|Datia|Chakia|Seondha|Kasimabad|Jhansi|Orchha|Nuaon|Chikhaldara|Bhainsdehi|Mohania|Mohammadabad|Barshitakli|Chandla|Pailani|Garhwa|Jirapur|Sarangpur|Pali|Sirmour|Sagar|Teonthar|Mangawan|Mauganj|Gopadbanas|Sausar|Bikaner|Karwi|Devendranagar|Badlapur|Mariahu|Kerakat|Amanganj|Sirathu|Unchahara|Ghansaur|Handia|Bhadohi|Aurai|Rajatalab|Mirzapur|Chunar|Gunnor|Sarai|Beri|Machhlishahr|Purwa|Bighapur|Dhampur|Dhaurahara|Mahmudabad|Bahraich|Jamunaha|Mahasi|Kaiserganj|Rasra|Colonelganj|Ikauna|Sheosagar|Nawabganj|Haidergarh|Mohanlalganj|Ramsanehighat|Sirauli Gauspur|Gauriganj|Baldirai|Sultanpur|Sidhauli|Sambhal|Payagpur|Gonda|Salon|Dalmau|Sohawal|Gunnaur|Amethi|Surankote|Balrampur|Utraula|Mankapur|Syalde|Tarabganj|Bikapur|Faizabad|Jaisinghpur|Patti|Mau|Harraiya|Lambhua|Bhanpur|Basti|Tanda|Kadipur|Rudhauli|Muhammadabad Gohna|Maunath Bhanjan|Burhanpur|Jalalpur|Pharenda|Khalilabad|Sahjanwa|Allapur|Sagri|Nizamabad|Azamgarh|Gorakhpur|Bansgaon|Gola|Rudrapur|Kaptanganj|Kunda|Soraon|Belthara Road|Banihal|Sikanderpur|Manpur|Bandhogarh|Majalta|Marheen|Bara|Raniganj|Phulpur|Dinanagar|Baglan|Sawer|Balaghat|Niwas|Sonipat|Amritsar I|Sultanpur Lodhi|Dharamkot|Shahkot|Waraseoni|Rani|Gondiya|Goregaon|Nakodar|Dasua|Salekasa|Lalbahadur Nagar|Chhuriya|Jaswan|Mukerian|Hoshiarpur|Amalner|Phulambri|Sandila|Laharpur|Phagwara|Pangi|Bhattiyat|Sihunta|Shahpur|Kangra|Pushparajgarh|Fatehpur|Lormi|Lalpur Thana|Bijawar|Simariya|Nawanshahr|Lagru|Tira Sujanpur|Mandi|Bilaspur Sadar|Raipura|Saharanpur|Satpuli|Bironkhal|Sariya|Dhanaura|Hasanpur|Debai|Atrauli|Khilchipur|Gaisilet|Nanpara|Ramnagar|Rae Bareli|Tikiri|Bhairamgarh|Kuakonda|Dantewada|Darbha|Nellimarla|Kothuru|Nasriganj|Daudnagar|Suar|Bhikiasain|Ranikhet|Nainital|Jaitaran|Kaler|Goh|Almora|Chapra|Garud|Someshwar|Padrauna|Tamkuhi Raj|Bhorey|Bhatpar Rani|Salempur|Kanda|Dhaulchhina|Bhanoli|Gangolihat|Kafligair|Nautan|Chomu|Pati|Bisauli|Kichha|Kotwa|Baikunthpur|Chakia Pipra|Ballia|Simri|Paliganj|Naubatpur|Karpi|Kurtha|Sasaram|Tilouthu|Nawa Bazar|Dinara|Bansdih|Raghunathpur|Behea|Bikramganj|Jagdishpur|Tarhasi|Nilambar Pitambarpur Lesliganj|Rafiganj|Barahiya|Majhgawan|Saundatti|Hanagal|Koratagere|Bihar|Kashi Chak|Warisnagar|Tan Kuppa|Nawada|Roh|Jainagar|Khajauli|Baheri|Andhratharhi|Laukaha|Chiknayakanhalli|Shivaji Nagar|Rosera|Singhia|Kusheshwar Asthan|Dharhara|Surajgarha|Kahara|Banma Itahri|Shambhuganj|Gwalpara|Halsi|Misrikh|Kutumba|Paraiya|Tikari|Shaligram Ram Narayanpur Hunterganj|Bahadurganj|Banmankhi|Purnia East|Meherma|Pirpainti|Masaurhi|Kadwa|Pranpur|Azamnagar|Harischandrapur II|Barahat|Ekangarsarai|Mohammad Bazar|Hiranpur|Bakhtiarpur|Bhagwanpura|Jalgaon|Dhanaau|Hardoi|Visakhapatnam Rural|Chitvel|Venkatagiri|Vijayapuram|Thalavadi|Thiruvidaimarudur|Mannargudi|Papanasam|Vedaranyam|Nannilam|Kanke|Torpa|Sarath|Palojori|Bero|Basia|Simdega|Thethaitangar|Jaldega|Watrap|Agastheeswaram|Natham|Srirangam|Thiruvaiyaru|Vilathikulam|Viluppuram|Mayiladuthurai|Sirkali|Katamdag|Islamnagar Aliganj|Bagodar|Chakai|Marri Bangla Dewri
+Maharagama|LK||5
+Maharaganj|465||4
+Maharajgani|46||4
+Maharajpur|286||4
+Mharal Bk|32||4
+Mahriz|IR||4
+Mehar|PK||4
+Mahroni|157|1|3||महरौनी
+Maharajganj|92|2|3
+Mahragaon|216|3|3
+Maharajganj|46||3|T
+Maharda|SY||3
+Mehrun|351|4
+Mehrawan|200|5
+Meharwada|147|6
+Mehergaon|262|7
+Mahrua|461|8
+Mahrauli|508|9|||महरौली
+Maharkhed|293|10
+Maharajpur|412|11
+Maharajpur|131|12
+Maharajpur|186|13
+Maharajpur|224|14
+Maharajpur|456|15
+Maharajpur|784
+Maharajpur|73|16
+Maharajpur|142|17
+Maharajpur|412|18
+Maharajnagar|47|19
+Maharaji|652|20
+Maharajagadai|487|21
+Maharaj|310|22
+Mahar|598|23
+Mehrasar|280|24
+Mehrawansar|280|25
+Mehri|280|24
+Mahri|611|26
+Maharajpur|39|27
+Maharajganj|39|28
+Maharajpur|324|29
+Mehar|614|30
+Mehr|641|31
+Meharkot|569|32
+Maharampura|292|33
+Mahrana|616|34
+Mahrampur|148|35
+Mahar|240|36
+Mahargaon|240|37
+Maharadas|196|38
+Mahrampura|196|39
+Mahroni Khurd Bara|157|40
+Mahroni Khurd Chhota|157|40
+Mahara|157|40
+Maheri|73|41
+Mahera|73|41
+Maharajpura|29|42
+Maheri Nagla|612|43
+Mahera|295|44
+Maharajpur|249|45
+Maharajpura|307
+Maharajpur|208|46
+Maharatpur|462|47
+Maharajpur|471|48
+Maharajpur|464|49
+Maharajpur|464|50
+Maharajpur|286|51
+Mahar Wari|79|52
+Mahar Wari|79|53
+Maharajpur|502|54
+Mahra|43|55
+Mahron|143|56
+Mahran|143|56
+Mahrana|460|57
+Maharajoura|87|58
+Mehran|143|59
+Mahroti|143|60
+Mahrana|520|61
+Mehrajwala|478|62
+Mehr Singhwala|244|63
+Mehra|53|64
+Mahar|51|65
+Mehrar|516|66
+Meharwala|516|66
+Mehra|161|67
+Mahronpur|638|68
+Mehrog|51|69
+Mahrar|51|70
+Mahrampur Rajput|208|71
+Maharajpura|345|72
+Mahronwala|51|70
+Mehr Majra|638|68
+Mahru ki Lani|51|73
+Mehrana|345|74
+Mahrampur|345|75
+Mehruwala|51|76
+Mahrana|345|77
+Maharajpura|439|78
+Maharajpur|301|79
+Meharadasi|196|80
+Maharajpur Kalan|531|81
+Maharajpur Khurd|531|81
+Maharajpura|208|82
+Maharaj Kunwarpura|26|83
+Maharajpura|439|84
+Maharia|439|78
+Mahraond|64|85
+Maharo|64|86
+Maharajpura|441|87
+Mahrampur|699|88
+Maharagaon Khurd|88|89
+Mahragaon|120|90
+Maharajganj|216|91
+Mahrakhera|120|92
+Maharkund|481|93
+Mahrmati|136|94
+Mahar|244|63
+Mehron|518|95
+Mahraipur|129|96
+Mehramnagar|514|97
+Maharanibagh|659|98
+Maharajpur|237|99
+Mahrauli|237|99
+Mehrampur|561|100
+Mahroli|136|101
+Mehrana|668|102
+Maharajpura|442|103
+Maharajgarh|349|104
+Mahrartola|743|105
+Maharajsingh ka Pura|131|12
+Mehripura|224|106
+Maharajpur|224|107
+Maharana|196|108
+Maharkhed|293|109
+Maherjavla|362|110
+Maherjavla Tanda|362|110
+Maharkheda|363|111
+Maher|106|112
+Mahrana|139|113
+Mahrauli|139|114
+Mahrampur Taprian|521|115
+Mahar Sangvi|111|116
+Mehraipur Sihawali ka Bas|312|117
+Mehraipur Sihawali|312|117
+Mahrauli|139|113
+Maharamgarbi|139|118
+Maharajpur|139|119
+Mehrara|195|120
+Maharajpur|294|121
+Maharwada|111|122
+Maharajpur|349|123
+Mahratola|412|124
+Mahrum Khurd|84|125
+Mahrajpur|84|125
+Maharajpur|257|126
+Meharsakha|89|127
+Maharajbandh|89|128
+Mehrara|602|129
+Maharajpur|353|130
+Maharajpur|470|131
+Maharajpur|250|132
+Maharajpur|210|133
+Mehrabad|470|134
+Mahrawal|349|135
+Maharat|139|119
+Mehrabori|62|136
+Maharakhapa|62|137
+Maharakhapatola|62|137
+Maharajpur|250|138
+Maharajpura|441|139
+Maharpura|440|140
+Maharajpur|441|141
+Maharajpet|376|142
+Maharajpur|481|143
+Mehra Saleh|62|136
+Maha Rampura|224|144
+Meharwani|421|145
+Mahrupur Bijal|246|146
+Mahrupur Sahju|246|146
+Mahrupur Kahar|246|146
+Meharupur Rabi|246|146
+Mehra|57|147
+Mahrepur|220|148
+Mahra|57|149
+Maharajpura|228|150
+Maharajpur|146|151
+Maharajkheri|12|152
+Maharatpur|349|135
+Mehari|470|153
+Mahara Chaudhari|353|130
+Maharajpur|612|154
+Maharajpur Bidhuna|462|155
+Maharaj Purwa|464|156
+Maharajpur|464|157
+Maharajpur|470|158
+Mehri|470|158
+Mahera|464|156
+Mahera|223|159
+Mahri|286|160
+Maharajganj|286|160
+Mahria Khera|330|161
+Maher|286|162
+Mahargawan|286|163
+Maharajpur|564|164
+Maharajganj|286|165
+Maharajpur|337|166
+Mehron Kalan|337|167
+Mahrupur|200|168
+Mahrampur|353|130
+Maharaki|131|169
+Meharkheri|12|170
+Mehrukheri|12|171
+Maharajganj|286|172
+Mahrumpur|236|173
+Mahraunda|566|174
+Maharajpura|470|175
+Maharajpura|307|176
+Maharajpura|307|177
+Mehra Khurd|307|178
+Mehra|307|177
+Mehrugaon|63|179
+Mehraghat|216|180
+Mahar Buzurg|236|181
+Mahroli|57|182
+Maharajganj|566|174
+Maharajpur|566|183
+Mahrani|566|183
+Maharia|566|174
+Mehrauli|236|184
+Maharajpur|566|174
+Maharajpur|270|185
+Mahraur|566|186
+Mahrauli|270|187
+Mahrupur|236|188
+Mahraur|236|188
+Mahare|236|184
+Mehri|197|189
+Maharajpur|728|190
+Mahartha|544|191
+Mahro|544|191
+Maheriam|479|192
+Maharpani|315|193
+Mehron|544|194
+Mahrupur|236|195
+Maharkhed|350|196
+Maharajpur|286|160
+Mahrajan Purwa|286|197
+Maharajpur|330|198
+Maharani|458|199
+Maharagaon Kalan|88|89
+Maharajpura|86|200
+Mehri|86|201
+Mahrajpura|157|202
+Mahari|78|203
+Mehar|73|204
+Mahariya|78|205
+Meharwanganj|78|206
+Maharhada|78|207
+Maharajpur|55|208
+Maherakhapa|285|209
+Mehrasar|300|210
+Maharajpur|565|211
+Maharajpur|107|212
+Mahra|107|212
+Maharajganj|200|213
+Mahrapur|200|168
+Mahraura|200|5
+Maharathpur|200|214
+Mahreon|200|215
+Maharajpur|107|216
+Maharajpur|558|217
+Maharajpur|65|218
+Mahartala|62|219
+Maharajpur|348|220
+Maharbha|467|221
+Maharchha|348|220
+Maharajganj|467|222
+Maharajpur|13|223
+Mahrauri|135|224
+Mahrupur|348|220
+Maharachh|135|225
+Maharajpur|107|226
+Maharajganj|135|167
+Mahrail|622|227
+Mahrana|606|228
+Mehariaon|200|229
+Maharaj Khera|20|230
+Mahramau|20|231
+Maharajpur|20|231
+Maharaj Khera|20|231
+Maharani Khera|20|230
+Maharajpur|92|167
+Maharaniganj|92|167
+Meharpur|301|232
+Mehar Alipur|301|232
+Maharajnagar|175|233
+Maharia|175|233
+Maharia|47|19
+Mehramau|47|234
+Mahrauli|47|234
+Mehrban Khan|336|235
+Mahru|336|235
+Maharajnagar|336|235
+Maharajgaon|336|235
+Mahru|358|236
+Mahri|336|237
+Mehrabad|336|237
+Mahargaon|336|238
+Mahrajpur|332|239
+Mahraon|332|239
+Meharbahabad|233|240
+Mahrauli|358|241
+Meharwan Shukul|233|240
+Meharban Purwa|233|240
+Maharajpur|233|240
+Maharajganj|76|242
+Mahror|325|243
+Mahraura|92|2
+Maharajganj|325|244
+Meharban Khera|92|2
+Maharaj Khera|154|245
+Maharanadas Kuti|325|243
+Maharajganj|325|246
+Meharia|325|247
+Mahrupur|325|246
+Maharajpur|325|244
+Maharani Khera|92|2
+Maharban Khera|92|2
+Maharaj Khera|92|167
+Maharajpur|92|2
+Mehrbanpur|700|248
+Maharajpur|38|249
+Meharban Purwa|38|249
+Mehrbanpur|38|250
+Maharani Khera|47|251
+Maharupur|336|238
+Maheri|336|238
+Maharaj Purwa|233|240
+Maharajganj|233|240
+Mahrana|702|252
+Maharamau|336|253
+Mahrodiha|233|254
+Mahrauli|336|253
+Maharajganj|92|255
+Maharaj Purwa|92|256
+Maharaj Bakhsh|233|240
+Maharban Misr|248|257
+Maharajpur|702|258
+Mehra|700|259
+Mahra|611|260
+Maharajganj|463|261
+Maharajganj|233|254
+Maharajganj Chauki|463|261
+Maharajganj|463|262
+Maharaj Singh|233|263
+Maharja Jot|233|263
+Maharoli Talli|346|264
+Maharoli Malli|346|264
+Mahargaon|346|264
+Mahri|463|262
+Maharajpur|463|262
+Maharaj Singh Purwa|463|262
+Maharaj Purwa|463|262
+Mahara Purwa|233|263
+Maharaniganj|463|262
+Mahrampur|233|265
+Mahrai|248|266
+Mahrampur Arti|248|267
+Maharajganj|38|250
+Meharam|38|268
+Maharajipur|700|259
+Mahrupur|97|269
+Mahrja|565|270
+Mahragaura|233|263
+Maharajipur|248|267
+Maharajganj|319|271
+Mehr|248|266
+Maharajipur|461|8
+Maharua|461|8
+Mahrani Pachchhim|38|272
+Mahraura|97|269
+Meharbanpur|319|273
+Mahri Khanwan|319|274
+Mahripur|319|274
+Mahripur|461|275
+Mahronpur|38|276
+Maharajganj|461|157
+Mahrupur|319|277
+Maharumwapur|319|277
+Mehra|319|274
+Mahraon|466|278
+Mahrabandha|466|279
+Mahrupur|337|280
+Maharajpur|461|281
+Meharbanpur|465|282
+Mehria|634|283
+Maharajpur|97|167
+Mahrabari|231|284
+Maharampur|461|285
+Mahropur|337|286
+Maharanipur|337|287
+Maharajpur|337|288
+Meharwa|337|286
+Mahripur|231|289
+Mahrauli|231|290
+Mehra|337|286
+Mehra|231|291
+Mahraudha Village|269|292
+Mahri|231|289
+Maharaji|231|289
+Mehra|360|293
+Mahrupur|97|294
+Mahrajpur|97|294
+Maharaiyya|348|295
+Maharajpur|348|295
+Maharajpur|97|294
+Maharajganj|269|292
+Mahri|332|296
+Maharajpur|332|296
+Mahar Kot|613|297
+Mahron|332|298
+Maharajganj|236|184
+Mehar Alipur|236|184
+Mahroi|559|299
+Mahroi|559|300
+Mehriyala|22|301
+Maharajpur|180|302
+Mahera|348|303
+Maharajganj|97|167
+Maheri|97|304
+Mahraunda|348|295
+Mahru Dih|348|295
+Mahraunda|348|305
+Maharajpur|226|306
+Maharpatane|482|307
+Maharajganj|211|308
+Mahratola|335|309
+Mahraseoni|142|310
+Mahra|43|311
+Mehrbanpur|342|312
+Mehar Singhwala|185|313
+Mehruwala|518|314
+Maharajwala|193|315
+Maharajpur|335|316
+Maharamji ka Gurha|109|317
+Mahritola|365|318
+Mahratola|365|319
+Meharu|193|320
+Mehr Bhatoli|215|321
+Mehra|215|321
+Maharajitola|365|322
+Mahritola|365|322
+Mahrutola|84|323
+Maharajpur|84|324
+Mahrai|188|325
+Mahra|215|326
+Mahar|215|327
+Mehriai|188|325
+Mehergaon|205|328
+Maharvadi|480|329
+Mahrunia|220|330
+Maharajnagar|47|331
+Mahroya Kalan|47|331
+Mahroya Khurd|47|331
+Maharajnagar|47|251
+Maharajpur|47|251
+Maheru|185|332
+Mehrmu Got|288|333
+Meharna|288|334
+Mehra|288|335
+Mahar|188|336
+Maherna|188|337
+Mahrum|84|324
+Mahrantola|582|338
+Mahrai|325|339
+Maharpur|657|340
+Mahrukapa|657|341
+Maharkhua|286|342
+Mahrajganj|107|343
+Mahrampur|522|344
+Mahr|188|345
+Meharpura|222|346
+Maher|143|347
+Mahrog|298|348
+Maharajganj|107|349
+Maharajganj|651|261
+Meharwani|72|350
+Mehrgaon|240|36
+Mahargaon Talla|240|351
+Mahar Khola|240|352
+Maharajpur|755|353
+Maharbanpur|562|354
+Meharpur|562|355
+Maharajpur|294|356
+Mahera|349|357
+Maharajpura|86|358
+Maharpali|534|359
+Maharajnagar|336|360
+Maharajganj|336|237
+Meharban|336|235
+Mehrgaon|336|237
+Mahar|325|361
+Meharban Singh|92|362
+Mahrian Purwa|92|255
+Maharajnagar|325|246
+Maharajpur|700|248
+Maharban Chaube|92|255
+Maharbanpur|700|248
+Maharajpur|700|259
+Maharajguda|404|363
+Mehrapara|586|364
+Mehrapara|591|365
+Mehrapara|591|366
+Mehrapara|320|367
+Maharajapeta West|377|368
+Maharajapeta East|377|368
+Mahartapuram|40|369
+Maharajganj|76|370
+Maharani Bigha|338|371
+Maharajpur|82|372
+Maharnaila|346|373
+Mahartalla|346|374
+Maharkhola|346|374
+Mahrora|124|375
+Meharjia|124|375
+Maharajpur|109|376
+Mahrauli|639|377
+Maharajganj|338|378
+Mahar Khola|346|379
+Maharajganj|66|380
+Maharkhet|124|375
+Mahragaon|124|375
+Mehrauli|66|380
+Mahrura|124|375
+Maharpali|450|381
+Mahar|346|382
+Maharani|360|383
+Mahru|360|384
+Mahra Deur|232|385
+Mehraur|269|386
+Mahrauna|269|386
+Mehrauna|269|387
+Mahruri|450|388
+Mahruria|346|389
+Mahargaon|346|390
+Mahrara|100|391
+Mahrara|450|392
+Maharaj Rai|105|393
+Mahar Khurd|208|394
+Mahar Kalan|208|394
+Mahar Pinan|451|395
+Mahera|295|396
+Maharajpur|452|397
+Maharayan|452|292
+Mahrauli|295|44
+Maharani Bhopat|95|398
+Maharani Ugarsain|232|399
+Maharani Pandohi|232|399
+Maharani|95|400
+Mahrain|332|401
+Mahreun|332|401
+Mahrauli|407|402
+Maharajganj|103|403
+Maharajganj|103|404
+Mahriatola|639|405
+Mahraia Bigha|639|406
+Mahranian|76|407
+Maharajganj|76|408
+Maharthatola|110|409
+Mahraurh|76|410
+Maharajpur|332|411
+Mahrauli|46|412
+Maharajganj|305|413
+Maharaja|305|413
+Maharajganj|76|414
+Mahraurtola|305|415
+Mahri|110|416
+Mehripurwa|110|416
+Maharja|110|417
+Maharajganj|338|418
+Mahri|338|378
+Mahram Chak|416|419
+Maharajnagar ka Purwa|65|420
+Maharajnagar|65|420
+Maharvadi|317|421
+Maharajpet|475|422
+Mahratapalya|24|423
+Mehar|123|424
+Maharath|119|425
+Maharajganj|69|426
+Meharban Chak|238|299
+Maher|238|427
+Maharaj Bigha|238|339
+Meharpur|238|339
+Maharaj Goptola|119|428
+Mahrawan|119|429
+Mahratoli|594|430
+Maharajpur|152|431
+Meharajganj|152|172
+Mahraji|273|432
+Mahrail|152|433
+Maharajpur|152|434
+Mahratipalya|24|435
+Mahrela|69|436
+Mahraur|69|437
+Mahra|69|438
+Maharajpur|273|439
+Maharna|130|440
+Maharathpur|416|441
+Mahartha|71|442
+Maharas|71|443
+Meharpur|550|444
+Maharajganj|372|445
+Maharath|416|446
+Maharajnagar|47|447
+Maharajpur Phaphund|462|155
+Maharajganj|338|448
+Maharajganj|238|449
+Maharaj Bigha|238|450
+Maharajganj|589|451
+Meherganj|414|452
+Maharajganj|94|453
+Maharaji|94|453
+Maharajganj|94|454
+Mehrma|396|455
+Meharpur|314|456
+Maharaj Chak|103|457
+Maharajpur|94|454
+Maharajganj|411|458
+Maharampur|411|459
+Mahratola|411|460
+Maharapara|144|461
+Mahrana|550|462
+Maharajpur|123|463
+Maharajganj|123|463
+Maharajganj|296|464
+Maharo|457|465
+Meharchandtola|103|466
+Mahrel|529|467
+Meharun|205|468
+Mahersa jo Tala|321|469
+Mahar Savli|480|329
+Maharajanagar|220|470
+Maharanipeta|11|471
+Maharajapuram|736|472
+Mahrattapalli|759|473
+Maharajapuram|281|474
+Maharajanapura|489|475
+Maharajapuram|31|476
+Maharajapuram|437|477
+Maharajapuram|31|478
+Maharajapuram Kilpadi|380|479
+Maharajapuram|437|480
+Mahratoli|81|481
+Maharaodatoli|618|482
+Maharajganj|557|483
+Maharajganj|557|484
+Mahru|81|485
+Maharajganj|447|486
+Mahratoli|395|487
+Mahretoli|395|488
+Mahrthotoli|395|489
+Maharajapuram|436|490
+Maharajapuram|187|491
+Maharajapuram|488|492
+Maharaja Kalattuppatti|27|493
+Maharajapuram|31|494
+Maharajapuram|378|495
+Maharajapuram|432|496
+Maharajapuram|723|497
+Maharajapuram|723|498
+Mahratoli|218|499
+Maher|549|500
+Maharajganj|549|500
+Mahratoli|235|501
+Mahri|273|439
+Mahridih|273|439
+Maharajdih|549|502
+Maharajganj|779
+Maharajganj|465|2
+Mahrajpur|653|503

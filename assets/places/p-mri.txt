@@ -1,0 +1,823 @@
+|Hazaribag|Hosdurg|Reasi|Badagada|Gangaram|Dummugudem|Bangarapet|Mudhol|Chowdapur|Marikal|Belagavi|Supaul|Marihan|Hatta|Harrai|Polba Dadpur|Singhpora|Danghiwacha|Handwara|Kharah Balli|Nowshera|Bundi|Komuravelli|Bangalore (South)|Bangalore (North)|Chandigarh|Kurwai|Malthon|Mahroni|Bhogaon|Kannauj|Bharthana|Etawah|Ron|Chakarnagar|Madhogarh|Phulera Hq Sambhar|Auraiya|Bidhuna|Ghuwara|Buxwaha|Pasan|Farsabahar|Bodla|Bajali Pt|Nohar|Bagshad|Theog|Najibabad|Begamganj|Silwani|Wazeerpur|Sohagpur|Umreth|Kotra|Gogunda|Khamnor|Moga|Bathinda|Maur|Bhindar|Dhuri|Khanpur|Ramadugu|Kataram|Sironcha|Hapur|Pedong|Dhamdha|Khair|Koil|Rajpura|Punahana|Marri Bangla Dewri|Dondi Luhara|Dondi|Kundei|Nagri|Etmadpur|Tundla|Fatehabad|Jalesar|Mat|Iglas|Banda|Patharia|Rehli|Garhakota|Etah|Damoh|Patera|Patan|Jasrana|Sirsaganj|Sahaswan|Budaun|Gotegaon|Mahur|Aliganj|Khanapur|Kaddam Peddur|Farrukhabad|Kaimganj|Shabad|Jalalabad|Kailaras|Ghatigaon|Sawayajpur|Nagina ST|Chhibramau|Kolaras|Chachaura|Nai Sarai|Shadhora|Ashoknagar|Aron|Piprai|Bahadurpur|Nalgonda|Sikandra Rao|Thipparthy|Narsampet|Gudur|Derapur|Sikandra|Kalpi|Bhognipur|Tirwa|Bilhaur|Rasulabad|Rath|Huzurnagar|Gaurihar|Naraini|Sirathu|Batiyagarh|Rajakhera|Morena|Gulabganj|Nasrullaganj|Kerakat|Saidpur|Mugalsarai|Sakaldiha|Bah|Jaswantnagar|Chandauli|Chainpur|Chakia|Itarsi|Maunath Bhanjan|Chikhaldara|Mohania|Bhabua|Mohammadabad|Kasimabad|Kochas|Maripeda|Rampur|Prithvipur|Pathari|Tyonda|Gyaraspur|Shamshabad|Thimmajipet|Peddakothapally|Uppununthala|Marriguda|Jangoan|Yadagirigutta|Madugulapally|Khurai|Bina|Karhal|Kishni|Kotar|Rampur Baghelan|Sirmour|Huzur|Mangawan|Panna|Gunnor|Naigarhi|Raipur Karchuliyan|Amarpatan|Churhat|Kalan|Nagod|Deori|Patti|Mariahu|Amanganj|Pawai|Bahoriband|Chhindwara|Chaurai|Gyanpur|Chunar|Ghorawal|Buhana|Deosar|Bijnor|Laharpur|Dhaurahara|Mahmudabad|Mahasi|Dudhi|Colonelganj|Sheosagar|Mohanlalganj|Boniyar|Maharajganj|Rae Bareli|Maihar|Bisalpur|Tarabganj|Balrampur|Utraula|Mankapur|Veernapalli|Konaraopet|Sultanpur|Chandurthi|Vemulawada Rural|Faizabad|Akbarpur|Mehnagar|Azamgarh|Harraiya|Tanda|Shahganj|Jalalpur|Nizamabad|Nichlaul|Khalilabad|Sagri|Bansgaon|Gola|Bhopalpattnam|Rithi|Sihora|Venkatapuram|Phigsoo|Bari Brahamana|Allahabad|Jawa|Billawar|Lalganj|Pathankot|Indora|Sirohi|Bhikhiwind|Gunderdehi|Mandla|Kanker|Dhamtari|Kirnapur|Sadak Arjuni|Batala|Baihar|Sultanpur Lodhi|Tatgarh|Poundi Uproda|Sandila|Malihabad|Sidhauli|Biswan|Pukhri|Sihunta|Kotla|Mohla|Churah|Pushparajgarh|Dharwala|Nagrota Bagwan|Palampur|Beawar|Takhatpur|Bhatapara|Kharora|Khundian|Majheen|Jawalamukhi|Sirsi|Jahazpur|Sarawati Nagar|Raipura|Y Ramavaram|Rampachodavaram|Gangavaram|Kirtinagar|Sohela|Sarangpur|Dumbriguda|Pottangi|Hukumpeta|Koyyuru|Yeleswaram|Rajavommangi|Jaggampeta|Rangampeta|Narasapuram|Chatrai|Golugonda|Nathavaram|Ravikamatham|Yelamanchili|Rambilli|Thuamul Rampur|Bakavand|Kosagumuda|Mathili|Jodamba|Munchingi Puttu|Rayagada|Seskhal|Bishamakatak|Gudari|Peda Bayalu|Vissannapet|Nuzvid|Pamidimukkala|Gangaloor|Gunupur|Padmapur|Makkuva|Salur|Araku Valley|Pachipenta|Konta|Vepada|Ananthagiri|Seethanagaram|Gadiras|Chhindgarh|Ramabhadrapuram|Mentada|Dattirajeru|Merakamudidam|Malkangiri|Komarada|Kurupam|Gummalakshmipuram|Rajam|Pusapatirega|Seethampeta|Kasinagar|Serango|Burja|Jalumuru|Sarubujjili|Hiramandalam|K Kotapadu|Sabbavaram|T Narasapuram|Korisapadu|Maddipadu|Bapatla|Karakat|Buttayagudem|Koyyalagudem|Revelganj|Meghnagar|Vallabhnagar|Kaler|Haspura|Garkha|Narkatiaganj|Madhubani|Bhatpar Rani|Phulwaria|Bhanoli|Hatpiplya|Baniapur|Panapur|Tilhar|Nilambar Pitambarpur Lesliganj|Barhampur|Nawanagar|Rafiganj|Katkamsandi|Basopatti|Tadimarri|Honnali|Madhugiri|Koratagere|Doddaballapura|Magadi|Gauribidanur|Chik Ballapur|Bagepalli|Bangalore (East)|Karkal|Sringeri|Koppa|Kagaznagar|Bellampally|Bantwal|Kasaragod|Jagalur|Fatehpur|Sirdala|Challakere|Krishnarajanagara|Mysuru|Hosdurga|Tiptur|Tribeniganj|Luxettipet|Hassan|Mandya|Kambadur|Hajipur|Anthergaon|Misrikh|Takha|Ellandakunta|Kamalapur|Hospet|Bailahongal|Kutumba|Harlakhi|Kharik|Mahagama|Dhanarua|Mandro|Borio|Azamnagar|Kadwa|Rampurhat I|Bhagwanpur|Patepur|Islampur|Ben|Sakra|Bollapalle|Pullalacheruvu|Uppal|Palasi|Baisa|Poornagiri|Shahabad|Mohammdi|Powayan|Shahjahanpur|Hardoi|Bilgram|Gola Gokaran Nath|Chanditala II|Sidlaghatta|Malavalli|Ramanagaram|Kanakapura|Denkanikottai|Kollegal|Bethamcherla|Allagadda|Nallacheruvu|Srinivaspur|Chintamani|Thamballapalle|Mulakalacheruvu|Punganur|Peddapanjani|Venkatagirikota|Jandaha|Morwa|Krishnagiri|Karimangalam|Tirupathur|Veerapunayunipalle|Nambulipulikunta|Galiveedu|Pendlimarri|Lakkireddipalle|Konakanamitla|Nuzendla|Tripuranthakam|Marripudi|Pedacherlo Palle|Kondapuram|Chimakurthi|Nandalur|Podalakur|Sangam|Yerravaripalem|Penumuru|Chittoor|Srirangarajapuram|Yerpedu|K V B Puram|Naidupet|Cheyyar|Tindivanam|Maduranthakam|Gundlupet|Chamrajnagar|Coonoor|Ottappalam|Trichur|Madukkari|Omalur|Udumalaipettai|Thiruvidaimarudur|Thanjavur|Nannilam|Nuagaon|Keredari|Kanke|Ratu|Namkum|Nawadih|Peterwar|Bano|Erki Tamar II|Shaligram Ram Narayanpur Hunterganj|Raidih|Herhanj|Sisai|Bariyatu|Vadipatti|Kulithalai|Palani|Iluppur|Thiruppathur|Kariapatti|Tiruchuli|Paramakudi|Kamuthi|Devakottai|Kilakarai|Tisayanvilai|Gujiliamparai|Dindiguleast|Bhuvanagiri|Mayiladuthurai|Bodinayakanur|Theni|Andipatti|Manmangalam|Pavagada|Ghagarbeda|Kendujhar Sadar|Baria|Khandapada|Dumri|Lakshmipur|Chakai|Baudh Sadar|Marripadu|Mariyang ADC|Lakhnadon
+Merida|MX||7
+Maringa|BR||6
+Marikina City|PH||6
+Merida|VE||6
+Marilia|BR||5
+Marica|BR||5
+Marituba|BR||5
+Marianao|CU||5
+Marienthal|DE||5
+Marivan|IR||5
+Mariveles|PH||5
+Mar'ino|RU||5
+Mary|TM||5
+Mariupol|UA||5
+Maryvale|US||5
+Mariara|VE||5
+Mariani|387||4
+Mariahu|200||4
+Marayur|212||4
+Maraimalainagar|718||4
+Mariahilf|AT||4
+Merrylands|AU||4
+Maryborough|AU||4
+Marrickville|AU||4
+Mari|BR||4
+Mariana|BR||4
+Marialva|BR||4
+Marinilla|CO||4
+Maria la Baja|CO||4
+Mariel|CU||4
+Marienfelde|DE||4
+Mariendorf|DE||4
+Merida|ES||4
+Marin|ES||4
+Merignac|FR||4
+Marignane|FR||4
+Marino|IT||4
+Marina di Carrara|IT||4
+Marigliano|IT||4
+Mariano Comense|IT||4
+Marina di Ardea-Tor San Lorenzo|IT||4
+Mariakani|KE||4
+Marijampole|LT||4
+Mrirt|MA||4
+Marilao|PH||4
+Mariano|PH||4
+Marinha Grande|PT||4
+Mariano Roque Alonso|PY||4
+Mariinsk|RU||4
+Marine Parade|SG||4
+Maribor|SI||4
+Merritt Island|US||4
+Marietta|US||4
+Maryland Heights|US||4
+Meridian|US||4
+Maryville|US||4
+Meriden|US||4
+Marion|US||4
+Marion|US||4
+Merrillville|US||4
+Merrimack|US||4
+Merrick|US||4
+Marion|US||4
+Marysville|US||4
+Maricopa|US||4
+Marina|US||4
+Meridian|US||4
+Marysville|US||4
+Marikana|ZA||4
+Marai Kalan|218|1|3
+Marigaon|545||3|T
+Marri Bangla Dewri|653||3|T
+Mariyang ADC|637||3|T
+Marriguda|122||3|T
+Mariakerke|BE||3
+Mario Campos|BR||3
+Mar'ina Gorka|BY||3
+Marienberg|DE||3
+Marina di Massa|IT||3
+Mariestad|SE||3
+Marion Oaks|US||3
+Marion|US||3
+Maryland City|US||3
+Merrifield|US||3
+Mariners Harbor|US||3
+Ma'rib|YE||3
+Mariyat|515|2|2
+Marhi|614|3|2
+Merikot|241|4
+Marrigudem|684|5
+Marrayagudem|689|6
+Marikuppam|170|7
+Marikatti|492|8
+Marikal|676|9
+Marikal|726|10
+Marihal|317|11
+Maricha|371|12
+Marihan|135|13
+Mariyadau|274|14
+Marhi|285|15
+Meria|214|16
+Marichmar|324|17
+Marigpur|324|18
+Maritsgund|641|19
+Marai|202|20
+Marian|87|21
+Maripuriya|292|22
+Mari Manchal|677|23
+Mariyappanapalya|328|24
+Mariappanapalya|328|25
+Marigowda Rd|328|25
+Mariwala Town|593|26
+Mariya|12|27
+Maraiya|73|28
+Marayya|157|29
+Marhaiyan|146|30
+Marhia|471|31
+Merhi Dudhi|249|32
+Marhaiyan|249|33
+Maraiyan Mallahan|249|33
+Marian Bahrion|249|33
+Maraian Dimole|307|34
+Marhaiyan Mallahan|249|35
+Marhipur|206|36
+Meri ka Bas|208|37
+Maraiyan Chamaran|249|35
+Mariyan Purwa|462|38
+Marhaiyan|462|39
+Marikhera|286|40
+Mariyaghati|286|41
+Mariya Chhoti|286|41
+Marikovil|786
+Merai|392|42
+Mrigkhol|454|43
+Mariyatola|412|44
+Maripur|737|45
+Mari Gugga Pir|460|46
+Mariuni|143|47
+Meri|53|48
+Mariyan|301|49
+Mariya Mahuwakhera|88|50
+Mariya Niwadi|88|50
+Mariya Hasan Khan|88|50
+Mariya Senu|88|50
+Marhiya|88|51
+Maria Gosai|88|50
+Marhia Devri|88|51
+Merhi|64|52
+Marai|216|53
+Marai|285|54
+Mari|23|55
+Marhi ki Bhagal|23|56
+Maraiga|443|57
+Mari|518|58
+Mari|310|59
+Mari|310|60
+Marikpura|23|61
+Mari Gugga|67|62
+Marayta|198|63
+Marrigadda|182|64
+Meripalli|687|65
+Marrigudem|366|66
+Marhia Ghungrala|701|67
+Mariya|703|68
+Mariapar|257|69
+Marhi Sadh|349|70
+Marhi|349|71
+Mariyan|104|72
+Maryaka|626|73
+Marhi Mirpur|349|70
+Marhi|349|70
+Marri|653|74
+Mariakatta|653|75
+Maraitola|653|75
+Mariakatta|653|76
+Maraitola|653|76
+Marigam|551|77
+Mariamari|393|78
+Marhia Ruder|353|79
+Marhia Roshan Lal|353|79
+Marhi|353|79
+Marhai Thakur|353|79
+Marhaiya|470|80
+Marhai|353|81
+Marhaiya|353|81
+Marhai|250|82
+Marhi Piri|139|83
+Marhi|139|83
+Marhi|349|84
+Mariya|73|85
+Mariya|274|86
+Mariya Agrasen|73|87
+Mariya Bujurg|73|87
+Mariya Askaran|73|88
+Mari|250|89
+Marhiyan|250|89
+Marhiya|250|89
+Mariakamal|274|90
+Mariya|274|90
+Marhiyapuran|274|91
+Marhiya|210|92
+Marhaiyan|470|93
+Marhaiyan|470|94
+Marhaiyan|295|95
+Marhaiyan|295|96
+Maryabandha|120|97
+Marhaiyan Jhor|249|33
+Marhaiyan Mallahan|249|33
+Marhaiyan Bukhera|249|33
+Marhaiyan Dhimran|779
+Mariramthad|121|98
+Marhia|250|99
+Marhi|250|99
+Marripeta|691|100
+Marripeta|691|101
+Marhi Karan|246|102
+Marhaiya Likhi|246|102
+Marhaiya Raghu Singh|246|102
+Marhi Goshainj|246|102
+Marhaiya|246|103
+Maryampur|376|104
+Maryan|60|105
+Marayan Tilak|60|105
+Mari ka Pura|131|106
+Maraiyan|224|107
+Marayan|220|108
+Marhi|626|109
+Marhaiyan|471|110
+Marhaiyan|220|108
+Marhaiyan Fakiran|220|108
+Marikhera|57|111
+Meriakheri Khurd|228|112
+Marhi Mahadpur|542|113
+Marhi Namdar|542|114
+Marhi Haveli|542|114
+Marhi Kanungo|542|114
+Marhi Tumen|542|115
+Marhi|228|116
+Marhi|542|117
+Marhi Buzurg|542|118
+Mari|12|27
+Maraiya|12|27
+Marrigudem|122|119
+Marhiya Chaturi|349|71
+Marhiya Jhandu|349|71
+Marhiya Usara|349|71
+Marhyan Jadaun|602|120
+Marhi|602|120
+Mari|602|120
+Marrigudem|122|121
+Marri Narsiapalli|10|122
+Marrimitta|684|123
+Marhaiyan|464|124
+Marhaiyan|464|125
+Marhaiyan|462|38
+Marhaiyan Banjara|464|125
+Marhaiyan Khurd|206|126
+Marhaiyan Kalan|206|126
+Marhaiyan Garhi|464|125
+Marhiyan|206|126
+Marhaiyan|464|127
+Marhaiyan|471|128
+Marhaiyan|186|129
+Mariyani|464|130
+Marhaiyan Bhikari|464|124
+Marhaiya Tendai|464|127
+Marhaiyan|223|131
+Marrigudem|675|132
+Marhia|286|133
+Marhia|330|134
+Merhipur|558|135
+Marhiya|274|136
+Marhiya|274|86
+Marhaiyan|440|137
+Maraina|440|137
+Marhipura|440|137
+Marai|440|137
+Mrigpura|131|138
+Marhi|12|139
+Mariadoh|63|140
+Marikpur|200|141
+Marhi|200|141
+Marhi Khurd|200|141
+Marhai Hathaura|236|142
+Marhaiyan|236|142
+Marhia|236|142
+Marai|566|143
+Maraipur|566|144
+Marai|566|144
+Marhaiyan Ram Sukh|470|94
+Marhaiyan Kerant|470|94
+Marhaiyan Guman|470|94
+Marhaiyan Arrua|470|94
+Marhaiyan Nand Ram|470|94
+Marhaiyan Lachhman|353|145
+Marai Kalan|470|94
+Marhaiyan Toke|353|145
+Marai Khurd|470|94
+Marhaiyan Khanyan|249|146
+Marhaiyan Faqiran|249|146
+Marhaiya Jai Singh|353|145
+Maripura|353|145
+Marhiya|274|91
+Marai|566|147
+Marai|544|148
+Marhaipur|566|149
+Marhaipar|566|149
+Maryarpura|216|150
+Maraili|466|151
+Marijharap|479|152
+Marita|479|152
+Maricha|544|153
+Marhai|544|154
+Marai|236|155
+Marilah|236|156
+Maraila|236|155
+Maraipur|76|157
+Mariampur|479|152
+Maripad|684|158
+Maraicha|544|159
+Marhia|728|160
+Maraiyan Purwa|286|133
+Maraiyan Kewat|330|134
+Marhiya|12|161
+Mariya|12|162
+Marhiya Dhamnod|12|163
+Marhipur|12|139
+Marhiya|12|163
+Mariaguda|376|164
+Merinagar|681|165
+Marrikal|681|166
+Marripalli|681|167
+Marrigudem|122|168
+Mari|542|118
+Marigudi|688|169
+Marrigudem|694|170
+Marrigudem|122|171
+Mariyahidupat|73|172
+Mariya|73|172
+Marhia Dehro|73|173
+Mariyakiratsingh|73|28
+Marhaiyan Shankar|146|174
+Marhaiyan|146|175
+Mariyar|146|175
+Marhi|65|176
+Merhi|65|177
+Maraila|78|178
+Marhi|78|179
+Marhi|78|180
+Maria|107|181
+Marainya|107|181
+Marhia|107|182
+Marhi|78|183
+Marhi Kalan|78|180
+Marhi Khurd|78|180
+Marhi|78|184
+Marhi|65|185
+Marila|55|186
+Marhian Nausana|60|187
+Maraia|107|181
+Marai|65|188
+Maria|73|189
+Maryampur|97|190
+Marhi|65|188
+Marhi|200|191
+Maria|107|192
+Maraian|107|192
+Maraian|107|182
+Maraian|107|193
+Marian|107|193
+Maria|274|91
+Marhia|543|194
+Marai|285|195
+Marai|285|196
+Merhi|467|197
+Marikpur|200|191
+Meriyan|135|198
+Maraipur|135|198
+Maraia|107|182
+Maraia|107|193
+Marihan Thana|135|13
+Marichiwahan|624|199
+Meri Goga|196|200
+Merhiya|622|201
+Marhi|622|201
+Mari|301|202
+Maraicha|47|203
+Merai Purwa|175|204
+Marhi|47|203
+Marhia|47|203
+Marhia|47|205
+Maraiya|336|206
+Marai|624|207
+Merai Ahir|233|208
+Marichwar|76|209
+Marai Khera|154|210
+Mariyan|324|211
+Marai Khera|92|212
+Maria|92|213
+Marai|65|214
+Mari|101|215
+Marainan|101|215
+Mari Purwa|233|216
+Merai Dih|463|217
+Marai Dih|463|217
+Merai Dih|463|218
+Mariad Singh|233|219
+Marrimalla|679|220
+Maraila|233|219
+Marrimalla|679|221
+Mariampur|38|222
+Marrigadda|679|223
+Marripalli|679|224
+Mariawan|248|225
+Marhaiya|248|225
+Marhiwa|461|226
+Maraiyan|337|227
+Maraiyan|337|228
+Marhia|319|229
+Maraiya|461|230
+Maraiya|200|231
+Merhi Sulempur|461|230
+Maria|461|232
+Marikpur|461|232
+Maraiya|337|233
+Maraira|465|234
+Maraiya|634|235
+Maraiya|337|236
+Marai|231|237
+Marhiawa|231|238
+Marimalla|586|239
+Mariha|543|240
+Marai|210|241
+Marrigudem|727|242
+Marikala|727|242
+Mari|581|243
+Mari Khui|597|244
+Maria Dih|348|245
+Marhaicha|78|246
+Marialu|180|247
+Mariari|97|248
+Mari|523|249
+Maryari|188|250
+Marri|50|251
+Mari Megha|524|252
+Mari Kamboke|524|252
+Mari Udhoke|524|252
+Mari Samrai|524|252
+Mari Gur Singh|524|252
+Mari Nauabad|524|252
+Mariapar|653|253
+Marai|142|254
+Maripara|394|255
+Maraibhata|393|256
+Marri|335|257
+Maraitola|365|258
+Mari Buchian|226|259
+Mari Panwan|226|259
+Maraitola|335|260
+Marypur|185|261
+Merian|351|262
+Marhiakachhar|392|263
+Marhai|392|263
+Marhia|220|264
+Marhia|154|265
+Marhia|47|266
+Marhia|47|267
+Marhi|288|268
+Marhiana|288|269
+Merindu|188|270
+Marritola|747|271
+Marri|747|271
+Marian Warwi|747|271
+Mari|288|272
+Maringpiring Ghenu|747|271
+Maringpiring Bhursa|747|271
+Marhiaras|582|273
+Merhi|288|274
+Mariwartola|582|273
+Mariari|188|275
+Marhi|188|276
+Meria|351|277
+Marairi|188|276
+Maraiyan|107|192
+Marhiya|107|192
+Marhikapa|299|278
+Marhipar|652|279
+Marhi|89|280
+Mariari|188|281
+Marhyana|188|282
+Marial|188|283
+Marigadde|18|284
+Meria|308|285
+Marina Dogri|53|286
+Marhiya|107|287
+Marrigudem|734|288
+Marrivada|734|289
+Marripalem|734|290
+Mari|33|291
+Maraikel|534|292
+Meri Moti|86|293
+Merai Tewari Purwa|336|206
+Mariguda|734|294
+Maripadu|168|295
+Marivalasa|168|295
+Maripalem|734|296
+Marripakalu|734|297
+Marrivada|756|298
+Marripalem|734|299
+Marripaka|756|300
+Marripudi|255|301
+Marrivada|734|297
+Maritippa|7|302
+Maribandam|741|303
+Marripalem|735|304
+Marripalem|735|305
+Marrivalasa|735|306
+Marribanda|735|307
+Marripalem|735|308
+Marigumma|190|309
+Mariguda|320|310
+Mariguda|551|311
+Marriguda|403|312
+Marrivada|403|313
+Marriputtu|734|314
+Marriguda|404|315
+Marriguda|404|316
+Meridi|404|317
+Marrijolla|404|317
+Marriguda|404|318
+Marriputtu|734|319
+Marridatu|734|319
+Marriput|734|296
+Marrivalasa|734|319
+Marigundi|168|295
+Marimanta|750|320
+Marikunta|741|321
+Marrivada|164|322
+Mariwada|586|323
+Mariapara|586|323
+Marriguda|404|324
+Marriguda|404|325
+Maripvalas|753|326
+Marivanivalasa|753|326
+Maripalle|753|327
+Marriguda|734|328
+Marripadu|753|329
+Maraiguda|658|330
+Mariki|377|331
+Marripalem|734|332
+Marayyapadu|753|326
+Maripivalasa|753|333
+Mariyaguda|658|334
+Maripara|658|335
+Marrivalasa|377|336
+Marrivalasa|377|337
+Marrivalasa|377|338
+Marrivalasa|377|339
+Marribata|658|335
+Marrivada|403|340
+Marriguda|753|341
+Maripalle|753|342
+Marriguda|753|342
+Maripalle|753|343
+Marrivalasa|377|344
+Marrivalasa|377|345
+Marripadu|753|346
+Mariguda|526|347
+Mariguda|526|348
+Marripadu|40|349
+Marrivalasa|40|350
+Marripadu|178
+Marrigudem|178
+Marrivalasa|40|351
+Meriyampayi|753|346
+Mariguda|40|352
+Marrivalasa|735|353
+Marripalem|735|354
+Marigudem|741|355
+Marrivaripalem|738|356
+Marillavaripalem|98|357
+Marripudi|738|358
+Marai|76|359
+Marigudem|741|360
+Marrigudem|741|361
+Marimedi|178
+Maripur Khurd|66|362
+Mariakhet|199|363
+Meri|23|55
+Meri|23|364
+Maraila|639|365
+Meriganj|338|366
+Maricha|66|367
+Marhiya|105|368
+Marichawa|105|369
+Maripur|269|370
+Maripur|232|371
+Mari|346|372
+Maria|268|373
+Marrai|295|96
+Maricha|66|374
+Maria|66|375
+Marhian|60|376
+Maribhang|110|377
+Marijitola|407|378
+Mariyan|407|379
+Maripur|338|380
+Marigara|218|381
+Marhia|152|382
+Marrimakulapalle|758|383
+Marikoppa|438|384
+Maritimmanahalli|24|385
+Maripalya|24|385
+Marinayakanahalli|24|386
+Maribilu|24|385
+Mariaganpalya|329|387
+Marianahalli|495|388
+Marikuppe|495|388
+Maripadagu|491|389
+Marimakalahalli|491|390
+Marimakalhalli|491|389
+Marimakalapalli|491|391
+Mariyannanapalya|328|392
+Marise|494|393
+Marikan|284|394
+Marikodali|284|395
+Maritotlu|284|395
+Marrigudem|707|396
+Maripar|683|397
+Maraitottu|276|398
+Maridalam|515|399
+Marikunte|438|400
+Marikatte|438|400
+Marhitanr|238|401
+Meari|238|401
+Marrhi Kalaunda|119|402
+Marayyanhatti|283|403
+Marikunte|283|403
+Marimallegaudana Koppal|127|404
+Marigudi Koppal|127|404
+Mariyanhundi|127|405
+Maribagatta|283|406
+Marisiddanapalya|24|407
+Merhid|371|408
+Maripalli|683|409
+Marigudikoppal|219|410
+Marigaudanahundi|127|405
+Marilinganadoddi|140|411
+Mariyanadoddi|140|411
+Marrimakulapalle|341|412
+Maricha|549|125
+Marigudem|683|413
+Maripalli|680|414
+Marhia|47|415
+Marhi|47|266
+Maraina Bibauli|249|32
+Marhian Mohare|249|35
+Maria Desraj|249|416
+Mariani|249|416
+Maraiyan|462|39
+Maria Khalaq|249|416
+Mari|471|110
+Mariana Malhusi|249|32
+Maripalli|182|417
+Maripalli|693|418
+Maripalligudem|693|418
+Mariyammanahalli|761|419
+Marikatti|317|420
+Marigeri|317|420
+Mariarkojhi|338|421
+Marhia|152|422
+Maridih|314|423
+Marhianankar|396|424
+Marhipar|103|425
+Marikuti|456|426
+Mari Chak|456|427
+Marhi|411|428
+Maria|411|429
+Maria|411|428
+Mrithuni Jaypur|296|430
+Maricha|15|431
+Maraidih|15|432
+Merhi|123|433
+Mari|123|434
+Marai Khurd|128|435
+Marripalem|752|436
+Marrivemula|98|437
+Marigudem|682|438
+Marichgaon|373|439
+Marihatola|94|440
+Marihar|451|441
+Maria|220|442
+Marhia|175|443
+Marhia Misr|60|444
+Marhia Dina Tara|60|444
+Marhia|60|445
+Marhi|220|442
+Marhi|220|446
+Marai|220|446
+Marhia|220|442
+Marhia|220|446
+Marhia|220|447
+Marhia|175|448
+Mrigala|214|449
+Marihalli|491|450
+Marigandoddi|140|451
+Mareygowdandoddi|495|452
+Marigododdi|495|453
+Marigaudandoddi|495|453
+Marinaiyakkanapalli|487|454
+Marihola|493|455
+Mari Koyil|493|455
+Marrikunta|748|456
+Marripalle|748|457
+Marrisettivaripalle|758|458
+Maripalli|170|459
+Marinainipalli|491|460
+Marimakalahalli|491|460
+Merikelavandlapalle|736|461
+Marikeruvaripalle|736|462
+Marimakalapalli|170|459
+Mariyampalli|170|459
+Marrimakulapalle|281|463
+Marripalle|281|464
+Marrimakulapalle|281|465
+Marai|15|466
+Maricha|69|467
+Marigampalli|487|468
+Mariammankovilur|265|469
+Marisettippalli|487|468
+Mariyampatti|265|469
+Marimanikuppam|722|470
+Mariyalam|487|454
+Marripalle|278|471
+Marrikommadinne|758|472
+Marrikuntapalle|736|473
+Marrimakalapalle|278|474
+Marillavaripalle|736|475
+Marripalem|98|476
+Mrittujapuram|752|477
+Marrivemula|98|478
+Marripudi|98|479
+Marrikuntapalle|98|480
+Marrigunta|118|481
+Marichellupalem|98|482
+Marrichatlapalem|98|482
+Marripalli|736|483
+Marripalligopasamudram|118|484
+Marripadu|118|485
+Marrimakulapalli|759|486
+Marripotivaripalli|759|486
+Marripalleuttarapukhandriga|281|487
+Marripalledakshinapukhandriga|281|487
+Marrigunta|281|488
+Marripalle|281|489
+Marimanda|759|490
+Marrigunta|759|491
+Maritinagudipalem|759|492
+Mariyanallur|430|493
+Marimangalam|432|494
+Mariputtur|718|495
+Marihoshalli|493|496
+Mariyal|493|497
+Marikodu|116|498
+Marayamangalam|357|499
+Marayattichai|485|500
+Marichettipadi|279|501
+Marikavundanur|70|502
+Marikkandai|629|503
+Marayam|31|504
+Mariyammankovil|31|505
+Mariyangudi|437|506
+Maraikan|555|507
+Merhitoli|218|508
+Merhi|81|509
+Mariatu|81|510
+Mariatu|81|511
+Maridih|81|511
+Maraitanrtoli|446|512
+Maraighagra|446|513
+Marikel|395|514
+Maridih|618|515
+Marainwa|589|516
+Mariamdih|447|517
+Mari|398|518
+Meryatoli|447|519
+Maritoli|398|520
+Meriyampatti|151|521
+Maripparaippatti|490|522
+Marichchilambu|488|523
+Marayapatti|96|524
+Maringipatti|434|525
+Maraikkulam|436|526
+Maraiyur|436|527
+Marichchikatti|83|528
+Maraikkulam|83|529
+Marichchukatti|434|530
+Mariyarayapuram|83|531
+Maraikattuvilai|469|532
+Marichuvatti|469|532
+Mariyampatti|488|533
+Mariyanathapuram|488|534
+Mariyankuppam|433|535
+Maraiyur|723|536
+Mariyammankovilpatti|435|537
+Mariyappatti|435|538
+Marikkundu|435|539
+Marikavundampalaiyam|490|540
+Maridasanahalli|24|541
+Maricha|138|542
+Marigaon|179|543
+Mariposi|179|544
+Mareikana|555|545
+Maritoli|235|546
+Maraia|549|547
+Maraiabathan|549|547
+Marhi|549|548
+Maryadpur|556|549
+Marripadu|118|550
+Mariyang|637|551
+Maripeda|684|158
+Marhi|62|552

@@ -1,0 +1,372 @@
+|Bijni Pt|Basohli|Jarmundi|Deh|Sathyamangalam|Kanksa|Egra II|Vadgam|Basopatti|Una|Surajgarha|Singur|Uluberia II|Diamond Harbour I|Sutahata|Dhami|Kurwai|Shahgarh|Budaun|Dataganj|Auraiya|Narkatiaganj|Farrukhnagar|Thachi|Aut|Bagshad|Ani|Ashla|Nither|Kalbog|Kasauli|Narag|Rajgarh|Chakrata|Kalsi|Rahatgarh|Khandar|Baraut|Gadarwara|Badoda|Jagraon|Baghpat|Sawar|Dhuri|Aklera|Todaraisingh|Bhitarwar|Dera Bassi|Mathura|Rajnandgaon|Etmadpur|Iglas|Patan|Kasganj|Kareli|Harrai|Ghatigaon|Shahjahanpur|Bidhuna|Peddavoora|Etah|Konch|Charkhari|Mahoba|Bah|Sadar|Bijawar|Chunar|Narwar|Saidpur|Chicholi|Orchha|Sevrai|Kochas|Kargahar|Naugarh|Robertsganj|Obra|Rampur|Moth|Ramna|Bhiwapur|Medchal|Bahadurpur|Sagar|Jawa|Mangawan|Kaimganj|Ajaigarh|Panna|Patti|Badlapur|Gunnor|Sirathu|Ghansaur|Gyanpur|Mirzapur|Mariahu|Rajatalab|Pindra|Handia|Shahnagar|Vijayraghavgarh|Lalganj|Marihan|Bahari|Meja|Koraon|Kerakat|Bindki|Chandpur|Dhaurahara|Bahraich|Kaiserganj|Nawabganj|Bhandara|Haidergarh|Kanpur|Ramsanehighat|Sohawal|Sahaswan|Amethi|Pratapgarh|Bisauli|Thailisain|Utraula|Faizabad|Bikapur|Sultanpur|Jaisinghpur|Harraiya|Bhiti|Mehnagar|Lambhua|Akbarpur|Shahganj|Bhanpur|Basti|Maharajganj|Sahjanwa|Bansgaon|Udhampur|Kashtigarh|Zamania|Pathankot|Chail|Phulpur|Dasua|Nakodar|Bagbahra|Sandila|Churah|Saluni|Sihunta|Kuwaria|Bodla|Dharwala|Panjehra|Nalagarh|Nerwa|Srinagar|Chaubatta Khal|Satpuli|Banaharapali|Mahasi|Ramnagar|Fatehpur|Salon|Rudauli|Gauriganj|Mudulipada|Rayagada|Seskhal|Machh Kund|Koraput|Kotagarh|Palakonda|Chitrangi|Sagwara|Artuna|Dhoomakot|Sult|Udwant Nagar|Sandesh|Chaukhutiya|Bhikiasain|Betalghat|Bagwalipokhar|Kosya Kutauli|Khedbrahma|Goh|Almora|Parsa|Amnour|Nainital|Bihta|Bhatpar Rani|Guthani|Darauli|Jogapatti|Kuchaikote|Begun|Pati|Baheri|Basantpur|Lakri Nabiganj|Faridpur|Buxar|Bisalpur|Sasaram|Itarhi|Dinara|Padwa|Nilambar Pitambarpur Lesliganj|Sanjhauli|Ballia|Piro|Jagdishpur|Tarari|Satwas|Imamganj|Pandarak|Sorab|Manjakote|Warisaliganj|Bibhutpur|Bhagwanpur|Mohanpur|Madhubani|Benipur|Andhratharhi|Gora Bauram|Ghanshyampur|Pipra|Singhia|Chanan|Kahara|Somvarpet|Shambhuganj|Belagavi|Kumta|Nabinagar|Kutumba|Hariharganj|Charaut|Kursela|Phulwari|Punpun|Dhanarua|Masaurhi|Amour|Balrampur|Karandighi|Harischandrapur II|Barahat|Samserganj|Hajipur|Rajgir|Ben|Noorsarai|Hardoi|Bilgram|Basukedar|Maddur|Kollegal|Anaicut|Gobichettipalayam|Erode|Perundurai|Udumalaipettai|Ormanjhi|Gomia|Silli|Torpa|Lohardaga|Gumla|Palkot|Bano|Katarbaga|Kangeyam|Aravakurichi|Kuchai|Tamar I|Saraikela|Parajang|Champua|Kendujhar Sadar|Turumunga|Khandapada|Daru|Satgawan|Supaul|Kusheshwar Asthan|Sono|Giridih|Dumri|Bengabad|Jujomura|Lahunipara|Barkot|Tikaetpali|Subalaya|Kiakata|Thakurgarh|Tarasingi
+Basuo|CN||6
+Basudebpur|423||4
+Basoda|12||4
+Basoko|CD||4
+Basauri|ES||4
+Besuki|ID||4
+Basotu|TZ||4
+Basugaon|546|1|3
+Bashohli|180|2|3
+Basukinath|397|3|3
+Bassum|DE||3
+Besuri|125|4
+Basuvanpuram|489|5
+Basudha|709|6
+Basudebpur|503|7
+Basu|331|8
+Basopatti|152|9
+Basoli|180|2
+Basoli|444|10
+Basauni|416|11
+Basubati|214|12
+Basudehpur|221|13
+Basuldanga|501|14
+Basudebpur|503|15
+Basuli|503
+Bashol|53|16
+Basoda|12|17
+Basona|73|18
+Basoma|295|19
+Bhasundra|295|20
+Bhasaun ka Dera|462|21
+Bhasaun|462|21
+Bhasurari|105|22
+Basunda|225|23
+Basut|143|24
+Basaut|143|25
+Basolti|143|26
+Bashol|163|27
+Beshoi|143|28
+Basotidhar|163|29
+Basui|53|30
+Basauri|45|31
+Basu|51|32
+Basotri|51|33
+Basui|569|34
+Basoi|569|35
+Basuriya|73|36
+Basu|64|37
+Basauli|561|38
+Basuriya|120|39
+Bhasundar|421|40
+Basond|421|40
+Bassowal|153|41
+Basaund|561|42
+Basundni|351|43
+Bhasaur|67|44
+Basodiya|198|45
+Bhasu|26|46
+Basori|224|47
+Basauli|521|48
+Basonti|139|49
+Basula|84|50
+Bas Sona|353|51
+Bas Sundar|353|51
+Bas Sobha|353|51
+Bas Sudama|349|52
+Bason|210|53
+Basupura|612|54
+Basonda|120|55
+Basuriya Khurd|285|56
+Basuriya Kalan|285|56
+Basota|224|57
+Basulia|60|58
+Bhasauli|612|54
+Bhasaura|462|59
+Besundra|462|21
+Besundra Ki Marhaiyan|462|21
+Basonibavi Tanda|122|60
+Basundra|250|61
+Basob|206|62
+Basaut|564|63
+Basaura|564|64
+Basauni|353|65
+Bhasaundi|13|66
+Basudha|286|67
+Basupur|135|68
+Basori|57|69
+Basupur|236|70
+Basu Chak|236|70
+Basupura|315|71
+Basoba|728|72
+Basuka|236|73
+Basu Dihra|76|74
+Basupur|76|75
+Basudhara|76|75
+Basauli|566|76
+Basauli|624|77
+Basudha|624|78
+Basuhari|624|77
+Basuhari|544|79
+Basobai|197|80
+Basauna|197|80
+Basuapattola|458|81
+Besur|481|82
+Basuragadi|682|83
+Bheson Khurd|542|84
+Basoda|73|36
+Basona|73|85
+Basuar|78|86
+Basauli|78|87
+Basola|246|88
+Basura|107|89
+Bhasunda|107|90
+Bhasauni|97|91
+Basauli|97|91
+Basupur|200|92
+Basora|107|93
+Basohni|558|94
+Basuria|62|95
+Basurpur|467|96
+Baseora Kalan|135|97
+Baseora Khurd|135|97
+Basupur|200|98
+Basuhi|135|97
+Basohan Chak|13|99
+Basaon|13|100
+Basudevpur|13|66
+Basupur|348|101
+Basora|107|102
+Basaundha|543|103
+Basuhara|135|104
+Basuhar|135|105
+Basaudiha|55|106
+Bhasundar Khurd|348|107
+Bhasundar Kalan|348|107
+Bhasundar Majhli|348|107
+Basohi|348|108
+Basupatti|200|109
+Basohi|200|109
+Basaunapur|245|110
+Bhasaura|301|111
+Basurhia|175|112
+Basurian Purwa|336|113
+Basauna|336|114
+Besukha|325|115
+Basu Khera|325|115
+Basora|313|116
+Basurhia|325|117
+Basuapur|186|118
+Basupur|325|119
+Basauli|248|120
+Basaulia|295|121
+Basupur|700|122
+Basu Patti|700|122
+Basupur|97|123
+Bashun|700|122
+Basomi|295|124
+Basola|240|125
+Basupur|463|126
+Basupur Jai Singhpur|248|127
+Basupur|248|128
+Basurhi|38|129
+Basaurhi|38|129
+Basuhan|38|130
+Basupur|97|91
+Basupur|38|130
+Basoha Purwa|319|131
+Basupur|248|127
+Basaurhi|461|132
+Basupur|461|132
+Basohari|461|132
+Basupur|337|133
+Basuhi|38|134
+Basupur|38|134
+Basaura|319|131
+Basaurhi|461|135
+Basupur|461|135
+Basupur|200|136
+Basuka|319|137
+Bhasolia Doem|319|138
+Bhasolia Awwal|319|138
+Basaurhi|319|138
+Basaupur|465|139
+Basoya|97|104
+Basodha|231|140
+Basauli Khurd|231|141
+Basauli Buzurg|231|141
+Basudiha|231|141
+Basun|22|142
+Bhesholi|581|143
+Basuhari|236|144
+Basaun Barwan|523|145
+Basohar Khas|558|146
+Basupur|97|104
+Basaudha|348|147
+Basoa|215|148
+Basulpur|193|149
+Basoladabri|417|150
+Basura|220|151
+Besuni|288|152
+Basauri|288|153
+Basua|288|152
+Basolda|288|154
+Basol|443|155
+Basoharsili|412|156
+Bassu Kothi|288|157
+Basowal Agri|45|158
+Basowal Sultani|45|158
+Basot|45|159
+Basua|53|160
+Besur|58|85
+Basoli|240|161
+Bashur|240|162
+Basaura|240|163
+Basupali|401|164
+Basauna Mafi|336|165
+Basupur|325|166
+Basauli|325|167
+Basupur|92|168
+Basorhi|248|169
+Basupur|700|170
+Basumatipur|190|66
+Basupada|403|171
+Basuguda|404|172
+Basukontuva|404|173
+Basuguda|168|174
+Basuputtu|168|175
+Basurgam|402|176
+Bhasuru|753|177
+Basuniya|622|178
+Bhasor|258|179
+Besao|326|180
+Basoli|240|181
+Basoli|346|182
+Basauri|305|183
+Basauri|305|184
+Basoli|346|185
+Basora|346|185
+Basot|346|186
+Basot|124|187
+Basulisera|346|188
+Basot|124|189
+Basaul|74|190
+Baso Bigha|338|191
+Basurikhet|346|192
+Basoli|346|192
+Basauti|66|193
+Basauta|66|194
+Bashutia|124|195
+Basaura|103|196
+Basopatti|269|197
+Bashuhari|46|198
+Basuapur|46|199
+Basopatti|105|200
+Basaunapur|232|201
+Basota|282|202
+Basodani|451|203
+Basopani|451|203
+Basupura|322|204
+Basaon|46|205
+Basauli|46|206
+Bhasokerpur Mohanpur|322|207
+Basauli|407|208
+Bhasunda|101|209
+Basuhara|76|210
+Basudhar|407|211
+Basuhari|76|212
+Basaon|407|211
+Basu|110|213
+Basaura|110|214
+Basaura|76|215
+Basudharpah|332|216
+Basauni|305|217
+Basauna|305|218
+Basauri|305|219
+Bhesun|268|220
+Basura|238|221
+Basautitola|790
+Basaun Chak|103|222
+Basur|58|223
+Basuta|87|224
+Baso Chak|119|225
+Basauna|69|226
+Basutol|318|227
+Basukuraha|238|228
+Basua|238|167
+Basuara|152|229
+Bhasaur|273|230
+Basuham|273|230
+Basauli|273|230
+Basua|152|231
+Basauli|273|232
+Basauli|273|233
+Basuli|371|234
+Basua|69|235
+Basuhar|416|11
+Basua Chak|416|236
+Basauna|71|237
+Besuru|172|238
+Basohara|550|239
+Basurte|317|240
+Basolli|18|241
+Basaura|338|242
+Basaura|338|243
+Baso|110|244
+Basotra|48|245
+Basuhar|411|246
+Bhasaula Danapur|103|247
+Basuhar|103|248
+Basopiri|103|249
+Basaur|103|250
+Basaurhi|103|249
+Basaul|94|251
+Basol|411|252
+Basudeopur Kamat|504|253
+Basudeopur|504|253
+Basudebpur|144|254
+Basauni|550|255
+Basudebpur|418|256
+Basauli|15|257
+Basuain|123|258
+Baso Bigha|123|259
+Basu Khanda|123|260
+Basoha|220|261
+Basauna Purwa|220|261
+Bhasaunda|220|262
+Basukedar|527|263
+Basulingandoddi|140|264
+Basuvayandoddi|493|265
+Basuvanayanikuppam|429|266
+Basuvakavundanpudur|489|267
+Basuvapatti|489|268
+Basuvappatti|489|269
+Basuvanayakkanpatti|629|270
+Basuatoli|81|271
+Basohar|446|272
+Basudih|81|273
+Basutoli|618|274
+Basodi|399|275
+Basua|447|276
+Basulapani|447|277
+Basortoli|395|278
+Basupali|68|279
+Basuvanpalaiyam|629|280
+Basuvanpatti|490|281
+Bashudih|455|282
+Basutoli|81|283
+Basudebpur|455|284
+Basulei|263|285
+Basora|179|286
+Basuri|179|287
+Basuri|179|288
+Basudebpur|179|287
+Basudebpur|555|289
+Basoi|263|285
+Basobar|218|290
+Basodih|594|291
+Basua|371|292
+Basaul|273|293
+Basauwa|549|294
+Basodih|235|295
+Basokando|235|296
+Basokurha|235|297
+Basupali|68|298
+Basubahal|37|299
+Basupali|599|300
+Basudihi|37|301
+Basudebpur|635|302
+Basudebpur|553|303
+Basudebpur|553|304
+Basusai|241|305

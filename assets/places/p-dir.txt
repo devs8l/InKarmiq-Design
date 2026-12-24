@@ -1,0 +1,250 @@
+|Dirba|Dirang ADC|Pizirang Veo Circle|Taranagar|Bikaner|Anuppur|Lunkaransar|Churu|Diamond Harbour I|Nowshera|Keesara|Seondha|Bangalore (South)|Chirawa|Thanesar|Bhogaon|Farrukhabad|Chhibramau|Jalalabad|Kannauj|Auraiya|Konch|Tirwa|Sardarshahar|Sridungargarh|Barkhetri|Chachyot|Bhattukalan ST|Balsamand ST|Malsisar|Bhiwani|Chhatri|Deha|Solan|Pachhad|Narag|Nahan|Pavta|Kotkasim|Ronhat|Kalsi|Gyaraspur|Nadoti|Sapotra|Nakur|Gogunda|Bhim|Bhagwanpur|Meerut|Gohad|Gormi|Pichhore Or Dabra|Dera Bassi|Rajnandgaon|Koil|Ambah|Sawayajpur|Amritpur|Shahabad|Maksoodangarh|Raghogarh|Jalesar|Tundla|Bidhuna|Derapur|Gaurihar|Nowgong|Rajakhera|Chakia|Jakhania|Indergarh|Maunath Bhanjan|Durgawati|Nuthanakal|Rampur|Prithvipur|Bindki|Ameenpur|Bansur|Sangod|Machhlishahr|Jaunpur|Mariahu|Purwa|Lalganj|Laharpur|Mahmudabad|Colonelganj|Gonda|Tarabganj|Sadar|Sirauli Gauspur|Rikhanikhal|Tiloi|Dalmau|Payagpur|Tilhar|Medak|Bansi|Lambhua|Harraiya|Mehnagar|Srigufwara|Kasya|Mohalla|Bhella|Badwara|Shahpura|Kahara|Chail|Dharkalan|Bhokardan|Patan|Ghughari|Baihar|Batala|Amritsar I|Jalandhar II|Mukerian|Lakhimpur|Chamba|Dharwala|Sihunta|Ambagarh|Dharmsala|Dhira|Mandi|Balh|Bilaspur Sadar|Fatehgarh Sahib|Bassi|Tyuni|Rampachodavaram|Tanda|Barapali|Mahasi|Bhimavaram|Puttasing|Komarada|Bayad|Bagidora|Rohat|Arwal|Dwarahat|Chapra|Barhara|Someshwar|Bhatpar Rani|Darauli|Kanda|Dhaulchhina|Dhyari|Bhanoli|Pati|Aonla|Dataganj|Faridpur|Vadali|Taraiya|Bansdih|Mokameh|Chandrapur|Mohanpur|Sirdala|Akbarpur|Roh|Halsi|Malpur|Misrikh|Barachatti|Sikti|Sameli|Mahagama|Thakurgangti|Karai Parsurai|Pranpur|Kadwa|Godda|Kako|Shikaripara|Tharthari|Araria|Mohammdi|Hardoi|Kanakapura|Pandarak|Karimangalam|Kanigiri|Brahmamgarimattam|Pellakur|Sonahatu|Peterwar|Torpa|Manoharpur|Bishunpur|Ghaghra|Balumath|Bariyatu|Jashpur|Kharsawan|Chandil|Manjhari|Kumardungi|Hindol|Chakai|Kundheigola|Sarangagarh
+Diyarbakir|TR||7
+Dayrah|AE||6
+Dire Dawa|ET||6
+Dayrut|EG||5
+Dhirkot|PK||5
+Deir ez-Zor|SY||5
+Diyarb Najm|EG||4
+Dayr Mawas|EG||4
+Dire|ML||4
+Diriamba|NI||4
+Dayr al Balah|PS||4
+Dayr Hafir|SY||4
+Dirba|67|1|3
+D Hirehal|341||3|T
+Dirang ADC|6||3|T
+Dyersburg|US||3
+Dyer|US||3
+Dirang|6|2|2
+Dirji|725|3
+Dhirwas|280|4
+Dhirera|300|5
+Dhirauli|582|6
+Dhirdan|300|7
+Dhirasar Charnan|280|8
+Dayrak|501|9
+Diran|87|10
+Diarampalli|682|11
+Dirolipar|270|12
+Diary Circle|328|13
+Dhirawali Dhani|196|14
+Dhirpur|161|15
+Dhirpur|146|16
+Dhirpur|246|17
+Dhirpur|471|18
+Dhiarpura|60|19
+Dhirpur|471|20
+Dhirajpur|462|21
+Diraoti|206|22
+Dhirpur|471|23
+Dhirasar|280|24
+Dhirdesar|300|25
+Dhirdesar Chotiyan|300|25
+Dirua|390|26
+Dhair|143|27
+Dhaiyar|572|28
+Dhiranwas|217|29
+Dhirasar|196|30
+Dhirana Kalan|306|31
+Dhiyar|143|32
+Dhirma|53|33
+Dhirasar Shekhawatan|280|8
+Diarag|45|34
+Dhiarik|51|35
+Dhayari|51|36
+Dhirath|51|37
+Dhira|51|37
+Dayaram ki Dhani|208|38
+Dhirdhoka|345|39
+Dhiraina|51|40
+Dhaira|569|41
+Dhirog|569|41
+Dhirol|569|41
+Dayarpur|12|42
+Dhairiya|441|43
+Dayarampura|441|44
+Dhir Kheri|72|45
+Dhirji ka Gurha|23|46
+Dhirian|443|47
+Dhir Mazra|531|48
+Dhirkhera|136|49
+Dirman|307|50
+Dhirsingh ka Pura|307|51
+Dhirora|224|52
+Dhiro Majra|521|53
+Dhiri|84|54
+Dhir Dharpur Gadhawali|349|55
+Dhirwal ka Pura|131|56
+Diraun|220|57
+Dhirajpur|246|58
+Dayaramsingh ka Purwa|220|57
+Dhirpur|220|57
+Dhirai|220|59
+Dhirgarh|228|60
+Dhirdeh|228|61
+Dayarampur|250|62
+Dhirpura|470|63
+Dhirpur|462|64
+Dhirpur|464|65
+Dirwapur|464|65
+Dhirja Khera|286|66
+Dhirajpura|286|67
+Dirauli|440|68
+Dirwar|440|68
+Direhun|566|69
+Dhirji Jot|236|70
+Dhirpura|270|71
+Dayarai|466|72
+Dirkhili|544|73
+Dirisanampalli|675|74
+Diyari|544|75
+Dirgawan Khirk|728|76
+Dirgawan|728|76
+Dhirpur|245|77
+Dhirkhera|12|42
+Dayara|678|78
+Dhirpur|345|79
+Dhiraheri|167|80
+Dayarampur|146|16
+Dhirsdas Kuti|200|81
+Dhirajpur|200|82
+Dirghpura|200|83
+Dirgaj Khera|20|84
+Dirgpalganj|20|84
+Dirgpalganj|92|85
+Dhir Singh|47|86
+Dhirpur|47|87
+Dirja Miar Purwa|233|88
+Dhir Purwa|233|89
+Dhirja Purwa|233|90
+Daya Ram|154|91
+Dirikua Purwa|325|92
+Dhairgaon|240|93
+Dhirapur|700|94
+Dhiranpur|92|95
+Dirwa Harbaspur|336|96
+Dhirayon|60|97
+Dhirat|60|97
+Daira|137|98
+Dirai|359|99
+Dhiraji|38|100
+Dhiranpur|319|101
+Dhirauli Babu|319|101
+Dhirjipur|337|102
+Dhirjot|236|70
+Dirahom|340|103
+Dirgaulia|360|104
+Dirhot|581|105
+Diron Kiran|581|106
+Diron Jamhan|581|106
+Dhirpur|543|107
+Dhirwan Kalan|400|108
+Dhirwan Khurd|400|108
+Dirkund|581|109
+Dirha|558|110
+Dirkua|523|111
+Dayargaon|362|112
+Dirabhata|257|113
+Dhiratola|142|114
+Dhiri|335|115
+Dhir|226|116
+Dhire Kot|342|117
+Dhirowal|226|116
+Dhirpura|193|118
+Dhirowal|215|119
+Daya Ratan|175|120
+Dairaman|47|86
+Dhirpur|47|86
+Diyar Gali|288|121
+Dhireri|288|122
+Diaru|288|123
+Dirbitola|747|124
+Diara|188|125
+Dhiro|188|126
+Diar|143|127
+Diargi|143|128
+Diara|298|129
+Dhirpur|477|130
+Dayarampura|208|131
+Dayarampura ki Dhani|208|131
+Dirnar|569|132
+Dirisinapalle|734|133
+Dhiranjnagar|82|134
+Dhirpur|534|135
+Dirgopal Singh|336|136
+Dirusumarru|7|137
+Dayira|404|138
+Dirdaha|753|139
+Dhirpura Muwara|663|140
+Dhirpura|663|140
+Dair|326|141
+Diri|109|142
+Dirgapal Bigha|639|143
+Dairi|346|144
+Diara Singahi|66|145
+Diara|305|146
+Diyari|346|147
+Diragpura|269|148
+Diara Nauabad|46|149
+Diara Kashidat|46|149
+Diyarinau|450|150
+Dyari|346|151
+Dhiari|346|152
+Dyar Kholi|346|153
+Diyarchaura|451|154
+Dhirpur|322|155
+Dhirpur|295|156
+Dhirpur|322|157
+Dhirasana|74|158
+Diara Faridanpur|66|159
+Dhira Chhapra|332|160
+Diara Sultanpur|103|161
+Dirsi|587|162
+Dhirja Chak|238|163
+Dhiraundh|119|164
+Diri|119|165
+Dirmo Bara|119|166
+Dhira|416|167
+Dira|416|167
+Dhirakhat Muvada|663|168
+Dhirwa|47|169
+Dhirja Bigha|238|170
+Diya Ram Pararia|373|171
+Diara Chandpur|411|172
+Diarhikita|396|173
+Diara|396|174
+Diripar|123|175
+Dhirganj|411|176
+Diari|411|177
+Diara|396|178
+Dhira Bigha|406|179
+Dhirnagar|397|180
+Diripar|123|181
+Diari|373|182
+Dhira Azizpur|175|183
+Dira Purwa|220|59
+Dhir Maholia|220|184
+Dirasardoddi|495|185
+Dhirajpur|103|186
+Diriyampatti|265|187
+Dirsavancha|98|188
+Dirasavantsa|278|189
+Dirsamala|759|190
+Dirisir|81|191
+Dhiridag|446|192
+Diringatoli|618|193
+Diribsila|52|194
+Dhirhutoli|447|195
+Dirgaon|447|196
+Diridag|398|197
+Diridagtoli|398|198
+Dirgaon|454|199
+Diriora|455|200
+Dirlang|455|201
+Dirisai|52|202
+Dirigo|52|203
+Diarpasi|263|204
+Diringi|549|205
+Dhiramunda|599|206
+Direpanga|402|207

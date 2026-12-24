@@ -1,0 +1,88 @@
+|Dadra And Nagar Haveli|Mahabubnagar Urban|Barnala|Roorkee|Rampur|Bayana|Samana|Kalburgi|Patiyali|Nagina ST|Tilhar|Shahjahanpur|Atrauli|Fatehabad|Kasganj|Morena|Bijawar|Chandla|Kishni|Fatehpur|Mariahu|Khaga|Meja|Mirzapur|Rasra|Tiloi|Sahaswan|Gonda|Utraula|Bikapur|Harraiya|Sagri|Yevla|Laharpur|Kota|Garhshankar|Shimla Rural|Raigarh|Moradabad|Bhatli|Barapali|Dhanupali|Rae Bareli|Ramsanehighat|Gauriganj|Lanjigarh|Kotagarh|Kundura|Rayagada|Bishamakatak|Dasamantapur|Gudari|Revelganj|Bilaspur|Meerganj|Bareilly|Faridpur|Nawabganj|Bisalpur|Kalinagar|Mokameh|Kothapally|Konch|Bidhuna|Farakka|Shahabad|B Kothakota|Shoolagiri|Krishnagiri|Uthangarai|Donakonda|Ulavapadu|Dumri|Jujomura|Charamal|Banigochha
+Bedford|GB||5
+Badepalli|150||4
+Bedford|CA||4
+Bedford Park-Nortown|CA||4
+Bad Pyrmont|DE||4
+Bedford|US||4
+Bedford|US||4
+Bad Friedrichshall|DE||3
+Bedpa|595|1
+Badepalli|150|2
+Bad Paniala|64|3
+Bedpur|531|4
+Badhpura Shimali|82|5
+Bedpura|312|6
+Bhedpun|104|7
+Badepur|229|8
+Badpur|612|9
+Badapur|626|10
+Badhepur|60|11
+Bhedpur|60|12
+Badhpura|349|13
+Bedpura|353|14
+Bhadpura|612|15
+Badhpura|131|16
+Bedpura|286|17
+Bade Purwa|286|18
+Badhapar|146|19
+Bhedpur|245|20
+Bhedpur|200|21
+Bhedpur|245|22
+Badpur|348|23
+Bhedpur|135|24
+Bhadpah|332|25
+Bade Purwa|700|26
+Bhedpur|295|27
+Bedpur Mafi|233|28
+Bhedpur|463|29
+Badfroshan|248|30
+Bedapur|248|30
+Bedpur|319|31
+Badepur|337|32
+Badapur|482|33
+Bhadphar|47|34
+Bedapat|299|35
+Badpur Mola|215|36
+Badfar|53|37
+Badpali|90|38
+Badhpura|132|39
+Badapali|534|40
+Badapali|534|41
+Badfaskuda|68|42
+Bhedpur|92|43
+Bhadapur|325|44
+Bhadpur|325|44
+Badepur|700|45
+Badpadar|190|46
+Badepanga|402|47
+Bedhapamsi|168|48
+Bada Padia|404|49
+Badapadar|404|50
+Bedhapodoro|168|51
+Badapadar|404|52
+Bhadpa|66|53
+Bedpur|82|54
+Badhepura|322|55
+Badhepur|322|56
+Badhepura|322|57
+Bhadpura|322|57
+Bhadpura Birampur|322|58
+Badhepura Marauri|101|59
+Badhepur|101|60
+Badpur|103|61
+Badepalli|182|62
+Bhedpura Madhogarh|206|63
+Bhedpur|462|64
+Bedpukur|418|65
+Badapur|220|66
+Baddepalle|736|67
+Bedapalli|487|68
+Bedappur|487|69
+Badappalli|487|70
+Badapuram|98|71
+Baddepudi|118|72
+Bedpur|235|73
+Badpal|68|74
+Badpal|68|75
+Bedapaju|555|76

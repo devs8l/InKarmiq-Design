@@ -1,0 +1,141 @@
+|Sawer|Quepem|Mavli|Shahapur|Ladnu|Reodar|Chiplun|Pokaran|Rajouri|Laroka|Bundi|Bhind|Bidhuna|Barmer|Nigdu ST|Kupwara|Jubbal|Kasauli|Nahan|Pavta|Kamrau|Firozpur Jhirka|Chaksu|Nirjharna|Bassi|Wazeerpur|Gadarwara|Harrai|Multai|Pindwara|Dabwali|Pachpahar|Defence Colony|Sikandrabad|Bondkalan ST|Bakani|Hapur|Pahari|Pathariya|Bemetara|Rehli|Jabera|Kurai|Kolaras|Karera|Sirali|Maharajpur|Chakia|Shahpur|Betul|Kochas|Amravati|Tirodi|Lakhani|Kinwat|Sarangpur|Korpana|Badlapur|Aurai|Bhadohi|Rasra|Ballia|Bhandara|Sirauli Gauspur|Moradabad|Utraula|Bikapur|Kodimial|Harraiya|Basti|Jalalpur|Bansgaon|Nurpur|Akkalkuwa|Bhicholihapsi|Bhikhiwind|Rani|Marwar Junction|Churah|Rajsamand|Fatehpur|Pandariya|Lalpur Thana|Takhatpur|Nawanshahr|Thural|Baddi|Tonk Khurd|Baramkela|Gummidipoondi|Dewas|Rohat|Haspura|Sonkatch|Nawabganj|Itarhi|Kargahar|Obra|Navalgund|Sorab|Mundgod|Nallamada|Koppa|Barbigha|Mohanpur|Bibhutpur|Beldaur|Satari|Siruguppa|Mudigubba|Tanakal|Nallacheruvu|Gobichettipalayam|Ariyalur|Karaikkudi
+Shanwei|CN||6
+Sanawad|529||4
+San Vicente|AR||4
+San Vicente|AR||4
+San Vicente|AR||4
+San Vicente de Tagua Tagua|CL||4
+San Vicente|CL||4
+Shanwang|CN||4
+San Vicente|CR||4
+San Vicente de Moravia|CR||4
+San Vicent del Raspeig|ES||4
+San Vicente de Canete|PE||4
+San Vicente|SV||4
+Shanwa|TZ||4
+Sanwer|211|1|3
+Sanvordem|578|2|3
+San Vicente|CO||3
+San Vito dei Normanni|IT||3
+San Vicente|PH||3
+Sanawar|23|3
+Shenwa|32|4
+Senvon|786
+Sanwrad|125|5
+Sanwara|50|6
+Sanvarde|79|7
+Sanawra|207|8
+Sanwala|87|9
+Sanwala|87|10
+Sanvalpura|292|11
+Sanawai|307|12
+Sanwalla|462|13
+Sanawra|321|14
+Sanwat|181|15
+Sanwali Khappi|641|16
+Sanawa|53|17
+Sanwara|45|18
+Sanwrah|51|19
+Sanwalon ki Dhani|208|20
+Sanwla|51|21
+Sanwalabas|626|22
+Sanwaliya|208|23
+Sanwasa|439|24
+Sanwaliyawala|208|25
+Senwala|64|26
+Sanvari|120|27
+Sanwlakhera|285|28
+Sanwri|315|29
+Sanwara|50|30
+Sanwat Khera|49|31
+Sanvaliyakheri|198|32
+Sanwalnagar|659|33
+Sanwali|294|34
+Sanwar|668|35
+Sanwalpura|198|36
+Sanwin|701|37
+Sanwler|312|38
+Sanwatpur|657|39
+Sanwatpur|655|40
+Sanwal Khiriya|73|41
+Sanwara|274|42
+Sanvririth|62|43
+Sanwara|779
+Sanwara|57|44
+Senwari|57|45
+Sanvri|535|46
+Senwarhi|286|47
+Sanwal Sot|566|48
+Sanvarida|315|49
+Sanvga|315|50
+Sanwan Dihri|76|51
+Sanhwa|479|52
+Sanwari|335|53
+Sanwari|313|54
+Sanwri|121|55
+Sanwarsiya|86|56
+Sanwalhiri|587|57
+Sanwar|200|58
+Sanwaiya|467|59
+Sanwarpur|467|60
+Sanwarupur|332|61
+Sanwarupur|332|62
+Sanwari|313|63
+Sanawan|325|64
+Sanwati|132|65
+Sanwat Purwa|463|66
+Sanwardhar|248|67
+Sanwarpeta|690|68
+Sanwalia Khurd|319|69
+Sanwalia|319|69
+Sanwardhir|319|70
+Sanwargah|461|71
+Sanwar|231|72
+Senwa|188|73
+Sanvaipada|370|74
+Sanavadya|211|75
+Shanwala|524|76
+Sanwalta|109|77
+Senwar|109|78
+Sanwal|288|79
+Sanwar|443|80
+Sanwarde|325|81
+Sanwatpur|412|82
+Sanwatpur|657|83
+Sanwadabra|299|84
+Sanwa|657|39
+Sanawa|522|85
+Sanwar|188|86
+Sanawan|45|87
+Sanawar|45|18
+Sanwarsi|268|88
+Sanwatkut|755|89
+Sennavaram|422|90
+Sanwari|66|71
+Sanwani Karar|268|91
+Sanwalta Kalan|109|92
+Sanwalta Khurd|109|92
+Sanwari Bigha|338|93
+Sanver|268|94
+Sanwar Khera|322|95
+Sanwabahar|407|96
+Sanwabahar|76|97
+Sanwar Dehri|338|98
+Shanavad|264|99
+Shanavalli|58|100
+Sanvalli|18|101
+Sanevaripalle|758|102
+Shanvalli|284|103
+Sanwas|459|104
+Sanwar Chak|238|105
+Sanwardih|69|106
+Sanwa|413|107
+Sanvordem|577|108
+Sanvorcem|577|108
+Sanavasapuram|316|109
+Sanevaripalle|758|110
+Sanevaripalle|758|111
+Sanavandlapalle|758|112
+Sanavur|489|113
+Sannavur|486|114
+Sannavanam|434|115

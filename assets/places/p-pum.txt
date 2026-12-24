@@ -1,0 +1,77 @@
+|Mukundapuram|Pombhurna|Karmala|Chhindwara Nagar|Rangli Rangliot|Jalna|Bhawanigarh|Keshampet|Nawabpet|Payagpur|Pathankot|Amet|Jawalamukhi|Mylavaram|Kalyanasingpur|Singarayakonda|Harihara|Kasaragod|Hassan|Channarayapattana|Kolar|Karimangalam|Kottarakkara|Annur|Palladam|Kunnathunad|Kollam|Mettur|Bhavani|Modakkurichi|Kangeyam|Sankari|Tiruchengode|Pugalur|Jaldega|Madurai North|Manapparai|Dharapuram|Melur|Thiruverumbur|Thiruppathur|Alangudi|Tiruchuli|Kamuthi|Tirukkoyilur|Sendurai|Ariyalur|Theni|Kadayampatti|Salem|Paomata|Phomching|Pumao Circle
+Pomona|US||5
+Phu My|VN||5
+Pomerode|BR||4
+Pomasqui|EC||4
+Fuman|IR||4
+Pomigliano d'Arco|IT||4
+Pomezia|IT||4
+Pumwani|KE||4
+Phumi Youl Toung|KH||4
+Phumi Veal Tonsay|KH||4
+Phumi Veal Sre|KH||4
+Phumi Tnaot|KH||4
+Phomolong|ZA||4
+Poomangalam|485|1|3
+Pumao Circle|706||3|T
+Fomento|CU||3
+Pomaz|HU||3
+Phum Anlung Vil|KH||3
+Phumi Ampil Leu|KH||3
+Puma|TZ||3
+Pomurna|587|2
+Pomalvadi|44|3
+Poama|285|4
+Pumung|272|5
+Pomanaik Tanda|362|6
+Phumanwal|67|7
+Pomalpalli|376|8
+Pomala|150|9
+Pumrao Misr|336|10
+Pumrota|523|11
+Phumariya|443|12
+Pumehr|188|13
+Pumalagunta|750|14
+Pomada|404|15
+Pumigotivaripalem|98|16
+Pommenhalli|438|17
+Pomachi|515|18
+Pumagame|219|19
+Pumadihalli|219|20
+Pumandahalli|170|21
+Pumandahalli|265|22
+Pumkod|472|23
+Pumdapalaiyam|279|24
+Pumalur|629|25
+Pumala|251|26
+Pumkkunnur|472|27
+Pomavur|472|27
+Pumanur|70|28
+Pumandakkavundanpudur|489|29
+Pumandavalasu|489|30
+Pumandavalasu|629|31
+Pumandamvalasu|629|31
+Pumudiyur|70|32
+Pomangalpalaiyam|355|33
+Pumandappalaiyam|490|34
+Pomia|395|35
+Pumandurpatti|151|36
+Pumalaipatti|27|37
+Pommipalaiyam|629|38
+Pumangalampatti|151|39
+Pommalappatti|27|40
+Pumanappatti|434|41
+Pumattampatti|96|42
+Pumalaippatti|436|43
+Pumavilangai|83|44
+Pumandanpalaiyam|490|34
+Pumari|719|45
+Pumanakkankudikkadu|486|46
+Pumudaiyanpatti|486|47
+Pumalakkundu|435|48
+Pumarattur|70|49
+Pumanur|70|50
+Paomata|539|51
+Phomching|133|52
+Pumao|706|53
+Pumnuthi|611

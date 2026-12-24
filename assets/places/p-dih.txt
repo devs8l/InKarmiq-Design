@@ -1,0 +1,286 @@
+|Obra|Talaja|Dimow|Kusmi|Udaynarayanpur|Baganpara Pt|Karsog|Ashla|Dhaulana|Chamkaur Sahib|Balod|Keskal|Sahaspur Lohara|Koil|Kalpi|Machhlishahr|Rajakhera|Sihawal|Kerakat|Mugalsarai|Sakaldiha|Narwar|Jakhania|Saidpur|Chainpur|Maunath Bhanjan|Bhabua|Kudra|Bhagwanpur|Bishrampur|Sirmour|Huzur Nagar|Mangawan|Naigarhi|Gurh|Mauganj|Teonthar|Koraon|Hanumana|Churhat|Huzur|Fatehpur|Badlapur|Shahganj|Jaunpur|Mariahu|Sirathu|Handia|Bhadohi|Mirzapur|Sadar|Ghorawal|Lakhimpur|Bahraich|Kaiserganj|Gonda|Chenari|Nawabganj|Haidergarh|Maharajganj|Tiloi|Khaga|Colonelganj|Unchahar|Kunda|Dalmau|Amethi|Balrampur|Manjhanpur|Tarabganj|Utraula|Tulsipur|Itwa|Bhanpur|Domariyaganj|Bansi|Milkipur|Bikapur|Baldirai|Sultanpur|Lambhua|Jawa|Faizabad|Bhiti|Jaisinghpur|Akbarpur|Azamgarh|Patti|Kadipur|Basti|Tanda|Jalalpur|Phulpur|Mehdawal|Ghanghata|Burhanpur|Nizamabad|Pharenda|Naugarh|Khalilabad|Allapur|Campierganj|Gorakhpur|Chauri Chaura|Bansgaon|Chail|Rudrapur|Kasimabad|Majalta|Lalganj|Pratapgarh|Soraon|Bara|Meja|Pasan|Akaltara|Khairagarh|Garhshankar|Chhuriya|Haripur|Saho|Pandariya|Pendra Road Gorella|Kandaghat|Ukhimath|Mahasi|Gauriganj|Pachrukhi|Tarari|Garhani|Agiaon|Sandesh|Haspura|Bhorey|Jogapatti|Bairia|Bihta|Dulhin Bazar|Naubatpur|Ratni Faridpur|Jehanabad|Nawanagar|Patan|Kesath|Piro|Aurangabad|Goh|Konch|Rafiganj|Barbigha|Sheikhpura|Jainagar|Kashi Chak|Ujiarpur|Bibhutpur|Mohanpur|Chauparan|Hisua|Phulparas|Birpur|Chhorahi|Hasanpur|Pipariya|Alauli|Banma Itahri|Alamnagar|Puraini|Kutumba|Tikari|Rajaun|Jalalgarh|Maker|Hulasganj|Harnaut|Chandi|Silao|Noorsarai|Patepur|Tajpur|Sakra|Jandaha|Purunakot|Dasapalla|Bagmundi|Manora|Latehar|Bansjor|Karanjia|Hindol|Parajang|Islamnagar Aliganj|Kishanpur|Mahulpalli|Baudh Sadar|Bhinga|Dinara
+Dihok|IQ||6
+Diehiba|CI||3
+Dihra|338|1
+Dihor|309|2
+Dihingmukh|56|3
+Dihewa|55|4
+Dihajan|56|3
+Dihi Bhursut|221|5
+Dihira|552|6
+Dihan|143|7
+Dihng|143|8
+Daihpa|701|9
+Daihar|75|10
+Daihan|653|11
+Dihpara|654|12
+Daihandih|412|13
+Dihauli|349|14
+Dihuwan ka Dera|206|15
+Dihai ka Pura|200|16
+Dihauli|440|17
+Dihuli|55|18
+Diha Kot|200|19
+Dihwa|566|20
+Dihwapur|566|21
+Dihuli|566|20
+Dihaila|57|22
+Dihwa|236|23
+Dihia|236|24
+Dihwa|236|24
+Dih Bhujaina|544|25
+Dih Tilakthakur|466|26
+Dihuli|466|26
+Dihra|544|27
+Dihra|544|28
+Dihan|544|29
+Dihariya|110|30
+Dihi|78|31
+Dihiya|78|31
+Dihiya|78|32
+Dihiya|78|33
+Dihi|78|34
+Dihiya|78|34
+Dihuli|78|35
+Dihar|78|36
+Dihi|78|36
+Dihiya|78|37
+Dihi Khurd|348|38
+Dihi|78|37
+Dihi|78|39
+Dihuli|55|40
+Dihia|78|41
+Dihia|78|32
+Dihi|78|41
+Dihuli|245|42
+Dihura|200|43
+Dih Garwar|200|16
+Dih Darari|200|43
+Dihiya|200|44
+Dih Jahanian|200|45
+Dihwa|200|46
+Diha Salempur|558|47
+Dih Khas|348|48
+Dihi|467|49
+Dihpur|200|46
+Dih Koiran|467|49
+Dihwa|135|50
+Dihwa|13|51
+Dihia|348|38
+Dihar|624|52
+Dihawa|200|46
+Dihwa|200|19
+Dihwa Khurd|175|53
+Dihwa|336|54
+Dihwa Purwa|336|54
+Dihwa|336|55
+Dihua|233|56
+Dihi|76|57
+Dihwa|325|58
+Diha Rahlmpur|325|59
+Dihwa|325|59
+Dihgaon|92|60
+Dihwa|700|61
+Dihwa|245|62
+Dihwa Khurd|336|55
+Dih Dayal Pande|233|63
+Dihwa|92|64
+Dihwa|97|65
+Dihwapur|92|66
+Dihwa|700|67
+Dih Baldi|463|68
+Dih Sobhaga|463|68
+Dihwa|233|56
+Dih Upadhia|463|68
+Dih Gehlapur|463|68
+Dih Majhwa|463|68
+Dih Chhatarpal|463|68
+Dih Bijai Singh|463|68
+Dih Hasan Ali|233|56
+Dihwa|558|69
+Dihwa|233|70
+Dihwa|463|71
+Dih Ori Singh|463|72
+Dih Sura Singh|463|72
+Dihwa|463|72
+Dih Rup Singh|463|72
+Dih Tilokpur|463|72
+Dihua Khurd|359|73
+Dihupur|359|73
+Dihwapura|319|74
+Dihwa|319|74
+Dihwa|359|75
+Dihwa|359|76
+Dihwa|359|73
+Dih Bharti|248|77
+Dihwa|248|78
+Dihwari|248|78
+Dihwa Danri|38|79
+Daihla|38|79
+Dihsarwa|38|80
+Dihwa|38|80
+Daihanwan|700|67
+Dihwa|38|81
+Diheora|38|81
+Dihia|78|82
+Dihwa|248|83
+Dihwa|461|84
+Dihwa|38|85
+Dih Bhikhari|38|85
+Dihwa|461|86
+Dihiwa|337|87
+Dihwa|97|88
+Dihwa|38|89
+Dihwa|319|90
+Dihwa|461|91
+Dih Kuram|461|91
+Dih Sultan|461|91
+Dihwa Ganga Parshad|319|90
+Dihwa|461|92
+Dihulakhor|38|89
+Dihula|38|89
+Dihwa|200|44
+Dih Kaithauli|337|93
+Dihwa|337|93
+Dihulia|634|94
+Dihupura|319|90
+Dihwa|634|95
+Dihiya|236|23
+Dih Bhiaon|461|92
+Dihwa|337|96
+Dihpur|337|93
+Dihwa|337|97
+Dihulia|465|60
+Dihwa Purab|359|76
+Dihwapar|634|94
+Dihwa|465|98
+Dihwapur|359|99
+Dihal Jot|465|98
+Dih Balai|97|65
+Dih Ar|97|65
+Dihwapar|634|100
+Dihulia|634|100
+Dihwa|461|101
+Dihwabari|337|97
+Dihwa|337|87
+Dihwa|231|102
+Dihaghat|231|103
+Dihwa|231|103
+Dihghat|231|104
+Dihulpar|231|105
+Dihwa|558|106
+Dihiwa|97|65
+Dihlu|269|107
+Dihwa|236|108
+Dihanaban|22|109
+Dihwa|97|110
+Dihiwa|97|110
+Diha Sandwa|97|110
+Dih Katra|97|111
+Dihiwa|348|112
+Dihepar|348|112
+Dihiva|348|112
+Dihwa|348|113
+Dihar Salaiva|348|113
+Dihi Khurd|348|114
+Dihi Patkha|348|38
+Dihar|348|38
+Dihal|188|42
+Daihantikra|392|115
+Dihpara|408|116
+Daihan|743|117
+Dihana|215|118
+Daihan|84|119
+Dhihun|188|120
+Dihla|288|121
+Daihantola|412|122
+Daihanpara|742|123
+Dihari|45|124
+Dihni|527|125
+Dihwa Kalan|336|126
+Dih Kalan|700|61
+Dih Khurd|700|61
+Dihawa|700|127
+Dihia|46|128
+Dihri|305|129
+Dihritola|305|130
+Dihra|305|131
+Dihra|305|132
+Dihuri|338|133
+Dihtola|338|133
+Dih Chakarwa|232|134
+Dihi|105|135
+Dih Bharauwa|105|136
+Dih Bherihari|105|136
+Dihri|103|137
+Dihuli|103|138
+Dihra|103|139
+Dihri|406|140
+Dihuri|406|141
+Dihupur|407|142
+Diharia|110|143
+Dihri|407|142
+Dihra|407|144
+Dihri|305|145
+Dihri|338|146
+Dihri|338|1
+Dihuri|338|1
+Dihuri|338|147
+Dihuri|238|148
+Dihwa|338|149
+Dih Nizamat|459|150
+Dihri|459|151
+Dihtol|152|152
+Dihri|119|153
+Dihuli|69|154
+Dih Salkani|69|155
+Dih Tabhka|69|155
+Dihwaritola|238|156
+Daihar|218|157
+Dihuri|119|158
+Dihuri|238|42
+Dihi|119|86
+Dihtol|152|159
+Dihpur|318|160
+Dihi|318|161
+Dihi|69|162
+Dihpariya|416|163
+Dih Machhra|413|164
+Dihulia|413|164
+Dihpar|71|165
+Dihra|372|166
+Dihra|372|167
+Dihri|338|168
+Dihuri|238|169
+Dihura|238|169
+Dhai Hanna|550|170
+Dihia|94|171
+Dih Seraman|66|172
+Dihuri|406|173
+Dihra|123|174
+Dihra|123|175
+Dih Juafar|123|176
+Dih Mamurabad|123|177
+Dih Agrail|15|178
+Dih Sarsauna|69|179
+Dihri Buzurg|128|180
+Dihri Ishaq|15|178
+Dihri|123|174
+Dih Buchauli|15|181
+Dih Dasraha|69|156
+Dihasahi|553|182
+Dihagan|555|183
+Dihtola|93|184
+Dihdanr|454|185
+Dihi|398|186
+Dihchatoli|395|187
+Dihajori|138|188
+Dihasahi|263|189
+Dihadol|263|190
+Diho Kamar|263|190
+Dihri|549|191
+Dihtola|371|192
+Dihimal|68|193
+Dihikupa|556|194
+Dihwa|358|195
+Dihra|76|196

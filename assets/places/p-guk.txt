@@ -1,0 +1,296 @@
+|Gokavaram|Kinwat|Gokak|Karvir|Mahavan|Gossaigaon Pt|Santalpur|Kandi|Harij|Mandirbazar|Swarupnagar|Canning II|Nowshera|Bhagwanpur|Dadri|Valigonda|Bangalore (North)|Malsisar|Surajgarh|Kishni|Jaipur|Jalaun|Baldeogarh|Bahal ST|Mysuru|Nelakondapalli|Rewari|Kotkasim|Ateli|Mulana ST|Bijnor|Nirjharna|Nakur|Khandar|Ghaziabad|Kanod|Jahazpur|Joshimath|Khilchipur|Darjeeling Pulbazar|Meerut|Gandai|Joura|Mathura|Dhamtari|Nagri|Dhamangaon Railway|Etah|Patan|Jabalpur|Ranjhi|Koil|Doulathabad|Maddur|Sadabad|Ambah|Lakhnadon|Chhapara|Mahur|Parseoni|Barghat|Firozpur Jhirka|Raghogarh|Guna Nagar|Kurawali|Sironj|Kannauj|Garautha|Khandwa|Bah|Mugalsarai|Sadar|Mehgaon|Narwar|Sakaldiha|Dharni|Kudra|Athner|Gadchiroli|Banda|Naraini|Behror|Atarra|Kalan|Kareli|Badlapur|Shahpura|Gyanpur|Bhadohi|Pindra|Lalganj|Mawana|Ghorawal|Bahraich|Kaiserganj|Tarabganj|Nawabganj|Haidergarh|Rae Bareli|Tiloi|Khaga|Unchahar|Sandila|Colonelganj|Sohawal|Pratapgarh|Amethi|Balrampur|Khansahib|Gonda|Utraula|Domariyaganj|Mankapur|Harraiya|Faizabad|Azamgarh|Mehnagar|Kadipur|Tanda|Basti|Muhammadabad Gohna|Phulpur|Nizamabad|Campierganj|Pharenda|Khalilabad|Kaptanganj|Bhopalpattnam|Chail|Raniganj|Depalpur|Mhow|Ghansaur|Bhokardan|Nainpur|Keolari|Ajnala|Firozpur|Batala|Budhana|Gurdaspur|Sakri|Laharpur|Arang|Hindoli|Mori|Saharanpur|Gabhana|Debai|Moradabad|Khujner|Mihinpurwa Motipur|Ramsanehighat|Araku Valley|Lingapalem|Prathipadu|Pithapuram|Kaikalur|Kalluru|Kasimkota|Rambilli|S Rayavaram|Thuamul Rampur|Biswanathpur|Tikiri|Mudulipada|Vizianagaram|Santhakaviti|Nizampatnam|Pittalavanipalem|Pachore|Sehore|Kapadvanj|Bayad|Dungarpur|Kadana|Bihta|Narkatiaganj|Mandal|Tamkuhi Raj|Kanda|Lauriya|Bilaspur|Meerganj|Bareilly|Turkaulia|Paroo|Tilhar|Masaurhi|Kurtha|Sasaram|Tilouthu|Hussainabad|Kargahar|Piro|Ashta|Ichhawar|Fatehpur|Hubli|Devanahalli|Keotiranway|Hassan|Manopad|Tetiha Bambor|Sikandra|Ajitmal|Narpatganj|Sonhaula|Krityanand Nagar|Mahagama|Pirpainti|Mandro|Pathna|Pakaur|Suti I|Murarai II|Bidupur|Hilsa|Chandi|Harnaut|Mohammdi|Shahabad|Kanakapura|Owk|B Kothakota|Mulbagal|Nambulipulikunta|Vinukonda|Veligandla|Sydapuram|Jhalda I|Silli|Anandpur|Simaria|Balumath|Chanho|Sisai|Uthamapalayam|Islamnagar Aliganj|Dhanwar|Chakai|Tiswadi|Lunawada
+Gokalpur|510||5
+Gucun|CN||5
+Guacara|VE||5
+Gokarna|18||4||गोकर्ण
+Gokak|317||4
+Guaxupe|BR||4
+Guacui|BR||4
+Guxian|CN||4
+Guxi|CN||4
+Gaoqiao|CN||4
+Guocun|CN||4
+Gueckedou|GN||4
+Gukovo|RU||4
+Goekdepe|TM||4
+Goeksun|TR||4
+Go Cong|VN||4
+Gokwe|ZW||4
+Gokavaram|255|1|3
+Gokunda|121|2|3
+Gokak Falls|317|3|3
+Gokul Shirgaon|169|4|3
+Guacari|CO||3
+Gokul|139|5|2
+Gokulkata|389|6
+Gokhatar|419|7
+Gokarna|418|8
+Gokalpura|419|9
+Gokulnagar|501|10
+Gokulpur|505|11
+Gokalpur|501|12
+Ghauki|87|13
+Gokalwala|531|14
+Gokal|668|15
+Gokaram|694|16
+Gokul Mattikere|328|17
+Gokhari|196|18
+Gokal ka Bas|196|19
+Gokalpur|146|20
+Gokalpura|208|21
+Gokalpura|206|22
+Gukhrai|29|23
+Gokalpura|306|24
+Gokula|127|25
+Gokinepalle|178|26
+Goke|795
+Gokulgarh|571|27
+Gokalpur|571|27
+Gokalpur|345|28
+Gokulpur|148|29
+Gokalgarh|344|30
+Gokalpur|301|31
+Gokulpura|439|32
+Gokalpur|72|33
+Gokalpur|64|34
+Ghukna|237|35
+Gokaljikaka|23|36
+Gokalpura|308|37
+Gaukh|287|38
+Gokalpura|779
+Gokalpura|86|39
+Gok|272|40
+Gokalpur|136|41
+Gokna|743|42
+Gokul ka Pura|131|43
+Gokul Ka Nagla|139|44
+Gokulpur|393|45
+Gokulpur|393|46
+Gokulsara|479|47
+Gokni|250|48
+Gokalpur|250|48
+Gokpur|210|49
+Gokalpur|210|50
+Gokalpur|210|51
+Gokalpur|349|52
+Goka Phasalwad|676|53
+Gokulnagar|726|54
+Gokulpur|139|44
+Gokhrauli|602|55
+Gokulpura|131|56
+Gokulpur|62|57
+Gokalpur|62|58
+Gokul|121|59
+Ghuksi|481|60
+Gokalpur|62|61
+Gokalpur|626|62
+Gokalpur Ka Bas|626|62
+Gaukhalya|228|63
+Gokalsingh ka Chak|228|64
+Gokalpur|146|65
+Gaukheri|12|66
+Gokhru|471|67
+Gokul|197|68
+Gokulgaon|253|69
+Gokulpura|353|70
+Gokulpur|566|71
+Gokulpur|13|72
+Gokalpura|307|73
+Gokanda|57|74
+Gokulpur|566|75
+Ghokda|479|76
+Gokhulpur|544|77
+Goklapur|315|78
+Gokulnagar|366|79
+Gokhrahi|330|80
+Gokhiya ka Purwa|330|81
+Gokalpur|345|82
+Gokul ka Purwa|330|83
+Gokhia|330|81
+Gokal Nagra|60|84
+Gokul Nagra|60|84
+Gokla Kalan|120|85
+Gokla Khurd|120|85
+Gokula|200|86
+Gokla|210|87
+Gokulpur|467|88
+Gokulpatti|467|89
+Gokulpur|13|90
+Gokul|135|91
+Gokalpuri|136|92
+Gaukunda|624|93
+Gokulpur|336|94
+Gokul Chak|336|95
+Gokal Purwa|233|96
+Gokalpur|325|97
+Gokuipur|325|98
+Gokal Ahir Purwa|92|99
+Gokulpur|92|99
+Gokala|700|100
+Gokand Bakhsh Purwa|700|100
+Gokulpur|245|101
+Gokana|92|102
+Gokala|220|103
+Gokala|336|95
+Gokala|233|104
+Gokal Purwa|233|104
+Gokhlapur|248|105
+Gokula|97|106
+Gokla|700|107
+Gokula|463|108
+Gokul|584|109
+Gokul Purwa|233|110
+Gokal Pura|463|111
+Gokla Mafi|463|111
+Gokuli|463|111
+Gokula Buzurg|463|111
+Gokalganj|463|111
+Gokalnagar|359|112
+Gokla|463|111
+Gokul|233|113
+Gokla|233|113
+Gokal Dih|359|112
+Gokla|233|96
+Gokula|319|114
+Gokulpur|248|115
+Gokulpur|319|114
+Gokulpur|337|116
+Gokalpur|337|117
+Gokla Jalalpur|38|118
+Gukla|319|114
+Gokula|461|119
+Gaukhor|319|120
+Gokulpura|466|121
+Gokulpur|461|119
+Gokhwal|337|122
+Gokulpur|337|123
+Gokul Purwa|231|124
+Gokulpur|465|125
+Gokhari|97|91
+Gokhar|634|126
+Gokula Tola|360|127
+Gokhur|586|128
+Gokul ka Purwa|558|129
+Gokula|97|130
+Gokalpur|211|131
+Gokaliyakund|211|132
+Gokanya|211|132
+Gokla|62|133
+Gokal|362|134
+Gokalthana|142|135
+Gokalpur|62|136
+Ghukewali|342|137
+Gokhiwala|244|138
+Ghokhowal|226|139
+Gokalpur|129|140
+Ghukla|226|141
+Gokulpur|299|142
+Gokhla|47|143
+Gokulpur|47|143
+Gukhera|89|144
+Gokalpura|292|145
+Gokal|17|146
+Gokalpur|72|147
+Gokalpur|349|148
+Gokalpur|294|149
+Gokalnagar|132|150
+Gokulpura|86|151
+Gokalpur|336|152
+Gokulpur|92|102
+Gokala|325|153
+Gukkudu|734|154
+Gokavaram|741|155
+Gokavaram|756|156
+Gokivada|756|157
+Gokarnapuram|741|158
+Gokavaram|178|159
+Gokivadapalem|735|160
+Gokivada|735|161
+Gokulapadu|735|162
+Goklamma|190|163
+Gokula|190|164
+Gokulmunda|404|165
+Gokurupada|403|166
+Gokavanipeta|377|167
+Gokarnapalle|377|168
+Gokarnamatam|738|169
+Gokirajupalem|738|170
+Gokalpura|86|171
+Gokalpura|63|172
+Gokalpura Muwara|176|173
+Gokalpura|176|173
+Gokalpura|663|174
+Gokalji Muwara|176|173
+Gokalpura|258|175
+Gokalpura Muwara|662|176
+Gokulpur Kurhar|103|177
+Gokhula|105|178
+Gokalpura|308|179
+Gokulpatti|360|180
+Gokhuri|450|181
+Gokhula|105|182
+Gokalnagri|82|183
+Gokalpur|322|184
+Gokalpur|322|185
+Gokhul|95|186
+Gokhula Rupauli|128|187
+Gokalpur Nawadia|60|188
+Ghokulatola|103|189
+Gokhulpur|639|190
+Gokhulpur|76|191
+Gokulatola|76|192
+Gau Khap|110|193
+Gokhulpur|76|194
+Gokhultola|305|195
+Gokhalapura|63|196
+Gaukheri|63|197
+Gokan|245|198
+Gokul|264|199
+Gokere|329|200
+Gokaribachenhalli|329|200
+Gokhul|273|201
+Gokaravalli|219|202
+Gokulapadu|686|203
+Gokul Chak|130|204
+Gokhula Fatehpur|549|205
+Gokalpur|462|206
+Gokhulapur|373|207
+Gokulpur|314|208
+Gokhulpur Milik|94|209
+Gokhulpur|94|209
+Gokula|396|210
+Gokhul Mathura|314|211
+Gokhla|456|212
+Guakola|456|213
+Gokulpur|457|214
+Gokulnagar|418|215
+Gokunda|296|216
+Gokhulpur|15|217
+Gokhul Chak|123|218
+Gokulpur|123|219
+Gokhulpur|123|220
+Gokan|175|221
+Gokal Purwa|220|222
+Gukeridoddi|495|223
+Gokuladinne|748|224
+Gokalavandlapalle|736|225
+Gukunte|170|226
+Gaukanapalle|758|227
+Gokanakonda|752|228
+Gokulam|98|229
+Gokulabrindavanam|118|230
+Gokulnagar|93|231
+Goko|81|232
+Gokultoli|52|233
+Goa Khurd|589|234
+Goa Kalan|589|234
+Gokhulatongritoli|398|235
+Goke|81|236
+Gokhulpur|447|237
+Gokilapuram|435|238
+Gokhul Chak|549|239
+Guakhanrhar|235|240
+Gokaldih|549|241
+Goa City|577|242
+Gokulpur|781
+Gokalpura|662|243

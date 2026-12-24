@@ -1,0 +1,132 @@
+|Nagar|Rasra|Fatehabad|Manendragarh|Cherial|Kannad|Parli|Bangalore (North)|Kinwat|Gop|Theog|Silwani|Badi|Dhamangaon Railway|Mahadevpur|Chennur|Manthani|Jalna|Partur|Parbhani|Renapur|Pathariya|Palari|Durg|Bemetara|Nanded|Narayankhed|Wardha|Pembi|Sangareddy|Shadhora|Vidisha Nagar|Itarsi|Sakaldiha|Rajpur|Akot|Chikhaldara|Robertsganj|Revally|Tamsi|Utnoor|Patti|Jaunpur|Pindra|Rajatalab|Boniyar|Chandrapur|Sakri|Bisauli|Balkonda|Havelighanapur|Kammarpally|Itwa|Tarabganj|Sohawal|Bikapur|Harraiya|Muhammadabad Gohna|Jalalpur|Pharenda|Tral|Mehdawal|Lalganj|Pratapgarh|Sawer|Lalbarra|Gondiya|Amgaon|Belgahana|Bodri|Beltara|Baloda|Korchi|Turekela|Komna|Tonk Khurd|Khilchipur|Bheden|Attabira|Sirauli Gauspur|Golugonda|Buttayagudem|Dhanpur|Kalinagar|Simri|Roddam|Tumakuru|Lepakshi|Warisaliganj|Tan Kuppa|Kundurpi|Amarapuram|Arsikere|Konch|Ramagiri|Karwara|Basantpur|Noorsarai|Channapatna|Malur|Gobichettipalayam|Perundurai|Paramathi Velur|Kangeyam|Thanjavur|Sisai|Thethaitangar|Jaldega|Srivilliputhur|Melur|Thiruppathur|Oddanchatram|Dindigulwest|Cuddalore|Thottiyam|Barkot|Itamati|Laikera|Biramaharajpur
+Nagpur|481||7||नागपुर
+Nagapattinam|380||5
+Nagpur Division|481||4|D
+Nagapur|364|1|3
+Nagpur Rural|481||3|T
+Nagpur Urban|481||3|T
+Nagpura|332|2
+Nagpur|572|3
+Nagpur|746|4
+Nagpur|677|5
+Nagapur|480|6
+Nagapur|297|7
+Nagapura|328|8
+Nagapur|121|9
+Nagapur|427|10
+Nagpur|53|11
+Nagpura|88|12
+Nagpur|88|13
+Nagapur|479|14
+Nagepalli|687|15
+Nagapur|683|16
+Nagapalli|680|17
+Nagapur|362|18
+Nagapur|362|19
+Nagapur|106|20
+Nag Pimpri|297|7
+Nagapur|367|21
+Nagpura|657|22
+Nagpura|652|23
+Nagpura|257|24
+Nagpura|655|25
+Nagapur|121|26
+Nagapur|678|27
+Nagapur|9|28
+Nagapuram|691|29
+Nagapur|678|30
+Nagphanni|542|31
+Nag Pipariya|12|32
+Nagpur Kalari|216|33
+Nagepur|566|34
+Nagpur|407|35
+Nagapur|350|36
+Nagapur|479|37
+Nagpur|624|38
+Nagpur|692|39
+Nagapur|354|40
+Nagapur|354|41
+Nagapur|97|42
+Nagapur|200|43
+Nagapur|13|44
+Nagepur|13|45
+Nagpur|332|2
+Naga Pathti|324|46
+Nagpur|587|47
+Nagpur|262|48
+Nagpur|295|49
+Nagapuram|115|50
+Nagapur|137|51
+Nagapuram|115|52
+Nagapar|359|53
+Nagapur|233|54
+Nagpali|248|55
+Nagpali|248|56
+Nagpur Kunwar|319|57
+Nagpur Tikait|319|57
+Nagpur|319|57
+Nagpur|466|58
+Nagpur|461|59
+Nagpur|465|60
+Nagapathar|610|61
+Nagpur|634|62
+Nagapur|97|63
+Nagapur|97|64
+Nagpur|211|65
+Nagpura|335|66
+Nagpura|365|67
+Nagpura|365|68
+Nagpura|299|69
+Nagpura|299|70
+Nagpura|299|71
+Nagpura|408|72
+Nagpur|366|73
+Nagphena|334|74
+Nagpara|525|75
+Nag Pachlana|268|76
+Nagpuriya|86|77
+Nagpara|534|78
+Naghapali|534|79
+Naghapur|325|80
+Nagapuram|735|81
+Nagapalem|741|82
+Nagpur|409|83
+Nagphan Rasoia Sahrai|101|84
+Nagpura|407|85
+Nagepalle|758|86
+Nagappanpalya|24|87
+Nagepalle|758|88
+Nagpur|119|89
+Nagpur|238|90
+Nagappanhalli|341|91
+Nagappapalle|758|92
+Nagpuri|219|93
+Nagepura|206|94
+Nagepalli|680|95
+Nagpond|18|96
+Nag Piprahi|371|97
+Nagphali Chak|123|98
+Nagapur|775
+Nagapur|495|99
+Nagapura|170|100
+Nagappakavundanur|489|101
+Nagappakkavundanpudur|489|102
+Nagappalaiyam|355|103
+Nagappalaiyam|629|104
+Nagappudaiyanpatti|31|105
+Nagpheni|447|106
+Nagphini|395|107
+Nagpuriatoli|395|108
+Nagapalaiyam|436|109
+Nagappanpatti|151|110
+Nagappanpatti|434|111
+Nagappanur|488|112
+Nagappanpatti|488|112
+Nagappanpatti|488|113
+Nagappanur|433|114
+Nagappamudalipudur|27|115
+Nagappanahalli|758|92
+Naghapasi|599|116
+Nagpur|555|117
+Nagapara|401|118
+Nagpali|635|119

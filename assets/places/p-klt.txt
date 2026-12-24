@@ -1,0 +1,160 @@
+|Chalakkudy|Khalsi|Bhavnagar|Salcete|Hardwar|Pauri|Lansdowne|Chachyot|Dahina ST|Bagshad|Karsog|Abohar|Deha|Nankhari|Rampur|Jubbal|Parwanoo|Solan|Pachhad|Junga|Rajgarh|Renuka|Rajpur|Chakrata|Bhim|Beawar|Chhipabarod|Pahari|Sawayajpur|Itarhi|Obra|Brahmapuri|Shahnagar|Haidergarh|Rikhanikhal|Nandurbar|Sakri|Gunnaur|Lohai Malhar|Mamdot|Uchana|Marwahi|Saluni|Pandariya|Haripur|Krishangarh|Kupvi|Tyuni|Gummalakshmipuram|Bhikiasain|Dhanpur|Vallabhnagar|Kundapura|Udupi|Bangalore (North)|Koppa|Tarikere|Hunsur|Piriyapatna|Banma Itahri|Kozhikode|Tirur|Virajpet|Baisa|Barari|Mandro|Baisi|Meenachil|Natrampalli|Tirupathur|Polur|Chengam|K V B Puram|Varadaiahpalem|Melmalaiyanur|Nemili|Maduranthakam|Tirukalukundram|Sulthanbathery|Udhagamandalam|Kotagiri|Pattambi|Trichur|Pollachi|Nedumangad|Annur|Palani|Ulundurpettai|Udayarpalayam|Thiruvidaimarudur|Valangaiman|Needamangalam|Karra|Torpa|Thethaitangar|Kolebira|Veerakeralamputhur|Alangulam|Ottapidaram|Eral|Gujiliamparai|Kadavur|Dindiguleast|Natham|Manapparai|Marungapuri|Singampunari|Kulithalai|Srirangam|Iluppur|Thiruppathur|Lalgudi|Karaikkudi|Tiruchuli|Sivaganga|Kamuthi|Kalaiyarkoil|Devakottai|Ilayangudi|Veppur|Vedasandur|Idukki|Pattukkottai|Pappireddipatti|Kolli Hills|Thuraiyur|Musiri|Alathur|Veppanthattai|Koida
+Klaten|ID||5
+Qal'at Sukkar|IQ||5
+Caleta Olivia|AR||4
+Klatovy|CZ||4
+Calatayud|ES||4
+Cleethorpes|GB||4
+Qal'at Salih|IQ||4
+Caltanissetta|IT||4
+Caltagirone|IT||4
+Kalat|PK||4
+Kaltan|RU||4
+Kallettumkara|485|1|3
+Kaltenkirchen|DE||3
+Kelaat Mgouna|MA||3
+Calatagan|PH||3
+Khalatse|160|2
+Kalatalav|309|3
+Calate|578|4
+Kalatira|531|5
+Kaleth|240|6
+Kaleta|240|7
+Kalthwal|143|8
+Khaleta|571|9
+Khaltu|143|10
+Kelti|143|11
+Kala Tibba|520|12
+Khaletu|53|13
+Khalet|53|14
+Khaltu|53|15
+Khalta|53|16
+Kaltn|45|17
+Kaltu|45|18
+Khaltu|51|19
+Khaltu|53|20
+Kaltu|51|21
+Kalth|51|22
+Kalthina|51|23
+Kaletha|569|24
+Kalatha|51|23
+Kaletra|443|25
+Kalatankhera|351|26
+Kalato|442|27
+Kaltariya|312|28
+Kalthan Purwa|220|29
+Kalthana|407|30
+Khaltangwa|624|31
+Kaleta|587|32
+Khalatola|107|33
+Kalthahi|325|34
+Khal Talla|240|35
+Kaltolambi Pada|370|36
+Kaltek Pada|262|37
+Kaletha|702|38
+Kalat|180|39
+Kala Tibba|244|40
+Kalhatha|195|41
+Khaletiatola|742|42
+Kelta|288|43
+Kheltukri|412|44
+Khaleta Kalan|188|45
+Khaleta Khurd|188|45
+Khaltu|45|46
+Khaltali Dogri|53|47
+Kalti|569|48
+Kalla Thar|569|24
+Kallati|753|49
+Kaltunuru|178
+Khalta|346|50
+Khalta|409|51
+Kalator|23|52
+Kaltodu Adagadakodla|494|53
+Kaltur|494|54
+Kaltimmanhalli|328|55
+Keltotahadlu|284|56
+Kallatipura|284|57
+Kalatpura|127|58
+Kale Timmanhalli|127|59
+Kaltawa|71|60
+Kalattinkunnu|165|61
+Kalat Kadapram|145|62
+Kalat Ambalam|145|62
+Kalatmadu|172|63
+Kaltody|172|63
+Kalthia|94|64
+Kaltola|411|65
+Khelatola|456|66
+Khaltola|94|67
+Kalathukadavu|166|68
+Kalatur|722|69
+Kalathur|722|70
+Kallattur|430|71
+Kalathambadi|430|72
+Kalatturu|759|73
+Kalattur|759|74
+Kalattampattu|432|75
+Kalattur|720|76
+Kalattur|718|77
+Kalattur|718|78
+Kallatikolli|356|79
+Kalhatti|116|80
+Kalhatti|116|81
+Kalattumbadi|357|82
+Kalathod|485|83
+Kalathupudur|279|84
+Kalattukkal|473|85
+Kalatturpalaiyam|279|86
+Kalattur|279|84
+Kalatturaipudur|488|87
+Kalattur|719|88
+Kallattur|486|89
+Kallatteru|31|90
+Kalattur|437|91
+Kalattur|437|92
+Kalatoli|618|93
+Kalet|618|94
+Kelatoli|395|95
+Kalhatoli|395|96
+Kallattikulam|721|97
+Kallattikulam|721|98
+Kallattikkinaru|378|99
+Kalattikkudiyiruppu|378|100
+Kalattuppatti|488|101
+Kalattur|488|101
+Kalattiyur|488|101
+Kalattuppatti|490|102
+Kallattuppatti|488|103
+Kalattuppatti|488|103
+Kalattuppatti|488|104
+Kalattuppatti|27|105
+Kalattur|27|105
+Kalattupatti|27|105
+Kalattuppatti|27|106
+Kalattuppatti|434|107
+Kalattapatti|488|104
+Kalattuppatti|490|108
+Kallattuppallam|27|109
+Kalattuppatti|96|110
+Kalattur|434|111
+Kalattur|27|112
+Kalattur|434|113
+Kalattur|436|114
+Kalattur|434|115
+Kallattikkulam|436|114
+Kallattikkulam|83|116
+Kalattippatti|434|113
+Kallatti|434|117
+Kalattur|434|118
+Kalattur|434|119
+Kalattur|433|120
+Kalattuppatti|488|121
+Kalthotti|212|122
+Kalattur|31|123
+Kallattuppatti|265|124
+Kalattavalavu|355|125
+Kalltatukombai|27|126
+Kalattuppatti|27|127
+Kalattur|379|128
+Kalattur|379|129
+Kalta|37|130

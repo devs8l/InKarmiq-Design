@@ -1,0 +1,238 @@
+|Depalpur|Dapoli|Dera Bassi|Segi Gusar Circle|Subansiri Pt I|Gudari|Padmapur|Ramnagar II|Ater|Mukerian|Haveli|Sinnar|Jat|Churu|Domjur|Budgam|Lakhpat|Kupwara|Vasai|Helem|Manamunda|Sunni|Nither|Jubbal|Morni ST|Tiosa|Kareda|Rampura Phul|Hansi|Dehradun|Jorethang|Saja|Pichhore Or Dabra|Majalgaon|Patran|Ausa|Mungeli|Loha|Mukhed|Aurad|Deoli|Maregaon|Seloo|Shahjahanpur|Sawayajpur|Burhanpur|Maksoodangarh|Shadhora|Nai Sarai|Shikohabad|Vidisha|Mugalsarai|Mehgaon|Khamgaon|Shahpur|Manora|Akola|Malegaon|Murtijapur|Washim|Barghat|Bhiwapur|Basoda|Nawabpet|Baberu|Kalameshwar|Ralegaon|Patti|Lakhnadon|Rajatalab|Sadar|Deosar|Purwa|Lalganj|Mahmudabad|Kaiserganj|Colonelganj|Nawabganj|Haidergarh|Kanth|Rae Bareli|Musafirkhana|Sakri|Payagpur|Pulwama|Jaisinghpur|Mankapur|Faizabad|Muhammadabad Gohna|Sahjanwa|Ghanghata|Gorakhpur|Ramban|Belthara Road|Bhopalpattnam|Murwara Or Katni|Bara|Nurpur|Jalgaon|Soegaon|Mandla|Nainpur|Lalbarra|Balaghat|Gondiya|Batala|Kapurthala|Dasua|Marwahi|Amalner|Sandila|Laharpur|Biswan|Saho|Rajsamand|Fatehpur|Lagru|Balh|Tyuni|Rudauli|Ambadala|Kalyanasingpur|Muniguda|Bishamakatak|Tikiri|Rayagada|Gummalakshmipuram|Gunupur|Chandrapur|Kurupam|Kasinagar|Serango|Lakshminarsupeta|Seethampeta|Bikramganj|Anandpuri|Jalali|Nathdwara|Gadarpur|Talode|Rashmi|Kanda|Ganai Gangoli|Nautan|Pansemal|Dhule|Bikram|Nawanagar|Kannod|Gudibanda|Tirthalli|Harpanahalli|Dalsinghsarai|Hisua|Sirdala|Barhi|Tribeniganj|Naokothi|Piriyapatna|Kharagpur|Tetiha Bambor|Sultanganj|Gwalpara|Forbesganj|Palasi|Terhagachh|Baisa|Bashant Rai|Borio|Balrampur|Karandighi|Kadwa|Barahat|Ekangarsarai|Jokihat|Jammalamadugu|Khajipet|Lakkireddipalle|Gudluru|Udayagiri|Atlur|Rompicherla|Chinnagottigallu|Gundlupet|Bano|Barachatti|Palkot|Basia|Chakradharpur|Supaul|Mahishi|Jhajha|Khaira|Gochhapada|Nuagaon|Tikabali|Bhanjanagar|Kulgam
+Depok|ID||7
+Depok|ID||5
+Defence Colony|659||4
+Dafengdong|CN||4
+Dapeng|CN||4
+Dhafni|GR||4
+Dapitan|PH||4
+Dapaong|TG||4
+Daphne|US||4
+De Pere|US||4
+Depalpur|211|1|3
+Dapoli|79|2|3
+Dappar|521|3|3
+Daporijo|19|4|3||दपोरिजो
+Daporijo HQ|19||3|T
+Depew|US||3
+Defiance|US||3
+Dhapaliagaon|158|5
+Deppeguda|404|6
+Deppeguda|404|7
+Depal|503|8
+Depura|307|9
+Dafarpur Rakri|215|10
+Dapuri|484|11
+Dapur|482|12
+Daphlapur|598|13
+Depalsar|280|14
+Dapharpur|221|15
+Dafpur|584|16
+Dafarpur|516
+Dafa|191|17
+Dappal|641|18
+Dapivli|670|19
+Daflagarh|642|20
+Dapala|556|21
+Depra|53|22
+Daplad|163|23
+Dhapli|53|24
+Dapana|516|25
+Dapori|479|26
+Dhapra|308|27
+Dhapali|310|28
+Depal|217|29
+Defence Colony|569|30
+Dhaphgaon|42|31
+Dhap|655|32
+Dafai|224|33
+Depegaon|297|34
+Daftriwala|104|35
+Dapegaon|367|36
+Dhapai|657|37
+Dapshed|121|38
+Dapkawadi|121|39
+Dapka|303|40
+Dapuri|9|41
+Dapora|1|42
+Dhapki|9|43
+Dhappia|60|44
+Daprapur|220|45
+Dapora|533|46
+Dapriai|228|47
+Deprai|542|48
+Deprai|542|49
+Dapamai|470|50
+Dhapkhera|12|51
+Dhapri|566|52
+Depura|307|53
+Dhapti|293|54
+Dhapara|315|55
+Dhappa|315|55
+Dapura Buzurg|361|56
+Dapura Khurd|361|56
+Dapura|350|57
+Dapuri|361|58
+Dapur|350|59
+Depul|361|60
+Dhapara|62|61
+Dhaparla|481|62
+Daphriyai|12|63
+Depalli|150|64
+Dapartapalli|150|64
+Daftara|330|65
+Dhapewara Buzurg|481|66
+Dhapewara Khurd|481|66
+Dapori|1|67
+Dafra|97|68
+Dhapara|62|69
+Dafarpur|13|70
+Dafi|13|71
+Dhapsa|622|72
+Depra|20|73
+Dafpura|92|74
+Deparmau|92|74
+Dafra|47|75
+Daphrapur|336|76
+Dhapali Purwa|233|77
+Dafrapur|325|78
+Dafrapur|325|79
+Dhapura|132|80
+Deputy Sahib Purwa|92|81
+Dhapel|700|82
+Dapur|262|83
+Dhapei Purwa|336|84
+Dapauli|336|84
+Dafarpur|610|85
+Daflapur|38|86
+Deputynagar|233|87
+Dapatganj|248|88
+Dapehari|466|89
+Daftari|231|90
+Dephra|634|91
+Dafra|231|92
+Dapohni|613|93
+Dafarpura|332|94
+Depalli|586|95
+Dhapai|543|96
+Dhaphai|348|97
+Dhapar|188|98
+Dapur|482|58
+Dapuri Budrukh|205|99
+Dapuri Khurd|205|99
+Dhap Tanda|480|100
+Dafai|142|101
+Dafai|142|102
+Dhapera|335|103
+Dhapewara|335|104
+Dhapewara|365|105
+Dapai|226|106
+Dhapai|185|107
+Dafar|215|108
+Dhepnipani|742|109
+Dapuri Budrukh|205|110
+Dapuri Khurd|205|110
+Dhapra Khera|220|111
+Dhapupur|47|112
+Dapharnur|47|113
+Dafra|47|113
+Dhape Got|288|114
+Depura|443|115
+Dapti ka Khera|443|115
+Dapti|443|115
+Dafarpur|325|116
+Daphlun|188|117
+Dapandi|143|118
+Daphtu Khera|569|119
+Dafiapur|248|120
+Deppaguda|404|121
+Deppaguda|404|122
+Deppaguda|404|123
+Deppaguda|404|124
+Depaguda|404|125
+Deppaguda|404|126
+Deppaguda|753|127
+Dappalganda|404|126
+Deppeguda|404|128
+Dhepgaon|404|6
+Deppeguda|404|129
+Deppegumanda|404|6
+Deppeguda|753|130
+Deppiguda|526|131
+Dhepa|526|132
+Dappapadu|40|133
+Deppiguda|753|134
+Dafaldih|76|135
+Dephor|326|136
+Dapkhola|346|137
+Depur|443|138
+Dhapla Khatta Maghaula|452|139
+Dhapla Khatta|452|139
+Depura|370|140
+Depura|282|141
+Depri|282|141
+Dhapolsera|450|142
+Dhapoli|450|142
+Dhapti|450|142
+Dhapna|100|143
+Daphali|105|144
+Dapki|532|145
+Dapura|262|146
+Dapuri|262|146
+Daphalpura|103|147
+Dafar Dehri|407|148
+Dhapchhuha|407|148
+Dapkakhera|268|149
+Dapparti|491|150
+Dapadamane|58|151
+Depanayakanahalli|761|152
+Dhepura|69|153
+Daphalpura|119|154
+Dhapathal|119|155
+Dapokh|218|156
+Daparkha|371|157
+Dafarpur|318|158
+Depura|318|158
+Depur|127|159
+Dhapri|130|160
+Dhapri|130|161
+Dhapra|314|162
+Depura|372|163
+Depura|373|164
+Dhaphar|373|165
+Dhapri|373|165
+Dhapartola|414|166
+Dhapi|94|167
+Dhapra|396|168
+Dhapnipaharpur|456|169
+Depart|456|169
+Dhapisaranja|411|170
+Dhapatoli|504|171
+Dhaparsia|411|172
+Dhapra|784
+Dafarpur|550|173
+Dafarpur|123|174
+Dhapi|373|175
+Dappale|278|176
+Dappalagunta|278|177
+Dappepalle|736|178
+Dappalampadu|118|179
+Depurupalli|118|180
+Dappayapalli|278|181
+Depatlavandlapalli|281|182
+Depallapalli|759|183
+Depapur|493|184
+Dapaldaroli|395|185
+Dapla|238|186
+Dhapnatoli|447|187
+Dhepatoli|447|188
+Deposai|52|189
+Dhapria|371|190
+Dhapari|71|191
+Dhapri|549|192
+Depur|549|193
+Depapara|402|194
+Deparogam|402|195
+Deparogam|402|196
+Dhapaguda|241|197
+D.H. Pora|596|198

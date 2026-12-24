@@ -1,0 +1,200 @@
+|Kunkuri|Salcete|Batouli|Kunkavav Vadia|Konakanamitla|Satari|Ponda|Bishnupur I|Dhami|Lansdowne|Ambala|Lalitpur|Derapur|Bhimpur|Talawara|Harrai|Kotra|Jagraon|Hoshiarpur|Bilaspur|Dhamdha|Joura|Chhata|Shahpura|Yadgir|Seoni Nagar|Baseri|Kolaras|Parvathagiri|Khaga|Kulpahar|Mugalsarai|Robertsganj|Revally|Ramannapet|Sindhagi|Kalan|Gyanpur|Chunar|Laharpur|Biswan|Kaiserganj|Sheosagar|Nagina|Thakurdwara|Dhanaura|Amroha|Kanth|Lokeswaram|Bilari|Rudauli|Gonda|Domariyaganj|Nichlaul|Khajni|Sagri|Barhaj|Sihora|Amritsar II|Birsa|Dasua|Tanda|Poundi Uproda|Jalandhar I|Yellapura|Makridi|Darlaghat|Jalog|Buttayagudem|Kharsia|Araku Valley|Chagallu|Lanjigarh|Sadar|Garugubilli|Karamchedu|Narsinghgarh|Nainital|Desuri|Dhaulchhina|Budaun|Pilibhit|Nekarikallu|Imamganj|Rompicherla|Kundgol|Honnali|Gudibanda|Tumakuru|Magadi|Karkal|Beltangady|Kadur|Vellarikkundu|Hassan|Holenarsipur|Maddur|Nanjangud|Vajrakarur|Devanakonda|Misrikh|Khanapur|Honavar|Ankola|Amour|Mulakalacheruvu|B Kothakota|Kurabalakota|Addanki|Chandragiri|Yerpedu|Gudalur|Panthalur|Udhagamandalam|Kotagiri|Perinthalmanna|Ottappalam|Alathur|Kottarakkara|Kunnathunad|Bhavani|Kangeyam|Dharapuram|Karambakudi|Karaikal|Kanke|Sonahatu|Bandgaon|Khelari|Bero|Raidih|Kersai|Kadavur|Kulithalai|Thirumayam|Thiruppathur|Lalgudi|Paramakudi|Kalaiyarkoil|Devakottai|Rajasingamangalam|Tirukkoyilur|Dharmapuri|Kalvarayan Hills|Musiri|Sonua|Manjhari|Kumardungi|Bamebari|Parajang
+Conakry|GN||7
+Cuenca|EC||6
+Konak|TR||6
+Concordia|AR||5
+Concepcion|CL||5
+Concepcion|PH||5
+Khon Kaen|TH||5
+Concord|US||5
+Concepcion del Uruguay|AR||4
+Conceicao do Araguaia|BR||4
+Concordia|BR||4
+Conceicao do Mato Dentro|BR||4
+Conceicao do Coite|BR||4
+Conceicao de Macabu|BR||4
+Conceicao do Jacuipe|BR||4
+Conceicao das Alagoas|BR||4
+Conceicao da Feira|BR||4
+Conceicao da Barra|BR||4
+Concordia do Para|BR||4
+Conception Bay South|CA||4
+Concon|CL||4
+Cuenca|ES||4
+Concepcion|ES||4
+Concarneau|FR||4
+Cuenca|PH||4
+Concepcion Ibaba|PH||4
+Concepcion|PY||4
+Konakovo|RU||4
+Concord|US||4
+Council Bluffs|US||4
+Concord|US||4
+Queen Creek|US||4
+Concepcion|VE||4
+Qonce|ZA||4
+Kunkuri|454|1|3||कुनकुरी
+Cuncolim|578|2|3
+Kunkavav Vadia|343||3|T
+Konakanamitla|98||3|T
+Conceicao|BR||3
+Conceicao do Almeida|BR||3
+Cunco|CL||3
+Quankou|CN||3
+Concordia|CO||3
+Kunkujang|GM||3
+Konakli|TR||3
+Concord|US||3
+Concord|US||3
+Kunkuri|34|3
+Kunkavav|343|4
+Konakanametla|98|5
+Conquirem|577|6
+Concem|577|7
+Khunkhali|501|8
+Kun ka Khet|53|9
+Kunakholi|240|10
+Konkpur|344|11
+Khonkhra|157|12
+Kaunktapur|464|13
+Kunkheri|315|14
+Kunkata|64|15
+Khonkpura|285|16
+Konkli|23|17
+Kaunke Kalan|153|18
+Khun Khun|215|19
+Kuan Khera|82|20
+Konka|257|21
+Khon ka Pura|131|22
+Konkera|139|23
+Kunakhera|210|24
+Konakal|496|25
+Konhaka|62|26
+Kunkuta|440|27
+Khonkar|57|28
+Konkapak|10|29
+Kheonkhari|245|30
+Kuankhera|564|31
+Khunkhun Marai|566|32
+Kunhkunh|624|33
+Konkalpalli|692|34
+Kunkurupamla|694|35
+Kunekumatgi|302|36
+Kuan ka Nagra|60|37
+Khonkhar|467|38
+Khunka|135|39
+Khun Khunian|47|40
+Khunkhunianpur|47|41
+Keonkar|336|42
+Konki|76|43
+Kuankhera|301|44
+Kuankhera Khalsa|132|45
+Kuankhera Mafi|132|45
+Kuankhera|562|46
+Kuankhera|562|47
+Konkarpur|132|48
+Kunkapuram|691|49
+Kuankhera|132|50
+Kunakap|248|51
+Khunkhun Dih|233|52
+Konkati|359|53
+Khunkhan|465|54
+Kuan Khurd|231|55
+Khonkhar Jot Gobind Lal|337|56
+Khonkhardar|269|57
+Kuankhera|210|58
+Kaonke|342|59
+Kunkaldihi|335|60
+Khun Khun Khurd|215|61
+Khun Khun|215|61
+Khunkhun|215|62
+Kunkuna|392|63
+Khun Khun|193|64
+Konkankop|18|65
+Kunkar|143|66
+Kunknun|45|67
+Khun Kholu|53|68
+Kunkala|741|69
+Kunkuni|90|70
+Konkana|734|71
+Kunkudupalle|255|72
+Konakar|190|73
+Kunkuti|190|74
+Konkaravada|753|75
+Kunkalamirru|738|76
+Kunkulgoyapaka|178
+Konkriya|86|77
+Kunkhet|124|78
+Konklawas|109|79
+Kunkhet|346|80
+Khunak|295|81
+Kuan Khera|101|82
+Kunkalagunta|752|83
+Kunkarai|238|84
+Konakanchivaripalem|752|85
+Kunkur|264|86
+Kunkuva|438|87
+Konkallu|758|88
+Kunkumanhalli|24|89
+Konke Kallu|495|90
+Konkanibet|494|91
+Kunkal|276|92
+Kunkanadu|284|93
+Kunnakadu|515|94
+Konkanagatta|219|95
+Kunkumana Hosur|219|96
+Konkanamalligere|140|97
+Konkanhundi|127|98
+Konakondla|341|99
+Kunkanuru|162|100
+Kheunkar|47|101
+Konkanivada|317|102
+Konkeri|18|103
+Konki|18|104
+Khunkhuni|94|105
+Konakondavandlapalle|736|106
+Kunkivandlapalle|736|107
+Konkavaripalle|736|108
+Kunkupadu|738|109
+Konkanakkalapenta|759|110
+Kona Kalava|759|111
+Konkavayal|116|112
+Kunkumvayal|116|113
+Konakatti|116|114
+Konakarai|116|115
+Kunnakkavu|145|116
+Kunnakkad|357|117
+Konnakkalkadavu|357|118
+Konnakad|472|119
+Kunnakurudi|251|120
+Kunakkapalaiyam|489|121
+Konnakavundanpalaiyam|629|122
+Kunkumampalaiyam|629|123
+Konakkollaipatti|96|124
+Konnakkovil|184|125
+Konka|81|126
+Konkadih|81|127
+Konkua|52|128
+Konka|81|129
+Konkre|81|130
+Konkel|447|131
+Konkakudar|395|132
+Kunnakkavundanpatti|490|133
+Kunnakkavundanpatti|490|134
+Kunakkudipatti|96|135
+Kunnakkudi|434|136
+Konnakudi|27|137
+Kunakulam|83|138
+Kunakkud|434|139
+Kunakirai|434|140
+Konnakkudi|83|141
+Konakulam|83|141
+Konakkalavadi|719|142
+Konekarankottai|265|143
+Konakkad|719|144
+Kunkumapuram|27|145
+Konkoa|52|146
+Kunkalsai|52|147
+Kunkaipi|52|148
+Kunkona|179|149
+Konkili|263|150

@@ -1,0 +1,138 @@
+|Jaisinghnagar|Lahul|Jaisinagar|Gadraroad|Sardarshahar|Malsisar|Panchkula|Kishni|Amritpur|Sanganer|Jalaun|Bawal|Assandh|Dahina ST|Sunni|Theog|Viratnagar|Kathumar|Kalsi|Mandawa|Bassi|Kotkhawda|Nirjharna|Talawara|Todabhim|Pipariya|Khandar|Bathinda|Bagha Purana|Gangrar|Mehrauli|Amber|Jirapur|Bayana|Buhana|Khair|Sikri|Nagar|Mathura|Etah|Patiyali|Kaimganj|Chhibramau|Chachaura|Auraiya|Sikandra|Tirwa|Kalpi|Orai|Mehgaon|Bhind|Maunath Bhanjan|Chainpur|Karhal|Fatehpur|Patti|Bhadohi|Mariahu|Surajgarh|Purwa|Colonelganj|Nawabganj|Dhampur|Rae Bareli|Kanpur|Kaiserganj|Payagpur|Jaisinghpur|Bikapur|Akbarpur|Mehnagar|Lalganj|Tanda|Tral|Khajni|Allapur|Kunda|Jawali|Birsa|Waraseoni|Dasua|Sandila|Dhanora|Chhuriya|Bassi Pathana|Mawana|Rudauli|Karakat|Jobat|Almora|Garud|Sikta|Chittaurgarh|Turkaulia|Piro|Aurangabad|Bodh Gaya|Nawada|Hassan|Bidhuna|Rampurhat II|Parbalpur|Reamal
+Jishou|CN||5
+Jieshou|CN||5
+Jieshi|CN||5
+Jishu|CN||5
+Jiashan|CN||5
+Jaisingpur|169||4
+Jaisalmer|207||4||जैसलमेर
+Jais|700||4
+Jayashankar Bhupalapally|687||4|D
+Zishui|CN||4
+Jishui|CN||4
+Jiasi|CN||4
+Jieshi|CN||4
+Zeist|NL||4
+Jisr ash Shughur|SY||4
+Jaisinghnagar|61|1|3
+Jaisinagar|73||3|T
+Jisr ez Zarqa|IL||3
+Zaysan|KZ||3
+Jispa|159|2
+Jaisinghnagar|73|3|||जयसिंहनगर
+Jaisinghnagar|73|3|||जयसिंहनगर
+Jaisindhar|321|4
+Jaisingasar|280|5
+Jaisingha|792
+Jisukh ka Bas|196|6
+Jaisinghpura|516|7
+Jaisinghpur|146|8
+Jaisingh Ki Madaiyan|246|9
+Jaisinghpura|208|10
+Jaisinghpur|206|11
+Jai Singhpur Khera|571|12
+Jaisinghpura|181|13
+Jaisinghpura|571|14
+Jaishi|53|15
+Jais|53|16
+Jayasinghpura|208|17
+Jaisinghwali|345|18
+Jisheu|569|19
+Jaisinghpura|196|20
+Jaisinghpura|208|21
+Jaisinghpura|208|22
+Jaisinghpura|439|23
+Jaisinghpura|64|24
+Jaisni|441|25
+Jaisingpura|441|25
+Jheis|216|26
+Jaisinghpura|64|27
+Jai Singhwala|310|28
+Jai Singhwala|518|29
+Jaisinghpura|282|30
+Jia Sarai|508|31
+Jaisinghpura|208|32
+Jaisinghpura|86|33
+Jaisora|312|34
+Jaisinghsar|196|35
+Jaisinghpura|196|35
+Jaisi Nagla|349|36
+Jaisri|312|37
+Jaisra|312|38
+Jaisinghpura|139|39
+Jai Singhpur|250|40
+Jaisukhpur|250|40
+Jaisli|612|41
+Jaisinghpur|246|42
+Jayasidero|471|43
+Jaisinghpur|471|43
+Jaisinghpura|228|44
+Jaisingh Ka Purwa|462|45
+Jaisalpur|464|46
+Jaisingh Purwa|471|47
+Jisukhpur Sani|250|40
+Jisukhpur|250|40
+Jaisukhpur|206|48
+Jaisari Khurd|206|49
+Jaisari Kalan|206|49
+Jisakpura|307|50
+Jaispura|307|51
+Jaisinghpur|466|52
+Jaisaratola|544|53
+Jaisinghpura|146|54
+Jaisinghpur|245|55
+Jaisinghgarh|97|56
+Jaisinghpur|467|57
+Jaisinghpur|200|58
+Jaisinghbas|196|59
+Jai Singh Khera|20|60
+Jai Singh Purwa|233|61
+Jaisana|325|62
+Jaisi Ram Purwa|325|62
+Jaisingh Jot|301|63
+Jia Singh|92|64
+Jai Singhpur|186|65
+Jaisinghapur|336|66
+Jaisaura|336|67
+Jaisinghpur|38|68
+Jaisimau|248|69
+Jai Singhpur|461|70
+Jiasar|337|71
+Jaisinghpur|337|72
+Jaisinghpur|461|73
+Zisbal|610|74
+Jaisar|231|75
+Jaisinghpur|461|76
+Jai Singh|231|75
+Jaisanwan|97|77
+Jaisar|188|78
+Jaisinghtola|335|79
+Jaisingh Tola|335|80
+Jia Sahota Khurd|215|81
+Jia Sahota Kalan|215|81
+Jaisingh Khera|220|82
+Jaisukh Khera|220|82
+Jaisinghtola|366|83
+Jaisinghtola|84|84
+Jaisinghwala|477|85
+Jaisinghpur|136|86
+Jaisinghpur|325|55
+Jai Singh Purwa|92|64
+Jaisukhpur|248|87
+Jaisari|76|88
+Jaisingpur|580|89
+Jisnauli|346|90
+Jaisar|450|91
+Jaisinghpur|105|92
+Jaisingpura|282|93
+Jaisinghpur|95|94
+Jaisinghdih|305|95
+Jaisri Bigha|338|96
+Jai Singh Bigha|238|97
+Jai Singh Bigha|119|98
+Jisagenahalli|219|99
+Jaisinghpur|462|100
+Jaysinghpur|296|101
+Jaisin Bigha|123|102
+Jayasendha|599|103
+Jaisinghpur|188|68

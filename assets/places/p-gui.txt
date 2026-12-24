@@ -1,0 +1,236 @@
+|Bardez|Sirohi|Salcete|Tiruvottiyur|Tarasingi|Pardi|Goilkera|Mori|Tamulpur|Pratappur|Sagar|Kunzar|Kawarhama|Tangmarg|Satpuli|Lansdowne|Dera Bassi|Paikamal|Sadar|Kupwara|Suratgarh|Kamrau|Chandur Railway|Girwa|Kalkaji|Manwath|Khair|Pali|Sakti|Shahapur|Shahbad|Shamshabad|Chhibramau|Akbarpur|Gaurihar|Handiya|Timarni|Hanumana|Sirali|Chand|Athner|Dudhi|Ramchandrapur|Banda|Chandla|Ner|Nalkheda|Kishni|Mangawan|Amarpatan|Kusmi|Kaimganj|Kalan|Patti|Adhaura|Bakshi Ka Talab|Chandpur|Tiloi|Bilari|Tulsipur|Gonda|Manjhanpur|Bironkhal|Mankapur|Mau|Harraiya|Basti|Jalalpur|Phulpur|Mehdawal|Pahalgam|Mohalla|Vijayraghavgarh|Kahara|Bara|Billawar|Baihar|Alewa|Dasua|Salhewara|Churah|Saho|Shahpur|Durgkondal|Pushparajgarh|Nagrota Bagwan|Dhira|Amb|Pathariya|Panjehra|Nalagarh|Kushalgarh|Sajjangarh|Khariar|Chakrata|Kotdwara|Bargarh Sadar|Ukhimath|Dhama|Biswanathpur|Muniguda|Bishamakatak|Belaghar|Mudulipada|Jodamba|Chandrapur|Gunupur|Bade Bacheli|Rajam|Bhamini|Serango|Ichhawar|Kaler|Gaunaha|Bhatpar Rani|Jogapatti|Harsidhi|Lahladpur|Tilhar|Banke Bazar|Amas|Tarhasi|Haveri|Rolla|Gauribidanur|Rajura|Hiriyur|Roh|Garhpura|Lingapur|Karwara|Kundapura|Gudalur|Karra|Bandgaon|Dobhi|Garu|Ghaghra|Bhandra|Pakar Tanr|Kamdara|Chakradharpur|Chaibasa|Motunga|Giridih|Gidhaur|Jujomura|Debagarh|Goiliang Circle
+Goiania|BR||7
+Guiyang|CN||7
+Guilin|CN||7
+Guigang|CN||7
+Guayaquil|EC||7
+Goyang-si|KR||7
+Guyuan|CN||6
+Guaianases|BR||5
+Guixi|CN||5
+Guyong|PH||5
+Guiguinto|PH||5
+Goyerkata|203||4
+Goya|AR||4
+Goeycay|AZ||4
+Guayaramerin|BO||4
+Guaiuba|BR||4
+Goianinha|BR||4
+Goiana|BR||4
+Guaira|BR||4
+Guaira|BR||4
+Goioere|BR||4
+Goiatuba|BR||4
+Goias|BR||4
+Goianira|BR||4
+Goianesia|BR||4
+Guaiba|BR||4
+Goianesia do Para|BR||4
+Guildford|CA||4
+Guiglo|CI||4
+Guiberoua|CI||4
+Goya|CI||4
+Guidiguis|CM||4
+Guider|CM||4
+Guye|CN||4
+Guiren|CN||4
+Guiping|CN||4
+Gaoyou|CN||4
+Gueira de Melena|CU||4
+Gueines|CU||4
+Guaimaro|CU||4
+Guayacanes|DO||4
+Guia de Isora|ES||4
+Goya|ES||4
+Guindalera|ES||4
+Guyancourt|FR||4
+Guiseley|GB||4
+Guildford|GB||4
+Guidonia|IT||4
+Guidonia Montecelio|IT||4
+Guidan Roumdji|NE||4
+Goirle|NL||4
+Guiset East|PH||4
+Guimba|PH||4
+Guihulngan|PH||4
+Guayama|PR||4
+Guaynabo|PR||4
+Guimaraes|PT||4
+Guinguineo|SN||4
+Guilford|US||4
+Gueiria|VE||4
+Gueiguee|VE||4
+Guirim|577|1|3
+Goyali|50|2|3
+Goiliang Circle|590||3|T
+Goygol|AZ||3
+Gueyo|CI||3
+Guisa|CU||3
+Guayos|CU||3
+Guimar|ES||3
+Guisborough|GB||3
+Guirdolim|578|3
+Guindy|428|4
+Goyagonda|241|5
+Goima|14|6
+Goilkera|52|7
+Goichran|17|8
+Goibarigaon|762|9
+Ghui|650|10
+Goyamara|501|11
+Guiyu|324|12
+Goigam|324|13
+Guinpur|324|14
+Guin|240|15
+Goyun|240|16
+Guiabgarh|521|17
+Goibahali|534|18
+Goipita|190|19
+Guinpur|641|20
+Goindsar|242|21
+Guinal|51|22
+Guilan|51|22
+Guina|51|22
+Ghuikhed|479|23
+Goira|23|24
+Goyindpuri Extension|659|25
+Guaiaspur|773
+Goyha|106|26
+Goiraula|349|27
+Ghuichua|392|28
+Ghuichua|754|29
+Goilgera|496|30
+Goyara|442|31
+Goikondakalan|376|32
+Goiyakhera|471|33
+Guisar|464|34
+Guiri Bojh|286|35
+Goyath|535|36
+Guillas|535|37
+Goirar|78|38
+Goithahan|13|19
+Ghoyapat|535|39
+Goir|544|40
+Goinda|315|41
+Goitha|624|42
+Goinatola|651|43
+Goyra Mughli|330|44
+Goyra|286|45
+Ghui|1|46
+Goyal|669|47
+Goyapur|146|48
+Ghuiriha|78|49
+Ghuinsa|65|50
+Goidaware|55|51
+Guibaznagar|246|52
+Goindi|60|53
+Goin|97|54
+Goindari|624|42
+Goiyan|544|55
+Goila|154|56
+Goyli|301|57
+Goin|700|58
+Guiaria|132|59
+Guiariha|463|60
+Goindpara|233|61
+Gointha|558|62
+Guin Talla|240|63
+Guin Malla|240|63
+Goil Purwa|233|64
+Guiyan Kalan|565|65
+Guiyan Khurd|565|65
+Guirahia|319|66
+Goyari|319|67
+Goitha|461|68
+Goai|337|69
+Gointha|634|70
+Guirwar|340|71
+Guimanha|581|72
+Goindra|543|73
+Goil|581|74
+Goisara|348|75
+Gaoyaru|180|76
+Ghuitola|335|77
+Guiyan|195|78
+Guiar Basoa|215|79
+Ghoipani|743|80
+Goiardhi|743|80
+Guila|288|81
+Goiru|288|81
+Goil|288|82
+Goita|288|82
+Goirera|188|83
+Goia Got|288|81
+Goyanda|394|84
+Ghuidadar|582|85
+Guirehra|188|86
+Guin|188|87
+Goindpur|444|88
+Goindri|657|89
+Goindra|657|89
+Goyl|45|90
+Goyaliwala|45|90
+Goyal|45|91
+Goyari|326|92
+Goika Bariasad|326|93
+Goika Pariasad|326|93
+Goimurj|525|94
+Goila Khera|569|95
+Guirala|240|96
+Goisar|534|97
+Guinta|527|98
+Goidharpali|68|99
+Goipeta|190|19
+Goipeta|190|100
+Goyilakona|404|101
+Guilakona|404|102
+Goiball|402|103
+Goyiguda|403|104
+Goyilikari|403|105
+Goitla|404|106
+Guiguda|404|107
+Goipad|591|108
+Guyyannavalasa|377|109
+Goyiguda|753|110
+Goiloja|526|111
+Goyalkheri|63|112
+Goind|639|113
+Goithahi|105|114
+Goita|269|115
+Goita|105|116
+Goithaha|95|117
+Goiya Nar|66|118
+Guira|60|119
+Goitha|238|120
+Goighatti|238|121
+Goindi|110|122
+Guilgundi|475|123
+Goilahatti|758|124
+Guilhalli|491|125
+Goigaon|587|126
+Guilahalu|283|127
+Goindhadih|119|128
+Goilda|318|129
+Goinna|707|130
+Goyar|18|131
+Goindrahole|494|132
+Guynd|116|133
+Guyu|618|134
+Goipai|52|135
+Goai|52|135
+Goiri|52|135
+Gointha Mitha|238|136
+Goindi|398|137
+Goya|447|138
+Guiantoli|399|139
+Ghoion|395|140
+Guyatoli|447|141
+Guigam|52|142
+Guibera|52|142
+Guira|52|143
+Goilo|263|144
+Guiatanr|235|145
+Goyaghato|549|146
+Goilgudi|68|147
+Goilo|599|148
+Goiliang|590|149

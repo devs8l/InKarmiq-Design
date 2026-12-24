@@ -1,0 +1,58 @@
+|Hunsur|Diu|Marh|Kotgarh|Bhanupratappur|Farooqnagar|Sepau|Sindhagi|Ichoda|Syalde|Indora|Sidhauli|Yellapura|Sirsi|Sagar|Biswan|Mahasi|Tiruvuru|Jamwa Ramgarh|Kundgol|Sorab|Harihara|Honnali|Gorantla|Davanagere|Hosanagara|Tirthalli|Koppa|Belur|Chitradurga|Krishnarajanagara|Hosdurga|Holenarsipur|Arkalgud|Virajpet|Sakleshpur|Kundapura|Pakaur|Pedda Thippasamudram|Gudiyatham|Rompicherla|Chinnagottigallu|Pakala|Heggadadevanakote|Sulthanbathery|Nanjangud|Needamangalam|Srirangam|Kilakarai|Kalvarayan Hills
+Mlalo|TZ||3
+Malalavadi|127|1
+Malala|259|2
+Malheal Chak|202|3
+Malela|53|4
+Malalbori|394|5
+Malelkatta|376|6
+Malhela|440|7
+Mallal|302|8
+Mallal|354|9
+Malla Lakhaur|346|10
+Malal|188|11
+Maleli|47|12
+Malalgaon|18|13
+Malalgaon|18|14
+Malali|58|15
+Melalpur|47|16
+Malal Purwa|336|17
+Mallela|750|18
+Malala|208|19
+Malali|264|20
+Malalagadde|58|21
+Malalakoppa|58|21
+Malalahalli|438|22
+Malali|438|23
+Mallela|758|24
+Malalakere|438|25
+Malali|58|26
+Malalikoppa|58|26
+Malalikoppa|58|27
+Malalur|58|27
+Malali|284|28
+Malali|58|27
+Malalukesvi|219|29
+Malhalli|219|29
+Malali|283|30
+Malali|127|31
+Malali|283|32
+Malali|219|33
+Malalkere|219|34
+Malalakolli Hadi|172|35
+Malali|219|36
+Malali|494|37
+Malalpur|457|38
+Mallela|736|39
+Melalattur|429|40
+Mallelavandlapalli|281|41
+Mallelavaripalli|759|42
+Mallelacheruvupalli|759|43
+Malali|127|44
+Mellalmab|356|45
+Malhalli|127|46
+Melalavandaseri|437|47
+Mel Alambadi|27|48
+Mallal|83|49
+Mel Alinjippattu|771
+Mel Alatti|719|50

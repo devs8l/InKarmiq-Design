@@ -1,0 +1,129 @@
+|Adhartal|Mangrol|Kathiwara|Gairatganj|Manora|Kotdwara|Lansdowne|Kalka|Madhogarh|Chhatarpur|Gaighata|Kesli|Dadri|Kumbhraj|Mahavan|Masturi|Suhela|Antagarh|Damoh|Patan|Seoni|Shahjahanpur|Firozpur Jhirka|Hardoi|Nai Sarai|Aron|Ashoknagar|Sironj|Lateri|Chhatarpur Nagar|Ghuwara|Babai|Sirali|Seoni Malwa|Malegaon|Moth|Gulabganj|Bina|Majhauli|Nagod|Shahpura|Meja|Nagina|Dhampur|Jaspur|Sakri|Payagpur|Bisalpur|Bironkhal|Syalde|Ibrahimpatnam|Bhanpur|Basti|Pharenda|Chauri Chaura|Banihal|Panagar|Katni Nagar|Ghansaur|Dindori|Pondi Bachra|Rengakharkala|Poundi Uproda|Kasdol|Bhatgaon|Jaijaipur|Lakhimpur|Manpur|Chhuriya|Bhanupratappur|Khundian|Bagbahra|Sarangarh|Baramkela|Yamkeshwar|Pauri|Sariya|Dhama|Lalganj|Denkada|Ranapur|Almora|Haldwani|Bageshwar|Baheri|Amariya|Pilibhit|Kannod|Ashta|Banke Bazar|Harsud|Mohanpur|Kanha Chatti|Molakalmuru|Krishnagiri|Khaira|Misrikh|Tikari|Pakuria|Neem Chak Bathani|Soegaon|Jamner|Poornagiri|Vedaranyam|Peterwar|Sisai|Kersai|Ariyalur|Chinnasalem|Jhajha|Kochinda|Manamunda
+Amakusa|JP||4
+Amecameca|MX||4
+Ameca|MX||4
+Amkhera|210|1|3
+Amkhuta|36|2
+Amkhut|580|3
+Amkhera|88|4
+Amakona|454|5
+Amkholi|240|6
+Amkatla|240|7
+Amka|516|8
+Amkhera|206|9
+Amkhera|286|10
+Amkola|505|11
+Amakhoh|73|12
+Amka|563|13
+Amkhera|228|14
+Am Ka Nagla|139|15
+Amakoni|299|16
+Amakoni|652|17
+Amakot|394|18
+Amakara|394|18
+Amkhera|274|19
+Amkhera|210|20
+Amakola|62|21
+Amkhera|60|22
+Am Khera|60|22
+Amka|626|23
+Amkherwa|220|24
+Amkhera|542|25
+Amkhera Rai|228|26
+Amkhera Sukha|228|26
+Amkhera Sukha|542|27
+Amkhera Mungis|228|26
+Amkhera|12|28
+Amkhera|12|29
+Amkhera|286|30
+Amkhera|286|31
+Amkheri|216|32
+Amakhal|535|33
+Amakatara|216|34
+Amkinhi|361|5
+Amkheda|361|35
+Amkhera|197|36
+Amkhera|12|37
+Amkhera|73|38
+Amakholi|55|39
+Amkoi|65|40
+Amakhoh|210|41
+Amkheria|274|19
+Amkui|65|40
+Amkachha|348|42
+Amka Hasan|301|43
+Amkhera|301|44
+Amka Barhaiyonwala|452|45
+Amkhel|262|46
+Amkolwa|336|47
+Amkhiria Taluka Pagar|101|48
+Amkhera Jalalpur|101|48
+Amkulaun|240|49
+Amkhet|346|50
+Amakapeta|690|51
+Amkhala|319|52
+Amkoel|319|53
+Amakot|465|54
+Amkol|231|55
+Am Kot|613|56
+Amakhoh|210|57
+Amkuhi|543|58
+Amakhob|400|41
+Amakhor|62|59
+Amakhoh|400|60
+Amka|453|61
+Amakhodra|412|62
+Amakhokhra|392|63
+Amakhoha|652|64
+Amakhoha|755|65
+Amakoni|754|66
+Amakachhar|755|65
+Amkutwa|175|67
+Amakoro|747|68
+Amakatta|84|69
+Amakara|394|70
+Amkan|188|71
+Amakoni|417|72
+Amakoni|755|73
+Amakoni Bare|755|74
+Amkatal|240|75
+Amkoti|240|76
+Amakoni Bare|755|77
+Amkoni|68|78
+Amkhorwa|97|79
+Amakam|377|80
+Amakua|199|81
+Amkholi|346|82
+Am Khera|124|83
+Amkhet|450|84
+Amkhera|322|85
+Amkhiria|101|86
+Amkhera|101|86
+Amkhera|101|87
+Amkhiria|101|87
+Amkhera Lakhnau|101|48
+Amkheri|268|88
+Amkheri|63|89
+Amma Khar|238|90
+Amkhal|253|91
+Amkola|238|92
+Amkudar|589|93
+Amakundi|283|94
+Amakatadu|162|95
+Amkoli|549|96
+Am Kherwa|47|97
+Amma Kuan|238|98
+Amkona|457|99
+Ammakuan|238|100
+Amkheda|480|101
+Amkheda|205|102
+Amkharak|451|103
+Ammakavadi|380|104
+Amakocha|446|105
+Amkuli|447|106
+Amkanitoli|395|107
+Ammakulam|486|108
+Ammakalattur|719|109
+Amkoli|549|110
+Amkota|68|111
+Amkhol|556|112

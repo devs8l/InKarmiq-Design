@@ -1,0 +1,234 @@
+|Kurkheda|Kanayannur|Shahapur|Manvi|Wazirganj|Jaitaran|Uchhain|Saundatti|Rengakharkala|Eral|Tiswadi|Satari|Basanti|Gharaunda|Dehradun|Bhagwanpur|Indri|Kambadur|Daund|Nilokheri|Narag|Ronhat|Naugaon|Sikri|Sapotra|Moga|Joshimath|Khanpur|Jirapur|Bamori|Gangadhara|Mathura|Kaithal|Sonakhan|Devadurga|Nawagarh|Sadabad|Budaun|Mahavan|Nagina ST|Vijaypur|Sironj|Kesamudram|Orai|Mugalsarai|Robertsganj|Chandla|Kandi|Chainpur|Aurad|Baberu|Jamai|Mirzapur|Handia|Obra|Meja|Purwa|Mohanlalganj|Khaga|Malihabad|Sambhal|Bironkhal|Utraula|Tarabganj|Faizabad|Basti|Akbarpur|Udhampur|Wajedu|Marheen|Lohai Malhar|Basohli|Narayanganj|Keskal|Dindori|Paraswada|Baihar|Birsa|Sakola|Amalner|Barpali|Bilaigarh|Gadchiroli|Dhanora|Manpur|Dondi Luhara|Durgkondal|Nawabganj|Udaipur|Pendra|Basna|Sirsi|Chhura|Jahazpur|Sagar|Doiwala|Kotdwara|Satpuli|Bhatli|Bijepur|Ukhimath|Bhasma|Nandapur|Dumbriguda|Sadar|Lakshmipur|Kalyanasingpur|Vepada|Chhindgarh|Kalimela|Garhani|Ranikhet|Bali|Ranapur|Meerganj|Dataganj|Shirpur|Paliganj|Dulhin Bazar|Kurtha|Tikari|Gidhaur|Udupi|Sorab|Davanagere|Koppa|Narasimharajapura|Itkhori|Takha|Mogullapally|Kundapura|Deo|Terhagachh|Boarijor|Phulwari|Dhanarua|Srinivaspur|Chintamani|Kolar|Shoolagiri|Nambulipulikunta|Komarolu|Palasamudram|Thiruvallur|Uthukkottai|Cheyyar|Vandavasi|Vanur|Trichur|Varkala|Thiruvananthapuram|Kangeyam|Karra|Lapung|Dadi|Khunti|Tamar I|Gomia|Kasmar|Torpa|Rania|Murhu|Shaligram Ram Narayanpur Hunterganj|Lawalaung|Mahuadanr|Manora|Bishunpur|Raidih|Chandwa|Senha|Mandar|Duldula|Palkot|Pakar Tanr|Kolebira|Bansjor|Basia|Kamdara|Sankarankoil|Nanguneri|Radhapuram|Marungapuri|Ulundurpettai|Bahour|Tittakudi|Kudair|Goilkera|Adityapur Gamharia|Phiringia|Sarangagarh|Kora Circle
+Cork|IE||5
+Korce|AL||4
+Courcelles|BE||4
+Curaca|BR||4
+Coracao de Maria|BR||4
+Coracao de Jesus|BR||4
+Querecotillo|PE||4
+Kurkali Sindh Pakistan|PK||4
+Korkino|RU||4
+Korkuteli|TR||4
+Corcoran|US||4
+Kurkhera|366|1|3
+Kureekkad|251|2|3
+Kurkheda|366||3|T
+Kora Circle|717||3|T
+Coaraci|BR||3
+Curacavi|CL||3
+Corquin|HN||3
+Kurakhove|UA||3
+Kurkundi|496|3
+Kurkundi|91|4
+Kurkihar|238|5
+Kurki|109|6
+Kurka|312|7
+Korkop|317|8
+Korkat|412|9
+Korkai|378|10
+Curca|577|11
+Corqui|577|12
+Keorakhali|501|13
+Khora Kheri|181|14
+Corakhpyr|569|15
+Kurkawala|531|16
+Khorak|181|17
+Kurakulapalle|341|18
+Kurkumb|484|19
+Kurak|181|20
+Khurkuna|51|21
+Khur ka Thach|51|22
+Khora Karmali|345|23
+Kurkanyon ka Bas|312|24
+Kur ka Math|441|25
+Koera Kalan|518|26
+Koera Khurd|518|26
+Kurkhyani|569|15
+Kurkuti|287|27
+Korkya|198|28
+Korkiya|86|29
+Kurka|228|30
+Kurkiyal|182|31
+Kurkanda|139|32
+Keorak|607|33
+Kurkuti|652|34
+Kurakihalli|91|35
+Kaorakapa|655|36
+Kurkauli|602|37
+Kurkhera|295|38
+Korkhar|139|39
+Kora Ka Bas|626|40
+Khurraka|421|41
+Kurka Chak|12|42
+Kurka|12|42
+Korekondapalli|684|43
+Kurkuru|206|44
+Kurh Kalan|566|45
+Kura Kalan|624|46
+Kura Khurd|624|46
+Khurra ka Purwa|286|47
+Kurkuta|458|48
+Khura Khurd|110|49
+Khurkatitoli|110|49
+Khura Kalan|110|49
+Korekal|303|50
+Kurra Khurd|330|51
+Korakhuri|285|52
+Kurkuthia Dube|135|53
+Kurkuthia Pande|135|53
+Korakath|348|54
+Kurkuti|624|55
+Kurki Kalan|348|56
+Kur Khera|20|57
+Khor Khundpur|154|58
+Kura Karnai|245|59
+Kura Khar|154|60
+Kurkawali|702|61
+Kurka|245|59
+Kurkandai|240|62
+Kurkut Purwa|463|63
+Kurkut Purwa|233|64
+Kurha Keshopur|248|65
+Khorakhal|319|66
+Kurki Mahmudpur|461|67
+Kurki Bazar|461|67
+Kurkali Khor|22|68
+Korakallu|727|69
+Korkasba|180|70
+Kurkun|180|71
+Khurku|180|72
+Kurkuti|142|73
+Korkoti|654|74
+Kurakwara|400|75
+Korka|335|76
+Kurkutta|335|77
+Korka|335|78
+Kurkutpara|742|79
+Kurha Khurd|205|80
+Khurkhunda|392|81
+Kurkoti|755|82
+Kurkhera|366|83
+Kurakwahi|366|84
+Korkoti|747|85
+Korekasa|653|86
+Korakhuri|394|87
+Kurkhila|325|88
+Kurak|159|89
+Kurkai|742|90
+Kurekel|417|91
+Kurkuli|18|92
+Kurekera|656|93
+Khora Khurd|308|94
+Khora Kalan|308|94
+Kurkunji|58|95
+Kurkawala|569|96
+Kurkunda|240|97
+Kurkial|240|98
+Kurakhai|534|99
+Kurkuta|534|100
+Khorkhi Talla|527|101
+Kurkurupara|37|102
+Kurki|168|103
+Korakavalasa|734|104
+Kurkuti|190|105
+Korkhaganda|168|106
+Kurkundi|404|107
+Korkapalem|377|108
+Kaurakuppa|658|109
+Korkatekra|658|109
+Korkodpalle|403|110
+Kurkuri|305|111
+Kurkoli|346|112
+Kurka|109|113
+Khurkui|199|114
+Kurka|322|115
+Kur Khera|295|116
+Kurkhali|262|117
+Kurkuri|103|118
+Kurkuri Bigha|103|119
+Kurkuri|639|120
+Kurkut Bigha|238|121
+Kurkuta|589|122
+Kurkal|494|123
+Korakodu|58|124
+Kurki|438|125
+Kurkvalli|284|126
+Kurkanalli|284|127
+Khaura Khurd|589|128
+Khaura Kalan|589|128
+Kurkha|249|129
+Korakshal|687|130
+Kurkude|18|92
+Kurkundi|494|131
+Kurka|338|132
+Khurkhuria|414|133
+Kurkutia|396|134
+Kurkuri|103|135
+Kurkurwa|103|136
+Kurkondapalli|170|137
+Korakonapalli|491|138
+Kuraki|170|139
+Kurka Seppadi|487|140
+Kurakalpalli|487|140
+Korakulavandlapalle|758|141
+Kurakuvanipalle|98|142
+Korakuppam|281|143
+Korakanpedu|422|144
+Korakantandalam|422|145
+Korakkattur|430|146
+Korakkai|430|146
+Korakkottai|430|147
+Korakkeni|432|148
+Kurkancheri|485|149
+Kurakkanni|473|150
+Kurakkod|473|151
+Korakkadu|629|152
+Korkata|618|153
+Kurkuriya|81|154
+Kurkuta|218|155
+Kurkutia|618|156
+Kurkuta|618|156
+Kurkuta|81|157
+Kurk Nalo|446|158
+Kurko|446|159
+Kurkuttoli|618|160
+Korkel|618|161
+Korakel|618|162
+Kurki|618|162
+Kurkheta|589|163
+Kurkuruatanr|589|164
+Kurka|110|49
+Kurkutta|110|49
+Kurkudih|398|165
+Korkotoli|454|166
+Korkottoli|447|167
+Korkottoli|447|49
+Kurkottoli|447|168
+Korkotea|398|169
+Khurkhuratoli|399|170
+Kurkura|81|171
+Korkottoli|454|172
+Korkottoli|447|168
+Kurkuttoli|447|173
+Kurkuttoli|395|174
+Korkotoli|447|173
+Korkottoli|447|173
+Korkottoli|395|175
+Kurkura|395|176
+Korkottoli|447|177
+Korkotoli|447|177
+Kurkura|447|178
+Kurakkuduanpatti|721|179
+Korkaneri|469|180
+Korkaneri|469|181
+Korakkurichchipatti|27|182
+Korakkantangal|719|183
+Korkkadu|99|184
+Korakkavadi|433|185
+Korakodu|341|186
+Kurkutia|52|187
+Korkotdih|455|188
+Kurki|402|189
+Kurkunpali|402|189
+Kurkanpara|402|190
+Kora Korang|717|191

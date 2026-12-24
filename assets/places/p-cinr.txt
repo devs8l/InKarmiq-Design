@@ -1,0 +1,100 @@
+|Srinagar North|Manchal|Karsog|Nohra|Renuka|Maur|Kalher|Devarakadra|Shankarpalle|Balanagar|Kondamallepally|Jasrana|Bachannapet|Singrauli Nagar|Pangi|Dehar|Namhol|Devipatnam|Y Ramavaram|Satpuli|Kaikalur|Makavarapalem|Bakavand|Seskhal|Makkuva|Ananthagiri|Dattirajeru|Merakamudidam|Vangara|Seethampeta|Etcherla|Kothavalasa|Bogole|Kothacheruvu|Bukkapatnam|Srirampur|Kalasapadu|Simhadripuram|Pulivendla|Nallamada|Veeraballe|Tanakal|B Kothakota|Thamballapalle|Srinivaspur|Peddapanjani|Gangavaram|Denkanikottai|Shoolagiri|Santhipuram|Tirupathur|Gudiyatham|Thandrampet|Peda Araveedu|Gandlapenta|Rayachoti|Markapur|Konakanamitla|Kanigiri|Kandukur|Mundlamuru|Atlur|Chitvel|Podalakur|Rompicherla|Chandragiri|Penumuru|Yadamarri|Vedurukuppam|Pallipattu|R K Pet|Puttur|Nambiyur|Gobichettipalayam|Avanashi|Tiruppursouth|Omalur|Tiruchengode|Kumarapalayam|Kodumudi|Pollachi|Itki|Sarath|Bishunpur|Peshrar|Gujiliamparai|Dindiguleast|Kulithalai|Natham|Singampunari|Madurai East|Nayagarh|Bengabad
+Chinarbagh|39|1
+Chinnareddiguda|376|2
+Chainra|143|3
+Chinar|51|4
+Chiyanra|51|5
+Chinar Thal|310|6
+Chinna Arepalli|678|7
+Chinna Rajamur|150|8
+Chinna Reddiguda|376|9
+Chinna Revalli|150|10
+Chinnaramuni Bhavi|122|11
+Chinari|470|12
+Chinna Ramancherla|688|13
+Chinhar|622|14
+Chinar|288|15
+Chainrara|143|16
+Chinarhi|298|17
+Chinnarugandi|734|18
+Chinna Errampadu|734|19
+Chineri|240|20
+Chinna Ramavaram|741|21
+Chinnarachapalle|735|22
+Chhinari|320|23
+Chinna Rayisingi|404|24
+Chinna Rajvalasa|753|25
+Chinna Raba|734|26
+Chinna Rejeru|377|27
+Chinna Ravyam|377|28
+Chinna Rajulagumada|377|29
+Chinna Rama|753|30
+Chinna Raopalle|40|31
+Chinna Raopalle|377|32
+Chinnarayanipalem|118|33
+Chinnarajapalle|758|34
+Chinnarayanipalle|758|35
+Chinna Ratipalli|680|36
+Chinnareddipalle|278|37
+Chinnareddipalle|278|38
+Chinnarangapuram|278|39
+Chinnarayanipalle|758|40
+Chinnareddivaripalle|736|41
+Chinnaramannagaripalle|758|42
+Chinnareddipalle|758|42
+Chinnarayanipalle|758|42
+Chinnareddigaripalle|736|43
+Chinnareddigaripalle|736|44
+Chinnarangepalli|170|45
+Chinna Arekunta|281|46
+Chinnareddipalle|281|47
+Chinna Ramasandiram|487|48
+Chinnarandoddi|487|49
+Chinnaradoddi|281|50
+Chinnarampatti|722|51
+Chinnarajakuppam|429|52
+Chinnaruvankadu|430|53
+Chinnaravidu|98|54
+Chinnareddivaripalle|758|55
+Chinnaramireddigaripalle|736|56
+Chinnarayanipalle|98|57
+Chinna Arikatla|98|58
+Chinnareddipalem|98|59
+Chinnareddipalem|118|60
+Chinnareddipalem|98|61
+Chinnareddipalli|278|62
+Chinnarachapalli|278|62
+Chinnarazupadu|736|63
+Chinnaratsapalli|736|63
+Chinnareddipalli|118|64
+Chinnareddigaripalli|281|65
+Chinnaramapuram|759|66
+Chinnarazupalli|281|67
+Chinnareddipalli|281|68
+Chinraddipalli|281|68
+Chinnareddikhandriga|281|69
+Chinnarasulapuram|422|70
+Chinnaramapuram|422|71
+Chinnarajukuppam|759|72
+Chinnaripalaiyam|489|73
+Chinnaripalaiyam|489|74
+Chinnaripalaiyam|629|75
+Chinnariyapatti|629|76
+Chinnarajanvalavu|70|77
+Chinnarpalaiyam|355|78
+Chinnarpalaiyam|355|79
+Chinna Arasampalaiyam|489|80
+Chinneripalaiyam|279|81
+Chinaro|81|82
+Chinarjor|557|83
+Chinaritoli|447|84
+Chinartoli|399|85
+Chinna Ravuttanpatti|488|86
+Chinnareddiyappatti|488|87
+Chinna Rajapatti|490|88
+Chinnareddippatti|490|88
+Chinna Aravankurichchi|488|89
+Chinnarampatti|434|90
+Chinna Rajakkur|151|91
+Chinra|555|92
+Chinaras|235|93

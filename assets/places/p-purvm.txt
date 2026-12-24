@@ -1,0 +1,555 @@
+|Madhogarh|Tirwa|Bidhuna|Rasulabad|Derapur|Akbarpur|Etawah|Sikandra|Bilhaur|Bhognipur|Lalganj|Fatehpur|Dhaurahara|Lakhimpur|Laharpur|Mahmudabad|Biswan|Kaiserganj|Ikauna|Colonelganj|Nawabganj|Bakshi Ka Talab|Sadar|Haidergarh|Ramsanehighat|Sirauli Gauspur|Maharajganj|Tiloi|Rae Bareli|Musafirkhana|Gauriganj|Baldirai|Sultanpur|Amethi|Sidhauli|Kanpur|Payagpur|Dalmau|Tarabganj|Sohawal|Pratapgarh|Bhinga|Balrampur|Tulsipur|Gonda|Mankapur|Utraula|Faizabad|Milkipur|Bikapur|Jaisinghpur|Patti|Lambhua|Bhiti|Harraiya|Tanda|Kadipur|Badlapur|Basti|Jalalpur|Shahganj|Rudhauli|Ghanghata|Phulpur|Pharenda|Campierganj|Mehdawal|Khalilabad|Sahjanwa|Khajni|Allapur|Burhanpur|Sagri|Azamgarh|Gorakhpur|Gola|Bansgaon|Chauri Chaura|Kunda|Sandila|Sitapur|Nanpara|Mihinpurwa Motipur|Mahasi|Ramnagar|Salon|Rudauli|Misrikh|Bilgram
+Purwa Mallahan|206|1
+Purwa Makka|471|2
+Purwa Mahua|471|2
+Purwa Mirhai|471|2
+Purwa Mansukh|471|2
+Purwa Makhan|462|3
+Purwa Manna|471|2
+Purwa Mahadeo|471|2
+Purwa Mokhem|462|3
+Purwa Manu|462|3
+Purwa Madho|462|3
+Purwa Mandhata|464|4
+Purwa Makka|464|4
+Purwa Misar|464|4
+Purwa Madhu|464|4
+Purwa Makhao|464|4
+Purwa Amlian|464|4
+Purwa Markaiyan|464|4
+Purwa Malah|464|4
+Purwa Makka|464|5
+Purwa Amarsingh|464|6
+Purwa Mulla|464|5
+Purwa Murong|249|7
+Purwa Murli|462|3
+Purwa Madari|464|5
+Purwa Mahtauli|464|8
+Purwa Mahbali|471|2
+Purwa Mahui|186|9
+Purwa Munna|471|2
+Purwa Mahte|471|2
+Purwa Mohkam|471|2
+Purwa Munda|471|2
+Purwa Mana|471|2
+Purwa Mansukh|464|10
+Purwa Mohan Dube|92|11
+Purwa Matianpur|92|11
+Purwa Moti Singh|92|11
+Purwa Malannga Ahjr|92|11
+Purwa Mahpal Singh|92|11
+Purwa Madari|92|11
+Purwa Mangal Singh|92|11
+Purwa Moti|92|11
+Purwa Meharban Singh|92|11
+Purwa Mauhari|92|11
+Purwa Mohan Lal|92|11
+Purwa Mallah|245|12
+Purwa Murao|175|13
+Purwa Mandal Das|175|13
+Purwa Majhau|175|13
+Purwa Manauti|175|13
+Purwa Moti Lodh|175|13
+Purwa Mahria|175|13
+Purwa Manak Chand|175|13
+Purwa Mahange|175|14
+Purwa Mangu|175|13
+Purwa Mohan Das|175|13
+Purwa Madar Behar|175|13
+Purwa Makka Singh|47|15
+Purwa Makka|175|13
+Purwa Mangal|175|13
+Purwa Manga|175|13
+Purwa Mahange|175|13
+Purwa Mohan|175|13
+Purwa Medai|175|13
+Purwa Magre|175|13
+Purwa Megha|175|13
+Purwa Muafi|47|15
+Purwa Mangli Lal|175|13
+Purwa Marau|47|15
+Purwa Maharaj Singh|175|13
+Purwa Mubin Khan|47|16
+Purwa Muhammadpur|47|17
+Purwa Madho|47|17
+Purwa Makka|336|18
+Purwa Muraon|336|18
+Purwa Madara|358|19
+Purwa Mehwa Singh|233|20
+Purwa Mohan Lal|325|21
+Purwa Mira|325|21
+Purwa Murli|154|22
+Purwa Malhaur|154|23
+Purwa Mahtu|154|23
+Purwa Manjhai|154|23
+Purwa Maharaj|325|21
+Purwa Makka|325|21
+Purwa Mahwari|325|21
+Purwa Moti Kahar|325|21
+Purwa Medhia|325|21
+Purwa Mukhtar|325|24
+Purwa Masand|325|21
+Purwa Malik Mian|325|24
+Purwa Mahab Ali|325|25
+Purwa Amethian|325|25
+Purwa Misri|325|26
+Purwa Mahanda|325|25
+Purwa Misr|325|25
+Purwa Mallani|325|24
+Purwa Mani|325|24
+Purwa Mohan|325|24
+Purwa Mallahan|325|24
+Purwa Mangal|325|24
+Purwa Misr|325|24
+Purwa Mitar|325|24
+Purwa Mahabal|325|24
+Purwa Mahabir|92|27
+Purwa Manager Sahib|92|27
+Purwa Maharban|92|27
+Purwa Motiram|700|28
+Purwa Amrit Singh|700|28
+Purwa Moti Misr|700|28
+Purwa Mallah|325|24
+Purwa Moti|325|25
+Purwa Mangal Singh|325|24
+Purwa Maharban|325|24
+Purwa Mitai|325|24
+Purwa Misran|325|24
+Purwa Aman Singh|325|24
+Purwa Moti Singh|325|24
+Purwa Amrit Singh|325|24
+Purwa Mahdi|325|24
+Purwa Makni|325|24
+Purwa Manjha|325|25
+Purwa Makrand|325|25
+Purwa Munna|325|25
+Purwa Madho|325|25
+Purwa Mansha Ram|325|25
+Purwa Aman Bisain|325|24
+Purwa Maharaj Singh|325|24
+Purwa Muhammad Husain|700|28
+Purwa Mahangu|325|24
+Purwa Mada Singh|92|27
+Purwa Mahlodh|92|29
+Purwa Mohkam|92|29
+Purwa Mahabal Singh|700|28
+Purwa Muhammad Khan|700|28
+Purwa Maha|700|30
+Purwa Mallahan|700|30
+Purwa Moga|700|30
+Purwa Mansaji|700|30
+Purwa Mailahan|700|30
+Purwa Mahadeo Singh|700|30
+Purwa Maha Brahman|700|30
+Purwa Malik|700|30
+Purwa Mansur|700|30
+Purwa Murawan|700|31
+Purwa Mathta|38|32
+Purwa Main|38|32
+Purwa Mianj|38|32
+Purwa Madar|700|30
+Purwa Malli|38|33
+Purwa Mallah|38|33
+Purwa Madho Singh|700|34
+Purwa Maha Brahman|38|32
+Purwa Mohan|38|32
+Purwa Mirai|38|32
+Purwa Mohanlal|38|32
+Purwa Mohardal|38|32
+Purwa Mansa|38|32
+Purwa Manbudh|38|32
+Purwa Manir|38|32
+Purwa Mughlia|38|32
+Purwa Madho|38|32
+Purwa Mallahan|38|33
+Purwa Matha|38|32
+Purwa Misr|38|33
+Purwa Mohan|38|33
+Purwa Moti|38|33
+Purwa Mathu|38|32
+Purwa Mallahan|154|22
+Purwa Madaripur|47|35
+Purwa Miharban|186|36
+Purwa Manu Singh|336|18
+Purwa Marjad Singh|336|18
+Purwa Mahabir Singh|233|20
+Purwa Misr|233|20
+Purwa Malang Khan|233|20
+Purwa Mahabir Singh|336|37
+Purwa Mannu Singh|336|37
+Purwa Amanatullah|92|38
+Purwa Murao|233|39
+Purwa Mangre Ahir|233|39
+Purwa Aman Singh|233|39
+Purwa Misr|233|39
+Purwa Muna|248|40
+Purwa Amha|700|34
+Purwa Mahadeo|700|34
+Purwa Madari|700|34
+Purwa Murain|700|34
+Purwa Miral|700|34
+Purwa Muhna|97|11
+Purwa Matadin|97|11
+Purwa Mathradin|97|11
+Purwa Misr|97|41
+Purwa Mirai|97|41
+Purwa Midni|700|34
+Purwa Maha Bamhan|97|41
+Purwa Motiram|97|41
+Purwa Madar|97|41
+Purwa Murar|97|41
+Purwa Modai|97|41
+Purwa Moti|700|34
+Purwa Mathra|700|34
+Purwa Madho|97|41
+Purwa Majhar|97|41
+Purwa Mangatrai|97|41
+Purwa Meharban|700|34
+Purwa Madho|700|34
+Purwa Misr|700|34
+Purwa Mauta|97|41
+Purwa Mulak Singh|358|42
+Purwa Mangtan|358|42
+Purwa Mahadeo|358|42
+Purwa Misr|358|42
+Purwa Munshi|463|43
+Purwa Mangal|463|44
+Purwa Marai Chamar|358|19
+Purwa Misriram|358|19
+Purwa Mahoria|233|45
+Purwa Mardan Singh|233|45
+Purwa Mutsaddi|233|45
+Purwa Muhammad Husain|463|43
+Purwa Mola Ram|233|45
+Purwa Maha|233|45
+Purwa Muraon|233|45
+Purwa Marjat Singh|233|39
+Purwa Misran|233|39
+Purwa Amri|233|39
+Purwa Murawan|233|39
+Purwa Mali|233|39
+Purwa Mansa|233|39
+Purwa Munna|233|39
+Purwa Manchaha|233|45
+Purwa Murat|233|46
+Purwa Muhammad Ali|233|45
+Purwa Murao|233|46
+Purwa Magan|233|46
+Purwa Mura|233|39
+Purwa Mahabir Singh|233|39
+Purwa Meharban|233|46
+Purwa Mohan Lal|233|45
+Purwa Misran|233|45
+Purwa Mansab Khan|233|45
+Purwa Mustafa Bakhsh|233|45
+Purwa Madan Singh|233|45
+Purwa Madar Bakhsh|233|45
+Purwa Maurahwa|233|45
+Purwa Murat Singh|463|47
+Purwa Mahidat Singh|463|47
+Purwa Musa|233|45
+Purwa Mahadeo|233|45
+Purwa Misr|233|45
+Purwa Malen|233|46
+Purwa Moti Misr|233|39
+Purwa Maha|233|39
+Purwa Methu|233|39
+Purwa Mansa Tiwari|233|39
+Purwa Mohar Singh|233|39
+Purwa Maharaj Dube|233|39
+Purwa Mahangi|233|39
+Purwa Matai|233|39
+Purwa Amar Singh|233|39
+Purwa Murao|248|48
+Purwa Mahabir|233|39
+Purwa Maholia|233|39
+Purwa Manjar|233|39
+Purwa Mahangu|233|39
+Purwa Midai Chandel|233|39
+Purwa Mahabali|233|39
+Purwa Mahabir Parshad|233|39
+Purwa Mangal|248|40
+Purwa Mohan|248|40
+Purwa Malhau|248|40
+Purwa Masurha|248|40
+Purwa Mannu|248|40
+Purwa Mansabdad Khan|248|40
+Purwa Manjhauli|248|40
+Purwa Molai|248|40
+Purwa Motiram|248|40
+Purwa Makund|248|40
+Purwa Medi|248|49
+Purwa Mir Badlu|248|49
+Purwa Mahip Narayan|248|40
+Purwa Meharban Singh|248|40
+Purwa Medai Singh|248|40
+Purwa Mahabir|248|40
+Purwa Misr|248|49
+Purwa Mahabir|248|49
+Purwa Amar Singh|248|49
+Purwa Mayaram|248|49
+Purwa Machal|248|49
+Purwa Munnu|248|49
+Purwa Misr|248|50
+Purwa Meharban|248|40
+Purwa Magan|248|49
+Purwa Ama|248|49
+Purwa Mansa|248|49
+Purwa Mathra|248|49
+Purwa Man Singh|248|49
+Purwa Majhaiya|248|49
+Purwa Mitai|248|50
+Purwa Marai|248|50
+Purwa Mehndra|248|50
+Purwa Matadin|248|50
+Purwa Misrain|248|50
+Purwa Madan|248|50
+Purwa Muraili|248|50
+Purwa Amir|248|50
+Purwa Mahabrahman|248|50
+Purwa Matiha|248|50
+Purwa Munshi|248|50
+Purwa Madho Singh|248|50
+Purwa Matai|248|50
+Purwa Mangal|248|50
+Purwa Mahabir|248|50
+Purwa Marhai|248|50
+Purwa Madho|248|50
+Purwa Mathra|248|50
+Purwa Marhai Singh|248|50
+Purwa Mahjhauli|248|40
+Purwa Matadin|248|40
+Purwa Medai|248|40
+Purwa Mitai|248|40
+Purwa Mayaram|248|48
+Purwa Madho|248|48
+Purwa Manu|248|48
+Purwa Musa|248|48
+Purwa Mahola|248|50
+Purwa Misr|248|48
+Purwa Murao|248|50
+Purwa Moti|248|50
+Purwa Matau|248|50
+Purwa Manful|248|50
+Purwa Madhokar|38|32
+Purwa Malahan|38|32
+Purwa Mansa|38|33
+Purwa Madhai|38|33
+Purwa Mulli|38|33
+Purwa Mallah|38|51
+Purwa Mahabaman|38|51
+Purwa Madat Ali|38|33
+Purwa Mathura|38|51
+Purwa Matha|38|33
+Purwa Amar|38|51
+Purwa Matadin|38|51
+Purwa Muchau|38|51
+Purwa Mahadeo|38|51
+Purwa Mangal|38|33
+Purwa Madhu|248|50
+Purwa Murau|248|50
+Purwa Mahabaman|248|50
+Purwa Mardan|248|50
+Purwa Machal|248|50
+Purwa Murauli|38|51
+Purwa Manphul|38|51
+Purwa Mohan|38|51
+Purwa Misrane|38|51
+Purwa Mohkam|38|51
+Purwa Machli|38|32
+Purwa Mir|38|33
+Purwa Merhai|248|50
+Purwa Matai|38|33
+Purwa Mirai Khan|38|33
+Purwa Mahup Sahai|38|33
+Purwa Moti|97|52
+Purwa Musai|97|52
+Purwa Matadin|38|53
+Purwa Musalman|38|53
+Purwa Muselman|38|53
+Purwa Meharban|38|53
+Purwa Malak|38|53
+Purwa Amir|38|53
+Purwa Musalman|38|51
+Purwa Misr|38|53
+Purwa Munnu|248|48
+Purwa Mahesh|248|48
+Purwa Misran|248|48
+Purwa Mughlania|248|50
+Purwa Mahabir|248|48
+Purwa Mangai|248|48
+Purwa Mahta|248|50
+Purwa Matha|248|50
+Purwa Mali|248|50
+Purwa Mangre|248|50
+Purwa Mauna|248|50
+Purwa Mansa|248|50
+Purwa Murad|248|50
+Purwa Matadin|461|54
+Purwa Matadin|248|48
+Purwa Mangru|248|48
+Purwa Murad|248|48
+Purwa Misran|461|54
+Purwa Modh Rai|319|55
+Purwa Matadin|461|56
+Purwa Mali|461|56
+Purwa Munnu|461|6
+Purwa Mathia|461|54
+Purwa Mahabir|461|54
+Purwa Mannu|461|54
+Purwa Manohar|461|54
+Purwa Muneshar|461|54
+Purwa Mehrban|38|51
+Purwa Murar|38|51
+Purwa Madhai|38|51
+Purwa Misr|38|51
+Purwa Mahabir Singh|38|51
+Purwa Murao|461|54
+Purwa Manwa|461|54
+Purwa Makhdum Bakhsh|461|6
+Purwa Magaha|38|57
+Purwa Maretwa|461|6
+Purwa Mallahan|38|53
+Purwa Maharani|38|53
+Purwa Mallah|38|57
+Purwa Mallah|38|53
+Purwa Misr|38|57
+Purwa Misran|38|53
+Purwa Misran|97|52
+Purwa Matha Bakhsh|97|52
+Purwa Mallah|200|58
+Purwa Amar Singh|319|55
+Purwa Maibhai|319|55
+Purwa Misr|319|55
+Purwa Murao|319|55
+Purwa Musaha|319|55
+Purwa Mahuwa|319|59
+Purwa Makrandpur|319|55
+Purwa Manjharia|319|59
+Purwa Masahwa|319|59
+Purwa Misraulia Kalan|319|55
+Purwa Mardan|319|59
+Purwa Mohan|319|59
+Purwa Madho|461|60
+Purwa Man|200|61
+Purwa Mathura Deor|319|62
+Purwa Mahsin|319|62
+Purwa Mundadiha|319|62
+Purwa Majhaua Kalan|319|62
+Purwa Mahuwar|319|62
+Purwa Moti|634|63
+Purwa Moti Ram|634|63
+Purwa Mohsinullah Khan|337|64
+Purwa Matadin|337|64
+Purwa Mallah|465|65
+Purwa Mallah|231|66
+Purwa Muse|634|67
+Purwa Mangal|634|67
+Purwa Mathan|634|68
+Purwa Madhai|634|67
+Purwa Mohan|231|69
+Purwa Mandraj|231|69
+Purwa Moti Ahir|231|69
+Purwa Misr|231|70
+Purwa Matadin|634|63
+Purwa Misr|461|71
+Purwa Maha Brahman|337|72
+Purwa Moti|461|71
+Purwa Madhai|461|71
+Purwa Manauga|337|73
+Purwa Manglu|337|73
+Purwa Mathura|337|73
+Purwa Mangru|337|73
+Purwa Murao|337|73
+Purwa Munjhana|231|70
+Purwa Madhai|337|73
+Purwa Manauhar|337|73
+Purwa Matau|337|73
+Purwa Mahabir|337|73
+Purwa Mathru|337|73
+Purwa Mian|337|73
+Purwa Mahadeo|337|73
+Purwa Mindhai|337|73
+Purwa Amar|337|73
+Purwa Mahrora|337|73
+Purwa Makra|337|73
+Purwa Mahadeo|231|70
+Purwa Milki|337|72
+Purwa Mathra|337|74
+Purwa Madho|337|74
+Purwa Misr|337|73
+Purwa Musalman|231|70
+Purwa Mathura|231|75
+Purwa Mahadewa|231|75
+Purwa Madraha|231|75
+Purwa Madho|337|73
+Purwa Mallah|337|73
+Purwa Mahawal|337|73
+Purwa Mallahan|231|76
+Purwa Misr|231|77
+Purwa Malahan|231|76
+Purwa Mallah|231|78
+Purwa Mughlan|231|75
+Purwa Mallah|97|79
+Purwa Man|220|80
+Purwa Mahadeo|175|14
+Purwa Murai|175|14
+Purwa Mukanda|175|14
+Purwa Muras|175|14
+Purwa Amran|175|14
+Purwa Maholi|175|14
+Purwa Muraon|47|15
+Purwa Maulvi|47|81
+Purwa Masjid|47|15
+Purwa Mathia|47|15
+Purwa Marghat|47|15
+Purwa Manna|47|15
+Purwa Mahal Tirka|47|15
+Purwa Mirai|47|35
+Purwa Misran|325|21
+Purwa Manu|325|21
+Purwa Manharan|325|12
+Purwa Magra|325|12
+Purwa Muhari|325|12
+Purwa Mahabail|325|12
+Purwa Mahabali|325|12
+Purwa Moti Ram|325|12
+Purwa Mundphoran|336|82
+Purwa Mahant|336|82
+Purwa Makka|336|82
+Purwa Mangra|336|83
+Purwa Manu Singh|47|17
+Purwa Misran|47|17
+Purwa Amar Ahir|336|84
+Purwa Mahesh|336|84
+Purwa Madho Singh|336|84
+Purwa Mangal Singh|336|84
+Purwa Amir Singh|47|16
+Purwa Mahabal Singh|47|16
+Purwa Mahipat Singh|47|16
+Purwa Manjhari|325|12
+Purwa Mansadin|336|18
+Purwa Maina|336|18
+Purwa Makhanlal|325|85
+Purwa Amar Singh|325|85
+Purwa Manga|325|85
+Purwa Majrahta|92|29
+Purwa Mahwari|92|29
+Purwa Mian|92|29
+Purwa Mian Sahib|92|29
+Purwa Mehi|92|29
+Purwa Mahangu|92|86
+Purwa Maha Ahir|325|26
+Purwa Manjhela|325|25
+Purwa Mehrban Tiwari|248|87
+Purwa Matauli|248|87
+Purwa Mirza Majid Khan|248|87
+Purwa Mat|248|87
+Purwa Madat Ali|248|87
+Purwa Madhkar|700|31
+Purwa Meshua|47|88
+Purwa Mannu Shah|462|3
+Purwa Makai|462|3
+Purwa Manga|220|89
+Purwa Minda|220|89
+Purwa Misr|325|26

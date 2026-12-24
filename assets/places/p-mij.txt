@@ -1,0 +1,43 @@
+|Jaisalmer|Doravarisatram|Biswanath|Shimla Rural|Karimganj|Solan|Jasrana|Ghazipur|Jinnaram|Ghorawal|Dhaurahara|Colonelganj|Bansi|Dhanora|Palacole|Narayanpatana|Machhor|Mangalore|Madhogarh|Ben|Chohtan|Angara|Silli
+Meizhou|CN||6
+Miyazaki|JP||6
+Maijdi|BD||5
+Mizque|BO||4
+Maizhokunggar|CN||4
+Meijiang|CN||4
+Mijas|ES||4
+Mizan Teferi|ET||4
+Meyzieu|FR||4
+Mizunami|JP||4
+Maizuru|JP||4
+Mizusawa|JP||4
+Mizuho|JP||4
+Miyazu|JP||3
+Mizdah|LY||3
+Mijdrecht|NL||3
+Mizil|RO||3
+Myajlar|207|1
+Mijuru|759|2
+Mijika|642|3
+Mai Jubar|53|4
+Maizgram|388|5
+Mijhgaon|45|6
+Maijua|470|7
+Maiyaji ka Pura|236|8
+Mijajigudem|678|9
+Mijhun|624|10
+Mizrapur|175|11
+Maijapur|233|12
+Mijhuka|359|13
+Mijgaontola|366|14
+Mijgaon Khurd|366|14
+Mijgaon Kalan|366|14
+Maijaragunta|7|15
+Maijaruguda|168|16
+Mijhaura|346|17
+Mijar Guttu|276|18
+Mijhauna|206|19
+Maijra|123|20
+Miya jo Fala|321|21
+Maijlatoli|81|22
+Mijra|81|23

@@ -1,0 +1,315 @@
+|Drugmulla|Waikhong|Lahul|Kolar|Pebbair|Khandaghosh|Machh Kund|Khalsi|Shimla Rural|Mal|Sailana|Meghnagar|Handwara|Watergam|Kargil|Jalalabad|Madhogarh|Derapur|Rasulabad|Saundatti|Chachyot|Bagshad|Kupwara|Ani|Rampur|Solan|Parwanoo|Narag|Jagadhri|Kamrau|Mandawa|Sapotra|Rajpura|Ambejogai|Surapur|Devadurga|Nanded|Loha|Mukhed|Chitapur|Mat|Hathras|Shahapur|Kiraoli|Mandrayal|Farrukhabad|Nagina ST|Sawayajpur|Sironj|Bidhuna|Raniganj|Phulpur|Rehti|Chandauli|Rajpur|Dudhi|Bhagwanpur|Kandi|Meral Pipra Kalan|Jainath|Bhogaon|Jaunpur|Martinganj|Koraon|Marihan|Purwa|Lalganj|Kaiserganj|Sadar|Maharajganj|Bakshi Ka Talab|Sandila|Payagpur|Amethi|Balrampur|Tulsipur|Beerwah|Khansahib|Budgam|Gonda|Mankapur|Thailisain|Chadoora|Barbugh|Chitragam|Lambhua|Patti|Bhiti|Basti|Jalalpur|Naugarh|Nichlaul|Sahjanwa|Sagri|Gorakhpur|Kaptanganj|Chauri Chaura|Panchari|Padrauna|Zamania|Soraon|Dharkalan|Nurpur|Malegaon|Jawali|Baihar|Bhikhiwind|Chandvad|Marwar Junction|Lanji|Pangi|Chamba|Palampur|Nadaun|Dehar|Mamlig|Makdon|Dumbriguda|Dummugudem|Boipariguda|Munchingi Puttu|Kalyanasingpur|Sunabeda|Puttasing|Chhindgarh|Karakat|Nasriganj|Kadana|Santrampur|Udwant Nagar|Syalde|Haldwani|Raipur|Ranikhet|Narkatiaganj|Bhatpar Rani|Jainti|Tamkuhi Raj|Sikta|Bhagwanpur Hat|Sugauli|Dawath|Piro|Tarhasi|Manatu|Goh|Amas|Banke Bazar|Jainagar|Shirhatti|Honnali|Shivamogga|Gudibanda|Madakasira|Hoovina Hadagalli|Madhugiri|Tumakuru|Magadi|Bangalore (North)|Karkal|Tarikere|Belur|Shekhopur Sarai|Ujiarpur|Mohanpur|Hiriyur|Krishnarajanagara|Rajnagar|Phulparas|Baheri|Biraul|Teghra|Channarayapattana|Kusheshwar Asthan Purbi|Bakhri|Dandari|Kunigal|Srirangapatna|Mantralayam|Yemmiganur|Banma Itahri|Alur|Brahmasamudram|Sulthanabad|Siruguppa|Hospet|Sherghati|Gurua|Sampatchak|Mandro|Baisi|Goalpokhar II|Hiranpur|Gopikandar|Kathikund|Maheshpur|Makhdumpur|Shikaripara|Poornagiri|Hardoi|Goreswar Pt|Sidlaghatta|Channapatna|Ramanagaram|Owk|Kondapuram|Mudigubba|Amadagur|Thamballapalle|Peddamandyam|Mulakalacheruvu|Madanapalle|Malur|Pendlimarri|Nambulipulikunta|Chakrayapet|Gandlapenta|Kambhamvaripalle|Yerravaripalem|Arakonam|Vandavasi|Heggadadevanakote|Coonoor|Ponnani|Nagri|Itki|Kanke|Mandu|Angara|Bandgaon|Shaligram Ram Narayanpur Hunterganj|Dobhi|Sarath|Fatehpur|Chainpur|Ghaghra|Gumla|Sisai|Manora|Kurdeg|Raidih|Pakar Tanr|Tiruchendur|Kuchai|Barhat|Jhajha|Jamui|Sono|Deori|Giridih|Lahunipara|Debagarh|Raikia|G. Udayagiri|Athmallik
+Shaoguan|CN||7
+Shouguang|CN||6
+Suginami|JP||6
+Saugor|73||5
+Sao Goncalo do Amarante|BR||5
+Sao Goncalo|BR||5
+Sogamoso|CO||5
+Seogwipo|KR||5
+Sheoganj|50||4
+Sao Goncalo do Amarante|BR||4
+Sao Geraldo do Araguaia|BR||4
+Sao Gotardo|BR||4
+Sao Goncalo dos Campos|BR||4
+Sao Goncalo do Sapucai|BR||4
+Sao Gabriel|BR||4
+Sao Gabriel da Palha|BR||4
+Sao Gabriel da Cachoeira|BR||4
+Sao Gabriel do Oeste|BR||4
+Sougueur|DZ||4
+Sugito|JP||4
+Sugai|JP||4
+Sugita|JP||4
+Sugar Hill|US||4
+Sugar Land|US||4
+Saugus|US||4
+Sogam|641|1|3
+Shuganu|713|2|3
+Sugauli|95||3|T
+Soegaon|480||3|T
+Sao Gabriel|BR||3
+Sugamo|JP||3
+Shugu|159|3|2
+Suguturu|170|4
+Sugur|692|5
+Sugrai|323|6
+Soguru|168|7
+Sogra|160|8
+Shogi|53|9
+Shaugaon|203|10
+Seogarh|80|11
+Seogarh|199|12
+Shoghapur|641|13
+Shogpur|324|14
+Shogram|617|15
+Sugsugi|60|16
+Sheoganj|206|17
+Sugharpur|464|18
+Sheoganj|464|19
+Sogal|317|20
+Sugla|143|21
+Sheog|143|22
+Sogaim Baihk|641|23
+Shaog|163|24
+Sugga|53|25
+Shaog|45|26
+Shogi|45|27
+Shogi|51|28
+Sug|516
+Sugh|638|29
+Shoga|51|30
+Suganji ka Bas|196|31
+Suganpura|441|32
+Shoghalpur|104|33
+Sugaon|297|34
+Sugur|496|35
+Sugarahal|91|36
+Sugaon Khurd|121|37
+Sugaon Buzurg|121|37
+Sugaon|121|38
+Sugaon|121|39
+Sugur Tanda|229|40
+Sugur|229|40
+Sugarwar|139|41
+Sogra|602|42
+Sugur|496|43
+Sugnapur|353|44
+Sugrim ka Pura|441|45
+Sheoganpur|246|46
+Sugarpur|626|47
+Sugrah Purwa|220|48
+Sugnakheri|12|49
+Sheoganj|462|50
+Sheogarh|97|51
+Sheogarh|348|52
+Seogaon|63|53
+Sugai|566|54
+Sugahar|407|55
+Sugwaman|624|56
+Sugia Pokhar|544|57
+Sugwadamar|458|58
+Sugwadamar|458|59
+Sugandih|458|59
+Sheoghat|354|60
+Sugaon|146|61
+Sheoghulamganj|200|62
+Sugharpur|337|63
+Sugaohan|348|64
+Sugapankh Khurd|135|65
+Sugapankh Kalan|135|65
+Sheogarh|20|66
+Sogardipur|200|62
+Sheo Ghulam Singh Khera|92|67
+Suagara|336|68
+Sugahnan|336|68
+Sugamau|154|69
+Sugandh Khera|92|70
+Sugarpur|154|71
+Suagara|220|72
+Suganagar|336|73
+Sheoganj|700|74
+Sheogarh|700|74
+Suganagar|463|75
+Suganagar Dih|463|76
+Suganagar|463|76
+Sugan|584|77
+Shogatepvil|584|78
+Shogapur|584|79
+Suganagar|233|80
+Sugapur|233|80
+Saugaon|233|80
+Saugaon|233|81
+Sugargaron|240|82
+Sugaon|463|76
+Soghiya|233|81
+Sogoni|584|83
+Sugu|621|84
+Sugan|621|85
+Sheogarh|38|86
+Sheogarh|97|87
+Sugauti|461|88
+Sugbaspur|319|89
+Soghupur|461|90
+Sugahi|359|91
+Sugauli|465|92
+Sugauna|231|93
+Sugauti|337|94
+Sugga Tari|231|95
+Sugapakar|360|96
+Sugaha|231|97
+Suglu-di Lahr|22|98
+Sugahi|360|99
+Sugaulia|236|100
+Sheogarh|348|101
+Sugret|523|102
+Sugvalan da Basa|188|103
+Sogat|188|103
+Sougaon|482|104
+Sughal|188|105
+Sugi|335|106
+Suga|524|107
+Sogarsane|482|108
+Sugalia|109|109
+Sogalpur|335|110
+Shaog Adwar|288|111
+Sugua|288|112
+Sughar|188|113
+Suggal Phast|222|114
+Seog|143|115
+Sog|143|115
+Shog|45|116
+Suagaon|21|117
+Sogaon|734|118
+Sugnanapuram|689|119
+Suagpur|190|69
+Sugga|168|120
+Sogalu|734|121
+Soguru Kolang|404|122
+Soguruguda|168|7
+Soguruguda|168|123
+Sogedaregalabhadra|404|124
+Suganghat|658|125
+Sugibal|76|126
+Shogi|76|127
+Sogam Muvada|662|128
+Saogad|662|129
+Saugar|305|130
+Sogar|346|131
+Sugiani|124|132
+Suglia|109|133
+Sugarkhal|346|134
+Sugauli|105|135
+Sheo Gulam|269|136
+Soghi Rampur|794
+Sugari|346|137
+Sheo Gulam|360|138
+Sugaha|105|139
+Sughri|46|140
+Sugaon|95|141
+Sughari|76|142
+Sugibal|305|143
+Sugi|110|144
+Sugiatanr|110|145
+Suggi|338|146
+Suggi|238|147
+Sugdiha|238|148
+Sograhi|152|149
+Sogal Tanda|317|20
+Sogival|476|150
+Suganhalli|476|150
+Sogilu|438|151
+Suguru|58|152
+Sugalihatti|758|153
+Sugalihatti|758|154
+Sogi|761|155
+Sogenahalli|24|156
+Sogenhalli|24|157
+Suganhalli|495|158
+Sugatta|328|159
+Suggigati|494|160
+Sogane|58|152
+Sugalhatti|284|161
+Suggalur|219|162
+Sugia|459|163
+Sogapakar|69|164
+Sugawan|238|165
+Sugur|283|166
+Sugganahalli|127|167
+Suga Sankh|594|149
+Sugauna|152|168
+Sugapatti|152|169
+Sogania|273|170
+Sogaha|273|171
+Sograha|318|172
+Sugganahalli|219|173
+Sughrain|273|174
+Suga|318|175
+Sugatola|318|175
+Sughraun|318|176
+Sugganahalli|24|177
+Sugganahalli|140|178
+Suguru|162|179
+Soganuru|162|180
+Sugman|71|181
+Sugganhalli|219|182
+Sugenahalli|341|183
+Sogalammapalli|680|184
+Suguru|316|185
+Sugganahalli|761|186
+Suggi|238|187
+Sugari|238|188
+Soghi|103|189
+Sugnipaharpur|456|190
+Sugwa Mahanandpur|94|191
+Sugantola|504|192
+Sugadih|457|193
+Sugapahari|397|194
+Sugapahari|397|195
+Sugni|457|196
+Suganwan|406|197
+Sugnibasa|397|198
+Sua Got|451|199
+Sugawan|220|200
+Suagpur|552|201
+Sugatur|491|202
+Sogala|495|203
+Sogaldoddi|495|203
+Suganhalli|495|204
+Sugal Penta|748|205
+Sugumanchipalle|278|206
+Sugalipalle|758|207
+Sugala Indlu|758|208
+Sugalapalle|736|209
+Sugalavandlapalle|736|210
+Sugalapalle|736|210
+Sugalapalle|736|211
+Sugalayandlapalle|736|212
+Sugalapalle|736|212
+Sugondanhalli|170|213
+Sogadaballa|781
+Sogalapalle|278|214
+Sugalapenta|758|215
+Sugalapenta|278|216
+Sugalapalle|758|217
+Sugalavandlapalli|736|218
+Sugalivandlapalli|759|219
+Soganur|720|220
+Sogattur|430|221
+Soghalli|127|222
+Sogathorai|116|223
+Shugapuram|145|224
+Sugda|81|225
+Sugda|81|226
+Sugnu|81|227
+Sugia|632|228
+Sugadtoli|81|229
+Soga|52|230
+Sugi|589|231
+Sugasot|238|232
+Sugapahari|557|233
+Sugnibasa|410|234
+Sogitanr|110|235
+Suga Sarwa|447|235
+Sogitoli|447|236
+Sugitoli|447|237
+Sogra|447|238
+Sogra|454|239
+Sogsoga|395|240
+Sauagaon|395|240
+Sugakatatoli|447|241
+Sogra|395|242
+Sugantalai|378|243
+Sogidih|455|244
+Sughwa Mahua|549|245
+Sugwauran|549|246
+Sugi|549|247
+Sugatanr|549|248
+Sogra|235|249
+Sugi Gamhar|235
+Sugasar|235|250
+Sogriaposh|37|251
+Suguda|599|252
+Sugarbadi|402|253
+Sugamohan|402|254
+Sugripali|553|255

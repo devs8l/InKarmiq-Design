@@ -1,0 +1,369 @@
+|Tezu HQ|Chandpur|Mavelikkara|Thovala|Arcot|Fatehgarh|Tendukheda|Tejam|Himatnagar|Timarni|Lahladpur|Manjhi|Tajpur|Mohammadabad|Ujjain|Chaglagam Circle|Agra|Bhaniyana|Nowshera|Sonipat|Narnaul|Dudhan Sadhan|Farrukhabad|Amritpur|Kannauj|Sanganer|Kulpahar|Bidhuna|Tal|Farrukhnagar|Nathusari Chopta|Pajhota|Jagadhri|Tijara|Nagar|Fatehpur|Kotkhawda|Jaisinagar|Todabhim|Shamli|Tapa|Muzaffarnagar|Khatauli|Alipur|Ludhiana East|Kapeshera|Sarita Vihar|Tigaon ST|Meerut|Hoshiarpur|Dhampur|Sarwar|Bulandshahr|Siana|Pakyong|Joura|Morinda|Patiala|Kharar|Ambala|Sikri|Gabhana|Kiraoli|Tundla|Hathras|Damoh|Sahawar|Sadabad|Patiyali|Gormi|Aliganj|Neradigonda|Bhogaon|Baseri|Nagpur Urban|Rupbas|Pohri|Chhibramau|Maksoodangarh|Suthaliya|Lateri|Koil|Rasulabad|Derapur|Jasrana|Mattampally|Naraini|Khaga|Martinganj|Raisen|Sultanpur|Khaknar|Nasrullaganj|Saidpur|Sadar|Sakaldiha|Chakia|Goharganj|Chandauli|Maunath Bhanjan|Kasimabad|Zamania|Sevrai|Rajpur|Akot|Prithvipur|Bindki|Mandawar|Mauranipur|Bina|Inderavelly|Wani|Jawa|Ajaigarh|Ralegaon|Majhgawan|Machhlishahr|Badlapur|Shahganj|Jaunpur|Mariahu|Kunda|Gyanpur|Bhadohi|Bapoli|Bighapur|Kerakat|Lalganj|Dhanaura|Biswan|Mahmudabad|Bahraich|Ikauna|Gonda|Nawabganj|Haidergarh|Uri|Maharajganj|Rae Bareli|Musafirkhana|Gauriganj|Naugawan Sadat|Narwal|Colonelganj|Hasanpur|Tilhar|Bisalpur|Sambhal|Shahabad|Manjhanpur|Utraula|Mankapur|Bansi|Sohawal|Bikapur|Faizabad|Bhiti|Jaisinghpur|Akbarpur|Lambhua|Tanda|Jalalpur|Kadipur|Jakhania|Muhammadabad Gohna|Burhanpur|Bijbehara|Anantnag|Azamgarh|Sagri|Campierganj|Gorakhpur|Bansgaon|Soraon|Madhuban|Padrauna|Ghazipur|Dinanagar|Pratapgarh|Phulpur|Raniganj|Pathankot|Indora|Maheshwar|Amritsar II|Vadgam|Fatehgarh Churian|Kapurthala|Depalpur|Khuldabad|Sandila|Laharpur|Pangi|Saluni|Nawanshahr|Bassi Pathana|Baddi|Behat|Makdon|Mawana|Moradabad|Bhatli|Barapali|Mahasi|Chintapalle|Obra|Chapra|Shujalpur|Ashta|Narsinghgarh|Balasinor|Anandpuri|Garhbor|Chaukhutiya|Rajsamand|Arwal|Marhaura|Maner|Mainatanr|Railmagra|Tamkuhi Raj|Begun|Paharpur|Baheri|Budaun|Aonla|Kesaria|Shirpur|Pilibhit|Ratni Faridpur|Jehanabad|Itarhi|Hamirpur|Ariari|Wankidi|Teghra|Tan Kuppa|Atri|Chauparan|Roh|Jhanjharpur|Hassan|Bhagwanpur|Mokameh|Arkalgud|Holenarsipur|Channarayapattana|Balia|Tetiha Bambor|Khanpur|Misrikh|Mananthavady|Chakarnagar|Konch|Madhogarh|Thakurgangti|Azamnagar|Kako|Makhdumpur|Ekangarsarai|Khizirsarai|Mohammad Bazar|Nalhati I|Khargram|Mahua|Patepur|Bidupur|Bakhtiarpur|Noorsarai|Silao|Harnaut|Bind|Mohammdi|Hardoi|Bilgram|Karunagappally|Sulthanbathery|Chalakkudy|Pathanapuram|Punalur|Perundurai|Paramathi Velur|Lahunipara|Islamnagar Aliganj|Barhat|Gochhapada|Phiringia|Daringbadi
+Tajimi|JP||5
+Tajura'|LY||5
+Taza|MA||5
+Teziutlan|MX||5
+Tezpur|530||4||तेजपुर
+Taj Pul|659||4
+Thazhecode|165||4
+Tejar|CR||4
+Tazoult-Lambese|DZ||4
+Tazah Khurmatu|IQ||4
+Tajrish|IR||4
+Tejupilco de Hidalgo|MX||4
+Tejen|TM||4
+Tezu|156|1|3
+Tajpur|301|2|3
+Thazhakara|347|3|3
+Tazhakudi|187|4|3
+Tajpura|720|5|3
+Tezu HQ|156||3|T
+Tejucuoca|BR||3
+Tezoyuca|MX||3
+Tajerouine|TN||3
+Tzaneen|ZA||3
+Tejrawa|207|6
+Tejgarh|274|7
+Tejam|100|8
+Tajpuri|74|9
+Tajpura|535|10
+Tajpur|66|11
+Tajpur|66|12
+Tajpur|69|13
+Tajpur|236|14
+Tajpur|21|15
+Tajobum|590|16
+Tajganj|353|17
+Tejmalan Ki Dhani|207|18
+Thajka|87|19
+Tajpur Tihara Khurd|43|20
+Tazipur|148|21
+Tajalpur|104|22
+Tajpur|246|23
+Tajpur|246|24
+Taj Muhammadpur|471|25
+Tejala|208|26
+Taja Pantar|564|27
+Tajpur Bidhuna|462|28
+Tajkheda|80|29
+Tajnagar|225|30
+Tajiakhera|49|31
+Tajnal|51|32
+Tejli|638|33
+Tajikpur|638|33
+Tajalka|345|34
+Tajewala|773
+Tajipur|312|35
+Tajsar|54|36
+Tajkhan ka Bas|208|37
+Tajpur|73|38
+Tajpur|441|39
+Tajpur Sambhalka|699|40
+Tajoke|519|41
+Tajpur Kalan|129|42
+Tajpur Khurd|129|42
+Tejalhera|129|42
+Tajpur|129|43
+Tajpur Kalan|507|44
+Tajpur|153|45
+Tajpur Khurd|511|46
+Tajpur|659|47
+Tajpur|570|48
+Tajupur|570|48
+Tejgarhi|136|49
+Tajpur Khurd|215|50
+Tajowal|215|50
+Tajpur|215|50
+Tajpur|43|20
+Taj Ganj|301|51
+Tajpura|351|52
+Tajpur|294|53
+Tejgarhi|294|54
+Taza|751|55
+Tejsingh ka Pura|131|56
+Teja Jatav ka Pura|131|56
+Tajpur|75|57
+Tejan|104|58
+Tajpur|521|59
+Tejan|344|60
+Tajpur|312|61
+Tajpur|349|62
+Tajpur|353|63
+Tajapur|470|64
+Tajpur|602|65
+Tejgarh Khurd|274|66
+Tajpur|612|67
+Tajpur|602|68
+Tajpur|612|69
+Tejpura|307|70
+Tajpur Adha|250|71
+Tajpur Tigra|612|69
+Tejapur|354|72
+Tejpura|146|73
+Tajpur|440|74
+Tajnagar|481|75
+Tajabad|481|75
+Tejnagar|312|76
+Tajpura|131|56
+Tajpur|57|77
+Teju|471|78
+Tej|471|78
+Tajpura|228|79
+Tajpura|86|80
+Tajpura|12|81
+Tajpur|349|82
+Tajpur Chhonk|462|28
+Tajpur|464|83
+Tejpur|464|84
+Tejpur|470|85
+Teja Tanda|675|86
+Tajpur|330|87
+Tejnipur|245|88
+Tejpur Sultanpur|337|89
+Tajpur Shur|88|90
+Tajpur Mahal|88|90
+Tajpura|88|91
+Tajnapur|533|92
+Tajpura|63|93
+Tajpur Molna|236|94
+Tajpur|13|95
+Tajpur|566|96
+Tajpur|566|97
+Tajpura|88|98
+Tajpur|236|94
+Tejopur|566|99
+Tajopur|466|100
+Tajepur|466|100
+Tajpur|466|100
+Tejpura|236|101
+Tajpur Manjha|236|102
+Tajpur Kurra|236|103
+Tajpur|236|102
+Tajpur|407|104
+Tajnapur|350|105
+Tejpura|728|106
+Tejipur|245|107
+Tajpur|245|36
+Tejpura|345|108
+Tejpura Ghurat|197|109
+Tajpura|73|110
+Tejapur|354|111
+Tejapur|1|112
+Tejnaha|78|113
+Tejipur|107|114
+Tejni|1|115
+Thaju|65|116
+Tajuddinpur|200|117
+Tajanpur|200|118
+Tajuddinpur|200|119
+Tejipura|200|120
+Tajuddinpur|200|121
+Tejgarh|200|121
+Tajuddinpur|97|122
+Teji ka Pura|467|123
+Tejsinghpur|467|124
+Tejpur|13|95
+Tajpur|616|125
+Tajakpur|20|126
+Tejpur|200|127
+Tejgaon|92|128
+Tajpur|562|129
+Teji Purwa|47|130
+Tajpur|47|130
+Tajpur|47|131
+Tejnipur|47|131
+Taj Khudai|336|132
+Tajpur|336|132
+Tajpur|358|133
+Tajpur|233|134
+Tejwapur|325|135
+Tajpur Kallu|562|129
+Tejwapur|325|136
+Thajal|324|137
+Teji Purwa|92|138
+Tajuddinpur|92|138
+Tajpur|92|139
+Tjkaipur|700|140
+Tejgarh|700|141
+Tajpur|562|142
+Tajpur|186|143
+Tajpar|233|144
+Tajpur|562|145
+Tajpur|60|146
+Tajpur|101|147
+Tajpur|702|148
+Tajpur Bahta|82|149
+Tajpur|82|149
+Teja Jot|233|134
+Tajpur Chakiya|558|150
+Teji Purwa|233|134
+Teji Dih|463|151
+Tejpur|233|152
+Tejgarh|359|153
+Tajpur Kondra|248|154
+Tajpur|248|155
+Tajkhanpur|38|91
+Tejapur Kot|248|156
+Tejapur|248|156
+Tejapur|461|157
+Tajuddinpur|38|158
+Tajpur|461|159
+Tajpur|337|128
+Tajanpur|38|160
+Tajpur|461|161
+Tajan Patti|461|159
+Tajupur|461|162
+Tajuddinpur Patar|38|163
+Tajubpur|200|119
+Tajpur|236|164
+Tajpur|466|165
+Tejapur|337|166
+Thajiwor|340|167
+Thajwor|340|168
+Tajpur|97|128
+Tajanpur|337|169
+Tejpur|337|170
+Tajpur|231|171
+Tajdih|231|172
+Tejwapar|231|173
+Tejpur|231|173
+Tez Partabchand|231|173
+Taj Pipra|231|172
+Tajpur|97|122
+Tajpur|348|174
+Tajpur|466|175
+Tejaulia|360|176
+Tajuddin Chak|236|177
+Tajpur|236|177
+Taj Md|236|101
+Tajpur|226|178
+Tejgarh|97|179
+Tajuddinpur|348|174
+Tejepur|348|174
+Teje ka Purwa|348|174
+Tejpur|348|180
+Teja ka Pura|97|181
+Tajpur|523|182
+Tajwan|188|183
+Tajpura|529|184
+Taju Chak|342|185
+Tajpura|331|186
+Teja Kalan|226|187
+Teja Khurd|226|187
+Tajpur|185|188
+Tajkheri|211|189
+Tajnapur|480|190
+Tajpur|220|191
+Tajwapur|47|192
+Tajanu Adwar|288|193
+Tazo|288|194
+Tajowal|522|195
+Tajpur|522|195
+Tajpur|783
+Tajpura|477|196
+Tajhar|45|197
+Tajpura|72|198
+Tejalkheri|21|199
+Tajpura|136|200
+Tejpur|349|62
+Tajpur|132|201
+Tejagula|534|202
+Tejang|534|203
+Tejwapur|336|204
+Tejinarainpur|47|131
+Tajangi|734|205
+Tejpura|338|206
+Tejpurwa|66|207
+Tajpur|59|208
+Tajpura|63|209
+Tajpura|86|210
+Tajipura|86|210
+Tajli Muwara|662|211
+Tejpur|326|212
+Teja ka Gurha|443|213
+Tajpur|346|214
+Tezpura|443|215
+Tajan Bigha|639|216
+Tajpur Bishunpur|639|216
+Tejpurwa|66|217
+Tajpur|103|218
+Tazpur|105|219
+Tejpura|443|220
+Tejaulia|360|221
+Tejpur|282|222
+Tejpurwa|95|223
+Tajua|322|224
+Tajpura|295|225
+Tajpura|322|226
+Tajpur Patkhauliya Tola Milki|95|227
+Tajpur Deur|95|227
+Tajpur Patkhauliya|95|227
+Tajpuri|262|228
+Tejnagar|322|224
+Tajua|322|135
+Teznagar|101|229
+Tajpura|322|135
+Taje Bigha|406|230
+Tajpur|406|231
+Tajpur|407|232
+Tejpura|223|233
+Teza Bigha|459|234
+Tejagura|707|235
+Tejapur|707|235
+Tajpur|318|236
+Tajher|238|237
+Tajparsa|238|238
+Tajpur|218|239
+Tajpur|119|240
+Tajpur|152|241
+Tejur|219|242
+Tajpur|318|243
+Tajpur|103|244
+Tejur|219|245
+Tejur|219|246
+Tejigere|219|247
+Tajpur|318|248
+Tajpur|130|249
+Tejakui|662|250
+Tajpur|47|251
+Tazhe Talappata|356|252
+Tejpura|249|253
+Tejpura|206|254
+Tajpura Awwal|206|255
+Tajkita|396|256
+Tajpur|15|128
+Tajpur|411|257
+Tej Bigha|406|258
+Tajpur|406|259
+Tejpur|123|260
+Tajpur|238|261
+Teja Bigha|238|261
+Tajpur|296|262
+Tejhati|296|263
+Tejepara|418|264
+Tajpur Buzurg|15|265
+Tajpurwa|15|266
+Tajpur Kharka|15|267
+Teja Bigha|103|268
+Teja Bigha|123|269
+Taju Bigha|123|270
+Tejpurwa|123|271
+Tajnipur|123|272
+Tajpur|175|273
+Tajpur|220|274
+Tejipur|220|275
+Thazhava|472|276
+Tazhamurda|356|277
+Thazhakad|485|278
+Tazhathu Vadakku|472|279
+Thazhamel|472|280
+Tazhakara|347|3
+Tazhava|472|276
+Tajampalaiyam|489|281
+Tajampalaiyam|355|282
+Tajkudar|37|283
+Tajpur|549|284
+Teja Chak|549|285
+Tajukagan|402|286
+Tejama|402|287
+Tajodobadi|402|288

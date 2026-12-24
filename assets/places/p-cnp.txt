@@ -1,0 +1,272 @@
+|Champua|Champawat|Umred|Bantala|Bap|Ramgarhwa|Bhinay|Halol|Krityanand Nagar|Baruipur|Tarakeswar|Sanna|Ratangarh|Barrackpur I|Hasnabad|Bk Pora|Villgam|Karnah|Duni|Hubli|Babain ST|Bhogaon|Etawah|Jaipur|Neemuch|Mahanga|Itamati|Bassi|Niwai|Nirjharna|Lawan|Silwani|Beerpur|Harrai|Mangrol|Aonla|Khanpur|Atru|Chhuikhadan|Baloda Bazar|Chincholi|Mandrayal|Parseoni|Savner|Kaimganj|Shahjahanpur|Lateri|Bidhuna|Bilhaur|Derapur|Sultanpur|Narwar|Kudra|Gaurihar|Fatehpur|Surapur|Motakonduru|Ajaigarh|Raniganj|Singrauli Nagar|Handia|Lalganj|Colonelganj|Adhaura|Chenari|Purwa|Khaga|Gandhari|Rajpora|Bikapur|Shopian|Jaisinghpur|Jawa|Kunda|Deoria|Shahbad Bala|Ghazipur|Phigsoo|Manpur|Drabshalla|Chilly Pingal|Soraon|Karchhana|Ghansaur|Mhow|Kartala|Bagbahra|Churah|Sorab|Nalkheda|Dunguripali|Lephripara|Hirakud|Araku Valley|Pottangi|Hussainganj|Kashipur|Rayagada|Seskhal|G Madugula|Narasannapeta|Aswaraopeta|Ponneri|Bayad|Khedbrahma|Dhoomakot|Betalghat|Meghnagar|Almora|Petlawad|Kosya Kutauli|Nasirabad|Narkatiaganj|Railmagra|Ishupur|Masaurhi|Tilouthu|Rohtas|Chhatarpur|Akorhi Gola|Sagar|Hanagal|Shiggaon|Somandepalle|Koratagere|Chilamathur|Doddaballapura|Hosakote|Channagiri|Tarikere|Kadur|Belur|Bihar|Harpanahalli|Holalkere|Ichak|Padma|Krishnarajanagara|Benipatti|Warisaliganj|Phulparas|Singheshwar|Raghopur|Tribeniganj|Begusarai|Surajgarha|Alur|Hassan|Nagamangala|Krishnarajpet|Channarayapattana|Malavalli|Yemmiganur|Ghailarh|Somvarpet|Sangrampur|Lunawada|Regonda|Ballari|Bailahongal|Sherghati|Chhatapur|Thakurganj|Goalpokhar II|Dhamdaha|Meherma|Dagarua|Korha|Baisi|Pakaur|Nalhati I|Bakhtiarpur|Shivampet|Malkajgiri|Balapur|Basirhat II|Vaikom|Kunigal|Kanakapura|Chintamani|Kolar|Tanakal|Thamballapalle|Srinivaspur|Mulbagal|Shoolagiri|Bangarapet|Gudiyatham|Pellakur|Mananthavady|Sulthanbathery|Panthalur|Nanjangud|Chamrajnagar|Kanjirappally|Punalur|Thiruvananthapuram|Sulur|Anthiyur|Modakkurichi|Dasapalla|Karra|Lapung|Peterwar|Torpa|Bandgaon|Satbarwa|Panki|Garu|Bishunpur|Balumath|Kisko|Sisai|Raidih|Thiruvattar|Kadayanallur|Kuchai|Kumardungi|Bamebari|Nayakote|Pandapara|Raruan|Hindol|Kanpur|Pirtanr|Gande|Kisinda|Biramaharajpur|Baudh Sadar
+Channapatna|495||4||चन्नपटण
+Champa|408||4
+Chanpatia|105||4
+Champs-sur-Marne|FR||4
+Champigny-sur-Marne|FR||4
+Champoton|MX||4
+Champaign|US||4
+Champlin|US||4
+Champua|179|1|3
+Channapora|39||3|T
+Champhai|574||3|T
+Champhai|711||3|T
+Champawat|451|2|2
+Chanpa|481|3
+Champatimunda|553|4
+Champasar|194|5
+Champapur|95|6
+Champaneri|351|7
+Champaner|108|8
+Champanagar|94|9
+Champahati|501|10
+Champadanga|214|11
+Champa|454|12
+Champsi|280|13
+Champdani|505|14
+Champati|505|15
+Chhanpur|584|16
+Chhampur Sanpatwar|641|17
+Champawasi|280|13
+Chanpura Bala|641|18
+Chanpura Pain|641|18
+Chham Pathra|641|18
+Chanpura|26|19
+Channapet|264|20
+Chanpur|161|21
+Chanepur|146|22
+Champaner|249|23
+Champapura|208|24
+Champi|528|25
+Champatipur|277|26
+Chenpura|497
+Champatipur|555|27
+Chenpura|208|28
+Chenpura ki Dhani|26|29
+Chenpura|439|30
+Chenpura Pipaliya|439|31
+Chenpur|88|32
+Chenpur|421|33
+Champakhera|285|34
+Chenpuria|442|35
+Champatpur|322|36
+Chanpakhur|198|37
+Chenpura|442|38
+Champatola|743|39
+Champa|652|40
+Chanapur|229|41
+Chenapura|441|42
+Chanpa|481|43
+Chanpa|481|44
+Champatpur|246|45
+Champapur|60|46
+Champakheri|12|47
+Champatpur|12|47
+Champatpur|462|48
+Champat Nagla|186|49
+Champatpur|464|50
+Champaner|88|51
+Chanpatha|57|52
+Chanpur|544|53
+Chhanha Purwa|286|54
+Champatpur|245|55
+Channapattan|496|56
+Chamapur|694|57
+Champatpur|107|58
+Chhanapara|97|59
+Chhanpathar|622|60
+Champapur|348|61
+Champatpur|92|62
+Champa Singh|233|63
+Champaya|233|63
+Chanpura|544|64
+Chanpura|76|65
+Chanpat Khera|20|66
+Chammapur|38|51
+Champatpur|245|67
+Chennapur|685|68
+Chhanapur|610|69
+Champarapur|248|70
+Chhanapur|621|71
+Chanpur|38|72
+Champagarh|78|73
+Champatpur|97|74
+Champapur|269|75
+Chan Purwa|97|74
+Chanpari|340|76
+Champaranpatti|236|77
+Champan|581|78
+Chanpar|559|79
+Champili|585|80
+Champat|581|81
+Champatpur|348|82
+Champatpur|348|83
+Chhampal|62|84
+Chenpura|211|85
+Champa|392|86
+Champai|417|87
+Chanpa|288|88
+Channapatna|58|89
+Champa Khera|669|90
+Champaduli|635|91
+Champasara|37|92
+Champapara|68|93
+Champaguda|734|94
+Champaguda|168|95
+Chanp|46|96
+Champajod|404|97
+Champikota|404|98
+Champikota|404|99
+Champe|404|98
+Champi|404|98
+Champadu|734|100
+Champi|404|99
+Channapuram|40|101
+Chennapur|689|102
+Champadipalaiyam|422|103
+Champlawat Muwara|663|104
+Champalpur|74|105
+Chhempani|240|106
+Chanpur|124|107
+Chenpura|199|108
+Champha|346|109
+Chanpura|199|110
+Champelia|199|110
+Chanpha|124|111
+Chanpura|351|112
+Chanpatia|105|113
+Champapur|105|113
+Chanpakheri|443|114
+Chanpurwa|66|115
+Chenpur|103|116
+Chanpura|76|117
+Champabigha|76|118
+Champa|110|119
+Chanp|76|120
+Channapur|264|20
+Chennapura|58|89
+Channapur|58|121
+Chennapur|475|122
+Chennapur|475|123
+Chennapuram|758|124
+Channapatna|24|125
+Chenepalle|758|126
+Channapur|329|127
+Channapur|329|128
+Channapura|438|129
+Channapura|284|130
+Chennapura|284|131
+Channapura|219|132
+Chennapura|219|132
+Chempalli Kundu|771
+Chempalli|771
+Chanpura|123|133
+Channapuram|761|134
+Chennapatna|283|135
+Channappanahatti|283|135
+Champanagar Nawadih|218|136
+Champadih|218|137
+Channappana Koppal|127|138
+Champa|152|139
+Chanpura|119|140
+Chhanpatti|152|141
+Champanagar|372|142
+Champanagar|371|143
+Champanagar|371|144
+Chanpura|318|145
+Champanagar|416|146
+Chennapura|219|147
+Channapura|219|148
+Channapatna|219|148
+Channapura|140|149
+Channapatnakoppal|140|150
+Chennapura|140|150
+Chennapura|219|151
+Chennapalli Koppal|140|152
+Channapuram|162|153
+Champapur Bali|372|154
+Chennapura|172|155
+Chennapuri|172|155
+Chanpura|130|156
+Champeli|662|157
+Chennapuram|687|158
+Chennapatnam|316|159
+Chenapur|317|160
+Chanpi|238|161
+Chanpin|371|162
+Chanaphutwa|414|163
+Chanpur|504|164
+Champawati|94|165
+Champa|396|166
+Chanpi|94|167
+Chanpi|411|168
+Chanpur|94|169
+Champadangal|457|170
+Champti Bagan|296|171
+Champapur|103|172
+Channapur|137|173
+Chennapur|682|174
+Champapet|376|175
+Champapukur|505|176
+Chempu|166|177
+Channapur|24|178
+Channappandoddi|495|179
+Channepalli|491|180
+Channappanahalli|170|181
+Channapura|170|181
+Chennappagaripalle|758|182
+Chennappagaripalle|736|183
+Champalli|170|184
+Channapura|170|185
+Chennapalli|487|186
+Champion Reef|170|187
+Chempalli|429|188
+Chennappanayudipeta|759|189
+Champallapati|356|190
+Chempakappadi|356|191
+Champapalli|116|192
+Chennapatna|127|193
+Channappanpur|493|194
+Chenappadi|166|195
+Chenappadi Kilakkumbhagam|166|195
+Chenappadi Vadakkumbhagam|166|195
+Chempakaramanallur|472|196
+Channapatta|472|196
+Chempalandi|473|197
+Chennappachettipudur|279|198
+Chenpuliswamipalaiyam|489|199
+Chennappanayakkanpm|489|200
+Champadali|555|201
+Chanpi|618|202
+Champatoli|81|203
+Champadih|81|203
+Champi|446|204
+Chmpabaha|618|205
+Champaba|52|206
+Chanpi|110|207
+Chanpi Kalan|110|208
+Chanpi Khurd|110|208
+Chanpi|398|209
+Champatoli|447|210
+Champatola|398|211
+Chanpi|399|212
+Chanpi|447|213
+Chanpi|81|203
+Champatoli|447|214
+Champara Kanikkudi|187|215
+Chempur|721|216
+Champad|455|217
+Champila|52|218
+Champadhi|179|219
+Champajor|179|220
+Champadih|179|221
+Champaposi|179|221
+Champrai|138|222
+Champatisahi|263|223
+Champeswar|277|224
+Champatptha|277|224
+Champanagar|235|225
+Champapur|235|226
+Champakhol|68|227
+Champamal|635|228
+Champapur|556|229

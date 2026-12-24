@@ -1,0 +1,350 @@
+|Kanjhawala|Mangalore|Nadiad|Perundurai|Neyyattinkara|Udaipur|Zemithang Circle|Khed|Tulail|Kanjirappally|Bina|Dhanpur|Manasa|Willong|Dhaniakhali|Uluberia I|Kangan|Bandipora|Haveli|Nowshera|Reasi|Hindoli|Bundi|Patancheru|Amloh|Pehowa|Mahroni|Budaun|Madhogarh|Jaipur|Rasulabad|Khanapur|Sidhmukh|Pangna|Radaur|Bijnor|Begamganj|Kesli|Deori|Todabhim|Rampur Maniharan|Shamli|Kareda|Ludhiana West|Dhuri|Roorkee|Khatauli|Ludhiana East|Modinagar|Suar|Rupbas|Morinda|Mat|Hodal|Pali|Baloda Bazar|Kasdol|Sahaspur Lohara|Loha|Narayankhed|Kalher|Sadabad|Mahavan|Gotegaon|Jabera|Majholi|Ghiror|Patiyali|Keolari|Seoni|Lalbarra|Dilawarpur|Sarmathura|Farrukhabad|Hardoi|Maksoodangarh|Jalesar|Firozabad|Ajaigarh|Buxwaha|Khategaon|Mauranipur|Palera|Bhikangaon|Bijawar|Fatehabad|Mugalsarai|Bah|Seondha|Indergarh|Dharni|Patera|Rajnagar|Shahpur|Nandgaon Khandeshwar|Chandauli|Betul Nagar|Kochas|Robertsganj|Achalpur|Murtijapur|Mangrulpir|Prithvipur|Warora|Chandla|Bindki|Darwha|Gulabganj|Badi|Semaria|Huzur Nagar|Hanumana|Pipariya|Kusmi|Gopadbanas|Majhauli|Patti|Meja|Chunar|Singrauli|Obra|Lalganj|Biswan|Mahmudabad|Mahasi|Ikauna|Colonelganj|Gonda|Unnao|Aundha Nagnath|Mugpal|Bilsi|Pratapgarh|Shahabad|Manjhanpur|Shopian|D H Pora|Mehnagar|Tanda|Akbarpur|Jalalpur|Yaripora|Awantipora|Anantnag|Ghanghata|Sagri|Gorakhpur|Bansgaon|Banihal|Kokernag|Chhatroo|Mughalmaidan|Panagar|Dhimarkheda|Shahpura|Samba|Lohai Malhar|Soraon|Bara|Nurpur|Depalpur|Fatehpur|Kapurthala|Shahkot|Sandila|Laharpur|Sitapur|Sidhauli|Pandariya|Bilaspur Sadar|Bhinay|Chandigarh|Chakrata|Bhandaria|Shajapur|Sarangpur|Musafirkhana|Kashipur|Gunupur|Katekalyan|Chhindgarh|Ponneri|Pachore|Kapadvanj|Lunawada|Santrampur|Amet|Hatpiplya|Bisauli|Bareilly|Nawabganj|Amariya|Faridpur|Khatima|Kalinagar|Dumraon|Nawanagar|Hamirpur|Karkal|Doddaballapura|Mudigere|Bantwal|Hosdurg|Khanpur|Bhagwanpur|Itkhori|Hiriyur|Madhubani|Singhia|Cheria Bariarpur|Hassan|Jagdishpur|Sulya|Kundapura|Tribeniganj|Goalpokhar II|Ekangarsarai|Tharthari|Powayan|Mohammdi|Bilgram|Mitauli|Sidhout|Uthangarai|Arakonam|Tiruttani|Gingee|Vikravandi|Kundrathur|Udhagamandalam|Talappilly|Chalakkudy|Aluva|Palakkad|Ambalappuzha|Nedumangad|Annur|Kollam|Tiruppurnorth|Tiruppursouth|Mettur|Bhavani|Kangeyam|Tiruchengode|Madukkari|Pollachi|Dharapuram|Thiruvidaimarudur|Kattumannarkoil|Papanasam|Kumbakonam|Mannargudi|Peravurani|Mandar|Mandu|Daru|Nawadih|Erki Tamar II|Palojori|Kairo|Chanho|Kersai|Pakar Tanr|Oddanchatram|Palani|Melur|Thirumayam|Thiruppuvanam|Tiruchuli|Kariapatti|Aruppukkottai|Sivaganga|Mudukulathur|Kalaiyarkoil|Paramakudi|Aravakurichi|Veppur|Sendurai|Dindigulwest|Udayarpalayam|Thiruvennainallur|Kuthalam|Tharangambadi|Bodinayakanur|Kadayampatti|Kolli Hills|Sendamangalam|Tonto|Kanjipani|Jhumpura|Champua|Thuraiyur|Raruan|Bantala|Kanpur|Khandapada|Sono|Debagarh|Biramaharajpur|Jarapada|Kanayannur
+Kanazawa|JP||6
+Kanjia|CN||4
+Kanzakimachi-kanzaki|JP||4
+Knjazevac|RS||4
+Khanzhonkove|UA||4
+Khanzhonkivskyi|UA||4
+Kanjhawala|512|1|3
+Kenjaru|276|2|3
+Kanjari|176|3|3
+Kanjikkovil|489|4|3
+Kanjiramkulam|473|5|3
+Khanjar|159|6
+Kenze Mane|636|7
+Kenjala|79|8
+Kanzalwan|583|9
+Kanjirapalli|166|10
+Kanjiya|73|11
+Kanjeta|409|12
+Kanjarda|528|13
+Kanjang|539|14
+Kanajol|214|15
+Kenjekhalia|221|16
+Kanzil|640|17
+Kanzdor|583|18
+Kanj Dhara|611|19
+Kanjiala na Mohra|87|20
+Kanjli|614|21
+Kanjari Silor|292|22
+Kanjarpura|292|23
+Kanjar Colony|292|22
+Kanjerla Buzurg|678|24
+Kanjerla Khurd|678|24
+Kanjahri|477|25
+Khanjarpur|161|26
+Khanjora|157|27
+Khanjan Nagla|295|28
+Kanjausa|206|29
+Khanjrawas|208|30
+Kanjhari|206|29
+Kanjhai|464|31
+Kanjale|317|32
+Kanjan|280|33
+Kanjankawas|280|33
+Kanej|143|34
+Kanjnu|638|35
+Khanjahanpur Bahadur|301|36
+Kanjela|88|37
+Kanjera Thuti|73|38
+Kanjera|73|39
+Kanjoli|441|40
+Kanjauli|72|41
+Kanjarheri|699|42
+Kanjikhera|308|43
+Khanjarwal|153|44
+Kanjali|67|45
+Khanjarpur|531|46
+Khanjahanpur|129|47
+Kaneja|153|48
+Khanjarpur|237|49
+Kanjhla|67|45
+Khanji ki Mandaiyan|82|50
+Kanjauli|312|51
+Kanej|153|48
+Kanjla|75|52
+Khanjra Ka Bas|139|53
+Kanjaron ka Nagla|609|54
+Kanjipani|392|55
+Kanji|652|56
+Kanjia|652|57
+Kenjada|412|58
+Kanjalawadi|121|59
+Kanjala|121|59
+Kanjipur|678|60
+Kanjipur|678|61
+Kanjoli|602|62
+Kanjara|139|63
+Kanjai|120|64
+Kanjai|274|65
+Kanjai|210|66
+Kanjahar|146|67
+Kanjahar|612|68
+Kanjai|62|69
+Kanjaitola|62|70
+Kanjai|62|70
+Kanjai|335|71
+Kanajhar|691|72
+Kanjarpura|440|73
+Kanjhana|246|74
+Kanjhara|220|75
+Kanjal|228|76
+Khanjapur|250|77
+Khanjapur|470|78
+Kanji Khera|107|79
+Kanjra|286|80
+Kanjipura|268|81
+Kanja|197|82
+Kanjna|29|83
+Kanjhar|529|84
+Kanjarpur|286|85
+Kanjarpura|353|86
+Khanjahan Chak|566|87
+Kenjra|353|88
+Khanjapura|270|89
+Kanjoli|270|90
+Kanjoli|479|91
+Kanjra|274|92
+Kanjarpur|286|93
+Kanjitalav|315|94
+Kanjna|479|95
+Kanjehra|566|96
+Khanjanpur|315|97
+Kanjar|76|98
+Khan Azampur|624|99
+Khanzamanagar|479|100
+Kanjra|479|95
+Kanjhara|350|101
+Kanjhara|361|102
+Khanjulebao|728|103
+Khanji|587|104
+Kanjarpur|286|105
+Khanejadpur|245|106
+Kanjhar Buzurg|1|107
+Kanjela|12|108
+Kanjai|88|109
+Kanjiyaraiyatwari|73|11
+Kanji|78|110
+Kanji|78|111
+Kanjan|78|112
+Kanjrota|216|113
+Kanjara|55|114
+Kanjihaba|55|115
+Kanjwar|55|116
+Kanja|97|117
+Kanjauli|348|118
+Kanjia|135|119
+Khanzadipur|135|119
+Kanji|622|120
+Kenjuar|624|121
+Kanjahit|337|122
+Kanjas|92|122
+Kanjauli|47|123
+Kanjia|47|124
+Kanji Purwa|336|125
+Kanjarwa|358|126
+Kanjal Purwa|233|127
+Kanjahi Purwa|233|127
+Kanjhawa|233|128
+Khanji Khera|20|129
+Kanjara|363|130
+Kanjar Purwa|233|127
+Kanjemau|233|127
+Khanjer|115|131
+Khanjanpur|295|132
+Kanjas|97|133
+Khanjipura|82|134
+Kanjapar|558|135
+Kanzwular|621|136
+Kanzalnar|596|137
+Kanjas|97|117
+Kanjhari|337|138
+Khanjra Jot|461|139
+Khan Jahanpur|461|140
+Kanjah|461|141
+Kanzikul|596|142
+Kanznag|610|143
+Kanzgund|340|144
+Khanjo|634|145
+Khanjarpur|337|146
+Kanjahwa|231|147
+Kanjaiha|231|147
+Kanjarpar|231|148
+Khanjilos|613|149
+Kanzalmandu|340|150
+Kanzalwaji|585|151
+Kanji|585|151
+Kanzalmandu|585|152
+Kanjania|210|153
+Kanjia|543|154
+Kanje Tola|400|155
+Kanjliah|597|156
+Kanjara|180|157
+Kanjia|348|158
+Kanjasa|348|159
+Kanjargbar|188|160
+Khanjarkhera|211|161
+Kanjuha|188|162
+Kanjli|185|163
+Kanjriwala|193|164
+Khanjan Khera|220|165
+Kanja Sharifpur|47|166
+Kanja|47|167
+Kanja|47|168
+Khanjahanpur|47|168
+Kanjheta|412|169
+Kanjheti|412|169
+Kanjiota|298|170
+Kanaji ka Khera|351|171
+Kanji Maira|593|172
+Kanjatra|569|173
+Kanjia|458|174
+Kanja|59|175
+Khanjarpura|86|176
+Kanjas|700|177
+Kanjakana|404|178
+Kanjangamandi|404|178
+Kanjanguda|404|179
+Kanjamipara|591|180
+Kanjipani|658|181
+Kanjivayal|422|182
+Kanjarpura|86|183
+Kanji Muwara|176|184
+Kanjao|662|185
+Kanjhara|662|186
+Kanjirokhera|443|187
+Kanjhar|409|12
+Kanjhar|268|188
+Kanjua|295|189
+Kanja|322|190
+Khanjanian|322|191
+Khanjanpur|322|191
+Kanja Nath|101|192
+Kanja Chakarpur|322|193
+Khanjanpur|322|193
+Kanja|322|193
+Kanja Bagh|452|194
+Kanjarpuri|452|194
+Kanja Harraiya|101|195
+Kanjharua|407|196
+Kanjiya|407|197
+Kanjauli|223|198
+Kanajar|494|199
+Kanjeddu|494|199
+Kenjiganhalli|329|200
+Canajore|284|201
+Kenjige|284|201
+Kanjila|276|202
+Kanjingaladka|515|203
+Khanjadpur|69|204
+Khanjahanpur Pali|318|205
+Kanjia|589|206
+Kanajanahalli|283|207
+Khanjipur|152|208
+Kanjra|69|209
+Khanjahanpur|318|210
+Kanjali|219|211
+Khanjarpur|314|212
+Kanji|276|213
+Kenji|494|214
+Kanjara|371|215
+Kanja|504|216
+Khanjahan Chak|15|122
+Kanjas|123|217
+Kanjhiawan|123|218
+Kanja|60|219
+Kanja|175|220
+Khanjanpurwa|220|134
+Khanzade Purwa|220|134
+Khanjan Purwa|220|75
+Khanjahanpur|220|221
+Khanjannagar|175|222
+Knajepalle|278|223
+Kanjanur|487|224
+Kanjampattu|720|225
+Kanjipadi|422|226
+Kanjur|432|227
+Kanjanur|432|228
+Kanjivakkam|431|229
+Kenjikalhundi|116|230
+Kanjirakod|485|231
+Kanjirassheri|485|231
+Kanjirappilli Palace|485|232
+Kanjur|251|233
+Kanjikkod|357|234
+Kanjippadam|347|235
+Kanjikara|473|236
+Kanjappalli|279|237
+Kanjiranchira|347|235
+Kanjirakkottuseri|472|238
+Kanjampalaiyam|629|239
+Kanjipuram|629|240
+Kanjankadur|70|241
+Kanjanayakkanur|489|242
+Kanjarpalaiyam|629|243
+Kanjarandippudur|355|244
+Kanjikkonanpalaiyam|279|245
+Kanjampatti|279|246
+Kanjipuram|629|243
+Kanjipuram|629|247
+Kanjanur|31|248
+Kanjankollai|433|249
+Kanjimedu|31|250
+Kanjiyampettai|31|251
+Kanjikkudikkadu|437|252
+Kanjankadu|31|253
+Kanjiya|81|254
+Kanjgi|632|255
+Kanjia|218|256
+Kanj Kiro|446|257
+Kanjahri|618|258
+Kenjora|557|259
+Kanjo|399|260
+Kanjgi|81|261
+Kanjoba|395|262
+Khanjaloya|395|263
+Kanjikkalivalasu|488|264
+Kanjanayakkanpatti|488|265
+Kanjiranattam|151|266
+Kanjaramkudi|96|267
+Kanjiranvayal|96|267
+Kanjirangulam|434|268
+Kanjirangulam|436|269
+Kanjarayakkanpatti|436|270
+Kanjanayakkanpatti|436|271
+Kanjampatti|436|271
+Kanjirangai|434|272
+Kanjanayakkanpatti|436|269
+Kanjirangulam|83|273
+Kanjippatti|434|274
+Kanjiram|434|274
+Kanjiyendal|83|275
+Kanjuvallipudur|490|276
+Kanjamarampatti|490|276
+Kanjirangulam|433|277
+Kanjamalaipattu|486|278
+Kanjinayakkanpatti|488|279
+Kanjarikkottai|486|280
+Kanjipattu|432|281
+Kanjivay|433|249
+Kanjivay|723|282
+Kanjanagaram|723|283
+Kenjampatti|435|284
+Kanjanayakkanpatti|70|285
+Kanjeri|70|285
+Kanjampatti|355|286
+Kanjampatti|355|287
+Kenjra|52|288
+Kanjipani|179|289
+Kanjipani|179|290
+Kanjiasora|179|291
+Kanjirimalai|27|292
+Kanjara|138|293
+Kanja|553|294
+Kanjiapada|277|295
+Khanjapuania|555|296
+Khanjar|549|297
+Kanjiamb|599|298
+Kenjhariapali|635|299
+Kanjra|553|300
+Kanjiramittam|251|301

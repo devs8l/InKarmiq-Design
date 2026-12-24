@@ -1,0 +1,169 @@
+|Tankara|Poornagiri|Udupi|Thirupparankundram|Thanakhamria|Shahbad|Tan Kuppa|Bawal|Nagaur|Bharuch|Jambusar|Tanakal|Kurwai|Kharkhoda|Thunag|Lalpora|Theog|Narag|Shahzadpur ST|Dadahu|Kishangarh Bas|Najibabad|Deldar|Kapeshera|Amber|Namchi|Deeg|Shankarampet A|Damoh|Hanwada|Patiyali|Aron|Jhansi|Athner|Tamia|Mirzapur|Purwa|Washim|Mugpal|Yedapally|Balrampur|Bironkhal|Harraiya|Maharajganj|Banihal|Balaghat|Charama|Poundi Uproda|Baroh|Bhadrota|Khaprakhol|Ramanujganj|Maredumilli|Kundapura|Ananthagiri|Gudem Kotha Veedhi|Koyyuru|Thuamul Rampur|Bishamakatak|Munchingi Puttu|Gummalakshmipuram|Jeypore|Bhairabsingipur|Nandapur|Kotiya|Darbha|Ganguvarisigadam|Bhamini|Deogarh|Girwa|Haspura|Champawat|Sawar|Konch|Imamganj|Mangalore|Bantwal|Dharmavaram|Doddaballapura|Hosanagara|Tirthalli|Koppa|Hunsur|Shivaji Nagar|Channarayapattana|Simalwara|Koppal|Sonhaula|Raipole|Alathur|Chomu|Bagepalli|Channapatna|Malavalli|Mulakalacheruvu|Thamballapalle|Pappireddipatti|Vaniyambadi|Chinnagottigallu|Thiruvallur|Arcot|Vandavasi|Chetpet|Vembakkam|Mannarkad|Kothamangalam|Anaimalai|Valparai|Udayarpalayam|Valangaiman|Mannargudi|Koothanallur|Thanjavur|Nannilam|Nagapattinam|Karra|Namkum|Khunti|Kairo|Vembakottai|Kalkulam|Manur|Kadavur|Thiruppathur|Ilayangudi|Tirukkoyilur|Ulundurpettai|Viluppuram|Thalaivasal|Kallakkurichi|Kharsawan|Rugudi|Kanjipani|Lahunipara
+Thanh Xuan|VN||5
+Thanh Khe|VN||5
+Thenkasi|721||4
+Tanki Leendert|AW||4
+Tenkodogo|BF||4
+Tanhacu|BR||4
+Tank|PK||4
+Teaneck|US||4
+Tankara|664|1|3
+Tanakpur|451|2|3
+Tenkanidiyur|494|3|3
+Tanakkangulam|151|4|3
+Than-Khamharia|655|5|3
+Tanakal|758||3|T
+Thanakhamria|655||3|T
+Tanque Novo|BR||3
+Tanque Verde|US||3
+Thana Kasba|442|6
+Tankuppa|238|7
+Tankri|571|8
+Tankla|125|9
+Tankaria|311|10
+Tankari|311|11
+Tanakallu|758|12
+Tankawala|792
+Tenku|12|13
+Thana Kalan|43|14
+Thana Khurd|43|14
+Tanakwarh|143|15
+Tankipur|641|16
+Tankoti|53|17
+Thana Kavadi|51|18
+Tanka Majra|344|19
+Than ki Ser|51|20
+Tankaheri|345|21
+Tankli|301|22
+Tankia|50|23
+Tankle|511|24
+Tankaro|208|25
+Tanak|42|26
+Tankoli|312|27
+Tenkati|137|28
+Tankheri|274|29
+Tankara|150|30
+Thana Khas|612|31
+Tank Paroriya|228|32
+Tankori|197|33
+Tanki|315|34
+Thanakhera|285|35
+Thanekpatti|135|36
+Tankur Khera|20|37
+Tanka|361|38
+Tana Khurd|115|39
+Tana Kalan|115|40
+Than Kali|463|41
+Tankila|240|42
+Thana Khas|319|43
+Tanakpur|465|44
+Tanki|613|45
+Tankabarra|335|46
+Tanhkapar|394|47
+Tanakhar|392|48
+Thana Khas|188|49
+Tankehr|188|49
+Thankar|143|50
+Thana Ki Ser|783
+Tankapani|334|51
+Tanki|651|52
+Tankalgadda|734|53
+Tenkabailukere|494|54
+Tenkavalasa|734|55
+Tenkalapanuku|734|56
+Tenkalametta|734|57
+Tankanmai|190|58
+Tankupadar|404|59
+Tankaputtu|734|60
+Tanku|753|61
+Tankua|168|62
+Tenkoro|168|63
+Tankua|168|64
+Tenkasingi|753|61
+Tankubedda|168|65
+Tanku|775
+Tankavada|320|66
+Tankala Duggivalasa|40|67
+Tenkapadu|753|68
+Tanka|443|69
+Tank|23|70
+Tankuppi|338|71
+Tank|451|72
+Tankawas|351|73
+Tankuppa|238|74
+Tanakwar|238|75
+Tenkabuttoo|494|3
+Tenkagrama|494|3
+Tenka Yekkar|276|76
+Tenka Mijar|276|76
+Tenka Yedapadavu|276|76
+Tenka Ulipadi|276|76
+Tenka Bellur|276|77
+Tanakantivaripalle|758|78
+Tankasalhoshalli|329|79
+Tenkabail|58|80
+Tenkabail|58|81
+Tankur|58|80
+Tenkadepade|494|54
+Tenkbailu|58|81
+Tenklagadde|58|81
+Tanakod|284|82
+Tenkakajekar|276|77
+Tanakpur|238|7
+Tanak Chak|238|7
+Tankur|238|7
+Tenkala Koppal|127|83
+Thanka|69|84
+Tenkanahalli|219|85
+Tenkanahallli|219|85
+Tankari|258|86
+Tenakanakallu|415|87
+Tanakmas|314|88
+Tanki Complex|785
+Tenkampet|677|89
+Thenkurissi|357|90
+Tankarda|208|91
+Tenkaimakalapalli|491|92
+Tenkanhallidoddi|495|93
+Tenkhalli|140|94
+Tanakantivaripalle|736|95
+Tanakantivandlapalle|736|96
+Tenkaraikottai|265|97
+Tenkayatopu|722|98
+Tenkatheruvandlapalli|759|99
+Tenkaranai|422|100
+Thenkalani|720|101
+Tenkarai|430|102
+Tenkadapantangal|430|103
+Tenkalani|430|104
+Tenkara|357|105
+Tankulam|251|106
+Tenkumarapalaiyam|279|107
+Tanakalpatti|279|108
+Tenkachchipperumalnattam|486|109
+Tenkuvalaiveli|437|110
+Tenkovanur|437|111
+Tenkovanur|437|112
+Tenkondaniruppu|31|113
+Tenkudi|437|114
+Tenkarai|380|115
+Tankatoli|618|116
+Tanko|81|117
+Tankatoli|618|118
+Tankatoli|399|119
+Tenkarai|436|120
+Tenkara|187|121
+Tenkulam|469|122
+Tanakkampatti|490|123
+Tenkarai|434|124
+Tenkadukkay|434|125
+Tanakanandal|719|126
+Tenkunam|719|127
+Tenkuchchippalaiyam|432|128
+Tenkumarai|70|129
+Ten Kiranur|719|130
+Tankodih|455|131
+Tankisai|179|132
+Tankjoda|179|133
+Tankajora Upar|37|134
+Tankajora|37|134

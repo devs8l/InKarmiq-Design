@@ -1,0 +1,606 @@
+|Mavelikkara|Hindoli|Srinagar North|Bheden|Bhuj|Bharno|Duni|Zira|Banda|Umling|Tehatta II|Karhal|Shohratgarh|Bamori|Palghar|Etmadpur|Jale|Barhampur|Korai|Kotadol|Keshoraipatan|Raipur|Barang|Baran|Taranagar|Kangan|Rafiabad|Udhampur|Nilokheri|Uri|Chauri Chaura|Lidhora|Farrukhabad|Tahrauli|Kulpahar|Tirwa|Maitha|Lakhpat|Banekuchi|Thanesar|Beri|Taoru|Chachyot|Balh|Mansa|Sardulgarh|Nihri|Pangna|Kupwara|Karsog|Chhatri|Kumarsain|Ani|Jalog|Taklech|Kalbog|Nerwa|Solan|Pachhad|Nahan|Dadahu|Pavta|Kamrau|Malsisar|Laksar|Niwai|Udaipura|Barnala|Sapotra|Khandar|Baraut|Sohagpur|Amla|Gadarwara|Umreth|Parasia|Dhamangaon Railway|Digod|Kotra|Bhim|Hameergarh|Roorkee|Narsan|Ludhiana West|Sikandrabad|Amber|Jahazpur|Dhuri|Atholi Paddar|Nahar ST|Khanpur|Bakani|Kumbhraj|Soreng|Hapur|Chirawa|Bayana|Chinour|Patiala|Iglas|Govardhan|Rup Nagar|Ambala Cantonment|Dera Bassi|Chhata|Pahari|Akkalkot|Bharatpur|Pithora|Dhamtari|Nagri|Dhamdha|Berla|Abhanpur|Birkur|Jalesar|Tundla|Fatehabad|Deoli|Alladurg|Koil|Sahawar|Chanderi|Kaimganj|Shahjahanpur|Khalwa|Sawayajpur|Aliganj|Sironj|Sikandra Rao|Naraini|Buxwaha|Khirkiya|Phulpur|Palera|Patharia|Lalganj|Ambah|Nasrullaganj|Bah|Saidpur|Jakhania|Sakaldiha|Talbehat|Bhander|Seoni Malwa|Chicholi|Ghazipur|Bhabua|Kudra|Mohammadabad|Itarhi|Robertsganj|Chandurbazar|Morshi|Moth|Fatehpur|Chainpur|Atarra|Talamadugu|Gopadbanas|Dataganj|Kothi|Machhlishahr|Shahganj|Sirathu|Mariahu|Pindra|Rajatalab|Handia|Koraon|Panipat|Kairana|Chitrangi|Maham|Meja|Purwa|Kerakat|Nagina|Laharpur|Kaiserganj|Maharajganj|Haidergarh|Boniyar|Birsinghpur|Bhadravati|Musafirkhana|Colonelganj|Payagpur|Rudauli|Tarabganj|Chandausi|Surankote|Khansahib|Charar E Shrief|Bilsi|Chassana|Manjhanpur|Thailisain|Syalde|Balrampur|Utraula|Rudhauli|Bansi|Bikapur|Baldirai|Mahore|Harraiya|Tanda|Lambhua|Basti|Mehdawal|Naugarh|Pharenda|Campierganj|Anantnag|Sagri|Gorakhpur|Khajni|Deoria|Soraon|Rudrapur|Moungri|Kaptanganj|Warwan|Salempur|Kishtwar|Bhalla|Mohalla|Samba|Kathua|Marheen|Gurdaspur|Mahanpur|Billawar|Lohai Malhar|Bani|Pratapgarh|Thandla|Nurpur|Dharkalan|Narayanganj|Kannad|Bhokardan|Amirgadh|Firozpur|Rengakharkala|Bilara|Goregaon|Mukerian|Lalbahadur Nagar|Dongargarh|Jaswan|Sakri|Arang|Jharbandha|Churah|Bhalai|Pukhri|Arjuni Morgaon|Rajsamand|Shahpur|Dindori|Marri Bangla Dewri|Pushparajgarh|Dharwala|Dharmsala|Bajag|Sulah|Nagrota Bagwan|Lalpur Thana|Palampur|Bharwain|Rakkar|Daulatpur Chowk|Thanakhamria|Nawanshahr|Baroh|Thural|Majheen|Yellapura|Tikken|Mandap|Mandi|Katoula|Bhadrota|Dhalwan|Namhol|Bilaspur Sadar|Sundarnagar|Fatehgarh Sahib|Shimla Rural|Komna|Mori|Bhandaria|Tarana|Shajapur|Kalpa|Morang|Moman Badodiya|Baramkela|Ambabhona|Garhmukteshwar|Siana|Bijepur|Dunguripali|Barapali|Lakhanpur|Burla|Mahasi|Ramnagar|Ramsanehighat|Gauriganj|Araku Valley|Vemsoor|Kashipur|Dasamantapur|Machh Kund|Munchingi Puttu|Bishamakatak|Jeypore|Pottangi|Salur|Seethampeta|Bikramganj|Nagra|Chapra|Dungarpur|Rishabhdeo|Sult|Jagdishpur|Sumerpur|Sandesh|Agiaon|Amet|Dohad|Delwara|Karpi|Okhalkanda|Dhari|Narkatiaganj|Akkalkuwa|Kishangarh|Badnor|Mandal|Kuchaikote|Begun|Sidhwalia|Banjaria|Punasa|Paroo|Pilibhit|Faridpur|Dehri|Nabinagar|Rajpur|Charpokhari|Aurangabad|Rafiganj|Basopatti|Baberu|Sagar|Sorab|Doddaballapura|Beltangady|Bhadravathi|Chikmagalur|Puttur|Barbigha|Dalsinghsarai|Tan Kuppa|Barachatti|Chauparan|Nardiganj|Hiriyur|Manigachhi|Ghoghardiha|Ghanshyampur|Singhia|Benipur|Kusheshwar Asthan|Biraul|Chhorahi|Kusheshwar Asthan Purbi|Alamnagar|Sikandra|Bidhuna|Eligaid|Deo|Paraiya|Madhwapur|Basantpur|Bhargama|Forbesganj|Goalpokhar II|Barhara|Boarijor|Parsa|Sonepur|Dinapur Cum Khagaul|Sampatchak|Dhanarua|Hilsa|Purnia East|Pranpur|Harischandrapur II|Bausi|Pathargama|Poreyahat|Godda|Bidupur|Patna Rural|Khusrupur|Harnaut|Rajgir|Rahui|Mohammdi|Meenachil|Punganur|Mohiuddinagar|Gundlupet|Manihari|Varkala|Dasapalla|Mandar|Karra|Tamar I|Silli|Sonahatu|Bano|Bandgaon|Jagannathpur|Hat Gamharia|Ghaghra|Kisko|Chandwa|Bariyatu|Kersai|Chakradharpur|Chaibasa|Palalahada|Champua|Jhumpura|Jashipur|Kendujhar Sadar|Bantala|Parajang|Chalkusa|Supaul|Charamal|Kiakata|Khajuripada|Thakurgarh|Sipajhar|Berhampur|Sangod|Nalagarh
+Barranquilla|CO||7
+Brampton|CA||6
+Brno|CZ||6
+Brent|GB||6
+Barnaul|RU||6
+Barnala|519||5
+Baranagar|505||5||बारानगर
+Baran|442||5
+Baranovichi|BY||5
+Brantford|CA||5
+Bern|CH||5
+Barrancabermeja|CO||5
+Brandon|US||5
+Barnagar|21||4
+Barranqueras|AR||4
+Brandon|CA||4
+Brant|CA||4
+Barrancas|CO||4
+Baranoa|CO||4
+Brandys nad Labem-Stara Boleslav|CZ||4
+Brno stred|CZ||4
+Brandenburg an der Havel|DE||4
+Bernburg|DE||4
+Bernau bei Berlin|DE||4
+Barmbek-Nord|DE||4
+Barmbek-Sued|DE||4
+Baranain|ES||4
+Brentwood|GB||4
+Barnstaple|GB||4
+Barnsley|GB||4
+Barnet|GB||4
+Barnes|GB||4
+Barneveld|NL||4
+Barendrecht|NL||4
+Baarn|NL||4
+Barranco|PE||4
+Barranca|PE||4
+Brena|PE||4
+Brent|US||4
+Brandon|US||4
+Brentwood|US||4
+Brentwood Estates|US||4
+Barnstable|US||4
+Brentwood|US||4
+Branford|US||4
+Brentwood|US||4
+Brentwood|US||4
+Barrancas|VE||4
+Bharanikavu Tekku|347|1|3
+Berhampore|418||3|T
+Barnigad|17||3|T
+Barnagar Pt|381||3|T
+Barama Pt|552||3|T
+Branik|CZ||3
+Barentu|ER||3
+Braniewo|PL||3
+Brenham|US||3
+Barrancas|VE||3
+Bara Nayagaon|292|2
+Bren|39|3
+Brancavara|769
+Bherhen|534|4
+Bherandiala|191|5
+Bheran|534|4
+Bharno|447|6
+Bharna|26|7
+Bharana|244|8
+Bharrana|73|9
+Barni Hat|448|10
+Barnia|126|11
+Barnahal|146|12
+Barhni|359|13
+Barhanpur|228|14
+Barhanpur|670|15
+Barhan|353|16
+Barhampur|273|17
+Barhampur|407|18
+Barenderi|579|19
+Barenda|746|20
+Barena|292|21
+Baranthia Khurd|109|22
+Baranthia Kalan|109|22
+Baranthia|109|22
+Barang|277|23
+Barana|442|24
+Bharang|280|25
+Barnabug|640|26
+Branadub|324|27
+Barnekh|22|28
+Barani|181|29
+Barana|181|29
+Baran Bat|324|30
+Barampur|231|31
+Barana|29|32
+Barhanpur|246|33
+Barampura|197|34
+Barenra Buzurg|564|35
+Barhran|471|36
+Baranpur Birhar|471|36
+Baranpur Kainjari|464|37
+Baranda|191|38
+Bharandukunti|774
+Barnagar Banekuchi|390|39
+Barangi|767
+Barna|161|40
+Barhana|606|41
+Bharangpur|626|42
+Barani|143|43
+Barnala|143|44
+Barnala|517|45
+Baran|517|46
+Bharang|143|47
+Barnog|143|48
+Baran|641|49
+Barnal|143|50
+Barnahal|143|51
+Barna|143|51
+Barenda|53|52
+Barandi|163|53
+Baranalyo|53|54
+Barandli|53|55
+Barnari|53|56
+Bharan|53|57
+Baran|45|58
+Barno|51|59
+Bareni|51|60
+Baranh|51|61
+Barnagar|208|62
+Barna Kuphar|51|63
+Bharna ka Bas|196|64
+Barampur|531|65
+Barh Rampura|26|66
+Baranjh|88|67
+Barnala|64|68
+Barnala ka Jhonpara|64|68
+Bharangpura|441|69
+Barnaoda|64|70
+Barnawa|561|71
+Barangi|216|72
+Barangwari|315|73
+Baranjh|120|74
+Baranga Khurd|285|75
+Barangateli|285|76
+Barhanpur|479|77
+Barana|167|78
+Bar Nanaksingh|64|70
+Beran|23|79
+Beranath ki Guar|443|80
+Brantiya|308|81
+Barampur|531|82
+Barampur|531|83
+Baranhara|153|84
+Bharana|294|85
+Barna|208|86
+Bharni|308|87
+Bernra|67|88
+Barnil|585|89
+Bharangi|571|90
+Barana|198|91
+Barampura|198|92
+Barnagar|228|93
+Bareng|757|94
+Bharangpur|701|95
+Brans ki Dhani|196|96
+Barhana|312|97
+Berni|224|98
+Baran|104|99
+Baran Minor|104|99
+Bernagariya|349|100
+Bharna Kalan|139|101
+Bharna Khurd|139|101
+Berampur|75|102
+Barnala|344|103
+Barana|521|104
+Barhana|139|105
+Barana ka Bas|312|106
+Baranra|139|105
+Barhanpur|44|107
+Bharangarpur|312|108
+Barnaidadar|417|109
+Barna|393|110
+Baranhara|393|111
+Bharni|257|112
+Bherni|655|113
+Bharenga|89|114
+Barang Edgi|685|115
+Berni|250|116
+Barna|470|117
+Bara Nagla|353|16
+Bara Nagla|353|118
+Barhanpur|9|119
+Berandibba|137|120
+Bara Nadi|349|121
+Baranagar|612|122
+Barana|542|123
+Barampuri|246|124
+Barna Buzurg|246|33
+Barna Khurd|246|33
+Bareng|60|125
+Barnawa|60|125
+Barnai|60|125
+Bharangia|253|126
+Baran|220|127
+Barnai|220|127
+Barna|250|128
+Barenda|12|129
+Barhanu|602|130
+Baranhin|330|131
+Baranand|286|132
+Barnagar|535|133
+Barangi|535|133
+Baranga|535|133
+Barna|348|134
+Barana|29|135
+Barana ka Khirk|29|135
+Barno|274|136
+Baranpur|337|137
+Bharnri Kalan|131|138
+Barnagar|63|139
+Barenda|353|140
+Baranpur|236|141
+Baranpur|236|142
+Baranga|566|143
+Barhan|566|143
+Barma Behar|157|144
+Barana|270|145
+Bharangchikli|216|146
+Barangwari|315|147
+Barenda|236|148
+Barna|544|149
+Barna|544|150
+Barhanpura|236|151
+Barhana|407|152
+Barhanchuan|624|153
+Barhanpur|479|154
+Barhanpur|479|155
+Barnaya|197|156
+Baranwan|245|157
+Baranw|110|158
+Barena|779
+Barenda|330|159
+Bharampur|354|160
+Barambaba|55|161
+Baranpur|245|157
+Barenda|245|157
+Barenia|295|162
+Barana|65|163
+Barna|200|164
+Baranpur|200|165
+Barangi|200|165
+Bharendi|558|166
+Barna|200|167
+Baren|13|168
+Barni|13|169
+Barend|348|170
+Barnan|348|134
+Baranpur|348|171
+Barana|616|172
+Barnawi|699|173
+Barhnai|622|174
+Bharan|77|175
+Barni Purwa|348|176
+Bharma Pura|200|167
+Barenthi|200|167
+Barna|348|170
+Bherhan Khera|20|177
+Baranpura|200|178
+Barnapur|245|157
+Barampur|301|179
+Barhana|47|180
+Barnapur|336|181
+Bharan Khera|92|182
+Barenda|20|177
+Barnapur|325|183
+Baranwan|325|183
+Bharan Paihri|324|184
+Baren|324|184
+Barnet|324|184
+Barhana|65|185
+Baranj|587|186
+Barna|700|187
+Barhanpur|336|181
+Baran Purwa|233|188
+Bara Nizam|336|189
+Barnapur|336|189
+Baranwan|248|190
+Baranpur|233|191
+Berni|702|192
+Barannari|611|193
+Brenawan|584|194
+Brenapathar|584|195
+Barni|295|196
+Barnola|614|197
+Barnegal|614|197
+Barhambari|558|198
+Bharnaun|240|199
+Barangal|346|200
+Barhna|463|201
+Barambhari|463|202
+Barni|319|203
+Baranwar Mafi|359|204
+Baranpur|248|205
+Barambirpur|38|206
+Barneli|614|197
+Bharansal|614|207
+Baran|614|207
+Barna|319|208
+Barangapur|461|209
+Barni|38|210
+Barhni|319|211
+Baranda|319|211
+Barnapur|634|212
+Barampur|359|213
+Barampur|465|214
+Barampur|231|215
+Brent|340|216
+Barnanpur Jagdispur|337|217
+Barhni|231|218
+Barhni|231|219
+Bharanda|269|220
+Beranwan|348|221
+Barampur|269|222
+Barnaund|22|223
+Bharangal|22|223
+Barampur|360|224
+Branyan|585|225
+Barhanpura|269|226
+Barna|585|227
+Bharandar|585|227
+Bharendna|581|228
+Bharanno|581|229
+Beramb|597|230
+Barnut|180|231
+Bharno|180|232
+Barnoi|180|231
+Barnala|226|233
+Barenar|180|234
+Barnal|180|235
+Barnud|180|236
+Barno|180|237
+Baranpur|97|238
+Barhanpur|348|221
+Bara Nali|180|231
+Barna|180|231
+Barane|180|231
+Berana|199|239
+Baranda|188|240
+Barnu|188|240
+Bharan|523|241
+Barnoh|523|241
+Bharnoll|188|240
+Bharnoli|188|240
+Barangda|142|242
+Bharamba|480|243
+Baranjala|362|244
+Berampur|331|245
+Baranwala|244|246
+Barendipani|412|247
+Barna|194|248
+Bharanga|365|249
+Barnala|215|250
+Barampur|84|251
+Barnara Kalan|84|252
+Barnali|188|253
+Barenda|412|247
+Bharni|299|254
+Bernidih|89|255
+Bare Anki|534|256
+Bermapur|47|180
+Bharnu|288|257
+Bharni|288|257
+Barangal|288|258
+Barangor|288|259
+Bharnoli|365|260
+Bharanji ki Bhagal|443|261
+Bharnoli|188|262
+Baranj|188|262
+Baranga|400|263
+Bharnabhat|653|264
+Baranj|582|265
+Brenka|288|266
+Barnali|288|266
+Barnet|188|267
+Barnai|400|268
+Barenda|400|268
+Barankar|188|269
+Barana|188|270
+Barnapur|325|157
+Barampur|657|271
+Bharani|582|265
+Berni Buhli|188|272
+Beran|444|273
+Bharnta|188|274
+Brampur|444|275
+Bharampuri|655|276
+Barnala Kalan|522|277
+Barnala Khurd|522|277
+Bharangal|188|278
+Bharanta|188|279
+Bharnal|188|280
+Bhranta|188|274
+Bharni|18|281
+Bharan|143|282
+Brang|143|283
+Barnu Tarf|143|284
+Barnala|143|285
+Barnog|143|286
+Bharnal|143|287
+Barnog|143|44
+Barnun|298|288
+Barmpukhar|298|289
+Berang|143|290
+Bara Nalina|477|291
+Bharandi|53|292
+Barandapat|525|293
+Barnali|17|294
+Barhanu|53|57
+Barhni|458|295
+Barnaod|21|296
+Baranpur|59|297
+Barandwa|21|296
+Barang|174|298
+Baren Dogri|174|299
+Barnawad|59|300
+Barampura|755|301
+Barangakot|534|302
+Bharna|701|303
+Barhana|294|304
+Barangbahal|534|305
+Bar Nuapali|635|306
+Barangpali|534|307
+Barangamal|401|308
+Barampura|68|309
+Barhan Purwa|336|310
+Baranpur|325|311
+Baranpur|325|312
+Barenti|700|313
+Barna Tikar|700|313
+Barend|97|238
+Barangibanda|734|314
+Barnipadu|178|315
+Barangpas|404|316
+Barangput|168|317
+Barengabari|168|318
+Barambiri|734|319
+Barangapadar|404|320
+Barangaputtu|168|321
+Barangimetta|168|322
+Barnagudem|753|323
+Barna|753|324
+Barna|76|325
+Baranpura|66|326
+Barhampur|66|327
+Barnatalai|258|328
+Barnoser|258|328
+Barna|23|329
+Bheran|346|330
+Barnaon|305|331
+Barana|109|332
+Barhanpur|305|333
+Barhampur|305|334
+Barnia|443|335
+Baram Para|409|336
+Beran|443|337
+Baran Bigha|639|338
+Bara Nathu|639|338
+Bharna|124|339
+Berensari|124|340
+Barnihar|105|341
+Bernkund|370|342
+Barna|351|343
+Baranch|308|344
+Barni|308|344
+Beran|308|345
+Barnaiyan Rajaram|232|346
+Barnaiya Gokhul|232|346
+Barnaia Bisa|232|346
+Barniyas|282|347
+Barni Ghat|295|196
+Barampur|232|348
+Barampura|95|349
+Barampur|95|349
+Barnagar|253|350
+Barani|253|350
+Barhanpur|128|351
+Bar Nawada|101|352
+Baranhai Keshopur|322|353
+Baran Bigha|76|354
+Barnahi|338|355
+Barana|76|356
+Barni|305|357
+Barantpur|338|358
+Berhna|338|359
+Barantpur|152|360
+Berranv|330|361
+Barne|58|362
+Bharangi|58|363
+Beranapalya|329|364
+Barengadi|276|365
+Barandur|58|366
+Bernagodu|284|367
+Barembadi|276|368
+Barhanpura|459|369
+Barhanda|69|370
+Barhanwatola|238|371
+Barandih|238|372
+Berhnabara|218|373
+Berhna|218|373
+Barnachatra|119|374
+Bharamapura|283|375
+Barhampur|273|376
+Barhampura|273|376
+Barhampur|152|377
+Barampura|273|378
+Barampur|69|379
+Barhampatti|273|380
+Barhampur|273|381
+Barandih|273|382
+Barna|273|381
+Barhampur|318|383
+Bharan|273|384
+Bharna|372|385
+Barna|549|386
+Barhan|462|387
+Barannaoalli|680|388
+Baranda|338|389
+Barandi|338|389
+Berhna|338|389
+Berhani|338|389
+Baraniya|238|390
+Barhampuri|152|391
+Barantpur|371|392
+Barhampur|371|392
+Bharna|373|393
+Barantpur|373|394
+Bharna|504|395
+Bharna|94|396
+Barna|94|396
+Bharenda|396|397
+Barhampur|66|398
+Bharanpura|66|399
+Bar Narainpur|103|400
+Barampura|103|401
+Barni|103|402
+Barhanpura|103|402
+Barhanpura|123|403
+Barhampur|94|404
+Barni|411|405
+Barnahi|144|406
+Barhampur|550|407
+Barhana Kita|396|408
+Barantala|396|409
+Barani|396|410
+Baranti|15|411
+Barantpur|103|412
+Barna|103|413
+Barhana|123|414
+Barnausa|123|415
+Barandi|123|416
+Barnaiya|175|417
+Bharananganam|166|418
+Baranipalle|281|419
+Barnapalle|281|419
+Barhampura|69|420
+Berambadi|493|421
+Barni|411|422
+Bharanikavu|473|423
+Bharanikavu Vadakku|347|1
+Barhampur|555|424
+Barambe|81|425
+Barangi|618|426
+Barnia|81|427
+Barnatanr|81|428
+Baranda|81|429
+Barnatoli|395|430
+Bharandia|52|431
+Bara Nanda|52|432
+Barhampokri|52|433
+Barang|447|434
+Barhampur|447|158
+Barrang|447|434
+Barnag|399|435
+Bareni|398|436
+Barni|398|437
+Baranda|447|6
+Berangatoli|395|438
+Bharnia|52|439
+Barandia|52|440
+Barnamuhan|553|441
+Barnoi|179|442
+Barhna|179|443
+Bharandaposi|138|444
+Bharandia|179|445
+Barhampur|553|446
+Bhernia|263|447
+Barano|218|448
+Barhampur|371|449
+Berhampura|68|450
+Barni|553|451
+Berangpaju|402|452
+Barhampur|553|453
+Barangabari|271|454
+Berhampur|333|455
+Baran|167|456
+Berampur|45|457

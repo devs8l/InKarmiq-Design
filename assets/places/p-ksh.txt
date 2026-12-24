@@ -1,0 +1,14 @@
+|Donka|Umsning|Ron|Fatehpur|Badlapur|Rae Bareli|Akbarpur|Bansi|Khajni|Doda|Mahasi|Rudauli|Karai Parsurai
+Kseh Kynthang|648|1
+Ksehkma Bazar|448|2
+Kashhpura|307|3
+Khesahan|245|4
+Kasahan|200|5
+Kasehti|92|6
+Khasahpur|461|7
+Kasehra|359|8
+Kasehra|231|9
+Kasahr|581|10
+Khasaha Muhammadpur|336|11
+Kasahri|248|12
+Kasahapar|123|13

@@ -1,0 +1,480 @@
+|Bansgaon|Ron|Pasan|Shahpura|Nai Sarai|English Bazar|Musiri|Sikandra|Mahadevpur|Koraput|Taljhari|Karanjia|Falta|Beri Pattan|Nagrota|Khanna|Kondurg|Bangalore (East)|Shahbad|Kalan|Jalalabad|Bilgram|Kannauj|Takha|Tirwa|Ikauna|Jupadu Bungalow|Kandi|Patharia|Titlagarh|Firozpur Jhirka|Kotkhawda|Kesli|Sardhana|Nihal Singhwala|Hoshiarpur|Bhalessa|Suar|Rampur|Samrala|Patiala|Ausa|Palam|Udgir|Kiraoli|Jukkal|Tundla|Arvi|Ralegaon|Warora|Iglas|Sirsaganj|Sahawar|Porsa|Gormi|Bazarhatnoor|Bhogaon|Kelapur|Zari Jamani|Savner|Ramtek|Mauda|Joura|Kailaras|Pohri|Bijinapally|Sawayajpur|Kurawali|Sironj|Kheragarh|Rajakhera|Hanumana|Sadar|Mugalsarai|Sakaldiha|Bhind|Chunar|Chakia|Chand|Maunath Bhanjan|Kasimabad|Betul|Daryapur|Akola|Katangi|Khairlanji|Robertsganj|Nagaruntari|Chimur|Bindki|Pailani|Gangakhed|Aurad|Gyaraspur|Asif Nagar|Balmoor|Bina|Kotar|Gurh|Fatehpur|Kaimganj|Patti|Badlapur|Raghurajnagar Nagareey|Unchahara|Bhadohi|Mirzapur|Aurai|Rajatalab|Pindra|Ghansaur|Maihar|Koraon|Chitrangi|Machhlishahr|Kerakat|Dhanaura|Biswan|Bahraich|Gonda|Nawabganj|Chandpur|Haidergarh|Kanth|Rae Bareli|Musafirkhana|Baldirai|Chandrapur|Khaga|Unnao|Colonelganj|Payagpur|Mahur|Tarabganj|Pratapgarh|Amethi|Bhinga|Balrampur|Tulsipur|Bilsi|Sahaswan|Utraula|Mankapur|Itwa|Shohratgarh|Bansi|Mehdawal|Milkipur|Jaisinghpur|Sultanpur|Lambhua|Harraiya|Bikapur|Mehnagar|Bhanpur|Basti|Rudhauli|Khalilabad|Ghanghata|Burhanpur|Naugarh|Pharenda|Campierganj|Nautanwa|Maharajganj|Nichlaul|Sahjanwa|Khajni|Sagri|Nizamabad|Gorakhpur|Gola|Chauri Chaura|Hata|Rudrapur|Madhuban|Kundam|Teonthar|Raniganj|Allahabad|Meja|Mukerian|Bhikhiwind|Majitha|Waraseoni|Gurdaspur|Dasua|Pondi Bachra|Pamgarh|Arjuni Morgaon|Laharpur|Sitapur|Sidhauli|Churah|Bajag|Sulah|Lalpur Thana|Balachaur|Nawanshahr|Sundarnagar|Bassi Pathana|Panchkula|Dabhra|Shajapur|Bhatli|Barapali|Burla|Mihinpurwa Motipur|Mahasi|Ramnagar|Ramsanehighat|Dummugudem|Siwan|Madhira|Obra|Nasriganj|Tarari|Koyyalagudem|Manjhi|Bayad|Kapadvanj|Barwaha|Santrampur|Kaladhungi|Agiaon|Kaler|Goh|Maner|Tamkuhi Raj|Gopalganj|Sahebganj|Bisalpur|Ballia|Buxar|Kalinagar|Kurtha|Sonbhadra Banshi Suryapur|Tikari|Ratni Faridpur|Jehanabad|Sasaram|Dehri|Barun|Nabinagar|Kesath|Medininagar Daltonganj|Bansdih|Gurua|Pandarak|Karwi|Penukonda|Nelamangala|Warisaliganj|Kashi Chak|Vidyapati Nagar|Nardiganj|Hisua|Chitradurga|Kudligi|Challakere|Pakribarawan|Benipur|Channagiri|Ghoghardiha|Hassan|Shivaji Nagar|Bhagwanpur|Begusarai|Dodamarg|Bakhri|Munger|Srirangapatna|Ghailarh|Salkhua|Chakarnagar|Guraru|Paraiya|Belaganj|Bodh Gaya|Chhatapur|Palasi|Dhamdaha|Bahadurganj|Kochadhamin|Banmankhi|Sonhaula|Bashant Rai|Pirpainti|Masaurhi|Dhanarua|Kako|Karai Parsurai|Punpun|Katihar|Pranpur|Azamnagar|Barsoi|Harischandrapur I|Rajaun|Makhdumpur|Khizirsarai|Hulasganj|Ghoshi|Pakaur|Maheshpur|Farakka|Goraul|Chandi|Rajgir|Noorsarai|Sakra|Bind|Bibinagar|Jokihat|Mohammdi|Hardoi|Mitauli|Channapatna|Mahanandi|Shoolagiri|Pochampalli|Chakrayapet|Kandukur|Gangadhara Nellore|Palasamudram|Vandavasi|Gingee|Sriperumbudur|Sahibganj|Mannargudi|Nagapattinam|Namkum|Rahe|Jhalda I|Ichagarh|Torpa|Bariarpur|Parbatta|Garu|Albert Ekka Jari|Ghaghra|Balumath|Bariyatu|Bharno|Kamdara|Thethaitangar|Palkot|Kolabira|Tiruvengadam|Agastheeswaram|Radhapuram|Krishnarayapuram|Iluppur|Kharsawan|Saraikela|Jhumpura|Motunga|Kusheshwar Asthan Purbi|Birni|Pirtanr|Jamua|Bengabad|Gande|Gurundia|Tarasingi
+Mahad|369||4
+Mahadula|481||4
+Mehdiabad|AZ||4
+Mehdia daira de meghila|DZ||4
+Mahdasht|IR||4
+Mahdishahr|IR||4
+Mehdya|MA||4
+Mahd adh Dhahab|SA||4
+Mahdia|TN||4
+Mahadevpur|687||3|T
+Mehdawal|634||3|T
+Mehdia|231|1
+Mehda|307|2
+Mahdeitikra|392|3
+Mahadwani|400|4
+Mahadpur|542|5
+Mahadipur|144|6
+Mahadevi|27|7
+Mahadeo Simaria|549|8
+Mahadeopur|687|9
+Mahadeoputtu|168|10
+Mahadebpur|456|11
+Mahadeb Deoli|138|12
+Mahadebpur|501|13
+Mahador|87|14
+Mahader|87
+Mahadev|202|15
+Mahdipur|153|16
+Mahadeopur|376|17
+Mahadevapura|328|18
+Mahdudan|161|19
+Mahdopur|60|20
+Mahdipur|60|21
+Mahdewa|220|22
+Mehdipur|471|23
+Mehdipur|249|24
+Mahdeora|471|25
+Mahdew|773
+Mahdaiya|358|26
+Mahdlem|748|27
+Mahadebbati|418|28
+Mahadpur|274|29
+Mahada|334|30
+Mahadev Ka Mandir|626|31
+Mahadevpura|208|32
+Mahda|73|33
+Mahadev|136|34
+Mahadeoke|518|35
+Mahdipur|215|36
+Mehad|581|37
+Mehdinagar|82|38
+Mehdinagar Shimali|82|39
+Mahdudan|153|40
+Mahdipur|104|41
+Mahadevwadi|367|42
+Mahadevwadi|106|43
+Mahadevwadi|367|44
+Mahadeo|353|45
+Mahadapur|685|46
+Mahadeo|470|47
+Mahadapur|9|48
+Mahadapeth|1|49
+Mahadoli|587|50
+Mahadaura|349|51
+Mahadpur|470|52
+Mahadeonagar|612|53
+Mahadaura|131|54
+Mahdauli|307|55
+Mahadevnagar|354|56
+Mehdia|146|57
+Mahadoli|1|58
+Mahadapur|1|59
+Mahadulla|481|60
+Mahadula|481|61
+Mahdula|481|62
+Mahdewa|131|63
+Mahadevpura|131|64
+Mahdewa|57|65
+Mahadevpet|681|66
+Mahdain Khurd|220|67
+Mahdain Kalan|220|67
+Mahdewa|146|68
+Mahadevkheri|12|69
+Mahdewa|353|70
+Mehadpura|440|71
+Mahadev|78|72
+Mahda|13|73
+Mahadeopur|566|74
+Mahadewan|566|75
+Mahadeopura|307|76
+Mahadeopur|135|77
+Mahdiur|566|74
+Mahadeopur|566|78
+Mahdawa|307|2
+Mahdeva|566|75
+Mahdaich|544|79
+Mahdi Chak|466|80
+Mahadewa|236|81
+Mahadgaon|315|82
+Mahadeo|479|83
+Mahadalpur|350|84
+Mahduli|335|85
+Mahadevtola|335|86
+Mahadevpur|624|87
+Mahadeva|624|87
+Mahadeiyan|458|88
+Mahadwari|587|89
+Mahadev ka Purwa|245|90
+Mahedu|330|91
+Mehadpuri Tanda|106|92
+Mehadpuri|106|92
+Mahadongaon|303|93
+Mahdon|12|94
+Mehdipatnam|213|95
+Mahadevpur|681|96
+Mahadevkheri|73|97
+Mahadewa|65|98
+Mahadari|78|99
+Mahadeo|245|100
+Mahadevan|245|100
+Mahadeopur|246|101
+Mehdipur|97|102
+Mahdaiya|97|102
+Mahdaha|97|102
+Mahda|200|103
+Mahdeo|65|104
+Mahadewa|65|104
+Mahadai|65|105
+Mahdepur|467|106
+Mahadora|135|107
+Mahadewa|467|108
+Mahdepur|467|108
+Mahdewa|135|107
+Mehdiganj|13|109
+Mahadevpur|13|110
+Mahdepur|13|110
+Mahadevpur|13|73
+Mahaddipur|135|77
+Mehdi Tola|62|111
+Mahedar|65|112
+Mahadeopura|348|113
+Mahdeiyan|622|114
+Mahadep Pura|348|113
+Mehdro|200|115
+Mahadewa|200|116
+Mahadeopur|245|100
+Mahdipur|562|117
+Mahadeo|47|118
+Mahadin Purwa|336|119
+Mahada|336|119
+Mahadeo Purwa|358|26
+Mahadeo|358|26
+Mahada|358|26
+Mahadeo Purwa|233|120
+Mahdud|325|121
+Mahdud Nasho|301|122
+Mahadewan|325|123
+Mahdud Kalmi|132|124
+Mahadeo Purwa|92|125
+Mahadeopur|700|126
+Mahadeo|38|127
+Mahadwari|587|128
+Mahdauli|245|129
+Mahdewana|20|130
+Mahadeo|233|131
+Mahadeo|336|132
+Mahadewa|336|132
+Mahadeo Bankar|336|132
+Mahadapur|121|133
+Mahadeo|325|123
+Mahadeo|233|134
+Mahadeo Malia|97|135
+Mehdipur|700|136
+Mahadeo|358|137
+Mahadeo Banki|463|138
+Mahadeo Deotaha|358|137
+Mahadeo Atarpari|463|138
+Mahadeiya|463|139
+Mahduda|295|140
+Mahduda Gujar|295|141
+Mahadewa Kalan|233|120
+Mahadeo|463|138
+Mahadeo Misr|463|138
+Mahadeva|233|120
+Mahadeiya|233|120
+Mahadewa|233|134
+Mahadeo Hindunagar|463|138
+Mahdaiya Sirsia|463|142
+Mahadeo Harharnagar|463|139
+Mahdaulia|463|139
+Mahadewa|463|142
+Mahadeo Parshad|233|143
+Mahadeo|463|139
+Mahadeo Nanga|359|144
+Mahadeo Gajpur|359|144
+Mahadeo Ghaurhu|359|144
+Mahadeo|359|144
+Mahadewa|359|144
+Mahadeo Khurd|359|145
+Mehdauna|359|146
+Mahdewa|359|146
+Mahdewa|634|147
+Mahadeva|233|134
+Mehdauna|248|148
+Mahadeopur|38|149
+Mahdipur|38|150
+Mahadeopur|38|151
+Mahadeo|38|151
+Mahadewa|319|152
+Mahadewa Puran|319|152
+Mahdewa|248|153
+Mahadevpara|337|154
+Mehdia Kharg|319|152
+Mehdia Pande|319|152
+Mahadeori|319|152
+Mahadewa|319|155
+Mahde|319|156
+Mahadewa|319|156
+Mahadeopur|319|156
+Mahadewa|319|157
+Mahdeo|634|158
+Mehdauna|319|156
+Mahadewa Bazar|319|156
+Mahadewa|634|159
+Mahadeopur|337|160
+Mahdewa Tiwari|359|161
+Mahdewa Buzurg|359|161
+Mahdewa Khurd|359|161
+Mahdewa Mafi|634|147
+Mahadewa|465|162
+Mahdewa|359|161
+Mahdewa|231|163
+Mahdewa|465|162
+Mahdewa|465|164
+Mahdewa|465|165
+Mahdeia|465|165
+Mahdia|465|166
+Mahdewa|634|158
+Mahdewa|634|159
+Mahadewa|231|167
+Mahdeiya|231|168
+Mahadeo Lal|337|169
+Mehdi Khas|337|170
+Mahadeiya|231|171
+Mahadih|231|1
+Mahadih|231|171
+Mahadewa Jharkandi|231|171
+Mehdraon|231|172
+Mahedaraon|231|1
+Mahadewa|465|165
+Mahdewa|231|173
+Mehdipur|231|173
+Mahadewa|231|173
+Mahdewa Adai|231|173
+Mahadhanpur|360|174
+Mahdaha|269|175
+Mahadeo|269|175
+Mehdia Kund|466|176
+Mahadeo Chhapra|360|174
+Mahadar|210|177
+Mahadeva|78|178
+Mahdeori|97|179
+Mahdeori|348|180
+Mahadaiya|348|181
+Mahdpur|215|182
+Mehdipur|524|183
+Mehdipura|342|184
+Mehdiwara|335|185
+Mahduli|335|185
+Mahdipur|215|182
+Mahdi Matta Khan|226|186
+Mahdipur|215|187
+Mahadeopara|453|188
+Mehadi|408|189
+Mahadeo|365|190
+Mahadeo Utra|47|191
+Mahdosingh Purwa|47|191
+Mahadapur|47|192
+Mahdauli|47|193
+Mehdi Purwa|47|118
+Mahad Adwar|288|194
+Mahdopur|400|195
+Maha Dev|188|196
+Mahadeogarh|657|197
+Mahdpur|522|198
+Mehdipur|522|199
+Mahadev|143|200
+Mahdudan|477|201
+Mahadeo|516|202
+Mahadea|516|202
+Mehdikhera|769
+Mahadeopali|754|203
+Mahadeo|562|117
+Mehdi|59|204
+Mahada|534|205
+Mahada|534|206
+Mahada|68|207
+Mahadewa|336|208
+Mahadeo Tiwari|336|209
+Mahadeo|325|210
+Mahadin|325|211
+Mahdinpur|325|211
+Mahadevapuram|689|212
+Mahadewa|46|213
+Mahadevapuram|178|214
+Mahadevapuram|767
+Mahadeva|338|215
+Mahadeva|76|216
+Mahadeopur|305|217
+Mahadevapuram|741|218
+Mehediganj|66|219
+Mahadeopura|663|220
+Mahadeopura Muwara|663|220
+Mahadeopura|176|221
+Mehdikhera|529|222
+Mahadeo Muwara|662|223
+Mahadeopur|124|224
+Mehdaura|305|225
+Mahad|74
+Mahdiyabad|639|226
+Mahadeo Bigha|338|227
+Mehdawan|103|228
+Mehdia|360|229
+Mehdia Khurd|360|229
+Mehdia|232|230
+Mehdipur|792
+Mahdaia Math|128|231
+Mahadewa|101|232
+Mahdanwan|332|233
+Mahdah|407|234
+Mahad Khas|101|235
+Mahadeo Bigha|639|236
+Mahadeo Bigha|639|237
+Mahadeotola|238|238
+Mahaddipur|406|239
+Mahadpura|406|239
+Mahaddarpur|406|240
+Mahadeo Bigha|406|240
+Mahadeva|76|241
+Mahadeva|76|242
+Mahaddi|338|243
+Mahadeva|338|244
+Mehdibigha|338|244
+Mahadeoganj|407|245
+Mahadeotoli|110|246
+Mahadhanpur|332|247
+Mehda|338|215
+Mahdi|338|215
+Mahadeothan|238|248
+Mahadevpur|238|248
+Mahadeo Math|103|249
+Mahadevan Purwa|565|250
+Mahadevapalle|758|251
+Mahadevpur|329|252
+Mahaddipur|119|253
+Mahadeo Bigha|119|254
+Mahadeothan|69|255
+Mahadeo Bigha|119|256
+Mahdewa|119|257
+Mahadevanakatte|283|258
+Mahadevapuram|761|259
+Mahadevapura|283|260
+Mehdipur|119|261
+Mahdewatola|119|253
+Mahdei|273|262
+Mahadevapur|438|263
+Mahadewa|152|264
+Mahadevarahalli|219|265
+Mahadeva|69|266
+Mehdauli|318|267
+Mahadpur|318|268
+Mahaduvadi|368|269
+Mahadeo Chak|318|270
+Mahadeopur|130|271
+Mahadevapura|140|272
+Mahadeo|372|273
+Mahadevan|71|274
+Mehdipur|249|275
+Mahadevpur|238|276
+Mahadevpur|238|277
+Mahadev Bigha|238|278
+Mahadipur|238|276
+Mahadevpur|238|279
+Mahadeopatti|371|280
+Mahaddipur|371|280
+Mahadeokol|373|281
+Mahadeopur|94|282
+Mahadeo Dighi|414|283
+Mahado|414|284
+Mahadeopur|94|285
+Mahadeopur|314|286
+Mahadeokita|396|287
+Mehdipokhar|790
+Mahadeotikar|314|288
+Mahadeopur|103|289
+Mahadeo Bigha|103|290
+Mahadeopur|406|291
+Mahaddi Nagar|123|292
+Mehdipur|103|293
+Mehdai|411|294
+Mahadeonagar|411|295
+Mehdipokhar|456|11
+Mahadipara|411|296
+Mahaditola|411|297
+Mahadeopur|144|298
+Mahada|550|299
+Mahadeopur|550|299
+Mahadeo Bigha|406|300
+Mahadeopur|238|301
+Mahadeo Bigha|406|302
+Mehdi Chak|406|291
+Mehdipur|406|303
+Mahadeopur|457|304
+Mahadebnagar|457|305
+Mahadebnagar|418|306
+Mahadeo Math|15|307
+Mahdei|123|308
+Mahadeopur|123|309
+Mahadeo Bigha|123|310
+Mahadipur|128|311
+Mahadihpur|123|312
+Mahadeopur|694|313
+Mahadewa|373|314
+Mehdipur|414|284
+Mehdinagar|373|314
+Mahduda|175|315
+Mahadewan|220|316
+Mehda|175|317
+Mahadespuradoddi|495|318
+Mahadevapuram|748|319
+Mahadevapuram|487|320
+Mahadevagollahalli|487|321
+Mahadevapalle|278|322
+Mahadevapuram|118|323
+Mahadevamangalam|281|324
+Mahadevapuram|281|325
+Mahadevimangalam|430|326
+Mahadevimangalam|432|327
+Mahadevimangalam|431|328
+Mahadevganj|456|329
+Mahadeopur|411|295
+Mahadevpattanam|437|330
+Mahadanam|380|331
+Mahadeotoli|81|332
+Mahadanitoli|81|333
+Mahadebpur|93|334
+Mahadeoberatoli|455|335
+Mahadeotoli|618|336
+Mahadeva|130|337
+Mehdipur|413|338
+Mahadeosakhwa|398|339
+Mahadeotoli|447|340
+Mahadeotoli|447|341
+Mahadevmandatoli|398|342
+Mehdiatanr|398|343
+Mahadeo Chegri|447|344
+Mahadeotoli|447|345
+Mehdatoli|395|346
+Mahadhantoli|447|347
+Mahadebpali|401|348
+Mahadeverpatti|721|349
+Mahadevarayapuram|187|350
+Mahadanapuram|187|350
+Mahadevakudiyiruppu|469|351
+Mahadanapuram|490|352
+Mahadupatti|96|353
+Mahadebhuta|455|354
+Mahadebpur|455|355
+Mahadebpur|179|356
+Mahadia|263|357
+Mahadeo Math|273|358
+Mahadeodih|235|359
+Mahadeodih|235|360
+Mahdadih|235|361
+Mahdaia|235|362
+Mahadeodih|235|363
+Mahdudih|235|360
+Mahadevtoli|37|364
+Mahadeva Khomono|241|365

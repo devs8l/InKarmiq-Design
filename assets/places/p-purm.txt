@@ -1,0 +1,875 @@
+|Vadodara Rural|Allahabad|Pandapara|Patapur|Balurghat|Hindaun|Wazeerpur|Patiala|Fatehabad|Firozabad|Kiraoli|Baseri|Kheragarh|Mania|Bahadurpur|Khaga|Raniganj|Bada Malhera|Rajakhera|Ambah|Bah|Porsa|Sadar|Fatehpur|Jaunpur|Handia|Gyanpur|Aurai|Rajatalab|Bhadohi|Lalganj|Kaiserganj|Bahraich|Mahasi|Payagpur|Colonelganj|Ikauna|Gonda|Tarabganj|Haidergarh|Sirauli Gauspur|Rae Bareli|Maharajganj|Tiloi|Musafirkhana|Gauriganj|Sultanpur|Unchahar|Salon|Dalmau|Ramsanehighat|Rudauli|Baldirai|Milkipur|Sohawal|Amethi|Pratapgarh|Bhinga|Balrampur|Tulsipur|Mankapur|Utraula|Mehdawal|Faizabad|Bikapur|Patti|Medipalli|Harraiya|Bhiti|Jaisinghpur|Kadipur|Lambhua|Shahganj|Basti|Tanda|Akbarpur|Jalalpur|Phulpur|Khalilabad|Ghanghata|Burhanpur|Allapur|Nizamabad|Kunda|Gola|Madhuban|Belthara Road|Soraon|Karchhana|Chhuriya|Bargarh Sadar|Jharsuguda|Nanpara|Mihinpurwa Motipur|Kalyanasingpur|Rayagada|Mentada|Regidi Amadalavalasa|Pusapatirega|Kalinagar|Jhanjharpur|Vatakara|Chakarnagar|Malur|Denkanikottai|Palakkodu|Natrampalli|Gudalur|Pattambi|Ponnani|Tirur|Sarath|Reamal|Manamunda
+Formosa|AR||5
+Formosa|BR||5
+Formosa do Rio Preto|BR||4
+Formiga|BR||4
+Formigine|IT||4
+Formia|IT||4
+Purmerend|NL||4
+Furmanov|RU||4
+Formosa da Serra Negra|BR||3
+Formoso do Araguaia|BR||3
+Por-Ramangamdi|16|1|2
+Pura Mufti|348|2
+Porhmunda|179|3
+Porhamari|241|4
+Pauram|499|5
+Pura Musal|441|6
+Pura Mocha|64|7
+Pur Mandi|104|8
+Pura Maharam|353|9
+Pura Mahadeo|470|10
+Pura Mana|353|11
+Pura Mahasukh|440|12
+Pura Mansaram|353|13
+Pura Mangraul|440|14
+Pura Mohanlal|353|13
+Pura Mathana|542|15
+Purmai|245|16
+Pure Manshah|97|17
+Puramohanlal|286|18
+Pura Mahua|353|9
+Pura Amu|353|9
+Pura Am|440|19
+Pura Madho|440|19
+Pura Amli|131|20
+Pura Mansukh|353|21
+Pura Maniram|440|19
+Pura Muli|131|20
+Pura Malu|131|20
+Pura Misna|131|20
+Pura Marhan|353|21
+Pura Amarsingh|353|21
+Pura Malh|353|21
+Pura Mallah|353|21
+Pura Maddan|353|21
+Pura Modi|353|21
+Pura Medi|353|21
+Pura Maihan|131|22
+Pura Maulusingh|13|23
+Pura Makhan|353|21
+Pura Mehlani|353|21
+Pura Manbahmati|353|21
+Pura Mukkandu|353|21
+Pura Mahindar Singh|353|21
+Pure Musi|245|24
+Pura Mohan|97|17
+Pura Mahant|97|17
+Pura Misrain|97|17
+Pura Muhabbat|200|25
+Pure Misir|348|26
+Pure Mathuradas|348|26
+Pura Matuka|467|27
+Pura Mian Khan|467|28
+Pura Mundia|467|28
+Pura Majhila|13|29
+Pura Manohar|467|30
+Pura Mau|92|31
+Pura Mangre Ahir|336|32
+Pura Mahabir Singh|336|32
+Pura Madaria|336|32
+Pura Matehi|336|32
+Pura Muraon|336|33
+Pura Munnu Singh|336|32
+Pura Mangal Lodh|336|32
+Pura Manki Lunia|336|34
+Pura Meru|336|34
+Pura Matadin Mali|336|32
+Pura Mahangu Ahir|336|32
+Pura Mathura Parshad|336|34
+Pura Mahgal Pathak|336|32
+Pura Mangal Singh|336|32
+Pura Mohan Lal|336|32
+Pura Makni Kurmi|336|32
+Pura Munnu Kurmi|336|32
+Pura Mata Parshad|336|32
+Pura Mulhe Goria|336|32
+Pura Moti Bot|336|32
+Pura Manbodh Tiwari|336|32
+Pura Marwat|336|32
+Pura Mahabali|336|32
+Pura Matai Pasi|336|32
+Pura Maiku Gadaria|336|32
+Pura Aman Singh|336|32
+Pura Murad Khan|336|32
+Pura Mahto Thakur|336|32
+Pura Madho Singh|336|32
+Pura Mulai|336|32
+Pura Matbar|336|32
+Pura Madho|336|32
+Pura Mine Lal|336|32
+Pura Manjhla|336|32
+Pura Moti Lal|336|32
+Pura Muhammad Khan|336|32
+Pura Mangal|336|32
+Pura Mahabir Goria|336|32
+Pura Madhai|336|32
+Pura Misri Singh|336|32
+Pura Muazzam Ali|336|32
+Pura Murao|336|32
+Pura Mannu|336|32
+Pura Musahib|336|32
+Pura Mihi Goria|336|32
+Pura Mahabir Chamar|336|32
+Pura Mansa Gadaria|336|32
+Pura Matai Ahir|336|35
+Pura Mahabir Pasi|336|35
+Pura Mannu Goria|336|32
+Pura Mahabir Misr|336|32
+Pura Mulaim|336|32
+Pura Murao|233|36
+Pura Matai|233|36
+Pura Mahipal Singh|336|35
+Pura Murao|336|35
+Pura Mathura|336|35
+Pura Mahabali Khan|336|35
+Pura Mahabir Goshain|336|35
+Pura Madhnagra|336|35
+Pura Mohan Kori|336|32
+Pura Mauh Ali|336|32
+Pura Matal Misr|336|35
+Pura Maha Singh|336|35
+Pura Mahabali|336|35
+Pura Mannu|336|35
+Pura Moti Ahir|336|35
+Pura Amardhari|336|35
+Pura Maloie Kori|336|32
+Pura Madho Ahir|336|32
+Pura Murao|336|33
+Pura Makka Kahar|336|33
+Pura Amar|336|33
+Pura Madho Singh|336|33
+Pura Mohan Lunia|336|35
+Pura Mahabir Misr|336|35
+Pura Merai|336|35
+Pura Matai Kurmi|336|33
+Pura Muhammad Nadaf|336|33
+Pura Mahabir Lodh|336|33
+Pura Matau|336|35
+Pura Mahesh|336|33
+Pura Mahabin|336|35
+Pura Mohari|336|33
+Pura Mangre Ahir|336|33
+Pura Mangre|336|33
+Pura Maheshi Lunia|336|33
+Pura Matai Dhobi|336|33
+Pura Malhu Dhobi|336|33
+Pura Madhai|336|33
+Pura Mahabir|336|33
+Pura Mira|336|32
+Pura Mahabir Chain|336|32
+Pura Mahesh|336|32
+Pura Mahabir|336|35
+Pura Maiku Chamar|336|32
+Pura Mulhe|336|32
+Pura Mokla|336|32
+Pura Mihi Lal|336|32
+Pura Marphorwa|336|32
+Pura Mahesh Singh|336|33
+Pura Matai|336|33
+Pura Mangal Kurrmi|336|33
+Pura Munna Singh|336|33
+Pura Matadin|336|33
+Pura Mangli Sain|336|33
+Pura Mohan Pasi|336|35
+Pura Mangal|336|35
+Pura Makhdum|336|33
+Pura Mangre|336|35
+Pura Maho Singh|233|36
+Pura Mahesh|233|36
+Pura Madai|233|36
+Pura Makka Das|336|32
+Pura Madraha|336|32
+Pura Manjhar|336|32
+Pura Mangre Lodh|336|32
+Pura Made Khan|336|32
+Pura Mokam|336|33
+Pura Amarparshad|358|37
+Pura Mankaura|358|37
+Pura Mahtin|233|36
+Pura Maholia|233|36
+Pura Maharwan|233|36
+Pura Mata Din|233|36
+Pura Mahabir|233|38
+Pura Mokham|233|36
+Pura Made Khan|233|36
+Pura Mandata|233|36
+Pura Mahabal|233|36
+Pura Mahabir|233|36
+Pura Murao Singh|233|36
+Pura Marjad Singh|233|36
+Pura Malha|233|36
+Pura Mahabal Singh|233|36
+Pura Aman Singh|233|36
+Pura Mata Din|233|39
+Pura Mali|233|38
+Pura Mardan|233|36
+Pura Muhammad Khan|233|38
+Pura Muafi|233|36
+Pura Mahab Ali|233|36
+Pura Matadin|233|38
+Pura Madho Singh|233|36
+Pura Matai|233|38
+Pura Musauli|233|36
+Pura Mansur Ali|325|40
+Pura Amethia|325|41
+Pura Moti|325|41
+Pura Muafi|325|41
+Pura Matadin|325|41
+Pura Mehaura|325|41
+Pura Mahipat Singh|92|42
+Pura Moti|92|42
+Pura Mahabal Singh|92|42
+Pura Maim Sahib|92|42
+Pura Man Singh|92|43
+Pura Moti Ahir|92|42
+Pura Mehrban|92|43
+Pura Mumtazali|92|42
+Pura Mahadeo|92|42
+Pura Mohni Singh|92|43
+Pura Madho Singh|700|44
+Pura Meharwan Singh|92|43
+Pura Mumtaz Ali Khan|92|42
+Pura Moti Misr|700|44
+Pura Mohni|700|44
+Pura Moti|700|44
+Pura Mohanlal Tiwari|700|44
+Pura Manku|700|44
+Pura Medaimurai|700|44
+Pura Mani Manohar|700|44
+Pura Manga|700|44
+Pura Mahadeo|700|44
+Pura Mirkhan|700|44
+Pura Amir Singh|700|44
+Pura Meharban Singh|700|44
+Pura Mian|700|44
+Pura Medai|700|44
+Pura Malli|92|43
+Pura Mohan|700|45
+Pura Misr|700|45
+Pura Muhammad Nawaz|700|45
+Pura Misrain|700|45
+Pura Mehpal|700|46
+Pura Muhkam|38|47
+Pura Maha|38|47
+Pura Moti|38|47
+Pura Misr|38|47
+Pura Mahabir|38|47
+Pura Manbudh|38|47
+Pura Murain|38|47
+Pura Masudan|38|47
+Pura Motisingh|245|16
+Pura Mardan|245|16
+Pure Madhu|92|48
+Pura Maiku|233|36
+Pura Mahai Lal|233|36
+Pura Manni|233|36
+Pura Manmohan|233|36
+Pura Meharban|336|35
+Pura Amir Tiwari|336|35
+Pura Manodat|336|35
+Pura Madho|336|35
+Pura Mahabi|336|35
+Pura Mithu|233|36
+Pura Manbodh|336|35
+Pura Manihar|336|35
+Pura Moti|336|35
+Pura Muraon|233|36
+Pura Mendai|233|36
+Pura Misr|233|36
+Pura Amrit Lal|233|38
+Pura Murao|233|38
+Pura Amir Darzi|336|35
+Pura Mahipat|336|35
+Pura Manihan|233|38
+Pura Mahangi Lal|336|35
+Pura Mansaram|358|37
+Pura Marotia|233|38
+Pura Murso|233|38
+Pura Mehndi Hasan|233|38
+Pura Amin|336|35
+Pura Matadin|336|35
+Pura Madar|233|38
+Pure Matadin|92|48
+Pure Mansaram|92|49
+Pura Madho Singh|92|42
+Pura Machhria|92|42
+Pura Madai|92|50
+Pura Matua|92|50
+Pura Maharaj Bakhsh|92|50
+Pura Maharajbakhsh|92|50
+Pura Mohan Singh|92|50
+Pura Meharban Singh|92|31
+Pura Matadin|92|31
+Pura Madauli|92|31
+Pura Mohkam Singh|92|50
+Pura Mirza|92|31
+Pura Madhkarpur|92|50
+Pura Murain|92|50
+Pura Mahewa|245|24
+Pura Mata Din|245|24
+Pura Mallah|245|24
+Pura Motilal|245|24
+Pura Murain|245|24
+Pura Munnu Singh|92|50
+Pura Makku|92|50
+Pura Mahant|92|50
+Pura Muhammad Shah|92|50
+Pura Murtu|92|50
+Pura Medilal|92|50
+Pura Madhkar Sahib|92|50
+Pura Makku|92|42
+Pura Matru|92|42
+Pura Murli|92|42
+Pura Mian|92|42
+Pura Mangu|92|42
+Pura Mistri|92|42
+Pura Mohari|92|42
+Pura Mahabir|92|42
+Pura Mairi|92|42
+Pura Mahabal Bakhsh|92|42
+Pura Madho|92|50
+Pura Maharani|92|48
+Pura Mahit|92|42
+Pura Maharaj Singh|92|50
+Pura Merhi|92|50
+Pura Mitauli|92|50
+Pura Mehar Ali|92|50
+Pura Mangal|92|42
+Pura Muna|92|42
+Pura Makni|92|42
+Pura Manna|325|51
+Pura Amir Dube|325|40
+Pura Mallah|325|40
+Pura Mallahan|325|51
+Pura Misr|325|40
+Pura Mansa Pande|325|40
+Pura Mal|325|40
+Pura Mahandia|325|40
+Pura Madho Pande|325|40
+Pura Matepuria|700|45
+Pura Mahangi|700|45
+Pura Amir|325|40
+Pura Madho|325|40
+Pura Misran|325|40
+Pura Murar|700|44
+Pura Mahabal|700|44
+Pura Moti Singh|325|40
+Pura Amrit Singh|325|40
+Pura Murthi|700|45
+Pura Marai Pasi|700|45
+Pura Marai Lodh|700|45
+Pura Mian|325|51
+Pura Mallahan|248|52
+Pura Misri Bakhsh|248|52
+Pura Amaldia|248|52
+Pura Mahipat Singh|700|45
+Pura Mulan|700|45
+Pura Mallah|700|45
+Pura Manjha|700|45
+Pura Math Rajnagir|38|53
+Pura Mansha Ram|248|54
+Pura Amir|700|45
+Pura Mendai Lal|700|45
+Pura Maula|700|45
+Pura Mahabir Mallah|700|45
+Pura Man Mallah|700|45
+Pura Mastu|248|54
+Pura Manu|248|54
+Pura Mathia|248|54
+Pura Mallah|248|52
+Pura Mandrakia|248|52
+Pura Maharaj|248|52
+Pura Mathia|248|52
+Pura Mindai Gir|248|52
+Pura Mangli Goshain|248|52
+Pura Misr|248|52
+Pura Mukhta Awasthi|248|52
+Pura Murai|248|52
+Pura Miran Bakhsh|248|52
+Pura Mahadeo Singh|248|52
+Pura Musam|248|52
+Pura Mian|248|52
+Pura Mona|700|46
+Pura Mahe Lal|233|36
+Pura Amar Singh|233|36
+Pura Mali|233|36
+Pura Madho Singh|248|52
+Pura Madrai|233|39
+Pura Mohan|233|39
+Pura Mohan|233|36
+Pura Moti Lal|233|36
+Pura Mathu Chamar|233|36
+Pura Mahabir Shukul|233|36
+Pura Moti|248|52
+Pura Marjar Singh|233|39
+Pura Munna Marao|233|39
+Pura Mirza|233|39
+Pura Madari|233|39
+Pura Madho Singh|233|39
+Pura Maharaj Singh|233|39
+Pura Mahtab Rai|248|55
+Pura Manodat|233|39
+Pura Misran Singh|233|39
+Pura Mekha|233|39
+Pura Mahes Singh|233|39
+Pura Mangal|233|39
+Pura Man Singh|233|39
+Pura Moti|233|39
+Pura Mathia|248|55
+Pura Mansa|233|39
+Pura Madar|233|39
+Pura Murawan|700|46
+Pura Mahabir|700|46
+Pura Mozi|700|56
+Pura Mistri|700|56
+Pura Murawan|700|56
+Pura Mod|700|56
+Pura Moti|700|56
+Pura Muhib Sahi|700|56
+Pura Misr|97|57
+Pura Murawan|358|58
+Pura Amir Das|463|59
+Pura Malang|463|59
+Pura Mangal Ahir|233|38
+Pura Murai|233|38
+Pura Mardan|233|38
+Pura Mahangi|233|38
+Pura Mohan|233|38
+Pura Mahab Ali|233|38
+Pura Murli|233|38
+Pura Manoga|233|38
+Pura Makhdum Bakhsh|233|38
+Pura Maha|233|38
+Pura Manihwi|233|38
+Pura Mutsaddi|233|38
+Pura Manager|463|60
+Pura Mangre|233|38
+Pura Mir|233|38
+Pura Mislan|233|38
+Pura Amir|233|38
+Pura Madar Bakhsh|233|38
+Pura Musaddi|233|38
+Pura Madhai|233|38
+Pura Mahadeo|233|38
+Pura Murawan|233|39
+Pura Mahadeo|233|39
+Pura Malariha|233|38
+Pura Maniar|233|38
+Pura Manohar|233|38
+Pura Mansa|233|38
+Pura Mir Ali|233|38
+Pura Mahabir|233|61
+Pura Mirza|233|38
+Pura Murawan|233|38
+Pura Muraon|233|38
+Pura Mathura Lal|233|39
+Pura Mir|233|39
+Pura Madho|233|39
+Pura Man Tiwari|233|38
+Pura Manhar|233|38
+Pura Manha|233|38
+Pura Murao|463|62
+Pura Mansad|463|62
+Pura Muse|233|38
+Pura Mohardasi|233|38
+Pura Mahesh|233|38
+Pura Murao|233|61
+Pura Mohkam Singh|233|61
+Pura Amrat|233|61
+Pura Majhli|233|38
+Pura Muhammad Khan|463|62
+Pura Mong Das|463|62
+Pura Amir Ali|463|62
+Pura Mumtaz Ali|463|62
+Pura Mansa Bihari|233|38
+Pura Mirza|463|62
+Pura Mahipat Singh|463|62
+Pura Marjad Singh|463|62
+Pura Mahabal Singh|463|62
+Pura Madhi|463|62
+Pura Matai|463|62
+Pura Madhan|463|62
+Pura Muhammad|463|62
+Pura Matai Bhainsaha|463|62
+Pura Michai|463|62
+Pura Maheripur|463|62
+Pura Maharaj Sahib|233|61
+Pura Mahabalii|233|61
+Pura Madar Bakhsh|463|62
+Pura Manbodh|463|62
+Pura Manihar|463|62
+Pura Mahadeo|463|62
+Pura Mangli|463|62
+Pura Amanat Chaudhri|463|62
+Pura Mundaha Dih|463|62
+Pura Moti|463|62
+Pura Amin|463|62
+Pura Mughal|233|61
+Pura Manak Kurmi|233|61
+Pura Mithaunian|233|61
+Pura Maila|634|63
+Pura Murao|233|39
+Pura Amar Lal|233|39
+Pura Maha|233|39
+Pura Moti Ram|233|39
+Pura Madhai|233|39
+Pura Maha Birahman|233|39
+Pura Musaha|233|39
+Pura Misraulia|233|39
+Pura Machhraha|233|39
+Pura Manjha|233|39
+Pura Mathura Chaudhri|248|55
+Pura Mahangi|233|39
+Pura Mohan Ahir|233|39
+Pura Meharban|233|39
+Pura Amar Pande|233|39
+Pura Matai|233|39
+Pura Moti Dube|233|39
+Pura Madan Singh|233|39
+Pura Mardan Singh|233|39
+Pura Mohanpur|233|39
+Pura Mangri|233|39
+Pura Mahabir Murao|233|39
+Pura Matha Din|233|39
+Pura Mahabali|233|39
+Pura Malanga|233|39
+Pura Mangre|233|39
+Pura Manjhreti|233|39
+Pura Aman Singh|233|39
+Pura Matai Kori|233|39
+Pura Madho Das|233|39
+Pura Aman|233|39
+Pura Misrauli|233|39
+Pura Mahadin|233|39
+Pura Mada|233|39
+Pura Munesar|233|39
+Pura Mullah|248|64
+Pura Manohar|248|65
+Pura Maheshar|38|47
+Pura Maheshi|700|56
+Pura Mankanth|97|66
+Pura Mukand|97|66
+Pura Makhdum|97|66
+Poremalla|690|67
+Pura Moha|319|68
+Pura Mansa|319|68
+Pura Misr|319|68
+Pura Moti Ram|319|68
+Pura Misr|461|69
+Pura Misrauli|461|69
+Pura Mathoria|461|69
+Pura Murao|461|69
+Pura Misran|461|69
+Pura Misri|38|70
+Pura Mallah|38|70
+Pura Mallahan|38|71
+Pura Muali|38|72
+Pura Mallahan Junubi|38|71
+Pura Mallahan|38|72
+Pura Mahant|97|66
+Pura Misr|38|71
+Pura Mallah|38|71
+Pura Misr|200|73
+Pura Misran|38|71
+Pura Manjhari|319|74
+Pura Mahakhan|319|74
+Pura Manjharia|319|74
+Pura Merai Rai|461|75
+Pura Mathura|461|75
+Pura Moti|461|75
+Pura Moti|461|76
+Pura Malgi|461|76
+Pura Manraj|461|75
+Pura Mulai|461|75
+Pura Madho|461|75
+Pura Moti Lal|319|74
+Pura Mahipal|319|68
+Pura Merai|319|74
+Pura Moli|319|74
+Pura Misr|461|75
+Pura Maiku|461|76
+Pura Muse|461|76
+Pura Mandhai|461|76
+Pura Maknaha|461|76
+Pura Mohan|461|76
+Pura Mandhai|38|71
+Pura Musalman|461|75
+Pura Mehtar|461|75
+Pura Mali|461|76
+Pura Madhai|461|77
+Pura Mirzapur|461|76
+Pura Manbodh|38|71
+Pura Mohni Misr|200|73
+Pura Medni|200|73
+Pura Munna|337|78
+Pura Mangera|634|79
+Pura Amardobha|634|63
+Pura Miranpur|634|63
+Pura Milan Khurd and Buzurg|634|63
+Pura Mohammadgarh|634|79
+Pura Mangre|319|74
+Pura Mansa|319|74
+Pura Mahesh|319|74
+Pura Makkha|319|74
+Pura Musalman|319|74
+Pura Marai|319|74
+Pura Amar|319|74
+Pura Moti|319|74
+Pura Mian|319|74
+Pura Misran|319|74
+Pura Moti|634|80
+Pura Misran|634|80
+Pura Musalman|634|80
+Pura Mathura|634|80
+Pura Misran|634|79
+Pura Matau|634|80
+Pura Murao|337|81
+Pura Moti|461|82
+Pura Musalman|337|78
+Pura Mahabir|337|78
+Pura Mahipal|461|77
+Pura Malik Bahadur|461|77
+Pura Mahadeo|461|77
+Pura Manraj|337|83
+Pura Misr|337|81
+Pura Moti|337|81
+Pura Maggu|337|83
+Pura Misran|337|83
+Pura Miratar|337|83
+Pure Matadin|97|31
+Pure Mansingh|97|31
+Pure Maniram|97|84
+Purmai Sultanpur|97|31
+Pure Maswan|97|84
+Pure Manna|97|31
+Pure Matha|97|31
+Pura Makan Itawari|97|31
+Pure Madho|97|31
+Pura Mani Tirwari|231|85
+Pure Matadin|97|84
+Pura Moti|466|86
+Pura Matau|332|87
+Pure Motilal|97|57
+Pura Madhosingh|97|57
+Pure Mustafakhan|97|57
+Pure Mad|97|57
+Pure Musalman|97|57
+Pure Miyan|348|88
+Pura Mau Saraiyan|348|2
+Pura Madari|348|2
+Pura Moharram|348|89
+Purramtola|84|90
+Porhmunda|534|91
+Puramal|401|92
+Pura Marain Singh|336|93
+Pura Murau|336|93
+Pura Mangli|336|93
+Pura Maniram|336|94
+Pura Mansa|336|93
+Pura Munni Lodh|336|93
+Pura Mangal Singh|336|34
+Pura Misri Singh|336|34
+Pura Mahabir|336|34
+Pura Makka Chamar|336|34
+Pura Mendi Lal|336|34
+Pura Mata Parshad|92|42
+Pura Maha Brahman|92|42
+Pura Maharwan|92|42
+Pura Mohkam Singh|92|42
+Pura Amliha|92|42
+Pura Mahadeo|92|48
+Pura Meharban Singh|92|48
+Pura Moti Singh|92|48
+Pura Manoharganj|92|48
+Pura Malinpur|92|48
+Pura Manoharial|92|48
+Pura Mansaram|92|48
+Pura Mullu Murai|92|49
+Pura Murain|92|42
+Pura Mirai Singh|92|49
+Pura Made Khan|92|49
+Pura Mahant Tilochant|92|49
+Pura Madho Bakhsh|92|49
+Pura Mehar Singh|92|42
+Pura Machal|92|42
+Pura Mian|92|49
+Pura Machkuria|92|49
+Pura Mahaban|92|49
+Pura Mahewal Singh|92|49
+Pura Muhammad Saiyid|92|49
+Pura Maulvi|92|49
+Pura Mitarjit Singh|700|44
+Pura Mahtab Gujar|700|44
+Pura Mandhai|700|44
+Pura Mehndi|700|44
+Pura Madar Bakhsh|92|49
+Pura Mahadeo Sahai|92|49
+Pura Merhai|92|49
+Pura Matan|92|49
+Pura Mahabir Pande|92|49
+Pura Mir|92|49
+Pura Mahaban Singh|92|49
+Pura Mahmudali|92|49
+Pura Muhammad Naki|700|44
+Pura Mati|700|44
+Pura Meki|92|49
+Pura Moti|92|49
+Pura Mandadh|92|49
+Pura Mandhata|92|49
+Pura Mahabir Singh|92|49
+Pura Matauli|92|42
+Pura Monghi|233|36
+Pura Maharaban|700|45
+Pura Misran|700|44
+Pura Moti Subadar|700|45
+Pura Mahango Ahir|700|45
+Pura Matadin|700|44
+Pura Mahabir Tiwari|700|44
+Pura Mahipat Singh|700|44
+Pura Munian|700|44
+Pura Maulvi Khurd|700|44
+Pura Maulvi Kalan|700|44
+Pura Moti Gadaria|700|44
+Pura Maharaj Singh|700|44
+Pura Murai|700|46
+Pura Mahabir Pasi|700|46
+Pura Malikpal|700|45
+Pura Mian Manju Shah|700|45
+Pura Mohan Lal|700|45
+Pura Murai|700|45
+Pura Mahta Bakhsh|700|46
+Pura Mahabir Brahman|700|46
+Pura Mata Din|700|46
+Pura Mardan Singh|700|46
+Pura Mangre Gujar|700|46
+Pura Mahant|700|46
+Pura Amrat Lal|700|46
+Pura Mannu Lal|700|46
+Pura Mamrez Khan|700|46
+Pura Mardan Singh|700|45
+Pura Munshi|700|45
+Pura Mithia|700|45
+Pura Moti Shukul|700|45
+Pura Mian Abdul Rahman|700|45
+Pura Mahabal|700|45
+Pura Matau Pasi|700|45
+Pura Matau Ahir|700|46
+Pura Moti|700|46
+Pura Merhu Upadhia|700|46
+Pura Moti Upadhia|700|46
+Pura Mohan Lal|700|46
+Pura Mohan Singh|700|46
+Pura Madho Ram|700|46
+Pura Mahabai Pasi|700|46
+Pura Mathura Sunar|700|46
+Pura Medni Singh|700|46
+Pura Mangal|700|46
+Pura Misran|700|46
+Pura Machai|700|46
+Pura Midai Pande|700|46
+Pura Maharaj Singh|700|46
+Pura Mathura|700|46
+Pura Munga|700|46
+Pura Machal|700|45
+Pura Amithian|700|45
+Pura Mantora|700|46
+Pura Matte|700|45
+Pura Matah Misr|700|45
+Pura Mujahid Khan|700|45
+Pura Mir Sahib|92|49
+Pura Mehdi Ata|92|49
+Pura Muswanagar|92|49
+Pura Mangal Singh|92|49
+Pura Mera|92|49
+Pura Mardan|92|49
+Pura Madar Gujar|92|49
+Pura Murad Husain|92|49
+Pura Matadin Palwar|92|49
+Pura Mathia|92|49
+Pura Madho Singh|92|49
+Pura Moti Singh|92|49
+Pura Mahadeo Singh|92|49
+Pura Matau Ahir|92|49
+Pura Mukandi|92|49
+Pura Marai Ram|97|31
+Pura Madho Misr|92|49
+Pura Matiha|92|49
+Pura Madhoganj|97|31
+Pura Matadin|97|31
+Pura Madho Ojha|97|31
+Pura Murain|92|49
+Pura Mahangu Ahir|92|49
+Pura Matai|92|49
+Pura Maula Gujar|92|49
+Pura Manauti|97|31
+Pura Mirai|97|31
+Pura Madho Dube|97|31
+Pura Mistri|97|31
+Pura Madho|97|31
+Pura Moti Singh|97|31
+Pura Murai|97|31
+Pura Madari|92|49
+Pura Mahadeo Bakhsh|92|49
+Pura Mukhtar|92|49
+Pura Muna Gujrain|700|46
+Pura Madho Tiwari|92|49
+Pura Mansa|92|49
+Pura Mardan|97|31
+Pura Muraiyan|97|31
+Pura Madho Bandwar|97|31
+Pura Maladin|97|31
+Pura Mangal Tiwari|97|31
+Pura Mano Singh|97|31
+Pura Marai Choba|97|31
+Pura Mir|97|31
+Pura Maha Brahman|97|31
+Pura Murta|700|46
+Pura Merai|700|46
+Pura Muraiyan|700|46
+Pura Misr|97|31
+Pura Madari Ahir|97|31
+Pura Aman Singh|97|31
+Pura Madho Bhat|97|31
+Pura Mudhwan|97|31
+Pura Matadin|700|46
+Pura Machal Singh|700|46
+Pura Man Singh|700|46
+Pura Madar Bhat|700|56
+Pura Moti Kurmi|97|31
+Pura Madho Misr|97|31
+Pura Mankor|700|56
+Pura Misran|700|56
+Pura Maha Brahman|700|56
+Pura Murai|700|56
+Pura Marda Misr|700|46
+Pura Man Misr|700|46
+Pura Misr|700|46
+Pura Moti Lal|700|56
+Pura Matlu|700|56
+Pura Medi Singh|700|56
+Pura Mir Singh|97|57
+Puramali|404|95
+Puramjolla|404|96
+Poramlova|377|97
+Poram|377|97
+Poram|377|98
+Poram|377|99
+Pura Mehrban|101|100
+Pauram|152|101
+Purameri|165|102
+Pura Mallahan|249|103
+Paura Madan Singh|15|31
+Puramakanahalli|170|104
+Puram|487|105
+Puram|265|106
+Puram|722|107
+Puramanal|116|108
+Puramathissheri|357|109
+Puramundekkad|145|110
+Puramannur|145|111
+Phoraam|557|112
+Purmunda|599|113
+Purmunda|556|114
+Pura Matai|336|32
+Pura Moti|233|36

@@ -1,0 +1,150 @@
+|Chabua|Unguturu|Amritsar II|Chebrolu|Ghughari|Tarn Taran|Sunni|Shergarh|Ratangarh|Bandipora|Jammu|Bhogaon|Sawayajpur|Kannauj|Khowai|Bali Chowki|Bagshad|Chhatri|Ashla|Ani|Kotgarh|Theog|Nirmand|Nankhari|Solan|Kasauli|Kandaghat|Junga|Pachhad|Rajgarh|Bilaspur|Baraily|Jamai|Umreth|Chhindwara|Pandhurna|Mohkhed|Ghaziabad|Drabshalla|Kekri|Guhla|Ambala Cantonment|Chevella|Mainpuri|Atrauli|Bhind Nagar|Gormi|Bansur|Jaunpur|Handia|Purwa|Mohanlalganj|Gonda|Nawabganj|Rikhanikhal|Basavana Bagevadi|Tarabganj|Gunnaur|Surankote|Chassana|Manjhanpur|Bansi|Baldirai|Lambhua|Basti|Shahganj|Chauri Chaura|Chail|Bhagwah|Hiranagar|Allahabad|Lohai Malhar|Jawali|Zira|Chhuriya|Fatehpur|Hoshiarpur|Pangi|Chamba|Bhattiyat|Sihunta|Tira Sujanpur|Nalagarh|Rewalsar|Sundarnagar|Bilaspur Sadar|Amloh|Shimla Rural|Jahazpur|Koil|Attabira|Ramnagar|Chintapalle|Veeraghattam|Bayad|Dwarahat|Tamkuhi Raj|Nokha|Manatu|Pandarak|Shekhopur Sarai|Hubli|Shirhatti|Bihar|Mansurchak|Darbhanga|Vajrakarur|Kishanganj|Chakarnagar|Barhara|Rajgir|Athmalgola|Nandyal|Pendlimarri|Marripadu|Angara|Chandwa|Palkot|Kawakol
+Cheboksary|RU||6
+Chhabra|442||4
+Cheb|CZ||4
+Chabahar|IR||4
+Chebarkul'|RU||4
+Chebba|TN||4
+Chabua|260|1|3
+Chebrolu|741|2|3
+Chebli|DZ||3
+Chabet el Ameur|DZ||3
+Chabba|342|3
+Chebrolu|227|4
+Chabi|142|5
+Chabal Kalan|524|6
+Chaba|53|7
+Chaba|194|8
+Chhabri Mithi|280|9
+Chabotari|583|10
+Chab|202|11
+Chhabilepur|146|12
+Chhabba Purwa|220|13
+Chhabile Purwa|471|14
+Chebti|698|15
+Chbet|143|16
+Chabro|143|17
+Chhablaot|143|18
+Chebar|143|19
+Chaberi|143|19
+Chhabehl|163|20
+Chebar|53|21
+Chhabol|163|20
+Chabyawal|53|7
+Chaba|53|22
+Chabtu|53|22
+Chabrani|53|22
+Chabwi|163|23
+Chaber|53|21
+Chaberi|53|24
+Chabar Poti|45|25
+Chabhaclla|45|26
+Chabri|45|27
+Chabit|53|28
+Chabri|51|29
+Chhabyon|51|29
+Chabanha|51|29
+Chaberi|51|29
+Chabyulta|51|29
+Chabual|51|30
+Chhabron|51|30
+Chabata|51|29
+Chabyur ka Lana|51|29
+Chabutaron|638|31
+Chhabara|88|32
+Chhabra|285|33
+Chhabudhana|285|33
+Chhabri|285|33
+Chhabri|285|34
+Chhabri|285|35
+Chhabri|285|36
+Chhabri|285|37
+Chhabra Colony|237|38
+Chabant|585|39
+Chhabria|351|40
+Chaba|607|41
+Chhabianu|344|42
+Chebala|376|43
+Chhabalpur|146|44
+Chhabilpur|349|45
+Chhabiram ka Pura|307|46
+Chhabiramsingh ka Pura|307|47
+Chabriwas|345|48
+Chhabilepur|200|49
+Chhabilaha|348|50
+Chhabinath Khera|20|51
+Chhabila Khera|154|52
+Chhabili Purwa|233|53
+Chaba Shukul Purwa|325|54
+Chaboliya|240|55
+Chabipur|20|51
+Chabnur|302|56
+Chhebar Singh Chohan|233|57
+Chabutra|702|58
+Chab Katha|611|59
+Chablas|614|60
+Chhabbu ka Pura|558|61
+Chhabila Dih|359|62
+Chaboli|38|63
+Chhabbu|38|64
+Chhabaila|319|65
+Chhabhua|200|66
+Chhabiha Khor|319|65
+Chhabaila|231|67
+Chhabilwa|558|68
+Chabun|581|69
+Chhabaki Kalan|180|70
+Chhabaki Khurd|180|70
+Chhabilepur|348|71
+Chab|180|72
+Chaboan|188|73
+Chabal Khurd|524|6
+Chaba|244|74
+Chabuknala|84|75
+Chhabbar|188|76
+Chabewal|215|77
+Chabi Got|288|78
+Chhabun|288|79
+Chabalu|288|80
+Chabiaru|288|81
+Chabutra|222|82
+Chhaban|45|83
+Chebri|143|84
+Chhabwanri|143|85
+Chhabiawan|298|86
+Chhabala|477|87
+Chabal|45|26
+Chhabar|53|88
+Chhabria|308|89
+Chhabilgarhi|349|90
+Chhabilpur|702|58
+Chabripali|534|91
+Chhaba Purwa|325|92
+Cheballe|734|93
+Chebiyyamvalasa|753|94
+Chhabhau|663|95
+Chhabisa|346|96
+Chhabh|360|97
+Chhabilapur|76|98
+Chhabudih|110|99
+Chabela Mahua|103|100
+Chhabilathika|459|101
+Chabbi|264|102
+Chabbi|476|103
+Chhabilapur|123|104
+Chhabilapur|318|105
+Chhabila|273|106
+Chabala|341|107
+Chabian|372|108
+Chabal Mannan|524|6
+Chabdpura|249|109
+Chebacha|94|110
+Chhabilapur|123|111
+Chhabbistola|103|112
+Chabolu|748|113
+Chabali|278|114
+Chabolu|118|115
+Chabarberatoli|81|116
+Chhabilatoli|398|117
+Chabarikona|447|118
+Chhabail|119|119

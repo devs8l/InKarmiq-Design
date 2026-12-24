@@ -1,0 +1,607 @@
+|Bassi|Bansgaon|Damoh|Niwai|Amnour|Hayaghat|Arang|Khacharod|Nevasa|Mahmudabad|Bansur|Baseri|Joda|Karon|Bade Rajpur|Lakhipur|Dhanbad Cum Kenduadih Cum Jagata|Bansjor|Jhadol|Bansihari|Talbehat|Bari Sadri|Kumbhraj|Dhekiajuli Pt|Ponda|Bishungarh|Turuvekere|Barasat II|Sutahata|Hingalganj|Katra|Ranbir Singh Pura|Vikas Nagar|Kotdwara|Bangalore (North)|Bangalore (East)|Kalka|Badgaon Dhasan|Bidhuna|Rasulabad|Sojat|Gossaigaon Pt|Bilasipara Pt|Dhubri|Maharajganj|Piprai|Berasia|Rengali|Bansada|Karnal|Thunag|Thachi|Nihri|Ani|Rampur|Kotgarh|Rohru|Morni ST|Rajgarh|Pachhad|Bilaspur|Kalsi|Hardwar|Begamganj|Kotkhawda|Bonli|Jaisinagar|Sagar|Udaipura|Sapotra|Tendukheda|Babai|Baraily|Sohagpur|Saikheda|Tamia|Harrai|Amla|Gogunda|Hoshiarpur|Bhindar|Dehradun|Dhanaulti|Khanpur|Asnawar|Bakani|Jirapur|Manohar Thana|Kaij|Chakur|Hodal|Kaman|Bharatpur|Sonakhan|Bhanupratappur|Narharpur|Nagri|Rengakharkala|Dhamdha|Bemetara|Bhimbhauri|Kangti|Sadabad|Tundla|Hingna|Mahavan|Patharia|Shahpura|Bahoriband|Kareli|Gadarwara|Narsimhapur|Patiyali|Aliganj|Dilawarpur|Chand|Farrukhabad|Nandigama|Rupbas|Jalalabad|Karahal|Shahbad|Bamori|Shahjahanpur|Pohri|Sawayajpur|Shivpuri|Suthaliya|Guna Nagar|Aron|Lateri|Badarwas|Nai Sarai|Guna|Ashoknagar|Sironj|Bahadurpur|Derapur|Kannauj|Tirwa|Akbarpur|Khaga|Handiya|Tahrauli|Rehti|Sakaldiha|Mugalsarai|Goharganj|Budni|Narwar|Karera|Saidpur|Chandauli|Rehatgaon|Seoni Malwa|Sirali|Ketar|Bhawnathpur|Sawali|Pailani|Naraini|Gairatganj|Pali|Atarra|Nalkheda|Karhal|Mangawan|Teonthar|Koraon|Pipariya|Huzur|Gurh|Beohari|Karwi|Kaimganj|Kalan|Deori|Majhgawan|Raniganj|Patti|Shahganj|Jaunpur|Jabera|Ghansaur|Handia|Gyanpur|Rajatalab|Kerakat|Lalganj|Laharpur|Dudhi|Kaiserganj|Bhinga|Colonelganj|Tarabganj|Gonda|Chenari|Nawabganj|Sirauli Gauspur|Nagina|Dhoomakot|Maihar|Kashipur|Musafirkhana|Dhanaura|Manjhanpur|Naugawan Sadat|Sidhauli|Hasanpur|Pusad|Tilhar|Powayan|Unchahar|Sambhal|Rae Bareli|Dalmau|Atrauli|Amethi|Pratapgarh|Sahaswan|Bilsi|Balrampur|Bironkhal|Syalde|Utraula|Itwa|Domariyaganj|Sultanpur|Jaisinghpur|Harraiya|Bhanpur|Tanda|Basti|Rudhauli|Khalilabad|Mehnagar|Burhanpur|Nizamabad|Naugarh|Khajni|Sahjanwa|Sagri|Gorakhpur|Rudrapur|Deoria|Kunda|Belthara Road|Dhimarkheda|Mohalla|Chandia|Marheen|Bara|Phulpur|Dharampuri|Kannad|Patan|Baihar|Raipur|Salekasa|Batala|Marwahi|Lalbahadur Nagar|Salhewara|Ratanpur|Masturi|Rau|Palari|Bhatgaon|Bamhnidih|Mahasamund|Sandila|Lakhimpur|Biswan|Saho|Chamba|Armori|Shahpur|Chhuriya|Ambagarh|Bajag|Lormi|Kota|Simga|Basna|Parwanoo|Sajjangarh|Chando|Sardhana|Yamkeshwar|Chaubatta Khal|Raigarh|Siana|Sohela|Ukhimath|Khujner|Mahasi|Ramsanehighat|Boipariguda|Koraput|Hukumpeta|Nasriganj|Ekma|Shujalpur|Sanawad|Jothari|Santrampur|Kapkot|Sult|Ramnagar|Bajpur|Sahar|Chaukhutiya|Garhbor|Nainital|Girwa|Badgaon|Haspura|Sonbhadra Banshi Suryapur|Pushkar|Parbatsar|Haldwani|Kichha|Garud|Bagaha|Gaunaha|Tamkuhi Raj|Bhatpar Rani|Phulwaria|Ganai Gangoli|Budaun|Meerganj|Barauli|Bhagwanpur Hat|Amariya|Baikunthpur|Mashrakh|Baheri|Pilibhit|Bansdih|Ballia|Hussainabad|Dinara|Chainpur|Karakat|Jagdishpur|Aurangabad|Satwas|Tarhasi|Nilambar Pitambarpur Lesliganj|Manatu|Pratappur|Imamganj|Kundapura|Doddaballapura|Nelamangala|Hosanagara|Belur|Bibhutpur|Hisua|Sirdala|Mayur Hand|Koderma|Markacho|Hosdurga|Garhpura|Chanan|Surajgarha|Mandya|Tirumakudalu Narasipura|Saur Bazar|Tarapur|Shambhuganj|Misrikh|Chakarnagar|Khanapur|Ankola|Hariharganj|Belaganj|Gurua|Chhatapur|Araria|Terhagachh|Thakurganj|Dighalbank|Dhamdaha|Sabour|Kahalgaon|Sonhaula|Mahagama|Boarijor|Mandro|Borio|Taljhari|Baisi|Barsoi|Harischandrapur I|Harischandrapur II|Barahat|Bashant Rai|Amrapara|Maheshpur|Litipara|Gopikandar|Ghoshi|Shikaripara|Barharwa|Suti I|Nalhati II|Mayureswar I|Hilsa|Tharthari|Ekangarsarai|Jokihat|Bilgram|Mitauli|Pranpur|Mandar|Torpa|Dadi|Mandu|Rahe|Nawadih|Silli|Jhalda I|Rania|Bano|Chatra|Simaria|Sonua|Jagannathpur|Hat Gamharia|Palojori|Ghaghra|Raidih|Herhanj|Senha|Tandwa|Chandwa|Sisai|Bharno|Duldula|Thethaitangar|Simdega|Kamdara|Kolebira|Bandgaon|Churchu|Chandil|Tantnagar|Majhgaon|Hindol|Tati Jhariya|Charamal|Kishorenagar|Tikabali|Bhanjanagar|Sikandrabad
+Banswara|326||5||बांसवाड़ा
+Bansbaria|214||5
+Ban Samae Dam|TH||5
+Banswada|685||4
+Bansi|359||4
+Bansdih|332||4
+Banas Kantha|331||4|D
+Banes|CU||4
+Bensheim|DE||4
+Bensekrane|DZ||4
+Banstead|GB||4
+Benslimane|MA||4
+Bansalan|PH||4
+Banska Bystrica|SK||4
+Ban Na San|TH||4
+Ban Sang|TH||4
+Bensonhurst|US||4
+Bensalem|US||4
+Banskhoh|208|1|3
+Bansgaon|231|2|3
+Bansatarkheda|274|3|3
+Banasthali|26|4|3
+Bansda|568||3|T
+Benesov|CZ||3
+Ban Selaphum|TH||3
+Bensenville|US||3
+Bansdih|66|5|2
+Bansdih|273|6|2
+Bhansoj|89|7
+Bhansoda|21|8
+Bhanas Hivre|364|9
+Bansura|47|10
+Bansur|345|11
+Bansrai|440|12
+Banspani|179|13
+Banskupi|557|14
+Banskot|654|15
+Banskandi|291|16
+Bansjora|267|17
+Bansjor|395|18
+Bansiwara|23|19
+Bansihari|499|20
+Bansi|157|21
+Bansi|282|22
+Bansahera Khurd|228|23
+Bansbera|530|24
+Banastarim|577|25
+Banaso|218|26
+Banasandra|24|27
+Banspul|505|28
+Baneswar|503|29
+Banstala|505|30
+Bans|614|31
+Ban Sultan|202|32
+Bansiwala|569|33
+Banstoli|240|34
+Bansi|240|34
+Benson Town|328|35
+Banaswadi|328|36
+Bansgati|516|37
+Bansikhera|29|38
+Bansai|462|39
+Banskhera|464|40
+Banslankhera|29|38
+Bansiya|109|41
+Bansbari|389|42
+Bansipara|384|43
+Banskata|384|44
+Banspar|465|45
+Banskhedi|542|46
+Bhens Kheda|304|47
+Bansimal|68|48
+Bansada|423|49
+Bansa|181|50
+Bansil|143|51
+Bansoa|143|51
+Banseri|143|51
+Banasi|143|52
+Banesh|143|53
+Banshira|163|54
+Banas Dogri|53|55
+Banshera|53|56
+Bansa|53|57
+Banswali|516|58
+Banas|51|59
+Banser|51|60
+Bansewala|638|61
+Bansipur|569|33
+Banswala|569|33
+Bansan|569|62
+Bansari|569|62
+Bansu|569|62
+Banswala|531|63
+Bhenswai Kalan|88|64
+Bhenswai Khurd|88|64
+Bansra|208|65
+Bansipura|26|4
+Bansra|64|66
+Bansa|73|67
+Bansadehi|88|64
+Bansia|73|68
+Banskhera|88|69
+Bansari|441|70
+Banskhera|120|71
+Bansikheri|216|72
+Banspipaliya|88|73
+Banshapa|216|74
+Banskhera|120|75
+Bansdongri|285|76
+Banskhera|285|77
+Banskhapa|315|78
+Bansra|23|79
+Ban Sarkari|215|80
+Bansro|23|81
+Bansigad|569|82
+Banswalgaon|569|82
+Bhanswari|33|83
+Bansi|33|83
+Bans Nagli|82|55
+Banskhera|198|84
+Bansghati|198|85
+Banskheri|198|86
+Banskheri|86|87
+Banskhera|198|88
+Banskheri|198|88
+Bansahera Kalan|228|23
+Bansarola|297|89
+Bansawargaon|367|90
+Banswa|609|91
+Bansoli|312|92
+Bansi|312|93
+Bansulidih|652|94
+Banskuhur|394|95
+Bansagar|394|96
+Bhansuli|394|96
+Banspatar|394|96
+Banspani|393|97
+Bhansula|412|98
+Bansghat|257|99
+Bansapur|655|100
+Bhansuli|655|100
+Bansa|655|101
+Banswada|678|102
+Bansia|602|103
+Banspura|470|104
+Bhansuli|481|105
+Bansai|139|106
+Bansa Kalan|274|107
+Bansoli|274|107
+Bansani|274|3
+Bansa|274|71
+Bansipur|210|108
+Bansan|543|109
+Bansadehi|120|110
+Banskhera|120|111
+Banskuari|120|112
+Bansi|612|113
+Bhansraon|250|114
+Banaspalli|691|115
+Banskhera|285|116
+Bansmai|246|117
+Bansigudam|376|118
+Bansi Paharpur|312|119
+Banskhera Khurd|60|120
+Banskhera Kalan|60|120
+Baenser|421|121
+Banskhera|442|122
+Banskhera Gugal|442|122
+Banskheri|228|123
+Bhansi|60|124
+Bans Khera|60|124
+Bansariya|421|121
+Bhensda|57|125
+Bansi|220|126
+Banskheri|57|127
+Banskheri Khurd|57|127
+Banskho|86|128
+Banskheri|228|129
+Banskheri|228|130
+Banskhera|12|131
+Banskhera|57|132
+Bhensa|542|133
+Banskheri|228|134
+Bansapur|542|135
+Banskheri|12|136
+Banskheri Gugal|12|136
+Banskheri Ajit|12|136
+Banskheri|542|137
+Banskheri|542|135
+Bhansara|464|138
+Bansi Purwa|471|139
+Bansaramau|471|139
+Bansara|471|140
+Bansan Purwa|464|141
+Bansi ka Purwa|245|142
+Bansipur|245|142
+Bhenswara|535|143
+Bansar|197|144
+Bhensa|63|145
+Banshipur|566|146
+Bansi|566|147
+Banskuwar|88|148
+Bansgahan|88|148
+Bansgain|63|149
+Bhansra Khurd|57|150
+Bansgarh|57|151
+Bansipur|236|152
+Bansinghpur|566|153
+Bansipura|535|154
+Banspani|216|155
+Bansigarh|535|156
+Bansdih Khurd|458|157
+Bansdih Kalan|458|157
+Bansani|458|158
+Bhansi|587|159
+Bansi Dera|330|160
+Bansi|330|161
+Bansi ka Purwa|330|161
+Bansakha|330|161
+Bansadehikhera|88|162
+Bansadehi|88|162
+Banskheri|542|46
+Banspur|157|163
+Bansi Purwa|330|164
+Banskheri|669|165
+Bansia|669|165
+Bansak|146|166
+Banskhera|88|73
+Bans|78|167
+Bans|78|168
+Banspatti|78|168
+Bans|348|169
+Banskhera|216|170
+Bansi|78|171
+Bansa|78|171
+Bansi|78|172
+Banasi|61|173
+Bansipur|565|174
+Banskhera Dakhin|246|175
+Banskhera|60|176
+Bansni|73|177
+Bansakar|65|178
+Bansi|97|179
+Bansipatti|97|180
+Banshipur|200|181
+Bansafa|200|182
+Bansi|274|71
+Bansgopalpur|200|182
+Bansipur|274|183
+Bansi|62|184
+Bansipatti|348|185
+Bansapur|467|186
+Bansipur|13|187
+Bansipur|348|169
+Bansnari|200|188
+Bansipur|200|188
+Bansi Singh Khera|92|189
+Bansi Purwa|47|190
+Bansipur|47|10
+Bansi|624|191
+Bansgaon|336|192
+Bans Kundi|358|193
+Bansgaon|233|194
+Bansi Purwa|233|194
+Bansi Purwa|233|195
+Bansi Purwa|233|196
+Bensil|76|197
+Bansinghpur|92|45
+Bansa|325|198
+Bhansuria|325|199
+Bansray|301|200
+Bansuwala|301|200
+Banseri|240|201
+Banshipur|65|202
+Banskheri|452|203
+Banskhera Khurd|452|203
+Banskhera Kalan|452|203
+Bansa Purwa|700|204
+Bansla|562|205
+Bhansuri|558|206
+Bansli|562|205
+Banskheri|562|207
+Bans Khera|47|208
+Banska Kalan|562|209
+Banska Khurd|562|209
+Bansi|1|210
+Banas Debi|60|211
+Banskhera Zamima Piparia|60|212
+Banspur|92|213
+Bansgopal|702|214
+Bans|92|215
+Bansi Paran|92|216
+Bansi Rihaik|92|216
+Bansotiya|349|217
+Banson Patti|700|218
+Bansi|97|219
+Bansapur|97|219
+Bansupur|295|220
+Bans Baraulia|295|221
+Bansaman Jot|463|222
+Banswari|233|196
+Bansi|240|223
+Bansari|346|224
+Bansedila|463|222
+Bansi Dih|463|225
+Bansdela|359|226
+Bansapar|359|227
+Bans Purwa|233|195
+Bhansasur|233|195
+Bansi|38|228
+Bansgaon|38|229
+Bansgaon|319|230
+Banspatti|319|230
+Bansapar|319|231
+Banskaria|461|232
+Bansgaon|200|181
+Ban Singh Patti|200|181
+Bansgaon|319|233
+Banskhor Khurd|319|234
+Banskhor Kalan|319|234
+Bansgaon|634|235
+Bansapar|319|233
+Bansgaon|337|236
+Bansepur|337|237
+Bansthan|337|237
+Bansidbarpur|337|238
+Banesarpur|359|239
+Banspar Baijauli|465|45
+Banspar|231|240
+Banse|231|240
+Banspar|231|241
+Bansuria|337|242
+Bansi Zabti Mafi|337|237
+Bansthah|337|242
+Bhansapti Bazar|231|243
+Bansipar|231|2
+Bans Gagha|231|2
+Banspar|231|2
+Bansghat|269|244
+Bansohia|269|245
+Banspar|269|245
+Bansiara|97|246
+Banspar Bahorwa|332|247
+Bhenswahi|543|248
+Banshal|581|249
+Bansa|559|250
+Bansa|400|108
+Bansu|180|251
+Bansi|348|252
+Bansipur|97|219
+Banswaria|348|253
+Bansvi|266|254
+Banshendra|480|255
+Bhansuli|257|256
+Bansuli|335|257
+Bansia|109|258
+Bhansula|365|259
+Bans Bareilly|226|260
+Bansital|742|261
+Banspahar|84|262
+Bansbhiratola|743|263
+Bansajhal|299|264
+Bhanesar|299|265
+Bhenslai|211|266
+Bansbinori|652|267
+Bansurkuli|755|268
+Bansula|408|269
+Banseoni|417|270
+Banskura|417|270
+Bansi Para|220|271
+Bhensasur|220|271
+Banskhera|175|272
+Banstali|175|272
+Banstali|47|273
+Bansipur|47|208
+Benska|288|274
+Benska|288|275
+Bhansi|366|276
+Bansuwa|188|277
+Bansi Banjari|84|278
+Bhansula|747|279
+Bansatola|400|280
+Bansapur|657|281
+Bansajhal|299|282
+Bansakra|652|283
+Bansula|417|284
+Bansulidih|417|284
+Banasar|45|285
+Bansripara|326|286
+Banskata|624|191
+Banskepi|651|287
+Bansipura|136|288
+Banas Talla|240|289
+Banas Malla|240|289
+Bansuli|240|34
+Bansai|240|290
+Bansian|90|291
+Banseli|562|205
+Bansri|294|292
+Bansbara|534|293
+Bansu|527|294
+Bans Khera|86|295
+Bansgarhi|336|296
+Banspurwa|336|296
+Bansauli|325|297
+Bansgaon|325|297
+Bansguda|168|298
+Bansguda|168|299
+Banasabanda|734|300
+Bansuguda|168|299
+Bansraj Bigha|76|301
+Bansi Chhapra|66|302
+Bansla|59|303
+Banskeri|86|59
+Banskheri|86|295
+Banswa|529|304
+Bhana Semar|258|305
+Bhana Simal|662|306
+Banshi|450|307
+Banasi|240|201
+Banasi|346|308
+Bans Khera|124|309
+Bans Khera|452|310
+Bansi Dehri|305|311
+Bhansi|346|312
+Banso|443|313
+Bansi|124|314
+Bhensra|23|315
+Bhensra ka Dhani|23|316
+Bansi Bigha|338|317
+Bansi Surajpur|639|318
+Banseli|351|319
+Banser|125|320
+Bansa|124|314
+Bansoli|124|314
+Bans Khera|124|321
+Bans Khera Khatta|452|322
+Baneshwar|450|323
+Bansgaon|105|324
+Banspur|105|325
+Bansgaon|360|326
+Bans Ghati|269|327
+Bansi Batarha|232|328
+Bansikhet|100|329
+Bans|100|329
+Bhansi|295|330
+Bans Khera|82|61
+Bansipur|322|331
+Banshi Raut|232|332
+Bansohi|46|333
+Bans Khera|101|334
+Bansghat Masuria|232|335
+Bansohi|66|336
+Bansbojh|322|337
+Bansbojh|101|338
+Banspali|332|339
+Bansthana|332|340
+Bansibigha|110|341
+Bensagar|76|342
+Bansdih|110|343
+Banaso|110|256
+Bhanas|76|342
+Bensagar|76|344
+Bansipur|305|277
+Bansariyatola|305|345
+Bansi Khap|338|346
+Banasa|268|347
+Banspur|110|348
+Bansdohar|110|349
+Bansdih|110|349
+Bansi Khurd|110|350
+Bansitoli|110|350
+Banasam|589|351
+Bansi|589|351
+Bansi|238|352
+Banasam|589|246
+Bansebail|494|353
+Bensehatti|329|354
+Banasvadi|329|355
+Banasvadi|328|36
+Banasettikoppa|58|356
+Banasuvalli|219|357
+Bansara|273|337
+Bansi Gop|69|358
+Bansi Bigha|119|359
+Bansitanr|119|360
+Bansdih|589|361
+Bansdharwa|594|362
+Bansdih|594|363
+Banasihalli|283|364
+Bhansi|318|365
+Bansipur|416|366
+Bansipur|416|367
+Banasavadi|140|368
+Banasavadi|127|369
+Bansirauta|71|370
+Bansipur|130|371
+Bansipur|550|372
+Bans Khera|47|373
+Bansri|249|374
+Bansi|462|39
+Benasmardi|317|375
+Bhansgali|317|375
+Bansag|18|376
+Banspati|110|377
+Bansi Bigha|238|378
+Bansdih|238|379
+Banswari|371|380
+Bansbari|373|381
+Bansi|373|381
+Bansbari|414|382
+Bansbari|414|383
+Bansbari|414|384
+Bansipurandaha|94|385
+Bansitikar|314|386
+Bansi|373|179
+Bansipur|314|387
+Bansipur Bela|314|388
+Bansbara|396|389
+Banaspatti|314|387
+Bansbhita|396|390
+Banskodi|456|391
+Banskola|456|392
+Banskola|456|393
+Bansbari|94|394
+Bansdol|784
+Bansbari|411|222
+Bansbhitta|411|395
+Banskota|411|395
+Bansgaon|411|395
+Bansaria|144|396
+Bansdol|144|397
+Bhansiabhita|550|398
+Bansinpur|396|399
+Bansmatia|457|400
+Banskendri|457|401
+Bansjor|457|402
+Banspahari|397|403
+Bansi Bigha|406|404
+Banskandar|397|405
+Banspahari|397|405
+Bansikata|456|406
+Bansabati|418|407
+Bansor|296|408
+Banaspur|296|409
+Bansi Bigha|123|410
+Bansdih|123|411
+Bans Bigha|123|412
+Bhansia|373|413
+Bansa|220|414
+Banstali|175|415
+Banskola|456|391
+Bansikol|411|416
+Bansjari|81|417
+Bhansatoli|618|418
+Banstoli|618|418
+Banskudra|218|419
+Bansuriatanr|632|420
+Bansia|81|421
+Bansi|446|422
+Bansarori|81|423
+Bansa|93|424
+Banstoli|618|425
+Banspahari|395|426
+Banstoli|395|426
+Banskona|395|426
+Bansi Simar|589|427
+Banasam|589|427
+Bana Sandi|589|428
+Banskata|52|429
+Banskata|52|430
+Banspani|52|431
+Bansnali|557|432
+Banskapi Chak|557|432
+Bansdih Khurd|110|343
+Bansitoli|447|433
+Bansdih|447|434
+Bansariatola|398|435
+Bansari|447|433
+Bansari|399|436
+Bansatoli|589|437
+Bansdain|398|438
+Banstoli|447|439
+Banstoli|447|440
+Banspatra|454|441
+Bansdeopur|454|441
+Banstila|454|441
+Bansdeokona|447|434
+Banspahar|395|442
+Bans Pahar|395|443
+Banstoli|447|444
+Banstoli|395|445
+Bansitoli|395|426
+Banasai|52|446
+Bansadih|218|447
+Bans Dungri|455|448
+Bana Sanjo|52|449
+Banasai|52|450
+Banspokhari|263|451
+Bansaria|218|452
+Bansi|218|452
+Bansajal|68|453
+Bansimunda|553|454
+Banasundi|402|455
+Banshkatta|241|456
+Bansi|294|457

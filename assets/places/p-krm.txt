@@ -1,0 +1,760 @@
+|Adhartal|Koderma|Alangudi|Jamtara|Gobindpur|Trichur|Bijepur|Balijana|Chongkham EAC|Malshiras|Sangrampur|Samdari|Karma Tanr Vidyasagar|Aurangabad|Mayur Hand|Machilipatnam|Salcete|Kawarhama|Katra|Karnah|Kurwai|Baldeogarh|Tikamgarh|Madhogarh|Jalaun|Jatara|Orai|Hungund|Baska|Tamia|Bawal|Nohar|Darhal|Ani|Bathinda|Firozpur|Pajhota|Rajgarh|Kamrau|Naugaon|Bassi|Gairatganj|Budhana|Baghpat|Multai|Sausar|Ellenabad|Jhalrapatan|Barnala|Narwana|Kanina|Etapalli|Darjeeling Pulbazar|Saja|Khairagarh|Kaman|Hodal|Deeg|Baloda Bazar|Arang|Sonakhan|Bhanupratappur|Magarlod|Dongargaon|Berla|Nawagarh|Loha|Nagalgidda|Ghatanji|Banda|Karhal|Amarwara|Chanderi|Farrukhabad|Kurai|Kailaras|Shahabad|Chhibramau|Kolaras|Shivpuri|Isagarh|Ashoknagar|Kasganj|Derapur|Kalpi|Bada Malhera|Jaunpur|Morena|Vidisha|Raisen|Lalganj|Sadar|Chunar|Chakia|Goharganj|Karera|Jakhania|Saidpur|Ghazipur|Kasimabad|Sevrai|Zamania|Bhabua|Mohammadabad|Itarhi|Nuaon|Mohania|Kochas|Kudra|Darwha|Robertsganj|Dudhi|Naugarh|Obra|Rampur|Bhawnathpur|Brahmapuri|Sonpeth|Kandi|Pandu|Majhiaon|Garhwa|Chainpur|Baraily|Lalitpur|Pali|Talbehat|Rampur Baghelan|Majhauli|Fatehpur|Pawai|Bikaner|Patti|Raniganj|Mariahu|Pindra|Rajatalab|Ghorawal|Kerakat|Najibabad|Bahraich|Kaiserganj|Ikauna|Gonda|Adhaura|Ketar|Chenari|Sheosagar|Mohanlalganj|Haidergarh|Nawabganj|Boniyar|Amarpatan|Rae Bareli|Sultanpur|Sindewahi|Khaga|Unnao|Payagpur|Bisalpur|Kunda|Rudauli|Gunnaur|Balrampur|Mankapur|Utraula|Domariyaganj|Bhanpur|Rudhauli|Bansi|Milkipur|Faizabad|Baldirai|Jaisinghpur|Lambhua|Mahore|Harraiya|Basti|Akbarpur|Jalalpur|Khalilabad|Mehdawal|Muhammadabad Gohna|Burhanpur|Nizamabad|Pharenda|Campierganj|Tral|Nautanwa|Maharajganj|Nichlaul|Ghanghata|Khajni|Allapur|Sagri|Gorakhpur|Chauri Chaura|Deoria|Hata|Rudrapur|Barhaj|Ghosi|Madhuban|Salempur|Bhatpar Rani|Dhimarkheda|Phulpur|Karchhana|Semaria|Nurpur|Jawali|Keskal|Baihar|Baba Bakala|Jind|Tarn Taran|Sultanpur Lodhi|Raipur|Sojat|Marwar Junction|Pasan|Rengakharkala|Beltara|Ajgarbahar|Baloda|Janjgir|Korba|Shivrinarayan|Jaijaipur|Bhatgaon|Mahasamund|Laharpur|Dhanora|Mohla|Chhuriya|Ambagarh|Pakhanjur|Durgkondal|Pandariya|Pushparajgarh|Thanakhamria|Bemetara|Nandghat|Naina Devi|Basna|Fatepura|Sajjangarh|Jonk|Komna|Wadrafnagar|Siddhapura|Agar|Saharanpur|Behat|Y Ramavaram|Baramkela|Dhanaura|Sohela|Bhatli|Melchhamunda|Bargarh Sadar|Attabira|Bheden|Bhasma|Banaharapali|Mahasi|Ramnagar|Salon|Hasanpura|Golamunda|Lanjigarh|Bakavand|Bade Rajpur|Lakshmipur|Pachipenta|Seethampeta|Gummidipoondi|Karakat|Nasriganj|Tarari|Daudnagar|Jawar|Kapadvanj|Aspur|Kadana|Kushalgarh|Danta|Kapkot|Kashipur|Chaukhutiya|Dhanpur|Dohad|Badnor|Tamkuhi Raj|Katiya|Bijaipur|Bhorey|Guthani|Darauli|Sikanderpur|Kuchaikote|Begun|Majhaulia|Sugauli|Dhariawad|Motihari|Paroo|Bansdih|Sonbhadra Banshi Suryapur|Sasaram|Barun|Rohtas|Nabinagar|Hussainabad|Kutumba|Rajpur|Medininagar Daltonganj|Nokha|Dinara|Bikramganj|Sanjhauli|Akorhi Gola|Bairia|Suryapura|Deo|Nawadiha Bazar Nawadiha|Dumaria|Imamganj|Manatu|Patan|Tarhasi|Rafiganj|Konch|Madanpur|Amas|Pratappur|Shaligram Ram Narayanpur Hunterganj|Panki|Atarra|Laukaha|Ron|Yelbarga|Madhugiri|Nelamangala|Beltangady|Chikmagalur|Rajura|Puttur|Payyannur|Tan Kuppa|Chauparan|Kanha Chatti|Muhra|Nawada|Hisua|Narhat|Sirdala|Rajauli|Barhi|Padma|Roh|Pakribarawan|Warisaliganj|Domchanch|Kaluahi|Tribeniganj|Hiriyur|Birpur|Sakleshpur|Hassan|Piriyapatna|Krishnarajpet|Virajpet|Chandgad|Nagamangala|Kunigal|Khagaria|Maddur|Srirangapatna|Barhat|Kharagpur|Puraini|Sikandra|Hajipur|Shehera|Bidhuna|Sulya|Sirsi|Guraru|Belaganj|Bodh Gaya|Paraiya|Dobhi|Barachatti|Goradih|Mahagama|Boarijor|Thakurgangti|Dariapur|Sonepur|Mandro|Godda|Litipara|Gopikandar|Maheshpur|Pakuria|Shikaripara|Murarai II|Kurhani|Bidupur|Raghopur|Rajgir|Mohammdi|Hardoi|Kollegal|Mylavaram|Bangarapet|Santhipuram|Cheyyar|Vandavasi|Tindivanam|Coonoor|Annur|Srimushnam|Orathanadu|Tandwa|Nagri|Karra|Barkagaon|Patratu|Ormanjhi|Kanke|Namkum|Gomia|Mandu|Gola|Angara|Bagodar|Dumri|Kasmar|Silli|Jhalda I|Tamar I|Lawalaung|Chatra|Sarath|Palojori|Masalia|Barwadih|Samri|Satbarwa|Manika|Bishunpur|Raidih|Latehar|Bariyatu|Balumath|Chandwa|Peshrar|Senha|Lohardaga|Gumla|Ghaghra|Simaria|Kuru|Chanho|Bhandra|Kairo|Bharno|Sisai|Manora|Duldula|Kurdeg|Kersai|Jashpur|Pakar Tanr|Simdega|Thethaitangar|Palkot|Kolebira|Bansjor|Basia|Kamdara|Jaldega|Bano|Cuddalore|Chidambaram|Kolli Hills|Churchu|Telkoi|Patana|Hindol|Barkatha|Tati Jhariya|Kawakol|Dhanwar|Markacho|Bishungarh|Suriya|Deori|Giridih|Pirtanr|Jhajha|Sono|Chakai|Bengabad|Gande|Narayanpur|Tundi|Jamankira|Debagarh|Kishorenagar
+Kermanshah|IR||6
+Kerman|IR||6
+Karamay|CN||5
+Carmona|PH||5
+Karaman|TR||5
+Kremenchuk|UA||5
+Karmala|44||4
+Karamsad|405||4
+Karamadai|279||4
+Carmen de Patagones|AR||4
+Ceara-Mirim|BR||4
+Carmo do Rio Claro|BR||4
+Carmo do Paranaiba|BR||4
+Carmo do Cajuru|BR||4
+Carmen de Viboral|CO||4
+Carmona|ES||4
+Cramlington|GB||4
+Karmi'el|IL||4
+Cremona|IT||4
+Crema|IT||4
+Carmagnola|IT||4
+Carmen De La Legua Reynoso|PE||4
+Cermik|TR||4
+Karamuersel|TR||4
+Kremenets|UA||4
+Kramatorsk|UA||4
+Carmel|US||4
+Carmichael|US||4
+Karmeta|210|1|3
+Karma|594|2|3
+Keeramangalam|96|3|3
+Karma Tanr|410|4|3
+Karmatanr|267|5|3
+Karamuck|485|6|3
+Kerameri|707||3|T
+Karma Tanr Vidyasagar|410||3|T
+Karamchedu|738||3|T
+Carmen de Areco|AR||3
+Krems an der Donau|AT||3
+Carmopolis de Minas|BR||3
+Carmopolis|BR||3
+Carmo|BR||3
+Carmenes|ES||3
+Carmarthen|GB||3
+Kherameh|IR||3
+Kreminna|UA||3
+Carmelo|UY||3
+Kharmunda|534|7
+Kharmauza|234|8
+Kharem|643|9
+Karmulli|44|10
+Karmoda|293|11
+Karmawas|321|12
+Karmatanr|410|13
+Karmad|480|14
+Karma|589|15
+Karameda|164|16
+Carmona|578|17
+Karamdar|324|18
+Karmal|614|19
+Karhama|641|20
+Karmodiya|12|21
+Karmasin Chhoti|29|22
+Karmari|29|23
+Karmara|206|24
+Khera Mustaqil|206|25
+Karmkha Diwara|206|25
+Karmaura|29|26
+Karmasan Kalan|29|22
+Karmasanpara|29|22
+Karmauriyakhera|29|22
+Karmer|206|27
+Karmatagi|492|28
+Karemura|552|29
+Kare Amrated|285|30
+Khera Murar|571|31
+Karamsana|460|32
+Karam|87|33
+Karmehr|163|34
+Karmgarh Satran|310|35
+Khera Mianwala|244|36
+Karmunwala|244|36
+Karmoti|51|37
+Kharmanji|51|38
+Khar Mudeyari|51|39
+Karmala|345|40
+Khera Malukpura|208|41
+Karmodi|88|42
+Khera Mastan|129|43
+Karmalipurgarhi|561|44
+Khar Amla|315|45
+Karmankeri|285|46
+Karmsana|49|47
+Karmakheri|198|48
+Karamgarh|519|49
+Karamgarh|195|50
+Khera Manka|148|51
+Karem|366|52
+Karmi|272|53
+Karmatar|272|53
+Karamtara|655|54
+Karamtara|743|55
+Karmuka|312|56
+Karman|609|57
+Karmu ka Bas|312|56
+Karmuka|312|58
+Karmadih|652|59
+Karmada|652|59
+Karma|89|60
+Karmadih|89|60
+Karmel|652|61
+Karmati|394|62
+Kharma|393|63
+Karamtara|84|64
+Karamal|655|65
+Karman|655|66
+Karmal|121|67
+Karmungi|678|68
+Karmana|1|69
+Kharmau|73|70
+Khera Mahan|146|71
+Kharma|285|72
+Karmai|542|73
+Karamchandpur|246|74
+Karmajhiri|62|75
+Khera Mangarh|131|76
+Karmullahpur|220|77
+Karmullahpur|471|78
+Karmai|57|79
+Karmanj Kalan|57|80
+Karmanj Khurd|57|80
+Karmahi|542|81
+Karamsi|542|82
+Karmeri|12|21
+Karmeri Chak|12|21
+Keramai|612|83
+Keramau|464|84
+Karamchandpur|206|85
+Karamat Khera|779
+Karmasi|286|86
+Karamdaspur|200|87
+Khera Mevda|131|88
+Karmasi Bandera|12|89
+Karmodiya|88|90
+Karmahi|337|91
+Karman|13|92
+Karman|135|93
+Karemuan|566|94
+Karman|566|94
+Karam Chak|566|94
+Karmai|88|95
+Kheramodi|57|96
+Karamdepur|236|97
+Karmaita|236|98
+Karmajitpur|236|99
+Karman|236|100
+Karma|236|101
+Karmehri|236|102
+Karmi Chak|544|103
+Karman|544|103
+Karamchandpur|236|104
+Karmi|407|105
+Karamhari|544|106
+Karmahri|544|107
+Karam Chhata|76|108
+Karmaini|76|108
+Karman|544|109
+Karmal|1|110
+Karmahra|624|111
+Karmaon|624|111
+Karamdand|624|112
+Karmatchuan|566|113
+Karmahi|624|114
+Karamchat|544|115
+Karmahi|458|116
+Karamgaon|587|117
+Karam|106|118
+Karma|458|119
+Karamdih|110|120
+Karamdih|458|121
+Karmohi|458|122
+Karmaha|110|123
+Karamwara|88|124
+Karmuhra|157|125
+Karmara|157|126
+Karmai|157|127
+Karmau|65|128
+Karmahi|55|129
+Kara Am|285|30
+Karamchandpur Sanda|245|130
+Kharmora|107|131
+Karmisar|300|132
+Karmahi|97|133
+Karmajitpur|97|134
+Karmahi|200|135
+Karmaua Khurd|200|135
+Karmaua Kalan|200|135
+Karmi|13|136
+Karamsipur|13|137
+Karmanbir|13|92
+Karamjitpur|13|92
+Karman|624|138
+Karamsar|624|114
+Karmahi|200|87
+Karmauna|200|139
+Karemua|13|136
+Karamkheri|301|140
+Karam Ali Purwa|336|141
+Karamat Purwa|336|141
+Karamullahpur|336|142
+Karmohni|358|143
+Karma Mafi|233|144
+Karma|544|145
+Karamdiha|458|146
+Karma|76|147
+Karma|76|148
+Karem Khera|154|149
+Karmemau|325|150
+Karamullahpur|325|151
+Karami Tholun|324|152
+Kharamsera|65|153
+Karamsherganj|92|154
+Karamchandpur|38|155
+Karamgaon Tukm|587|156
+Karamgaon|587|156
+Karmaon|245|157
+Karmipur|245|157
+Karmi Bhilamau|20|158
+Karmohna|336|159
+Karam Dih Khurd|233|144
+Karmanpur Mafi|101|160
+Karmuganj|97|161
+Kharman|97|161
+Karma|248|162
+Khera Mani|702|163
+Karmaiti|463|164
+Karmohna|358|143
+Karam Dih Belwa|233|144
+Karam Dih|233|144
+Karamdih Kalan|233|144
+Karamdih|233|165
+Karmahani|463|166
+Karmahnan|463|164
+Karma|463|166
+Karmahia|463|166
+Karamwa|233|165
+Karamat Purwa|233|165
+Karmewa|359|167
+Karmahia Bazar|319|168
+Karmahia|319|169
+Karemua Pande|359|170
+Karma|359|170
+Karma Kalan|319|169
+Karma Khurd|319|169
+Karmahia|359|170
+Karamdiha Jamwar|359|170
+Karmdand|248|171
+Karman|248|172
+Karmoli|38|173
+Karmdaspur|38|174
+Kharman|38|173
+Karmunpur|97|133
+Kharamjhoi|38|175
+Karmkata|614|176
+Karamdand|319|177
+Karmi Pande|319|177
+Karmia|319|177
+Karma|233|165
+Karmchandpur|38|174
+Karmajitpur|38|174
+Karma|319|177
+Karmahwa|319|177
+Karmi|319|177
+Karmi Shivapal|319|177
+Karmia Basant Lal|319|177
+Karmia Shukul|319|177
+Karmahia|319|168
+Karma|319|168
+Karmi Goshain|319|177
+Karmi Buzurg|319|178
+Karamullah|461|179
+Karma Jagdispur|461|179
+Karamsipur|461|180
+Karma Gajia|319|178
+Karam Chiura|319|178
+Karma|319|178
+Karma Doman|634|181
+Karma Khan|634|181
+Karmahwa|634|182
+Karma Khurd|634|182
+Karmi Khas|466|183
+Karamchaura|466|183
+Karmaini|461|180
+Karmaini|337|184
+Karamullahpur|461|180
+Karamdas Patti|337|185
+Karmaini|359|170
+Karmahian|634|182
+Karma|359|113
+Karmaha|465|186
+Karmaini|634|182
+Karmahua|231|187
+Karmahua|465|186
+Karamul|610|188
+Karamwa Khurd|465|189
+Karamwa|465|186
+Karmahia|465|190
+Karmahwa|465|190
+Karmaha|465|190
+Karmahi|465|190
+Karmahi|465|191
+Karmain|97|91
+Karamhusain|97|161
+Karmua|634|181
+Karma|634|192
+Karamdewa Khurd|231|193
+Karamdewa Buzurg|231|193
+Karmanpur|461|194
+Karmaha|337|184
+Karmaha Urf Karnupur|337|195
+Karmahwa|231|187
+Karmahwa|231|196
+Karmaini|231|196
+Karmahia|231|196
+Karmaura|231|196
+Karmaul|231|196
+Karmaha|231|187
+Karmaha|231|196
+Karmahi|231|196
+Karmaini|337|195
+Karmaina|231|196
+Karmaha|231|197
+Karmajitpatti|97|161
+Karmajitpur|269|198
+Karmaha|269|198
+Karmahia|360|199
+Karmaha|360|199
+Karmail|269|200
+Karmel Bandarhi|269|200
+Karamtar|269|201
+Karamtar Ganga|269|201
+Karma Mahrupur|466|202
+Karmna|466|203
+Khera Muhammadpur|466|202
+Karamha|269|204
+Karmua|269|205
+Kharmaria|543|206
+Karamchandpur|97|91
+Karamchanda|348|207
+Karmha|348|207
+Karrem|366|52
+Karma|348|208
+Karmai|78|209
+Kerma|188|210
+Karmalu|188|211
+Karmari|654|212
+Karamsara|335|213
+Khera Mashmula Bala Chak|342|214
+Karamgarh|195|215
+Karmunwala|524|216
+Karmjitpur|185|217
+Karmawas|109|218
+Karmawas|109|219
+Karmal|109|220
+Karmipara|392|221
+Keramunda|392|126
+Karmanda|412|222
+Karma|299|223
+Karmipara|392|224
+Karma|408|225
+Kharmura|408|225
+Karmanda|408|225
+Karmandi|408|226
+Karmandi|392|227
+Karmandi|408|228
+Karmandih|754|229
+Karmandi|755|230
+Keramura|417|231
+Karmu Dih|47|232
+Karamullahpur|47|232
+Kermarian|366|233
+Karmari|747|234
+Karmari|84|235
+Karamtara|747|236
+Karmauta|747|234
+Karme|394|237
+Karramar|394|238
+Karma|412|239
+Kharmora|582|240
+Karmu|655|241
+Karamtara|655|242
+Karamser|655|243
+Karmala|298|244
+Keramunda|417|245
+Karmel|409|246
+Karmi|326|247
+Kermeli|525|248
+Karamahul|525|249
+Karmolla|651|250
+Keremath|18|251
+Khera Madhopur|669|252
+Khera Mawat|72|253
+Khera Mazra|72|254
+Karamatagondi|734|255
+Karramal|755|256
+Karamlipur|562|257
+Kharmori|702|163
+Kermeli|755|256
+Kermeli|534|258
+Kharmunda|534|259
+Kermeli|534|260
+Karmatikra|534|261
+Kharmunda|534|262
+Karmipara|534|263
+Karmadih|37|264
+Kharam|401|265
+Karam Khan|336|266
+Karamat Purwa|336|266
+Karmulapur|325|267
+Karemwa|92|268
+Karmansi|46|269
+Karmath|190|270
+Karmunda|190|271
+Karmari|320|272
+Karmari|654|273
+Karmetti|168|274
+Karamamidivalasa|753|275
+Karem|753|276
+Karamanimedu|422|277
+Karma|76|278
+Karma|76|279
+Karma Misir|305|280
+Karmhi|338|281
+Karmankheri|63|282
+Karmipura|176|283
+Khermar|258|284
+Keramul|662|285
+Karamdia|326|286
+Khermal|331|287
+Karmi|450|288
+Kharmasa|452|289
+Karamnasa|346|290
+Khera Muwara|409|291
+Karamchandkhera|409|292
+Karma ka Baria|308|293
+Karmaini|360|294
+Karmaha|360|294
+Karmaini|232|295
+Karmanpur|232|296
+Karmasi|232|297
+Karmauli|269|205
+Karam|269|205
+Karamdaha|46|298
+Karmaha|46|299
+Karmauta|332|300
+Karmaul|46|299
+Karmaini Ghazi|232|301
+Karmauni Mohabbat|232|301
+Khermaliya|282|302
+Karamtola|105|303
+Karam|95|304
+Karamwa|105|303
+Karmal|497|305
+Karmaula|95|306
+Karamwari|128|307
+Karamar|332|308
+Karmanwan|639|309
+Karam Dihri|76|310
+Karma|76|310
+Karma|338|311
+Karamdih|338|311
+Karamkilla|338|311
+Karma|76|312
+Karma|338|313
+Karmahi|110|314
+Karma Jagarnath|338|313
+Karma Lahang|338|313
+Karma Muglani|338|313
+Karmari|338|313
+Karamdih|338|315
+Karma|407|316
+Karamdiha|110|123
+Karmahitola|110|317
+Karma|76|318
+Karmaini|76|319
+Karmaini|76|320
+Karmaini|76|321
+Karma|76|321
+Karamkila|76|316
+Karmahi|76|322
+Karmanpur|332|323
+Karma|76|324
+Karmadal|338|311
+Karma Hazari|338|325
+Karman|338|281
+Karma|338|14
+Karamdih|110|326
+Karma|110|326
+Karma|238|327
+Karmaun|238|328
+Karmalitanr|238|328
+Karmahi|110|329
+Karmatanr|110|329
+Karma|110|329
+Karmahitoli|110|330
+Karma|110|331
+Karmu Khap|338|14
+Karma Husain|338|332
+Karma Masud|338|332
+Karmi|338|332
+Karman|338|332
+Karmain|238|333
+Karamdih|338|334
+Karamdih|238|335
+Karmahi|589|336
+Karma Chak|589|336
+Karmahi|589|337
+Karma|110|338
+Karmadandi|330|339
+Karmegh|152|340
+Karamadi|476|341
+Karmudi|415|342
+Karamaradi|24|343
+Karemaranhalli|329|344
+Karemane|329|344
+Karamanilu|276|345
+Keramakki|284|346
+Karemane|284|346
+Karmana|587|347
+Karmala|276|348
+Karamel|289|349
+Karmatanr|238|350
+Karma|218|351
+Karma Khurd|589|15
+Karma|589|352
+Karam Chak|238|353
+Karam Chak|119|354
+Karam Chak|119|355
+Karman|119|356
+Karma|238|130
+Karman Khurd|119|357
+Karma Kalan|119|358
+Karmatanr|119|357
+Karmatanr|218|351
+Karma|218|359
+Karma|218|360
+Karam|119|179
+Karman|119|361
+Karmaniya|119|362
+Karmantola|119|363
+Karmatanr|218|359
+Karmandih|594|364
+Karmauli|152|365
+Karmania|371|366
+Karamuddanahatti|283|367
+Kharmauli|318|368
+Karamagi|219|369
+Keremundanakoppal|219|370
+Keremegal Koppal|127|371
+Keremegalkoppal|140|372
+Karmadu|172|373
+Karamachivadi|169|374
+Keremegalakoppal|140|375
+Keremelinapalya|24|376
+Karmakatola|413|377
+Keremarkadadoddi|140|378
+Keremegal Koppal|140|379
+Karmania|549|274
+Karmegh|549|380
+Karmantari|130|381
+Karaman|372|382
+Karma|549|383
+Karamamari|683|384
+Khera Mota|108|385
+Karmupur|462|386
+Karamayl|276|348
+Karamajibail|276|387
+Karemane|18|388
+Keremane|18|388
+Keremane|18|251
+Karma Misra|338|311
+Karamdih|238|389
+Karma|238|389
+Karma|238|390
+Karman Dhab|238|391
+Karma Tikar|238|392
+Karmauni|238|393
+Karman|238|394
+Karamthan|238|393
+Kharama|314|395
+Karmatanr|396|396
+Karmatanr|396|397
+Karma|396|398
+Karam Chak|66|399
+Karam Chak|66|400
+Karamtola|456|401
+Karma|396|402
+Karman|396|402
+Karmatanr|457|403
+Karmu|397|404
+Karmatanr|397|404
+Karmatanr|457|405
+Karmanala|457|406
+Karamchua|397|407
+Karmatanr|397|407
+Karamji|296|408
+Karamchand Balra|128|409
+Karmupur|15|410
+Karmupur|15|411
+Karmu Bigha|123|412
+Karmaulia|175|413
+Kharmani|220|77
+Khermau|220|414
+Karmuthandoddi|493|415
+Karamalavandlapalle|278|416
+Karamangala|170|417
+Karmanhalli|170|417
+Karamatla|281|418
+Karamaladoddi|281|418
+Karamedu|430|419
+Karam|430|420
+Karmodai|432|421
+Karemarahatti|116|422
+Karamadaisemmampalaiyam|279|423
+Karmangudi|433|424
+Karamanittoppu|31|425
+Karamtanr|589|426
+Karamtoli|81|427
+Karamdih|618|428
+Karamtoli|618|428
+Karmatoli|218|429
+Karmatoli|632|430
+Karma|81|431
+Karamtoli|81|432
+Karamtoli|81|433
+Karmatanrtoli|446|434
+Karma|446|434
+Karmajaratoli|446|434
+Karma|632|435
+Karamara|632|436
+Karamtoli|81|437
+Karmatanrtoli|235|438
+Karmatanr|235|439
+Karmo|446|434
+Karamsirtola|446|434
+Karmatiatoli|446|434
+Karmadih|446|440
+Karamjaratola|632|436
+Karma|446|440
+Karma|81|441
+Karmadih|93|442
+Karamdiri|81|443
+Karma|589|337
+Karamo|589|337
+Karmatanr|589|444
+Karma|589|444
+Karmatanr|589|445
+Karma|110|123
+Karma|557|446
+Karamchana|557|446
+Karmatanr|557|447
+Karmatanr|397|448
+Karmatanr|410|130
+Karmahi|398|449
+Karamtanr|110|123
+Karma|110|317
+Karamdih|398|449
+Karamtoli|651|450
+Karamdon|447|439
+Karamtoli|447|439
+Karma|110|451
+Karmahi|398|452
+Karmahitola|398|452
+Karamtoli|447|453
+Karamtoli|447|454
+Karamtoli|398|455
+Karmatanr|398|455
+Karmatanr|398|456
+Karmahi|398|457
+Karmahi|398|455
+Karmantoli|398|458
+Karamtoli|399|459
+Karamtoli|399|460
+Karamtoli|399|461
+Karamtoli|447|462
+Karamtoli|447|463
+Karma|398|456
+Karmahitoli|398|456
+Karmatanrtoli|398|456
+Karmatanrtoli|589|464
+Karmahitoli|398|458
+Karamtanrtoli|398|458
+Karamtoli|399|465
+Karamtoli|81|466
+Kharmatoli|399|467
+Karmatoli|399|468
+Karamtoli|447|469
+Karamtoli|447|470
+Karamtoli|454|471
+Karamtoli|454|472
+Karamtoli|395|473
+Karamdanr|395|473
+Karamdih|395|473
+Karamgarha|454|472
+Karamtoli|395|474
+Karamtoli|454|475
+Karamgarh|454|475
+Karamtoli|395|476
+Karamukha|395|476
+Karamtoli|395|477
+Karamtoli|395|478
+Karamunda|395|478
+Karamdanr|447|479
+Karamtoli|447|479
+Karamtoli|395|480
+Karamtoli|395|481
+Karamtoli|447|482
+Karamtoli|447|483
+Karmatoli|395|484
+Karamtoli|395|485
+Karamanikkuppam|433|486
+Karamedu|433|487
+Karammangadu|355|488
+Karma|218|489
+Karamangi|179|490
+Karamghoto|179|491
+Kharmul|263|492
+Karamtanr|218|493
+Karma|218|494
+Karmatanr|119|495
+Karmi Kund|594|364
+Karmatanr|235|496
+Karmagarha|594|497
+Karma|594|364
+Karmatanrtoli|218|498
+Karma|235|499
+Karmatanr|235|500
+Karmatanr|235|501
+Karmatanr|235|502
+Karamgada|235|439
+Karamtanr|549|274
+Karma|549|503
+Karamdih|549|503
+Karmatia|549|504
+Karmatanr|549|504
+Karmakola|549|505
+Karamtanr|549|505
+Karmatanr|549|505
+Karmutanr|235|506
+Karmatanr|235|506
+Karmatanr|235|507
+Karmatoli|235|507
+Karmasingha|235|507
+Karmai|410|508
+Karmatanr|267|509
+Kharmunda|68|510
+Karamkhol|599|511
+Karmulakata|553|512
+Karma|338|325

@@ -1,0 +1,182 @@
+|Naxalbari|Pardi|Nanda Kumar|Laikera|Chhendipada|Pegadapalli|Bagda|Puncha|Arsikere|Bundi|Bilasipara Pt|Patharkandi|Pali|Itahar|Kukshi|Dadahu|Shalai|Baraily|Kesli|Ghoda Dongri|Jamai|Saikheda|Sheopur|Gogunda|Jhalrapatan|Gandai|Devkar|Narharpur|Dhamdha|Agra|Patan|Mothey|Naraini|Khategaon|Handia|Jhiranya|Bhind|Itarsi|Karera|Datia|Bhainsdehi|Chikhaldara|Betul|Obra|Bhander|Kandi|Kinwat|Huzur|Hanumana|Ramnagar|Gurh|Kareli|Tendukheda|Rampur Baghelan|Chaurai|Ghansaur|Mirzapur|Chitrangi|Biswan|Boniyar|Rikhanikhal|Manikpur|Gunnaur|Rudauli|Thailisain|Domariyaganj|Mankapur|Harraiya|Basti|Rudhauli|Ghanghata|Lalganj|Bansgaon|Soraon|Arnas|Majholi|Barhi|Bara|Akkalkuwa|Kalwan|Maheshwar|Sanawad|Keolari|Lalbarra|Gurur|Charama|Kurud|Bichhiya|Balaghat|Amgaon|Daulatpur Chowk|Pithampur|Bhagwanpura|Baloda|Barpali|Kurkheda|Chhuriya|Dongargaon|Mohla|Pushparajgarh|Bajag|Udaipur|Marwahi|Sahaspur Lohara|Sirsi|Chirgaon|Chaupal|Kharsia|Saraipali|Pusour|Bargarh Sadar|Binika|Pindwara|Girwa|Ranikhet|Garud|Bageshwar|Bhanoli|Panapur|Nabinagar|Dinara|Kalghatgi|Sirdala|Fatehpur|Simri Bakhtiarpur|Khagaria|Arkalgud|Sakleshpur|Guraru|Bodh Gaya|Goalpokhar II|Sabour|Borio|Baisi|Balrampur|Karandighi|Azamnagar|Bausi|Maheshpur|Farakka|Amour|Jokihat|Jamner|Poornagiri|Bilgram|Dasapalla|Kanke|Namkum|Bundu|Erki Tamar II|Kasmar|Sarath|Palojori|Manika|Kersai|Thethaitangar|Karanjia|Kanpur|Satgawan|Gawan|Giridih|Chakai|Jujomura|Baudh Sadar
+Baghdad|IQ||7
+Bagdogra|272|1|3||बागडोगरा
+Bhagdawada|14|2|3
+Baghdoba|503|3
+Bagdihi|401|4
+Bagdia|553|5
+Bagdapalli|690|6
+Bagdaha|505|7
+Bagda|93|8
+Bagadi|219|9
+Bagda|292|10
+Baghdokra|384|11
+Baghadahar|388|12
+Bagdah|505|7
+Bagdaridand|392|13
+Bagduma|504|14
+Bagdah Bazar|505|7
+Bagdi|266|15
+Baghada|51|16
+Bagdhar|51|17
+Bhagdai|88|18
+Bagdari Khurd|73|19
+Bagdona|315|20
+Bagdari|285|21
+Bagdara|120|22
+Bagduwa|421|23
+Bagedra|23|24
+Bagdar|198|25
+Bagdur|743|26
+Bagdumar|655|27
+Bagdharidanr|392|13
+Bagdongri|394|28
+Bagdumar|257|29
+Baghda|353|30
+Bagda|353|30
+Bagdari|210|31
+Bagdidi Tanda|675|32
+Bagha Danda|330|33
+Bagda|268|34
+Bagdaha|348|35
+Bagdari|529|36
+Baghedi|307|37
+Bagdev|216|38
+Bagedhri|57|39
+Bagedhari|270|40
+Bagdara|315|41
+Bagdari|479|42
+Bagdari|315|43
+Bagdaisa|624|44
+Bagdehi|270|45
+Bagda|773
+Baghadohartola|458|46
+Baghdhari|121|47
+Bagdara|78|48
+Bhagdewa|78|49
+Bagdari|65|50
+Bagdari|78|51
+Bagdari|120|52
+Bagdari|274|53
+Bhagdarwa|65|54
+Bagdari|285|55
+Bagdari|62|56
+Bhagdeor|135|57
+Bhagdana|135|57
+Bagdara|622|58
+Bagha Dhaka|47|59
+Baga Dudhran|324|60
+Bageda|240|61
+Bagdari|565|62
+Baghdar|702|63
+Baghadi|248|64
+Bagdiyalgaon|240|65
+Bagdihwa|359|66
+Bagdar Grant|233|67
+Baghdih Kunwa|319|68
+Baghdih Shukul|319|68
+Bagh Dih Purwa|319|69
+Bagh Dih|319|69
+Baghadiha|319|70
+Baghadi|634|71
+Bhagdara|97|72
+Bagdahwa|231|73
+Bhagdeora|348|74
+Bagdal|614|75
+Bagdhari|210|76
+Bagdara|543|77
+Bhagdewa|348|78
+Bagdari|370|79
+Bagadu|482|80
+Bagdara|529|81
+Bagda Khurd|529|82
+Bagda Buzurg|529|82
+Bagdongri|62|83
+Bagdehi|335|84
+Bagdai|653|85
+Bagdongri|394|86
+Bagdehi|393|87
+Bhagdu|142|88
+Bagdara|335|89
+Bagdongri|365|90
+Bagdaru|444|91
+Bagdara|392|13
+Bagdun|266|92
+Bagdhari|529|93
+Bagdabari|408|94
+Bagdar|392|95
+Bagdhara|366|96
+Baghdara|366|96
+Bagduar|84|97
+Bagdai|84|98
+Bagdoh|747|99
+Bagdara|582|100
+Bagdaritola|400|101
+Bhagdot|159|102
+Bagdi|742|103
+Bagdehi|412|104
+Begadde|18|105
+Bag Dogri|53|106
+Bag Dogri|53|107
+Bagdeba|90|108
+Bagdwari|417|109
+Baghadola|90|110
+Bagdiha|534|111
+Bagdiha|635|112
+Bagadari|622|58
+Bagadha|622|58
+Bagadri|50|113
+Begda|23|114
+Bagduwar|346|115
+Bhagdhar|450|116
+Bhagdarun|450|116
+Bagdungra|450|117
+Bhagdola|346|118
+Bagdiha|66|119
+Baghadabar|338|120
+Bagadpokhra|76|121
+Bagadgeri|264|122
+Bagdih|119|123
+Bagadih|238|124
+Bhagdewa|71|125
+Bagdobh|413|126
+Bagdal|219|127
+Begadhalli|219|128
+Bagdiha|238|129
+Bagdaha|238|130
+Bagdogra|504|131
+Bagder|314|132
+Bagduma|456|133
+Bag Dob|94|134
+Baghdogra|411|135
+Bagdob|504|131
+Bhagdoarin|504|136
+Bagdar|411|137
+Baghduma|550|138
+Bagduba|457|139
+Bagdabra|418|140
+Bagdahar|94|141
+Bagdahara|373|142
+Bhagdara|205|143
+Bagdora|451|144
+Baghdad|220|145
+Bagadi|555|146
+Bagda|81|147
+Bagdih|81|148
+Baghadih|81|149
+Bagdiserengtoli|618|150
+Bagda|446|151
+Bagdegatoli|446|151
+Baghdaha|557|152
+Bagdaha|557|153
+Baghdagwa|398|154
+Bagdega|395|155
+Bagdanr|395|156
+Bagdafa|138|157
+Baghadharia|277|158
+Bhagadih|594|159
+Bagdedih|235|160
+Bagedih|235|161
+Bagdhasna|549|162
+Baghdapa|68|163
+Baghdohali|556|164

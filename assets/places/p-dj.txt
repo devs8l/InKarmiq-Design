@@ -1,0 +1,67 @@
+|Yuksom|Mandi|Rafiabad|Beerwah|Nowshera|Tikamgarh|Sechu Zubza|Namchi|Sawayajpur|Lalganj|Chinthapally|Mau|Bilsi|Devsar|Campierganj|Kasimabad|Bharmour|Nuapada|Ramkanda|Bairia|Bayad|Jagdishpur|Bansdih|Lunawada|Ghaghra|Jujomura
+Dazhou|CN||7
+Daejeon|KR||7
+Dezhou|CN||6
+Djibouti|DJ||6
+Djelfa|DZ||5
+Dezful|IR||5
+Dajal|PK||5
+Dzerzhinsk|RU||5
+Djibo|BF||4
+Djougou|BJ||4
+Djidja|BJ||4
+Dzyarzhynsk|BY||4
+Djugu|CD||4
+Djapadji|CI||4
+Dazhong|CN||4
+Dajin|CN||4
+Dazeshan|CN||4
+Dejvice|CZ||4
+Djidiouia|DZ||4
+Djamaa|DZ||4
+Dzodze|GH||4
+Dazaifu|JP||4
+Djenne|ML||4
+Dzialdowo|PL||4
+Dzierzoniow|PL||4
+Dej|RO||4
+Dzerzhinskiy|RU||4
+Dzerzhinsky|RU||4
+Djemmal|TN||4
+Dzhankoy|UA||4
+Dzongu|113||3|T
+Djakotome|BJ||3
+Djambala|CG||3
+Dazhuang|CN||3
+Dajabon|DO||3
+Dzuunmod|MN||3
+Dzuunharaa|MN||3
+Dzaoudzi|YT||3
+Dzongri|8|1
+Djara|611|2
+Dazun|324|3
+Deji|584|4
+Djera|87|5
+Dhajrai|29|6
+Dzulake|171|7
+Dhajedanda|42|8
+Dhajan Purwa|220|9
+Dhajwal|337|10
+Dejegani Tanda|122|11
+Djwani Purwa|565|12
+Dajrampur|295|13
+Dazigund|596|14
+Djhapur|231|15
+Daji|236|16
+Dhajji|288|17
+Dhajabhata|525|18
+Dhajwatanr|458|19
+Dhajugir Mathia|332|20
+Dajipura Muwara|663|21
+Daji Pagi Muwara|663|21
+Daji Bariya Muwara|663|21
+Dhajatola|305|22
+Dhaja|332|23
+Dejar|662|24
+Dhajatoli|447|25
+Dejharan|68|26

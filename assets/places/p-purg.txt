@@ -1,0 +1,766 @@
+|Thachi|Kotkhai|Mitrapura|Gadarwara|Ashti|Warud|Renapur|Fatehabad|Firozabad|Sepau|Mania|Bari|Raniganj|Rajakhera|Ambah|Lalganj|Bah|Porsa|Gyaraspur|Fatehpur|Patti|Badlapur|Handia|Gyanpur|Aurai|Bhadohi|Kerakat|Bahraich|Mahasi|Kaiserganj|Payagpur|Colonelganj|Ikauna|Bhinga|Gonda|Tarabganj|Nawabganj|Mohanlalganj|Maharajganj|Sirauli Gauspur|Haidergarh|Rae Bareli|Tiloi|Musafirkhana|Sultanpur|Baldirai|Khaga|Unchahar|Narwal|Kanpur|Ramsanehighat|Kunda|Salon|Dalmau|Rudauli|Milkipur|Sohawal|Gauriganj|Amethi|Balrampur|Utraula|Mankapur|Rudhauli|Faizabad|Lambhua|Tanda|Harraiya|Bhiti|Akbarpur|Jaisinghpur|Kadipur|Shahganj|Basti|Jalalpur|Phulpur|Mehdawal|Khalilabad|Ghanghata|Burhanpur|Allapur|Nizamabad|Soraon|Bara|Pratapgarh|Karchhana|Koraon|Goregaon|Bilaigarh|Chamba|Chinia|Ranka|Saraipali|Nanpara|Mihinpurwa Motipur|Pottangi|Parbatsar|Nasirabad|Mihona|Katarbaga|Nayagarh Sadar|Tikabali
+Puragni|143|1
+Purag|53|2
+Pura Gulabsingh|64|3
+Purgawan|120|4
+Porgavhan|9|5
+Porgavhan|479|6
+Poregaon|367|7
+Pura Gayasia|353|8
+Pura Gujnar|470|9
+Pura Gangaram|440|10
+Pura Gobinda|440|11
+Pura Gopal|440|12
+Puraghat|353|8
+Pura Gujran|353|8
+Pure Gosain|97|13
+Pura Gadaria|440|14
+Pura Gosuan|131|15
+Pura Gilia|131|15
+Pura Garhi|440|14
+Pura Gangaprasad|131|15
+Pura Garib|131|15
+Pura Agandh|337|16
+Pura Gujja|353|8
+Pura Gujja|353|17
+Pura Garh|353|17
+Pura Gadaria|131|18
+Pura Gumania|131|18
+Pura Gujran|131|15
+Pura Gadarla|353|17
+Pura Gusain|12|19
+Pure Gaddhu|245|20
+Pura Gangaram|97|13
+Pura Garhna|97|21
+Pura Guliya|97|13
+Pura Ghanshyam|97|13
+Pura Gosain|97|13
+Pura Gulal|97|21
+Pura Gangaman|200|22
+Pura Gambhirshah|200|22
+Pure Gobai|348|23
+Pura Gulab|467|24
+Pura Gosaindas|467|25
+Pure Gadaria|467|26
+Puregulal|467|25
+Pura Gadaria|348|23
+Pure Ghauna|200|27
+Pura Ghosi|336|28
+Pura Gokaran|336|29
+Pura Gokulpur|336|28
+Pura Goshain Ahir|336|29
+Pura Gangadin|336|28
+Pura Goptar|336|30
+Pura Gurdin Murao|336|30
+Pura Gangadin|336|30
+Pura Ganga Lunia|336|30
+Pura Gur Sahai|336|29
+Pura Gurdin Lodh|336|30
+Pura Gorida|336|30
+Pura Gangaram Murao|336|28
+Pura Gahgaram Brahman|336|28
+Pura Gorian|336|30
+Pura Gadaria|336|30
+Pura Gopal Ahir|336|30
+Pura Gundaura|336|30
+Pura Gurbakhsh|336|30
+Pura Gangadin Kurmi|336|30
+Pura Ganeshi Ahir|336|30
+Pura Goria|336|30
+Pura Gulab Singh|336|30
+Pura Gadarian|336|30
+Pura Gulal|336|30
+Pura Ganga|336|30
+Pura Gharadas|336|30
+Pura Gangadin Ahir|336|30
+Pura Gauri Pandit|336|30
+Pura Ganesh Duba|336|30
+Pura Gurdin|336|30
+Pura Gobinda|336|30
+Pura Girwar|336|30
+Pura Gobind Chain|336|30
+Pura Girdhari Ahir|336|30
+Pura Gonda|336|30
+Pura Ghisiawan Lal|336|30
+Pura Guptar|336|31
+Pura Gharukan|336|30
+Pura Gulzar Ahir|336|30
+Pura Ganga Ahir|336|30
+Pura Gajadhar|336|31
+Pura Agya Ram|336|30
+Pura Gaur|233|32
+Pura Gadarian|336|31
+Pura Gadarian|233|32
+Pura Goshain|233|32
+Pura Goshain|336|31
+Pura Gahadhar|336|30
+Pura Gurdat Singh|336|31
+Pura Gadaria|336|31
+Pura Gorian|336|31
+Pura Ghirao Murao|336|31
+Pura Ganeshi|336|31
+Pura Ganesh|336|31
+Pura Goge Kumhar|336|28
+Pura Ghure Looh|336|31
+Pura Ghirao Sain|336|28
+Pura Gulzar Ahir|336|28
+Pura Ganga Shukul|336|31
+Pura Ghurbat Saim|336|28
+Pura Gauri|336|31
+Pura Gurdin|336|28
+Pura Girdhari|336|28
+Pura Gurdin Ahir|336|28
+Pura Gayadin Chamar|336|28
+Pura Gadaria|336|28
+Pura Ganeshi|336|28
+Pura Gopal Chamar|336|30
+Pura Gopi Singh|336|30
+Pura Gobind Gadaria|336|30
+Pura Gadaria|336|29
+Pura Goshain|336|30
+Pura Ganpat Singh|336|30
+Pura Gaurhi|336|28
+Pura Goge|336|30
+Pura Ganesh Ahir|336|28
+Pura Ganga Tiwari|336|31
+Pura Ganga|336|31
+Pura Ghorhan|336|31
+Pura Goli Misr|336|31
+Pura Gulzar Ahir|336|31
+Pura Gajadhar Lodh|336|31
+Pura Ghoran|336|30
+Pura Gubra|233|32
+Pura Gobaremahto|336|30
+Pura Gayadin Kurmi|336|30
+Pura Gaya Parshad|336|30
+Pura Ganga Bakhsh|336|30
+Pura Gulzar Khan|336|30
+Pura Gurdayal|336|30
+Pura Ganga Parshad|336|30
+Pura Ghisauna Kalan|336|31
+Pura Gumti Parshad|336|28
+Pura Gulabi|336|31
+Pura Goge Chamar|336|30
+Pura Gaurhi|336|30
+Pura Goga Gadaria|336|30
+Pura Gangadin|358|33
+Pura Gokul Singh|358|34
+Pura Gulzar Khan|233|32
+Pura Ganga Tiwari|233|32
+Pura Guptar|233|32
+Pura Gadaria|233|32
+Pura Ganeshi|233|32
+Pura Goshain|233|35
+Pura Gulzar|233|32
+Pura Gurdat|233|32
+Pura Guftar Singh|233|32
+Pura Girdhari|233|32
+Pura Gulab|233|32
+Pura Ganesh Banahan|233|32
+Pura Gangapur|233|32
+Pura Ghanai Ahir|233|32
+Pura Gulbatta|233|32
+Pura Gulzar Ahir|233|32
+Pura Ganga Singh|233|32
+Pura Gurdayal|233|36
+Pura Agia Ram|233|32
+Pura Ganga Misr|233|35
+Pura Ghulam|233|35
+Pura Gharuk|233|32
+Pura Gadarian|233|35
+Pura Ganga Bishan|233|35
+Pura Ganga Bish|233|35
+Pura Gajadhar Singh|233|32
+Pura Gobre|233|32
+Pura Gainda Singh|233|32
+Pura Agia Ram|233|35
+Pura Gang Din|325|37
+Pura Gadri|154|38
+Pura Girwar Singh|92|39
+Pura Gadarian|325|37
+Pura Ganeshpur|325|37
+Pura Gisi|325|40
+Pura Gaha|325|41
+Pura Ghansam|92|42
+Pura Ganga Dube|92|42
+Pura Ganga|92|42
+Pura Gurbakhsh|92|42
+Pura Gujhari|92|42
+Pura Gaja Singh|92|42
+Pura Goshain|92|42
+Pura Guman Singh|92|42
+Pura Goman Singh|92|42
+Pura Ghisa|92|42
+Pura Agar Singh|92|39
+Pura Gayan Singh|92|39
+Pura Gulzar Singh|700|43
+Pura Ghisal|700|43
+Pura Gangai|700|43
+Pura Gadaria|700|43
+Pura Gambhirshah|700|43
+Pura Gangadas|700|43
+Pura Girwar Singh|700|43
+Pura Gushain|700|43
+Pura Ghambir Shah|700|43
+Pura Gonda|700|43
+Pura Gon|700|44
+Pura Goshain|700|44
+Pura Ghupa|38|45
+Pura Gadaria|38|45
+Pura Gandi|38|45
+Pura Gulzar|38|45
+Pura Ghosi|38|45
+Pura Ghamandi|38|46
+Pura Gulabsingh|245|47
+Pura Gangapur|245|47
+Pura Gangaram|92|48
+Pura Gadarian|186|49
+Pura Gadarian|186|50
+Pura Gadaria|186|49
+Pura Gupu|186|50
+Pura Ganga Singh|186|49
+Pura Gobind Tiwari|233|32
+Pura Ghirao|336|31
+Pura Gushain|336|31
+Pura Gaya Lala|336|31
+Pura Gangaram|233|32
+Pura Gadaria|233|35
+Pura Gurcharam|336|31
+Pura Gudar Shah|233|35
+Pura Ganjan|233|35
+Pura Gariar|336|31
+Pura Ghosi|336|31
+Pura Gauri|233|35
+Pura Gangadhar|336|31
+Pura Gobre|325|51
+Pureganj|92|48
+Pure Gulab|92|48
+Pure Gosain|92|48
+Pure Gautam|92|48
+Pure Ghisni|97|52
+Pure Gangaram|97|16
+Pure Ghosi|92|53
+Pura Ghasi|92|42
+Pura Gajraj Singh|92|54
+Pura Gahru Ahir|92|54
+Pura Gurdin|92|16
+Pura Gulahbad|92|54
+Pura Gautam|92|54
+Pura Gadaria|92|16
+Pura Ganga Din|92|54
+Pura Goshain|92|54
+Pura Gur Bakhsh|92|54
+Pura Gulab Rae|92|54
+Pura Guru|92|54
+Pura Garhi|245|20
+Pura Gurdin|92|54
+Pura Gulab Singh|92|54
+Pura Gayadin|92|54
+Pura Gaura|92|54
+Pura Gadarian|92|54
+Pura Ghausi Baba|92|42
+Pura Gadaria|92|42
+Pura Guswa|92|42
+Pura Gotam|92|42
+Pura Gonda|92|54
+Pura Gopal Singh|92|42
+Pura Guman|92|42
+Pura Gulab Singh|92|42
+Pura Guru|92|42
+Pura Ganesh Tiwari|92|42
+Pura Ghisa|92|54
+Pura Ganga Singh|92|54
+Pura Gularia|92|42
+Pura Gurdhanian|92|16
+Pura Garhiwa|245|20
+Pura Gauri|92|54
+Pura Guru Sahib|92|42
+Pura Gur Bakhsh|325|51
+Pura Goshain|325|51
+Pura Gosia|325|51
+Pura Guria|325|41
+Pura Goria|325|51
+Pura Gursahai|325|41
+Pura Ghisa Singh|325|41
+Pura Ghaudhri|325|41
+Pura Guman Singh|700|44
+Pura Garwar|325|41
+Pura Ganeshi|700|44
+Pura Ganj|700|44
+Pura Gadauli|700|44
+Pura Ganga Singh|700|44
+Pura Ghulam Sarwar Khan|700|44
+Pura Ghausal|700|44
+Pura Goria|248|55
+Pura Gadaria|248|55
+Pura Gursahai|700|44
+Pura Ghirau Kurmi|700|44
+Pura Gorian|700|44
+Pura Gayadin Lal|700|44
+Pura Goria|700|44
+Pura Gaind|700|44
+Pura Gurdat Amethia|700|44
+Pura Gobre Pasi|700|44
+Pura Gulal|700|44
+Pura Ganesh Singh|700|44
+Pura Gopal Goshain|248|56
+Pura Gulzar Khan|248|56
+Pura Gajadhar Pande|248|56
+Pura Gambha Singh|248|55
+Pura Gangadin|248|55
+Pura Guman Gir|248|55
+Pura Ganga Ahir|248|56
+Pura Girhaun|248|55
+Pura Gajarah|233|32
+Pura Gubhardin|233|32
+Pura Gangadin|233|32
+Pura Girau|233|32
+Pura Girai|233|32
+Pura Ganesh|233|36
+Pura Ganjhian|248|55
+Pura Gurian|233|36
+Pura Ganesh|233|32
+Pura Gajadar Singh|233|36
+Pura Guftar|233|36
+Pura Gauri Kahar|233|36
+Pura Girau Malik|233|32
+Pura Gharkan|233|32
+Pura Gur Chhan|233|32
+Pura Guria|233|32
+Pura Ganga Bichhan|233|36
+Pura Gurdin|233|36
+Pura Gurdit Singh|233|36
+Pura Gumti|248|55
+Pura Gobri Singh|233|36
+Pura Ganga Jurawan|233|36
+Pura Gajraj Singh|233|36
+Pura Gurchhan|233|36
+Pura Ganga Guria|233|36
+Pura Gharkan|233|36
+Pura Guftar Singh|233|36
+Pura Gajadhar|248|57
+Pura Gulzar|248|57
+Pura Guptar|233|36
+Pura Gin|233|36
+Pura Ghatauli|233|36
+Pura Gharukan|233|36
+Pura Gadarian|233|36
+Pura Agar Singh|233|36
+Pura Gopal|233|36
+Pura Ganpat Singh|233|36
+Pura Ghisi Ram|233|36
+Pura Ghasiawan|233|36
+Pura Gurdat|233|36
+Pura Gadaria|233|36
+Pura Goshain|233|36
+Pura Gauri|700|58
+Pura Gadaria|700|59
+Pura Ganesh|700|59
+Pura Gangalal|700|59
+Pura Gadaria|97|21
+Pura Gauri|700|59
+Pura Gulal|700|59
+Pura Goshain|38|45
+Pura Goria|358|34
+Pura Goshain|358|33
+Pura Gokula|463|60
+Pura Gauria|358|34
+Pura Gorlan|463|60
+Pura Gauri Sain|463|60
+Pura Goshain|463|60
+Pura Gayadin|358|33
+Pura Ganga Khatak|233|35
+Pura Ganesh|233|35
+Pura Gole Jot|233|35
+Pura Gunga|233|35
+Pura Ganga|233|35
+Pura Ganga Ram|233|35
+Pura Ganesh Tiwari|233|35
+Pura Gujar|463|60
+Pura Agni|233|35
+Pura Giha|233|35
+Pura Gulzar Singh|233|35
+Pura Guman|233|35
+Pura Godahna|233|35
+Pura Gairwa|233|35
+Pura Gobardhan|233|35
+Pura Gharuk|233|35
+Pura Gangadin|233|35
+Pura Ganga Singh|233|36
+Pura Gulkai|233|35
+Pura Gurdat Singh|233|36
+Pura Gauri|233|36
+Pura Gulzar|233|35
+Pura Gayadin|233|35
+Pura Gonai|233|35
+Pura Gend|233|35
+Pura Gopal Das|233|35
+Pura Garhi|233|36
+Pura Gudnu|233|36
+Pura Gauraha|233|35
+Pura Gobino|233|35
+Pura Agya Ram|233|35
+Pura Gur Bakhsh|233|35
+Pura Ghaur|233|35
+Pura Gurdat|233|35
+Pura Gauri Dat|463|61
+Pura Gurdat Singh|233|35
+Pura Ganesh|233|62
+Pura Gaya Dat|233|62
+Pura Gadaria|233|62
+Pura Gajadhar|233|35
+Pura Gauria|233|36
+Pura Gulab|233|36
+Pura Ganga Parshad|463|61
+Pura Gaya Kurmi|233|35
+Pura Ganesh Singh|463|61
+Pura Gurparshad Singh|463|61
+Pura Gobind|463|61
+Pura Gunai Bhar|463|61
+Pura Golab Khan|463|61
+Pura Gaya Din|233|62
+Pura Gajadhar|463|61
+Pura Ganesh|463|61
+Pura Ghisawan Ahir|463|61
+Pura Guljar Pasi|463|61
+Pura Ghirai Khan|463|61
+Pura Ganga Kurmi|463|61
+Pura Gauri Shankar|463|61
+Pura Ghirao Singh|233|62
+Pura Ganga Ram|233|62
+Pura Gopal Kurmi|233|62
+Pura Goli Kurmi|233|62
+Pura Ghaibi|319|63
+Pura Guman Lal|233|36
+Pura Gaya Pande|233|36
+Pura Ghirau Ahir|233|36
+Pura Gharuk|233|36
+Pura Gorian|233|36
+Pura Ganesh Milak|233|36
+Pura Gujar|233|36
+Pura Gaja Ahir|233|36
+Pura Gobinda Pande|248|57
+Pura Ghosain|248|64
+Pura Gursaran|233|36
+Pura Gyandas|233|36
+Pura Ghosi|233|36
+Pura Gulzar|233|36
+Pura Ganga|233|36
+Pura Gharak Ujah|233|36
+Pura Ghurawa|233|36
+Pura Ghisa Singh|233|36
+Pura Gayadin|233|36
+Pura Guptar Singh|233|36
+Pura Gori Sai|233|36
+Pura Gera|233|36
+Pura Gularia|233|36
+Pura Gajai|233|36
+Pura Ghisa Lal|233|36
+Pura Gorai Dube|233|36
+Pura Gulab Singh|233|36
+Pura Gulzar|248|64
+Pura Gajadhar|38|45
+Pura Ganesh Singh|700|59
+Pura Goshain|38|65
+Pura Gangadin|461|66
+Pura Ganga|319|67
+Pura Guman|319|67
+Pura Gujrati|319|67
+Pura Gur Parshad|319|67
+Pura Gayadin|248|64
+Pura Gulal Shah|461|68
+Pura Goshain|461|68
+Pura Gulbas|461|69
+Pura Gadarian|38|70
+Pura Ghirwa|38|65
+Pura Gajad|38|65
+Pura Goshain|38|71
+Pura Gadarian|38|65
+Pura Gayadin|38|71
+Pura Goshain|200|72
+Pura Gadarian|319|67
+Pura Gajadhar|319|67
+Pura Gauria Jot|319|67
+Pura Gorian|319|73
+Pura Goshain|461|66
+Pura Gaya|461|66
+Pura Gulzar|461|66
+Pura Ganga|461|66
+Pura Gajadhar|461|66
+Pura Gopal|461|66
+Pura Gaya Ram|461|66
+Pura Gajai|319|73
+Pura Gangadin|319|73
+Pura Gola|319|73
+Pura Guibas|319|73
+Pura Gopiapar|319|67
+Pura Gaya|319|73
+Pura Gulab|319|73
+Pura Goshain|319|73
+Pura Gulzar|319|73
+Pura Ghutu|319|73
+Pura Gaya|461|69
+Pura Gadarian|461|69
+Pura Gokul|461|69
+Pura Gadaria|461|69
+Pura Ghasiaran|461|69
+Pura Ghosian|461|69
+Pura Ganja|461|69
+Pura Gunjan|461|69
+Pura Goria|461|69
+Pura Godam|461|69
+Pura Goshain|461|69
+Pura Gauri|461|69
+Pura Ganga|461|69
+Pura Gajadhar|461|69
+Pura Ghirau|461|69
+Pura Gulra|38|71
+Pura Ganga|38|71
+Pura Gurdin|461|74
+Pura Gadaria|461|74
+Pura Gunaen|461|74
+Pura Ghurbat|461|74
+Pura Gangla|461|74
+Pura Gaja|461|66
+Pura Gokula|461|66
+Pura Ghosi|461|74
+Pura Gujrarti|461|66
+Pura Gudar|461|66
+Pura Gudam|461|74
+Pura Gadaria|38|71
+Pura Gannu|200|72
+Pura Gadaria|200|72
+Pura Goshain|337|75
+Pura Ganga|337|75
+Pura Gadaria|337|75
+Pura Gujar|319|63
+Pura Guna Khor|634|76
+Pura Gopi|634|77
+Pura Gudi|319|73
+Pura Gautam|319|73
+Pura Gobind Ahir|319|73
+Pura Gobind Kahar|319|73
+Pura Gayadin|319|73
+Pura Gobind|319|73
+Pura Gajadhar|319|73
+Pura Gushain|319|73
+Pura Gopi|319|73
+Pura Gurdayal|319|73
+Pura Guptar|319|73
+Pura Ganga|634|78
+Pura Ghur Khan|634|78
+Pura Gaya|634|78
+Pura Ganesh|634|78
+Pura Gajadhar|461|74
+Pura Goshain|337|79
+Pura Ghosi|461|80
+Pura Gudar|461|80
+Pura Ghani|337|75
+Pura Gobind|337|75
+Pura Ghisi|461|74
+Pura Girdhari|337|81
+Pura Gurdi|337|81
+Pura Gudami|337|79
+Pura Gauri|337|75
+Pura Agardi|337|81
+Pura Garib|337|81
+Pura Ganeshi|337|81
+Pura Gojhwa|337|81
+Pura Gullu|337|81
+Pura Gadarian|337|81
+Pura Gorian|337|81
+Pura Ganga|337|81
+Pure Gosain|97|52
+Pure Gosain|97|16
+Pure Gargara|97|52
+Pura Gajai|97|16
+Pura Gangaram|97|16
+Pure Ghanshyam|97|16
+Pura Gambhina|97|16
+Pure Ganesh|97|16
+Pura Gangu|97|16
+Pure Gangadin|97|16
+Pura Ghasi|348|82
+Pura Gangachh|348|83
+Pura Gaja|348|83
+Pura Girjadatt|97|16
+Pure Gosain|97|84
+Pure Garehri|97|84
+Pure Gharibdas|97|84
+Pura Ghurdaura|348|83
+Pura Ganesh|348|85
+Purra Gadarian|348|86
+Pura Gosain|348|85
+Purgaon|365|87
+Purgaon|755|88
+Purgola Jhikla|288|89
+Purgola Uparla|288|89
+Pura Ghutam Muhammad|325|20
+Puregara|458|90
+Puregara|458|91
+Puragarh|417|92
+Pura Goshain|336|93
+Pura Gauri|336|93
+Pura Gurdat|336|93
+Pura Ganesli Gadaria|336|94
+Pura Gadaria|336|94
+Pura Gend Singh|336|29
+Pura Gopal Singh|336|29
+Pura Ganesh Singh|336|29
+Pura Ganga Parshad|336|29
+Pura Gaya Parshad|336|29
+Pura Ganesh Barahman|336|29
+Pura Gangaram|92|42
+Pura Gangadin|92|42
+Pura Gashain|92|42
+Pura Ganpat Tiwari|92|42
+Pura Girdhari|92|48
+Pura Gobind|92|48
+Pura Golandaz|92|48
+Pura Gurdin|92|48
+Pura Ghisiawan|92|48
+Pura Gonda|92|48
+Pura Ganga Bakhsh|700|43
+Pura Gurdin|92|42
+Pura Gadaria|92|53
+Pura Gayadia|92|53
+Pura Gharib|92|42
+Pura Girdhari|92|42
+Pura Garari|92|53
+Pura Gaya Bakhsh|92|53
+Pura Gajraj|92|53
+Pura Goshain|92|53
+Pura Gautam|92|53
+Pura Gawa|92|53
+Pura Ghinsa Ram|700|43
+Pura Gazi|92|53
+Pura Ganash Singh|700|43
+Pura Guru Sahij|700|43
+Pura Goji Khera|700|43
+Pura Ganga Singh|92|53
+Pura Gayadin Shukul|92|53
+Pura Ghulam|92|53
+Pura Girah|92|53
+Pura Gulab|92|53
+Pura Ganesh|92|53
+Pura Gopal|92|53
+Pura Ganeshi Ahir|92|53
+Pura Ganga|92|53
+Pura Gurian|233|32
+Pura Gaya Gadaria|700|43
+Pura Ghazi Khan|700|44
+Pura Ganesh Bakal|700|44
+Pura Gayadin Tiwari|700|44
+Pura Gawar|700|44
+Pura Ganga Ram Tiwari|700|43
+Pura Ganga Ram|700|43
+Pura Ganesh Bakhsh|700|43
+Pura Gurdat Singh|700|43
+Pura Ghulam Khan|700|43
+Pura Ghisa|700|43
+Pura Ganga Dube|700|43
+Pura Gadarian|700|43
+Pura Gauri|700|43
+Pura Ghulam Singh|700|43
+Pura Gautamgarhi|700|58
+Pura Ghazi Gurar|700|58
+Pura Ghisa Rai|700|44
+Pura Gangadin|700|43
+Pura Gulzar|700|58
+Pura Gujaran|700|58
+Pura Ganga Thekadar|700|44
+Pura Ganga Lodh|700|44
+Pura Gadarian|700|44
+Pura Ganga Pande|700|44
+Pura Gurdin|700|58
+Pura Goshain|700|58
+Pura Garipar|700|58
+Pura Ganesh Shukut|700|58
+Pura Ghulam Khan|700|58
+Pura Gauri Shankar Dube|700|58
+Pura Gadarian|700|58
+Pura Ghirau Pasi|700|58
+Pura Gopi Tiwari|700|58
+Pura Ghusi|700|44
+Pura Ghulam Rasul|700|44
+Pura Ganga|700|58
+Pura Goshain Ram|700|58
+Pura Gherao Darzi|700|58
+Pura Gurman Singh|700|58
+Pura Gautam|700|58
+Pura Ganesh Pande|700|58
+Pura Ganeshdin Tiwari|700|58
+Pura Ganesh Misr|700|58
+Pura Gangadin|700|58
+Pura Gopal Misr|700|58
+Pura Gopal|700|58
+Pura Ganga Diwan|700|44
+Pura Gauhar|700|44
+Pura Gujaran|92|53
+Pura Gulariha|92|53
+Pura Gaharwar|92|53
+Pura Gaikwar|92|53
+Pura Ganga Parshad|92|53
+Pura Ghoraha|92|53
+Pura Ganga Bakhsh|92|53
+Pura Gajadhar|97|16
+Pura Gaya Din|97|16
+Pura Gurian|92|53
+Pura Ganga Ram|92|53
+Pura Gayadin|92|53
+Pura Gaja Bais|97|16
+Pura Gauran|97|16
+Pura Ganga Ahir|97|16
+Pura Ganesh Tiwari|92|53
+Pura Gadarian|92|53
+Pura Ghirau|92|53
+Pura Gaindau Tiwari|92|53
+Pura Gayadin Gadaria|92|53
+Pura Gujar|92|53
+Pura Ganga Rai|97|16
+Pura Gautam|97|16
+Pura Ganesh|97|16
+Pura Ganga|97|16
+Pura Gauri Shankar|92|53
+Pura Gangadin Pande|92|53
+Pura Gurdat|700|58
+Pura Gadarian|97|16
+Pura Gauri Shankar|97|16
+Pura Gangai Bhagat|97|16
+Pura Gangu Lunia|97|16
+Pura Gayadin|97|16
+Pura Gri Tiwari|97|16
+Pura Gudrat Singh|97|16
+Pura Gajhi Singh|700|58
+Pura Girji Bakhsh|97|16
+Pura Goshain|97|16
+Pura Ganga Lunia|97|16
+Pura Gur Bakhsh Singh|97|16
+Pura Gulzar Singh|700|58
+Pura Guru|700|58
+Pura Gobindram|97|16
+Pura Ghisawan Pande|700|59
+Pura Gobinda|700|58
+Pura Gujran|700|58
+Pura Gobind|97|16
+Pura Gulab|97|16
+Pura Gajju Bari|700|59
+Pura Ganga|700|59
+Pura Guman Singh|700|59
+Pura Ghoisar Ahir|700|59
+Pura Gangaparshad|700|58
+Pura Gadr|700|58
+Pura Galkata|700|59
+Pura Ghirao|700|58
+Pura Ganga Ram|700|59
+Pura Ganesh Pande|700|59
+Pura Guru|97|16
+Pura Ganesh Singh|92|53
+Porgamput|168|95
+Pura Gor|125|96
+Pura Gujran|351|97
+Purgia Chak|238|20
+Pura Gadarian|307|98
+Purhguhal|68|99
+Poragarh|555|100
+Puragudri|402|101

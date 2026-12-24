@@ -1,0 +1,9 @@
+|Shimla Rural|Kanwas|Raisen|Haidergarh|Baijnath|Tira Sujanpur|Rewalsar|Pushkar
+Ghanaharet|53|1
+Ghanahera|167|2
+Ganehari|88|3
+Ganahri|325|4
+Ganehr|188|5
+Ghanehr|222|6
+Ganehra|143|7
+Ganahera|351|8

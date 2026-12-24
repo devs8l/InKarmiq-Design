@@ -1,0 +1,174 @@
+|D H Pora|Atholi Paddar|Shamirpet|Sahid Matangini|Ganderbal|Bk Pora|Budgam|Handwara|Jammu South|Masaipet|Sidlaghatta|Gossaigaon Pt|Ghograpar Pt|Marigaon|Hajin|Shalai|Najibabad|Muzaffarnagar|Sadulshahar|Malout|Rampura Phul|Bhagwanpur|Model Town|Rampur|Bamori|Kupwara|Palam|Mathura|Agra|Kosgi|Koil|Karhal|Shahjahanpur|Sawayajpur|Khaga|Raisen|Chunar|Saidpur|Sakaldiha|Rajnagar|Maunath Bhanjan|Itarhi|Shaikpet|Kaimganj|Pratapgarh|Badlapur|Sirathu|Handia|Pataudi|Nagina|Laharpur|Colonelganj|Ramsanehighat|Sultanpur|Rajapur|Amroha|Naugawan Sadat|Hasanpur|Kanth|Unchahar|Manjhanpur|Utraula|Kakapora|Tanda|Kadipur|Muhammadabad Gohna|Allapur|Devsar|Ghanghata|Gorakhpur|Pathankot|Dinanagar|Firozpur|Dera Baba Nanak|Kalanaur|Sandila|Garhshankar|Banga|Chamba|Bakshi Ka Talab|Fatehpur|Sirsi|Siddhapura|Sorab|Saharanpur|Dhanaura|Garhmukteshwar|Debai|Gunnaur|Kundapura|Pachrukhi|Andar|Bhairamgarh|Ekma|Ashta|Suar|Mavli|Garkha|Amnour|Dighwara|Baikunthpur|Hoovina Hadagalli|Sagar|Magadi|Karkal|Tirthalli|Sringeri|Chikmagalur|Samastipur|Hosdurga|Krishnarajpet|Bhatkal|Amour|Dariapur|Pakuria|Mahua|Gola Gokaran Nath|Kunigal|Gundlupet|Karra|Kanke|Khunti|Silli|Manoharpur|Bandgaon|Bishunpur|Chandwa|Jaldega|Tonto
+Hecun|CN||6
+Hakodate|JP||5
+Haciqabul|AZ||4
+Hacienda La Calera|CL||4
+Heqiao|CN||4
+Hekou|CN||4
+Hekou|CN||4
+Heqing|CN||4
+Heqian|CN||4
+Hakenfelde|DE||4
+Hekinan|JP||4
+Hakui|JP||4
+Hakonegasaki|JP||4
+Hakha|MM||4
+Hacienda Santa Fe|MX||4
+Haaksbergen|NL||4
+Haql|SA||4
+Hacilar|TR||4
+Hakkari|TR||4
+Hackensack|US||4
+Hacienda Heights|US||4
+Haqqulobod|UZ||4
+Hexing|CN||3
+Heckmondwike|GB||3
+Hakuromachi|JP||3
+Hakawas|596|1
+Hako|585|2
+Hakimpet|682|3
+Hakala|503|4
+Hakimgund|640|5
+Hakimbagh|584|6
+Hakarmul|584|7
+Haktsarpur|641|8
+Hakkal|202|9
+Hakimet|137|10
+H Cross|491|11
+Hakma|389|12
+Hekra|390|13
+Hakanamara|545|14
+Hakabor|583|15
+Hakwaina|51|16
+Hakimpur|301|17
+Hakimpura|129|18
+Hakmabad|242|19
+Hakuwala|478|20
+Hakim Singhwala|310|21
+Hakimpur Turra|531|22
+Hakikatnagar|507|23
+Hakimganj|82|24
+Hakla|228|25
+Hakapathar|641|26
+Hakkewadi|106|27
+Hakimpur|139|28
+Hakimpura|353|29
+Hakimpet|726|30
+Hakimgarhi|349|31
+Hakimpur|146|32
+Hakimpur|60|33
+Hekarganj|220|34
+Hakimpur Khantawan|245|35
+Hakimkheri|88|36
+Haqqanipur|135|37
+Hakimpur|236|38
+Heknampur|566|39
+Hakimpur|286|40
+Haqiqat|466|41
+Hakimpur|407|42
+Hakimpet|213|43
+Hakikatpur|246|44
+Hakimpur|97|45
+Hakarpur|200|46
+Hakimpur Marka|558|47
+Hakimpatti|348|48
+Hakimpur|348|48
+Hakdarpur|225|49
+Hakimpur Mukhtarpur|301|17
+Hakikatpur|301|17
+Hakikatpur Gobind|301|50
+Hakikatpur Gangwali|301|50
+Hakimpur|47|51
+Hakim Purwa|233|52
+Hakami|325|53
+Hakwa|38|54
+Hakimpur|565|55
+Hakimpur|562|56
+Haqdadpur|562|57
+Hakimpur|562|58
+Hakimpur|132|59
+Hakimpur|558|47
+Hakganj|92|60
+Hakimpur|558|61
+Hakishan|463|62
+Hakirpur|610|63
+Hakimpur|461|64
+Hakimpur|38|65
+Hakham|466|66
+Hakimpur Kalan|461|67
+Hakiraran|596|68
+Hakimpur Khurd|461|67
+Hakimpur|634|69
+Hakim Jungle Number One|231|70
+Hakim Jungle Number Two|231|70
+Hakabad|231|70
+Hakimpur|523|71
+Hakimpur|226|72
+Hakuwala|244|73
+Hakim Beg|226|74
+Hakim Singhwali|244|73
+Hakewala|244|73
+Hakimpur|226|75
+Hakimpur|220|76
+Hakumatpur|215|77
+Hakim Shah Khangah|522|78
+Hakimpur|522|78
+Hakroti|288|79
+Hakdaunia|154|80
+Haqabad|325|81
+Hakkalmane|18|82
+Hakanhallo|18|83
+Hakkalmane|18|83
+Hakkalmane|58|84
+Hakimpura|72|85
+Hakimpur|562|86
+Hakimpur|701|87
+Hakimpur|294|88
+Hakimpur|702|89
+Hakimganj|82|64
+Hakladi|494|90
+Hakkam|46|91
+Hakma Hata|46|92
+Hakma|46|91
+Hakwa|586|93
+Hakam|66|94
+Hakimabad|63|95
+Hakimganj|82|96
+Hakroda|23|97
+Hakma|66|98
+Hakma|66|99
+Haqiqatpur|66|100
+Hakram|232|101
+Hakandi|761|102
+Hakrikoppa|58|103
+Hakkinala|495|104
+Hakkarkejeddu|494|105
+Hakkalukoppa|58|106
+Hekkumari|284|107
+Hakkimakki|284|108
+Hakimabad|69|109
+Hakkitimmanahatti|283|110
+Hakkimanchanahalli|140|111
+Hakkigadde|18|82
+Hakremane|18|82
+Hakodal|18|112
+Hakkarehond|18|112
+Hakka|94|113
+Hakaili|94|113
+Hakraha|66|114
+Hakimpur|457|115
+Hakimpur|15|116
+Hakimpur Khalsa|175|117
+Hakimpur Grant|175|117
+Hakkimaripalya|24|118
+Hakkalpur|493|119
+Hakajang|618|120
+Hekotoli|81|121
+Hakadua|618|122
+Hakedag|81|123
+Hakagoi|52|124
+Haki Chapat|52|125
+Hakajang|447|126
+Haktoli|398|127
+Hakiyuyu|395|128
+Hakahata|52|129

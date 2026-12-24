@@ -1,0 +1,759 @@
+|Kundah|Bikapur|Mansa|Bhikangaon|Sirmour|Manachanallur|Ujiarpur|Mumbai|Gird|Khategaon|Bhiknoor|Biccavolu|Kotra|Bajju|Rewari|Bhaniyana|Bhikiasain|Lohawat|Baikunthpur|Churu|Polba Dadpur|Chinsurah Magra|Falta|Danghiwacha|Laroka|Udhampur|Satpuli|Vasant Vihar|Jatara|Tikamgarh|Chhibramau|Kishni|Bilgram|Kannauj|Takha|Etawah|Bhind|Madhogarh|Tirwa|Bidhuna|Rasulabad|Shahgarh|Sardarshahar|Katigora|Rajnagar|Venkatapur|Fatehpur|Oupada|Bankura II|Kupwara|Barara|Thanagazi|Saharanpur|Shalai|Mandawa|Laksar|Kotkhawda|Silwani|Tendukheda|Shamli|Ghoda Dongri|Sheopur|Muzaffarnagar|Ghaziabad|Chomu|Reodar|Narwana|Dhampur|Bisauli|Jewar|Hapur|Namchi|Bayana|Joura|Chhata|Mat|Bulandshahr|Pithora|Bhanupratappur|Sindhagi|Loha|Bodhan|Etmadpur|Tundla|Shikohabad|Shahpura|Sirsaganj|Patiyali|Koil|Karhal|Porsa|Gohad|Jaswantnagar|Chanderi|Bhogaon|Mandrayal|Chand|Kuhi|Kailaras|Sepau|Shahabad|Firozpur Jhirka|Punahana|Shahjahanpur|Hardoi|Kurawali|Ghiror|Aron|Sironj|Atrauli|Sikandra Rao|Firozabad|Mothey|Auraiya|Akbarpur|Etah|Jasrana|Kalpi|Sarila|Khaga|Sirali|Raniganj|Machhlishahr|Handia|Tahrauli|Bada Malhera|Martinganj|Fatehabad|Ambah|Khandwa|Saidpur|Sadar|Chandauli|Bah|Gormi|Chunar|Chakia|Seondha|Babai|Jakhania|Maharajpur|Datia|Maunath Bhanjan|Rasra|Kasimabad|Durgawati|Rajpur|Kochas|Mohadi|Robertsganj|Nuthanakal|Bindki|Haidernagar|Meral Pipra Kalan|Danda|Jirapur|Sarangpur|Malthon|Madawara|Mainpuri|Amanganj|Dataganj|Kalan|Ajaigarh|Panna|Kareli|Nagod|Patti|Jaunpur|Mariahu|Narsimhapur|Gyanpur|Bhadohi|Aurai|Pindra|Mirzapur|Rajatalab|Phulpur|Pawai|Sarai|Purwa|Mohanlalganj|Kerakat|Bighapur|Mawana|Mahmudabad|Bahraich|Kaiserganj|Ballia|Jamunaha|Ikauna|Colonelganj|Gonda|Tarabganj|Maharajganj|Haidergarh|Sirauli Gauspur|Ramsanehighat|Rae Bareli|Tiloi|Nagbhid|Baldirai|Musafirkhana|Gauriganj|Sultanpur|Dalmau|Hasanpur|Manikpur|Basavana Bagevadi|Sidhauli|Bakshi Ka Talab|Payagpur|Gunnaur|Kanth|Tilhar|Bilari|Unchahar|Chandausi|Rudauli|Amethi|Yellareddy|Bhinga|Balrampur|Budgam|Sahaswan|Bilsi|Manjhanpur|Mankapur|Domariyaganj|Faizabad|Sohawal|Jaisinghpur|Lambhua|Harraiya|Bhiti|Kadipur|Mehnagar|Tanda|Basti|Jalalpur|Shahganj|Ghanghata|Azamgarh|Muhammadabad Gohna|Allapur|Burhanpur|Pharenda|Kunda|Mehdawal|Khalilabad|Sahjanwa|Khajni|Sagri|Bansgaon|Gola|Chauri Chaura|Deoria|Chail|Soraon|Barhaj|Kaptanganj|Kasya|Belthara Road|Salempur|Tadvai|Ghazipur|Zamania|Sihora|Niwas|Barhi|Bandhogarh|Dindori|Allahabad|Pratapgarh|Lalganj|Bara|Kakira|Barwaha|Jawali|Paraswada|Kalanaur|Gurdaspur|Jalandhar II|Adampur|Premnagar|Bagbahra|Jharbandha|Sandila|Malihabad|Sitapur|Laharpur|Gadchiroli|Banga|Saluni|Nawabganj|Bijawar|Sahaspur Lohara|Nandghat|Simga|Sirsi|Hindoli|Khariar|Siddhapura|Bhandaria|Tyuni|Sarangarh|Raigarh|Sariya|Baramkela|Shikarpur|Shajapur|Rengali|Mahasi|Ramnagar|Salon|Hussainganj|Siswan|Ziradei|Saraipali|Belaghar|Bakavand|Duggirala|Konta|Chitrangi|Balasinor|Bajpur|Sahar|Amet|Mavli|Kaler|Nagra|Marhaura|Garkha|Narkatiaganj|Tamkuhi Raj|Katiya|Bijaipur|Bhorey|Sahara|Bhatpar Rani|Sikanderpur|Kanda|Chanpatia|Kuchaikote|Nautan|Dhariawad|Udainagar|Baheri|Bilaspur|Meerganj|Aonla|Bareilly|Barauli|Daraundha|Bhagwanpur Hat|Narkatia|Faridpur|Nanakmatta|Pilibhit|Bisalpur|Konch|Ratni Faridpur|Itarhi|Nawanagar|Chhatarpur|Patan|Nokha|Bairia|Behea|Shahpur|Dumaria|Rafiganj|Imamganj|Banke Bazar|Ariari|Chewara|Mangalore|Shivamogga|Gauribidanur|Harpanahalli|Hosanagara|Tirthalli|Chikmagalur|Belur|Asthawan|Khanpur|Bachhwara|Muhra|Narhat|Nardiganj|Krishnarajpet|Chalkusa|Benipur|Pandaul|Babubarhi|Andhratharhi|Phulparas|Hassan|Tardih|Chamorshi|Biraul|Cheria Bariarpur|Lakhisarai|Surajgarha|Bithan|Alauli|Dharhara|Sakleshpur|Somvarpet|Asarganj|Sultanganj|Narayanpur|Misrikh|Ajitmal|Dandepally|Koppal|Udupi|Kutumba|Belaganj|Sherghati|Rupauli|Sonhaula|Mahagama|Parsa|Patna Rural|Baisi|Karandighi|Barahat|Bausi|Pakaur|Suti II|Rampurhat I|Goraul|Fatwah|Raja Pakar|Sahdai Buzurg|Desri|Tharthari|Khusrupur|Neem Chak Bathani|Parbalpur|Samastipur|Bakhtiarpur|Belchhi|Dhanaau|Palasi|Mohammdi|Bangarmau|Mitauli|Gola Gokaran Nath|Panchla|Veeraballe|Morwa|Anekal|Denkanikottai|Krishnagiri|Palakkodu|Pennagaram|Atlur|Tiruttani|Nilambur|Udhagamandalam|Coonoor|Kotagiri|Karra|Sonua|Kharagpur|Albert Ekka Jari|Manika|Pakar Tanr|Thethaitangar|Kamdara|Bano|Sasan|Hat Gamharia|Chaibasa|Adityapur Gamharia|Talcher Sadar|Kendujhar Sadar|Baria|Turumunga|Roh|Kawakol|Gawan|Sono|Chakai|Mahulpalli|Biramaharajpur|Subalaya|Phulabani|Phulabani Town|Nuagaon|Harbhanga|Khajuripada|Anugul
+Bikaner|300||6||बीकानेर
+Beykoz|TR||5
+Bikramganj|76||4
+Bikram|103||4
+Bhikkiwind Uttar|524||4
+Baikunthpur|453||4
+Baixo Guandu|BR||4
+Baie-Comeau|CA||4
+Baixi|CN||4
+Baiquan|CN||4
+Bicester|GB||4
+Biak|ID||4
+Baikonur|KZ||4
+Beykonak|TR||4
+Bixby|US||4
+Bay City|US||4
+Bikkatti|116|1|3
+Bikapur|248|2|3
+Bhikhi|517|3|3
+Bhikangaon|529|4|3
+Baikunthpur|78|5|3||बैकुंठपुर
+Bhikshandarkovil|27|6|3
+Bhikhiwind|524||3|T
+Baixa Grande|BR||3
+Bykhov|BY||3
+Bikou|CN||3
+Baicoi|RO||3
+Bikin|RU||3
+Baykal'sk|RU||3
+Bay City|US||3
+Baikunthpur Barhanda|69|7|2
+Byculla|615|8
+Bikrampur|224|9
+Bikrampur|268|10
+Biknur|685|11
+Bikkavolu|255|12
+Bikarni|23|13
+Bikaneri|300|14
+Bikaner|571|15
+Bikampur|300|14
+Bhikorai Juni|207|16
+Bhikia Sain|346|17
+Bhikamkor|194|18
+Baikunthpur|232|19
+Bikasi|280|20
+Baikunthapur|214|21
+Baikunthapur|214|22
+Baikunthpur|501|23
+Bhaikpur|324|24
+Baikot|87|25
+Bikhon|22|26
+Bhiklasi|240|27
+Bhikaji Cama Place|514|28
+Bikrampura|29|29
+Baikunthi|29|30
+Bhikhampur Amjad|471|31
+Bhikpur|146|32
+Bhikh Purwa|220|33
+Bhikhampur|471|34
+Bikrampur|146|32
+Bikaydas ka Nagla|249|35
+Bhikhan ka Nagla|249|36
+Bikrampura|307|37
+Bhikampura|206|38
+Bikrampur|471|39
+Bhikra|462|40
+Bikupur|462|40
+Bhikhdeo|464|41
+Bhikampur|73|42
+Bikamsara|280|43
+Bikan ki Dhani|280|20
+Bikrampur|291|44
+Bikrampur|286|45
+Bhikampur|779
+Bayakapeta|727|46
+Bikamsara|54|47
+Bikrampur|333|48
+Bikna|327|49
+Baikri|641|50
+Bhikanpur|344|51
+Bhikampura|345|52
+Bhikanpur|72|53
+Bai ki Lani|51|54
+Bhikansar|196|55
+Bhikampur Jitpur|531|56
+Bhikharwad|208|57
+Bikalpur|88|58
+Bikor|120|59
+Bhika Majra|699|60
+Bhikki Dah|699|60
+Bikrampur|315|61
+Biklai|315|61
+Bhikapur|421|62
+Baikuntpur|129|63
+Bhikki|129|63
+Bhikampur|237|64
+Bai ka Bas|208|65
+Bikanwas|50|66
+Bhikhewala|195|67
+Bhikawala|301|68
+Bhikampur|295|69
+Bhikanpur|563|70
+Bhikanpur|701|71
+Bikmat|42|72
+Baikhera|312|73
+Bikrampura|131|74
+Bhikagarhi|139|75
+Baikunthpur|139|76
+Bhikanpur|294|77
+Bhikhapali|417|78
+Bikramganj|394|79
+Byakod|302|80
+Bhikar Sangvi|121|81
+Bhiknali|115|82
+Bhikanpur Bakarpur|353|83
+Bhikanpur Bajhera|470|84
+Bhikanpur Sankhi|470|85
+Bhikhampur|210|86
+Bhikam Singh|470|87
+Bhikampur|612|88
+Bhikampur|349|89
+Bhikanpur|146|90
+Bikrampur|612|88
+Bhikpur|612|88
+Bhikhari ka Pura|131|91
+Bhikharam ka Pura|307|92
+Bhikanpura|249|93
+Bikrampur|542|94
+Bikrampur|146|95
+Bhikampura|441|96
+Bikla|285|97
+Bhikund|481|98
+Bikrampura|131|99
+Bikrampur|440|100
+Bhikampur|220|101
+Bhaikhera|626|102
+Bikti|626|103
+Bikupur|471|31
+Bhikampur Sani|471|31
+Bhikampur|471|31
+Bikrampur|60|104
+Bhikhpur|220|105
+Bhikhpur|220|33
+Bikrampur|146|106
+Bikapur|146|106
+Bikrampur|146|107
+Bhikampur|228|108
+Bhikampur|12|109
+Bhikanpur|349|110
+Bhikanpur|602|111
+Bhikanpur|470|84
+Bhikanpur|470|112
+Bhike Tanda|675|113
+Bika Purwa|462|40
+Bhikhampur|462|114
+Bhikhapur|462|114
+Bhikhnapur|464|115
+Bikrampur|250|116
+Bhikanpur|470|117
+Bai ka Dera|206|118
+Bhikampur|223|119
+Bhikhampur|245|120
+Bikrampur|535|121
+Bikrampur|97|122
+Bhikipur|97|122
+Bhikpur|200|123
+Bhikharipura|200|123
+Bikramshahpur|348|124
+Bikrampura Sani|197|125
+Bikrampur|286|126
+Bikapur|337|127
+Bhikapur|353|128
+Bhaikhan Ka Pura|131|129
+Bikankheri|253|130
+Bhikampur|236|131
+Bikrampur|236|131
+Bhikaripur|236|131
+Bhikanpura|353|128
+Bikapur|13|132
+Bhikharipur|566|133
+Bikrampur|353|134
+Bhikhapura|307|135
+Baikunthpur|135|136
+Bikapur|566|137
+Bhikhampur|566|137
+Bhikampura|270|138
+Bikori|216|139
+Bikor|216|139
+Bhikhaipur|236|140
+Bhikhaipur|236|131
+Bika Chak|236|131
+Bhikhepur|236|131
+Bikaura|286|141
+Bikar|270|142
+Bhikhari Chak|466|143
+Bhikhampura|332|144
+Bhikhanpur|466|143
+Bhikhampur|236|145
+Bikrampur|544|146
+Bhikhampur|407|147
+Bikrampur|76|148
+Bhikarkhera|313|149
+Bhikhampur|624|150
+Bhikmal|675|151
+Bhikhnipur|245|152
+Bhikhanpur|245|152
+Bhikha Bigha|110|153
+Biktam|458|154
+Bhikhahi|458|155
+Bhikanpur|86|156
+Bhikanpur|86|157
+Bikor Kalan|73|158
+Bhikampur|157|159
+Bikrampur|146|160
+Bhikapur|146|95
+Bikrampur|107|161
+Bhikharipur|245|47
+Bika Nagla|295|162
+Baikunthpur|60|163
+Bikrampur|60|163
+Bhikampur|107|164
+Bikrampur|107|165
+Bikor|120|166
+Bikrampur|274|59
+Bikra|65|167
+Bhikampur|97|168
+Bikaipur|200|123
+Bhikharipur|200|123
+Bhikhari Purwa|200|169
+Bhikampur|200|170
+Bikrampur|120|171
+Bikrampur|348|124
+Bhikhipur|467|172
+Baikunthpatti|467|172
+Bhikharirampur|467|173
+Bhikhmapur|467|172
+Bikapur|200|170
+Bhikharipur|467|173
+Bikrampur|467|174
+Bhikhapur|13|175
+Bhikhampura|200|170
+Bikapur|13|175
+Bikna|135|176
+Bhikharipur|135|176
+Bhikharipur|13|175
+Baikunthpur|13|175
+Bhikhampur|13|177
+Bhikharipur|13|177
+Bhikhipur|13|177
+Bhikharipur Kalan|13|132
+Bikapur|348|178
+Bikora|107|179
+Bhikhajhariya|622|180
+Bikamau|20|181
+Bhikam Khera|154|182
+Bhaiya Khera|20|181
+Bhikka Khera|20|181
+Baia Khera|20|181
+Bikrampur|200|183
+Bikrampur|13|175
+Bhaiya Khera|20|184
+Bhikund|136|185
+Bhikhampur|47|186
+Bikhari Purwa|47|186
+Bhikhari|336|187
+Baikuntha|336|187
+Bhikund|336|188
+Bhikhipur|336|188
+Bhikharipur|332|144
+Baikunthpur|332|189
+Bhikhampur Dulahia|358|190
+Bhikharipur Masri|358|191
+Bhikhari Purwa|358|191
+Bikarwa|233|192
+Bikampur|233|192
+Bikram Purwa|233|192
+Baikunthpur|233|193
+Bhikhanpur|233|194
+Bhika Khera|92|195
+Bhiknapur|325|196
+Bikauli|325|197
+Bhikharipur|325|196
+Bhikhari Khera|325|196
+Bhikhra|325|196
+Bhikarpur|325|198
+Bikaripur|92|199
+Bikrampur|92|199
+Bhika Purwa|92|199
+Bhikari Khera|92|195
+Bikha Singh|92|199
+Baikhara|92|199
+Bhikharipur|700|200
+Bhikhipur|700|200
+Bikli|587|201
+Bhikeshwar|587|201
+Bhikh Purwa|38|202
+Bhikhu Purwa|38|202
+Bhikhipur|700|203
+Bhikharipur|700|204
+Bhikharipur|38|205
+Bikrampur|245|120
+Bik Charuhar|92|206
+Bhikanpur Shumali|562|207
+Bai ka Purwa|565|208
+Byakod|302|209
+Bhikhpur|47|210
+Bikamau Khurd|154|211
+Bikamau Kalan|154|211
+Bhikampur|154|211
+Bhikaripur|154|211
+Bhikampur|562|207
+Baikuntha|336|212
+Bhikampur|702|213
+Bhikampur Jaini|702|213
+Bhikanpur|132|214
+Bikrampur|60|215
+Bikranpur|60|215
+Bhikanpur Baga|132|216
+Bikai Sarai Parsu|92|217
+Bikargarh|92|217
+Bhikhnapur|92|217
+Bikrampur Taharpur|702|218
+Bhikhanpur|92|199
+Bhikhari Sarai|248|219
+Bhikha Purwa|233|194
+Bhikharipur Kalan|233|194
+Bhiklalpur|700|220
+Bikrampur|700|220
+Biknan|38|205
+Bhikanpur|132|216
+Biknur|685|221
+Bhikhpur Tarai|358|222
+Baikuntpur|463|223
+Bikrampur Charsaura|295|69
+Bhikanpur|702|218
+Bikamnar|584|224
+Bhikampur|295|225
+Bhikampur|295|226
+Bhikhpur|463|223
+Bhikhari Jot|233|193
+Bhikhampur|233|194
+Bhikhiyapur|558|227
+Bhikhpur|233|193
+Bhikhampur|463|223
+Baikunthpur|233|228
+Bhikhari Patti|233|228
+Bhikhari Purwa|233|228
+Bhika Sir|233|228
+Bikram Jot|359|229
+Bhikanpur|233|194
+Bhikhapur|248|230
+Baikunthpur|233|194
+Bhikharipur|248|231
+Bhikhi Sarai|248|2
+Bhikaripur|38|232
+Bhikharpur|38|202
+Bhikhampur|38|202
+Bikapur|700|220
+Bhikhanpur|38|233
+Bikwajitpur|38|233
+Bikrampur|38|233
+Bikahar|38|233
+Bikram Jot|319|234
+Bhikaripur|319|234
+Bhikapur|319|234
+Bhikari Purwa|319|234
+Bhikaripur|233|228
+Bhikharipur|248|230
+Bikapur|248|230
+Bikwajitpur|461|235
+Bhikhipur|461|235
+Bhiknapur|461|115
+Bhikhupur|38|232
+Bhikharipur|461|235
+Bhikaipur|38|236
+Bhikhampur|337|237
+Bhikhipur|38|233
+Bhikhapur|38|236
+Bhikharipur Jadopur|461|238
+Bhikhnapur|461|238
+Bhikhari Jot|319|239
+Bikrampur|461|115
+Bhikhapur|461|115
+Bhikapatti|461|115
+Bhikharipur|461|115
+Bhikhpur|461|115
+Bhikhupur|461|115
+Bhikhpur|461|240
+Bhikhnapur|200|241
+Bhikhampur|634|242
+Bhikhampur|337|243
+Baikunthpur|337|237
+Bhikhanpur|466|244
+Bhikhampur|236|140
+Bhikhpur|461|245
+Bhikhanpur|337|246
+Bhikhpur|337|246
+Bhikhpur|337|178
+Bhikhpur Khurd|461|240
+Bhikhpur Kalan|461|240
+Baikunthpur|465|247
+Bhikam|465|195
+Bhikari Tola|465|195
+Baikunthpur|465|195
+Bhikampur|465|195
+Bikrampur|97|248
+Bhikhapur|97|248
+Bhikharipur|634|242
+Bhika Dand|634|249
+Bhikwapar|634|250
+Bhikra|231|251
+Baikhar|231|251
+Baikuntpur|634|242
+Biku Bhainsa|231|252
+Bikra|97|248
+Bhikampur|337|243
+Bikapur|337|253
+Bikramdih|337|246
+Baikuntpur|231|254
+Bhikh Patti|337|253
+Bhikhabhar Buzurg|231|255
+Bhikhabhar Khurd|231|255
+Bhikam Patti|231|255
+Baikunthpur|231|255
+Baikunthpur|231|256
+Bhik ka Pura|97|248
+Bikrampur|269|257
+Bhikhampur|558|258
+Bhikhpur|348|259
+Bhikaisakar ka Purwa|97|248
+Bhikanpura|269|260
+Bikaria|360|261
+Bhikhu Chhapra|360|262
+Bhikmanu Tola|332|263
+Bhikam Chhapra|269|264
+Bayyakkapeta|727|265
+Bhikharpur|236|266
+Bhikhari Chak|236|266
+Bikapur|236|266
+Baikunthpur|236|267
+Bhikaripur|236|266
+Bhiknapur|236|266
+Bhikhi Chaura|236|267
+Bhikamkhera|210|268
+Bhikampur|142|269
+Baikuntpur|543|270
+Bikatganj|559|271
+Bikrampur Chira|400|272
+Bikrampur Mundum|400|272
+Bikrampur|400|272
+Bikrampur Khar|400|272
+Bhikpur Mandwara|348|273
+Bikrampatti|97|274
+Bhikhampur|97|275
+Biknapur|97|274
+Bhikhnapur|97|122
+Bhikhari|97|274
+Bhikhnapur|348|259
+Bai ka Bagh|348|273
+Bikar|348|276
+Bhaikar|288|277
+Bhikarkheri|529|278
+Bikari|188|279
+Bhikewara|335|280
+Bhikhowali|226|281
+Bhai-ka-Pind|226|282
+Bhikha Nangal|193|283
+Bikandarpur|193|284
+Bikrama|650|285
+Bhikhapali|417|286
+Bikrampur|534|287
+Baikanthapur|220|288
+Bikram Sen|220|288
+Bhikhni Khera|220|288
+Bikram Khera|220|288
+Bhikni Khera|154|289
+Bhikhpur|47|290
+Bikrampur|47|291
+Bikrampur|47|210
+Baikunthpur|47|210
+Bhikarmausi|366|292
+Bika|522|293
+Biknar|288|294
+Bhikampur|47|186
+Baikunthipur|325|47
+Bhikampur|325|295
+Bhikmanga|325|295
+Bikar|325|295
+Bikrampur|286|296
+Bhikhampur|412|297
+Bhikhampur|655|298
+Baikoni|652|299
+Bikkun|783
+Bhiknalli|18|300
+Bikaran|292|301
+Bikrampur|525|302
+Bikkalse|18|303
+Bayakhura|458|304
+Bikuli Khera|569|305
+Bhikhampura|755|306
+Bhikharimal|90|307
+Bhikhampura|755|308
+Bikrampali|755|309
+Bai Khera|562|207
+Bhikampur|294|310
+Biklakheri|59|311
+Bhikhampali|401|312
+Baikuntha|336|313
+Bhikhna|336|313
+Bhikapur|336|313
+Bhik Purwa|325|314
+Bhikaripur|325|314
+Biknanpur|325|314
+Bikipur|325|314
+Bhikhari Purwa|92|199
+Bhikh|92|217
+Bikarmajit Purwa|92|199
+Bikahat Marai Purwa|92|315
+Bikapur|92|315
+Bikapur|325|198
+Bikham|325|198
+Bhikhipur|700|204
+Bhikhanpur|700|203
+Bhikhipur|97|275
+Baikunthpur|46|316
+Bhikhpur Bhagwanpur|46|317
+Bhikpur|46|318
+Bhikhapali|417|319
+Bikapanga|402|320
+Baikguda|320|321
+Bikkasavevalapalem|227|322
+Bikrampalli|658|323
+Bikata|622|324
+Bhikha Muwara|662|325
+Bikrampur|452|326
+Bhikhampur|305|327
+Bikawas|443|328
+Bikani|23|329
+Bhikhan Dhawai|639|330
+Bhikhampur|66|331
+Bikrampur|66|332
+Baikunthpur|66|333
+Baikunthpur|105|314
+Baikunthwa|105|314
+Bikrampur|105|334
+Baikunthpur|360|335
+Baikunthpur|232|336
+Bikrampur|232|337
+Bhikha Chhapar|232|338
+Bikrai|308|339
+Baikunthpur|269|340
+Bhikh Chak|332|341
+Bikaur|46|318
+Baikori|450|342
+Bhikhampur|105|343
+Bikrampur|232|344
+Bhikhol|360|335
+Baikunthwa|105|345
+Bikron|497|346
+Bhikhupura|268|347
+Bhikaripur|322|348
+Bhikampur|322|348
+Bikrampur|82|349
+Bikrampur|322|350
+Bhikampur|322|351
+Baikunthour|322|352
+Bhikampur|322|352
+Bhikampur|295|162
+Bhikhampur|232|353
+Bhikhaban|46|354
+Bhikhampur|46|355
+Baikunthwa|95|356
+Baikar Shahpur|322|348
+Baikar Nanda|322|348
+Bhikampur|322|295
+Biku Nagla|322|357
+Biknapur|322|357
+Bikrampur|322|295
+Bhikampur|322|357
+Bhikampur|60|215
+Bikrampur|322|357
+Bhikampur Ilaka Shiupuri|322|357
+Bhikampur|452|358
+Bhikaripur|101|359
+Bikrampur|101|359
+Bhikhampur|332|189
+Bhikaripur|332|189
+Bhikampur|101|360
+Bhikhanpur|238|361
+Bika Bigha|406|362
+Bikram Inglispur|407|363
+Bikrampur|407|364
+Baikunthpur|407|363
+Bhikhahi|110|365
+Bikua|110|366
+Bhikharidih|76|367
+Bhikhpur|46|317
+Bhikha Chhapra|332|368
+Bikrampur|305|369
+Bhikhampur|305|370
+Bikua Khurd|238|371
+Bikua Kalan|238|371
+Bhikhanpura|238|361
+Bhikanpura|338|372
+Bikopur|238|373
+Bikopur|238|374
+Baikathpur|459|375
+Bhiknitola|459|376
+Bikaura|245|120
+Baikampadi|276|377
+Bikkonhalli|58|378
+Bikkalhalli|491|379
+Bikkikatti|761|380
+Bikkod|58|381
+Bikkali|58|382
+Bikvalli|58|382
+Bikkigundi|58|381
+Bikanahalli|284|383
+Bikkaranave|284|383
+Bikkodu|219|384
+Bhikhani Bigha|123|385
+Bhikhabhath|69|7
+Bikrampatti|69|386
+Bhikhan Chak|318|387
+Bikaipur|238|388
+Baikatpur|238|388
+Bhikampur|119|115
+Bhikanpura|119|389
+Biku|119|390
+Bikanahalli|140|391
+Bhikhnadih|218|392
+Bikupatti|273|393
+Bikrampur Balia|152|394
+Bikram Sher|152|395
+Bhikna|152|396
+Baika|152|397
+Bikanahalli|219|398
+Baika|273|399
+Bhiksi|366|400
+Bhikno|273|401
+Baik|273|401
+Bikrampur|318|402
+Bikam|416|403
+Bikrampur Khemtarnithan|416|404
+Bikkasamudra|140|391
+Bhikhnaulia|69|405
+Bhikhari Ghat|413|406
+Bhikhatola|416|404
+Bhikhakita|130|407
+Bikrampur|416|404
+Baikere|219|408
+Byakarvall|219|408
+Bikalli|172|409
+Bikrampur|130|410
+Baikatpur|314|411
+Baikatpur|314|412
+Bikrampur|47|413
+Bhikhpur Aima|220|288
+Bhikhnapur|47|413
+Bikrampur|462|40
+Bikapur|462|40
+Bhikepur Auraiya|462|414
+Bikaboguda|683|415
+Bikkanahalli|415|416
+Baikadi|494|417
+Bikhanbigha|338|418
+Baikatpur|238|361
+Bikram Bigha|238|419
+Bhikhanpur|238|420
+Bhikhna|94|421
+Bhikhan Chak|314|422
+Bikrampur|396|423
+Bhikhari Chhapra|66|424
+Bhika Chak|103|425
+Bhikanpur|94|426
+Bikaur|504|427
+Bikrampur|550|428
+Bhika|550|428
+Bhika|550|429
+Bikrampur|457|430
+Bikalnagar|418|431
+Baikunthapur|296|432
+Bhikhanpura|15|433
+Bikrampur|103|434
+Bikathpur|15|435
+Bikrampur|15|436
+Bhikanpura|15|437
+Bhikhua|103|434
+Bhikhanpur|123|438
+Baikatpur|103|439
+Bikuganj|238|440
+Bikrampur|123|441
+Bikrampur Bande|69|442
+Bhikmilki|103|443
+Bhikhu Chak|103|444
+Bhai Khan ka Tala|321|445
+Bhikha|373|446
+Bhikhampur|175|447
+Bikoiya Purwa|220|33
+Bhikaripur|220|105
+Bhikmanga|220|105
+Bikapur|220|33
+Bhikapur|220|105
+Bhikari Purwa|220|105
+Bhikaripur|220|33
+Bhikhanpur|20|448
+Bai Kunwan|175|449
+Bhikham Deota|175|449
+Bhikampur|175|450
+Bikihakola|221|451
+Bikurayalapalle|736|452
+Bikrampur|69|453
+Bikanhalli|328|454
+Bikkanapalli|487|455
+Bikkanapalli|487|456
+Bikkanahalli|265|457
+Bikkanahalli|265|458
+Bayyakkagaripalli|278|459
+Bikkasanivengamanayadikhandriga|422|460
+Baikod|145|461
+Bikkekandi|116|462
+Bikol|116|463
+Bikkepattimund|116|462
+Bikkatti|116|464
+Bikkatti|116|463
+Bikuadag|618|465
+Baikera|52|466
+Bikrampur|52|466
+Bikrampur|130|467
+Bhikhampur|447|468
+Bikra|398|469
+Bhikhatoli|395|470
+Bikhdihtoli|395|471
+Bikma|447|472
+Bhikratoli|395|473
+Bhikhampur|68|474
+Bikuli|52|475
+Baikanki|52|476
+Bikrampur|455|477
+Bikisar|553|478
+Bayakumta|179|479
+Baikantapur|179|480
+Baikora|179|481
+Bhikampur|119|482
+Bhikumao|119|483
+Bhikhi|235|484
+Bikramdih|549|485
+Bhiknatanr|549|486
+Bhiknitanr|549|486
+Bhikhapali|68|487
+Bikalpali|635|488
+Bikalpur|635|489
+Baikhol|402|490
+Baikumpa|402|491
+Bikagam|402|492
+Baikunthpur|556|493
+Baikumpa|402|494
+Bikrampur|553|495

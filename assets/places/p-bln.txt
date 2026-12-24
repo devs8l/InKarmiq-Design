@@ -1,0 +1,278 @@
+|Nangal|Miraj|Agra|Baghpat|Rampura Phul|Nimapada|Hat Gamharia|Balanagar|Ambala|Jaisalmer|Jafrabad|Jodiya|Haringhata|Nowshera|Laroka|Indri|Israna|Chhibramau|Bidhuna|Tirwa|Rajgarh|Krishnarajpet|Rohtak|Neemrana|Sunni|Nirmand|Nohra|Dadahu|Alwar|Kishangarh Bas|Kalsi|Fatehabad|Jhadol|Shahpura|Kumbhraj|Khair|Morinda|Chamkaur Sahib|Patiala|Kalayat|Omarga|Aland|Tundla|Doulathabad|Bazarhatnoor|Kurawali|Ghiror|Shadhora|Hathras|Mahoba|Gairatganj|Sadar|Bhainsdehi|Parli|Tadoor|Atarra|Kishni|Jamai|Gyanpur|Ghorawal|Ikauna|Bhinga|Bakshi Ka Talab|Nawabganj|Dhampur|Baldirai|Musafirkhana|Kaiserganj|Hasanpur|Payagpur|Gonda|Chandausi|Tarabganj|Amethi|Lambhua|Akbarpur|Ghanghata|Azamgarh|Gorakhpur|Gola|Kishtwar|Ramnagar|Marheen|Barwaha|Shahkot|Pasan|Dhule|Sandila|Jharbandha|Dharwala|Sihunta|Fatehpur|Yellapura|Mandi|Dehar|Baddi|Sagar|Saraipali|Bijepur|Brajarajnagar|Mihinpurwa Motipur|Unchahar|Lanjigarh|Bishamakatak|Chandrapur|Bade Rajpur|Seethampeta|Vepada|Tharali|Suar|Amet|Girwa|Akkalkuwa|Kukarmunda|Areraj|Dhari|Barauli|Bhagwanpur Hat|Faridpur|Tikari|Hussainabad|Dinara|Dumaria|Shaligram Ram Narayanpur Hunterganj|Udupi|Sirsi|Hanagal|Hirekerur|Hosanagara|Gudibanda|Koratagere|Gorantla|Hosakote|Harpanahalli|Beltangady|Tirthalli|Sringeri|Narasimharajapura|Rebbena|Tarikere|Belur|Kasaragod|Puttur|Hosdurg|Bellampally|Chitradurga|Challakere|Hiriyur|Kaluahi|Jhanjharpur|Benipur|Baheri|Babubarhi|Laukaha|Kadur|Hassan|Hunsur|Nagamangala|Srirangapatna|Mandya|Simri Bakhtiarpur|Beldaur|Pavagada|Murliganj|Bharthana|Ajitmal|Rajura|Asifabad|Bheemadevarpalli|Karwara|Kumta|Bhatkal|Gaya Town|Goalpokhar II|Dhuraiya|Patepur|Bhongir|Bilgram|Kolar|Ramasamudram|Peddapanjani|Nallampalli|Malur|Krishnagiri|Shoolagiri|Karimangalam|Palakkodu|Dharmapuri|Ramakuppam|Tirupathur|Rompicherla|Chittoor|Sriperumbudur|Sulthanbathery|Chavakkad|Tiruchengode|Dharapuram|Bantala|Nuagaon|Ratu|Lapung|Khunti|Ormanjhi|Rania|Murhu|Jagannathpur|Chandwa|Kamdara|Gujiliamparai|Karur|Pugalur|Sendamangalam|Kamarposh Balang|Talcher Sadar|Turumunga|Birni|Sono|Mahulpalli|Debagarh|Manamunda|Phulabani|Baudh Sadar|Puruna Katak
+Blantyre|MW||6
+Balneario Camboriu|BR||5
+Balangir|334||4
+Bellampalli|683||4
+Balneario Picarras|BR||4
+Blangwa|CM||4
+Belen de Umbria|CO||4
+Blankenfelde-Mahlow|DE||4
+Blanes|ES||4
+Blangpidie|ID||4
+Bealanana|MG||4
+Blenheim|NZ||4
+Belen|PE||4
+Balanga|PH||4
+Balamban|PH||4
+Balanbale|SO||4
+Belen|TR||4
+Belen|AR||3
+Blankenberge|BE||3
+Balen|BE||3
+Balneario Rincao|BR||3
+Balneario Arroio do Silva|BR||3
+Balneario Gaivota|BR||3
+Blenimeouin|CI||3
+Blansko|CZ||3
+Blankenburg|DE||3
+Blanquefort|FR||3
+Blantyre|GB||3
+Belen Gualcho|HN||3
+Blanchardstown|IE||3
+Ballenger Creek|US||3
+Bhalan|75|1
+Belanki|598|2
+Belanganj|353|3
+Baleni|561|4
+Balanwali|310|5
+Balanga|427|6
+Balandia|52|7
+Balanagar|150|8
+Balana|344|9
+Balana|207|10
+Balana|343|11
+Balamba|201|12
+Balandi|126|13
+Balan|87|14
+Balnoi|611
+Blanla|87|15
+Blani|181|16
+Balana|616|17
+Bellandur|772
+Balandpur|471|18
+Blani Purwa|462|19
+Balanpur|471|20
+Balan|280|21
+Ballenahalli|140|22
+Baland|77|23
+Belani|345|24
+Balengi|53|25
+Baland Hagi|163|26
+Bhalana|51|27
+Balno|51|28
+Balana|345|29
+Balam Bassi|345|30
+Balnu|569|31
+Balanwali|572|32
+Balania|23|33
+Bland|308|34
+Ballangakheri|228|35
+Balanpur|349|36
+Balan|75|37
+Bhallan|75|38
+Ballan|104|39
+Bhalang|607|40
+Belamb|111|41
+Belambi|229|42
+Belambi Tanda|229|42
+Belambiwadi|229|42
+Balampur|470|43
+Belanganj|470|43
+Balampet|676|44
+Ballanpur|354|45
+Ballampur|146|46
+Balampur|146|47
+Balnai|542|48
+Balna|602|49
+Balnapur|471|20
+Ballampura|564|50
+Belna Mahalpur|88|51
+Ballampur|13|52
+Balnerdhana|315|53
+Balner|315|53
+Belamb|297|54
+Balanagar|682|8
+Belnagarhi|88|51
+Bhallanupalli|681|55
+Ballan|330|56
+Balampur|146|57
+Belnidhana|285|58
+Balanpur|467|59
+Belanv|624|60
+Balanagar|358|61
+Balanagar|358|62
+Balma Purwa|154|63
+Belamberi Purwa|325|64
+Bala Nagla|301|65
+Belhan Purwa|38|66
+Balandghat|700|67
+Belnapara|336|68
+Balanagal|562|69
+Balanagar Kandri|336|70
+Balanijor|233|71
+Ballampur|702|72
+Bhelan Purwa|233|73
+Balanagar|700|74
+Ballanpur|358|62
+Balampur|38|75
+Balanuan|461|76
+Balampur|634|77
+Belnadih|337|78
+Bhelampur|231|79
+Balandpur|231|79
+Belnapar|231|80
+Bhalan|585|81
+Baland|22|82
+Balhanpayin|180|83
+Balhanbalah|180|83
+Belam Buzurg|529|84
+Balnao|193|85
+Balampur|392|86
+Balhane|262|87
+Bhalnian|220|88
+Balangir|534|89
+Balngoia|288|90
+Balana|288|91
+Balandipur|325|92
+Belambi|18|93
+Bhalana|143|94
+Bhalana|143|95
+Balenra|45|96
+Bellanni|58|97
+Balanda|417|98
+Balanda|534|99
+Balangibahal|401|100
+Belhan|336|101
+Belampur|92|102
+Belangbundel|190|103
+Ballangudi|404|104
+Ballangatalli|404|105
+Balenga|654|106
+Ballanayuduguda|753|107
+Ballanki|377|108
+Balan|287|109
+Balanagar|82|110
+Ballan ka Khera|443|111
+Ballan|23|112
+Balamba|370|113
+Balamba|567|114
+Bhelanari|95|115
+Balena|124|116
+Balandi|232|117
+Bala Nonia|46|118
+Belan Gauntia|322|119
+Bhelampur|238|120
+Belandbigha|110|121
+Belhan|76|122
+Balnatola|238|123
+Balania Khejuriya|589|124
+Bellampalli|494|125
+Bellankeri|18|126
+Belandur|58|97
+Balambid|475|127
+Balambid|475|128
+Belandur|58|129
+Balenahalli|758|130
+Balenahalli|24|131
+Balannapalle|758|132
+Balenahalli|329|133
+Balenahalli|761|134
+Balanje|276|135
+Belangi|58|136
+Belandur|284|137
+Bellangi|284|138
+Balanpur|707|139
+Beellenahalli|284|140
+Ballenahalli|219|141
+Balambat|515|142
+Balangai|515|142
+Balanada|276|143
+Bellantale|515|144
+Belantadka|515|142
+Belampalli|683|145
+Balenahatti|283|146
+Balenahalli|283|147
+Balenahalli|283|148
+Balampur|119|76
+Bhalni|152|149
+Balni Mehath|152|150
+Belanduru|276|143
+Balni|273|151
+Balant|273|152
+Balanser|152|153
+Balanpatti|152|154
+Balanahalli|284|155
+Ballenahalli|219|156
+Balenahalli|127|157
+Balanakoppal|140|158
+Ballenahalli|140|159
+Balenahalli|140|160
+Balhampur|71|161
+Bhela Nauabad|413|162
+Ballenahalli|24|163
+Bhalni|372|164
+Balampur|249|165
+Balampur|462|166
+Belampur|587|167
+Balhanpur|707|168
+Belampalli|693|169
+Balni|18|170
+Belangi|18|171
+Belanalli|18|126
+Belni|18|172
+Balna|238|173
+Balanja|504|174
+Balan Chak|550|175
+Balempur Salkhani|15|176
+Balnathpur Kodaria|15|176
+Balampalli|694|177
+Balenda|220|178
+Bellambera|170|179
+Balanayanipalle|736|180
+Balanayanipalle|281|181
+Belanaganahalli|265|182
+Balanaikandoddi|170|183
+Balanapalli|487|184
+Balanapalli|487|185
+Bellampalli|487|184
+Ballenahalli|265|186
+Bellampalli|265|187
+Belangadu|487|184
+Belanaganahalli|265|188
+Balampalli|281|189
+Balanakuppam|722|190
+Balanagireddigaripali|281|191
+Balambattu|281|192
+Balanallur|431|193
+Ballampara|356|194
+Blangad|485|195
+Balanayakkanpalaiyam|355|196
+Bellampatti|629|197
+Balang|553|198
+Balanda|555|199
+Belangi|81|200
+Balandu|81|201
+Belangi|618|202
+Balang Potanga|81|203
+Balangkel|618|204
+Balanga|618|205
+Balampur|52|206
+Belenga|398|207
+Balangkeltoli|447|208
+Balnayakkanpatti|488|209
+Balambapuram|490|210
+Balnayakkanpatti|490|211
+Balanayakkanpatti|490|211
+Balanayakkanpatti|355|212
+Balang|37|213
+Balangi|553|214
+Balaniposi|179|215
+Belna|235|216
+Belamba|549|217
+Balanda|68|218
+Balanda|599|219
+Balandapara|556|220
+Balampadar|402|221
+Balandapur|556|222
+Balanda|556|222
+Balanda|556|223

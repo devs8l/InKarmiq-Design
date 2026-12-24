@@ -1,0 +1,212 @@
+|Dera Bassi|Rohini|Kasimabad|Ghatshila|Sadasivpet|Doultabad|Jatara|Dataganj|Bharthana|Doboka|English Bazar|Farrukhnagar|Rajouri|Kotputli|Naugaon|Govindgarh|Bijnor|Gharaunda|Nakur|Ashti|Babulgaon|Dharamkot|Laksar|Khekada|Gautam Budh Nagar|Ghaziabad|Dhampur|Rampur|Milak|Mawana|Hapur|Samrala|Mat|Khurja|Sirgapoor|Etmadpur|Etah|Punahana|Farrukhabad|Pohri|Sawayajpur|Lateri|Sironj|Sikandra Rao|Kasganj|Sahawar|Derapur|Sikandra|Khaga|Phulpur|Lalganj|Saidpur|Shikohabad|Sirsaganj|Chakia|Jakhania|Maunath Bhanjan|Mohania|Robertsganj|Murtijapur|Kaimganj|Kadipur|Shahganj|Kunda|Machhlishahr|Purwa|Kosli|Chandpur|Najibabad|Mahmudabad|Bahraich|Rasra|Nawabganj|Haidergarh|Maharajganj|Rae Bareli|Musafirkhana|Nizar|Manjhanpur|Amroha|Naugawan Sadat|Hasanpur|Anupshahr|Gunnaur|Sambhal|Tilhar|Chandausi|Sohawal|Bisauli|Utraula|Domariyaganj|Milkipur|Sultanpur|Akbarpur|Tanda|Jalalpur|Basti|Muhammadabad Gohna|Burhanpur|Allapur|Bansgaon|Gola|Soraon|Ghosi|Madhuban|Belthara Road|Ghazipur|Allahabad|Erandol|Khatauli|Sultanpur Lodhi|Zira|Bhulath|Laharpur|Sitapur|Biswan|Fatehpur|Garhshankar|Nawanshahr|Ramsanehighat|Tiloi|Revelganj|Polaykala|Dewal|Barhara|Sonbhadra Banshi Suryapur|Marhaura|Garkha|Bilaspur|Meerganj|Shahade|Kurtha|Hussainabad|Manjhi|Ashta|Rafiganj|Bhagwanpur|Nawada|Barauni|Begusarai|Nanjangud|Munger|Paraiya|Belaganj|Bodh Gaya|Pirpainti|Salcete|Vaishali|Dinapur Cum Khagaul|Islampur|Mohammad Bazar|Goraul|Chandi|Ben|Sarairanjan|Harnaut|Barh|Mohammdi|Tanakal|Harur|Vemula|Dagadarthi|Chainpur|Giridih
+Mubi|NG||5
+Mubende|UG||5
+Mobile|US||5
+Mubarakpur|337||4
+Moabit|DE||4
+Maubeuge|FR||4
+Mobarakeh|IR||4
+Mobara|JP||4
+Maubin|MM||4
+Mauban|PH||4
+Muborak|UZ||4
+Mubarikpur|521|1|3
+Mubarakpur Dobas|512|2|3
+Maubara|TL||3
+Mubarakpur Net|236|3|2
+Maubhandar|445|4
+Mubarakpur|678|5
+Mubaraspur|677|6
+Mau Buzurg|29|7
+Mubarikpur|295|8
+Mubarikpura|249|9
+Mubarakbasti|647|10
+Mobarakpur|144|11
+Mubarakpur|225|12
+Mubarakpur|87|13
+Mobta ki Dhani|208|14
+Mubarikpur|345|15
+Mubarikpur|345|16
+Mubarakpur|301|17
+Mubarikabad|181|18
+Mubarakpur|72|19
+Mubarakpur|9|20
+Mubarakpur|1|21
+Mubarakpur|518|22
+Mubarikpur|531|23
+Mubarikpur|561|24
+Mubarakpur|563|25
+Mubarakpur|237|26
+Mubarakpur|301|27
+Mubarkpur|82|28
+Mubarakpur|82|29
+Mubarakpur|136|30
+Mubarakpur Salamatpur|701|31
+Mubarikpur|153|32
+Mubarikpur|139|33
+Mubarakpur|294|34
+Mubarakpur|678|35
+Mubarikpur Nidauli|353|36
+Mubarakpur|250|37
+Mubarikpur|626|38
+Mubarakpurpatti|246|39
+Mubarakpur|57|40
+Mubarakpur|220|41
+Mubarakpur|12|42
+Mubarikpur|12|43
+Mubarikpur|602|44
+Mubarakpur Muafi|612|45
+Mubarakpur|612|46
+Mubarakpur|612|45
+Mubarikpur|464|47
+Mubarakpur|464|48
+Mubarakpur Nibrua|250|37
+Mubarakpur Sarai|250|37
+Mubarakpur Giria|245|49
+Mubarakpur|348|50
+Mubarakpur|337|51
+Mubarakpur|236|52
+Mubarakpur|470|53
+Mubarakpur Gudha|470|54
+Mubarakpur|566|55
+Mubarakpur|236|56
+Mubarakpur Unchauri|236|56
+Mubarakpur Qazi|236|56
+Mubarakpur|466|57
+Mubarakpur|236|3
+Mubarakpur Khedu|236|3
+Mubarakpur|544|58
+Mubarakpur|624|59
+Mubarakpur|350|60
+Mubariknagar|246|61
+Mubarikpur|246|61
+Mubarakpur|38|62
+Mubarakpur|200|63
+Mubarakpur|97|64
+Mubarakpur|200|65
+Mubarakpur|20|66
+Mubarikpur|571|67
+Mubarakpur|92|51
+Mubarikpur Bangar|301|68
+Mubarakpur Saharn|301|69
+Mubarakpur|47|70
+Mubarak Ali Purwa|336|71
+Mubarakpur|332|72
+Mubarakpur|325|73
+Mubarikpur Pauta Gaonri|301|68
+Mubarakpur Kalan|301|68
+Mubarakganj|325|74
+Mubarakpur|325|74
+Mubarikpur Nawada|301|68
+Mubarakpur Sanpo|92|75
+Mubarakpur|92|76
+Mubarikpur|700|77
+Mubarakpur|567|78
+Mubarakpur|558|79
+Mubarakpur Joya|562|80
+Mubarakpur Kalan|562|81
+Mubarikpur|562|82
+Mubarakpur|294|83
+Mubarizpur|562|82
+Mubarakpur|702|84
+Mubarakpur Band|702|85
+Mubarakpur Nuri|562|80
+Mubarakpur Chak|60|86
+Maubhur|702|85
+Mubarikpur|702|85
+Mubaraknagar|702|87
+Mubarakganj|248|88
+Mubarikpur|295|89
+Mubarakhpur|463|90
+Mubarakpur|463|90
+Mubarakpur|359|91
+Mubarikpur|248|88
+Mubarikpur Umarni|248|92
+Mubarikpur|38|93
+Mubarak Patti|461|94
+Mubarikpur|38|62
+Mubarakpur|461|95
+Mubarakpur Daiyadih|461|94
+Mubarakpur Maraila|461|94
+Mubarakpur|461|94
+Mubarakpur|461|96
+Mubarkpur|200|63
+Mobai|319|97
+Mubarakpur|466|98
+Mubarakpur Khas|337|99
+Mubarakpur|337|99
+Mubarakpur Anjan|461|100
+Mubarakpur Pikar|461|100
+Mau Buzurg|231|101
+Mubarikpur|231|102
+Mau Buzurg|231|102
+Mubarakpur|348|103
+Mubarakpur Asna|466|104
+Mubarakpur Sujiram|466|105
+Mubarakpur|466|105
+Mubarakpur|332|106
+Mubarak Chak|236|107
+Mubarakpur Kotwa|348|108
+Mubarakpur|205|109
+Mubarikpur|129|110
+Mubarikpur|185|111
+Mubarewala|244|112
+Mubarakpur|185|113
+Mubarakpur Bareli|47|114
+Mubarakpur|47|115
+Mubarakpur|47|116
+Mubarakpur|325|117
+Mubarakpur|215|118
+Mubarakpur|522|119
+Mubarakpur|325|120
+Mubarakpur Mukhtiar|700|121
+Mubarakpur|700|77
+Mubarakpur|97|51
+Mobarakpur|66|122
+Mubarikpur|59|123
+Maubatta|287|124
+Mubarakpur|305|125
+Mobarakpur|639|126
+Mubarakpur|66|127
+Mubarakpur|66|128
+Mubarakpur|82|129
+Mubarakpur|322|130
+Mubarakpur|370|131
+Mubarakpur|322|73
+Mobarakpur|639|132
+Mubarakpur|110|133
+Mobarakpur|66|134
+Mubarakpur|63|135
+Mobarakpur|338|136
+Mau Bigha|338|136
+Mubarakpur|318|137
+Mobarakpur|119|138
+Mubarakpur|318|139
+Mubarakpur|318|140
+Mobbahalli|127|141
+Mubarak Chak|130|142
+Mobarakpur|549|48
+Mubarikpur|249|9
+Mubarakpur|238|143
+Mubarakpur|238|144
+Mubarakpur|238|145
+Maua Bigha|238|145
+Mobhitola|314|146
+Mobor Beach|578|147
+Mubarakpur|15|148
+Mobarakpur|103|149
+Mubarakpur|123|150
+Maubelia|296|151
+Mubarakpur|15|152
+Mubarakpur|123|153
+Mobarakpur|123|154
+Mubarakpur|69|155
+Mubarakpur|123|156
+Mubarakpur|103|157
+Mubarakpur|175|158
+Mobbuvaripalle|758|159
+Mobiripatti|265|160
+Mobbuchintalapalle|278|161
+Mobbuguntapalem|118|162
+Moblatoli|447|163
+Muabahiar|235|164

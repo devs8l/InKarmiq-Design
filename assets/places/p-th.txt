@@ -1,0 +1,320 @@
+|Makhdumpur|Tehla|Tehatta I|Niwari|Bidasar|Shahapur|Baglan|Bhalwal|Narnaul|Arki|Shahgarh|Kannauj|Bhind|Garautha|Tahrauli|Tirwa|Chhibramau|Bidhuna|Fatehpur|Karnal|Bagachnogi|Thachi|Manjakote|Nihri|Ani|Fazilka|Moga|Nirmand|Kotkhai|Kandaghat|Radaur|Patan|Mandawar|Alwar|Bilaspur|Chhachhrauli|Najibabad|Gairatganj|Mahwa|Nakur|Un|Ladpura|Sangod|Shamli|Arvi|Sardhana|Faridkot|Sheopur|Rampura Phul|Jansath|Rajouri Garden|Vivek Vihar|Meerut|Hoshiarpur|Guhla|Dadri|Suar|Khair|Gohad|Rajpura|Iglas|Mat|Mathura|Siwan ST|Rajaund ST|Kiraoli|Bharatpur|Antagarh|Raipur|Etmadpur|Agra|Tundla|Ghiror|Etah|Porsa|Bhogaon|Aliganj|Tilhar|Kheragarh|Sepau|Shahjahanpur|Shahabad|Aron|Sironj|Atrauli|Koil|Kasganj|Akbarpur|Ghatampur|Kalpi|Khaga|Laundi|Sirsaganj|Shikohabad|Mugalsarai|Saidpur|Maunath Bhanjan|Ghazipur|Betul|Chinia|Chandla|Bindki|Jaisinagar|Inderavelly|Sirmour|Harrai|Raniganj|Machhlishahr|Jaunpur|Manjhanpur|Palhawas ST|Lalganj|Dhampur|Mahmudabad|Mahasi|Jamunaha|Bhinga|Nawabganj|Chandpur|Haidergarh|Thakurdwara|Moradabad|Tiloi|Hasanpur|Narwal|Colonelganj|Kalamnuri|Chandausi|Bilari|Unchahar|Sohawal|Sahaswan|Gonda|Utraula|Bansi|Pulwama|Sultanpur|Lambhua|Faizabad|Kadipur|Basti|Jalalpur|Muhammadabad Gohna|Burhanpur|Sagri|Gola|Nizamabad|Ghosi|Udhampur|Padrauna|Mohammadabad|Bhopalpattnam|Rithi|Ramnagar|Allahabad|Pathankot|Mahanpur|Kotla|Nurpur|Malegaon|Bhikhiwind|Fatehgarh Churian|Sonipat|Guruharsahai|Firozpur|Baba Bakala|Muzaffarnagar|Gurdaspur|Kapurthala|Shahkot|Tanda|Dharangaon|Parola|Bhatgaon|Laharpur|Nakodar|Garhshankar|Chamba|Sihunta|Dareeni|Harchakian|Dera Gopipur|Korchi|Jaithari|Dharmsala|Simariya|Bhatapara|Pragpur|Padhar|Harlog|Bilaspur Sadar|Amloh|Behat|Bhandaria|Kalpa|Morang|Siana|Gunnaur|Biswan|Sirauli Gauspur|Jobat|Marhaura|Dariapur|Baheri|Aonla|Dataganj|Kichha|Bareilly|Khatima|Bansdih|Bisalpur|Jainagar|Muhra|Khajauli|Rosera|Shivaji Nagar|Murliganj|Sonbarsa|Parbatta|Konch|Auraiya|Sabour|Dhuraiya|Maker|Pranpur|Azamnagar|Godda|Kalyanpur|Pusa|Bhusawal|Mohammdi|Gaunaha|Jhalda II|Koida|Satgawan|Sono
+Tehran|IR||7
+The Hague|NL||6
+Tahta|EG||5
+Tehuacan|MX||5
+Tahoua|NE||5
+Tehri|33||4||टिहरी
+Tehri Garhwal|33||4|D|टिहरी गढ़वाल
+Tahuna|ID||4
+Tahara|JP||4
+Tahla|MA||4
+The Hammocks|US||4
+Tehatta I|126||3|T
+Tahlequah|US||3
+Tehta|406|1
+Tehla|345|2
+Tehata|126|3
+Teharka|728|4
+Tahindesar|280|5
+Taharpur|32|6
+Taharabad|482|7
+Tahsil|202|8
+Tehla|148|9
+Tahla|45|10
+Tehroli|73|11
+Tahsipur Kannauj|471|12
+Tahsipur Thatia|471|12
+Tehangur|307|13
+Tehrka|197|14
+Tahrauli|197|15
+Tehula|471|16
+Tahpur|471|17
+Tahsil|462|18
+Tehsil Fatehpur|245|19
+Taharpur|181|20
+Tahar|143|21
+Thahri|143|22
+Tehali|87|23
+Tehta|143|24
+Thahro|163|25
+Tahliwala|520|26
+Tahliwala Jattan|520|26
+Theh Kalandar|520|26
+Tahlian Shahidan|518|27
+Tahrwi|163|28
+Tahu|53|29
+Tahtoli|53|29
+Tahal|45|30
+Tehi Chamaran|638|31
+Tehi Malian|638|31
+Tahsil ki Dhani|54|32
+Tehia|345|2
+Teharka|345|33
+Teharpur|345|34
+Tahirpur|638|35
+Taharpur Khurd|638|36
+Taharpur Kalan|638|36
+Taharpur|301|37
+Tehri|88|38
+Tehra|439|39
+Tahirpur|72|40
+Tahirpur|699|41
+Tahla|167|42
+Tahroli|167|43
+Taharpur|699|44
+Tahsil|9|45
+Tahsil|136|46
+Teharki|136|46
+Tehna|247|47
+Tahla|421|48
+Tahsil|310|49
+Tahsil|129|50
+Tehar|513|51
+Taharpur|660|52
+Tahsil|136|53
+Tehna|215|54
+Theh Taranwali|607|55
+Tahsil|668|56
+Tah Kalan|82|57
+Tah Khurd|82|35
+Tahirpur|349|58
+Tehra|307|59
+Tahilpura|104|60
+Tehra|349|58
+Taharpur|349|61
+Theh Banhera|607|55
+Tehra|139|62
+Tehara|139|63
+Theh Butana|607|55
+Theh Kharak|607|64
+Theh Mukerian|607|55
+Theh Nawal|607|55
+Thehbahari|607|65
+Tehra Rawat|353|66
+Tehra Lodha|312|67
+Tehi|312|67
+Tahkal|394|68
+Tahsil|89|69
+Tehu|353|70
+Tehia|353|70
+Tahar Nanwa|353|71
+Tahar Hira|470|72
+Tahar Baldi|470|72
+Tahar Bare|470|72
+Tahar Khubi|470|72
+Tahar Mansukh|470|72
+Tahar Rewatiram|470|72
+Tehra|349|61
+Taharpur|146|73
+Taharpur|250|74
+Tehra|131|75
+Tahsil|146|76
+Tahsil|250|77
+Tah Pussu|60|78
+Tah Banarsi|60|78
+Tehra|353|79
+Taharpur|353|79
+Tehri|440|80
+Taharpur|60|81
+Tahsil|60|81
+Tahwarganj|60|81
+Thehapur|220|82
+Taharpur|228|83
+Tahirpur|12|84
+Tehra|349|85
+Tehra|349|86
+Taharpur|612|87
+Tahirpur|471|16
+Tahirpur Maidu|464|88
+Tahrapur|186|89
+Taharpur|206|90
+Teharkapur|245|91
+Tahanga|286|92
+Thaher Bhagat|470|93
+Thaher Tunde|470|93
+Thaher Mangal|470|93
+Thaher Mull|470|93
+Thaher Baljit|470|93
+Thaher Girdhari|470|93
+Thaher Durg|470|94
+Thaher Pohauchia|470|93
+Thaher Nathu|470|93
+Tahirpur|566|95
+Tahirpur|236|96
+Tahirpur|466|97
+Tahirpur|236|98
+Tahali|315|99
+Tahle|458|100
+Tahanaga|286|101
+Tahbalpur|245|102
+Tehadka|345|33
+Tehratehri|73|103
+Tahguda|354|104
+Tehra|78|105
+Tahtori|285|106
+Thahipur|97|107
+Thahuniyan|200|108
+Tahirpur|200|109
+Tahir Chak|200|109
+Tahsil|558|110
+Tahna Dipalpur|571|111
+Tahirpur Sakaha|337|112
+Taharpur Askran|301|113
+Taharpur Saiyad|301|113
+Tahnetpur|47|114
+Taharpur|336|115
+Tahsil|358|116
+Tahsil Harharpur|358|117
+Tahipur|325|118
+Tehri|325|118
+Taharpur|301|119
+Taharpur Ghulam Imamain|301|119
+Tahwapur|325|120
+Tahrabad|132|121
+Tahmadan|132|122
+Tehwar Purwa|700|123
+Tahirpur|245|91
+Taharpur|562|124
+Tahirpur|186|125
+Tehia Halbal|233|126
+Tehwa|363|127
+Taharpur|702|128
+Taharpur Awal|132|129
+Taharpur Doyam|132|129
+Tahi|92|130
+Tahsinpur|248|131
+Tahirpur Zahidpur|295|132
+Tahra|295|132
+Tahsil Balrampur|233|133
+Tahirpur|558|110
+Tahsil|463|134
+Tehri|359|135
+Tahab|610|136
+Tehra|38|137
+Tahtahwa|38|138
+Tahirpur|248|139
+Tahirpur|337|112
+Taheli|38|140
+Taharpur|38|140
+Tehdil|38|140
+Tahirpur|319|141
+Thah Mahadeo|319|141
+Taharwa|461|88
+Tahirpur|461|88
+Tahapur|461|142
+Tahapur|461|88
+Tahuiba|319|141
+Tahirpur|466|143
+Tahar Kishandeopur|337|144
+Tahauwarganj|337|145
+Tahir Chak|231|146
+Tahbarpur|337|147
+Tahirpur|337|145
+Tahirpur|466|148
+Tahani Dhar|22|149
+Tahsil|360|150
+Taha Chak|236|151
+Tahsil|586|152
+Tehkari|543|153
+Tahont|22|154
+Tahirganj|348|155
+Taharpur|523|156
+Tehtar|180|157
+Thehr Larnun|188|158
+Thehr|188|159
+Tehare|482|160
+Theh Mirke|524|161
+Tahliwala|226|162
+Tehar|43|163
+Tahliwala|244|164
+Tahsil|244|165
+Tahirpura|342|166
+Tahsil|129|167
+Theh Thikka|226|168
+Theh Ghulam Nabi|226|168
+Theh Kanjla|185|169
+Taharpur|193|170
+Tahli|215|171
+Tahakli Budrukh|205|172
+Tahakli Khurd|205|172
+Tehu|205|173
+Tehlipali|755|174
+Tahpur|47|175
+Tahli|193|176
+Theh Pachrali|215|177
+Tehri|288|178
+Tahu|288|179
+Tahal|188|180
+Thehr|188|181
+Thehr|188|182
+Tahkatola|366|183
+Thehi|582|184
+Tahu|188|185
+Taharpur|325|19
+Tehanga|107|186
+Tehka|652|187
+Tahr|188|188
+Tehri|143|189
+Tehra|298|190
+Thahru|298|191
+Tehgarh|477|192
+Tahirpur|72|193
+Tehri|458|194
+Tahsil|174|195
+Tahsil|174|196
+Tahgora|294|197
+Tahirpur|702|198
+Tah Naik|132|122
+Tahpur|47|199
+Thahelia|336|115
+Tehpar|336|115
+Tehwal Purwa|336|115
+Tehorki|325|154
+Tahpur|325|154
+Tahsipur|325|200
+Tahirpur|700|123
+Tahia|97|112
+Tehra|124|154
+Teharko|580|201
+Tehti|66|202
+Tahirpur|66|203
+Tah Kasimpur|322|204
+Tahirpur|322|205
+Tahsil|295|206
+Tahsil|452|207
+Tahsil|322|118
+Tahtajpur|322|208
+Taharpur|60|78
+Tehra|60|78
+Tehra Ghat|452|209
+Tahirpur|332|210
+Tahdila|332|210
+Tehri|101|211
+Teharwatanr|110|32
+Tehra|152|212
+Tahbal Bigha|238|213
+Thahar|152|214
+Thahar Basarhia|69|215
+Thahi|69|216
+Tehramur|372|217
+Tehra|71|218
+Tehai|413|219
+Tahsil|206|220
+Tehrajpur|462|18
+Taharpur|462|221
+Tahbalpur|314|222
+Tahirpur|550|223
+Tahara|66|224
+Tehargaon|411|225
+Tahirpur|411|226
+Tahabalpur|396|227
+Thahra|69|228
+Thahra|69|229
+Tahakli|205|230
+Tehugan Khurramnagar|175|231
+Tahkaul|105|232
+Tahaddiri|93|233
+Tehrai|37|234
+Tehro|594|235
+Tahkar|549|236

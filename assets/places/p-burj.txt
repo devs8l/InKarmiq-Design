@@ -1,0 +1,183 @@
+|Ajmer|Phillaur|Jobat|Wakching|Mauzamabad|Srinagar North|Pargwal|Laroka|Mandi|Kalka|Chhibramau|Kalan|Kannauj|Bidhuna|Raikot|Bagribari Pt|Bap|Sardulgarh|Kupwara|Keran|Abohar|Malout|Nankhari|Naraingarh|Pavta|Malakhera|Kishangarh Bas|Sikri|Rahuwas|Gadarwara|Jaitu|Nihal Singhwala|Rampura Phul|Bathinda|Maur|Jagraon|Tapa|Ludhiana West|Tanda|Malerkotla|Amargarh|Bakani|Chhipabarod|Samrala|Bhawanigarh|Khamanon|Uchana|Umri|Sadabad|Etmadpur|Tundla|Agra|Kodangal|Kalamb|Iglas|Mat|Mahavan|Mathura|Kiraoli|Bilgram|Sakaldiha|Khamgaon|Chandurbazar|Darwha|Sirikonda|Savner|Jaunpur|Aundha Nagnath|Koteranka|Mahore|Burhanpur|Shahbad Bala|Banihal|Samba|Bhattiyat|Tarn Taran|Kurud|Majitha|Patti|Batala|Zira|Lakhimpur|Banga|Nawanshahr|Dharwala|Rajsamand|Berla|Anandpur Sahib|Sajjangarh|Mainpur|Bhandaria|Hemgir|Bijapur|Dhaurahara|Hukumpeta|Andar|Muniguda|Lakshmipur|Rayagada|Gangaloor|Gummalakshmipuram|Gunupur|Salur|Pachipenta|Bobbili|Seethanagaram|Bastanar|Katekalyan|Dattirajeru|Therlam|Bhamini|Seethampeta|Burja|Nainital|Salumbar|Dhule|Narasimharajapura|Tiryani|Khanpur|Hiriyur|Bhargama|Hingoli|Yerravaripalem|Ratu|Murhu|Ghaghra|Kharsawan
+Borazjan|IR||5
+Burzaco|AR||4
+Bourzanga|BF||4
+Burj al 'Arab|EG||4
+Burj al 'Arab al Jadidah|EG||4
+Burjassot|ES||4
+Borzya|RU||4
+Burj Islam|SY||4
+Borj Cedria|TN||4
+Boraj|351|1|3
+Burj Kaila|193|2|2
+Borjhar|580|3
+Borjan|133|4
+Boraj|208|5
+Burzahom|39|6
+Burzahama|39|6
+Burj Chhanni|202|7
+Burjne|87|8
+Burji Pand|611|9
+Bhurjkith|611|9
+Burj Tanda|516|10
+Burj|516|10
+Bhaurajpur|471|11
+Bhurjia|60|12
+Bhurjani|471|13
+Bhourajpur|462|14
+Burj Hari Singh Wala|153|15
+Bhaorajhora|389|16
+Bhuraj|194|17
+Burj Bhalaike|517|18
+Bhurjhali|641|19
+Bhurjnari|641|20
+Bhurjnari|641|19
+Bhurjdari|641|19
+Bhurzadori|641|19
+Bhurzidoba|641|19
+Burjwala|520|21
+Burjan|478|22
+Bhorja|53|23
+Burj Shahid|344|24
+Burja ki Dhani|208|25
+Bhurja|345|26
+Bhurja Ka Bas|345|26
+Burjawala|345|26
+Burja|345|27
+Burja|312|28
+Burja|439|29
+Bhaurjhir|120|30
+Burj Harika|247|31
+Burj Jawahar Singhwala|247|31
+Burj Duna|518|32
+Burj Hamira|518|32
+Burj Ladha Singhwala|310|33
+Burj Tharor|310|33
+Burj Dalla|310|34
+Burj Gillan|310|33
+Burj Sema|310|35
+Burj Kahn Singhwala|310|34
+Burj|310|35
+Burj Kalara|153|36
+Burj Manawala|310|33
+Burj Mansaian|310|33
+Burj Fatehgarh|519|37
+Burj Hasan|193|2
+Burj Mankaur|153|38
+Burj Lamrah|153|38
+Burj Maihma|310|34
+Bure Jattan|215|39
+Burj|745|40
+Burj Bhaghel Singh|745|41
+Borjheri|198|42
+Borjkhera|442|43
+Burj Kacha|153|44
+Burj Pakha|153|44
+Bhoraj|67|45
+Burj Poawat|153|44
+Burj|477|46
+Borjan|195|47
+Borjunni|121|48
+Burj Nauji|602|49
+Burj Baji|602|49
+Burj Akbar|353|50
+Burj Misri|353|50
+Burj Karher|353|50
+Burj Shib Singh|353|50
+Burj Atibal|353|50
+Burj Bale|470|51
+Burj Khanjar|353|50
+Burj Gangi|353|50
+Burj Laljit|353|50
+Burj|353|52
+Burjpalle|676|53
+Burj Nathu|470|51
+Burj Nai|470|51
+Burj Sathi|470|51
+Burj Bhajan|470|51
+Borjai|1|54
+Burj|349|55
+Burj|139|56
+Burji|139|57
+Burj Popa|139|58
+Burjsingna|353|59
+Burj Tula|139|57
+Burj Sukhdeo|139|57
+Burj|139|57
+Burj|602|49
+Bhaurajpur|220|60
+Burjepur|566|61
+Borjawla|293|62
+Boraj|479|63
+Borjai|1|64
+Boraj|354|65
+Burajwara|481|66
+Bhaurajipur|200|67
+Burjikotha|611
+Borja|363|68
+Burjari|87|69
+Burza Pathri|614|70
+Burja Topah|614|70
+Bhorajpur|337|71
+Burzulkat|780
+Burzatop|340|72
+Burjdalau|613|73
+Burj|597|74
+Burj|288|75
+Burj|524|76
+Borjhara|393|77
+Burj Nauabad|342|78
+Burj Dewa Singh|524|79
+Burj Pohla|524|79
+Burjarayian|226|80
+Burj Md Shah|244|81
+Bhurjanpur|175|82
+Burj Kandhari|522|83
+Burj Tah|522|84
+Burj Pukhta|193|2
+Bhuar Jot|288|85
+Boraj ka Khera|443|86
+Boraj|443|86
+Burha Jonk|655|87
+Burj|75|88
+Bhoraj|326|89
+Burjabahal|656|90
+Burjupani|458|91
+Burhajharia|37|92
+Borjay|586|93
+Bhurjanian|175|94
+Burji|734|95
+Bhaurajpur|46|96
+Burjaguda|404|97
+Burja|168|98
+Burjaguda|404|99
+Burji|586|100
+Burjagunda|753|101
+Burjaguda|404|102
+Burja|753|103
+Burjavalasa|753|104
+Burjavalasa Agraharam|377|105
+Burjipeta|753|106
+Burja|753|106
+Borja|320|107
+Burjipara|591|108
+Burjavalasa|377|109
+Burjavalasa|377|110
+Burjiguda|775
+Burjiguda|753|111
+Burjuguda|753|112
+Burja|40|113
+Bhorjala|124|114
+Boraj|23|115
+Burjhad|262|116
+Burju|284|117
+Borjam|707|118
+Bhore Jairam|69|119
+Burajinaroppa|283|120
+Burja|373|121
+Borja|363|122
+Burjipalli|759|123
+Burju|81|124
+Burju|618|125
+Burju|447|126
+Burjudih|455|127

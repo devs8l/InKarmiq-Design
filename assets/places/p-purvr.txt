@@ -1,0 +1,502 @@
+|Tirwa|Chhibramau|Bidhuna|Rasulabad|Maitha|Derapur|Durg|Auraiya|Kannauj|Ramna|Meral Pipra Kalan|Lalganj|Dhaurahara|Lakhimpur|Laharpur|Biswan|Mahmudabad|Kaiserganj|Payagpur|Ikauna|Colonelganj|Gonda|Tarabganj|Sadar|Nawabganj|Haidergarh|Sirauli Gauspur|Ramsanehighat|Maharajganj|Tiloi|Rae Bareli|Baldirai|Musafirkhana|Gauriganj|Sultanpur|Sidhauli|Amethi|Pratapgarh|Patti|Bhinga|Balrampur|Mankapur|Utraula|Sohawal|Milkipur|Bikapur|Faizabad|Jaisinghpur|Bhiti|Lambhua|Akbarpur|Kadipur|Shahganj|Harraiya|Basti|Jalalpur|Bhanpur|Phulpur|Nizamabad|Burhanpur|Naugarh|Mehdawal|Ghanghata|Khajni|Sagri|Azamgarh|Sahjanwa|Gorakhpur|Gola|Sitapur|Fatehpur|Ranka|Nanpara|Mahasi|Ramnagar|Unchahar|Rudauli|Tarari|Sikta|Mainatanr|Majhaulia|Mashrakh|Makhdumpur|Nawanagar|Madhugiri|Dalsinghsarai|Phulparas|Pipra|Shivaji Nagar|Khudabandpur|Misrikh|Chakarnagar|Ajitmal|Bhatkal|Tikari|Sameli|Masaurhi|Dhanarua|Ekangarsarai|Karai Parsurai|Mohammdi|Mitauli
+Purwa Rupe|471|1
+Purwa Rum|471|2
+Purwa Rai|471|1
+Purwa Rampur|471|1
+Purwa Ratanpur|471|1
+Purwa Rawat|462|3
+Purwa Razza|462|3
+Purwa Ranna|462|3
+Purwa Ruro|464|4
+Purwa Ramdin|464|5
+Purwa Arre|464|6
+Purwa Ranjit|464|6
+Purwa Rahman|464|5
+Paurwara|257|7
+Purwa Ratti|462|8
+Purwa Arjun|464|6
+Purwa Rahat|462|8
+Purwa Rata|471|9
+Purwa Raja|471|1
+Purwa Rikha|471|1
+Purwa Rambakhsh|471|9
+Purwaratola|458|10
+Purwararola|458|10
+Purwaratola|458|11
+Purwa Raghunath|92|12
+Purwa Ranjit Singh|92|12
+Purwa Raghunath Singh|92|12
+Purwa Rathauran|92|12
+Purwa Ranasahib|92|12
+Purwa Risah|92|12
+Purwa Raja|92|12
+Purwa Ram Kumar|175|13
+Purwa Ram Kishan|175|13
+Purwa Ranjit Singh|175|13
+Purwa Raghubir|175|14
+Purwa Razi|47|15
+Purwa Raji|47|15
+Purwa Ramlal|175|13
+Purwa Raghunath Singh|175|13
+Purwa Rathunan|175|13
+Purwa Ratan Singh|47|15
+Purwa Rusohan|47|16
+Purwa Rewan|47|17
+Purwa Randa|47|17
+Purwa Rohra|47|16
+Purwa Raja Sahib|47|17
+Purwa Ramteria Dih|336|18
+Pura Awarthian|336|19
+Purwa Ram Bakhsh|358|20
+Purwa Ram Saneh|358|20
+Purwa Rampargas|233|21
+Purwa Ramdat|233|21
+Pura Waris Ali|233|21
+Purwa Ramdin|233|21
+Purwa Rani|233|22
+Purwa Ram Adhin|233|21
+Purwa Raghunath|233|23
+Purwa Ram Asre|154|24
+Purwa Ram Charan|325|25
+Purwa Ramna|325|25
+Purwa Raja|325|25
+Purwa Reoti|325|26
+Purwa Ramdin|325|26
+Purwa Ram Parshad|325|27
+Purwa Ramdin|325|28
+Purwa Ram Bakhsh|325|26
+Purwa Risal|325|26
+Purwa Ram Singh|325|26
+Purwa Rup|325|26
+Purwa Rahu|325|26
+Purwa Rani|325|26
+Purwa Raja Sahib|92|29
+Purwa Raja|92|29
+Purwa Rahmatpur|700|30
+Purwa Risaldar|700|30
+Purwa Rudh Misr|325|26
+Purwa Ram Din|325|26
+Purwa Ram Sahai|325|26
+Purwa Raghu|325|26
+Purwa Ranjit|325|26
+Purwa Raghubir Singh|325|26
+Purwa Razawand Singh|325|26
+Purwa Raghubar Singh|325|26
+Purwa Rimal|700|30
+Purwa Rustam Singh|325|26
+Purwa Rajapur|325|26
+Purwa Rani Sahib|92|29
+Purwa Raja|92|31
+Purwa Ramdin|92|29
+Purwa Rati Pasi|92|31
+Purwa Raghunath|92|29
+Purwa Rani|92|29
+Purwa Rohsin Singh|92|29
+Purwa Rani Sahiba|92|29
+Purwa Raja|700|30
+Purwa Raja Sahib|700|30
+Purwa Rama|700|30
+Purwa Rusa|700|30
+Purwa Ramphal|38|32
+Purwa Ramadhin|38|32
+Purwa Rawai Singh|38|32
+Purwa Ramwa|38|32
+Purwa Raghubar|700|33
+Purwa Rambakhsh|38|32
+Purwa Ramdat|700|33
+Purwa Ramial|700|33
+Purwa Ramsuchet|700|33
+Purwa Ramautar|700|33
+Purwa Ram Parshad|700|34
+Purwa Ramdin|38|32
+Purwa Ramnand|38|32
+Purwa Ramnano|38|32
+Purwa Raghubar|38|32
+Purwa Rammadhan|38|32
+Purwa Ramdin|38|35
+Purwa Rustum Singh|38|35
+Purwa Ramparshad|38|32
+Purwa Ramphali|38|32
+Purwa Reoti|38|32
+Purwa Ranjit|38|32
+Purwa Ramtal|38|32
+Purwa Ramdayal|38|32
+Purwa Ruj|38|32
+Purwa Ramkishn|38|32
+Purwa Radhe|38|32
+Purwa Rambhadri|38|32
+Purwa Ramghuham|38|32
+Purwa Raghubar|38|35
+Purwa Ranjit|38|35
+Purwa Ramghulam|38|35
+Purwa Ramdin|700|34
+Purwa Rikhi|38|35
+Purwa Rikhi|47|36
+Purwa Reoti|47|36
+Purwa Arjan Singh|336|18
+Purwa Ramsaran|336|18
+Purwa Rana Singh|336|18
+Purwa Ramdin|325|27
+Purwa Ram Sahai|336|18
+Purwa Ram Charan|233|21
+Purwa Ranjit Khan|336|19
+Purwa Ram Sahal|233|21
+Purwa Ram Das|233|23
+Purwa Ram Partab Singh|233|23
+Purwa Rahidhan Singh|233|23
+Purwa Rajpal|700|37
+Purwa Ramadhin|700|37
+Purwa Ramcharan|700|37
+Purwa Ramdin|700|37
+Purwa Ranjit|700|37
+Purwa Ramcharen|700|37
+Purwa Rod|97|38
+Purwa Risal|97|38
+Purwa Rani|97|38
+Purwa Ramkishan|97|38
+Purwa Ramdayal|97|38
+Purwa Rambakhsh|700|37
+Purwa Ram Singh|97|39
+Purwa Ramai|700|37
+Purwa Ram Sarup Singh|700|37
+Purwa Ram Narayan|700|37
+Purwa Ram Parshad|700|37
+Purwa Raghubir|700|37
+Purwa Rampal|700|37
+Purwa Ramharakh|38|35
+Purwa Ramdas|97|38
+Purwa Ramdayal|700|37
+Purwa Rani|358|40
+Purwa Raja|358|40
+Purwa Ram Narayan|358|40
+Purwa Ram Bali|463|41
+Purwa Ratani Das|358|20
+Purwa Ramsaran|358|20
+Purwa Ramdayal|358|20
+Purwa Ram Nath|358|20
+Purwa Ram Dayal|233|22
+Purwa Ram Charan|233|22
+Purwa Raikwaran|233|22
+Purwa Ratan Khatik|233|22
+Purwa Ram Sahai|233|22
+Purwa Ram Parshad|233|22
+Purwa Ram Nath|463|41
+Purwa Ramdat|233|22
+Purwa Ramphal|233|22
+Purwa Ramrang|233|22
+Purwa Ram Lal Tiwari|233|22
+Purwa Raibhanwa|358|20
+Purwa Ram Udit|233|22
+Purwa Raghubai|233|22
+Purwa Ramparshad|233|22
+Purwa Ranjit|233|22
+Purwa Riseshar|233|22
+Purwa Raghubar|233|22
+Purwa Ramjiawan|233|23
+Purwa Ratipal Singh|233|23
+Purwa Ram Harakh|233|22
+Purwa Rambhagat|233|22
+Purwa Ram Ghulam|233|22
+Purwa Rehar|233|22
+Purwa Rachha Rath|233|22
+Purwa Rahim Bakhsh|233|22
+Purwa Raghunath Barai|233|42
+Purwa Ramji|233|42
+Purwa Ram Charan|233|42
+Purwa Ramparshad|233|23
+Purwa Ramnath|233|42
+Purwa Ram Ghutam|233|22
+Purwa Ram Sagar|463|43
+Purwa Ramcharan|233|22
+Purwa Ramparsan Das|233|22
+Purwa Raikwan|233|42
+Purwa Ramdhani|233|42
+Purwa Ragghu Singh|233|42
+Purwa Ramnigh Chamrauti|233|42
+Purwa Rajatam|233|22
+Purwa Ramlal Ahir|463|43
+Purwa Ramdhan|233|22
+Purwa Rajaram|233|23
+Purwa Ramsanehi|233|23
+Purwa Ramcharan|233|23
+Purwa Rahli|233|23
+Purwa Radhe|233|23
+Purwra Beni Murao|233|23
+Purwa Raja|233|23
+Purwa Ramautar|233|23
+Purwa Ram Sarup|233|23
+Purwa Ramcharan Das|233|23
+Purwa Ramdin|233|23
+Purwa Ramjas|248|44
+Purwa Ramcharan|248|44
+Purwa Randhir Singh|248|44
+Purwa Ramsahal|248|44
+Purwa Ramsaran|248|44
+Purwa Ramdin|248|44
+Purwa Risal|248|44
+Purwa Ramdhan|248|44
+Purwa Ramautar|248|44
+Purwa Ramdhan|248|45
+Purwa Ramai|248|44
+Purwa Raghu|248|44
+Purwa Ramdayal|248|44
+Purwa Raghubar|248|44
+Purwa Ranjit Singh|248|44
+Purwa Ramsahai|248|44
+Purwa Ramdat|248|45
+Purwa Ramgobind|248|45
+Purwa Ramcharan|248|46
+Purwa Ramchar|248|45
+Purwa Ramni|248|45
+Purwa Ramdin|248|45
+Purwa Ramdin|248|46
+Purwa Ramnawad|248|45
+Purwa Rajaram|248|46
+Purwa Rajkadas|248|45
+Purwa Ramparshad|248|45
+Purwa Ramdat|248|46
+Purwa Raghunath|248|46
+Purwa Ramnand|248|46
+Purwa Ramsahai|248|46
+Purwa Ramphal|248|46
+Purwa Ramnath|248|46
+Purwa Ramgarhwa|248|46
+Purwa Ramautar|248|46
+Purwa Rasiawan|248|46
+Purwa Ramparshad|248|46
+Purwa Rambakhsh|248|46
+Purwa Ruchiram|248|46
+Purwa Ramlal|248|46
+Purwa Rakhai|248|46
+Purwa Ramghulam|248|46
+Purwa Ram Sachit|248|46
+Purwa Rambal|248|46
+Purwa Raghubar|248|46
+Purwa Ramsaran|248|46
+Purwa Raghoram|248|46
+Purwa Rohani|248|46
+Purwa Risi|248|46
+Purwa Raja|248|44
+Purwa Raghubardayal|248|46
+Purwa Ramdat|248|44
+Purwa Ramlal|248|47
+Purwa Raghunath|248|44
+Purwa Ramdin|248|47
+Purwa Raghubir|248|47
+Purwa Raghu|248|47
+Purwa Raja Bodh|248|47
+Purwa Rajaram|248|44
+Purwa Ramautar|248|47
+Purwa Ramasre|248|47
+Purwa Ram Sewak|248|47
+Purwa Ramparshad|248|47
+Purwa Ram Da|248|47
+Purwa Ram Fakir|248|47
+Purwa Ramdayal|248|46
+Purwa Ramdin Singh|248|46
+Purwa Arawan Singh|248|46
+Purwa Ramdas|248|46
+Purwa Ramgulela|248|46
+Purwa Ratipal Singh|248|46
+Purwa Ramhet|248|46
+Purwa Rahli|248|46
+Purwa Ramjiawan|248|46
+Purwa Rampartab|248|47
+Purwa Ramnidh|38|32
+Purwa Rahli|38|32
+Purwa Rup|38|32
+Purwa Ramautar|38|32
+Purwa Ram Saran|38|32
+Purwa Ram Parshad|38|32
+Purwa Ramdayal|38|35
+Purwa Ramchere|38|35
+Purwa Rambhadar|38|35
+Purwa Ramdas|38|35
+Purwa Rohni|38|48
+Purwar|38|35
+Purwa Ramadhin|38|48
+Purwa Ramsahi|248|46
+Purwa Ramdhanak|248|46
+Purwa Ramdhan|248|46
+Purwa Ramjiawan|38|35
+Purwa Ramjiwan|248|46
+Purwa Ramnit|248|46
+Purwa Rajapatti|248|46
+Purwa Ramadhin|248|46
+Purwa Ramashar|248|46
+Purwa Rahsa|248|46
+Purwa Ramsamajh|248|46
+Purwa Ramdayal|38|48
+Purwa Ramdhan|38|48
+Purwa Rasulkhan|248|46
+Purwa Ramiochan|248|46
+Purwa Rampiare|38|32
+Purwa Ram Kumar|461|49
+Purwa Ram Autar|38|35
+Purwa Ram Sahai|38|35
+Purwa Risal Misr|700|37
+Purwa Ram Nawaz|38|35
+Purwa Rameshar|38|50
+Purwa Rup|38|50
+Purwa Ramnawaz|38|48
+Purwa Ram Adhin Lalshah Purwa|38|48
+Purwa Ram Jiawan|248|47
+Purwa Ram Narayan|248|47
+Purwa Ramsubawan|248|46
+Purwa Ram Lal|248|46
+Purwa Rameshar|248|46
+Purwa Ram Gobind|248|46
+Purwa Ram Charan|248|46
+Purwa Ram Sarup|248|46
+Purwa Ram Narayan|461|49
+Purwa Ramphal|461|49
+Purwa Rambhajan|248|47
+Purwa Rathan|461|49
+Purwa Rupi|248|47
+Purwa Raredin|461|51
+Purwa Rikhai|461|51
+Purwa Ramsaran|461|51
+Purwa Ramdih|248|47
+Purwa Ramphal|461|51
+Purwa Ramlal|461|49
+Purwa Rameshar|461|49
+Purwa Ramsahj|248|46
+Purwa Ramjiawan|461|49
+Purwa Rambharos|461|49
+Purwa Ramcharan|461|49
+Purwa Ramsarup|461|49
+Purwa Ramdin|38|48
+Purwa Rajbhaddar|38|48
+Purwa Ramchet|461|49
+Purwa Ramparshad|461|49
+Purwa Raghubar|461|49
+Purwa Rambati Singh|461|49
+Purwa Ramjan|461|49
+Purwa Ratniha|38|48
+Purwa Ramcharan|97|39
+Purwa Rajpal|38|50
+Purwa Ramsaran|38|52
+Purwa Arjun|38|50
+Purwa Raj Kunwar|38|50
+Purwa Ramphal|38|50
+Purwa Rohianwan|38|52
+Purwa Raj Kunwar|200|53
+Purwa Ramphal|319|54
+Purwa Rehar|319|54
+Purwa Ramharakh|319|54
+Purwa Ramrup|319|54
+Purwa Rehalwa|319|54
+Purwa Raja|319|54
+Purwa Ramjan|319|54
+Purwa Ramcharan|319|54
+Purwa Raghunath Chai|319|55
+Purwa Rajauli|319|55
+Purwa Rerauwa|319|54
+Purwa Ranibagh|319|54
+Purwa Riharwa|319|54
+Purwa Ram Parshad|319|55
+Purwa Ratasgarh|319|55
+Purwa Rauianpur|319|54
+Purwa Ram Autar|461|51
+Purwa Raghubar Das|461|51
+Purwa Ram Narayan|38|52
+Purwa Rannu|461|56
+Purwa Rajkumar|200|53
+Purwa Ratanpur|319|57
+Purwa Ram Charan|319|55
+Purwa Ram Dihal|337|58
+Purwa Ramdhan|337|59
+Purwa Ram Charan|337|59
+Purwa Ram Lal|337|60
+Purwa Roshan|359|61
+Purwa Rampur|634|62
+Purwa Ramlal|634|63
+Purwa Ramball|634|63
+Purwa Ramharakh|337|60
+Purwa Ramsaran|634|63
+Purwa Ratni|231|64
+Purwa Raghubar|231|64
+Purwa Rochan|337|65
+Purwa Raghubir|337|65
+Purwa Radhe|337|65
+Purwa Raghunath|337|65
+Purwa Ramparshad|337|65
+Purwa Ramjas|337|65
+Purwa Ramphal|337|65
+Purwa Ram Sudantrai|231|64
+Purwa Raghubar|337|65
+Purwa Rambhajan|337|65
+Purwa Raju|337|65
+Purwa Rajbali|337|65
+Purwa Raghubar|337|60
+Purwa Ramdin|337|66
+Purwa Raghu|337|65
+Purwa Rajput|337|65
+Purwa Rauzah|337|66
+Purwa Rama|337|66
+Purwa Ratwa|337|66
+Purwa Ramghulam|337|65
+Purwa Rakhauna|231|67
+Purwa Ramdas|231|68
+Purwa Ramjakhan|231|68
+Purwa Ramsiawan|231|68
+Purwa Ramkishun|231|68
+Purwa Ramlakhan|231|68
+Purwa Ramjiwan|231|69
+Purwa Ramdeo|97|38
+Purwa Rangoia|47|36
+Purwa Rajnagar|175|14
+Purwa Rajnagar|47|15
+Purwa Rewati|47|15
+Purwa Ramrur|47|15
+Purwa Ramgarh|47|70
+Purwa Ramdin|325|71
+Purwa Rahim Ali|325|71
+Purwa Roza|325|25
+Purwa Ram Nawaz|325|71
+Purwaratoli|458|72
+Purwa Raghubar|47|16
+Purwa Rampur|336|73
+Purwa Ram Sahai|336|74
+Purwa Arjan Singh|336|74
+Purwa Ram Bakhsh|336|74
+Purwa Ranjit Singh|336|74
+Purwa Ram Bhajan|336|74
+Purwa Rustam Singh|336|74
+Purwa Raipur|336|74
+Purwa Ratan Singh|336|18
+Purwa Ram Ratan|325|71
+Purwa Ram Baksh|325|75
+Purwa Rasul Singh|92|76
+Purwa Raghuban Singh|92|31
+Purwa Raza Khar|248|77
+Purwa Ram Adhin|700|33
+Purwari|305|78
+Purwar|105|79
+Purwari|105|80
+Purwari|105|81
+Purwari|66|82
+Purwaritola|406|83
+Purwari Bharauli|407|84
+Puravara|24|85
+Purwaripatti|69|86
+Purwaritola|152|87
+Purwaria|371|88
+Purwari|69|89
+Purwari|318|90
+Purwa Ram Bilas|47|91
+Purwa Rathurpur|47|91
+Purwa Rajpur|249|92
+Purwa Rupe|249|92
+Purwa Ramrai|462|93
+Purwa Arusi|462|8
+Purwa Raisingh|462|3
+Puravarg|18|94
+Purwari Bigha|238|95
+Purwari|411|96
+Purwaritola|103|97
+Purwaritola|103|98
+Purwari Manpur|123|99
+Purwaritola|123|100
+Purwa Ramanand|175|101
+Purwa Rurua|175|102

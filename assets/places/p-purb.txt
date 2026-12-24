@@ -1,0 +1,1643 @@
+|Rudauli|Tarakeswar|Gosaba|Nohra|Bamanwas|Samrala|Baseri|Mania|Sepau|Dhaulpur|Chhibramau|Shivpuri|Piprai|Fatehabad|Kheragarh|Rajakhera|Bah|Ambah|Porsa|Sakaldiha|Ron|Datia|Bhander|Fatehpur|Patti|Raniganj|Nagod|Badlapur|Machhlishahr|Jaunpur|Handia|Gyanpur|Meja|Rajatalab|Pindra|Koraon|Bhadohi|Kaiserganj|Mahasi|Bahraich|Colonelganj|Payagpur|Ikauna|Gonda|Tarabganj|Mohanlalganj|Haidergarh|Nawabganj|Sirauli Gauspur|Ramsanehighat|Rae Bareli|Maharajganj|Tiloi|Gauriganj|Musafirkhana|Sultanpur|Baldirai|Unchahar|Manikpur|Kunda|Dalmau|Lalganj|Milkipur|Amethi|Pratapgarh|Bhinga|Balrampur|Tulsipur|Chandausi|Manjhanpur|Mankapur|Mau|Utraula|Itwa|Bhanpur|Bansi|Sohawal|Faizabad|Bikapur|Lambhua|Harraiya|Bhiti|Akbarpur|Kadipur|Shahganj|Basti|Tanda|Jalalpur|Phulpur|Khalilabad|Mehdawal|Rudhauli|Ghanghata|Allapur|Burhanpur|Martinganj|Nizamabad|Salon|Soraon|Madhuban|Belthara Road|Bara|Karchhana|Ballah ST|Matlauda|Khatauli|Kalpa|Dhaurahara|Mihinpurwa Motipur|Ramnagar|Lakshmipur|Bagaha|Tamkuhi Raj|Harsidhi|Ramgarhwa|Chainpur|Alur|Kutumba|Sonepur|Karandighi|Bausi|Shikaripara|Hardoi|Bilgram|Sidlaghatta|Ratu|Gola|Chanho|Raidih|Pakar Tanr|Purbi Tundi
+Porbandar|560||5||पोरबंदर
+Forbesganj|373||4
+Purba Champaran|95||4|D|पूर्वी चंपारण
+Purba Bardhaman|323||4|D|पूर्व बर्द्धमान
+Purbi Singhbhum|445||4|D|पूर्वी सिंघभूम
+Purba Medinipur|503||4|D
+Purba Narsinghapur|BD||4
+Forbach|FR||4
+Purbalingga|ID||4
+Purbasthali II|323||3|T
+Pura Baku Goshain|248|1|2
+Purbba Ramnagar|214|2
+Purbbadulki|501|3
+Paurabag|51|4
+Pura Bhagat|64|5
+Purba|153|6
+Pura Bhumjit|440|7
+Pura Birja|440|8
+Pura Bhagnon|440|9
+Pura Beriyan|440|8
+Pura Bakayan|440|10
+Pura Bhojpur|440|10
+Pura Bhoj|471|11
+Purabdhana|57|12
+Pura Abad|542|13
+Pura Bhagtu|353|14
+Pura Bich|353|14
+Pura Bawaria|353|15
+Pura Barar|440|16
+Pura Bich|440|16
+Pura Bharbhunja|353|15
+Pura Baj|353|17
+Pura Baldev|440|8
+Pura Bhadoria|131|18
+Pura Bich|131|18
+Pura Bihari|440|16
+Pura Balu|131|18
+Pura Bhika|131|18
+Pura Barail|131|18
+Pura Bhadauli|131|18
+Pura Ban|131|18
+Pura Bareh|131|18
+Pura Bijaul|353|14
+Pura Bacha|353|14
+Pura Bichpat|353|14
+Pura Basoni|353|17
+Pura Bihari|131|19
+Pura Basua|131|19
+Pura Bijai|566|20
+Pura Bharka|353|17
+Pura Bharwa|353|17
+Pura Bhijol Singh|353|17
+Pura Bhadaurian|353|17
+Pura Bhagtan|353|17
+Pura Baldeo|353|17
+Pura Bhagwan|353|17
+Purabhimnagar|307|21
+Pura Banwas|270|22
+Pura Bilehti|270|23
+Pura Bhima|245|24
+Pura Badla|245|24
+Pura Beniram|97|25
+Pura Bhaiyaji|97|26
+Pura Bishnu|97|26
+Pura Bichhaur|97|26
+Pura Bedwa|97|25
+Pura Basan|97|25
+Pura Basdeo|97|25
+Pura Bodhram|97|25
+Pura Bhikha|97|25
+Pura Baba|97|25
+Purba|65|27
+Pura Balkishan|97|25
+Pura Bansidhar|97|25
+Pura Bahoriya|200|28
+Pura Beni|200|29
+Pura Baghela|200|30
+Pure Bhanai|348|31
+Pura Bhan|467|32
+Pura Bhagwah|467|32
+Pura Bahuria|467|32
+Pura Bahurian|467|32
+Pura Bariar|348|33
+Pura Bhanjan|348|33
+Pura Bakas|348|33
+Pura Bariar|13|34
+Purabpur|13|35
+Purabpatti|13|35
+Pura Bhainsaur|348|36
+Purbi Dol|348|36
+Pura Badal|467|37
+Pura Badri Bhujwa|336|38
+Pura Basant Gadaria|336|38
+Pura Bajpal|336|38
+Pura Bhola|336|38
+Pura Bhagam|336|38
+Pura Badlu|336|38
+Pura Bisram|336|39
+Pura Bhawani Ahir|336|38
+Pura Bihari|336|38
+Pura Bhikai|336|38
+Pura Baldan|336|39
+Pura Bhawan|336|39
+Pura Bazar|336|40
+Pura Budhu Kori|336|40
+Pura Balai Chamar|336|38
+Pura Bhagan|336|40
+Pura Bakhtawar Das|336|40
+Pura Bhalean|336|40
+Pura Bhawanidin|336|40
+Pura Budhai Lunia|336|40
+Pura Baldi Lohar|336|38
+Pura Bhaggu|336|38
+Pura Balwant Singh|336|38
+Pura Banthe|336|38
+Pura Balak Brahman|336|38
+Pura Baghmara|336|38
+Pura Bakhsh Ram|336|38
+Pura Bhawani Kurmi|336|38
+Pura Badlu Kurmi|336|38
+Pura Bhagirath Kurmi|336|38
+Pura Baidauri|336|38
+Pura Bhagwant Singh|336|38
+Pura Bhagatram|336|38
+Pura Baldeo|336|38
+Pura Baldiram Misr|336|38
+Pura Bahraichi|336|38
+Pura Bagh|336|38
+Pura Baijnath Singh|336|38
+Pura Bhujang|336|38
+Pura Badri Goshain|336|38
+Pura Behnan|336|38
+Pura Bhagole|336|38
+Pura Bhadda|336|38
+Pura Bichai Singh|336|38
+Pura Bhagan|336|38
+Pura Banwari|336|38
+Pura Bhagat Ram|336|38
+Pura Balli Singh|336|38
+Pura Bhairon|336|38
+Pura Balla|336|38
+Pura Bindra|336|38
+Pura Budhu|336|38
+Pura Basant|336|38
+Pura Barhaiyan|336|38
+Pura Bich|336|38
+Pura Baldan Murao|336|38
+Pura Budhu Sonar|336|38
+Pura Bansi Ahir|336|38
+Pura Bakhat|336|38
+Pura Banke|336|38
+Pura Bhagat|336|38
+Pura Bajrangi|336|38
+Pura Bhagat Sahib|336|38
+Pura Bhagi Singh|336|38
+Pura Barhai|336|38
+Pura Bhagtan|336|38
+Pura Baba|336|38
+Pura Balbhadan Gonda|233|41
+Pura Baisan|336|38
+Pura Badri Pathak|336|38
+Pura Brahman|336|38
+Pura Biru|336|38
+Pura Budhai Lodh|336|38
+Pura Basawan|336|42
+Pura Bhat|336|38
+Pura Bisram Ahir|336|38
+Pura Bhagu Ahir|336|38
+Pura Birbal Sain|233|41
+Pura Baldeo|233|41
+Pura Bhawani|233|41
+Pura Bairagi|233|41
+Pura Baisan|233|41
+Pura Bhaga|233|41
+Pura Bhulbhuia|233|41
+Pura Brij Lal|233|41
+Pura Baldan Kahar|336|42
+Pura Baba|336|42
+Pura Belwa|336|42
+Pura Abdhut Singh|336|42
+Pura Beni|336|42
+Pura Bhawanidin Singh|336|42
+Pura Baldan Ahir|336|42
+Pura Bainama|336|42
+Pura Baswari|336|42
+Pura Beohai Murao|336|42
+Pura Bana Singh|336|42
+Pura Bhairo Murao|336|42
+Pura Badli|336|40
+Pura Bade|336|40
+Pura Bania|336|42
+Pura Birja|336|42
+Pura Budhai|336|42
+Pura Baldi Das|336|42
+Pura Balgobind|336|40
+Pura Bechu Kalwar|336|40
+Pura Bani Dhar|336|40
+Pura Bhawani Singh|336|40
+Pura Bhanjan|336|40
+Pura Bhagan Lunia|336|40
+Pura Bipat Das|336|40
+Pura Bihari Pasi|336|42
+Pura Bhadai Kurmi|336|42
+Pura Bhagan Kurmi|336|42
+Pura Bahori Ahir|336|40
+Pura Bali Pasi|336|42
+Pura Bande Newari|336|42
+Pura Baldi Pasi|336|42
+Pura Bhujang|336|40
+Pura Bhujang Ahir|336|40
+Pura Baldi|336|40
+Pura Baldan|336|40
+Pura Bharose Singh|336|40
+Pura Baijnath Murao|336|40
+Pura Budha Lunia|336|40
+Pura Bajnath|336|40
+Pura Basant Lodh|336|40
+Pura Budhai Kahar|336|40
+Pura Budhan|336|40
+Pura Baldan Gadaria|336|40
+Pura Bechan|336|40
+Pura Baldan Kumhar|336|40
+Pura Barmhanand|336|40
+Pura Bhikhari Ahir|336|40
+Pura Baldai|336|40
+Pura Budhu Dhobi|336|40
+Pura Baldan Ahir|336|38
+Pura Bhola Tiwari|336|38
+Pura Biharj Tiwari|336|38
+Pura Baldi Gadaria|336|38
+Pura Badiu Fakir|336|38
+Pura Baldi Lambu|336|38
+Pura Bhabuti|336|38
+Pura Bijai|336|38
+Pura Bhairon Singh|336|38
+Pura Baldeo Sinhg|336|38
+Pura Bijai Singh|336|38
+Pura Baldan Bot|336|38
+Pura Baldan Chamar|336|38
+Pura Botan|336|38
+Pura Bihari Brahman|336|38
+Pura Bahadur Kahar|336|38
+Pura Bhagirath Ahir|336|38
+Pura Bisheshar Nath|336|38
+Pura Bania|336|38
+Pura Balli Barhai|336|38
+Pura Balli Goria|336|40
+Pura Bhagwan Dat|336|38
+Pura Beni|336|40
+Pura Bhikhari|336|40
+Pura Bale Teli|336|40
+Pura Bhulal Khan|336|38
+Pura Budhram|336|40
+Pura Bindra Tiwari|336|40
+Pura Budhram Das|336|40
+Pura Bhawani|336|40
+Pura Budhan|336|42
+Pura Bhola|336|42
+Pura Ballu|336|42
+Pura Bhagarwa|336|42
+Pura Baisan|336|42
+Pura Budhram Murao|336|42
+Pura Bihari Kalwar|336|42
+Pura Baldi|336|42
+Pura Bais|336|42
+Pura Bihari Lal|233|41
+Pura Bhandin|336|38
+Pura Bot|233|41
+Pura Bharat|336|38
+Pura Bazar|336|38
+Pura Biabani|336|38
+Pura Baiju|336|40
+Pura Bhawandin|336|42
+Pura Basant Ahir|336|40
+Pura Basti Lodh|336|40
+Pura Baur Chamar|336|40
+Pura Badal Pasi|336|38
+Pura Budhram|336|38
+Pura Balgar Singh|358|43
+Pura Badal|233|41
+Pura Banke|233|41
+Pura Bahori|233|41
+Pura Basai Chitai|233|41
+Pura Bhojai|233|41
+Pura Barhai|233|41
+Pura Bhhatardhari|233|41
+Pura Beni Parshad|233|41
+Pura Bichal|233|41
+Pura Bisheshar|233|41
+Pura Bhagwat Das|233|41
+Pura Bachan Lal|233|41
+Pura Bakhshi|233|41
+Pura Balkaran Singh|233|41
+Pura Badal Khan|233|41
+Pura Balbahadur|233|41
+Pura Barai|233|41
+Pura Bhola|233|41
+Pura Basawan|233|41
+Pura Bhawani Parshad|233|41
+Pura Bhola Singh|233|41
+Pura Bhojang Singh|233|41
+Pura Bal Singh|233|41
+Pura Bilambhai|233|41
+Pura Bhagan Ahir|233|41
+Pura Banwaria|233|41
+Pura Bijal|233|41
+Pura Baijnath Bargaon|233|41
+Pura Bhagatpur|233|41
+Pura Bodhi Singh|233|41
+Pura Baraund|233|41
+Pura Bansi|233|41
+Pura Benipashad|233|41
+Pura Beni Madho|233|44
+Pura Bhawani Bakhsh|233|45
+Pura Budh Sagar|233|41
+Pura Bhawani Din|233|41
+Pura Bam Parshad|233|41
+Pura Bhawan Din|233|41
+Pura Bharose|233|41
+Pura Bhola Misr|233|41
+Pura Bazpai|233|41
+Pura Baza Husain|233|44
+Pura Bahori|233|44
+Pura Barhai|233|44
+Forbesganj|233|44
+Pura Bani Madho|233|41
+Pura Bholanagar|233|41
+Pura Badlu Goshain|233|41
+Pura Budharam|233|41
+Pura Balwant|233|44
+Pura Baghambari|233|44
+Pura Bhawari Singh|233|41
+Pura Bedi Tiwaei|233|41
+Pura Bansa|233|41
+Pura Benimadho Chhipihan|233|41
+Pura Basheshwar Pandit|233|41
+Pura Bhawandin|233|41
+Pura Bisheshar Singh|233|41
+Pura Banke Lal|233|44
+Pura Budhu|233|44
+Pura Bawar|233|41
+Pura Baijnath|233|45
+Purbidin Khera|154|46
+Pura Bhole|325|47
+Pura Bhulbhulia|325|48
+Pura Bargadia|325|48
+Pura Bikhari Lal|325|48
+Pura Bhawani|325|49
+Pura Banjanria|325|49
+Pura Bakipur|325|49
+Pura Beni|325|49
+Pura Bichhu|325|49
+Pura Bheti|325|49
+Pura Birbal|325|49
+Pura Bhali|325|49
+Pura Beni Das|325|49
+Pura Bojai|325|49
+Pura Bia|325|50
+Pura Barhai|325|49
+Pura Baldin|325|49
+Pura Basoti|325|49
+Pura Bargadhj|325|48
+Purab Bilawan|325|47
+Pura Bala|325|47
+Pura Band|92|51
+Pura Baldi|92|51
+Pura Babura|92|51
+Pura Bijai Singh|92|51
+Pura Bakhtauri|92|51
+Pura Bhawanibakhsh|92|51
+Pura Bhawani|92|51
+Pura Bhera|92|51
+Purbia|92|52
+Pura Bidian|92|52
+Pura Bhikha|92|52
+Pura Badal Khan|92|52
+Pura Bakhtawar|92|52
+Pura Bais|92|51
+Pura Bishnath Singh|92|51
+Pura Baba|92|51
+Pura Balwant Singh|92|51
+Pura Bahulal|92|51
+Pura Bhola|92|51
+Pura Bhawaneshwar|92|51
+Pura Bachu Singh|92|51
+Pura Bikhr|92|51
+Pura Bikarmajit|92|51
+Pura Budhai|92|51
+Pura Babu|92|52
+Pura Bhika Singh|92|52
+Pura Bahelia|700|53
+Pura Bakhtawar Singh|700|53
+Pura Bhirgunath|92|52
+Pura Bodhi|700|53
+Pura Banna|700|53
+Pura Baghrai|700|53
+Pura Bakhtawar Lodh|700|53
+Pura Babu|700|53
+Pura Bhelia|700|53
+Pura Bhond Pasi|92|51
+Pura Abdul Hakim|92|51
+Pura Bisawan Singh|700|53
+Pura Budhai|700|53
+Pura Bhawani Parshad|700|53
+Pura Badal Khan|700|53
+Pura Bhawani Ahir|700|53
+Pura Bar Singh|700|53
+Pura Baldas|700|53
+Pura Bisawandas|700|53
+Pura Bisram Singh|700|53
+Pura Balbheddarganj|700|53
+Pura Basai|700|53
+Pura Baba|700|54
+Purabgaon|700|54
+Pora Babu|700|54
+Pura Basain|700|54
+Pura Barhai|700|55
+Pura Balci|700|55
+Pura Barhai|38|56
+Pura Beni|38|56
+Pura Bejnath|700|55
+Pura Bakht|700|55
+Pura Barai|700|55
+Pura Bholai|38|56
+Pura Basaih|38|56
+Pura Bhej Singh|38|56
+Pura Bansidhar|38|56
+Pura Banyad|38|56
+Pura Bhikhi|38|56
+Pura Badlu|38|57
+Pura Bhajan|38|57
+Pura Bisai|38|56
+Pura Badlu|38|56
+Pura Bhelian|38|56
+Pura Bheju|38|56
+Pura Basain|38|56
+Pura Binda Pande|92|58
+Pura Bhatania|92|58
+Pura Bansrup|565|59
+Pura Bikam Singh|336|38
+Pura Bichhai|233|41
+Pura Bhagi|233|41
+Pura Bijnath|233|41
+Pura Bande Hasan|325|49
+Pura Basant|233|41
+Pura Bhauh|233|41
+Pura Bhagwan Dat|233|41
+Pura Balanda|233|41
+Pura Bakwa|233|41
+Pura Birja|233|41
+Pura Bir Singh|233|41
+Pura Barja Pande|233|41
+Pura Bhagwant Misr|233|41
+Pura Brahman|233|41
+Pura Bhagirath|336|42
+Pura Beni Parshad|336|42
+Pura Bhagwan|336|42
+Pura Bahor|336|42
+Pura Badullah|336|42
+Pura Birtihan|336|42
+Pura Bais|233|41
+Pura Bakhtawar|233|44
+Pura Bhagwandir|336|42
+Pura Bada Chak|233|44
+Pura Balgar|233|41
+Pura Badri|233|41
+Pura Baijnath|233|41
+Pura Barai|336|42
+Pura Bhodhar|336|42
+Pura Bandi Din|336|42
+Pura Bacha|336|42
+Pura Bairagi|233|44
+Pura Bari|336|42
+Pura Barhal|336|42
+Pura Bichai|336|42
+Pura Bhat|336|42
+Pura Bulaki|336|42
+Pura Bahori|336|42
+Pura Butaha|233|44
+Pura Bajrangi|233|44
+Pura Bhaiya|233|44
+Pura Bhagaf|233|44
+Pura Bakht|233|44
+Pura Bhagan Singh|336|42
+Pura Bal|233|41
+Pura Belwar|336|42
+Pura Balgobind|233|44
+Pura Basharat|233|44
+Pure Bhawani|92|58
+Pura Baba|325|50
+Pura Bachhugurria|92|51
+Pure Baldu|92|58
+Pure Bhaddi|92|58
+Pure Barsawan|92|58
+Pura Bandera|97|60
+Pure Bhaiyaram|97|60
+Pure Baisan|97|60
+Pure Bhit Tiwari|97|60
+Pura Bhagat|92|51
+Pura Bhairon Bakhsh|92|51
+Pura Basant Singh|92|51
+Pura Bakhtawar|92|51
+Pura Bhawani Bakhsh|92|51
+Pura Bakhtawar|92|61
+Pura Ban|92|61
+Pura Basantpur|92|61
+Pura Bhima|92|61
+Pura Budai|92|51
+Pura Bijai Singh|92|61
+Pura Balwant Singh|92|61
+Pura Balesar|92|61
+Pura Bhawani|92|61
+Pura Bajam Singh|92|61
+Pura Bhola|92|61
+Pura Bure Lodh|92|61
+Pura Bajua|92|61
+Pura Baniani|92|61
+Pura Barjor Singh|92|62
+Pura Bhairon Bakhsh|92|62
+Pura Bakar Bog|92|62
+Pura Bodhi Lal|92|62
+Pura Bastan|92|61
+Pura Bibipur|92|61
+Pura Bikarmajit|92|61
+Pura Baba Mahant|92|61
+Pura Bhagwan|92|61
+Pura Bhawani Din|92|61
+Pura Bala|92|61
+Pura Bholai|92|61
+Pura Bihari|92|61
+Pura Bhaghalain|92|61
+Pura Bhatanihar|92|61
+Pura Bhupat Singh|92|61
+Pura Birihar|92|61
+Pura Birj Mohani Singh|92|61
+Pura Baba|92|61
+Pura Basantipur|92|61
+Pura Bar|245|24
+Pura Bhagu Baba|245|24
+Pura Baiju|245|24
+Pura Bajpei|245|24
+Pura Bikcharhar|92|61
+Pura Budhai Lodh|92|61
+Pura Bahadur Singh|92|61
+Pura Bishunath|92|61
+Pura Babaraha|92|61
+Pura Bara|92|61
+Pura Bhopal Singh|92|61
+Pura Bichpari|92|61
+Pura Badipur|92|61
+Pura Bhuin Rani|92|61
+Pura Bargadia|92|61
+Pura Bararwan|92|61
+Pura Bhiku Ahir|92|61
+Pura Babu|92|61
+Pura Bansi|92|51
+Pura Bisram Singh|92|61
+Pura Bhawani Bakhsh|92|61
+Pura Bhawan|92|51
+Pura Bakhsha|92|61
+Pura Bakka|92|61
+Pura Bhao Singh|92|61
+Pura Bhikari|92|51
+Pura Bhilauli|92|61
+Pura Beju|92|61
+Pura Bajrang Bali|92|51
+Pura Bandh|92|51
+Pura Bajrang Singh|92|51
+Pura Bindh|92|51
+Pura Baba Biharidas|92|51
+Pura Beni Parshad|92|51
+Pura Bhopal Singh|92|51
+Pura Bhakwapur|92|58
+Pura Barjor Singh|92|58
+Pura Baretha|92|58
+Pura Bhilai|92|61
+Pura Barisal|92|61
+Pura Basuhi|92|61
+Pura Bakhatpur|92|61
+Pura Barai|92|61
+Pura Bakhshi|92|61
+Pura Bhika Singh|92|58
+Pura Bariar Singh|92|61
+Pura Bhukhan Singh|92|61
+Pura Badlu|92|61
+Pura Bachu Ahir|92|62
+Pura Bhuian|92|61
+Pura Bharsana|92|61
+Pura Barhai|92|61
+Pura Ballu|92|51
+Pura Bajai|92|61
+Pura Bauri|92|62
+Pura Binda Ahir|92|61
+Pura Baheria|92|61
+Pura Bajrangi|92|58
+Pura Bajnai|92|51
+Pura Bawa|92|61
+Pura Bishunath Singh|92|51
+Pura Barhai|325|50
+Pura Brahmachari|325|50
+Pura Baorai|248|1
+Pura Bais|248|1
+Pura Badal|325|47
+Pura Barjor|325|47
+Pura Baland|325|47
+Pura Bodhi|325|47
+Pura Bakhsh Ali|325|47
+Pura Bakhtawar Goshain|325|47
+Pura Badgain|700|55
+Pura Bisheshar|325|47
+Pura Budh Singh|325|47
+Pura Bandi Singh|325|47
+Pura Barkarar|325|47
+Pura Bakhtauri|700|55
+Pura Bais|700|53
+Pura Bhats|700|53
+Pura Bhau Das|700|53
+Pura Barwani|325|47
+Pura Bais|325|47
+Pura Birbhan|325|47
+Pura Barhi|700|53
+Pura Bibi Bakhshan|700|55
+Pura Barwan|325|47
+Pura Bhika|325|47
+Pura Baldeo Da|325|47
+Pura Balgir Singh|325|47
+Pura Baldu|700|55
+Pura Bahbal|700|55
+Pura Bhala Khan|700|55
+Pura Barjor Singh|700|55
+Pura Bhale Khan|700|55
+Pura Baz Khan|700|55
+Pura Bechu Lal|700|55
+Pura Bairia|248|1
+Pura Baldi|248|1
+Pura Baisan|248|1
+Pura Bahadur|700|55
+Pura Bakhti|700|55
+Pura Bhawani Bhagat|700|55
+Pura Bhoja Tiwari|700|55
+Pura Bodi Ahir|700|55
+Pura Babuan|248|1
+Pura Bhanjan|700|55
+Pura Balau|248|1
+Pura Bakhshi|700|55
+Pura Bhawan Singh|700|55
+Pura Bhabut Singh|700|55
+Pura Bhat|700|55
+Pura Bhale Sultan|248|1
+Pura Baldi|700|55
+Pura Banmanus|700|55
+Pura Bhichak|700|55
+Pura Bibi Sahiba|700|55
+Pura Bana|700|55
+Pura Bakhtawar|700|55
+Pura Basawan|700|55
+Pura Bali|248|63
+Pura Bhagwani Singh|700|55
+Pura Bandhan|248|63
+Pura Bhola Tiwari|248|63
+Pura Burha|700|55
+Pura Bhonde Mallah|700|55
+Pura Bhagaule Mallah|700|55
+Pura Bajrang Goria|248|63
+Pura Babaji|248|63
+Pura Balambhi|248|63
+Pura Bala|248|1
+Pura Bandhua|248|1
+Pura Baba|248|1
+Pura Bharosi|700|55
+Pura Barkat Ali|248|1
+Pura Bhawani Gir|248|63
+Pura Bhale Sultan|248|63
+Pura Bhaya Ram|248|63
+Pura Baisan|248|63
+Pura Bale Pathak|248|63
+Pura Abran Singh|248|1
+Pura Badal Kumhar|248|1
+Pura Bhali|248|1
+Pura Bihari|248|1
+Pura Bibi|248|1
+Pura Bisheshar Singh|248|1
+Pura Bhat|248|1
+Pura Bichhai Khan|233|41
+Pura Bal Gobind|233|41
+Pura Bijai|233|41
+Pura Baseni|233|41
+Pura Basoria|233|41
+Pura Badari|233|41
+Pura Bohandin|233|41
+Pura Bhandin|233|41
+Pura Bhure Ahir|233|45
+Pura Bande Singh|233|45
+Pura Bilsar|248|1
+Pura Basant|233|45
+Pura Baba|233|45
+Pura Bhaiya|233|45
+Pura Barian|233|45
+Pura Bakharia|233|41
+Pura Bihari|233|41
+Pura Balwant Singh|233|41
+Pura Balkaran Rae|233|41
+Pura Bahmia|233|41
+Pura Badli Ahir|233|41
+Pura Bhawani Dal Tiwari|233|41
+Pura Budhai|233|41
+Pura Bahadur Singh|233|45
+Pura Brij Lal|233|45
+Pura Bhawani|233|45
+Pura Basgaiyan|233|45
+Pura Babu Singh|233|45
+Pura Bharai Singh|233|45
+Pura Bakhtawar Singh|233|45
+Pura Bawa|233|41
+Pura Bajeraj Singh|233|45
+Pura Babu Ram|233|45
+Pura Biraji|233|45
+Pura Balbhadar Misr|233|45
+Pura Bamba|233|45
+Pura Bakha|233|45
+Pura Bahan|233|45
+Pura Bhagu Goshain|233|45
+Pura Bilhua|233|45
+Pura Baldi Singh|233|45
+Pura Barjor|233|45
+Pura Bhikai|233|45
+Pura Barhai|233|45
+Pura Barja Ghatauli|233|45
+Pura Barki Bagia|233|45
+Pura Balki Kohar|233|45
+Pura Bishan Tiwari|233|45
+Pura Bais|233|45
+Pura Baldan Dube|233|45
+Pura Bisram Ahir|233|45
+Pura Bagia|233|45
+Pura Bhagat Singh|233|45
+Pura Bhagan Gharuk|233|45
+Pura Bhawanidin|233|45
+Pura Bariar|233|45
+Pura Bichan|233|45
+Pura Bhawandin|700|54
+Pura Bhudai|700|54
+Purab Duarah|700|64
+Pura Bandha|700|64
+Pura Bhant|700|64
+Pura Bhagan|700|64
+Pura Basawan|700|64
+Pura Baba|700|64
+Pura Baldeo|700|64
+Pura Bal|700|64
+Pura Banod|700|64
+Purabgaon|97|65
+Pura Basant|97|65
+Purab Patti|97|25
+Pura Bed|700|64
+Pura Brahman|700|64
+Pura Bhajai|700|64
+Pura Baramal|700|64
+Pura Barhai|700|64
+Pura Badaria|700|64
+Pura Bhikbari|38|56
+Pura Baba|38|56
+Pura Biseshar|38|56
+Pura Basram|700|64
+Pura Basant|358|43
+Pura Bhaggu|358|43
+Pura Bahori|358|66
+Pura Bhawani|463|67
+Pura Bipat|463|67
+Pura Bhulai|358|66
+Pura Abdul Karim|358|43
+Pura Bhojang Ahir|463|67
+Pura Bagra|463|67
+Pura Bahraichl|463|67
+Pura Babu Pasi|463|67
+Pura Baldan|463|67
+Pura Baldeo|463|68
+Purbiyan ki Mandaiyan|702|69
+Pura Bhojang Ahir|358|43
+Pura Basai Barhai|233|44
+Pura Bhulai|233|44
+Pura Bichai|233|44
+Pura Barai|233|44
+Pura Bhulai Ahir|233|44
+Pura Babu|233|44
+Pura Baliram|233|44
+Pura Birtia|233|44
+Pura Beni Ahir|233|44
+Pura Bari|463|67
+Pura Bari|233|44
+Pura Beni|233|44
+Pura Barhai|463|67
+Pura Bisahwa|233|44
+Pura Basalat|233|44
+Pura Birjanand|233|44
+Pura Bhikham|233|44
+Pura Bhale|233|44
+Pura Balu Shukul|233|44
+Pura Badal|233|44
+Pura Balesar|233|44
+Pura Bhasampur|233|44
+Pura Badri|233|44
+Pura Bansi Pande|233|44
+Pura Baldu Tiwari|233|44
+Pura Bhola|233|44
+Pura Abdul|233|44
+Pura Bijai|233|44
+Pura Bhauntha|233|44
+Pura Banjaria|233|44
+Pura Bachu|233|44
+Pura Bhusi|233|44
+Pura Bahan|233|44
+Pura Bhagwan|233|44
+Pura Bhawani Sahai|233|44
+Pura Bodhi|233|44
+Pura Buchak|233|44
+Pura Bir|233|44
+Pura Badal Kori|233|44
+Pura Baba Bhandari|233|45
+Pura Bandraha|233|45
+Pura Barai|233|45
+Pura Baiju|233|45
+Pura Bhadaiyan|233|45
+Pura Bhaggu|233|45
+Purab Sarawan|558|70
+Pura Bhagan|233|44
+Pura Bechu|233|44
+Pura Bhagwan Dat|233|44
+Pura Bhojang Singh|233|44
+Pura Bajar Dihwa|233|44
+Pura Baldu|233|44
+Pura Bakhshi|233|44
+Pura Bhairo|233|44
+Pura Birtiha|233|44
+Pura Barwar|233|44
+Pura Banhan|233|44
+Pura Belwaran|233|44
+Pura Balesa|233|44
+Pura Banian|233|44
+Pura Barai|233|71
+Pura Bir Singh|233|71
+Pura Barkati Awadh|233|71
+Pura Bhagwant|233|71
+Purab Patai|565|72
+Pura Bishun|233|71
+Pura Bhikham|233|45
+Pura Bahadur|233|45
+Pura Bals|233|45
+Pura Banwari|233|45
+Pura Badel|233|45
+Pura Bhawandin|233|45
+Pura Bojha|233|45
+Pura Baldan|233|44
+Pura Bhagaria|233|44
+Pura Bhadaiyan|233|44
+Pura Beni Singh|233|44
+Pura Barwaran|233|44
+Pura Bhiku|233|44
+Pura Barsiawan|233|44
+Pura Banjari|233|44
+Pura Bhanubari|233|44
+Pura Bar|233|44
+Pura Bhukwa|233|44
+Pura Baldu Kewat|233|44
+Pura Bunai|463|73
+Pura Bhawanidin|233|44
+Pura Bhulaiya|233|44
+Pura Baikishun|233|44
+Pura Bariari|233|44
+Pura Bargadha|233|44
+Pura Bale|233|44
+Pura Bihari|233|44
+Pura Bhiucharan|233|44
+Pura Baluha|233|44
+Pura Beni Ram|233|71
+Pura Bhutahia|233|71
+Pura Bansi|233|71
+Pura Barhaiyan|233|71
+Pura Balesar|233|71
+Pura Banjaria|233|71
+Pura Bakhshi|233|71
+Pura Birja|233|71
+Pura Basti|233|71
+Pura Bakrahia|233|71
+Pura Barj|233|71
+Pura Bais|233|44
+Pura Bharosi|233|44
+Pura Bhagarha|463|73
+Pura Badal Kurmi|463|73
+Pura Bhawani Dih|463|73
+Pura Bamhni|463|73
+Pura Baghawa|463|73
+Pura Birbal|463|73
+Pura Bakhtawar|463|73
+Pura Bichla|463|73
+Pura Bankatwa|463|73
+Pura Bisram|463|73
+Pura Banjara|463|73
+Pura Basant Lal|463|73
+Pura Bishun Das|463|73
+Pura Bhondu Singh|463|73
+Pura Bhondu|463|73
+Pura Bhelai|463|73
+Pura Biland Singh|463|73
+Pura Bandhu Murao|463|73
+Pura Bhabhutgir|463|73
+Pura Bhujangi Ahir|463|73
+Pura Barhai|463|73
+Pura Banian|463|73
+Pura Bahora|463|73
+Pura Bharthi|463|73
+Pura Bhathi Kurmi|463|73
+Pura Badal|463|73
+Pura Bhar Jot|463|73
+Pura Bhagan|463|73
+Pura Badal Lonian|463|73
+Pura Banghsara|463|73
+Pura Bhaia|463|73
+Pura Bargadwa|463|73
+Pura Baria Dih|463|73
+Pura Bhaiya|233|71
+Pura Bhagtan|463|73
+Pura Balli|463|73
+Pura Basalat|463|73
+Pura Abhilag Singh|463|73
+Pura Baldeo|233|71
+Pura Bechu|463|73
+Pura Budhai|463|73
+Pura Biswan|463|73
+Pura Bhagwandat Pande|463|73
+Pura Batohi|463|73
+Pura Bholachai|463|73
+Pura Balbhat|463|73
+Pura Banwar Bhar|463|73
+Pura Baghwa|463|73
+Pura Barhai|233|71
+Purab Dih|359|74
+Pura Bhagwandin|233|71
+Pura Baleo Singh|233|71
+Pura Bahadur Kurmi|233|71
+Pura Banke Chawar|319|75
+Pura Babu|359|76
+Pura Bazar|359|76
+Purbaula Mafi|359|76
+Purbauli|359|76
+Pura Banian|233|45
+Pura Baisan|233|45
+Pura Bhawani Sahai|233|45
+Pura Bairagi|233|45
+Pura Bhainsa|233|45
+Pura Barwan|233|45
+Pura Baid|233|45
+Pura Barkhandi|233|45
+Pura Bhagwan|233|45
+Pura Barahi|233|45
+Pura Bhagga Pande|233|45
+Pura Balgar Singh|233|45
+Pura Bararia Pande|233|45
+Pura Brahman|233|45
+Pura Bhikari Ahir|233|45
+Pura Ballaj Singh|233|45
+Pura Bir Kurmi|248|77
+Pura Basesar Singh|248|78
+Pura Abu Saral|248|78
+Pura Bir Singh|233|45
+Pura Bhagan Gadaria|233|45
+Pura Beni Madho|233|45
+Pura Bania Bagh|233|45
+Pura Balai Dube|233|45
+Pura Bhawandin Lala|233|45
+Pura Bamnan|233|45
+Pura Bahora|233|45
+Pura Basdeo|233|45
+Pura Budhai Ahir|233|45
+Pura Badal Pande|233|45
+Pura Bandhu|233|45
+Pura Bisani|233|45
+Pura Basanti|233|45
+Pura Bhichuk|233|45
+Pura Bhikhu Kurmi|233|45
+Pura Bati Murao|233|45
+Pura Budhai|233|45
+Purab Darwaza|233|45
+Pura Bhagan Murao|233|45
+Pura Bishunath|233|45
+Pura Bhawani Ahir|233|45
+Pura Budhram|233|45
+Pura Barai Para|233|45
+Pura Bandhwa|233|45
+Pura Bhagan Kori|233|45
+Pura Bholai Khatik|233|45
+Pura Badal|233|45
+Pura Baiju Singh|233|45
+Pura Baldan Kori|233|45
+Pura Bhituri|233|45
+Pura Bhulawan|233|45
+Pura Brinda Shukul|233|45
+Pura Biland|233|45
+Pura Bajha Lunia|233|45
+Pura Bodhi|233|45
+Pura Badri Ahir|233|45
+Pura Bishunath Ahir|233|45
+Pura Bairisal|233|45
+Pura Bodi Singh|233|45
+Pura Baldan Singh|233|45
+Pura Bhaya|233|45
+Pura Balkaran|233|45
+Pura Badri Das|233|45
+Pura Budhu Ahir|233|45
+Pura Barhaiyan|233|45
+Pura Bukhai Shukul|233|45
+Pura Bishani Tiwari|233|45
+Pura Balkaran Singh|233|45
+Pura Bhondu Kori|233|45
+Pura Bhainsahi|233|45
+Pura Bainsahi Misran|233|45
+Pura Budh Ram|248|78
+Pura Bhikhi|248|78
+Pura Bhikhi Kurmi|248|78
+Pura Barhai|248|78
+Pura Bansman|248|79
+Pura Bazaz|248|79
+Pura Bhawani Dat|700|64
+Pura Basai|97|25
+Pura Bishnath|38|56
+Pura Baghrai|38|80
+Pura Baldeo|319|81
+Pura Bairaga|319|81
+Pura Badli|319|81
+Pura Bechu|319|81
+Pura Baba|248|78
+Pura Bed|319|81
+Pura Bhup|319|81
+Pura Bhagwan|248|78
+Pura Ban|248|79
+Pura Baiju|461|82
+Pura Baniani|461|82
+Pura Bhagirath|461|82
+Pura Brijlal|461|82
+Pura Bari|461|82
+Pura Balaparshad|461|82
+Pura Bahadur|461|83
+Pura Basain|38|84
+Pura Benidas|38|84
+Pura Bechu|200|85
+Pura Bhawak|38|84
+Pura Bhat|38|84
+Pura Bechan|38|84
+Pura Brahman|38|84
+Pura Brahman|200|85
+Pura Baisan|200|85
+Pura Badha|319|81
+Pura Bhagauli|319|81
+Pura Bishunpur|319|81
+Pura Bhaunapur|319|81
+Pura Bhairon|319|81
+Pura Bhau|319|81
+Pura Bankata|319|81
+Pura Budhai Ahir|319|81
+Pura Bhagwan|319|86
+Pura Bisu Ahir|319|86
+Pura Baluwa|319|86
+Pura Bhartala|319|86
+Pura Badhia Khurd|319|86
+Pura Badhia Kalan|319|86
+Pura Basahwa|319|86
+Pura Bhale Sultan|319|81
+Pura Bhabuti|461|87
+Pura Bhulai|461|87
+Pura Bakhsh Rai|461|87
+Pura Badlu|461|87
+Pura Badal|461|87
+Pura Budhu|461|87
+Pura Bhaggu|461|87
+Pura Bharga|461|87
+Pura Baseru|461|87
+Pura Basenu|461|83
+Pura Barhai|461|83
+Pura Bandhan|461|83
+Pura Bamhan|461|87
+Pur Bhar|461|83
+Pura Budhi|461|87
+Pura Bhola Nath|461|87
+Pura Bhikhari|461|87
+Pura Bakhtawar|461|87
+Pura Balak|461|87
+Pura Bhagal|461|87
+Pura Bidesi|319|86
+Pura Bali|319|86
+Pura Balgobind|319|86
+Pura Bacha|319|86
+Pura Bairagi|319|86
+Pura Bachrai|319|86
+Pura Barhai|319|86
+Pura Bahdila|319|86
+Pura Bihari|319|86
+Pura Basawan|461|87
+Pura Budhram|461|87
+Pura Bisram|461|87
+Pura Bansi|461|87
+Pura Bhagwan|461|87
+Pura Baldeo|461|87
+Pura Bhar|461|83
+Pura Brahman|461|83
+Pura Bhatta|461|83
+Pura Bodha|461|83
+Pura Bhairam|461|83
+Pura Beria|461|83
+Pura Banmanus|461|83
+Pura Barhmdeiya|461|83
+Pura Bharkulwa|461|83
+Pura Bharauti|461|83
+Pura Babhan|461|83
+Pura Baiju|461|83
+Pura Budhu|461|83
+Pura Bakhtu|461|83
+Pura Bholu|461|83
+Pura Bharauti|461|88
+Pura Behlipur|461|88
+Pura Banmanus|38|84
+Pura Bais|461|83
+Pura Banmanus|461|87
+Pura Barai|461|87
+Pura Bhar|461|87
+Pura Bihari Lal|461|87
+Pura Bharjua|461|88
+Pura Bijai|461|88
+Pura Buchi|461|83
+Pura Bikia|38|84
+Pura Beju|461|83
+Pura Beni Madho|461|87
+Pura Bhawani|200|85
+Pura Bhaiya Ram|200|85
+Pura Bhulan|200|85
+Pura Basu|200|85
+Pura Bamhan|200|85
+Pura Bhairam|200|85
+Pura Bhual|200|85
+Pura Basu|337|89
+Pura Bich|337|89
+Pura Bisram|38|84
+Pura Bhaisa|319|86
+Pura Badhia Mafi|634|90
+Pura Birainian|634|91
+Pura Bharaulia|319|92
+Pura Bhela Kharag|634|91
+Pura Bhagausa|634|91
+Pura Bharaulia|634|90
+Pura Batsi|634|90
+Pura Bhujaini|634|90
+Pura Badokhar|634|90
+Pura Bhadesar|319|86
+Pura Barai|319|86
+Pura Bazdeo|319|86
+Pura Bhichhu|319|86
+Pura Budhu|319|86
+Pura Bhaya|319|86
+Pura Badal|319|86
+Pura Bazar|319|86
+Pura Brahman|461|87
+Pura Baiju|319|86
+Pura Bhajan|319|86
+Pura Bhika|319|86
+Pura Bargaon|319|86
+Pura Basawan|319|86
+Pura Bhar|319|86
+Pura Baru|319|86
+Pura Beldaran|319|86
+Pura Bamhan|319|86
+Pura Barhai|634|93
+Pura Bagh|461|87
+Pura Beni Madho|319|86
+Pura Beldar|319|86
+Pura Bhikhari|319|86
+Pura Bakhtawar|319|86
+Pura Banjara|634|93
+Pura Bhar|634|93
+Pura Badar|634|93
+Pura Bhagat|634|93
+Pura Beldar|634|93
+Pura Bhikhan|634|93
+Pura Bhant|634|93
+Pura Bhikhari|634|93
+Pura Basahia|634|93
+Pura Bindesri|634|90
+Purab Sarira|558|70
+Pura Bachgoti|461|87
+Pura Bamhan|461|88
+Pura Baisan|461|88
+Pura Bhajan|461|94
+Pura Badlu|461|88
+Pura Baisan|337|95
+Pura Bhar|337|95
+Pura Bansu|461|94
+Pura Bais|461|88
+Pura Bahram|337|89
+Pura Bannu|337|89
+Pura Bhulai|337|89
+Pura Balkaran|337|89
+Pura Bamhao|337|89
+Pura Bamhan|337|89
+Pura Badli|337|89
+Pura Bhujwa|337|89
+Pura Badal|337|89
+Pura Bichchhu|337|89
+Pura Bhar|337|89
+Pura Bishun|461|88
+Pura Bhulai|337|95
+Pura Baghwa|337|89
+Pura Babhan|337|89
+Pura Bhikhari|337|89
+Pura Babhan|337|96
+Pura Bisen|337|97
+Pura Bhar|337|97
+Pura Bishun|337|95
+Pura Budhi|337|95
+Pura Bhada|337|95
+Pura Bazar|337|95
+Purab Patti|337|97
+Pura Bazar|337|97
+Pura Bela Dih|337|97
+Pura Balak|337|97
+Pure Bhatan|92|98
+Pure Bodhi|97|62
+Pure Balbhadar|97|62
+Pure Bichhuk|97|62
+Pure Baijnath|97|62
+Pure Basantrai|97|62
+Pure Bhattacharya|97|62
+Pure Bahadur|97|62
+Pure Bansi|97|62
+Pure Basdeo|97|60
+Pure Basant|97|62
+Pure Bakhsh|97|60
+Pura Bhagwandin|97|62
+Purbara|97|62
+Pure Birbal|97|62
+Pura Babukam|97|62
+Pura Baldu|97|62
+Pure Bhavram Bojhi|97|62
+Pure Bachan|97|62
+Purbiyan ka Pura|97|60
+Purab Nara|348|99
+Pura Bisesar|466|100
+Pura Bandhu Ahir|332|101
+Pura Baldu|348|102
+Pura Basanti|348|102
+Pura Bhattu|348|102
+Pura Baghel|348|102
+Pura Baishya|348|102
+Pura Baijnath|348|102
+Pura Bhanwar|348|102
+Pure Bairisal|97|65
+Pure Belkharian|97|62
+Pure Basawa|97|65
+Pure Baishnu|97|65
+Pure Bhagwant|97|26
+Purbiapatti|97|65
+Pure Bachhil|97|65
+Pure Bhaiya|97|65
+Pure Bharat|97|65
+Pura Baghi|348|89
+Pura Bhaiyaram|348|89
+Pura Bachi|348|103
+Purbaya Majra|181|104
+Purbayakhera|616|105
+Pur Balian|129|106
+Purbani|174|107
+Pura Basti|175|108
+Pura Baheria|336|109
+Pura Bharka|336|39
+Pura Baldi Singh|336|39
+Pura Baiju Ahir|336|39
+Pura Balli|336|39
+Pura Balanand|336|39
+Pura Basti Gadaria|336|39
+Pura Bhatan|336|39
+Pura Bhura Singh|336|39
+Pura Bani Bahadur|336|39
+Pura Bihkari Singh|336|39
+Pura Budhal Gadaria|336|39
+Pura Badal|336|39
+Pura Bhagwandin|336|39
+Pura Bajai|336|39
+Pura Balgobind|336|39
+Pura Bodhan Ahir|336|39
+Pura Abbas Ait Khan|336|39
+Pura Bhagai|325|110
+Pura Bhola Ahir|92|51
+Pura Bhawani Bakhsh|92|58
+Purabgaon|92|58
+Pura Bodhi Singh|92|58
+Pura Bhusa|92|58
+Pura Bijai Singh|92|58
+Pura Baghuraj Singh|92|58
+Pura Bishesar Singh|92|98
+Pura Barzor Singh|92|58
+Pura Bir|92|58
+Pura Bakai|92|58
+Pura Baba Tulsidas|92|58
+Pura Bhabi|92|58
+Pura Beni|92|51
+Pura Badaila|700|53
+Pura Bhawani Gadaria|700|53
+Pura Badhan|700|53
+Pura Bhagwant Singa|700|53
+Pura Bharjawar Singh|92|98
+Pura Bharjawar Singh|700|53
+Pura Bindhan Singh|700|53
+Pura Bhawadebi Ahir|700|53
+Pura Baba|700|53
+Pura Bhawa|92|51
+Pura Baja|92|51
+Pura Baori|92|51
+Pura Babu Bhagwan Singh|92|98
+Pura Bhagwat Parshad|92|98
+Pura Beni Tiwari|92|51
+Pura Babu|92|98
+Pura Babu Rand Bahadur|92|98
+Pura Babhohar|92|98
+Pura Baiju|92|98
+Pura Bhawani Dube|92|98
+Pura Bakht|92|51
+Pura Bakhshi|92|51
+Pura Bhota Ahir|92|51
+Pura Badlu|92|51
+Pura Balkishan|92|51
+Pura Balgobind|92|98
+Pura Barai|92|51
+Pura Bhairon Tiwari|92|98
+Pura Bantar|92|98
+Pura Batan|92|98
+Pura Bhitauli|92|58
+Pura Baisan|92|98
+Pura Bhagwan|92|98
+Pura Bhatan|92|98
+Pura Bahripar|92|98
+Pura Baswan|92|98
+Pura Bargadha|92|98
+Pura Bodhi Ahir|92|98
+Pura Bindha Pasi|700|53
+Pura Bhusu Gujar|700|53
+Pura Bilas|700|53
+Pura Bakhshi|92|98
+Pura Bhairon Singh|92|98
+Pura Bansi|92|98
+Pura Baldi|92|98
+Pura Bisheshwar|92|98
+Pura Brahmchari|92|98
+Pura Benimadho|92|98
+Pura Bisram|92|98
+Pura Belhan|92|98
+Pura Bikarmajit|92|98
+Pura Bijai Singh|92|98
+Pura Bijai|92|98
+Pura Baldan Singh|92|98
+Pura Bariar|92|98
+Pura Bania|92|98
+Pura Binda Singh|92|98
+Pura Barhadhi|92|98
+Pura Brahman|92|98
+Purab Nain|92|98
+Pura Budhi|92|98
+Pura Bara Indara|92|98
+Pura Barwan|92|58
+Pura Bichhan|325|50
+Pura Ballibis|233|41
+Pura Bhalu|233|41
+Pura Baghia|233|41
+Pura Bachu|700|53
+Pura Benchu|700|53
+Pura Biru|700|53
+Pura Bhon Pande|700|53
+Pura Bariar Singh|700|55
+Pura Baijnath Pande|700|55
+Purabgaon|700|55
+Pura Basawan Das|700|53
+Pura Bhikham Shah|700|53
+Pura Bade Rai|700|53
+Pura Bardha|700|53
+Pura Bindha Sewak|700|53
+Pura Bachhil|700|53
+Pura Baisan|700|53
+Pura Baijnath|700|53
+Pura Bhik|700|53
+Pura Bande Hasan|700|53
+Pura Baba Udho Das|700|53
+Pura Bhawandin Pande|700|54
+Pura Babu|700|54
+Pura Bala Misr|700|54
+Pura Bakhtawar Pande|700|54
+Pura Bhupi Dariao|700|54
+Pura Bakhtawar|700|53
+Pura Bahadurganj|700|53
+Pura Bhantan|700|55
+Pura Bhawan Misr|700|54
+Pura Baisan|700|54
+Pura Budhai|700|55
+Pura Babuan|700|55
+Pura Badal Khan|700|55
+Pura Budhi Gujar|700|55
+Pura Bhilkharia|700|55
+Pura Bakhtawar Khan|700|55
+Pura Balgobind|700|54
+Pura Bhailiagerh|700|54
+Pura Buniad Singh|700|54
+Pura Bakhshi Gujar|700|54
+Pura Bhola Upadhia|700|54
+Pura Bishan|700|54
+Pura Balkishan|700|54
+Pura Bhawaninin Pathak|700|54
+Pura Bhikai Sunar|700|54
+Pura Bakhtawar Singh|700|54
+Pura Bisram Singh|700|54
+Pura Bhagirath|700|54
+Pura Bhawanidin Tiwari|700|54
+Pura Bhagat Goti|700|54
+Pura Budai|700|54
+Pura Bhawandin Lodh|700|54
+Pura Bais|700|54
+Pura Bakhshi Lodh|700|54
+Pura Bibi|700|55
+Pura Baba|700|55
+Pura Bhawan Din|700|55
+Pura Bharsa|700|55
+Pura Babu Bahadur Khan|700|55
+Pura Babbar Khan|700|55
+Pura Bidhai Pande|700|55
+Pura Bahlia|700|55
+Pura Birj Lal|700|55
+Pura Bhawani Parshad|700|54
+Pura Barhai|700|54
+Pura Baldi|700|54
+Pura Bindha Dube|700|54
+Pura Bhawani Singh|700|54
+Pura Bania|700|54
+Pura Bikhai Pande|700|54
+Pura Bhikhari|700|54
+Pura Bhawani Misr|700|54
+Pura Bhondu|700|54
+Pura Baijnath Shankar|700|54
+Pura Baldeo Tiwari|700|54
+Pura Balbhadar Shukul|700|54
+Pura Birjlal Pande|700|54
+Pura Bhagwan Dube|700|54
+Pura Bakhat|700|54
+Pura Bikram|700|54
+Pura Bakhtawar Misr|700|54
+Pura Balwant|700|54
+Pura Bhagat|700|54
+Pura Belria|700|54
+Pura Beria|700|54
+Pura Bhikha|700|54
+Pura Bechu|700|54
+Purab Gaura|700|54
+Pura Bhola Pande|700|54
+Pura Bakhsh Rai|700|54
+Pura Bais|700|55
+Pura Bhagi|700|55
+Pura Badal|700|55
+Pura Beria|700|55
+Pura Beni Misr|700|55
+Pura Bhola Tiwari|700|55
+Pura Bhawani Bhik|700|55
+Pura Bhagwandin Dube|700|55
+Pura Badal Pande|700|54
+Pura Bandhan|92|98
+Pura Bhairon|92|98
+Pura Bakhtawar|92|98
+Pura Baba|92|98
+Pura Bakar Beg|92|98
+Pura Bhikhari|92|98
+Pura Balnian|92|98
+Pura Beldi Singh|92|98
+Pura Basawan Singh|92|98
+Pura Bhelia|92|98
+Pura Bargadia|92|98
+Pura Baldeo|92|98
+Pura Baijnath|92|98
+Pura Bairisal|92|98
+Pura Basti Gujar|92|98
+Pura Beria|92|98
+Pura Bhulai|92|98
+Pura Bakhshi|700|53
+Pura Bindha Pasi|92|98
+Pura Bhawana Singh|92|98
+Pura Baladin|92|98
+Pura Bakhat Ahir|92|98
+Pura Bandhan Singh|92|98
+Pura Bhawani Bakhsh Pande|92|98
+Pura Bindha Tiwari|92|98
+Pura Barhai|97|62
+Pura Basawan|92|98
+Pura Bandhan Tiwari|92|98
+Pura Bhand|97|62
+Pura Baldi|97|62
+Pura Beni Misr|97|62
+Pura Badau|92|98
+Pura Bachhgoti|97|62
+Pura Barwand Singh|97|62
+Pura Bhairon|97|62
+Pura Baldi Singh|97|62
+Pura Bhola Ahir|97|62
+Pura Budhi Ahir|97|62
+Pura Benidin|97|62
+Pura Bhairon Pande|92|98
+Pura Bhawandin|92|98
+Pura Bhawanidin Pasi|92|98
+Pura Bhola Singh|92|98
+Pura Babu Sahib|92|98
+Pura Bhagtan|92|98
+Pura Banian|92|98
+Pura Babu Bais|92|98
+Pura Bhikai|92|98
+Pura Bishnath Singh Kanpuria|92|98
+Pura Binda|92|98
+Pura Belban|92|98
+Pura Basti Singh|92|98
+Pura Baldi Kharin|92|98
+Pura Bindha Das|92|98
+Pura Bais|92|98
+Pura Baisan|97|62
+Pura Bharat|97|62
+Pura Bodh|97|62
+Pura Bhagan|97|62
+Pura Banwari|97|62
+Pura Bojhi|97|62
+Pura Bihari|97|62
+Pura Bhadarian|97|62
+Pura Bhadoria|97|62
+Pura Bendidin|97|62
+Pura Bhadorin|97|62
+Pura Bisheshar|97|62
+Pura Basant|97|62
+Pura Badwan|97|62
+Pura Bijai|97|62
+Pura Bodhi|92|98
+Pura Baz Singh|92|98
+Pura Barok|92|98
+Pura Bhadaurian|92|98
+Pura Beni Pandit|92|98
+Pura Bharat Singh|92|98
+Pura Bhawanidin|92|98
+Pura Bhola Misr|700|54
+Pura Bachhil|700|54
+Pura Baldi Pasi|700|54
+Pura Bindha Tiwari|700|54
+Pura Baldi Pande|92|98
+Pura Bhawani Singh|97|62
+Pura Bhika Gujar|97|62
+Pura Baswan Singh|97|62
+Pura Bansa Misr|97|62
+Pura Bijai Bahadur|97|62
+Pura Bhagwant|97|62
+Pura Bahadur Singh|97|62
+Pura Bakhshi|97|62
+Pura Bhagat|97|62
+Pura Bhawandin|97|62
+Pura Bhoji|97|62
+Pura Bhawanidin|97|62
+Pura Budhai|97|62
+Pura Barchha|97|62
+Pura Bindha Das|97|62
+Pura Babu Sahib|97|62
+Pura Baraiyan|97|62
+Pura Bhujai Ram|97|62
+Pura Bariar Singh|97|62
+Pura Barwand Singh|700|54
+Pura Baijnath Gautam|700|54
+Pura Banwaran|97|62
+Pura Bhawadin|97|62
+Pura Bhawandin Singh|700|54
+Pura Bisram|700|54
+Pura Beni Madho|97|62
+Pura Baldi Pathak|97|62
+Pura Bhanjan|97|62
+Pura Bhajju|97|62
+Pura Basawan|97|62
+Pura Basdea Pande|700|64
+Pura Bhawanidin Bhik|700|54
+Pura Bal Singh|700|54
+Pura Babuji|700|54
+Pura Baldi Singh|700|54
+Pura Bari|700|54
+Pura Bali Upadhia|700|54
+Pura Ban Singh|700|54
+Pura Bhawani Bakhsh|700|64
+Pura Barwand Singh|700|64
+Pura Bijai Singh|97|62
+Pura Bakhtawar|97|62
+Pura Banian|97|62
+Pura Basan|97|62
+Pura Buniad Singh|97|62
+Pura Bhawani Sahai|700|64
+Pura Brahmchari|97|62
+Pura Bir|700|64
+Pura Budhai Ahir|700|64
+Pura Bhawandin|700|64
+Pura Binda Pande|700|64
+Pura Bhola Tiwari|700|54
+Pura Bhoideo|700|54
+Pura Bhairon Pande|700|54
+Pura Babu Dichhtt|700|54
+Pura Brinja Dubain|700|54
+Pura Brahmchari|700|54
+Pura Bhawanidin|700|54
+Pura Bariar Tiwari|700|64
+Pura Bale Shukul|700|64
+Pura Behri|97|62
+Pura Bindha Singh|97|62
+Pura Banwar|97|65
+Pura Bansati|97|62
+Pura Bhushan|97|62
+Pura Barwand Singh|92|98
+Pura Bindha Lal|700|64
+Purbanda|168|111
+Purbari Lagunaha|105|112
+Purabpatti|360|113
+Purab|95|114
+Purabwari|95|115
+Purabdiha|110|116
+Pur Buzurg|245|24
+Purbairanhalli|219|117
+Pura Abasian|779
+Purbaribigha|338|118
+Purbitola|66|119
+Porabari|504|120
+Puraba|550|121
+Purabansri|397|122
+Pura Bahadur|220|123
+Purbaon Chamrauda|220|124
+Purbaon|220|124
+Purabairanahalli|491|125
+Purabtoli|81|126
+Purabdih|632|127
+Purabtanrtoli|632|127
+Purabtoli|81|128
+Purabdanr|447|129
+Purabtoli|447|129
+Purabtoli|395|130
+Purbi Tundi|267|131
+Pura Basawan|700|54

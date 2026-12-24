@@ -1,0 +1,142 @@
+|Chhipabarod|Chippagiri|Khuza|Kathlal|Nasrullaganj|Khirkiya|Satpuli|Kandukur|Lidhora|Talbehat|Tikamgarh|Lunkaransar|Umreth|Mohkhed|Dadri|Bhim|Mavli|Dhanaulti|Ramadugu|Dondi Luhara|Antagarh|Keskal|Nagri|Sapotra|Thalakondapally|Kolaras|Guna|Ashoknagar|Sironj|Firozabad|Harsud|Bada Malhera|Timarni|Itarsi|Durgawati|Kuhi|Bishrampur|Basoda|Narketpally|Huzur|Koraon|Amla|Karwi|Lakhnadon|Mirzapur|Ikauna|Colonelganj|Bhadravati|Sakri|Manikpur|Fatehpur|Unchahar|Bhinga|Mau|Manjhanpur|Tulsipur|Khalilabad|Khajni|Karchhana|Pati|Akrani|Pithampur|Kannad|Mandla|Baihar|Gondiya|Dasua|Dongargarh|Kurkheda|Deori|Basna|Sirsi|Jharbandha|Bindranavagarh Gariyaband|Nuapada|Boden|Dudhi|Chaupal|Burla|Usur|Nallajerla|Chatrai|Mudulipada|Ananthagiri|Chhindgarh|Serango|Kothuru|Kothavalasa|Dammapeta|Jalalpur|Sardarpur|Dharmavaram|Madakasira|Tirthalli|Chitradurga|Vajrakarur|Canacona|Sampatchak|Shikaripara|Shahabad|Kadiri|Madanapalle|Chowdepalle|Galiveedu|Kaluvoya|Vinjamur|Penumuru|Gomia|Angara|Peterwar|Ichagarh|Erki Tamar II|Barwadih|Garu|Bishunpur|Kairo|Simdega|Tamar I|Tonto|Chiephobozou
+Chifeng|CN||6
+Chipata|ZM||6
+Chipurupalle|377||4
+Chiplun|79||4
+Chiffa|DZ||4
+Chippenham|GB||4
+Chiapa de Corzo|MX||4
+Chaiyaphum|TH||4
+Chipinge|ZW||4
+Chhipa Barod|442|1|3
+Chippagiri|162||3|T
+Chipiona|ES||3
+Chippigiri|162|2
+Chipoketami|102|3
+Chhipri|176|4
+Chhipaner|63|5
+Chhipawar|535|6
+Chifaldhungi|240|7
+Chippalpalli|376|8
+Chhipri|29|9
+Chhipai|157|10
+Chhipon|29|11
+Chhiplai Dhani|300|12
+Chhipiwara|285|13
+Chhipanala|285|14
+Chiplyana Buzurg|563|15
+Chipala|443|16
+Chipikhera|23|17
+Chiphaldi|33|18
+Chippakurti|182|19
+Chipra|653|20
+Chipondi|394|21
+Chiprel|654|22
+Chiplipara|393|23
+Chipli|393|23
+Chhaipura|441|24
+Chipnutla|376|25
+Chhipol|57|26
+Chhipon|228|27
+Chhipon|542|28
+Chhipikheri|12|29
+Chhipani Garhi|470|30
+Chhipipura|253|31
+Chipantoriya|286|32
+Chhipaner Khurd|535|33
+Chhipikhapa|216|34
+Chipali|544|35
+Chipapura|216|34
+Chipakhera|216|34
+Chipdi|481|36
+Chhipadohar Khurd|110|37
+Chhipadohar Kalan|110|37
+Chhipni|12|38
+Chiplautha|779
+Chippalapalli|122|39
+Chhipata|78|40
+Chhipiha|348|41
+Chhipnia|315|42
+Chhipnibahar Khera|565|43
+Chipakna|62|44
+Chhipampur|135|45
+Chai Purwa|358|46
+Chaipurwa|233|47
+Chhipihan Purwa|233|47
+Chiprara|587|48
+Chipi Pada|262|49
+Chiphula|565|50
+Chhipli Purwa|325|51
+Chhipiya|92|52
+Chaipurwa|358|53
+Chhipiha|565|54
+Chai Purwa|558|55
+Chiprahwa|463|56
+Chai Purwa|634|57
+Chaipur|231|58
+Chipar Singh|231|58
+Chipaundha|348|59
+Chippakhedi|532|60
+Chipali|370|61
+Chipkhodra|266|62
+Chipghat|480|63
+Chhipola Tola|142|64
+Chhipitola|335|65
+Chhipia|365|66
+Chipra|215|67
+Chhipa|84|68
+Chipri|366|69
+Chipota|365|70
+Chhiprikona|417|71
+Chipgi|18|72
+Chipajhari|534|73
+Chipri|656|74
+Chipajhar|525|75
+Chiprikhol|525|76
+Chhipia|624|77
+Chipti|53|78
+Chhiplima|68|79
+Chiparpatti|586|80
+Chipuraugudem|255|81
+Chipparagudem|741|82
+Chippilipada|403|83
+Chippapalle|734|84
+Chipurpal|658|85
+Chipurupalle|526|86
+Chipurupalle|40|87
+Chipuruvalasa|377|88
+Chipavarigudem|689|89
+Chipurugudem|178
+Chayapali|66|90
+Chhipapura|266|91
+Chippalacheruvukottakota|758|92
+Chipaloti|758|93
+Chippinakoppa|58|94
+Chippar|781
+Chippinakere|283|95
+Chayapuram|341|96
+Chipali|578|97
+Chipra|103|98
+Chaipani|397|99
+Chhipitola|220|100
+Chippalamadugu|758|101
+Chippili|736|102
+Chippilivaripalle|281|103
+Chipativaripalle|736|104
+Chipinapi|118|105
+Chiptalapalem|118|106
+Chippavaripalli|281|107
+Chipra|81|23
+Chipri|446|108
+Chipidih|81|109
+Chipudag|446|110
+Chipri|455|111
+Chaipi|618|112
+Chhipadohar|398|113
+Chipru|398|114
+Chipri|447|115
+Chipo|399|116
+Chhayapani|395|117
+Chipibandih|81|118
+Chaipagara|52|119
+Chiephobozou|171|120

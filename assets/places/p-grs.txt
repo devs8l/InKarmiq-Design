@@ -1,0 +1,68 @@
+|Garhshankar|Chawngte|Honavar|Bikaner|Sardarshahar|Jaisalmer|Kotdwara|Ani|Solan|Sonipat|Chinour|Mahasamund|Mahavan|Agra|Kheragarh|Sadar|Sirsaganj|Akot|Muddebihal|Kaimganj|Jaunpur|Panipat|Dudhi|Tarabganj|Gangadhara|Jalalpur|Bajag|Shimla Rural|Rudraprayag|Biswanathpur|G Madugula|Pachipenta|Tharali|Chaukhutiya|Ranikhet|Garud|Bhanoli|Pati|Tirthalli|Vidyapati Nagar|Chauparan|Hunsur|Ramgarh Chowk|Jamui|Borio|Mohammdi|Kuppam|Namkum|Barkagaon|Rania|Sarath|Gumla|Bolba|Gobindpur Rajnagar|Kumardungi|Banigochha|Gharsana
+Gresham|US||5
+Gereshk|AF||4
+Gersthofen|DE||4
+Grasse|FR||4
+Garston|GB||4
+Gressier|HT||4
+Gresik|ID||4
+Gerash|IR||4
+Garhshankar|215|1|3
+Gerasury|576|2|2
+Gersoppa|18|3
+Gersar|300|4
+Gharsisar|280|5
+Garsia|207|6
+Garasan|240|7
+Garshain|163|8
+Gharsi|45|9
+Garh Shahjahanpur|43|10
+Gharsondhi|224|11
+Garhseoni|417|12
+Garhsauli|139|13
+Garhsani|353|14
+Garhsan|353|15
+Garsara|13|16
+Garhsan|470|17
+Garsoli|350|18
+Garsangi|302|19
+Graspur|246|20
+Garha Seni|200|21
+Garh Sanrai|616|22
+Gharsandi|624|23
+Garsinga|624|23
+Grastinganj|240|7
+Garsar|233|24
+Garsekurti|182|25
+Garsara|461|26
+Garha Sarai|400|27
+Gharshi|53|28
+Gersari|527|29
+Gares|190|30
+Garsangi|734|31
+Garsigudi|753|32
+Garsua|287|33
+Garsari|346|34
+Garsari|346|35
+Garser|450|36
+Garsari|346|37
+Garsari|451|38
+Gersa|58|39
+Garh Sisai|69|40
+Gharsari|218|41
+Gerasanahalli|127|42
+Garsanda|416|43
+Garsanda|549|44
+Garra Santali|456|45
+Garh Sagar|175|46
+Gerasbavi|281|47
+Garsul|81|48
+Garsula|218|49
+Garhsidam|618|50
+Garsuli|557|51
+Garhsaru|447|52
+Gharsatoli|395|53
+Geresai|455|54
+Garasai|52|55
+Garsa|555|56
+Gharsana|242|57

@@ -1,0 +1,324 @@
+|Jabera|Chitalwana|Bodeli|Simaria|Roorkee|Padua|Nohar|Arnia|Nowshera|Bandipora|Mandi|Rafiabad|Laroka|Beri Pattan|Karnah|Handwara|Dhami|Wargal|Malsisar|Amargarh|Kishni|Chhibramau|Tirwa|Bawal|Thunag|Rajouri|Darhal|Nihri|Bagshad|Lolab|Kupwara|Karsog|Ani|Kotgarh|Muktsar|Nankhari|Rampur|Solan|Morni ST|Pachhad|Narag|Nahan|Dadahu|Renuka|Hardwar|Silwani|Nakur|Rampur Maniharan|Deoband|Gadarwara|Jhadol|Narsan|Muzaffarnagar|Kanod|Kulan ST|Dehradun|Dhampur|Bharatpur|Pithora|Dondi|Budaun|Jaswantnagar|Jalalabad|Shahjahanpur|Kasganj|Bidhuna|Auraiya|Sikandra|Garautha|Gaurihar|Naraini|Morena|Saidpur|Jakhania|Bijawar|Talbehat|Zamania|Waraseoni|Dudhi|Bindki|Garhwa|Ibrahimpatnam|Kandukur|Fatehpur|Kaimganj|Rajatalab|Handia|Purwa|Mohanlalganj|Lalganj|Mawana|Najibabad|Biswan|Mahmudabad|Mahasi|Rasra|Nawabganj|Naugawan Sadat|Uri|Boniyar|Amethi|Baldirai|Malihabad|Unchahar|Colonelganj|Tarabganj|Balrampur|Khansahib|Koteranka|Gonda|Syalde|Utraula|Domariyaganj|Faizabad|Yaripora|Jagitial Rural|Mahore|Mankapur|Harraiya|Bijbehara|Nichlaul|Sahjanwa|Gorakhpur|Kunda|Banihal|Gool|Kashtigarh|Katni Nagar|Niwas|Dinanagar|Allahabad|Barwaha|Keskal|Baba Bakala|Sultanpur Lodhi|Gondiya|Bhulath|Pendra|Pasan|Arjuni Morgaon|Kasdol|Chamba|Mohla|Manpur|Dera Gopipur|Jaswan|Nalagarh|Dehar|Harlog|Bilaspur Sadar|Darlaghat|Nabha|Kalka|Bhinay|Shimla Rural|Fatepura|Jangla|Chaupal|Chakrata|Morang|Baramkela|Doiwala|Binika|Mangapet|Ramnagar|Ramsanehighat|Rudauli|Munchingi Puttu|Vuyyuru|Kuakonda|M V 79|Pachore|Kalapipal|Santrampur|Dhanpur|Kukshi|Sitarganj|Garud|Mainatanr|Sahara|Kuchaikote|Chanpatia|Baheri|Dulhin Bazar|Nokha|Jagdishpur|Satwas|Atarra|Davanagere|Mohanpur|Tan Kuppa|Itkhori|Hunsur|Babubarhi|Somvarpet|Misrikh|Koppal|Bhawanipur|Naugachhia|Baisi|Dandkhora|Harischandrapur I|Amrapara|Litipara|Mayureswar I|Shahabad|Hardoi|Bilgram|Gudupalle|Keredari|Karra|Erki Tamar II|Peterwar|Silli|Bagmundi|Shaligram Ram Narayanpur Hunterganj|Kanha Chatti|Palojori|Medininagar Daltonganj|Balumath|Chandwa|Bariyatu|Kuru|Jashpur|Hazaribag|Chandil|Mahulapada|Champua|Baria|Gawan|Dhanwar|Barhat|Bengabad|Gande|Charamal|Harbhanga|Petlawad|Kasauli
+Jabalpur|210||7||जबलपुर
+Jebel Ali|AE||6
+Jaboatao dos Guararapes|BR||6
+Zhabei|CN||6
+Jabaquara|BR||5
+Zabol|IR||5
+Zabrze|PL||5
+Jabalya|PS||5
+Jhabua|199||4
+Zabrat|AZ||4
+Zabre|BF||4
+Jaboticabal|BR||4
+Jaboticatubas|BR||4
+Zabehlice|CZ||4
+Jablonec nad Nisou|CZ||4
+Jebba|NG||4
+Zabki|PL||4
+Jablah|SY||4
+Zabid|YE||4
+Jabera|274|1|3
+Jabal os Saraj|AF||3
+Zabovresky|CZ||3
+Zabbar|MT||3
+Zabkowice Slaskie|PL||3
+Jebel|TM||3
+Jhab|204|2|2
+Jhabugam|667|3
+Jabra|589|4
+Jhabrera|531|5|||झबरेड़ा
+Jabagarh|168|6
+Jabrasar|460|7
+Jabwal Kalan|202|8
+Jabwal Khur|202|8
+Jabrian|87|9
+Jaban|583|10
+Jablawala Danna|611|11
+Zab Baihk|324|12
+Jabbar|87|13
+Jabbar|87|9
+Jabah|87|14
+Jabbean|641|15
+Jabra|641|16
+Jabri|641|15
+Jabri|53|17
+Jabbapur|677|18
+Jabasar|196|19
+Jabo Mazra|745|20
+Jabra|146|21
+Jhabar|471|22
+Jabarpur|471|23
+Jabla|454
+Jhabwa|571|24
+Jabal|143|25
+Jhabra|87|26
+Jabri|87|27
+Jabrilu|143|28
+Jabrash|143|28
+Jabel|143|29
+Jabli|143|29
+Jabar|641|30
+Zab|641|31
+Jabra|143|32
+Jabroh|163|33
+Jabal|53|34
+Jabo|163|33
+Jhabelwali|478|35
+Jabalda|53|36
+Jabal|53|36
+Jabah|53|37
+Jabli|45|38
+Jablati|45|38
+Jabal|516|39
+Jabra|51|40
+Jabial|516|39
+Jabyana|51|41
+Jabal Kanoti|51|42
+Jabal ka Bagh|51|42
+Jabo|51|43
+Jabrog|51|44
+Jablog|51|44
+Jabalia|51|44
+Jabal|51|43
+Jhabarpur|531|45
+Jhabri|531|45
+Jhabiran|531|45
+Jhabuapura|88|46
+Jhabiran|72|47
+Jhabiran|72|48
+Jhabiran|72|49
+Jabalpur|120|50
+Jabla|23|51
+Jhabreri Khurd|531|5
+Jhabreri Kalan|531|52
+Jhabiran|531|52
+Zabardastpur|531|52
+Jhabarpur|129|53
+Jabtra|23|54
+Zabtewala|572|55
+Jabbarkhet|569|56
+Zabtanagar|301|57
+Zabardon|641|31
+Jabbu Majra|787
+Jhabbalpur|312|58
+Jabalpur|417|59
+Jabkasa|653|60
+Jhabbunagar|295|61
+Jhabrapur|249|62
+Jhabarpur|249|62
+Jabalpur|60|63
+Jhabra Balhora|60|64
+Jhabar|612|65
+Jhabara|462|66
+Jhabar Purwa|462|67
+Zabarpur|464|68
+Jhabra|471|23
+Jhabra|197|69
+Jabar Khera|286|70
+Jhabu Khera|330|71
+Jebrakhera ka Pura|131|72
+Jebrakhera|131|72
+Jabranpur|236|73
+Jabrapara|236|74
+Jhabarra|286|75
+Jabratal|157|76
+Jaburna|236|77
+Jabartola|335|78
+Jabar|624|79
+Zabrapur|245|80
+Jabardastkhera|245|80
+Jabra|458|81
+Jabarguda|376|82
+Jabarguda Tanda|376|83
+Jhabba|245|84
+Jhabbupur|246|85
+Jhabra|13|86
+Jabra Dih|348|87
+Jabraila|20|88
+Jabrauli|154|89
+Jhabarhardopatti|92|90
+Jhabbapuri|136|91
+Zabtanganj|301|92
+Zabar Purwa|47|93
+Jabdua|47|93
+Jabdahar|47|94
+Jhabar|47|93
+Jabdi|336|95
+Jabbalpur|332|96
+Jhabri Khurd|325|97
+Jabri Kalan|325|97
+Jhabiapur|325|97
+Jabaripur|325|97
+Jabbarpur|562|98
+Jabri|324|99
+Jabla|324|99
+Jabri|324|100
+Jabarpur|700|101
+Jabarganj|38|102
+Jabdi|562|98
+Jhabar Khera|154|103
+Jhabra|325|84
+Jabbaripur|92|104
+Jhabra Basoria|233|105
+Zabarnagar|233|106
+Jhabal Purwa|233|106
+Jabbiwala|611|11
+Jabdaha|463|107
+Jabdaha Khurd|463|107
+Jabdahi|463|107
+Zabagul|584|108
+Jabar|87|109
+Jhabar Jot|233|110
+Jabhar|346|111
+Jabar Jot|463|112
+Jabjauwa|359|113
+Zabti Pura|248|114
+Zaban|596|115
+Zabtapuram|690|116
+Jabar|614|117
+Jabod Ahir Purwa|233|118
+Zabti|319|119
+Zabilpur|340|120
+Jabdaur|465|121
+Jabraila Biskhor|231|122
+Zabti|231|123
+Jabar ka Purwa|97|124
+Zaban|613|125
+Jabar|613|126
+Jaba|581|127
+Jbuli|543|128
+Jabeda|142|129
+Zaban|780
+Jhabkara|226|130
+Jabar ka Purwa|348|131
+Jabar|529|132
+Jabkora|653|60
+Jabkasa|654|133
+Jabbowal|342|134
+Jabbowal|185|135
+Jabbosadhar|185|135
+Jabartola|365|136
+Jabhowal|185|137
+Jhabartola|742|138
+Jhabar|742|138
+Jabhapara|392|139
+Jabbarkhera|365|140
+Jhabri|652|141
+Jhabba Khera|154|103
+Jabkun|288|142
+Jabkasa|747|143
+Jabratola|747|144
+Jabkasa|747|144
+Jbariana|188|145
+Jabbar|188|146
+Jablu|45|147
+Jabal|143|148
+Jabliana|298|149
+Jabli|298|150
+Jablu|45|151
+Jhabali Khas|104|152
+Jhabali Sani|104|152
+Jabrot|516|153
+Jabarkia|351|154
+Jablog|53|155
+Jhab|409|156
+Jabera|53|157
+Jabna|53|158
+Jabar|651|107
+Jhabrar|569|159
+Zabar Dogri|174|160
+Jhabar|755|161
+Jhabrawala|569|56
+Jabrani|569|162
+Jabda|635|163
+Jabbagudem|727|164
+Jhabrapur|325|84
+Jhabrapur|325|165
+Jabauri|325|166
+Jabardatpur|248|167
+Jabra|734|168
+Jabarlapudi|164|169
+Jabeli|591|170
+Jabanpalle|403|171
+Jabardi|86|172
+Jabriyagharwas|59|173
+Jhab|662|174
+Jhabu|409|175
+Jhaba|266|176
+Jhabel Khera|452|177
+Jabri|450|178
+Jabka|105|165
+Jabdi|105|179
+Jabarkia|308|180
+Jabdauli|232|181
+Jabdaul|105|182
+Jabbarganj|322|183
+Jabeda Jabedi|322|97
+Jhabbu Chak|103|184
+Jabra|76|185
+Jabrajitola|305|186
+Jabalpur|268|187
+Jhabriya|268|187
+Jabrapur|330|188
+Jhabbu Ahir ka Purwa|330|188
+Jabbalgatta|438|189
+Jhabrian|87|26
+Jabra Khurd|238|190
+Jabra|238|191
+Jaber|589|192
+Jabagere|127|193
+Jabdi|152|194
+Jabikodi|172|195
+Jhabra|47|196
+Jabda|324|99
+Jabbalgudda|415|197
+Jabe|94|198
+Jabdihtola|94|198
+Zabtaili|314|199
+Jabar|94|200
+Jabra|411|201
+Jabra|144|202
+Jabojitpur|457|203
+Jabardaha|457|204
+Jabo|457|204
+Jabuni|296|205
+Jhabaria Purwa|220|206
+Jhabra Purwa|220|207
+Jabripur|220|208
+Jhabalpur|220|207
+Jhabal Purwa|220|207
+Jhabra Purwa|220|208
+Jabbiganipalli|281|209
+Jabra|218|210
+Jabra|618|211
+Jabla Busudih|618|212
+Jabunal|446|213
+Jabra|446|213
+Jabla|81|214
+Jhabri|93|215
+Jabra|589|216
+Jhabargarha|589|217
+Jabardaha|557|218
+Jhabar|110|219
+Jhabar|398|220
+Jhabridomar|398|221
+Jabra|398|222
+Jhabratoli|399|223
+Jabia|454|224
+Jabra|218|225
+Jebdih|455|226
+Jabdih|37|227
+Jabunaposi|179|228
+Jabunaposi|179|229
+Jhaba|235|230
+Jabdia|235|231
+Jabatri|549|232
+Jabardaha|549
+Jhabdatanr|235|233
+Jabardaha|235|234
+Jabtijal|68|235
+Jabalpur|556|236
+Jhabua|199|237
+Jhabra|47|94
+Jabli|45|238

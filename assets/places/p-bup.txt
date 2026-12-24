@@ -1,0 +1,376 @@
+|Bhopalpattnam|Nakodar|Badli|Sajjangarh|Jansath|Bhopalgarh|Beerwah|Khour|Marh|Malkajgiri|Bangalore (North)|Khanna|Bilgram|Takha|Bharthana|Sanganer|Madhogarh|Rasulabad|Raiganj|Lunkaransar|Vijainagar|Kotputli|Paonta Sahib|Hardwar|Ramgarh Pachwara|Deori|Khandar|Todabhim|Mahwa|Saharanpur|Karauli|Baraut|Ghoda Dongri|Amla|Narkhed|Katol|Khatauli|Ganganagar|Kotra|Bhim|Jagraon|Sonipat|Patel Nagar|Ghaziabad|Faridabad|Tigaon ST|Meerut|Sikandrabad|Sarada|Bhinay|Bhilwara|Vallabhnagar|Bhindar|Moonak|Dehradun|Asnawar|Bakani|Chhipabarod|Sulthanabad|Choppadandi|Kotapally|Kataram|Garhmukteshwar|Joura|Gohad|Chinour|Pichhore Or Dabra|Buhana|Ludhiana East|Guhla|Kharar|Parli|Bulandshahr|Gabhana|Kiraoli|Kalburgi|Surapur|Lingsugur|Loha|Aurad|Naigaon Khairgaon|Rudrur|Jalesar|Deoli|Wardha|Warora|Etah|Koil|Sahawar|Patiyali|Saifai|Etawah|Aliganj|Kheragarh|Farrukhabad|Amritpur|Nuh|Sawayajpur|Guna Nagar|Mainpuri|Iglas|Sasni|Hathras|Atrauli|Sikandra Rao|Nakrekal|Kasganj|Gudur|Auraiya|Sikandra|Derapur|Bah|Sakaldiha|Mehgaon|Chandauli|Chakia|Jakhania|Nandgaon Khandeshwar|Jhansi|Mohania|Darwha|Achalpur|Katangi|Atmakur S|Prithvipur|Behror|Telkapally|Mungaoli|Kethepally|Zari Jamani|Bhogaon|Hinganghat|Patti|Machhlishahr|Badlapur|Mariahu|Jaunpur|Handia|Gyanpur|Pindra|Rajatalab|Chunar|Shahnagar|Badhra|Purwa|Lalganj|Kerakat|Bahraich|Kaiserganj|Tirora|Dhampur|Dhoomakot|Maharajganj|Rae Bareli|Tanda|Tiloi|Baldirai|Khaga|Payagpur|Gunnaur|Debai|Kunda|Gandhari|Musafirkhana|Tarabganj|Amethi|Nirmal U|Gonda|Utraula|Mankapur|Itwa|Bansi|Yellareddipet|Dubbak|Bikapur|Raikal|Jaisinghpur|Akbarpur|Mehnagar|Kadipur|Harraiya|Basti|Azamgarh|Burhanpur|Sahjanwa|Allapur|Gola|Bansgaon|Chauri Chaura|Kasimabad|Kannaigudem|Pathankot|Dinanagar|Gurdaspur|Kalanaur|Pratapgarh|Soraon|Phulpur|Kasrawad|Ajnala|Israna|Baba Bakala|Shahade|Sultanpur Lodhi|Zira|Sadak Arjuni|Chandvad|Batala|Marwar Junction|Bhulath|Kannad|Sandila|Malihabad|Hoshiarpur|Phillaur|Simariya|Nandghat|Sirsi|Baddi|Jhalod|Rampachodavaram|Raigarh|Anupshahr|Bijepur|Pinapaka|Gauriganj|Kirlampudi|Butchayyapeta|Chilakaluripet H O Purushotha Patnam|Dattirajeru|Gurla|Chhindgarh|Nellimarla|Serango|Tarari|Khujner|Narsinghgarh|Ashta|Koilwar|Udwant Nagar|Garhbor|Sondawa|Mavli|Sardarpur|Riyan Badi|Bihta|Kareda|Katiya|Bhorey|Rashmi|Bhatpar Rani|Mairwa|Tamkuhi Raj|Kuchaikote|Barharia|Lakri Nabiganj|Kotwa|Baheri|Tilhar|Bisalpur|Karakat|Barun|Hatpiplya|Pandarak|Majhgawan|Ron|Pavagada|Yellanur|Chilamathur|Hosanagara|Dahegoan|Kudligi|Khanpur|Gummagatta|Babubarhi|Heggadadevanakote|Krishnarajpet|Misrikh|Yellapura|Bahadurganj|Rupauli|Desuri|Belchhi|Bhikangaon|Shahabad|Hardoi|Panyam|Hosur|Palakkodu|Racherla|Markapur|Mundlamuru|Porumamilla|Rajampet|Chitvel|Gangadhara Nellore|Penumuru|Venkatagiri|Narayanavanam|Botad|Cheyyar|Angara|G. Udayagiri|Bhanjanagar|Mulug|Bhagawanpur II|Bhopalsagar
+Bhopal|304||7||भोपाल
+Bouafle|CI||5
+Buffalo|US||5
+Bhupalpally|687||4
+Bopal|352||4
+Beauport|CA||4
+Boufarik|DZ||4
+Buftea|RO||4
+Buffalo Grove|US||4
+Beaufort West|ZA||4
+Boppard|DE||3
+Beaufort|MY||3
+Bhopalwala|PK||3
+Bo Phloi|TH||3
+Buffalo|US||3
+Bhopalpatnam|586|1|2
+Baupur|193|2|2
+Boparai|193|2|2
+Bupania|606|3
+Bhopatpura|326|4
+Bhopa|129|5
+Bhopalgarh|194|6
+Bopat|584|7
+Bhopur|202|8
+Bhopa Shajadpur|202|9
+Bopapur|682|10
+Bhoopsandra|328|11
+Baupur|153|12
+Bhau Purwa|220|13
+Bhup Purwa|220|13
+Bhaupur|249|14
+Buapur|249|15
+Bhopa ki Dhani|208|16
+Bhaupura|206|17
+Bhopu Nawada|464|18
+Bhupalpur|504|19
+Bhopalram ki Dhani|300|20
+Bhopalpura|242|21
+Bhupsingh ki Dhani|208|22
+Bhuppur|51|23
+Bhopatwala Kalan|531|24
+Bhaupatpura|439|25
+Bhopatpur|88|26
+Bhaopur|64|27
+Bhopur|441|28
+Bhopur|439|29
+Bhaupur|72|30
+Bhaopur|441|31
+Bopura|561|32
+Bhopali|315|33
+Bhopalwari|315|34
+Bopapur|481|35
+Bopapur|481|36
+Bhupkheri|129|37
+Bhupa Dhani|242|38
+Boptalai|23|39
+Bhupon ka Baria|443|40
+Bopa Rai|153|41
+Bhaupur|129|37
+Bhuapur|43|42
+Bhupendrasinghnagar|513|43
+Bhopura|237|44
+Bhuapur|237|44
+Bhopani|570|45
+Bhoapur|570|46
+Bhupgarhi|136|47
+Bhaupatpur|294|48
+Bhopaka|23|49
+Bupkia|351|50
+Bhupalpura|308|51
+Bhupalgarh|308|51
+Bhopakhera|308|51
+Bopasagar|23|52
+Bhopa ka Khera|23|53
+Bhopjikaka|23|53
+Baopur|67|54
+Bhupal|569|55
+Bhopatpura|198|56
+Bhaupura|198|57
+Bhaupura|442|58
+Bupatipur|680|59
+Bhupalapatnam|182|60
+Boparam|683|61
+Boparam|687|62
+Bhuapur|701|63
+Bhopatpur|131|64
+Bhupsingh ka Pura|307|65
+Baupura Kalan|224|66
+Baupura Khurd|224|67
+Bhopalpura|196|68
+Bhupana|153|69
+Baopur|607|70
+Bhupnagar|521|71
+Bhopalwadi|297|72
+Bhupnagar|294|73
+Bhoapur|349|74
+Bhopal Nagalia|349|74
+Bhopur|353|75
+Bhopal Tegnur|229|76
+Bopargi|496|77
+Bhupur|91|78
+Bhopalwadi|121|79
+Bhopalgad|303|80
+Bhopala|121|81
+Boppapur|115|82
+Bhopal Garhi|250|83
+Bopapur|9|84
+Bopapur|9|85
+Bopapur|587|86
+Bhopalgarhi|250|87
+Bhopalpur|250|87
+Bhupatpur|250|87
+Bhopatpur|349|88
+Bhaupura|612|89
+Bhaupura|612|90
+Bhaopur|249|91
+Bhaupur|249|92
+Bhaupura|250|93
+Bhopur Jagnair|353|94
+Bhopur|353|94
+Bhopat|246|95
+Bhaupur|246|95
+Bhopat Patti|246|95
+Bhaupur Chaurasi|246|96
+Bhupawali|626|97
+Bhopatpur|220|98
+Bhaupur|228|99
+Bhaupur|146|100
+Bhopal Nagla|349|101
+Bhopatpur|602|102
+Bhopatpur|602|103
+Bhopalgarhi|349|104
+Bhopalgarhi|602|105
+Bhopalgarhi|349|88
+Bhopalgarni|602|105
+Bopatkunta|122|106
+Bhaupur|612|107
+Bhupatipet|684|108
+Bhaupur Auraiya|462|109
+Bhupaiapur Amarhat|464|110
+Bhupatiapur|464|111
+Bhopatpura|353|112
+Bhopauli|566|113
+Bhaupura|353|112
+Bhopatepura|307|114
+Bhopatpur|566|115
+Bhaupur|566|116
+Bhopat Purwa|566|116
+Bhoapur|236|117
+Bopnemtabad|479|118
+Bhupnagar|197|119
+Bhopatpur|544|120
+Bhopapur|1|121
+Bhopapur|479|122
+Bopapur|479|122
+Bopli|335|123
+Bopparum|675|124
+Bhopalpura|728|125
+Bhupsero|345|126
+Bopalli|681|127
+Bhopal|542|128
+Boparam|122|129
+Bopapur|1|130
+Bhopatpur|146|131
+Bopapur|9|132
+Bhaupur|97|133
+Bhaupur|200|134
+Bhopatipur|200|135
+Bhupatpur|200|136
+Bhupatpatti|200|137
+Bhupatti|348|138
+Bhopatpatti|467|139
+Bhopatpur|13|140
+Bhaopur|13|141
+Bhopapur|13|140
+Bhopatpur|348|138
+Bhupati|135|142
+Bhopar|107|143
+Bhopali|668|144
+Bhopatpur|20|145
+Bhopat Khera|92|146
+Bhup Khera|20|145
+Bhaupur|200|147
+Bhupganj|92|146
+Bhopatpur|336|148
+Bhupani|336|149
+Bopeshwar|365|150
+Buapur Natthu|301|151
+Bhupati|240|152
+Bhup Khera|92|153
+Bhup Singh Khera|20|145
+Bhuapur Kalan|92|154
+Bhuapur Zunardar|92|154
+Bhaupura|82|155
+Bhup Singh Purwa|700|156
+Bhau Purwa|38|157
+Bhup ka Purwa|245|158
+Bhopatpur|336|149
+Bhupganj|336|159
+Bhopatpur|702|160
+Bhopatpur|294|161
+Bhupsingh ka Purwa|97|162
+Bhopajadi|685|163
+Bhaupur|700|164
+Bhao Purwa|233|165
+Bhopatpur|700|166
+Boparam|691|167
+Bhopalpur|233|168
+Bhopatpur|233|168
+Bhau Purwa|463|169
+Bhopatpur|233|170
+Bhaopur|233|170
+Bhaupur|359|171
+Bhoplapur|359|171
+Bhaopur|359|172
+Bhopat Jot|359|172
+Bopapur|679|173
+Bhopatpur|233|165
+Bopapur|677|174
+Bhopa Duhia|248|175
+Bupatipuram|690|176
+Buapur|38|177
+Bhupatpur|461|178
+Bhopalpur|337|179
+Bhupalpur|337|146
+Bhuptipur|38|180
+Bhopalpur|97|133
+Bhopat Jot|319|181
+Bhaopur|319|181
+Bhupalpur|319|182
+Bhopatpur|337|183
+Bhuapur|337|184
+Bhauapar|231|185
+Bhaupur Urf Mahgupur|337|184
+Bhopatpur Kundarha|461|186
+Bhupatpur|337|184
+Bhupgarh|231|187
+Bheopokhar|231|188
+Bhauapar|231|189
+Bhaupur|231|189
+Bhopa|231|189
+Bhopatpur|236|190
+Bupapuram|727|191
+Bhopalpur|523|192
+Baupur Afghanan|226|193
+Bhopur|226|194
+Boparai|226|195
+Baupur|226|193
+Buapur|97|196
+Bhopatpur|97|196
+Bhupiamau|97|196
+Bhopatpur|348|197
+Buapur|348|198
+Bhupatpur|348|198
+Bhopara|529|199
+Bopa Rai Baj Singh|342|200
+Bopa Rai Kalan|342|200
+Bopa Rai Khurd|342|200
+Bopa Rai|524|133
+Bhaopur|616|201
+Bopara|342|202
+Bupkari|370|203
+Baopur|185|204
+Bhupewala|244|205
+Bopadobi|365|206
+Bopane|482|207
+Bopa Rai|226|208
+Bhopari|109|209
+Boparai|185|210
+Bhopaji ka Gudha|109|209
+Bhopat ka Gudha|109|209
+Bopevadi|480|211
+Bhopganj|220|212
+Bhup Khera|154|213
+Baupur|215|214
+Boparae|193|215
+Bhupatpura|107|216
+Bhupsara|655|217
+Boppanalli|18|218
+Bhupnagar|45|219
+Bhaupura|409|220
+Bhupatipalem|734|221
+Bhupdeopur|90|222
+Bheopur|294|223
+Bhaupur|349|104
+Bhoepali|534|224
+Bhupatraopeta|689|225
+Baupur|700|226
+Bhupalapatnam|756|227
+Bhupatipalem|735|228
+Boppudi|752|229
+Bhupalarajupuram|377|230
+Bhupalapuram|377|231
+Bopavada|658|232
+Boppadam|377|233
+Bopaguduru|526|234
+Bhopatpur|305|235
+Bhopalpura|86|236
+Bhopalpura|86|237
+Baupura|63|238
+Bhopatpur|305|239
+Bhupauli|305|240
+Bhopji ki Bagal|443|241
+Bhopalia|580|242
+Bhopat Kheri|23|243
+Bhopawar|266|244
+Bopli|125|245
+Bhupan Chhapra|103|246
+Bhopo ki Kumeri|308|247
+Bhopalgarh|443|40
+Bhopat Tiwari|794
+Bhopatpur|232|248
+Bhopatpur Parsahi|232|248
+Bhopatpura|232|249
+Bhoplai|282|250
+Bhopatpur|269|251
+Bhopatpura|46|252
+Bhaupur|360|253
+Bhopatpur|232|254
+Bhopatpur|46|255
+Bhopatpur Bharthia|46|256
+Bhopatpur|95|257
+Bhopatpur|322|258
+Bhaupur|60|259
+Bhopatpur|101|260
+Bhopatpur|76|261
+Bhuapur|338|262
+Bhopapura|268|263
+Bhuphor|63|238
+Bhuapur|103|264
+Bua Purwa|65|265
+Bhopalapur|476|266
+Bupuru|24|267
+Boppepalle|341|268
+Bhupasamudram|758|269
+Bhupasandra|328|11
+Boppanamane|58|270
+Bopuram|707|271
+Boppalapuram|761|272
+Bhupatpur|69|273
+Bhupasamudram|341|274
+Bhupatti|152|275
+Boppanahalli|127|276
+Boppanahalli|140|277
+Bhaopur|47|278
+Bhaupur Phaphund|462|109
+Bhupatmane|18|279
+Bhupla|414|280
+Bhaua Parbal|94|281
+Bhopji ka Gurha|109|282
+Bhuapur|103|283
+Bhopada|529|284
+Bhup Purwa|220|285
+Bhopal|220|286
+Bhupanapadu|748|287
+Bupanapalli|487|288
+Boppadi|265|289
+Bhupanaguntla|98|290
+Bhupatipalle|98|291
+Bopudivaipalem|98|292
+Boppapuram|278|293
+Boppapalli|736|294
+Boppavallapalli|736|295
+Boppiganganapalli|281|296
+Boppalamadugu|281|297
+Boppapuram|759|298
+Bopparazupalaiyam|759|299
+Bhupatbhai Matholiya|666|300
+Bupantangal|430|301
+Buproberatoli|81|302
+Bopolomendi|402|303
+Boppangi|241|304
+Bhupalpally|727|305
+Bhupati Nagar|503|306
+Bhopalsagar|282|307

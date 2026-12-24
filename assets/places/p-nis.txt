@@ -1,0 +1,161 @@
+|Nising ST|Phomching|Industrial|Kukshi|N Thingdawl|Nai Sarai|Sardarshahar|Srinagar North|Malsisar|Ambala|Pehowa|Thanesar|Kulpahar|Pallu|Kulpi|Mathabhanga II|Nischintakoili|Srijangram|Morni ST|Kalsi|Sapotra|Tendukheda|Todabhim|Ghoda Dongri|Tamia|Dharamkot|Aonla|Siana|Khair|Rajpura|Khurja|Narharpur|Arang|Chand|Farrukhabad|Parseoni|Kheragarh|Sepau|Amritpur|Shahabad|Shivpuri|Lateri|Atrauli|Tirwa|Kalpi|Goharganj|Saidpur|Jhansi|Shahpur|Bhainsdehi|Robertsganj|Mohammad Ganj|Pandu|Pawai|Rajatalab|Koraon|Ghorawal|Kerakat|Lalganj|Rasra|Rampur|Ramsanehighat|Umred|Pauni|Baldirai|Aundha Nagnath|Gonda|Bansi|Keegam|Dharangaon|Kharar|Kushalgarh|Pauri|Musafirkhana|Araku Valley|Lanjigarh|Kalyanasingpur|Tikiri|Pottangi|Lakshmipur|Parvathipuram|Jiyyammavalasa|Pachore|Polaykala|Arwal|Almora|Nainital|Bhatpar Rani|Dhaulchhina|Amariya|Pansemal|Sindkhede|Amalner|Dulhin Bazar|Naubatpur|Sorab|Mundgod|Shankarpur|Surajgarha|Krishnarajpet|Alauli|Bakhri|Kharagpur|Kerameri|Bodh Gaya|Falka|Barari|Jalalgarh|Masaurhi|Taljhari|Kadwa|Kako|Ekangarsarai|Mohammad Bazar|Rampurhat I|Rampurhat II|Nalhati II|Karai Parsurai|Morwa|Bahadurganj|Heggadadevanakote|Ramgarh|Rengali|Kharsawan|Adityapur Gamharia|Turumunga|Baria|Patana|Reamal|Lahunipara|Thakurgarh
+Nishinomiya|JP||6
+Neyshabur|IR||5
+Nishi-Tokyo-shi|JP||5
+Nishio|JP||5
+Nis|RS||5
+Nisia Floresta|BR||4
+Niscemi|IT||4
+Nishishinminato|JP||4
+Nishiwaki|JP||4
+Nishinippori|JP||4
+Nishihara|JP||4
+Nishiarai|JP||4
+Nishifukuma|JP||4
+Nisshin|JP||4
+Nysa|PL||4
+Nisang|181|1|3
+Nising ST|181||3|T
+Nishitawara|JP||3
+Nishinoomote|JP||3
+Nisko|PL||3
+Nyasia|133|2
+Nisha|553|3
+Nischu|160
+Nisarpur|266|4
+Nisapui|498|5
+Nai Sarai|542|6
+Naiyasar|280|7
+Nishat|39|8
+Nayasar|196|9
+Naya Segti|344|10
+Naisi|161|11
+Naya Salempur|161|12
+Niswara|564|13
+Naiyasar|460|14
+Nischinta Pur|501|15
+Nishiganj|173|16
+Nischintakoili|277|17
+Naysatra|382|18
+Nishnash|516|19
+Niste|569|20
+Nishana|441|21
+Nayasarra|120|22
+Nisura|441|23
+Nishura Ka Pura|441|23
+Nayasaliwara|315|24
+Nishan|285|25
+Nisharewala|518|26
+Nisoi|322|27
+Nisurkha|294|28
+Nisuja|349|29
+Nisimli|104|30
+Naisar|294|31
+Nishanharra|394|32
+Nisda|89|33
+Nishan|285|34
+Nisai|246|35
+Nisatkhera|481|36
+Nisave ka Nagla|353|37
+Nisoriya Nagla|440|38
+Niswi|246|39
+Naisbasti|220|40
+Nishan Nagla|246|35
+Nishankpura|57|41
+Nisobarri|12|42
+Nisarpur|349|43
+Nistquli|471|44
+Nisbapur|206|45
+Nishankhera|88|46
+Naisara|236|47
+Naya Sarmau|197|48
+Nishana|315|49
+Nishana|315|50
+Nisogi|624|51
+Nisunpur|110|52
+Nayasilditola|110|53
+Nishan|315|24
+Nisnora|107|54
+Niyasipur|13|55
+Nishchintpur|348|56
+Nishchintpur|624|57
+Nishan|200|58
+Nisgar|92|59
+Nisf Nari|332|60
+Nisja|544|61
+Niskapur|325|62
+Nishanghat|481|63
+Nishti|313|64
+Nisasan|38|65
+Nishana|363|66
+Nisarupur|233|67
+Nishar|359|68
+Nispur|621|69
+Nishana Khurd|205|70
+Nishana Budrukh|205|70
+Naya Shahr|521|71
+Nisnawat|326|72
+Nisni|240|73
+Nisini|240|73
+Nisura|700|74
+Nishanguda|734|75
+Nisanpur|190|76
+Nishakallu|404|77
+Nishkhal|404|78
+Nishanputtu|168|79
+Nissaru|168|80
+Nissankupuram|753|81
+Nisikivalasa|753|82
+Nishana|86|83
+Nishana|59|84
+Nisanpura|639|85
+Nisni|346|86
+Nisalgaon|124|87
+Niswania|269|88
+Nisnaili|346|89
+Nisanwan Nisian|101|90
+Nisarpur|532|91
+Nishana|262|92
+Nisardi|205|93
+Nisarpura|103|94
+Nisarpura|103|95
+Nisrani|58|96
+Nyasargi|18|97
+Nisharpur|372|98
+Nista|416|99
+Naisinganahalli|140|100
+Nista|413|101
+Nisahra|318|102
+Nisahara|130|103
+Nishani|707|104
+Niskha|238|105
+Nisundra|411|106
+Nisara|411|107
+Nishara|94|108
+Nisiawan|103|109
+Nischinta|456|110
+Nista|411|111
+Nisirpura|406|112
+Nisanpura|123|113
+Nischintapur|296|114
+Naisagram|296|115
+Nischintapur|296|115
+Nisparun|296|116
+Nischintapur|296|117
+Nisratola|123|118
+Nisfi|69|119
+Nisandara|414|120
+Nisana|127|121
+Naisarai|632|122
+Nishanbhanga|68|123
+Nischintpur|455|124
+Nayasai|455|124
+Nisankpur|455|125
+Nischintpur|179|126
+Nischintpur|179|127
+Nisaguria|179|127
+Nischintipur|179|128
+Nisthurduma|599|129
+Nisabira|599|129
+Nischintapur|37|130
+Nisanipathar|553|131

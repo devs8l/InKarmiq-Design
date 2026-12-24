@@ -1,0 +1,288 @@
+|Valsad|Chorasi|Soegaon|Udupi|Kasaragod|Pattambi|Washim|Manasa|Ghansawangi|Mandvi|Marh|Mohla|Bhainsdehi|Berasia|Majra|Sapotra|Morshi|Multai|Karanja|Mohkhed|Narkhed|Katol|Sausar|Kalameshwar|Jhadol|Majalgaon|Manwath|Sengaon|Ausa|Bulandshahr|Bhatapara|Marri Bangla Dewri|Dhamtari|Nagri|Rajnandgaon|Kubeer|Loha|Naigaon Khairgaon|Pitlam|Chincholi|Yavatmal|Ghatanji|Kalamb|Samudrapur|Hinganghat|Maregaon|Porsa|Mahur|Kinwat|Boath|Aliganj|Bhogaon|Zari Jamani|Savner|Nagpur Urban|Mauda|Shahbad|Punahana|Shadhora|Sironj|Kattangur|Derapur|Garidepally|Barshitakli|Patur|Maunath Bhanjan|Amravati|Daryapur|Mangrulpir|Murtijapur|Pusad|Mohadi|Prithvipur|Kuhi|Chimur|Lakhandur|Nagbhid|Brahmapuri|Warora|Bhadravati|Gadchiroli|Sawali|Bindki|Sonpeth|Balapur|Lonar|Jainath|Korpana|Sirmour|Mauganj|Pandhurna|Ralegaon|Jaunpur|Kotar|Mirzapur|Kerakat|Sadar|Biswan|Payagpur|Nawabganj|Umred|Hingoli|Kalamnuri|Umarkhed|Tulsipur|Bikapur|Patti|Harraiya|Khalilabad|Basti|Phulpur|Nizamabad|Mehdawal|Campierganj|Kunda|Madhuban|Hata|Belthara Road|Mau|Sawer|Pachora|Ghansaur|Sillod|Bhokardan|Charama|Israna|Gondiya|Kirnapur|Sadak Arjuni|Nandgaon|Akaltara|Sitapur|Mahmudabad|Chamba|Sihunta|Manpur|Pushparajgarh|Lormi|Mungeli|Kharora|Sarangarh|Rishikesh|Moman Badodiya|Baramkela|Bijepur|Salon|Koyyuru|Lanjigarh|Kalyanasingpur|Bhairabsingipur|Peda Bayalu|Kotagarh|Gunupur|Bobbili|Gara|Karakat|Jangareddigudem|Nagra|Jothari|Chikhali|Barhara|Sonkatch|Bareilly|Baheri|Mashrakh|Amariya|Ashta|Konch|Panki|Jainagar|Nelamangala|Beltangady|Chikmagalur|Gondpipri|Koutala|Sulya|Chamorshi|Hasanpur|Puttur|Jamalpur|Madhogarh|Wani|Borio|Channapatna|Kurabalakota|Tirupathur|Nambulipulikunta|Satyavedu|Arcot|Tindivanam|Palakkad|Ariyalur|Nuagaon|Ramgarh|Jhalda I|Manoharpur|Chatra|Bero|Duldula|Palkot|Thethaitangar|Bhasma|Ainthapali|Rengali|Katarbaga|Dindiguleast|Tirukkoyilur|Chidambaram|Chakradharpur|Saraikela|Markacho|Dumri|Khaira|Bengabad|Kisinda|Phulabani
+Perdizes|BR||5
+Fardis|IR||5
+Pardis|IR||5
+Paradise|US||5
+Pardi|14||4
+Paradip Garh|424||4
+Pradl|AT||4
+Fara Department|BF||4
+Prado|BR||4
+Perdoes|BR||4
+Para de Minas|BR||4
+Frederico Westphalen|BR||4
+Fredericton|CA||4
+Paradise|CA||4
+Fredericton Northside|CA||4
+Pradera|CO||4
+Pardubice|CZ||4
+Frederikshavn|DK||4
+Frederiksberg|DK||4
+Fredericia|DK||4
+Pardes Hanna Karkur|IL||4
+Ferdowsiyeh|IR||4
+Ferdows|IR||4
+Fredrikstad|NO||4
+Frederick|US||4
+Fredericksburg|US||4
+Paradise|US||4
+Pardi Parnera|14|1|3
+Pardi Sondhpur|14|1|3
+Pardi Kanade|36|2|3
+Paradip|424||3|T
+Paradeep Lock|424||3|T
+Perdriel|AR||3
+Pradopolis|BR||3
+Perdizes|BR||3
+Fredonia|CO||3
+Frederikssund|DK||3
+Pradolongo|ES||3
+Parede|PT||3
+Paredes|PT||3
+Paradise|TT||3
+Frederickson|US||3
+Phardapur|480|3
+Perdur|494|4
+Perdal|515|5
+Peradiyur|357|6
+Pardi Takmor|361|7
+Pardha|528|8
+Paradgaon|362|9
+Paradarami|775
+Faradi|191|10
+Pardhor|202|11
+Pardi|747|12
+Pardi|315|13
+Pardi|304|14
+Parduni|51|15
+Pardumpura|441|16
+Pardi|479|17
+Paradsinga|315|18
+Pardi|9|19
+Pardhanghogri|285|20
+Paradsinga|481|21
+Pardi|481|22
+Paradsinga|285|23
+Pardi|481|24
+Perda|23|25
+Pardi|297|26
+Pardi|106|27
+Pardi|363|28
+Pardhiwadi|367|29
+Farhadpur|294|30
+Pharhad|652|31
+Faraddih|653|32
+Faradfor|653|32
+Paradanitola|393|33
+Pardhi|393|34
+Farhad|84|35
+Pardi Buzurg|691|36
+Pardi|121|37
+Paradwadi|121|38
+Paradpalli|685|39
+Pardar Motakpalli|229|40
+Pardmaka|1|41
+Pardi|1|42
+Pardi|1|43
+Pradhan Bori|1|43
+Pardi|9|44
+Parda|9|44
+Pardi Bari|9|45
+Pardi Nakazi|9|45
+Pardi|1|46
+Pardu ka Pura|131|47
+Pardi|121|48
+Pardi Tanda|121|48
+Pardi Tanda|121|49
+Pardi|121|49
+Pardi Tanda|354|50
+Pardi Buzurg|354|50
+Pardi Khurd|354|50
+Fardpur|250|51
+Fardpur|146|52
+Pardhananpur|250|51
+Pardi|1|53
+Pardi|481|54
+Pardi|481|55
+Pardi Khurd|481|56
+Pardi Kalan|481|56
+Faredua|442|57
+Fardari|626|58
+Pharedua Taleti|442|57
+Fardai|542|59
+Pardha|12|60
+Parada|122|61
+Pardhanpur|464|62
+Pareddigudem|675|63
+Pardi|350|64
+Pardi|350|65
+Pardaha|466|66
+Pardi|479|67
+Pardi|479|68
+Pardi|361|69
+Parad|350|70
+Pardi|361|7
+Paradh|1|71
+Pardi|313|72
+Pardewa|728|73
+Pardi|481|74
+Pardi|587|75
+Paradpar|587|75
+Pardi|313|76
+Pardi|587|77
+Paradgaon|587|78
+Pardi|587|79
+Pradhanheti|587|75
+Pardi Ambora|587|80
+Pardi|366|81
+Pardi|587|82
+Paradhanai|245|83
+Paradwadi|106|84
+Pradhansangwi|121|49
+Pardiguda|376|85
+Pardi|293|86
+Pardi|354|87
+Pardi|587|88
+Pharhad|78|89
+Pharhada|78|90
+Farhada|78|90
+Pardi|285|91
+Pardi|1|92
+Pardhanpur|200|93
+Pharada|65|94
+Pardhan Dandiya|135|95
+Pardhanpur|200|96
+Para Dih|13|97
+Fardapur|47|98
+Pharda|336|99
+Paradepao|325|100
+Paradgaon|481|101
+Parda|363|102
+Pardi|363|103
+Pardi|1|71
+Pardi|1|104
+Fardaiya|463|105
+Pardganj|248|106
+Pardaha Samer|97|107
+Phardapur|319|108
+Pardaha|97|107
+Fardapur|319|108
+Pardeswa|634|109
+Pharda|319|110
+Pardhanpur|337|111
+Faredupur|337|112
+Phardaha|634|113
+Phardahni|231|114
+Pardia|337|112
+Faredupur|97|115
+Pardaha Zamin Pardaha|466|116
+Faredunpur|466|116
+Phardaha|360|117
+Pharadah|332|118
+Pardawan|565|119
+Pardya Bajrang|211|120
+Pardhad|205|121
+Paradtalai|62|122
+Pardeshivadi|480|123
+Pardh Badi|362|124
+Pardh Choti|362|124
+Pardhandongri|394|125
+Pardhana|616|126
+Pardibandh|365|127
+Pardi|335|128
+Pardhantola|365|129
+Pardhadi|482|130
+Pharada|408|131
+Pardapur|47|132
+Pardnapur|47|133
+Paredu|288|134
+Pardwal|288|135
+Pardoni|747|136
+Pharhada|582|137
+Pardesikapa|657|138
+Pharhada|657|139
+Pharhada|89|140
+Pradhanpur|755|141
+Parduni|569|142
+Phardkheri|59|143
+Pardhiapali|755|144
+Pradhanpur|755|144
+Pardhanmal|534|145
+Frederickgarh|92|146
+Pardhanpur|92|146
+Paradesipakalu|734|147
+Paradesipara|190|97
+Pradhanipadar|190|148
+Pardanipadar|404|149
+Pardiguda|404|149
+Pradhaniguda|404|149
+Pardaniguda|168|150
+Pardanput|734|151
+Perdapalle|734|151
+Peradama|402|152
+Pradhaniguda|404|153
+Paradi|377|154
+Paradesipalem|40|155
+Pardiha|76|156
+Parreddigudem|741|157
+Faradpura|66|158
+Pardi|258|159
+Pardi|258|160
+Farhada|305|161
+Pardikhera|268|162
+Pardhauli|322|163
+Fardia|322|164
+Fardahia|66|165
+Fardia|101|166
+Pardikheri|63|167
+Pardhana|238|168
+Pardohar|110|169
+Fardahitol|152|170
+Paradeshpalya|329|171
+Perdala|276|172
+Paradesappanamath|284|173
+Peradka|515|5
+Pardi|587|174
+Pardi|707|175
+Peradka|276|176
+Pardi|366|177
+Pardah|69|178
+Parde|276|179
+Faradah|130|180
+Pardhani|206|181
+Parad|1|182
+Paradar|456|183
+Paredoddi|495|184
+Paradesipalle|736|185
+Paradesippatti|722|186
+Pereddivaripalle|758|187
+Peradam|759|188
+Paradarami|720|189
+Peradikuppam|432|190
+Peradikkunnu|357|191
+Paradur|486|192
+Paradhip|555|193
+Pardih|632|194
+Pardih|93|195
+Pradhanpali|52|196
+Paredih|52|196
+Paradih|589|197
+Paradih|81|198
+Pardhanamba|454|199
+Pardhantoli|447|200
+Pardhantoli|395|201
+Pardiyadihi|37|202
+Pardhiapali|68|203
+Pardesipali|68|204
+Pardhanpali|68|205
+Paradesikkavundanpatti|488|206
+Paradapattu|719|207
+Paradur|433|208
+Pardandih|52|209
+Pardhandih|455|210
+Paredih|594|211
+Pardhandih|235|212
+Pardhan Chak|549|213
+Pardih|235|214
+Pardhiamunda|68|215
+Pradipadar|402|216

@@ -1,0 +1,440 @@
+|Banjar|Khaprakhol|Borio|Nizamsagar|Laroka|Bhagwanpur|Talera|Hindoli|Darlaghat|Prithvipur|Badgaon Dhasan|Bhogaon|Takha|Etawah|Bharthana|Ajitmal|Auraiya|Shaikpet|Bilasipara Pt|Pukhri|Manora|Theog|Solan|Kandaghat|Pachhad|Rajgarh|Ramgarh|Shalai|Bamanwas|Niwai|Jaisinagar|Barnala|Beerpur|Tamia|Narkhed|Katol|Mohkhed|Yavatmal|Khandar|Ladpura|Hameergarh|Gautam Budh Nagar|Tatgarh|Vallabhnagar|Bhindar|Dehradun|Chhabra|Kumbhraj|Dharmaram|Devkar|Gohad|Surajgarh|Ahmadpur|Pahari|Mathura|Akkalkot|Gabhana|Basavakalyan|Kiraoli|Saragaon|Dhamtari|Gobra Navapara|Kandhar|Fatehabad|Tendukheda|Mainpuri|Amarwara|Lakhnadon|Seoni|Chhapara|Keolari|Jaswantnagar|Patiyali|Kurawali|Ramtek|Kurai|Shahjahanpur|Ghatigaon|Maheshwaram|Chhibramau|Sawayajpur|Bamori|Devaruppula|Koil|Narsampet|Parvathagiri|Ananthagiri|Sikandra|Derapur|Tirwa|Akbarpur|Bhognipur|Khategaon|Bhikangaon|Pandhana|Jaunpur|Jhiranya|Nasrullaganj|Sadar|Hatta|Timarni|Chicholi|Ghoda Dongri|Bhabua|Bhainsdehi|Robertsganj|Chandla|Tyonda|Bachannapet|Tharigoppula|Motakonduru|Madawara|Huzur|Gurh|Mauganj|Hanumana|Majhauli|Gopadbanas|Sarai|Harrai|Shahnagar|Mariahu|Unchahara|Ghansaur|Aurai|Mirzapur|Lalganj|Kerakat|Mahmudabad|Mahasi|Ikauna|Colonelganj|Rikhanikhal|Baldirai|Maihar|Manikpur|Narwal|Kaiserganj|Payagpur|Chandausi|Tarabganj|Gauriganj|Balrampur|Bisauli|Bilsi|Gonda|Manjhanpur|Mankapur|Bironkhal|Utraula|Veernapalli|Machareddy|Domariyaganj|Bansi|Milkipur|Jaisinghpur|Mahore|Narayanaraopet|Harraiya|Basti|Bhanpur|Kadipur|Ghanghata|Nizamabad|Naugarh|Mehdawal|Campierganj|Pharenda|Maharajganj|Nichlaul|Khalilabad|Allapur|Sagri|Gorakhpur|Gola|Rudrapur|Gool|Udhampur|Pogal Paristan|Kasya|Belthara Road|Eturunagaram|Kishtwar|Doda|Vijayraghavgarh|Shahpura|Drabshalla|Ramkote|Lohai Malhar|Parola|Dhule|Nainpur|Fatehpur|Balaghat|Narayanganj|Kurud|Paraswada|Bichhiya|Baihar|Birsa|Dindori|Baba Bakala|Amgaon|Lanji|Salekasa|Lalbahadur Nagar|Ratanpur|Akaltara|Mhow|Poundi Uproda|Salhewara|Chhuikhadan|Barpali|Sandila|Jonk|Pithora|Lakhimpur|Biswan|Ludhiana West|Churah|Saluni|Saho|Bhalai|Chamba|Kotla|Mohla|Dondi Luhara|Bajag|Kawardha|Marwahi|Saraipali|Bhadrota|Kasauli|Mamlig|Deoli|Nalkheda|Makdon|Agar|Bhandaria|Tarana|Adbhar|Sarangarh|Padmapur|Pauri|Satpuli|Raigarh|Sariya|Ambabhona|Sohela|Bijepur|Rengali|Bhatli|Bargarh Sadar|Bargarh|Barapali|Lakhanpur|Jharsuguda|Attabira|Bheden|Nanpara|Ramnagar|Rudauli|Ramsanehighat|Junagarh|Machh Kund|Dasamantapur|Konta|Komarada|Kasinagar|Awantipur Badodiya|Biaora|Narsinghgarh|Dewas|Kapadvanj|Khudel|Kherwara|Chamoli|Gairsain|Jobat|Nainital|Garud|Deogarh|Kuchaikote|Tamkuhi Raj|Bhatpar Rani|Kafligair|Kapkot|Dhaulchhina|Paharpur|Dhari|Lohaghat|Baheri|Sidhwalia|Kotwa|Motihari|Banjaria|Punasa|Nawabganj|Faridpur|Amariya|Pilibhit|Dumraon|Chainpur|Patan|Satwas|Sringeri|Rebbena|Pombhurna|Itkhori|Holalkere|Challakere|Kadur|Arsikere|Chiknayakanhalli|Chamorshi|Husnabad|Rajura|Korpana|Mahagama|Anjad|Thoguta|Shahabad|Hardoi|Bilgram|Gola Gokaran Nath|Kunigal|Mandar|Mandu|Goilkera|Sonua|Sarath|Garu|Peshrar|Albert Ekka Jari|Sisai|Lohardaga|Tandwa|Bero|Raidih|Jaldega|Erki Tamar II|Chakradharpur|Koida|Kendujhar Sadar|Khandapada|Gidhaur|Bengabad|Gande|Jamankira|Banei|Baliguda|Sarangagarh|Tikabali|Haflong|Taljhari
+Banjarmasin|ID||6
+Banja Luka|BA||5
+Banjarbaru|ID||5
+Banjaran|ID||5
+Banjar|ID||5
+Bhanjanagar|241||4||भंजनगर
+Benjamin Constant|BR||4
+Banjul|GM||4
+Banjar|ID||4
+Ben Jerrar|MA||4
+Banaz|TR||3
+Banjar|163|1|2
+Banjipali|334|2
+Banjhi|456|3
+Banjari|790
+Banjapalli|685|4
+Banjni|87|5
+Banj|611
+Banjarewala|531|6
+Banjaron ka Jhonpara|292|7
+Banjaron ki Jhonpariyan|292|8
+Banjan|45|9
+Banjaripura|728|10
+Banjaria|29|11
+Banjaria|146|12
+Banjaran ka Dera|249|13
+Banjaran ka Dera|249|14
+Banjhera|249|15
+Banjare ka Dera|462|16
+Banjaran|462|17
+Banjara Hills|213|18|||बंजारा हिल्स
+Banjaguri|384|19
+Banjaria|794
+Banjal|288|20
+Benjora|454|21
+Banjari|53|22
+Bhanjo|45|23
+Banjhi|45|24
+Banjan|51|25
+Banjan|51|26
+Bhanji|51|26
+Banjirka|345|27
+Banjir Ka Bas|345|27
+Banjwana|51|28
+Banjipad|64|29
+Banjaron ki Dhani|26|30
+Banjaria|73|31
+Banjari|64|32
+Banjaran ka Pura|421|33
+Banjarigurhi|285|34
+Banjadi|481|35
+Bhanjipani|481|36
+Banjari Devi|285|37
+Banjariphan|1|38
+Banjari|64|39
+Banjyani|167|40
+Banjara ki Jhupriyan|308|41
+Banjarpur|563|42
+Banjari|351|43
+Banjari|23|44
+Bhanaji ka Bagar|23|45
+Banju|780
+Banjarewala|569|46
+Banjara|442|47
+Banjari Kalan|228|48
+Banjarpalli|680|49
+Banjarpur|655|50
+Banjare ka Pura|307|51
+Banjaron ka Pura|307|51
+Banjdoli|196|52
+Banjarwadi|367|53
+Banjaron ka Bas|312|54
+Banjaron Ka Nagla|139|55
+Banajgol|44|56
+Banjaron ka Nagla|349|57
+Banjara Tanda|303|58
+Banjaran ka Nagla|353|59
+Banjaron ka Nagla|353|59
+Banjar Darri|408|60
+Banjari|393|61
+Banjari|89|62
+Banjarwadi|121|63
+Banjaran|353|64
+Banjariya|274|65
+Banjaryao|274|65
+Banjaran|146|66
+Banjaradhana|285|67
+Banjartola|62|68
+Banjar|62|68
+Banjar|62|69
+Banjar|62|70
+Banjar|62|71
+Banjaran|249|72
+Banjaran|612|73
+Banjaran|146|74
+Banjar|481|75
+Banjarimai|62|76
+Banjuria|60|77
+Banjaripura|224|78
+Banjar Tanda|376|79
+Banjara|471|80
+Banjhalla|220|81
+Banjaran Jhumka|228|82
+Banjara|688|83
+Banjara Nagla|349|84
+Banajipet|10|85
+Banjara Chanana|10|86
+Banjara|675|87
+Banjaran Dera|462|17
+Banjaran Ka Purwa|464|88
+Banjaran Ka Purwa|464|89
+Banjarhar|471|90
+Banjara|464|89
+Banna Jakha|464|91
+Banjaran Purwa|464|92
+Bhanjakheri|268|93
+Banjhar|529|94
+Banjari|253|95
+Banjarepur|200|96
+Banjarpura|353|64
+Banjara Tanda|529|97
+Banjari Hanuman|63|98
+Banjholia|13|99
+Banjari|274|100
+Banjaniya|535|101
+Banjaradhana|315|102
+Banjaridhal|315|103
+Banjaritanda|315|103
+Banjaria|544|104
+Banjaridhana|315|105
+Banjaria|624|106
+Banjari|286|107
+Banjariya|12|108
+Banjar|688|109
+Banjarupalli|688|110
+Banjarbhavi|694|111
+Bhanjgi|44|56
+Banjaria|157|112
+Banjaraha|78|113
+Banjari|78|114
+Banjari|78|115
+Bhanjan|78|116
+Banjari|55|117
+Banjari|55|118
+Banjari|622|119
+Banjara Tola|285|120
+Banjari|107|121
+Banjari|200|122
+Banjir|65|123
+Banjari|62|124
+Banjari|467|125
+Bhanjanpur|135|126
+Banjari Kalan|135|127
+Banjarepur|200|128
+Banjarwa|47|129
+Banjh Bhari|47|129
+Banjari|336|130
+Banjaran Tanda|358|131
+Banjaran Purwa|358|131
+Banjarja|233|132
+Banjaria|233|132
+Banja Devi|240|133
+Banjholia|38|134
+Banjaria|65|135
+Banjara|565|136
+Banjari|186|137
+Banjaria|336|138
+Banjaria|336|139
+Banjarpuri|702|140
+Banjarwa|233|141
+Banjara|700|142
+Banjarha|463|143
+Banjaria Khanpur|295|144
+Banjra|295|145
+Banjarhi|358|131
+Banjaria|233|146
+Banjari|463|143
+Banjar|558|147
+Banjari|233|141
+Banjaria|233|148
+Banjbanjuni|240|149
+Banjarha|463|150
+Banjaria Husain|463|150
+Banjaria|463|150
+Banjarwa|233|148
+Banjar|679|151
+Banjapalli|685|152
+Banjarahwa|359|153
+Banjhrahi|359|154
+Banjaria|233|141
+Banjaria|248|155
+Banjaria|38|156
+Banjan|614|157
+Banjarpalli|677|158
+Banjaria Goshain|319|159
+Banjaria Pande|319|159
+Banjaria Chaube|319|159
+Banjaria|461|91
+Banjaria|319|159
+Banjaria|319|160
+Banjaria|319|161
+Banjari|38|162
+Banjaria|634|163
+Banjaritar|337|164
+Banjir Patti|337|164
+Banjarha Khurd|359|165
+Banjarha Buzurg|359|154
+Banjaria|634|166
+Banjraha|359|165
+Banjarha|231|167
+Banjaraha Sonbarsa|465|168
+Banjarhi|465|169
+Banjaria|465|170
+Banjaria|634|171
+Banjaripur|634|171
+Banjhalia|461|172
+Banjaria Khas|337|173
+Banjraha|231|174
+Banjaraha|231|174
+Banjaria|231|175
+Banjarha|231|175
+Banjaria|269|176
+Banj|613|177
+Banjlgali|22|178
+Banzon|613|179
+Banjarapatti|360|180
+Banjarpur|332|181
+Banaji Bandham|727|182
+Banzwar|585|183
+Banjoi|581|184
+Banjari|543|185
+Banjar Tola|400|186
+Banjari Tola|400|186
+Banzor|585|187
+Banjawal|180|188
+Benjal|180|189
+Banji|180|189
+Banjarvadi|205|190
+Banjarvadi|262|191
+Banjara Tola|142|192
+Banjleh|188|193
+Banjari|335|194
+Banjar Tola|142|195
+Banjari|393|196
+Banjar Tola|335|197
+Banji|142|198
+Banjaritola|335|199
+Banjartola|335|200
+Banjartola|400|201
+Banjar Tola|335|194
+Banjarwal|342|202
+Banjari|335|199
+Banjartola|335|197
+Banjaritola|365|203
+Banjartola|335|204
+Banjari|365|205
+Banjari|84|206
+Banjarpara|299|207
+Banjarapara|408|208
+Banjari|211|209
+Banjari|392|210
+Banjhiama|392|210
+Banjhiban|392|210
+Banjarpur|743|211
+Banja|743|212
+Banjari|392|213
+Banjra|220|214
+Banjarapara|525|215
+Banjaratola|417|216
+Banjaria|175|217
+Banjaria|47|218
+Banjara|153|219
+Banj Kora|288|220
+Banjat|288|220
+Banjli|288|220
+Banjwari|288|220
+Banjwar|288|221
+Banjla|288|221
+Banjar|288|221
+Banjnu|288|221
+Banja|288|222
+Banjla|288|223
+Banjoli|288|20
+Banjla|288|224
+Banjar|188|225
+Bhanjoi|188|225
+Banjari|747|226
+Banjal|288|222
+Bhanjla|288|222
+Banjari|653|227
+Banjra|400|201
+Banjar|400|228
+Banjartola|400|228
+Banjhimahua|412|229
+Banjhitendu|742|230
+Banjarapara|417|231
+Banj Khera|143|232
+Banjni|45|233
+Banjni|45|234
+Banjaron ka dera|26|235
+Banjaron ka Khera|669|236
+Benjdih|110|27
+Banjarakhera|21|237
+Banjara ka Dera|669|238
+Banjari|458|239
+Banjari|21|240
+Banjari|754|241
+Banjari|755|242
+Banjibahal|417|231
+Banjhapali|417|231
+Banjhapali|534|243
+Banjwari|240|244
+Banjoli|240|245
+Banjipali|90|246
+Banjipali|755|247
+Banjipali|534|248
+Banjari|534|249
+Banjidungri|534|250
+Banjhipali|401|251
+Banjipali|534|252
+Banjitikra|534|253
+Banjidihi|534|254
+Banjipali|534|255
+Banjari|401|256
+Banjhipali|401|256
+Banjiberna|401|257
+Banjipali|534|258
+Banjipali|534|259
+Banjaria|336|260
+Banjaria|336|130
+Banjaria|325|193
+Banjari|325|261
+Banjra|325|261
+Banjaria|325|261
+Banjari|248|262
+Banjaripur|248|262
+Banjaria|325|263
+Banjoda|734|87
+Banjibahal|190|264
+Banjiam|168|265
+Banjuguda|168|266
+Banjepalli|658|267
+Banjukuppa|753|268
+Banjarguda|526|269
+Banjari|59|270
+Banjari|86|271
+Banjari|86|272
+Banjari|268|273
+Banaji Muwara|176|274
+Banjari|211|275
+Banjari|23|276
+Banjbagar|287|277
+Banjlani|287|278
+Banjiabaira|580|279
+Banjbari|124|280
+Banjpani|450|281
+Banja Kharak|450|281
+Banjariya|443|282
+Banjaria|232|283
+Banjarwa|360|284
+Banjaria|269|285
+Banja|450|286
+Banjarin|450|287
+Bhanjar|346|288
+Bhanja Chhapra|95|289
+Banjwal|124|290
+Banjgaon|451|291
+Banjaria|322|292
+Banjaria Jagir|322|292
+Banjaria|232|293
+Banjari|95|294
+Banjaria|95|295
+Banjaria|95|296
+Banjari|253|297
+Banjaria|322|298
+Banjaria Ilaka Jehar|322|299
+Banjaria Ilaka Gajnera|322|299
+Banjaria Kallu|101|300
+Banjaria Jamunian|101|301
+Banhejitola|407|302
+Banjari|110|303
+Banjari|110|304
+Banjari|268|305
+Banjalli|284|306
+Banjara Tanda|707|307
+Banjada|587|308
+Banajang|589|309
+Banjagondanahalli|283|310
+Banjagere|283|311
+Banjenahalli|284|312
+Banjarahatti|219|313
+Banjarahatti|24|314
+Banjara Tanda|366|315
+Banjarupalli|677|316
+Banjartola|62|70
+Banjara Tanda|587|317
+Banjara Tanda|587|318
+Bhanjpur|396|319
+Banjari|532|320
+Banjarpalli|677|321
+Banjaria|220|322
+Banjara Purwa|220|323
+Banjaria Purwa|220|324
+Banjaria|175|325
+Banjarepalya|24|326
+Banjhla|81|327
+Banji|632|328
+Banjira|52|329
+Banjira|52|330
+Banjhi Kend|557|331
+Banjaratoli|398|332
+Banjaripattoli|399|333
+Banjhar|447|334
+Banjaritoli|447|335
+Banjar Kisko|399|336
+Banjaritoli|589|337
+Banjartoli|81|338
+Bhenjpur|447|339
+Benjhiapasi|395|340
+Banjoga|395|340
+Banjari|401|257
+Bhanjiulti|618|341
+Banjikusum|52|342
+Bhanjpali|37|343
+Banajuri|179|344
+Bhanjbera|790
+Banjhapalli|555|345
+Banjhulia|549|346
+Banajor|235|347
+Banjha|235|348
+Banjari|68|349
+Banjikusum|37|350
+Banjinipat|402|351
+Banjamaha|402|352
+Bhanjapodoro|402|353
+Banjamaha|402|353
+Bhanjang Basti, Haflong|114|354
+Banjaran|471|80
+Banjhi|456|355

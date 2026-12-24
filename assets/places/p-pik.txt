@@ -1,0 +1,188 @@
+|Farakka|Udhagamandalam|Kurwai|Desali Circle|Vijayawada Urban|Paikamal|Tlangnuam|Moradabad|Harraiya|Falta|Kargil|Khetri|Barkhetri|Aheri|Nagri|Koil|Kurai|Ghatigaon|Hathras|Ambah|Kerakat|Chandauli|Mohammadabad|Ramgarh|Obra|Chivemla|Semaria|Naigarhi|Rampur Naikin|Pandhurna|Kothi|Pindra|Dhaurahara|Chenari|Bakshi Ka Talab|Haidergarh|Samudrapur|Sultanpur|Rajapur|Manikpur|Bhinga|Mankapur|Tulsipur|Domariyaganj|Rudhauli|Basti|Tanda|Jalalpur|Mehdawal|Ghanghata|Khalilabad|Allapur|Sagri|Azamgarh|Bansgaon|Gola|Hata|Deoria|Kahara|Gurur|Gondiya|Kasdol|Adbhar|Bhatgaon|Sarangarh|Laharpur|Bemetara|Kharora|Saharanpur|Chakrata|Saraipali|Ambabhona|Sariya|Baramkela|Lakhanpur|Kosagumuda|Bakavand|Rayagada|Kotagarh|Makkuva|Bastanar|Chhindgarh|Kasaragod|Manigachhi|Singhia|Munger|Pedda Kadubur|Gogri|Dodamarg|Sulya|Bhargama|Kursakatta|Araria|Thakurganj|Punpun|Purnia East|Goalpokhar II|Azamnagar|Shikaripara|Rampurhat I|Pakaur|Nalhati I|Murarai II|Abdullapurmet|Mohammdi|Veldurthi|Owk|Denkanikottai|Palakkodu|Pennagaram|Gangadhara Nellore|Cheyyur|Kunnathunad|Pollachi|Pattukkottai|Narasinghpur|Odagaon|Angara|Lohardaga|Jashpur|Kolabira|Sathankulam|Sivaganga|Karaikkudi|Kalligudi|Manamadurai|Devakottai|Kadaladi|Tamar I|Kanpur|Khandapada|Bolagad|Kusheshwar Asthan|Rairakhol|Manamunda|Phiringia|Tikabali|Thakurgarh|Chakapada|Bhanjanagar
+Pikine|SN||7
+Payakumbuh|ID||5
+Piacenza|IT||5
+Payakaraopeta|735||4
+Pico Truncado|AR||4
+Picos|BR||4
+Paicandu|BR||4
+Peixoto de Azevedo|BR||4
+Pickering|CA||4
+Picpus|FR||4
+Picsi|PE||4
+Piekary Slaskie|PL||4
+Piecki-Migowo|PL||4
+Pikalevo|RU||4
+Pikesville|US||4
+Piqua|US||4
+Pico Rivera|US||4
+Picnic Point-North Lynnwood|US||4
+Ficksburg|ZA||4
+Piquet Carneiro|BR||3
+Picui|BR||3
+Piacabucu|BR||3
+Paikeqi|CN||3
+Picassent|ES||3
+Pieksaemaeki|FI||3
+Pickerington|US||3
+Paikpara|418|1|2
+Pykara|116|2
+Piklon|12|3
+Pika|623|4
+Phaikulum|763
+Payikapuram|750|5
+Paikmal|534|6
+Paikhai|374|7
+Paikbara|132|8
+Paikaulia|319|9
+Paikamal|534|6
+Paiken|501|10
+Phikar|617|11
+Paii ki Dhani|196|12
+Paikpara Ashram Mandir|418|1
+Paikan Bonmaza|390|13
+Pikaldodi|366|14
+Paikbhata|393|15
+Pikhlauni|349|16
+Pikhritola|62|17
+Paikopura|224|18
+Paikwara|602|19
+Paya ka Pura|131|20
+Pikaura|200|21
+Paikusi|566|22
+Paikauli|236|23
+Paikauli|544|24
+Paika|624|25
+Pikalnayak Tanda|675|26
+Paikinia|78|27
+Paikangaon|78|28
+Paikiniyan|55|29
+Paikakhairi|285|30
+Paikouri|65|31
+Paikpur|13|32
+Paikapur|175|33
+Pia Khurd|76|34
+Pia Kalan|76|34
+Paikramau|154|35
+Paikauli|325|36
+Paikmari|9|37
+Pikaura|38|38
+Paikaura|565|39
+Paikaura|565|40
+Paikauri|358|41
+Pikaura|233|42
+Paiki|463|43
+Pikaura|359|44
+Pikaura|319|45
+Pikaura Bnat|319|9
+Pikaura Lal|319|9
+Pikaura Ramgarh|319|9
+Pikaura|319|9
+Pikaura Kunwar|319|9
+Pikaura Sani|319|9
+Paikhauli|319|9
+Pikaura Dattu Rai|319|46
+Pikaura Bakhsh|319|46
+Pikaura|319|46
+Paikaulia|461|47
+Paikaulia Khurd|461|47
+Paikar Patkhauli|319|9
+Paikauli|461|48
+Pikaura Shukul|319|46
+Pikaura|634|49
+Pikaura|634|50
+Paikhaulia|634|51
+Paikauli|461|52
+Paikauli|337|53
+Paikauli Nikhatpur|337|54
+Paikauli|231|55
+Paikauli Amanat Chak|231|56
+Paikauli|360|57
+Paikauli|269|58
+Piakul|581|59
+Pikripar|653|60
+Paikatola|365|61
+Pikri|652|62
+Pikripar|754|63
+Pikripali|755|64
+Pikri|755|65
+Paiknagar|47|66
+Pikri|655|67
+Pikridih|89|68
+Piki|72|69
+Phaiya Khera|569|70
+Phikauri|792
+Paikin|417|71
+Paikpara|417|71
+Pikrijharan|534|72
+Pikrimal|755|73
+Paikin|755|74
+Pikripali|755|74
+Pikol|401|75
+Pikatidhanua|551|76
+Paikpal|320|77
+Payakapadu|404|78
+Paik Dharakot|402|79
+Payakapadu|753|80
+Paikapara|320|81
+Paikpara|658|82
+Paika|515|83
+Paiktola|273|84
+Paikra|69|85
+Fikimahatotola|130|86
+Pikalahetta|162|87
+Paikant|413|88
+Pikule|368|89
+Paika|276|90
+Paikpar|373|91
+Paikdara|373|92
+Paiktola|373|93
+Paikpara|414|94
+Paikauli|103|95
+Paikagol|94|96
+Paikpara|504|97
+Paikbahan|411|98
+Paikdaha|397|99
+Paikpahari|296|100
+Paikpara|457|101
+Paikpara|296|102
+Paiker|296|103
+Pikilipur|376|104
+Paikipur|175|105
+Pikkilivanipalle|162|106
+Pikkillapalle|748|107
+Pikasipuram|487|108
+Pikilinayakanahalli|265|109
+Pikkili|265|110
+Paikaluva|281|111
+Pikkaranai|718|112
+Payyakunnam|251|113
+Pikkalpatti|279|114
+Peykkalikkadu|31|115
+Paik Regra|277|116
+Paikbanktara|555|117
+Paika|81|118
+Phikwatoli|399|119
+Paiku|454|120
+Paikpara|401|121
+Peykkulam|378|122
+Paikkudipatti|434|123
+Pikkilaikkadu|434|124
+Peykkulam|151|125
+Pikkulam|434|126
+Pikkulam|434|127
+Pikkulampatti|434|123
+Peykkulam|83|128
+Piakuli|81|129
+Paikparapatna|277|116
+Paikbarabati|277|130
+Paik Dholmara|555|131
+Paiksahi|426|132
+Paika Charai|273|133
+Paikmal|68|134
+Paikahal|556|135
+Pikarari|402|136
+Pikkorodi|402|137
+Paiksahi|553|138
+Paikichira|402|139
+Paikotira|241|140

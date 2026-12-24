@@ -1,0 +1,274 @@
+|Jaunpur|Najafgarh|Vaniyambadi|Morvi|Jafrabad|Sydapuram|Falta|Gosaba|Villgam|Indri|Un|Manchal|Tiruvottiyur|Bangalore (South)|Chhibramau|Kalan|Takha|Etawah|Saifai|Baloda|Mahmora|Barrackpur II|Mulana ST|Sadhaura ST|Bijnor|Nakur|Baghpat|Muzaffarnagar|Babulgaon|Sardhana|Dharamkot|Loni|Ganaur|Baraut|Nagina|Dhampur|Sironcha|Jewar|Darjeeling Pulbazar|Joura|Patiala|Mat|Mathura|Basavakalyan|Damoh|Jabalpur|Sirsaganj|Shikohabad|Lakhnadon|Arni|Sapotra|Kaimganj|Bairad|Ragunathpally|Zaffergadh|Hathras|Auraiya|Sikandra|Jasrana|Naraini|Phulpur|Mugalsarai|Chunar|Sirali|Bhimpur|Shahpur|Kasimabad|Bhainsdehi|Dudhi|Majhiaon|Bindki|Kusmi|Patti|Shahganj|Rajatalab|Meja|Punjabi Bagh|Najibabad|Lalganj|Mahmudabad|Kaiserganj|Haidergarh|Chandpur|Rikhanikhal|Thakurdwara|Sultanpur|Khaga|Fatehpur|Bilari|Rae Bareli|Tarabganj|Bisauli|Manjhanpur|Utraula|Narsingi|Sohawal|Jaisinghpur|Faizabad|Mehnagar|Kadipur|Tanda|Jalalpur|Akbarpur|Basti|Azamgarh|Jakhania|Martinganj|Anantnag|Ghanghata|Burhanpur|Rudrapur|Maunath Bhanjan|Bilaspur|Gurdaspur|Dhanora|Dhule|Mhow|Charama|Bichhiya|Sultanpur Lodhi|Shahkot|Khuldabad|Biswan|Gadchiroli|Bhanupratappur|Nawabganj|Lormi|Nawanshahr|Pithora|Jhalod|Sajjangarh|Meghnagar|Gunnaur|Moradabad|Mangapet|Bijapur|Ramnagar|Rayagada|Seskhal|Gummalakshmipuram|Vangara|Amnour|Naubatpur|Tamkuhi Raj|Meerganj|Baheri|Bareilly|Budaun|Shirpur|Hussainabad|Pratappur|Chatra|Mangalore|Wazirganj|Gummagatta|Roh|Surajgarha|Adoni|Srirampur|Sonhaula|Vaishali|Dinapur Cum Khagaul|Dagarua|Taljhari|Barsoi|Bausi|Bashant Rai|Litipara|Samserganj|Nabagram|Raghopur|Patna Rural|Desri|Raja Pakar|Daniawan|Ben|Abdullapurmet|Shahjahanpur|Hardoi|Bilgram|Sidlaghatta|Atlur|Vandavasi|Barari|Mansahi|Karra|Torpa|Rania|Erki Tamar II|Dumri|Thethaitangar|Kamdara|Kolebira|Gujiliamparai|Tamar I|Kusheshwar Asthan|Zuketsa
+Jepara|ID||7
+Zapopan|MX||7
+Zaporizhzhya|UA||6
+Japeri|BR||5
+Zefta|EG||5
+Jaffa|IL||5
+Jaffna|LK||5
+Jafarabad|343||4
+Jafarabad|660||4
+Zapala|AR||4
+Zhefang|CN||4
+Zepu|CN||4
+Zaafarana|EG||4
+Japekrom|GH||4
+Jafaro|MG||4
+Zapotlanejo|MX||4
+Zapotiltic|MX||4
+Zafarwal|PK||4
+Jeffersonville|US||4
+Jeffersontown|US||4
+Jefferson City|US||4
+Zafar|UZ||4
+Jeffreys Bay|ZA||4
+Zafarabad|200|1|3
+Jafarpur Kalan|511|2|3
+Jaffrabad|722|3|3
+Zaffergadh|688||3|T
+Japaratuba|BR||3
+Zafra|ES||3
+Zapresic|HR||3
+Zapolyarnyy|RU||3
+Jepur|664|4
+Jafarabad|362|5
+Jafalapuram|118|6
+Jafarpur|501|7
+Japur|501|8
+Zafarkhani|641|9
+Japti Chhapra|181|10
+Jafarpur|699|11
+Japal|376|12
+Jaffarkhanpet|428|13
+JP NAGAR 1ST PHASE|328|14
+J.P. Nagar, 3rd Phase|328|14
+JP NAGAR 2ND PHASE|328|14
+J P Nagar 6th Phase|328|14
+J.P.Nagar 15th cross Signal|328|14
+JP Nagar LIC Colony|328|14
+Jafarabad|471|15
+Jhapula|60|16
+Jafarpura|249|17
+Jafarabad|249|18
+Jafarpur|249|19
+Jhapeli|408|20
+Japidhora Gaon|646|21
+Jafarpur|505|22
+Zafarpur|344|23
+Jafarpur Jafari|638|24
+Jafirpur|301|25
+Jafirpur Raniali|72|26
+Jafrabad Nagla|561|27
+Zafarpur|129|28
+Jhapatkheda|1|29
+Jafarnagar|136|30
+Jafarwala|518|31
+Zafarabad Ganauli|237|32
+Jafarpur|773
+Zafarpur|43|33
+Jafarpur|561|34
+Jafirpur|301|35
+Jafirabad|301|36
+Jafrabad|366|37
+Jafrabad|563|38
+Zafargarh|563|38
+Jhepi|272|39
+Jafrabad|131|40
+Jafrabad ka Pura|131|40
+Jafarpur|104|41
+Jafarpur|139|42
+Jhapra|782
+Jafarnagar|139|43
+Jhaparwadi|303|44
+Jhapan|274|45
+Jhapani|210|46
+Jafarpur|470|47
+Zafarabad|470|48
+Jhapni|62|49
+Jhaparwadi|1|50
+Jhapu i Gwari|441|51
+Jafarnagar|246|52
+Japthap|131|40
+Jafarpur|57|53
+Jafargudem|688|54
+Zafargarh|688|55
+Jafarabad|602|56
+Jhapnipur|462|57
+Jafarpur|464|58
+Jhapara|470|59
+Japal Khera|330|60
+Jafarpur|348|61
+Zafarpur|566|62
+Zafarabad|135|63
+Jafar Khani|135|63
+Zafarpura|135|63
+Jhapnadeh|535|64
+Jhapal|315|65
+Jhapri|315|66
+Jafarpur|236|67
+Jhapandri|315|68
+Japla|624|69
+Jhapahi|458|70
+Jafarganj|245|71
+Jhapari|55|72
+Zafarpur|97|73
+Zafarpur|200|1
+Japtapur|200|74
+Zafrabad|13|75
+Jafra|348|76
+Jafarpur Kalan|513|77
+Jafrabad|301|78
+Jafirpur|301|78
+Jhaprawah|135|79
+Jafarpur|47|80
+Jafarpur Kalan|47|80
+Jhapar|624|69
+Jhaparwa|336|81
+Jhapatpur|336|81
+Zaphar Purwa|325|82
+Jafarabad Kurai|301|83
+Jafarpur|325|82
+Japakhet|240|84
+Jafarabad Mafi|132|85
+Jafarpur|38|86
+Jafarabad|245|87
+Jafarpur|325|88
+Zafarpur|132|89
+Zafrabad|245|87
+Zafrapur|92|90
+Jafrapur|233|91
+Zafar Purwa|38|86
+Jafarpur|295|92
+Jafarpur Mahawan|558|93
+Jafarabad|463|94
+Jafarpur|463|94
+Japti Shivanur|137|95
+Jafarpur|248|96
+Jafarpur|38|97
+Jafarpur Khurd|38|97
+Jafrapur|38|97
+Jafarpur|248|98
+Jafarpur|337|99
+Zafarpur Mahal|38|100
+Jafarganj|461|101
+Zafarpur Murghzar|461|102
+Jafarganj|461|103
+Zafarpur|38|100
+Jafarpur Panditan|337|61
+Jafarpur Kathkan|337|61
+Jafar Jot|319|104
+Zafarpur Adal|337|105
+Zafarpur|236|106
+Zafarpur|461|102
+Zafarpur Sakrauli|461|102
+Jafarpur|337|61
+Jafarpur|337|107
+Jafringgund|340|108
+Japatia|634|109
+Zaframau|337|110
+Jafarpur|337|105
+Jafarabad Kotia|269|111
+Jafarpur|466|112
+Jafarabad Tong|366|37
+Jhapi|559|113
+Japuwal|226|114
+Jafarpur|226|114
+Jeppi|366|115
+Japi|262|116
+Jafarabad|211|117
+Jepra|394|118
+Jhapul Kisli|142|119
+Jhapul|142|119
+Japhipur|185|120
+Zafarwal|226|114
+Jafarpur|193|121
+Jafarwal|193|121
+Jafarabadvadi|480|122
+Jafarabad|47|123
+Jepra|366|124
+Japkasa|774
+Jepra|394|125
+Jafarpur|325|126
+Jhapal|657|127
+Jaafarpur|522|128
+Jhapimahua|417|129
+Jafarpur|409|130
+Jhapamauri|326|131
+Jhapadhra|199|132
+Jhapratola|624|69
+Jafarpur|702|133
+Zaffarpur|132|134
+Jeppanagudem|727|135
+Jappeli|586|136
+Jafarpur|47|123
+Zafarpur|325|137
+Japakhallu|404|138
+Japa|404|139
+Japhayi|753|140
+Japtikodulagumada|377|141
+Jafarpur|452|111
+Jafarpur|66|142
+Jafra Bhagwanpur|103|143
+Jhapas|360|144
+Jafarpur|322|145
+Jafra|322|146
+Jafarpur|322|147
+Jafarabad|295|148
+Zafarganj|322|146
+Japor|262|149
+Jafarpur|322|146
+Japla Dharhara|110|150
+Zafardih|589|151
+Japut|589|152
+Jeppinamogaru|276|153
+Jafra|238|154
+Jafarkhan Venkatampalle|341|155
+Jafra|119|103
+Japhra|119|156
+Jhapani|416|157
+Zaftijagirpendekallu|162|158
+Jaffar Khanpet|680|159
+Jafra|314|160
+Jafraha|15|161
+Jafrabad|15|79
+Jafarpur|103|162
+Japharpur|94|163
+Jhapsi|456|164
+Zafarpur|411|165
+Jhapania|550|166
+Jhapania|396|167
+Japhripahari|457|168
+Jafarabad|418|169
+Jafarpur|418|170
+Jafrabad Tok|15|171
+Jafrabaddih|15|171
+Jafarkhantola|103|172
+Jafrabad|15|173
+Jafarpatti|15|174
+Jafrabad|103|175
+Jafra|123|176
+Jafarguda|376|177
+Japnapur|60|178
+Jhapka Purwa|220|179
+Zafarpur|220|179
+Japra|220|179
+Zafarpur|220|180
+Zafrapur|775
+Japtihoshalli|491|181
+Zafersahibbath|722|3
+Jafersahibpalli|278|182
+Japtikaranai|430|183
+Jhapar|411|184
+Jhapar|411|185
+Jhapra|618|186
+Japud|618|187
+Japut|618|188
+Japud|618|189
+Jhapaintoli|447|190
+Japlanga|395|191
+Japatoli|447|192
+Jhapla|395|193
+Jappalappanayakkanpatti|488|194
+Japno|81|195
+Jafarpur|273|196
+Zapami|102|197

@@ -1,0 +1,224 @@
+|Palani|Pachim Nalbari|Jamnagar Rural|Mahasamund|Udgir|Batouli|Sakri|Balsamand ST|Rajpur|Balesar|Palsana|Sheo|Rapar|Nohar|Bundi|Khargapur|Chhatarpur|Dhekiajuli Pt|Kelhari|Tapukara|Nirmand|Rohru|Nahan|Radaur|Sardhana|Thottiyam|Parbhani|Purna|Chamkaur Sahib|Bhimbhauri|Jalesar|Muktainagar Edlabad|Thalakondapally|Shaligouraram|Saidpur|Kasimabad|Mohammadabad|Kargahar|Daryapur|Brahmapuri|Surapur|Haidernagar|Garhwa|Amrabad|Kaimganj|Badlapur|Jaunpur|Machhlishahr|Sarojani Nagar|Bighapur|Mahmudabad|Rasra|Ikauna|Chenari|Haidergarh|Mohanlalganj|Boniyar|Bakshi Ka Talab|Amethi|Mankapur|Sohawal|D H Pora|Lambhua|Faizabad|Azamgarh|Phulpur|Basti|Burhanpur|Pharenda|Gola|Ghanghata|Khajni|Ghosi|Belthara Road|Sikanderpur|Ghazipur|Doda|Bilaspur|Karkeli|Majalta|Karchhana|Pathankot|Matlauda|Beas|Jonk|Biswan|Hoshiarpur|Pangi|Rengakharkala|Lormi|Takhatpur|Haripur|Bemetara|Suhela|Saraipali|Rajpura|Bagbahra|Siddhapura|Mihinpurwa Motipur|Mahasi|Thuamul Rampur|Lanjigarh|Gummalakshmipuram|Gummidipoondi|Manjhi|Barwaha|Nainital|Kaler|Almora|Gaunaha|Darauli|Mairwa|Bhanoli|Kuchaikote|Barauli|Jehanabad|Padwa|Dumaria|Banke Bazar|Pavagada|Honnali|Chikmagalur|Bibhutpur|Channarayapattana|Bithan|Khagaria|Balia|Pedda Kadubur|Surajgarha|Asarganj|Alamnagar|Chandrapur|Yellapura|Deo|Kumarkhand|Narpatganj|Raniganj|Palasi|Bahadurganj|Sonhaula|Kasba|Paterhi Belsar|Borio|Azamnagar|Harischandrapur II|Pathargama|Kathikund|Nabagram|Rampurhat II|Noorsarai|Patepur|Jalgaon|Kanakapura|Chennur|Veeraballe|Tanakal|B Kothakota|Ramasamudram|Mulbagal|Chowdepalle|Vedurukuppam|Venkatagiri|Uthiramerur|Kangeyam|Palladam|Karra|Kanke|Rania|Champua|Palojori|Chanho|Bhandra|Thethaitangar|Kulithalai|Kamuthi|Dindigulwest|Andipatti|Dadi|Nayakote|Telkoi|Hindol|Khandapada|Sono|Chakai|Kisinda|Baudh Sadar|Khajuripada
+Balasore|333||5||बालेश्वर
+Balasore|333||5||बालेश्वर
+Bhalswa Jahangirpur|507||5
+Balsas|BR||5
+Balashikha|RU||5
+Belsand|48||4||बेलसंड
+Baleshwar|333||4|D
+Blasewitz|DE||4
+Bellas Vistas|ES||4
+Belas|PT||4
+Bals|RO||4
+Balashov|RU||4
+Balasamudram|488|1|3
+Belsor|390|2|3
+Balasinor|662||3|T
+Balsamand ST|217||3|T
+Baleshwar Sadar|333||3|T
+Bhalessa|581||3|T
+Baleshwar M|333||3|T
+Bellshill|GB||3
+Balassagyarmat|HU||3
+Bhalsan Mota|201|3
+Belsondha|417|4
+Belshakarga|367|5
+Belaspur|34|6
+Balsana|262|7
+Balsamand|217|8
+Balsamand|532|9
+Balesar|194|10|||बालेसर
+Balesar|36|11
+Balasar|321|12
+Balasar|191|13
+Balasar|460|14
+Bhalasva|292|15
+Bhelsi|29|16
+Bhelsi|286|17
+Belsiri|530|18
+Balshiv|746|19
+Bhalesar|345|20
+Balsa|345|20
+Bhalsi|163|21
+Belsa|53|22
+Balsar|51|23
+Balsua|638|24
+Bhalsauna|136|25
+Balasamudram|27|26
+Balsa Khurd|106|27
+Balsa Buzurg|106|28
+Balsandha|75|29
+Bhalesur|655|30
+Balesra|250|31
+Belaswadi|205|32
+Balsulapalli|376|33
+Balasettigudem|122|34
+Belasi|236|35
+Belsari|236|35
+Belsari|236|36
+Belasri|236|37
+Belaspur|76|38
+Bhalsi|479|39
+Bhaleshwar|587|40
+Balashettihal|496|41
+Belaspur|110|42
+Bhalsmarwan|458|43
+Balsubandla Chenu|681|44
+Bela Sarai Gaja|246|45
+Belasan|200|46
+Belsari|200|47
+Belasin|200|48
+Bal Singh Khera|154|49
+Balsingh Khera|154|49
+Balaspur|20|50
+Balsinghpur|47|51
+Belasra|332|52
+Belsara|358|53
+Belaspur|76|54
+Bala Sain Khera|325|55
+Balsingh Khera|154|56
+Bela Salamabad|324|57
+Bal Singh Purwa|154|58
+Bhala Sultan|700|59
+Belaspur|233|60
+Bala Sarai|248|61
+Balsiran|596|62
+Bela Sadha|38|63
+Balsendi|248|64
+Balesagar|337|65
+Belsahid|337|66
+Belsuhi|319|67
+Balsari|337|68
+Belsia|337|66
+Belsanr|465|69
+Belaspur|465|69
+Belsara|231|70
+Bhalhsahi|634|71
+Belsari Buzurg|231|72
+Belsari|231|70
+Bela Sultanpur|466|73
+Belaspur|332|74
+Belsandi|332|75
+Bhelsand|236|76
+Balasu|581|77
+Belaspur|559|78
+Belsara|559|79
+Balaspur|22|80
+Belsara|348|81
+Balsua|523|82
+Bela Sariana|783
+Bhalsi|616|83
+Balsara|342|84
+Bhalesar|417|4
+Bhalesar|525|85
+Balsinghpur|47|86
+Balaspur|215|87
+Balasut|288|88
+Balsamund|412|89
+Belsari|657|90
+Belsara|299|91
+Balsun|188|92
+Belsari|299|91
+Balsamund|655|93
+Bhalesur|652|94
+Balsi|417|95
+Balsua|104|96
+Bhalesar|417|97
+Balesar|18|98
+Belsalgi|18|98
+Balsinghpur|336|99
+Bala Sarai|336|100
+Balsara|190|101
+Balsara|190|102
+Ballesa|753|103
+Baleswaram|422|104
+Belsara|66|105
+Belsar|529|106
+Balsi Thokl|124|107
+Belsar|639|108
+Bals|346|109
+Belsandi|105|110
+Belsui|46|111
+Belaspur|46|112
+Balsun|346|113
+Belsara|232|114
+Belsanr|232|115
+Balsar|406|116
+Balsara|110|117
+Balsara|238|118
+Balasot|238|119
+Balsot|238|119
+Ballasamudra|24|120
+Ballesvara|438|121
+Belasi|284|122
+Belsandi Tara|69|123
+Belsandidih|69|123
+Belasinda|219|124
+Belsandi|69|125
+Bela Simri|413|126
+Belsaraidih|318|127
+Balasaladoddi|162|128
+Belasan|416|129
+Belsara|130|130
+Balasinghtola|372|131
+Belsani|587|132
+Belshir|18|133
+Belsar|18|133
+Belsara|338|134
+Belasadi|372|135
+Belsandi|373|136
+Belsara|373|137
+Belsara Goth|373|137
+Belsari|373|138
+Belasi|414|139
+Belsar|314|140
+Balsor|94|141
+Belsand|15|142
+Bhalsumia|456|143
+Balsama|411|144
+Belsur|144|145
+Belsar|396|146
+Bhalsumia|397|147
+Balaspur|418|148
+Balsa|296|149
+Belsar|123|150
+Belasandhan|15|151
+Bhalshiv|205|152
+Balasaiyandoddi|495|153
+Balasingannapalle|278|154
+Balasanivandlapalle|736|155
+Balasamudram|758|156
+Balasanipalle|736|157
+Balserpenta|736|157
+Ballasamudram|736|158
+Balasandra|170|159
+Balesettihalli|170|159
+Ballasamudram|281|160
+Balasalaguntakhandriga|281|161
+Balasamudram|759|162
+Baleswaram|431|163
+Balasamudrampudur|629|164
+Balasamudram|629|165
+Belsiring|618|166
+Balsiring|81|167
+Belsiagarh|618|168
+Balsasai|179|169
+Bhalsumia|557|170
+Balsokra|81|171
+Balsota|399|172
+Balsera|395|173
+Balasamudram|490|174
+Balasubrahmanyapuram|83|175
+Balaswami Chettiyar Chattram|488|176
+Balasamudram|435|177
+Balsagra|218|178
+Balasariadih|179|179
+Baleswar|179|180
+Balasar|263|181
+Balaspalli|555|182
+Bhalsom|549|183
+Bhelsumbhia|549|183
+Bhalshumha|549|184
+Balasingha|68|185
+Balasingha|556|186
+Balaskumpa|402|187

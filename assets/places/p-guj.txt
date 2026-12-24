@@ -1,0 +1,370 @@
+|Dharampuri|Koderma|Pogal Paristan|Bagnan II|Shyampur I|Kangan|Jammu North|Ramgarh|Jammu|Kotdwara|Narayanpur|Doultabad|Jhunjhunun|Surajgarh|Badgaon Dhasan|Amritpur|Jaipur|Auraiya|Baldeogarh|Girwa|Bandipora|Rewari|Kotkasim|Bawal|Bhiwani|Rajouri|Bagshad|Kupwara|Pavta|Viratnagar|Mandawar|Malakhera|Saharanpur|Kamrau|Tijara|Naugaon|Lachhmangarh|Paonta Sahib|Nirjharna|Niwai|Barnala|Bamanwas|Saikheda|Sikrai|Mahwa|Un|Kairana|Muzaffarnagar|Sohagpur|Jamai|Katol|Sausar|Sheopur|Rampura Phul|Kanwas|Ramganj Mandi|Jansath|Gautam Budh Nagar|Ghaziabad|Bhinay|Bhindar|Dirba|Hisar|Nahar ST|Vikas Nagar|Dehradun|Dhampur|Aonla|Khilchipur|Kumbhraj|Sarwar|Rupbas|Gohad|Ludhiana East|Majalgaon|Nabha|Tuljapur|Kiraoli|Dondi|Patan|Arang|Mukhed|Dharmabad|Madnoor|Hinganghat|Iglas|Hathras|Gormi|Lalitpur|Kaimganj|Pembi|Bari|Jalalabad|Joura|Kheragarh|Shahbad|Shahabad|Nagina ST|Guna|Sikandra Rao|Akbarpur|Hamirpur|Gaurihar|Khategaon|Pandhana|Nateran|Chhatarpur|Porsa|Bah|Babai|Datia|Orchha|Athner|Chausa|Robertsganj|Chimur|Narnoor|Bhogaon|Jawa|Amarpatan|Gurh|Rampur Naikin|Pandhurna|Savner|Ralegaon|Panna|Badlapur|Lakhnadon|Najibabad|Bijnor|Mahmudabad|Jamunaha|Payagpur|Bhinga|Ikauna|Rikhanikhal|Majhgawan|Maharajganj|Rae Bareli|Nizar|Sandila|Kanpur|Colonelganj|Amethi|Bisauli|Budgam|Khansahib|Balrampur|D H Pora|Pharenda|Nautanwa|Kunda|Mughalmaidan|Doda|Majalta|Samba|Ramnagar|Hiranagar|Bara|Kathua|Pathankot|Nurpur|Yevla|Maheshwar|Narayanganj|Dhamtari|Ajnala|Firozpur|Faridkot|Majitha|Batala|Khadur Sahib|Kasrawad|Dhanora|Deori|Phagwara|Sihunta|Shahpur|Harchakian|Dharmsala|Kangra|Palampur|Nagrota Bagwan|Bhawarna|Marwahi|Masuda|Baijnath|Haripur|Tilda|Nawanshahr|Tira Sujanpur|Bhadrota|Darlaghat|Banera|Sanganer|Bindranavagarh Gariyaband|Haripurdhar|Nalkheda|Agar|Tarana|Satpuli|Hirakud|Ulunda|Nanpara|Kundapura|Gauriganj|Golugonda|Sattenapalle|Ambadala|Kosagumuda|Kashipur|Rayagada|Bandhugaon|Kotagarh|Ananthagiri|Mentada|Komarada|Chhindgarh|Dattirajeru|Gurla|Gummalakshmipuram|Kurupam|Seethampeta|Karakat|Maredumilli|Biaora|Balasinor|Lunawada|Bilara|Rohat|Bhikiasain|Dhanpur|Kavant|Alirajpur|Meghnagar|Nainital|Haldwani|Sonbhadra Banshi Suryapur|Rashmi|Bhilwara|Kanda|Bhanoli|Lamgada|Jainti|Bilaspur|Bareilly|Faridpur|Idar|Punasa|Khatima|Bisalpur|Nabinagar|Pratappur|Imamganj|Baberu|Shirhatti|Ron|Koratagere|Bagepalli|Gondpipri|Davanagere|Baheri|Fatehpur|Hiriyur|Hunsur|Kadur|Heggadadevanakote|Pandavpura|Nagamangala|Mysuru|Kharagpur|Misrikh|Sidhauli|Belagavi|Takha|Bidhuna|Hagaribommanahalli|Sherghati|Bahadurganj|Azamnagar|Bhusawal|Bilgram|Mahesana|Palakkodu|Yerragondapalem|Atlur|Kaligiri|Sathyamangalam|Gomia|Dumri|Lapung|Duldula|Jashpur|Kersai|Palkot|Kolebira|Vedasandur|Pavagada|Chandil|Turumunga|Patana|Dhanwar|Birni|Bengabad|Giridih|Gande|Reamal|Tikaetpali|Nuagaon|Kishorenagar|Bhanjanagar|Gandhinagar
+Gujranwala|PK||7
+Gujangbagh|CN||6
+Gujrat|PK||6
+Gaozhou|CN||5
+Gaojing|CN||5
+Geoje|KR||5
+Gojra|PK||5
+Guajara Mirim|BR||4
+Guezon|CI||4
+Guezon|CI||4
+Guozhen|CN||4
+Gaozuo|CN||4
+Gaojia|CN||4
+Guojia|CN||4
+Guojia|CN||4
+Gojo|JP||4
+Gujo|JP||4
+Gueznaia|MA||4
+Gujar Khan|PK||4
+Goz Beida|TD||4
+G'uzor|UZ||4
+Guajara|BR||3
+Gujan-Mestras|FR||3
+Guazacapan|GT||3
+Gujri|266|1
+Gujhandi|594|2
+Gujararu|613|3
+Gujrat|221|4
+Gujarpur|221|5
+Gujarkot|640|6
+Gujran|780
+Gujaisinghpur|202|7
+Gujjar Maira|597|8
+Gujral|202|9
+Gaujita|240|10
+Gujja|694|11
+Gujgatiapalli|677|12
+Gujaron ki Dhani|196|13
+Gujaron ki Dhani|196|14
+Gujratikhera|29|15
+Gujarpur Pamaran|246|16
+Gujarpur|246|16
+Gujron ki Dhani|208|17
+Gujri|462|18
+Gujraycankhera|29|19
+Gujia|23|20
+Guzarhal|583|21
+Gujar Huts|640|6
+Gujriwas|571|22
+Gujriwas|345|23
+Gujar Majri|571|24
+Gujrani|306|25
+Gujaran Dassal|87|26
+Gujrun|143|27
+Gujardar|641|28
+Gujardori|641|28
+Gujaron ki Dhani|208|29
+Gujjaron ki Dhani|208|30
+Gujran Dhani|345|31
+Gujarbas|345|8
+Gujoki|345|32
+Gujar|72|33
+Gujon|51|34
+Gujar Maler|345|35
+Gujarpur|345|36
+Gujar Khohra|345|37
+Gujar Ka Bas|345|37
+Gojar Arain|51|38
+Gujarbara|439|39
+Gujron ki Thuni|26|40
+Gujar ka Jhonpara|64|41
+Gujar Baroda|64|42
+Gujarkhera|120|43
+Gujar Semla|439|44
+Gujar Gohandi|439|45
+Gujarpur|699|46
+Gujarpur|699|47
+Gujarheri|129|48
+Gujar Borna|216|49
+Gujarkhapa|216|49
+Gujarghat|285|50
+Gujarkhedi|481|51
+Gojandoh|285|52
+Gujarkheri|285|52
+Gujargaonri|421|53
+Gujranwala|310|54
+Gujriheri|167|55
+Gujrakheri|167|56
+Gujarheri|129|57
+Gujarpur|563|58
+Gujargarhi|237|59
+Gujarwara|351|60
+Gujria|23|61
+Gujran|67|62
+Guzar|217|63
+Gujarwas|571|64
+Gujrara Karanpur|569|65
+Gujrara|569|66
+Gujrami|569|66
+Gujronwali|569|66
+Gujraula|301|67
+Goja Khera|322|68
+Gujarkheri|86|69
+Gujarkheri|228|70
+Gujarkheri Ka Pura|228|70
+Gujarwara|351|71
+Gujar Bhalai|312|72
+Gujjapura|307|73
+Gujarwal|153|74
+Gujarwadi|297|75
+Gujarheri|104|76
+Gujar Manigan|641|28
+Gujar Thaiyan|641|28
+Gujanur|111|77
+Gujarpura|353|78
+Gujra|653|79
+Gujra|257|80
+Gujra|89|81
+Gojegaon|121|82
+Gujri|121|83
+Gojegaon|685|84
+Goji|9|85
+Goujia Nagla|349|86
+Gaujilpur|349|86
+Gaujia|602|87
+Gujja|307|88
+Gujrati|157|89
+Gujarpur|246|90
+Gojumala|691|91
+Gujarpura|440|92
+Gujar Gauntia|60|93
+Gujarno|131|94
+Gujarpura|353|95
+Gujarra|442|96
+Gujdai|220|97
+Gujar Nagla|626|98
+Gujrai|228|99
+Gujarpur|602|100
+Gujrain|464|101
+Gujora|223|102
+Gujrehta|286|103
+Gujargaon|268|104
+Gujar Bariya|253|105
+Gujratan|29|19
+Gujarkheri|12|106
+Gujratan Ka Purwa|286|107
+Gujarpura|131|108
+Guji Ghan Sham|353|109
+Gujarwara|216|110
+Gujarra|270|111
+Gujarra Khurd|728|112
+Gujarra Kalan|773
+Gujarmal|315|113
+Gujrauna|407|114
+Gujainian|624|115
+Gujgawan|587|116
+Gujrala|354|117
+Gujarpur|146|118
+Gujhawa|78|119
+Gujara|65|120
+Gujrahatola|78|121
+Gujrer|55|122
+Gujarkheri|285|123
+Gujarkheri|481|124
+Gujuri|1|125
+Gujar|107|126
+Gojainpur|200|127
+Gujartola|62|128
+Gujarpur|301|129
+Gujarpur Jaspal|301|130
+Gujrajpur|47|131
+Gujarwara|358|132
+Gujra|336|133
+Gujar Purwa|358|134
+Gujar Purwa|358|135
+Gujri|240|136
+Gaujpani Parao|240|10
+Gujhawa|65|137
+Gujarpur|92|138
+Gujari|92|139
+Gujarpur|567|140
+Gujrajpur|220|141
+Gujeni|186|142
+Gujar Purwa|233|143
+Gujipur|700|144
+Gujraula|295|145
+Gojur|584|146
+Gojathaj|584|147
+Gujar Purwa|463|148
+Gujarpor|596|149
+Gujraulia|465|150
+Gujar Purwa|465|150
+Gujarpura|465|150
+Gujarpura|465|151
+Gujwar|97|152
+Gujarnar|585|153
+Gujot|581|154
+Gujwal|22|155
+Gujal|597|156
+Gujrera|22|157
+Gujar Chak|180|158
+Gojhwar|348|159
+Gujrer|180|160
+Gujrat|523|161
+Gujrer|188|162
+Gujarkhede|482|163
+Gujar Mohana|529|164
+Gujar|142|165
+Gujra|393|166
+Gujranwala|342|167
+Gujran Di Basti|244|168
+Gujran|247|169
+Gujarpur|342|170
+Gujarpura|226|171
+Gujarpur|524|172
+Gujari|529|173
+Gujanwari|366|174
+Gujurbarga|365|175
+Gujratan|185|176
+Goju|288|177
+Gujartal|188|162
+Goju|188|178
+Gujrera|188|179
+Gujrehra|188|180
+Gujrehra|188|181
+Gujrehra|188|182
+Gujrehra|188|183
+Gujran|188|183
+Gujrehra|188|184
+Gujartola|742|185
+Gujar Dhani|351|186
+Gujrehra|188|187
+Gujrerat|188|188
+Gujrera Hatera|188|188
+Gujra|89|189
+Gujarpur|522|190
+Gujera|222|191
+Gujrehra|143|192
+Gujrehri|45|193
+Gujarkhera|308|194
+Gujaron ki Talai|208|195
+Gujra|656|196
+Gujrari|51|197
+Gujar Kheri|669|198
+Gujarkhera|669|199
+Gujarkheri|669|199
+Gujarkhera|21|200
+Gujarkhand|240|201
+Gujatal|68|202
+Guja|635|203
+Gujratipurwa|336|204
+Gujrati Purwa|336|204
+Gujjadi|494|205
+Gujhwa|47|131
+Gujar Tola|700|206
+Gujjumanpakalu|735|207
+Gujjarlapudi|752|208
+Gujing|404|209
+Gojjagam|551|210
+Gojapadar|404|211
+Gujurubadi|404|212
+Gojjabadi|168|213
+Gujarigam|402|214
+Gujurmaha|402|214
+Gujjali|734|215
+Gujamuguddavalasa|377|216
+Gojjabadi|753|217
+Gujapara|658|218
+Gujjali|377|219
+Gujjangivalasa|377|220
+Gujjalagandi|753|221
+Gujjuvayi|753|222
+Gujji|753|223
+Gujru|76|224
+Gujjumamidivalasa|734|225
+Gujarkheri|86|226
+Gujribeh|86|226
+Gujeria Muwara|662|227
+Gojari Muwara|662|228
+Gujarawas|194|229
+Gaujani|124|157
+Gujron ki Dhani|109|230
+Gujargarhi|346|231
+Gujarghati|346|231
+Gojia|409|232
+Gujaria|667|233
+Gujnari|580|234
+Gozapara|199|235
+Gaujani|124|236
+Gujraula|124|237
+Guzthanatola|639|238
+Gujariakhera|282|239
+Gujarkhera|308|240
+Gaujani|450|241
+Gojuera|346|242
+Gojani|346|243
+Gaojane|346|244
+Gujraila|82|245
+Gujarhai|322|246
+Gujar Gaontia|322|247
+Gujarva|74|248
+Gujarkheri|253|249
+Gaujharia|452|250
+Gujraula|101|251
+Ghuja|338|252
+Ghuji|589|253
+Gojara|238|254
+Gujaini|330|255
+Gojpur|476|256
+Gujamagadi|476|257
+Gaujagallu|24|258
+Gujjavandlapalli|491|259
+Gojoli|587|260
+Gujjikonda|438|261
+Gujrauli|273|262
+Guja Okri|238|263
+Gujaripalya|283|264
+Gojjegaudana Koppal|127|265
+Gujjenhalli|284|266
+Gujjappanahundi|127|267
+Gujagonahalli|140|268
+Gujjehosahalli|140|269
+Gujjagaudanapura|127|270
+Gujra|130|271
+Gujarpur|47|272
+Gujrehta|47|273
+Gojge|317|274
+Gujrati|249|275
+Gujripur|462|276
+Gujripur|462|18
+Gujjanuru|761|277
+Ghuji|238|278
+Gujarmari|414|279
+Gojhwat|411|280
+Gojoda|205|281
+Gujrai|220|282
+Gozaria|147|283
+Gujjepalli|491|259
+Gujjarahalli|265|284
+Gujjarivarlapalle|98|285
+Gujjulavaripalli|278|286
+Gujjalapalem|118|287
+Gujjanpalaiyam|489|288
+Gujrupkundatoli|446|289
+Ghujadih|235|290
+Gujrutoli|81|291
+Gujharia|454|292
+Gojatoli|454|293
+Ghujharia|395|294
+Goja|447|295
+Gojotoli|395|296
+Gujiliyamparai|488|297
+Gujjarahalli|24|298
+Gujjanaduvu|24|298
+Gujritola|455|299
+Gujitangri|179|300
+Gujitangri|179|301
+Ghuji|235|302
+Ghuji|235|303
+Gujrudih|235|304
+Gujiadih|235|305
+Gujitanr|235|306
+Gujahuli|599|307
+Gujapal|37|308
+Gojipodoro|402|309
+Gujarigam|402|309
+Gujapathar|553|310
+Gujorali|241|311
+Gujarat International Finance Tec-City|243|312

@@ -1,0 +1,183 @@
+|Malhargarh|Masturi|Udupi|Nakodar|Sardhana|Jokihat|Mungaoli|Phalodi|Malarna Doongar|Joshimath|Deoli|Tiswadi|Ganderbal|Aibawk|Pillukhera ST|Thunag|Bali Chowki|Fatehabad|Taranagar|Suratgarh|Shimla Rural|Nankhari|Pachhad|Narag|Tijara|Bonli|Prabhatpattan|Sheopur|Gogunda|Ballabgarh|Hoshiarpur|Semari|Jirapur|Manthani|Malharrao|Fatehgarh Sahib|Nagri|Varni|Yelal|Munipally|Yadgir|Kasganj|Damargidda|Kosgi|Barghat|Karhal|Chevella|Shabad|Tilhar|Khalwa|Kattangur|Chinthalapalem|Buxwaha|Batiyagarh|Achalpur|Chakia|Gairatganj|Nawabpet|Chinthapally|Unchahara|Keolari|Nandipet|Nizamabad Rural|Lingampet|Gonda|Gambhiraopet|Vemulawada Rural|Ghosi|Belthara Road|Chhatroo|Mughalmaidan|Jabalpur|Niwas|Ramkote|Billawar|Mahanpur|Narayanganj|Gangath|Mandla|Bichhiya|Deori|Khairagarh|Manpur|Haripur|Tarana|Satpuli|Khilchipur|Mahasi|Chengalpattu|Thuamul Rampur|Karamchedu|Sarangpur|Dewas Nagar|Santrampur|Desuri|Jhabua|Bali|Khamnor|Ranikhet|Almora|Jehanabad|Charpokhari|Amas|Imamganj|Madakasira|Nelamangala|Hindupur|Karkal|Belur|Hosdurg|Hiriyur|Sulya|Mulchera|Heggadadevanakote|Sakleshpur|Arkalgud|Nagamangala|Piriyapatna|Nanjangud|Veenavanka|Bheemadevarpalli|Hasanparthy|Deo|Baisa|Kasba|Baisi|Mayureswar I|Yelandur|Komarolu|Nallacheruvu|Srinivaspur|Mulbagal|Natrampalli|Anaicut|Chengam|Irala|Nemili|Melmalaiyanur|Sriperumbudur|Itki|Agastheeswaram|Srivaikuntam|Thiruppuvanam|Vilathikulam|Kamuthi|Rajasingamangalam|Tiruvadanai|Tiruchendur|Tirukkoyilur|Panruti|Viluppuram|Kattumannarkoil|Kuthalam|Lalgudi|Harichandanpur|Turumunga|Kishanpur|Kundheigola|Khajuripada|Sarangagarh
+Maler Kotla|745||5
+Malarguee|AR||4
+Malard|IR||4
+Melrose Park|US||4
+Melrose|US||4
+Melrose|US||4
+Malhargarh|141|1|3
+Malhar|299|2|3
+Mallar|494|3|3
+Malharganj|211||3|T
+Malri|193|4|2
+Malhera|136|5
+Malharia|373|6
+Malhargarh|542|7
+Malar|194|8
+Malarnadungar|64|9
+Malari|287|10
+Malara|26|11
+Malar|577|12
+Malarpura|640|13
+Melriat|374|14
+Malar|195|15
+Malar|143|16
+Malrai|143|17
+Mallhar|572|18
+Malran ki Dhani|280|19
+Maler|242|20
+Malari|53|21
+Malar|53|22
+Malharil|51|23
+Malhara|51|24
+Maler Jatwali|345|25
+Malarnachaur|64|26
+Malarnachaur|64|9
+Malhara|315|27
+Malarna|421|28
+Malaria Khurd|23|29
+Malaria Kalan|23|29
+Malerna|570|30
+Malhar|215|31
+Malera|23|32
+Malhargarh|86|33
+Malharpura|86|33
+Malarpura|86|33
+Mallaram|680|34
+Mallaram Patti|687|35
+Malheri|477|36
+Malhari|393|37
+Mallaram|115|38
+Malareddipalle|676|39
+Malreddipet|678|40
+Malraddipalli|496|41
+Malharnagar|612|42
+Malreddipalli|726|43
+Malreddipalli|726|44
+Malara|62|45
+Malarpur|146|46
+Malreddiguda|376|47
+Malreddiguda|376|48
+Malaria|60|49
+Malhargarh|253|50
+Mallaram|122|51
+Mallareddigudem|675|52
+Malar|286|53
+Malara|274|54
+Malhara|479|55
+Malhar|566|56
+Malermeta|88|57
+Mallareddipalli|150|58
+Mallareddipalli|122|59
+Malhari|65|60
+Malari|62|61
+Malara|62|61
+Mallaram|115|62
+Mallaram|115|63
+Mallaram|685|64
+Malari|233|65
+Mallareddipet|679|66
+Mallaram|679|67
+Maleri|466|68
+Maleri|332|69
+Malrayun|585|70
+Malar|585|71
+Malara|210|72
+Malheri|142|73
+Malhar|180|74
+Malar|180|75
+Maleri|180|75
+Malera|180|76
+Malara|142|77
+Malar|188|78
+Malari|142|79
+Malara|142|79
+Malara|142|80
+Malharbodi|365|81
+Malri Khurd|193|4
+Malhara|743|82
+Maler|747|83
+Maler|188|84
+Malhargarh|21|85
+Malara|240|86
+Malharpura|86|87
+Malhra Chobe Purwa|336|88
+Meleripakkam|718|89
+Melrapa|190|90
+Malarangapalem|738|91
+Malharganj|86|92
+Malhar|268|93
+Malar|662|94
+Malari|109|95
+Malara|199|96
+Malrachhapra|109|97
+Malar Gurha|443|98
+Malla Riuni|346|99
+Malera|346|100
+Malar Chak|406|101
+Malar|305|102
+Malardih|238|103
+Malhari|238|104
+Maleroppam|758|105
+Malarbanvadi|329|106
+Mallareddipalle|758|107
+Malar|494|108
+Mallar|494|108
+Mallarahosahalli|219|109
+Malaru|515
+Malartara|515|110
+Mallarasanahatti|283|111
+Melerangattumale|276|112
+Malera|366|113
+Mallaradahundi|127|114
+Malarhalli|219|115
+Mallarajapatna|219|116
+Mallarajapura|140|117
+Mallarajpatna|127|118
+Mallarajanahundi|127|119
+Mallareddipalli|182|120
+Mallaram|693|121
+Mallareddipalli|693|122
+Malhara|338|123
+Malhara|94|124
+Malharia|94|125
+Malharia|94|126
+Mallarpur|296|127
+Malharpalya|493|128
+Mallareddipalle|98|129
+Malareddivandlapalle|758|130
+Mallaraganapalli|170|131
+Meleri|170|132
+Mallarapatti|722|133
+Melarasampattu|429|134
+Melravandavadi|430|135
+Mallarapupalli|281|136
+Meleri|720|137
+Mallareddikhandrika|772
+Melarungunam|432|138
+Meleri|431|139
+Malar|81|140
+Melaramanpudur|187|141
+Mallarnattam|378|142
+Mel Rangiyan|434|143
+Mel Arunachalapuram|378|144
+Mel Ramanadi|83|145
+Mel Ramarayapuram|378|144
+Malariterkukkudi|83|146
+Malarivadakkukudi|83|146
+Mel Arumbur|83|147
+Melaramasayapuram|378|148
+Melarippattu|719|149
+Mel Arungunam|433|150
+Malrajankuppam|432|151
+Mel Radhamur|433|152
+Mallarpatti|723|153
+Mel Arasur|27|154
+Malharpada|179|155
+Malarpada|179|156
+Malar|371|157
+Malarbahal|599|158
+Malrigan|402|159
+Malerma|402|160
+Malharrao|687|35
+Malarna|64|9

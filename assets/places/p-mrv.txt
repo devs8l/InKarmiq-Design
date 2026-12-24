@@ -1,0 +1,233 @@
+|Daman|Marwar Junction|Bhaniyana|Pusad|Mumbai Suburban|Amalner|Dudu|Mangalvedhe|Handwara|Kotdwara|Lalitpur|Kulpahar|Upleta|Marwahi|Bali Chowki|Bilaspur|Bijnor|Talawara|Tendukheda|Badgaon|Joshimath|Bamori|Bhopalpattnam|Ludhiana East|Jintur|Balod|Narharpur|Magarlod|Naigaon Khairgaon|Patan|Narsimhapur|Shivpuri|Badarwas|Mauranipur|Raisen|Ron|Budni|Prithvipur|Naugarh|Ner|Ramna|Mahoba|Laundi|Bindki|Bahadurpur|Atarra|Malthon|Jawa|Ramnagar|Huzur|Rampur Naikin|Bahari|Majhauli|Deori|Raniganj|Chhapara|Sadar|Lalganj|Nagina|Dhaurahara|Haidergarh|Dhoomakot|Kothi|Birsinghpur|Mahagaon|Mankapur|Itwa|Domariyaganj|Bansi|Kakapora|Bikapur|Amethi|Harraiya|Bhiti|Basti|Kadipur|Jalalpur|Ghanghata|Gola|Deoria|Banihal|Pogal Paristan|Chandia|Shahpura|Vijayraghavgarh|Kishtwar|Bara|Dharkalan|Dantiwada|Palanpur|Sirohi|Dhamtari|Niwas|Daulatpur Chowk|Chhuikhadan|Tundra|Biswan|Dhanora|Mohla|Marri Bangla Dewri|Bichhiya|Nawabganj|Kotli|Bassi Pathana|Raipura|Behat|Sagar|Pauri|Kundapura|Mahasi|Ekma|Danta|Bijaipur|Dhyari|Budaun|Adapur|Baikunthpur|Tilhar|Buxar|Jagdishpur|Obra|Chhatarpur|Lawalaung|Dharwad|Penukonda|Tadimarri|Shikaripura|Parigi|Chilamathur|Hindupur|Tandur|Channagiri|Bheemini|Vidyapati Nagar|Itkhori|Hazaribag|Roh|Kadur|Singhia|Arkalgud|Alur|Madhepura|Bihpur|Jamui|Tirur|Ponnani|Korha|Hilsa|Karai Parsurai|Borio|Mayureswar I|Rampurhat II|Sakra|Bakhtiarpur|Khusrupur|Vaikom|Bagepalli|Chik Ballapur|Obuladevaracheruvu|Chintamani|Bangarapet|Palakkodu|Dharmapuri|Kuppam|Pakala|Chinnagottigallu|Penumuru|Kollam|Anthiyur|Erode|Kangeyam|Tiruchengode|Pugalur|Dharapuram|Mannargudi|Pattukkottai|Kanke|Chainpur|Kalkulam|Agastheeswaram|Vedasandur|Vadipatti|Manapparai|Marungapuri|Ponnamaravathi|Thirumayam|Thirumangalam|Aruppukkottai|Ariyalur|Uthamapalayam|Andipatti|Karambakudi|Paramathi Velur|Mohanur|Chinnasalem|Veppanthattai|Pakribarawan|Chakai|Marwan|Marwah
+Marvdasht|IR||5
+Marawi City|PH||5
+Maravilha|BR||4
+Mer'awi|ET||4
+Maravatio de Ocampo|MX||4
+Marvila|PT||4
+Marwad|275|1|3
+Marwar Junction|109|2|3
+Marwa|207|3
+Marwadi khurd|1|4
+Marve|230|5
+Marvad|205|6
+Marwa|208|7
+Maravda|44|8
+Marwa|641|9
+Merwa|240|10
+Marwari|157|11
+Marwari|564|12
+Merwadar|85|13
+Marwahi|742|14
+Marwa|143|15
+Marwa Khurd|638|16
+Marwala|301|17
+Marwaro|64|18
+Marawan|120|19
+Marwasa|23|20
+Marwari|287|21
+Marwara|228|22
+Marwada|586|23
+Marewal|153|24
+Marwadi|106|25
+Marwapathra|653|26
+Marwari|394|27
+Marwapathra|393|28
+Marwali Tanda|121|29
+Marwali|121|29
+Marwa|210|30
+Marwa|120|31
+Marewa|57|32
+Marwasa|57|33
+Marhwa|197|34
+Marwai|88|35
+Marwari Chhoti|307|36
+Marwari Bari|307|36
+Marhawan|63|37
+Marwa|728|38
+Marwatia|566|39
+Marwadi|1|40
+Marwa Rajgarh|728|38
+Marwaniyantola|458|41
+Marwari Purwa|564|42
+Marwa|286|43
+Marwahi Dera|245|44
+Marawan|542|45
+Marhwara|330|46
+Marawangori|73|47
+Marawanmar|73|47
+Marwa|78|48
+Marwas|78|48
+Marwar|65|49
+Marwa|78|50
+Marwa|55|51
+Marwa|55|52
+Marwas|55|53
+Marwa|73|54
+Marwan|97|55
+Marwa|62|56
+Marhwa|13|57
+Marwa Dhanauli|135|58
+Marewala|301|59
+Marwa|175|60
+Marwi|325|61
+Merwarhi|240|62
+Marwa|65|63
+Marwa|65|64
+Marwadi|1|65
+Marwa Purwa|233|66
+Marwatia|359|67
+Marwatia|359|68
+Marwatia|359|69
+Marawal|610|70
+Marwi Sahai Singh|248|71
+Marwi|700|72
+Marwatia Kunwar|319|73
+Marwatia|319|73
+Merhwa|461|74
+Marwat|319|73
+Marwatia Pande|319|73
+Marwatia|319|75
+Marwatia Tiwari|319|73
+Merhwa|319|73
+Merwa|38|76
+Merwa|461|77
+Marwi|38|76
+Marwatia Babu|319|75
+Marhwarpur|461|77
+Marwatia|634|78
+Marwat|634|78
+Marwatia|231|79
+Marwat|269|80
+Marwat|231|79
+Marwao|613|81
+Marwan|613|82
+Marwar|559|83
+Marwari|400|84
+Marwa|543|85
+Merweri|585|86
+Marwa|348|87
+Marwan|523|88
+Marvada Nava Vas|331|89
+Marvada|331|89
+Merwara|331|90
+Marwara|50|91
+Marwapathra|393|92
+Marwari|142|93
+Marwari|444|94
+Marwabhat|743|95
+Marwa|652|96
+Marwa|47|97
+Marwintola|366|98
+Marawitola|747|99
+Marwapathra|653|100
+Marhwa|142|101
+Marwa|325|102
+Marwan|143|103
+Marwa|477|104
+Marwa|107|105
+Marwa|72|106
+Maravadi|58|107
+Marwara|240|108
+Marvante|494|109
+Marwat|336|110
+Marwat|47|97
+Marvargudem|178
+Marwat|66|111
+Meravas|331|112
+Marwas|23|20
+Merhwa|232|113
+Merwali|346|114
+Marwa|295|115
+Merwa|95|116
+Marwa|232|117
+Marwajhala|60|118
+Marwa|407|119
+Marwaritola|305|120
+Marwatpur|338|121
+Marwa|110|122
+Marwa|589|123
+Marevad|264|124
+Maravapalle|758|125
+Maravapalle|758|126
+Maravalli|58|127
+Marvapalle|758|128
+Maravakottapalle|758|129
+Maravapalle|758|130
+Maravapalle|758|129
+Marwigudem|683|131
+Maravanji|438|132
+Marweli|683|133
+Marwa|69|134
+Marwa|589|135
+Merawal|218|136
+Marawan|119|137
+Maravanji|284|138
+Marwa|69|139
+Maravalal|219|140
+Merve|219|141
+Marwaha|372|142
+Marwa|314|143
+Marwa|549|144
+Maravantha|145|145
+Maravancheri|145|146
+Marwa|411|147
+Marwa|123|148
+Merhwan|123|149
+Marwa|456|150
+Marwasahar|296|151
+Marwasahar|296|152
+Marwan|128|153
+Marwahi|103|154
+Marwa|103|155
+Marwaha|128|153
+Maravanthuruthu|166|156
+Marwadi buzruk|1|4
+Maravupalli|491|157
+Maravapalli|491|157
+Marvenahalli|491|158
+Marevandlapalle|758|159
+Maravupalli|491|160
+Marvalli|170|161
+Maravadi|265|162
+Maravadi|265|163
+Marvadinattam|265|163
+Maravada|281|164
+Maravapalli|759|165
+Merevaripalli|759|166
+Maravakhandrika|281|167
+Maravur|472|168
+Maravankottai|489|169
+Maravapalaiyam|489|170
+Maravapalaiyam|629|171
+Maravampalaiyam|355|172
+Maravapalaiyam|490|173
+Maravapalaiyam|629|174
+Maravakkadu|437|175
+Maravadi|437|175
+Maravankadu|31|176
+Maravakkadu|31|176
+Marwa|81|177
+Marwa|447|178
+Maravurkonam|187|179
+Maravankudiyiruppu|187|180
+Maravapatti|488|181
+Maravapatti|151|182
+Maravanur|27|183
+Maravapatti|27|184
+Maravamadurai|96|185
+Maravapatti|96|186
+Maravankulam|151|187
+Maravar Perungudi|436|188
+Maravanur|486|189
+Maravappatti|435|190
+Maravapatti|435|191
+Maravanpatti|96|192
+Maravapalaiyam|355|193
+Maravapalaiyam|355|194
+Maravanattam|719|195
+Maravanattam|379|196
+Marwa|119|197
+Marwa|549|198
+Marwan|128|199
+Marwah|585|200

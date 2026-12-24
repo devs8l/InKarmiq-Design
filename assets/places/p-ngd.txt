@@ -1,0 +1,84 @@
+|Sheopur|Dewas Nagar|Badnawar|Kannad|Lansdowne|Bangalore (South)|Khurai|Sonai|Jaora|Mandi|Kumarsain|Nirmand|Nankhari|Kotgarh|Tamia|Jamai|Chittaurgarh|Dehradun|Chhabra|Majalgaon|Nawagarh|Loha|Kalher|Devadurga|Khaga|Bijawar|Garhwa|Prabhatpattan|Lakhnadon|Rae Bareli|Tarabganj|Harraiya|Tanda|Allapur|Hata|Dindori|Phulpur|Jalgaon|Balod|Birsa|Poundi Uproda|Kotla|Nandghat|Kushalgarh|Mahasi|Tiloi|Bhimavaram|Kurupam|Baniapur|Sahara|Areraj|Banjaria|Manatu|Barbigha|Doddaballapura|Bangalore (North)|Kadur|Benipatti|Sulya|Begusarai|Kumta|Sonhaula|Ekangarsarai|Chintamani|Srinivaspur|Pennagaram|Malur|Natrampalli|Gobichettipalayam|Silli|Tamar I|Devakottai|Kadayampatti|Chandil|Palalahada|Khandapada|Barhat|Tikaetpali
+Nagda|21||5||नागदा
+Nagda|421|1
+Nagda|268|2
+Nagda|266|3
+Nagad|480|4
+Nagdeogarhi|240|5
+Nagadevanahalli|328|6
+Nagda|73|7
+Nagdirgram|291|8
+Nagdi|80|9
+Nagdhar|143|10
+Nag Deo|53|11
+Nagadi|163|12
+Nagadhar|53|13
+Nagadhar|53|14
+Nagdaun|285|15
+Nagdev|285|16
+Nagdi|421|1
+Negdiya Bara|282|17
+Negdiya Chhota|282|17
+Nagadwangaon|569|18
+Nagda|442|19
+Nagdi|442|19
+Nagadgaon|297|20
+Nagda|655|21
+Nagdarwadi|121|22
+Nagdhar|678|23
+Nagaddinne|91|24
+Nagdilpur|245|25
+Nagda|286|26
+Nagdarwa|458|27
+Nagdhana|315|28
+Nagdhar|62|29
+Nagdilpur|92|30
+Nagdahi|233|31
+Nagdapur|319|32
+Nagdarpur|461|33
+Nagdaha|461|34
+Naghdiha|360|35
+Nagdon|400|36
+Nagdilpur|348|37
+Nagduli|205|38
+Nagadabri|653|39
+Nagdehi|335|40
+Nagdabra|392|41
+Nag Dramman|188|42
+Nagdha|655|43
+Nagda Bari|326|44
+Nagda Chhoti|326|44
+Naghdal Purwa|336|45
+Nagdaiyapur|700|46
+Nagedupalem|7|47
+Nagadaguda|753|48
+Nagdiha|66|49
+Negadion ka Khera|308|50
+Nagdaha|95|51
+Nagdaha|95|52
+Nagad|110|53
+Nagdih|459|54
+Nagadenhalli|329|55
+Nagdasanhalli|328|56
+Nagdevanahalli|284|57
+Nagdah|152|58
+Nagadari|276|59
+Nagdah|318|60
+Nagadde|18|61
+Nagdaha|314|62
+Nagdoi|123|63
+Nagadenahalli|491|64
+Nagadepalli|170|65
+Nagadasampatti|265|66
+Nagdenhalli|170|67
+Nagadevampatti|722|68
+Nagadevampalaiyam|489|69
+Nagedih|81|70
+Nagadih|81|71
+Nagadi|434|72
+Nagadichchanpatti|70|73
+Nagadungri|455|74
+Nagadhara|553|75
+Nagdhar|555|76
+Nagdewa|549|77
+Nagadihi|37|78

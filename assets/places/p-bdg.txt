@@ -1,0 +1,123 @@
+|Budgam|Udupi|Mangalore|Raniwara|Nandipet|Rampur Maniharan|Chowki Choura|Kargil|Malkapur|Udalguri|Seragad|Phulabani|Manesar|Nirmand|Rajgarh|Niwai|Bamanwas|Nakur|Khatauli|Sarada|Omarga|Chand|Khandwa|Nalgonda|Bhadravati|Bindki|Naigarhi|Prabhatpattan|Deori|Narsimhapur|Sakri|Faizabad|Pahalgam|Rithi|Shahpura|Karchhana|Barwani|Kukshi|Shahade|Lanji|Marwahi|Belgahana|Khairagarh|Dharwala|Bhawarna|Tira Sujanpur|Mandi|Padhar|Rewalsar|Amloh|Sirsi|Saharanpur|Sagar|Bijapur|Nandapur|Dumbriguda|Biswanathpur|Belaghar|Ambadala|Tumudibandha|Bakavand|Jagdalpur|Kosagumuda|Mathili|Bishamakatak|Gudari|Makdi|Kotagarh|Chandrapur|Brahmanigaon|Aswaraopeta|Kishangarh|Pansemal|Bisalpur|Bantwal|Kundapura|Tirthalli|Puttur|Hiriyur|Mysuru|Somvarpet|Virajpet|Anjad|Sendhwa|Bhikangaon|Chintamani|Palakkodu|Heggadadevanakote|Chamrajnagar|Mandu|Jhalda I|Kamarposh Balang|Kaniha|Khamar|Giridih|Sono|Chakai|Gande|Raikia|Tikabali|Bhanjanagar
+Bhadgaon|205||4
+Badagara|165||4
+Badagry|NG||4
+Badgam|584|1|3
+Badagrama|494|2|3
+Badagabettu|494|2|3
+Badagal Ulipadi|276|3|3
+Badgaon Dhasan|29||3|T
+Badger|US||3
+Badgaon|204|4
+Badgoni|115|5
+Badgaon|72|6
+Badgran|202|7
+Badgam|617|8
+Bhadgani|293|9
+Badagaon|547|10
+Badagada|241|11
+Badaghara|402|12
+Badgujar|225|13
+Badgai|163|14
+Badgala|51|15
+Bad Gaur Kalan|26|16
+Bad Gahnoli|64|17
+Badgaon|72|18
+Bhadgi|129|19
+Badgaon|23|20
+Bedga|111|21
+Badgaon|285|22
+Badgaon|253|23
+Badagudem|122|24
+Badgaon|587|25
+Badgharhwa|245|26
+Badgawan|78|27
+Badegaon|315|28
+Badguwan|73|29
+Badgawan|120|30
+Bhadgaon|262|31
+Badaghpur|248|32
+Badgom|340|33
+Badgaon|543|34
+Badagaon|543|34
+Badgiri|400|35
+Badgohna Kalan|348|36
+Badgohna Khurd|348|36
+Badgaon|532|37
+Badgaon|266|38
+Bhadgaon|370|39
+Badgaon|335|40
+Badgawan|742|41
+Badgawan|299|42
+Badaghat|743|43
+Bhadega|288|44
+Badghawar|188|45
+Badhghar|222|46
+Badgaon|143|47
+Badagraon|143|48
+Badgaon|143|49
+Badgujaran|477|50
+Badgikeri|18|51
+Badgaon|72|52
+Badaganamane|58|53
+Badagudem|586|54
+Beddaguda|168|55
+Beddaguda|734|56
+Bedagam|190|57
+Badagam|402|58
+Badegam|404|59
+Badegam|402|58
+Badagam|402|60
+Badaguda|320|61
+Bedagam|320|61
+Bedaguda|320|62
+Badaguda|551|63
+Badaguda|403|64
+Bada Gottiguda|404|65
+Badaguda|404|65
+Bada Gusiri|404|65
+Badagam|404|66
+Badhagaon|654|67
+Badaguda|402|68
+Badaguda|404|69
+Badagam|402|70
+Badgamadugu|689|71
+Badgaon|351|72
+Bhadgon|532|73
+Bhadgawan|101|74
+Bedgod|58|53
+Badaga Yekkar|276|3
+Badaga Mijar|276|3
+Badaga Yedapadavu|276|3
+Badaga Bellur|276|75
+Badagabebade|494|76
+Badagbailo|58|77
+Badagakajekar|276|75
+Bedagannur|276|78
+Badaganhatti|283|79
+Badagalahundi|127|80
+Bedagotta|172|81
+Badagarakeri|172|82
+Badaga|172|82
+Bedegadde|18|51
+Badgi|18|51
+Badgaon|532|83
+Badgaon|532|84
+Badgaon|529|85
+Badaguvarahalli|491|86
+Bedagarapatti|265|87
+Badga|127|88
+Badagalpur|493|89
+Bedguli|493|89
+Badgaon|632|90
+Badgaon|93|91
+Badgaon|37|92
+Bada Gunduri|553|93
+Badagund|553|94
+Badgunda Kalan|235|95
+Badgaon|549|96
+Badgunda|549|97
+Badgunda|235|98
+Badegoba|402|99
+Badegoda|402|100
+Badegoda|241|101

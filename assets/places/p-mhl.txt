@@ -1,0 +1,212 @@
+|Garhshankar|Baghmara Cum Katras|Phillaur|Beed|Petlad|Mauzamabad|Nagpur Rural|Kandi|Mumbai|Kalikiri|Sonipat|Ramgarh|Murud|Bangalore (North)|Churu|Ambala|Chikmagalur|Malshiras|Latur|Bodla|Mohkhed|Bhadra|Sidhmukh|Ani|Kumarsain|Bagha Purana|Narag|Solan|Jagadhri|Lachhmangarh|Adampur|Sapotra|Multai|Budhana|Bathinda|Dharamkot|Jansath|Ghaziabad|Sunam|Kaithal|Atru|Rupbas|Ludhiana East|Selu|Sengaon|Rup Nagar|Shahapur|Tanoor|Bodhan|Agra|Kareli|Amarwara|Seoni|Jaswantnagar|Kamptee|Nagpur Urban|Farrukhabad|Pohri|Muktainagar Edlabad|Guna Nagar|Kurwai|Nepanagar|Nandura|Maunath Bhanjan|Zamania|Khalwa|Digras|Mohadi|Mauda|Tumsar|Moth|Chimur|Pauni|Warora|Pipariya|Obra|Bhiwapur|Dhoomakot|Aundha Nagnath|Moradabad|Bilari|Bilsi|Mankapur|Utraula|Mehdawal|Sultanpur|Patti|Khajni|Gorakhpur|Bansgaon|Pogal Paristan|Salempur|Nurpur|Malegaon|Ajnala|Firozpur|Dera Baba Nanak|Zira|Sakoli|Dasua|Jaswan|Parola|Arjuni Morgaon|Hoshiarpur|Banga|Sihunta|Dharwala|Pandariya|Kangra|Palampur|Baijnath|Bhawarna|Nawanshahr|Naina Devi|Panjehra|Dehar|Sundarnagar|SAS Nagar Mohali|Chandigarh|Sanganer|Mamlig|Dudhi|Sardhana|Dewas|Srinagar|Pusour|Bheden|Tikiri|Hiramandalam|Shehera|Chaukhutiya|Ranikhet|Sondawa|Nainital|Someshwar|Dhari|Aonla|Bareilly|Barharia|Sindkhede|Bansdih|Dulhin Bazar|Nilambar Pitambarpur Lesliganj|Mangalore|Beltangady|Ballarpur|Chandgad|Amritsar II|Konch|Dharmasagar|Kundapura|Baisa|Dhuraiya|Dagarua|Mayureswar I|Rampurhat II|Islampur|Yawal|Jokihat|Motala|Kollegal|Anekal|Burmu|Angara|Gomia|Gola|Kasmar|Anandpur|Peraiyur|Marungapuri|Ariyalur|Erki Tamar II|Saraikela|Kharsawan|Majhgaon|Balimi|Charamal|Jamankira|Rairakhol|Harbhanga
+Mahalingpur|492||4
+Mahalapye|BW||4
+Mahlsdorf|DE||4
+Mahallat Damanah|EG||4
+Mehal Meda|ET||4
+Mahallat|IR||4
+Mhalamba|TZ||4
+Mehlville|US||4
+Mahalpur|215|1|3
+Mahlidih|267|2|3
+Mahal|193|3|2
+Mhalas Jaula|297|4
+Mehlav|405|5
+Mahlan|208|6
+Mahaljhari|481|7
+Mahalandi|418|8
+Mahalakshmi|615|9
+Mahal|736|10
+Mahlana|43|11
+Mahal Kalandrian|597|12
+Mahal Shahan da|597|12
+Mahalunge|369|13
+MahaLakshmiPuram|328|14
+Mahlon ka Bas|280|15
+Mahlan|344|16
+Mahal|284|17
+Mahalung|44|18
+Mahalangra|367|19
+Mahlighat|412|20
+Mahalpur|285|21
+Mehliya|460|22
+Mahlana Uttarada|280|23
+Mahlana Dikhnada|280|23
+Mahlgi|163|24
+Mahlana|53|25
+Mahla Khurd|518|26
+Mahlog|51|27
+Mahlana|51|27
+Mahlog|45|28
+Mehlanwali|638|29
+Mahalakpur|345|30
+Mahalsara|217|31
+Mahalgaon|441|32
+Mahlawari|315|33
+Mehlari|285|21
+Mahaljana|129|34
+Mahla Kalan|518|26
+Mahalan|310|35
+Mahal|518|36
+Mahelki|129|37
+Mahluddinpur Dhabarsi|237|38
+Mahlan|67|39
+Mahal Kheri|607|40
+Mahela|442|41
+Mahalpur Chura|312|42
+Mahalpur|312|42
+Mahlon|153|43
+Mahalaspur|106|44
+Mahalsapur|363|45
+Mahalshi|363|45
+Mahalan|75|46
+Mahalaroja|496|47
+Mahalingi|691|48
+Mahalakshmi Camp|115|49
+Mahal|353|50
+Mahalpura|120|51
+Mehlon|285|52
+Mehlon|62|53
+Mahlai|249|54
+Mahalgaon|481|55
+Mahal|481|56
+Mehlai|246|57
+Mahalpur Kachhi|312|42
+Mahloni|57|58
+Mahalkheda|205|59
+Mahalpur|228|60
+Mehaluwa|12|61
+Mehaluwa Chouraha|12|61
+Mahal Gurara|533|62
+Mahalangi|293|63
+Mahlipur|466|64
+Mahli|236|65
+Mahlu|253|66
+Mahalangi|1|67
+Mahalgaon|313|68
+Mahalgaon|481|69
+Mahalgaon|313|70
+Mahluwa|197|71
+Mahalgaon|587|72
+Mahalgaon|313|73
+Mahalgaon Khurd|587|74
+Mahalgaon|587|74
+Mahalwara|216|75
+Mahalpur|624|76
+Mahalgaon|481|77
+Maheli|240|78
+Mahalajgaon|363|79
+Mahlakpur Mafi|132|80
+Mahlakpur Nizampur|132|80
+Mahloli|132|81
+Mahlauli|295|82
+Mahal Khalsa|233|83
+Maheli|463|84
+Mahla|634|85
+Mahlu Asapur|38|86
+Mahela Sarai|97|87
+Mahalwar|231|88
+Mahla|231|89
+Mahelwar|231|90
+Mahlimarg|613|91
+Mahal Dhaurehra|269|92
+Mahal Majharia|269|92
+Mehlri|188|93
+Mhalangaon|482|94
+Mahlanwala|342|95
+Mahalam|244|96
+Mahal Singhwala|244|96
+Mahlowali|226|97
+Mahlewala|244|98
+Mahalgaon|313|99
+Mahal|215|100
+Mahala|188|101
+Mhalpur|205|102
+Mahalgaon|365|103
+Mahlanwali|215|104
+Mahal|215|1
+Mahliana|522|105
+Mahli|522|105
+Mahli|288|106
+Mahlu|288|106
+Mahli|412|20
+Mahla|288|107
+Mahli|412|108
+Mehalu|188|109
+Mahal Holta|188|110
+Mahlpat|188|111
+Mahlag Buhli|188|112
+Mahlag Uparli|188|112
+Mahalon|522|113
+Mahal Khurd|522|113
+Mehla|298|114
+Mehla|45|115
+Mahla|143|116
+Mahli|143|117
+Mahali|521|118
+Mahla Majra|593|119
+Mahal|208|120
+Mahla|45|121
+Mahalpur|624|122
+Mahalka|136|123
+Mahalapura Bara|268|124
+Mehlchauri|240|125
+Mahloi|90|126
+Mahale|534|127
+Mahalakata|534|127
+Mahalingaguda|404|128
+Mahalakshmipuram|40|129
+Mehelan|108|130
+Mehalchaura|346|131
+Mehalkhali|346|131
+Mehalkhand|346|132
+Mahalgaon|580|133
+Mahal Khet|124|134
+Mehala|346|135
+Mehal|124|136
+Mahli Dandi|322|137
+Mahlu|322|138
+Mahal|46|139
+Mhalpur|262|140
+Mahlipur|332|141
+Mahalbalipur|103|142
+Mahluniatola|110|143
+Mahalingeshware Deven|276|144
+Mahalingeshwara Dev|276|145
+Mahali Tukum|587|146
+Mahalunge|169|147
+Mahl|342|148
+Mahalevadi|169|147
+Mahlua|206|149
+Mahalingapalli|693|150
+Mahalingeshwar|494|151
+Mahalbari|94|152
+Mahela|550|153
+Mahalbari|94|154
+Mahalwari|784
+Mahallah|296|155
+Mahallapara|296|156
+Mahlabad|123|157
+Mahalkhedi|205|158
+Mahalgaon|373|159
+Mahalingi|293|160
+Mahalingankatte|493|161
+Mahalchauadenhalli|328|162
+Mahlipara|81|163
+Mahlijhunjhutoli|81|164
+Mahlibandh|446|165
+Mahalidih|632|166
+Mahlitoli|446|167
+Mahlitopa|52|168
+Mahalingaswami Kovil|151|169
+Mahalippatti|27|170
+Mahalingapuram|486|171
+Mahliburu|618|172
+Mahali Murup|455|173
+Mahalisai|455|174
+Mahalipokhar|52|175
+Mahalunda|263|176
+Mahalinga|68|177
+Mahalingkudar|68|178
+Mahalinga|68|179
+Mahalikpara|556|180

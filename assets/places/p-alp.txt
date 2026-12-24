@@ -1,0 +1,143 @@
+|Aheri|Cuddalore|Tambaram|Chengalpattu|Allapalli|Magam|Tangmarg|Talera|Lalitpur|Dataganj|Bilgram|Malakhera|Badoda|Chhabra|Sindkhed Raja|Majalgaon|Aurad|Narayankhed|Bidar|Pitlam|Patharia|Doulathabad|Koil|Atrauli|Sikandra Rao|Palera|Bijawar|Mohammadabad|Karanja|Warora|Balanagar|Tadoor|Kaimganj|Kunda|Machhlishahr|Purwa|Colonelganj|Maharajganj|Ramsanehighat|Gauriganj|Haidergarh|Bilari|Shahabad|Utraula|Shahoora|Faizabad|Bhiti|Kadipur|Allapur|Khajni|Madhuban|Bhokardan|Vaijapur|Palwal|Garhmukteshwar|Kaikalur|Pachrukhi|Bonakal|Ranastalam|Uthukkottai|Bajpur|Salumbar|Barauli|Baikunthpur|Nawabganj|Haspura|Mangalore|Hanagal|Rolla|Madhugiri|Koratagere|Doddaballapura|Obuladevaracheruvu|Hosakote|Payyannur|Challakere|Andhratharhi|Teghra|Ghat Kusumbha|Arkalgud|Nagamangala|Pandavpura|Srirangapatna|Kundurpi|Konch|Kadwa|Baireddipalle|Krishnagiri|Thandrampet|Vijayapuram|Satyavedu|Nemili|Arakonam|Tindivanam|Kancheepuram|Maduranthakam|Uthiramerur|Marakanam|Thiruvananthapuram|Annur|Karunagappally|Dasapalla|Kangeyam|Bishungarh
+Aleppo|SY||7
+Al Fayyum|EG||6
+Alappuzha|347||5|||Alleppey
+Alappuzha|347||5|||Alleppey
+Al Fashn|EG||5
+Al Faw|IQ||5
+Al Fallujah|IQ||5
+Al Fqih Ben Calah|MA||5
+Allapuram|429||4
+Al Furjan|AE||4
+Alfenas|BR||4
+Alfter|DE||4
+Alfafar|ES||4
+Alfortville|FR||4
+Alfreton|GB||4
+Al Fahahil|KW||4
+Al Fintas|KW||4
+Al Farwaniyah|KW||4
+Alphen aan den Rijn|NL||4
+Alfornelos|PT||4
+Alapayevsk|RU||4
+Al Fulah|SD||4
+Al-Fashaqah|SD||4
+Al-Faw|SD||4
+Alapli|TR||4
+Allapattah|US||4
+Alpharetta|US||4
+Alafaya|US||4
+Allapalli|366|1|3
+Alappakkam|433|2|3
+Alapakam|718|3|3
+Alappakkam|718|4|3
+Alpinopolis|BR||3
+Alfeld|DE||3
+Alpignano|IT||3
+Al Fuhays|JO||3
+Alfena|PT||3
+Alfragide|PT||3
+Allapalli|689|5
+Alapur|584|6
+Alpathar|324|7
+Alphanagar|292|8
+Alapur|157|9
+Alapur|295|10
+Alapur|220|11
+Alapur|345|12
+Alapura|421|13
+Allapura|442|14
+Alapur|293|15
+Alapur|297|16
+Allapur|303|17
+Allapur|678|18
+Allapur|303|19
+Allapur|685|20
+Alapur|274|21
+Allapur|676|22
+Alapur Garhia|349|23
+Alafpur|349|24
+Alepur|602|25
+Alpur|29|26
+Alpura|286|27
+Alapur|236|28
+Alapur|361|29
+Alfar|587|30
+Alapur|682|31
+Allapur|681|32
+Alepur Pitdhauleshwar|246|33
+Alapur|97|34
+Alapur|200|35
+Alapur|20|36
+Alpi Purwa|233|37
+Alpi Khera|92|38
+Alpipur|325|39
+Alpipur|700|40
+Alapur|325|41
+Alapur|132|42
+Alafganj|82|43
+Alaf Jot|463|44
+Alepur|610|45
+Alapur urf Kotwa|248|46
+Alapur|248|46
+Alpaiti|461|47
+Alapur|38|48
+Alapur|461|49
+Alapar|231|50
+Alpi ka Purwa|97|34
+Alapur|466|51
+Alapur|362|52
+Allapurvadi|480|53
+Alapur|609|54
+Alapur|701|55
+Alapadu|741|56
+Alapur|46|57
+Allapadu|178|58
+Alapeta|40|59
+Alappakkam|422|60
+Alapur|452|61
+Alpur|23|62
+Alapur|232|63
+Alapur|232|64
+Alhapur|322|65
+Alpa|338|66
+Alpe|276|67
+Allapur|475|68
+Alapanahalli|758|69
+Alapanahalli|24|70
+Alapanhalli|24|71
+Alpanhalli|329|72
+Alappanhalli|329|72
+Allapalle|758|73
+Alappanhalli|329|74
+Alappadamba|289|75
+Allapura|283|76
+Alpura|152|77
+Alapur|318|78
+Alapur|459|79
+Allapatna|219|80
+Alpahalli|140|81
+Alpahalli|140|82
+Allapatna|140|83
+Allapuram|341|84
+Alpa|238|85
+Alapokhar|411|86
+Alapalle|281|87
+Alappatti|487|88
+Allappanur|430|89
+Alappakkam|281|90
+Alappakkamkhandriga|281|90
+Allappakunta|759|91
+Alappakkam|720|92
+Alapakkam|720|93
+Alappakkam|432|94
+Alappakkam|431|95
+Alappakkam|718|96
+Alappakkam|431|97
+Alappakkam|432|98
+Alappad|473|99
+Alappalaiyam|279|100
+Alappattu|472|101
+Alpanga|555|102
+Alapichchekavundanpudur|629|103
+Alpito|218|104

@@ -1,0 +1,182 @@
+|Koyilandi|Aluva|Trichur|Kunnathunad|Chakai|Khizirsarai|Kharar|Pratap Nagar ST|Lodhika|Babra|Kangan|Rajpura|Kannauj|Kishni|Bidhuna|Vatakara|Nimapada|Darjeeling Pulbazar|Thanesar|Tapukara|Assandh|Hardwar|Shamli|Girwa|Dhampur|Rampur|Siana|Chamkaur Sahib|Koil|Gabhana|Rupbas|Patharia|Patiyali|Mainpuri|Ghiror|Shahjahanpur|Sironj|Lateri|Sikandra Rao|Saidpur|Lalganj|Ghazipur|Rasra|Zamania|Sagar|Patti|Mariahu|Handia|Bighapur|Nagina|Rae Bareli|Kaiserganj|Mankapur|Harraiya|Akbarpur|Kadipur|Muhammadabad Gohna|Allapur|Kunda|Soraon|Ajnala|Sonipat|Ganaur|Budhana|Sultanpur Lodhi|Mukerian|Baloda|Laharpur|Atholi Paddar|Churah|Nawabganj|Nabha|Bassi|Palwal|Ambabhona|Biswanathpur|Lakshmipur|Rayagada|Seskhal|Baheri|Kesaria|Puttur|Teghra|Kannur|Iritty|Kozhikode|Thamarassery|Boarijor|Vaishali|Barsoi|Jandaha|Shahabad|Perinthalmanna|Attappadi|Tirur|Ponnani|Pattambi|Kunnamkulam|Kochi|Paravur|Ottappalam|Palakkad|Alathur|Chalakkudy|Kuttanad|Karthikappally|Konni|Kottarakkara|Varkala|Kollam|Vaikom|Ambalappuzha|Mavelikkara|Kunnathur|Jagannath Prasad|Namkum|Khunti|Torpa|Raidih|Simdega|Palkot|Kamdara|Bano|Jaldega|Killiyoor|Peerumade|Kaniha|Khandapada|Jamankira
+Qyzylorda|KZ||6
+Kyzyl|RU||5
+Kiziltepe|TR||5
+Cizre|TR||5
+Kizhake Chalakudi|485||4
+Kaij|297||4
+Kizhuparamba|145||4
+Kizhuvalam-Koonthalloor|473||4
+Cizhu|CN||4
+Caijia|CN||4
+Caijiagang|CN||4
+Cieza|ES||4
+Kaizuka|JP||4
+Kaizu|JP||4
+Kizugawa|JP||4
+Kyzyl-Kyya|KG||4
+Kizlyar|RU||4
+Kizilyurt|RU||4
+Kizel|RU||4
+Kiziba|UG||4
+Keizer|US||4
+Kizhariyur|165|1|3
+Kizhakkumbagam|251|2|3
+Kizhuppillikkara|485|3|3
+Khizirsarai|238||3|T
+Kyzyl-Suu|KG||3
+Kizilcahamam|TR||3
+Kyazanga|UG||3
+Kizhillam|251|4
+Kiajori|549|5
+Khizr Sarai|238|6
+Khizrabad|521|7
+Khizrabad|638|8
+Khijariya|85|9
+Khijadia|343|10
+Kijapor|640|11
+Khizrpur|104|12
+Khizarpur Bagh|471|13
+Khizarpur|146|14
+Khizarpur|462|15
+Kizhal|165|16
+Kaijanga|427|17
+Kaijalia|272|18
+Khizarpura|161|19
+Khizrpur|345|20
+Khizrabad|181|21
+Khizri|638|8
+Khizarpur Kalanjra|531|22
+Khizarpur|699|23
+Kaija|23|24
+Khizarpur|301|25
+Khizarpur|82|26
+Khizarpur|294|27
+Khizrpur|75|28
+Khizarpur|349|29
+Khizarpur|349|30
+Khijuri|312|31
+Khaijra Kalan|274|32
+Khizarpur|612|33
+Khija|146|34
+Khizrpur|146|35
+Khizirpur|60|36
+Khaijrauda|12|37
+Khaijrahali|12|38
+Khizrpur|602|39
+Khizrpur Qasba|602|39
+Khizirpur|236|40
+Khizirpur|337|41
+Khizirpur|236|42
+Khijuri|332|43
+Khizirpur|236|44
+Khaijrabad|73|45
+Khizrpur|97|46
+Khizirpur|200|47
+Khizraha|348|48
+Khizrpur|348|48
+Khijhauli|20|49
+Khijarpur Jaggu|301|50
+Khizrpur Karaundi|92|51
+Khizrapur|336|52
+Khizrpur|233|53
+Khizripur|319|54
+Khizirpur|461|55
+Khijir Ahmadpur|337|41
+Khizrabad|38|56
+Khizarpur|466|57
+Khizirpur|461|58
+Khizarpur Chhoto|461|58
+Khizirpur|97|59
+Khizirpur|348|60
+Khizrpur|236|42
+Khizarabad|236|42
+Khizrpur|342|61
+Khizarpur Jat|43|62
+Khizarpur Ahir|43|63
+Khizarpur|129|64
+Khizarpur|185|65
+Khizrpur|215|66
+Khaija|408|67
+Khizrapur|47|68
+Khizr Purwa|47|68
+Kija|585|69
+Khij|288|70
+Khizrpur Inayatpur|325|71
+Khizarpur|104|72
+Khijura|208|73
+Khijurka|609|74
+Khijupali|534|75
+Kiyajharan|190|76
+Khaijakhar|168|77
+Kiajolla|404|78
+Khijalingi|404|79
+Khizarpur|322|80
+Khizirpura|95|81
+Khizarpur|322|71
+Kijana|276|82
+Khizar Chak|318|83
+Kizhtalli|289|84
+Kizhur|289|85
+Kizhpalli|289|85
+Kizhinnanyam|165|1
+Kizhakkummuri|165|86
+Kizhakkott|165|87
+Khijuri|396|88
+Khijirpur|15|89
+Khizirpur|411|90
+Khizirpur Jasparha|15|91
+Khizrnagar|220|92
+Kizhattur|145|93
+Kizhe Ummathumpadika|357|94
+Kizhumuri|145|95
+Kizhumuri|145|96
+Kizhumuri|357|97
+Kizhungattol|145|93
+Kizhayur|357|97
+Kizhukkara|145|96
+Kizhur|485|98
+Kizhake Manjanakad|251|99
+Kizbakapuram|251|100
+Kizhur|357|101
+Kizhakkumbram|357|102
+Kizhakkancheri|357|103
+Kizhadur|485|104
+Kizhakummuri|485|104
+Kizhakke Kadungalur|251|100
+Kizhakke Kunnumel|347|105
+Kizhakkekara Vadakku|347|106
+Kizhakkekara Tekku|347|106
+Kizhavallur|468|107
+Kizhakketheruvu|472|108
+Kizhakabhagathuvattam|473|109
+Kizhattur|472|108
+Kizhuthoni|472|108
+Kizhanur|472|108
+Kizhakkanela|473|109
+Kizhakkanela|472|110
+Kizhakum Bhagam|472|108
+Kizhakkumbhagam|166|111
+Kizhakkumcheri Tekku|166|111
+Kizhakkebhagam|347|112
+Kizhakkupurampadam|347|112
+Kizhakku|347|113
+Kizhakkumkara|472|114
+Kizhakkemanad|472|108
+Kiajhor|241|115
+Khijri|81|116
+Khijri|618|117
+Khijurtoli|618|118
+Khijurtoli|447|119
+Khijri|395|120
+Khijurtoli|447|121
+Khijri|447|122
+Khijurtoli|395|123
+Khijurbaha|395|123
+Khijurtoli|395|124
+Kizhmidalam|187|125
+Kizhekudi|212|126
+Kiajhar|553|127
+Kiajhar|555|128
+Khijuria|549
+Kiajharan|68|129

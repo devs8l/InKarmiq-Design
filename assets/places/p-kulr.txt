@@ -1,0 +1,214 @@
+|Kolaras|Keolari|Budhlada|Koilwar|Basoda|Samana|Rahta|Basavana Bagevadi|Sepau|Chimur|Majra|Gadarwara|Bari Brahamana|Satpuli|Malsisar|Jhunjhunun|Mahroni|Taranagar|Sulthanbathery|Tendukheda|Panagar|Chachyot|Rampur|Chaupal|Jubbal|Naraingarh|Chakrata|Hisar|Mandawa|Bonli|Deori|Nakur|Muzaffarnagar|Sohagpur|Delwara|Jagraon|Sangrur|Dehradun|Joshimath|Nabha|Morinda|Sikri|Bhanupratappur|Abhanpur|Fatehabad|Damoh|Shahpura|Bazarhatnoor|Kheragarh|Kailaras|Maksoodangarh|Morena|Khategaon|Hoshangabad|Durgawati|Datia Nagar|Bhander|Chikhaldara|Bhainsdehi|Kuhi|Bhiwapur|Lakhani|Brahmapuri|Haidernagar|Meral Pipra Kalan|Kinwat|Pali|Rampur Baghelan|Semaria|Sirmour|Jamai|Nagod|Mariahu|Chaurai|Unchahara|Mirzapur|Lakhnadon|Ghansaur|Koraon|Tosham|Kerakat|Fatehpur|Dhanora|Nagpur Rural|Wani|Maihar|Khaga|Tarabganj|Koteranka|Balrampur|Utraula|Bironkhal|Harraiya|Bhanpur|Mehdawal|Allapur|Zamania|Bahoriband|Sihora|Jabalpur|Kundam|Murwara Or Katni|Dhimarkheda|Barhi|Dindori|Karchhana|Sillod|Nainpur|Sheoganj|Niwas|Bichhiya|Kurud|Baihar|Fatehgarh Churian|Shahkot|Dasua|Salekasa|Dongargarh|Pasan|Mahasamund|Saho|Bhattiyat|Mohla|Chhuriya|Bajag|Pushparajgarh|Pandariya|Beawar|Dadasiba|Khundian|Panjehra|Mainpur|Sarawati Nagar|Pauri|Boipariguda|Karakat|Ashta|Ichhawar|Desuri|Barhara|Salumbar|Nawabganj|Buxar|Nabinagar|Patan|Kannod|Bangalore (North)|Kasaragod|Babubarhi|Alauli|Kharagpur|Murliganj|Kishanganj|Parbatta|Thalassery|Konch|Sirsi|Deo|Kahalgaon|Barsoi|Murarai II|Fatwah|Ekangarsarai|Bilgram|Tirupathur|Polur|Tiruttani|Tindivanam|Vythiri|Kodumudi|Paramathi Velur|Pollachi|Rania|Latehar|Kadavur|Vedasandur|Dindiguleast|Rugudi|Suriya|Giridih|Bengabad|Tundi|Gande
+Kolar|170||5
+Kolar|304||4
+Cullera|ES||4
+Culleredo|ES||4
+Coleraine|GB||4
+Kolaras|57|1|3
+Keolari|62|2|3
+Kulrian|517|3
+Kulharia|305|4
+Kulhar|12|5
+Kularan|104|6
+Kolhar Budrukh|364|7
+Kolhar|302|8
+Kola-rue|117
+Kolari|440|9
+Kolara|587|10
+Kolar|51|11
+Khulri|120|12
+Kaular|597|13
+Kolardanda|240|14
+Kolargaon|240|14
+Kularion ka Bas|196|15
+Kulriyon ka Bas|196|16
+Keolari|157|17
+Kulriya ki Dhani|280|18
+Koleri|356|19
+Keolari Upadhyay|274|20
+Keolari|210|21
+Keolari Taradehi|274|20
+Khular|143|22
+Kuleri|517|3
+Kolar|53|23
+Kholruwa|53|24
+Kolhara|53|25
+Kularpur|344|26
+Kular|569|27
+Kuleri|217|28
+Kulriyan ki Dhani|196|29
+Kulharon|196|29
+Kolara|64|30
+Keolari|73|31
+Kulheri|72|32
+Kulheri|129|33
+Keolari|216|34
+Kolar|443|35
+Kular|153|36
+Kular Khurd|67|37
+Kulri|569|38
+Khulara|287|39
+Kularan|104|40
+Kularan|75|41
+Kolari|312|42
+Kulharkatta|394|43
+Kolar|89|44
+Kaulara Kalan|353|45
+Kaulari|353|45
+Kaulara Khurd|353|45
+Keolari|274|46
+Khulri|210|47
+Kolhari|354|48
+Kulhara|353|49
+Kolhera|131|50
+Kulhari|57|1
+Kolaras|228|51
+Kulhara|131|52
+Kolari|268|53
+Kulhari|216|54
+Kulharia|544|55
+Keolari|270|56
+Kulharia|270|57
+Keolari|479|58
+Keolari|315|59
+Kolarmet|481|60
+Kolari|481|61
+Kolaro|313|62
+Kolara|313|62
+Kolari|587|63
+Kolri Bigha|110|64
+Kholra|458|65
+Kolhari|121|66
+Keolari|157|67
+Kolhari|65|68
+Kolhar|78|69
+Kolhari|78|70
+Keolari|285|71
+Kolar|65|72
+Kolhara|200|73
+Keolari|285|74
+Kularia Bara|65|75
+Kularia Chota|65|75
+Kolhar|135|76
+Keolari|62|77
+Keolari|62|78
+Kulrihwa|348|79
+Kolar ki Dhani|306|80
+Kolhar|200|81
+Kularpurwa|245|82
+Keolarikhera|62|83
+Kolar|481|84
+Kolar|1|85
+Kolari|587|10
+Kolharikhata|65|86
+Kulharia|245|87
+Kulhari Tikri|233|88
+Kulhar|87|89
+Koelra|463|90
+Kular Jot|463|91
+Kolri|240|92
+Kulharpur Bisen|233|88
+Koelra|319|93
+Koelra|319|94
+Koelri|319|94
+Kulharia|634|95
+Kolra|461|96
+Kulharia|236|97
+Keolari|543|98
+Keolari|210|99
+Keolari|210|100
+Keolari|210|101
+Keolari|543|102
+Keolari|543|103
+Keolari|543|104
+Keolari|400|105
+Kulharia|348|106
+Khularda|480|107
+Keolari|142|108
+Kolri|188|82
+Kolar|50|109
+Keolari|142|110
+Keolari Tola|142|111
+Kulhari|393|112
+Keolari|142|111
+Keolari|335|113
+Keolardar|400|47
+Keolari Khurd|142|111
+Kolar|226|114
+Kular|193|115
+Kular|215|116
+Kolarbhatti|365|117
+Kholarghat|84|118
+Kulharia|392|119
+Kulharia|417|120
+Kolarbori|366|83
+Kulera|288|121
+Kulera|288|122
+Kulhardoh|747|123
+Kulhari|84|124
+Koelari|400|125
+Koelaritola|582|126
+Koelari|582|126
+Keolari|412|127
+Kolari ka Baria|351|128
+Kulher|188|129
+Kolhri|188|130
+Kulari|45|131
+Kulharighat|656|132
+Kolar|53|133
+Kholra|569|27
+Kulheri|240|134
+Kollaru|168|135
+Kulhariya|76|136
+Kolarama|63|137
+Kulhari|63|138
+Kolar|109|139
+Kularampur|305|140
+Kholri|23|141
+Keolaria|322|142
+Koelara Sahrai|452
+Kulhariya|407|143
+Kulharia|338|144
+Kulhar|110|145
+Kolari|268|146
+Kolrayhalli|328|147
+Kolarangode|515|148
+Kulharia|152|149
+Kuleria|413|150
+Kulhari|130|151
+Kolhara|372|152
+Kulhariatola|372|153
+Kulharia|413|154
+Kolari|289|155
+Keolari|206|156
+Kaulargadde|18|157
+Kolarhtola|338|158
+Kulhartola|314|159
+Kulhari|411|160
+Kulara|296|161
+Kolhar|103|162
+Kolhar Bigha|123|163
+Koelra|220|164
+Kularapadi|722|165
+Koleri|430|166
+Keular|422|167
+Kollar|432|168
+Kolari|356|169
+Kullarangapalaiyam|489|170
+Kolaram|355|171
+Kolarpatti|279|172
+Kulhara|618|173
+Kol Herua|398|174
+Kullarangampatti|490|175
+Kolarpatti|488|176
+Kollaramanpatti|488|177
+Kol Rudkura|179|178
+Kolhariatoli|235|179
+Kolharia|235|180
+Kolharia|235|179
+Kolharia|235|181
+Kolharia Kalan|235|181
+Kulhar|267|182
+Kolhariatoli|235|180
+Kolhariatoli|235|183
+Keolari|274|20

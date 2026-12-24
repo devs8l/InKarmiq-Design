@@ -1,0 +1,530 @@
+|Madhogarh|Tirwa|Bidhuna|Rasulabad|Derapur|Akbarpur|Sawayajpur|Hardoi|Auraiya|Bilhaur|Bhognipur|Bah|Datia|Mahoba|Lalganj|Dhaurahara|Lakhimpur|Laharpur|Biswan|Mahmudabad|Bahraich|Colonelganj|Gonda|Bakshi Ka Talab|Sadar|Mohanlalganj|Nawabganj|Ramsanehighat|Sirauli Gauspur|Haidergarh|Maharajganj|Tiloi|Rae Bareli|Musafirkhana|Baldirai|Sultanpur|Rajapur|Kanpur|Kaiserganj|Payagpur|Dalmau|Tarabganj|Amethi|Pratapgarh|Patti|Balrampur|Tulsipur|Ikauna|Mankapur|Utraula|Harraiya|Bikapur|Sohawal|Milkipur|Faizabad|Jaisinghpur|Lambhua|Bhiti|Tanda|Kadipur|Basti|Shahganj|Rudhauli|Burhanpur|Phulpur|Nizamabad|Kunda|Mehdawal|Khalilabad|Ghanghata|Allapur|Khajni|Sagri|Azamgarh|Gorakhpur|Chauri Chaura|Gola|Fatehpur|Mihinpurwa Motipur|Nanpara|Mahasi|Ramnagar|Rudauli|Gauriganj|Misrikh|Chakarnagar|Bilgram
+Purwa Gadariyan|206|1
+Purwa Gamhir|471|2
+Purwa Gauri|471|2
+Purwa Gaurwari|471|2
+Purwa Guna|471|2
+Purwa Garhe|471|2
+Purwa Gadarian|462|3
+Purwa Gularia|462|3
+Purwa Ganna|462|3
+Purwa Garhi|471|2
+Purwa Gaja|462|3
+Purwa Gadarian|464|4
+Purwa Gokha|464|4
+Purwa Gokal|464|4
+Purwa Gaulotan|464|5
+Purwa Gosain|464|6
+Purwa Gadarian|220|7
+Purwa Gangasingh|220|8
+Purwa Gadaria|464|5
+Purwa Gusain|464|5
+Purwa Gusain|462|9
+Purwa Ghanek|471|2
+Purwa Gayadin|471|2
+Purwa Gulab|186|10
+Purwa Garhi|186|10
+Purwa Ghazi|471|2
+Purwa Gumani|186|10
+Purwa Gauran|471|2
+Purwa Ghasi|471|2
+Purwa Gangu|464|4
+Purwa Ganga|471|2
+Purwa Gaja|464|11
+Purwa Gopalpur|779
+Purwa Gadarian|353|12
+Purwa Ganeshkhera|270|13
+Purwa Gadarian|564|14
+Purwa Garwar Singh|92|15
+Purwa Gulab Rai|92|15
+Purwa Gauran|92|15
+Purwa Ganeshi|92|15
+Purwa Gokal|92|15
+Purwa Gaia Parshad|92|15
+Purwa Gajraj|92|15
+Purwa Ganesh Bakhsti|92|15
+Purwa Ganga Bakhsh|92|15
+Purwa Gordi|92|15
+Purwa Gulab|92|15
+Purwa Gauri|92|15
+Purwa Gauri Dichhit|92|15
+Purwa Gadarian|175|16
+Purwa Gaddian|175|16
+Purwa Gur|175|16
+Purwa Gauri|175|16
+Purwa Gadaria|175|16
+Purwa Girdhari|175|16
+Purwa Gushain|175|16
+Purwa Godian|175|17
+Purwa Ganga|175|16
+Purwa Gurdin|175|16
+Purwa Gainda|175|16
+Purwa Gobraiya|47|18
+Purwa Gorian|175|16
+Purwa Godian|175|16
+Purwa Godwa|175|16
+Purwa Gauria|175|16
+Purwa Gularia|175|16
+Purwa Gadria|175|16
+Purwa Gaurhi|175|16
+Purwa Ganga Bakhsh|47|18
+Purwa Gadaria|47|19
+Purwa Gauhar Khan|47|19
+Purwa Gaddi|47|20
+Purwa Gushain|47|20
+Purwa Gardian|47|20
+Purwa Gobind|47|20
+Purwa Ganesh|47|20
+Purwa Gadi|47|19
+Purwa Genda Singh|336|21
+Purwa Gokaran|233|22
+Purwa Golilog|233|22
+Purwa Ghir|233|22
+Purwa Girdhari|233|22
+Purwa Ganga Din|233|23
+Purwa Gobanti|154|24
+Purwa Ghazipur|154|25
+Purwa Ghulam Husain|154|25
+Purwa Gadaria|154|25
+Purwa Ganga Chamar|154|26
+Purwa Goshain|325|27
+Purwa Gadaria|325|27
+Purwa Gurela|325|27
+Purwa Gangadin|325|27
+Purwa Gujarwan|325|27
+Purwa Gobri|325|28
+Purwa Gopal|325|29
+Purwa Ganapatri|325|27
+Purwa Gangu|325|28
+Purwa Goshain|325|28
+Purwa Gadaria|325|28
+Purwa Gadaria|325|30
+Purwa Gujaran|325|30
+Purwa Ghisa|325|30
+Purwa Gurdayal|325|30
+Purwa Goshain|325|30
+Purwa Gautman|325|30
+Purwa Gangadin Chaube|92|31
+Purwa Gobind Bakhsh|92|31
+Purwa Ghisa Ahir|92|31
+Purwa Gajraj Singh|92|31
+Purwa Ganesh Bakhsh|325|30
+Purwa Gauhar Singh|92|31
+Purwa Golhi|92|31
+Purwa Guman Singh|92|31
+Purwa Goshain|700|32
+Purwa Ganga|700|32
+Purwa Gautman|700|32
+Purwa Gujaran|700|32
+Purwa Gadaria|700|32
+Purwa Ganga Singh|325|30
+Purwa Gangadin|325|30
+Purwa Gani|325|28
+Purwa Guman Singh|325|30
+Purwa Ganga Ram|325|30
+Purwa Gorian|325|30
+Purwa Gohiautan|325|30
+Purwa Ganeshi|325|30
+Purwa Gularia|325|28
+Purwa Ghat|325|28
+Purwa Goria|325|28
+Purwa Ghisan|325|30
+Purwa Gorian|325|28
+Purwa Gaya Din|325|30
+Purwa Ganga Din Singh|325|28
+Purwa Gulzar Singh|325|30
+Purwa Gurdat Singh|325|30
+Purwa Garhi|325|30
+Purwa Ghisa Gujar|700|32
+Purwa Gopal|325|30
+Purwa Garwar Singh|325|30
+Purwa Goin|700|32
+Purwa Guru|92|33
+Purwa Ghamoria|92|33
+Purwa Golal|92|33
+Purwa Gulab Singh|92|31
+Purwa Gaya Bakhsh|92|31
+Purwa Ghuna|92|31
+Purwa Gaja|92|31
+Purwa Ganesh Singh|92|31
+Purwa Gangadin|700|32
+Purwa Goharwar|700|32
+Purwa Ganpat|92|31
+Purwa Gurdat Singh|92|31
+Purwa Girhau|700|34
+Purwa Gulzar|700|34
+Purwa Gudri|700|34
+Purwa Gangadin|38|35
+Purwa Gadaria|38|35
+Purwa Gurdat|38|35
+Purwa Goshain|38|35
+Purwa Agnu|700|34
+Purwa Gadaria|38|36
+Purwa Gulzar|38|35
+Purwa Ghirau|38|35
+Purwa Ganesh|38|35
+Purwa Ganga|38|35
+Purwa Gajadhar|38|35
+Purwa Gangadhar|38|35
+Purwa Gulal|38|36
+Purwa Gopal|38|36
+Purwa Gajadharla|38|36
+Purwa Ganesh|38|36
+Purwa Ghog|565|37
+Purwa Gusaion|154|24
+Purwa Ganga|186|38
+Purwa Gharali Singh|336|39
+Purwa Giya Din Singh|336|39
+Purwa Guman Khan|336|39
+Purwa Goshain|233|22
+Purwa Ghat|233|22
+Purwa Ganesh|336|40
+Purwa Gadarian|92|41
+Purwa Gangadin|92|33
+Purwa Gurai|92|33
+Purwa Agia Ram|233|42
+Purwa Guria|233|42
+Purwa Gauria|233|42
+Purwa Goshain|700|43
+Purwa Gadarian|700|43
+Purwa Gheru|700|43
+Purwa Gangu|700|43
+Purwa Ghasiawan|700|43
+Purwa Ghazi|700|43
+Purwa Gangi|700|43
+Purwa Gadaria|700|43
+Purwa Gajadher|700|43
+Purwa Gulzar|700|43
+Purwa Ganga|700|43
+Purwa Ganesh|700|43
+Purwa Gadaria|97|44
+Purwa Gadarian|97|44
+Purwa Gajrad Singh|97|44
+Purwa Aganda|97|44
+Purwa Ganesh|97|44
+Purwa Guman|700|43
+Purwa Ghisa|700|43
+Purwa Ghusai|700|43
+Purwa Gopal|97|44
+Purwa Gokal|97|44
+Purwa Gharhai|97|44
+Purwa Gadaria|97|45
+Purwa Gayadin|700|43
+Purwa Gajadhar|700|43
+Purwa Gulal|700|43
+Purwa Ghani|700|43
+Purwa Ghamau|700|43
+Purwa Ghorapur|700|43
+Purwa Girdhar Sahai|700|43
+Purwa Ghanai|700|43
+Purwa Ganjan|700|43
+Purwa Ghesan|97|44
+Purwa Gurai|463|46
+Purwa Gadarian|463|47
+Purwa Gayadin|463|47
+Purwa Gujar Pasi|358|48
+Purwa Ganesh Pasi|358|48
+Purwa Ghirao Pasi|358|48
+Purwa Girao Hajam|358|48
+Purwa Gulzar|358|48
+Purwa Ganpat Kori|233|23
+Purwa Gadarian|233|23
+Purwa Gauri Shankar|233|23
+Purwa Gaya Parshad|233|23
+Purwa Gauria|233|23
+Purwa Goshain|233|23
+Purwa Ghasiawan|233|23
+Purwa Guiarihwa|233|23
+Purwa Ghalib|233|23
+Purwa Gadaria|233|42
+Purwa Ghulam|233|42
+Purwa Gurdin|233|23
+Purwa Ganga|233|23
+Purwa Agha|233|23
+Purwa Gurtani|233|23
+Purwa Agya Ram|233|23
+Purwa Gauri|233|23
+Purwa Goge|233|23
+Purwa Gada|233|23
+Purwa Ghurhu|233|49
+Purwa Guftar|233|49
+Purwa Ghamandi|233|49
+Purwa Goshain|233|49
+Purwa Gole Singh|233|42
+Purwa Gopal|233|42
+Purwa Gobind|233|42
+Purwa Gurdin|233|42
+Purwa Ganesh Singh|233|42
+Purwa Ganesh|233|42
+Purwa Gulab Singh|233|23
+Purwa Gend|233|23
+Purwa Gaya|463|50
+Purwa Ganesh|233|49
+Purwa Gajadhar|233|49
+Purwa Gulel Singh|463|50
+Purwa Gend|233|49
+Purwa Ganga Pasi|233|23
+Purwa Ganga|463|50
+Purwa Gharukh|233|42
+Purwa Gadarian|233|42
+Purwa Goshain|233|42
+Purwa Ghulami|233|42
+Purwa Ganga|233|42
+Purwa Ghusnag|233|42
+Purwa Ghamand|233|42
+Purwa Gaya Dat|233|42
+Purwa Gharkun|233|42
+Purwa Garhwa|233|42
+Purwa Guptar|233|42
+Purwa Gur Bakhsh|233|42
+Purwa Ghaghra|319|51
+Purwa Goshain|248|52
+Purwa Ganga|248|53
+Purwa Ganga|248|54
+Purwa Goshair|248|53
+Purwa Goshain|248|53
+Purwa Ghirau|248|53
+Purwa Ganesh|248|53
+Purwa Gulzar|248|54
+Purwa Gangaram|248|54
+Purwa Ganeshi|248|54
+Purwa Ghasi|248|54
+Purwa Gajadhar|248|53
+Purwa Ghasi|248|53
+Purwa Goshain|248|54
+Purwa Gadaria|248|54
+Purwa Gopal|248|54
+Purwa Gauri|248|54
+Purwa Ghosi|248|52
+Purwa Ganesh|248|52
+Purwa Ganesh|248|54
+Purwa Ganga|248|52
+Purwa Gayadin|248|52
+Purwa Gajraj|248|54
+Purwa Gana|248|54
+Purwa Gujar|248|54
+Purwa Gardeo|248|52
+Purwa Guman Singh|248|52
+Purwa Gulzar|248|52
+Purwa Gulbas|248|52
+Purwa Gangatara|248|52
+Purwa Ganeshi|248|52
+Purwa Agnhotri|248|52
+Purwa Guftar|248|52
+Purwa Ghurau|248|52
+Purwa Gadaria|248|52
+Purwa Gaja|248|52
+Purwa Agiaram|248|52
+Purwa Gurdayal|248|52
+Purwa Gurparshad|248|52
+Purwa Gurdin|248|52
+Purwa Gayadin|248|53
+Purwa Ghosi|248|53
+Purwa Gurcharan|248|53
+Purwa Goshain|248|55
+Purwa Guptar|248|55
+Purwa Ganga|248|55
+Purwa Gadarian|248|55
+Purwa Gayadin|248|55
+Purwa Gobind|248|55
+Purwa Gufta|248|55
+Purwa Ghuredas|248|52
+Purwa Ghulam|248|52
+Purwa Ghirau|248|52
+Purwa Girja|248|52
+Purwa Gayadin|38|35
+Purwa Gasbesh|38|35
+Purwa Goni|38|35
+Purwa Ganesh Khons|38|35
+Purwa Gobinde|38|35
+Purwa Gayadat|38|35
+Purwa Ghori|38|35
+Purwa Gadarian|38|36
+Purwa Goshain|38|36
+Purwa Gurbakhsh Singh|38|36
+Purwa Ghasiawan|38|36
+Purwa Ghasiaran|38|36
+Purwa Ghisa Khan|38|36
+Purwa Gaderia|38|56
+Purwa Goshain|38|56
+Purwa Gulzar|38|56
+Purwa Ghasr|38|36
+Purwa Gurdat|38|56
+Purwa Guthia|38|56
+Purwa Goshaia|38|56
+Purwa Gaji|38|56
+Purwa Gajaural|38|56
+Purwa Gaji|38|36
+Purwa Gopal|248|52
+Purwa Ghus|248|52
+Purwa Gelaha|248|52
+Purwa Gangaparshad|248|52
+Purwa Guja|248|52
+Purwa Gopisaran|248|52
+Purwa Gadarian|248|52
+Purwa Gudar|248|52
+Purwa Guman|38|56
+Purwa Guddu|38|56
+Purwa Ghorj|38|35
+Purwa Ghasitu|38|36
+Purwa Gadrian|38|56
+Purwa Girdhar|38|36
+Purwa Ganga|38|36
+Purwa Gurdhari|700|43
+Purwa Ganga Singh|38|57
+Purwa Gadaria|38|57
+Purwa Goshain|38|57
+Purwa Ghinhu|248|55
+Purwa Gadaria|248|55
+Purwa Gurdin|248|55
+Purwa Gajadhar|248|55
+Purwa Gharib|248|52
+Purwa Gauraut|248|52
+Purwa Gola|248|52
+Purwa Gainhu|248|52
+Purwa Gobind|248|52
+Purwa Gorahu|248|52
+Purwa Goshain|461|58
+Purwa Gadarian|319|51
+Purwa Goshain|319|51
+Purwa Gulzar|248|55
+Purwa Gulal|461|58
+Purwa Giraul|461|58
+Purwa Gobina|461|58
+Purwa Ganai|461|58
+Purwa Ganga Ram|461|58
+Purwa Garghansi|461|58
+Purwa Ganga Bishan|461|58
+Purwa Goshain|461|59
+Purwa Ghosi|461|6
+Purwa Gajraj|461|6
+Purwa Gajraj|461|59
+Purwa Goshain|461|6
+Purwa Ganga Ram|461|6
+Purwa Gosham|461|58
+Purwa Gayadin Singh|461|58
+Purwa Gangaram|461|58
+Purwa Gadaria|38|56
+Purwa Gajadhar|461|58
+Purwa Guptar|461|58
+Purwa Gadarian|461|6
+Purwa Gadrian|461|6
+Purwa Godhani|461|6
+Purwa Godam|38|60
+Purwa Ghosi|38|60
+Purwa Goshain|38|60
+Purwa Gulzar Khan|38|57
+Purwa Gayadin|38|60
+Purwa Gadaria|38|60
+Purwa Ganga|319|51
+Purwa Ghuish|319|51
+Purwa Goli|319|51
+Purwa Gaura Khurd|319|61
+Purwa Gauri Shankar|319|61
+Purwa Gafur|461|6
+Purwa Gadaria|200|62
+Purwa Gandhar|319|63
+Purwa Gandharia Faiz|319|63
+Purwa Goshain|337|64
+Purwa Gadaria|337|65
+Purwa Gadar|337|66
+Purwa Gosain|97|67
+Purwa Ghurau|634|68
+Purwa Goshain|634|69
+Purwa Gadaria|634|70
+Purwa Gaya|634|69
+Purwa Gudar|634|70
+Purwa Ghure Shahid|461|71
+Purwa Gadaria|461|71
+Purwa Gauri Singh|337|64
+Purwa Goshain|461|71
+Purwa Ganpat|231|72
+Purwa Gathi|461|71
+Purwa Gaya|461|71
+Purwa Gobind|337|73
+Purwa Gatu|337|73
+Purwa Gaya|337|73
+Purwa Gudar|337|73
+Purwa Ghurpatri|337|73
+Purwa Ghurao|337|73
+Purwa Ganesh|337|73
+Purwa Gati|337|73
+Purwa Gadarian|337|73
+Purwa Gubri|337|73
+Purwa Gokula|337|73
+Purwa Gadaria|337|64
+Purwa Gadaria|337|66
+Purwa Gadaria|337|74
+Purwa Gokul|337|74
+Purwa Garia|337|74
+Purwa Gor|337|74
+Purwa Gopi|337|74
+Purwa Gurdayal|337|64
+Purwa Gauri|337|73
+Purwa Ghosi|337|74
+Purwa Gadarian|231|75
+Purwa Ghosi|231|75
+Purwa Gadaria|231|72
+Purwa Gajadhar|231|75
+Purwa Gangadin|231|75
+Purwa Girdhari|231|76
+Purwa Garar|231|75
+Purwa Gopi|231|75
+Purwa Gokul|231|72
+Purwa Girdhari|231|77
+Purwa Goshain|231|77
+Purwa Gulabrai|97|15
+Purwa Gadarian|175|17
+Purwa Gaddi|175|17
+Purwa Garkatia|175|17
+Purwa Gaurhi|175|17
+Purwa Gagni|175|17
+Purwa Gaint Singh|175|17
+Purwa Gaddi|47|18
+Purwa Gubra|175|17
+Purwa Gaihrawan|175|17
+Purwa Ganghat|47|18
+Purwa Ghaznipur|47|19
+Purwa Gend|325|78
+Purwa Garh|325|78
+Purwa Gauria|325|78
+Purwa Godian|325|27
+Purwa Gurian|325|27
+Purwa Ghasi|325|27
+Purwa Guru|325|27
+Purwa Gadarian|325|78
+Purwa Godian|325|78
+Purwa Gangohauli|325|78
+Purwa Ghisa|325|27
+Purwa Gadaria|336|79
+Purwa Gulzar|336|79
+Purwa Gorian|336|80
+Purwa Gulra Pehlwan|336|79
+Purwa Gharib Singh|336|81
+Purwa Gadarian|336|81
+Purwa Gangadin|336|81
+Purwa Golhan|336|81
+Purwa Goria|47|20
+Purwa Gurdat Singh|336|81
+Purwa Gaura|325|82
+Purwa Gand|325|82
+Purwa Gosain|325|82
+Purwa Gadarian|325|82
+Purwa Gulab Singh|92|33
+Purwa Guthawan|92|33
+Purwa Ganga Bakhsh|92|33
+Purwa Gautam|92|33
+Purwa Ghulam Husain|248|83
+Purwa Ghasi|248|83
+Purwa Gujaran|700|34
+Purwa Ganesh|700|84
+Purwa Gajraj Singh|47|85
+Purwa Gwali|47|85
+Purwa Gobind Das|47|85
+Purwa Gaor|249|86
+Purwa Ganga Singh|220|87
+Purwa Gumani|220|87
+Purwa Ghasiram|220|87
+Purwa Gaya Parshad|220|87
+Purwa Garhi|220|87
+Purwa Gadarian|471|2

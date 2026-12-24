@@ -1,0 +1,367 @@
+|Ramanathapuram|Kodaikanal|Uthamapalayam|Panisagar|Narayanpur|Tinsukia|Chariduar|Ranikor|Sirsa|Kannod|Dongargarh|Panyam|Mankote|Langate|Hindoli|Dhami|Satpuli|Ponneri|Bangalore (North)|Jatara|Bilgram|Kannauj|Samaguri|Vikravandi|Potashpur II|Egra II|Bhadrak Rural|Kokasara|Mirik|Chachyot|Hisar|Darhal|Bagshad|Karsog|Abohar|Ashla|Malout|Theog|Nankhari|Nahan|Dadahu|Bilaspur|Shalai|Chakrata|Malarna Doongar|Bichhua|Ganganagar|Dabwali|Kalanwali|Jhadol|Badgaon|Roorkee|Khamanon|Mat|Kheri Jalab ST|Koil|Kailaras|Kolaras|Nagaram|Firozabad|Bhognipur|Konch|Ghuwara|Jakhania|Pichhore|Maunath Bhanjan|Prithvipur|Murtijapur|Robertsganj|Obra|Ketar|Rampur|Mohangarh|Mauganj|Majhauli|Unchahara|Aurai|Pindra|Rajatalab|Marihan|Kerakat|Mahmudabad|Tarabganj|Sadar|Gauriganj|Sultanpur|Gunnaur|Salon|Syalde|Lambhua|Harraiya|Burhanpur|Tral|Maharajganj|Sahjanwa|Ghosi|Pogal Paristan|Barhaj|Gundna|Nagseni|Majalta|Dinanagar|Mahanpur|Basohli|Pratapgarh|Kathua|Indora|Dalhousie|Khargone|Ajnala|Kalanaur|Banga|Pangi|Saluni|Saho|Dhanora|Chamba|Haripur|Lad Bharol|Dadasiba|Bhadrota|Rewalsar|Dehar|Kharar|Jhalod|Tyuni|Tarana|Srinagar|Rudraprayag|Sohela|Rudauli|Sattenapalle|Lanjigarh|Muniguda|Orkel|Gudari|Salur|Uthukkottai|Narsinghgarh|Kapadvanj|Lunawada|Kadana|Santrampur|Banswara|Danta|Deogarh|Ranikhet|Haldwani|Almora|Dhari|Nainital|Garud|Bageshwar|Jainti|Bhagwanpur Hat|Bansdih|Kargahar|Nawanagar|Karwi|Udupi|Mangalore|Shiggaon|Hosdurg|Puttur|Harpanahalli|Khaira|Mananthavady|Koyilandi|Thamarassery|Sulya|Kundapura|Sikti|Baisi|Karandighi|Azamnagar|Amdabad|Murarai I|Jokihat|Mohammdi|Eral|Chandrapur|Orvakal|Denkanikottai|Marripudi|Yerravaripalem|Tiruvannamalai|Kilpennathur|Wallajah|Kalavai|Nemili|Arani|Cheyyar|Kundrathur|Tindivanam|Cheyyur|Marakanam|Sulthanbathery|Vythiri|Kozhikode|Gudalur|Coimbatore North|Pattambi|Ottappalam|Talappilly|Alathur|Paravur|Aluva|Chittur|Varkala|Punalur|Chirayinkeezhu|Thiruvananthapuram|Kothamangalam|Cherthala|Mavelikkara|Adoor|Kollam|Nambiyur|Perundurai|Modakkurichi|Edappadi|Kodumudi|Pollachi|Udumalaipettai|Palladam|Dharapuram|Udayarpalayam|Needamangalam|Orathanadu|Pattukkottai|Mannargudi|Thiruthuraipoondi|Thiruvaiyaru|Dulmi|Murhu|Jamalpur|Barwadih|Sisai|Palkot|Tiruvengadam|Thovala|Manur|Kayathar|Nanguneri|Radhapuram|Tisayanvilai|Palayamkottai|Sathankulam|Kadavur|Gujiliamparai|Vedasandur|Vadipatti|Krishnarayapuram|Kulithalai|Manapparai|Natham|Nilakkottai|Iluppur|Thirumayam|Thiruppathur|Srirangam|Madurai East|Madurai South|Tiruchuli|Aruppukkottai|Vilathikulam|Sivaganga|Thiruppuvanam|Manamadurai|Paramakudi|Kalaiyarkoil|Mudukulathur|Kilakarai|Kadaladi|Devakottai|Tiruvadanai|Rajasingamangalam|Aravakurichi|Kallakkurichi|Thiruvennainallur|Viluppuram|Bahour|Sankarankoil|Sirkali|Attur|Kalvarayan Hills|Tittakudi|Barkagaon|Khamar|Odagaon|Sarankul|Parajang|Motunga|Tati Jhariya|Barkatha|Tisri|Satar Kataiya|Giridih|Deori|Gande|Kisinda|Baudh Sadar|Rairakhol|Phulabani|Harbhanga|Panikoili
+Panihati|505||6||पानीहाटी
+Panipat|616||5||पानीपत
+Paniqui|PH||5
+Panniyannur|289||4
+Panayattur Vadakkumbhagam|472||4
+Panipat Taraf Rajputan|616||4
+Panipat Taraf Ansar|616||4
+Panipat Taraf Makhdum Zadgan|616||4
+Feni|BD||4
+Fenyi|CN||4
+Fnidek|MA||4
+Phenix City|US||4
+Penn Hills|US||4
+Panaikulam|83|1|3
+Pannaikadu|488|2|3
+Pannaipuram|435|3|3
+Panisagar|112|4|3
+Fanipol|BY||3
+Penicuik|GB||3
+Peniche|PT||3
+Panigaon|630|5|2
+Panitola|391|6
+Paniputa|530|7
+Panikunda|673|8
+Panihari|49|9
+Panigaon|268|10
+Paniajob|84|11
+Paniem|748|12
+Panniwala|789
+Fanniot|611|13
+Panipur|641|14
+Panidhal|292|15
+Paniali|53|16
+Panihana|53|16
+Paniya|240|17
+Pannivakkam|422|18
+Peenya|328|19
+Paniyarakhera|29|20
+Panyori|220|21
+Paniar Purwa|471|22
+Panigaon|548|23
+Panaiyapuram|432|24
+Pania|503|25
+Paniparul|503|26
+Panibhandar|423|27
+Panitola Gaon|391|6
+Panigaon|190|28
+Panighata|272|29
+Phanipra|143|30
+Panihar Chak|217|31
+Panihad|87|32
+Panitu|143|33
+Panias|143|34
+Panniwala|520|35
+Phanyota|143|36
+Panniwala Fatta|478|37
+Paniyali|53|38
+Panikral|53|39
+Panipat|51|40
+Paniyula|51|41
+Panyali|51|41
+Paniwali|638|42
+Panayat|51|43
+Panait|569|44
+Panihara|64|45
+Panyari|285|46
+Panniwali|242|47
+Panniwali|49|48
+Panniwali Ruldu|49|48
+Paniyana|49|49
+Panidli|23|50
+Phenia ka Gurha|23|51
+Paniala|531|52
+Paniali|531|52
+Panaichan|477|53
+Panigaon|139|54
+Panhiari|217|55
+Panaithi|349|56
+Panihari|131|57
+Panihari|57|58
+Panigiri|675|59
+Pani Ka Gaon|470|60
+Panianmau|464|61
+Paniara|206|62
+Panayan|286|63
+Paniksa|236|64
+Panihari|57|65
+Paniara|466|66
+Paniari|728|67
+Phani|350|68
+Panikap Khurd|624|69
+Panikap|624|69
+Paniyakhoh|624|70
+Panikhoha|458|71
+Panail English|544|72
+Panyari|29|73
+Panni|78|74
+Paniha|55|75
+Pani|65|76
+Panhaipur|467|77
+Phanihani|13|78
+Paniara|13|79
+Panihai|65|76
+Panigawan|135|80
+Panihar Nisf|200|81
+Penipur|47|82
+Panai Purwa|233|83
+Panigaon|154|84
+Paniar|700|85
+Panyara|38|86
+Paniwara|702|87
+Panhi|92|88
+Phaniya|346|89
+Paniar Baispur|38|90
+Pania|38|90
+Paniar|38|90
+Panihai|779
+Paniara Bhari|319|91
+Paniagor|337|92
+Panyar|610|93
+Panei|465|94
+Panika|231|95
+Panail Behta|466|96
+Panila|613|97
+Panika|269|98
+Panyala|581|99
+Panyaldal|585|100
+Paniali|22|101
+Paniar|226|102
+Panyal|180|103
+Panialig|180|104
+Paniari|97|105
+Panyar|180|106
+Paniala|188|107
+Panheai Nal|288|108
+Paniadad|529|109
+Panigirain|342|110
+Panyar|226|111
+Panian|522|112
+Paniog Adwar|288|113
+Paniot|288|114
+Panihari|288|115
+Paniamara|366|116
+Paniani|288|117
+Paniali|188|118
+Paniru|143|119
+Paniamal|188|120
+Paniali|143|121
+Paniali|143|122
+Paniar Kotli|143|123
+Panipat|521|124
+Pania|409|125
+Paniwer|409|125
+Phanyar|569|126
+Phania|21|127
+Paniali|240|128
+Panidhara|527|129
+Panimura|534|130
+Pani Purwa|248|131
+Panihapar|700|85
+Panidem|752|132
+Panipadar|190|133
+Panimunda|404|134
+Panigatta|403|135
+Panidongar|404|136
+Paniki|753|137
+Panikivalasa|753|137
+Panayanjeri|422|138
+Paniya|86|139
+Pania Muwara|176|140
+Pania Muwara|662|141
+Pania|662|142
+Paniar|662|143
+Panyala|326|144
+Paniali|331|145
+Panio|443|146
+Paniali|346|147
+Paniali|124|148
+Panikhola|346|149
+Panyargaon|346|149
+Paniali|124|150
+Pania|124|151
+Panialdeo|450|152
+Phanyari|450|153
+Pania|346|154
+Paniya Dih|46|155
+Panicha|332|156
+Panaila|76|157
+Paniari|407|158
+Panihan Purwa|565|159
+Paniyadi Deven|494|160
+Panir|276|161
+Panigatti|475|162
+Pannikunnu|515|163
+Paniga|276|164
+Phaniyapuram|761|165
+Paniapatal|549|166
+Pannippattil|356|167
+Panayi|165|168
+Pannikkottur|165|169
+Paniyala|276|170
+Paniyadi|494|171
+Pani Bijua|373|172
+Panisadra|94|173
+Paniha|504|174
+Panighatta|411|175
+Panikgala|411|176
+Paniara|296|177
+Panisarwa|373|178
+Panai|175|179
+Pannaivilai|378|180
+Panikhaiti|608|181
+Panidempadu|162|182
+Panai|487|183
+Pennikavandlapalle|98|184
+Penikundalapalli|759|185
+Panaiyur|430|186
+Panniyur|430|187
+Pannitangal|720|188
+Pannitangal|720|189
+Panniyur|720|190
+Panaiyur|430|191
+Panaiyeri|430|192
+Panayur|431|193
+Panaiyur|432|194
+Panaiyadivakkam|718|195
+Panichchamedu|432|196
+Panikkallu|356|197
+Pannikuzhi|356|198
+Pannierimala|165|169
+Pannikkod|165|199
+Paniyar|165|199
+Pannimoolai|116|200
+Pannipari|356|197
+Panniyamgat|356|197
+Panayambath|356|197
+Pannimadai|279|201
+Panniyur|357|202
+Panniyankurisshi|357|203
+Panayur|357|203
+Pannikod|485|204
+Panniyankara|357|205
+Panayikulam|251|206
+Panayali|251|207
+Panniperumthalai|357|208
+Panayara|473|209
+Panayancheri|472|210
+Panayara|473|211
+Panayara|473|212
+Panippra|251|213
+Pannivelibhagam|347|214
+Panayil|347|215
+Pannipizha|468|216
+Panayaltuseri|472|217
+Pannimanseri|472|217
+Panaiyur|489|218
+Pannimadaipalaiyam|489|218
+Panaippalaiyam|489|219
+Pannimadaipalaiyam|489|220
+Panikkampalaiyam|489|219
+Panayampalli|489|219
+Panikkanur|70|221
+Panaippalaiyam|489|222
+Panikkampatti|279|223
+Pannaikkinar|629|224
+Panaimarattuppalaiyam|279|223
+Panikkampatti|629|225
+Panaimarattuppalaiyam|629|226
+Panniyadi|486|227
+Pannimangalam|437|228
+Panaiyakkottai|31|229
+Pannaivayal|31|230
+Pannaivayalterkuteru|31|230
+Panaiyur|437|231
+Pannaitteru|437|232
+Panaiyur|31|233
+Phanikpur|632|234
+Phaniga|618|235
+Paniara Chak|130|236
+Panhiatola|398|237
+Panilata|447|238
+Panisani|447|239
+Pennaiarpuram|721|240
+Panayadikonamcheri|187|241
+Panniruttu|469|242
+Panikkarkulam|378|243
+Panaiyankulam|469|244
+Pannaiyarkulam|469|245
+Pannai Paracheri|469|244
+Panisakulam|469|246
+Pannikkulam|378|243
+Panaiyankulam|469|247
+Panikkulam|378|248
+Pannaippatti|490|249
+Pannaippatti|488|250
+Panaippatti|488|251
+Pannaikkudi|151|252
+Pannirpatti|490|253
+Panikkampatti|490|254
+Pannaippatti|27|255
+Panniyamalai|488|256
+Panikkarai|488|2
+Pannaippatti|488|257
+Panaiyur|490|254
+Pannippatti|96|258
+Panaiyur|96|259
+Panayappatti|96|259
+Pannitirutti|434|260
+Panaiyampatti|434|260
+Panaiyapuram|27|261
+Panaiyadipatti|96|259
+Panaikkulam|151|262
+Panaiyur|151|263
+Panikkurippu|436|264
+Panaiyur|436|264
+Pannikkundu|436|265
+Panaiyadipatti|378|266
+Panaiyur|434|267
+Panaiyanendal|434|268
+Pannikkanendal|434|269
+Pannirkulam|83|270
+Panaiyur|378|266
+Panaikkulam|434|271
+Panaiyadiyendal|83|272
+Panaikkulam|83|273
+Panivasal|83|274
+Panaiyadiyendal|83|273
+Pannaikkulam|83|274
+Panaikkulam|434|275
+Panichchakudi|83|276
+Panaiyakurichchi|434|275
+Panikkakkottai|83|277
+Panidivayal|83|270
+Panikkanendal|83|277
+Panikkanadankudi|378|180
+Panaiyampalaiyam|490|278
+Panayangal|719|279
+Pennaivalam|432|280
+Panaiyadikuppam|432|281
+Pannittittu|99|282
+Panaiyur|721|283
+Pannikottagam|723|284
+Pannikkondanvidudi|31|229
+Panaimadal|70|285
+Pannippadi|719|286
+Panaiyandur|433|287
+Paniatanrtoli|218|288
+Panihara|553|289
+Panibandh|555|290
+Panibhandar|555|291
+Pani Bhandar|263|292
+Pani Gengutia|263|292
+Panailo|263|293
+Panimako|218|294
+Panitiratola|218|295
+Paniae|235|296
+Panidaha|71|297
+Panaidih|235|298
+Panibasawa|235|299
+Paniansar|235|300
+Panigrahi|68|301
+Panikhimal|556|302
+Panikhimal|68|303
+Panisol|402|304
+Panihara|556|305
+Panikoili|579|306

@@ -1,0 +1,181 @@
+|Nazira|Eral|Poonamallee|Simri|Berasia|Kangan|Narwal|Magrahat I|Haroa|Sonawari|Jourian|Ramgarh|Bishnah|Pallavaram|Kurwai|Kannauj|Tufanganj II|Sirsa|Chachyot|Muktsar|Firozpur|Theog|Nahan|Rampur Maniharan|Tamia|Jamai|Pandhurna|Roorkee|Sangrur|Aonla|Darjeeling Pulbazar|Bhitarwar|Kiraoli|Kodangal|Etah|Yadgir|Kaimganj|Bichhua|Shahjahanpur|Sawayajpur|Ghatigaon|Kalpi|Budni|Itarsi|Rehatgaon|Chandurbazar|Pathari|Moinabad|Yacharam|Amla|Raniganj|Shahganj|Gyanpur|Chunar|Najibabad|Nagina|Biswan|Mahmudabad|Jamunaha|Mohanlalganj|Chandpur|Thakurdwara|Rae Bareli|Tanda|Unchahar|Naugawan Sadat|Amroha|Bakshi Ka Talab|Payagpur|Kanth|Bilari|Bisauli|Beerwah|Mankapur|Keegam|Sohawal|Nizampet|Azamgarh|Khalilabad|Chail|Drabshalla|Billawar|Soraon|Pathankot|Kannad|Sitapur|Baijnath|Garhshankar|Darlaghat|Siddhapura|Nalkheda|Saharanpur|Moradabad|Nanpara|Musafirkhana|Amadalavalasa|Chitrangi|Bikramganj|Vallabhnagar|Nanakmatta|Baniapur|Baheri|Kurtha|Dumraon|Jawar|Hamirpur|Ladania|Tirthalli|Kasaragod|Puttur|Asthawan|Ujiarpur|Itkhori|Sira|Roh|Madhubani|Madikeri|Manigachhi|Barahiya|Mysuru|Lakshmipur|Kharagpur|Sherghati|Goalpokhar II|Kochadhamin|Sonepur|Karandighi|Harischandrapur II|Harischandrapur I|Rahui|Harnaut|Shahabad|Mitauli|Polur|Kancheepuram|Pathanapuram|Hat Gamharia|Pakribarawan|Sono
+Najafgarh|511||7||नजफगढ़
+Nazret|ET||6
+Najaf|IQ||6
+Najran|SA||6
+Nzerekore|GN||5
+Nazarabad|IR||5
+Najafabad|IR||5
+Nazran|RU||5
+Nazilli|TR||5
+Nzega|TZ||5
+Njeru|UG||5
+Najibabad|301||4
+Nzagi|AO||4
+N'zeto|AO||4
+Nazare da Mata|BR||4
+Nazare|BR||4
+Njombe|CM||4
+Nejo|ET||4
+Nazerat 'Illit|IL||4
+Nazareth|IL||4
+Najafshahr|IR||4
+Naze|JP||4
+Njoro|KE||4
+Naju|KR||4
+Nazca|PE||4
+Nazarovo|RU||4
+Nzega|RW||4
+Njala|SL||4
+Njombe|TZ||4
+Nazira|56|1|3
+Nazareth|378|2|3
+Nazarathpettai|422|3|3
+Nazare Paulista|BR||3
+Nzianouan|CI||3
+Nezlobnaya|RU||3
+Neazipur|407|4
+Nazirabad|304|5
+Najawan|640|6
+Najabgarh|186|7
+Nazira|501|8
+Nazarhagar|505|9
+Najan|583|10
+Najle Chak|202|11
+Najwal|597|12
+Najwal|202|13
+Nazarathpuram|718|14
+Nazarpura|12|15
+Nazrapur|471|16
+Najiran Daoti Khata|173|17
+Nezakhera|49|18
+Najjun|143|19
+Najabat Kokri|478|20
+Naju Shah Misri|244|21
+Naj|53|22
+Najrani|51|23
+Nazirpura|72|24
+Najarpura|285|25
+Nazarpur|285|26
+Nazarpur|285|27
+Najumpur Paniali|531|28
+Najwala|67|29
+Nazratganj|322|30
+Nezi|272|31
+Nazarpur|224|32
+Nazirpura|353|33
+Najkhanpalle|676|34
+Nazarpur|250|35
+Nazarapur|496|36
+Naj|246|37
+Najarpura|285|38
+Nazirpur|60|39
+Najmakhera|220|40
+Najarpura|224|41
+Nazirpur|250|35
+Nazirpur|206|42
+Nazarganj|63|43
+Nazarpur|216|44
+Nazarpura|535|45
+Nazarpur|479|46
+Najapganj|12|47
+Nazibnagar|376|48
+Nazdik Singaram|376|49
+Nazarpur|315|50
+Najiapur|97|51
+Najupur|200|52
+Nazarpur|467|53
+Nazirganj|135|54
+Nezawala Bag|301|55
+Najimpur|301|55
+Nejuwali Gaonri|301|56
+Naju Purwa|47|57
+Njamatpur|47|58
+Najaf Pura|358|59
+Nazirabad|154|60
+Nazarpur|301|61
+Nazarpur Baloch|301|61
+Nazirpur Patti|132|62
+Najib Khan Purwa|92|63
+Najibganj|92|63
+Najjawali Milak|82|64
+Najepur|92|65
+Nazirpur Kalan|562|66
+Nazarpur|562|67
+Nazirpur|154|68
+Neza|336|69
+Nazarpur Khurd|562|67
+Nazrana|132|70
+Najanpur|92|65
+Nazirpur Bhikka|132|71
+Najra|295|72
+Najan|584|73
+Najwapur|233|74
+Nazninpur|621|75
+Najibpur|248|76
+Nazkal|137|77
+Nazar Chak|337|78
+Najjupur|200|52
+Nazir Jot|634|79
+Najarganj|558|80
+Neju|585|81
+Najot|180|82
+Nazarpur|348|83
+Najuwal|523|84
+Naju Chaki|523|84
+Najharpur|480|85
+Nazirpur|47|86
+Najar|188|87
+Nazarpur|215|88
+Naj|45|89
+Nejjur|18|90
+Nazar Khera|669|91
+Najibpura|72|92
+Nazirpur Khas|132|93
+Nazira Purwa|336|94
+Nazarganj|700|95
+Najukupuram|40|96
+Najarpahri|622|97
+Nazirganj|76|98
+Najaury|23|99
+Najhota|452|100
+Najiba|66|101
+Nazarganj|322|102
+Nazir Takia|639|103
+Nezampur|639|103
+Nazirganj|407|104
+Najjipura|63|105
+Najarpur|223|106
+Nazirtola|152|107
+Najinakakkikoppa|58|108
+Nejikadu|515|109
+Najimarbail|276|110
+Nezampur|123|111
+Nazirpur|69|112
+Nazirganj|589|113
+Nejanti|24|114
+Nazardih|119|115
+Nazirpur|152|116
+Najankaja|172|117
+Nazra|273|118
+Nezai|416|119
+Nazarabad|127|120
+Nazari|549|121
+Najri|130|122
+Nazira Bigha|238|123
+Nazarpur|504|124
+Najarpur|414|125
+Nazarmira|66|126
+Nazarpur|504|127
+Nazirpur|144|128
+Nazirpur|144|129
+Najai|123|130
+Nazimnagar|123|131
+Najaf Purwa|220|132
+Nazimabad|175|133
+Najupattu|430|134
+Nazarethpettai|431|135
+Njarakkad|472|136
+Nazam Ruia|52|137
+Nejai|119|138
+Najadih|549|139

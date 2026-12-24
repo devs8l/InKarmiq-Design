@@ -1,0 +1,203 @@
+|Udupi|Lungsen|Sanjeli|Haroa|Ratia|Kanakapura|Mysuru|Amdanga|Nagarfort|Shimla Rural|Patiyali|Madhogarh|Badhra|Raipur Rani|Chhachhrauli|Vikas Nagar|Gyaraspur|Nadoti|Tamia|Nathdwara|Narela|Dadri|Chomu|Dhampur|Samrala|Chamkaur Sahib|Chitapur|Iglas|Farrukhabad|Kolaras|Sironj|Bahadurpur|Tirwa|Hamirpur|Martinganj|Vidisha|Chunar|Jakhania|Chakia|Robertsganj|Dudhi|Darwha|Marihan|Nagina|Colonelganj|Nawabganj|Gauriganj|Bakshi Ka Talab|Gunnaur|Bisalpur|Rudauli|Bilari|Sohawal|Hermain|Mehnagar|Bansgaon|Ghosi|Gool|Arnas|Ramban|Ramsoo|Nagseni|Samba|Pathankot|Bara|Indora|Batala|Baroh|Nagrota Bagwan|Jawalamukhi|Siddhapura|Makdon|Chaubatta Khal|Garhmukteshwar|Bishamakatak|Kalapipal|Bayad|Anandpuri|Ranikhet|Kosya Kutauli|Kathiwara|Almora|Bareilly|Nawanagar|Kunda|Lawalaung|Manjeswaram|Dharwad|Kalghatgi|Mundargi|Sorab|Sagar|Hanagal|Shikaripura|Ranibennur|Sira|Tumakuru|Kunigal|Doddaballapura|Bangalore (North)|Chik Ballapur|Devanahalli|Malur|Channagiri|Tirthalli|Sringeri|Hosanagara|Koppa|Narasimharajapura|Belur|Meskaur|Molakalmuru|Hunsur|Hosdurga|Kadur|Arkalgud|Pandavpura|Nanjangud|Alur|Sakleshpur|Somvarpet|Alamnagar|Khaira|Lunawada|Chakarnagar|Khanapur|Saundatti|Karwara|Kumta|Bhatkal|Kundapura|Narpatganj|Dighalbank|Hajipur|Chanchal II|Suti I|Noorsarai|Belchhi|Hardoi|Canning I|Magadi|Channapatna|Maddur|Kollegal|Kolar|Hosakote|Bangarapet|Karra|Bagmundi|Latehar|Khelari|Bolba|Lalgudi|Amarapuram|Katamdag|Erki Tamar II|Khuntpani|Majhgaon|Kusheshwar Asthan|Sono|Jamua|Haroli
+Hrodna|BY||6
+Heroica Matamoros|MX||6
+Harrow|GB||5
+Heroica Guaymas|MX||5
+Harunabad|PK||5
+Harur|265||4
+Herouville-Saint-Clair|FR||4
+Harrogate|GB||4
+Haruta|JP||4
+Heroica Ciudad de Juchitan de Zaragoza|MX||4
+Heroica Zitacuaro|MX||4
+Heroica Caborca|MX||4
+Heerhugowaard|NL||4
+Hruzkyi|UA||4
+Heroica Ciudad de Tlaxiaco|MX||3
+Hrubieszow|PL||3
+Herur|494|1|2
+Hruizam|375|2
+Herola|409|3
+Harua|505|4
+Haroli|572|5
+Harohalli|495|6
+Harohalli|127|7
+Haroari|505|8
+Haroti|26|9
+Haro|53|10
+Haraura|612|11
+Harauli|206|12
+Haroa|505|4
+Harodi|668|13
+Haroda Kalan|668|13
+Haroda Khurd|668|13
+Haroli|516|14
+Harauli|638|15
+Haronwala|569|16
+Harhorkheri|12|17
+Haroda|441|18
+Harrauhana|285|19
+Haronia|443|20
+Hareoli|507|21
+Harola|563|22
+Harota|208|23
+Hareoli|301|24
+Haron Kalan|153|25
+Haron Khurd|153|25
+Haron|75|26
+Herur|229|27
+Harota|349|28
+Haruthok|246|29
+Harua|57|30
+Harukheri|12|31
+Harukheri|542|32
+Harauli|471|33
+Haraulipur|223|34
+Harunpur|337|35
+Harukheri|12|36
+Haraura|135|37
+Harauli|236|38
+Haraura|566|39
+Harhua|624|40
+Harhori|624|41
+Haru|1|42
+Haraura|135|43
+Haru Nagla|301|44
+Haraun Purwa|233|45
+Haraur|325|46
+Haraura|325|46
+Harauli|301|24
+Heropur|700|47
+Haraurpur|154|48
+Harupura|702|49
+Haru Nagra|101|50
+Haraura|248|51
+Haraura|132|52
+Harupur|248|53
+Harum|621|54
+Haraura|337|55
+Harauli|231|56
+Haruhan|466|57
+Harog|613|58
+Harog|614|59
+Harog|613|60
+Harori|613|61
+Harund|585|62
+Haro|597|63
+Harur|523|64
+Harro|348|65
+Haroh|188|66
+Haruwal|226|67
+Haru|188|68
+Harru|188|69
+Haroli|188|70
+Herur|18|71
+Harukheri|21|72
+Haroli|240|73
+Haraura|701|74
+Haruguda|404|75
+Harukheri|59|76
+Herola Muwara|663|77
+Heron|326|78
+Haroli Gadol|346|79
+Haroli|346|79
+Haroli|124|80
+Harod Para|580|81
+Haroli|346|82
+Haru Nagla|322|83
+Harauria|322|83
+Haroj|407|84
+Harul|589|85
+Herum|589|86
+Heruru|515|87
+Harobelvadi|264|88
+Harogeri|264|89
+Harogeri|476|90
+Harur|58|91
+Harogoppa|58|92
+Herur|475|93
+Harogoppa|58|94
+Harogop|475|95
+Harogera|24|96
+Haronhalli|24|97
+Herur|24|98
+Harohalli|329|99
+Haronallipalya|24|97
+Harokyatanhalli|328|100
+Harobinde|491|101
+Harohalli|329|102
+Harohalli|328|100
+Harohalli|170|103
+Harosagar|438|104
+Harobail|58|105
+Haromane|58|105
+Harogoppa|58|105
+Harobelal|284|106
+Herur|284|106
+Harohithalu|58|107
+Harogolige|58|105
+Heruru|284|108
+Harokoppa|284|109
+Harokoppa|284|108
+Harohalli|219|110
+Hero|119|111
+Heruru|283|112
+Harohalli|127|113
+Heruru|283|114
+Haruvanahalli|284|115
+Harogondanahalli|283|114
+Harohalli|219|116
+Harohalli|140|117
+Harupura|127|118
+Harohalli|219|119
+Herur|219|120
+Harohalli|172|121
+Haru Dumra|372|122
+Harodih|549|123
+Harod|662|124
+Harauli Bahjadurpur|249|125
+Haruri|317|126
+Harugop|317|127
+Harur|18|128
+Harodi|18|129
+Herur|18|130
+Herugudi|494|131
+Haraud|373|132
+Haruadanga|414|133
+Harauli Fatehpur|15|134
+Harohajra|144|135
+Harua|418|136
+Haraul|123|137
+Harauli|103|138
+Haroki Purwa|220|139
+Herobhanga|501|140
+Harohalli|495|141
+Herohalli|24|98
+Harohallidoddi|495|142
+Harur|495|142
+Haruhalli|495|142
+Harokoppadaholagere|495|142
+Harokoppa|495|142
+Haruvanhalli|140|143
+Haruvanapuram|493|144
+Herohalli|328|100
+Haroshivanhalli|495|6
+Harohalli|170|145
+Harohalli|329|146
+Harohalli|170|147
+Haruhapa|618|148
+Haruhapadih|618|148
+Harup|93|149
+Harhokhar|398|150
+Harhu|81|151
+Harotoli|395|152
+Hrudayapuram|27|153
+Harohalli|758|154
+Harudag|218|155
+Harue|618|156
+Harobasa|52|157
+Haruakhamon|52|158
+Harauli|273|159
+Haruapahri|549|160
+Harodih|235|161
+Haroli|444|162

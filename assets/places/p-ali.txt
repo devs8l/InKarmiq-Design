@@ -1,0 +1,758 @@
+|Polur|Uniara|Bodeli|Gauribidanur|Zahirabad|Batala|Jagraon|Nowgong|Kolkata|Hinganghat|Visakhapatnam Rural|Ferrargunj|Ghanghata|Mahudha|Jamai|Bhogaon|Homnabad|Ratia|Naugarh|Gola Gokaran Nath|Kodinar|D H Pora|Alirajpur|Thirunallar|Nagaur|Dhaniakhali|Haripal|Uluberia I|Shyampur I|Baruipur|Srinagar North|Budgam|Bhalwal|Shamli|Muzaffarnagar|Duni|Saroornagar|Shamirpet|Jagdevpur|Ponneri|Taranagar|Chirawa|Amloh|Dudhan Sadhan|SAS Nagar Mohali|Barwala ST|Budaun|Chhibramau|Kishni|Bilgram|Kannauj|Karhal|Takha|Jalaun|Kulpahar|Bidhuna|Goroimari|Medipalli|Kurai|Mahanga|Nising ST|Manethi ST|Farrukhnagar|Harsaru ST|Budhlada|Sardulgarh|Nathusari Chopta|Adampur|Bhadra|Kupwara|Fazilka|Mulana ST|Radaur|Dadahu|Kotkasim|Rajgarh|Bilaspur|Chhachhrauli|Firozpur Jhirka|Rahuwas|Bijnor|Hardwar|Baraily|Lalsot|Gangapur|Deori|Hindaun|Un|Nakur|Kairana|Tamia|Arvi|Sardhana|Dabwali|Kanwas|Rampura Phul|Laksar|Jansath|Loni|Defence Colony|Dayalpur ST|Sikandrabad|Chomu|Dhuri|Nabha|Hisar|Bhalessa|Uchana|Tanda|Suar|Rampur|Aonla|Jewar|Meerut|Mawana|Hapur|Buhana|Amargarh|Patiala|Iglas|Rajpura|Bahin ST|Chhata|Deeg|Mathura|Bawani Khera|Tuljapur|Bulandshahr|Marri Bangla Dewri|Rajnandgaon|Kalher|Bomaraspeta|Mat|Etah|Sahawar|Yadgir|Sedam|Koil|Maddur|Mahavan|Sadabad|Patiyali|Aliganj|Seoni|Jaswantnagar|Mahabubnagar Rural|Kondapur|Tilhar|Mania|Farrukhabad|Amritpur|Sawayajpur|Shahabad|Nandigama|Bijinapally|Shahjahanpur|Kumbhraj|Maksoodangarh|Lateri|Zaffergadh|Sasni|Thipparthy|Firozabad|Kasganj|Sikandra|Bilhaur|Tirwa|Rasulabad|Jasrana|Kalpi|Mattampally|Naraini|Phulpur|Mahoba|Raisen|Ichhawar|Sadar|Chunar|Chakia|Saidpur|Ghazipur|Akola|Chand|Maunath Bhanjan|Kasimabad|Karanja|Ramgarh|Amravati|Chandurbazar|Dudhi|Maudaha|Chimur|Gaurihar|Bhalki|Bidar|Jinnaram|Bahadurpura|Shaikpet|Bachannapet|Chivemla|Baberu|Pipariya|Fatehpur|Kaimganj|Patti|Machhlishahr|Jaunpur|Mariahu|Sirathu|Gharaunda|Sarojani Nagar|Lalganj|Chandpur|Najibabad|Nagina|Dhampur|Dhaurahara|Laharpur|Mahmudabad|Bahraich|Jamunaha|Kaiserganj|Rasra|Ikauna|Bhabua|Nawabganj|Bakshi Ka Talab|Mohanlalganj|Naugawan Sadat|Haidergarh|Tirora|Rae Bareli|Maharajganj|Tiloi|Musafirkhana|Baldirai|Khaga|Amroha|Basavana Bagevadi|Sidhauli|Colonelganj|Sambhal|Gonda|Kanth|Bilari|Unchahar|Salon|Chandausi|Bisauli|Dalmau|Sohawal|Gunnaur|Sahaswan|Amethi|Tulsipur|Bilsi|Balrampur|Utraula|Mankapur|Bhanpur|Bansi|Chadoora|Sultanpur|Lambhua|Chinnakodur|Nizamabad|Shahganj|Harraiya|Akbarpur|Jalalpur|Kadipur|Jakhania|Muhammadabad Gohna|Allapur|Tral|Pharenda|Campierganj|Khajni|Gorakhpur|Gola|Madhuban|Ramban|Mohammadabad|Pathankot|Dinanagar|Gurdaspur|Soraon|Raniganj|Kukshi|Dewas|Nainpur|Balaghat|Firozpur|Ajnala|Zira|Dera Baba Nanak|Budhana|Khatauli|Akrani|Khadur Sahib|Kirnapur|Kapurthala|Jalandhar II|Shahkot|Mukerian|Lalbahadur Nagar|Dongargarh|Bilaigarh|Sandila|Malihabad|Sitapur|Biswan|Atholi Paddar|Churah|Chhuriya|Korchi|Garhshankar|Rup Nagar|Darlaghat|Khanna|Fatehgarh Sahib|Thandla|Behat|Saharanpur|Palwal|Gulana|Pauri|Dhanaura|Hasanpur|Garhmukteshwar|Siana|Shikarpur|Atrauli|Ambabhona|Nanpara|Mahasi|Ramnagar|Sirauli Gauspur|Ramsanehighat|Gauriganj|Devarapalle|Kotananduru|Dammapeta|Chodavaram|Madhira|Kashipur|Ambadala|Rayagada|Gudari|Paderu|Similiguda|Baliguda|Ranastalam|Laveru|Srikakulam|Kavali|Bogole|Nellore Rural|Gummidipoondi|Buttayagudem|Manjhi|Ashta|Kalapipal|Barwaha|Sanawad|Arrah|Dhanpur|Peesangan|Almora|Garkha|Dhari|Akkalkuwa|Bhim|Bhatpar Rani|Pati|Bareilly|Dataganj|Kichha|Baheri|Pilibhit|Naubatpur|Dulhin Bazar|Paliganj|Tikari|Tilouthu|Hussainabad|Suryapura|Imamganj|Ghoswari|Harpanahalli|Koppa|Puttur|Ballari|Bihar|Asthawan|Hayaghat|Hunsur|Gobindpur|Chiknayakanhalli|Alinagar|Nanjangud|Surajgarha|Nagamangala|Jamalpur|Kodumur|Misrikh|Iritty|Bharthana|Ajitmal|Dandepally|Sulthanabad|Veenavanka|Parkal|Karwara|Guraru|Gaya Town|Barhara|Rajaun|Sabour|Krityanand Nagar|Sonepur|Phulwari|Dhanarua|Kako|Karandighi|Barsoi|Azamnagar|Harischandrapur I|Maheshpur|Mohammad Bazar|Mayureswar I|Farakka|Pakaur|Mahua|Chehra Kalan|Raja Pakar|Hilsa|Bakhtiarpur|Parbalpur|Rajgir|Sakra|Patepur|Harnaut|Bind|Shivampet|Mulug|B Pochampally|Mohammdi|Hardoi|Mitauli|Perinthalmanna|Kanakapura|Bangarapet|Nambulipulikunta|Mahnar|Denkanikottai|Palakkodu|Vaniyambadi|Pernambut|Anchetty|Vempalle|Komarolu|Chandra Sekhara Puram|Balayapalle|Palasamudram|Renigunta|Arakonam|Thiruvallur|Tiruvannamalai|Wallajah|Chetpet|Vembakkam|Uthiramerur|Pattambi|Chittur|Konni|Punalur|Kottarakkara|Annur|Kollam|Anthiyur|Gobichettipalayam|Modakkurichi|Kumarapalayam|Udayarpalayam|Kattumannarkoil|Pattukkottai|Thiruthuraipoondi|Thiruvaiyaru|Orathanadu|Thiruvarur|Kilvelur|Namkum|Bano|Bolba|Tiruvengadam|Agastheeswaram|Srivaikuntam|Eral|Gujiliamparai|Kadavur|Oddanchatram|Srirangam|Aranthangi|Thiruppuvanam|Kariapatti|Sivaganga|Rajasingamangalam|Ilayangudi|Devakottai|Tiruvadanai|Sankarapuram|Alathur|Viluppuram|Bhuvanagiri|Salem|Namakkal|Pappireddipatti|Pethanaickanpalayam|Kolli Hills|Pavagada|Islamnagar Aliganj|Barhat|Gande|Jujomura|Fatehgarh Churian
+Aligarh|349||6||अलीगढ़
+Al Ain City|AE||6
+Alicante|ES||6
+Al Hillah|IQ||6
+Alimosho|NG||6
+Al Hindiyah|IQ||5
+Aley|LB||5
+Aliayabiagba|NG||5
+Alirajpur|580||4||अलिराजपुर
+Allinagaram|435||4
+Alipur Duar|705||4
+Alipur|507||4
+Aliganj|250||4
+Alibag|369||4||अलिबाग
+Ali|659||4
+Alice Springs|AU||4
+Alianca|BR||4
+Alindao|CF||4
+Ali Sabih|DJ||4
+Ali Mendjeli|DZ||4
+Al 'Ayn as Sukhnah|EG||4
+Al 'Idwah|EG||4
+Al Ibrahimiyah|EG||4
+Al 'Ayyat|EG||4
+Alimos|GR||4
+Al Hayy|IQ||4
+Aligudarz|IR||4
+'Ali Abad-e Katul|IR||4
+'Ali Shahr|IR||4
+Alytus|LT||4
+Alicia|PH||4
+Aliaga|PH||4
+Alipur|PK||4
+Aleysk|RU||4
+Al Lith|SA||4
+Alingsas|SE||4
+al-Yarmuk|SY||4
+Al Hirak|SY||4
+Aliaga|TR||4
+Alief|US||4
+Alliance|US||4
+Allison Park|US||4
+Aliso Viejo|US||4
+Aliamanu / Salt Lakes / Foster Village|US||4
+Aliwal North|ZA||4
+Aliyabad|430|1|3
+Aligarh|26|2|3
+Alikherva|667|3|3
+Allipura|491|4|3
+Allipur|678|5|3
+Alipurduar I|705||3|T
+Aali|425||3|T
+Alair|694||3|T
+Alliston|CA||3
+'Ali al Gharbi|IQ||3
+Alipur|PK||3
+Al Yamun|PS||3
+Al 'Ayzariyah|PS||3
+Al Hilal al Gharbiyah|QA||3
+Al Hilal ash Sharqiyah|QA||3
+Al Hilaliyya|SD||3
+Alice|US||3
+Alice|ZA||3
+Aliwal|226|6
+Aliwal|153|7
+Alipura|286|8
+Alipur|290|9|||अलिपुर
+Alipur|9|10
+Alipur|11|11
+Alipur|339|12
+Alinagar|634|13
+Alina|176|14
+Alimod|285|15
+Ali Khera|146|16
+Alikher|303|17
+Alika|572|18
+Aligarh|359|19
+Aliganj|175|20
+Alidar|665|21
+Aliabad Sarai|596|22
+Ali|580|23
+Alayangudi|184|24
+Alai|125|25
+Alipur|214|26
+Alipur|214|27
+Alipukur|221|28
+Alipur|221|29
+Alipur|501|30
+Ali Kadal|39|31
+Alipur|584|32
+Ali|202|33
+Alipur|699|34
+Alipur|129|35
+Alipura|26|36
+Aliguda|376|37
+Aliabad|682|38
+Alirajapet|677|39
+Alinjivakkam|422|40
+Alayla|280|41
+Alipur|196|42
+Alipur Jalal|477|43
+Alipur Sikhan|104
+Alipur Wazir Sahib|104|44
+Alipur|521|45
+Alipur|516|46
+Alipura|295|47
+Alai Nagla|295|47
+Alhinapur|471|48
+Alipur|471|48
+Alipur|146|16
+Alipur|146|49
+Aliapur|220|50
+Alinagar|471|51
+Aliapur|471|51
+Allipur|146|52
+Alipura|249|53
+Alaipura|206|54
+Alipura|564|55
+Alipur|462|56
+Alikakh|189|57
+Aliabad|779
+Alipuri|690|58
+Alikata|62|59
+Alijoda|277|60
+Alipur|181|61
+Aliawas|571|62
+Alimuddinpur|225|63
+Aliyar|225|64
+Alimpur Mandran|517|65
+Alike|517|66
+Ali Muhammad|49|67
+Alikhpura|217|68
+Alaila|460|69
+Alyandori|641|70
+Aliana|520|71
+Alipur|344|72
+Aliaspur|344|72
+Alipura|638|73
+Aliyan|51|74
+Alipur Ki Dhani|345|75
+Alipur|345|75
+Alai|345|76
+Alisherpur Majra|638|77
+Alipura|638|78
+Alipur|626|79
+Alipura|439|80
+Alipur Nagla|301|81
+Alipur|531|82
+Aliwara|88|83
+Alipura|439|84
+Aliganj|64|85
+Aliwara|88|86
+Alipura|441|87
+Alipur|699|88
+Alinagar|699|88
+Alipur|72|89
+Alipura|72|89
+Alipur|699|90
+Alipur Kalan|129|35
+Aliwara|285|91
+Aliwara|285|15
+Alipur|9|92
+Alipur|136|93
+Alipur Bas|789
+Alika|49|94
+Aliyaheri|167|95
+Alike|310|96
+Aligarh|153|7
+Alipur|531|97
+Alipura|129|98
+Alipur|237|99
+Aliganj|659|100
+Alipur|570|101
+Alipura|294|102
+Aliabad|294|102
+Alisar|208|103
+Alipur Khalsa|67|104
+Alipur|104|105
+Alipur|217|106
+Aliar|581|107
+Alipur|195|108
+Alinagar|82|109
+Alinagan|82|110
+Alinagar|82|110
+Aliaganj|82|109
+Alipur|82|77
+Aliganj Benazir|82|111
+Alinagar Janubi|82|111
+Alinagar|322|112
+Aliabad|563|113
+Alipur Jijmana|136|114
+Alipur Alampur|136|115
+Alipur Mughalpur|701|116
+Alinauar|701|116
+Alipur|196|117
+Alipur|745|118
+Alipur Rain|104|119
+Aliaspur Bhamra|349|120
+Alipur|104|119
+Alipur Jattan|104|119
+Alipur|104|121
+Ali Majra|104|121
+Ali Brahman|609|122
+Alipur Nagla|139|123
+Alipur|312|124
+Alipur|139|125
+Alipur|306|126
+Aliyabad|111|127
+Aliyabad Tanda|111|127
+Alipur Gijhauri|294|128
+Alikhuta|653|129
+Aliwara|653|129
+Alikhuta|84|130
+Alikhanpalli|678|131
+Alipur Tanda|303|17
+Alipur|303|17
+Alikhanpalle|676|132
+Aliya Ka Nagla|139|133
+Alhaipur|139|133
+Alipura|349|120
+Alinagar|250|134
+Alipur|612|135
+Alipur|496|136
+Alipur|229|137
+Alipur Madaiyan|295|47
+Alimpur Subkara|349|138
+Alinagar|349|138
+Alipur|349|138
+Alipur|726|139
+Alipur|139|140
+Alia|602|141
+Alipur Dadar|612|142
+Alaya|250|143
+Alinagar|62|144
+Alai|249|145
+Alipur|150|146
+Alipur Patti|146|16
+Alipur|250|143
+Aliapur|250|143
+Aliabad|678|147
+Ali Akbarpur|60|148
+Aliapur|60|148
+Aligarh|440|149
+Alidadpur|246|150
+Aligarh|246|151
+Aliganj Nankhiria|220|152
+Alimpur|220|152
+Aliapur|220|152
+Ali Hajipur|220|153
+Ali Sahibguda|376|154
+Alipur|681|155
+Ali Meo|609|122
+Aliapur|60|156
+Alipur|220|50
+Alia Purwa|220|50
+Allikheri|228|157
+Aligarh|228|158
+Aligarh|12|159
+Aliganj|12|159
+Aliabad|688|160
+Alipur Mohria|602|161
+Alipur|602|161
+Alia Nagla|349|138
+Aligudem|122|162
+Alinagar Kenjra|470|163
+Alipur Barwara|612|164
+Alipur|612|164
+Alliapur|464|165
+Alipur|186|166
+Alipur Ahana|471|167
+Alipur Ramhar|464|168
+Alipur|470|169
+Alipur Mohnipur|470|169
+Alipur|206|170
+Allipuram|675|171
+Alipur|779
+Alipur|330|172
+Alipur|348|173
+Alipura|564|174
+Alipur|88|175
+Alipur|63|176
+Aeli|13|177
+Alaipura|13|177
+Alia Chak|135|178
+Alipur|566|179
+Alipur Bhagra|566|179
+Alipur|236|180
+Alai Chak|236|180
+Alipur Bangawan|236|181
+Alipur|236|181
+Aliabad|350|182
+Alipur|544|183
+Alinagar|466|184
+Aliganj|236|185
+Alimardapur|361|186
+Alipur|544|187
+Aliabad|479|188
+Alipur|479|189
+Aliatola|624|190
+Ali Purwa|223|191
+Ali Jhanja|587|192
+Alipur|286|193
+Aliabad|303|194
+Aliambar|303|195
+Alinagar|678|196
+Aliabad|213|197
+Alijapur|213|198
+Alija Kotla|213|197
+Alimpuram|688|199
+Aliapur|675|200
+Aliha|330|201
+Aliganj|88|83
+Aliwara|216|202
+Allipur|245|203
+Aliapur|246|204
+Alihasanpur|246|204
+Alipur|97|205
+Alaiya|200|206
+Aliganj|200|207
+Alipur|200|207
+Alishahpur|200|207
+Alipur|200|208
+Alipur|558|209
+Alipur Khalsa|181|210
+Aliganj|200|208
+Alinagar Khurd|154|211
+Alipur|92|212
+Alipura|301|213
+Alipura|301|214
+Alipur Mithan|301|215
+Alipur Jat|301|215
+Alipur Man|301|215
+Aligarh|301|215
+Ali Shahpur|301|215
+Alipur|301|215
+Alinagar|301|216
+Alipur|175|217
+Alipur|47|218
+Alipur|47|219
+Alaipur|47|219
+Alia Bulbul|336|220
+Aliganj|336|220
+Alisher Purwa|358|221
+Alinagar|336|222
+Alipur|332|223
+Alinagar|358|224
+Alipur Chacharia|544|225
+Alipur|325|226
+Alinagar|154|227
+Aliamau|154|228
+Ali Akbar Katra|325|226
+Aliganj|325|226
+Alipur|562|229
+Alipur|325|230
+Alijhari|365|231
+Aliyarpur|301|216
+Alipura|301|216
+Aliganj|301|216
+Alipur Khalsa|92|232
+Aliganj|92|232
+Ali Purwa|92|232
+Alipur|92|233
+Aliasharaf Purwa|92|232
+Alaipur|700|234
+Alinagar|700|235
+Aliabad|38|236
+Alipur|245|237
+Alipur Bahera|245|237
+Ali Muhammadpur|562|238
+Alichandi|302|239
+Alipur|47|240
+Alaipur|47|240
+Alipur|336|222
+Alipur Gokal|233|241
+Ali Bakhsh Purwa|233|241
+Alipur Khurd|702|242
+Alia Kalianpur|702|242
+Alinagar|233|243
+Alipure ka Mazra|132|244
+Alipur|702|242
+Alinagar|132|245
+Alipur Jondera|132|245
+Aliganj|92|246
+Alipur Juta|558|209
+Alinagar|92|246
+Aliha|92|247
+Alipur Buzurg|702|248
+Alinagar|295|249
+Alipur Chakrai|92|250
+Alipur Aima|92|232
+Alipur Khande Rai|233|241
+Aliganj|248|251
+Alipur|702|252
+Alipur|295|253
+Alipur|700|254
+Alirazapur|132|245
+Alinagar|463|255
+Alipur|295|256
+Alipur Tappa Haweli|295|253
+Aliganj|295|253
+Ali Bagh|463|257
+Alifnagar|233|243
+Alipur Buzurg|463|258
+Alipur Khurd|463|258
+Aliganj|463|258
+Alinagar|233|259
+Alipur|233|259
+Alipur Bazar|233|259
+Alhi Kuian|319|260
+Alinagar|359|261
+Alipur|584|262
+Aligarh|38|263
+Alipur|38|263
+Alipur|38|264
+Aliganj Bazar|38|264
+Alipur|677|265
+Alipur|337|266
+Aliganj|200|267
+Ali Jan Purwa|319|268
+Aliganj|461|109
+Alimuddinpur|461|109
+Alipur Kondra|461|269
+Ali Patti|461|269
+Alipur|461|270
+Alimuddinpur|38|271
+Alipur|38|271
+Alipur|200|267
+Ali Azim|337|173
+Alinagar|337|173
+Alipur Mandra|236|272
+Alinagar|466|273
+Alipur|466|273
+Alipur|466|184
+Ali Chak|461|274
+Aligund|610|275
+Alinagar|465|276
+Alinagar|231|277
+Alai Chak|634|13
+Ali Pakri|231|278
+Alipur|461|274
+Aliganj|231|279
+Alipur|231|280
+Aliganj|558|209
+Alipu|466|281
+Alipatan|613|282
+Ali Chak|236|283
+Alini|581|107
+Alial|523|284
+Aliwala|789
+Ali Nangal|226|285
+Ali Sher|226|286
+Alipur|348|287
+Alipur|97|288
+Ali|266|289
+Alipur|268|290
+Alipur|142|291
+Alimpur|335|292
+Alike|244|293
+Ali Bakhsh|342|294
+Alipur|524|205
+Aliwala|244|293
+Alipur|244|295
+Aliwal Lines|244|293
+Ali Nangal|226|296
+Alipur Aterna|129|297
+Alhayarpur|129|298
+Alisupda|370|299
+Alia|524|300
+Alitola|335|301
+Alipur|185|302
+Ali Chak|193|303
+Aliwal|193|304
+Alipur|215|305
+Alidand|84|306
+Aliwara|84|307
+Alikud|755|308
+Alipur|220|309
+Alipur|154|310
+Aligarh|47|311
+Alilpur|47|312
+Aliwara|365|86
+Alya|585|313
+Aliyam|288|314
+Aliwara|84|315
+Allitola|366|316
+Alinagar|325|203
+Alipur|215|317
+Alipur|75|318
+Ali|45|319
+Alipur|153|320
+Ali|477|321
+Alipur Saundian|477|321
+Alipura|199|322
+Alipura Damaneko|72|323
+Alipura|72|324
+Alipur Baguwala|72|323
+Alipur Sanbhalki|72|323
+Allika|609|325
+Aligarh|609|325
+Alisarkhera|59|326
+Ali|240|327
+Alinagar|562|328
+Alipur|136|115
+Alipur Bhur Shimali|562|328
+Alipur Khadar|562|329
+Alipur|701|330
+Alinagar|294|331
+Alipur Mubarakpur|294|332
+Alipur|349|333
+Alipur|82|109
+Alaikpur|534|334
+Alinagar Kalan|336|335
+Ali Bakhsh Khan|336|336
+Alipur|336|336
+Alimau|325|203
+Alipur|325|337
+Alinagar|325|338
+Aliganj|92|247
+Alai|325|339
+Aliganj|700|234
+Aliahnagar|700|340
+Alipur|700|340
+Alligaru|735|341
+Allipudi|756|342
+Alligudem|178
+Allipalle|689|343
+Allikhanudupalem|735|344
+Allinagar|178|345
+Aliguna|404|346
+Alibeta|404|347
+Aligunna|404|346
+Alingi|404|348
+Alipadar|404|349
+Alivar|734|350
+Alligam|168|351
+Allima|402|352
+Allivalasa|40|353
+Alinagaram|40|354
+Alikam|40|355
+Aligudem|7
+Alliguntapalem|118|356
+Allimadugu|118|357
+Allipuram|118|358
+Allippulagunta|422|359
+Aliveru|741|360
+Aliaspur|66|361
+Alipur|63|362
+Alisaria|59|363
+Ali Buzurg|529|364
+Ali Khurd|529|365
+Alipur|305|366
+Aliganj|82|110
+Alindra|409|367
+Alipura|351|368
+Allai|346|369
+Aliaspur|66|370
+Alai Ijar|124|371
+Alivihir|370|372
+Alaira|443|373
+Alia Chak|269|374
+Aliur|451|375
+Alinagar|82|77
+Aliganj|322|112
+Alinag|322|376
+Ali Nagla|295|377
+Ali Nagar|452|378
+Aliganj|322|379
+Alinagar|322|226
+Alhia|322|226
+Aliapur|322|226
+Aliganj|101|380
+Aliapur|101|380
+Alipur|103|381
+Alipur|103|382
+Alipur|103|383
+Alipur|238|384
+Alinagar|76|385
+Alinagar|110|386
+Aliganj|76|387
+Alipur|66|361
+Alinagar|238|388
+Alinagar|103|389
+Aliganchikeri|761|390
+Aligilavada|761|390
+Aligeswara|284|391
+Aligeswara Coffee Estate|284|391
+Alimara|276|392
+Allipuram|316|393
+Alinagar|123|394
+Alinagar|123|395
+Aliabad|273|396
+Alliguppe|127|397
+Alipur|119|398
+Allikere|24|399
+Alinagar|273|400
+Allainpura|127|401
+Alinagar|416|402
+Alibali|416|202
+Alisamudra|140|403
+Alya|127|401
+Alipur|130|404
+Allinagaram|162|405
+Alinagar|47|406
+Aliyadu|289|407
+Aliapur|249|408
+Alipi|462|56
+Alipur|462|409
+Alipuram|683|410
+Alipur|680|411
+Aliyabad|182|412
+Aliyabad|693|413
+Aligadde|18|414
+Aligadde|18
+Aliganj|238|415
+Aliganj|238|416
+Aliganj|94|417
+Alipur|550|418
+Alinagar|314|419
+Alinagar|94|420
+Alipur|66|421
+Alipur|103|422
+Alipur|103|423
+Alinagar Pali|406|424
+Alianagar|504|425
+Alipur|411|426
+Aliharpur|411|427
+Alinagar|144|428
+Alipur|144|428
+Alayapur|457|429
+Alidar Chak|296|430
+Alinagar|296|430
+Alaipur|296|431
+Alaipur|418|432
+Aliganj|457|433
+Alipur Makund|15|434
+Alipur Sumerganj|15|435
+Alipur|15|436
+Alipur|123|437
+Alipur|103|438
+Alipur Bigha|123|439
+Alipurdih|123|439
+Aliganj Farm|123|440
+Ali Sarai|128|441
+Alinagar|15|442
+Alipur|123|443
+Alipur|123|444
+Alinagar|123|443
+Alipur|137|445
+Alinagaram|677|446
+Alirajapalli|677|39
+Alinagar|694|447
+Ali Hasanpur|60|156
+Alipura|175|448
+Alinagar|175|448
+Aliapur|220|449
+Alipur|220|449
+Aligarh|220|50
+Aliapur|175|450
+Alinagar|175|450
+Alipur|175|20
+Alipur|175|450
+Aliparamba|145|451
+Alisahib Doddi|495|452
+Aliganahalli|170|453
+Aliguhatapalle|758|454
+Alipur Hatta|15|455
+Aliyalam|487|456
+Alliyur|265|457
+Allikuntakadirenahalli|170|453
+Allikallu|170|453
+Alinjikuppam|722|458
+Alinjikuppam|429|459
+Aleyur|487|460
+Alireddipalle|278|461
+Allinagaram|98|462
+Alivemula|98|463
+Alimili|759|464
+Alimelumangapuram|281|465
+Allipulagunta|281|465
+Allikasam|759|466
+Alliyappantangal|720|467
+Allikkuli|422|468
+Alinjivakkam|422|468
+Allingar|430|1
+Alliyalamangalam|430|1
+Allikondapattu|430|469
+Allikolam|720|470
+Alliyandal|430|471
+Aliyur|430|471
+Alivaditangai|430|472
+Alinjipattu|430|472
+Alisur|431|473
+Alikkara|357|474
+Alaiyathiparai|357|475
+Alirachu|468|476
+Alayaman|472|477
+Aliyikonam|472|478
+Allikkaranpalaiyam|279|479
+Alipalaiyam|279|479
+Aliyikkal|472|480
+Alaisoppanpatti|489|481
+Alingiyampalaiyam|489|482
+Alayappalaiyam|489|482
+Alayampalaiyam|489|483
+Allinayakkanpalaiyam|355|484
+Alichampalaiyam|489|483
+Alisikkudi|486|485
+Alliyur|433|486
+Alivalam|31|487
+Alivalam|437|488
+Alisukudi|31|489
+Aliyavaykkal|31|490
+Aliyavaykkal Terkunattam|31|490
+Alivalam|437|491
+Aliyur|380|492
+Alipur|81|493
+Aliajardin|395|494
+Alingburu|395|495
+Alyapuram|721|496
+Allivila|187|497
+Alikkudi|378|498
+Alayankudiyiruppu|378|499
+Alaikavundanpatti|488|500
+Allinagaram|490|501
+Alayakavundanpatti|488|502
+Allitturai|27|503
+Aliyanilai|96|504
+Alippirandan|96|504
+Allinagaram|434|505
+Allikkulam|436|506
+Alaiyapatti|434|507
+Allivayal|83|508
+Allimaratu|434|509
+Aliyappathi|434|510
+Allikkottai|83|511
+Aliyakkoneri|83|508
+Aliyamoli|83|508
+Alikkudi|83|511
+Alindikkottai|83|508
+Alliyabadu|719|512
+Allinagaram|379|513
+Alinjimangalam|433|486
+Aliyur|432|514
+Alisikudi|433|515
+Allippatti|70|516
+Alayakavundanpalaiyam|355|517
+Alayur|265|518
+Aligirinattam|70|519
+Aliyanilaippatti|355|520
+Allipura|24|521
+Aliganj|549|522
+Alaiya|549|523
+Alaitanr|235|524
+Alighati|68|525
+Alipur|97|212
+Aliwal|226|526
+Alipur|325|203

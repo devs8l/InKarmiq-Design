@@ -1,0 +1,362 @@
+|Sojitra|Salcete|Patan|Jaisalmer|Mihinpurwa Motipur|Bhanpura|Machhlishahr|Mahroni|Banjar|Narbal|Mandi|Deoli|Thanesar|Babain ST|Tikamgarh|Jalalabad|Bidhuna|Rasulabad|Baldeogarh|Bada Malhera|Soro|Ateli|Darhal|Nihri|Bagshad|Karsog|Deha|Jubbal|Kasauli|Pachhad|Pavta|Shalai|Chakrata|Nadoti|Deori|Udaipura|Todabhim|Baghpat|Baraut|Gadarwara|Ashti|Jagraon|Ludhiana East|Modinagar|Bilaspur|Khanpur|Nabha|Khair|Gabhana|Chhata|Bulandshahr|Shikarpur|Kandhar|Naigaon Khairgaon|Deglur|Etmadpur|Agra|Tundla|Babulgaon|Samudrapur|Mat|Garhakota|Patharia|Shikohabad|Patiyali|Sahawar|Kheragarh|Kaimganj|Tilhar|Joura|Kailaras|Shahabad|Chhibramau|Kannauj|Kolaras|Shivpuri|Shahjahanpur|Raghogarh|Kurawali|Lateri|Hathras|Firozabad|Kasganj|Derapur|Jasrana|Bhognipur|Kalpi|Sarila|Garautha|Naraini|Raniganj|Tahrauli|Batiyagarh|Buxwaha|Shahgarh|Lalganj|Khandwa Nagar|Gulabganj|Raisen|Mugalsarai|Sirsaganj|Bah|Gormi|Bhind|Saidpur|Pichhore|Khamgaon|Patera|Hatta|Datia|Prithvipur|Ballia|Daryapur|Lahar|Bhander|Moth|Fatehpur|Pathari|Basoda|Bhogaon|Kishni|Mangawan|Mauganj|Baraily|Pipariya|Nagod|Jaunpur|Kunda|Bhadohi|Pindra|Handia|Mawana|Nagina|Dhaurahara|Biswan|Bahraich|Kaiserganj|Ikauna|Haidergarh|Kotar|Birsinghpur|Rae Bareli|Baldirai|Khaga|Mau|Kanpur|Sambhal|Payagpur|Bilari|Musafirkhana|Rudauli|Tarabganj|Sahaswan|Patti|Bisauli|Khansahib|Gonda|Bansi|Faizabad|Keegam|Harraiya|Basti|Khalilabad|Allapur|Khajni|Burhanpur|Gorakhpur|Banihal|Belthara Road|Zamania|Kishtwar|Kundam|Vijaypur|Samba|Bara|Soraon|Meja|Thandla|Amirgadh|Firozpur|Muzaffarnagar|Sultanpur Lodhi|Gurdaspur|Birsa|Kota|Udaypur|Sandila|Laharpur|Sidhauli|Sitapur|Saluni|Dharwala|Nurpur|Jogindarnagar|Nawanshahr|Shimla Rural|Palwal|Dhanaura|Lakhanpur|Barapali|Gauriganj|Salon|Sadar|Peda Bayalu|Koraput|Shujalpur|Khujner|Kukshi|Talode|Akkalkuwa|Mandal|Piprasi|Nandurbar|Areraj|Jamwa Ramgarh|Khatima|Bisalpur|Ratni Faridpur|Dehri|Nabinagar|Rajpur|Dinara|Dumaria|Goh|Bagepalli|Mohanpur|Chauparan|Padma|Andhratharhi|Hosdurga|Garhpura|Begusarai|Virajpet|Tirumakudalu Narasipura|Misrikh|Bharthana|Takha|Kamalapur|Deo|Rajaun|Barari|Barsoi|Bausi|Ghoshi|Suti II|Nalhati I|Nalhati II|Sakra|Jalgaon|Gola Gokaran Nath|Chintamani|T Sundupalle|Sathyamangalam|Erki Tamar II|Rengali Damsite|Gidhaur|Phulabani|G. Udayagiri|Sujathanagar
+Suzhou|CN||7
+Suzhou|CN||7
+Suzano|BR||6
+Sao Jose dos Pinhais|BR||6
+Sao Jose dos Campos|BR||6
+Sao Jose do Rio Preto|BR||6
+Sao Joao de Meriti|BR||6
+Shuozhou|CN||6
+Suez|EG||6
+Sujangarh|280||5
+Sao Jose de Ribamar|BR||5
+Sao Jose|BR||5
+Sao Jose|BR||5
+Sujiatun|CN||5
+Suzuka|JP||5
+Shujaabad|PK||5
+Sojat|109||4||सॉजत
+Shujalpur|59||4
+Sujanpur|523||4
+Sao Joao dos Inhamuns|BR||4
+Sao Jose do Egito|BR||4
+Sao Jose do Belmonte|BR||4
+Sao Jose de Piranhas|BR||4
+Sao Jose de Mipibu|BR||4
+Sao Jose da Tapera|BR||4
+Sao Jose da Laje|BR||4
+Sao Joaquim do Monte|BR||4
+Sao Joao dos Patos|BR||4
+Sao Joao do Piaui|BR||4
+Sao Joao de Pirabas|BR||4
+Sao Joao Batista|BR||4
+Sao Joao|BR||4
+Sao Jose do Vale do Rio Preto|BR||4
+Sao Jose do Rio Pardo|BR||4
+Sao Jose do Norte|BR||4
+Sao Joaquim de Bicas|BR||4
+Sao Joaquim da Barra|BR||4
+Sao Joaquim|BR||4
+Sao Joao Nepomuceno|BR||4
+Sao Joao do Paraiso|BR||4
+Sao Joao del Rei|BR||4
+Sao Joao da Ponte|BR||4
+Sao Joao da Boa Vista|BR||4
+Sao Joao da Barra|BR||4
+Sao Joao Batista|BR||4
+Sao Jeronimo|BR||4
+Sao Jose da Lapa|BR||4
+Souza Gare|CM||4
+Suozhen|CN||4
+Shaozhuang|CN||4
+Suzaka|JP||4
+Soja|JP||4
+Suzak|KG||4
+Sao Joao da Madeira|PT||4
+Sao Jorge de Arroios|PT||4
+Saujana|SG||4
+Sojitra|405|1|3
+Sao Jose de Areal|578|2|3
+Sao Jose da Coroa Grande|BR||3
+Sao Joao do Rio do Peixe|BR||3
+Souzas|BR||3
+Sao Joao Evangelista|BR||3
+Sao Joao do Soter|BR||3
+Sao Jose dos Quatro Marcos|BR||3
+Suzzara|IT||3
+Shuzenji|JP||3
+Sao Joao da Talha|PT||3
+Suzun|RU||3
+Sujnipur|419|3
+Sujio|207|4
+Sujauli|336|5
+Sujanpura|141|6
+Sujanganj|200|7
+Sojna|157|8
+Shoja|163|9
+Sozyeth Guripura|584|10
+Souji|611|11
+Sujanpura|26|12
+Sujri|161|13
+Sujra|161|14
+Sujanpura|29|15
+Sujawalpur|60|16
+Sujan Purwa|462|17
+Sujanpur|464|18
+Sujanpurapara|29|19
+Sujanpura|29|19
+Sujara|29|19
+Sujanpura|286|20
+Sujanpur|333|21
+Soja|143|11
+Sujapur|148|22
+Sauji|87|23
+Shoja|143|24
+Shoja|143|25
+Sheoj|143|26
+Sujna|53|27
+Sojla|53|28
+Suji|45|29
+Shauju|51|30
+Sujatnagar|208|31
+Sojoi|51|32
+Sujau|569|33
+Sojpura|441|34
+Sujanpur|73|35
+Sojni|88|36
+Sujanpura|441|37
+Sujra|561|38
+Sujti|561|39
+Sujwara|120|40
+Sujatpur|9|41
+Sujapur|153|42
+Shujaatwala|153|43
+Sujanpur|237|44
+Sojanpur|82|45
+Sojpur|198|46
+Sauja|104|47
+Sujanpur|349|48
+Shujapur|349|49
+Sujaoli|139|50
+Shujapur|294|51
+Shujapur|294|52
+Sujawalgarh|349|49
+Sujanwadi|121|53
+Sujlegaon|121|54
+Sujayatpur|121|55
+Sujanpur|353|56
+Sujgai|353|57
+Shujaatnagar|470|58
+Saujana|1|59
+Sujatpur|9|60
+Sujanpur|139|61
+Sojanwar|73|62
+Sujanipur|274|63
+Sujawalpur|470|64
+Shujawalpur|612|65
+Sujrai|612|66
+Sujanpur|612|65
+Sujan Bas|353|67
+Sujaatnagar|246|68
+Sujawalpur|60|69
+Sujangarhi|131|70
+Sujarma|131|71
+Shujaniapur|220|72
+Sujatnagar|471|73
+Sujan Sarai|471|74
+Sujwaya|57|75
+Sujiapura|57|76
+Sujatpur|60|77
+Sujwaya|57|76
+Sujapura|228|78
+Sujrai|146|79
+Sujanpura|146|79
+Sojna|12|80
+Sujia|602|81
+Sujan|602|81
+Sujatgarh|470|82
+Shujaoli|612|83
+Shujaatganj|612|83
+Sujanpur|612|66
+Sujnipur|464|84
+Shujatpur|470|85
+Sujgawan|464|86
+Sujaur|464|86
+Sujanpur|206|87
+Sujgawan|223|88
+Sujanpura|197|89
+Sojpura|286|20
+Sujanpur|330|90
+Sujha|97|91
+Sujni Dih|200|7
+Sujwan|197|92
+Sujanpura|274|93
+Sojpura|286|94
+Sujanpura|73|95
+Shujatpur|337|96
+Sujapur Khurd|253|97
+Sojana|12|98
+Sojna|88|99
+Shujabad|566|100
+Sujnipur|470|101
+Sujanpura|353|102
+Sujanpura|307|103
+Sujanpura|307|104
+Sujnipur|236|105
+Sujwaya|57|106
+Sujatpur|293|107
+Sujaoni|57|106
+Sujanpura|274|108
+Sojna|274|108
+Sujanpura|274|109
+Sujer|270|110
+Sujanpur|728|111
+Shujaet|332|112
+Sujapur|479|113
+Sujanpura|307|114
+Sojna|270|115
+Sojna|197|116
+Sujanpur|245|117
+Suja|12|118
+Suja|12|119
+Sujapur|146|120
+Sujanpur|146|120
+Sauj|146|121
+Sujipurwa|78|122
+Sujawar|78|122
+Suji|78|123
+Sujni|88|124
+Sojni|216|125
+Sujaul|65|126
+Sujiamau|200|127
+Sujauli|97|128
+Sujanpur|467|129
+Sujanipur|13|130
+Sujaula|348|131
+Shujatpur|136|132
+Suja Majra Tanda|301|133
+Sujawalpur|175|134
+Shujaatpur|47|135
+Shujaatpur|336|136
+Soztani|336|137
+Sujan Dih|358|138
+Sujara|325|139
+Sujawal|65|140
+Sujawal|65|141
+Shujaitganj|92|142
+Sujanpur|38|143
+Sujanipur|245|144
+Sujrahi|245|144
+Sujanganj|565|145
+Sujatganj|186|146
+Shujatpur|702|147
+Sujan Dih|336|148
+Sujanpur|132|149
+Sujanpur|700|150
+Shujaganj|248|151
+Sojani Patti|233|152
+Sujatganj|295|153
+Sujawali|295|153
+Sujangarh|97|154
+Sujanpur|295|155
+Sozinpur|584|156
+Shujayatganj Bela|295|153
+Shujayatganj|295|153
+Sujanpur|233|157
+Sujnapur|359|158
+Suji Mandi|248|159
+Sozan|621|160
+Sujanpur|248|159
+Sujan Patti|97|154
+Sujia|319|161
+Sujia|319|162
+Sujia|634|163
+Sujawalpur|461|164
+Sujnipar|231|165
+Sujinpura|231|165
+Sujiapar|231|165
+Sujanpur|337|166
+Sojwar Jot|231|167
+Sujmatna|613|168
+Sujanpur|332|169
+Sujanpur|236|170
+Suzine|585|171
+Sujanpur|210|172
+Sujwal|597|173
+Sujwan|597|174
+Sojaunan|348|175
+Sujanpur|97|91
+Sujnipur|348|176
+Sujni Samodha|348|177
+Sujapura|199|178
+Sujal|188|117
+Sojol|331|179
+Saujeke|244|180
+Sujru|129|181
+Sojukalia|185|182
+Sujanpur|226|183
+Sheojhiri|335|184
+Sujanpara|299|185
+Sujkam|34|186
+Sojatha|220|187
+Sujiyani|220|187
+Sujabad|47|188
+Shujatipur|47|189
+Shujawalpur|47|190
+Sojaulia|47|189
+Sujju|288|191
+Sojot|288|192
+Sujanta|188|193
+Suja|143|194
+Sujantalaiya|274|109
+Sujjoh|522|195
+Sojana|53|196
+Sujwari|609|197
+Sujmana|562|198
+Suajori|401|199
+Sujia|534|200
+Sujanpur|700|201
+Sujauria|92|202
+Sujakhar|97|96
+Sujapur|700|201
+Sujanpur|190|203
+Sujor|734|204
+Sujjali|168|205
+Shujalpur Mandi|59|206
+Shojipura|86|207
+Sujanpura|266|208
+Sojarbara|370|209
+Sojran|370|210
+Soji ka Khera|308|211
+Sujanhi|105|212
+Sujalpur Pada|370|213
+Sujahirpur|95|214
+Suja ki Dhani|208|215
+Sujia|452|216
+Sozni|101|217
+Sujaula|406|218
+Sujanpur|76|219
+Sujrahatola|338|220
+Sujayatpur|407|221
+Sujanpur|76|222
+Sujanipur|332|112
+Sujji Kalan|238|223
+Sujji Khurd|238|223
+Sujan|338|224
+Sujnanampalli|491|225
+Sujan Chak|238|226
+Suji|218|227
+Suji|218|228
+Sujaul|152|229
+Sujikallu|283|230
+Sujanpur|318|231
+Suja|318|232
+Sujjalugadde|172|233
+Sujjaluru|127|234
+Sujanpur|47|235
+Sujipura|249|236
+Sujanpur|462|17
+Sujanpura|249|237
+Sujanapalli|693|238
+Suja Karma|338|239
+Sujal Kurma|550|240
+Sujapur|411|241
+Sujangarh|411|242
+Sujapur|550|243
+Shujatpur|406|244
+Sujapur|418|245
+Sujanpur|296|246
+Sujapur|296|247
+Sujawalpur|128|248
+Sujda|205|249
+Sujauli|220|72
+Sujanpur|175|250
+Sujanahalli|491|251
+Sujagapalli|736|252
+Sujilikarai|489|253
+Sojrad|618|254
+Suajhari|553|255
+Sojhana|549|256
+Sujapaju|402|257
+Sujuli|402|258
+Sujathanagar|689|259

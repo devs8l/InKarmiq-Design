@@ -1,0 +1,400 @@
+|Bagicha|Kalyanpur|Madhubani|Bagidora|Thakurgangti|Kalbog|Baudh Sadar|Churah|Lar|Pampore|Haveli|Mankote|Sundarbani|Kotdwara|Maheshwaram|Shankarampet R|Surajgarh|Dataganj|Bhogaon|Sawayajpur|Etawah|Saifai|Ron|Palera|Agiaon|Warisaliganj|Mandi|Thachi|Koteranka|Karsog|Padampur|Kumarsain|Ani|Theog|Nirmand|Nankhari|Dadahu|Kalsi|Bijnor|Gangapur|Sapotra|Nakur|Kotakpura|Talwandi Sabo|Jagraon|Nihal Singhwala|Dhanaulti|Dhampur|Suar|Rampur|Joura|Kaman|Kumher|Gabhana|Pali|Dondi Luhara|Nanded|Yelal|Tundla|Firozabad|Etah|Sadabad|Barghat|Kelapur|Parseoni|Vijaypur|Devarakonda|Koil|Ramannapet|Bidhuna|Kalpi|Sarila|Shahgarh|Ambah|Hanumana|Sihawal|Sakaldiha|Mugalsarai|Bhind|Jakhania|Saidpur|Maharajpur|Chand|Indergarh|Kasimabad|Mohania|Bhabua|Kochas|Chandur Railway|Naugarh|Robertsganj|Kharaundhi|Obra|Garhwa|Banda|Baberu|Ajaigarh|Beohari|Majhauli|Gopadbanas|Savner|Kaimganj|Raniganj|Badlapur|Mariahu|Bhadohi|Phulpur|Handia|Chunar|Lalganj|Marihan|Purwa|Kerakat|Mahmudabad|Mahasi|Kaiserganj|Payagpur|Bhinga|Colonelganj|Dhanora|Sarojani Nagar|Haidergarh|Kanth|Maharajganj|Thakurdwara|Rae Bareli|Gauriganj|Fatehpur|Sidhauli|Kanpur|Gonda|Bilari|Unchahar|Tarabganj|Patti|Ikauna|Utraula|Tulsipur|Bhiknoor|Bansi|Baldirai|Bikapur|Amethi|Sultanpur|Lambhua|Jawa|Jaisinghpur|Rudhauli|Basti|Jalalpur|Mehdawal|Pharenda|Qaimoh|Azamgarh|Gorakhpur|Campierganj|Gola|Sagri|Bansgaon|Kashtigarh|Barhaj|Zamania|Ghazipur|Manpur|Kishtwar|Kathua|Bani|Billawar|Pratapgarh|Soraon|Pathankot|Kasrawad|Firozpur|Raipur|Deori|Batala|Tanda|Pasan|Khairagarh|Bhagwanpura|Arjuni Morgaon|Biswan|Saluni|Chamba|Mohla|Dhira|Ramshahr|Saraipali|Kotli|Bhadrota|Balh|Sundarnagar|Krishangarh|Sunni|Mamlig|Jangla|Sarawati Nagar|Rohru|Chainpur|Tyuni|Chakrata|Rishikesh|Padmapur|Satpuli|Bargarh Sadar|Brajarajnagar|Lakhanpur|Bheden|Nanpara|Ramnagar|Salon|Ramsanehighat|Tiloi|Koraput|Kakiriguma|Merakamudidam|Hiramandalam|Etcherla|Chitrangi|Nasriganj|Ranikhet|Gandhwani|Maner|Tamkuhi Raj|Katiya|Mairwa|Bairia|Sugauli|Amariya|Sikanderpur|Barun|Nabinagar|Kutumba|Sanjhauli|Rajpur|Behea|Aurangabad|Patan|Tarhasi|Karwi|Atarra|Rayadurg|Arsikere|Begusarai|Lakhisarai|Sakleshpur|Kharagpur|Chandgad|Puttur|Yellapura|Basopatti|Tribeniganj|Bahadurganj|Kahalgaon|Borio|Karandighi|Bausi|Murarai II|Kurhani|Tajpur|Bilgram|Kadiri|Gudupalle|Bargur|Rajampet|Sulthanbathery|Nuagaon|Burmu|Nagri|Mandar|Bero|Torpa|Ormanjhi|Kanke|Namkum|Khunti|Bundu|Kasmar|Rania|Murhu|Manoharpur|Dumri|Senha|Ghaghra|Kisko|Lohardaga|Sisai|Kairo|Bhandra|Kamdara|Basia|Kersai|Thethaitangar|Simdega|Palkot|Bano|Jaldega|Badmal|Kolabira|Sasan|Katarbaga|Tamar I|Kumardungi|Bamebari|Sono|Jamua|Jujomura|Kochinda|Mahulpalli|Thakurgarh|Handapa|Jarapada
+Bagicha|454|1|3
+Bhagirathpur|69|2|3
+Bagayevskaya|RU||3
+Bhagirathpur|152|3|2
+Bagidora|326|4
+Bhagaiya|396|5
+Bagi|53|6
+Baghiapara|556|7
+Bagai Kothi|288|8
+Bagh-i-Mahanand|640|9
+Bagh-i-Zaman|640|9
+Bagh-i-Enayatullah|610|10
+Bagiot Dora|611|11
+Bhagiot|611|12
+Bagila|87|13
+Bagi|240|14
+Bhagirathiguda|376|15
+Bagiratpalli|137|16
+Bhagina|196|17
+Bagia|295|18
+Bagicha|146|19
+Bagia|220|20
+Bhaggi ka Nagla|249|21
+Bhagipur|249|22
+Bagiapura|307|23
+Bagai|29|24
+Bhagirathpur|794
+Baghi|305|25
+Baghi|119|26
+Bagyod|143|27
+Bagi|143|28
+Bagialkot|87|29
+Bagialan-na Kot|87|29
+Bagaila|143|30
+Bhagibandar|242|31
+Bagain|143|30
+Bagail|143|30
+Bagain|53|32
+Bagi|163|33
+Baghicha|163|33
+Baghiri|163|33
+Bagain|53|34
+Bagail|53|34
+Bagi|163|35
+Bhagir|163|35
+Bagidhar|163|35
+Bagail|53|36
+Bagayan Jubar|53|6
+Bagil|51|37
+Bagi|569|38
+Bagichi|301|39
+Bagichi|64|40
+Bhagirathpura|441|41
+Begi|72|42
+Bagyana|247|43
+Bhagi Bandar|310|44
+Baghian|153|45
+Bhagike|518|46
+Bagi|33|47
+Bhagi Jot|301|48
+Bagi|82|49
+Bagi|82|50
+Bagaya ka Pura|131|51
+Baghichi Sunhera|312|52
+Baghiya Ka Nagla|312|53
+Baghai|773
+Baghiana|349|54
+Bagainara|392|55
+Bagaikona|653|56
+Bhagyanagar|121|57
+Bagaipalle|676|58
+Baghai|470|59
+Bhagipur|470|60
+Bhagipur|250|61
+Baghaina|602|62
+Bagichatola|62|63
+Bagi|1|64
+Bhagimaheri|481|65
+Bhagirathpura|421|66
+Bhagya Tanda|122|67
+Baghyar|349|68
+Bagigudem|694|69
+Bagia Purwa|462|70
+Bagi|206|71
+Bagipura|223|72
+Bagaich|73|73
+Bagiyapura|131|74
+Baghaila|78|75
+Baghaia|55|76
+Baghai|566|77
+Bagaya|566|78
+Bhageil|307|79
+Baghain|236|80
+Baghi|236|81
+Bhagirathpur|236|80
+Baghaipurwa|286|82
+Baghaila|544|83
+Baghi|544|83
+Bagia|270|84
+Bhagipur|236|85
+Bhagirathpur|544|86
+Bagicha|544|87
+Baghi|544|87
+Bhagiratha Dehra|76|88
+Bhagiratha|76|88
+Baggi|479|89
+Baghi|566|90
+Baghaila Raipur|624|91
+Bhagi Dih|458|92
+Baghisoti|624|93
+Baghi|458|94
+Baghai Purwa|330|95
+Baghaila|330|96
+Baghirua|146|19
+Bagaiha|107|97
+Baghai|78|75
+Bhagiya|61|98
+Baghaila|55|99
+Bagaia|55|100
+Bhagi Mohari|481|101
+Bhagipur Umrai|246|102
+Bhagipur|97|103
+Bhagipur|200|104
+Bhagirathpur|200|105
+Bhagirathipur|467|106
+Baghai Khurd|348|107
+Bhagipur|348|108
+Bhagirathpur|135|109
+Baghi|135|109
+Baghai|135|110
+Baghaila|135|111
+Bagia Khera|20|112
+Baghi|200|113
+Bagi|200|113
+Bhagia Khera|92|110
+Bhagiapur|47|114
+Baghain|47|114
+Bhagiapur|336|115
+Bhagai Chamar|336|115
+Baghaiya|336|115
+Baghia|336|116
+Baghaiya|336|117
+Bhagirath Purwa|358|118
+Bhagai Purwa|233|119
+Baghai|62|120
+Baghi|544|50
+Bagiamau|154|121
+Bhagi Khera|325|122
+Bagia Sagar Patti|132|123
+Bhagijot|132|123
+Bhagai Purwa|92|124
+Bhagiawala|132|125
+Baghai|92|126
+Bagi Kailas|700|127
+Baghaila|245|128
+Baghaiya|47|129
+Bhagia|325|128
+Baghai|186|130
+Bagia|336|116
+Baghai|233|119
+Bhagirath|233|119
+Baghia Purwa|336|117
+Bhagirath Pura|233|119
+Baghai|233|131
+Bagi Gobardhanpur|132|132
+Bhagipur|92|133
+Baghicha|325|122
+Bhagia|233|119
+Bhagirath Purwa|233|134
+Bhagi Pura|97|135
+Bagipur|132|132
+Baghai Ratanpur|358|118
+Baghai Shiu Narayan|358|118
+Baghi|358|136
+Baghi Ajudhia Parshad|358|136
+Baghai Bhari|233|131
+Bagaiwa|463|137
+Baghia|463|137
+Baghaia Dih|463|138
+Baghaia|463|137
+Bagirthapalli|685|139
+Baghini Nankar|359|140
+Baghia Purwa|233|134
+Baghai|233|134
+Baghia|233|134
+Bhagai|233|134
+Bhagipur|38|141
+Baghia|38|141
+Bagiyapur|248|142
+Bhagipur|700|143
+Bagiawala|38|144
+Bagia Purwa|38|145
+Baghia Nanda Shah|38|145
+Bhagiapur|38|145
+Baghaiya|78|146
+Bagiagaon|38|147
+Bhagirath Patti|38|145
+Bhagi Purwa|319|148
+Baghaia Purwa|319|149
+Bagia|461|150
+Baghaiya|634|151
+Baghaiya Tal|359|140
+Bhagipur|465|152
+Bagh-i-Wanpuh|596|153
+Bhagipur|337|154
+Bhagi|337|154
+Bhagai|337|154
+Baghaiya|231|155
+Bhagipur|231|156
+Bagi|231|155
+Baghi|231|157
+Bhagipur|337|158
+Baghai|337|158
+Baghai Kapur|337|158
+Baghi|231|159
+Baghaiya|465|124
+Baggi|581|160
+Baghi|269|161
+Bhagirathpur|236|162
+Bhagipur|236|163
+Baghaia|559|164
+Bagine|585|165
+Bagiyal|180|166
+Bagyan|180|167
+Bagili|180|168
+Bhagipur|97|169
+Bagiyapur|97|169
+Bhagaipur|348|170
+Baghaiya|348|170
+Bhagipur|348|107
+Bagial|523|171
+Bhagiapur|529|172
+Bhagiwala|244|173
+Bagiara|109|174
+Bhagi|365|175
+Bhagian Loh Chap|226|176
+Baghiari|215|177
+Bhagian|215|177
+Baghindand|392|178
+Bagijhori|743|179
+Bhagiapura|529|180
+Bhagi|365|181
+Baghaia|47|182
+Bhagiapur|47|129
+Bhagipur|47|182
+Bagail|288|183
+Baghiar|288|184
+Baghinsur|747|185
+Baggi|188|186
+Bhagia Purwa|325|128
+Bagi|45|187
+Bagaijor|417|188
+Baggi|143|189
+Baggi|143|190
+Baggi|143|191
+Bhagiar|143|192
+Bagi|45|193
+Bagain|53|194
+Bhagiana|45|195
+Bagi|53|196
+Bagi|53|197
+Bagi|53|198
+Baghi|110|199
+Bagia Khera|569|200
+Bagi|569|200
+Bagi Chhani|569|201
+Bagi|569|202
+Bagaijuri|534|203
+Bagiali|240|204
+Bhagirath|349|54
+Bagaibira|534|205
+Bhagitikra|635|50
+Baghiaberna|401|206
+Baghia|401|207
+Bhagirathipali|534|208
+Baghiapali|534|208
+Baghaiya|336|209
+Bhagaia Purwa|47|114
+Bhgiapur|47|114
+Bhagipur|325|210
+Bagia Purwa|92|211
+Baghia|325|212
+Bhagirathpur|700|213
+Baghia Sonar|97|110
+Baghia Chamar|97|110
+Bagaipodoro|168|214
+Baghiribedha|168|214
+Bagipodoro|168|215
+Bhagirathipuram|377|216
+Bhagiradhipuram|40|217
+Bhagirathipuram|40|218
+Bagaiya|622|219
+Bagiya|76|220
+Bhagina|346|221
+Bhagiapur|266|222
+Baghaia|103|223
+Baghi|360|224
+Bhagipatti Jhil|232|225
+Bhagipatti Khurd|232|225
+Bhagia|46|226
+Baghi|105|227
+Baghi|95|228
+Bhagi Dandi|101|229
+Bhagipur|332|230
+Baghi|338|231
+Baghi|338|232
+Baghai|338|233
+Bagiya|76|234
+Baghaila|76|235
+Baghi|305|236
+Bagaiya|338|237
+Bagaia|110|238
+Baghi|110|239
+Baghia Purwa|565|240
+Bhagirathi ka Purwa|565|240
+Bagicha Purwa|330|241
+Baghitola|119|26
+Bagai|238|128
+Baginayakanahalli|341|242
+Bhagitola|119|26
+Bagilaghatta|219|243
+Baghi|318|244
+Baghi|416|245
+Bagi|219|246
+Bhagail|130|247
+Bagilge|169|248
+Baghaipur|462|70
+Bhagimale|276|249
+Baginkatte|18|250
+Bhagirathpatti|152|251
+Baghaili|371|252
+Bagicha|414|253
+Bagiroja|314|254
+Bhagiamari|456|255
+Bagindar|504|256
+Bhagirata|550|257
+Bagispur|296|258
+Baghi|128|259
+Baghi|69|260
+Baghiari|220|261
+Bagiratipalle|758|262
+Beggilipalli|281|263
+Bagimanur|487|264
+Baggidipalli|736|265
+Begidda|356|266
+Bagiamba|555|267
+Bagaichatoli|81|268
+Bagaichatoli|81|269
+Bagaichatoli|81|270
+Baghiatoli|81|271
+Bagaichatoli|618|272
+Baghinbanda|81|273
+Bagitoli|81|273
+Bagaichatoli|81|274
+Bagaichatoli|81|275
+Bagaichatoli|618|276
+Bagichadih|81|277
+Bagiari|446|278
+Bagaichatoli|446|278
+Baghia|618|279
+Bagichatola|618|280
+Bhagiberna|52|281
+Bhagitoli|447|282
+Bagichatoli|399|283
+Bagichatoli|447|284
+Bagichatoli|399|285
+Bagichatoli|399|286
+Bagaichatoli|447|287
+Baghi|399|288
+Bagichatoli|399|289
+Bagichatoli|81|271
+Bagaichatoli|81|271
+Baghiatoli|447|290
+Bagaichatoli|447|291
+Bagaitoli|395|292
+Baghiabahar|395|293
+Bagichatoli|395|294
+Baghichatoli|395|293
+Baghima|447|295
+Bhagidera|447|291
+Bagitoli|395|296
+Bagichatoti|395|297
+Bhagipali|401|298
+Bhagimal|401|298
+Baghiadihi|401|299
+Baghiabahal|68|300
+Bhagipali|68|301
+Baghai|81|302
+Bagiaburu|52|303
+Bagianosha|179|304
+Bagaiya|549|305
+Baghaidih|235|306
+Baghiapali|68|300
+Baghiajharan|68|307
+Baghiaberna|68|308
+Baghia|68|309
+Bhagirathipur|553|310
+Bhegigoth|553|311
+Bhagirathipur|553|312

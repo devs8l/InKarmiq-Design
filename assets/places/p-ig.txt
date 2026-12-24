@@ -1,0 +1,240 @@
+|Iglas|Egarkund|Bilat Circle|Kadur|Tiruvottiyur|Satpuli|Pratappur|Mandawar|Kotkhawda|Saharanpur|Jind|Basavakalyan|Chitapur|Raichur|Kodair|Jasrana|Khansahib|Thiruvallur|Usur|Palanpur|Arjuni Morgaon|Sagar|Siddhapura|Sirauli Gauspur|Pottangi|Hukumpeta|Tirukalukundram|Tadepalligudem|Manuguru|Kalyanasingpur|Bishamakatak|G Madugula|Narayanpatana|Bandhugaon|Salur|Pachipenta|Ramabhadrapuram|Seethanagaram|Gummalakshmipuram|Kurupam|Rajam|Venkatachalam|Muthukur|Gummidipoondi|Maredumilli|Nabinagar|Nokha|Garladinne|Tadpatri|Gorantla|Magadi|Chilamathur|Gauribidanur|Bagepalli|Krishnarajpet|Arkalgud|Nagamangala|Nanjangud|Alur|Somvarpet|Krishnagiri|Peapally|Pavagada|Manthani|Koppal|Tikari|Jhiranya|Amour|Sidlaghatta|Channapatna|Banaganapalle|Sanjamala|Kalasapadu|Lingala|Kadiri|Nallacheruvu|Brahmamgarimattam|Veeraballe|Ramapuram|Rayachoti|Tanakal|Pedda Thippasamudram|Chintamani|Thamballapalle|Kurabalakota|Srinivaspur|Madanapalle|Ramasamudram|Chowdepalle|Palamaner|Venkatagirikota|Shoolagiri|Dornala|Kuppam|Uthangarai|Giddalur|Nambulipulikunta|Vallur|Lakkireddipalle|Galiveedu|Podili|Voletivaripalem|Gopavaram|Atlur|Rajampet|Chitvel|Obulavaripalle|Dakkili|Rompicherla|Chinnagottigallu|Irala|Puthalapattu|Thavanampalle|Chittoor|Ramachandrapuram|Palasamudram|Srirangarajapuram|Karvetinagar|R K Pet|Thottambedu|Pellakur|Srikalahasti|Vadamalapeta|K V B Puram|Doravarisatram|Marakanam|Sankari|Marungapuri|Srirangam|Dindiguleast|Bodinayakanur
+Igarassu|BR||5
+Iguatemi|BR||5
+Iguala de la Independencia|MX||5
+Igboho|NG||5
+Igdir|TR||5
+Igatpuri|482||4||इगतपुरी
+Egra|503||4
+Eggenberg|AT||4
+Iguatu|BR||4
+Igarape Miri|BR||4
+Igarape-Acu|BR||4
+Igaci|BR||4
+Iguape|BR||4
+Iguai|BR||4
+Iguaba Grande|BR||4
+Igrejinha|BR||4
+Igreja Nova|BR||4
+Igarape|BR||4
+Igarapava|BR||4
+Igaracu do Tiete|BR||4
+Eglinton East|CA||4
+Yagoua|CM||4
+Yigou|CN||4
+Yigai'erqi|CN||4
+Yaguajay|CU||4
+Egkomi|CY||4
+Yaguachi Nuevo|EC||4
+Igualada|ES||4
+Egham|GB||4
+Yegyi|GH||4
+Yigo Village|GU||4
+Eger|HU||4
+Iglesias|IT||4
+Iga|JP||4
+Eiguliai|LT||4
+Igede-Ekiti|NG||4
+Igbo-Ukwu|NG||4
+Igbo-Ora|NG||4
+Igbeti|NG||4
+Igbara-Odo|NG||4
+Igangan|NG||4
+Yegor'yevsk|RU||4
+Yagry|RU||4
+Igra|RU||4
+Igurusi|TZ||4
+Igunga|TZ||4
+Igugunu|TZ||4
+Iganga|UG||4
+Egypt Lake-Leto|US||4
+Eagan|US||4
+Eagle Pass|US||4
+Eagle|US||4
+Eagle Mountain|US||4
+Eagle River|US||4
+Eagle Foothills|US||4
+Iglas|349|1|3
+Egarkunr|267|2|3
+Egra II|503||3|T
+Egarkund|267||3|T
+Eight Mile Plains|AU||3
+Yagoona|AU||3
+Igapora|BR||3
+Eggenstein-Leopoldshafen|DE||3
+Ighram|DZ||3
+Igusa|JP||3
+Igusa|JP||3
+Igbor|NG||3
+Egbe|NG||3
+Yegorlykskaya|RU||3
+Egirdir|TR||3
+Eggertsville|US||3
+Yagrung|252|3
+Yagati|284|4
+Ignoitijala|777
+Egmore|428|5
+Igarah|240|6
+Eagangipuram|428|5
+Eghra|589|7
+Iagiwarah|345|8
+Yagdarpura|208|9
+Igri|72|10
+Igra|195|11
+Yaglura|303|12
+Yaglura Tanda|303|12
+Yagapur Tanda|229|13
+Yagapur|229|13
+Yagasanhalli|91|14
+Yagnur|91|14
+Yeggigani Tanda|681|15
+Yaghmurpur Pabrai|470|16
+Yagbug|584|17
+Egattur|422|18
+Egpalli|586|19
+Egola|331|20
+Egaon|365|21
+Igodu|58|22
+Igalkop|18|23
+Iganpur|325|24
+Eguvagolluru|168|25
+Egrudi|734|26
+Eguva Sonaba|734|26
+Igai|718|27
+Yagarlapalle|7|28
+Eggadigudem|689|29
+Eguva Sajja|404|30
+Eguvaguda|404|31
+Egumetta|734|32
+Eguva Rega|168|33
+Eguva Gummadi|168|33
+Eguva Medangi|168
+Eguva Dabaru|168|34
+Eguva Kuntigam|168|25
+Eguva Medangi|753|35
+Eguva Sembi|753|35
+Eguva Dagarivalasa|753|36
+Yeguvurayavalasa|377|37
+Eguva Pottesu|168|34
+Yegutavalasa|753|38
+Eguva Gunada|753|39
+Eguva Manda|753|39
+Egulavada|753|40
+Eggireddipeta|377|41
+Yegavamitta|118|42
+Yeguvabalijapalem|118|43
+Yigavaripalem|422|44
+Egakandigai|422|44
+Egayalasa|734|45
+Igunidih|338|46
+Eghara|76|47
+Yagavapalle|341|48
+Igaduru|341|49
+Eguvapalle|341|49
+Eguvagangampalle|758|50
+Yaganhalli|495|51
+Egnasettipalle|758|52
+Yagava Biramangla|491|53
+Eguvabandlacheruvu|491|54
+Yagadhakuppe|140|55
+Yagati|219|56
+Yagatihallikoppal|140|57
+Yagatihalli|140|57
+Iggli|127|58
+Iglur|219|59
+Iggodlu|172|60
+Igur|172|60
+Yagantipalle|162|61
+Yagnaramapuram|748|62
+Yaguvapalle|24|63
+Yagulaspuram|680|64
+Egalkeri|415|65
+Egana|238|66
+Egharia|529|67
+Yagachhia|94|68
+Yagavanetiguntapalli|491|54
+Igaletihalli|491|69
+Iglur|495|70
+Yagantipalle|748|71
+Yaggon|748|72
+Eguvatamballapalle|278|73
+Eguvapalle|278|74
+Eguvapalle|758|75
+Eguvapatravandlapalle|758|76
+Eguvanelaturu|278|77
+Eguvapalle|736|78
+Eguvapalem|736|79
+Eguvaratchapalle|736|78
+Eguvapalle|736|80
+Eguvakadapalavandlapalle|758|81
+Eguvachakkavandlapalle|758|81
+Eguvatotlapalle|758|81
+Eguvakukkalupalle|736|82
+Eguvapalle|736|82
+Yagavakote|491|83
+Eguvagopiguttapalle|736|84
+Eguvapalem|736|85
+Eguvachinnamarri|736|85
+Eguvakorivaripalle|736|85
+Eguvachintapalli|170|86
+Eguvapalle|736|87
+Egopalle|736|87
+Eguvapalle|736|88
+Eguvakammapalle|736|88
+Eguvamittapalle|281|89
+Eguvakurmayi|281|90
+Egapalle|281|91
+Yaganpalli|487|92
+Eguvacherlopalle|98|93
+Egavamittapalli|281|94
+Egur|487|95
+Eguvapottireddipalle|98|96
+Igvannapalle|98|96
+Egayapalle|758|97
+Eguvapalle|278|98
+Eguvapalle|736|99
+Eguvagottivedu|736|100
+Igalapadu|98|101
+Egavapalle|118|102
+Eguvasettivaripalli|278|103
+Eguvachenduvayi|278|104
+Eguvapalli|278|104
+Eguvapalli|736|105
+Eguvareddipalli|736|105
+Eguvaratsapalli|736|105
+Eguvakadiyalapalli|736|105
+Eguvakammapalli|736|105
+Eguvapalli|736|106
+Yeguvamukkavaripalli|736|107
+Yagumpalem|759|108
+Yegurapalem|281|109
+Yeguvajangampalli|281|109
+Yeguvamoravaripalli|281|109
+Yegavur|759|110
+Yeguvapalli|281|109
+Yeguvanampalli|281|111
+Yegavapalakur|281|112
+Eguvamodulapalli|281|113
+Yeguvamasapalli|281|114
+Eguvakandigai|281|114
+Eguvakapakhandriga|759|115
+Egavanadurgapuram|281|116
+Egavanedivadu|281|117
+Egavamuddikuppam|281|118
+Egavakalpattada|775
+Egyapuram|422|119
+Eguvakonataneri|759|120
+Eguvakalavakuru|759|121
+Eguvavidhi|759|122
+Eguvagullur|759|123
+Eguvaputturu|759|124
+Eguvatageli|759|121
+Eguvamelupaka|759|125
+Eguvapundi|759|124
+Eggiyankuppam|432|126
+Egapuram|70|127
+Yagapuram|27|128
+Egirimangalam|27|129
+Yagappudaiyanpatti|27|129
+Yagappanpatti|488|130
+Iyagarajapuram|435|131

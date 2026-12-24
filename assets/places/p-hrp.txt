@@ -1,0 +1,258 @@
+|Nowgong|Rajpura|Sawayajpur|Sardarshahar|Thanesar|Lalitpur|Pali|Jatara|Tikamgarh|Kannauj|Tirwa|Baldeogarh|Bada Malhera|Chhatarpur|Patera|Sankrail|Rajgarh|Nakur|Tamia|Umreth|Sheopur|Ballabgarh|Palwal|Gautam Budh Nagar|Dhampur|Sarwar|Hapur|Dhamtari|Etmadpur|Budaun|Kasganj|Mania|Bidhuna|Sikandra|Jasrana|Khirkiya|Mauranipur|Ghuwara|Bijawar|Gormi|Seoni Malwa|Pichhore|Khaniyadhana|Orchha|Jhansi|Rajnagar|Zamania|Rajpur|Kudra|Dudhi|Bishrampur|Jamai|Ajaigarh|Raniganj|Rajatalab|Sadar|Chitrangi|Bahraich|Rasra|Chandpur|Haidergarh|Rikhanikhal|Thakurdwara|Musafirkhana|Colonelganj|Gonda|Gunnaur|Tilhar|Bisalpur|Balrampur|Tulsipur|Mankapur|Pulwama|Jalalpur|Akbarpur|Kadipur|Khalilabad|Ghanghata|Maunath Bhanjan|Allapur|Pharenda|Maharajganj|Nichlaul|Devsar|Anantnag|Mehdawal|Sahjanwa|Khajni|Gola|Campierganj|Gorakhpur|Bansgaon|Kaptanganj|Hata|Chauri Chaura|Deoria|Padrauna|Kasya|Kasimabad|Batala|Sandila|Dhanora|Durgkondal|Sirsi|Basna|Sasan|Mahasi|Salon|Lalganj|Hasanpura|Ekma|Baniapur|Banswara|Suar|Sahar|Marhaura|Amnour|Bagaha|Narkatiaganj|Ramnagar|Gaunaha|Tamkuhi Raj|Nautan|Hathua|Bhatpar Rani|Guthani|Ziradei|Mairwa|Lauriya|Gopalganj|Kuchaikote|Begun|Chanpatia|Majhaulia|Barauli|Sidhwalia|Lahladpur|Goriakothi|Raxaul|Adapur|Harsidhi|Chakia Pipra|Mashrakh|Bansdih|Ballia|Itarhi|Dulhin Bazar|Bikram|Kurtha|Ratni Faridpur|Jehanabad|Dawath|Sasaram|Raghunathpur|Charpokhari|Tarari|Kalyanpur|Samastipur|Ujiarpur|Khanpur|Vidyapati Nagar|Chauparan|Kaluahi|Pandaul|Benipur|Rosera|Singhia|Barauni|Krishnarajpet|Alauli|Kahara|Salkhua|Sonbarsa|Tarapur|Khaira|Misrikh|Charaut|Murliganj|Banmankhi|Bhargama|Dhamdaha|Vaishali|Parsa|Dariapur|Sonepur|Dhanarua|Pranpur|Hulasganj|Bhagwanpur|Mahua|Chehra Kalan|Kurhani|Patepur|Raja Pakar|Chandi|Parbalpur|Ben|Morwa|Pusa|Bilgram|Hardoi|Mahnar|Jandaha|Sarairanjan|Mansahi|Sahibganj|Jamalpur|Gande
+Harpanahalli|761||4
+Herford|DE||4
+Hereford|GB||4
+Harpenden|GB||4
+Harper|LR||4
+Harappa|PK||4
+Harpalpur|286|1|3
+Harpen|DE||3
+Hereford|US||3
+Harpalpur|104|2
+Harpalpur|220|3
+Harpalsar|280|4
+Harrapur|161|5
+Harpura|157|6
+Harpura|157|7
+Harpura|29|8
+Harpura|29|9
+Harpalapur|220|3
+Harha Purwa|471|10
+Harpalpur|471|11
+Harpura|29|12
+Harpura|286|13
+Harpura|286|14
+Harpalpura|274|15
+Harparya|704|16
+Harpalu Ramsukh|280|17
+Harpalu Kubri|280|17
+Harpalu Sanwal|280|17
+Harpalu Pitram|280|17
+Harpalu Kushala|280|17
+Harpalu Ramdhan|280|17
+Harpal|72|18
+Harrapathar|285|19
+Harpudhana|285|20
+Harpura|421|21
+Harphala|570|22
+Harphali|609|23
+Harpal ki Nangli|563|24
+Harpur|301|25
+Harpura|351|26
+Harfizpur Ubarpur|701|27
+Harpalan|104|2
+Haraftarai|393|28
+Harfar|393|28
+Harpal Garhi|353|29
+Harpalpur|295|30
+Harpalpur|612|31
+Harphul ka Pura|440|32
+Harpura|462|33
+Harpura|464|34
+Harpal|470|35
+Harpaliya|535|36
+Harpura|197|37
+Harpura|286|38
+Harpura|286|39
+Harpal ka Pura|307|40
+Harpalpur|216|41
+Harpura|57|42
+Harpalpura|57|43
+Harpalpur|728|44
+Harpalpur|197|45
+Harpalpur|57|43
+Harrapura|216|41
+Harpura Khirk|29
+Harpura|286|46
+Harpur|236|47
+Harpur|407|48
+Harpur|544|49
+Harphorwa|624|50
+Harpura|624|50
+Harhepa|110|51
+Harrapathar|285|52
+Harhapura|107|53
+Harpalmau|97|54
+Harpur Sond|97|54
+Harpur|13|55
+Harpalpur|13|56
+Harphari|622|57
+Harha Purwa|336|58
+Harpur|332|59
+Harpur|301|60
+Harpalpur|325|61
+Harpal|240|62
+Harpur Doyam|132|63
+Harparshao|700|64
+Har Parshad Singh|233|65
+Harafiya Ban|233|66
+Harphari|702|67
+Harpara|60|68
+Har Raepur|101|69
+Harpura|463|70
+Harpur|463|71
+Harparshad Kalwar|233|72
+Harpur|610|73
+Harpalpur|461|74
+Harpur Ibrahimpur|461|75
+Harpur|38|76
+Harapar|634|77
+Harpur|634|78
+Harpur|466|79
+Harpur|461|80
+Harpur Dakkhin|465|81
+Harpur Uttar|465|81
+Harpur Khas|465|81
+Harpur Purab|465|81
+Harpur|465|81
+Harpurwa|465|82
+Harpur|465|82
+Harpur Khurd|465|83
+Herapur|596|84
+Haraput|340|85
+Harapatti|634|77
+Harpur|634|86
+Harpur|231|87
+Harpur|231|88
+Harpur|231|89
+Harpur|231|90
+Harpur|231|91
+Harpur|231|92
+Harpur|360|93
+Harpur Subhkhar|360|94
+Harpur Barwa|360|94
+Harpur|231|95
+Harpur|269|96
+Harpur|360|94
+Harpur Muafi|360|97
+Harpur|360|98
+Harpur|236|99
+Harpura|236|99
+Harpur|226|100
+Harpalpur|220|101
+Harapetti|366|102
+Harphar|394|103
+Harepal|18|104
+Harapathra|417|105
+Harapali|68|106
+Harparshad|336|107
+Harpur Halla|92|108
+Harpalpur|700|64
+Har Parshad|97|109
+Harpur Kotwa|46|110
+Harpur|46|110
+Harpur|66|111
+Harpur|66|112
+Harpur|66|74
+Herpara|326|113
+Harpura|82|114
+Harpur|305|115
+Harpur|66|116
+Harpur|66|117
+Harpur|105|118
+Harpur|105|119
+Harpur|105|120
+Harpur|105|121
+Harpur Babuia|360|97
+Harpur|360|122
+Harpur|46|123
+Harpur|232|124
+Harpur|269|125
+Harpur|46|126
+Harpur|46|127
+Harpur|46|128
+Harpur|105|129
+Harpur|232|130
+Harpur|232|131
+Harpura|282|132
+Harpur|105|133
+Harpur|105|134
+Harpur Gosain|232|135
+Harpal|232|135
+Harpur|232|136
+Harpur Tengrahi|232|136
+Harpur|66|137
+Harpur|46|138
+Harpur|95|139
+Harpur|95|140
+Harpur Rai|95|141
+Harpur|95|142
+Harpur Jan|66|143
+Harpur|332|144
+Harpur Chandarbhan|332|145
+Harpur|332|145
+Harpur|407|146
+Harpura|103|147
+Harpur|103|148
+Harpur|639|149
+Harpur|406|150
+Harpura|406|151
+Harpur|76|152
+Harpur|76|153
+Harpur|46|154
+Harpur|305|155
+Harpur|305|156
+Harpur Jhakhra|69|157
+Harpur Nizamat|69|158
+Harpur Silaut|69|158
+Harpur Rewari|69|159
+Harpur Shyam|69|160
+Harpur Bochaha|69|161
+Harpur|218|162
+Harpur|152|163
+Harpur|152|164
+Harpur|273|165
+Harpur|69|166
+Harpur|69|167
+Harpur|318|168
+Harapanahalli|140|169
+Harpur|413|170
+Harpur|71|171
+Harpur|71|172
+Harpur|71|173
+Harpur|130|174
+Harpetitola|549|175
+Harpalpur|47|176
+Harpur Kokan|48|177
+Harpur|373|54
+Harpur|372|178
+Harpatti|94|179
+Harpur|94|179
+Harpur Madi|94|179
+Harpur Kalan|373|180
+Harpur|94|181
+Harpur Basant|15|182
+Harpur Parsa|66|183
+Harpur|66|184
+Harpurnand|66|185
+Harpur Ekauna|103|186
+Harphara|411|187
+Harpur|406|188
+Harpur Kasturi|15|189
+Harpur Gangaram|15|190
+Harpur Osti|15|190
+Harpur Anrra|15|191
+Harpur Balra|128|192
+Harpurhari|15|193
+Harpur Balwa|15|190
+Harpur Hardas|15|194
+Harpur Makund|15|194
+Harpur|123|195
+Harparsad Bigha|123|196
+Harparshad Bigha|123|197
+Harpur Bhindi|69|198
+Harpur Muhamda|69|199
+Harpur Bhuskal|69|199
+Harpur Pusa|69|199
+Harpur Singhia|69|158
+Harpur Jairam|69|158
+Harpura|220|200
+Hara Purwa|220|201
+Hara Purwa|220|200
+Harpur|15|202
+Harparshad Bishunpur|15|203
+Harpur Barheta|69|204
+Harparshad|411|205
+Harparshad Ogairah|456|206
+Harpur|130|207
+Harpaldih|235|208

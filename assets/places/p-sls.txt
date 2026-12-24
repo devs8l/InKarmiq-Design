@@ -1,0 +1,29 @@
+|Sujangarh|Sridungargarh|Wardha|Kochas|Nagaruntari|Bhiwapur|Boniyar|Hingoli|Chandvad|Nadaun|Dhama|Baliguda|Gulana|Nawanagar|Bodvad|Coonoor|Sonahatu|Narasinghpur|Rairakhol|Baudh Sadar|Rerapara
+Sal'sk|RU||4
+Selsella|554||3|T
+Salesopolis|BR||3
+Selestat|FR||3
+Salsomaggiore Terme|IT||3
+Salaspils|LV||3
+Salasar|280|1
+Salasar|300|2
+Selsura|9|3
+Salas|76|4
+Salsaladi|458|5
+Salsaladih|458|5
+Saleshwari|481|6
+Salasan|324|7
+Selsura|363|8
+Salsana|482|9
+Salasi|222|10
+Salhesingha|68|11
+Salasanga|402|12
+Salsalai|59|13
+Salsala|407|14
+Salsingi|205|15
+Salas|116|16
+Salsud|81|17
+Salasala|277|18
+Salesingha|68|19
+Salesingh|556|20
+Selsella|674|21

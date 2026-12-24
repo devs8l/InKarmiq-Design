@@ -1,0 +1,179 @@
+|Kaptanganj|Ramkote|Sitapur|Pratappur|Sendhwa|Thuroo|Ramkanda|Ramakuppam|Sausar|Thakurpukur Mahestola|Bishnupur I|Baruipur|Kulpi|Bangalore (North)|Pathari|Chhibramau|Khargapur|Pallu|Kesli|Seragad|Sehore|Fazilka|Chhachhrauli|Hardwar|Bassi|Deori|Vasant Vihar|Kumbhraj|Jind|Loha|Rehli|Shahpura|Patan|Sirsaganj|Dhanwada|Gadarwara|Kareli|Porsa|Gormi|Ater|Shahjahanpur|Keshampet|Pohri|Shivpuri|Shahpur|Nuaon|Murtijapur|Piprai|Chivemla|Huzur Nagar|Panna|Hanumana|Patti|Badlapur|Lakhnadon|Gyanpur|Rajatalab|Lalganj|Bhinga|Colonelganj|Dhampur|Maharajganj|Mau|Sandila|Kanpur|Payagpur|Nagireddypet|Tulsipur|Gonda|Bikapur|Dubbak|Lambhua|Kodimial|Faizabad|Allapur|Campierganj|Gola|Hata|Sihora|Pathankot|Bhikhiwind|Ghughari|Daulatpur Chowk|Pali|Mahasamund|Biswan|Mungeli|Takhatpur|Todaraisingh|Jahazpur|Gangadtalai|Saharanpur|Moman Badodiya|Ambabhona|Mahmudabad|Ramsanehighat|Kirlampudi|Rowthulapudi|Nakkapalle|Gampalagudem|Kasinagar|Jalumuru|Gara|Aswaraopeta|Janakavarampanguluru|Dewas|Khudel|Barwaha|Chapra|Lalkuan|Tamkuhi Raj|Sahara|Bhorey|Bhatpar Rani|Majhaulia|Pati|Chakia Pipra|Taraiya|Jehanabad|Jagdishpur|Puttur|Samastipur|Kanha Chatti|Rajnagar|Jhanjharpur|Tuggali|Krishnagiri|Mandamarri|Veenavanka|Manthani|Tekumatla|Mahagama|Boarijor|Dhuraiya|Hiranpur|Wargal|Gola Gokaran Nath|Banaganapalle|Kolimigundla|Chapad|Mulakalacheruvu|Uthangarai|Pullampeta|Rapur|Kodavalur|Vedurukuppam|Palasamudram|Katpadi|Tiruttani|Cheyyar|Sriperumbudur|Tiruppursouth|Bhavani|Sankari|Kangeyam|Edappadi|Omalur|Rajapalayam|Srivilliputhur|Viralimalai|Tisayanvilai|Aravakurichi|Dindigulwest|Andipatti|Namakkal
+Ramkola|360|1|3
+Ramkrishna Nagar|388||3|T
+Ramkot|180|2
+Ramkot|47|3
+Ramkola|650|4
+Ramkola|532|5
+Ramkandu|614|6
+Ramkanda|458|7
+Ramakuppam|281|8
+Ramakona|285|9
+Ramkantapur|501|10
+Ramkali|501|11
+Ramkrishnapur|501|12
+Ramkrishnapur|501|13
+Ramakrishna Ashram|328|14
+Ramkhiriya|12|15
+Ramkhera|471|16
+Ramkunda|29|17
+Ramkishan ki Dhani|460|18
+Ramkheri|73|19
+Ramakkalmedu|772
+Ramakrishnapur|241|20
+Ramakhedi|63|21
+Ramkot|520|22
+Ramkheri|638|23
+Ramkhundi|531|24
+Ramakpura|208|25
+Ramkheri|73|26
+Ramakrishnapuram|514|27
+Rama Ka Pura|228|28
+Ramkali|195|29
+Ramkiwadi|121|30
+Ramkhiriya|73|31
+Ramkhiriya|210|32
+Ramkhiria|210|33
+Ramkuan|470|34
+Ramakrishnayyapalli|726|35
+Ramkhiriya|120|36
+Ramkheri|120|36
+Ramkhiriya|120|37
+Ramkaran ka Pura|131|38
+Ramki|307|39
+Rama Kot|307|40
+Ram Khera|60|41
+Ramakrishnapuram|376|42
+Ramkheri|57|43
+Ramkheri|57|44
+Ramakol|315|45
+Ramkarpur|544|46
+Ramkhed|350|47
+Ramkhiriya|542|48
+Ramkoti Tanda|675|49
+Ramkuin|78|50
+Ramkhiria|107|51
+Ramkurwa|78|52
+Ramkheria|107|51
+Ramkhiria|73|26
+Ramkhiria|120|37
+Ramkola|97|53
+Ramkola|200|54
+Ramkheria|62|55
+Ramkishanpur Basahi|467|56
+Ram ka Pura|467|56
+Ramkishanpur|13|57
+Ram Khera|92|58
+Ramkharwa|358|59
+Ram Katarwa|233|60
+Ramkaran|233|60
+Ramkhera|301|61
+Rama Khera|92|62
+Ramakol|565|63
+Ram Kot|220|64
+Ram Khera|186|65
+Ram Kot|336|66
+Ramakapalli|685|67
+Ramkot|463|68
+Ramkharwa|233|69
+Ram Kola|248|70
+Ramakapet|677|71
+Ram Kishan|38|72
+Ramakrishnapuram|690|73
+Ramkawa|248|74
+Ramkola|461|75
+Ramkola|231|76
+Ramkola|231|77
+Ram Katori|360|78
+Ramkhiria|210|79
+Ramkalwan|523|80
+Ramkhara|524|81
+Ramkhiria|142|82
+Ram ka Tila|444|83
+Ramakachhar|392|84
+Ramkhera|417|85
+Ram Kund|47|86
+Ramakapa|657|87
+Ramakapa|299|88
+Rama ka jhonpra|26|89
+Rama-ka-Khera|308|90
+Ram ka Munna|326|91
+Ramkheri|72|92
+Ramkrishnanagar|59|93
+Ramkhol|534|94
+Ram Kundi|47|95
+Ramkishan|325|96
+Ramakrishnapuram|756|97
+Ramakrishnapuram|756|98
+Ramakrishnapuram|735|99
+Ramakrishnapuru|750|100
+Ramakrishnapuram|526|101
+Ramakrishnapuram|40|102
+Ramakrishnapuram|40|103
+Ramakka|689|104
+Ramakuru|738|105
+Ramkheri|63|21
+Ram Khund|268|106
+Ram Kheri|211|107
+Ramkola|529|108
+Ramkalwa|66|109
+Ram Kishanpur|124|110
+Ramkola|360|111
+Ram Kola|360|111
+Ramakhera|308|112
+Ramkheli|232|113
+Ramkola Mafi|269|114
+Ramkila|105|115
+Ramak|451|116
+Ramkaran Pakri|95|117
+Ramkola|66|118
+Ram Karan Bigha|406|119
+Ramkosa|305|120
+Ramakunja|276|121
+Ramkishunpur|69|122
+Ramkheta|589|123
+Ramkhetari|152|124
+Ramkhetari|152|125
+Ramakonda|162|126
+Ramakrishnapuram|162|127
+Ramkistapur|683|128
+Ramkistnapuram|182|129
+Ramkrishtapur|680|130
+Ramkrishnapuram|687|131
+Ramkol|396|132
+Ramkol|396|133
+Ramkol|550|134
+Ramakora|457|135
+Ramkisnunpur|69|122
+Ramakapet|677|136
+Ram Khera|175|137
+Ramakrishnapuram|748|138
+Ramakrishnapuram|748|139
+Ramakrishnapuram|278|140
+Ramakulapalle|736|141
+Ramakrishnampadi|487|142
+Ramakkapalli|736|143
+Ramakuru|118|144
+Ramakrishnareddipalem|118|145
+Ramakrishnamambapuram|281|146
+Ramakrishnapuram|281|147
+Ramakrishnapuram|429|148
+Ramakrishnapuram|759|121
+Ramakrishnapuram|422|149
+Ramakrishnapuram|430|150
+Ramakkachattram|431|151
+Ramakavundanpalaiyam|629|152
+Ramakavundanvalasu|489|153
+Ramakudal|70|154
+Ramakkaranpalaiyam|629|155
+Ramakavundanur|70|156
+Ramakrishnanur|70|157
+Ramakavundanpalaiyam|629|155
+Ramakudumbanpatti|436|158
+Ramakrishnapuram|436|159
+Ramakavundanpatti|96|160
+Ramakrishnapuram|469|161
+Ramakavundanpudur|490|162
+Ramakkavundanpatti|488|163
+Ramakrishnapuram|435|164
+Ramakavundanur|355|165

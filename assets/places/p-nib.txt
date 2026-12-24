@@ -1,0 +1,271 @@
+|Baradwar|Soreng|Khadda|Atpadi|Fatehgarh|Bankhedi|Lunkaransar|Domjur|Sampla|Bahu|Talera|Bina|Patiyali|Jalalabad|Etawah|Chakarnagar|Tahrauli|Tirwa|Bidhuna|Sonarpur|Bankura I|Tapukara|Viratnagar|Narayanpur|Ramgarh|Lachhmangarh|Rahatgarh|Saikheda|Silwani|Kairana|Nakur|Sapotra|Sohagpur|Gadarwara|Kotra|Dadri|Baghpat|Loni|Meerut|Chomu|Bamori|Darjeeling Pulbazar|Bulandshahr|Bayana|Rupbas|Pichhore Or Dabra|Mat|Iglas|Khair|Govardhan|Pahari|Sikandrabad|Khurja|Kiraoli|Etmadpur|Fatehabad|Jalesar|Hinganghat|Etah|Tendukheda|Shikohabad|Koil|Mahavan|Pali|Lalitpur|Nagpur Urban|Farrukhabad|Tilhar|Kheragarh|Amritpur|Shahjahanpur|Kolaras|Aron|Narketpally|Hathras|Firozabad|Sikandra|Kalpi|Akbarpur|Gaurihar|Naraini|Machhlishahr|Mauranipur|Palera|Batiyagarh|Porsa|Ambah|Bah|Sadar|Mugalsarai|Chunar|Chakia|Bhind|Ron|Sakaldiha|Chand|Prithvipur|Zamania|Bhabua|Bhagwanpur|Buxar|Chandurbazar|Robertsganj|Moth|Sawali|Bindki|Bansur|Mungaoli|Baberu|Mangawan|Naigarhi|Raipur Karchuliyan|Koraon|Majhauli|Gopadbanas|Kaimganj|Kalan|Sirathu|Bhadohi|Mirzapur|Pindra|Rajatalab|Lalganj|Marihan|Meja|Hasanganj|Bahadurgarh|Najibabad|Bahraich|Rasra|Jamunaha|Colonelganj|Gonda|Chenari|Naugawan Sadat|Payagpur|Sambhal|Tarabganj|Balrampur|Bisauli|Bhinga|Mankapur|Mau|Harraiya|Lambhua|Shahganj|Bhanpur|Ghanghata|Muhammadabad Gohna|Allapur|Naugarh|Tral|Maharajganj|Mehdawal|Sahjanwa|Azamgarh|Campierganj|Gola|Rudrapur|Chauri Chaura|Kasya|Panagar|Drabshalla|Bara|Phulpur|Karchhana|Ganaur|Baba Bakala|Raipur|Pithampur|Sandila|Jharbandha|Laharpur|Sidhauli|Bhattiyat|Sihunta|Kandaghat|Siana|Debai|Nanpara|Mihinpurwa Motipur|Mahmudabad|Nawabganj|Salon|Pamarru|Bisalpur|Gurua|Koppa|Jagalur|Misrikh|Deo|Guraru|Sherghati|Godda|Khizirsarai|Nagar Nausa|Noorsarai|Ramsar|Hardoi|Bilgram|Gola Gokaran Nath|Satbarwa
+Niable|CI||4
+Nibong Tebal|MY||4
+Nyabitekeli|RW||4
+Naya Baradwar|754|1|3
+Nyborg|DK||3
+Neiba|DO||3
+Naya Bazar|757|2|2
+Nayabazar|757|2|2
+Nibua Raiganj|360|3
+Nibnutvadi|598|4
+Nibli|207|5
+Nibhora|216|6
+Nai Bhadera|300|7
+Nibria|221|8
+Nayabas|77|9
+Nai Basti|202|10
+Nibali|202|10
+Naya Bardha|292|11
+Nibwa|787
+Nibodiya|73|12
+Nibia|612|13
+Nibau Nagla|60|14
+Nib Sai|249|15
+Nibri|249|16
+Nibuja|197|17
+Nai Basti|471|18
+Nibhar|462|19
+Nayabad|501|20
+Nayabadi|327|21
+Nibaheri|345|22
+Nibwala|783
+Nayabas|208|23
+Nayabas|345|24
+Nibali|345|25
+Nibalibas|345|25
+Nibhaira|345|26
+Nibodiya|73|27
+Nibodiyatola|73|27
+Nibawar|120|28
+Nibhora|88|29
+Nayabans|699|30
+Nayabas|72|31
+Nibhera|441|32
+Nibhora|216|33
+Nibhora|120|34
+Naiabas|23|35
+Nayabas|563|36
+Nibali|561|37
+Nayabas Ahmadnagar|237|38
+Naibasti|136|39
+Nai Basti|563|36
+Naya Bhopas|208|40
+Nibheri|228|41
+Naya Basti|272|42
+Nayabaa|294|43
+Nayabas|312|44
+Nibhera|312|45
+Nibhera|224|46
+Nibi|224|46
+Nayabas|139|47
+Nayabas|349|48
+Nayabas|349|49
+Nibgaon|139|50
+Nayabas|312|51
+Nibsani|349|49
+Nai Basti|294|52
+Nibkhera|294|43
+Nibhera|294|43
+Nayabas|294|53
+Nayabas|353|54
+Naya Bas|353|55
+Nibri|353|56
+Naya Bas|353|56
+Naya Bas|250|57
+Nib Khera|250|57
+Nibhsada|9|58
+Nibgaon|139|47
+Naya Bans|250|59
+Nibora|274|60
+Nib Kheria|470|61
+Naya Bans|349|62
+Naya Bas|349|62
+Nibala|139|63
+Nibaua|612|13
+Nibauwa|157|64
+Nibaho|157|65
+Nibai|157|65
+Nibalpur|612|13
+Naibasti|481|66
+Nibkarori|246|67
+Nibdari|60|68
+Nayabas|353|69
+Nibalpur|246|67
+Nibia|246|70
+Naibasti|60|71
+Niboda|57|72
+Niboda|228|73
+Naibhavi|122|74
+Nayabas|602|75
+Naya Bans|602|75
+Nayabas|349|62
+Nayabas|470|76
+Nayabas|470|61
+Naya Bans|470|61
+Nibahna|464|77
+Nibahna|206|78
+Nibauli Buzuarg|464|79
+Nibhi|286|80
+Nibhia Khera|330|81
+Nibhapur|200|82
+Nai Basariya|197|83
+Nibora|29|84
+Nibora|274|85
+Nayabans|353|56
+Nayabas|131|86
+Nayabas|131|87
+Nibohra|353|56
+Nayabas|353|88
+Naibasti|13|89
+Nibupur|566|90
+Nibi|135|91
+Nibi Khurd|566|92
+Nibua ka Pura|307|93
+Nibsai|307|94
+Nai Bazar|566|95
+Naya Bazar|566|95
+Nibi|544|96
+Nibora|728|97
+Nai Bazar|236|98
+Nibi Khurd|544|99
+Nibi Kalan|544|99
+Nibi|544|99
+Nibi|544|100
+Naya Bazar|407|101
+Nibhora|479|102
+Nai Bazar|624|103
+Nibi|624|103
+Nibi|197|104
+Nai Basti|587|105
+Nibhaura|330|81
+Nibawar|245|106
+Naia Bas|345|107
+Naibarsat|542|108
+Niboda|73|12
+Nibiha|330|109
+Nibhaur|330|109
+Nibi|78|110
+Nibi|78|111
+Nibi|78|112
+Nibi|348|113
+Nibuha|55|114
+Nibuha|55|115
+Nibalpur|246|116
+Naibasti|246|116
+Nibia Nagla|60|117
+Naya Bazar|558|118
+Nai Bazar|467|119
+Nibi|135|120
+Nibah|13|121
+Naibasti|13|122
+Naibasti|13|121
+Naibasti|135|91
+Nai Bazar|135|123
+Nibia|135|124
+Nibaiya|348|125
+Nibhari|20|126
+Nai Basti|606|127
+Nibi|92|123
+Nai Bhuddi|301|128
+Nibhara Purwa|336|129
+Nibia Husain|336|129
+Nibu Kabirpur|332|130
+Niba Bhari|358|131
+Nibiha|233|132
+Nibia|233|133
+Naibhui|76|134
+Nai Basti|562|135
+Nibiha|336|136
+Nibiha|233|133
+Nibola|702|137
+Nibkhera Bajhera|702|137
+Nibora|702|137
+Nibar Singh|233|138
+Niba|463|139
+Niberhra|295|140
+Nibhia|358|141
+Naya Bazar|233|133
+Nibhia Shiu Bakhsh|233|133
+Nibkauni|463|139
+Nibauria|233|133
+Nibar Purwa|233|142
+Naya Bazar|233|138
+Nibi|565|143
+Nibhia|319|144
+Nai Bazar|38|145
+Naya Bazar|200|146
+Nibia|319|147
+Nibha Khargpur|634|148
+Nai Bazar|466|149
+Niba|461|150
+Nibuiya|359|151
+Naibug|610|152
+Nibha|465|153
+Nibhewa|465|153
+Nibihwa|634|154
+Nibhar|231|155
+Nibi|231|155
+Niba Horil|634|148
+Nibi|337|156
+Nibi Khurd|337|156
+Nibi Buzurg|337|156
+Nibwa|231|157
+Nibi Tila|231|158
+Nibi Seni|231|158
+Nibi Dube|231|158
+Nibania|465|153
+Nibahi|269|159
+Nibhi|231|160
+Nibahi Dandi|269|159
+Nibi|360|161
+Nibhori|210|162
+Nibhora|210|162
+Nibe|585|163
+Nibia Juhi|348|164
+Nai Bazar|348|165
+Nibi Khurd|348|166
+Nai Bazar|348|166
+Nibi|348|166
+Nibi|348|165
+Nibaiya|348|165
+Naya Bans|43|167
+Nibbarwind|342|168
+Nibera|109|169
+Nai Baroda|266|170
+Nibha Khera|220|171
+Naibpara|534|172
+Nibauri|47|173
+Nibiha|47|174
+Nibarni|288|175
+Nibani|288|176
+Niabi|45|177
+Nayabas|294|178
+Naiabas|294|179
+Nibia Shah Muhammad|336|180
+Nibia Raibojha|336|181
+Niba|47|182
+Nibhapur|325|183
+Nibha Purwa|92|184
+Nibhanupudi|164|185
+Nibadandi|101|186
+Naya Bigha|238|187
+Nibi|330|81
+Naibe|284|188
+Nibgur|438|189
+Nai Basti|47|190
+Nibha|47|190
+Nibi|249|16
+Naibhumtola|338|191
+Nayabazar|238|192
+Naibazar|238|193
+Nayabandh|396|194
+Nai Bazar|238|195
+Naya Bigha|123|196
+Naya Bigha|123|197
+Nibani|321|198
+Nibiha Purwa|220|199
+Nibhamau|220|200
+Nai Basti|220|200
+Niba Khera|175|201
+Nibiatanr|110|202

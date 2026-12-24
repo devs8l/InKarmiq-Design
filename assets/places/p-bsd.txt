@@ -1,0 +1,133 @@
+|Gharaunda|Baldeogarh|Manethi ST|Deha|Solan|Gyaraspur|Nakur|Sadabad|Etmadpur|Fatehabad|Tundla|Shikohabad|Punahana|Firozabad|Nasrullaganj|Ballia|Kargahar|Pailani|Pandu|Malthon|Nagod|Mariahu|Shahpura|Aurai|Karchhana|Robertsganj|Purwa|Biswan|Khaga|Amethi|Bhanpur|Domariyaganj|Itwa|Bikapur|Mankapur|Harraiya|Nizamabad|Khalilabad|Bansi|Pharenda|Maharajganj|Nichlaul|Mehdawal|Khajni|Chauri Chaura|Gorakhpur|Chail|Deoria|Rudrapur|Ghosi|Kaptanganj|Padrauna|Kasimabad|Rithi|Bara|Soraon|Khatauli|Chamba|Bhawarna|Jawalamukhi|Kalka|Deoli|Rae Bareli|Karakat|Jalalpur|Kafligair|Bhilwara|Kasya|Tamkuhi Raj|Bhorey|Nautan|Baheri|Sahebganj|Kalyanpur|Tilouthu|Nabinagar|Dinara|Nawanagar|Patan|Behea|Piro|Barun|Aurangabad|Dumaria|Panki|Bahadurpur|Singhia|Begusarai|Surajgarha|Kharagpur|Kahara|Ghailarh|Puraini|Kutumba|Deo|Barhara|Boarijor|Dagarua|Saraiya|Bilgram|Mahnar|Dulmi|Murhu|Champua|Jagannathpur|Gogri|Chandwa|Koida|Baria
+Basdhara|181|1
+Basedu|29|2
+Basdudha|571|3
+Basadhar|53|4
+Bashad|45|5
+Basadehi|12|6
+Basdei|72|7
+Bas Datta|602|8
+Bas Dhara|353|9
+Bas Dalel|353|9
+Bas Dalthi|602|8
+Bas Dan Sahai|353|10
+Bas Sada|470|11
+Basdeomai|470|12
+Basdalla|626|13
+Bas Dani|470|11
+Basdevpur|470|14
+Bas Daulatram|353|10
+Basdev|63|15
+Basdewa|332|16
+Bas Diha|76|17
+Basdhari|330|18
+Basdiha|110|19
+Basdewapura|73|20
+Basdtha|65|21
+Basdeopatti|200|22
+Basedi|210|23
+Basdeopur|467|24
+Basdila|348|25
+Basdewa|624|26
+Basdeo Khera|20|27
+Basda|47|28
+Basdeopur|245|29
+Basdeopur|700|30
+Basdila|319|31
+Basdilia|359|32
+Basdila|359|33
+Basdeopur Khurd|248|34
+Basdeopur|233|35
+Basdeopur|319|36
+Basdilwa|319|36
+Basdewa Kunwar|319|36
+Basdeo|233|35
+Basdeopur|337|37
+Basdilia|319|31
+Basdila|634|38
+Basdila|359|39
+Basdila|465|40
+Basdila|465|41
+Basdila|465|42
+Basdila|634|43
+Basdila|231|44
+Basdila Khurd|465|41
+Basdila|231|45
+Basdila Tilatar|231|45
+Basdila Raunsar|231|46
+Basedhi|558|47
+Basdila|269|48
+Basdila|269|49
+Basdeo Chak|269|49
+Basdeopur|466|50
+Basdila|360|51
+Basdila|360|52
+Basdeopur|236|53
+Basdha|543|54
+Basdewa|348|55
+Basdeia|348|56
+Basdhara|129|57
+Basdor|288|58
+Basadan|288|58
+Basdi|188|59
+Basdi|188|60
+Basdeopura|516|61
+Basdubla|26|62
+Basdeopur|92|63
+Basdiha|76|64
+Basdila|66|65
+Basdeh|450|66
+Basdan|308|67
+Basdeopur|360|68
+Basdila|360|68
+Basdila Durjan|360|68
+Basdila|360|69
+Basdewa|232|70
+Basdeopur|794
+Basdewa|46|71
+Basdila Gunakar|360|69
+Basdharan Jagir|322|72
+Basdeopur Sarae|128|73
+Basdeopur Birt|128|73
+Basdeo Chapra Tola Harpur|95|74
+Basdeo Chapra|95|74
+Basdeopur|332|16
+Basdiha|76|75
+Basdiha|338|76
+Basdeo Dehri|76|77
+Basdeva|407|78
+Basdah|110|79
+Basdiha|76|77
+Basdeopur|305|80
+Basdiha|305|81
+Basdiha|338|82
+Basdiha Kalan|338|83
+Basdiha Khurd|338|83
+Basdiha|238|84
+Basdiha|110|85
+Basdeopur|69|74
+Basdeopur|273|86
+Basdewa|69|87
+Basdeopur|318|88
+Basdeopur|416|89
+Basdeopur|130|90
+Basdewa|71|91
+Basdewa|372|92
+Basdeopur|372|93
+Basdiha Gopal|338|94
+Basdiha|338|94
+Basdiha|338|95
+Basdeopur|94|96
+Basdiha|396|97
+Basdaha|94|98
+Basdeopatti|128|99
+Basdeo|220|100
+Basdeopur|15|101
+Basadih|632|102
+Basadih|618|103
+Basdebpur|179|104
+Basdeopur|52|105
+Basdeopur|413|106
+Basdihatoli|398|107
+Basda|37|108
+Basdeopur|179|109

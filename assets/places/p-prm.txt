@@ -1,0 +1,321 @@
+|Paramathi Velur|Trichur|Aheri|Samba|Pathankot|Rajnandgaon|Pugalur|Chengam|Kharkhoda|Maham|Suchetgarh|Dehradun|Talera|Munugode|Chirawa|Barara|Kishni|Takha|Bidhuna|Jorebunglow Sukiapokhri|Karnal|Manesar|Rawatsar|Bhiwani|Kalakote|Bagshad|Chakrata|Babai|Multai|Jhadol|Kishanganj|Patel Nagar|Defence Colony|Badkhal|Hoshiarpur|Dhampur|Gohad|Samana|Deeg|Pehowa|Ambala|Mahavan|Ranjhi|Yadgir|Maganoor|Gotegaon|Gadwal|Joura|Maheshwaram|Shahjahanpur|Raghogarh|Devarakonda|Kasganj|Jasrana|Bhognipur|Phulpur|Martinganj|Bah|Ater|Mugalsarai|Karera|Ghazipur|Chakia|Maunath Bhanjan|Zamania|Bhabua|Bhagwanpur|Majhiaon|Chandla|Rajendranagar|Bhogaon|Fatehpur|Raniganj|Patti|Jaunpur|Mariahu|Mirzapur|Bhadohi|Rajatalab|Sadar|Handia|Deosar|Kerakat|Najafgarh|Kapeshera|Najibabad|Laharpur|Bahraich|Colonelganj|Tarabganj|Rampur|Unnao|Lingampet|Bisauli|Sahaswan|Utraula|Bikapur|Lambhua|Faizabad|Jaisinghpur|Azamgarh|Shahganj|Basti|Ghanghata|Burhanpur|Sahjanwa|Gorakhpur|Soraon|Hiranagar|Pratapgarh|Marwar Junction|Nawagarh|Pangi|Chhuriya|Ambagarh|Khundian|Hemgir|Attabira|Nanpara|Kundapura|Mahmudabad|Gauriganj|Kalidindi|Thuamul Rampur|Ambadala|Muniguda|Orkel|Mathili|Konta|Gadiras|Darbha|Khudel|Aspur|Dohad|Sonbhadra Banshi Suryapur|Maker|Tamkuhi Raj|Rashmi|Hathua|Darauli|Kapkot|Udainagar|Mashrakh|Tilhar|Ballia|Simri|Dehri|Nabinagar|Nawanagar|Dumraon|Dawath|Naraini|Mangalore|Kushtagi|Tumakuru|Hosakote|Karkal|Tarikere|Katrisarai|Nardiganj|Hiriyur|Molakalmuru|Jhanjharpur|Lakhnaur|Cheria Bariarpur|Teghra|Hassan|Channarayapattana|Khagaria|Jamalpur|Ballari|Yemmiganur|Barhat|Kharagpur|Ghailarh|Salkhua|Rajoli|C Belagal|Veldurthi|Murliganj|Mananthavady|Dodamarg|Wani|Sulya|Bodh Gaya|Basantpur|Kumarkhand|Bihariganj|Korha|Amour|Vaishali|Sonepur|Barsoi|Litipara|Islampur|Mahua|Daniawan|Nagar Nausa|Noorsarai|Jokihat|Shahabad|B Kodur|Mulbagal|Kuppam|Pochampalli|Tirupathur|Kanigiri|Penagalur|Kaluvoya|Yerravaripalem|Narayanavanam|Arakonam|Walajabad|Tindivanam|Mettupalayam|Konni|Nedumangad|Palladam|Avanashi|Tiruppursouth|Bhavani|Tiruchengode|Anaimalai|Kurinjipadi|Thiruvaiyaru|Rahe|Bundu|Bagmundi|Erki Tamar II|Shaligram Ram Narayanpur Hunterganj|Lawalaung|Bariarpur|Kolabira|Sasan|Agastheeswaram|Radhapuram|Sathankulam|Musiri|Dharapuram|Budalur|Paramakudi|Tiruvadanai|Tiruchendur|Chidambaram|Omalur|Sendamangalam|Sankarapuram|Tamar I|Kharsawan|Kamarposh Balang|Palalahada|Gande|Tundi|Nuagaon|Khajuripada|Premnagar
+Perm|RU||6
+Parma|IT||5
+Paramaribo|SR||5
+Fremont|US||5
+Paramagudi|83||4
+Paramathi Velur|355||4
+Parramatta|AU||4
+Frameries|BE||4
+Paramirim|BR||4
+Farmsen-Berne|DE||4
+Premia de Mar|ES||4
+Perama|GR||4
+Permatang Kuching|MY||4
+Paramonga|PE||4
+Farmers Branch|US||4
+Farmington|US||4
+Framingham|US||4
+Framingham Center|US||4
+Farmington Hills|US||4
+Farmington|US||4
+Fremont|US||4
+Paramus|US||4
+Parma|US||4
+Parma Heights|US||4
+Paramount|US||4
+Farmington|US||4
+Farmington|US||4
+Paramati|355|1|3
+Peramangalam|485|2|3
+Paramakudi|83||3|T
+Fermo|IT||3
+Farmington|US||3
+Farmingville|US||3
+Fremont|US||3
+Permilli|366|3
+Parmandal|597|4
+Parmanand|523|5
+Parmalkasa|84|6
+Paramatti|490|7
+Paramanandal|430|8
+Farmana|43|9
+Farmana Khas|77|10
+Preme Chak|202|11
+Premnagar|569|12
+Premnagar|292|13
+Parmataguda|122|14
+Parmawali Dhani|196|15
+Premnagar|344|16
+Premnagar|146|17
+Faram|249|18
+Premnager|462|19
+Parmaguri|272|20
+Premnagar|181|21
+Premnagar|225|22
+Premnagar|460|23
+Premnagar|306|24
+Parmandal|87|25
+Farman|143|26
+Parma|569|27
+Parma Nand|792
+Premtala|216|28
+Parmandal|315|29
+Parmer|23|30
+Premnagar|442|31
+Premnagar|513|32
+Premnagar|659|33
+Premnagar|570|34
+Premgarh|215|35
+Parmanwala|301|36
+Premsingh ka Pura|307|37
+Premgarh|104|38
+Parmandra|312|39
+Premnagar|161|40
+Premnagar|344|41
+Premnagar|139|42
+Premnagar|210|43
+Parameshwarapalli|496|44
+Parmandoddi|726|45
+Paramhansiganga|120|46
+Parmala|686|47
+Parmanand ka Pura|131|48
+Paramidkancha Tanda|376|49
+Parmali|60|50
+Premgarh|228|51
+Parmatpalli|122|52
+Parmara|612|53
+Parham|470|54
+Parmu ka Purwa|464|55
+Parmanandpur|348|56
+Pharhamau|337|57
+Prem Singh|353|58
+Premnagar|307|59
+Parmanandpur|566|60
+Premnagar|57|61
+Parmeth|236|62
+Parmandapur|566|63
+Parmanandpatti|466|64
+Parmeshwarpur|236|65
+Parmalpur|544|66
+Parmalpur|544|67
+Premnagar|458|68
+Paramajhor|286|69
+Parmeshwara|286|69
+Premavatipet|376|70
+Premnagaria|146|71
+Parmi Kutubpur|245|72
+Premdharpatti|97|73
+Para Mitai|97|73
+Parma ka Pura|97|73
+Parmaipatti|97|74
+Premrajpur|200|75
+Parmalpatti|200|76
+Parmanatpur|200|75
+Parmanpur|135|77
+Premrajpur|467|78
+Parmalpur|200|76
+Parmanpatti|135|77
+Prem ka Pura|135|77
+Parmandapur|13|79
+Parmanandpur|13|79
+Parmanandpur|13|80
+Paremanandpur|348|81
+Parma|622|82
+Parmanandpur|200|83
+Premnagar|511|84
+Premnagar|511|85
+Parmawala|301|86
+Parmawala|301|36
+Parmesri Purwa|47|87
+Param Singh|336|88
+Parmathani|233|89
+Parmodh Purwa|233|90
+Parmalpur|544|91
+Paramsukh Khera|20|92
+Parmalla|685|93
+Parmanandpur|295|94
+Parmon|295|95
+Parmatma Jot|463|96
+Parmanpur|233|90
+Parmanandpur|248|97
+Parmanpur|38|98
+Parmanpur|248|99
+Parmanpur|38|100
+Parmeshwarpur|337|101
+Parmeshardin|38|98
+Farmanpur|38|98
+Parmanpur|200|102
+Parmesharpur|319|103
+Parmesharpur|634|104
+Parmesharpur|337|105
+Parmesharpur|231|106
+Parmesharpur|231|107
+Parmawat ki Sarai|348|108
+Para Mubarakpur|466|64
+Parmanandpur|236|62
+Pharma|180|109
+Paramnathpur|97|110
+Premsingh ka Gudha|109|111
+Premnagar|408|112
+Parmas|288|113
+Parmar|288|113
+Parramtola|84|114
+Parremeta|747|115
+Parmala|188|116
+Parmanandpur|37|117
+Parmanpur|534|118
+Parmanandpur|336|119
+Parameshwara Deven|494|120
+Param Gonda|47|121
+Para Mansa Misr|700|122
+Paramanandunipeta|741|123
+Parmanandpur|190|80
+Permanji|190|124
+Peremara|404|125
+Paramaguda|404|126
+Parmel|403|127
+Peramaguda|403|128
+Permagudem|658|129
+Permagudem|658|130
+Permaras|320|131
+Peramarasu|403|128
+Permi|211|132
+Para Munger|258|133
+Parmar Muwara|409|134
+Paremla Bigha|639|135
+Parmanand Chhapra|66|136
+Prem Indar|360|137
+Parmeshwarpura|282|138
+Parman Patti|232|139
+Parmanandpur|46|140
+Parmati|450|141
+Premgarh|268|142
+Parmalik Rai|66|143
+Parmanandpur|60|144
+Parmandapur|332|145
+Parmanpur|407|146
+Parmeshar Bigha|76|147
+Parmeshri|338|148
+Parmeswarpur|407|149
+Parmanpur|407|150
+Parmanpur|407|149
+Param Dehri|76|151
+Parmeswarpur|76|151
+Parmanpur|76|151
+Parmai|330|152
+Peramunnuru|276|153
+Permude|276|153
+Peramanki|276|153
+Paramnatti|415|154
+Permanhalli|24|155
+Parmanhalli|329|156
+Permudi|494|157
+Peramanahalli|284|158
+Parmanandpur|123|159
+Parman|119|160
+Paramenahatti|283|161
+Paramesvarappa Mutt|283|162
+Parmanandpur|152|163
+Parmesra|152|164
+Paramenhalli|283|161
+Parmanandpur|318|165
+Parmanda|318|166
+Paramanahallikoppal|219|167
+Peramanahalli|219|167
+Parama|219|168
+Parmanpur|413|169
+Parham|130|170
+Paramadevanahalli|316|171
+Paramanadoddi|162|172
+Paramia|549|173
+Parmanandpur|130|174
+Parmanpur|372|175
+Parmanpur|71|176
+Paramat Garlapadu|686|177
+Paramat Singavaram|162|178
+Peremula|162|179
+Parmanpur|372|180
+Paramantma|356|181
+Parma|368|182
+Paramdoho|1|183
+Paramalebail|276|184
+Parmiya|238|185
+Parmanandpur|371|186
+Parmanandpur|372|187
+Parmanandpur Chakla|372|187
+Parmanpur|373|73
+Parmeshri|372|187
+Parmanpur|372|188
+Parmanpurpatti|411|189
+Parmanpur|411|189
+Parmanpur|94|190
+Parmanandpur|15|191
+Parmanandpur|66|192
+Pramaniktola|411|193
+Param|457|194
+Parmanadpur|123|195
+Parmanandpur|15|196
+Parmin Chak|103|197
+Pareman Bigha|123|198
+Parmanand Bigha|123|199
+Parmanpur|373|200
+Pera Mahua|220|201
+Perammagaripalle|278|202
+Perammakanahalli|170|203
+Paramasamudram|281|204
+Peramagavundanur|487|205
+Paramuthampatti|722|206
+Peramgudipalle|98|207
+Peramvandalapalli|736|208
+Paramakonda|118|209
+Paramatipalli|759|210
+Paramasattu|775
+Paramesvaramangalam|759|211
+Paramesvaramangalam|720|212
+Peramanallur|431|213
+Peramandur|432|214
+Permandur|279|215
+Pramatam|468|216
+Paramesvaram|473|217
+Parameswarampalaiyam|629|218
+Parameswarampalaiyam|629|219
+Parameswaranpalaiyam|629|220
+Paramandapalaiyam|489|221
+Paramasivakkavundanpalaiyam|355|222
+Paramadaiyur|279|223
+Peramattur|433|224
+Peramur|31|225
+Paramanallur|771
+Paramdih|81|226
+Paramdih|81|227
+Paramtikar|93|228
+Paramdih|618|229
+Param|618|229
+Parma Chak|589|230
+Paramatu|589|231
+Premtola|130|232
+Parmanpur|401|233
+Parmanpur|68|234
+Paramarthalingapuram|187|235
+Paramiswarapuram|469|236
+Paramarattankulam|378|237
+Peramur Agraharam|27|238
+Peramiyam|629|239
+Peramanpettai|31|240
+Peramattevanendal|83|241
+Paramanivayal|83|242
+Paramankurichi|378|243
+Parameswaranallur|433|244
+Parameshwar|70|245
+Peramanur|355|246
+Paramanattam|719|247
+Paramdih|81|248
+Parmadih|455|249
+Paramdih|37|250
+Paramunda|553|251
+Paramdih|235|252
+Paramanikdih|267|253
+Premaka|402|254
+Premjori|402|255
+Prem Nagar|650|256

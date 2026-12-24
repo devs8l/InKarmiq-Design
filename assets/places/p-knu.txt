@@ -1,0 +1,468 @@
+|Bassi|Kanod|Palanpur|Kannod|Jalaun|Rupbas|Khalsi|Vijayapura|Naguluppala Padu|Podalakur|Badnawar|Gohparu|Chamoli|Jaisalmer|Sindhagi|Parner|Suratgarh|Bhadesar|Bhadra|Haveli|Dhami|Gummadidala|Nabha|Panchkula|Babain ST|Mauranipur|Dataganj|Kannauj|Kulpahar|Tirwa|Gida|Vajrakarur|Kaithal|Bahadurgarh|Chachyot|Thunag|Tohana|Uklana ST|Bawal|Nihri|Bagshad|Pangna|Karsog|Ashla|Ani|Sunni|Shimla Rural|Junga|Theog|Nirmand|Nither|Rampur|Nankhari|Rohru|Taklech|Kotkhai|Kandaghat|Solan|Pachhad|Rajgarh|Nahan|Bilaspur|Kamrau|Paonta Sahib|Ramgarh|Meerut|Amla|Sardhana|Ghaziabad|Bhilwara|Dhampur|Joshimath|Atru|Bulandshahr|Nawanshahr|Samrala|Kharar|Pahari|Gabhana|Kalburgi|Chitapur|Kalamb|Hingna|Iglas|Chanderi|Aliganj|Farrukhabad|Ramtek|Shahabad|Suthaliya|Atrauli|Sikandra Rao|Bidhuna|Auraiya|Batiyagarh|Raniganj|Phulpur|Martinganj|Ater|Bhind|Jakhania|Maunath Bhanjan|Nuaon|Chikhaldara|Mohammadabad|Robertsganj|Daryapur|Obra|Kandi|Bishrampur|Khurai|Jaisinagar|Huzur|Hinganghat|Narsimhapur|Handia|Lalganj|Mirzapur|Sadar|Chunar|Marihan|Sarai|Chitrangi|Meja|Purwa|Palhawas ST|Kerakat|Kaiserganj|Ikauna|Nawabganj|Haidergarh|Birsinghpur|Bakshi Ka Talab|Hasanpur|Gunnaur|Moradabad|Rae Bareli|Sahaswan|Amethi|Chandausi|Bisauli|Gonda|Domariyaganj|Utraula|Baldirai|Sultanpur|Lambhua|Patti|Tanda|Akbarpur|Jalalpur|Hata|Ghosi|Panchari|Chhatroo|Sleemnbad|Barhi|Kahara|Drabshalla|Kathua|Kunda|Narayanganj|Ajnala|Kalanaur|Muzaffarnagar|Khatauli|Kapurthala|Rengakharkala|Chhuikhadan|Phulambri|Arjuni Morgaon|Sandila|Hoshiarpur|Chamba|Dareeni|Bharmour|Nagrota Bagwan|Mungeli|Dadasiba|Baroh|Majheen|Panjehra|Dehar|Shimla Urban|Komna|Sarawati Nagar|Kupvi|Susner|Tyuni|Dabhra|Sagar|Satpuli|Chaubatta Khal|Garhmukteshwar|Siana|Anupshahr|Koil|Mahasi|Salon|Peravali|Kasimkota|Nadendla|Gampalagudem|Koraput Town|Nuzvid|Pamarru|Amadalavalasa|Srikakulam|Kota|Tarari|Baniapur|Kapadvanj|Bilara|Bajpur|Chaukhutiya|Bhim|Bhikiasain|Ranikhet|Raipur|Someshwar|Kukshi|Bihta|Darauli|Jogapatti|Bhanoli|Ganai Gangoli|Pati|Dhari|Meerganj|Basantpur|Adapur|Punasa|Paliganj|Jehanabad|Nilambar Pitambarpur Lesliganj|Ashta|Guraru|Banke Bazar|Imamganj|Hamirpur|Mangalore|Manjeswaram|Navalgund|Sorab|Hosanagara|Chennekothapalle|Magadi|Hindupur|Bangalore (East)|Chilamathur|Hosakote|Beltangady|Narasimharajapura|Belur|Khanpur|Vidyapati Nagar|Bodh Gaya|Itkhori|Neem Chak Bathani|Muhra|Mayur Hand|Daru|Krishnarajanagara|Khajauli|Jhanjharpur|Pandaul|Manigachhi|Babubarhi|Gora Bauram|Chamorshi|Singheshwar|Benipur|Garhpura|Piriyapatna|Chandgad|Bithan|Aspari|Sangrampur|Sonbarsa|Narayanpur|Sikandra|Khaira|Vatakara|Koyilandi|Iritty|Mananthavady|Tirur|Kishni|Sulthanabad|Regonda|Kamalapur|Shayampet|Yellapura|Honavar|Kutumba|Konch|Gurua|Baisa|Dhamdaha|Sampatchak|Hasanganj|Dandkhora|Harischandrapur II|Chanchal I|Makhdumpur|Pakaur|Nalhati II|Nalhati I|Goraul|Tharthari|Barbigha|Jamner|Powayan|Hardoi|Bagepalli|Kollegal|Banaganapalle|Chennur|Bangarapet|Morwa|Pochampalli|Kanigiri|Nellore Rural|Venkatachalam|Pellakur|Thiruvallur|Sulthanbathery|Kottarakkara|Avanashi|Vaikom|Modakkurichi|Srimushnam|Ratu|Bagmundi|Bandgaon|Shaligram Ram Narayanpur Hunterganj|Chatra|Joda|Gogri|Barwadih|Herhanj|Kersai|Pakar Tanr|Kulithalai|Manapparai|Marungapuri|Manachanallur|Thiruppuvanam|Devakottai|Oddanchatram|Uthamapalayam|Namakkal|Kalvarayan Hills|Dadi|Majhgaon|Lakshmipur|Baunsuni|Puruna Katak|Bhanjanagar|Tarasingi|Prithvipur
+Kano|NG||7
+Canoas|BR||6
+Kanoya|JP||5
+Knoxville|US||5
+Kannauj|471||4||कनौज
+Kannur|289||4||कण्णुर|Cannanore
+Kanuru|164||4||कनुरु
+Kanuru|164||4
+Canuelas|AR||4
+Knokke-Heist|BE||4
+Canhotinho|BR||4
+Canoinhas|BR||4
+Cenon|FR||4
+Cannock|GB||4
+Canosa di Puglia|IT||4
+Kanuma|JP||4
+Kan'onjicho|JP||4
+Kenol|KE||4
+Kanowit|MY||4
+Knurow|PL||4
+Khanu Woralaksaburi|TH||4
+Kenosha|US||4
+Canoga Park|US||4
+Kaneohe|US||4
+Khanh Hoa|VN||4
+Kanota|208|1|3
+Kanor|23|2|3
+Kanodar|331|3|3
+Kannod|268|4|3
+Kanod|23||3|T
+Kanubari ADC|706||3|T
+Knowledge Village|AE||3
+Canudos|BR||3
+Canutama|BR||3
+Kenora|CA||3
+Canovelles|ES||3
+Kano|JP||3
+Kanungu|UG||3
+Canon City|US||3
+Khanuan|206|5
+Khanua|312|6
+Kanutse|160|7
+Kanur|302|8
+Kanuparti|98|9
+Kanuparti|118|10
+Kanun|266|11
+Kanuahi|61|12
+Kanol|287|13
+Kanod|207|14
+Kannoli|302|15
+Kanhur|364|16
+Kanhor|242|17
+Kanauj|282|18
+Kanaoudi|61|12
+Kanau|460|19
+Kanoiyah|611|20
+Kanhol|53|21
+Kanukunta|678|22
+Khanaura|104|23
+Kanauli|516|24
+Kanauli|161|25
+Kanora|197|26
+Kannukhera|295|27
+Kannauj Kachhoha|471|28
+Kanaura|564|29
+Kanauli|471|30
+Kanor|321|31
+Kanur|341|32
+Kanod Biram|207|14
+Khanauda|607|33
+Kanaunda|606|34
+Khanula|143|35
+Khanukhali|143|36
+Khanaura|572|37
+Kanoh|217|38
+Kanuka|571|39
+Kanon|143|40
+Khanora|143|41
+Khanaul|143|42
+Khanoch|143|43
+Khaneul|143|43
+Khaneoli|143|43
+Kanut|143|44
+Khaneol|143|44
+Kheno|163|45
+Khaneot|143|44
+Kaneog|143|44
+Khanul|163|45
+Khanog|53|46
+Kanor ka Nal|53|47
+Kanog|53|48
+Kanaura|53|49
+Khanu|53|49
+Khaneor|53|49
+Kanog|53|49
+Kaneon|53|49
+Khanota|163|50
+Khanori|163|51
+Kanon|163|50
+Khaneuri|53|52
+Khanog|53|53
+Khanola|53|54
+Khanortu|53|55
+Khanog Chak|53|56
+Kanoh|45|57
+Khanog|45|58
+Kanun Kurfar|51|59
+Kano|45|57
+Kanauri|45|57
+Kanuthi|51|59
+Kanogta|51|60
+Khanotiya|51|60
+Kanut|51|61
+Kanoti|51|61
+Khanuwala|638|62
+Khanoti|51|63
+Kanhuwala|51|64
+Kanor|345|65
+Kanoni|136|66
+Kanojiya|315|67
+Kanaura|136|68
+Kanauja|237|69
+Kanoli|308|70
+Khanun Jat|301|71
+Khanoti Chatti|287|72
+Kanotiya|442|73
+Khanauda|294|74
+Kanon|522|75
+Kanoke|153|76
+Kanauran|521|77
+Kanhor|312|78
+Kanhoi|349|79
+Kannur|229|80
+Kannur|229|81
+Kanholi|1|82
+Kanholi|481|83
+Kanholi Khurd|481|83
+Kanoria|349|84
+Kanauta|542|85
+Kanori Khairabad|250|86
+Kanhu Yaqubpur|246|87
+Khanora|481|88
+Khanunpur|220|89
+Khanota|86|90
+Kanora|349|84
+Kanob|349|91
+Kanau|602|92
+Kanno|462|93
+Kanauli|462|93
+Kanauti|462|94
+Kanora Kalan|274|95
+Kaneora|97|96
+Kanauja Kalan|348|97
+Kanauja Khurd|348|97
+Khanuan|197|26
+Kanora|274|95
+Kanona|337|98
+Kanhauan ka Pura|307|99
+Kanuapura|307|100
+Kanaun|236|101
+Kanuwan|236|101
+Qanungoyan|466|102
+Kanhua|544|103
+Khanoukhera|479|104
+Kanuwan|236|105
+Kanhaura|624|106
+Kanholi|479|107
+Kanauja|624|108
+Kanuadihtola|458|109
+Kanutola|110|110
+Kanau|73|111
+Kanora Kalan|73|112
+Kanauji|78|113
+Kanauja|78|113
+Kanholi|9|114
+Kana Udal|120|115
+Kanaura|348|116
+Kanohi Raja|135|117
+Kanaura|135|118
+Kanu Dih|13|119
+Kanauhi|135|120
+Kanauha|135|120
+Kanokhar|135|117
+Kanauha|135|121
+Khanua|622|122
+Kanhur|622|123
+Kanuhar|624|108
+Kaneora|348|124
+Khanu Khera|20|125
+Kanhauri|571|126
+Kanhaura|571|126
+Kanaura|200|127
+Khanu|622|123
+Kanauji Purwa|336|128
+Kanaujian Purwa|358|129
+Kanaujia|325|130
+Kanhupur|325|131
+Kanauta|65|132
+Kanaurah|154|133
+Khanaura|562|134
+Kanhaua|702|135
+Kanaur|132|136
+Khanuan|92|137
+Khanua Nagla|295|138
+Kanun|700|139
+Khanupura Seondara|702|140
+Kanuakhera|295|141
+Kanauta|233|142
+Kanhusri|359|143
+Kannupur|463|144
+Kanuwan|359|143
+Kanojipur|38|145
+Kanauli|38|146
+Kanupur|38|146
+Kanaura|38|147
+Kanupur|97|148
+Khanupur|461|149
+Khanupur|461|150
+Khanuspur|461|151
+Kannupur|461|151
+Khanupur|461|151
+Kanhauli|360|152
+Kanhauli|466|153
+Kanauji|22|154
+Kanus|585|155
+Kanauja|543|156
+Kanor|543|157
+Kano|581|158
+Khanoi|585|159
+Kannora|180|160
+Kanupur|97|161
+Kanuan|180|160
+Khanupur|348|97
+Khanora|142|162
+Khanowal|342|163
+Khanowala|226|164
+Kanauni|129|165
+Khanupur|129|166
+Khanowal|185|167
+Kanhuri|412|168
+Kanurwa|743|169
+Kanhori|480|170
+Kanholi|365|171
+Kanaura Ant|220|172
+Khanaura|215|173
+Khanur|215|173
+Khanota|288|174
+Kanol|188|175
+Kanholi|288|176
+Khanog|288|176
+Khanog|188|177
+Khenuahan|325|130
+Kanaujiakapa|657|178
+Khanor Ber|188|179
+Kanol|188|180
+Kanuhi|188|181
+Khanoa|45|182
+Khanokhar|143|183
+Kanaun|143|183
+Khaneod|143|183
+Kanota ki Dhani|208|1
+Kanhola|53|47
+Kanog|53|184
+Kanaujipara|525|185
+Kanola|53|186
+Kanot|53|186
+Kanaun|53|187
+Khanota|669|188
+Kanun|569|189
+Kanauda|136|68
+Kanulapur|754|190
+Kanutota|58|191
+Kenoli|240|192
+Kanot|240|193
+Kanaur|701|194
+Kanauna|294|195
+Kanora|294|74
+Khanauda|294|196
+Kanaura|349|197
+Khanuha|336|198
+Khanupur|92|199
+Kannupur|92|199
+Kanuru|255|200
+Kannurupalem|735|201
+Kanuparru|752|202
+Kanumuru|750|203
+Kannoyyaputtu|168|204
+Kanumkunta|741|205
+Kanumuru|164|206
+Kanugulavalasa|40|207
+Kanugulavanipeta|40|208
+Kanupuru|759|209
+Kanudih|305|210
+Kanhauli Manohar|66|211
+Kanhauli Sangram|66|211
+Kanu Muwara|176|212
+Kaneo|194|213
+Kanaura|452|214
+Kanauri|452|214
+Kanoli|346|215
+Khanuli|346|215
+Kanhauni|346|215
+Khanota|443|216
+Khanolia|346|217
+Kanoi|346|218
+Kanotia|109|219
+Khanun|346|220
+Kanori|266|221
+Khanori|124|65
+Kanhauli|103|222
+Kanhauli|46|223
+Khanua|105|224
+Kanur|346|225
+Kanora|100|226
+Kanoli|451|227
+Khanori|124|228
+Kanu Nagla|322|229
+Kanhauli|46|230
+Kanunia|95|231
+Kenud|253|232
+Kanaura|103|233
+Kanaudi|406|234
+Kanauda|110|235
+Kanokhar|338|108
+Kannod|63|236
+Kanausi Belkhora|238|237
+Kanuatola|238|238
+Kanauda|238|239
+Kanauta|223|240
+Kannulu|276|241
+Kannuru|515|242
+Khannur|264|243
+Kannur|58|244
+Kanugodu|58|245
+Kannur|58|191
+Kanumukkala|758|246
+Kannur|495|247
+Kanumepalle|758|248
+Kannur|328|249
+Kanugamakulappalle|758|250
+Kannurhalli|329|251
+Kanoungela|276|252
+Kanuru|284|253
+Kanoguppe|219|254
+Kanu Bishunpur|69|255
+Khanua|69|256
+Kanhaul|238|257
+Kanaudi|589|258
+Kanua|238|259
+Kanua Chak|238|260
+Kanaudichotha|589|261
+Kanaudi|218|262
+Kanuganahalli|127|263
+Kanhauli|152|264
+Kanauli|152|265
+Kanhauli|152|266
+Kanokhar|273|267
+Khanuatol|152|268
+Kanhauli|152|265
+Khanua|273|269
+Kanholi|366|270
+Kanhuan Goriari|372|271
+Kanhauli|273|272
+Kanausi|318|273
+Kanua Kothi|69|134
+Kanur|127|274
+Kanur-khurd|169|275
+Kanur-budrukh|169|275
+Khanua|69|276
+Kanuku|162|277
+Kenua|130|278
+Kanua|71|279
+Kanur|314|280
+Kenui|549|281
+Kanutola|549|282
+Kanod|662|255
+Kannukkara|165|283
+Kannur|165|284
+Kanoth|289|285
+Kannottu|356|286
+Kannoth|356|286
+Kanur|145|287
+Kanhaupur|146|288
+Kanukula|680|289
+Kanuparti|687|290
+Kannur|693|291
+Kanuparti|693|292
+Kanuparti|693|291
+Kanur|18|293
+Kanukki|18|294
+Kanauda|338|295
+Kanaudi|238|296
+Kanaudi|238|297
+Kanhaur|94|298
+Khanua|94|299
+Kanauji|103|300
+Khanua|411|301
+Kanhaur|411|302
+Kanulpara|144|303
+Kanua|144|304
+Kanauli|406|305
+Kanupur|457|306
+Kanupur|296|307
+Kanupara|296|308
+Kanhauli Bishunpur Parsi|15|309
+Kanhauli Mansinghpur|15|309
+Kanhauli Dhanraj|15|309
+Kanhupipar|123|310
+Kanhauli|459|311
+Khanova|205|312
+Kanao Chak|60|313
+Khanupur|220|89
+Kanaura Purwa|220|314
+Kanugamakulapalli|491|315
+Kannur|493|316
+Kanupulapalle|748|317
+Kanuparti|278|318
+Kannumbele|170|319
+Khanua|69|320
+Kannur|170|319
+Kannukanur|487|321
+Kanumarlavandlapalle|98|322
+Kanupartipadu|118|323
+Kanupuru|118|324
+Kanuru|759|325
+Kannur|422|326
+Kanora|356|286
+Kannukkolli|356|327
+Kannukod|472|328
+Kanur|472|328
+Kanur|629|329
+Kannukettiatara|166|330
+Kannukettuseri|166|330
+Kannudayampalaiyam|489|331
+Kanur|433|332
+Kanauj|81|333
+Kanudih|93|334
+Kanunum|52|335
+Kanaudi|589|336
+Kanaudi|589|337
+Kanupur|179|338
+Kanauli|413|339
+Kanauda|398|340
+Kanodi|398|341
+Kanutoli|395|342
+Kanutoli|395|343
+Kannuttippatti|490|344
+Kannudaiyampatti|27|345
+Kannuttu|27|346
+Kannukkulam|27|347
+Kannukkuli|27|346
+Kanur|434|348
+Kannukkudi|434|349
+Kannukkaranur|488|350
+Kannuservaipatti|435|351
+Kannurpatti|355|352
+Kannur|719|353
+Kanautatoli|218|354
+Kanusai|52|355
+Kenuhat|549|356
+Kanhupali|556|357
+Kanhupur|556|358
+Kannobandha|241|359
+Kannosorola|241|360
+Kanubari|133
+Kanaura|728|361
+Kanausi|238|237

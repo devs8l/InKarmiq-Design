@@ -1,0 +1,228 @@
+|Pillukhera ST|Barabani|Nowrozabad|Manoor|Pokaran|Boden|Indri|Satpuli|Khetri|Khurai|Shahgarh|Thachi|Karsog|Bijnor|Kotkhawda|Pipariya|Betul|Mohkhed|Laksar|Faridabad|Meerut|Sirsa|Dhanaulti|Dehradun|Suar|Dahegoan|Kotapally|Sironcha|Hapur|Chhuikhadan|Khairagarh|Ghansawangi|Parbhani|Ambala|Tuljapur|Pahari|Rupbas|Baradwar|Arjunda|Pitlam|Jalesar|Firozabad|Maregaon|Iglas|Etah|Harrai|Gotegaon|Barghat|Kaimganj|Farrukhabad|Bairad|Shivpuri|Shahjahanpur|Shahabad|Aron|Maksoodangarh|Sironj|Sasni|Hathras|Sikandra|Machhlishahr|Saidpur|Budni|Pichhore|Jakhania|Khaniyadhana|Kasimabad|Naugarh|Chakia|Morshi|Maripeda|Bindki|Banda|Rayaparthy|Atarra|Baberu|Sarangpur|Raikal|Ghorawal|Biswan|Naugawan Sadat|Dhampur|Thakurdwara|Moradabad|Baldirai|Khaga|Sakri|Colonelganj|Payagpur|Amroha|Gauriganj|Tulsipur|Mehnagar|Basti|Tanda|Akbarpur|Khalilabad|Maharajganj|Nizamabad|Sagri|Alirajpur|Hatod|Bhadgaon|Jalgaon|Ghansaur|Bhanupratappur|Goregaon|Balaghat|Marwar Junction|Lalbahadur Nagar|Poundi Uproda|Baloda|Nawagarh|Lakhimpur|Sitapur|Dhanora|Kotla|Dhira|Fatehpur|Kharora|Khundian|Jawalamukhi|Fatehgarh Sahib|Baddi|Jahazpur|Sajjangarh|Polavaram|Rampachodavaram|Pauri|Bulandshahr|Debai|Burdenp S|Mahasi|Ramsanehighat|Gandepalle|Koyyuru|Jeypore|Nandapur|Lakshminarsupeta|T Narasapuram|Kanadiya|Bayad|Nainital|Mavli|Gadarpur|Dhari|Raipur|Ganai Gangoli|Amber|Jainti|Bagli|Ratni Faridpur|Bikramganj|Jawar|Satwas|Majhgawan|Ballari|Kudligi|Holalkere|Hiriyur|Shivaji Nagar|Manvi|C Belagal|Dharhara|Chautham|Kalyandurg|Tekumatla|Hasanganj|Amrapara|Barh|Kolar|Venkatachalam|Amdabad|Pennagaram|Peterwar|Manoharpur|Gogri|Bishunpur|Lapung|Bano|Telkoi|Champua|Kawakol|Tisri|Jhajha|Giridih|Bhoranj
+Bornova|TR||6
+Burhanpur|533||5||बुरहानपुर
+Burnaby|CA||5
+Burnley|GB||5
+Bournemouth|GB||5
+Burnie|AU||4
+Burhanuddin|BD||4
+Bueren|DE||4
+Bornheim|DE||4
+Burntwood|GB||4
+Burnham-on-Sea|GB||4
+Burngreave|GB||4
+Buaran|ID||4
+Borne|NL||4
+Burhaniye|TR||4
+Burnsville|US||4
+Bhuran|195|1|3
+Burhanpur Nagar|533||3|T
+Bornem|BE||3
+Borna|DE||3
+Burnpur|709|2
+Burhna|559|3
+Borancha|678|4
+Borana|207|5
+Boran|525|6
+Burhanpur Khalsa|181|7
+Burhanpur Sikri|181|7
+Buransi|240|8
+Borano ki Dhani|196|9
+Buranpura|73|10
+Burna|73|11
+Burna|143|12
+Bhorande|143|13
+Burhanuddinpur|301|14
+Bauranpura|208|15
+Borna|216|16
+Borna|315|17
+Burena|285|18
+Bhurni Khatirpur|531|19
+Bhurna|531|19
+Burhena|570|20
+Bhurhanpur|136|21
+Buranwala|49|22
+Burans Khanda|33|23
+Buranskhanda|569|24
+Burhanpur|82|25
+Boranchichhal|707|26
+Borampalli|683|27
+Borampalli|366|28
+Burhanpur Badhali|701|29
+Bhorampur|743|30
+Burhanbhat|743|30
+Bhorampur|743|31
+Borranjani|362|32
+Borand Khurd|106|33
+Borand Buzurg|106|33
+Bhorangpur|344|34
+Boranadiwadi|111|35
+Borana|312|36
+Burani ka Bas|312|36
+Borani|312|36
+Burana|312|37
+Burhanpur|754|38
+Burena|653|39
+Burhanpur|653|39
+Burnapur|685|40
+Burhanpur Kunjmanpur|250|41
+Boran Kalan|250|41
+Bhur Nagaria|250|41
+Bhur Nagaria|470|42
+Buranda|1|43
+Bhuranga|349|44
+Burhanabad|250|45
+Burena|285|46
+Burena|120|47
+Burhena Khurd|62|48
+Burhena Kalan|62|48
+Burhanpur|246|49
+Burhnamau|246|50
+Bhaurana|57|51
+Bhaurana|57|52
+Burhanpur|60|53
+Burhanpur|220|54
+Bhorni|228|55
+Burhena|228|55
+Buran|228|56
+Burhena|12|57
+Bhura Nagla|602|58
+Bhura Nagla|602|59
+Burhna|464|60
+Burhanpur|200|61
+Burhanpura|236|62
+Borna|63|63
+Bhauran|57|64
+Burhanpur|236|65
+Burhanipur|236|62
+Burhanpur|236|62
+Bhoran|57|66
+Burhanpur|236|67
+Burhan|566|68
+Buranadih|566|69
+Borana|479|70
+Buranapuram|684|71
+Burhanda|245|72
+Bhurendi|330|73
+Burhanpur|57|66
+Burhanpalli|10|74
+Bua Ram Purwa|330|75
+Bhurane Purwa|330|76
+Buranpur|86|77
+Bornapalli|690|78
+Buraniyan|624|79
+Burhansapur|200|61
+Burhanpur|47|80
+Burhanpur|562|81
+Burha Nagla|301|82
+Burhanpur|132|83
+Burhanpur|132|84
+Bhauranwan|38|85
+Burhanpur|245|86
+Bhuran Pada|262|87
+Burnagri|233|88
+Burhni|336|89
+Burhanpur Mafi|562|90
+Buranda|700|91
+Burantpur|463|92
+Bhorampur|337|93
+Bhoerniranjanpur|319|94
+Burhanpur|461|95
+Burhanpur|461|96
+Burhannagar Madain|634|97
+Burhanpur|337|93
+Burhnapur|461|95
+Burantwapur|465|98
+Burhan Patti|337|99
+Burhanpur|337|100
+Borana|580|101
+Buraniya|211|102
+Bornar|205|103
+Bornad|205|104
+Burhna|62|105
+Borenjapara|394|106
+Boranda|365|107
+Burhena|335|108
+Bornadi|109|109
+Burhanchhapar|84|110
+Boranara|392|111
+Bhorampur Khurd|743|31
+Burna|408|112
+Burena|408|113
+Burhnapur|175|114
+Burhanpur|47|115
+Burantola|366|116
+Bhurnala|188|117
+Bhauran|188|118
+Bhurana|325|119
+Bureni|89|120
+Bhoran|188|121
+Bhuran Chanalti|188|122
+Boran|477|123
+Buranwala|45|124
+Borani-ka-Bara|308|125
+Bhoran|326|126
+Bornagondi|741|127
+Bornagudem|734|128
+Boransi|240|129
+Burhana|294|130
+Burhanpur Kalan|294|131
+Burhanpur Khurd|294|131
+Buren|534|132
+Burnapur|336|133
+Burhanapur|325|119
+Bhurandi|325|134
+Borrampalem|756|135
+Borampet|734|136
+Borandiguda|168|137
+Bornuputtu|168|138
+Borrampeta|40|139
+Borrampalem|741|140
+Buranakheri|211|141
+Bor-No-Math|663|142
+Bhoran|580|101
+Buransi|124|143
+Boeran|23|144
+Buranagar|452|145
+Buransi|124|146
+Borana|308|147
+Buranskholi|100|148
+Buranipura|208|149
+Buransi|346|150
+Bauraniyan|268|151
+Baurna|406|152
+Bhorna|76|153
+Buranakheri|63|154
+Burani|268|155
+Burhna|65|156
+Burranayakanahalli|316|157
+Boranahalli|761|158
+Borenahalli|283|159
+Boranakunte|283|160
+Boran|69|161
+Burranpur|91|162
+Burandoddi|162|163
+Baurna|130|164
+Borne|413|165
+Bhaurampalle|341|166
+Burnapalli|687|167
+Borni Gorgawan|411|168
+Bhorandiha|457|169
+Burhanpur|103|170
+Burandahalli|170|171
+Buranpudi|118|172
+Bhornathi|411|173
+Borampatti|265|174
+Burhangoratoli|446|175
+Boranga|52|176
+Borna|413|177
+Borang|447|178
+Burhni|81|179
+Borantoli|395|180
+Burha-amba|179|181
+Borampur|179|182
+Bhorambagh|119|183
+Bhorangodih|235|184
+Burhnair|549|185
+Bhorandiha|235|186
+Bhoranj|222|187

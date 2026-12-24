@@ -1,0 +1,185 @@
+|Chenga|Valod|Rohtak|Buhana|Sopore|Laroka|Nowshera|Dhami|Kupwara|Shahbad|Madhogarh|Orai|Manethi ST|Dahina ST|Karsog|Ani|Kumarsain|Ashla|Kotkhai|Nahan|Rajgarh|Shalai|Kamrau|Rajpur|Gadarwara|Chhindwara|Khandar|Khatauli|Baraut|Samrala|Iglas|Sikri|Bodri|Palari|Dondi|Pakhanjur|Patan|Bemetara|Bhimbhauri|Sarmathura|Raver|Raghogarh|Konch|Burhanpur Nagar|Ron|Hatta|Datia|Robertsganj|Raipur Karchuliyan|Rajapur|Kaimganj|Nagod|Sadar|Kosli|Chandpur|Laharpur|Biswan|Mahmudabad|Gonda|Naugawan Sadat|Pratapgarh|Balrampur|Syalde|Rajpora|Mankapur|Basti|Azamgarh|Burhanpur|Bansi|Campierganj|Qaimoh|Chauri Chaura|Banihal|Drabshalla|Lohai Malhar|Karchhana|Kakira|Jawali|Gurur|Ajnala|Zira|Sonipat|Alewa|Jaswan|Amalner|Masturi|Pamgarh|Akaltara|Hoshiarpur|Shahpur|Kangra|Pandariya|Pushparajgarh|Dharmsala|Fatehpur|Palampur|Lad Bharol|Arang|Nawanshahr|Dhira|Khundian|Jawalamukhi|Thural|Panjehra|Basna|Padhar|Darlaghat|Fatehgarh Sahib|Krishangarh|Shimla Rural|Chhura|Bindranavagarh Gariyaband|Nuapada|Nerwa|Dabhra|Sarangarh|Siana|Shikarpur|Nainital|Ranikhet|Roopangarh|Kafligair|Bareilly|Bisalpur|Tikari|Singhia|Alamnagar|Amritsar II|Kochadhamin|Poreyahat|Bhusawal|Soegaon|Malavalli|Channapatna|Kanakapura|Jaridih|Satbarwa|Chaibasa|Kumardungi|Rasol
+Bohuniya|UA||5
+Beohari|61||4
+Bohicon|BJ||4
+Bohu|CN||4
+Bohumin|CZ||4
+Buehl|DE||4
+Bou Hanifia el Hamamat|DZ||4
+Buhi|PH||4
+Bohodukhivskyi|UA||4
+Bohoyavlenskyi|UA||4
+Bohari|381|1|3
+Bohnice|CZ||3
+Bou Hadjar|DZ||3
+Buhusi|RO||3
+Bohuslav|UA||3
+Bohodukhiv|UA||3
+Buhimba|UG||3
+Buhesi|UG||3
+Buhari|567|2
+Bohar|77|3
+Buhana|196|4
+Buhirpur|324|5
+Bohani|87|6
+Bohta|87|7
+Bohli|53|8
+Bauhli|53|8
+Buhipur|641|9
+Bohawa|161|10
+Bohawi|161|10
+Bohra|206|11
+Bohadpura|206|12
+Bauhatwas Ahir|571|13
+Bohka|571|14
+Bauhri|143|15
+Bohl|143|15
+Bohl|163|16
+Bohl|53|17
+Bohr|163|16
+Bohl|143|18
+Bohari|53|19
+Boharli|51|20
+Bohl|51|21
+Bohal|51|20
+Bohal|51|22
+Bohal|51|23
+Bohar|51|24
+Bohani|120|25
+Bohra|285|26
+Bohna|64|27
+Buhara Kalan|129|28
+Buhara Khurd|129|28
+Bohla|561|29
+Bhohapur|153|30
+Bohra Gorwa|349|31
+Buhapur Garhi|312|32
+Bohardih Guma|299|33
+Bohardih|299|33
+Bohardih|652|34
+Bohardih|653|35
+Bohili|394|36
+Bohardih|257|37
+Bohardih|655|38
+Bohardih|655|39
+Beohari|210|37
+Bohare ka Pura|440|40
+Bohorde|205|41
+Bohadargath|228|42
+Bohra|206|43
+Boharda|533|44
+Bohara|307|45
+Beohari|274|46
+Buhara|270|47
+Beohari|624|48
+Beohara|78|49
+Beohara|565|50
+Boharnagar|246|51
+Beuhari|65|52
+Bohna|285|26
+Bohna Dhana|285|26
+Bhohar|13|53
+Bauhatwas Bhondu|571|54
+Bauhra|301|55
+Bohra|47|56
+Bohra|47|57
+Bohiya|47|58
+Bohari|47|58
+Buhanna|47|58
+Bhohira|233|59
+Bauhara|562|60
+Bauhari|562|60
+Bohal Purwa|97|61
+Beoharpur|463|62
+Bohargaon|346|63
+Bohu|610|64
+Bohan|233|65
+Bohari|319|66
+Bohna|337|67
+Beohra|337|68
+Bhuhi Tal|359|69
+Bhoahi|231|70
+Bohgund|596|71
+Bohabar|231|72
+Bohar Dhar|613|73
+Baohi|585|74
+Buhti|180|75
+Beohara|348|76
+Bhohi|288|77
+Buhl|188|78
+Bohara|653|79
+Bohardih|653|79
+Boharwala|342|80
+Buh Araian|244|81
+Bohela|43|82
+Bohatwala|195|83
+Buh Gujaran|244|81
+Bohali|188|84
+Bohala|188|84
+Bohara|205|85
+Bohardih|299|86
+Bohardih|408|87
+Bohapara|408|88
+Bohitapur|47|56
+Bohan|215|89
+Bhohara|188|90
+Bohar Kawalu|188|91
+Bohil|412|92
+Bohiatola|582|93
+Buhli Tangroti|188|94
+Bohia|325|95
+Bohl|188|96
+Bohl|143|97
+Bohardih|89|98
+Bohara|522|99
+Buhla Nawan|188|100
+Bohrkar|188|100
+Buhli Bhoran|188|101
+Bauhan|188|102
+Bohl|188|102
+Buhla Manjha|188|103
+Bohri|45|104
+Boharpar|417|105
+Buharu|143|106
+Bohi|45|107
+Boha Kheri|477|108
+Bohdni|45|109
+Bohag|53|110
+Buhana|53|110
+Bohirgaon|656|111
+Bohirgaon|656|112
+Buheldihi|525|113
+Bohla|790
+Bohar|53|114
+Bohardih|754|115
+Bohardih|755|116
+Bohrabahal|755|116
+Bhohpur|294|117
+Bohach|294|118
+Bohra Kot|124|119
+Boharagaon|346|120
+Bohra Kun|124|119
+Bohara|124|119
+Buharu|351|121
+Bauhla|450|122
+Bohit|322|123
+Bohata|101|124
+Bohiya Kamalpur|238|125
+Boharna|69|126
+Bohradih|372|127
+Bohd|342|128
+Bohita|414|129
+Bohar|411|62
+Bohara|396|130
+Bohrdi Khurd|205|131
+Bohordi Budrukh|205|131
+Bohalkheda|480|132
+Buhalli|140|133
+Buhalli|495|134
+Buhalli|495|135
+Bohebera|446|136
+Bohita|110|137
+Buhuta|52|138
+Buhta|52|138
+Buhura|52|139
+Buhanipal|263|140

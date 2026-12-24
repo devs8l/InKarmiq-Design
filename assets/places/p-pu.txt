@@ -1,0 +1,18 @@
+|Poo|Rampur|Kandaghat|Morni ST|Dadahu|Karanja|Warora|Machhlishahr|Patan|Shimla Rural|Dhanpur|Fatehpur|Gobindpur Rajnagar
+Poa|BR||5
+Po|BF||4
+Paoua|CF||4
+Pau|FR||4
+Poo|174|1
+Pau|53|2
+Poh|45|3
+Pau|516|4
+Pau|51|5
+Poha|361|6
+Poha|587|7
+Pauha|200|8
+Pauha|257|9
+Poaha|53|10
+Pau|409|11
+Poa|238|12
+Puha|455|13

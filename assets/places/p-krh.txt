@@ -1,0 +1,177 @@
+|Karahal|Wakoora|Kawarhama|Bilgram|Etawah|Jalaun|Shimla Rural|Deori|Gadarwara|Tendukheda|Khairagarh|Kheragarh|Koil|Chhata|Kiraoli|Mat|Shahpura|Patan|Sirsaganj|Fatehabad|Rath|Charkhari|Kulpahar|Mahoba|Chunar|Betul|Kudra|Sevrai|Rajpur|Robertsganj|Dudhi|Maudaha|Tyonda|Kotar|Rampur Baghelan|Amarpatan|Huzur Nagar|Semaria|Teonthar|Beohari|Majhauli|Pawai|Handia|Mirzapur|Gunnor|Obra|Dhaurahara|Biswan|Mahmudabad|Mahasi|Rasra|Bahraich|Unchahara|Khaga|Budgam|Ikauna|Gonda|Tarabganj|Tulsipur|Itwa|Bhanpur|Bansi|Bikapur|Patti|Harraiya|Kadipur|Basti|Mehdawal|Pharenda|Khajni|Rudrapur|Soraon|Padrauna|Rithi|Dhimarkheda|Allahabad|Bara|Maheshwar|Dharamkot|Marwahi|Akaltara|Sandila|Nagrota Bagwan|Nawabganj|Takhatpur|Bhawarna|Yellapura|Mandap|Haripurdhar|Sorab|Salon|Baniapur|Bhatpar Rani|Pati|Basantpur|Pilibhit|Bansdih|Barun|Shirhatti|Hosanagara|Sagar|Madhugiri|Tirthalli|Bhadravathi|Narasimharajapura|Chikmagalur|Tarikere|Kadur|Chauparan|Gobindpur|Rajnagar|Arsikere|Hasanpur|Singhia|Heggadadevanakote|Arkalgud|Nagamangala|Nanjangud|Tirumakudalu Narasipura|Saur Bazar|Somvarpet|Sakleshpur|Koppal|Siddhapura|Aurangabad|Sherghati|Madhwapur|Raniganj|Sikti|Barahat|Islampur|Jokihat|Mitauli|Kolar|Bangarapet|Bandgaon|Chainpur|Manjhari
+Carahue|CL||4
+Qarah Zia' od Din|IR||4
+Karahrud|IR||4
+Kharah Balli|202||3|T
+Karahal|421|1
+Krahom|640|2
+Karahom|324|3
+Karehka|220|4
+Khera Helu|249|5
+Karahiya|206|6
+Karehar|53|7
+Karahaiya Khurd|88|8
+Karahiya|120|9
+Karahiya|120|10
+Kharahdih|743|11
+Karahki|353|12
+Karahla Gaurwa|349|13
+Karahla Bagri|349|13
+Karahari|139|14
+Karahi|353|15
+Karahari|139|16
+Karahiya|210|17
+Karahiya Khurd|210|18
+Karahiya Kalan|210|17
+Karehra|470|19
+Karahra|353|15
+Karahi|353|20
+Kharahta Buzurg|223|21
+Kharahta Khurd|223|21
+Karahra Khurd|564|22
+Karahra Dang|564|23
+Karehra Kalan|564|24
+Kharehra|135|25
+Karahi|315|26
+Kharahna|544|27
+Karahian|236|28
+Kharahna|407|29
+Karahi|624|30
+Kharahari|624|30
+Karahia|624|31
+Kharehi|223|32
+Karahi Kalan|12|33
+Karahi Kalan|65|34
+Karahi Khurd|65|34
+Karahi|65|35
+Karahi Lami|65|36
+Karahia|78|37
+Kharahari|78|38
+Karahiya|78|37
+Karahi|78|37
+Karahiya|78|39
+Karahi|65|36
+Karahi|61|40
+Kharahuli|61|40
+Karahiya|55|41
+Karahi|107|42
+Kharahra|348|43
+Kharahra Tiwari|135|44
+Kharahra Raja|135|44
+Karahuan|348|43
+Karahia|107|45
+Kharahara|624|46
+Karahwan|175|47
+Karahwan|47|48
+Kharehra|47|48
+Kharahra|47|49
+Karehta|336|50
+Kharahri|332|51
+Kharahta|336|52
+Karahi Kalan|65|53
+Kharehra|245|54
+Karahyapur|245|54
+Krahom|584|55
+Kharahnian Birpur|358|56
+Kharahtia|233|57
+Kharahri|233|58
+Kharahri Shawani|233|58
+Kharahnian|463|59
+Karahia Goshain|359|60
+Karahia|319|61
+Karahwa|359|62
+Karahia|248|63
+Karahta|97|64
+Kharahra Upadia|319|65
+Kerehta|38|66
+Kharahra Zabti|319|61
+Kharahra Mafi|319|61
+Karahli Buzurg|319|67
+Karahli Khurd|319|67
+Kharahra|319|67
+Karahi|319|67
+Karahria|319|67
+Karah Pithia|319|67
+Karahi|634|68
+Karahia|465|69
+Karahna|634|68
+Kharahri|231|70
+Karahkol|269|71
+Karahwa|348|72
+Karahia Hazaripatti|360|73
+Karahia|543|74
+Karahi|543|75
+Karehda|348|76
+Kherahat Khurd|348|77
+Karahi|529|78
+Karahiwala|518|79
+Kerahatola|742|80
+Karahi|408|81
+Khera Hajipur|220|82
+Karahpura|188|83
+Kharehta|325|84
+Karehi|299|85
+Karahu|188|86
+Kerehosalli|18|87
+Kharehr|143|88
+Kharahan|51|89
+Karehonda|58|90
+Karehnan|336|50
+Kharehni Pahargarh|92|91
+Karahi|66|92
+Kharahri|269|93
+Kharahwa Dube|269|93
+Kharahwa Thakur|269|93
+Karahi|451|94
+Karahi Khurd|46|95
+Karahi Kalan|46|95
+Karahia|101|96
+Karahara|332|97
+Karahra|338|98
+Kerehalli|476|99
+Kerehalli|58|90
+Kerehalli|58|100
+Kerehittalu|58|101
+Karehalli|24|102
+Kerehalli|58|103
+Karehalli|58|104
+Karehalli|284|105
+Kerehalli|284|106
+Karahalli|284|106
+Karehalli|284|107
+Kerehosahalli|284|107
+Karehalli|284|108
+Kharahuwan|218|109
+Karahra|119|110
+Karahri|119|110
+Karahia|152|111
+Karahalli|284|108
+Karehalli|219|112
+Kharahia|69|113
+Karahi|69|114
+Karehundi|127|115
+Kerehosahalli|219|116
+Karahalli|140|117
+Karahatti|127|118
+Kerehundi|127|118
+Kerehatti|127|119
+Karahalli|127|119
+Karahia|71|120
+Kerehalli|172|121
+Kerehalli|219|122
+Kerehalli|415|123
+Karehakal|18|124
+Karahra|338|125
+Karahra|238|126
+Karahuan|152|127
+Karahia|373|128
+Karahbari|373|129
+Kharahara|550|130
+Kharahra|123|131
+Karahara|373|132
+Kharehna|175|133
+Karahalli|170|134
+Karahalli|170|135
+Kerahassa|52|136
+Kherahitola|110|137
+Kerahari|52|138

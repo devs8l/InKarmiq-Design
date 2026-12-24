@@ -1,0 +1,557 @@
+|Uluberia I|Mukundapuram|Chidambaram|Cuddalore|Lidhora|Tahrauli|Kochi|Mumbai|Padua|Tamia|Sakti|Fatehabad|Raichur|Amarwara|Sepau|Mania|Maksoodangarh|Batiyagarh|Handia|Rajakhera|Ambah|Bah|Karera|Morshi|Robertsganj|Gyaraspur|Fatehpur|Nagod|Gyanpur|Lalganj|Rajatalab|Matenhail|Kaiserganj|Mahasi|Payagpur|Colonelganj|Bahraich|Gonda|Haidergarh|Nawabganj|Sirauli Gauspur|Rae Bareli|Tiloi|Maharajganj|Musafirkhana|Sultanpur|Unchahar|Kunda|Dalmau|Rudauli|Tarabganj|Amethi|Bhinga|Manjhanpur|Mankapur|Utraula|Harraiya|Faizabad|Bhiti|Jaisinghpur|Lambhua|Patti|Kadipur|Shahganj|Tanda|Basti|Akbarpur|Khalilabad|Ghanghata|Allapur|Jalalpur|Burhanpur|Nizamabad|Salon|Azamgarh|Belthara Road|Pratapgarh|Pangi|Bijawar|Jawalamukhi|Tyuni|Sariya|Gauriganj|Kasinagar|Jobat|Sardarpur|Ron|Mangalore|Hosdurg|Tirur|Udaipur|Chausa|Samserganj|Kurabalakota|Gudluru|Mananthavady|Udhagamandalam|Kottarakkara|Jagannathpur|Gumla|Chanho|Lapung|Jashpur|Thethaitangar|Pakar Tanr|Palkot|Manapparai|Manachanallur|Kattumannarkoil|Erki Tamar II|Majhgaon|Chakapada
+Fortaleza|BR||7
+Porto Alegre|BR||7
+Port-au-Prince|HT||7
+Port Harcourt|NG||7
+Fort Worth|US||7
+Porto Velho|BR||6
+Portoviejo|EC||6
+Port Said|EG||6
+Port-de-Paix|HT||6
+Port-Vladimir|RU||6
+Port Sudan|SD||6
+Portland|US||6
+Puerto La Cruz|VE||6
+Port Blair|339||5||पोर्ट ब्लेयर
+Porto-Novo|BJ||5
+Porto Seguro|BR||5
+Puerto Montt|CL||5
+Fuerth|DE||5
+Puerto Plata|DO||5
+Port-Gentil|GA||5
+Portsmouth|GB||5
+Puerto Barrios|GT||5
+Puerto Cortez|HN||5
+Portmore|JM||5
+Port Louis|MU||5
+Puerto Vallarta|MX||5
+Port Dickson|MY||5
+Port Moresby|PG||5
+Puerto Princesa|PH||5
+Porto|PT||5
+Fortechnyi|UA||5
+Fort Lauderdale|US||5
+Port Saint Lucie|US||5
+Fort Wayne|US||5
+Fort Collins|US||5
+Puerto Cabello|VE||5
+Puerto Ayacucho|VE||5
+Porto Amboim|AO||4
+Puerto Iguazu|AR||4
+Puerto Madryn|AR||4
+Port Macquarie|AU||4
+Porto Grande|BR||4
+Porto Franco|BR||4
+Porto de Moz|BR||4
+Porto da Folha|BR||4
+Porto Calvo|BR||4
+Portel|BR||4
+Porto Uniao|BR||4
+Porto Real do Colegio|BR||4
+Porto Real|BR||4
+Porto Nacional|BR||4
+Porto Ferreira|BR||4
+Porto Feliz|BR||4
+Porto Belo|BR||4
+Porteirinha|BR||4
+Portao|BR||4
+Fort Erie|CA||4
+Fort McMurray|CA||4
+Fort St. John|CA||4
+Port Alberni|CA||4
+Port Coquitlam|CA||4
+Port Moody|CA||4
+Fort Garry|CA||4
+Puerto Varas|CL||4
+Puerto Wilches|CO||4
+Puerto Tejada|CO||4
+Puerto Rico|CO||4
+Puerto Leguizamo|CO||4
+Puerto Colombia|CO||4
+Puerto Carreno|CO||4
+Puerto Boyaca|CO||4
+Puerto Berrio|CO||4
+Puerto Asis|CO||4
+Puerto Padre|CU||4
+Porta Westfalica|DE||4
+Puerto Francisco de Orellana|EC||4
+Puerto Real|ES||4
+Puertollano|ES||4
+Puerto del Rosario|ES||4
+Puerto de la Cruz|ES||4
+Portugalete|ES||4
+Puerto del Carmen|ES||4
+Fort Pienc|ES||4
+Porta|ES||4
+Puerta del Angel|ES||4
+Puerta Bonita|ES||4
+Portazgo|ES||4
+Porte Saint-Martin|FR||4
+Portslade|GB||4
+Portishead|GB||4
+Portadown|GB||4
+Puerto San Jose|GT||4
+Portlaoise|IE||4
+Porto Torres|IT||4
+Porto Sant'Elpidio|IT||4
+Portici|IT||4
+Fort-de-France|MQ||4
+Puerto Escondido|MX||4
+Fortin de las Flores|MX||4
+Puerto Penasco|MX||4
+Porticos de San Antonio|MX||4
+Puerto Cabezas|NI||4
+Puerto Maldonado|PE||4
+Port Area|PH||4
+Fort Abbas|PK||4
+Porto de Mos|PT||4
+Portimao|PT||4
+Portalegre|PT||4
+Port Loko|SL||4
+Port of Spain|TT||4
+Fort Portal|UG||4
+Fort Smith|US||4
+Fort Myers|US||4
+Fort Pierce|US||4
+Fort Walton Beach|US||4
+Port Charlotte|US||4
+Port Orange|US||4
+Fort Washington|US||4
+Portsmouth|US||4
+Port Richmond|US||4
+Port Arthur|US||4
+Portsmouth|US||4
+Portsmouth Heights|US||4
+Fort Dodge|US||4
+Portage Park|US||4
+Portage|US||4
+Portland|US||4
+Port Huron|US||4
+Portage|US||4
+Portsmouth|US||4
+Fort Lee|US||4
+Fort Hamilton|US||4
+Port Chester|US||4
+Fortuna Foothills|US||4
+Port Hueneme|US||4
+Porterville|US||4
+Fort Bragg|US||4
+Fort Cavazos|US||4
+Puerto Piritu|VE||4
+Puerto Cumarebo|VE||4
+Port-Vila|VU||4
+Port Shepstone|ZA||4
+Port Alfred|ZA||4
+Fort Beaufort|ZA||4
+Fort Gloster|221|1|3
+Porathissery|485|2|3
+Puerto Rico|AR||3
+Puerto Esperanza|AR||3
+Puerto Deseado|AR||3
+Port Hedland|AU||3
+Port Melbourne|AU||3
+Porteiras|BR||3
+Fortuna|BR||3
+Fortim|BR||3
+Porto Acre|BR||3
+Port Colborne|CA||3
+Puerto Natales|CL||3
+Puerto Aysen|CL||3
+Puerto Triunfo|CO||3
+Puerto Santander|CO||3
+Puerto Salgar|CO||3
+Puerto Lopez|CO||3
+Port-de-Bouc|FR||3
+Porte Saint-Denis|FR||3
+Porthcawl|GB||3
+Fort William|GB||3
+Fortress Hill|HK||3
+Porto Empedocle|IT||3
+Porto San Giorgio|IT||3
+Portogruaro|IT||3
+Porta Romana|IT||3
+Porta Palazzo|IT||3
+Puerto El Triunfo|SV||3
+Fort Hunt|US||3
+Fort Thomas|US||3
+Portland|US||3
+Port Richmond|US||3
+Port Washington|US||3
+Portsmouth|US||3
+Port Angeles|US||3
+Fort Leonard Wood|US||3
+Porto Novo|433|3
+Fort Saint David|433|4
+Puret ka Khirk|29|5
+Puratni|197|6
+Fort Kochi|251|7|||फोर्ट कोच्ची
+Fort|615|8|||फोर्ट
+Porata|168|9
+Purtala|285|10
+Portha|754|11
+Pura Tal|353|12
+Purtippala|91|13
+Purtala|285|14
+Pura Tehri|440|15
+Pura Atraj|440|16
+Pura Thukri|228|17
+Phurtal|274|18
+Pura Thakurain|348|19
+Pura Talfi|440|20
+Pura Tikal|131|21
+Pura Tal|131|21
+Pura Thakuri|353|12
+Pura Tulsi|353|12
+Pura Tulsi Ram|353|22
+Phurtala|57|23
+Portohan|479|24
+Portappur|624|25
+Phurtala|12|26
+Pura Taj Mahmud|245|27
+Furtal|65|28
+Pura Tika|467|29
+Pura Thakurram|135|30
+Pura Takhu|13|31
+Pura Tiwari|348|19
+Fortpura|606|32
+Pura Tanrwa|336|33
+Pura Thakur Lohar|336|33
+Pura Thakur Shukul|336|34
+Pura Tilak Kurmi|336|34
+Pura Tilak Ahir|336|33
+Pura Tola|336|33
+Pura Atuwant Singh|336|33
+Pura Taki|336|33
+Pura Thakur|336|33
+Pura Thakur Ahir|336|33
+Pura Tilak|336|33
+Pura Tulsiram|336|33
+Pura Thakur Ram|336|35
+Pura Tulsi|233|36
+Pura Thandi|233|36
+Pura Talukdar|233|36
+Pura Thakur Gadaria|233|36
+Pura Tanti|336|35
+Pura Tarai|336|35
+Pura Tikhria|336|35
+Pura Thakurain|336|35
+Pura Thakur Murao|336|37
+Pura Turant Lal|336|35
+Pura Tonri|336|35
+Pura Thakur Shukui|336|35
+Pura Thakur Ahir|336|37
+Pura Tikai Ahir|336|35
+Pura Tamoli|336|37
+Pura Tulsi Chamar|336|37
+Pura Thakurain|336|37
+Pura Tirbedi|336|37
+Pura Thakur Kurmi|336|33
+Pura Tula|336|33
+Pura Thekedar|336|33
+Pura Tilak Ahir|336|37
+Pura Thakurdin|336|35
+Pura Tulsi Ram|336|37
+Pura Tanaza|336|37
+Pura Tawankal Singh|233|36
+Pura Tapra|233|36
+Pura Tapra Barai|233|36
+Pura Tara|233|36
+Pura Tiwari|233|36
+Pura Tulsi Ram|233|36
+Pura Turan Pandit|233|36
+Pura Tirath Ram|233|36
+Pura Tanihan|233|36
+Pura Tilanga|233|38
+Pura Tiwari|233|38
+Pura Thakur Dayal|233|38
+Pura Tapra|233|38
+Pura Tilak|233|36
+Pura Atar Singh|233|36
+Pura Teli|325|39
+Pura Tika Ram|325|40
+Pura Thakur Bakhsh|325|40
+Pura Tiwari|325|41
+Pura Takurani|325|41
+Pura Tikait|325|39
+Pura Tala|92|42
+Pura Thakurdin|92|42
+Pura Tirbedan|92|42
+Pura Thakrain|92|42
+Pura Thakur Bakhsh|92|42
+Pura Tiwari|92|42
+Pura Tala|700|43
+Pura Tika|700|43
+Pura Tomardas|92|44
+Pura Tanwant Singh|700|43
+Pura Taula|700|43
+Pura Tand|700|43
+Pura Thakrain|700|43
+Pura Tisa|700|43
+Pura Tilak Ram|700|43
+Pura Tela|92|42
+Pura Tiwari|700|45
+Pura Tanda|700|45
+Pura Tiwari|38|46
+Pura Than|233|36
+Pura Tulsiram|336|35
+Pura Tilak|336|35
+Pura Tilori|233|38
+Pura Tilkhawan|336|35
+Pura Thakur|336|35
+Pure Turabi|92|47
+Pure Tirhos|97|48
+Pura Thingnahar|92|42
+Pura Thakur Kisnan Singh|92|42
+Pura Thakur Ahir|92|42
+Pura Thakrain|92|49
+Pura Thakrain Khera|92|42
+Pura Talanga|92|49
+Pura Thakrain|92|30
+Pura Thakurain|92|49
+Pura Tirbedin|92|49
+Pura Tikai Ahir|92|49
+Pura Tonk|92|49
+Pura Tikai|92|42
+Pura Tapai|92|42
+Pura Takia|92|42
+Pura Tamboli|92|42
+Pura Thakuras|92|42
+Pura Thakurain|92|42
+Pura Thakuran|92|47
+Pura Tiwari|92|47
+Pura Tiwaripur|92|49
+Pura Thakur|92|42
+Pura Tikra|92|30
+Pura Tillangan|92|49
+Pura Tilak|325|39
+Pura Tejai Gujar|325|39
+Pura Tala Singh|325|39
+Pura Teji Misr|700|45
+Pura Thakur Dube|700|45
+Pura Tika|248|50
+Pura Thakurain|700|45
+Pura Tori|700|45
+Pura Tori Shukul|700|45
+Pura Thani|700|45
+Pura Tejai Pande|248|50
+Pura Thakurain|248|50
+Pura Tiwari|233|51
+Pura Talha|233|51
+Pura Thakur Pande|233|51
+Pura Than|233|51
+Pura Tula|700|52
+Pura Tika|700|52
+Pura Tiwari|700|52
+Pura Tikait|700|52
+Pura Thakur|700|52
+Pura Thit|700|52
+Pura Tulsi Bhar|358|53
+Pura Tulsi|233|38
+Pura Thather|233|38
+Pura Takia|233|38
+Pura Tilak|233|38
+Pura Tiwari Ram Sahai|233|38
+Pura Thakurain|233|38
+Pura Teji Dih|233|38
+Pura Thakur|233|38
+Pura Tari|233|38
+Pura Teli|233|38
+Pura Tanria|233|38
+Pura Tapra|233|51
+Pura Tarharia|558|54
+Pura Titar|233|38
+Pura Thakurain|233|55
+Pura Teli|463|56
+Pura Teli|233|55
+Pura Than|233|55
+Pura Thanwan|233|55
+Pura Thengna|463|56
+Pura Tulsi|463|56
+Pura Atar Singh|233|38
+Pura Thakur Kurmi|463|56
+Pura Telia|463|56
+Pura Tiwari|463|56
+Pura Teg Singh|233|55
+Pura Tendwa|463|56
+Pura Tiwari|233|55
+Pura Tonri|463|56
+Pura Teliyani|233|55
+Pura Tirbeni|233|55
+Pura Taprahar|233|51
+Pura Tulsi Das|233|51
+Pura Thakurain|233|51
+Pura Thanedar|233|51
+Pura Tula Pasi|233|51
+Pura Tikrat Singh|233|51
+Pura Takhat Singh|233|51
+Pura Teri|233|51
+Pura Thakur Kurmi|319|57
+Pura Tiwari|248|58
+Pura Tonr|38|46
+Pura Teji|319|57
+Pura Tilak|319|57
+Pura Tewari|461|59
+Pura Tul|461|59
+Pura Tenwan|461|59
+Pura Tiwari|38|60
+Pura Tiwari|38|61
+Pura Thakur|97|62
+Pura Thakur|38|63
+Pura Tiwari|38|63
+Pura Thakur|200|64
+Pura Turant Singh|319|57
+Pura Tahal|461|65
+Pura Tiwari|461|65
+Pura Tisur|461|65
+Pura Tiliwa|319|66
+Pura Atarpalia|319|66
+Pura Tiwari|319|66
+Pura Tulsi|461|65
+Pura Tulsi|461|67
+Pura Tibul|461|67
+Pura Talim Jogi|461|67
+Pura Timal|461|67
+Pura Takia|461|67
+Pura Toran|461|67
+Pura Atai|461|67
+Pura Tamoli|461|67
+Pura Thakurain|461|67
+Pura Athia|461|65
+Pura Tau|38|63
+Pura Tiuran|200|64
+Pura Turkaulia Bargah|319|66
+Pura Teman|634|68
+Pura Thakur|319|66
+Pura Tirbeni|319|66
+Pura Toli|319|66
+Pura Tiwari|634|69
+Pura Thagahia|461|70
+Pura Tirbeni|461|70
+Pura Tulsi Ram|634|69
+Pura Teli|634|69
+Pura Thakur|461|71
+Pura Thakur|337|72
+Pura Tiwari|461|70
+Pura Tiwari|461|71
+Pura Tiwari|337|72
+Pura Tulsi|337|73
+Pura Tiwarl|337|73
+Pura Tiwarl|337|72
+Pure Thakurain|92|74
+Pure Tejsingh|97|30
+Pure Tejudube|97|48
+Pura Tigunai|97|30
+Pure Tikaram|97|30
+Pure Tilakram|97|30
+Pura Todi|337|75
+Pure Thakurain|97|48
+Pura Tekman|332|76
+Pure Tigunait|97|77
+Pure Tularam|97|77
+Pure Torai|97|77
+Purthi|288|78
+Phurtal|286|79
+Purtial|188|80
+Purtar|569|81
+Porath|755|82
+Pura Tilak|336|34
+Pura Thakrayan|336|34
+Pura Tilok|92|47
+Pura Taji Dikhat|92|47
+Pura Thakurdin|92|47
+Pura Takha|92|47
+Pura Tulsidas|92|47
+Pura Tiwari|92|74
+Pura Thakurdin|92|74
+Pura Thakrain|92|74
+Pura Turab Gujar|700|43
+Pura Thakor Bakhsh|92|74
+Pura Tajkhan|92|74
+Pura Tulsi Singh|92|74
+Pura Thamman|92|74
+Pura Tejai|325|41
+Pura Tika Tiwari|700|43
+Pura Thakurain|700|43
+Pura Talewand Khan|700|45
+Pura Tikait Murai|700|45
+Pura Tiwari|700|43
+Pura Thakur Ram|700|43
+Pura Thakur Singh|700|43
+Pura Thekadar|700|45
+Pura Tiwari|700|83
+Pura Thakurain|700|83
+Pura Teli|700|45
+Pura Tahdil Khan|700|45
+Pura Talewand|700|45
+Pura Thakur Ram|700|83
+Pura Talewand|700|83
+Pura Thani Pasi|700|83
+Pura Torhi Ahir|700|83
+Pura Thakur Tiwari|700|45
+Pura Thakur Pande|700|45
+Pura Tikait|92|74
+Pura Thakur Shukut|92|74
+Pura Tori Chamar|92|74
+Pura Tahdil Singh|92|74
+Pura Tikait Tiwari|92|74
+Pura Tulsi Ram|97|30
+Pura Talau Upadhi|97|30
+Pura Thakur Singh|97|30
+Pura Tika Kumhar|97|30
+Pura Tikai|97|30
+Pura Tilak|92|74
+Pura Teja|97|30
+Pura Tikait Rai|97|30
+Pura Thakurain|97|30
+Pura Thakurdin|97|30
+Pura Tikuria|97|30
+Pura Tula Pasi|92|74
+Pura Turanti Pande|92|74
+Pura Thakur|92|74
+Pura Tila Bhagat|97|30
+Pura Tiwari|97|30
+Pura Todar|97|30
+Pura Tilak Barhai|97|30
+Pura Atpi|97|30
+Pura Tika Ram|97|30
+Pura Thakurdin Shukul|97|30
+Pura Tiknianpur|97|30
+Pura Tula|97|30
+Pura Turanan|700|52
+Pura Thakur Tiwari|700|83
+Pura Tejau Singh|700|83
+Pura Teji|700|83
+Pura Tula|700|83
+Pura Thakur Misr|700|52
+Puratiguda|526|84
+Phurtalao|580|85
+Phurtalao|266|86
+Puratgeri|476|87
+Porat|276|88
+Purtale|515|89
+Purtemad|515|89
+Purattur|145|90
+Purthang|159|91
+Pauratola|372|92
+Puratan Malancha|418|93
+Puretivandlapalle|736|94
+Puretipalle|118|95
+Purattu|356|96
+Porthimund|116|97
+Porthi|116|97
+Poretam|472|98
+Purtidighia|52|99
+Porhatoli|447|100
+Poratoli|81|101
+Porhhatoli|81|102
+Porhatoli|81|102
+Portenga|454|103
+Porhatoli|395|104
+Poratoli|395|105
+Poratoli|447|106
+Purattukkovil|27|107
+Purattakkudi|27|108
+Purattankudi|433|109
+Purtu|618|110
+Purtisai|52|111
+Purthumundali|402|112

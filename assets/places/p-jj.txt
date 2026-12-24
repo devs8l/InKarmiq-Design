@@ -1,0 +1,233 @@
+|Purandhar|Bamebari|Phillaur|Vikas Nagar|Kolayat|Chakradharpur|Sikandrabad|Santalpur|Challakere|Kheragarh|Narendra Nagar|Haripal|Wakoora|Dansal|Nainwa|Banda|Dataganj|Chakarnagar|Madhogarh|Derapur|Pokaran|Gida|Sakti|Chhindwara|Dhand ST|Narwana|Kumarsain|Sunni|Narag|Kandaghat|Nahan|Rajgarh|Nohra|Pajhota|Dadahu|Alwar|Shalai|Kamrau|Nakur|Ghoda Dongri|Nasirabad|Rai ST|Ballabgarh|Talwandi Sabo|Kaman|Jind|Basavakalyan|Kiraoli|Magarlod|Samudrapur|Jasrana|Narayanpet|Maddur|Aliganj|Farrukhabad|Bari|Joura|Nuh|Shahjahanpur|Lateri|Jajireddygudem|Tundla|Fatehabad|Tirwa|Khaga|Khategaon|Raniganj|Rehti|Chand|Orchha|Katangi|Fatehpur|Basoda|Ranka|Chainpur|Mandawar|Talbehat|Rampur Naikin|Gyanpur|Biswan|Gonda|Nawabganj|Naugawan Sadat|Ramnagar|Sidhauli|Gunnaur|Kunda|Bheemgal|Manjhanpur|Bansi|Baldirai|Bikapur|Amethi|Faizabad|Bhiti|Jaisinghpur|Akbarpur|Kulgam|Burhanpur|Azamgarh|Gorakhpur|Madhuban|Ramsoo|Belthara Road|Sikanderpur|Sleemnbad|Bhalla|Bhella|Vijayraghavgarh|Barhi|Mahanpur|Soraon|Pathankot|Kakira|Sonipat|Majitha|Tanda|Ratanpur|Poundi Uproda|Udaypur|Sandila|Sitapur|Garhshankar|Churah|Saluni|Bhattiyat|Lormi|Tikken|Mungeli|Jawalamukhi|Nadaun|Majheen|Panjehra|Sarkaghat|Bilaspur Sadar|Shimla Rural|Nuapada|Siddhapura|Saharanpur|Y Ramavaram|Sarangpur|Satpuli|Gudem Kotha Veedhi|Addateegala|Dwarakatirumala|Sadar|Seethampeta|Virpur|Bichiwara|Kadana|Garhbor|Kosya Kutauli|Guthani|Bageshwar|Bhanoli|Budaun|Manjha|Sidhwalia|Idar|Daraundha|Mashrakh|Baheri|Goh|Pavagada|Nelamangala|Kannepally|D Hirehal|Arsikere|Pipariya|Singheshwar|Gwalpara|Parbatta|Sikandra|Misrikh|Ajitmal|Shaligram Ram Narayanpur Hunterganj|Dobhi|Goradih|Hajipur|Balrampur|Kadwa|Azamnagar|Dhuraiya|Murarai II|Katra|Pallipattu|Nagri|Jhalda I|Barachatti|Gogri|Kuru|Erki Tamar II|Baria|Kusheshwar Asthan|Kusheshwar Asthan Purbi|Mahishi|Puruna Katak
+Jajmau|186||6||जाजमऊ
+Jeju City|KR||6
+Zhezqazghan|KZ||5
+Jhajjar|606||4||झज्जर
+Jhajha|549||4||झाझा
+Jajpur|579||4
+Zajecar|RS||4
+Jejuri|484|1|3
+Jajang|179|2|3
+Jajapur Road|579||3|T
+Jajpur Sadar|579||3|T
+Jajarm|IR||3
+Jaja Kalan|193|3|2
+Jhajra|569|4
+Jhajju|300|5
+Jhajhara|52|6
+Jhajhar|294|7
+Jhajham|419|8
+Jajur|283|9
+Jajau|353|10
+Jajal|33|11
+Jejur|214|12
+Zazun|640|13
+Jhajjar Kotli|202|14
+Jajawar|292|15
+Jajer|73|16
+Jhajrau|295|17
+Jajaipur|249|18
+Jajipura|206|19
+Jajmuiya|464|20
+Jajgi ki Dhani|207|21
+Jajwa|321|22
+Jajang|754|23
+Jhajhariya|285|24
+Jajanpur|607|25
+Jajanwala|195|26
+Jajeli|53|27
+Jajher|53|28
+Jajin|51|29
+Jhajha|45|30
+Jhajar|51|31
+Jajar|51|32
+Jajar|51|33
+Jajhoti|51|34
+Jajriya|51|35
+Jajor Ka Bas|345|36
+Jajor|345|36
+Jajarma|51|37
+Jajla|51|38
+Jajwa|72|39
+Jajbori|315|40
+Jajalpur|315|40
+Jajaora|351|41
+Jajal|43|42
+Jajru|570|43
+Jajjal|310|44
+Jajanka|312|45
+Jajwan|195|46
+Jajan Mugli|303|47
+Jajauli|353|48
+Jajau|353|48
+Jhajharkera|393|49
+Jejori|9|50
+Jajumai|470|51
+Jajapur|726|52
+Jajaravupalli|726|53
+Jajaipur|250|54
+Jajpur Goba|246|55
+Jajpur Banjara|246|55
+Jajoiya|246|55
+Jhajjewari|440|56
+Jajipura|131|57
+Jajuka|626|58
+Jajalpur|60|59
+Jajamkheri|12|60
+Jajireddigudem|675|61
+Jajpur|470|62
+Jajpur|353|63
+Jhajhani|471|64
+Jajipur|245|65
+Jhajrighat|268|66
+Jajapur|97|67
+Jajna|63|68
+Jhajhani|544|69
+Jajjora|728|70
+Jhajhangi|335|71
+Jajraha|245|72
+Jajon Pipariya|12|73
+Jhajhwa|458|74
+Jhajhnwa|110|75
+Jajharpur|345|76
+Jajarwara|157|77
+Jhajh|55|78
+Jajpur|467|79
+Jajauli|47|80
+Jajran Kalwar|47|80
+Jhajihar|47|80
+Jhajhari|233|81
+Jhajhra|325|82
+Jajaura|325|82
+Jajru|562|83
+Jajnagara|65|84
+Jajaur|47|85
+Jajaunda Danda|702|86
+Jajupur|97|87
+Jhajulal ka Purwa|97|87
+Jajaral|115|88
+Jajauli|558|89
+Jajargathia Nankar|359|90
+Jajur|38|91
+Jajwara|248|92
+Jajanpur|700|93
+Jajwat|248|94
+Jajaura|461|95
+Jajrahi|38|96
+Jajopur|38|96
+Jajipur|461|97
+Zazarpur|596|98
+Jajupur|337|99
+Jhajaura|337|100
+Jhajhwa|231|101
+Jajauli|466|102
+Jajangam|613|103
+Jajauli|332|104
+Jajauli Chak Rajman|332|105
+Jajangara|543|106
+Jajinda|581|107
+Jajka|581|108
+Jajnori|543|109
+Jajagarh|543|110
+Jajjuan|180|111
+Jajapur|348|112
+Jhajeli|523|113
+Jajri|288|114
+Jhajjuan|188|72
+Jaji|43|115
+Jajjiani|342|116
+Jhaj|215|117
+Jaja|215|117
+Jhajipind|215|117
+Jajrapara|299|118
+Jajgi|392|119
+Jejga|34|120
+Jejgi|34|120
+Jajupur|220|121
+Jhajhauli|220|121
+Jajmau|220|121
+Jajpur|47|122
+Jhaj|215|123
+Jaju Mazarua|193|3
+Jaja Khurd|193|3
+Jhaj Kothi|288|124
+Jhajja|288|125
+Jajiot|288|124
+Jajri|288|126
+Jaziamau|325|72
+Jhajhpuri|657|127
+Jhajrar Badhi|143|128
+Jhajrar Mathi|143|128
+Jhajpuri|657|129
+Jajwar|188|130
+Jejal Jagran|188|130
+Jejal|188|130
+Jajoli|222|131
+Jajjar|188|132
+Jhajra|45|133
+Jajar|143|134
+Jajar|298|135
+Jajehr|53|28
+Jajwara|53|136
+Jhajhimura|525|137
+Jejni|18|138
+Jajner|72|139
+Jajigadda|734|140
+Jajipura|86|141
+Jajeri|240|142
+Jajipakalu|734|143
+Jajipalem|734|144
+Zajulakunta|741|145
+Jajaldeipur|190|146
+Jajava|753|147
+Jajjuva|753|147
+Jhajanikua Muwara|662|148
+Jejuwa|258|149
+Jhejhwa|662|150
+Jajira ka Gudha|443|151
+Jajula|124|152
+Jhajhaur|46|153
+Jajurali|450|154
+Jajar|346|155
+Jajpura|295|156
+Jhajhwa|232|157
+Jhajhwa|232|158
+Jejuva|74|159
+Jhajhawa|46|160
+Jajauli|66|161
+Jaju Naga|322|162
+Jajapur|338|163
+Jajurayanahalli|24|164
+Jajur|329|165
+Jajaralli|683|166
+Jajirakallu|341|167
+Jajur|219|168
+Jajwara|416|169
+Jajhat|372|170
+Jhajhari|372|171
+Jhajhra|413|172
+Jajal|549|173
+Jajpur|47|174
+Jajpur|462|175
+Jejlo|589|176
+Jajbahani|238|177
+Jajandih|314|178
+Jazira Ismailpur|15|179
+Jajan|411|180
+Jaja|411|181
+Jajla|411|182
+Jhajha|550|183
+Jajigram|296|184
+Jajuar|128|185
+Jajamadapuram|422|186
+Jajpur|81|187
+Jajuhatu|93|188
+Jhajh|238|189
+Jhajhaha|413|190
+Jajgunda|399|191
+Jajoli|618|192
+Jajaposi|179|193
+Jhajhra|273|194
+Jajha Ghat|273|195
+Jajauri|71|196
+Jajpur|556|197

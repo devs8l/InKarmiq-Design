@@ -1,0 +1,452 @@
+|Nichlaul|Budhana|Rudrapur|Naugarh|Phulparas|Mangrol|Adampur|Lahul|Songadh|Maudaha|Navsari|Sissibargaon|Chandpur|Kalavad|Kharkhoda|Mahasi|Hansi|Goriakothi|Sisai|Mandvi|Poogal|Dinara|Beerwah|Shaker Chiktan|Vikas Nagar|Lansdowne|Jhunjhunun|Morni ST|Budaun|Dataganj|Saifai|Sanku|Tingkhong|Olatapur|Balsamand ST|Churu|Dadri|Ashla|Nirmand|Pachhad|Nagina ST|Ramgarh Pachwara|Bonli|Nakur|Rampur Maniharan|Muzaffarnagar|Sheopur|Jhadol|Girwa|Bhagwanpur|Baghpat|Meerut|Dehradun|Meerganj|Gohad|Rup Nagar|Kharar|Mat|Kaithal|Ratanpur|Palari|Sadabad|Jaswantnagar|Joura|Sepau|Vijaypur|Shahjahanpur|Sironj|Firozabad|Rasulabad|Martinganj|Lalganj|Nasrullaganj|Pichhore Or Dabra|Ghazipur|Sakaldiha|Chandauli|Akola|Ramgarh|Rajpur|Kudra|Kharaundhi|Gaurihar|Gyaraspur|Sirmour|Kalan|Patti|Damoh|Pindra|Mirzapur|Obra|Maham|Machhlishahr|Mohanlalganj|Najibabad|Dhaurahara|Biswan|Nanpara|Bahraich|Dudhi|Kaiserganj|Rasra|Payagpur|Bhinga|Ikauna|Colonelganj|Rampur|Nawabganj|Haidergarh|Sirauli Gauspur|Umred|Sidhauli|Sambhal|Gonda|Gunnaur|Bilari|Bisauli|Balrampur|Mau|Mankapur|Bironkhal|Tulsipur|Utraula|Itwa|Domariyaganj|Bhanpur|Bansi|Tarabganj|Bikapur|Baldirai|Harraiya|Jaisinghpur|Mehnagar|Kadipur|Basti|Akbarpur|Rudhauli|Khalilabad|Ghanghata|Jakhania|Jalalpur|Pharenda|Nautanwa|Maharajganj|Dooru|Sahjanwa|Khajni|Sagri|Bansgaon|Gola|Gorakhpur|Kaptanganj|Chauri Chaura|Madhuban|Padrauna|Kasya|Belthara Road|Marwah|Mohalla|Soraon|Pratapgarh|Phulpur|Kukshi|Akrani|Vadgam|Malihabad|Lakhimpur|Churah|Pangi|Mahmudabad|Sanganer|Ramkanda|Ramnagar|Salon|Kalla|Siswan|Pachrukhi|Mudulipada|Nandapur|Puttasing|Komarada|Manjhi|Bichiwara|Meghraj|Bajpur|Sondawa|Kotra|Nainital|Goh|Marhaura|Dariapur|Bageshwar|Bagaha|Lauriya|Narkatiaganj|Gaunaha|Mainatanr|Tamkuhi Raj|Bhorey|Bhatpar Rani|Nautan|Mairwa|Sikanderpur|Ziradei|Jogapatti|Bairia|Kuchaikote|Chanpatia|Raxaul|Salumbar|Areraj|Paharpur|Harsidhi|Amber|Bilaspur|Baheri|Aonla|Barauli|Baikunthpur|Baniapur|Idar|Kichha|Sitarganj|Ramgarhwa|Narkatia|Kotwa|Banjaria|Kalyanpur|Mashrakh|Ishupur|Bisalpur|Faridpur|Nanakmatta|Pilibhit|Ratni Faridpur|Makhdumpur|Nokha|Kunda|Barh|Lakhisarai|Navalgund|Shiggaon|Koppa|Tirthalli|Barachatti|Wazirganj|Nawada|Pandaul|Andhratharhi|Alinagar|Shivaji Nagar|Biraul|Dandari|Bakhri|Barauni|Beltangady|Alauli|Satar Kataiya|Simri Bakhtiarpur|Salkhua|Chautham|Tarapur|Gwalpara|Alamnagar|Gogri|Misrikh|Yellapura|Udupi|Gurua|Harlakhi|Narpatganj|Kursakatta|Araria|Sikti|Barhara|Banmankhi|Bhawanipur|Rupauli|Krityanand Nagar|Korha|Purnia East|Dagarua|Barari|Punpun|Dhanarua|Azamnagar|Kadwa|Harischandrapur II|Hulasganj|Hajipur|Athmalgola|Jokihat|Baisa|Powayan|Mohammdi|Hardoi|Gola Gokaran Nath|Borsad|Kolar|Narasinghpur|Tandwa|Torpa|Angara|Nawadih|Kukru|Albert Ekka Jari|Gumla|Latehar|Chanho|Pakar Tanr|Kamdara|Katamdag|Marauna|Kishanpur|Kusheshwar Asthan Purbi|Mahishi|Rairakhol|Banei|G. Udayagiri|Raikia|Banigochha|Tarasingi|Thakurgarh|Laukaha
+Sishui|CN||6
+Sisli|TR||6
+Shishgarh|322||4
+Sisauli|638||4
+Sisak|HR||4
+Shisui|JP||4
+Shiso|JP||4
+Sisophon|KH||4
+Sysert'|RU||4
+Si Satchanalai|TH||4
+Si Sa Ket|TH||4
+Siswa Bazar|465|1|3
+Sisauli|129|2|3||सिसौली
+Siswan|46||3|T
+Sissibargaon|383||3|T
+Siswa|269|3|2
+Siswa Tal|359|4
+Siswar|152|5
+Siswali|442|6
+Siswal|217|7
+Sissu|159|8|||सिस्सू
+Sisor|567|9
+Sisolar|223|10
+Sisodra|568|11
+Sissiborgaon|383|12
+Sisauna|301|13
+Sisang|201|14
+Sisana|43|15
+Sisaiya Thana|336|16
+Sisai|217|17
+Sisai|46|18
+Sisai|447|19
+Sisagadh|191|20
+Siasar|300|21
+Saisar|76|22
+Shishan Banet|584|23
+Sispingchan|617|24
+Shishambara|569|25
+Sisaldi|240|26
+Sisian|196|27
+Sisram|516|28
+Sisaura|295|29
+Sisaiyan Kishan|295|30
+Sisaura|295|30
+Sisia ka Nagla|249|31
+Shispur|617|32
+Sisumuria|260|33
+Sisua|277|34
+Siswala|217|35
+Sisla ka Bas|280|36
+Siswala|668|37
+Shish|143|38
+Shishu|163|39
+Sisu Ser|163|39
+Shisan|51|40
+Sayasu|792
+Siswana Jatka|626|41
+Sisoda|439|42
+Shisholav|64|43
+Siswali|72|44
+Sisauna Jamalpur|72|45
+Sisauni|72|45
+Sisona|129|46
+Siswali|421|47
+Sisvi|23|48
+Sisarma|23|49
+Sisauna|531|50
+Sisana|561|51
+Sisola Buzurg|136|52
+Sisola Khurd|136|52
+Sister Bazar|569|53
+Sisauna|322|54
+Sisauli|136|52
+Sisoniyan|307|55
+Siasatpur Bhadal|75|56
+Siswan|521|57
+Sisa ki Garhi|139|58
+Sisar|217|17
+Sisla|607|59
+Sismor|607|59
+Sis|299|60
+Sisdeori|652|61
+Sista|602|62
+Sisahat|249|63
+Sisampura|131|64
+Siasatnagar|440|65
+Shishpura|421|66
+Sisauri|60|67
+Sisnai|60|67
+Shaistabad|12|68
+Sisi Ka Nagla|470|69
+Sisahi|464|70
+Siswara|337|71
+Sisrendi|337|72
+Sisli|63|73
+Sisgaon|224|74
+Sisaunda|236|75
+Sisasipur|566|76
+Sisaunda Kalan|566|76
+Sisaura|566|77
+Sisa Udegaon|350|78
+Sisa|350|78
+Sisaura|544|79
+Sisrarh|407|80
+Siswar|544|81
+Sisri|458|82
+Sisaundha|544|50
+Sisolhar|286|83
+Syasi|12|84
+Sisawa|78|85
+Sisia Nagla|60|86
+Sisaura|97|87
+Sispur|274|88
+Siswa|13|89
+Sista Kalan|135|90
+Sista Khurd|135|90
+Sisauniya|624|91
+Sisar Khas|77|92
+Siswa|200|93
+Sissaindi|154|94
+Sisauna|301|95
+Sisaiya Kalan|175|96
+Sisaiya Khurd|175|96
+Sisaiya Daryana|47|97
+Siswara|336|98
+Sisai Purwa|336|16
+Sisaiya|336|99
+Sisai Haidar|336|16
+Siswa|624|100
+Sisai Salon|336|99
+Sisora|336|101
+Siswar|332|102
+Sisaiya|336|103
+Sisaiya Chak|358|104
+Siswa|358|104
+Siswara|358|105
+Sisai Pandit|233|106
+Siswar|544|107
+Siswara|325|108
+Siswai|325|109
+Sisauna|325|110
+Saishwar|481|111
+Saisauli|47|112
+Sisamau|233|106
+Sisona|702|113
+Sisbani|233|106
+Sisai|336|103
+Sisaiya|233|106
+Sisai Mafi|233|114
+Sisai Jangal|233|114
+Sisgawan|233|114
+Sisahnan|336|103
+Sisauna|702|115
+Sisauna|702|113
+Sisata|702|113
+Shaistabad Bhurkuspur|92|72
+Sisai|233|106
+Sisauna|132|116
+Sisarka|295|117
+Siswa|463|118
+Sisai|233|114
+Sisai|463|118
+Sisaur Andupur|233|114
+Siswaria|233|114
+Saisa Subkara|565|119
+Sisai Bhikhpur|233|114
+Siswa|233|120
+Sisai|240|121
+Sisahna|463|122
+Sisahnan|463|123
+Sisai|359|124
+Siswa|463|122
+Sisai|359|125
+Siswa|359|125
+Siswa Khurd|319|126
+Siswa Buzurg|319|126
+Sisahanian|359|125
+Sisai Buzurg|359|127
+Siswa|359|127
+Sisai Khurd|359|127
+Sisai|233|128
+Siso|233|128
+Sisauli|248|129
+Sisauli|38|130
+Sisai|319|131
+Sisai Ranipur|233|120
+Sisahni|233|120
+Sisaunda|38|132
+Siswa|337|133
+Saismalpur|38|134
+Sisipur|319|131
+Siswa|319|126
+Sisauni|319|131
+Siswari Badan Singh|319|135
+Sisani Akhaipur|461|136
+Siswa|461|136
+Sisara|461|136
+Siswa|319|137
+Siswari|319|126
+Siswari Moghal|319|137
+Siswari Khurd|319|137
+Sisai Mafi|634|138
+Siswa Mafi|319|135
+Siswa Dakhli|634|138
+Siswa Talib|634|138
+Siswa Fatehullah|634|138
+Siswa|634|138
+Sisai Pandit|319|135
+Sisai Babu|319|135
+Siswa|319|135
+Siswania|634|139
+Siswa|634|139
+Sisri|337|133
+Siswari|236|140
+Sispatti|461|141
+Sisahnian|359|127
+Sisahnia|465|142
+Sisahapur|465|142
+Siswania|465|143
+Siswania Khurd|465|142
+Siswania|465|142
+Siswa Amahwa|465|144
+Siswa|465|144
+Siswania|465|144
+Shistargom|340|145
+Sisai|231|146
+Sisna|634|139
+Siswa|231|147
+Siswa|231|146
+Sisai|231|147
+Sistara Mohan|231|147
+Siswa Babu|231|147
+Sisna Bishnathpur|337|148
+Siswa|231|149
+Sisai|231|150
+Siswa|231|150
+Sisayal|231|149
+Sisahai|231|151
+Siswa|360|152
+Siswa|231|153
+Siswa|466|154
+Siswa|360|155
+Siswa|360|156
+Siswa Mathia|360|155
+Sisieur Kalan|332|157
+Shishlan|585|158
+Sisul|581|159
+Siswan|348|160
+Siswan|97|161
+Sisai Siah|348|162
+Sisgaon|266|163
+Shisa|370|164
+Sisrana|331|165
+Siswara|154|166
+Sisauna|175|167
+Sias|288|168
+Sis Paili|288|169
+Shishtipur|47|170
+Sisaipara|325|108
+Sisawas|208|171
+Siswa|458|172
+Sisaiganj|702|115
+Sisaiya Churaman|336|16
+Sisaiya|336|16
+Sisaunda|325|173
+Sisni|92|174
+Sisali|7|175
+Siswa Kalan|46|176
+Siswa Khurd|46|176
+Siswa|46|177
+Sisaguda|403|178
+Sisaguda|168|179
+Saisingi|404|180
+Sisaduvalasa|753|181
+Siswa|66|182
+Sisodh|258|183
+Sisodra|663|184
+Sisai|452|185
+Siswalia|580|186
+Sisber|23|187
+Sisoniya|124|188
+Sisaul|338|189
+Siswa|66|190
+Sisauni|66|191
+Shiskhani|450|192
+Siswa|105|193
+Siswania|105|194
+Sisai|105|194
+Siswa|105|195
+Sisai|105|196
+Sisai|105|195
+Siswa|105|197
+Siswa|360|198
+Siswa|232|199
+Shisha Khurd|232|199
+Siswa|269|200
+Siswanian|269|200
+Siswa|46|201
+Siswa Khurd|46|202
+Sisotar|332|203
+Sisahani|46|204
+Siswa Buzurg|46|202
+Siswa Tola Jai Rai|105|193
+Siswa Bairagi|105|205
+Siswa Bhuinhar|105|205
+Sisirauli|105|205
+Siswania|105|205
+Siswa Sarea|105|206
+Siswa Buzurg|360|198
+Siswa Digar|360|198
+Siswa|232|207
+Siswania|105|208
+Siswaniyan|95|209
+Saispur|23|210
+Siswa|95|211
+Sisir|95|212
+Siswa|95|212
+Sisiria|95|213
+Sisawas|208|214
+Sisauna|82|215
+Sisauna|322|216
+Sisauna|322|217
+Sisaiyan Kalan|295|30
+Sisaiyan Khurd|295|30
+Sisai|232|218
+Sisai|232|219
+Sisai|66|220
+Sisasan|74|221
+Sisai|452|222
+Sisayya|452|223
+Sisauna|452|223
+Siswa|95|209
+Siswaniya|95|224
+Siswaniya|95|225
+Sisir|95|226
+Siswa|95|227
+Siswa Kharar|95|228
+Siswa Narsingh|95|228
+Siswa Sob|95|228
+Siswa|95|228
+Sisai|66|229
+Siswa|66|230
+Sisaiya Jalalpur|101|231
+Sisaiya Maganpur|322|232
+Sisai|452|233
+Sisayya|101|234
+Sisaiya Sahib|101|231
+Sisamma|406|235
+Shishambagh|406|236
+Sisaudha|407|80
+Sisrit|76|237
+Sisirta|76|237
+Shishwahi|589|238
+Sisgarh|103|239
+Siswan|416|240
+Sisvinhalli|264|241
+Sisvinhal|475|242
+Sisali|284|243
+Sistota|58|244
+Sisiatari Salot|238|245
+Sisua|238|246
+Siswan|119|247
+Sisaunia|152|248
+Shiswa|152|248
+Sisauni|152|249
+Sisauni|152|5
+Sisauni|273|250
+Sisai Raja|69|251
+Sisauni|273|252
+Sisauni|318|253
+Sisauni|318|254
+Siswa|318|255
+Shisla|276|256
+Siswa|413|257
+Sisai|71|258
+Sisauni|71|259
+Siswa|71|260
+Siswa|413|261
+Siswa|130|262
+Siswapatti|372|263
+Siswa|372|264
+Sisbani|413|265
+Sissaindi|47|266
+Shistmudi|18|267
+Shyastan|494|268
+Sisari|238|269
+Sisauni|152|270
+Shiswatola|373|271
+Sisabari|373|272
+Sisauna|373|273
+Sisagachhi|373|274
+Siswa|94|275
+Siswa|94|276
+Siswa|94|277
+Siswa|94|278
+Siswa|94|279
+Sisia|411|280
+Sisaubari|94|281
+Sisotongri|94|282
+Sisia|411|283
+Siswa Chak|103|284
+Sisauna|103|285
+Sisabari|411|118
+Sisabari|411|286
+Sisia|411|286
+Sisia|411|287
+Sisatola|144|288
+Sisara|406|289
+Sisauni Parbodhi|15|50
+Sisauni Rajauli|15|290
+Shaistapur|103|291
+Sisauna|373|292
+Siswa|373|292
+Sisabari|94|293
+Sisaura|60|294
+Sisaiya|60|294
+Sisori Shahamat|175|295
+Sisori Nasir|175|295
+Sisauwa|60|67
+Siser|175|295
+Sisital|220|296
+Sisokan|175|297
+Sisva|405|298
+Sisandra|170|299
+Sisupathar|277|300
+Sisai|589|301
+Sisitoli|618|302
+Sisipidih|81|303
+Siswatoli|446|304
+Shishi|455|305
+Siswani|413|265
+Sisi - Karamtoli|447|306
+Sisi|447|307
+Sisi|398|308
+Sisai|81|309
+Siskaritoli|447|19
+Siskaritangar|395|310
+Siskaritoli|447|311
+Sisoi|218|312
+Sisauni|371|313
+Sisauni|371|314
+Sisauna|273|315
+Sisauna|71|316
+Sisuparna|68|317
+Sisurdih|37|318
+Sisibali|402|319
+Sisupanga|402|320
+Sishiraghati|555|321
+Sisunda|241|322
+Sisukata|553|323
+Siswar|152|324

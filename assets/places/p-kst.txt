@@ -1,0 +1,212 @@
+|Maddur|Baori|Mitauli|Shrigonda|Supa|Handwara|Tiruvottiyur|Bangalore (North)|Mahroni|Amritpur|Bemetara|Ani|Rampur|Kalsi|Sheopur|Defence Colony|Vivek Vihar|Hapur|Kalpa|Kataram|Parbhani|Lohara|Saja|Nagpur Urban|Aliganj|Chandur|Akbarpur|Bada Malhera|Kasimabad|Durgawati|Amravati|Amarpatan|Huzur|Patti|Raniganj|Badlapur|Bhadohi|Gyanpur|Kerakat|Maharajganj|Musafirkhana|Sultanpur|Colonelganj|Bisalpur|Amethi|Gonda|Lambhua|Faizabad|Khajni|Allapur|Gola|Soraon|Madhuban|Kundam|Shahpura|Dahi|Malegaon|Indore|Batala|Gondiya|Bagbahra|Pakhanjur|Pushparajgarh|Dharmsala|Nagrota Bagwan|Baroh|Mungeli|Lalpur Thana|Jawalamukhi|Siddhapura|Meerut|Saraipali|Kotdwara|Koil|Baramkela|Atchampet|Jagdalpur|Almora|Dhaulchhina|Kasya|Kesath|Bikramganj|Obra|Konch|Pratappur|Naraini|Tumakuru|Doddaballapura|Channagiri|Tirthalli|Kashi Chak|Mansurchak|Chauparan|Jagalur|Katamdag|Challakere|Krishnarajanagara|Arsikere|Hiriyur|Hassan|Sultanganj|Bihariganj|Paraiya|Sikti|Dighalbank|Bahadurganj|Karandighi|Harischandrapur I|Rampurhat I|Hiranpur|Murarai I|Patepur|Islampur|Yelandur|Anchetty|Srinivaspur|Malur|Gudiyatham|Lakkireddipalle|Chitvel|Irala|Nagalapuram|Satyavedu|Polur|Chamrajnagar|Coimbatore North|Pranpur|Uthukuli|Sankari|Fatehpur|Duldula|Kayathar|Dindiguleast|Manapparai|Dharapuram|Tisayanvilai|Pugalur|Kuthalam|Sendamangalam|Nayagarh Sadar|Sarankul|Kishorenagar
+Castelar|AR||5
+Castanhal|BR||5
+Castello de la Plana|ES||5
+Kastamonu|TR||5
+Castle Hill|AU||4
+Castro Alves|BR||4
+Castro|BR||4
+Castelo|BR||4
+Castro|CL||4
+Castrop-Rauxel|DE||4
+Xativa|ES||4
+Castro-Urdiales|ES||4
+Castelldefels|ES||4
+Castellar del Valles|ES||4
+Castillejos|ES||4
+Castres|FR||4
+Castlereagh|GB||4
+Castleford|GB||4
+Castrovillari|IT||4
+Castelvetrano|IT||4
+Castel Volturno|IT||4
+Castellammare di Stabia|IT||4
+Castelfranco Veneto|IT||4
+Castries|LC||4
+Castanos|MX||4
+Castricum|NL||4
+Castillejos|PH||4
+Castelo Branco|PT||4
+Kstovo|RU||4
+Kastanayevo|RU||4
+Kestel|TR||4
+Castro Valley|US||4
+Castle Rock|US||4
+Castlewood|US||4
+Kashtigarh|581||3|T
+Kasterlee|BE||3
+Castelo do Piaui|BR||3
+Castilho|BR||3
+Castilleja de la Cuesta|ES||3
+Castellana|ES||3
+Castilla|ES||3
+Cestas|FR||3
+Castelnau-le-Lez|FR||3
+Castiglione delle Stiviere|IT||3
+Castel Maggiore|IT||3
+Castelfranco Emilia|IT||3
+Kaset Wisai|TH||3
+Kaset Sombun|TH||3
+Kestel|TR||3
+Castaic|US||3
+Kesturu|140|1
+Kasti|194|2
+Kasta|175|3
+Kashti|364|4
+Castle Rock|18|5
+Kashtwar|641|6
+Kasturiba Nagar|428|7
+Kasturba Road|328|8
+Kshetrapal|157|9
+Kasturiganj|246|10
+Keshtara|655|11
+Kashta|163|12
+Kasten|53|13
+Kastinga|569|14
+Kshetrapal ka Bag|421|15
+Kasturb Nikelan|659|16
+Kasturbanagar|659|16
+Kasturbanagar|660|17
+Kastla Qasimabad|701|18
+Kastla Qasimabad ki Mandaiyan|701|18
+Kasti|174|19
+Kastampet|687|20
+Kashtgaon|106|21
+Kasti Khurd|111|22
+Kasti Buzurg|111|22
+Kestara|655|23
+Kestra|655|11
+Kasturbanagar|481|24
+Kasturpur|250|25
+Kastala|122|26
+Kasturi Purwa|464|27
+Kasetara|286|28
+Kastua|236|29
+Kasthari|544|30
+Kastura|479|31
+Kastara|65|32
+Kastari|78|33
+Kastara|78|33
+Kasturipur|97|34
+Kasthpatti|97|35
+Kasturipur|200|36
+Kasturipur|467|37
+Kasturipur|467|38
+Kasturipur|200|39
+Kastur Khera|92|40
+Kasthuni Purab|700|41
+Kasthuni Pachchhin|700|41
+Kasturi|38|42
+Kasturi|233|43
+Kashtua|101|44
+Kasturipur|700|45
+Kashtua|233|46
+Kasturipur|38|47
+Kasturipur|248|48
+Kasht Bhoj|231|49
+Kasht Deor|231|49
+Kasht Tirphala|231|49
+Kasht Neora|231|49
+Kasturipur|461|50
+Kasht Mani Tiwari|231|49
+Kasht Sukhdeo|231|49
+Kasht Kashi Naik|231|51
+Kasht Shiubans Dube|231|51
+Kasht Bhawanidat|231|51
+Kasht Misrauli|231|51
+Kasturipur|348|52
+Kasht Sitaram Pande|466|53
+Kastara|210|54
+Kasturi|400|55
+Kasturipur Kasturi|348|52
+Kasta|266|56
+Kashti|482|57
+Kasturbagram|211|58
+Kastiwal|226|59
+Kasa Tola|365|60
+Kasturbor|417|61
+Kastura|394|62
+Kasturi|582|63
+Khas Tangroti|188|64
+Khas Thana|188|65
+Kasetkar|188|66
+Kestara|657|67
+Kestarpur|657|68
+Kaseti|188|69
+Kastur|18|70
+Kastla Shamshernagar|136|71
+Kasturabahal|417|72
+Kesht|240|73
+Kastli Bais|349|74
+Kasturamal|755|75
+Kastala|752|76
+Kasturi|320|77
+Kesta|346|78
+Khastiwari|346|79
+Kastura|360|80
+Kesath|407|81
+Kastar|76|82
+Kasturipur|338|83
+Kasturi Khap|238|84
+Kasatiangtoli|589|85
+Kshatpura|330|86
+Kesturu|24|87
+Kestur|329|88
+Kasettihalli|438|89
+Kestur|58|90
+Kasturi Bigha|119|91
+Kastoli|318|92
+Kesath|218|93
+Kasturipura|438|94
+Kasturi Khap|218|95
+Kasturitimmanahalli|283|96
+Kestur Koppal|127|97
+Kestur|127|97
+Kasturikoppal|219|98
+Kasturirangappanahalli|283|99
+Kasturavalli|219|100
+Kastikri|314|101
+Kasthan|372|102
+Kashthua|238|103
+Kastha|238|103
+Kasat|373|104
+Kasht Karam Ali|414|105
+Kastola|414|106
+Kashtoli|504|107
+Kasturia|144|108
+Kashtagra|296|109
+Kastori|457|110
+Kestara|296|111
+Kasturi Sarai|15|112
+Kasturi Bigha|123|113
+Kastaul|175|3
+Kesturu|493|114
+Kestur|487|115
+Kasettipalli|170|116
+Kshetranhalli|170|117
+Kastapuram|429|118
+Kasturirajupalle|736|119
+Casturivandlapalli|736|120
+Kasturinayanipalli|281|121
+Kasturinayadukhandrika|759|122
+Kasturivenganakhandrika|759|123
+Kastambadi|430|124
+Kastur|493|125
+Kasturinayakkanpalaiyam|279|126
+Kasturinayakkanpudur|279|126
+Kasht Habar|411|127
+Kasturipalaiyam|629|128
+Kasturippatti|70|129
+Khastipur|410|130
+Kastura|454|131
+Kasturirengapuram|378|132
+Kasturinayakkanpatti|488|133
+Kasturipatti|27|134
+Kasturipalaiyam|629|135
+Kasturirangapuram|469|136
+Kasturipalaiyam|490|137
+Kshetrapalapuram|723|138
+Kasturippatti|355|139
+Kshetribarpur|555|140
+Kestpara|555|141
+Kasturibahal|553|142

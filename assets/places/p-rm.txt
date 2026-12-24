@@ -1,0 +1,13 @@
+|Puraula|Fatehgarh|Ahore|Badgaon|Rama|Nahan|Nihal Singhwala|Bhatkuli|Nagpur Rural|Raipur
+Rama|NI||4
+Rama|17|1
+Rama|207|2
+Rama|204|3
+Rama|23|4
+Rama|199|5
+Rama|791
+Rama|51|6
+Ramah|518|7
+Rama|479|8
+Rama|481|9
+Rama|308|10

@@ -1,0 +1,83 @@
+|Jayal|Sunam|Chejerla|Ratangarh|Churu|Mankote|Jourian|Pehowa|Karsog|Ani|Kumarsain|Zira|Kotkhai|Naraingarh|Jagadhri|Ramgarh|Behat|Budhana|Dadri|Meerut|Dhaulana|Tatgarh|Atholi Paddar|Atru|Khair|Nabha|Rajpura|Shahzadpur ST|Etmadpur|Mehgaon|Bapoli|Nagina|Dhampur|Bijnor|Bahraich|Ikauna|Dhanaura|Chandpur|Kanth|Dalmau|Musafirkhana|Gonda|Phulpur|Kunda|Sahjanwa|Hiranagar|Mahanpur|Baba Bakala|Churah|Sihunta|Anandpur Sahib|Rewalsar|Sundarnagar|Harlog|Kharar|Jahazpur|Tyuni|Palwal|Andar|Ongole|Anandpuri|Nekarikallu|Babubarhi|Nauhatta|Makhdumpur|Ekangarsarai|Pattambi
+Chajari|AR||4
+Chhajoli|125|1
+Chhajli|67|2
+Chejerla|118|3
+Chhajusar|280|4
+Chhajusar|280|5
+Chhajle|611|6
+Chajjar|202|7
+Chhajupur|161|8
+Chhajwai|597
+Chajoli|143|9
+Chajut|163|10
+Chajol|53|11
+Chajahi|53|11
+Chhajjanwali|244|12
+Chhajoli Chak|53|13
+Chejal Majra|344|14
+Chhajja Nagla|638|15
+Chhajubas|345|16
+Chhaja|72|17
+Chhajpur|129|18
+Chhajarsi|563|19
+Chhajupur|136|20
+Chhajarsi Kulichnagar|701|21
+Chhaja|351|22
+Chhajla|67|2
+Chej|585|23
+Chhajawa|442|24
+Chhajjupur|349|25
+Chajjupur|701|21
+Chhaju Bhat|104|26
+Chhajju Nagla|349|25
+Chajon|104|27
+Chhajju Majra|344|28
+Chhajit Garhi|353|29
+Chhajupura|307|30
+Chhajpur Khurd|616|31
+Chhajpur Kalan|616|31
+Chhajupura|301|32
+Chhajupura Gandhu|301|33
+Chhajupura Saiyad|301|34
+Chhajua|336|35
+Chhajju Purwa|358|36
+Chhajupura Taga|562|37
+Chhajupura|301|38
+Chajjupur|562|37
+Chhajlet|132|39
+Chhajja Nagla|132|39
+Chhajjupura|132|39
+Chhajupur|92|40
+Chhajjupur|700|41
+Chhajua Bazar|233|42
+Chhajua|233|42
+Chhajju Patti|337|43
+Chhajaipur|97|44
+Chhajanian|231|45
+Chejjarth|180|46
+Chaji|180|47
+Chajjalwaddi|342|48
+Chajol|585|23
+Chhajaut|288|49
+Chajkar|288|50
+Chhaja|75|51
+Chhajwana Khabu|143|52
+Chhajwali|143|52
+Chajwar|143|53
+Chhajwala|298|54
+Chhajju Mazra|521|55
+Chhajela-ka-Khera|308|56
+Chajoi|569|57
+Chhajar|569|57
+Chajjunagar|609|58
+Chhajwa|46|59
+Chejerla|98|60
+Chhaja|326|61
+Chejerla|752|62
+Chhajna|152|63
+Chhajwa|71|64
+Chhaju Bigha|406|65
+Chhajupur|123|66
+Chejarlakhandrika|118|3
+Chazhiyattiri|357|67

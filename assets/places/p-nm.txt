@@ -1,0 +1,310 @@
+|Neemrana|Naharkatiya|Ratlam|Namchi|Arakonam|Mukundapuram|Chittur|Khategaon|Peddamudium|Jorhat East|Udaipur|Namhol|Kanke|Namkhana|Bangapani|Poo|Sibsagar|Hojai|Rajsamand|Serango|Bundi|Shabad|Bibinagar|Rajapeta|Poonamallee|Kurichedu|Natrampalli|Theog|Naraingarh|Saraswati Nagar ST|Jhadol|Gautam Budh Nagar|Sunam|Aonla|Sironcha|Malpura|Darjeeling Pulbazar|Dentam|Mangalbarey|Soreng|Ravong|Pakyong|Samana|Parli|Narayankhed|Bomaraspeta|Narayanpet|Aliganj|Patiyali|Nagpur Urban|Ghanpur Station|Kasganj|Mothey|Pedda Adesherlapally|Sikandra|Rath|Nampally|Valigonda|Rampur Baghelan|Raniganj|Pindra|Gonda|Dhampur|Kaiserganj|Mahur|Bilari|Unchahar|Chadoora|Kakapora|Sohawal|Vemulawada Rural|Kodimial|Tanda|Khalilabad|Jalalpur|Azamgarh|Kunda|Udhampur|Madhuban|Salempur|Vaijapur|Samalkha|Gurdaspur|Shahkot|Mukerian|Premnagar|Udaypur|Laharpur|Panchrukhi|Tikken|Kharar|Balrampur|Mahasi|Ramnagar|Musafirkhana|Ananthagiri|Chengalpattu|Tiruporur|Rowthulapudi|Gampalagudem|Chintalapudi|Chinthalapalem|Nakkapalle|Tumudibandha|Pamarru|Chhindgarh|Therlam|Vakadu|Lunawada|Bajpur|Karpi|Ranikhet|Mavli|Sikanderpur|Salumbar|Kekri|Simri|Ballia|Nawadiha Bazar Nawadiha|Satwas|Haspura|Rajupalem|Barbigha|Sheikhpura|Kanaganapalle|Pamidi|Chennekothapalle|Peddapappur|Tumakuru|Chik Ballapur|Gauribidanur|Tirthalli|Sringeri|Karkal|Narasimharajapura|Bommanahal|Kashi Chak|Kagaznagar|Gummagatta|Akbarpur|Lakhnaur|Chandgad|Chippagiri|Sakleshpur|Kishanganj|Hajipur|Misrikh|Peddapalli|Virajpet|Mandro|Amour|Baisi|Lalganj|Dhanarua|Goalpokhar II|Barsoi|Barahat|Gopikandar|Samserganj|Mayureswar I|Hilsa|Neem Chak Bathani|Jhiranya|Bhongir|Allagadda|Yellanur|B Kothakota|Ramasamudram|Punganur|Palakkodu|Anaicut|Chillakur|Tiruttani|Ojili|Gummidipoondi|Thiruvallur|Sriperumbudur|Polur|Tiruvannamalai|Kilpennathur|Chetpet|Vikravandi|Vembakkam|Uthiramerur|Cheyyar|Gingee|Vanur|Maduranthakam|Cheyyur|Tindivanam|Heggadadevanakote|Chavakkad|Gobichettipalayam|Avanashi|Mettur|Perundurai|Kodumudi|Ulundurpettai|Virudhachalam|Papanasam|Valangaiman|Mannargudi|Orathanadu|Thiruvarur|Kuthalam|Kudavasal|Kilvelur|Khunti|Erki Tamar II|Murhu|Manika|Bishunpur|Kuru|Srivaikuntam|Viralimalai|Sivaganga|Thiruppathur|Karaikkudi|Budalur|Pudukkottai|Karambakudi|Alangudi|Thirumayam|Kariapatti|Virudhunagar|Aruppukkottai|Vilathikulam|Kalaiyarkoil|Rajasingamangalam|Devakottai|Sathankulam|Sendurai|Sirkali|Harur|Kallakkurichi|Kunnam|Palalahada|Supaul|Tisri|Gande|Namsing Circle|Nemalo|Namsang|Deomali ADC|Namtok EAC
+Namangan|UZ||6
+Nam GJinh|VN||6
+Namur|BE||5
+Neem ka Thana|54||4
+Namakkal|355||4
+Namagiripettai|355||4
+Neemuch|782||4||नीमच
+Namsai|643||4
+Nhamunda|BR||4
+Nema Kunku|GM||4
+Nam Cheong|HK||4
+Namrole|ID||4
+Namlea|ID||4
+Namerikawa|JP||4
+Namie|JP||4
+Nemuro|JP||4
+Namioka|JP||4
+Namegata|JP||4
+Namyang-nodongjagu|KP||4
+Namyang|KP||4
+Namsa|KR||4
+Namyangju|KR||4
+Namhkam|MM||4
+Nema|MR||4
+Nhamatanda|MZ||4
+Namialo|MZ||4
+Nametil|MZ||4
+Namacurra|MZ||4
+Namanyere|TZ||4
+Namutumba|UG||4
+Namayumba|UG||4
+Namasuba|UG||4
+Nam Can|VN||4
+Namalombwe|ZM||4
+Neemrana|345|1|3
+Namrup|260|2|3
+Namli|80|3|3
+Namchi|42|4|3
+Nemili|720|5|3
+Namminikara|485|6|3
+Neemuch|528||3|T
+Namsai HQ|643||3|T
+Namsing Circle|252||3|T
+Namhol|298||3|T
+Neem Chak Bathani|238||3|T
+Namtok EAC|588||3|T
+Neemuch Nagar|528||3|T
+Nea Makri|GR||3
+Namyslow|PL||3
+Nam Som|TH||3
+Namavundu|UG||3
+Namwala|ZM||3
+Nemmara|357|7
+Nemawar|268|8
+Nemalladinne|278|9
+Neamati|387|10
+Namunaghar|777
+Namu|159|11
+Namtolagaon|788
+Namthang|42|4
+Namoli|298|12
+Namkom|81|13
+Namkhana|501|14
+Namik|100|15
+Namgia|174|16
+Namdang|56|17
+Nam Dabaka|647|18
+Namchang|160
+Namano|443|19
+Namanagarh|526|20
+Namana|292|21
+Namdarkhanpet|376|22
+Nemargomla|694|23
+Namle|694|24
+Neman|422|25
+Namassivayapuram|98|26
+Nemili|722|27|||नेमिली
+Namana|53|28
+Nami Barauli|344|29
+Namdarpur|638|30
+Namli|23|31
+Namoli|563|32
+Namal|67|33
+Namdarganj|322|34
+Nemda|366|35
+Namukia|26|36
+Namlo|272|37
+Namgaon|8|38
+Namgaon|757|39
+Namrek|757|40
+Namgaon|42|41
+Namchibung|751|42
+Namada|104|43
+Namdev Tanda|297|44
+Nemlimet|678|45
+Namdarpur|676|46
+Nemillapalli|726|47
+Namkirori|250|48
+Namdar|612|49
+Namakganj|481|50
+Namiligonda|688|51
+Namaini|612|52
+Namwaram|675|53
+Nemilipuri|122|54
+Namdapur|464|55
+Namaini|223|56
+Namgani Tanda|122|57
+Namilekalva|694|58
+Nemua|65|59
+Namak Sayar|97|60
+Namandipur|13|61
+Namoiya|233|62
+Namdarpur Chandan|301|63
+Namdipur|336|64
+Namupur|336|64
+Namyayet|121|65
+Namaini Udaiya|132|66
+Nameni Gaddi|132|66
+Namnapur|92|67
+Namtahal|584|68
+Naman|610|69
+Namauli|248|70
+Namiligudupalli|679|71
+Namlekonda|690|72
+Namunpur|461|73
+Namawan|634|74
+Nami Patti|461|75
+Namdarpur|337|76
+Namdeopur|97|77
+Naman|22|78
+Nemdand|466|79
+Nema|269|80
+Namangaon|480|81
+Namonda|616|82
+Namana|226|83
+Namazipur|193|84
+Namoli|215|85
+Namna|650|86
+Namna|34|87
+Nemia|47|88
+Namuanpur|47|88
+Nemianpur|47|88
+Namlehr|188|89
+Namani|143|90
+Namol|298|12
+Namian|521|91
+Namnagar|651|92
+Namaini|336|93
+Namipur|325|94
+Namdarpur|700|95
+Nemalpadu|734|96
+Nemmali|718|97
+Nemali|718|98
+Nemalikuppam|718|98
+Namagiri Narendrapatnam|756|99
+Nemali|750|100
+Namavaram|741|101
+Nemalipuri|675|102
+Namavaram|735|103
+Namunda|402|104
+Nemmikuru|164|105
+Nama|658|106
+Nemalam|377|107
+Namakadu|759|108
+Namnar|662|109
+Namuna|452|110
+Namnagar|639|111
+Namla|346|112
+Namri|23|113
+Nemar Chak|332|114
+Namla|23|115
+Nemode|351|116
+Nemauwa|407|117
+Nem Chapra|332|118
+Namudag|110|119
+Namanpur|268|120
+Neman Bigha|338|121
+Nemalipuri|752|122
+Namnagar|459|123
+Namdarganj|459|124
+Nemilivaram|758|125
+Nemallapalle|341|126
+Namala|758|127
+Namalapalle|341|128
+Namadachalume|24|129
+Nemilgurki|491|130
+Namagondlu|491|131
+Nemve|58|132
+Nemmar|284|133
+Namishwar|494|134
+Nameshwar|494|134
+Namanahalli|284|135
+Nemakallu|341|136
+Nem Chak|119|137
+Namananagar|707|138
+Nemakallayyadoddi|341|139
+Nemdarganj|119|140
+Nemua|152|141
+Namkal|169|142
+Nemakallu|162|143
+Namchattahalli|219|144
+Nemua|372|145
+Namnur|683|146
+Nemah Purwa|47|147
+Nemanapalli|680|148
+Nemmale|172|149
+Namnagar|456|150
+Nemua|94|151
+Neamatpur|94|152
+Namidih|15|153
+Nemra|103|154
+Nemra Pali|103|154
+Neamatpur|504|155
+Neamatpur|411|156
+Nemua|550|157
+Namdiha|397|158
+Namo Basudebpur|418|159
+Namukanda|296|160
+Nemnatola|123|161
+Nemthu|238|162
+Nemit|529|163
+Namatpalli|694|164
+Namatirtam|748|165
+Namareddipalle|341|166
+Nammalpalle|736|167
+Nammuvaripalle|736|168
+Namatirthampalle|281|169
+Nammandahalli|265|170
+Nemandapuram|429|171
+Namchalammapeta|759|172
+Nemali|422|173
+Nammaneri|720|5
+Nemmallapudi|759|174
+Nemalur|422|175
+Namasivayapuram|422|176
+Nemiliagaram|422|176
+Nemmali|431|177
+Nammiyandal|430|178
+Nammiyandal|430|179
+Nammiyandal|430|180
+Namattodu|430|181
+Nemur|432|182
+Namandi|430|183
+Nemili|430|183
+Nemalpattu|431|184
+Nemili|430|185
+Nemali|432|186
+Nemali|432|187
+Nemam|718|188
+Nammali|718|189
+Nemali|432|190
+Nammanhalli|127|191
+Neminikkad|485|192
+Namakkalpalaiyam|489|193
+Namasipalaiyam|629|194
+Namankadu|70|195
+Namakkalpalaiyam|489|196
+Nammakkavundanpalaiyam|489|197
+Nemali|719|198
+Nemam|433|199
+Nemmeli|31|200
+Nemmelikkudi|437|201
+Nemmeli|437|202
+Nemmeli|31|203
+Namasivayapuram|437|204
+Nemmeli|723|205
+Nemmeli|437|206
+Nemmeli|380|207
+Namkom|618|208
+Nematoli|618|209
+Namsili|618|210
+Namudag|398|211
+Namudagtoli|447|212
+Namudagtoli|399|213
+Namnagartoli|399|213
+Namam Pacheri|378|214
+Nammanpatti|96|215
+Namanur|434|216
+Nemminippatti|434|217
+Nemam|434|217
+Nemam|434|218
+Nemam|31|219
+Nemmelippatti|96|220
+Nammampatti|96|221
+Nammakkottai|96|222
+Namunasamudram|96|223
+Nemattanpatti|434|218
+Namasivayapuram|436|224
+Namasivayapuram|436|225
+Namasivayapuram|436|226
+Namasivayapuram|378|227
+Nemmeni|434|228
+Nemam|83|229
+Nemmeni|434|230
+Namasivayapuram|378|231
+Namangunam|486|232
+Nemmeli|723|233
+Nammangadu|265|234
+Namasivayapuram|719|235
+Namaiyur|379|236
+Nama Gan|553|237
+Nemua|371|238
+Nemadih|235|239
+Namnia|235|240
+Namsing|252|241
+Nemalo|277|242
+Namsang|605|243
+Namsang|28|244
+Namtok|588|245

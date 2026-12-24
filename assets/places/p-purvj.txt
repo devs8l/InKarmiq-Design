@@ -1,0 +1,384 @@
+|Tirwa|Bidhuna|Rasulabad|Derapur|Maitha|Sawayajpur|Auraiya|Bilhaur|Kulpahar|Jawa|Lalganj|Lakhimpur|Dhaurahara|Laharpur|Biswan|Bahraich|Kaiserganj|Colonelganj|Payagpur|Tarabganj|Nawabganj|Sadar|Mohanlalganj|Haidergarh|Ramsanehighat|Maharajganj|Tiloi|Baldirai|Musafirkhana|Sultanpur|Dalmau|Sohawal|Amethi|Pratapgarh|Patti|Bhinga|Gonda|Ikauna|Mankapur|Utraula|Tulsipur|Bikapur|Milkipur|Faizabad|Jaisinghpur|Lambhua|Bhiti|Harraiya|Akbarpur|Azamgarh|Kadipur|Shahganj|Basti|Tanda|Jalalpur|Phulpur|Pharenda|Khalilabad|Khajni|Allapur|Burhanpur|Ghanghata|Sagri|Nizamabad|Gorakhpur|Bansgaon|Sidhauli|Fatehpur|Mahasi|Ramnagar|Rae Bareli|Salon
+Purwa Jogi|471|1
+Purwa Jarihapur|462|2
+Purwa Jaisi|462|2
+Purwa Jhabra|462|2
+Purwa Jind|462|2
+Purwa Jita|462|2
+Purwa Jatai|464|3
+Purwa Juna|464|3
+Purwa Jasu|464|4
+Purwa Jaraila|464|5
+Purwa Jhaluwa|464|4
+Purwa Janak|220|6
+Purwa Jain|462|2
+Purwa Jailotan|464|4
+Purwa Jhabar|462|7
+Purwa Jamuni|186|8
+Purwa Jakhain|471|1
+Purwa Jaisukh|471|1
+Purwa Jaitpur|564|9
+Purwa Jokhuram|78|10
+Purwa Zalim Singh|92|11
+Purwa Zabar Singh|92|11
+Purwa Jore|92|11
+Purwa Jai Pal|92|11
+Purwa Jugga Singh|92|11
+Purwa Jhuri|92|11
+Purwa Jandeli|92|11
+Purwa Jaggu Singh|92|11
+Purwa Jabar Singh|92|11
+Purwa Jit|92|11
+Purwa Jai Singh|92|11
+Purwa Jurawan|92|11
+Purwa Ajit|92|11
+Purwa Jhorakhan|92|11
+Purwa Ajmir Singh|92|11
+Purwa Zaman|92|11
+Purwa Jagan|175|12
+Purwa Jagan|175|13
+Purwa Janak|47|14
+Purwa Jawahir|175|13
+Purwa Jurhi|175|13
+Purwa Jawahar Singh|47|14
+Purwa Jahan Singh|47|15
+Purwa Jawahir Singh|336|16
+Pura Wazir Khan|336|17
+Purwa Zalim Singh|336|17
+Pura Wazir Sain|336|17
+Pura Wazir Singh|233|18
+Pura Wajid Ali|336|16
+Pura Wazir Singh|336|19
+Purwa Jit Singh|233|18
+Pura Wazir Lal|233|18
+Purwa Jamthan|233|20
+Purwa Juganwa|325|21
+Purwa Jor|154|22
+Purwa Joga|325|21
+Purwa Jagmohan|154|23
+Purwa Jamadar|325|24
+Purwa Jari|325|25
+Purwa Jawahir|325|21
+Purwa Jurai|325|25
+Purwa Jandi|325|25
+Purwa Jorawan|325|25
+Purwa Jorawar|325|25
+Purwa Jait|325|24
+Purwa Jabar Singh|325|24
+Purwa Jag|325|24
+Purwa Jag Dat|325|24
+Purwa Jawahir Awasthi|92|26
+Purwa Jihuri|700|27
+Purwa Zorawar|325|25
+Purwa Jagannath|325|24
+Purwa Jia Goria|325|24
+Purwa Ajan|325|24
+Purwa Jai Ram|325|25
+Purwa Jabar|325|25
+Purwa Jai Lal|700|27
+Purwa Jai Ram|700|27
+Purwa Jhau Tiwari|700|27
+Purwa Jafar Gujar|700|27
+Purwa Jageshar Bakhsh Singh|700|27
+Purwa Jta|325|24
+Purwa Zakiria|92|26
+Purwa Jairam|92|26
+Purwa Jangha Singh|92|26
+Purwa Jia Singh|700|27
+Purwa Jit Kunwar|700|27
+Purwa Zalim|92|26
+Purwa Jagatoath|38|28
+Purwa Jabar Singh|700|29
+Purwa Jawahir|38|28
+Purwa Jhal|38|28
+Purwa Jaibandhan|700|29
+Purwa Jagmohan|700|29
+Purwa Ajodhya|38|28
+Purwa Zalim|38|30
+Purwa Ajodhi|38|28
+Purwa Jarmandhan|38|30
+Purwa Jagannath|38|30
+Purwa Joha|38|28
+Purwa Jugraj|38|28
+Purwa Jailal|38|28
+Purwa Jomadar|38|28
+Purwa Jagesar Singh|38|28
+Purwa Jagat|38|28
+Purwa Jagrup|38|30
+Purwa Jalkishn|38|30
+Purwa Janki|38|30
+Purwa Ajodhya|38|30
+Purwa Jurawan|38|28
+Purwa Jai Kishn|38|30
+Purwa Jawahir Singh|336|19
+Pura Wazirganj|92|31
+Pura Wazir|700|29
+Purwa Jan|233|20
+Purwa Jagrup Ahir|233|20
+Purwa Jamadar|233|20
+Purwa Ajudhia|248|32
+Purwa Jaldip|700|33
+Purwa Jugdhar|700|33
+Purwa Jham Singh|700|33
+Purwa Ajit|700|33
+Purwa Jarbandhan|700|33
+Purwa Jain|97|11
+Purwa Jodhi|700|33
+Purwa Jogajit|700|33
+Purwa Jhari|97|34
+Purwa Jagan|97|34
+Purwa Jagannath|97|34
+Purwa Ajodhya|97|35
+Purwa Jahangir|97|34
+Purwa Jahan|700|33
+Purwa Jemadar|700|33
+Purwa Jairam|700|33
+Purwa Jogi|700|33
+Purwa Jagai|700|33
+Purwa Jagannath|700|33
+Purwa Azmat|38|30
+Purwa Zalim|97|34
+Purwa Jura|358|36
+Purwa Jangli|358|36
+Purwa Ajodhya|358|36
+Purwa Jumman Jot|233|37
+Purwa Jiao|233|37
+Purwa Jagarnath|233|37
+Purwa Jurawan Nau|233|37
+Purwa Jamnaha|233|37
+Purwa Jagan Pandit|358|38
+Purwa Jaskaran Singh|233|37
+Purwa Jagnathi|233|37
+Purwa Jagannath|233|37
+Purwa Jangu|233|37
+Purwa Ajudhia|233|37
+Purwa Jaggu|233|20
+Purwa Jawahir Singh|233|20
+Purwa Jaddu|233|20
+Purwa Jagdat|233|20
+Purwa Jamua|233|20
+Purwa Jailal Singh|233|20
+Purwa Jagdispur|233|20
+Purwa Janwas|233|20
+Purwa Jaipal Singh|233|20
+Purwa Jogi|233|20
+Purwa Jahangir|233|37
+Purwa Jurao|233|37
+Purwa Zalim Singh|233|37
+Purwa Jamnahwa|233|37
+Purwa Jolaha|233|37
+Purwa Jaipatar Singh|233|20
+Purwa Jaskaran Singh|233|39
+Purwa Jaskaran|233|20
+Purwa Jokhan|233|39
+Purwa Jhagru|233|37
+Purwa Jahar Singh|463|40
+Purwa Jurai|233|37
+Purwa Jham|233|39
+Purwa Jangi Singh|463|41
+Purwa Jogia|463|40
+Pura Wazir Nau|463|40
+Purwa Jholli|233|20
+Purwa Jabodh|233|20
+Purwa Ajodhia|233|20
+Purwa Jaimangal|233|20
+Purwa Jaipatar Tiwari|233|20
+Purwa Jagan|233|20
+Purwa Jhau|233|20
+Purwa Jonkahi|233|20
+Purwa Jadu|233|20
+Purwa Jagdish|248|42
+Purwa Jhabar|248|42
+Purwa Ajodhia|248|32
+Purwa Ajodhia|248|43
+Purwa Jailal|248|32
+Purwa Jaggu|248|32
+Purwa Jagarnath|248|32
+Purwa Janki|248|43
+Purwa Jagan|248|42
+Purwa Jamna|248|43
+Purwa Jorai|248|42
+Purwa Zalim Singh|248|42
+Purwa Jokhan|248|43
+Purwa Jahli|248|43
+Purwa Jamlia|248|43
+Purwa Jagannath|248|43
+Purwa Jamadar|248|43
+Purwa Jit|248|43
+Purwa Jaggu|248|42
+Purwa Jaikishan|248|43
+Purwa Jinda|248|42
+Purwa Jawahir|248|42
+Purwa Jham|248|42
+Purwa Jhau|248|42
+Purwa Janki|248|42
+Purwa Ajodhia|248|42
+Purwa Jamadar|248|42
+Purwa Jahli|248|42
+Purwa Jagdat|248|42
+Purwa Jagannath|248|42
+Purwa Jhaliahwa|248|42
+Purwa Jhangan|248|42
+Purwa Zindar|248|42
+Purwa Jailal|248|42
+Purwa Jana|248|42
+Purwa Jogi|248|42
+Purwa Jalpa|248|42
+Purwa Ziledar|248|32
+Purwa Ajodhia Parshad|248|32
+Purwa Jawahir|248|44
+Purwa Jit Singh|248|44
+Purwa Jagwant|248|44
+Purwa Jiuram|248|44
+Purwa Jian|248|44
+Purwa Jairam|248|44
+Purwa Jagat Singh|248|44
+Purwa Jhali|248|42
+Purwa Jarbandhan|248|42
+Purwa Jhalia|248|42
+Purwa Jhari|248|42
+Purwa Jabar Singh|248|42
+Purwa Jokhan|248|42
+Purwa Jhau|38|28
+Purwa Jagarnath|38|28
+Purwa Jodhai|38|28
+Purwa Janjali|38|28
+Purwa Joga|38|28
+Purwa Jiuram|38|30
+Purwa Jilwa|38|30
+Purwa Jiya|38|30
+Purwa Jit Singh|38|28
+Purwa Janjali|38|45
+Purwa Jurai|38|45
+Purwa Jairam|38|30
+Purwa Janai|38|30
+Purwa Jhilmil|38|30
+Purwa Jokbu Singh|248|42
+Purwa Jagmohan|248|42
+Purwa Jaihali|248|42
+Purwa Jangil|248|42
+Purwa Janjali|248|42
+Purwa Jahili|38|45
+Purwa Jahli|38|45
+Purwa Jhingur|38|45
+Purwa Jit|38|45
+Purwa Jalpadin|38|28
+Purwa Jagarnath|248|42
+Purwa Jagat|248|42
+Purwa Juga|38|30
+Purwa Jogia|700|33
+Purwa Jamun Khan|38|46
+Purwa Jai|38|30
+Purwa Jugri|38|46
+Purwa Jokhu|38|46
+Purwa Jamadar|248|44
+Purwa Jabodan|248|44
+Purwa Jolan|248|42
+Purwa Jhagru|248|42
+Purwa Jhaggu|248|42
+Purwa Jarokha|461|47
+Purwa Jai Singh Bhikhiban|319|48
+Purwa Jiau|248|44
+Purwa Jaskaran|248|44
+Purwa Jhagru|248|44
+Purwa Jahangir Khan|461|47
+Purwa Jagdeo|248|44
+Purwa Jagwanta|461|47
+Purwa Jagmohan|461|47
+Purwa Jagdin|461|47
+Purwa Ajodhya Parshad|461|47
+Purwa Jingu|461|47
+Purwa Jaggu|461|49
+Purwa Jagannath|461|49
+Purwa Janjali|461|49
+Purwa Jiu Lal|461|49
+Purwa Jiulal|461|47
+Purwa Jurhawan|461|47
+Purwa Jagannath Singh|461|47
+Purwa Jiubodh|461|47
+Purwa Jagdeo|38|45
+Purwa Jaskaran Singh|461|47
+Purwa Juram|38|45
+Purwa Jamal|38|45
+Purwa Jahli|461|47
+Purwa Jaimal|461|47
+Purwa Jagannath|461|47
+Purwa Jokhuram|461|49
+Purwa Jai Singh|461|49
+Purwa Jariari|461|47
+Purwa Jaipaldube|337|50
+Purwa Jeobodh|97|35
+Purwa Jagannath|38|51
+Purwa Jaikaran|38|46
+Purwa Julaha|38|51
+Purwa Jogi|200|52
+Purwa Jarmari|38|51
+Purwa Jiawan|200|52
+Purwa Juraipur|319|48
+Purwa Julaha|319|53
+Purwa Jhalha|319|53
+Purwa Jiawan|461|54
+Purwa Jagarnath Des|461|54
+Pura Wajid Ali|461|55
+Purwa Jaimati|200|52
+Purwa Jamhaura|200|52
+Purwa Azam|200|52
+Purwa Jaikaran|319|53
+Purwa Jawahir|337|56
+Purwa Ajudhia|465|57
+Purwa Jhakaria|634|58
+Purwa Jag Lal|231|59
+Purwa Ajudhla|461|60
+Purwa Julaha|337|61
+Purwa Jagatrai|634|62
+Purwa Jagorirai|634|62
+Purwa Jadu|337|63
+Purwa Jiawan|337|63
+Purwa Jaglal|337|63
+Purwa Jageshar|337|63
+Purwa Jagan|337|63
+Purwa Jokhu|337|63
+Purwa Jiao|337|63
+Purwa Jhakor|337|63
+Purwa Jagat|337|63
+Purwa Jibodh|337|63
+Purwa Jeorakhi|337|63
+Purwa Jaipal|337|63
+Purwa Jodhi|337|50
+Purwa Ajab|337|64
+Purwa Julaha|337|63
+Purwa Jank Lal|231|65
+Purwa Jalesar|231|65
+Purwa Jurwa Kandia|337|63
+Purwa Julaha|231|66
+Purwa Jham|175|12
+Purwa Julaha|175|12
+Purwa Jhalria|175|12
+Purwa Jagarnath|175|12
+Purwa Jhandi|175|12
+Purwa Jasia|175|12
+Purwa Julaha|47|14
+Purwa Jawahir Singh|47|67
+Purwa Jhabba|47|67
+Purwa Jhagru|325|68
+Purwa Jawa|325|21
+Purwa Judai|325|21
+Purwa Jajran|325|68
+Purwa Jau|325|68
+Purwa Jiam Singh|325|68
+Purwa Jialal|325|68
+Purwa Jarwa|325|21
+Purwa Jolahan|47|15
+Purwa Jodh|47|15
+Purwa Ajit Singh|336|69
+Purwa Jit Singh|336|69
+Purwa Jagannath|336|69
+Purwa Jalalpur|325|68
+Purwa Jaskaran|336|69
+Purwa Jangli|325|70
+Purwa Jugraj Singh|92|71
+Pura Wazir Gujar|92|72
+Purwa Jia|325|25
+Purwa Jiwal|325|25
+Pura Wajid Ali|700|29
+Purwa Jokhan Ahh|700|29

@@ -1,0 +1,13 @@
+|Kumarsain|Bilaspur|Ganaur|Aonla|Joura|Shivpuri|Dinga Amb|Katoula|Baheri|Nawabganj|Pilibhit
+Tahe|CN||4
+Tha|53|1
+Tea|638|2
+Teha|43|3
+Tah|322|4
+Theha|131|5
+Theh|57|6
+The|180|7
+Thaha|143|8
+Taha|322|9
+Tah|322|10
+Tah|101|11

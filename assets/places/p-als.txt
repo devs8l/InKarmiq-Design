@@ -1,0 +1,64 @@
+|Malsisar|Bagshad|Saluni|Chaupal|Kalsi|Kalameshwar|Girwa|Hingna|Kurai|Tumsar|Lakhani|Bhiwapur|Sindewahi|Tarabganj|Syalde|Chitragam|Majholi|Bhatapara|Kharora|Dhira|Baldwara|Dehar|Narala|Nandapur|Rohat|Petlawad|Gauribidanur|Tirthalli|Tirumakudalu Narasipura|Adoni|Kundapura|Kanakapura|Hosur|Shoolagiri|Denkanikottai|Ambalappuzha|Anthiyur|Thiruppathur
+Al Hasakah|SY||6
+Al 'Ashir min Ramadan|EG||5
+Alasia|NG||5
+Al Shamkhah City|AE||4
+Al Sajaah|AE||4
+Alsergrund|AT||4
+Aalst|BE||4
+Alsdorf|DE||4
+Ales|FR||4
+Alsorakos|HU||4
+Aleshtar|IR||4
+Alessandria|IT||4
+Al Asabi'ah|LY||4
+Alesund|NO||4
+Al Hasaheisa|SD||4
+Alasehir|TR||4
+Allston|US||4
+Al Safa|AE||3
+Allschwil|CH||3
+Alsterdorf|DE||3
+Alsfeld|DE||3
+Alsip|US||3
+Alsisar|196|1
+Alsindhi|143|2
+Alas|288|3
+Alashna|53|4
+Alsi|569|5
+Alesar|481|6
+Alsigarh|23|7
+Alasur|481|8
+Alesur|62|9
+Alesur|313|10
+Alesur|313|11
+Alesur|481|12
+Alesur|587|13
+Alshia Purwa|233|14
+Alasim|346|15
+Alshipur|621|16
+Alasur|210|17
+Alesar|652|18
+Alesur|89|19
+Alsa|188|20
+Alsogi|143|21
+Alsu|143|22
+Alsuru|190|23
+Alsigam|168|24
+Alas ki Dhani|109|25
+Alsiakheri|199|26
+Alastammanhalli|491|27
+Alase|58|28
+Alastrikattehundi|127|29
+Alasandigutta|162|30
+Alassadi|494|31
+Alasule|495|32
+Alasapalli|487|33
+Alasanattam|487|33
+Alasapalli|487|34
+Alasandiram|487|35
+Alasadanappalli|487|34
+Alasandapuram|775
+Alasseri|347|36
+Alasiparai|489|37
+Alasingangudi|434|38

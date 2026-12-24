@@ -1,0 +1,15 @@
+|Badi|Jaswantnagar|Rehti|Chicholi|Sikanderpur|Deogarh|Kannod|Karkal|Chamrajnagar|Puttur|Pattambi
+Malajkhand|335||4
+Malazgirt|TR||4
+Melzo|IT||3
+Maljhir|88|1
+Malhajini|249|2
+Malajpur|63|3
+Melajpur|315|4
+Maleji|332|5
+Malji ka Gudha|443|6
+Maljipura|268|7
+Meljeddu|494|8
+Melajipura|493|9
+Malaje|276|10
+Melazhiam|357|11

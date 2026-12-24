@@ -1,0 +1,496 @@
+|Pernem|Vandavasi|Valsad|Paranda|Himatnagar|Kekri|Tindivanam|Tiruvottiyur|Parner|Dummugudem|Lingala|Boleng ADC|Prantij|Industrial|Nalkheda|Sarangpur|Chittur|Dhaniakhali|Haldia|Kangan|Srinagar South|Srinagar North|Laroka|Khour|Kalakote|Kharah Balli|Nagrota|Bundi|Yamkeshwar|Bhanpura|Rampura|Malsisar|Tikamgarh|Chhibramau|Amritpur|Kishni|Madhogarh|Jaipur|Silonijan|Mangalore|Thanjavur|Hajin|Manethi ST|Karsog|Ashla|Kumarsain|Kotgarh|Theog|Nirmand|Taklech|Hisar|Digod|Pipalda|Talwandi Sabo|Kishanganj|Bhagwanpur|Meerut|Sikandrabad|Dehradun|Kumbhraj|Mangalbarey|Khamanon|Kaithal|Jind|Khurja|Arjunda|Porsa|Shahabad|Tundla|Kasganj|Bhognipur|Gaurihar|Naraini|Phulpur|Sadar|Bah|Chandauli|Pichhore|Barshitakli|Sevrai|Bhabua|Kasimabad|Kargahar|Dudhi|Sindewahi|Banda|Lingsugur|Pali|Malthon|Mainpuri|Raipur Karchuliyan|Patti|Machhlishahr|Badlapur|Jaunpur|Mariahu|Jabera|Marihan|Rajatalab|Meja|Purwa|Ikauna|Jamunaha|Uri|Boniyar|Naugawan Sadat|Kaiserganj|Gonda|Payagpur|Sohawal|Amethi|Balrampur|Khansahib|Mankapur|Utraula|Itwa|Domariyaganj|Bhanpur|Rudhauli|Bikapur|Baldirai|Pahloo|Harraiya|Faizabad|Bhiti|Kadipur|Burhanpur|Pharenda|Sahjanwa|Khalilabad|Ghanghata|Khajni|Gola|Nizamabad|Azamgarh|Sagri|Gorakhpur|Kunda|Arnas|Ramban|Pahalgam|Sallar|Kashtigarh|Kaptanganj|Mughalmaidan|Bijapur|Doda|Bhella|Kishtwar|Nagseni|Dinga Amb|Kathua|Hiranagar|Marheen|Billawar|Mahanpur|Dharkalan|Nurpur|Baglan|Bhikhiwind|Mandla|Shahkot|Sandila|Korchi|Hoshiarpur|Pangi|Churah|Pukhri|Dongargaon|Fatehpur|Panchrukhi|Nadaun|Jogindarnagar|Harlog|Bilaspur Sadar|Darlaghat|Bhinay|Kalka|Shimla Rural|Rikhanikhal|Mahasi|Salon|Lalganj|Tirukalukundram|Eluru|Yelamanchili|Kasimkota|Kashipur|Puttasing|Sukma|Salur|Chhindgarh|Regidi Amadalavalasa|Jeelugu Milli|Santhanuthala Padu|Gummidipoondi|Tarari|Jangareddigudem|Kushalgarh|Barhara|Meghnagar|Khedbrahma|Haldwani|Haspura|Roopangarh|Koilwar|Garud|Tamkuhi Raj|Kasya|Lauriya|Budaun|Ballia|Sikanderpur|Dinara|Barhampur|Obra|Rafiganj|Goh|Madanpur|Banke Bazar|Imamganj|Sarmera|Pathalgora|Udupi|Bantwal|Manjeswaram|Chik Ballapur|Karkal|Beltangady|Kasaragod|Payyannur|Puttur|Khanpur|Dalsinghsarai|Wazirganj|Nawada|Sirdala|Rajauli|Koderma|Sulya|Vellarikkundu|Chhorahi|Begusarai|Garhpura|Lunawada|Vatakara|Kozhikode|Thamarassery|Deo|Paraiya|Belaganj|Bodh Gaya|Bahadurganj|Krityanand Nagar|Purnia East|Katihar|Chanchal II|Hulasganj|Chandi|Ben|Patepur|Mohammdi|Hardoi|Kolkata|Tirumakudalu Narasipura|Hosur|Bangarapet|Tirupathur|Pochampalli|Natrampalli|Jamunamarathoor|Vemula|Arakonam|Uthukkottai|Thiruvallur|Polur|Chetpet|Kancheepuram|Vanur|Uthiramerur|Chengalpattu|Cheyyur|Sulthanbathery|Perinthalmanna|Udhagamandalam|Gundlupet|Kunnamkulam|Palakkad|Chalakkudy|Aluva|Pranpur|Amdabad|Kangeyam|Virudhachalam|Sendurai|Orathanadu|Needamangalam|Bundu|Kanha Chatti|Chatra|Peshrar|Agastheeswaram|Dharapuram|Melur|Kodaikanal|Viralimalai|Iluppur|Thirumayam|Kulathur|Thirupparankundram|Sivaganga|Paramakudi|Manamadurai|Ilayangudi|Devakottai|Rajasingamangalam|Tittakudi|Kandachipuram|Thiruvennainallur|Chidambaram|Sirkali|Tharangambadi|Salem|Pethanaickanpalayam|Kalvarayan Hills|Katamdag|Chaibasa|Mahishi|Chakai|Jamua|Bengabad|Phulabani|Banigochha|Jarapada|Parang Circle|Amas
+Franca|BR||6
+Frankfurt am Main|DE||6
+Paranaque City|PH||6
+Parana|AR||5
+Par Naogaon|BD||5
+Parnamirim|BR||5
+Parnaiba|BR||5
+Paranagua|BR||5
+Franco da Rocha|BR||5
+Francisco Morato|BR||5
+Francisco Beltrao|BR||5
+Francistown|BW||5
+Prenzlauer Berg Bezirk|DE||5
+Franceville|GA||5
+Fernando de la Mora|PY||5
+Peranampattu|429||4
+Perambalur|379||4||पेरम्बलूरु
+Perambalur|379||4||पेरम्बलूरु
+French Rocks|140||4
+Parangipettai|433||4
+Prantij|74||4
+Frankston East|AU||4
+Frankston|AU||4
+Ferntree Gully|AU||4
+Pernik|BG||4
+Parnarama|BR||4
+Parambu|BR||4
+Paranoa|BR||4
+Paranavai|BR||4
+Paranaiba|BR||4
+Francisco Sa|BR||4
+Fernandopolis|BR||4
+Paranatinga|BR||4
+Prenzlau|DE||4
+Frankfurt (Oder)|DE||4
+Frankenthal|DE||4
+Franzoesisch Buchholz|DE||4
+Frenda|DZ||4
+Paernu|EE||4
+Franconville|FR||4
+Farnworth|GB||4
+Farnham|GB||4
+Farnborough|GB||4
+Faranah|GN||4
+Ferencvaros|HU||4
+Parand|IR||4
+Francavilla Fontana|IT||4
+Francavilla al Mare|IT||4
+Francisco I. Madero|MX||4
+Ferrenafe|PE||4
+Parang|PH||4
+Paranhos|PT||4
+Parnas|RU||4
+Pran Buri|TH||4
+Phra Nakhon Si Ayutthaya|TH||4
+Phra Nakhon|TH||4
+Frankfort|US||4
+Franklin|US||4
+Franklin|US||4
+Franklin|US||4
+Ferndale|US||4
+Franklin Square|US||4
+Frankford|US||4
+Franklin|US||4
+Frankfort|ZA||4
+Franschhoek|ZA||4
+Pernem|577|1|3||परनेम
+Peranamallur|430|2|3
+Parnera|14|3|3
+Paranda|111|4|3
+Pernambut|429||3|T
+Parang Circle|631||3|T
+Peren|500||3|T
+Frankston South|AU||3
+Parnamirim|BR||3
+Paranapanema|BR||3
+Frankenberg|DE||3
+Ferndown|GB||3
+Fern Creek|US||3
+Ferndale|US||3
+Franconia|US||3
+Frankfort|US||3
+Franklin Park|US||3
+Frankfort|US||3
+Fernley|US||3
+Frankford|US||3
+Fernie|ZA||3
+Prempur|74|5
+Pranhera|351|6
+Perani|432|7
+Perambur|428|8
+Parner|364|9
+Parnasala|689|10
+Parnapalle|278|11
+Pareng|645|12
+Parenda|111|4
+Parantij|74|13
+Paranga|553|14
+Parana|669|15
+Parhana|86|16
+Parambikulam|357|17
+Parambo|214|18
+Paran|503|19
+Prang|640|20
+Parampura|39|21
+Parampura|39|22
+Paran|87|23
+Parangla|202|24
+Phera na Kot|87|25
+Parnara|202|26
+Parangali|202|27
+Prempura|292|28
+Paranda|240|29
+Prempurwa|141|30
+Pharna Kudi|528|31
+Farans ka Bas|196|32
+Prempura|29|33
+Prempur|471|34
+Paranpur|471|34
+Paranpur Palura|471|34
+Parmapur|246|35
+Pharanna|471|34
+Pharenji|146|36
+Paren Mustaqil|206|37
+Prem Pura Village|208|38
+Perhen|183|39
+Prantya|276|40
+Perambur|31|41
+Prang|583|42
+Prangbor|640|20
+Pranpura|571|43
+Pharni|143|44
+Parnai|143|45
+Farenu|143|45
+Pharnal|53|46
+Paranu|53|47
+Parana|143|44
+Parhen|53|48
+Parantla|163|49
+Parandli Gahra|53|50
+Parandli|53|50
+Faransi|217|51
+Prempura|167|52
+Prempura|167|53
+Pharran|310|54
+Paraniya|442|55
+Prempur|531|56
+Prempuri|136|57
+Prangarh|294|58
+Prempur Mafi|569|59
+Prempura|228|60
+Parengaon|757|61
+Parempur|477|62
+Faranswala|607|63
+Parana|195|64
+Pharana|294|65
+Parna|653|66
+Prempura|131|67
+Pran Purwa|220|68
+Prempur|470|69
+Parnor Nagla|612|70
+Prempur|464|71
+Parnakha|286|72
+Pharenda|330|73
+Paran Khera|330|73
+Prana ka Pura|348|74
+Paranapur|13|75
+Parna|353|76
+Paranpur|566|77
+Pranpura|57|78
+Paranda|350|79
+Parnahin|236|80
+Pranpur|544|81
+Paranpur|236|82
+Pran Dihra|76|83
+Parni|624|84
+Parna|587|85
+Param Purwa|330|86
+Prempur|330|73
+Parampur|91|87
+Parna|157|88
+Prempura|73|89
+Prempur|146|90
+Pharendi|78|91
+Pharenda|78|91
+Paranpur|97|92
+Prempura|200|93
+Pranpatti|200|94
+Premapur|200|95
+Paranpur|200|95
+Paranpur|200|96
+Paranpatti|200|95
+Parna|274|97
+Paran|200|96
+Parmapur|135|98
+Parampur|13|99
+Paranipur|348|100
+Paranu Khera|20|101
+Parampur|358|102
+Paranpur|358|103
+Paran Pilan|324|104
+Pran Kutrian|324|105
+Prempuri|562|106
+Paranan Purwa|336|107
+Parma Purwa|336|107
+Paran Purwa|336|107
+Pharenda Shukul|233|108
+Parna|336|109
+Parna|233|108
+Parananpur|248|110
+Parandi|700|111
+Paranpur|463|112
+Paraniu|584|113
+Paranpur|233|108
+Pharendi|233|108
+Pharenda Kanungo|233|108
+Pharenda|463|112
+Pharenda|233|108
+Pharenda Bhari|233|108
+Pharenda|233|114
+Paranpur|463|115
+Pranpur|463|115
+Pharanda Khurd|233|114
+Pharenda|359|116
+Pharendi|359|116
+Pharenda Buzurg|233|114
+Pranpur Grant|233|114
+Parendei Pura|359|117
+Pharendia|319|118
+Paranpur|359|117
+Pharendia|319|119
+Paranpur|248|120
+Pran Jot|38|121
+Pranahal|596|122
+Pharenda|319|123
+Pharenia|233|114
+Pareniapur|248|124
+Prannathpur|461|125
+Prannathpur Khurd|38|126
+Paran Purwa|38|126
+Prannathpur Kalan|38|126
+Parhni|319|123
+Prannathpur Bachhria|38|126
+Paranpur|337|127
+Paranpur Barhara|465|128
+Pharenda Khurd|465|128
+Pharenda|465|128
+Paranpur|231|129
+Pharendia|634|130
+Pharandia|634|131
+Pharandia Buzurg|231|132
+Pharandia Khurd|231|132
+Parnauti|231|133
+Paranpur|337|134
+Paranapur|337|135
+Paranpur|337|136
+Prempur|231|137
+Paranopur|97|138
+Parhand|614|139
+Parnot|613|140
+Prangam|340|141
+Paran|340|142
+Pharnala|581|143
+Pharenda|360|144
+Pranzil|585|145
+Permapara|586|146
+Paranu|581|147
+Prang|581|147
+Parnhot|581|148
+Pransan|780
+Prandal|585|149
+Prangas|585|150
+Pharngoli|180|151
+Parnb|180|152
+Paren|180|153
+Paren|180|154
+Parnara|180|155
+Parnala|180|156
+Parna|180|156
+Paranta|180|152
+Parna|523|157
+Parnala|188|158
+Parnotan da Basa|188|158
+Parner|482|159
+Farandipur|524|160
+Prempur|142|161
+Parana|193|162
+Parhanwan|220|163
+Paranpur|366|164
+Pharana|215|165
+Pharnal Adwar|288|166
+Paranori|288|167
+Pranohin|288|168
+Parna|84|169
+Paran Purwa|325|170
+Parnoh|188|171
+Pharnat Khue di Bhun|222|172
+Paren|143|173
+Parnali|298|174
+Parangal|298|175
+Parnali|298|175
+Parnun|45|176
+Paranga|351|177
+Prempura|516|178
+Parani|53|179
+Parandi|240|180
+Paran Purwa|336|181
+Prem Purwa|92|182
+Paranipur|97|183
+Perambakkam|718|184
+Perangal Dibba|741|185
+Perantalapalem|735|186
+Perantalapalem|735|187
+Perengini|404|188
+Parendah|404|189
+Parampanguda|404|189
+Permapara|658|190
+Parannavalasa|753|191
+Permapara|658|192
+Permapada|658|190
+Peramapada|658|192
+Parampeta|377|193
+Parampudi|741|194
+Pernamitta|98|195
+Paranambedu|422|196
+Paranpura|305|197
+Perentpalle|178
+Parampatta|741|198
+Parnala|326|199
+Pharna|305|200
+Parnali|199|201
+Parni|74|202
+Prempur|124|203
+Prempur Niwar|124|203
+Paranpura|338|204
+Paranga|351|205
+Farhangpur|305|206
+Parena|450|207
+Paranpari|360|208
+Pharendaha|360|209
+Parantola|105|210
+Para Nagla|295|211
+Paranpur|332|212
+Paranpur|332|213
+Paranpur|76|214
+Parnahi|407|215
+Param Bigha|338|216
+Parem Bigha|338|217
+Paranpur|338|218
+Paranpur|338|217
+Paranpur|338|219
+Paranpur|238|220
+Paran Chak|238|221
+Par Naditola|238|221
+Parnawan|123|222
+Pherandlatoli|589|223
+Parane|494|224
+Parampalli|494|224
+Pernankila|494|224
+Pernal|494|224
+Perna|276|225
+Parne|515|226
+Parenahalli|491|227
+Perngodi|494|228
+Perandarkastan|276|229
+Parna|276|229
+Parnadka|276|229
+Pernale|276|229
+Parenki|276|229
+Perne|276|225
+Perambale|515|230
+Parambu|515|230
+Perampuzha|289|231
+Parangaji|276|232
+Parna Bahao|69|233
+Paranpura|69|234
+Paranpur|238|235
+Paranpur|119|236
+Paranpur|119|237
+Paran Chak|119|238
+Parandabar|119|237
+Pharenduatoli|594|239
+Pernoji|276|240
+Perambatte|515|241
+Pranpura|318|242
+Parna|318|243
+Pranpur|318|244
+Parandodi|276|232
+Parampur|662|245
+Parambil|165|246
+Parambil|165|247
+Parannur|165|248
+Parambatt Kavu|165|248
+Parangi Kudru|494|224
+Pranbigha|338|249
+Paranpur|238|250
+Paranpur|238|251
+Parhanda|238|252
+Prangachh|414|253
+Pranpatti|94|254
+Pranpur|94|255
+Paranpur|411|256
+Pranpur|144|257
+Pran Bigha|406|258
+Paranpur|784
+Pran Chak|123|259
+Paran Bigha|123|260
+Paranpur|15|261
+Pharenda|175|262
+Peran Purwa|220|263
+Parnasree Pally|290|264
+Paranampura|127|265
+Perandapalli|487|266
+Parandhalli|170|267
+Parandapalli|722|268
+Parandahalli|487|269
+Parandapalli|722|270
+Peramapattu|722|268
+Perampattu|722|268
+Perampalli|722|268
+Paranellimarathur|430|271
+Pernapadu|278|272
+Paranji|720|273
+Perandur|422|274
+Perambur|422|274
+Perambakkam|422|275
+Peranampakkam|430|276
+Peranampakkam|430|277
+Parandur|431|278
+Peramppattu|432|7
+Parankani|432|279
+Peranakkavur|431|280
+Paranur|718|281
+Perambakkam|718|282
+Perambath|356|283
+Parambur|145|284
+Fernhill|116|285
+Parmapur|493|286
+Parannur|485|287
+Perengod|357|288
+Perambra|485|289
+Parambiyam|251|290
+Parambucheri|251|290
+Paranpur|411|291
+Paranpur|411|292
+Paranjervalli|629|293
+Perambalur|433|294
+Paranam|486|295
+Parangivettukkadu|31|296
+Perambur|437|297
+Parangdih|81|298
+Paranpur|589|299
+Pharendi|589|300
+Pharenda Khap|589|300
+Parnaditanrtoli|399|301
+Parambanvila|187|302
+Prandaneriparacheri|187|302
+Peranayakkanvalasu|629|303
+Perandappatti|151|304
+Perambukana|488|305
+Perambur|96|306
+Parambur|96|307
+Paranikkudipatti|96|308
+Perambur|96|309
+Perandaiyapatti|96|309
+Parambupatti|151|310
+Peranippatti|434|311
+Perandakulam|83|312
+Parandamangalam|434|313
+Param Pachcheri|434|314
+Parambakkudi|434|315
+Prandani|434|315
+Parambakkudi|83|316
+Paranur|83|316
+Perangiyam|433|317
+Paranur|432|318
+Perangiyur|432|319
+Perambattu|433|320
+Perambur|723|321
+Perambur|723|322
+Perambai|771
+Paranattarmangalam|70|323
+Perandur|70|324
+Perambur|719|325
+Parneria|218|326
+Parampancho|52|327
+Pranpur|71|328
+Pranchi|549|329
+Paranchidih|235|330
+Paranchidih|235|331
+Prangapara|402|332
+Parhanpada|555|333
+Paranuasahi|553|334
+Parang|631|335
+Paranpur|238|336

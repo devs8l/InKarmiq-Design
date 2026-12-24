@@ -1,0 +1,181 @@
+|Eral|Tenkasi|Jalandhar I|Udupi|Churah|Brahmapuri|Bhagwanpur|Tiruvottiyur|Kishni|Derapur|Bawal|Dharuhera ST|Ratia|Barara|Tijara|Bijnor|Laksar|Hardwar|Budhana|Baraut|Muzaffarnagar|Dhamangaon Railway|Dhampur|Jewar|Chhata|Rajpura|Basavakalyan|Bhanupratappur|Palam|Tundla|Patiyali|Shabad|Farrukhabad|Peddamandadi|Nuh|Pahari|Keshampet|Badarwas|Anumula|Kodad|Chandla|Naraini|Mohammadabad|Chausa|Akot|Jadcherla|Sirathu|Handia|Koraon|Bighapur|Mahmudabad|Nawabganj|Chandpur|Manjhanpur|Kanpur|Makloor|Kunda|Chandausi|Fatehpur|Dalmau|Mankapur|Faizabad|Mirdoddi|Jaisinghpur|Akbarpur|Khajni|Gola|Kutru|Jakhania|Kasimabad|Soraon|Hatod|Firozpur|Fatehgarh Churian|Majitha|Tarn Taran|Zira|Alewa|Gurdaspur|Sojat|Dasua|Nakodar|Chalisgaon|Sitapur|Biswan|Garhshankar|Yellapura|Siddhapura|Palwal|Ramsanehighat|Lalganj|Gummalakshmipuram|Darbha|Janakavarampanguluru|Karpi|Bhatpar Rani|Bilaspur|Ballia|Naubatpur|Kurtha|Rompicherla|Koppal|Hosanagara|Meskaur|Sakleshpur|Piriyapatna|Gonegandla|Simri Bakhtiarpur|Konch|Kundapura|Punpun|Fatwah|Islampur|Khusrupur|Parbalpur|Malkajgiri|Hardoi|Sanjamala|Chintamani|Srinivaspur|Vempalle|Kurichedu|Chitvel|Walajabad|Tirukalukundram|Paramathi Velur|Papanasam|Tiruvengadam|Manur|Nanguneri|Srivaikuntam|Musiri|Palani|Srirangam|Ponnamaravathi|Karaikkudi|Pudukkottai|Madurai East|Thiruppuvanam|Sivaganga|Ilayangudi|Kilakarai|Sathankulam|Dindigulwest|Udayarpalayam|Thiruvidaimarudur|Sirkali|Rasipuram|Sendamangalam|Kolli Hills|Allavaram
+Alwar|345||6||अलवर
+Alvaro Obregon|MX||6
+Alvorada|BR||5
+Al Hawamidiyah|EG||5
+Alwaye|251||4
+Al Waheda|AE||4
+Al Wasl|AE||4
+Al Warqaa|AE||4
+Alvares Machado|BR||4
+Al Wasitah|EG||4
+Al Waqf|EG||4
+Alvand|IR||4
+Alvarado|MX||4
+Alvalade|PT||4
+Al Wakrah|QA||4
+Al Wajh|SA||4
+Al 'Awwamiyah|SA||4
+Al Hawatah|SD||4
+Alvin|US||4
+Alwa Tirunagari|378|1|3
+Alwarkurichchi|721|2|3
+Alawalpur|193|3|3
+Alevur|494|4|3
+Alvinopolis|BR||3
+Alvaraes|BR||3
+Alwas|288|5
+Alewahi|587|6
+Alawalpur|531|7
+Alwarpet|428|8
+Alawalpur|146|9
+Alawalpur|464|10
+Alawalpur|571|11
+Alawalpur|571|12
+Alawalwas|572|13
+Alawalpur|344|14
+Alwalpur|345|15
+Alawalpur Udh|301|16
+Alawalpur|531|17
+Alawalpur|531|18
+Alawalpur|129|19
+Alawalpur|561|20
+Alawalpur|129|21
+Alvada|479|22
+Alawalpur|301|23
+Alawalpur|563|24
+Alwai|139|25
+Alawal Majra|104|26
+Alwantgi|303|27
+Alwar Khurd|394|28
+Alwar Kalan|394|28
+Alwari Buzurg|106|29
+Alawalpur|470|30
+Alawalpur|612|31
+Allavada|376|32
+Alawalpur|246|33
+Alwal|692|34
+Alawalpur|626|35
+Alwari|312|36
+Alwal|376|37
+Alavdi|57|38
+Alval|122|39
+Alwapuram|675|40
+Alawaipur|286|41
+Alawalpur|330|42
+Alawalpur|236|43
+Alawalpur|407|44
+Alevadi|350|45
+Alwanipalli|150|46
+Alawalpur Tikri|558|47
+Alawalpur Sanjaiti|558|47
+Alawalpur|348|48
+Alhawa|348|49
+Alawalpur|20|50
+Allawalpur|47|51
+Alwa|325|52
+Alawalpur|301|53
+Alwara|558|54
+Alawa Khera|186|55
+Alvapuram|115|56
+Alwamai|97|57
+Alawalpur|702|58
+Alawalpur|245|59
+Alawalpur|92|60
+Alawalpur|233|61
+Alawalpur|248|62
+Alwal|677|63
+Alawalpur|38|64
+Alawalpur|461|65
+Alawalpur|231|66
+Alawalpur|231|67
+Alwara|586|68
+Alawalpur|236|69
+Alawalpur Afghan|236|70
+Alawalpur|348|71
+Alwasa|211|72
+Alewala|244|73
+Alawalwala|226|74
+Alhwal|342|75
+Alawalpur|524|76
+Alewala|244|77
+Alewah|195|78
+Alawalpur|226|79
+Alawas|109|80
+Alwana|215|81
+Alewali|193|82
+Alvadi|205|83
+Allawalpur|47|84
+Alawalabad|47|85
+Alawalpur|215|86
+Alvad|18|87
+Alvalli|18|88
+Alawalpur|609|89
+Alwa Bir|325|90
+Alawalpur|97|91
+Alavadda|753|92
+Alva Chhote|320|93
+Alva Bade|320|93
+Alavalapadu|738|94
+Alawal Bigha|639|95
+Alawalpur|269|96
+Alwa Nagla|82|97
+Alawalpur|332|98
+Alawalpur|103|99
+Alawalpur|639|100
+Alavala|752|101
+Alawandi|415|102
+Alavalli|58|103
+Alawalpur|238|59
+Alawan|119|104
+Alvalli|219|105
+Alwanayakanahalli|127|106
+Alavala|162|107
+Alawan|71|108
+Alawalpura|206|109
+Alvagadde|18|87
+Alvegadde|494|110
+Alawalpur|103|111
+Alawalpur|103|112
+Alawalpur|123|113
+Alawalpur|103|114
+Alawan|123|115
+Alwal|682|116
+Alawalpur|220|117
+Alavakonda|748|118
+Alavapalli|491|119
+Alavatta|170|120
+Alavalapadu|278|121
+Alavalapadu|98|122
+Alvalamangapuram|736|123
+Alavur|431|124
+Alavai|718|125
+Alvikanathpaliyam|355|126
+Alavandipuram|31|127
+Alavanaikkanpatti|721|128
+Alveppilapatti|721|128
+Alavayukandankulam|469|129
+Alwarkulam|469|130
+Alwaneli|469|130
+Alwarkarkulam|378|131
+Alwartoppu|378|131
+Alavappatti|27|132
+Alavalasu|488|133
+Alavandannallur|27|134
+Alavayal|96|135
+Alavandanpatti|434|136
+Allavayal|96|137
+Alavandan|151|138
+Alavadaiyan|434|139
+Alavakottai|434|140
+Alavadangan|434|141
+Alavakaraivadi|83|142
+Alavapuram|378|143
+Alavachchipatti|488|144
+Alvay|486|145
+Alaveli|31|146
+Alaveli|723|147
+Alavaypatti|355|148
+Alavadi|355|149
+Alavadi|355|150
+Allavaram|744|151

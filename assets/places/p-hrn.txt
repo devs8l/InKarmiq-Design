@@ -1,0 +1,353 @@
+|Dapoli|Khategaon|Herhanj|Harnaut|Sidhaw|Chhipabarod|Shivamogga|Arsikere|Gangakhed|Ganderbal|Mendhar|Handwara|Nakur|Hindoli|Dataganj|Kalan|Kishni|Sawayajpur|Etawah|Jaipur|Bassi|Jawar|Chachyot|Radaur|Parasia|Umreth|Amla|Multai|Katol|Jhadol|Badoda|Girwa|Rampura Phul|Muzaffarnagar|Ludhiana East|Narwana|Dehradun|Suar|Atru|Hapur|Bayana|Buhana|Khair|Iglas|Koil|Kharar|Rup Nagar|Guhla|Solapur South|Jevargi|Pali|Palari|Muddebihal|Hungund|Loha|Biloli|Samudrapur|Mat|Ghiror|Harrai|Amarwara|Etah|Kurawali|Mainpuri|Karauli|Chand|Kaimganj|Tilhar|Shahjahanpur|Suthaliya|Sironj|Kasganj|Jasrana|Lalganj|Morena|Malkapur|Chicholi|Mohania|Bhabua|Sevrai|Kochas|Kargahar|Nandgaon Khandeshwar|Robertsganj|Dudhi|Rampur|Chimur|Shahapur|Sindhagi|Bhogaon|Fatehpur|Jaunpur|Chaurai|Pindra|Rajatalab|Purwa|Bhinga|Ikauna|Colonelganj|Gonda|Chenari|Mohanlalganj|Dhampur|Rae Bareli|Sultanpur|Nawapur|Sidhauli|Sandila|Malihabad|Kaiserganj|Hasanpur|Atrauli|Bisauli|Balrampur|Tarabganj|Mau|Mankapur|Utraula|Tulsipur|Domariyaganj|Faizabad|Bikapur|Baldirai|Hermain|Lambhua|Harraiya|Jaisinghpur|Bhiti|Basti|Tanda|Akbarpur|Shahganj|Rudhauli|Naugarh|Campierganj|Anantnag|Ghanghata|Khajni|Sagri|Gorakhpur|Hata|Kunda|Barhaj|Sikanderpur|Raniganj|Akrani|Depalpur|Mhow|Gunderdehi|Bhanupratappur|Niwas|Bichhiya|Sultanpur Lodhi|Baihar|Dhule|Dongargarh|Jaijaipur|Laharpur|Dhanora|Shahpur|Holi|Panchrukhi|Lalpur Thana|Simga|Jawalamukhi|Bilaspur Sadar|Fatehgarh Sahib|Baddi|Deoli|Nuapada|Kupvi|Shajapur|Tonk Khurd|Anupshahr|Gabhana|Sarangpur|Mihinpurwa Motipur|Kundapura|Raghunathpur|Manjhi|Kapkot|Udwant Nagar|Jagdishpur|Bhikiasain|Arwal|Chapra|Padrauna|Rashmi|Bhatpar Rani|Mairwa|Darauli|Sonkatch|Bilaspur|Aonla|Raxaul|Kesaria|Chakia Pipra|Pansemal|Bareilly|Dumraon|Dulhin Bazar|Ratni Faridpur|Makhdumpur|Tilouthu|Ballia|Barhampur|Dawath|Piro|Barun|Aurangabad|Obra|Nawadiha Bazar Nawadiha|Dumaria|Panki|Banke Bazar|Lawalaung|Bariyatu|Ghat Kusumbha|Karkal|Shikaripura|Bangalore (East)|Hosanagara|Tirthalli|Chikmagalur|Channagiri|Hosdurg|Baheri|Mohanpur|Barachatti|Krishnarajanagara|Gobindpur|Rajnagar|Manigachhi|Hassan|Andhratharhi|Phulparas|Hosdurga|Chiknayakanhalli|Ghoghardiha|Sawali|Piriyapatna|Krishnarajpet|Manvi|Salkhua|Somvarpet|Khaira|Jamui|Lunawada|Karnah|Bidhuna|Kumta|Yellapura|Tikari|Sherghati|Harlakhi|Dhamdaha|Rupauli|Rajaun|Goradih|Baisi|Barari|Maker|Dariapur|Phulwari|Borio|Azamnagar|Kadwa|Harischandrapur I|Bakhtiarpur|Baisa|Mohammdi|Parbatsar|Chik Ballapur|Anekal|Kanakapura|Amdabad|Bero|Khunti|Kasmar|Bandgaon|Gogri|Karma Tanr Vidyasagar|Barwadih|Jashpur|Saraikela|Gawan|Kusheshwar Asthan|Kusheshwar Asthan Purbi|Jhajha|Chakai|Bengabad
+Herne|DE||5
+Hernals|AT||4
+Herentals|BE||4
+Herrenberg|DE||4
+Haren|DE||4
+Herning|DK||4
+Hernani|ES||4
+Herne Bay|GB||4
+Heerenveen|NL||4
+Haernoesand|SE||4
+Herndon|US||4
+Harnai|79|1|3
+Herent|BE||3
+Hranice|CZ||3
+Harnoli|PK||3
+Hernando|US||3
+Harangaon|268|2
+Herhanj|398|3
+Harnaut|123|4
+Harnatanr|105|5
+Harnawada|442|6
+Harnahalli|58|7
+Haranhalli|219|8
+Harangul|106|9
+Haran|640|10
+Harni|611|11
+Haran|641|12
+Harnamgarh|72|13
+Harna|292|14
+Harendi|295|15
+Harra Nagla|60|16
+Harnokha|60|16
+Harnagarpur|146|17
+Harnamau|220|18
+Harnarayan ka Nagla|249|19
+Harnathpura|208|20
+Harnarayanpura|208|21
+Harnawada|782
+Harniyagaon|63|22
+Haran|143|23
+Harnaul|638|24
+Haranbhata|285|25
+Harnakheri|285|26
+Harniya|315|27
+Harnakheri|315|28
+Harankhuri|481|29
+Harna|23|30
+Harni Khera|421|31
+Harn Magra|23|32
+Harnam Singhwala|310|33
+Harenti|129|34
+Harnampur|153|35
+Harnam Singhwala|195|36
+Hernedel|569|37
+Har Nagla|82|38
+Harnavda|442|39
+Harnathpur Kotha|701|40
+Harnagar|312|41
+Harnathpura|196|42
+Harnarayangarhi|349|43
+Harnauti|349|44
+Harnauti|349|45
+Harnampur|521|46
+Harnampur|75|47
+Haranan|787
+Harnaula|607|48
+Harnat Tanda|44|49
+Harnala|229|50
+Haranmuri|392|51
+Haranbhata|652|52
+Harnal|302|53
+Harnapur|492|54
+Haranwadi|121|55
+Harnali|121|56
+Harankhuri|9|57
+Harnaul|139|58
+Harena|146|59
+Haranbhata|285|60
+Haranbhata|285|61
+Harnawali|250|62
+Harnam Garhi|146|63
+Harnagarpur|146|64
+Harnagar|441|65
+Harnakheri|285|66
+Haran Khuda|246|67
+Harnarayanpur|60|68
+Harnokha|60|69
+Harankhuda|220|18
+Harnathpura|86|70
+Harnakheri|12|71
+Harnampur|612|72
+Harnathpur|612|72
+Harnathnagar|470|73
+Harnampur|337|74
+Harnarain ka Pura|131|75
+Harankhed|293|76
+Harniya|315|77
+Harnathpur|544|78
+Harnatanr|544|79
+Harnathpur|544|79
+Harnarthpur|236|80
+Harnathpur|76|81
+Harnarayanpur|76|82
+Harni|479|83
+Harankhuri|624|84
+Harnahi|624|84
+Harnakachar|624|85
+Harnatanr|544|86
+Harni|587|87
+Harnal Buzurg|229|50
+Harnagiri|496|88
+Harnur|229|50
+Harnal|229|50
+Harnal|302|89
+Harnagar|146|90
+Harnawan|245|91
+Harnandanpur|200|92
+Harnathpatti|200|92
+Haranbhata|285|93
+Harnathpur|13|94
+Harnampur|13|95
+Harnam Khera|20|96
+Harammapur|358|97
+Harnamar|358|98
+Harhan Purwa|233|99
+Har Narayan Purwa|233|100
+Harnagra|76|101
+Harnam Khera|154|102
+Haranpura Mafi|301|103
+Harni|92|104
+Harnampur|38|105
+Haranmal Pada|370|106
+Harni Khera|47|107
+Harni Khera|220|108
+Harni Khera|154|109
+Harni Purwa|336|110
+Harna Anwar|336|110
+Harni Auseri|336|110
+Harnauta|562|111
+Haranpur|349|112
+Harnathpur|295|113
+Harnarayanpur|463|114
+Harnam Pura|233|115
+Harna Binaika|565|116
+Harnatair|233|117
+Harni Dih|463|118
+Harhanian|463|118
+Harnahwan|463|119
+Harna Khuri|359|120
+Harnarayanpur|248|121
+Harnathpur|248|122
+Harna Harhaura|38|123
+Hera Nagshar|621|124
+Harrampur|38|125
+Harnathpur|38|125
+Harnahwa|319|126
+Harnathpur|38|127
+Harnathpur|461|128
+Harnidehra|337|74
+Harnath Patti|38|125
+Harna Kori|319|126
+Harnadabar|319|126
+Harnakha|319|129
+Harnathpur|461|130
+Harnarayanpur|461|131
+Harnawar|200|132
+Harnampur|319|133
+Harnidih|461|130
+Harni Kalan|359|134
+Harni Khurd|359|134
+Harnampur|231|135
+Haranag|340|136
+Harnahar|97|74
+Harnahi|634|137
+Harnahi|231|138
+Harnampur|337|139
+Harnathpur|231|135
+Harnaiya|231|140
+Harnahua|360|141
+Harnaha|360|141
+Harnamganj|97|142
+Harnahi|269|143
+Harna Dih|269|143
+Harnauta|269|143
+Harnatar|332|144
+Harnahpur|97|145
+Harankhuri|370|146
+Harnasa|211|147
+Haranyakheri|211|148
+Haransinghi|653|149
+Haranpuri|394|150
+Harnachhapar|142|151
+Harnaitola|142|152
+Harnampur|185|153
+Harranala|335|154
+Haranmal|262|155
+Haransinghi|84|156
+Harenachaka|754|157
+Harrampur|47|158
+Haranda|366|159
+Harnera|188|160
+Harni|288|161
+Har Narayanpur|325|91
+Harnol Pat|188|162
+Harnachaka|657|163
+Haranbhata|652|164
+Heran|188|165
+Harnora|298|166
+Harnamnagar|477|167
+Harnan|477|167
+Haranra|45|168
+Harnia|26|169
+Harnamura|525|170
+Harna Dogri|53|171
+Harangaon|59|172
+Harnawada|268|173
+Haranbhur|294|174
+Harnambas|349|175
+Harnoth Bhojpur|349|112
+Harana|86|176
+Harnagsa|336|177
+Harane|494|178
+Harnathpur|46|179
+Harnarayan Chhapra|66|180
+Harnawada|63|22
+Haranyagaon|63|22
+Harani|450|181
+Harnath Kundi|305|182
+Harnahitola|305|183
+Harnoli|346|184
+Harna|639|185
+Harnarayan Chhapra|66|186
+Harnaham|360|187
+Harnathpura|282|188
+Harnawa|269|189
+Harnathpur|46|190
+Harnatanr|46|191
+Harnawda|268|192
+Haran Kheri|82|193
+Haran Khera|82|193
+Har Rampur|322|194
+Harnahi|95|195
+Harni|95|196
+Harnarayan|95|197
+Harnia|532|198
+Harnampur|322|199
+Harnahan|407|200
+Harampur|103|201
+Harna Khas|406|202
+Harnitanr|406|203
+Harnachiti|76|204
+Harnipatti|407|200
+Harhangi Ahirdera|332|205
+Harnathpur|407|206
+Harna Chatar|76|207
+Harnamtola|305|208
+Harnatanr|305|183
+Harnahi|338|209
+Harnahi|338|210
+Harna|338|211
+Harna|110|212
+Harni|110|212
+Harni|238|213
+Harna|110|214
+Herhanj|589
+Harankel|238|215
+Haranwatanr|589|142
+Harnahitoli|589|216
+Hernhopa|398|217
+Harnam Chak|459|218
+Herenja|494|219
+Harnahalli|58|220
+Herandhalli|328|221
+Heranje|494|219
+Haramballi|58|222
+Haramballi|58|223
+Harnahalli|58|223
+Herambapura|58|223
+Haranahalli|284|224
+Harenahalli|438|225
+Harnad|515|226
+Harnagar|273|227
+Harnia Dag|238|228
+Harnahi|238|229
+Haramballi|127|230
+Harnarayanpur|119|231
+Harnagar|152|232
+Harnarayantola|273|233
+Haranhalli|219|234
+Harna|152|235
+Harnathpatti|152|236
+Harenahalli|283|237
+Harenahalli|24|238
+Harnahi|152|239
+Haramba|587|240
+Harnahalli|127|241
+Harnahalli Koppal|127|241
+Haranahalli|140|242
+Haranahalli|91|243
+Haransar|71|244
+Harangi|172|245
+Harni|549|246
+Harnaha|549|247
+Harana Mota|662|248
+Haran|641|249
+Harnagarpur|462|250
+Harnir|18|251
+Harnigadde|18|252
+Harna|238|253
+Harna Math|238|253
+Harna|238|254
+Harne|152|255
+Harnakol|94|256
+Harnaha|94|257
+Harna Buzurg|550|258
+Harna|314|259
+Harrampur|94|260
+Harankol|411|261
+Haranbandh|66|262
+Harna|66|263
+Harni Chak|103|264
+Haranchora|456|265
+Harnagar|411|266
+Harnathpur|411|267
+Harangitola|784
+Haranathpur|144|268
+Harnahia|103|269
+Harna|94|270
+Harnajat|175|271
+Harna|175|271
+Harnawa|125|272
+Herenagavali|491|273
+Harenur|328|274
+Herandyapanhalli|495|275
+Harnarayanpur|411|276
+Harhanji|81|277
+Harambaratoli|618|278
+Harnad|446|279
+Harni|52|280
+Harhangi|413|281
+Harnadangal|410|282
+Harnamanr|398|283
+Haranleta|454|284
+Harna|455|285
+Harni|235|286
+Harnagar|273|287
+Harnahi|273|288
+Harhanja|549|289
+Harna|549|289
+Harni|549|290
+Haran Singha|549|290
+Haranwatanr|235|291

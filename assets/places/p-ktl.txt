@@ -1,0 +1,236 @@
+|Jobat|Katlichara|Pathankot|Jogindarnagar|Sonamura|Seoni|Mantha|Nowshera|Nagrota|Dhami|Lansdowne|Kotdwara|Thanesar|Jalalabad|Tirwa|Paraswada|Safidon|Karnal|Chachyot|Nihri|Sunni|Bagshad|Ani|Theog|Nirmand|Solan|Pachhad|Narag|Kandaghat|Morni ST|Nahan|Rajgarh|Chaupal|Dadahu|Nohra|Saharanpur|Rampur Maniharan|Katol|Kharkhoda|Joura|Dirba|Chamkaur Sahib|Rup Nagar|Bulandshahr|Kalburgi|Thanakhamria|Jukkal|Kelapur|Raichur|Mahavan|Zari Jamani|Kheragarh|Baseri|Bilgram|Sasni|Hathras|Naraini|Nepanagar|Ambah|Sadar|Mugalsarai|Bah|Ater|Mohammadabad|Mauda|Gadchiroli|Khurai|Kalan|Dataganj|Jaunpur|Aurai|Payagpur|Jamunaha|Colonelganj|Nawabganj|Syalde|Kathlapur|Sultanpur|Burhanpur|Sallar|Samba|Majalta|Dinga Amb|Lohai Malhar|Kathua|Billawar|Dharkalan|Nurpur|Bhattiyat|Gangath|Mandla|Kurud|Ajnala|Fatehgarh Churian|Sadak Arjuni|Khairagarh|Dongargarh|Churah|Chamba|Kurkheda|Sihunta|Deori|Saho|Durgkondal|Lormi|Bemetara|Naina Devi|Panjehra|Nalagarh|Mandi|Sundarnagar|Dehar|Bilaspur Sadar|Krishangarh|Kasauli|Sarangarh|Yamkeshwar|Pusour|Gauriganj|Hasanpura|Andirakanch|Sult|Amet|Dohad|Someshwar|Ganai Gangoli|Baikunthpur|Faridpur|Sanjhauli|Nawanagar|Jawar|Kannod|Lawalaung|Doddaballapura|Channagiri|Beltangady|Gondpipri|Tandur|Asthawan|Roh|Kiratpur|Alur|Misrikh|Takha|Korpana|Bahadurganj|Dighalbank|Goalpokhar II|Kharik|Baisi|Litipara|Maheshpur|Rajgir|Jokihat|Kochadhamin|Baisa|Sri Avadhutha Kasinayana|Madanapalle|Vempalle|Nemili|Kilpennathur|Tindivanam|Chamrajnagar|Bhuvanagiri|Valangaiman|Dumri|Jaldega|Kayathar|Kalkulam|Thovala|Nanguneri|Tirunelveli|Karur|Krishnarayapuram|Viralimalai|Thiruppathur|Aruppukkottai|Vilathikulam|Kadaladi|Thoothukkudi|Kunnam|Tirukkoyilur|Erki Tamar II|Chandil|Jhumpura
+Catalao|BR||5
+Kathlal|176||4
+Katalem va Sadat Shahr|IR||4
+Catalca|TR||4
+Catalina Foothills|US||4
+Kathlapur|690||3|T
+Khatali|580|1
+Katlichara|386|2
+Kathlaur|523|3
+Kathla|143|4
+Kathalia|697|5
+Katalbori|62|6
+Katala Buzurg|362|7
+Kathlala|87|8
+Kathel|202|9
+Katla|53|10
+Kathela|240|11
+Katal|240|12
+Katlaheri|161|13
+Katali|60|14
+Katala|471|15
+Katalbori|335|16
+Katlar|782
+Khatla|195|17
+Katlaheri|181|18
+Kathla|143|19
+Kathel|143|20
+Katli|53|21
+Kathla|143|22
+Kathla|163|23
+Kathela|53|24
+Kathla|53|24
+Khatal|163|25
+Katal|45|26
+Katlar|51|27
+Katal|51|28
+Katal|45|29
+Kathla|45|29
+Katal|516|30
+Kathla|51|27
+Katal|783
+Katli|51|31
+Katli|51|27
+Katla|51|27
+Katal|51|27
+Katli|516|30
+Kathlog|53|24
+Kathli|51|32
+Katli|53|33
+Katli|51|34
+Katal|51|31
+Kathla|51|34
+Kathla|51|31
+Kathla|51|35
+Katal|51|34
+Katla Khurd|72|36
+Katla|72|37
+Katlabari|481|38
+Qatlupur|43|39
+Katel ka Pura|131|40
+Katelapura|131|40
+Katala Tanda|362|7
+Khetla|67|41
+Katlaur|75|42
+Katli|75|43
+Khetalpur Bhasauli|294|44
+Kathalli|229|45
+Katalbor|655|46
+Katalwadi|685|47
+Khatala|1|48
+Katlatkur|91|49
+Kathela|139|50
+Katli Borgaon|1|51
+Katela Nagla|353|52
+Katelpura|440|53
+Kateli|60|14
+Katal Purwa|220|54
+Katelia|602|55
+Katelia|602|56
+Katlamau|330|57
+Khatla|533|58
+Katelapura|131|59
+Khetalpur|13|60
+Katlupur|566|61
+Khetlipura|353|62
+Kathelan ka Pura|307|63
+Kathla Kondartal|236|64
+Kathalabodi|481|65
+Katli|366|66
+Katheli|73|67
+Katel Nagla|60|68
+Khetal Nagla|295|69
+Khetalpur|200|70
+Khetalpur|467|71
+Katel|336|72
+Katel|358|73
+Kathela|233|74
+Kathli Purwa|325|75
+Khatalgair|346|76
+Katlapuram|690|77
+Katlaupur|38|78
+Katala Khurd|362|7
+Katalpur|337|79
+Kathal|340|80
+Kathlai|597|81
+Katli|597|81
+Kathel|22|82
+Khatli|597|81
+Katli|180|83
+Khatal|180|84
+Kathli|180|85
+Katal|180|86
+Katal|523|87
+Kathal|188|88
+Katal|188|88
+Kathlu|288|89
+Katli|288|89
+Katal|288|89
+Kathla|188|88
+Katal|188|90
+Katalbori|142|91
+Katalbor|393|92
+Qatla|342|93
+Ketli Viran|226|94
+Katalwahi|365|95
+Katalwahi|743|96
+Katalwahi|84|97
+Kateli Got|288|98
+Katla|288|98
+Katala|288|98
+Kathli|288|99
+Kattal|288|99
+Kathla|288|99
+Katalwaratola|366|100
+Katalwara|366|100
+Katal|288|101
+Kathla|288|101
+Katlitola|365|102
+Kattal|288|103
+Katel Kwachi|394|104
+Katel Kopa|394|104
+Kathelatola|657|105
+Katalbor|655|106
+Katal|298|107
+Kathla|298|107
+Katli|45|108
+Katli|45|109
+Katal|45|109
+Kathlag|143|110
+Katli|143|111
+Kathla|143|111
+Katal|143|20
+Kathla|143|20
+Kathla|143|112
+Katal|298|113
+Katal|45|114
+Katal|45|115
+Kathli|45|29
+Kathala|72|36
+Kateli|755|116
+Katal|240|117
+Kathli|90|118
+Khetal|700|119
+Kathtal|46|120
+Katalghati|190|60
+Katali|404|121
+Kathalkot|346|122
+Ketela|443|123
+Kathla|409|124
+Khatali Chota|580|1
+Katli|346|125
+Khatali|100|126
+Katalpur|232|127
+Khateli|322|128
+Khetalpur|76|129
+Katalpur|407|130
+Katla|63|131
+Katlay|268|132
+Kathaltoli|589|133
+Katlipalya|329|134
+Katalgere|438|135
+Kattlebettu|276|136
+Katali|587|137
+Katlagudem|683|138
+Khetalpura|123|139
+Khetal Bigha|119|140
+Kathal|273|141
+Kathalli|219|142
+Kathela|47|143
+Katela|249|144
+Katalbori|587|145
+Kathalbari|414|146
+Kathalbari|414|147
+Kathalbari|784
+Kathalbari|504|148
+Kathela|314|149
+Kathal|94|150
+Katla|504|148
+Katalpara|457|151
+Katalpukur|457|152
+Katalpura|123|153
+Kathalbari|373|154
+Kathalbari|414|155
+Kathalbari|94|156
+Kattalapalle|278|157
+Katlatapalle|736|158
+Katlagantavaripalle|736|158
+Kattaluru|278|159
+Kattalai|720|160
+Kattalampattu|430|161
+Kattalai|432|162
+Kethalli|493|163
+Kattalai|433|164
+Kattalai|437|165
+Khetli|447|166
+Katlatoli|395|167
+Kattalampatti|378|168
+Kattala|187|169
+Kattalaipudur|187|170
+Kattalai|469|171
+Kattalaiyudaiyaneri|469|172
+Kattalaippatti|490|173
+Kattalai Agraharam|490|174
+Kattalampatti|96|175
+Kattalur|96|175
+Kattalampatti|434|176
+Kattalampatti|436|177
+Kattalampatti|378|178
+Kattalangulam|83|179
+Kattalangulam|378|180
+Kattalaimedu|379|181
+Kattalantittu|719|182
+Katlahesa|618|183
+Ketalbera|455|184
+Katalposi|179|185

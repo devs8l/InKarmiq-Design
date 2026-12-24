@@ -1,0 +1,190 @@
+|Arkalgud|Chakki|Mangalore|Tirukkoyilur|Arki|Mangrulpir|Devadurga|Gurur|Araku Valley|Khalwa|Vijayapura|Rafiabad|Medchal|Bangalore (South)|Karsog|Badi|Aheri|Samrala|Palam|Surapur|Yadgir|Kamptee|Ghazipur|Murtijapur|Pailani|Madgul|Inderavelly|Handia|Payagpur|Rajapur|Dhanaura|Unchahar|Sohawal|Bironkhal|Basti|Harraiya|Tanda|Hata|Manjhanpur|Dhamtari|Charama|Sandila|Saluni|Bharmour|Basna|Bilaspur Sadar|Sinapali|Mori|Bhasma|Thuamul Rampur|Chhindgarh|Kurupam|Janakavarampanguluru|Chaukhutiya|Railmagra|Andar|Dehri|Tarhasi|Kundapura|Udupi|Bantwal|Navalgund|Sorab|Hanagal|Putlur|Honnali|Tumakuru|Gauribidanur|Chik Ballapur|Bangalore (North)|Beltangady|Bhadravathi|Belur|Krishnarajanagara|Arsikere|Holenarsipur|Channarayapattana|Pandavpura|Nagamangala|Maddur|Srirangapatna|Adoni|Sakleshpur|Somvarpet|Shankarapatnam|Yelbarga|Bausi|Sidlaghatta|Kunigal|Kanakapura|Rajupalem|Tiruttani|Arakonam|Sankarapuram|Melmalaiyanur|Cheyyur|Gudalur|Mannarkad|Kundah|Mettupalayam|Chamrajnagar|Udhagamandalam|Kotagiri|Perinthalmanna|Kunnathunad|Palakkad|Punalur|Varkala|Mettur|Palladam|Kinathukadavu|Thiruvaiyaru|Erki Tamar II|Lohardaga|Sisai|Thiruvattar|Aravakurichi|Budalur|Kalaiyarkoil|Devakottai|Udayarpalayam|Kandachipuram|Kuthalam|Rengali Damsite|Narasinghpur|Dhanwar|Markacho|Banei|Rairakhol|Tikabali|Thakurgarh|Harbhanga
+Arequipa|PE||7
+Aracaju|BR||6
+Arak|IR||6
+Arkhangel'sk|RU||6
+Ar Raqqah|SY||6
+Araxa|BR||5
+Aracatuba|BR||5
+Arcahaie|HT||5
+Arakawa|JP||5
+Arcot|720||4
+Arakkonam|720||4
+Arrecifes|AR||4
+Arcoverde|BR||4
+Aracoiaba|BR||4
+Aracati|BR||4
+Arcos|BR||4
+Araquari|BR||4
+Aracuai|BR||4
+Aracruz|BR||4
+Aracoiaba da Serra|BR||4
+Araci|BR||4
+Aracariguama|BR||4
+Arcola East|CA||4
+Aracataca|CO||4
+Arrecife|ES||4
+Arcos de la Frontera|ES||4
+Arcos|ES||4
+Areka|ET||4
+Arcella|IT||4
+Arkalyk|KZ||4
+Arecibo|PR||4
+Arcos de Valdevez|PT||4
+Arakli|TR||4
+Arcadia|US||4
+Arkalgud|219|1|3
+Arak|407|2|3
+Arkula|276|3|3
+Arakandanallur|719|4|3
+Aracoiaba|BR||3
+Aracagi|BR||3
+Arcueil|FR||3
+Arcore|IT||3
+Arcelia|MX||3
+Arcata|US||3
+Arki|45|5|2||अर्की
+Arak|361|6|2
+Arakeri|91|7
+Arkar|653|8
+Araku|734|9
+Arakhera|253|10
+Arakeri|302|11
+Arakharwar|324|12
+Arkalguda|682|13
+AreKere|328|14|||अरेकेरे
+Arki|143|15
+Arka|88|16
+Arkapalli|366|17
+Araq|153|18
+Arkhed|106|19
+Arakeri|496|20
+Arakera Buzurg|496|21
+Arakera Khurd|496|21
+Arka|481|22
+Arak Talia|773
+Arakhpur|236|23
+Arkhed|350|24
+Arkhan Dera|330|25
+Arkapalli|376|26
+Arkapur|354|27
+Ara Kalan|348|28
+Ara Khurd|348|28
+Arkapur|336|29
+Arkha|565|30
+Arki|565|30
+Arakpur|562|31
+Arkha|92|32
+Arkanan|248|33
+Arkandai|240|34
+Arkhabari|319|35
+Arkhapur|319|36
+Arkhapur|461|37
+Arakhpur|360|38
+Arka Fatehpur|558|39
+Arka Muhammadpur|558|39
+Arekona|393|40
+Arakasipara|394|41
+Arkha|220|42
+Arkog|288|43
+Arki|288|44
+Arekel|417|45
+Arkhar|298|46
+Arkholi|525|47
+Arakot|17|48
+Arkatha|37|49
+Arakperi|190|50
+Arkatong|658|51
+Arkuya|753|52
+Arkatvaripalem|738|53
+Arkola|346|54
+Arkia|443|55
+Arakpur|46|56
+Arkotha|76|57
+Arka|110|58
+Arkanda|110|58
+Arkole|494|59
+Arrekandige|494|60
+Arkana|276|61
+Arekuratti|264|62
+Arekoppa|58|63
+Arekop|475|64
+Arakativemula|341|65
+Arakeri|438|66
+Arkeri|24|67
+Arakunda|491|68
+Arkere|491|69
+Arekere|328|70
+Arkudel|276|71
+Arakere|58|72
+Arakaravalli|219|73
+Arakere|127|74
+Arekere Koppal|127|74
+Arekere|127|74
+Arekal Koppal|127|74
+Arakere|219|75
+Arekalhosahalli|219|76
+Arakere|219|77
+Arakanakere|140|78
+Arakere|140|79
+Arekalludoddi|140|80
+Arakere|140|81
+Arakallu|162|82
+Arekeri|219|83
+Arakanahalli|172|84
+Arkalli|172|84
+Arakalgudem|182|85
+Arakeri|415|86
+Arkota|550|87
+Arkere|491|88
+Arkere|24|89
+Arekandoddi|140|80
+Arekoppa|495|90
+Arekattedoddi|495|90
+Arekarkal|495|90
+Arakatavemula|278|91
+Arkeri|495|90
+Arkadu|422|92
+Arkonamkhandigai|720|93
+Arkkavadi|719|94
+Arkampundi|432|95
+Arkadu|718|96
+Arakadavu|116|97
+Arakurisshi|357|98
+Arekadavu|116|99
+Arakadavu|279|100
+Arkalvadi|493|101
+Arakadupatti|116|102
+Arekambe|116|103
+Arakkodu|116|103
+Arakkuparamba|145|104
+Arakkapadi|251|105
+Arakkod|357|106
+Arakkal|472|107
+Arakonam|473|108
+Arakanjarani|473|108
+Arakkavundanur|70|109
+Arakulam|629|110
+Arekavundanpudur|279|111
+Arkkadu|31|112
+Arki|618|113
+Arkosa|399|114
+Arko|447|115
+Arakkad Kanikkudi|187|116
+Arcotnayakkanur|490|117
+Arkkadu|31|118
+Arakka Samastharam|434|119
+Arakkottai|434|120
+Arakkattalai|486|121
+Arkadu|432|122
+Arakkadu|723|123
+Arkil|553|124
+Arakhabari|277|125
+Arkhango|235|126
+Arkosa|594|127
+Arkaikela|37|128
+Arkhakud|68|129
+Arakholo|402|130
+Arkhakud|553|131
+Arakhpadar|556|132
+Araku Valley|734|9

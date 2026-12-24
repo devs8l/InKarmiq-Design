@@ -1,0 +1,145 @@
+|Nashik|Chopda|Chakapada|Bangiriposi|Qalamabad|Kalakote|Amloh|Nabha|Barara|Tirwa|Bidhuna|Bahal ST|Sahamphung|Mandi|Sardulgarh|Nathusari Chopta|Ani|Fazilka|Theog|Saraswati Nagar ST|Jagadhri|Gangapur|Faridkot|Mansa|Sunam|Dhampur|Nagina|Bayana|Joura|Samrala|Shikohabad|Kheragarh|Mauda|Shahjahanpur|Farrukhabad|Koil|Sadar|Durgawati|Mangrulpir|Banda|Antah|Ralegaon|Mariahu|Gyanpur|Mirzapur|Lalganj|Obra|Pindra|Dhaurahara|Biswan|Mahasi|Bhinga|Chandpur|Rikhanikhal|Mau|Kaiserganj|Colonelganj|Gonda|Allapur|Campierganj|Pharenda|Maharajganj|Ghanghata|Gorakhpur|Murwara Or Katni|Vijayraghavgarh|Dhimarkheda|Dinanagar|Etapalli|Tarn Taran|Ajnala|Zira|Batala|Jind|Sultanpur Lodhi|Mukerian|Adampur|Tanda|Parola|Lakhimpur|Garhshankar|Banga|Chamba|Durgkondal|Nagrota Bagwan|Sulah|Baijnath|Jogindarnagar|Nawanshahr|Anandpur Sahib|Bhadrota|Rewalsar|Sundarnagar|Dehar|Nihri|Shimla Rural|Debai|Nanpara|Ramsanehighat|Bageshwar|Kasya|Bhanoli|Mashrakh|Faridpur|Amariya|Nabinagar|Chhatarpur|Dumaria|Rompicherla|Jainagar|Barkatha|Shankarpur|Takha|Goraul|Chehra Kalan|Palasi|Gomia|Barwadih|Tandwa|Chandwa|Nayagarh Sadar|Kawakol|Sono|Deori|Chakai
+Chaharbagh|IR||4
+Chahar Dangeh|IR||4
+Chehedi|482|1
+Chahardi|205|2
+Chahali|402|3
+Chahala|138|4
+Chahk|641|5
+Chehpur|87|6
+Chahilan|477|7
+Chehal|104|8
+Chahil Majra|344|9
+Chahala ki Marhaiyan|471|10
+Chhahri|462|11
+Chahar Kalan|306|12
+Chahar Khurd|306|12
+Chahong Khuno|714|13
+Chahoara|143|14
+Chahlanwali|517|15
+Chaharwala|49|16
+Chhahlaot|163|17
+Chehr|163|17
+Cheho|163|17
+Chahlanwali|520|18
+Chehr|53|19
+Chahr|53|19
+Chaharwala|638|20
+Chaharon|638|21
+Chhahra|64|22
+Chahal|247|23
+Chahlanwala|517|24
+Chhahar|67|25
+Chahawala|301|26
+Chaharwala|301|27
+Chahal|312|28
+Chhaher|131|29
+Chahlan|153|30
+Chehrai|470|31
+Chaharpura|353|32
+Chehli|481|33
+Chaharpur|60|34
+Chahar|246|35
+Chahjahanabad|349|36
+Chahin|13|37
+Chhahin|13|37
+Chahria|544|38
+Chehel|361|39
+Chahdaukhi|330|40
+Chaheriya|442|41
+Chahand|1|42
+Cheharpur|200|43
+Cheharpur|467|44
+Chehra Arazi|135|45
+Chehra|135|45
+Chhahur|135|46
+Chahla|624|47
+Chehra|13|48
+Chahmalpur|175|49
+Chahlar|175|49
+Chaharpur|47|50
+Chahalwa|336|51
+Chahelwa|358|52
+Chahli|301|53
+Chahla|301|53
+Chhahiyani Palli|240|54
+Chahta|565|55
+Chahlar|336|56
+Chahan Purwa|233|57
+Chahuwa|233|58
+Chahora|461|59
+Chahori|231|60
+Chaharum Purwa|465|61
+Chehri|465|62
+Chaharam|634|63
+Chaharam|231|64
+Chhahri|543|65
+Chehla|543|66
+Chhahar|543|67
+Chahr Chak|226|68
+Chahpalli|366|69
+Chahal|524|70
+Chahrpur|342|71
+Chahil|244|72
+Chahal|226|73
+Chahbari|195|74
+Chaharpur|185|75
+Chah Gil|226|73
+Chah Kotla|226|73
+Chahng Hamel|215|76
+Chahrke|193|77
+Chahl|215|78
+Chahutra|205|79
+Chahmalpur|175|80
+Chahar|215|81
+Chahil Kalan|522|82
+Chahla|288|83
+Chahchar|394|84
+Chahri|188|85
+Chahr Khola|188|86
+Chhahbain|188|87
+Chahunt|143|88
+Chahal|522|89
+Chahir Mazara|522|89
+Chahr Muzara|75|90
+Chhehr|143|91
+Chehri|143|92
+Chahnoi|143|93
+Chahri|143|94
+Chahar|143|95
+Chahli|53|96
+Chehla|294|97
+Chahluwa|336|98
+Chahlar|336|98
+Chahria|47|50
+Chahlari Purwa|47|50
+Chahnetha|325|99
+Chahan|97|46
+Chahana|450|100
+Chhahu|360|101
+Chahala|346|102
+Chaharpura|66|103
+Chahar Nagla|322|104
+Chaharpur|322|104
+Chahlora|101|105
+Chahram|338|106
+Chahalthan|110|107
+Chahra Pahra|238|108
+Chaharavaripalem|752|109
+Chehal|594|110
+Chhahariaon|218|111
+Chahi|372|112
+Chah Bacha|249|113
+Chehra Khurd|15|114
+Chehra Kalan|15|115
+Chahatpur|373|116
+Chahiliatanrtoli|446|117
+Chahal|398|118
+Chahetar|589|119
+Chahaltoli|398|120
+Chahali|555|121
+Chahal|119|122
+Cheharaghat|549|123
+Chahal|235|124
+Chahbachcha|549|125
+Chehira|549|125

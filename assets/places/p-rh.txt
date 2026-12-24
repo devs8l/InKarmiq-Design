@@ -1,0 +1,624 @@
+|Rehti|Nawanshahr|Koregaon|Pamgarh|Udhampur|Bhiwandi|Utraula|Hasanpur|Shankargarh|Bishrampur|Dhampur|Bhuj|Dirang ADC|Chikhaldara|Dudu|Manali|Sitamau|Bethamcherla|Sindkhed Raja|Umri|Rahuwas|Gomia|Rajpur|Rehatgaon|Sadar|Chalisgaon|Handwara|Nowshera|Bishnah|Behat|Bibinagar|Khanna|Raipur Rani|Bina|Khurai|Kishni|Saifai|Etawah|Phagi|Auraiya|Madhogarh|Tirwa|Daund|Bhikangaon|Rahui|Mahanga|Amdanga|Taoru|Aut|Thunag|Kumarsain|Muktsar|Theog|Nirmand|Solan|Kandaghat|Deha|Kotputli|Dadahu|Bijnor|Jansath|Begamganj|Niwai|Udaipura|Jaisinagar|Silwani|Bankhedi|Gadarwara|Saikheda|Mohkhed|Karanja|Roorkee|Hoshiarpur|Nagina|Milak|Aonla|Bulandshahr|Mangalbarey|Khairagarh|Bhitarwar|Samrala|Govardhan|Khair|Mathura|Shikarpur|Bodri|Masturi|Arjunda|Dhamdha|Palam|Nanded|Mudkhed|Bhokar|Kandhar|Sadabad|Agra|Shikohabad|Seloo|Wardha|Iglas|Rehli|Sirsaganj|Koil|Ghiror|Kareli|Patiyali|Seoni|Aliganj|Sarmathura|Nawabpet|Mauda|Tilhar|Jalalabad|Karahal|Farrukhabad|Amritpur|Sawayajpur|Shahabad|Punahana|Shahjahanpur|Sironj|Gundlapally|Sasni|Atrauli|Firozabad|Kasganj|Orai|Bilhaur|Akbarpur|Rath|Khategaon|Khaga|Mahoba|Kheragarh|Rajakhera|Jhiranya|Burhanpur Nagar|Khandwa|Burhanpur|Kerakat|Tansen|Mihona|Seoni Malwa|Karera|Saidpur|Pichhore|Khamgaon|Barshitakli|Sirali|Harda|Ramgarh|Durgawati|Bhabua|Akot|Buxar|Kargahar|Digras|Amravati|Nandgaon Khandeshwar|Anjangaon Surji|Achalpur|Mangrulpir|Lakhandur|Pailani|Bindki|Untari Road|Tyonda|Gyaraspur|Atmakur M|Atarra|Malthon|Huzur|Sirmour|Hanumana|Rampur Naikin|Amarwara|Fatehpur|Karwi|Kaimganj|Kalan|Panna|Raniganj|Jaunpur|Gotegaon|Unchahara|Lakhnadon|Lalganj|Handia|Chunar|Ghorawal|Buhana|Chitrangi|Purwa|Chandpur|Najibabad|Lakhimpur|Dhaurahara|Laharpur|Mahmudabad|Bahraich|Mahasi|Dudhi|Bhinga|Chenari|Sheosagar|Nawabganj|Mohanlalganj|Ramsanehighat|Haidergarh|Jaspur|Rae Bareli|Tiloi|Dhanaura|Hingoli|Kaiserganj|Mahagaon|Sambhal|Sirathu|Musafirkhana|Milkipur|Rudauli|Sohawal|Tarabganj|Chandausi|Balrampur|Khansahib|Gonda|Mankapur|Tulsipur|Domariyaganj|Itwa|Bansi|Mehdawal|Bikapur|Sultanpur|Jaisinghpur|Lambhua|Illanthakunta|Harraiya|Faizabad|Mehnagar|Kadipur|Shahganj|Bhanpur|Basti|Jalalpur|Khalilabad|Jakhania|Phulpur|Naugarh|Pharenda|Bijbehara|Maharajganj|Khajni|Gola|Sagri|Gorakhpur|Sahjanwa|Ramsoo|Padrauna|Chhatroo|Mughalmaidan|Karkeli|Dindori|Kathua|Chail|Allahabad|Teonthar|Soraon|Karchhana|Bara|Sindkhede|Sawer|Sanawad|Segaon|Gunderdehi|Baihar|Ghughari|Bichhiya|Sonipat|Firozpur|Tarn Taran|Nakodar|Sitapur|Sandila|Malihabad|Sidhauli|Deori|Garhshankar|Phagwara|Banga|Pangi|Bhalai|Bajag|Pandariya|Dareeni|Bodla|Kangra|Baroh|Lormi|Mungeli|Baijnath|Dera Gopipur|Khundian|Shimla Rural|Saharanpur|Mawana|Palwal|Garhmukteshwar|Siana|Debai|Shajapur|Moradabad|Tonk Khurd|Ramnagar|Salon|Ananthagiri|Balasinor|Suar|Gairsain|Betalghat|Dohad|Nainital|Amnour|Taraiya|Garkha|Dariapur|Gandhwani|Kasya|Tamkuhi Raj|Bhatpar Rani|Nautan|Darauli|Sikanderpur|Bisauli|Budaun|Baheri|Bareilly|Barwani|Dumraon|Bisalpur|Bikram|Nabinagar|Sasaram|Dinara|Barhampur|Satwas|Manatu|Gurua|Narasimharajapura|Asifabad|Katrisarai|Asthawan|Samastipur|Shivaji Nagar|Ujiarpur|Vidyapati Nagar|Sirdala|Warisaliganj|Madhubani|Babubarhi|Ghoghardiha|Lakhnaur|Tribeniganj|Shankarpur|Singhia|Alauli|Khagaria|Balia|Surajgarha|Kahara|Salkhua|Asarganj|Patarghat|Gwalpara|Murliganj|Kumarkhand|Bihariganj|Kishanganj|Kawakol|Khanpur|Misrikh|Ajitmal|Bharthana|Kutumba|Gaya Town|Kursakatta|Forbesganj|Araria|Terhagachh|Banmankhi|Dhuraiya|Srinagar|Falka|Vaishali|Sonepur|Phulwari|Punpun|Masaurhi|Pranpur|Karandighi|Barsoi|Harischandrapur I|Pakaur|Islampur|Bhagwanpur|Bidupur|Raja Pakar|Sakra|Tajpur|Barh|Jokihat|Amour|Baisa|Jamner|Hardoi|Bilgram|Mitauli|Mohiuddinagar|Tandwa|Karra|Daru|Churchu|Kasmar|Jaridih|Jhalda II|Ichagarh|Dobhi|Kanha Chatti|Parbatta|Bishunpur|Latehar|Bariyatu|Pakar Tanr|Jaldega|Ulundurpettai|Pakribarawan|Suriya|Kusheshwar Asthan Purbi|Mahishi|Gora Bauram|Giridih|Pirtanr|Chakai
+Rahim Yar Khan|PK||6
+Rehovot|IL||5
+Rehli|73||4
+Rahuri|364||4
+Rahatgarh|73||4
+Rahata|364||4
+Rahachow|BY||4
+Rahlstedt|DE||4
+Rahat|IL||4
+Rehnan|IR||4
+Rehoboth|NA||4
+Rahimah|SA||4
+Rahad al Bardi|SD||4
+Rahway|US||4
+Rehti|63|1|3||रहती
+Rahon|522|2|3
+Rahimatpur|483|3|3||रहिमतपुर
+Rahud|408|4|3
+Rehambal|22|5|3
+Rahanal|32|6|3
+Rahden|DE||3
+Rehra Bazar|463|7
+Rahra|562|8
+Rehra|651|9
+Rehla Kalan|110|10
+Rehar|301|11
+Reha Nana|191|12
+Reha Mota|191|12
+Rahung|6|13
+Rahu|479|14
+Rahlana|208|15
+Rahla|163|16
+Rahimgarh|141|17
+Rahimanpuram|748|18
+Raheri Buzruk|293|19
+Raher|121|20
+Rahuwas|439|21
+Rahawan|446|22
+Rahatia|532|23
+Rahatgaon|535|24|||रहटगाँव
+Rahatgaon|535|24|||रहटगाँव
+Raharmal|427|25
+Rahipur|205|26
+Rahwala Behk|641|27
+Rah na Parat|87|28
+Rehal|202|29
+Rahimpur|72|30
+Rahim Khanguda|694|31
+Rahawan|153|32
+Rahawar|516|33
+Rehatwas|73|34
+Rahraun|73|35
+Rahupura|146|36
+Rahan|249|37
+Rahatpur|249|38
+Rahmatpura|208|39
+Rahtauli|462|40
+Rahaoli|206|41
+Rehowa|471|42
+Rahu|484|43
+Rehegaon|529|44
+Rahui|123|45
+Rahania|277|46
+Rahana|505|47
+Raheri|626|48
+Rahon|143|49
+Rahkot|143|50
+Rahidhar|143|50
+Rehri|53|51
+Rahat|53|51
+Rahu|53|51
+Rahurianwali|478|52
+Rehar|53|53
+Rahn|53|53
+Rahioshal|163|54
+Rahana|45|55
+Rehad|45|56
+Rahna|516|33
+Rahina|53|57
+Rahera|208|58
+Rahan|51|59
+Rahna|72|30
+Rahimpur|301|60
+Rehurwa|301|60
+Reharwala|129|61
+Rahatwas|88|62
+Rehar|26|63
+Rahman|88|64
+Rahli|73|65
+Rehma|88|66
+Rahli|88|64
+Rahatwara|216|67
+Rahwan|120|68
+Rehli|120|69
+Rehap|285|70
+Rehli|120|68
+Rahati|9|71
+Rahati Heti|9|71
+Rahimpur|531|72
+Rahmatpur|531|72
+Rahmatpur|129|61
+Rahkara|129|61
+Rahmanpur|215|73
+Rahmanpur|301|74
+Rahsena|82|75
+Rahtoia|322|76
+Rahgawan|322|76
+Rahimpur Bhagwan|294|77
+Rahimpur Alawa|294|77
+Rahu|757|78
+Rahud|743|79
+Rahi|224|80
+Rahimabad Kalan|153|81
+Rahimabad Khurd|153|81
+Rahera|139|82
+Rahuagarhi|349|83
+Rahimpur|139|84
+Rahmanpur|294|85
+Rahmanpur Siaoli|294|77
+Rahengi|299|86
+Rahtator|299|87
+Rehchi|653|88
+Rahtadah|257|89
+Rahti|106|90
+Rahti|121|91
+Rahegaon|121|92
+Rahati|121|93
+Rahati|121|94
+Rahati|121|20
+Rahpura|602|95
+Rahn Kalan|353|96
+Rahna|470|97
+Rehki Kalan|9|98
+Rahapalli|9|99
+Rahatpur Imolia|349|100
+Rahatpur|349|100
+Rahipura|73|101
+Rahatpur|470|102
+Rehsupur|349|103
+Rahmatpur Gadhmai|349|103
+Rahmatullahpur|146|104
+Rehli|120|105
+Rahpur Jat|139|84
+Raheli|602|95
+Rehta Yusufnagar|612|106
+Rahiwara|62|107
+Rahman Dadpur|250|108
+Rahrai|440|109
+Rahmataliguda|676|110
+Rahli|481|111
+Rahpara|60|112
+Rahpura|60|113
+Rahpra|60|113
+Rahimpur|60|113
+Rahron|421|114
+Rahoranpur Tappa Haveli|246|115
+Rahmatpur|246|116
+Rahtura|220|117
+Rahi|220|118
+Rahpwa|626|119
+Rahmannagar Muafi|60|120
+Rahimpur|12|121
+Rahamatapuram|122|122
+Rahna|602|123
+Rahmanpur|349|124
+Rahen Ki Marhaiyan|470|125
+Rahna|470|125
+Rahmatpur Muafi|612|126
+Rahimnagar|612|126
+Rahatpur|462|40
+Rahiya|206|127
+Rahimpur|471|42
+Rahimpur Bisdhan|186|128
+Rahmdtpur|471|42
+Rahiniapur|464|129
+Rahank|223|130
+Rehti|268|131
+Rahmatpur|245|132
+Rahilya|564|133
+Rehlai|353|134
+Rahuapura|440|135
+Rahsaina|440|135
+Rehatphal|529|136
+Rahipura|533|137
+Rahmanpur|253|138
+Rehta|533|139
+Rehari|200|140
+Rahuli|224|141
+Rahabalibehar|307|142
+Rahavaliubari|307|142
+Rehugaon|63|1
+Rehra|216|143
+Rahargaon|57|144
+Rahimpur|236|145
+Rahi|57|146
+Rahud|293|147
+Rahit|350|148
+Rahata Kalan|535|149
+Rehta Khurd|535|150
+Rahati|361|71
+Rahari|544|151
+Rahua|544|152
+Rehi|544|153
+Rehari|544|153
+Rahnapur|350|154
+Rahasi Chak|407|155
+Rehari|76|156
+Rahati|1|157
+Rahatgaon|479|158
+Rahimapur|479|159
+Rahimapur|479|160
+Rahimapur|479|161
+Rahit|361|162
+Rahungaon|313|163
+Rehonta|330|164
+Rahmatpur|245|165
+Raham Bigha|110|166
+Rahmanpur|12|167
+Rehla Khurd|110|10
+Rahisnagar|12|168
+Rahimkhanpet|694|169
+Rahusat|330|170
+Rehronmala|73|171
+Rahat|78|172
+Rehari|78|173
+Rahada|78|174
+Rehna|78|174
+Rehura|55|175
+Rahiwara|285|176
+Rahmapur|245|177
+Rahmanpur Sani|245|177
+Rahmanpur|245|177
+Rehonta|565|178
+Rahmandapur|246|179
+Rahimandaspur|60|180
+Rahunia|107|181
+Rehtaur|97|182
+Rahbhanipur|200|183
+Rehli|120|184
+Rahi|65|185
+Rehli|62|186
+Rahlon Kalan|62|186
+Rehi|135|187
+Rahimpatti|348|188
+Rehia|135|189
+Rahlon Khurd|62|186
+Rehi|624|190
+Rahimpur|782
+Rahali|196|191
+Rehi|622|192
+Rehanda|622|192
+Rahimabad|154|25
+Rahmanpur|20|193
+Rahari|200|140
+Rehti|200|140
+Rahim Khera|92|187
+Rehra|301|194
+Rahipur|301|195
+Rahmapur|301|195
+Rahatpur Khurd|301|195
+Rahi|301|195
+Raharia Khurd|175|196
+Rehua|175|197
+Rehar|47|198
+Rahmatnagar|47|199
+Rahlamau|325|177
+Rahmat Purwa|336|200
+Rahmu Purwa|336|201
+Rehta|624|202
+Rahimnagar|336|200
+Rehra|358|203
+Rehri|358|203
+Rehli|358|203
+Rehar|358|203
+Rahulia|76|204
+Rehi|76|205
+Raheri|325|206
+Rahmanpur|154|25
+Rahman Purwa|325|206
+Rahmatnagar|154|207
+Rahmanganj|325|206
+Rahramau|325|206
+Rahelia|325|208
+Rahu Nagli|301|194
+Rehti Jagir|301|194
+Rehta Baloch|301|194
+Rahimpur|325|209
+Rehmapur|452|210
+Rahwan|92|211
+Rahmatnagar|700|212
+Rahmat Daulatpur|245|177
+Rehra|245|177
+Rahmanpur|245|132
+Rahimpur|562|213
+Rahmanpur Khalsa|562|213
+Raholi Buzarg|363|214
+Raholi Khurd|363|214
+Rehonda|336|215
+Rahrai|562|8
+Rahur|1|216
+Rahtol|702|217
+Rahmanpur|558|218
+Rahra|325|208
+Rahaura|325|209
+Rahmatgarh|700|219
+Rahmanganj|248|220
+Rahimabad|248|221
+Rahimganj|248|221
+Rahimpur|248|222
+Reharwa Purwa|233|223
+Rahauli|702|224
+Rehra|463|225
+Rahkai|584|226
+Raharwa|463|225
+Rahra|233|227
+Rahatwa|233|228
+Rehra|463|7
+Rahmarwa|463|229
+Reharwar|463|7
+Rahmatpur|463|7
+Rehar Tapaki|233|228
+Rehra|359|230
+Rehra Ghat|359|231
+Rehra|359|232
+Raha Boha|634|233
+Rehli|233|223
+Rahet|248|234
+Rahaikpur|38|235
+Rahilpara|38|236
+Rahaikpur|38|237
+Rahimkhanpet|679|238
+Rehar Purwa|319|239
+Reharwa|319|239
+Raharwa|248|240
+Rahimpur Dugwan|248|240
+Rahila|337|241
+Rahtipur|38|237
+Rahikpur|38|242
+Rahmanpur|200|243
+Rehar Jangai|319|244
+Rehar|319|244
+Reharwa|319|245
+Rehar|319|245
+Rahimpur|461|246
+Reharwa|634|247
+Rehtimalipur|236|248
+Rahhipur|461|246
+Rehla|461|246
+Rahdawa|337|249
+Rehra|359|250
+Rahmatnagar|465|251
+Rahgund|340|252
+Rehawe|465|253
+Reharwa|231|254
+Rehalpar|231|254
+Rahdauli|231|255
+Rahuar|337|256
+Rahayakpur|337|256
+Rahmatnagar|231|257
+Rahmatganj|231|257
+Reharwa|231|257
+Rehrapurwa|231|258
+Rehra Jot|231|257
+Rahun|613|259
+Rahson|360|260
+Rahle|585|261
+Rahle|585|262
+Rahilkalo|585|262
+Rahta|559|263
+Rehli|400|264
+Rahain|180|265
+Rehi|558|266
+Rahimabad|348|267
+Rehra|78|268
+Rahman Quli|97|187
+Rahimatganj|348|269
+Rehi Khurd|348|270
+Rehi Kalan|348|270
+Rahmanpur|348|249
+Rehi|348|271
+Rahimpur Pada|262|272
+Rahukheri|211|273
+Raharkot|529|274
+Rehegaon|529|275
+Rahen|188|177
+Rahud|653|276
+Rahungi|335|277
+Rehngi|142|278
+Rehngi|142|279
+Rahmana|43|280
+Rahman Tiharian|244|281
+Rahal Chahal|524|282
+Rahimpur|193|283
+Rehadpur|188|177
+Rahamullah|47|284
+Raharia Mau|220|285
+Rehta|154|286
+Rahi|47|284
+Rahi|47|198
+Rahatpur|47|287
+Rahwa|47|287
+Rahka|47|199
+Rehri|365|288
+Rahpaltola|365|288
+Rahali|215|289
+Rahana Lalian|185|290
+Rahpa|522|291
+Rehjos|288|292
+Rahoth|288|293
+Rehngi|400|264
+Rahangitola|400|294
+Rahmankapa|412|295
+Rehla Got|188|296
+Rahangi|412|297
+Rehuta|412|295
+Rehalpur|188|298
+Rehalkar|188|298
+Rehr|188|299
+Rahimabad|325|206
+Rehengi|657|300
+Rehuta|657|300
+Rehuta|657|301
+Rahal|188|302
+Rahi|188|303
+Rehara|188|299
+Rehri|188|304
+Rahal|53|305
+Rahana|53|305
+Rehri Mohiuddinpur|72|306
+Rahaoti|136|307
+Rahmanpur|136|307
+Rahrana|609|308
+Rahimpur|609|308
+Rahmanpur Khadar|562|213
+Rahmanpur Muafi|562|213
+Rahdara|562|213
+Reharwa|701|309
+Rahmatpur Ogna|294|310
+Rahmanpur|349|103
+Rahmanpur|294|311
+Rahimkot|294|311
+Rahmarigpur|349|124
+Raheli|59|312
+Rehatikhol|767
+Rahimpura|132|313
+Rehatia|268|314
+Rehwa Mansur|336|201
+Rehwa|336|201
+Rahta|325|315
+Rahi|92|211
+Rehwara|92|316
+Rahmanpur|325|208
+Raha Tikar|97|187
+Rehua|97|187
+Rahapalem|734|317
+Rahareta|622|192
+Rahioli|662|318
+Rahmatganj|82|319
+Rehira|287|320
+Raheli|124|321
+Rahdungri Para|409|322
+Rehi|124|323
+Rahimpur|66|324
+Rahimpur Jado|66|325
+Rahampur|66|326
+Rahimapur|66|327
+Raherda|266|328
+Rahasu Shamalipatti|360|329
+Rahmat|360|330
+Rahunian Chhapar|269|331
+Rahimpur|269|331
+Rahimpur|46|332
+Rahtaua|46|333
+Rahilapali Khargasi|332|334
+Rahilapali Chak|332|334
+Rahari Tola|332|334
+Raharia|295|335
+Rahimuddinnagar|295|336
+Rahmatnagar|322|337
+Rahmanpur|322|76
+Rahimpur|322|338
+Rahmanpur|322|338
+Rahegun|532|339
+Rahmatullahpur|322|206
+Rahimpur|60|112
+Rehra|60|112
+Rehiya|407|340
+Rahmanganj|101|341
+Rahi|103|342
+Rahra|338|343
+Rahuliya|76|344
+Rahmatbigha|338|343
+Rehi|76|345
+Rahathua|407|346
+Rehmanpura|268|347
+Rahmatdih|110|348
+Rahban|238|349
+Rahur|284|350
+Rahpalli|707|351
+Rahincha|123|352
+Rahmanpur|123|353
+Rahmatpur|69|354
+Rahthauli|69|355
+Rahimtola|69|356
+Rahimpur Peare|69|357
+Rahra|119|358
+Rahamganj|119|359
+Rahika|152|360
+Rahikpur|152|361
+Rahi|152|362
+Rahi|152|363
+Rahikatol|152|363
+Rahtha|371|364
+Rahi|372|365
+Rahi|273|337
+Rahiar Kunchi|69|355
+Rahi|69|366
+Rahti|69|8
+Rahi|413|367
+Rahua|413|368
+Rahima|413|368
+Rahatpur|318|369
+Rahimpur|413|368
+Rahmataliganj|416|370
+Rahika|71|371
+Reharwa|71|372
+Rahmatpur|130|373
+Rahua|71|374
+Rahi|372|375
+Rahta|372|376
+Rahta|372|377
+Raheka|372|376
+Rahta|372|378
+Rahita|372|379
+Rahua|372|379
+Rehri|119|380
+Reheman|662|381
+Rahimabad|47|382
+Rahmanpur|462|383
+Rahatpur|249|384
+Rahambigha|338|385
+Rahim Chak|238|386
+Rahatmina|373|387
+Rahua|373|182
+Rahikpur Thila Mohan|373|388
+Rahikpur|373|388
+Rahikatola|373|389
+Rahikpur|373|389
+Rahua|373|389
+Rahmatpur|414|390
+Rahi|94|391
+Rahijagatpur|372|378
+Rahi|372|378
+Rahamankita|550|392
+Raharia|94|393
+Raharia Khunti|94|393
+Rahata Sukhai|411|394
+Rahmatpur Sirsa Ram Rai|15|187
+Rahimpur|15|395
+Rahimpur|66|396
+Rahimpur|103|397
+Rahman Chak|103|398
+Rahmatganj|103|399
+Rahar|411|400
+Rahika|411|400
+Rahatpur|504|401
+Rahmanpur|411|402
+Rahmatpur|144|403
+Rahaspur|457|404
+Rahmat Bigha|123|405
+Rahsa Pachhiari|15|406
+Rahimapur|15|407
+Rahim Alipur|15|408
+Rahimpur|69|354
+Rahimpur Jiwan|128|409
+Rahimabad|69|410
+Rahmanpur|103|411
+Rahima|103|411
+Rahika|373|412
+Rahiktola|94|413
+Rahikpur|373|412
+Rahata|94|414
+Rahua|94|414
+Raher|205|415
+Rahimpur|60|120
+Raharpur|220|416
+Rahura|220|417
+Rahimpur|220|417
+Rahmanpur|220|417
+Rahiparas|175|418
+Rahichobi|175|418
+Rahepur|69|419
+Raham|589|420
+Rehargara|618|421
+Rahamdaga|218|422
+Rahamdaga|218|423
+Rahajara|446|424
+Rahorjora|446|425
+Rahan|93|426
+Raharadih|455|427
+Rahman Bigha|238|428
+Rehedag|589|429
+Rahimpur|413|430
+Rehaldag|447|431
+Rehra|398|432
+Rehal|398|432
+Rehaia|398|432
+Reheldag|398|432
+Rehrahitoli|398|433
+Rahreriwatoli|589|420
+Rahakona|395|434
+Rahetoli|395|435
+Rahmantakka|719|436
+Rehari|119|437
+Rahatanrtoli|235|438
+Rehatoli|235|438
+Rahi|69|8
+Rahi|273|439
+Rahi|71|440
+Rahi|273|441
+Rehatanr|235|442
+Raharbera|235|443
+Rahima|549|444

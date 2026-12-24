@@ -1,0 +1,201 @@
+|Saket|Killiyoor|Midthur|Madhugiri|Malout|Paparahandi|Sanguem|Mendhar|Handwara|Drugmulla|Nowshera|Mandi|Uri|Mahroni|Mohangarh|Budaun|Doimukh SDO|Baldeogarh|Nihri|Kupwara|Faridkot|Nirmand|Jaisinagar|Muzaffarnagar|Saikheda|Bankhedi|Dhanaulti|Doiwala|Umri|Ramtek|Kurawali|Ghanpur Station|Kodakandla|Sikandra Rao|Nakrekal|Sirathu|Lidhora|Laundi|Shikohabad|Budni|Bhimpur|Obra|Rampur|Bhawnathpur|Midjil|Banda|Huzur Nagar|Shahganj|Mariahu|Phulpur|Ghorawal|Mohanlalganj|Lalganj|Laharpur|Kaiserganj|Ikauna|Boniyar|Rae Bareli|Kasganj|Gonda|Mau|Utraula|Harraiya|Jaisinghpur|Kadipur|Awantipora|Khalilabad|Campierganj|Gola|Kunda|Bharath Bagla|Badwara|Jalalabad|Raniganj|Bara|Karchhana|Keskal|Firozpur|Sultanpur Lodhi|Depalpur|Nawabganj|Fatehpur|Nawanshahr|Srinagar|Kotdwara|Salon|Edlapadu|Bhairamgarh|Dantewada|Kothavalasa|Bhikiasain|Jagdishpur|Bareilly|Pilibhit|Ballia|Bansdih|Bikramganj|Ghatampur|Sagar|Putlur|Ranibennur|Hirekerur|Tumakuru|Magadi|Koratagere|Gauribidanur|Lepakshi|Bhadravathi|Koppa|Mudigere|Harpanahalli|Kundurpi|Hunsur|Arsikere|Barauni|Hassan|Mysuru|Mutharam Manthani|Paraiya|Guraru|Islampur|Srisailam|Orvakal|Sri Avadhutha Kasinayana|Kolar|Shoolagiri|Hosur|Vemula|Gangadhara Nellore|Varkala|Karunagappally|Palani|Vedasandur|Madurai East|Chidambaram|Barkot|Kendujhar Sadar|Sarangagarh|Tikabali|S Mydukur
+Maiduguri|NG||7
+Middlesbrough|GB||5
+Maidstone|GB||5
+Midsayap|PH||5
+Midland|US||5
+Middelburg|ZA||5
+Mudgal|91||4||मिद्गल
+Meidling|AT||4
+Midland|CA||4
+Meiderich|DE||4
+Middleton|GB||4
+Maidenhead|GB||4
+Midori|JP||4
+Midelt|MA||4
+My Drarga|MA||4
+Middelburg|NL||4
+Midoun|TN||4
+Midyat|TR||4
+Middletown|US||4
+Middle River|US||4
+Middletown|US||4
+Midwest City|US||4
+Midlothian|US||4
+Middletown|US||4
+Middleborough|US||4
+Midland|US||4
+Middletown|US||4
+Middle Village|US||4
+Middletown|US||4
+Midvale|US||4
+Mid-City|US||4
+Mai Dich|VN||4
+Middelburg|ZA||4
+Midrand|ZA||4
+Midstream|ZA||4
+Maidan Garhi|508|1|3
+Midalam|187|2|3
+Midnapore|502||3|T
+Midjil|150||3|T
+Midthur|748||3|T
+Middelkerke|BE||3
+Middelfart|DK||3
+Mid Levels|HK||3
+Midar|MA||3
+Middelharnis|NL||3
+Miedzyrzec Podlaski|PL||3
+Miedzyrzecz|PL||3
+Midlothian|US||3
+Middleburg Heights|US||3
+Middletown|US||3
+Middleton|US||3
+Midway|US||3
+Miduturu|748|3
+Midigesi|24|4
+Midda|478|5
+Maidalpur|551|6
+Maida|578|7
+Maidan|611|8
+Maidan Tsogul|641|9
+Maidanpura|641|10
+Maidan|87|11
+Maidan|611|12
+Maidan|324|13
+Midarwaho|157|14
+Midora|29|15
+Midhauli Mirzapur|295|16
+Midpu|631|17
+Midawali|29|18
+Maidangarh|143|19
+Maidan Baihk|641|20
+Maidanpur|641|10
+Midduman|247|21
+Maidhar|163|22
+Midwasa|73|23
+Midpur|129|24
+Midhwani|120|25
+Maida Khera|216|26
+Midu Khera|478|5
+Maid|33|27
+Maidan|569|28
+Myadatpurwadi|121|29
+Maidi|481|30
+Midhauli Kalan|146|31
+Midhauli Khurd|146|31
+Midikonda|688|32
+Maidamcheruvu|688|33
+Maidamai|602|34
+Middegudem|122|35
+Maidhai|558|36
+Maidwara|29|37
+Midka|286|38
+Maidan|470|39
+Midghat|63|40
+Maidandhana|315|41
+Maidhiya|624|42
+Maidanr Khurd|544|43
+Maidanr Kalan|544|43
+Maydiha|458|44
+Midjala|150|45
+Midwasa|73|46
+Maidani|78|47
+Maidaspatti|200|48
+Mai Dih|200|49
+Midaur|348|50
+Maidhiya|624|51
+Maida Khera|154|52
+Maidemau|92|53
+Midnapur|47|54
+Maidwapur|336|55
+Maida Chak|358|56
+Maidanan|324|57
+Maida Khera|92|58
+Maidawali|612|59
+Mai Dube|233|60
+Maidana|565|61
+Maida|463|62
+Midaiya Shukul|319|63
+Maidhan|38|64
+Maidwapur|38|65
+Midur|610|66
+Midrapar|634|67
+Maidia|231|68
+Maidan Chak|231|69
+Maidan ka Purwa|97|70
+Maidhar|97|70
+Maidan|581|71
+Midra|543|72
+Mida|520|73
+Maidaspur|97|74
+Midwa|348|50
+Maida|348|75
+Midinisingh ka Pura|348|76
+Midde|654|77
+Midowala|244|78
+Middewala|185|79
+Maidat|211|80
+Maidi Gushain|325|81
+Mayadaspur|325|82
+Mai Ditta|522|83
+Midwangaon|240|84
+Maidkatal|240|85
+Maidapur|92|86
+Maidavolu|752|87
+Midtul|586|88
+Midkulnar|591|89
+Midivalasa|377|90
+Maidari|346|91
+Maidapur|305|92
+Maidapur|322|93
+Maidnan|101|94
+Middha|332|95
+Middha|332|96
+Maidhara|76|97
+Maidhari|186|98
+Midnagara|58|99
+Middepalle|341|100
+Maidur|475|101
+Maidur|475|102
+Miditarahalli|24|4
+Maidal|24|103
+Midlapalya|495|104
+Maidanahalli|24|4
+Midarhalli|24|105
+Middilu|491|106
+Maidagolam|758|107
+Mydolalu|58|108
+Myadakki|284|109
+Maidadi|284|110
+Maiduru|761|111
+Mayidarlapalle|341|112
+Maidanahalli|127|113
+Maidenahalli|219|114
+Maida Babhangawan|318|115
+Myadarahalli|219|116
+Maidanahalli|127|117
+Mayedam Banda|680|118
+Maida Chak|238|119
+Midadpur|238|120
+Maidi Kalan|123|121
+Maidi Khurd|123|121
+Middela Gudi|748|122
+Midivemula|162|123
+Middelu|278|124
+Midatampalla|170|125
+Midithayapalli|487|126
+Midagarapalli|487|127
+Midipenta|278|128
+Midireddipalli|281|129
+Middleton|781
+Maidanam|473|130
+Midappalli|472|131
+Midappadi|488|132
+Maya Devakavundanpatti|488|133
+Maidanpatti|151|134
+Midikudi|433|135
+Maidhyapur|599|136
+Maidankalo|179|137
+Midakia|402|138
+Midabali|402|139
+Mydukuru|278|140

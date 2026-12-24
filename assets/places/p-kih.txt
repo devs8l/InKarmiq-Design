@@ -1,0 +1,23 @@
+|Alibag|Bali Chowki|Karsog|Chandauli|Lalganj|Handia|Syalde|Kulgam|Shahpura|Varla|Saluni|Chamba|Panjehra
+Kaihua|CN||4
+Kihancha|KE||4
+Cihuatlan|MX||4
+Ceyhan|TR||4
+Kihihi|UG||4
+Kihei|US||4
+Kihangara|TZ||3
+Kihunian|779
+Kihim|369|1
+Kihini|143|2
+Kaihal|143|3
+Khaihra|566|4
+Kihunian|135|5
+Kihuni|348|6
+Kaihargaon|346|7
+Khih Juigpur|596|8
+Kayahi|97|5
+Kihanjra|400|9
+Kihi|532|10
+Kihog|288|11
+Kihal|288|12
+Kihlian|45|13

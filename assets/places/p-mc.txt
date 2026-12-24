@@ -1,0 +1,498 @@
+|Jirapur|Belagavi|Nampong SDO|Kalavad|Dhemaji|Poreyahat|Masalpur|Rengali|Misrikh|Jhajjar|Drass|Balikuda|Reni|Mihona|Ghattu|Dangarpora|Jammu North|Nilokheri|Keran|Dhami|Bommalaramaram|Amloh|Thanesar|Jalalabad|Madhogarh|Jaipur|Bidhuna|Jatara|Pokaran|Gossaigaon Pt|Bilasipara Pt|Saspol|Amarpatan|Buxwaha|Jamai|Ersama|Assandh|Bagshad|Faridkot|Firozpur|Zira|Kotkhai|Rohru|Kishangarh Bas|Alwar|Bilaspur|Dadahu|Bijnor|Talawara|Deori|Todabhim|Mahwa|Nakur|Un|Sapotra|Bankhedi|Mohkhed|Sardhana|Nihal Singhwala|Hardwar|Dayalpur ST|Modinagar|Dasua|Abu Road|Sonipat|Dhampur|Rampur|Mulchera|Khurja|Mawana|Pakyong|Bhitarwar|Ludhiana East|Ghansawangi|Samana|Kharar|Ambala Cantonment|Hassanpur ST|Guhla|Bulandshahr|Masturi|Bade Rajpur|Durg|Mudhole|Biloli|Maregaon|Mominpet|Sadasivpet|Panagar|Manvi|Kareli|Mahabubnagar Rural|Aliganj|Hathnoora|Shabad|Farrukhabad|Shahabad|Chhibramau|Pohri|Khandwa|Khalwa|Bamori|Nagaram|Geesugonda|Tirwa|Etah|Jasrana|Garautha|Rath|Nowgong|Bhikangaon|Rajakhera|Kerakat|Sirsaganj|Mugalsarai|Budni|Karera|Chandauli|Durgawati|Chakia|Zamania|Bhainsdehi|Mohania|Bhabua|Mohammadabad|Kargahar|Obra|Dhurki|Nuthanakal|Maudaha|Prithvipur|Lakhani|Surapur|Lingsugur|Pandu|Behror|Balanagar|Jadcherla|Amrabad|Narmetta|Penpahad|Gudihatnoor|Teonthar|Sohagpur|Nagod|Badlapur|Narsimhapur|Chaurai|Lakhnadon|Mirzapur|Samalkha|Robertsganj|Bahraich|Kaiserganj|Colonelganj|Keolari|Nawabganj|Maharajganj|Tumsar|Sakri|Hasanpur|Sambhal|Sidhauli|Armoor|Chandausi|Rae Bareli|Sahaswan|Khansahib|Manjhanpur|Mankapur|Machareddy|Itwa|Bhanpur|Domariyaganj|Gambhiraopet|Siddipet Rural|Medipalli|Chinnakodur|Jammu|Jalalpur|Basti|Martinganj|Campierganj|Kunda|Ghanghata|Khajni|Kaptanganj|Rudrapur|Padrauna|Doda|Shahpura|Barhi|Marwah|Dinanagar|Lohai Malhar|Depalpur|Sawer|Bhicholihapsi|Maheshwar|Ghansaur|Bhikhiwind|Gunderdehi|Charama|Mandla|Ghughari|Ajnala|Guruharsahai|Kalanaur|Sultanpur Lodhi|Bhulath|Batala|Birsa|Kapurthala|Hoshiarpur|Fatehpur|Seepat|Chopda|Dongargaon|Mahasamund|Lakhimpur|Phillaur|Dareeni|Ambagarh|Mohla|Bodla|Rengakharkala|Dharmsala|Sulah|Jogindarnagar|Baijnath|Lormi|Pathariya|Simga|Thural|Nagri|Sajjangarh|Dudhi|Ramanujganj|Ranka|Maredumilli|Tonk Khurd|Sarangarh|Pusour|Sohela|Moradabad|Nanpara|Hussainganj|Daraundha|Biswanathpur|Jagdalpur|Orkel|Munchingi Puttu|Machh Kund|G Madugula|Hukumpeta|Koraput|Sunabeda|Nandapur|Kotagarh|Chandrapur|Adava|Gunupur|Kakiriguma|Srungavarapukota|Chhindgarh|Pusapatirega|Burja|Aswaraopeta|Naguluppala Padu|Bapatla|Thotapalligudur|Lunawada|Santrampur|Kadana|Machhor|Suar|Alirajpur|Ranikhet|Baniapur|Rama|Gaunaha|Tamkuhi Raj|Bhitaha|Pach Deuri|Jogapatti|Bhanoli|Bairia|Amber|Pati|Budaun|Bhagwanpur Hat|Kotwa|Kalyanpur|Kesaria|Pilibhit|Bisalpur|Makhdumpur|Khategaon|Madanpur|Banke Bazar|Ladania|Kundapura|Shirhatti|Haveri|Honnali|Tumakuru|Magadi|Pavagada|Gauribidanur|Doddaballapura|Nelamangala|Bangalore (North)|Gudibanda|Harpanahalli|Channagiri|Tirthalli|Koppa|Shivamogga|Bhadravathi|Chikmagalur|Mudigere|Beltangady|Kasaragod|Jagalur|Chauparan|Molakalmuru|Challakere|Krishnarajpet|Jhanjharpur|Kadur|Belur|Hosdurga|Tardih|Tribeniganj|Kumarkhand|Garhpura|Arkalgud|Holenarsipur|Nagamangala|Alauli|Mandya|Yemmiganur|Madhepura|Kannur|Ramagiri|Hasanparthy|Kishanganj|Boarijor|Amour|Maker|Karandighi|Daniawan|Noorsarai|Sakra|Jokihat|Mohammdi|Chik Ballapur|Maddur|Duvvur|Rudravaram|Gandlapenta|S Mydukur|Khajipet|Sidhout|Bagepalli|Mulbagal|Hosur|K V Kuppam|Polur|Galiveedu|Kanigiri|Arcot|Vythiri|Gudalur|Paravur|Madukkari|Mettur|Mandu|Gola|Peterwar|Chatra|Bariyatu|Simaria|Bolba|Gujiliamparai|Kodaikanal|Aravakurichi|Chandil|Kamarposh Balang|Patana|Nayagarh Sadar|Kawakol|Tisri|Jhajha|Gande|Tundi|Kisinda|Mechuka ADC|Machi
+Macheng|CN||6
+Machida|JP||6
+Machilipatnam|164||5
+Machala|EC||5
+Machiques|VE||5
+Machhlishahr|200||4
+Machhiwara|153||4
+Macherla|752||4
+Mechcheri|70||4
+Machagai|AR||4
+Mechelen|BE||4
+Machado|BR||4
+Machadinho d'Oeste|BR||4
+Machali|CL||4
+Mechernich|DE||4
+Mecheria|DZ||4
+Machachi|EC||4
+Machiya|JP||4
+Machakos|KE||4
+Mechraa Bel Ksiri|MA||4
+Mchinji|MW||4
+Mach|PK||4
+Mae Chan|TH||4
+Mechanicsville|US||4
+Machesney Park|US||4
+McHenry|US||4
+Machalpur|86|1|3
+Machai|317|2|3
+Mechuka ADC|724||3|T
+Machil|641||3|T
+Machail|585||3|T
+Machavaram|752||3|T
+Mechelen-aan-de-Maas|BE||3
+Mechouar-Kasba|MA||3
+Machipanda|MZ||3
+Mechangbung|763
+Machum|588|3
+Machliwar|201|4
+Machkhoa|383|5
+Machkar|396|6
+Machilpur|441|7
+Machida|401|8
+Machhrehta|47|9
+Machhrauli|606|10
+Machhoi|617|11
+Machhagan|424|12
+Macheri|345|13
+Machchand|307|14
+Macharla|686|15
+Machhipur|324|16
+Machhlian|202|17
+Machuri|181|18
+Machikmari|641|19
+Macharyana|53|20
+Machanpalli|694|21
+Machhrai Khurd|477|22
+Machhrai Kalan|477|22
+Machrauli|161|23
+Machhriyai|60|24
+Machkacha|206|25
+Machwa|208|26
+Machhijhil|462|27
+Machi|29|28
+Machora|29|28
+Machhra ki Tala|207|29
+Mechpara|173
+Machandoba|389|30
+Mechpara|384|31
+Machakka|160|32
+Machgama|65|33
+Machhandari|286|34
+Machi Ghat Mal|285|35
+Machhapada|424|36
+Machuri|181|37
+Machhohar|787
+Machrol|143|38
+Machaki Khurd|247|39
+Machaki Kalan|247|39
+Machaki Mal Singhwali|247|39
+Machhiwara|244|40
+Machhi Bugra|244|40
+Machhlanwali|244|41
+Machroti|53|42
+Machoti|53|43
+Machharoli|345|44
+Machri|345|45
+Machhrauli|638|46
+Mach|51|47
+Machhki|301|48
+Machchhipura|64|49
+Machharia|73|50
+Machri|441|51
+Machan Ka Pura|439|52
+Machhrauli|72|53
+Machhrauli|699|54
+Machharheri|72|53
+Machin ki Jhonpri|441|55
+Machhera Khurd|216|56
+Machhera Kalan|216|56
+Machighat|285|35
+Machhera|285|57
+Machhri|136|58
+Machhike|518|59
+Machchharheri|531|60
+Machhgar|570|61
+Machhri|237|62
+Machhian|215|63
+Machgaon|50|64
+Machhraula|43|65
+Machhmar|301|66
+Machhargarh|82|67
+Machali|366|68
+Machar|294|69
+Machiunchar|774
+Machhra|136|70
+Machong|751|71
+Machhiraha|224|72
+Machhian Kalan|153|73
+Machhian Khurd|153|73
+Machchindranath Chincholi|362|74
+Machhihata|104|75
+Machhipur|521|76
+Machhaunda|344|77
+Machhipura|609|78
+Machhrehri|607|79
+Machkauli|294|80
+Machaha|299|81
+Machhli|654|82
+Machandur|257|83
+Machkal|691|84
+Machnur|121|85
+Machhindra|1|86
+Machepalli|676|87
+Machreddipalli|678|88
+Machla|210|89
+Machnur|91|90
+Machamau|120|91
+Machanpalli|150|92
+Mache Kheria|250|93
+Macherla|678|94
+Machanpalli|376|95
+Machhi|246|96
+Machauchi|220|97
+Machhia|471|98
+Macha Khurd|57|99
+Macha Kalan|57|99
+Machhondi|253|100
+Machhondi|253|101
+Machharia|228|102
+Machireddipalli|675|103
+Machapuram|10|104
+Machhuapur|471|105
+Machaiyan|250|106
+Machharai|470|107
+Machhariha|470|107
+Machan|470|107
+Machhli Kachh|197|108
+Machahri|223|109
+Macha|286|110
+Machhalgaon|529|111
+Machharia|440|112
+Machahti|200|113
+Machhrila|470|114
+Machharia|566|115
+Machhriya|307|14
+Machhwai|63|116
+Machhaoli|57|117
+Machwa|566|118
+Machuji|566|118
+Machia Kalan|566|118
+Machhanhata|544|119
+Machwai|566|120
+Machchharmara|236|121
+Machchhi|315|122
+Machkhia|544|119
+Machhanhata|544|123
+Machiawan|544|124
+Machhti|236|125
+Machan Dih|76|126
+Machchharmara|624|127
+Machhpani|458|128
+Machanpalli|675|129
+Macha|223|130
+Machhariya ka Khirk|728|131
+Macharna|313|132
+Machagundal|496|133
+Machanur|91|134
+Machwadamar|110|135
+Machal|345|136
+Macharam|150|137
+Macharam|150|138
+Macharam|681|139
+Machchupahad|688|140
+Macharam|675|141
+Machapur|354|142
+Machhaiya|78|143
+Macha|216|144
+Machgamina|65|145
+Machhligaon|200|146
+Machwara|120|147
+Machagora|285|148
+Machwara|62|149
+Machiwara|285|148
+Machhghan|135|150
+Machhrauli|616|151
+Macholwa|624|152
+Machhiahi|336|153
+Machhia|336|154
+Machhrahiya|233|155
+Machgaon|62|156
+Machauli|325|157
+Machhichha|92|158
+Machhera|313|159
+Machhalgir Purwa|92|158
+Machmal|262|160
+Machhra Bhagwanpur|562|161
+Machhrai|562|161
+Machhariya Saghan|702|162
+Machua Khera|47|163
+Machheri|702|162
+Macherla|115|164
+Machkhera|702|165
+Machhechar|92|166
+Machauna Mandaiyan|295|167
+Machipur|584|168
+Machhauli|558|169
+Machhligaon|233|170
+Machareddi|685|171
+Machhligaon Nankar|233|170
+Machhmarwa|233|170
+Machhligaon|359|172
+Machnahian|319|173
+Machhia Kalan|359|174
+Machhia Khurd|359|174
+Macherla|679|175
+Machapuram|677|176
+Machapuram|690|177
+Machapuram|677|178
+Machhian|202|179
+Machhligaon|461|180
+Machhia|319|181
+Machhaura|337|182
+Machhligaon|231|183
+Machheha|97|184
+Machauli|634|185
+Machauli|231|186
+Machharia|231|183
+Machhagar|360|187
+Machhrihwa|269|188
+Machharha|360|189
+Machrota|581|190
+Machha|400|191
+Machmachha|543|192
+Machnjund|585|193
+Machhrala|226|194
+Machedi|180|195
+Machhoda|211|196
+Machhukheri|211|197
+Machla|211|198
+Machhalpur Buzurg|529|199
+Machhalpur Khurd|529|199
+Machharia|62|200
+Machhike|524|201
+Machod|653|202
+Machandur|394|203
+Macharia|142|204
+Machla|142|205
+Machhi Nangal|342|206
+Machhiwara|244|207
+Machhana|226|208
+Machhian|244|41
+Machhiwara|244|41
+Machhijob|185|209
+Machhiwal Mand|185|210
+Machra|226|211
+Machurda|335|212
+Machhipal|185|213
+Machharial|215|214
+Machhot|188|215
+Machkhanda|299|216
+Machel|211|196
+Machla|205|217
+Machanpur|84|218
+Machewa|417|219
+Machedma|175|220
+Machhiala|193|221
+Machhriani|188|222
+Machandur|747|223
+Machandur|747|224
+Machapani|412|225
+Machhiakona|412|226
+Machhan|188|227
+Machhlena|188|228
+Machkehr|143|229
+Machhera|143|229
+Machhoi|188|230
+Machapani|657|231
+Machha|657|232
+Machhabhata|652|233
+Machlehr|188|234
+Machhalu|143|229
+Machhli Chhoti|521|76
+Machhli Bari|521|76
+Mechka|393|235
+Machharpara|326|236
+Machbandhwa|624|237
+Machwadamar|651|238
+Machlamahuatoli|458|239
+Machchelavadapadu|734|240
+Machhukheri|268|241
+Machgorha|755|242
+Machladih|755|242
+Machida|90|243
+Machharia|562|161
+Machhimara|534|244
+Machhanya|132|245
+Machal Dube|336|246
+Machharipur|325|215
+Machakna|46|247
+Machhauta|46|248
+Machhauti|46|248
+Machinenipalem|178
+Machhgam|190|249
+Machkot|320|250
+Machaguda|403|251
+Machipuram|734|252
+Machoputtu|168|253
+Machipuram|734|254
+Machaput|734|255
+Machira|168|256
+Machliguda|168|257
+Machoputtu|168|258
+Macheraguda|402|259
+Machchiliguda|404|260
+Machharaguda|526|261
+Machhakunti|404|262
+Macheput|168|263
+Machchandrapalem|377|264
+Meechvar|658|265
+Machivanipalem|377|266
+Machanapeta|40|267
+Machaloddi|689|268
+Machavaram|98|269
+Machhavaripalem|738|270
+Macherlavaripalem|118|271
+Machhia Muwara|662|272
+Machod|662|273
+Machhiwara|662|274
+Machhor|346|275
+Machiagarh|82|276
+Machlia|580|277
+Machhliya|346|278
+Machhagra|66|279
+Machli|199|280
+Mechnauli|105|281
+Machhariha Basant Bharthi|360|282
+Machhariha|360|282
+Machhaha|105|283
+Machwa|232|284
+Machhargaon|105|285
+Machargawan|105|285
+Machhidhar|346|286
+Machhargaon|105|287
+Machra|208|288
+Machiadli Barela|451|289
+Machiadh Bagoti|451|289
+Machlai|295|290
+Machhagra|46|291
+Machhargawan|95|292
+Machhrangi|95|293
+Machhari|95|294
+Machwa Khera|101|295
+Machuapur|101|296
+Machhil|406|297
+Machwas|268|298
+Machiar Bigha|338|299
+Machwatanr|238|300
+Machhulia|152|301
+Machchattu|494|302
+Machinhalli|476|303
+Machapur|475|304
+Macha Gondanahalli|438|305
+Machanhalli|24|306
+Machohalli|495|307
+Macharajanahalli|24|308
+Machenahalli|491|309
+Machenhalli|329|310
+Machanhalli|329|311
+Machnaikanhalli|329|311
+Machohalli|328|312
+Machavulahalli|491|313
+Machgondanhalli|329|310
+Machihalli|761|314
+Machanaikanahalli|438|315
+Machimane|58|316
+Machikoppa|284|317
+Machenahalli|58|318
+Machenahalli|58|319
+Machagondanhalli|284|320
+Machuvalli|284|321
+Machchina|276|322
+Machipura|515|323
+Machikere|438|324
+Machla|218|325
+Machenahalli|283|326
+Machchasamudra|283|327
+Machavalal|140|328
+Machadka|768
+Machhdhi|152|329
+Macheri|284|330
+Machenahalli|284|320
+Machigaudanahalli|284|330
+Machenahalli|219|331
+Machenahalli|283|332
+Machhaita|273|333
+Machli Ghat|366|68
+Machhaha|371|334
+Machhaha|372|335
+Machhar|318|336
+Machagondanahalli|219|337
+Machahalli|140|328
+Machigondanahalli|219|338
+Machnayakanhalli|140|339
+Machagonahalli|140|328
+Machalagatta|140|339
+Machhra|413|340
+Machahalli|140|341
+Machagonahalli|140|341
+Machchimahidoddi|162|342
+Machh Bakhra|372|343
+Maccheri|289|344
+Machhlavada|662|274
+Machupet|680|345
+Macherla|693|346
+Machhmara|414|347
+Machara|396|348
+Machhata|94|349
+Machhei|66|350
+Machhail|504|351
+Machra|396|6
+Machhriawan|103|352
+Machhardiha|123|353
+Machhia|128|354
+Machalgaon|529|111
+Machhaila|373|355
+Machhecha|175|356
+Machla|175|356
+Machheta|220|97
+Machharia Purwa|220|97
+Machahalli|491|357
+Machehalli|140|358
+Machanapalle|278|359
+Machinenipalle|748|360
+Machireddipalle|758|361
+Machugaripalle|278|362
+Machupalle|278|363
+Machupalle|278|364
+Machanapalli|491|365
+Machchanahalli|170|366
+Machanayakanpalli|487|367
+Machchanur|429|368
+Machur|430|369
+Machuvandlapalle|736|370
+Machavaram|98|371
+Mechcheri|720|372
+Machana|356|373
+Machikolli|116|374
+Machivayal|116|374
+Machanturutu|251|375
+Machchampalaiyam|279|376
+Machchekavundanpalaiyam|279|376
+Macherikottayi|70|377
+Machhamarwatoli|632|378
+Machatanrtoli|632|379
+Machatanrtoli|446|380
+Machamo|589|381
+Machantoli|398|382
+Machantoli|589|383
+Machhkata|395|384
+Machchikkavundanpatti|488|385
+Machchur|488|386
+Machchanayakkanur|490|387
+Machabera|455|388
+Machabera|37|389
+Machubhunda|179|390
+Machhipara|555|391
+Machhandra|119|392
+Machania|235|393
+Machhendra|549|394
+Machli|235|50
+Machiadih|235|395
+Machhera|267|396
+Machhudihi|68|397
+Mechuka|724|398
+Machh kund|168|253
+Machi|716|399
+Machhian|215|214

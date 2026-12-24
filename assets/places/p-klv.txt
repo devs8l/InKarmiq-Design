@@ -1,0 +1,315 @@
+|Rajsamand|Kalavai|Khalwa|Kishanganj|Sojat|Kanina|Basti|Sanganer|Kalwan|Mysuru|Thane|Orvakal|Bhanipura|Mandi|Kalakote|Bhagwanpur|Maheshwaram|Munugode|Rajapeta|Babain ST|Jaipur|Pokaran|Baori|Pachpadra|Ramagiri|Pillukhera ST|Taoru|Chachyot|Thunag|Thachi|Narwana|Taranagar|Jalog|Shimla Rural|Theog|Deha|Chaupal|Shalai|Rahuwas|Najibabad|Karnal|Poshina|Vijaynagar|Jansath|Hoshiarpur|Nagina|Rajnandgaon|Ludhiana East|Wadwani|Khamanon|Patiala|Kaman|Rup Nagar|Kharar|Ambejogai|Iglas|Budaun|Aliganj|Gormi|Agra|Narwa|Raichur|Kaimganj|Tilhar|Weepangandla|Hathras|Kesamudram|Gurrampode|Garidepally|Khaga|Handia|Pandhana|Saidpur|Sadar|Rehti|Khamgaon|Chakia|Durgawati|Akot|Anjangaon Surji|Pauni|Garhwa|Atmakur M|Ramannapet|Madugulapally|Teonthar|Rajapur|Kalan|Jaunpur|Unchahara|Lalganj|Nagod|Vijayraghavgarh|Marihan|Dhaurahara|Biswan|Ikauna|Colonelganj|Gonda|Thakurdwara|Musafirkhana|Manikpur|Payagpur|Powayan|Sadashivanagar|Rae Bareli|Balrampur|Mankapur|Domariyaganj|Bansi|Nizampet|Medipalli|Mahore|Harraiya|Kadipur|Burhanpur|Nizamabad|Pharenda|Khajni|Madhuban|Belthara Road|Tadvai|Mughalmaidan|Ramkote|Karchhana|Sindkhede|Malegaon|Amritsar II|Niwas|Bichhiya|Zira|Dasua|Arjuni Morgaon|Phagwara|Garhshankar|Churah|Sihunta|Manpur|Durgkondal|Basna|Mandap|Balh|Dehar|Rajpura|Sirsi|Solan|Moman Badodiya|Rikhanikhal|Kundapura|Mahmudabad|Tiruporur|Nathavaram|Kalla|Nidadavole|Chagallu|Rambilli|Thuamul Rampur|Vuyyuru|Bobbili|Gurla|Janakavarampanguluru|Punasa|Dohad|Jainti|Tamkuhi Raj|Nautan|Amber|Idar|Harsidhi|Turkaulia|Kannod|Panki|Atarra|Mangalore|Navalgund|Hanagal|Hirekerur|Rolla|Parigi|Koratagere|Nelamangala|Chik Ballapur|Karkal|Tirthalli|Chikmagalur|Mul|Dahegoan|Holalkere|Chauparan|Hiriyur|Challakere|Hassan|Shankarpur|Shivaji Nagar|Rosera|Nagamangala|Alauli|Sakleshpur|Beluguppa|Lunawada|Shankarapatnam|Chityal|Kumta|Amas|Punpun|Khusrupur|Mohammdi|Hardoi|Mitauli|Malavalli|Midthur|Kolimigundla|Kolar|Mulakalacheruvu|Peddapanjani|Hosur|Krishnagiri|Bangarapet|Racherla|Pendlimarri|Galiveedu|Lingasamudram|Addanki|Kandukur|Voletivaripalem|Gopavaram|Chillakur|Rompicherla|Yerravaripalem|Penumuru|Srikalahasti|Venkatagiri|Arakonam|Naidupet|Uthukkottai|Polur|Gingee|Tindivanam|Kottarakkara|Cherthala|Vaikom|Palladam|Sankari|Bhavani|Kodumudi|Ulundurpettai|Srivaikuntam|Kulithalai|Manachanallur|Manamadurai|Mudukulathur|Ilayangudi|Devakottai|Tiruvadanai|Paramakudi|Rajasingamangalam|Nanguneri|Vedasandur|Kunnam|Dumri|Ramgarh Pachwara
+Cleveland|US||6
+Kalwakurti|681||4
+Kalavad|201||4
+Kalavoor|347||4
+Kleve|DE||4
+Calw|DE||4
+Calvia|ES||4
+Clevedon|GB||4
+Kalaw|MM||4
+Cleveland|US||4
+Cleveland Heights|US||4
+Kelwa|443|1|3
+Kalavai|720|2|3
+Kalvarayan Hills|719||3|T
+Clevelandia|BR||3
+Cleveleys|GB||3
+Calvillo|MX||3
+Calverton|US||3
+Khalwa|253|3
+Kelwara|442|4
+Kelwad|109|5
+Kalwari|148|6
+Kalwari|319|7
+Kalwara|208|8
+Kalvan|482|9
+Kalvadi|127|10
+Kalva|32|11
+Kalva|162|12
+Kalwas|280|13
+Kalawala|611|14
+Kalwar|87|15
+Kalewala|531|16
+Kalvakol|376|17
+Kalvakuntla|122|18
+Kalvapalli|694|19
+Kalawar|789
+Kalwa|161|20
+Kalwar|208|21
+Kallewala|207|22
+Kelawa|207|22
+Khelawa Bara|194|23
+Kalewa|321|24
+Kalvacherla|680|25
+Kalawati|195|26
+Kalwari|626|27
+Khalwara|143|14
+Kalwahan|143|28
+Khalwat|143|29
+Kalwanda|143|29
+Kalwara|143|30
+Kalwan|195|31
+Kalwas|280|32
+Khalwani|143|28
+Kalevanti|53|33
+Kalwang|53|34
+Kalwan|53|35
+Kelwi|53|35
+Kalawan|53|36
+Kelwi|53|37
+Kalwi|51|38
+Kalwar|51|38
+Kalawar|792
+Kalwas|439|39
+Kallawas|439|39
+Kalwari|301|40
+Kalwaheri|181|41
+Kelwa|74|42
+Kelawa|74|43
+Khalwara|129|44
+Khalwana|215|45
+Kalewali|301|46
+Khalewa|84|47
+Kalewal|153|48
+Khalwatnimgaon|297|49
+Kalewal|477|50
+Kalwa|104|51
+Kalawata|312|52
+Kalewal|75|53
+Kalewal|521|54
+Kalwatl|297|55
+Kalwari|349|56
+Kalwa Dahar|295|57
+Kalwari|250|58
+Khelwi|307|59
+Kalwari|353|60
+Kalaval|726|61
+Kalavaladoddi|91|62
+Kalwapur Tilpur|250|58
+Khalwara|246|63
+Kalwapur Sani|246|63
+Kalwabojh|60|64
+Kalwarala|692|65
+Kalvalpalli|122|18
+Kalwari|602|66
+Kalvala|684|67
+Kalavapalli|122|68
+Kalavapalli|675|69
+Khalwa ka Purwa|245|70
+Khalwa|245|70
+Kalwapur|348|71
+Kalewari|253|72
+Kalwari|236|73
+Kelwa|13|74
+Kalwana|63|75
+Kalwai|293|76
+Kalwari|566|77
+Kalwaria|544|78
+Kalwadi|350|79
+Kalwada|479|80
+Kalewara|313|81
+Khelawandih|458|82
+Kalvapalli|694|83
+Kalwanikunta|694|84
+Kalwalapalem|122|85
+Kalwari|78|86
+Kalwara Buzurg|565|87
+Kalwara Khurd|565|87
+Kalwapur|60|88
+Kalwari|200|89
+Kalawal|65|90
+Kalwari Khura|135|91
+Kalwari Kalan|135|91
+Kalawal|65|92
+Khalwara|543|93
+Kalwaria|135|91
+Kalwari Muafi|135|94
+Kalwari Khurd|135|94
+Kalwapur|175|95
+Kalwala Purwa|47|96
+Kalwaran Purwa|358|97
+Kalwari|233|98
+Kalwaran Purwa|233|98
+Kalwaran Purwa|233|99
+Kalewala|132|100
+Kalwarpur|700|101
+Kalwara|565|102
+Kalwalia|565|87
+Kalwaliya Maholiya|565|102
+Kalwaran Purwa|336|103
+Kalwi|336|103
+Kalwapur|60|104
+Kalvaral|685|105
+Kalwa Khurd|92|106
+Kalwari|463|107
+Kalwan Dih|233|108
+Kalwari Nankar|359|109
+Kalawat Jot|359|110
+Kalwakunta|137|111
+Kalvakot|690|112
+Kalwa|614|113
+Khalwa|319|114
+Kalwari Bandh|38|115
+Khelawan Jot|319|7
+Kalwaria|337|116
+Kalwari|337|117
+Kalawan|780
+Kalwargarh|465|118
+Kalwari|337|116
+Kalwari|231|119
+Khelawan|466|120
+Kalwari|332|121
+Kalvapalli|727|122
+Kalawan|585|123
+Khalwan|180|124
+Kalhwari|97|91
+Kalwar ka Pura|348|125
+Kalvada|262|126
+Kalvadi|482|127
+Kallewala|342|128
+Khalwara|142|129
+Kalwatola|142|130
+Kalhewala|244|131
+Kalvan Khurd|482|9
+Kalewal|215|132
+Kelwara|365|133
+Khalwara|185|134
+Kalewal|215|135
+Kelwa Adwar|288|136
+Khalwar|288|137
+Kalwar|747|138
+Kalwar|394|139
+Kelwardabri|417|140
+Khalwan|143|141
+Kalwana|143|14
+Kalwari|143|142
+Kalawin|143|143
+Khalawar|104|144
+Kalve|18|145
+Khalwa|45|146
+Kalwa|59|147
+Kalwari|240|148
+Kalavara|494|149
+Kalwapur|47|150
+Kalavakkam|718|151
+Kalvavaddu Sarabhavaram|735|152
+Kalavapudi|7|153
+Kalavacherla|255|154
+Kalavalapalle|255|155
+Kalavalapalle|735|156
+Kelwa|190|157
+Kalavapamula|164|158
+Kalavarayi Agraharam|377|159
+Kalavacherla|377|160
+Kallavaripalem|738|161
+Kelwa Buzurg|253|162
+Kalawati Para|409|163
+Kalwani|346|164
+Kalwapatti|360|165
+Khalwa|46|166
+Kalwar|208|167
+Khalvad|74|168
+Kalvan|74|43
+Kalwari|95|169
+Kalwari|95|170
+Kelwa Kalan|253|162
+Kalwar|268|171
+Kelwa|110|172
+Kalwariya|330|173
+Kalvar|276|174
+Kalvad|264|175
+KalviYellapur|475|176
+Kalvi Kallapur|475|176
+Kelvarkop|475|176
+Kalavihalli|475|177
+Kalvanahalli|758|178
+Kalvapalle|758|179
+Kalvehalli|24|180
+Kalavanhalli|329|181
+Kalavara|491|182
+Kela Wanajar|494|183
+Kalavati|58|184
+Kalavase|284|185
+Khalvaspet|587|186
+Kalwara|707|187
+Kallavvanagatihalli|283|188
+Kalwa Chak|218|189
+Kalavibhagi|283|190
+Kalvehalli|283|191
+Kelavatti|219|192
+Kalwa|372|193
+Kalwara|69|194
+Kalwara|69|195
+Kalviranakoppal|140|196
+Kalwara|413|197
+Kelvalli|219|198
+Kalavapalle|341|199
+Kalwa|662|200
+Kalavala|182|201
+Kalvapalli|687|202
+Kalve|18|203
+Kalwan|238|204
+Kalawat Chak|103|205
+Kalwariatola|103|206
+Kalwar|175|207
+Kalwari|220|208
+Kalwa Moti|175|209
+Kalva|775
+Kalviranhalli|140|210
+Kalavandalapadu|748|211
+Kalvatala|748|212
+Kalva|170|213
+Kalavapalle|736|214
+Kelavati|281|215
+Kelavarapalli|487|216
+Kalvehalli|487|217
+Kalavalpalli|170|218
+Kalavapalle|98|219
+Kalavareddipalle|278|220
+Kalavapalem|736|221
+Kalvasingaripalem|118|222
+Kalavakuru|738|223
+Callavaripalem|118|224
+Kalavalla|118|225
+Kalavapalli|278|226
+Kalavakonda|759|227
+Kallavandlapalli|281|228
+Kalavandlapalli|759|229
+Kalavagunta|281|230
+Kalavagunta|759|231
+Kalavalapudi|759|232
+Kalavanam|720|233
+Kalvagettu|759|234
+Kalavai|422|235
+Kalvasal|430|236
+Kalavaiputtur|720|2
+Kalavai|432|237
+Kalavai|432|238
+Kalavayal|472|239
+Kalavankottubhagam|347|240
+Kalavaturuttu|166|241
+Kalavelampatti|629|242
+Kalvadangam|70|243
+Kalvanayakkanur|489|244
+Kalvettupalaiyam|489|245
+Kallavaramkottai|489|245
+Kalavanur|719|246
+Kalvay|378|247
+Kalvay Agraharam|378|247
+Kalvadanayakkanpatti|490|248
+Kalavaipatti|27|249
+Kallavalasai|434|250
+Kalavasal|83|251
+Kalvelli|434|252
+Kalavangudi|434|253
+Kallavaliyendal|83|254
+Kalavayendal|83|255
+Kalavankudi|83|256
+Kalavur|469|257
+Kalavur Sanarkudi|469|257
+Kalvarpatti|488|258
+Kalavanmedu|379|259
+Kalhawar|235|260
+Kalwa|195|26
+Kalwas|439|261

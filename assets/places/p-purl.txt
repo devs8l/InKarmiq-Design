@@ -1,0 +1,430 @@
+|Gadchiroli|Devgad|Gharaunda|Ron|Ashla|Kotkhai|Nahan|Kamrau|Dadahu|Todabhim|Ladpura|Kiraoli|Fatehabad|Bah|Baseri|Chachaura|Machhlishahr|Ambah|Naigarhi|Fatehpur|Raniganj|Mariahu|Handia|Koraon|Lalganj|Meja|Bahraich|Kaiserganj|Colonelganj|Payagpur|Mahasi|Gonda|Maharajganj|Sirauli Gauspur|Nawabganj|Haidergarh|Rae Bareli|Tiloi|Gauriganj|Sultanpur|Amethi|Unchahar|Narwal|Ramsanehighat|Kunda|Dalmau|Rudauli|Musafirkhana|Milkipur|Baldirai|Tarabganj|Sohawal|Ikauna|Balrampur|Tulsipur|Manjhanpur|Mankapur|Utraula|Bikapur|Harraiya|Bhiti|Akbarpur|Kadipur|Tanda|Basti|Jalalpur|Shahganj|Mehdawal|Khalilabad|Ghanghata|Phulpur|Burhanpur|Nizamabad|Maunath Bhanjan|Pratapgarh|Bara|Kurkheda|Dhanora|Ramshahr|Mihinpurwa Motipur|Salon|Hukumpeta|Kashipur|Kosagumuda|Bishamakatak|G Madugula|Dattirajeru|Pendurthi|Naraini|Shivamogga|Bantwal|Challakere|Arsikere|Shahabad|Mettur|Thethaitangar|Khuntpani|Kupvi
+Forli|IT||5
+Porlamar|VE||5
+Purral|CR||4
+Purley|GB||4
+Porla|366|1
+Pural|368|2
+Phurlak|181|3
+Pura Lodhian|307|4
+Porla|143|5
+Purla|53|6
+Purla|51|7
+Purla|51|8
+Purli|51|9
+Pura Lalram|441|10
+Purliya|167|11
+Pura Lodha|353|12
+Pura Lahra|353|13
+Pura Lodhi|353|14
+Pura Lachhman|440|15
+Pura Lakhanwas|228|16
+Puralal|200|17
+Pura Laiq|353|13
+Pura Lokas|353|13
+Pura Lain|131|18
+Pura Lal|353|14
+Puralni|78|19
+Pura Loniha|245|20
+Pure Loniha|245|20
+Pura Almas|245|20
+Pura Lal Pande|97|21
+Pura Lakshminarayan|200|22
+Pura Lala|200|22
+Pura Lutai|348|23
+Pura Lachhan|348|24
+Pura Lokai|135|25
+Pura Lachhan|348|26
+Pura Latif Khan|336|27
+Pura Laltu Lodh|336|28
+Pura Lunian|336|27
+Pura Lutfi Nai|336|28
+Pura Lohar|336|28
+Pura Lila Ahir|336|28
+Pura Lalta Bakhsh|336|28
+Pura Lunian|336|28
+Pura Luda|336|28
+Pura Lala|336|28
+Pura Allahdin|336|28
+Pura Alijan Khan|336|28
+Pura Lautan|336|28
+Pura Lal Khan|336|28
+Pura Lodhar|336|28
+Pura Lutai|336|28
+Pura Lal Singh|336|28
+Pura Lachhman|336|28
+Pura Loharan|336|28
+Pura Lodhan|336|28
+Pura Lohrapara|336|28
+Pura Labdhan|233|29
+Pura Lalta Bakhsh|336|30
+Pura Lala|336|30
+Pura Lachhman|336|30
+Pura Lachhmi Parshad|336|30
+Pura Lunia|336|27
+Pura Lachhman Ahir|336|30
+Pura Lunian|336|30
+Pura Lodhan|336|30
+Pura Lunia|336|30
+Pura Lachhman Singh|336|27
+Pura Lodhan|336|27
+Pura Loharan|336|27
+Pura Ali Bakhsh|336|30
+Pura Ali Bakhsh|336|27
+Pura Lakhpat Kahar|336|30
+Pura Lila|336|28
+Pura Lohar|233|29
+Pura Lala|336|31
+Pura Lodh|336|27
+Pura Ladhaura|336|27
+Pura Alam Khan|233|29
+Pura Lachhman Misr|233|29
+Pura Lamboiya|233|29
+Pura Lala|233|29
+Pura Lakhpat Singh|233|29
+Pura Lotan Singh|233|29
+Pura Allahdin|233|29
+Pura Lal Bakhsh|233|29
+Pura Lachhman Singh|233|29
+Pura Lalu|233|29
+Pura Lala|233|32
+Pura Lal Chand|233|32
+Pura Lunian|233|29
+Pura Lodh|92|33
+Pura Lalpur|325|34
+Pura Lala|325|35
+Pura Ali Husain|325|36
+Pura Lalbahadur|92|37
+Pura Lunia|92|37
+Pura Lal Khan|92|33
+Pura Lal Sahib|92|37
+Pura Labai|92|37
+Pura Lunian|92|33
+Pura Lal Khan|92|37
+Pura Alhad|92|33
+Pura Lal Gujar|700|38
+Pura Langotha|700|38
+Pura Lachhmandai|700|38
+Pura Ali|700|38
+Pura Allahdin|700|38
+Pura Lallu Singh|700|38
+Pura Lachhman|700|38
+Pura Lotan|700|39
+Pura Lala|38|40
+Pura Ladai|38|40
+Pura Lal|38|40
+Pura Alpi|38|40
+Pura Luni|700|41
+Pura Lodhi|38|40
+Pura Laki|38|40
+Pura Alesar|38|40
+Pure Lodi|92|42
+Pura Lodhan|186|43
+Pura Lal|233|29
+Pura Lal Bihari|233|29
+Pura Lokhri|336|30
+Pura Lunisn|336|30
+Pura Lunian|233|32
+Pura Lodh|336|30
+Pura Lala|325|44
+Pura Langran|92|37
+Pure Ali Naqi|97|45
+Pura Lalta Parshad|92|37
+Pura Lalji|92|37
+Pura Lala Kaith|92|37
+Pura Lali Shah|92|46
+Pura Lal Sahib|92|46
+Pura Lodhan|92|46
+Pura Lachhmanganj|92|46
+Pura Loharan|92|46
+Pura Lachhai|92|25
+Pura Lal Sahib|92|25
+Pura Lalji|92|46
+Pura Lau Ahin|92|46
+Pura Laubaba|92|46
+Pura Lohari|245|20
+Pura Lachhman|92|46
+Pura Lonian|92|46
+Pura Lalu Ahir|92|46
+Pura Lalumisr|92|37
+Pura Laik Singh|92|46
+Pura Lal Singh|92|42
+Pura Alam|92|42
+Pura Lunia|92|46
+Pura Lalta|92|46
+Pura Lodi|325|36
+Pura Lalu|325|36
+Pura Lohang|248|47
+Pura Lal Khan|325|36
+Pura Ali Khan|325|36
+Pura Lodh|248|47
+Pura Lunian|248|47
+Pura Ladai|700|48
+Pura Allahnagar|700|48
+Pura Laichand|700|48
+Pura Lala|700|48
+Pura Lutf Ali|700|48
+Pura Algi|248|49
+Pura Longi|38|50
+Pura Lekhai|248|49
+Pura Lodhan|248|47
+Pura Lahras|248|47
+Pura Lala|700|39
+Pura Lali|233|29
+Pura Lalta Pande|233|29
+Pura Lakhai|233|29
+Pura Lalka|233|29
+Pura Lotan Dube|233|51
+Pura Laukai|248|47
+Pura Lodha Singh|233|51
+Pura Lachhman|233|29
+Pura Lunian|233|51
+Pura Lodhan|233|29
+Pura Lokai|233|29
+Pura Lohde Singh|233|51
+Pura Lalka|233|51
+Pura Lachhu|233|51
+Pura Lala|233|51
+Pura Lotai Lodh|233|51
+Pura Lakhpat|233|51
+Pura Lal Misr|233|51
+Pura Lachhman Singh|248|52
+Pura Laik Singh|233|51
+Pura Lodhi|233|51
+Pura Lachhman Tiwari|233|51
+Pura Lila|233|51
+Pura Lachhman|233|51
+Pura Ladi|700|39
+Pura Lila|700|39
+Pura Lohar|700|39
+Pura Lunia|700|41
+Pura Lachhman|700|41
+Pura Lohar|700|41
+Pura Luniah|700|41
+Pura Allah Bakhsh|358|53
+Pura Alpi|463|54
+Pura Lodhe|463|55
+Pura Lalak|233|32
+Pura Lunia|233|32
+Pura Lashkari|233|32
+Pura Lala Jot|463|54
+Pura Lieutenant|463|54
+Pura Lal|233|32
+Pura Lamoiya|233|32
+Pura Ladai|233|32
+Pura Lahu|233|32
+Pura Lokai|233|32
+Pura Allahdin|233|32
+Pura Lachhm|233|32
+Pura Lohsisa|233|32
+Pura Lohari|558|56
+Pura Lohar|233|32
+Pura Lautan|233|32
+Pura Lachhman|233|57
+Pura Lalta|233|51
+Pura Lunia|233|51
+Pura Luniah|233|32
+Pura Lohari|233|32
+Pura Lachha Dube|233|32
+Pura Lahwa|233|32
+Pura Lohara|233|57
+Pura Lalji|233|57
+Pura Lunia|233|57
+Pura Lallu|233|57
+Pura Lunian|463|58
+Pura Lal Khan|463|58
+Pura Lohar|463|58
+Pura Lal|463|58
+Pura Allahdin|463|58
+Pura Lunia|463|58
+Pura Lale Kurmi|463|58
+Pura Lunia Dih|463|58
+Pura Luthahi Lunia|233|57
+Pura Lamuya|463|58
+Pura Lalai Malik|463|58
+Pura Lonian Dih|463|58
+Pura Lalai|463|58
+Pura Langar|463|58
+Pura Lonian|463|58
+Pura Lalman|233|51
+Pura Lalganj|233|51
+Pura Laukhia|233|51
+Pura Lalki|233|51
+Pura Lachhman Murao|233|51
+Pura Lautan Pande|233|51
+Pura Lautan|233|51
+Pura Lohania|233|51
+Pura Lamti|233|51
+Pura Lodhai|233|51
+Pura Lodare|233|51
+Pura Lala|248|59
+Pura Lunia|38|40
+Pura Lilambar|319|60
+Pura Latif|319|60
+Pura Lekhai|319|60
+Pura Alawal|319|60
+Pura Lotan|248|59
+Pura Lala|461|61
+Pura Lohar|461|61
+Pura Lachhu|461|62
+Pura Lala|38|63
+Pura Lohar|38|63
+Pura Lonian|319|60
+Pura Lokai|319|60
+Pura Lunia|319|60
+Pura Lachhman|319|60
+Pura Lohar|461|64
+Pura Lunia|461|64
+Pura Lachhman|461|64
+Pura Lunian|461|64
+Pura Algu|461|64
+Pura Lunia|461|62
+Pura Lachhman|319|65
+Pura Lohar|319|65
+Pura Lakhpat|319|65
+Pura Loharan|319|65
+Pura Lunian|461|62
+Pura Lainghi|461|62
+Pura Lala|461|62
+Pura Lal Bahadur|38|63
+Pura Lachhman|38|63
+Pura Lohra|461|62
+Pura Lunian|461|66
+Pura Lona|461|66
+Pura Lalai|38|63
+Pura Lohar|200|67
+Pura Lohrauli|634|68
+Pura Lakhma|634|69
+Pura Lala|319|65
+Pura Lunia|319|65
+Pura Lachhmanwa|319|65
+Pura Lodi|319|65
+Pura Lohar|634|70
+Pura Lakhai|634|70
+Pura Lunia|634|70
+Pura Laia|634|70
+Pura Lunia|461|66
+Pura Loti|634|70
+Pura Lautan|337|71
+Pura Lathia|337|71
+Pura Lautawan|337|71
+Pura Lunia|337|72
+Pura Lunja|337|71
+Pura Lohar|337|72
+Pura Lodi|337|73
+Pura Lunian|337|73
+Pura Lunian|337|72
+Pure Lukman|97|45
+Pura Lannanchirai|97|45
+Pura Lalman|97|25
+Pura Loian|466|74
+Purela|97|21
+Pure Lohangrai|97|75
+Pureli|97|75
+Pura Lotarh|348|76
+Purala Heti|366|77
+Paurel|366|78
+Purla|45|79
+Pura Lallu Kurmi|336|80
+Pura Laiia|336|31
+Pura Lonian|336|31
+Pura Lala Harparshad|336|31
+Pura Lalu|92|42
+Pura Lerhapar|92|42
+Pura Lal Bahadur|92|42
+Pura Lunian|92|81
+Pura Latambar|92|37
+Pura Lal|92|81
+Pura Lalji|92|81
+Pura Lal Ahir|700|38
+Pura Lokai|92|81
+Pura Lunar|92|81
+Pura Lallu Singh|92|81
+Pura Lunian|92|37
+Pura Laukhi|233|29
+Pura Lalak Singh|233|29
+Pura Ali Sheikh|700|48
+Pura Lalu Barhai|700|38
+Pura Lal Khan|700|48
+Pura Loharan|700|38
+Pura Lalta Bakhsh Singh|700|48
+Pura Lachhman Singh|700|38
+Pura Alwant Singh|700|38
+Pura Lal Shah|700|38
+Pura Lakhpati Singh|700|38
+Pura Ali Bahadur Khan|700|48
+Pura Alpi Misr|700|39
+Pura Lalu Sahib|700|39
+Pura Lal Sahib|700|39
+Pura Lachhmana|700|39
+Pura Lal Shah Gautam|700|39
+Pura Lachhman|700|39
+Pura Lal Pasi|700|48
+Pura Lashkari Ghasi|700|48
+Pura Alif|700|39
+Pura Lachhmi Narayan|700|39
+Pura Lalu Lal|700|39
+Pura Lachhman Singh|700|39
+Pura Lalepar|700|39
+Pura Ali Bakhsh Gujar|700|39
+Pura Alpi Tiwari|700|39
+Pura Ladal|700|39
+Pura Lupian|700|39
+Pura Lachhmn Ahir|700|39
+Pura Lalu Pande|700|39
+Pura Ladi Shukul|700|48
+Pura Allahyar Khan|700|48
+Pura Lalai Bhagat|700|48
+Pura Lal Bahadur|700|48
+Pura Lachhan|700|48
+Pura Lala|92|81
+Pura Lambardaran|92|81
+Pura Lal Barhai|92|81
+Pura Lakhai Singh|92|81
+Pura Alpi Pande|92|81
+Pura Lakhai Ahir|92|81
+Pura Lalsahib|92|81
+Pura Lala|97|25
+Pura Lochan Misr|97|25
+Pura Lachhman Singh|97|25
+Pura Lambardar|97|25
+Pura Lal Pande|92|81
+Pura Lunapur|92|81
+Pura Lalu Banwar|700|39
+Pura Lila|97|25
+Pura Lunia|97|25
+Pura Loka|97|25
+Pura Loharan|700|39
+Pura Lakhai Teli|700|39
+Pura Lalai Misr|700|39
+Pura Lokai|97|25
+Pura Lunia|700|39
+Pura Lunian|97|25
+Pura Loharan|97|25
+Pura Lachhman|97|25
+Pura Lautan Das|97|25
+Pura Lala|700|41
+Pura Lukhai Tiwari|700|39
+Pura Lukai|700|39
+Pura Alpi|700|39
+Pura Lachhmi|700|39
+Porla|734|82
+Purlubanda|734|82
+Purlong|404|83
+Porligam|551|84
+Purlikona|404|85
+Purlugunta|734|86
+Purlu|734|86
+Porali|377|87
+Porlupalem|11|88
+Furrala|330|89
+Purale|58|90
+Purladi|276|91
+Purlehalli|283|92
+Purlehalli|219|93
+Purela|220|94
+Puralkottai|70|95
+Poraltoli|395|96
+Porloyang|52|97
+Purlani|53|98
+Pura Lal|700|48

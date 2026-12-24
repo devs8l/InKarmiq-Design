@@ -1,0 +1,131 @@
+|Malsisar|Tiruchengode|Shahkot|Cheranmahadevi|Bhadra|Sujangarh|Malshiras|Pillukhera ST|Pusad|Bhognipur|Ratangarh|Ganderbal|Kodinar|Bangalore (North)|Gudhagorji|Khetri|Pokaran|Pallu|Bhanipura|Sardarshahar|Gangapur|Zira|Jagraon|Dehradun|Palwal|Bantwaram|Parbhani|Govardhan|Munipally|Muktainagar Edlabad|Atrauli|Mangrulpir|Ghoda Dongri|Mohammadabad|Ibrahimpatnam|Sindhagi|Machhlishahr|Kosli|Mahmudabad|Sadar|Chandpur|Dhanaura|Sultanpur|Mahore|Nizamabad|Ramban|Zamania|Chandvad|Chalisgaon|Dwarakatirumala|Kruthivennu|Chintalapudi|Lingapalem|Chaukhutiya|Kapkot|Kanda|Rudrapur|Meerganj|Idar|Sindkhede|Gadag|Rolla|Tumakuru|Magadi|Gauribidanur|Doddaballapura|Bagepalli|Kolar|Hosakote|Tirthalli|Hosanagara|Mudigere|Belur|Davanagere|Holalkere|Challakere|Kadur|Nagamangala|Holenarsipur|Bithan|Tikari|Doultabad|Sidlaghatta|Bangalore (South)|Denkanikottai|Chowdepalle|Hosur|Shoolagiri|Palakkodu|Karimangalam|Jamunamarathoor|Harur|Thiruvallur|Polur|Thandrampet|Tiruvannamalai|Cheyyar|Chetpet|Melmalaiyanur|Vandavasi|Gingee|Tindivanam|Talappilly|Paramathi Velur|Udayarpalayam|Kanke|Bolba|Sankarankoil|Palayamkottai|Manachanallur|Viralimalai|Thiruppuvanam|Paramakudi|Kalaiyarkoil|Ilayangudi|Mudukulathur|Kadaladi|Devakottai|Tisayanvilai|Sirkali
+Malsisar|196|1|3
+Mallasamudram|355|2|3
+Malsian|193|3|3
+Mel Seval|469|4|3
+Malsisar|460|5
+Malsisar|280|6
+Malsiras|44|7
+Malsari|195|8
+Mal Asoli|1|9
+Malasa|464|10
+Malasar|280|11
+Malshahibagh|640|12
+Malsaram|665|13
+Malleshwaram|328|14
+Malsar|196|15
+Malesiya ki Dhani|196|16
+Malesar|207|17
+Malasar|460|18
+Malsar|280|19
+Malsisar|280|20
+Malasapadar|241|21
+Malhe Shahwala|244|22
+Malsian Bajan|153|23
+Malsian Bhaike|153|23
+Malsi|569|24
+Malhasingh ka Farm|609|25
+Malsomawaram|676|26
+Malsona|106|27
+Malsaray|139|28
+Mela Sangam|678|29
+Melsangawe|205|30
+Malsi|349|31
+Malshelu|361|32
+Malsivni|315|33
+Malsa|236|34
+Malsetiguda|376|35
+Malsavalgi|302|36
+Malsil|200|37
+Malesiawas|571|38
+Mal Sarai|47|39
+Malesemau|154|40
+Maleshia|301|41
+Malesia|562|42
+Malha Sahib|38|43
+Malas|614|44
+Malsipur|337|45
+Malsu|613|46
+Malsa Kalan|236|47
+Malsian Kalan|244|22
+Malsane|482|48
+Malshevge|205|49
+Malasanikunta|741|50
+Melleswaram|164|51
+Malleswaram|741|52
+Malleswaram|741|53
+Malsakhet|346|54
+Malsera|450|55
+Malla Saturi|450|55
+Malsuna|450|56
+Malsi|452|57
+Malsa|452|57
+Malsa Khera|322|58
+Malasa|74|59
+Malsar|262|60
+Malasamudra|476|61
+Mallasamudram|758|62
+Malsandra|24|63
+Malsandra|495|64
+Mallasandra|491|65
+Malsandra|329|66
+Malsandra|328|14
+Mallasandra|491|67
+Malsandra|170|68
+Malsandra|329|69
+Mallesvara|58|70
+Melsunka|58|71
+Maleswara|284|72
+Malasavara|219|73
+Malasettihalli|438|74
+Malasinganahalli|283|75
+Mallasamudra|283|76
+Malleswara|284|77
+Malasamudra|140|78
+Mallasamudra|219|79
+Malsar|69|80
+Mallasandra|140|78
+Malsari|238|81
+Malsabad|784
+Malesunpalli|677|82
+Malasettihalli|491|83
+Malshettipura|491|83
+Mallsandra|328|84
+Malasandiram|487|85
+Mallasandra|170|68
+Mallasamudram|281|86
+Mallasandiram|487|87
+Mallasandiram|487|85
+Mallasandiram|487|88
+Mallasamudram|265|89
+Mallasamudram|265|90
+Melsilambadi|430|91
+Melsengampadi|265|92
+Melsembedu|422|93
+Melsanarkuppam|430|94
+Melserupakkam|430|95
+Melsettipattu|430|96
+Melsishamangalam|430|97
+Melsattanmangalam|430|98
+Melsevalambadi|432|99
+Melsembedu|430|100
+Melsittamur|432|101
+Melsiviri|432|102
+Mallesamangalam|485|103
+Melsattambur|355|104
+Mel Sambuodai|486|105
+Malsiring|81|106
+Malsara|395|107
+Mel Sendattiyapuram|721|108
+Mel Sengulam|469|109
+Melsidevimangalam|27|110
+Mel Sengalakkudi|96|111
+Mel Sorikkulam|434|112
+Mel Sigangulam|83|113
+Mel Sakkirvartti|434|114
+Mel Settur|434|115
+Mel Sirupodu|83|116
+Mel Seluvanur|83|117
+Mel Sendani|434|118
+Melasettikulam|469|119
+Mel Salai|723|120

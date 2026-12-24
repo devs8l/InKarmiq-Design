@@ -1,0 +1,203 @@
+|Lakhpat|Chumukedima|Bihar|Neem Ka Thana|Shankargarh|Sissibargaon|Goharganj|Pipalda|Sironj|Bhinmal|Haripal|Doultabad|Amritpur|Tirwa|Bidhuna|Mahmora|Nohar|Fazilka|Ladpura|Mohkhed|Dhamangaon Railway|Jaitu|Tapa|Ludhiana West|Mansa|Sonipat|Dehradun|Malpura|Khair|Partur|Ambejogai|Tuljapur|Solapur South|Akkalkot|Hardibazar|Nagri|Mat|Iglas|Sahawar|Etah|Hanwada|Aliganj|Jainath|Kuhi|Kailaras|Chhibramau|Nalgonda|Koil|Jasrana|Ajaigarh|Sirali|Mauranipur|Khandwa|Sadar|Bah|Akot|Lonar|Amla|Kaimganj|Machhlishahr|Mariahu|Rajatalab|Dudhi|Maharajganj|Basavana Bagevadi|Kanpur|Narwal|Hasanpur|Gunnaur|Amroha|Dalmau|Milkipur|Domariyaganj|Sohawal|Harraiya|Tanda|Patti|Bhanpur|Shahganj|Ghanghata|Gola|Alirajpur|Paraswada|Indi|Sultanpur Lodhi|Bhim|Mukerian|Palampur|Bhatapara|Agar|Dabhra|Bheden|Ulunda|Mahasi|Sattenapalle|Hasanpura|Daraundha|Chitrakonda|Bade Rajpur|Gara|Koyyalagudem|Kapadvanj|Santrampur|Chaukhutiya|Raipur|Gandhwani|Maner|Faridpur|Kotwa|Baikunthpur|Simri|Ashta|Patan|Tumakuru|Chitradurga|Benipur|Hassan|Lakhnaur|Mandya|Tetiha Bambor|Khaira|Bharthana|Forbesganj|Dhamdaha|Khargram|Mulug|Palasi|Hardoi|Gola Gokaran Nath|Tripuranthakam|Udumalaipettai|Papanasam|Thiruvarur|Gania|Dasapalla|Odagaon|Nuagaon|Namkum|Kanke|Angara|Manoharpur|Jagannathpur|Fatehpur|Chainpur|Dumri|Mahuadanr|Bishunpur|Raidih|Senha|Gumla|Bharno|Bero|Sisai|Jashpur|Kurdeg|Duldula|Kersai|Farsabahar|Pakar Tanr|Simdega|Thethaitangar|Palkot|Bansjor|Jaldega|Bano|Saraikela|Majhgaon|Baria|Jashipur|Nayagarh Sadar|Tarasingi
+Diepsloot|ZA||6
+Diphu|183||4
+Dieppe|CA||4
+Dieppe|FR||4
+Dippa Kunda|GM||4
+Diffa|NE||4
+Dipayal|NP||4
+Dipolog|PH||4
+Dipalpur|PK||4
+Dayapar|191|1|3
+Diphupar 'A'|739|2|3
+Dipka|392||3|T
+Diepenbeek|BE||3
+Diapaga|BF||3
+Diepholz|DE||3
+Dipnagar|123|3
+Dipas|54|4
+Dipadih|651|5
+Dipa|383|6
+Dip|88|7
+Dhipri|167|8
+Dipnakhera|12|9
+Daipha|204|10
+Dipa|214|11
+Dipampalli|677|12
+Dip ki Madaiyan|246|13
+Dhipia|471|14
+Dhipara|462|15
+Dipling|646|16
+Diplana|460|17
+Dipulana|520|18
+Dippura|167|19
+Dip|285|20
+Dipori|479|21
+Dhaipai|247|22
+Dipgarh|519|23
+Daipai|153|24
+Dhaipai|517|25
+Dipalpur|43|26
+Dipnagar|569|27
+Dipar|26|28
+Dipnagar|349|29
+Dayphal|362|30
+Dayphal Tanda|362|30
+Dipe Wadgaon|297|31
+Dipmal|111|32
+Dipmal|44|33
+Dipmal|44|34
+Dipsipara|392|35
+Dhipapara|393|36
+Dipa|139|37
+Dayapur|349|38
+Dippur|612|39
+Dip Ka Nagla|250|40
+Dayipalli|150|41
+Dhipa|250|42
+Dipaiguda|354|43
+Dipala|481|44
+Dipera|131|45
+Dipakpur|471|46
+Dipkunta|122|47
+Dippur|349|48
+Dippur|462|15
+Dayapur|470|49
+Dhipian Khera|107|50
+Dipgaon Kalan|535|51
+Dhaipura|197|52
+Diplan|253|53
+Deipur|13|54
+Dhaipura|353|55
+Dipgaon|535|51
+Dipmal|350|56
+Dhayaphal|293|57
+Dipamandai|315|58
+Dippur Nagaria|246|59
+Dipakpur|200|60
+Dipapur|200|61
+Dayapur|13|62
+Deipur|13|62
+Dipapur|13|62
+Diyapahar|624|63
+Diparmau|92|64
+Dipmal|302|65
+Dippur|186|66
+Dipapur|186|67
+Dippur|562|68
+Dippur|702|69
+Dippur|562|70
+Dipemau|92|71
+Deipur|248|72
+Dipa Nagla|702|69
+Deipar|359|73
+Dipapur|248|74
+Difhupur|319|75
+Daipur|461|76
+Dipapur|97|77
+Deipar Khurd|319|78
+Deipar Buzurg|319|78
+Dipaipur|200|79
+Dippur|634|80
+Dhai Pokhra|634|80
+Dipgarh|231|81
+Dipaki Chowki|580|82
+Dhipur|335|83
+Dipmal|302|84
+Dipiwal|185|85
+Dipta|443|86
+Deypur|215|87
+Diffarnal|188|88
+Dip|652|89
+Dipuchak Bara|669|90
+Dipapali|754|91
+Diptikra|534|92
+Dipapali|635|93
+Dipapur|336|94
+Dipaladinnepalem|752|95
+Deipur|46|96
+Dipni|46|97
+Deipur|190|54
+Daipada|403|98
+Deipara|654|99
+Dipavli|40|100
+Dipakoilpadu|741|101
+Dipgar M.|176|102
+Dayapur|662|103
+Dipakot|346|104
+Dipawas|109|105
+Deipura|266|106
+Dhiapur|103|107
+Dippur|322|108
+Dipau|95|109
+Dipau|232|110
+Diya Parmeswar|407|111
+Diplakheri|63|112
+Dipaua|110|113
+Dyapenhalli|24|114
+Dyapanahalli|283|115
+Dyapuradahatti|283|115
+Dipatola|273|116
+Dyaplapura|219|117
+Dip|152|118
+Dyapasandra|140|119
+Dhaipokhar|130|120
+Dipakarhar|549|121
+Daipur|249|122
+Dipaul|373|123
+Dipauti|94|124
+Dhipedanga|418|125
+Dipmal|677|126
+Dipnagar|373|127
+Daipur|220|128
+Dhip|220|128
+Dippur|175|129
+Dipapalle|98|130
+Dipalpatti|629|131
+Dipambalpuram|31|132
+Dipangudi|437|133
+Dhipisahi|555|134
+Dhipisahi|555|135
+Dhipisahi|555|136
+Dhipisahi|555|137
+Dipatoli|81|138
+Dhipatoli|81|139
+Dipatoli|81|140
+Dipa|52|141
+Dhipasai|52|142
+Dipaya|410|143
+Dipadih|447|144
+Dipatoli|447|145
+Dipatoli|447|144
+Dipatoli|398|146
+Dipadih|447|147
+Dipa Kujam|447|147
+Dipatoli|447|148
+Dipatoli|399|149
+Dipatoli|447|150
+Diping Longa|447|151
+Dipatoli|447|151
+Dipatoli|81|152
+Dipatoli|447|153
+Dipatoli|454|154
+Dipatoli|395|155
+Dipatoli|454|156
+Dipatoli|395|157
+Dipatoli|454|158
+Dipatoli|395|159
+Diapathal|395|160
+Dipatoli|395|160
+Dipatoli|395|161
+Dipanawatoli|395|160
+Dipatoli|447|162
+Dipatoli|395|163
+Dipatoli|395|164
+Dipatoli|395|165
+Dhipasai|455|166
+Dipasai|52|167
+Daiaposi|179|168
+Dayaposi|138|169
+Dipsahi|277|66
+Dhipamal|555|170
+Dipsai|241|171
+Dhipisai|241|171

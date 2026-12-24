@@ -1,0 +1,393 @@
+|Supaul|Kolaras|Allahabad|Seyochung|Joshimath|Kollegal|Davanagere|Seoni Malwa|Chakrata|Mudhol|Kodungallur|Farsabahar|Mihinpurwa Motipur|Laukahi|Laukaha|Samaguri|Lakshmipur|Thanesar|Budaun|Chhibramau|Kishni|Kaimganj|Kannauj|Sawayajpur|Etawah|Takha|Sanganer|Bidhuna|Akbarpur|Haochong|Banda|Mudigere|Pandariya|Villgam|Pataudi|Rampur Maniharan|Tamia|Jansath|Ghaziabad|Gautam Budh Nagar|Nahar ST|Meerganj|Khanpur|Hapur|Majalgaon|Rup Nagar|Ambejogai|Sonakhan|Kalburgi|Devkar|Mungeli|Agra|Firozabad|Iglas|Narayanpet|Damargidda|Narsimhapur|Sadabad|Porsa|Arni|Mahur|Sarmathura|Farrukhabad|Pohri|Velair|Sasni|Phulpur|Batiyagarh|Khaknar|Kerakat|Seondha|Badoni|Sakaldiha|Chandauli|Rajnagar|Kargahar|Bhainsdehi|Obra|Bardiha|Ketar|Ranka|Kinwat|Nawabpet|Karwi|Adilabad Rural|Gadiguda|Bhogaon|Jawa|Amarpatan|Unchahara|Badlapur|Jaunpur|Sirathu|Handia|Gyanpur|Aurai|Mirzapur|Pindra|Gunnor|Loharu|Dudhi|Karchhana|Purwa|Lalganj|Najibabad|Dhaurahara|Biswan|Laharpur|Bahraich|Kaiserganj|Payagpur|Ikauna|Colonelganj|Mohanlalganj|Nawabganj|Ramsanehighat|Samudrapur|Maharajganj|Tiloi|Khaga|Manikpur|Fatehpur|Tarabganj|Amethi|Pratapgarh|Balrampur|Gonda|Mankapur|Tulsipur|Utraula|Bansi|Sultanpur|Mau|Harraiya|Bhiti|Azamgarh|Bhanpur|Basti|Kadipur|Khalilabad|Ghanghata|Mehnagar|Naugarh|Bijbehara|Campierganj|Anantnag East|Anantnag|Kunda|Sahjanwa|Rudrapur|Madhuban|Banihal|Padrauna|Sikanderpur|Vijayraghavgarh|Samba|Dinga Amb|Soraon|Yevla|Kannad|Gangath|Baihar|Sakri|Bilaigarh|Sandila|Sidhauli|Atholi Paddar|Dharwala|Ambagarh|Dindori|Kota|Pathariya|Saraipali|Krishangarh|Bagbahra|Nuapada|Jonk|Sariya|Nanpara|Ramnagar|Kaikalur|Kalluru|Mathili|Orkel|Gudari|Jeypore|Padmapur|Pachipenta|Seethampeta|Hiramandalam|Narasannapeta|Ichhawar|Artuna|Bhikiasain|Dhanpur|Parsa|Narkatiaganj|Mainatanr|Darauli|Bairia|Raxaul|Areraj|Paharpur|Harsidhi|Sitarganj|Banjaria|Motihari|Chakia Pipra|Shirpur|Khatima|Pilibhit|Chainpur|Medininagar Daltonganj|Bikramganj|Sasaram|Nawanagar|Rafiganj|Panki|Baberu|Yellanur|Belur|Chauparan|Kudligi|Holalkere|Lakhisarai|Krishnarajpet|Simri Bakhtiarpur|Mandya|Satar Kataiya|Jamui|Misrikh|Sulthanabad|Dharwad|Gurua|Barhara|Kharik|Mahagama|Dagarua|Suti II|Palasi|Shahabad|Hardoi|Maholi|Kanakapura|Ardhaveedu|S Mydukur|Amadagur|Srinivaspur|Punganur|Sholinghur|Namkum|Churchu|Gomia|Bermo|Peterwar|Erki Tamar II|Noamundi|Barwadih|Manora|Latehar|Chandwa|Gumla|Tandwa|Kersai|Jashpur|Simdega|Raidih|Basia|Kadayampatti|Chaibasa|Majhgaon|Telkoi|Barkatha|Tati Jhariya|Bagodar|Tisri|Birni|Pirtanr|Deori|Gande|Giridih|Rairakhol|Sarangagarh|Daringbadi|Puruna Katak|G. Udayagiri|Chakapada|Mehdawal
+Lucknow|154||7||लखनऊ
+Lhoka|CN||6
+Luxor|EG||6
+Lucapa|AO||5
+Lhokseumawe|ID||5
+Lucena|PH||5
+Lao Cai|VN||5
+Luckeesarai|416||4
+Luquembo|AO||4
+Lokbatan|AZ||4
+Lukavac|BA||4
+Lokeren|BE||4
+Lokossa|BJ||4
+Lucelia|BR||4
+Lucas|BR||4
+Lucas do Rio Verde|BR||4
+Lucaya|BS||4
+Lukula|CD||4
+Luoqi|CN||4
+Luckenwalde|DE||4
+Lucena|ES||4
+Llucmajor|ES||4
+Lucero|ES||4
+Lucera|IT||4
+Lucca|IT||4
+Lucento|IT||4
+Luxembourg|LU||4
+Laukkai|MM||4
+Lokoja|NG||4
+Lucban|PH||4
+Lukow|PL||4
+Lukhovitsy|RU||4
+Lucenec|SK||4
+Luuq|SO||4
+Lukuledi|TZ||4
+Lukyanivka|UA||4
+Lukaya|UG||4
+Lockport|US||4
+Lockport|US||4
+Lukwatini|ZA||4
+Laukaha|371|1|3
+Lhou Circle|636||3|T
+Lokeswaram|691||3|T
+Luxettipet|683||3|T
+Lucala|AO||3
+Lukolela|CD||3
+Locarno|CH||3
+Loxstedt|DE||3
+Laukaa|FI||3
+Luce|FR||3
+Lucan|IE||3
+Lukut|MY||3
+Lukulu|ZM||3
+Lukwasa|57|2
+Lukung|160
+Lukarganj|348|3
+Lukami|619|4
+Lokpal|287|5
+Lokkanahalli|493|6
+Lokikere|438|7
+Lokhartalai|216|8
+Lokar|569|9
+Lokapur|492|10
+Lokamaleswaram|485|11
+Loakara|454|12
+Laukahi|336|13
+Laukahi|152|14
+Laukaha|152|15
+Laokhoa|548|16
+Lokshmipuro|168|17
+Lukhi|161|18
+Loki Nagla|295|19
+Lokpur|471|20
+Lukatpur|146|21
+Lokariya|146|21
+Lokharpur|246|22
+Lukat Purwa|471|23
+Lukharia Purwa|220|24
+Lokasai|249|25
+Lokpur|249|25
+Loknathpur|249|25
+Lukutpura|249|26
+Lokhanda ki Dhani|208|27
+Lokhanda|208|27
+Lukhar Daura|462|28
+Lokhar Daura|464|29
+Lukhambi|712|30
+Luktara|330|31
+Lokavalli|284|32
+Lokhan|412|33
+Lokut Dardahaj|641|34
+Lokra|225|35
+Laukri|225|35
+Lukadri|72|36
+Lukkadhana|285|37
+Lukadhari|129|38
+Lock|237|39
+Luksar|563|40
+Lukhi|571|41
+Lokpur|322|42
+Lukuc|198|43
+Lukhrara|701|44
+Lukhegaon|297|45
+Lukhmipur|75|46
+Lokhandi Sawargaon|297|47
+Lukaupali|652|48
+Loknayik Tanda|229|49
+Luk|655|50
+Lukaipur|657|51
+Lukawali|353|52
+Loki Garhi|470|53
+Lokharia|470|53
+Lukhatia|349|54
+Lokapalli|726|55
+Lokurti|726|56
+Lokipar|120|57
+Lokera|602|58
+Lukhrihal|131|59
+Lokarwari|1|60
+Laukarwari|121|61
+Lokaipura|440|62
+Lokharai|246|63
+Lukba|220|24
+Lukmanpur|220|24
+Lokhri|57|64
+Lokya Tanda|693|65
+Loka Nagla|602|66
+Lokapur|348|67
+Lukayan|274|68
+Lokhandia|533|69
+Laukapatti|200|70
+Lokendrapur|270|71
+Lokanpur|270|72
+Lokuan|566|73
+Lokmanpur|566|74
+Lukhranpurwa|286|75
+Loknathpur|76|76
+Lokardari|315|77
+Laukwakhari|624|78
+Loka|458|79
+Lukatola|458|80
+Lukumbar|458|81
+Lokhandwadi|121|82
+Lokirevu|150|83
+Luk|565|84
+Lokari|354|85
+Lokari Kalan|354|86
+Lukharia|146|87
+Luk|78|88
+Lokhri|65|89
+Lokman|65|90
+Lokapur|200|91
+Lokatara|200|92
+Laukri|200|92
+Lokia Janka|558|93
+Lokapur|348|94
+Lokmanpur|348|94
+Lokmanpur|467|95
+Lokmanpur|467|96
+Lokapur|135|97
+Lokapur|13|98
+Luka|107|99
+Loco Colony|306|100
+Lokharidand|624|101
+Lokai Pura|348|102
+Lokhi Lal Khera|20|103
+Lokia Khera|20|103
+Lao Khera|92|104
+Luksar|793
+Lukadhri|301|105
+Laukahi|175|106
+Lokharia|47|107
+Lauki|47|108
+Lauki Purwa|47|107
+Lauki Nawada|47|107
+Laukana Khurd|336|109
+Laukana|336|109
+Lauki|336|109
+Lokhar Purwa|336|110
+Laukahi|336|111
+Lauki Chak|336|109
+Lokha|358|112
+Lokharia|233|113
+Lokharia Purwa|154|114
+Lokharia|325|115
+Lokuriha|325|116
+Lokhandi|9|117
+Lokharia|92|118
+Lokai Purwa|700|119
+Lokiapur|245|120
+Luksmipur|565|121
+Lokhra Purwa|325|122
+Lokhripur|245|120
+Lokhariaganj|233|123
+Lokipur|700|124
+Lokapur Mafi|700|124
+Lokhariapur|97|125
+Laukahwa Kalan|463|126
+Laukahwa Khurd|463|126
+Lokharia|233|127
+Laukaha|233|128
+Lokaipura|233|127
+Lokahwa Pande|463|129
+Lokahwa Tiwari|463|129
+Lokahwa|463|129
+Lokahwa|463|126
+Laukia Bhar|463|130
+Laukia Tahir|463|130
+Laukahwa|463|129
+Laukia|359|131
+Lukai Purwa|233|123
+Lokepur|38|132
+Lokharhiapar|38|132
+Lukhri|565|133
+Lokhajot|319|134
+Lokhaipur|319|134
+Lokapur|461|29
+Loknathpur|461|135
+Lokapur|337|136
+Lauki|319|137
+Laukiha|319|138
+Loknathpur|38|139
+Lauki Lala|634|140
+Laukiha|634|141
+Lokaipur|337|142
+Laukhau|359|143
+Lokutrur|340|144
+Lokhwa|231|145
+Lokpur|465|118
+Lokut Gopalpur|340|146
+Lukabawar Larikpur|340|147
+Lokapur|97|148
+Lokaiyapur|97|148
+Laukia Ban|231|149
+Laukaha|269|150
+Lokia|466|151
+Lukhni|613|152
+Laukaria|360|153
+Lukhnapar|332|154
+Lokampur|543|155
+Loakhi|597|156
+Laokli|180|157
+Lokapur|348|158
+Lokai ka Pura|348|158
+Lokman ka Pura|348|102
+Lauki Shiras|482|159
+Lokhandi Malegaon|480|160
+Laukuan|188|161
+Lukmatola|335|162
+Lokhandi|299|163
+Lukapara|755|164
+Lukman Khera|220|165
+Lukhera|47|108
+Lokipur|47|166
+Laukishi|585|167
+Lukrolu|288|168
+Lukhotola|747|169
+Lukampur|400|170
+Lokbandh|299|171
+Lukau|657|172
+Lukapara|417|173
+Laukhai|45|174
+Lukupali|417|175
+Lukupali|525|176
+Lukupali|525|177
+Lukapara|755|178
+Laukiha|336|179
+Laukia|336|13
+Lauki Purwa|325|180
+Lokamudi|741|181
+Lokavaram|178|182
+Lokitiguda|403|183
+Lokitiguda|403|184
+Lukamba|404|185
+Lokshmipuro|168|186
+Lokanaguda|404|187
+Lokuvalasa|753|188
+Lokutavalasa|753|189
+Lokonda|40|190
+Lukulam|40|191
+Laukheri|63|192
+Lokia|326|193
+Lukmanpur|124|180
+Laukot|346|194
+Lukharia|409|195
+Loknathpur|66|196
+Laukariya|105|197
+Lauker|105|198
+Lokai Chhapra|46|199
+Laukaria|105|200
+Laukariya|95|201
+Loknathpur|95|202
+Laukaha|95|203
+Laukariya|95|204
+Laukipura|452
+Lauka|452|205
+Loknathpur|95|206
+Loksa|95|207
+Loknathpur|95|207
+Laukaha|95|208
+Lokai Belwa|95|208
+Lokaha Belwa|95|208
+Lauki|262|209
+Lukat Kua|452|210
+Laukaha|101|211
+Lokea|110|212
+Lokatanr|110|213
+Lokaya|76|214
+Lok Dehri|76|215
+Lokpur|407|216
+Luka|338|217
+Lukuwa|110|218
+Lukuia|589|148
+Lukharia Purwa|565|84
+Lau Kondar|330|219
+Lukshmumpalle|341|220
+Lukkunda|219|221
+Lokhawar|218|222
+Lokikere|761|223
+Lokadolalu|283|224
+Luckeesarai Inglis|416|225
+Lokanahalli|140|226
+Laukhonia|71|227
+Lokasara|140|228
+Laukahi|71|229
+Lukhri|549|230
+Lukia Purwa|47|231
+Loknapur|47|231
+Lokharha|462|28
+Lokapet|680|232
+Lokur|264|233
+Loki Khap|238|234
+Laukahi Chakla|94|235
+Laukahi|94|235
+Lokmanpur|314|236
+Lukatola|396|237
+Lokani|94|238
+Lokaipur|418|239
+Lokhra|373|240
+Lokpur|220|241
+Lukmana Purwa|220|242
+Lokhai Purwa|220|242
+Lokharia Purwa|220|242
+Lukhtia|47|243
+Lokanaikandoddi|495|244
+Lokki|98|245
+Lokayapalle|278|246
+Lokojipalle|758|247
+Lokkavoddipalli|170|248
+Lokkunta|281|249
+Lokapuram|720|250
+Lukhattoli|81|251
+Lukuiyatoli|218|252
+Lukuhiatoli|446|253
+Lukubad|446|254
+Lukuiya|446|255
+Lukadda|618|256
+Lokesai|52|257
+Lukumkhar|398|258
+Loki|454|259
+Lauakhar|398|260
+Lukuia|398|261
+Lukera|447|262
+Lukuiatoli|398|261
+Lukuia|589|263
+Lukaltoli|395|264
+Lokandih|454|265
+Lukibahar|395|266
+Loki|447|267
+Louakera|447|268
+Lokur|70|269
+Lokehatu|52|270
+Lokesai|52|271
+Lokanathpur|179|272
+Lokea|218|273
+Lukniatola|218|274
+Lukuiya|235|275
+Lokai|235|276
+Lukia|235|277
+Lukalatoli|235|278
+Loka|235|279
+Lukuisokra|235|280
+Lukaia|235|280
+Lukrua|235|278
+Lokhari|235|281
+Lokapali|68|282
+Lokebadi|402|283
+Lokodih|402|284
+Lokapara|556|285
+Lokadei|402|286
+Lukaijula|402|287
+Lauki|634|288

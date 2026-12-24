@@ -1,0 +1,375 @@
+|Kolkata|Dibrugarh East|Bharuch|Neemuch|Manjhari|Ramanujnagar|Dibrugarh West|Saintala|Boarijor|Barabazar|Naxalbari|Bhatar|Nawabganj|Turekela|Barabani|Patamda|Multhan|Saraikela|Osian|Singur|Haldia|Swarupnagar|Ajitmal|Kumargram|Gossaigaon Pt|Bilasipara Pt|Patharkandi|Haflong|Jiribam|Manawar|Gunderdehi|Ratlam|Patnagarh|Habra II|Kupwara|Firozpur|Raipur Rani|Nahan|Reni|Lachhmangarh|Malakhera|Nadoti|Rampur Maniharan|Sohagpur|Yavatmal|Sardhana|Poshina|Jhalrapatan|Khanpur|Manohar Thana|Chhabra|Darjeeling Pulbazar|Sahaspur Lohara|Gandai|Dhamdha|Bayana|Mantha|Khamanon|Rup Nagar|Beltara|Pali|Arjunda|Dondi|Bhanupratappur|Antagarh|Nagri|Rajnandgaon|Nawagarh|Dharsiwa|Arang|Purna|Palam|Jalesar|Wardha|Samudrapur|Damoh|Patan|Chhapara|Dhanora|Barghat|Keolari|Arni|Bamori|Suthaliya|Guna|Konch|Martinganj|Lalganj|Sadar|Sirsaganj|Chunar|Khamgaon|Shahpur|Rajnagar|Darwha|Naugarh|Robertsganj|Mahoba|Chandla|Basoda|Rahatgarh|Mauganj|Kaimganj|Panna|Badlapur|Jaunpur|Tendukheda|Mariahu|Shahpura|Amanganj|Bahoriband|Jabalpur|Mirzapur|Rajatalab|Pindra|Ghorawal|Deosar|Bahari|Meja|Mohanlalganj|Laharpur|Biswan|Mahasi|Jamunaha|Gonda|Haidergarh|Tirora|Rae Bareli|Musafirkhana|Colonelganj|Pratapgarh|Balrampur|Domariyaganj|Barbugh|Harraiya|Akbarpur|Basti|Jalalpur|Shahganj|Gorakhpur|Bansgaon|Khajni|Kunda|Doda|Manpur|Dindori|Ramkote|Hiranagar|Soraon|Karchhana|Pithampur|Maheshwar|Nainpur|Narayanganj|Niwas|Gurur|Mandla|Ghughari|Rengakharkala|Lalbarra|Shahkot|Khairlanji|Gondiya|Poundi Uproda|Akaltara|Khairagarh|Baloda|Korba|Bamhnidih|Arjuni Morgaon|Bilaigarh|Sitapur|Saragaon|Malkharoda|Bhatgaon|Sarangarh|Mahasamund|Kasdol|Bagbahra|Sandila|Sidhauli|Saluni|Dongargaon|Chhuriya|Bodla|Kawardha|Pushparajgarh|Bajag|Lalpur Thana|Mungeli|Pendra Road Gorella|Lad Bharol|Basna|Chhura|Jonk|Boden|Agar|Dabhra|Moman Badodiya|Saraipali|Padmapur|Pusour|Bijepur|Hemgir|Rampur|Lanjigarh|Muniguda|Mathili|Bade Rajpur|Sarangpur|Biaora|Pachore|Karpi|Garkha|Sardarpur|Pushkar|Ramnagar|Lauriya|Mainatanr|Raipur|Salumbar|Amariya|Khatima|Ballia|Simri|Dulhin Bazar|Belaganj|Makhdumpur|Kundapura|Beltangady|Bantwal|Giriak|Shekhopur Sarai|Muhra|Wazirganj|Sahebpur Kamal|Khaira|Yellapura|Raniganj|Dighalbank|Kochadhamin|Falka|Mahagama|Krityanand Nagar|Amour|Kahalgaon|Dighwara|Sonepur|Dhanarua|Ekangarsarai|Borio|Amrapara|Gopikandar|Pakuria|Maheshpur|Kako|Pakaur|Hilsa|Mohammdi|Hardoi|Bilgram|Olpad|Nuagaon|Odagaon|Khunti|Daru|Mandu|Jhalda I|Anandpur|Kanha Chatti|Joda|Sarath|Thethaitangar|Bano|Jaldega|Kolabira|Khuntpani|Tonto|Kuchai|Chandil|Majhgaon|Lahunipara|Palalahada|Bamebari|Kendujhar Town|Ghatgaon|Patana|Narasinghpur|Kanpur|Khandapada|Fategarh|Nayagarh|Sarankul|Parajang|Sono|Bengabad|Mahulpalli|Jamankira|Rairakhol|Tikaetpali|Debagarh|Phiringia|Baudh Sadar|Puruna Katak|Khajuripada|Tikabali|Harbhanga|Chakapada
+Barbacena|BR||5
+Berberati|CF||5
+Berbera|SO||5
+Bar Bigha|459||4
+Barbil|179||4
+Barbigha|459||4
+Barbalha|BR||4
+Barra Bonita|BR||4
+Barbosa|CO||4
+Barbosa|CO||4
+Barbacha|DZ||4
+Barbate|ES||4
+Barbera del Valles|ES||4
+Barberena|GT||4
+Barabai|ID||4
+Barabinsk|RU||4
+Berber|SD||4
+Barberton|US||4
+Barberton|ZA||4
+Bara Bazar|290|1|3
+Barbhag|390||3|T
+Barbastro|ES||3
+Barbari (AMC Area)|260|2|2
+Bharbhut|311|3
+Bharbharia|528|4
+Bharbharia|52|5
+Barbaspur|650|6
+Barbaru|260|7
+Barabondh|334|8
+Bara Boarijor|396|9
+Barabhum|93|10
+Barabhita|272|11
+Bara Belun|323|12
+Bara Banki|325|13
+Barabanki|334|14
+Barabani|709|15
+Bara Bangurda|445|16
+Bara Bangahal|188|17
+Bara Bana|455|18
+Bara Bara|194|19
+Beraberi|214|20
+Barabari|503|21
+Bara Bakra|505|22
+Barbatpur|462|23
+Barbai|773
+Barabisa|705|24
+Barabadha|389|25
+Bherbherigaon|384|26
+Bara Bazari|388|27
+Bara Bongiedisa|114|28
+Berabak|710|29
+Bara Barda|266|30
+Barbaspur|653|31
+Barbodana|80|32
+Barbahal|334|33
+Beraberi|505|34
+Bara Baihk|641|35
+Baraban|641|35
+Bara Bhai|244|36
+Bara Barona|516|37
+Baraban|51|38
+Bara Bharkol|345|39
+Barabas|345|40
+Barabas Ahiran|345|41
+Bara Bazidpur|441|42
+Bharbholi|72|43
+Barbutpur|216|44
+Barbada|1|45
+Barbarsa|136|46
+Bara Beri|74|47
+Barbela|198|48
+Barbeli|198|48
+Barbeli|198|49
+Barbar|198|50
+Barbatkheri|442|51
+Barbatia|272|52
+Bharbhari|412|53
+Barbaspur|743|54
+Berebhat|257|55
+Barbar Ka Nagla|312|56
+Barbada|362|57
+Bara Bathan|477|58
+Bara Bandoniahal|75|59
+Barbhata|299|60
+Barebanka|392|61
+Barbaspur|653|62
+Barbatitola|653|63
+Barbaspur|394|64
+Barebera|394|65
+Barbandha|393|66
+Barbaspur|84|67
+Barbaspur|655|68
+Barbandha|89|69
+Barbhata|89|70
+Barbadi|106|71
+Barbadi|106|72
+Bara Bhundela|250|73
+Barbadi|9|74
+Barbadi|9|75
+Barbata|274|76
+Barbata|210|77
+Barbaspur|62|78
+Barbaspur|62|79
+Berban|62|80
+Barbaspur|62|81
+Barbhai|1|82
+Barban|228|83
+Berabe|86|84
+Barbatapura|228|85
+Barbata|206|86
+Barbaspur|337|87
+Barbaspur|337|88
+Barbaspur|13|89
+Bara Bagh|470|90
+Barbakpur|135|91
+Barabgaon|293|92
+Barbatpur|315|93
+Barbaspura|286|94
+Barbadi|1|95
+Barbaspur|566|96
+Barbaspur|624|97
+Barbai|564|98
+Barbaspura|564|98
+Barbaspura|286|99
+Barbati|12|100
+Barbatu|73|101
+Bharbhur|216|44
+Bara Badaur|78|102
+Barabiku|246|103
+Barbaspur|107|104
+Barbaspur|200|105
+Bhearaba|200|106
+Barbata|274|107
+Barbandha|200|108
+Barbati|210|109
+Barbaspura|107|110
+Barbaspur|543|111
+Barbati Kalan|210|112
+Barbatta|135|113
+Bara Bazar|13|114
+Barbaspur|135|113
+Barbaspur|13|115
+Barbasa Garharwar|135|88
+Barbasa Raja|135|88
+Barbaspur|624|116
+Bara Bandha|622|117
+Barbandha|55|118
+Barbaspur|348|119
+Bara Biran Khera|154|120
+Barbata|47|121
+Barbauna|47|122
+Bharbharwa|336|123
+Bare Bagh|358|124
+Barbai Purwa|233|125
+Barababa|325|13
+Barbasauli|325|13
+Barbaniah|325|13
+Barbhiti|325|126
+Barbaspur|365|127
+Barbari|92|128
+Bara Bagia|700|129
+Barbatpur|233|130
+Barbadi|97|131
+Bharbharia|463|132
+Bharbharwapur|359|133
+Barabug|621|134
+Bara Bhitia|319|135
+Barbupur|461|136
+Bare Ban|319|137
+Bharbharpur|461|138
+Barbaspur|200|139
+Barbaspur|231|140
+Baraban|231|141
+Barbaspur|231|142
+Barha Buzurg|231|141
+Barbaspur|97|143
+Barbna|581|144
+Barbaspur|400|109
+Barbaspur|559|145
+Barbaspur|400|146
+Barbaspur Tola|400|146
+Barbari|180|147
+Bharbal|180|148
+Barboli|348|149
+Barbojha|348|150
+Bara Bhainshkua|266|151
+Bara Bhedliya|529|152
+Bharbeli|142|153
+Barbaspur|142|153
+Bharbeli|62|81
+Barbaspur|142|154
+Barbati|142|155
+Barbhum|653|156
+Barbaspur|257|77
+Bharbheli|142|153
+Barbaspurtola|142|157
+Barbani|142|158
+Barbaspur|412|159
+Barbaspurtola|412|159
+Barbaspur|335|160
+Bara Budh Singh|193|161
+Barbaspur|335|162
+Barbaspur|365|163
+Barbahari|392|61
+Barbaspur|392|164
+Barbhatha|392|164
+Barbaspur|408|165
+Barbhata|392|164
+Barbaspur|743|166
+Barbhata|408|167
+Barbhauna|392|168
+Barbhata|408|68
+Barbaspur|408|68
+Barbhata|408|169
+Barabhati|365|170
+Barbhata|755|171
+Bara Bahari|47|172
+Barbatapur|47|172
+Barbhata|408|173
+Barbhata|754|174
+Barbhata|755|175
+Barbhata|755|176
+Barbaspur|417|177
+Barbaspur|652|178
+Barbaspur|417|179
+Barbhata|417|177
+Barbatpur|220|180
+Barbatpur|47|181
+Barbagga Adwar|288|182
+Barbhum|84|183
+Barbaspur|84|184
+Barbhanwar|412|185
+Barbaspur|412|186
+Barbaspur|582|187
+Barbaspurtola|400|188
+Barbaspur|400|188
+Barbaspur|657|189
+Barbaspur|657|190
+Barbasin|742|191
+Barbakkarjan|143|192
+Barbaspur|417|193
+Barbahra|656|194
+Barhabhata|525|195
+Barbhata|525|196
+Bharbhunji|669|197
+Barbhata|754|198
+Bherban|755|176
+Barbeli|59|199
+Barbhata|417|200
+Barbhata|534|201
+Bare Bhandar|90|202
+Barbaunsen|534|203
+Bar Brahmani|534|203
+Barbahal|37|204
+Bar Bhalupali|635|205
+Barabali|190|206
+Baraballi|190|206
+Barbada|404|207
+Barabeda|403|208
+Barbattar|654|209
+Barbariya|86|210
+Barbatpura|86|211
+Barbeli|86|212
+Berbana|639|213
+Barbakpur|66|214
+Barbeli|266|215
+Bara Bagh|351|216
+Bara Belwa|105|217
+Barbiro|105|218
+Bharbharwa|105|219
+Bara Bariya|308|220
+Barbari|23|221
+Barha Bikram|101|222
+Bhara Bhuria|452|223
+Barabandh|332|224
+Barbatara|407|225
+Bharbhesar|103|226
+Bar Bigha|238|227
+Bar Bigha|406|228
+Barebail|494|229
+Barebail|276|230
+Barebettu|276|231
+Bar Bigha|123|232
+Bare Bigha|459|233
+Barbana|238|234
+Barbura|238|235
+Barbighi|318|236
+Barabandh|549|237
+Barballi|18|238
+Barbana|373|239
+Barbhang|414|240
+Barbata|414|241
+Barbaria|411|242
+Bara Beldiha|396|243
+Bara Baigna|94|244
+Bara Bhorai|396|9
+Bara Barma|396|9
+Barbatta|94|245
+Barbana|314|246
+Barbana|66|247
+Barbatta|66|248
+Bar Bigha|103|249
+Bar Bigha|123|250
+Bara Bangaon|456|251
+Bara Basko|457|252
+Barabathan|397|253
+Barbila|457|254
+Barhabad|457|255
+Barbata|406|256
+Barabad|457|257
+Bara Bigha|123|258
+Bara Badhai|175|259
+Barbatapur|220|260
+Barbatpur|220|260
+Barbata Khera|220|261
+Barbodhan|36|262
+Barberena|555|263
+Barbhagia|555|264
+Barabaru|618|265
+Barabanri|618|265
+Barbanda|618|265
+Barabar|218|266
+Barbanda|632|267
+Bara Bakad|93|268
+Barbera|52|269
+Barabagi|589|270
+Barabil|179|271
+Barabad|557|272
+Barbera|395|273
+Barberatoli|395|274
+Barbera|395|274
+Barbera|395|275
+Barbahal|401|276
+Bara Bankou|52|277
+Barabasa|52|278
+Bara Bandi|455|279
+Barhabinda|455|280
+Barbil|455|18
+Barabil|52|5
+Bara Belma|52|281
+Barabhuin|37|282
+Bar Baghdari|553|283
+Barbadarpur|179|284
+Barabil|179|285
+Barabeda|179|286
+Barabera|179|287
+Barabil|179|287
+Barabhadra|179|287
+Barabhaya|277|288
+Barabhuin|277|288
+Baraberena|277|288
+Barabhuin|277|289
+Bara Bodada|555|290
+Barabati|555|291
+Barabati|555|292
+Barbati|555|293
+Barabank|263|294
+Barabank|549|295
+Barbad|235|296
+Barbhuin|68|297
+Bar Bhaluchuan|68|298
+Barbank|68|299
+Barbahar|37|282
+Barbil|37|300
+Barbahal|599|301
+Barebata|402|302
+Bara Bankapara|556|303
+Barabandh|556|304
+Barabani|556|304
+Barbhuin|402|305
+Bara Bidingia|402|306
+Bara Bhurta|556|307
+Barabali|402|308
+Barabazar|93|10

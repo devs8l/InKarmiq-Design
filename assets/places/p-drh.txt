@@ -1,0 +1,32 @@
+|Srinagar North|Karsog|Etmadpur|Durgawati|Chainpur|Purwa|Bahraich|Maharajganj|Baijnath|Jogindarnagar|Balh|Arrah|Amnour|Narkatiaganj|Bhorey|Mairwa|Paliganj|Akorhi Gola|Kargahar|Behea|Rafiganj|Imamganj|Fatehpur|Konch|Narpatganj|Punpun|Khusrupur|Pakribarawan
+Darreh Shahr|IR||4
+Darahbagh|39|1
+Darahl|143|2
+Dharehra|353|3
+Dharahara|544|4
+Dharahra|544|5
+Darehta|20|6
+Darahia|336|7
+Darahta|92|8
+Darahta|465|8
+Dharehr|188|9
+Drahl|143|10
+Dharahn|143|11
+Dharahra|305|12
+Dharahara|66|13
+Dharahwa|105|14
+Dharahra|232|15
+Dharahra|46|16
+Dharahra|103|17
+Dharahara|76|18
+Dharahra|76|19
+Dharahra|305|20
+Dharahra|338|21
+Dharahra|238|22
+Dharahara Khurd|238|23
+Dharahara Kalan|238|23
+Dharahra|238|24
+Dharahra|373|25
+Dharahra|103|26
+Dharahtola|103|27
+Dharahra|119|28

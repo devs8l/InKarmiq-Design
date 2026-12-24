@@ -1,0 +1,276 @@
+|Arang|Pernem|Thondangi|Nimbahera|Fazilka|Khurja|Jirapur|Arni|Keshoraipatan|Guhla|Arnod|Arnas|Vasai|Kaprada|Diskit|Thiruvalla|Sheo|Dinara|Ladpura|Kalapipal|Gummidipoondi|Khairlanji|Srinagar South|Pattan|Sopore|Handwara|Bah|Thiruvallur|Jhunjhunun|Patiala|Maitha|Ramadugu|Madha|Rampura|Hatod|Bhadrak Rural|Nathusari Chopta|Malout|Solan|Nahan|Jagadhri|Tijara|Rahuwas|Ramgarh Pachwara|Niwai|Gangapur|Sapotra|Muzaffarnagar|Narkhed|Meerut|Pindwara|Ramganj Mandi|Badkhal|Hoshiarpur|Tatgarh|Patran|Aklera|Atru|Morinda|Khair|Iglas|Lohara|Pithora|Samudrapur|Chhapara|Joura|Farrukhabad|Chhibramau|Raghogarh|Chachaura|Basoda|Atrauli|Sikandra Rao|Kannauj|Bhognipur|Chandauli|Sevrai|Chikhaldara|Bhainsdehi|Digras|Dudhi|Kharaundhi|Bindki|Meral Pipra Kalan|Sangod|Machhlishahr|Martinganj|Shahganj|Robertsganj|Obra|Nawabganj|Bakshi Ka Talab|Surankote|Balrampur|Budgam|Chassana|Domariyaganj|Maharajganj|Banihal|Gorakhpur|Aheri|Mughalmaidan|Doda|Dinga Amb|Kathua|Soraon|Dhule|Kanadiya|Palanpur|Keolari|Balaghat|Paraswada|Baihar|Bichhiya|Badnagar|Bagbahra|Lakhimpur|Dharwala|Bharwain|Kotli|Mandi|Katoula|Phooliya Kalan|Nerwa|Siddhapura|Agar|Morang|Tonk Khurd|Mahasi|Tirukalukundram|Hasanpura|Makdi|Bade Bacheli|Kalimela|Jiyyammavalasa|Laveru|Ponneri|Sarangpur|Jawar|Awantipur Badodiya|Biaora|Khudel|Dewal|Goh|Parsa|Garud|Raipur|Sahara|Amet|Rashmi|Amber|Sonkatch|Sarwar|Bagli|Mashrakh|Ballia|Ashta|Beltangady|Narasimharajapura|Koppa|Chikmagalur|Hosdurg|Meskaur|Krishnarajpet|Chandwara|Sulya|Taliparamba|Dharmapuri|Piriyapatna|Satar Kataiya|Murliganj|Khaira|Misrikh|Kozhikode|Goalpokhar II|Rampurhat I|Nalhati I|Islampur|Hardoi|Punganur|Jandaha|Malur|Kalasapakkam|Kilpennathur|Sriperumbudur|Sulthanbathery|Nilambur|Talappilly|Trichur|Chittur|Nedumangad|Kodumudi|Udayarpalayam|Khunti|Champua|Bishunpur|Ghaghra|Raidih|Srivaikuntam|Manapparai|Iluppur|Singampunari|Thirumayam|Lalgudi|Kulathur|Ilayangudi|Paramakudi|Tiruchendur|Aravakurichi|Tittakudi|Ariyalur|Kattumannarkoil|Tharangambadi|Yercaud|Kalvarayan Hills|Pethanaickanpalayam|Perambalur|Chakradharpur|Patana|Thakurgarh|Banigochha|Tarasingi|Mettur|Thottiyam
+Arnhem|NL||5
+Arnavutkoey|TR||5
+Arantangi|96||4
+Arni|430||4
+Arangaon|364||4
+Aramboli|187||4
+Arambagh|214||4
+Arnstadt|DE||4
+Arnsberg|DE||4
+Arenillas|EC||4
+Aranjuez|ES||4
+Aranda de Duero|ES||4
+Arnold|GB||4
+Aran Bidgol|IR||4
+Arenella|IT||4
+Arandas|MX||4
+Arendal|NO||4
+Arrentela|PT||4
+Arangelovac|RS||4
+Aranyaprathet|TH||4
+Arnold|US||4
+Arnold|US||4
+Arang|89|1|3||आरंग
+Arambol|577|2|3
+Arempudi|756|3|3
+Arnia|202||3|T
+Arenys de Mar|ES||3
+Arnoda|282|4
+Arniwala|520|5
+Arnia Khurd|294|6
+Arniyan|86|7
+Arni|1|8
+Arnetha|292|9
+Arnauli|607|10
+Arnaud|497|11
+Arnas|614|12
+Arnalapada|670|13
+Arnala|14|14
+Arann|160|15
+Aranmula|468|16
+Arang|321|17
+Arang|76|18
+Arandkhera|167|19
+Aranya Kalan|59|20
+Arambakkam|422|21
+Aramba|335|22
+Arampura|39|23
+Arampur|324|24
+Arampur|324|25
+Arampur|641|26
+Arnota|353|27
+Aranvayal|422|28
+Arangasar|196|29
+Arnoli|104|30
+Arhanpur|464|31
+Arnakonda|182|32
+Aran|44|33
+Aranyadhani|528|34
+Arniya|211|35
+Aranji|423|36
+Arniwali|49|37
+Arniwala Wazira|478|38
+Arni|45|39
+Arandwala|51|40
+Arnauli|638|41
+Arandka|345|42
+Arniya Khurd|439|43
+Arniya Kalan|439|44
+Arniya|26|45
+Arnia|64|46
+Arampura|441|47
+Arnaich|129|48
+Arambhi|481|49
+Arnawli|136|50
+Arna|50|51
+Arnya Khurd|167|52
+Arnya Kalan|167|52
+Arangpur|570|53
+Arniala Shahpur|215|54
+Arniala|215|54
+Arnali|351|55
+Arnetu|607|10
+Arnon|104|56
+Arniya|198|57
+Arnyakhera|442|58
+Arrand|442|58
+Arnya|442|58
+Arnauli|75|59
+Arni|349|60
+Arrana|349|60
+Arniyan|349|61
+Arni|111|62
+Arnia Mansurpur|294|6
+Arangi|417|63
+Arambha|9|64
+Arandiya|62|65
+Arenti|131|66
+Arampur|246|67
+Arnapur|471|68
+Arampur|228|69
+Arnia|228|70
+Arnot|12|71
+Arani|349|72
+Arnoth|602|73
+Arnian Talesra|602|73
+Arangapur|471|74
+Arhan|464|75
+Arangi|566|76
+Arangi|236|77
+Arnadi|479|78
+Arambardhana|315|79
+Arambar|315|79
+Arambhi|1|80
+Arangpani|624|81
+Arangi|458|82
+Arhana|245|83
+Arangi|458|84
+Arnya|167|85
+Arhanpur|200|86
+Arnaula|337|87
+Arand|200|88
+Arangi|624|89
+Arangi|624|90
+Aranpur|325|91
+Aramba|154|92
+Arang|611|93
+Arnahwan Khurd|463|94
+Arnahwan|463|94
+Arampor|584|95
+Arangi|614|96
+Arni|359|97
+Arnahwa|465|98
+Arhang|613|99
+Aranda Jot|231|100
+Arenda|366|101
+Arang|585|102
+Arnora|581|103
+Arnua|180|104
+Arni|180|105
+Arhanpur|348|106
+Arni|262|107
+Arnya|211|35
+Arandiya|211|108
+Arnivada|331|109
+Arandia|62|110
+Arnameta|335|111
+Arandia|335|112
+Arandi|335|113
+Arandi|142|114
+Arnada|21|115
+Arand|417|116
+Arand|417|63
+Arni Khana|175|117
+Arni|288|118
+Arnbel|444|119
+Arnodi|143|120
+Arn|143|121
+Aran|143|122
+Arnia|308|123
+Arnot|53|124
+Arendur|18|125
+Arniatalai|669|126
+Arni|669|126
+Arniya|669|126
+Aren Dogri|174|127
+Arnia|268|128
+Arnawa|336|129
+Arambakkam|718|130
+Aranda|46|131
+Arangula|654|132
+Aranpur|591|133
+Arnamala|403|134
+Arnada|753|135
+Arangipeta|40|136
+Arani|422|137
+Arniya|86|138
+Arnya Gazi|63|139
+Aranya Khurd|59|140
+Arnia|86|141
+Aranya|211|142
+Arani|287|143
+Aranda|338|144
+Arna|66|145
+Aran|450|146
+Arnota|308|147
+Arniya|308|148
+Arnia|443|149
+Arnia|308|148
+Arni ka Khera|282|150
+Arni|282|150
+Arna|208|151
+Arnia|268|152
+Arnra|351|153
+Arnbajhar|268|154
+Arna|66|155
+Aranda|332|156
+Aranda|338|90
+Arniya Daud|63|157
+Arniya Ram|63|157
+Arniya Johri|63|157
+Arambodi|276|158
+Aramballi|284|159
+Aranur|284|160
+Arenuru|284|161
+Aranhalli|284|161
+Aramballa|515|162
+Arandi|119|163
+Arenahalli|140|164
+Arniaon|594|165
+Aranthamajlu|276|166
+Arantodu|276|166
+Arangam|289|167
+Aranapalli|690|168
+Arenhalli|127|169
+Aran|71|170
+Arnama|372|171
+Arnawan Bank|549|172
+Arhnapur|47|173
+Arambram|165|174
+Arampadi|276|166
+Arani|504|175
+Arenda|296|176
+Arangi|296|177
+Arhanpura|123|178
+Arangapur|220|179
+Arantlapalle|281|180
+Arniya|15|181
+Aranagatta|170|182
+Arni|430|183
+Aranji|430|184
+Araneri|431|185
+Arambetta|356|186
+Arnapalam|145|187
+Arangottukara|485|188
+Aranattukara|485|189
+Arnalod|485|188
+Arandapallam|357|190
+Arandanam|473|191
+Armpalaiyam|489|192
+Arampalaiyam|489|192
+Arangottai|486|193
+Arangdih|618|194
+Arangapar|179|195
+Arangloia|447|196
+Arangi|447|197
+Aranda|447|198
+Arampannai|378|199
+Aranampatti|27|200
+Arangudippatti|96|201
+Aranippatti|434|202
+Aranginampatti|96|203
+Aranmanaimedu|27|204
+Arnippatti|96|205
+Aranaiyur|434|206
+Arambakkottai|83|207
+Aranikinar|378|208
+Aranmanaiyur|490|209
+Arangur|433|210
+Aranur|486|211
+Aranganur|772
+Arantangi|433|212
+Arangakkudi|723|213
+Arangam|70|214
+Arampundi|719|215
+Arana|70|216
+Aranarai|379|217
+Aranga|52|218
+Arandai Erendai|179|219
+Arampur|553|220
+Araniganda|555|221
+Arangapari|241|222
+Arnakonda|775
+Arandia|59|140
+Aranganur|70|223
+Arangur|27|224

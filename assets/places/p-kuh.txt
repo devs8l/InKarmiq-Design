@@ -1,0 +1,407 @@
+|Gobichettipalayam|Kurai|Tangi|Kuhi|Sakri|Kulpahar|Kohir|Taranagar|Khadda|Athani|Behror|Biharpur|Patan|Tullamulla Khirbhawani|Qaziabad|Handwara|Kharah Balli|Gharaunda|Abdullapurmet|Mehgaon|Bhanpura|Kalan|Rasulabad|Seoni|Gohana|Chachyot|Bhiwani|Karsog|Kupwara|Ani|Ashla|Fazilka|Zira|Taklech|Kalbog|Kandaghat|Solan|Naraingarh|Nahan|Pachhad|Chaupal|Dadahu|Lachhmangarh|Kalsi|Adampur|Mandawa|Malsisar|Begamganj|Bamanwas|Todabhim|Mahwa|Sohagpur|Ghoda Dongri|Tamia|Jamai|Chhindwara|Amla|Mohkhed|Katol|Kotakpura|Narsan|Hoshiarpur|Nahar ST|Bamori|Chhipabarod|Todaraisingh|Joura|Ludhiana East|Kaman|Bilha|Sonakhan|Balod|Bhanupratappur|Antagarh|Narharpur|Keskal|Sahaspur Lohara|Devkar|Durg|Nawagarh|Mungeli|Bhimbhauri|Arang|Agra|Warora|Shahpura|Panagar|Jabalpur|Harrai|Gotegaon|Etah|Lakhnadon|Chhapara|Kaimganj|Farrukhabad|Shahjahanpur|Guna|Kalpi|Khaga|Buxwaha|Martinganj|Timarni|Bah|Chicholi|Nandgaon Khandeshwar|Bhimpur|Ramgarh|Bhabua|Kochas|Darwha|Chikhaldara|Murtijapur|Tirodi|Katangi|Robertsganj|Brahmapuri|Naraini|Baberu|Kotar|Sirmour|Devendranagar|Mauganj|Parasia|Karwi|Kalameshwar|Majhgawan|Raniganj|Patti|Badlapur|Jaunpur|Shahganj|Mirzapur|Sadar|Chunar|Lalganj|Marihan|Ghorawal|Buhana|Deosar|Mariahu|Kerakat|Laharpur|Dudhi|Kaiserganj|Umred|Gunnaur|Bisalpur|Bilsi|Pratapgarh|Balrampur|Gonda|Utraula|Mankapur|Itwa|Tulsipur|Domariyaganj|Bhanpur|Rajpora|Baldirai|Sultanpur|Mau|Harraiya|Kadipur|Phulpur|Rudhauli|Khalilabad|Basti|Ghanghata|Allapur|Burhanpur|Pharenda|Sahjanwa|Gola|Gorakhpur|Hata|Banihal|Moungri|Kasya|Salempur|Chhatroo|Kishtwar|Sleemnbad|Katni Nagar|Kundam|Niwas|Bandhogarh|Nowrozabad|Nagseni|Marheen|Bara|Etapalli|Meja|Koraon|Nurpur|Jalgaon|Nainpur|Fatehpur|Ajnala|Keolari|Charama|Dhamtari|Baihar|Tarn Taran|Dera Baba Nanak|Gondiya|Sadak Arjuni|Kirnapur|Gurdaspur|Batala|Jalandhar II|Shahkot|Salekasa|Dongargarh|Dasua|Dhule|Chhuikhadan|Khairagarh|Dongargaon|Masturi|Lawan|Pamgarh|Arjuni Morgaon|Churah|Saluni|Chhuriya|Kotla|Korchi|Manpur|Mohla|Dindori|Pushparajgarh|Dharmsala|Sulah|Dhira|Multhan|Haripur|Dera Gopipur|Lalpur Thana|Tilda|Jawalamukhi|Alampur|Nadaun|Rakkar|Panjehra|Nalagarh|Basna|Balh|Kasauli|Junga|Ronhat|Nalkheda|Rengali|Amethi|Gauriganj|Hasanpura|Salur|Manjhi|Karpi|Almora|Kukshi|Garud|Tamkuhi Raj|Padrauna|Bijaipur|Bhatpar Rani|Thakrahan|Bettiah|Ramgarhwa|Paharpur|Areraj|Kekri|Bareilly|Makhdumpur|Chainpur|Bikramganj|Akbarpur|Andhratharhi|Balia|Lakshmipur|Koheda|Misrikh|Udupi|Harlakhi|Falka|Mandro|Amour|Dagarua|Maker|Ghoshi|Khizirsarai|Khusrupur|Hardoi|Gaunaha|Mananthavady|Gudalur|Pathanapuram|Kumbakonam|Kilvelur|Bano|Ghaghra|Thethaitangar|Kulathur|Aruppukkottai|Erki Tamar II|Fategarh|Gawan|Rairakhol|Gochhapada|Medziphema
+Kaohsiung|TW||7
+Kohat|PK||5
+Kohima|171||4||कोहिमा
+Caohui|CN||4
+Kohtla-Jaerve|EE||4
+Kuhdasht|IR||4
+Koh Kong|KH||4
+Kuhalur|489|1|3
+Kuhoboto|601||3|T
+Kohima Sadar|171||3|T
+Kauhava|FI||3
+Cohoes|US||3
+Kohka|62|2|2
+Kuhurhi|426|3
+Kuhi|481|4
+Kuher Budrykh|262|5
+Kohnia|564|6
+Kohir|678|7
+Kohina|280|8
+Kohar Gari|360|9
+Kohalli|317|10
+Khohar|345|11
+Khohir|650|12
+Kauhi|257|13
+Kohagund|640|14
+Khohanu|641|15
+Khohanu Babagund|641|15
+Kohor|641|16
+Khohara|202|17
+Kohand|181|18
+Koheda|376|19
+Kohar|307|20
+Kohlan|141|21
+Kohin|60|22
+Kuhawa|464|23
+Kohka|62|24
+Kohla|43|25
+Khuhan|143|26
+Kohar|306|27
+Kuhno|143|28
+Khohalmarg|641|29
+Kuhnu|143|28
+Kohidhar|163|30
+Kohidhar|143|31
+Koharanwali|520|32
+Kohala|244|33
+Kuhl|53|34
+Kohlun|53|35
+Kohari|45|36
+Kuhal Gwaltu|45|37
+Kohla|45|36
+Kohra|344|38
+Kohrar|51|39
+Kohlan|783
+Kuhut|51|40
+Kohrai|53|41
+Kohil|51|42
+Khohra|345|43
+Kuhita|569|44
+Kohli|217|45
+Kuharu ka Bas|196|46
+Khohari|196|47
+Kohaniya|88|48
+Kohli Prempura|64|49
+Khohra|441|50
+Khohra|439|51
+Kohani|216|52
+Kuhi|315|53
+Kuhidhana|315|53
+Kohpani|285|54
+Kohanala|285|54
+Kohaniya|285|55
+Kohkadhana|285|56
+Kohpani|315|57
+Kohat|285|58
+Kohla|481|59
+Kohaijab|285|58
+Koharwala|247|60
+Kuaheri|531|61
+Kohni|215|62
+Kuhar|306|27
+Koharar|571|63
+Kohan|228|64
+Kohni|442|65
+Kohara|26|66
+Khohri|773
+Kuhdahsingh ka Pura|131|67
+Kohara|153|68
+Khohra ka Bas|312|69
+Khohra|312|69
+Kohrauda|299|70
+Kauhakura|652|71
+Kauhajunwani|652|71
+Kohangatola|653|72
+Kuhrampara|394|73
+Kuhche|394|74
+Kohkatola|394|75
+Kohkameta|654|76
+Kauhari|412|77
+Kohkabor|655|78
+Kohka|257|79
+Kohria|655|80
+Kohria|657|81
+Koharia|655|82
+Kuhera|89|83
+Koharai|353|84
+Kohpara|587|85
+Kuhala|210|86
+Kuhali|210|86
+Kohana|210|87
+Kohani|210|87
+Kohani|210|88
+Kohpani|285|89
+Kohka|120|90
+Kohna|250|91
+Kohka|62|92
+Kuhiya|62|92
+Kohkatola|62|93
+Khuahali|246|94
+Kuhiya|285|56
+Kohna|246|95
+Kohni|60|96
+Kohol|228|97
+Kohna|206|98
+Kohli|773
+Koharapur|245|99
+Kuhi|286|100
+Kohrauli|337|101
+Kuhi|535|102
+Khohri|353|103
+Kuhpani|315|104
+Koho|479|105
+Kohkadhana|315|106
+Kohraula|544|107
+Kohari|544|108
+Kohkar|76|109
+Kohala|1|110
+Kohana|479|111
+Kohala|479|105
+Kohala|350|112
+Kohka|335|113
+Kohkatola|335|114
+Kohraul|624|115
+Kohali|587|116
+Khohi|330|117
+Kauhara|330|118
+Khohar|65|119
+Kohra|78|120
+Kohani|107|121
+Khohar|78|122
+Kohka|285|123
+Kauhari|565|124
+Kohli|481|125
+Kohari|65|126
+Couhani|65|126
+Kohi|65|126
+Khohatpur|97|127
+Kohraon|97|128
+Kuhi Khurd|200|129
+Kuhi Kalan|200|129
+Kohnda|200|130
+Kuhian|200|131
+Kohrakar|135|132
+Koharhia|135|132
+Kohar Purwa|13|133
+Kohasin|13|133
+Kuha Khurd|135|134
+Kohad Number One|135|135
+Kohad Nunber Two|135|135
+Kohanki|135|136
+Koharwal|624|137
+Koharwas|196|138
+Koharakhoh|622|139
+Kauhda|200|140
+Kohari|200|141
+Kohlawa|47|142
+Kohraulia|624|143
+Koharmara|624|143
+Kohli|336|144
+Kohla|481|145
+Kuher Khurd|262|5
+Khuhari|336|144
+Kuhera|702|146
+Kauhara|101|147
+Kohra|295|148
+Kohrauti|97|149
+Kohraura|463|150
+Koharan Soni|233|151
+Kohanian|463|152
+Kaohhwan Kalan|233|153
+Kohal Purwa|359|154
+Kohdri|359|154
+Kuhar Gadhi Khadar|463|155
+Kohal Gond Kot|359|156
+Kohal Kund|359|156
+Kohal Shaukar|359|156
+Kohnda|319|157
+Kuohhepur|610|158
+Kuohhopur|610|158
+Kohra|38|159
+Kohnda|38|160
+Khohar|565|161
+Kuhraon Bazar|319|162
+Kuhraon|319|162
+Kohal Misr|319|162
+Kohal|319|162
+Kohra|38|163
+Kohi|38|163
+Kohandi|319|157
+Kohnda|200|131
+Kohanda|337|164
+Kohra|319|165
+Kohriaon|634|166
+Kohal|319|167
+Koharsa|319|167
+Kohalwa|634|168
+Koharwa|319|167
+Kohna|634|168
+Kohargaddi|634|168
+Kohanda Pande|461|169
+Kohrauti|337|164
+Kohrauti|337|170
+Koharpur|465|171
+Koharbhar|231|172
+Kohanda Bhant|461|169
+Kohar Chak|231|173
+Kohnra|231|174
+Kohirar|231|174
+Kohri Khurd|231|173
+Kohri Buzurg|231|173
+Kohra Khas|231|173
+Kohra Khurd|231|173
+Kohrauli|360|175
+Kohnra Bhanwar|231|173
+Kaohni Mang|613|176
+Kaohwal|22|177
+Kohra|360|178
+Kohra|269|179
+Kohilnar|585|180
+Kuohan|585|181
+Kuhka|543|182
+Khuhri|543|183
+Kuhka|210|184
+Kohani|142|185
+Kohka|142|185
+Kohka|559|186
+Kohani Karondi|400|86
+Kohka|559|187
+Kuohwalne|585|181
+Kaoher|585|188
+Kohr|180|189
+Kohandia|348|190
+Kohar Chak|97|135
+Kohra|97|149
+Kohla|97|149
+Kohka|366|191
+Kohkabanda|366|191
+Kohindul|366|191
+Kauhat|348|192
+Koharana|348|193
+Keohan Kalan|348|193
+Keohan Khurd|348|193
+Kohri|188|194
+Kuharda|205|195
+Kohari|142|196
+Koht|188|197
+Kohali|342|198
+Kohala|342|198
+Kohka|62|199
+Kohka|142|196
+Kohri|142|185
+Kohka|394|200
+Kohka|393|201
+Kohka|335|202
+Kohkatola|335|202
+Koharka|524|203
+Kohalli|226|204
+Kohka|365|205
+Koharitola|365|206
+Kohmara|365|206
+Kohritola|365|206
+Kohka|335|207
+Kohar|226|208
+Kohali|226|209
+Kohala|193|210
+Kohar Kalan|193|211
+Kohar Khurd|193|211
+Kohkatola|365|212
+Kauhapani|84|213
+Kuhi|215|214
+Kuhdane|262|215
+Kohlatola|743|216
+Kohkatta|84|213
+Kohkabod|743|217
+Kohka|84|218
+Kohroda|299|219
+Kohrod|652|220
+Kohaka|408|221
+Kohalgaon|365|222
+Kohla|288|223
+Kuhati Adwar|288|224
+Kohala|288|223
+Kuhi Kalan|84|225
+Kuhi Khurd|84|225
+Kohla|188|226
+Kohkha|366|227
+Kohka|366|227
+Kohkabori|366|227
+Kohka|747|228
+Kohrapar|747|229
+Kohkatola|747|228
+Kohka|400|230
+Kohka|582|231
+Kohala Khas|188|232
+Kohana|188|233
+Kohlru|188|234
+Kohar Khas|188|235
+Kohli|188|236
+Kohala|188|237
+Kohabandha|657|238
+Kohadia|412|77
+Kohka|89|239
+Kohla Sagwal|188|240
+Khohala|188|240
+Kuhn|188|241
+Kohal|222|242
+Koharpur|188|240
+Kuhna|188|243
+Kohlri|188|240
+Kuhna|188|240
+Kohlah Khas|222|242
+Khohr|222|242
+Kohla|45|244
+Khuhi|45|244
+Khuhi|45|245
+Kauhakunda|417|246
+Kuhlari|143|247
+Kohari|45|248
+Kohan|53|249
+Kuhl|53|41
+Kohat|51|250
+Kohariya|669|251
+Kuhakunda|401|252
+Kohra|700|253
+Kauhar|700|254
+Kohrauta|46|255
+Kohodhara|753|256
+Kohara|66|257
+Kohraul|639|258
+Kohuna|346|259
+Kuhuru|266|260
+Kuhina|450|261
+Kohrapatti|360|262
+Kohraulia|360|263
+Kohraulia|232|264
+Kohraulia|269|265
+Kohari|105|266
+Khohara|105|267
+Kohbarwa|95|268
+Kohargarh|95|269
+Kohbawra|95|270
+Kohda|351|271
+Kohni|322|272
+Kohara|406|273
+Khohri|110|274
+Kaohara|76|275
+Kohla|330|117
+Khohi|65|126
+Kuhri|238|197
+Kuhri Khurd|238|197
+Kuhila|119|276
+Kohariyapatti|152|277
+Kohua|318|278
+Kohbara|549|279
+Koheda|677|280
+Kuhita|47|281
+Kaohchur|494|282
+Kauahaparhi|152|283
+Kohbara|411|284
+Kohabara|456|285
+Kohabara|94|286
+Kohila|94|287
+Kohra|66|288
+Kohra Bigha|406|289
+Kohbara|238|290
+Kohawan|103|291
+Kohak|220|292
+Kohargari|105|293
+Kuhzikandam|356|294
+Kuhakolli|116|295
+Kuhdayam|472|296
+Kuhur|31|297
+Kohur|380|298
+Kohipat|395|299
+Kohukaltoli|447|300
+Kohukonatoli|447|300
+Kuhipat|447|300
+Kohanrapahartoli|395|301
+Kuhur|96|302
+Kuhampatti|436|303
+Kuhatu|618|304
+Kuahara|555|305
+Kohbarwa|235|306
+Kuhi|68|307
+Koharpatti|402|308
+Kuhuboto|739|309

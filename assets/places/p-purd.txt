@@ -1,0 +1,794 @@
+|Lahul|Kaptipada|Bhind|Ron|Raghunathpur II|Umreth|Fatehabad|Mandrayal|Sepau|Sikandra Rao|Firozabad|Machhlishahr|Phulpur|Rajakhera|Porsa|Ambah|Sadar|Bah|Chunar|Bindki|Madugulapally|Mahroni|Sindhagi|Wani|Fatehpur|Raniganj|Patti|Mariahu|Handia|Gyanpur|Bhadohi|Aurai|Bahraich|Jamunaha|Kaiserganj|Mahasi|Rasra|Colonelganj|Payagpur|Bhinga|Tarabganj|Gonda|Nawabganj|Haidergarh|Rae Bareli|Maharajganj|Tiloi|Gauriganj|Musafirkhana|Sultanpur|Narwal|Ikauna|Unchahar|Kunda|Bilsi|Dalmau|Lalganj|Ramsanehighat|Rudauli|Milkipur|Sohawal|Amethi|Pratapgarh|Balrampur|Tulsipur|Utraula|Mankapur|Domariyaganj|Bhanpur|Bansi|Faizabad|Lambhua|Tanda|Harraiya|Bhiti|Jaisinghpur|Kadipur|Shahganj|Akbarpur|Basti|Jalalpur|Khalilabad|Rudhauli|Mehdawal|Ghanghata|Burhanpur|Allapur|Nizamabad|Salon|Gola|Koraon|Deori|Yellapura|Sorab|Ulunda|Mangapet|Nanpara|Gadiras|Lakkavarapukota|Koilwar|Dariapur|Hirekerur|Tumakuru|Koratagere|Gauribidanur|Tirthalli|Koppa|Gondpipri|Chiknayakanhalli|Koheda|Virajpet|Khargram|Rampurhat II|Gudibanda|Chik Ballapur|Bangalore (South)|Kanakapura|Kurabalakota|Kilpennathur|Tamar I|Laikera|Rengali|Devakottai|Oddanchatram|Dindigulwest|Saraikela|Kharsawan|Adityapur Gamharia|Manjhari|Kendujhar Sadar|Kaliapani|Ghatgaon|Biramaharajpur|Baudh Sadar
+Por do Sol|BR||5
+Pordenone|IT||4
+Fordon|PL||4
+Fordham|US||4
+Fords|US||3
+Purd|159|1|2
+Poradiha|138|2
+Pura Dundian|307|3
+Pura Deoji|307|4
+Poradih P|93|5
+Puradhana|285|6
+Pura Durji|353|7
+Pura Darra|441|8
+Pura Dungarwara|440|9
+Purdilnagar|602|10
+Pura Dalip|470|11
+Pura Dayal|200|12
+Pura Durgi|348|13
+Pura Dadinia|353|7
+Pura Deodas|440|14
+Pura Darua|440|14
+Pura Darua|773
+Pura Dahar|782
+Pura Dhaunr|440|14
+Pura Dalel|440|14
+Pura Duli|131|15
+Pura Devhans|131|15
+Pura Daljit|131|16
+Pura Dhurshah|13|17
+Pura Doctor|353|7
+Pura Dakhli|353|7
+Pura Dih|13|17
+Pura Dharm Singh|353|18
+Pura Durbasa|135|19
+Puradumna|307|3
+Puredan|245|20
+Poreddigudem|122|21
+Pura Dhankua|157|22
+Purdal|302|23
+Purad|1|24
+Pura Diwan|245|25
+Pura Darwan|97|26
+Pura Dayam|97|26
+Pura Devdutt|97|26
+Pure Dhana|97|27
+Pura Dolam|97|27
+Pura Devjani|97|27
+Pura Dube|97|27
+Pura Dalpatshah|97|27
+Pura Dhani|97|27
+Pure Dala|200|28
+Pure Dih|348|29
+Pura Dallu|467|30
+Pura Diwan|467|30
+Pura Daya|467|31
+Pura Dawan|467|31
+Pura Dayal|200|28
+Pure Daro|467|31
+Pura Dharni|467|32
+Puradukha|467|30
+Pura Dariao|467|31
+Pura Debi Singh|336|33
+Pura Diha|336|33
+Pura Dadaura|358|34
+Pura Debi Goria|336|35
+Pura Dhobaha Ahiran|336|35
+Pura Debi Lodh|336|36
+Pura Dunri Rukhia|336|36
+Pura Durjan Ahir|336|36
+Pura Dhobaha Barhai|336|35
+Pura Dhobaha Musalman|336|35
+Pura Dewa Chak|336|35
+Pura Adhin Murao|336|33
+Pura Darzian|336|33
+Pura Debi Bakhsh Singh|336|33
+Pura Debi Ahir|336|35
+Pura Dariao Singh|336|35
+Pura Dujai|336|35
+Pura Debidin|336|35
+Pura Durga Parshad|336|35
+Pura Darsan Singh|336|35
+Pura Dhadhi Baba|336|35
+Pura Debidin Kurmi|336|35
+Pura Dharmanpur|336|35
+Pura Diwan Ramjas|336|35
+Pura Dwarka Singh|336|35
+Pura Dan Bahadur|336|35
+Pura Debi Kurmi|336|35
+Pura Dan Singh|336|35
+Pura Adhin Kurmi|336|35
+Pura Dunia Singh|336|35
+Pura Debi Din|336|35
+Pura Daulat Singh|336|35
+Pura Dargahi|336|35
+Pura Adhar Mahto|336|35
+Pura Dhani Singh|336|35
+Pura Dujai Ahir|336|35
+Pura Dindayal|336|35
+Pura Dalai Tiwari|332|37
+Pura Debidin|233|38
+Pura Dirgbijai Singh|336|39
+Pura Debi Goshain|336|39
+Pura Dihwa|336|39
+Pura Dina Ahir|336|39
+Pura Dalel Dar|336|39
+Pura Debi Tilanga|336|39
+Pura Adil|336|39
+Pura Dhaunkal|336|39
+Pura Dhondhe|336|39
+Pura Dubar Tamoli|336|33
+Pura Debi Lunia|336|33
+Pura Debi Kumhar|336|33
+Pura Dallip Singh|336|33
+Pura Debi Lal|336|39
+Pura Debi Ahir|336|33
+Pura Dwarka Kurmi|336|39
+Pura Dalthaman Singh|336|33
+Pura Dhuj Singh|336|33
+Pura Deota Singh|336|33
+Pura Dariaon|336|33
+Pura Debi Kori|336|35
+Pura Dariao|336|35
+Pura Dullam Shukul|336|35
+Pura Debi Lodh|336|35
+Pura Dirgbijai Singh|336|35
+Pura Dhobi|336|35
+Pura Dirbijai Singh|336|35
+Pura Dwarka Tiwari|336|35
+Pura Debi Ahir|336|39
+Pura Debi Chain|336|35
+Pura Dulam|336|35
+Pura Dulare|336|33
+Pura Dhobi|336|39
+Pura Dhapia|336|39
+Pura Deokaran|336|39
+Pura Deoda|336|39
+Pura Durjan|336|35
+Pura Dalai|336|35
+Pura Datta Murao|336|39
+Pura Adhin Chamar|336|33
+Pura Debi Bhangi|336|33
+Puar Debi Gorchhaha|336|35
+Pura Adhari|358|40
+Pura Dichhit|233|38
+Pura Dindayal|233|38
+Pura Dalai|233|38
+Pura Daswant Singh|233|38
+Pura Dalei Khan|233|38
+Pura Dataganj|233|38
+Pura Daon|233|38
+Pura Dal Singh|233|38
+Pura Durga|233|38
+Pura Dunia Singh|233|38
+Pura Data Misr|233|38
+Pura Debi Gadaria|233|38
+Pura Daulat Singh|233|38
+Pura Dalbir Singh|233|38
+Pura Darzi|233|38
+Pura Debi Kurmi|233|38
+Pura Dina Nath|233|38
+Pura Dhirja|233|38
+Pura Din Dayal|233|38
+Pura Daya|233|41
+Pura Debi|233|38
+Pura Dhirja|233|42
+Pura Dhani|233|38
+Pura Dalpat|233|42
+Pura Duldar Khan|233|38
+Pura Dundli|233|38
+Pura Dal|233|38
+Pura Dakholi|233|38
+Pura Dat Singh|233|38
+Pura Darya|233|42
+Pura Drigpal|233|42
+Pura Dheji|325|43
+Pura Debi Das|325|44
+Pura Dih|325|44
+Pura Dirgaj Singh|92|45
+Pura Darshan Singh|92|45
+Pura Duniapat|92|45
+Pura Durga Bakhsh|92|45
+Pura Dalai|92|45
+Pura Drigpal Singh|92|45
+Pura Debi|92|45
+Pura Daljit Singh|92|46
+Pura Dhan Singh|92|45
+Pura Dhingar Lodh|92|46
+Pura Dhunga|92|45
+Pura Diwan|92|45
+Pura Daljit Singh|92|45
+Pura Debidin|700|47
+Pura Daulat|92|46
+Pura Dan Singh|700|47
+Pura Dundi|700|47
+Pura Datta|700|47
+Pura Din Singh|700|47
+Pura Dhaunkal|700|47
+Pura Dirgaj Singh|700|47
+Pura Dharmdas|700|47
+Pura Dunda|700|47
+Pura Dhani|700|47
+Pura Dhana|700|47
+Pura Dal Singh|700|47
+Pura Daljit Singh|700|47
+Pura Dania Ram|700|47
+Pura Durjan Singh|700|47
+Pura Dhaunkal|92|46
+Pura Dina Dube|700|47
+Pura Dewan|700|48
+Pura Daulat|700|49
+Pura Daswand|38|50
+Pura Dirganj|38|50
+Pura Dube|38|50
+Pura Deoram|38|50
+Pura Dhatta|38|50
+Pura Debi|38|50
+Pura Dharam|38|50
+Pura Dwarka|38|50
+Pura Dalel|38|50
+Pura Dhobi|186|51
+Pura Dube|233|38
+Pura Dingwa|233|38
+Pura Datti Janki|233|38
+Pura Dan Singh|233|38
+Pura Dhank|233|38
+Pura Darian Singh|233|38
+Pura Diaram|233|38
+Pura Dewi Talmaha|233|38
+Pura Dubar|336|39
+Pura Debidin|336|39
+Pura Darshan|336|39
+Pura Dharkan|336|39
+Pura Dallu Singh|336|39
+Pura Dhobi|233|38
+Pura Durga|336|39
+Pura Diwana|336|39
+Pura Darzi|336|39
+Pura Dhobi|358|52
+Pura Dasai|233|42
+Pura Dharkaran|336|39
+Pura Durga Misr|336|39
+Pura Debi|336|39
+Pure Durga Bakhsh|92|53
+Pure Dulhan|97|54
+Pure Dwiragpal|92|53
+Purdalpur|295|55
+Pura Dhaunka|92|56
+Pura Dihpur|92|45
+Pura Daulat-Singh|92|45
+Pura Dunia Singh|92|45
+Pura Debi Singh|92|45
+Pura Durjan Singh|92|45
+Pura Debau|92|56
+Pura Daljit Singh|92|56
+Pura Dhaunkal Singh|92|56
+Pura Dumapur|92|56
+Pura Durga Singh|92|56
+Pura Dand|92|56
+Pura Dubian|92|56
+Pura Durga Bakhsh|92|56
+Pura Dhaunkal|92|56
+Pura Dirgaj Singh|92|56
+Pura Durga Parshad|92|57
+Pura Dihpar|92|57
+Pura Dihpar|92|56
+Pura Dulla|92|56
+Pura Dalbat|92|56
+Pura Deputy Sahib|92|56
+Pura Devidin|92|56
+Pura Darshan Singh|92|56
+Pura Daulat Singh|92|56
+Pura Duniapur|92|56
+Pura Dihwa|92|56
+Pura Dikait|92|56
+Pura Duniapat|92|56
+Pura Dullapur|92|56
+Pura Dargapur|92|56
+Pura Dahrali|92|56
+Pura Dube|92|56
+Pura Dinshah|92|45
+Pura Durga Lunia|92|45
+Pura Dulare|92|45
+Pura Darehta|92|56
+Pura Deoran|92|45
+Pura Dal Singh|92|45
+Pura Duli|92|45
+Pura Dasau|92|56
+Pura Dhanai|92|53
+Pura Dhan Singh|92|53
+Pura Daulat Singh|92|45
+Pura Dhaintali|92|56
+Pura Dayal|245|25
+Pura Dara|92|45
+Pura Durjan|92|45
+Pura Dhagaria|92|45
+Pura Deokhar|92|45
+Pura Adhraj|325|58
+Pura Dhar|325|58
+Pura Debi Saran|325|44
+Pura Daya Ram|325|58
+Pura Dunam|325|58
+Pura Dunia Singh|325|58
+Pura Dehra|325|44
+Pura Dher Shah|248|59
+Pura Durjan Singh|325|44
+Pura Durjan|325|44
+Pura Dakhtan|325|44
+Pura Dala|325|44
+Pura Dulhan|700|47
+Pura Dariao|700|47
+Pura Diwan|700|49
+Pura Dargi|248|59
+Pura Diwan|248|59
+Pura Dhana Bhat|248|59
+Pura Duma Singh|700|49
+Pura Dudhadhari|700|49
+Pura Durga Singh|248|59
+Pura Dulanagar|700|49
+Pura Dina Pathak|700|49
+Pura Dharam Das|700|49
+Pura Dhan Singh|700|49
+Pura Dayal Tiwari|700|49
+Pura Dhandhi|700|49
+Pura Dunia Singh|700|49
+Pura Darzi|248|60
+Pura Dharam Das|248|59
+Pura Debi|700|48
+Pura Daulat Rae|233|38
+Pura Din|233|38
+Pura Durga Pande|233|38
+Pura Dhunda|233|38
+Pura Debi Ahir|233|38
+Pura Debi Misr|233|38
+Pura Daljit Singh|233|38
+Pura Darian|233|38
+Pura Dudu Lunian|233|41
+Pura Danu|248|59
+Pura Deokli|248|59
+Pura Dirkamal|233|41
+Pura Debi|233|41
+Pura Dube|233|41
+Pura Dubhai|233|38
+Pura Dichhat|233|38
+Pura Dawan Singh|233|38
+Pura Debi Gadaria|233|41
+Pura Darpan Choban|233|38
+Pura Dan Singh|233|41
+Pura Dhaure|248|59
+Pura Dhorai Gadaria|233|41
+Pura Durgaganj|233|41
+Pura Debi Singh|233|41
+Pura Dagambarapur|248|61
+Pura Dulai|233|41
+Pura Debi Dat|233|41
+Pura Dal|233|41
+Pura Devi Das|233|41
+Pura Adhar Das|233|41
+Pura Dayal Maha|233|41
+Pura Dhana Tiwari|233|41
+Pura Dalip|233|41
+Pura Dha|700|48
+Pura Dhobi|700|62
+Pura Dhonkal|700|62
+Pura Durgaj|700|62
+Pura Dube|700|62
+Pura Dojai|97|63
+Pura Dayal|97|27
+Pura Dhatan|700|62
+Pura Debok|700|62
+Pura Durbasa|38|50
+Pura Datram|38|50
+Pura Dari|358|40
+Pura Drigpal|463|64
+Pura Dubar Das|463|64
+Pura Debi|463|65
+Pura Dunia Singh|233|42
+Pura Dhobi|233|42
+Pura Deodat|233|42
+Pura Dwarka|463|64
+Pura Dhunian|233|42
+Pura Darzi|463|64
+Pura Dube|233|42
+Pura Dhani|233|42
+Pura Datai|233|42
+Pura Dalip|233|42
+Pura Datta|233|42
+Pura Datta|463|66
+Pura Adhin|358|52
+Pura Dujai|233|42
+Pura Dafall|233|42
+Pura Dhana|233|42
+Pura Dharam|233|42
+Pura Das Kurmi|233|42
+Pura Dihwa|233|42
+Pura Duhe|233|42
+Pura Dhondhe|233|42
+Pura Dasi|233|41
+Pura Dalihamman|233|41
+Pura Darzi|233|41
+Pura Dhorhe|233|42
+Pura Daulat Kurmi|233|42
+Pura Darina|233|42
+Pura Dildar|233|42
+Pura Dariaon|233|42
+Pura Adhin|233|42
+Pura Dayal|233|67
+Pura Dhondha|233|41
+Pura Ditta|233|41
+Pura Dharampur|233|67
+Pura Darsan|233|41
+Pura Dudhnath|233|41
+Pura Dan Singh|233|42
+Pura Dharhi|233|42
+Pura Dubha|233|42
+Pura Dilawal Ali|233|42
+Pura Dharkhan|233|42
+Pura Daman|233|42
+Pura Dasa|233|42
+Pura Debi Das|233|42
+Pura Dafali|233|42
+Pura Darz|233|42
+Pura Darshan|233|67
+Pura Dattu|233|67
+Pura Dafaii|233|67
+Pura Dasaundi|233|67
+Pura Datadin|233|67
+Pura Diali|233|41
+Pura Debi Singh|233|67
+Pura Dost Muhammad|233|67
+Pura Adhin|233|67
+Pura Dwarka|233|42
+Pura Danrwa|233|41
+Pura Dwarka Kurmi|233|42
+Pura Dahu|233|42
+Pura Dhebruwa|233|42
+Pura Dhundhna|233|42
+Pura Dewan Singh|463|66
+Pura Dube|463|66
+Pura Dhanai|463|66
+Pura Dafal|463|66
+Pura Dhanda|463|66
+Pura Deonath|233|67
+Pura Darzi|463|66
+Pura Danbahadur|463|66
+Pura Dhuni Lonian|463|66
+Pura Debi Bhar|463|66
+Pura Dhobi|233|67
+Pura Dwarka|463|66
+Pura Deodat Kurmi|463|66
+Pura Dodi|463|66
+Pura Dhgaurahra|359|68
+Pura Dakahia|233|67
+Pura Darya Singh|233|67
+Pura Dhobha|233|67
+Pura Dathaua|319|69
+Pura Dubhra|359|70
+Pura Dahpal Misr|233|41
+Pura Dubra|233|41
+Pura Darbari Kahar|233|41
+Pura Danda|233|41
+Pura Dhobi|233|41
+Pura Dhanwaria|233|41
+Pura Dhendor|233|41
+Pura Durga Lal|233|41
+Pura Dali|233|41
+Pura Durga Kurmi|248|61
+Pura Din Pande|248|71
+Pura Datta|248|71
+Pura Dhani Ahir|233|41
+Pura Dhunian|233|41
+Pura Daljit Tiwari|233|41
+Pura Dharam Das Mafi|233|41
+Pura Dina|233|41
+Pura Adhin|233|41
+Pura Dubar Das|233|41
+Pura Dayal|233|41
+Pura Dherjaram|233|41
+Pura Dalai Shukul|233|41
+Pura Dalib Singh|233|41
+Pura Dohi Murao|233|41
+Pura Darhu|233|41
+Pura Dhauba|233|41
+Pura Dhunia|233|41
+Pura Dibri|233|41
+Pura Dhobaha|233|41
+Pura Dwarka Das Mafi|233|41
+Pura Adhin Kurmi|233|41
+Pura Dwarka Patak|233|41
+Pura Dayaram|233|41
+Pura Dhautal Ahir|233|41
+Pura Darwa|233|41
+Pura Dubauli|233|41
+Pura Dali Rai|233|41
+Pura Darzi|38|72
+Pura Dhana|38|72
+Pure Dayal|97|27
+Pura Dukhbhanjan|461|73
+Pura Dewan|319|74
+Pura Damri|319|74
+Pura Dukhi|319|74
+Pura Darbar|461|75
+Pura Dubauli|461|75
+Pura Dube|461|75
+Pura Adhattia|461|75
+Pura Dina|461|75
+Pura Dube|38|76
+Pura Dihwa|38|76
+Pura Dandwa|38|72
+Pura Dih|38|77
+Pura Dasauri|97|27
+Pura Dhobi|38|77
+Pura Dukhai|200|78
+Pura Dube|38|77
+Pura Dhundhari|319|74
+Pura Dhuswa|319|74
+Pura Dhanai|319|74
+Pura Dube|319|74
+Pura Adhin|461|73
+Pura Dular Goshain|461|73
+Pura Adhin|461|79
+Pura Dost Muhammad|461|73
+Pura Dandwa|319|80
+Pura Dahla|319|80
+Pura Damodar|461|73
+Pura Dhir|461|79
+Pura Dhobaiya|461|79
+Pura Dulai|461|79
+Pura Debi|461|79
+Pura Dihwa|461|81
+Pura Dube|461|81
+Pura Dandwa|38|77
+Pura Dehal|461|73
+Pura Daswant|461|81
+Pura Doda|38|77
+Pura Daryao|200|78
+Pura Dakkhin|200|78
+Pura Deoria Nasir|634|82
+Pura Dandwa|319|83
+Pura Dosaon|634|82
+Pura Daridiha|634|82
+Pura Dasanwar|634|82
+Pura Dhauria|634|84
+Pura Dighwa|634|84
+Pura Darup Singh|319|80
+Pura Dilla|319|80
+Pura Dahar|319|80
+Pura Dalthamman|319|80
+Pura Deota|461|73
+Pura Debi|319|80
+Pura Datai|634|85
+Pura Data Goshain|461|73
+Pura Daswat|319|80
+Pura Durbal|634|85
+Pura Dasrath|634|85
+Pura Debi Dir|634|85
+Pura Dina Rai|634|85
+Pura Dube|634|85
+Pura Dandwa|337|86
+Pura Dunia Rai|461|87
+Pura Dhobi|337|86
+Pura Darhua|461|81
+Pura Dasu|337|13
+Pura Dube|337|13
+Pura Dular|337|13
+Pura Deo|337|88
+Pura Dasa|337|86
+Pura Dihal|337|86
+Pura Dube|337|86
+Pura Dhawal|337|86
+Pura Dukhi|337|88
+Pura Dhuku|337|88
+Pura Dakkhin|337|88
+Pura Dasa|337|88
+Pure Dariyav|92|89
+Pure Diwan|97|57
+Pure Dayal|97|57
+Pure Dhunu|97|54
+Pure Dal|97|57
+Pure Dharmral|97|57
+Pura Dinanath|97|57
+Pura Dayal|231|90
+Pure Dharmangal|97|63
+Pura Dihi Patkha|78
+Pura Dattu|348|91
+Purada|365|92
+Puradmane|18|93
+Puradur|58|94
+Puradadar|635|95
+Pureddipalle|727|96
+Pura Dhanaon|336|97
+Pura Dildar Singh|336|36
+Pura Diwan|336|36
+Pura Durga|336|36
+Pura Darhaiya|336|36
+Pura Dalip|336|36
+Pura Deola|92|45
+Pura Durga Bakhsh|92|53
+Pura Dambar Singh|92|53
+Pura Dube|92|53
+Pura Dikhtan|92|53
+Pura Debau|92|53
+Pura Dewan Singh|92|53
+Pura Dattu|92|53
+Pura Durga Baghsh|92|53
+Pura Devi Bakhsh|92|53
+Pura Dehau|92|89
+Pura Dina Singh|92|45
+Pura Dina|92|89
+Pura Dunian Singh|92|89
+Pura Dwarka|700|47
+Pura Debi Ahir|700|47
+Pura Danda|92|45
+Pura Dube|92|89
+Pura Adhin Pasi|92|45
+Pura Dulip|92|89
+Pura Debi Singh|92|89
+Pura Dunian|92|89
+Pura Durga Singh|92|89
+Pura Din|92|89
+Pura Durga|700|47
+Pura Daulat|92|89
+Pura Dondi|700|47
+Pura Debu Singh|700|47
+Pura Dhannu|700|47
+Pura Dingai|700|47
+Pura Dindayal|92|89
+Pura Darmawat|92|89
+Pura Dondi Bargadhi|92|89
+Pura Daulat Singh|92|89
+Pura Durga Ghanta|92|89
+Pura Durga|92|89
+Pura Durgadin|92|89
+Pura Dechathpur|92|89
+Pura Dhani Kurmi|92|89
+Pura Dulai|325|58
+Pura Durga Singh|233|38
+Pura Dirgaj Pasi|700|47
+Pura Dasawan|700|47
+Pura Diwan|700|47
+Pura Dikhit|700|47
+Pura Adhar Singh|700|49
+Pura Adhuraj|700|47
+Pura Dalganjan Singh|700|47
+Pura Debi Singh|700|47
+Pura Dhanaram Pande|700|47
+Pura Daithaman Singh|700|47
+Pura Dhut Singh|700|47
+Pura Dubar|700|47
+Pura Dhanesargir|700|48
+Pura Diwan|700|48
+Pura Durga Bakhsh|700|47
+Pura Dat Singh|700|47
+Pura Durga Barhai|700|49
+Pura Dwarka Shukul|700|49
+Pura Dalel Khan|700|49
+Pura Dund Bahadur Singh|700|48
+Pura Darzi|700|48
+Pura Dunia Singh|700|48
+Pura Debi Bakhsh|700|48
+Pura Dunda|700|49
+Pura Dhaunka Goshain|700|49
+Pura Dahpal|700|49
+Pura Dirgaj Singh|700|48
+Pura Denai Misr|700|48
+Pura Dingur|700|48
+Pura Dhana Tiwari|700|48
+Pura Deo Upadhia|700|48
+Pura Darsan Singh|700|48
+Pura Dharu Shah|700|48
+Pura Dulai Gujar|700|48
+Pura Duli Singh|700|48
+Pura Duli Bhat|700|49
+Pura Dwarka|700|48
+Pura Durjan|700|48
+Pura Dhan Singh|700|48
+Pura Dharma|700|48
+Pura Dube|700|48
+Pura Deokali Tiwari|700|48
+Pura Dudhnath Dube|700|48
+Pura Dingur Dube|700|48
+Pura Diragpal Singh|700|48
+Pura Durga|700|48
+Pura Din Tiwari|700|49
+Pura Dube|700|49
+Pura Dala|700|49
+Pura Dammu Beg|92|89
+Pura Dinai|92|89
+Pura Daria|92|89
+Pura Dihwa|92|89
+Pura Daya Ram|92|89
+Pura Debi Das|92|89
+Pura Doman|92|89
+Pura Danra|97|57
+Pura Dasi|97|57
+Pura Dhali|92|89
+Pura Dubain|92|89
+Pura Debi|97|57
+Pura Durga Misr|97|57
+Pura Dirgaj Singh|97|57
+Pura Durgadin|97|57
+Pura Debidin Pathak|97|57
+Pura Adhar|97|57
+Pura Dube|97|57
+Pura Daroga|92|89
+Pura Durga Pande|92|89
+Pura Dhanai|92|89
+Pura Adhin|97|57
+Pura Damar Tiwari|97|57
+Pura Datai Singh|97|57
+Pura Dal Ahir|97|57
+Pura Dikhtar|97|57
+Pura Dhuria Ahir|97|57
+Pura Dwarka|97|57
+Pura Dhaunkal Singh|92|89
+Pura Durga Tiwari|92|89
+Pura Darrahi|92|89
+Pura Damar Singh|92|89
+Pura Durbali|92|89
+Pura Deosara Tiwari|97|57
+Pura Debidin|97|57
+Pura Debi Gardaria|97|57
+Pura Dhunre Singh|97|57
+Pura Durbasa|97|57
+Pura Dat Panne|700|48
+Pura Dattia Palihar|700|48
+Pura Dhanu|700|48
+Pura Dalganjan Singh|700|48
+Pura Dat Pande|700|48
+Pura Dal|700|48
+Pura Dhanai Misr|700|48
+Pura Durga Tiwari|700|48
+Pura Durga Bidwa|97|57
+Pura Dingar Shukul|97|57
+Pura Dimar|97|57
+Pura Dhanai|700|48
+Pura Dala|700|62
+Pura Deo Singh|97|57
+Pura Dayalapur|700|48
+Pura Dhakhu|700|48
+Pura Diwan|97|57
+Pura Dinai Tiwari|97|57
+Pura Dhanau Ahir|700|62
+Pura Debidin Shukul|700|62
+Pura Deodat Tiwari|700|62
+Pura Durga Singh|700|62
+Pura Dhut Singh|700|48
+Pura Dina|700|48
+Pura Durga Bakhsh|700|48
+Pura Datta|700|62
+Pura Debidin|700|62
+Pura Debi Dat|700|62
+Pura Din Shukul|700|62
+Pura Datadin Tiwari|97|57
+Pura Dariao Singh|97|57
+Pordem|658|98
+Poreddipalem|377|99
+Purdilganj|305|100
+Purdilpur|66|101
+Puradkeri|475|102
+Puradkunti|24|103
+Puradkatte|24|103
+Puradhalli|24|104
+Purada Nagenahalli|491|105
+Puradakoppa|58|106
+Puradgali|284|107
+Phurdi|587|108
+Puradakatte|24|109
+Poradipalli|677|110
+Pura Dhanya|307|3
+Poradu|172|111
+Purdah|418|112
+Purdah|296|113
+Puradahalli|491|114
+Puradikote|491|115
+Puradpalya|328|116
+Puradadoddi|495|117
+Poreddivandlapalle|736|118
+Poradai|430|119
+Poradih|81|120
+Puredihi|401|121
+Puredihi|68|122
+Poradappu|434|123
+Purdu Neganampatti|488|124
+Purdur|488|125
+Poradih|455|126
+Poradiha|455|127
+Poradih|455|128
+Purda|52|129
+Poradiha|179|130
+Pordara|579|131
+Puradiha|179|132
+Pordiapali|635|133
+Phurda|556|134

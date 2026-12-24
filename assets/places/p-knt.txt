@@ -1,0 +1,468 @@
+|Khandapada|Satwas|Araku Valley|Soro|Karandighi|Haveli|Ateli|Panikoili|Bhachau|Chuda|Purwa|Mungeli|Marwar Junction|Kotgarh|Barrackpur I|Amta I|Barasat I|Narbal|Kawarhama|Marh|Taryath|Hindoli|Toopran|Bangalore (South)|Bangalore (North)|Malsisar|Pehowa|Chandigarh|Tikamgarh|Banda|Rasulabad|Bijawar|Pokaran|Kamalapur|Kantamal|Balimi|Maksoodangarh|Olatapur|Attabira|Thachi|Thanesar|Drugmulla|Kumarsain|Parwanoo|Nohra|Nahan|Dadahu|Kamrau|Kathumar|Niwai|Sapotra|Khandar|Jhadol|Vijaynagar|Kherwara|Bhim|Gangrar|Meerut|Hoshiarpur|Sarada|Bhalessa|Dadri|Aonla|Hapur|Joura|Gohad|Khamanon|Iglas|Bilha|Nagri|Jukkal|Kalher|Patan|Shikohabad|Jaswantnagar|Nagpur Urban|Shahjahanpur|Kolaras|Sasni|Kasganj|Naraini|Phulpur|Kulpahar|Raisen|Chhatarpur Nagar|Hatta|Chand|Chandauli|Ramgarh|Bhabua|Kudra|Tirodi|Mohangarh|Pandu|Boath|Thorrur|Pipariya|Mangawan|Majhauli|Karwi|Rajapur|Amanganj|Jabera|Gyanpur|Bhadohi|Mirzapur|Rajatalab|Ghorawal|Mariahu|Dhaurahara|Dudhi|Kaiserganj|Nawabganj|Mohanlalganj|Ramsanehighat|Rae Bareli|Sidhauli|Bakshi Ka Talab|Hasanpur|Nizamabad Rural|Chandausi|Sirathu|Colonelganj|Beerwah|Koteranka|Manjhanpur|Domariyaganj|Mankapur|Bhanpur|Jawa|Lalganj|Basti|Khalilabad|Devsar|Mehdawal|Sahjanwa|Gola|Gorakhpur|Bansgaon|Kunda|Gool|Panchari|Padrauna|Eturunagaram|Vijayraghavgarh|Ramkote|Majalta|Billawar|Kathua|Bara|Kakira|Mandla|Charama|Akkalkot|Paraswada|Seepat|Pondi Bachra|Premnagar|Udaypur|Ajgarbahar|Kasdol|Sakti|Sitapur|Sihunta|Dharwala|Bodla|Bajag|Nagrota Bagwan|Fatehpur|Pendra Road Gorella|Bemetara|Jawalamukhi|Sirsi|Deoli|Mainpur|Fatepura|Sinapali|Sarawati Nagar|Boden|Makdon|Bhandaria|Raigarh|Rikhanikhal|Baramkela|Ambabhona|Loisinga|Nanpara|Sirauli Gauspur|Salon|Denduluru|Y Ramavaram|Koyyuru|G Madugula|Cherla|Chintalapudi|Sattenapalle|Sadar|Thuamul Rampur|Andirakanch|Seskhal|Gummalakshmipuram|Munchingi Puttu|Machh Kund|Tadikonda|Duggirala|Nandapur|Similiguda|Pamidimukkala|Puttasing|Ananthagiri|Mentada|Kothuru|Burja|Kothavalasa|Ponneri|Aswaraopeta|Aspur|Kadana|Santrampur|Agiaon|Dhanpur|Sondawa|Sardarpur|Nainital|Kanda|Kapkot|Amber|Dhari|Bareilly|Baniapur|Baheri|Kotwa|Itarhi|Barhampur|Lawalaung|Karkal|Sorab|Madakasira|Koratagere|Doddaballapura|Chikmagalur|Alur|Kasaragod|Itkhori|Chauparan|Hunsur|Krishnarajanagara|Chandwara|Puttur|Arkalgud|Piriyapatna|Channarayapattana|Alauli|Kunigal|Simri Bakhtiarpur|Salkhua|Gwalpara|Madikeri|Lunawada|Thamarassery|Bharthana|Kutumba|Deo|Tikari|Belaganj|Dighalbank|Dhanarua|Kadwa|Harischandrapur II|Nalhati I|Durgi|Yadagirigutta|Hardoi|Bilgram|Chik Ballapur|Mulbagal|Punganur|Dharmapuri|Kanigiri|Voletivaripalem|Venkatachalam|Ponnani|Trichur|Chalakkudy|Madukkari|Karunagappally|Perundurai|Avanashi|Modakkurichi|Paramathi Velur|Pugalur|Karambakudi|Purunakot|Ratu|Karra|Jhalda II|Rania|Gudri|Bano|Bandgaon|Chainpur|Ghaghra|Gumla|Bharno|Pakar Tanr|Kamdara|Manur|Tisayanvilai|Mudukulathur|Eral|Kattumannarkoil|Kalvarayan Hills|Goilkera|Majhgaon|Jashipur|Palalahada|Rengali Damsite|Koida|Telkoi|Turumunga|Harichandanpur|Thuraiyur|Kankadahad|Bantala|Hindol|Narasinghpur|Nayagarh Sadar|Sarankul|Parajang|Tumusingha|Deori|Jamankira|Charamal|Laikera|Mahulpalli|Debagarh|Gurundia|Banei|Tikaetpali|Kundheigola|Baunsuni|Baudh Sadar|Puruna Katak|Harbhanga|Handapa|Thakurgarh|Katang Circle|Kantang Circle|Tehri
+Can Tho|VN||7
+Central Coast|AU||6
+Kentron|AM||5
+Centro Habana|CU||5
+Khanty-Mansiysk|RU||5
+Centralniy|RU||5
+Centennial|US||5
+Kent|US||5
+Centurion|ZA||5
+Kanth|132||4
+Kantai|128||4
+Kantabanji|334||4
+Kant|60||4
+Central Delhi|506||4|D
+Centenario|AR||4
+Cantanhede|BR||4
+Centretown|CA||4
+Kanata|CA||4
+Centre City|CA||4
+Central St. John's|CA||4
+Canete|CL||4
+Canete|CL||4
+Centro|ES||4
+Canterbury|GB||4
+Cantel|GT||4
+Centar|HR||4
+Cantu|IT||4
+Centro|IT||4
+Kant|KG||4
+Kentau|KZ||4
+Centar Zupa|MK||4
+Centro Familiar la Soledad|MX||4
+Centenario|PE||4
+Kantharalak|TH||4
+Cantonment|US||4
+Canton|US||4
+Central|US||4
+Centerville|US||4
+Centreville|US||4
+Canton|US||4
+Canton|US||4
+Kentwood|US||4
+Centereach|US||4
+Central Islip|US||4
+Canton|US||4
+Kent|US||4
+Center City|US||4
+Central City|US||4
+Central 14th Street / Spring Road|US||4
+Cantaura|VE||4
+Kantilo|555|1|3
+Kantaphor|268|2|3
+Kantabamsuguda|734|3|3
+Kantang Circle|588||3|T
+Canto do Buriti|BR||3
+Central|BR||3
+Cantagalo|BR||3
+Canta|BR||3
+Centro Novo do Maranhao|BR||3
+Central Saanich|CA||3
+Central Lonsdale|CA||3
+Central Coquitlam|CA||3
+Canteleu|FR||3
+Cento|IT||3
+Centrale|IT||3
+Centre de Flacq|MU||3
+Kantyshevo|RU||3
+Center Point|US||3
+Central Falls|US||3
+Central Point|US||3
+Centerville|US||3
+Centralia|US||3
+Khanatapada|333|4
+Khanta|504|5
+Khanetar|611|6
+Kanti Khas|148|7
+Kantigaria|579|8
+Kanthkot|191|9
+Kantharia|35|10
+Kantha|20|11
+Kanteli|657|12
+Kantalia|109|13
+Kanethi|53|14
+Kantalpara|505|15
+Kantaberia|221|16
+Kantalia|505|17
+Kanthabagh|584|18
+Kantarbug|324|19
+Kantawala|202|20
+Khantian|87|21
+Kantorwan|202|20
+Kanti|292|22
+Kantanpalli|137|23
+Central Silk Board Hosur Road|328|24
+Cantonment|328|25
+Central Government Quarters|772
+Kant|196|26
+Kanthala|161|27
+Kanthara|593|28
+Kanti|29|29
+Kanti|73|30
+Kantika|464|31
+Kanti|286|32
+Kana Thal|207|33
+Kanta|693|34
+Kantamal|556|35
+Kantimili|263|36
+Kanthi|228|37
+Kantapada|277|38
+Kantal|534|39
+Kanathi|143|40
+Kanthal Kalan|161|41
+Kanthal Khurd|161|41
+Kanthpur|641|42
+Kantwari|53|43
+Kanethi|45|44
+Khanatiyan|51|45
+Kanthro|51|46
+Kenthala|51|47
+Kanti|51|48
+Kantwari|345|49
+Kantoli|26|50
+Kantra|441|51
+Kaneti|64|52
+Kantarwa|769
+Kantharia|23|53
+Kanthario|74|54
+Kantarwas|23|55
+Kantichaura|443|56
+Kanti|282|57
+Cantonment|136|58
+Kantian|215|59
+Kanthora|23|60
+Kentha|581|61
+Kaneti|668|62
+Kanthari Jafarpur|322|63
+Kanthikhera|701|64
+Khaneta|131|65
+Khaneta ka Pura|131|65
+Khaneta|307|66
+Khant|477|67
+Kanetpur|349|68
+Khantaha|299|69
+Kantakurri|393|70
+Kanthali|685|71
+Kantrapalli|678|72
+Kanthi Ka Nagaliya|349|68
+Kanti|210|73
+Kantora|210|73
+Kanthari|470|74
+Kantihar|249|75
+Central Excise Colony|481|76
+Kantauri|60|77
+Kanti|57|78
+Kanetpur|602|79
+Kantor|612|80
+Kantha|330|81
+Kanethi|348|82
+Kanti|564|83
+Kanth|88|84
+Kanti|286|85
+Kanti|274|86
+Khanethi|544|87
+Kanta|566|88
+Khanethi|544|89
+Khanethi|544|90
+Khanethi Gurdas|544|90
+Khanethi|544|91
+Kanhatola|335|92
+Kanti|29|93
+Kanti|110|94
+Kantegaon|354|95
+Kantaipalem|684|96
+Kanthi|216|97
+Kanti|78|98
+Khantara|55|99
+Kantipur|565|100
+Kanti|565|101
+Kanti|107|102
+Kanti|274|103
+Kantirampur|467|104
+Kanthipatti|467|104
+Kantirampur|467|105
+Kanthipur|467|105
+Kantapur|467|105
+Kantit|135|106
+Kanthipur|13|107
+Kaneti|624|108
+Kanti|200|109
+Kanthi Purwa|175|110
+Kantithai|624|111
+Kanthu Purwa|336|112
+Khanta|325|113
+Kanta Karaundi|154|114
+Kanta Purwa|325|115
+Kanhat|92|116
+Kanti Khera|92|116
+Kantain|47|117
+Khanthari|154|118
+Kanetha|562|119
+Kanteshwar|115|120
+Kaneta|702|121
+Kanthua|558|122
+Khantwar|233|123
+Kantari|702|121
+Kantsatpur|584|124
+Kanthol|87|125
+Kantipar|558|126
+Khanta|359|127
+Khantara|359|127
+Kanta|233|128
+Kanti Khera|319|129
+Kanti|78|130
+Kantant|337|131
+Kanethui|319|129
+Kanethu Buzurg|319|129
+Khanta|319|132
+Kant Dihas|634|133
+Kant Ganga|634|133
+Khanta Sasna|319|132
+Kantaul|596|134
+Kanti|634|135
+Kanta Man Singh|634|133
+Kanta Dube|634|133
+Kant|231|136
+Kant|231|137
+Khantha|231|138
+Kanta|231|139
+Kanti|97|140
+Kanta|613|141
+Kanthan|22|142
+Kanti|360|143
+Kantalapalle|727|144
+Kanti|543|145
+Kentil|180|146
+Kanetar|22|147
+Kentha|180|148
+Kenta|180|148
+Kenta|180|149
+Kanti|348|150
+Kantla Uparla|288|151
+Kantaga Tola|142|152
+Kantagaon|394|153
+Kantehalli|44|154
+Kanhatola|335|155
+Kantipara|299|156
+Kanthamala|453|157
+Kantalori|650|158
+Kente|34|159
+Kantaduari|392|160
+Kantipara|652|161
+Kaneti|754|162
+Kanatpur|47|163
+Khanet|288|164
+Kanhetar|288|165
+Khantipara|412|166
+Khannat|400|167
+Kenth Lahr|188|168
+Kanta|325|169
+Khanta|742|170
+Kanteli|655|171
+Kanthwal Lahr|188|172
+Kantraji|18|173
+Kantichandpur|26|174
+Kantipara|656|175
+Kanthagar|409|176
+Kanet|525|177
+Khanti|53|178
+Kantapara|525|179
+Kanthri|21|180
+Kenatanr|458|181
+Kantahardi|90|182
+Khaneta Malla|240|183
+Khaneta Talla|240|183
+Kanthipali|755|184
+Kanthipali|534|185
+Kanthipali|334|186
+Kantol|534|39
+Kanheti Purwa|336|187
+Kantoia|336|187
+Kantur|325|188
+Kanti|325|188
+Kanta|92|189
+Kantumali|734|3
+Kantinayanagudem|741|190
+Kanatalabanda|734|191
+Kantaram|734|192
+Kantaram|734|193
+Kantipalle|689|194
+Kantampalem|741|195
+Kantepudi|752|196
+Kantabanji|190|197
+Kantamaji|190|198
+Kantabanji|404|199
+Kantsumoi|404|200
+Kantesu|753|201
+Kantavaram|734|202
+Kantiguda|168|203
+Kanteru|227|204
+Kanthamraju Konduru|227|205
+Kantiguda|168|206
+Kantiguda|168|207
+Kantamnenivaripalem|164|208
+Kantur|404|209
+Kantipuram|734|210
+Kantubukkavalasa|377|211
+Kantabaliguda|40|212
+Kanti Nagavaram|178
+Kantlam|40|213
+Kantakapalle|377|214
+Kantmavarinattam|422|215
+Kantlum|689|216
+Kantri|258|217
+Khantawala Muwara|662|218
+Khantawala Muwara|662|219
+Khaneth|305|220
+Kantu|409|221
+Kanthari|580|222
+Kanta ki Nes|266|223
+Kanth|124|224
+Khantoli|450|225
+Kanatoli Kharak|450|226
+Kant|208|227
+Khantola|124|228
+Kantharia|322|229
+Cantonment|322|229
+Kanth Chhapra|66|230
+Kaneti|322|231
+Kanth Chhapra|95|232
+Khanta|407|233
+Kant|407|234
+Kanttola|407|234
+Kanti|589|235
+Kantavara|494|236
+Kantanahalli|58|237
+Kantipuram|758|238
+Kantevaderhalli|24|239
+Kantankunti|329|240
+Kanati|284|241
+Kanti|219|242
+Kantur|515|243
+Kantahi Chak|589|244
+Kanti|238|169
+Kanti|218|245
+Kante Koppal|127|246
+Kantenahalli|127|247
+Kanti|594|248
+Kantramajlu|276|249
+Kantapur|219|250
+Kantapur|127|251
+Kantarajpura|219|252
+Kanthari|413|253
+Kantanahalli|24|254
+Kantho|71|255
+Kantho|71|256
+Kanatur|219|242
+Kanterhalli|219|250
+Kantahi|372|257
+Kantamurnad|172|258
+Kantar|662|259
+Kanthapuram|165|260
+Kantmau|249|261
+Kantibigha|338|262
+Kantari|338|263
+Khanetu|238|264
+Khaneta|238|265
+Kanta Tapu|414|266
+Kantan|785
+Kanti|15|131
+Kantahi Chak|103|267
+Kanta|411|268
+Khanta|144|269
+Kantapahari|296|270
+Kantsarakunta|752|271
+Kantamgudem|694|272
+Kantha Thok|220|273
+Kanthari|220|274
+Kanathalli|491|275
+Kannatta|170|276
+Kantayyapalle|281|277
+Kanatiteruvu|265|278
+Kantamvaripalle|98|279
+Kantsaragunta|118|280
+Kantepalle|118|281
+Kanthalur|145|282
+Kanattukara|485|283
+Kannattupadani|485|284
+Kanthekavundansalai|279|285
+Kannetti Palam|472|286
+Kanattur|489|287
+Kanthampalaiyam|629|288
+Kantappakavundanvalasu|489|287
+Kantampalaiyam|489|289
+Kantampalaiyam|355|290
+Kantampalaiyam|490|291
+Kannattoppu|96|292
+Kantabera|553|293
+Kantu|81|294
+Kanti|618|295
+Kanthali|93|296
+Kanatoli|618|297
+Kantabartoli|52|298
+Kanta|395|299
+Kentai|52|300
+Kanatoli|447|301
+Kentoli|447|302
+Kanatoli|447|303
+Khanatoli|447|304
+Kanetoli|395|305
+Kanatoli|447|306
+Kantiswaram|469|307
+Kannattikulam|469|308
+Kannattan|83|309
+Kannattivilai|378|310
+Kanattampuliyur|433|311
+Kanattur|719|312
+Kentra|52|313
+Kantabila|52|314
+Kantasimla|138|315
+Kantamandi|52|314
+Kantala|553|316
+Kantol|553|317
+Kantharkora|37|318
+Kantabahal|179|319
+Kantanali|553|316
+Kantalai|179|319
+Kantalsuan|179|319
+Kantiapara|179|320
+Kantala|179|321
+Kanattur|27|322
+Kantapal|263|323
+Kantol|263|323
+Kantmegh|553|324
+Kantamila|263|325
+Kantamila|263|36
+Kantabania|277|326
+Kantaikoli|277|326
+Kantelkoli|555|1
+Kantabania|555|327
+Kanthmal|555|328
+Kantabania|555|328
+Kantor|263|329
+Kantio|263|330
+Kantapal|263|330
+Kantidighi|235|331
+Kantaipali|68|197
+Kantiali|68|332
+Kantibahal|68|333
+Khantamal|401|334
+Kantabahal|68|335
+Kantaikuli|599|336
+Kantapali|599|336
+Kantapali|37|337
+Kantabahal|37|338
+Kantapali|37|339
+Kanthimal|599|336
+Kantabahal|599|340
+Kantha|556|341
+Kantuani|556|342
+Kantiapadar|556|343
+Kanthipadar|556|344
+Kantisar|556|344
+Kantaikowa|553|345
+Kantapada|553|346
+Kantang|28|347
+Kantang|588|348
+Kanatal|33|349|||काणाताल

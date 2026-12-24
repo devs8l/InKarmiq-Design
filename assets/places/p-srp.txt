@@ -1,0 +1,362 @@
+|Palasbari|Bharuch|Phillaur|Puranpur|Anupgarh|Dalhousie|Dhuri|Maner|Mohammadabad|Bochaha|Shahganj|Paddhari|Naktideul|Kundheigola|Lunkaransar|Magrahat I|Vikas Nagar|Tonk|Siwani|Amloh|Patiyali|Dataganj|Kalan|Jalalabad|Etawah|Madhogarh|Jalaun|Tirwa|Gossaigaon Pt|Bilasipara Pt|Nilambazar|Kalapipal|Sidli Pt|Swarupnagar|Safidon|Kotkasim|Nathusari Chopta|Rampur|Junga|Shahzadpur ST|Mulana ST|Chaupal|Chhachhrauli|Kishangarh Bas|Naugaon|Behat|Bijnor|Hardwar|Karnal|Nakur|Rampur Maniharan|Muzaffarnagar|Babulgaon|Zira|Jagraon|Bhagwanpur|Roorkee|Narsan|Ludhiana East|Seelam Pur|Dadri|Faridabad|Modinagar|Sikandrabad|Hoshiarpur|Baraut|Khair|Bulandshahr|Joura|Gohad|Ghansawangi|Palam|Samrala|Parli|Shirur Anantpal|Khurja|Hathras|Sadabad|Firozabad|Kalamb|Sahawar|Sirsaganj|Mahavan|Gotegaon|Porsa|Aliganj|Chowtakur|Bichhua|Bhogaon|Tilhar|Farrukhabad|Shahjahanpur|Guna|Atrauli|Sikandra Rao|Derapur|Bhognipur|Khaga|Kheragarh|Kerakat|Sakaldiha|Chakia|Pichhore|Chainpur|Shahpur|Ghazipur|Zamania|Bhabua|Anjangaon Surji|Chandurbazar|Waraseoni|Bhandara|Obra|Behror|Kaimganj|Bhadohi|Gyanpur|Mirzapur|Handia|Rajatalab|Deosar|Chitrangi|Pataudi|Mawana|Najibabad|Dhampur|Dhaurahara|Mahmudabad|Mahasi|Kasimabad|Colonelganj|Nawabganj|Mohanlalganj|Haidergarh|Kanth|Thakurdwara|Naugawan Sadat|Anupshahr|Gunnaur|Himayatnagar|Sambhal|Musafirkhana|Rudauli|Amethi|Bilari|Nagireddypet|Papannapet|Manjhanpur|Gonda|Tarabganj|Utraula|Korutla|Bikapur|Baldirai|Shopian|Harraiya|Lambhua|Kadipur|Allapur|Ghanghata|Azamgarh|Muhammadabad Gohna|Jalalpur|Campierganj|Pratapgarh|Mehdawal|Nizamabad|Gorakhpur|Ghosi|Madhuban|Pahalgam|Padrauna|Mughalmaidan|Kathua|Allahabad|Gurdaspur|Pathankot|Karchhana|Phulpur|Mhow|Vadgam|Paraswada|Dera Baba Nanak|Baihar|Sultanpur Lodhi|Dharamkot|Deori|Salekasa|Batala|Birsa|Nakodar|Mukerian|Poundi Uproda|Kurkheda|Laharpur|Sihunta|Mohla|Pandariya|Tilda|Susner|Dhanaura|Garhmukteshwar|Debai|Kakinada Rural|Daraundha|Thuamul Rampur|Kalyanasingpur|Bandhugaon|Rayagada|Ananthagiri|Komarada|Kasinagar|Gummidipoondi|Tarari|Sarangpur|Biaora|Dewas|Chamoli|Udwant Nagar|Bhikiasain|Kaladhungi|Sonbhadra Banshi Suryapur|Marhaura|Chapra|Bihta|Kasya|Guthani|Chanpatia|Kuchaikote|Barauli|Idar|Goriakothi|Buxar|Dulhin Bazar|Tikari|Akorhi Gola|Barun|Rafiganj|Giriak|Warisaliganj|Asthawan|Barbigha|Bibhutpur|Vidyapati Nagar|Sirdala|Akbarpur|Tardih|Mokameh|Dandari|Misrikh|Sandila|Bharthana|Auraiya|Bhatkal|Gaya Town|Gurua|Sherghati|Kahalgaon|Punpun|Makhdumpur|Maheshpur|Rampurhat I|Mahua|Chehra Kalan|Kurhani|Patepur|Islampur|Noorsarai|Harnaut|Mohammdi|Bilgram|Veldurthi|Gaunaha|Anaicut|Thandrampet|Arani|Uthiramerur|Udayarpalayam|Thanjavur|Chatra|Shaligram Ram Narayanpur Hunterganj|Sarath|Duldula|Thirumayam|Sathankulam|Itamati|Bhusan Steel Limited|Charamal|Mahulpalli|Rahui
+Sherpur|BD||5
+Serpukhov|RU||5
+Sarapaka|689||4
+Sar-e Pul|AF||4
+Serpong|ID||4
+Sarpol-e Zahab|IR||4
+Sarpi|IT||4
+Sarpsborg|NO||4
+Sarapul|RU||4
+Sereflikochisar|TR||4
+Sarpara|189|1|3
+Sherpura|311|2|3
+Serra Preta|BR||3
+Serafina Correa|BR||3
+Sherpur|193|3|2
+Sherpur Kalan|101|4
+Sherpura|242|5
+Sherpur|288|6
+Sherpur|67|7
+Sherpur|103|8
+Sherpur Kalan|236|9
+Sharfuddinpur|128|10
+Sarpataha|200|11
+Sarapgarh|774
+Sarapdar|85|12
+Sarapali|68|13
+Sarapal|599|14
+Serpura|300|15
+Serpur|501|16
+Sherpur|569|17
+Sherpur|792
+Sherpur|26|18
+Sherpura|306|19
+Sherpur|477|20
+Sherpur|612|21
+Sherpur|295|22
+Sherpur Kuria|60|23
+Sherpur|60|24
+Sherpur Basgawan|249|25
+Sarpatpura|206|26
+Sherpura|206|27
+Sherpur|471|28
+Serfanguri|389|29
+Sarpamari|384|30
+Sherpur|388|31
+Sherpura|59|32
+Serfanguri|546|33
+Sarapul|505|34
+Sharfabad|195|35
+Sherpur Minawas|345|36
+Sherpura|49|37
+Sarpara|53|38
+Sherpur|53|39
+Sherpur|344|40
+Sherpur Solakhni|344|41
+Sarpat|53|42
+Sherpur|638|43
+Sarpur|345|44
+Sherpur|345|45
+Sherpur Pelon|72|46
+Sherpur Kalyan|301|47
+Sherpur|531|48
+Sharfabad|181|49
+Sherpur|72|50
+Sherpur Nakifpur|72|50
+Sharafpur|72|50
+Sherpur|72|51
+Sherpur|129|52
+Sarphali|1|53
+Sherpur|244|54
+Sherpur Khurd|153|55
+Sherpur Kalan|153|55
+Sherpur|531|56
+Sherpur|531|57
+Sherpur Khelmau|531|58
+Sherpur Nagla|129|52
+Sherpur Khurd|153|59
+Sherpur Kalan|153|59
+Sherpur|510|60
+Sharafabad|563|61
+Sherpur Khador|570|62
+Sherpur|237|63
+Sherpur|294|64
+Sherpur|215|65
+Sherpur Pukhta|215|65
+Sherpur Sodhian|67|7
+Sherpur|561|66
+Sherpur|349|67
+Sherpur|294|68
+Sherpur|131|69
+Sherpur|307|70
+Sarapgavhan Tanda|362|71
+Sarapgavhan|362|71
+Sarafarajpur|106|72
+Sherpur Ruar|153|73
+Sherpur|153|73
+Sarfrazpur|297|74
+Sarphrajpur|367|75
+Sherpur|294|76
+Sherpur|602|77
+Sherpur|602|78
+Sherpur Bhura|470|79
+Sarapdhari|1|80
+Sherpur|612|81
+Sherpur Madanpur|470|82
+Sherpur Qutbpur|470|82
+Sherpur Afzalpur|470|82
+Sherpur|139|83
+Sherpipariyapura|120|84
+Sherpipariya|120|84
+Sherpura|131|85
+Sherpura|250|86
+Sarafpalli|678|87
+Serpapra|285|88
+Sherpur|146|89
+Sherpur|60|90
+Sharafuddinpur|246|91
+Sharafabad|246|91
+Sherpur Sarai|246|91
+Sherpur|60|92
+Sherpur|228|93
+Sherpur|349|94
+Sherpur|602|95
+Sherpur Anandipur|470|79
+Sherpur|470|79
+Sherpur|464|96
+Sherpur|464|97
+Sarfapur|245|98
+Sherpur|353|99
+Sarepur|200|100
+Sherpur Saraiyan|566|101
+Sherpur|566|101
+Sharfuddinpur|566|101
+Sherpur|566|102
+Sherpur|57|103
+Sarpani|544|104
+Sherpur|544|104
+Sarpani|315|105
+Sherpur|236|106
+Sherpur|236|107
+Sherpur|544|108
+Sherpur Khurd|236|9
+Sarfabad|479|109
+Sarphapur|479|110
+Sarfabad|479|110
+Sherpar|335|111
+Sherpartola|335|111
+Sarpewara|313|112
+Sarpatwa|624|113
+Sherpur|345|114
+Sarparpur|246|115
+Sarphara|60|23
+Sherapatti|200|11
+Sherpur|200|11
+Sherpur|467|116
+Sherpur|467|117
+Sarpatti|135|118
+Sharfuddinpur|348|119
+Sherpur|13|120
+Sarpathai|622|121
+Sarpataha|622|122
+Sherpur|225|123
+Sherpur|136|124
+Sherpur Hasan|301|125
+Sherpur|301|125
+Sherpur Nannu|301|126
+Sherpur Balia|301|126
+Sherpur|175|127
+Sarpathra|175|127
+Serapur|47|128
+Sarpatha|336|129
+Sherpur Dhautari|236|130
+Sarfaraz Purwa|233|131
+Sherpur|325|132
+Sherpur Laul|154|133
+Sherpur|154|133
+Sarfaraznagar|325|134
+Sherpur Majra|301|126
+Sherpur|132|135
+Sherpur Patti Ehtamali|132|136
+Sherpur Bahlim|132|136
+Sherpur Patti Mustahkam|132|136
+Sharfuddinpur|562|137
+Sherpur|294|138
+Sherpur|702|139
+Sarpalli|121|140
+Sherpur Aitmadpur|132|135
+Sherapur|60|90
+Sherpur|702|141
+Sharfganj|700|142
+Sherpur|248|143
+Sarh Purwa|700|144
+Sherpur Mafi|132|145
+Sherpur Madho|132|145
+Sherpalli|685|146
+Sherpalli|137|147
+Sarpatahi|558|148
+Serapar|233|149
+Sherapur|233|150
+Sherpur|463|151
+Serapur|463|151
+Sherpurwa|463|151
+Saraprajpuram|690|152
+Sherpur Para|248|153
+Sherpur|248|153
+Sherpur|38|154
+Sharafpur|621|155
+Sherpur|319|156
+Sherapur|319|156
+Sherpur|38|157
+Sarpathia|38|157
+Sherpur|38|158
+Sarhapur|38|157
+Sharfuddinpur|461|159
+Sherpur|634|160
+Sherpur Buzurg|337|161
+Sherpur|466|162
+Sherpur Khurd|337|161
+Sharfupur|461|163
+Sarpatha|231|164
+Sarpataha|97|165
+Sarphara|634|166
+Sherpur|337|167
+Sharfuddinpur|337|161
+Sherpur Chamraha|231|168
+Sharfupur|466|169
+Sarphora|466|170
+Sarfatlon|340|171
+Sarpatahi|360|172
+Sarpatahi Khurd|360|172
+Sarput|585|173
+Sherpur|180|174
+Sherpur|348|175
+Sherpur|226|176
+Sherpur|523|177
+Sarpatahia|348|178
+Sharfuddinpur|348|179
+Sherpur|211|180
+Sherpur Majadar|331|181
+Sherpur-Shebhar|331|181
+Serpar|335|182
+Sharafkot|226|183
+Serpar|335|184
+Sherpur|185|185
+Sharf Ali Shahwala|244|54
+Sherpur Taiban|518|186
+Sherpur Sadda|185|185
+Serpar|365|187
+Serpar|365|188
+Sherpur|226|189
+Serpar|335|190
+Serpar|774
+Sherpur Dona|185|185
+Sherpur|193|191
+Sherpur|215|192
+Sarpatha|392|193
+Serpur|366|194
+Sherpur|47|195
+Sarpri|288|196
+Serpar|747|197
+Sarpani|412|198
+Sherapur|47|128
+Sarfarazganj|47|128
+Sarponga|89|199
+Sarpai|669|200
+Sherpur|562|201
+Sherpur|701|202
+Sherpur|294|203
+Sarapjit Purwa|47|128
+Sharafganj|700|142
+Sarpavaram|756|204
+Sherpur|46|205
+Sherpadar|190|206
+Sarpadar|404|207
+Sarapadu|168|208
+Serapai|404|209
+Sarepalli|734|210
+Sarapadu|753|211
+Sarpatguda|526|212
+Serpedu|422|213
+Sarphora|305|214
+Sherpura|86|215
+Sherpura|86|216
+Sarpati|268|217
+Sarpani|287|218
+Sarfanfartola|305|219
+Sarpat|346|220
+Sherpur|124|221
+Sherpur|639|222
+Sherpur|66|223
+Sherpur|66|224
+Sherpurwa|103|225
+Sharfuddinpur|103|225
+Sherpur Barahra|360|226
+Sarphora|46|227
+Sherpur|105|228
+Sherpur|232|229
+Sarfara|232|230
+Sherpur|74|231
+Sherpur|46|232
+Sherpur|322|132
+Sherpur|407|233
+Sherpura|103|234
+Sherpur|238|235
+Sherpur|76|236
+Sarpata|338|237
+Sherpur|338|238
+Sarapganj|123|239
+Sherpur|119|240
+Sherpur|123|241
+Sherpur|459|242
+Sarpatti|69|243
+Sherpur|69|244
+Sherpur|119|245
+Sherpur|119|246
+Sherpur|273|247
+Sherpur|318|56
+Sherpur|103|248
+Sherpur|318|249
+Sherpur|47|250
+Srapur|220|251
+Sherpur Rasulpur|249|252
+Sharpur Saraian|462|253
+Sarpankatte|18|254
+Sherpur|238|255
+Sherpur|238|256
+Sherpur|238|257
+Sharafuddinpur|314|258
+Sharfabad|103|259
+Sherpur|406|260
+Serpur|457|261
+Serpur|296|262
+Sherpur Piare|15|263
+Sherpur Jalal|15|264
+Sherpur|128|265
+Sherpur|15|266
+Sherpur|15|263
+Sherpur|123|267
+Sherpur|123|268
+Sherpur|123|269
+Sarfarazpur|175|270
+Sharfuddinpur|220|271
+Sarafarajapuram|162|272
+Sherpur|105|273
+Serpadi|429|274
+Serpapattu|430|275
+Serpakkam|430|276
+Serappakkam|431|277
+Serapuram|486|278
+Sarappallam|31|279
+Sherpur|589|280
+Serpur|589|281
+Sarpata|557|282
+Sarapani|454|283
+Sarappatti|96|284
+Serapadampillaitattu|378|285
+Sarpara|555|286
+Sarapa|263|287
+Sarapal|68|288
+Sarapkudar|68|289
+Sherpur|123|290

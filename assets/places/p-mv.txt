@@ -1,0 +1,452 @@
+|Kannur|Mawal|Mawpat|Partur|Sriperumbudur|Pachpadra|Jetpur|Modasa|Chotila|Mawsynram|Mawkyrwat|Mawphlang|Mawryngkneng|Bhoirymbong|Nongstoin|Mairang|Jirang|Bhognipur|Mawana|Moman Badodiya|Abu Road|Bichhiya|Akhnoor|Siddhapura|Bhatkal|Neem Ka Thana|Chitapur|Handwara|Jakhanikhal|Morni ST|Bina|Tikamgarh|Tilhar|Kalan|Kannauj|Orai|Tahrauli|Nowgong|Tirwa|Pokaran|Pynursla|Mawkynrew|Umling|Donka|Khatarshnong Laitkroh|Gohana|Kandaghat|Rajgarh|Pajhota|Nainbag|Baghpat|Baraut|Mohkhed|Sheopur|Kareda|Gangrar|Khekada|Ghaziabad|Faridabad|Badkhal|Ghanari|Tatgarh|Dhanaulti|Aklera|Chhabra|Bamor|Samana|Patiala|Khair|Muddebihal|Lingsugur|Jalkot|Nagalgidda|Kalamb|Hathras|Gotegaon|Yadgir|Chhibramau|Guna|Lateri|Derapur|Kalpi|Konch|Rath|Naraini|Kannod|Raniganj|Palera|Kulpahar|Mahoba|Khategaon|Sadar|Mugalsarai|Sakaldiha|Chakia|Datia|Jhansi|Maudaha|Bindki|Pailani|Banda|Baberu|Fatehpur|Surapur|Mavala|Bhogaon|Shahganj|Jaunpur|Sirathu|Kunda|Aurai|Mirzapur|Handia|Chunar|Lalganj|Kairana|Meja|Gyanpur|Sarojani Nagar|Bighapur|Purwa|Biswan|Maharajganj|Haidergarh|Sirauli Gauspur|Ramsanehighat|Dhampur|Rae Bareli|Sultanpur|Khaga|Manjhanpur|Bakshi Ka Talab|Sandila|Malihabad|Kanpur|Unnao|Colonelganj|Gunnaur|Bisalpur|Sambhal|Unchahar|Musafirkhana|Rudauli|Milkipur|Tarabganj|Amethi|Bilsi|Mau|Bironkhal|Sohawal|Jaisinghpur|Mankapur|Basti|Campierganj|Sallar|Sleemnbad|Jabalpur|Katni Nagar|Bara|Pratapgarh|Karchhana|Birsinghpur|Nurpur|Niwas|Baihar|Sonipat|Sultanpur Lodhi|Mukerian|Sidhauli|Phillaur|Pukhri|Harchakian|Churah|Dharwala|Dareeni|Pangi|Beawar|Bharwain|Sirsi|Sorab|Sardhana|Sagar|Kotdwara|Chaubatta Khal|Siana|Shikarpur|Koil|Shajapur|Sonkatch|Khujner|Tiloi|Gauriganj|Salon|Pentapadu|Bakavand|Adava|Hiramandalam|Daudnagar|Biaora|Narsinghgarh|Bayad|Bichiwara|Sult|Tanda|Desuri|Garhbor|Peesangan|Dhari|Someshwar|Ganai Gangoli|Amber|Baheri|Bareilly|Faridpur|Pilibhit|Kurtha|Hamirpur|Atarra|Hubli|Hanagal|Penukonda|Obuladevaracheruvu|Hirekerur|Honnali|Tumakuru|Kunigal|Koratagere|Nelamangala|Chik Ballapur|Channagiri|Hosanagara|Sringeri|Mudigere|Beltangady|Chikmagalur|Bhadravathi|Belur|Bantwal|Krishnarajanagara|Krishnarajpet|Sulya|Hosdurga|Kadur|Arsikere|Hiriyur|Sakleshpur|Alur|Holenarsipur|Arkalgud|Nagamangala|Mysuru|Somvarpet|Kudair|Koyilandi|Hospet|Sindhnur|Belagavi|Honavar|Yellapura|Kundapura|Baisi|Borio|Hardoi|Bilgram|Tirumakudalu Narasipura|Kanakapura|Chintamani|Bangarapet|Hosur|Pochampalli|Dharmapuri|Karimangalam|Harur|Talupula|Thottambedu|Tiruttani|Doravarisatram|Melmalaiyanur|Gingee|Vembakkam|Cheyyar|Vandavasi|Sulthanbathery|Udhagamandalam|Tirur|Meenachil|Chirayinkeezhu|Thiruvananthapuram|Kollegal|Karunagappally|Gobichettipalayam|Sankari|Valparai|Virudhachalam|Panruti|Thiruvidaimarudur|Koothanallur|Thiruvarur|Dadi|Sankarankoil|Kalkulam|Manur|Nanguneri|Eral|Thottiyam|Kadavur|Madurai East|Thirumayam|Ettayapuram|Vilathikulam|Devakottai|Kalaiyarkoil|Paramakudi|Tiruvadanai|Rajasingamangalam|Kadayanallur|Peravurani|Tiruchengode|Paramathi Velur|Yercaud|Rasipuram|Musiri|Veppanthattai|Alathur|M V 79|Mawshynrut
+Mwanza|TZ||7
+Mawlamyine|MM||6
+Mwene-Ditu|CD||5
+Mwene|CD||5
+Mwala|KE||5
+Mawana|136||4||मवना
+Mavoor|165||4
+Mavelikara|347||4
+Mawlai-Mawiong|177||4
+Mweka|CD||4
+Mawu|CN||4
+Mawang|CN||4
+Mevasseret Tsiyyon|IL||4
+Maevatanana|MG||4
+Mawlamyinegyunn|MM||4
+Mawlaik|MM||4
+Mwanza|MW||4
+Mwadui|TZ||4
+Mvomero|TZ||4
+Mwandege|TZ||4
+Mwanhuzi|TZ||4
+Mwinilunga|ZM||4
+Mavitayi|289|1|3
+Maval|484|2|3
+Mawpat|177|3|3
+Mavli|23||3|T
+Mawlai|177||3|T
+Mawthadraishan|740||3|T
+Mwingi|KE||3
+Mwandiga|TZ||3
+Mwansabombwe|ZM||3
+Mvurwi|ZW||3
+Mav Patoda|362|4|2||माव पाटोदा
+Mevalurkuppam|431|5|2
+Mewa Nagar|321|6
+Mewasa|85|7
+Mewali|663|8
+Mevasa|35|9
+Mawsynram|177|10
+Mawrongor|673|11
+Mawphlang|177|12
+Mawryngkneng|177|13
+Mawlyngkhung|448|14
+Mawliba|449|15
+Mawlashin|714
+Mawkarah|740|16
+Mawiong|740|16
+Mawhati|448|14
+Mawdoh|449|15
+Mawdem|448|17
+Mawar|464|18
+Mawala Khurd|136|19
+Mawana|59|20
+Mawal|50|21
+Mawai|142|22
+Mawa|202|23
+Mavlinguem|781
+Mavingundi|18|24
+Mavalli|18|25
+Mavanda Tarla|54|26
+Mavinsur|229|27
+Mawar|641|28
+Mawa Brahmanan|202|23
+Mewar|240|29
+Mawas|516|30
+Mewali|73|31
+Mawai|29|32
+Mawar|60|33
+Mewar|60|34
+Mawai Rahayak|471|35
+Mawal Mokhri|206|36
+Mawai|197|37
+Mawaiya|286|38
+Mawa Bilwari|471|39
+Mawa|207|40
+Mawdem|177|41
+Mawmarin|449|15
+Mawlat|177|42
+Mawphaniaw|740|16
+Mawskei|448|17
+Mawsmai|448|43
+Mawshaladiang|648|44
+Mawkdok|177|45
+Mawlangwir|673|11
+Mawthrap|740|16
+Mawwai|43|46
+Mavri|45|47
+Mawga|51|48
+Mewag|51|48
+Mawa|51|49
+Mewa|33|50
+Mawi Khurd|561|51
+Mawi Kalan|561|52
+Mawadhana|285|53
+Mewara|421|54
+Mawda|421|54
+Mewasa|308|55
+Mewasa|282|56
+Mawi Kalan|561|57
+Mawai|237|58
+Mawai Drain|570|59
+Mawai|570|60
+Mawa|444|61
+Mewasa|351|62
+Mawana|33|63
+Mawasa|198|64
+Mavasadola|442|65
+Mawi|136|19
+Mawai|131|66
+Mawl Kalan|104|67
+Mawi Sapan|104|68
+Mewgarhi|349|69
+Mavinbhavi|302|70
+Mavinbhavi|91|71
+Mewapur|367|72
+Mavinpalli|678|73
+Mavalni|1|74
+Mevnagar|602|75
+Mavai|120|76
+Mavanahalli|496|77
+Mawai|120|76
+Mawai|471|78
+Mavon|228|79
+Mawan|12|80
+Mawai Mukta|464|81
+Mawai Ahir|206|82
+Mawal|206|83
+Mawai|206|82
+Mawai|223|84
+Mawai|773
+Mewa Khera|330|85
+Mawasha|268|86
+Mawai Khas|97|87
+Mawai|29|88
+Mawalya|564|89
+Mawai|564|90
+Mawasa|268|91
+Mawaiya|13|92
+Mawai Kalan|566|93
+Mawai|566|94
+Mawai Khurd|566|93
+Mawaia|566|95
+Mawai|270|96
+Mawai Gird|197|97
+Mawaiya|223|98
+Mawai Khurd|564|90
+Mawa|245|99
+Mawaighat|330|100
+Mawai Buzurg|330|101
+Mawai Khurd|330|102
+Mevli|245|103
+Mavinamatti|496|104
+Mawai Walidad|330|101
+Mawaiya|245|103
+Mawai Zunnardar|330|102
+Mavala|354|105
+Mewra|146|106
+Mawai|330|102
+Mawai|200|107
+Mawai|200|108
+Mawai Kewat|558|109
+Mawai Kalan|97|110
+Mawaiya Hardopatti|467|111
+Mawaiya|135|112
+Mawaiya|348|113
+Mawaiya Hinduani|348|113
+Mawaiya Turkani|348|113
+Mawaiya|135|114
+Mawai Khurd|135|115
+Mawai Kalan|135|115
+Mawi|699|116
+Mawaiya|348|117
+Mawaiya Than Singh|467|118
+Mawaiya Bachhgoti|467|118
+Mawaiya|154|119
+Mawaiya|20|120
+Mawai|20|121
+Mawan Khera|20|121
+Mawaiya Khurd|47|122
+Mawaiya Kalan|47|122
+Mawaia|92|123
+Mewa Lal Purwa|92|123
+Mawaiya|325|124
+Mawai|325|125
+Mawaya Khurd|325|124
+Mawaia|325|126
+Mawaya Kalan|325|124
+Mewla Mafi|301|127
+Mewa Jat|301|127
+Mewa Nawada|301|127
+Mawaia|92|128
+Mawaiya|38|129
+Mawai|245|103
+Mawaiya|245|130
+Mawai|245|130
+Mawai|558|131
+Mawai|154|132
+Mawaiya|220|133
+Mawai Khurd|154|134
+Maweya|186|135
+Mawaya Mauti|20|136
+Mewa|233|137
+Mewa Hasanganj|702|138
+Mawaiya|101|139
+Mawai|702|140
+Mawai|92|141
+Mawaiya|700|142
+Mawai|248|143
+Mewapur|248|144
+Mewa Singh|233|145
+Mawaiya|700|146
+Mewli|295|147
+Mawai Kalan|565|148
+Mawanbakhli|240|149
+Mawaiya|248|150
+Mawakkupur|38|151
+Mawai Khurd|565|148
+Mawai|233|152
+Mawapokhar|38|151
+Mewari Jot|319|153
+Mawwi|231|154
+Mawai|97|110
+Mawur|340|155
+Mavai|543|156
+Mavai|210|157
+Mawai Tola|543|158
+Mawaiya Raksel|348|159
+Mawaiya Pahalwan|348|159
+Mawaiyan Kalan|97|160
+Mawaiya Lawain|348|161
+Mawaiya|348|161
+Mawaiya Kalan|348|159
+Mawarpur|348|161
+Mawhariya|65|162
+Mawa|188|163
+Mawai|142|164
+Mawikhara|335|165
+Mawai|43|166
+Mewa Singhwala|185|167
+Mawa Banth|215|168
+Mawa|215|168
+Mawai Brahmanan|220|133
+Mawai|220|133
+Mawai Musalmanan|220|133
+Mawaiya|47|169
+Mawai|193|170
+Mawa|288|171
+Mawa|188|172
+Mawa|288|173
+Mawa|288|174
+Mawa|188|175
+Mawai Purwa|325|103
+Mawaiya|325|103
+Mawani|288|176
+Mewar Gate|351|177
+Mawa|444|178
+Mavinkop|18|179
+Mavingadde|18|24
+Mavinkod|18|24
+Mavina Ballikoppa|58|180
+Mawi Miran|136|181
+Mewan|136|19
+Mavinakuli|58|182
+Mavalgodu|58|182
+Mavinakere|58|182
+Mawas|240|183
+Mawa Kot|240|183
+Mewa|240|184
+Mawai|294|185
+Mewali|294|186
+Mewan|349|187
+Mewasa|59|188
+Mawara|268|189
+Mawarkheri|268|189
+Mawasa Khurd|86|190
+Mawai|700|191
+Mawai|700|192
+Mawai|700|142
+Mawaya|92|193
+Mavunjipadu|7|194
+Mavalliguda|320|195
+Mavel|526|196
+Mavidijola|40|197
+Mawa Bigha|338|198
+Mawalia|86|199
+Mawasa Kalan|86|200
+Mevasi|663|201
+Mewara|258|202
+Mawalgaon|346|203
+Mawana|82|204
+Mewi Khurd|109|205
+Mewi Kalan|109|205
+Mawela ka Gurha|443|206
+Mawaji ka Gurha|443|206
+Mewaria|351|207
+Mewarigaja|124|208
+Mawai|346|209
+Mawani|100|210
+Mewal|208|211
+Mawai Kalan|322|212
+Mawai|322|212
+Mawai|322|213
+Mewa Patti|322|214
+Mewati|322|214
+Mawaiya Patti|60|33
+Mawaiya Khas|60|33
+Mewa Sharfapur|322|214
+Mewatpura|101|215
+Mewatpur|101|139
+Mewa Bigha|639|216
+Mawai Jar|223|217
+Mawaiyan ka Purwa|330|218
+Mavnur|264|219
+Mavkop|475|220
+Mavali|58|180
+Mavinasara|58|182
+Mavaturu|758|221
+Mavillakuntapalle|758|222
+Mavintop|475|223
+Mavinakatte|438|224
+Mavinkunte|24|225
+Mavinkatte|24|226
+Mavattur|24|227
+Mavinkunte|329|228
+Mavahalli|491|229
+Mavinakatte|438|230
+Mavinakoppa|58|231
+Mavina Hakkal|58|231
+Mavinakana|58|231
+Mavinagadde|58|231
+Mavalli|284|232
+Mavinkere|284|233
+Mavur|276|234
+Mavinabidakul|284|235
+Mavinaguni|284|235
+Mavingadi|284|233
+Mavinahole|438|230
+Mavinakere|58|236
+Mavinakere|284|235
+Mavinakere|219|237
+Mave|276|238
+Mavattur|127|239
+Mavinakere|140|240
+Mavanjibailu|276|241
+Mavinakatte|283|242
+Mavinahalli|284|243
+Mavatanahalli|219|244
+Mavinamadu|283|245
+Mavinhalli|219|246
+Mavanur|219|247
+Mavinkere|219|248
+Mavanur|219|249
+Mavanur|127|239
+Mavinakattekoppal|140|240
+Mavinakere|140|250
+Mavinahalli|127|251
+Mavanur|219|248
+Mavinahalli|219|246
+Mavinahalli|172|252
+Mavinamaradahalli|341|253
+Mewa Khera|220|133
+Mavatt|165|254
+Mawasa|206|83
+Mavinahalli|761|255
+Mavinmadu|91|256
+Mavaji|276|241
+Mavinkatte|317|257
+Mavinkurve|18|258
+Mavinmane|18|259
+Mavkhand|18|259
+Mavinakurve|18|25
+Mavinaguli|494|260
+Mawaiya|94|261
+Mawahsol|456|262
+Mawaia|220|263
+Mawaiya|220|264
+Mawa Purwa|220|264
+Mavatur|24|226
+Mavinhalli|127|265
+Mavathur|495|266
+Mavukere|491|267
+Mavahalli|170|268
+Mavattur|781
+Mavattur|487|269
+Mavattur|487|270
+Mavadipatti|265|271
+Mavadipatti|265|272
+Mavirippatti|265|273
+Maverippatti|265|273
+Mavendlavaripalle|758|274
+Mavidigunta|759|275
+Mavenduru|422|276
+Mavillapadu|759|277
+Mavuru|281
+Mavandal|432|278
+Mavattambadi|432|279
+Mavandal|430|280
+Mavandal|430|281
+Mavalavadi|430|282
+Mavati|356|283
+Mavinhalla|116|284
+Mavandiyur|145|285
+Mavadimala|166|286
+Mevarkala|473|287
+Mavartalkonam|473|288
+Mavattur|493|289
+Maveli|472|290
+Mevani|489|291
+Mavelipalaiyam|70|292
+Mavadap|279|293
+Mavadandal|433|294
+Mavadikuppam|433|295
+Mavattiruppu|31|296
+Mavattagudi|437|297
+Mavur|437|298
+Mawatoli|218|299
+Mavadikudi|721|300
+Maviluttu|721|300
+Mavilai|187|301
+Mavilar|187|301
+Mavadi|469|302
+Mavadi|469|303
+Mavidupannai|378|304
+Mavalippatti|27|305
+Mavattur|490|306
+Mavalingampatti|151|307
+Mavur|96|308
+Mavadippatti|96|308
+Mavilipatti|378|309
+Mavilodai|378|310
+Mavalikottai|434|311
+Mavilingai|434|312
+Mavilangai|83|313
+Mavidudikkottai|434|311
+Mavilangal|83|314
+Mavur|83|314
+Mavilangai|83|315
+Mavadikal|721|316
+Mavadukurichchi|31|317
+Mavureddipatti|355|318
+Mavureddipalaiyam|355|319
+Mavuttu|70|320
+Mavar|355|321
+Mavilippatti|27|322
+Mavalingai|379|323
+Mavalingai|379|324
+M.v. 79|403|325
+Mawshynrut|449|326
+Mawkyrwat|673|11
+Mawthadraishan|449|15
+Mawkynrew|177|42

@@ -1,0 +1,174 @@
+|Anekal|Gangapur|Morena|Rath|Badoni|Khategaon|Murshidabad Jiaganj|Ratnagiri|Kalakote|Taranagar|Talbehat|Sawayajpur|Madhogarh|Parli|Biloli|Tilhar|Pohri|Sikandra|Derapur|Lalganj|Sadar|Tansen|Pichhore Or Dabra|Chunar|Itarsi|Jalgaon Jamod|Sakaldiha|Chand|Chakia|Chainpur|Indergarh|Mohania|Bhabua|Robertsganj|Maudaha|Bindki|Ramnagar|Devendranagar|Shahganj|Unchahara|Mirzapur|Sarai|Purwa|Jamunaha|Bahraich|Sheosagar|Maharajganj|Powayan|Gonda|Utraula|Itwa|Tulsipur|Mankapur|Bansi|Charar E Shrief|Mehnagar|Tanda|Basti|Rudhauli|Khalilabad|Azamgarh|Mehdawal|Sallar|Sahjanwa|Ghanghata|Khajni|Sagri|Bansgaon|Gola|Ghosi|Kaptanganj|Kasya|Bara|Barwaha|Bichhiya|Ghughari|Khuldabad|Malihabad|Lakhimpur|Bajag|Kotdwara|Dhama|Unchahar|Ambadala|Mathili|Mudulipada|Gudari|Padmapur|Pachipenta|Bandhugaon|Podia|Malkangiri|Ranastalam|Kasinagar|Revelganj|Garkha|Bagaha|Mainatanr|Bhorey|Dhaulchhina|Nawabganj|Faridpur|Ballia|Bansdih|Sikanderpur|Jehanabad|Sasaram|Itarhi|Dinara|Sanjhauli|Kundgol|Ron|Hanagal|Harihara|Chik Ballapur|Bagepalli|Tirthalli|Narasimharajapura|Barachatti|Sonduru|Alinagar|Mandya|Hasanparthy|Purnia East|Karandighi|Chanchal II|Burwan|Gola Gokaran Nath|Bargur|Barkagaon|Kamdara|Tikabali
+Zigong|CN||7
+Jaigaon|705||5
+Jiagedaqi|CN||5
+Ziguinchor|SN||5
+Zhigou|CN||4
+Jiagao|CN||4
+Jiguani|CU||4
+Zighout Youcef|DZ||4
+Zhigulevsk|RU||4
+Jigani|328|1|3
+Zigon|MM||3
+Jigthan|480|2
+Jigni|131|3
+Jigni|223|4
+Jigna|270|5
+Jiyagaon|268|6
+Jiaganj|418|7
+Jaigarh|79|8
+Jigini|87|9
+Jigsanatal|280|10
+Jigsana|280|10
+Jigsanatibba|280|10
+Jignau|157|11
+Jigni|220|12
+Jaiga|206|13
+Jayagaon|297|14
+Jigla|121|15
+Jiginia|60|16
+Jigni|57|17
+Jigna|464|18
+Jignis|464|19
+Jigni|337|20
+Jigna|13|21
+Jiginiya|224|22
+Jiginiyan|224|23
+Jigna|135|24
+Jhigarpura|216|25
+Jigaon|293|26
+Jigna|566|27
+Jigana|544|28
+Jigna|566|29
+Jigina|544|30
+Jignia|270|31
+Jigina|544|32
+Jigni|544|33
+Jigni Purwa|544|33
+Jhigri Dihra|544|33
+Jigina|624|34
+Jigni|544|30
+Jignaura|223|35
+Jigni|245|36
+Jigna|65|37
+Jigdaha|107|38
+Jaigahan|200|39
+Jignahat|65|40
+Jigna|135|41
+Jignauri|135|41
+Jiganhawa|622|42
+Jaigopal Khera|20|43
+Jignaha|358|44
+Jiginian Mahipal Singh|336|45
+Jiganian Jaskaran Singh|336|45
+Jigalhitola|76|46
+Jigna|76|46
+Jigaon|92|47
+Jiginian Zamima Indar Kho|60|48
+Jigna|233|49
+Jignan|463|50
+Jignan Ghat|463|50
+Jigni|463|50
+Jignan|359|51
+Jigna|463|52
+Jignan Mafi|359|51
+Jignan Habibpur Mafi|359|51
+Jigaria|233|53
+Jignan Buzurg|359|54
+Jignan Khurd|359|54
+Zaigipur|584|55
+Jigni|337|56
+Jigna|461|57
+Jiginian|319|58
+Jigna|319|58
+Jigni|319|58
+Jigna|319|59
+Jignan|634|60
+Jigarsandi|337|61
+Jigna|634|62
+Zaigund|340|63
+Jigna|231|64
+Jignan|634|65
+Jigani Dand|231|66
+Jigna Tiwari|231|66
+Jigna Babu|231|66
+Jigni Mustakil|231|66
+Jigni Ahtimali|231|66
+Jignan Karmanpur|337|67
+Jigna Bhaon|231|68
+Jigni Buzurg|231|69
+Jigni Khurd|231|69
+Jigna|466|70
+Jiganaha|360|71
+Jigni|360|72
+Jigna|360|72
+Jigna|348|73
+Zigadi|529|74
+Jhigraghat|142|75
+Jhigarhata|142|76
+Jhigratola|142|75
+Jaigopal|480|77
+Jigani Khera|154|78
+Jiginian|175|79
+Jhigri|400|80
+Jhigritola|400|80
+Jaigaon|240|81
+Jaighant|68|82
+Jigna|92|83
+Jigidi|404|84
+Jigriguda|403|85
+Jigidiguda|403|86
+Jigiribhata|404|87
+Jiggadi|404|88
+Jigiram|753|89
+Jaiguda|168|90
+Jigidipalle|403|91
+Jigidipalle|403|92
+Jigulupeta|40|93
+Jaiguda|526|94
+Jigna|66|95
+Jigna|66|96
+Jigni|105|97
+Jigna|105|98
+Jigna Pandit|232|99
+Jigna Dube|232|99
+Jigna Panre|232|99
+Jigal|346|100
+Jigrawan|46|47
+Jiginian Bhagwantpur|322|101
+Jiginian Patti Tisua|322|102
+Jiginian|60|16
+Jigni|332|103
+Jignahra|332|103
+Jigni|332|104
+Jigirsanr|332|105
+Jiga Bigha|406|106
+Jigina|76|107
+Jigna|407|108
+Jigna|76|109
+Jigni|76|110
+Jiglur|264|111
+Jigeri|476|112
+Jigalur|476|112
+Jigalikop|475|113
+Jigali|438|114
+Jiganahalli|491|115
+Jiganivandlapalli|491|116
+Jigalgod|58|117
+Jigalemane|284|118
+Jaigir|238|119
+Jiginihalli|316|120
+Jaighata|273|121
+Jigundipatna|140|122
+Jayagiri|693|123
+Jiagachhi|94|124
+Jiagachhi|504|125
+Jiagachhi|144|126
+Jigarhati|418|127
+Jigna|175|128
+Jigur|781
+Jigale|328|1
+Jigairapalli|487|129
+Jhigjoretoli|218|130
+Jigatoli|447|131
+Jiginagam|402|132

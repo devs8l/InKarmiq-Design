@@ -1,0 +1,342 @@
+|Bhusawar|Kalburgi|Chintapalle|Rani|Dhod|Jhalda I|Tangi|Miraj|Pandharpur|Paithan|Bausi|Ganderbal|Udhampur|Gharaunda|Ismailabad ST|Banda|Titabor|Tarasingi|Safidon|Khanpur ST|Chachyot|Tohana|Kesli|Yavatmal|Bilaspur|Vemanpally|Rupbas|Sindkhed Raja|Manwath|Patiala|Latur|Nilanga|Mat|Lohara|Aland|Basavakalyan|Sonakhan|Bhanupratappur|Tanoor|Biloli|Samudrapur|Etah|Bazarhatnoor|Amritpur|Pangal|Chhibramau|Sikandra|Machhlishahr|Jhiranya|Raisen|Sakaldiha|Saidpur|Rajnagar|Chakia|Athner|Mohammadabad|Mohadi|Robertsganj|Ramchandrapur|Majhiaon|Khurai|Afzalpur|Madawara|Mangawan|Gurh|Karwi|Patti|Badlapur|Mariahu|Handia|Gyanpur|Bhadohi|Koraon|Lalganj|Rajatalab|Meja|Kerakat|Pindra|Mahmudabad|Ikauna|Maharajganj|Boniyar|Khaga|Narwal|Mahagaon|Unchahar|Ramsanehighat|Sahaswan|Amethi|Balrampur|Bisauli|Mau|Itwa|Bansi|Kathlapur|Baldirai|Lambhua|Harraiya|Kadipur|Basti|Jalalpur|Akbarpur|Shahganj|Rudhauli|Muhammadabad Gohna|Sahjanwa|Khajni|Bansgaon|Gola|Sagri|Bhamragad|Semaria|Niphad|Tarn Taran|Gunderdehi|Kurud|Sultanpur Lodhi|Sadak Arjuni|Kalwan|Amgaon|Khadganva|Kasdol|Laharpur|Pangi|Dhanora|Kangra|Durgkondal|Belgahana|Mungeli|Thanakhamria|Nadaun|Sajjangarh|Maredumilli|Y Ramavaram|Rampachodavaram|Rengali|Bijapur|Usur|Manuguru|Rae Bareli|Araku Valley|Gudem Kotha Veedhi|Rajavommangi|G Madugula|Daraundha|Ambadala|Parchur|Mathili|Kundura|Munchingi Puttu|Pedaparupudi|Katekalyan|Pachipenta|Ananthagiri|Bastanar|Ramabhadrapuram|Serango|Chitrangi|Buttayagudem|Baniapur|Barhara|Arrah|Arwal|Gairsain|Lamgada|Dhari|Gaunaha|Gangolihat|Tilhar|Buxar|Jehanabad|Dehri|Nabinagar|Medininagar Daltonganj|Padwa|Bairia|Dumaria|Pratappur|Lawalaung|Ballikurava|Chewara|Somandepalle|Nelamangala|Channagiri|Belur|Samastipur|Bibhutpur|Chauparan|Ichak|Manigachhi|Babubarhi|Singhia|Hassan|Nagamangala|Kahara|Alur|Kharagpur|Sirsi|Sherghati|Bodh Gaya|Kursela|Dhuraiya|Kahalgaon|Thakurgangti|Dariapur|Karandighi|Pakaur|Murarai I|Nabagram|Parbalpur|Patepur|Baisa|Hardoi|Sidlaghatta|Chinthakommadinne|Kolar|Mohiuddinagar|Bargur|Pappireddipatti|Veerapunayunipalle|Nambulipulikunta|Gandlapenta|Chimakurthi|Pulicherla|Venkatagiri|Karra|Kanke|Ormanjhi|Sonahatu|Murhu|Kisko|Latehar|Chandwa|Duldula|Palkot|Kuchai|Narasinghpur|Gora Bauram|Kusheshwar Asthan|Suriya|Phiringia|Thakurgarh|Banarpal
+Baoshan|CN||7
+Busan|KR||7
+Baoshan|CN||6
+Boston|US||6
+Bhusawal|205||5
+Business Bay|AE||5
+Bosque Saude|BR||5
+Boshan|CN||5
+Baoshan|CN||5
+Bou Saada|DZ||5
+Bush|EG||5
+Bushehr|IR||5
+Bouskoura|MA||5
+Bushwick|US||5
+Busselton|AU||4
+Boussu|BE||4
+Bousse|BF||4
+Boa Esperanca|BR||4
+Businga|CD||4
+Bossangoa|CF||4
+Bosconia|CO||4
+Bosconia|CO||4
+Bushey|GB||4
+Boston|GB||4
+Busumbala|GM||4
+Bostanabad|IR||4
+Busto Arsizio|IT||4
+Boscoreale|IT||4
+Busia|KE||4
+Boseong|KR||4
+Bussum|NL||4
+Bustos|PH||4
+Bushekeri|RW||4
+Busogo|RW||4
+Bushenge|RW||4
+Bosaso|SO||4
+Boshkengash|TJ||4
+Buston|TJ||4
+Bostanli|TR||4
+Buseresere|TZ||4
+Bosse|UA||4
+Busia|UG||4
+Busesa|UG||4
+Bossier City|US||4
+Bustleton|US||4
+Bhusawar|312|1|3||भुसवार
+Bhusan Steel Limited|263||3|T
+Bosanska Krupa|BA||3
+Bossembele|CF||3
+Buesaco|CO||3
+Boshruyeh|IR||3
+Bussolengo|IT||3
+Boskoop|NL||3
+Busko-Zdroj|PL||3
+Bousso|TD||3
+Busolwe|UG||3
+Busembatia|UG||3
+Bostonia|US||3
+Bhosga|229|2
+Busikota|734|3
+Busi|109|4
+Bosana|54|5
+Bhusudih|93|6
+Bhushandapur|426|7
+Bhusandpur Sasan|426|7
+Bhose|598|8
+Bhosa|44|9
+Bhos|480|10
+Bausi|550|11
+Busarbog|640|12
+Bushani|22|13
+Bhusli|181|14
+Bhustala|161|15
+Bhusakamalpur|73|16
+Bosagaon|387|17
+Bhusandapala|241|18
+Bhuslana|195|19
+Busana|43|20
+Bhusla|143|21
+Bosti|572|22
+Bhusora|73|23
+Bhosa|1|24
+Bausena|82|25
+Busnai|683|26
+Bosoli Ka Nagla|312|27
+Bhosa|293|28
+Bhosa|106|29
+Bosar Khurd|104|30
+Bhosa|367|31
+Bhoslewadi|367|32
+Bosau|139|33
+Bhosga|111|34
+Busnur|229|35
+Bhosga|303|36
+Bhusangi|229|2
+Bhusripali|652|37
+Busatola|394|38
+Bhosi|691|39
+Bhosi|121|40
+Bhosa|9|41
+Bausa|250|42
+Bhausra|354|43
+Bhusera|246|44
+Busareddipalli|692|45
+Bhusi|471|46
+Bhausingh Ka Purwa|464|47
+Bhusola|200|48
+Bhausinghpura|529|49
+Bhusi Meta|88|50
+Bhusaula|566|51
+Bhusipur|236|52
+Bhuska|286|53
+Bhusikrit Purwa|566|54
+Bhusar|286|53
+Bhuskum|315|55
+Bhusahula|236|56
+Bhusia|566|54
+Bhosa|313|57
+Bhusauliya|624|58
+Bhusariatola|651|59
+Bhusuwa|458|60
+Bhusa|73|61
+Bhosgi|229|62
+Bhusra|157|63
+Busaul|78|64
+Bhusuri|78|65
+Bhausinghpur|565|66
+Bhusahar|97|67
+Bhusila|200|68
+Bhusahara|200|69
+Bhusalpur|348|70
+Bhaosinghpur|467|71
+Bhusaula|467|72
+Bhausara Jagir|348|73
+Bosi|135|74
+Bhusaula|13|75
+Bhusand|348|70
+Bhuska|348|76
+Bhausaria Kalan|348|76
+Bhusot|200|48
+Bhusaula|200|48
+Bhausinghpur|200|77
+Bhusaili|13|78
+Bhusna|47|79
+Buseli Purwa|358|80
+Bhausiganj|92|81
+Bhausi|92|81
+Bhausi Purwa|92|81
+Bausian|324|82
+Bushahra|245|83
+Bausar|186|84
+Bhosa|1|85
+Bhusai Pande ka Purwa|92|86
+Bhausinghpur|325|87
+Bhoes|295|88
+Bhosiawan|700|89
+Bhosupur|700|89
+Busahri|700|89
+Bhosinghpur|700|89
+Bhuselia|463|90
+Bhusaia|295|91
+Bausara|565|92
+Bhusailwa|463|90
+Busailwa|359|93
+Bhusaula|359|94
+Bushanraopeta|690|95
+Bhausa|38|96
+Bhosia|97|67
+Bhuska|38|97
+Bhosandi|97|67
+Bhausia|319|98
+Bhau Singhpur|38|99
+Bhosranpur|97|67
+Bhausinghpur|319|100
+Bhusauli|461|101
+Bhau Singhpur|461|102
+Bhusaula|38|99
+Bhusaundi|200|103
+Bhusuri|319|104
+Bhusera|319|104
+Bhuswan|466|105
+Bhaua Shahid|231|106
+Bheosa|231|107
+Bhuswal Khurd|231|108
+Bhuswal Buzurg|231|108
+Bhausi|231|109
+Bhusmal|337|110
+Bhusawal|231|108
+Bhausagra|465|81
+Busal|22|13
+Bhusewada|366|111
+Busaul|78|112
+Bhuse|482|113
+Bhussa|524|114
+Bhusrenga|653|115
+Bhusrenga|393|116
+Bospur Jadid|185|117
+Busowal|185|117
+Bhusaritola|365|118
+Bhusani|482|119
+Bhosa|365|120
+Bhuskidand|746|121
+Bhusra|652|122
+Bhusaila|47|123
+Busmas|288|124
+Bhusamkuro|366|125
+Bhosgala|366|125
+Bhusehr|188|126
+Bhuski|394|127
+Bhoska|299|128
+Bhusandi|657|129
+Bhusandi|655|130
+Busal|222|131
+Bhosarda|326|132
+Bhushala|792
+Busigandi|734|133
+Busikota|734|134
+Busigudem|734|135
+Baosanpali|401|136
+Bhusadera|401|136
+Bosagudem|586|137
+Busapuram|586|138
+Busarayi|689|139
+Bhusai Purwa|92|140
+Busai Purwa|92|140
+Bosbera|734|141
+Busikonda|734|142
+Busulapalem|734|143
+Busipalle|734|144
+Bhusi|46|145
+Busdambar|404|146
+Bhusayyapalem|738|147
+Bushriguda|403|148
+Busanguda|168|149
+Busiputtu|734|150
+Busputtu|734|150
+Busilividi|734|144
+Bhushanagulla|164|151
+Bhusaras|591|152
+Busivalasa|753|153
+Bushipadu|734|154
+Bhosdiras|320|155
+Busayavalasa|377|156
+Busabo|526|157
+Busikhoh|622|158
+Bushireddigudem|178
+Busarajupalle|741|159
+Bhusanw|66|160
+Bhusahula|305|161
+Bhusahula|305|162
+Bhusura|639|163
+Bosrakhet|287|164
+Busauri|346|165
+Busauri|124|166
+Bhuski|105|167
+Bushail|100|168
+Bhusauri|60|169
+Bhosrampur|407|170
+Bhusain Chak|406|171
+Bhusahula|76|172
+Bhusauli|338|173
+Bhusihi|110|174
+Bhusura|110|175
+Bhusaula|332|176
+Bhusia|238|177
+Bhusia|589|178
+Bhusar|589|179
+Busavaripalem|738|180
+Busri Bigha|459|181
+Bussayyagaripalle|758|182
+Bhusandra|329|183
+Bussenhalli|438|184
+Buskal|219|185
+Bhusari|69|186
+Bhuswardih|69|187
+Bhusandih|218|188
+Bhuswa|218|189
+Bhusai|218|189
+Bhusaur|273|190
+Bausi|152|191
+Bhusna|69|192
+Bhosaria|69|192
+Bhustenahalli|219|193
+Busanadrakoppal|140|194
+Busandra|140|194
+Bhuswardih|71|195
+Bosmarnhalli|219|196
+Bhusi Chak|130|197
+Bosia|471|46
+Bhusankeri|18|198
+Bhus Bhusiya|238|199
+Bhusia|238|200
+Bushmaratola|411|201
+Bhusar|550|202
+Bhuska|314|203
+Bhuska|396|204
+Bhusitola|66|205
+Bhusamani|504|206
+Bhuska|457|207
+Bhusna|296|208
+Bhuskul|418|209
+Bhausinghpur|123|210
+Bhusahi|15|211
+Bhusabari|94|212
+Bausra|220|213
+Busadhalli|491|214
+Busureddipalle|278|215
+Busanahalli|170|216
+Bhaosinghpur|69|217
+Businaikanur|487|218
+Bosinayakkanahalli|265|219
+Busireddipalle|278|220
+Bosireddipalle|278|220
+Busapalle|758|221
+Bosannagaripalle|758|222
+Bhusurapalle|98|223
+Busipalli|281|224
+Bosagunta|759|225
+Bhosatoli|618|226
+Bhusur|618|226
+Bhusur|81|227
+Bhusur|81|228
+Bhusudih|81|229
+Boesatoli|618|230
+Bhusaria|110|174
+Bhusa Khad|399|231
+Bhusur|398|232
+Bhusarpattoli|399|231
+Bhusar|399|231
+Bhusar|398|233
+Bhusritola|454|234
+Bhusunritoli|447|235
+Bosokera|455|236
+Bhusuka|277|237
+Bhuskaul|273|238
+Bhuskurwa|273|239
+Bhusar|235|240
+Bhusangia|402|241
+Bhuasuninali|553|242
+Bhusubhusa|241|18
+Bhusan Steel Limited|553|243

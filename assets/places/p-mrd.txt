@@ -1,0 +1,214 @@
+|Manamunda|Ponda|Maregaon|Man|Tamar I|Solapur North|Rehti|Patiala|Kodala|Kasimabad|Ananthagiri|Padara|Dattirajeru|Dhoraji|Katra|Wargal|Ambala Cantonment|Chakarnagar|Tahrauli|Bidhuna|Hiriyur|Nilagiri|Assandh|Rajouri|Theog|Rahatgarh|Tiosa|Sunam|Gandai|Vikarabad|Pathri|Samana|Rajpura|Lohara|Gangakhed|Bhanupratappur|Nagri|Dhamtari|Kanker|Narharpur|Nandghat|Kalher|Arvi|Samudrapur|Warora|Bahoriband|Masalpur|Nandigama|Auraiya|Sirali|Buxwaha|Raisen|Jakhania|Patera|Shahpur|Ghoda Dongri|Akot|Fatehpur|Tyonda|Jaunpur|Pawai|Bhadohi|Handia|Dhanora|Lalganj|Purwa|Kaiserganj|Colonelganj|Mohanlalganj|Haidergarh|Rae Bareli|Kanpur|Payagpur|Musafirkhana|Akbarpur|Chail|Rithi|Bandhogarh|Manpur|Nowrozabad|Allahabad|Maheshwar|Udaypur|Lawan|Lakhimpur|Bhattiyat|Mohla|Bodla|Mungeli|Bindranavagarh Gariyaband|Bhandaria|Salon|Ramsanehighat|Rajavommangi|Dummugudem|Thuamul Rampur|Rayagada|G Madugula|Machh Kund|Nandapur|Peda Bayalu|Kankipadu|Kakiriguma|Makkuva|Rajam|Maredumilli|Ashta|Maharajganj|Karpi|Nawadiha Bazar Nawadiha|Kundapura|Dharwad|Ramdurg|Haveri|Gorantla|Gudibanda|Channagiri|Tirthalli|Koppa|Sakleshpur|Kasaragod|Hunsur|Puttur|Kadur|Surajgarha|Arkalgud|Piriyapatna|Channarayapattana|Nagamangala|Krishnarajpet|Mandya|Tirumakudalu Narasipura|Kharagpur|Palakurthy|Chandrapur|Peddapalli|Anthergaon|Ankola|Tikari|Bodh Gaya|Thakurgangti|Boarijor|Harischandrapur I|Nagar Nausa|Parbalpur|Pullalacheruvu|Bilgram|Maddur|Kanakapura|Punganur|Gangavaram|Denkanikottai|Shoolagiri|Bangarapet|Nilambur|Harbhanga|Dasapalla|Silli|Chatra|Manika|Kuru|Raidih|Palkot|Kamdara|Thuraiyur|Barkagaon|Telkoi|Fategarh|Khandapada|Itamati|Barkot|Baudh Sadar|Phulabani|Puruna Katak|Khajuripada|Chakapada
+Mar del Plata|AR||6
+Maradi|NE||6
+Mardan|PK||6
+Mardin|TR||5
+Maradu|251||4
+Mar del Tuyu|AR||4
+Mar de Ajo|AR||4
+Maradong|MY||4
+Marredpally|213||3|T
+Mardakan|AZ||3
+Maardu|EE||3
+Mardol|556|1
+Mardol|577|2
+Mardi|1|3
+Mardi|483|4
+Mardhan|81|5
+Marde|44|6
+Mardanpur|63|7
+Mardanheri|104|8
+Mardakot|241|9
+Mardah|236|10
+Mardaguda|734|11
+Maradugu|681|12
+Maradam|377|13
+Marad|85|14
+Mardal|614|15
+Marreddipalli|677|16
+Mardaun|344|17
+Mardanpura|249|18
+Marhadi Laoli|197|19
+Marhadaspur|462|20
+Maradihalli|283|21
+Mardarajpur|333|22
+Mardanheri|181|23
+Maradpur|87|24
+Mardesar|53|25
+Mardhar|53|25
+Mardevra|73|26
+Marda|479|27
+Mardkhera|67|28
+Mardkathera|743|29
+Mardanpalli|676|30
+Mardasgaon|106|31
+Mardanheri|104|32
+Mardanpur|104|33
+Mardi|111|34
+Mardasgaon|106|35
+Mardei|394|36
+Mardapoti|393|37
+Maradeo|393|38
+Mara Dumali|394|39
+Maradeo|394|40
+Mardih|655|41
+Mardi|678|42
+Marda|9|43
+Marada|9|44
+Marda|587|45
+Mardangarh|543|46
+Mardai Khurd|441|47
+Mardaguda|376|48
+Mardana|462|49
+Mardan Khera|107
+Mardanpur|535|50
+Mardewra|286|51
+Mardanpur|88|52
+Mardapur|236|53
+Mardanpur|236|53
+Mardanpur Lachhman|236|53
+Mardehi|274|54
+Mardanpur|315|55
+Mardwani|315|56
+Mardanpur|236|10
+Mardi|350|57
+Mardi|479|27
+Mardanpur|245|58
+Mardevra|12|59
+Mardanpur|73|26
+Mardanpur|200|60
+Marda|107|61
+Mardanpur|467|62
+Mardanpur|348|63
+Marhdeori|62|64
+Mardanshahpur|467|62
+Mardanpur|92|65
+Mardanpur|20|66
+Mardipur Majhgawan|92|65
+Mardanpur|336|67
+Mardan|233|68
+Mardhan Khera|154|69
+Mardapur|325|70
+Mardanpur|92|71
+Mardanpur|186|72
+Mardannagar|336|73
+Mardanpur|700|74
+Mardapur|461|75
+Mardharpur|558|76
+Marha Deori|543|77
+Mardar|559|78
+Mardari|559|79
+Mardari|559|78
+Mardari|559|80
+Mardanpur|348|81
+Mardana|529|82
+Mardapoti|394|39
+Mardipara|34|83
+Marda|652|84
+Mardapur|175|85
+Mardgota|366|64
+Maredi Nal|288|86
+Mardel|747|87
+Maradabra|412|88
+Maradabri|657|89
+Mardadih|656|90
+Marda|656|90
+Marda|458|91
+Mardam Purwa|92|92
+Mardanpur|325|93
+Mardapur|97|65
+Maredubaka|734|94
+Maredubaka|689|95
+Maredibayi|689|95
+Mardiguda|190|96
+Mardipudi|404|97
+Maradamamidi|734|98
+Mardangapoda|168|99
+Marada|168|99
+Marada|168|100
+Mardapalle|734|101
+Maredumaka|164|102
+Mardaguda|168|103
+Marreduvalasa|753|104
+Maredubaka|377|105
+Maredubaka|178
+Maredubudi|178
+Maredumilli|734|106
+Mardakheri|63|107
+Mardanpur|46|108
+Mardan Bigha|639|109
+Maradag|110|110
+Merdi|494|111
+Maradgi|264|112
+Maradigi|317|113
+Mardur|475|114
+Marreddipalle|758|115
+Marreddipalli|491|116
+Maradi|438|117
+Maradi|58|118
+Maradi|284|119
+Marhadige|219|120
+Maradmule|515|121
+Maraduru|127|122
+Mardala|276|123
+Maradihalli|284|124
+Mardanhalli|219|120
+Marde Chak|416|125
+Maradi|219|126
+Maradur|127|127
+Maradihalli|219|128
+Mardevanahalli|140|129
+Maradipura|140|129
+Mardur Koppal|127|127
+Maradahalli|140|130
+Maradevanahalli|140|131
+Maradipura|127|132
+Maradikere|219|120
+Marada Bariumana|219|126
+Mardan Chak|130|133
+Maradpalli|680|134
+Marad|587|135
+Marad Khurd|587|135
+Maradgonda|680|136
+Maredubaka|680|137
+Mardi|18|138
+Mardua|238|139
+Mardana|238|140
+Mardiha|396|141
+Merdade|396|142
+Maradangi|144|143
+Mardali Chak|123|144
+Mardan Bigha|123|145
+Maredumanipenta|98|146
+Mardannagar|220|147
+Maradevanahalli|140|148
+Mardevanhalli|495|149
+Mardanapalle|281|150
+Maredupalle|281|151
+Maradanapalli|487|152
+Maradanapalli|487|153
+Maradagatta|170|154
+Maradi|145|155
+Marda|556|156
+Mardabari|555|157
+Mardu|81|158
+Mardanpur|589|159
+Maradagtoli|398|160
+Maradih|399|161
+Marda|447|162
+Marda|447|163
+Merdartoli|447|164
+Maradi|27|165
+Mardu|218|166
+Marda|179|167
+Mardarajprasad|555|168
+Mardarajpur|555|169
+Mardaberi|555|168
+Mardrajpur|555|170
+Mardang|599|171
+Mardisuka|556|172
+Mardeju|402|173
+Marding|556|174
+Mardigochha|402|175
+Mardabereni|402|176
+Maradi|556|156

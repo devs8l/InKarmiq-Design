@@ -1,0 +1,56 @@
+|Salanpur|Sibsagar|Jaisalmer|Bhuj|Dhami|Pauri|Tingkhong|Chachyot|Chakrata|Kumbhraj|Wadwani|Patiyali|Sawayajpur|Datia|Behror|Patti|Nagina|Dhanaura|Musafirkhana|Kadipur|Basti|Sallar|Kahara|Marheen|Jawali|Churah|Baddi|Shimla Rural|Jangla|Boipariguda|Kundura|Tikiri|Seskhal|Bishamakatak|Sahara|Sonhaula|Diskit|Erki Tamar II|Palkot|Hat Gamharia|Phiringia|Tikabali
+Disuq|EG||5
+Dispur|608||4||दिसपुर
+Diest|BE||4
+Dias d'Avila|BR||4
+Dishna|EG||4
+Daisen|JP||4
+Dhi as Sufal|YE||4
+Dissing Passo Circle|725||3|T
+Discovery Bay|HK||3
+Discovery Park|HK||3
+Dysselsdorp|ZA||3
+Dishergarh|709|1
+Disangmukh|56|2
+Dhaisar|207|3
+Daisara|191|4
+Dishdi|53|5
+Daisan|240|6
+Dhaisar Kuan|207|3
+Dissang|260|7
+Dhishti|143|8
+Disau|569|9
+Disakheri|228|10
+Dais Tanda|297|11
+Distoli Brahampur|612|12
+Disa Purwa|220|13
+Diswar|270|14
+Dhis|345|15
+Dishni|97|16
+Disaundiwala Des|301|17
+Disora|562|18
+Disaupur|700|19
+Diasant Purwa|38|20
+Dei Sani|319|21
+Daisir|340|22
+Dishil|581|23
+Disa Chak|180|24
+Disholi|188|25
+Dhias|288|26
+Dhist|45|27
+Diashri|53|28
+Diswani|53|29
+Dhisariguda|168|30
+Dhisariguda|168|31
+Disaliguda|404|32
+Disariguda|404|33
+Disaripadu|404|34
+Diyas|308|35
+Dias|308|35
+Disarath|314|36
+Diskit|160|37
+Disipiritoli|618|38
+Distawar|447|39
+Disusai|52|40
+Daisara|402|41
+Daisira|402|42

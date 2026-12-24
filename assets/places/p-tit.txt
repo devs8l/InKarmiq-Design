@@ -1,0 +1,334 @@
+|Nagapattinam|Nakur|Titabor|Kovilpatti|Karnah|Supa|Malkangiri|Modasa|Virajpet|Valsad|Little Andaman|Bhanipura|Kargil|Shamli|Sitamau|Sawer|Golaghat|Safidon|Dharuhera ST|Bali Chowki|Bhiwani|Bagshad|Theog|Kishangarh Bas|Bijnor|Baraut|Deoband|Khatauli|Vijaynagar|Girwa|Narsan|Bhim|Jahazpur|Jirapur|Kaithal|Dhamdha|Durg|Ghatanji|Chand|Kurai|Kamptee|Lateri|Bahadurpur|Khaga|Khandwa|Nepanagar|Burhanpur|Sihawal|Dharni|Bhimpur|Chandur Railway|Barshitakli|Tirodi|Rampur|Maudaha|Chimur|Fatehpur|Untari Road|Kurwai|Lonar|Sarangpur|Mauganj|Rampur Naikin|Parasia|Karwi|Kalan|Deori|Unchahara|Mariahu|Lalganj|Rajatalab|Chunar|Keolari|Kairana|Obra|Nawabganj|Ramsanehighat|Sultanpur|Sakri|Malihabad|Gonda|Bhinga|Balrampur|Bilsi|Dhoomakot|Syalde|Mau|Akbarpur|Basti|Mehnagar|Allapur|Khalilabad|Sahjanwa|Khajni|Hata|Soraon|Rudrapur|Salempur|Kundam|Pratapgarh|Alirajpur|Parola|Gangath|Gurur|Rengakharkala|Balaghat|Muzaffarnagar|Hoshiarpur|Daulatpur Chowk|Vaijapur|Barpali|Pangi|Churah|Saho|Dindori|Suhela|Deoli|Ranka|Behat|Bhandaria|Nerwa|Tarana|Baramkela|Rudraprayag|Anupshahr|Dunguripali|Hemgir|Ramnagar|Musafirkhana|Hukumpeta|Ziradei|Thuamul Rampur|Lanjigarh|Dabugan|Lakshmipur|Tikiri|Rayagada|Padmapur|Puttasing|Kakiriguma|Araku Valley|Chitrangi|Karakat|Gulana|Ashta|Dungarpur|Bhikiasain|Ranikhet|Kavant|Meghnagar|Jhabua|Peesangan|Parsa|Kosya Kutauli|Dhari|Garud|Someshwar|Roopangarh|Tamkuhi Raj|Kanda|Ganai Gangoli|Aonla|Kekri|Meerganj|Shahade|Makhdumpur|Punasa|Banke Bazar|Kunda|Panki|Koratagere|Tirthalli|Jagalur|Bodh Gaya|Chandwara|Tribeniganj|Surajgarha|Chanan|Nagamangala|Shambhuganj|Brahmasamudram|Khaira|Misrikh|Mananthavady|Konch|Deo|Kutumba|Kochadhamin|Goalpokhar II|Baisa|Boarijor|Mandro|Dhuraiya|Maheshpur|Kako|Nalhati II|Hajipur|Soegaon|Koya|Kunigal|Channapatna|Bangalore (South)|Kanakapura|Bangarapet|Palakkodu|Nallampalli|Polur|Maduranthakam|Mettupalayam|Paravur|Annur|Perur|Nambiyur|Perundurai|Kodumudi|Paramathi Velur|Pattukkottai|Koothanallur|Thanjavur|Gomia|Torpa|Anandpur|Chatra|Masalia|Palojori|Barwadih|Manika|Bishunpur|Latehar|Sisai|Tandwa|Bhandra|Simdega|Kamdara|Jaldega|Laikera|Sasan|Jamankira|Kalkulam|Thovala|Palayamkottai|Dindiguleast|Vedasandur|Krishnarayapuram|Kangeyam|Oddanchatram|Devakottai|Kalaiyarkoil|Rajasingamangalam|Bhuvanagiri|Sirkali|Karambakudi|Orathanadu|Mohanur|Kolli Hills|Thalaivasal|Saraikela|Kaniha|Tisri|Sono|Giridih|Pirtanr|Chakai|Jhajha|Gande|Biramaharajpur|Athmallik|Baudh Sadar|Khajuripada|Sult
+Titagarh|505||5
+Taito|JP||5
+Titiwangsa|MY||5
+Taytay|PH||5
+Taitung|TW||5
+Thi Tran GJong Trieu|VN||5
+Thi Tran GJai Tu|VN||5
+Thi Tran Thuan Chau|VN||5
+Tittagudi|433||4
+Titlagarh|334||4
+Titao|BF||4
+Tiete|BR||4
+Taitou|CN||4
+Teyateyaneng|LS||4
+Tit Mellil|MA||4
+Thayetmyo|MM||4
+Titusville|US||4
+Thi Tran Tien Yen|VN||4
+Thi Tran That Khe|VN||4
+Tay Tuu|VN||4
+Thi Tran Pho Lu|VN||4
+Thi Tran Nuoc Hai|VN||4
+Thi Tran Ngai Giao|VN||4
+Thi Tran Na Duong|VN||4
+Thi Tran Mao Khe|VN||4
+Thi Tran Phuoc Buu|VN||4
+Thi Tran Lam Son|VN||4
+Thi Tran GJat GJo|VN||4
+Thi Tran GJam Ha|VN||4
+Thi Tran Van Du|VN||4
+Thi Tran Sao Vang|VN||4
+Tittachcheri|380|1|3
+Titron|72|2|3||तीतरों
+Titabar|387|3|3
+Titabor Town|387|3|3
+Tittangulam|378|4|3
+Titabor|387||3|T
+Tittakudi|433||3|T
+Tita|BF||3
+Titirangi|NZ||3
+Thi Tran Trung Khanh|VN||3
+Thi Tran Ba Che|VN||3
+Thi Tran Viet Quang|VN||3
+Tithwal|641|5
+Titvali|18|6
+Tittiveru|403|7
+Titoi|663|8
+Titimati|172|9
+Tithal|14|10
+Titaije|339|11
+Titarwali Dhani|280|12
+Titichhung|617|13
+Titarsi|699|14
+Titrod|141|15
+Titawada|211|16
+Titabor Tangia|385|17
+Tito Kheri|195|18
+Titarpur|571|19
+Titri|143|20
+Titani|306|21
+Thaitu|143|22
+Titkhar|53|23
+Titarka|345|24
+Titarwala|301|25
+Titauli|699|14
+Titrauda|561|26
+Thithki|72|27
+Titaura|129|28
+Titarer|74|29
+Titli|23|30
+Thithki Kabadpur|531|31
+Titri|443|32
+Titori|308|33
+Titora|308|33
+Titri|86|34
+Titram|607|35
+Titurghat|257|36
+Titurdih|257|37
+Titvi|1|38
+Titri|285|39
+Titri|62|40
+Titur|481|41
+Titarbarri|12|42
+Titarbarri ka Chak|12|42
+Titor|542|43
+Titihiripur|245|44
+Titgaon|253|45
+Titiyajoshi|253|45
+Titgaon Kalan|533|46
+Titgaon Khurd|533|47
+Titali|55|48
+Titamba|479|49
+Titwi|315|50
+Titva|479|51
+Titva|350|52
+Tititola|335|53
+Titihan|544|54
+Titihari Dand|223|55
+Titwi|587|56
+Thithaura|245|57
+Titahi|110|58
+Titarbari|12|59
+Titwi|293|60
+Titri|86|61
+Titpur|78|62
+Titira|55|63
+Titra|285|64
+Titehara|565|65
+Titri|60|66
+Titarbani|73|67
+Titihidari|65|68
+Tait|200|69
+Titehri Danri|65|68
+Titahi Dand|135|70
+Titehra|13|71
+Titkhori|13|71
+Titwa|135|72
+Titri|62|73
+Titarwara|699|74
+Tita|135|70
+Titihidar|624|75
+Titipur|325|76
+Tityani|325|77
+Titauwa|38|78
+Titana|262|79
+Titanwan|154|80
+Titihra|233|81
+Titihria Kalan|358|82
+Titihria Khurd|358|82
+Titharia|463|83
+Titauli|295|84
+Tit Bakhal|240|85
+Titeshwar Mahadev|346|86
+Titiri|346|86
+Titihiria|565|87
+Titar Ghosi|461|88
+Titihri|319|89
+Titra|337|90
+Titaria|461|91
+Titauwa|634|92
+Titaria|634|92
+Titanpar|231|93
+Titaria|231|94
+Titla|360|95
+Titihriyapur|348|96
+Titaria|269|97
+Titari|269|98
+Titaha Khurd|210|99
+Titarpur|97|100
+Titi|580|101
+Titvi|205|102
+Thitholl|188|103
+Thitholi|188|103
+Titurgahan|653|104
+Titri|412|105
+Titwa|335|106
+Titawi|129|107
+Thitanwala|215|108
+Tita|444|109
+Titarkhed|480|110
+Thitholi|392|111
+Titu Adwar|288|112
+Titti|288|113
+Titanu|288|114
+Titarhai|400|115
+Titrahi|400|115
+Titidih|652|116
+Titria|26|117
+Titihimahua|458|118
+Titohal|72|119
+Tithardamartola|458|120
+Thithraoli|53|121
+Titori|21|122
+Tithipali|755|123
+Taithi|527|124
+Titauta|294|125
+Titerkund|635|126
+Titaitangar|37|127
+Tithra|325|128
+Titarpur|700|129
+Titingput|734|130
+Titara|46|131
+Titrikona|190|132
+Titjhola|190|133
+Titalguda|551|134
+Titijolla|168|135
+Titiguda|404|136
+Tittijolla|404|137
+Titarwand|767
+Titribanda|404|138
+Tittimiri|404|139
+Titliguda|168|140
+Titiguda|734|141
+Titihidand|622|142
+Titho|76|143
+Titorikhera|59|144
+Titoria|63|145
+Thaiata|258|146
+Titoli|346|147
+Titalikhet|346|148
+Titoria|667|149
+Titora|667|149
+Titaria|199|150
+Titkhera|199|151
+Titri|351|152
+Titra|66|153
+Titoli|124|154
+Tita|124|155
+Titolia|450|156
+Tit Tappar|450|156
+Titakot|346|157
+Tait|450|156
+Titiari|351|158
+Titaria|360|159
+Titoli|450|160
+Titoli|100|161
+Titauli|322|162
+Titaria|351|163
+Titaull|322|164
+Titri|370|165
+Titai Bigha|406|166
+Titwas|253|167
+Titahiyatanr|238|168
+Tithi Bargaon|589|169
+Titlango|110|170
+Titta|24|171
+Tittandur|58|172
+Thayitone|438|173
+Tituria|238|174
+Titirchanch|594|175
+Tituha|371|176
+Titaria|416|177
+Titai Chak|416|178
+Thitnahosahalli|140|179
+Titihi|550|180
+Titakallu|341|181
+Titahiyan|549|182
+Titroi|47|183
+Teythal|356|184
+Titra Khalilpur|206|185
+Titaibigha|338|186
+Titladih|338|187
+Titlia|414|188
+Titiha|504|189
+Titiha|94|190
+Titardiha|396|191
+Titi Bahiar|456|192
+Titimangar|550|193
+Tithidanga|457|194
+Titai Bigha|406|195
+Titidanga|296|196
+Titra|15|197
+Titiha|414|188
+Titvi|480|198
+Titkuri|189|199
+Titmelivapalya|24|200
+Titmanhalli|495|201
+Titthalli|328|202
+Titmelgolhalli|495|203
+Tittobanpalli|170|204
+Tittarahalli|265|205
+Tittiyobanahalli|265|206
+Tittanus|430|207
+Tittalam|718|208
+Tittipalaiyam|279|209
+Tiyaturutu|251|210
+Tittampalaiyam|279|211
+Tittippalaiyam|279|212
+Tittamalaipalaiyam|489|213
+Tittampalaiyam|489|213
+Tittampalaiyam|489|214
+Tittuparaikattupudur|489|215
+Tittamedu|355|216
+Tittagudi|31|217
+Tittanimuttam|437|218
+Tittai|31|219
+Tithi|446|220
+Titartoli|618|221
+Thiatangar|52|222
+Titariyatanr|589|223
+Tituliapara|397|224
+Titichapar|557|225
+Titariatola|398|226
+Titahitola|398|227
+Tithi|447|228
+Titaiatanr|398|229
+Titartoli|447|230
+Titiatanrtoli|589|231
+Titratoli|589|231
+Titartoli|399|232
+Titahitagarh|447|230
+Taitotoli|395|233
+Titi|447|234
+Titlingi|395|235
+Tithaimal|401|236
+Tithaipali|68|237
+Tithaipali Sason|68|237
+Titobahal|68|238
+Tittumelkonam|187|239
+Tittivila|187|240
+Tittarappapuram|469|241
+Tittanpatti|488|242
+Thithakilavanur|488|243
+Tittampalaiyam|490|244
+Tittampalaiyam|629|245
+Tittanvalasu|629|245
+Tittakavundanvalasu|488|246
+Tittukkottai|434|247
+Tittukkottai|434|248
+Tittanguttam|83|249
+Titampalaiyam|433|250
+Tittai|723|251
+Tittanipatti|96|252
+Tittanyidudi|96|252
+Tittanvidudi|31|253
+Tittampalaiyam|355|254
+Tittakkarai|355|255
+Tittachcheri|70|256
+Titirbila|455|257
+Titirima|553|258
+Titaria|235|259
+Titaria|549|260
+Titaria|235|261
+Titariatanr|235|262
+Titaria|549|263
+Tithi Chak|549|264
+Tithichapar|235|265
+Tithipali|635|266
+Titirikata|553|267
+Titirikata|556|268
+Titrapanga|402|269
+Titigan|553|267
+Tit|346|270

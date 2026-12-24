@@ -1,0 +1,40 @@
+|Haochong|Nither|Kushtagi|Tarabganj|Dondi Luhara|Koratagere|Bangalore (North)|Davanagere|Sonduru|Jagalur|Kadur|Chiknayakanhalli|Hiriyur|Nanjangud|Mysuru|Mandya|Mohammad Bazar|Kunigal|Magadi|Channapatna|Ramanagaram|Ratu|Ormanjhi|Kanke|Erki Tamar II|Jamtara|Chandwa|Karra
+Ho Chi Minh City|VN||7
+Huocheng|CN||6
+Huacheng|CN||5
+Hucheng|CN||4
+Huacho|PE||4
+Hochheim am Main|DE||3
+Hochfeld|DE||3
+Haochong|712|1
+Hochla Sharshah|163|2
+Huchunur|415|3
+Hochangar|233|4
+Huchetola|653|5
+Huchirayanapalya|24|6
+Huchanpalya|328|7
+Huchchavvanahalli|438|8
+Huchchayyanahalli|316|9
+Huchchavvanahalli|438|10
+Hochihalli|284|11
+Huchanahalli|24|12
+Huchchavvanahalli|283|13
+Huchaganne|127|14
+Huchanapura|127|15
+Huchipanohegaudanadoddi|140|16
+Huchalagere|140|16
+Huchukdanga|296|17
+Huchalakiahnapalya|24|18
+Huchayanpalya|24|18
+Huchahanumegowdanpalya|495|19
+Huchegowdanpalya|24|18
+Huchainadoddi|495|20
+Huchaindoddi|495|20
+Huchammandoddi|495|21
+Hochar|81|22
+Hochai|81|23
+Hochar|81|24
+Hochar|618|25
+Huchukpara|410|26
+Huchlu|398|27
+Hochor|618|28

@@ -1,0 +1,83 @@
+|Venkatapuram|Jalalabad|Lachhmangarh|Siana|Durg|Agra|Manikpur|Sidhauli|Kanker|Deori|Laharpur|Narala|Munchingi Puttu|Khatima|Karkal|Bantwal|Hagaribommanahalli|Siruguppa|Punpun|Sampatchak|Maddur
+Albuquerque|US||6
+Aalborg|DK||5
+Albacete|ES||5
+Al Bayda'|LY||5
+Al Bab|SY||5
+Albany|US||5
+Alberton|ZA||5
+Albardon|AR||4
+Albany|AU||4
+Albania|CO||4
+Albstadt|DE||4
+Albertslund|DK||4
+Al Burj|EG||4
+Al Bayadiyah|EG||4
+Al Basaliyah Bahri|EG||4
+Al Balyana|EG||4
+Al Bajur|EG||4
+Al Badrashayn|EG||4
+Al Badari|EG||4
+Alboraya|ES||4
+Albi|FR||4
+Albano Laziale|IT||4
+Alba|IT||4
+Al Abyar|LY||4
+Al Burayqah|LY||4
+Al Brouj|MA||4
+Al Buraymi|OM||4
+Alabel|PH||4
+Al-Barka|PH||4
+Al Burayj|PS||4
+Al Birah|PS||4
+Alba Iulia|RO||4
+Al Bukayriyah|SA||4
+Al Bahah|SA||4
+Al Bada'i' al Wusta|SA||4
+Albu Kamal|SY||4
+Albany|US||4
+Alabaster|US||4
+Albertville|US||4
+Albany Park|US||4
+Albany|US||4
+Al Bayda|YE||4
+Albert Ekka Jari|447||3|T
+Al Bada'a|AE||3
+Albany Creek|AU||3
+Al Bawiti|EG||3
+Albolote|ES||3
+Albal|ES||3
+Albertville|FR||3
+Albaderia|GN||3
+Albignasego|IT||3
+Albenga|IT||3
+Ala-Buka|KG||3
+Alborada Jaltenco|MX||3
+Alblasserdam|NL||3
+Albufeira|PT||3
+Al Battaliyah|SA||3
+Albemarle|US||3
+Albert Lea|US||3
+Albany|US||3
+Albaka|727|1
+Albela|60|2
+Alabaksh Ka Bas|345|3
+Alabas Batari|294|4
+Albaras|257|5
+Albatiya Nagla|353|6
+Aelha Bareha|565|7
+Albada|47|8
+Albera|394|9
+Alebedar|365|10
+Albadabad|47|11
+Albertpur|47|11
+Alabula|190|12
+Albiri|734|13
+Alabirdi|452|14
+Allebettu|494|15
+Alabe|276|16
+Alaburu|761|17
+Alabanuru|316|18
+Alabdi Chak|103|19
+Alabakhshpur|103|20
+Albujanhalli|140|21

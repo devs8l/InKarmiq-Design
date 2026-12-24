@@ -1,0 +1,299 @@
+|Rajpur|Hajo|Bhaniyana|Jiran|Akola|Koregaon|Khanapur|Guhagar|Danta Ramgarh|Palsana|Wada|Paikamal|Murarai I|Bamebari|Subir|Kendujhar Sadar|Daitari|Jodhpur|Nasvadi|Shirpur|Gorantla|Bapini|Kaij|Palasi|Kaliganj|Sonamukhi|Kaliachak II|Indapur|Ramgarh Shekawati|Gossaigaon Pt|Bilasipara Pt|Bichhua|Depalpur|Sausar|Dhekiajuli Pt|Pachhad|Morni ST|Babain ST|Malarna Doongar|Barnala|Warud|Pandhurna|Jhadol|Jahazpur|Dhuri|Ratia|Khair|Bhopalpattnam|Deolgaon Raja|Sindkhed Raja|Partur|Sengaon|Gabhana|Govardhan|Renapur|Loha|Kubeer|Mukhed|Naigaon Khairgaon|Deoli|Ralegaon|Seloo|Wani|Koil|Arni|Parseoni|Khandwa|Bhikangaon|Jhiranya|Nepanagar|Nasrullaganj|Muktainagar Edlabad|Bodvad|Jalgaon Jamod|Harda|Seoni Malwa|Ghoda Dongri|Shahpur|Bhimpur|Bhainsdehi|Chikhaldara|Athner|Amravati|Anjangaon Surji|Chandur Railway|Nandgaon Khandeshwar|Akot|Murtijapur|Darwha|Arjuni Morgaon|Chimur|Sindewahi|Nagbhid|Lonar|Kinwat|Kalameshwar|Obra|Bhadravati|Nawapur|Sidhauli|Umarkhed|Mahur|Domariyaganj|Basohli|Dahi|Manawar|Malegaon|Chalisgaon|Hatod|Mhow|Sawer|Maheshwar|Bhadgaon|Erandol|Kannad|Soegaon|Khuldabad|Sillod|Bhokardan|Nainpur|Tarn Taran|Zira|Sakoli|Sadak Arjuni|Gondiya|Nandgaon|Amalner|Jalgaon|Parola|Jharbandha|Armori|Kurkheda|Deori|Dhanora|Nadaun|Nalagarh|Basna|Bilaspur Sadar|Chandigarh|Krishangarh|Mamlig|Bagbahra|Thandla|Komna|Boden|Sinapali|Moman Badodiya|Dabhra|Rishikesh|Saraipali|Melchhamunda|Shajapur|Binika|Bhasma|Lakhanpur|Attabira|Nandivada|Sadar|Bishamakatak|Kasinagar|Salur|Gummidipoondi|Gulana|Jawar|Narsinghgarh|Balasinor|Barwaha|Kherwara|Dhoomakot|Amet|Bhikiasain|Ratlam|Kavant|Meghnagar|Alirajpur|Ranikhet|Almora|Nainital|Bageshwar|Shahade|Nandurbar|Udainagar|Sitarganj|Punasa|Satwas|Khategaon|Tumakuru|Ballarpur|Kursakatta|Sikti|Araria|Dighalbank|Bahadurganj|Baisa|Amour|Purnia East|Balrampur|Karandighi|Azamnagar|Pakuria|Mohammad Bazar|Pakaur|Maheshpur|Nalhati I|Rampurhat I|Khargram|Yawal|Jamner|Meenachil|Allagadda|Uthangarai|Palasamudram|Polur|Nilambur|Karra|Ichagarh|Sasan|Jamankira|Saraikela|Parajang|Harichandanpur|Kankadahad|Karanjia|Raruan|Islamnagar Aliganj|Ghoghardiha|Charamal|Jujomura|Mahulpalli|Naktideul|Banei|Kundheigola|Baunsuni|Manamunda|Baudh Sadar|Harbhanga|Athmallik
+Palasa|40||4
+Plasencia|ES||4
+Pleasant Plains|US||4
+Pleasure Ridge Park|US||4
+Pleasantville|US||4
+Pleasant Prairie|US||4
+Pleasant Hill|US||4
+Pleasanton|US||4
+Pleasant Grove|US||4
+Palsud|532|1|3
+Pleasant View|CA||3
+Pleszew|PL||3
+Pallasovka|RU||3
+Plast|RU||3
+Palestine|US||3
+Palasbari|189|2|2
+Phalsund|207|3
+Palsoda|528|4
+Palso Buzurg|350|5
+Palsi|483|6
+Palsi|598|7
+Palshet|79|8
+Palsana|54|9
+Palsana|36|10
+Palsai|670|11
+Palsada|534|12
+Palsa|296|13
+Palsa|179|14
+Palasvihir|30|15
+Palasponga|179|16
+Palaspal|179|17
+Palasni|194|18
+Palasni|667|19
+Palasner|262|20
+Palasamudram|758|21
+Palasla|194|22
+Palaskhed|297|23
+Palasi|373|24
+Palashi|126|25
+Palashdanga|327|26
+Palasgachi|144|27
+Palasdev|484|28
+Palas|54|29
+Palasguri|389|30
+Palaskandi|384|31
+Palaspani|285|32
+Palasiypar|211|33
+Palaspani|285|34
+Palasbasti No.2|530|35
+Palashon|51|36
+Palasra|516|37
+Phalsanda Jottan|161|38
+Phalsanda Rangharan|161|38
+Phalsaota|64|39
+Palasod|64|40
+Palsona|479|41
+Palaswada|479|41
+Palaspani|285|42
+Phalasia|23|43
+Palasia|308|44
+Palasaur|67|45
+Palsar|572|46
+Palsera|349|47
+Palsigundi|586|48
+Palaskhed Jhalta|293|49
+Palaskhed Malakdev|293|49
+Palaskhed Chakka|293|50
+Palshi|362|51
+Palshi|363|52
+Pala Sallu|349|53
+Palson|139|54
+Palsi|367|55
+Palsi|121|56
+Palsi|691|57
+Palasawadi|121|56
+Palaswadi|121|58
+Palasgaon|121|59
+Palasgaon|9|60
+Palaskund|1|61
+Palasgaon|9|62
+Palsoni|1|63
+Pala Sahibabad|349|64
+Pala Esia|349|64
+Palshi Tanda|1|65
+Palshi|1|65
+Palasavali|481|66
+Palasi|253|67
+Palasi|529|68
+Palaspani|529|69
+Palasur|533|70
+Palasi Kalan|63|71
+Palasi Khurd|63|71
+Palaspani|63|71
+Palaskhed|205|72
+Palaskhed|205|73
+Palsod|293|74
+Palsi Waidya|293|74
+Palsi Ghat|293|74
+Palasner|535|75
+Palasi|216|76
+Palaspani|315|77
+Palaspani|315|78
+Palaspani|315|79
+Palsiya|315|80
+Palsiyadhana|315|80
+Palsia|479|81
+Palaspani|315|82
+Palsod|479|83
+Palaskher|479|84
+Palaskhed|479|85
+Palasmandal|479|86
+Palsod|350|87
+Palsoda|350|88
+Palsi|1|89
+Palsod|1|65
+Palasgaon|365|90
+Palasgaon|587|91
+Palasgaon|587|92
+Palasgaon Khurd|587|93
+Palaskhed|293|94
+Palsi|121|95
+Palsori|481|96
+Palsa|624|97
+Palsodi|587|91
+Palasgaon|587|98
+Palshi Pada|370|99
+Palsi|370|99
+Phalaspur|47|100
+Palsi|1|101
+Palsa|121|102
+Palesar|359|103
+Palso Khurd|350|5
+Palasi|180|104
+Palasi|266|105
+Palasi|266|106
+Palasdare|482|107
+Palasar|205|108
+Palsoda|211|33
+Palasiya|211|109
+Palasghat|211|110
+Palasiya|211|111
+Palsud|529|112
+Palaskheda|205|113
+Palasdara|205|114
+Palasgaon|480|115
+Palasi|480|116
+Palaskheda|480|115
+Palasvadi|480|117
+Palasgaon|480|117
+Palsi Buzurg|480|115
+Palsi Khurd|480|115
+Palsi|480|118
+Palaskhed|362|119
+Palaskheda|362|119
+Palasundar|142|120
+Palasaur|524|121
+Pal Singhwali Basti|244|122
+Palasgaon|313|123
+Palasgaontola|365|124
+Palasgaon|365|124
+Palaswara|365|125
+Palashi|482|126
+Palasdad|205|127
+Palsod|205|128
+Palaskheda Budrukh|205|129
+Palaskheda Khurd|205|129
+Palaskheda|205|129
+Palsada|534|130
+Palasgaon|366|131
+Palasgaon|366|132
+Palasgaon|365|133
+Palasgarh|366|132
+Palasgaon|366|134
+Palasi|222|135
+Palasra Gharuan|45|136
+Palasra Nihla|45|136
+Palasi Mhaisi|45|136
+Palasi Uparli|45|136
+Palasi|45|136
+Palsapali|417|137
+Palsabhari|417|137
+Palsada|417|137
+Palsota|298|138
+Palsaura|593|139
+Palashta|45|140
+Palsani|534|130
+Palashta Panchrol|45|141
+Palsipani|417|142
+Palasdor|199|143
+Palsipani|525|144
+Phalsamal|525|145
+Palsapara|525|146
+Phalsapara|525|146
+Palasi Shajapur|59|147
+Palsapali|754|148
+Phalso|569|149
+Palsapali|417|150
+Palsabhari|417|150
+Palsapali|534|151
+Palsada|754|148
+Palasi Son|59|152
+Palsapali|635|153
+Palsabandh|37|154
+Palsamunda|401|155
+Palsapali|534|156
+Palasigudem|164|157
+Palsijharan|190|158
+Palsapara|190|158
+Palsipara|190|158
+Palsipai|404|159
+Palasingiguda|526|160
+Palasingi|526|160
+Palsinima|753|161
+Paleswarankandigai|422|162
+Palsawad|59|163
+Palasi|63|164
+Palasi|86|165
+Phelasni|662|166
+Palsud|529|167
+Palsia|23|168
+Palasi|240|169
+Palasia|443|170
+Phalson|346|171
+Palas|80|172
+Palasda|667|173
+Palaskua|667|173
+Palasiapara|199|174
+Palasda|580|175
+Palsari|346|176
+Phalsimi|346|177
+Palas Parlal|124|178
+Palas Urlah|124|178
+Palsaun|450|179
+Palasvada|370|180
+Palasi|370|181
+Palasi|268|182
+Palsia Pahlad|452|183
+Palsud|253|184
+Palasi|268|185
+Palasi|268|186
+Palsandra|24|187
+Palasgaon|587|188
+Palasbani|373|189
+Palasmani|373|190
+Palasi|373|191
+Palsa|414|192
+Palasmani|414|193
+Palasbari|94|194
+Palsa|94|195
+Palasi|94|196
+Palsa Khanabari|411|197
+Palsa|504|198
+Palsa|411|199
+Palasi|457|200
+Palasbani|296|201
+Palasdanga|457|202
+Palsa|457|203
+Palasbuni|296|204
+Palsa|296|205
+Palsa|418|206
+Palsunda|418|206
+Palsada Budrukh|205|207
+Palaskheda|205|208
+Palaskheda Budrukh|205|208
+Palaskheda|480|116
+Palaskheda Budrukh|205|73
+Plassanal|166|209
+Palasagaram|748|210
+Pallasulakkarai|487|211
+Palasamudram|281|212
+Pelasur|430|213
+Pallassheri|145|214
+Palsa|618|215
+Palasdih|455|216
+Palsamunda|68|217
+Palsabahal|68|218
+Palasdih|455|219
+Palasuni|263|220
+Palsapokhri|179|16
+Palaspal|179|221
+Palasadangi|263|222
+Palasia|138|223
+Palsagoria|138|224
+Palsa|138|224
+Palsa|549|225
+Palsaha|152|226
+Palasamal|68|227
+Palsakhulia|68|228
+Phalsachuan|68|229
+Palsabori|68|230
+Palsaghat|37|231
+Palsama|599|232
+Palsapat|556|233
+Palsigori|556|234
+Palas|556|235
+Palsapat|556|235
+Palasakutuni|556|236
+Paleswar|553|237

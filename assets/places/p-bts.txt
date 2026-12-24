@@ -1,0 +1,74 @@
+|Bah|Srinagar North|Qaziabad|Abdullapurmet|Baleshwar M|Dharuhera ST|Ramgarh|Najibabad|Darjeeling Pulbazar|Chakur|Kalayat|Berla|Loha|Shikohabad|Gadarwara|Khategaon|Sakaldiha|Mohammadabad|Naugarh|Ajaigarh|Kaimganj|Mirzapur|Rajatalab|Lalganj|Laharpur|Maharajganj|Bakshi Ka Talab|Bansi|Kulgam|Harraiya|Kadipur|Khalilabad|Mehdawal|Bansgaon|Bhadgaon|Churah|Bassi|Gudem Kotha Veedhi|Koraput|Sarubujjili|Vetapalem|Peesangan|Kutumba|Dawath|Dumaria|Konch|Imamganj|Saundatti|Tumakuru|Bodh Gaya|Rajnagar|Chanan|Arkalgud|Sangrampur|Shambhuganj|Barachatti|Barhara|Kursela|Kahalgaon|Mohammad Bazar|Hingoli|Odagaon|Manjhari|Nayagarh Sadar|Parajang|Birni|Betasing
+Bet Shemesh|IL||5
+Bet She'an|IL||4
+Bethesda|US||4
+Batesar|353|1
+Batsapor|39|2
+Batsum|641|3
+Batasingaram|376|4
+Bateswar|333|5
+Bhatsana|571|6
+Bhatesara|345|7
+Bhatta Salimpur|301|8
+Batasi|272|9
+Bhatsangvi|367|10
+Bata Sadhan|607|11
+Bhatasori|655|12
+Bet Savangi|121|13
+Bateshar Nath|470|14
+Batesara|120|15
+Bhatasa|268|16
+Bhatsa|566|17
+Bhat Sarai|236|18
+Bataspur|566|19
+Batasha|107|20
+Bhatasa|246|21
+Batasdandi|135|22
+Bhatsar|13|23
+Batasi|135|24
+Bataspur|47|25
+Bhatsara|92|26
+Bhateswa|154|27
+Batsara|359|28
+Batsa|359|28
+Batasargom|596|29
+Batasi Purwa|319|30
+Batasia|38|31
+Batsi Batsa|634|32
+Bhatsara|634|33
+Bhatsari|634|33
+Bhatas|231|34
+Batsar|205|35
+Bhatsar|288|36
+Batesari|208|37
+Batsaluru|734|38
+Batasili|168|39
+Betta Savalapuram|40|40
+Batsularallapalem|738|41
+Batsuri|351|42
+Bataspur|338|43
+Batsa|76|44
+Bataspur|238|45
+Batasi Bigha|238|46
+Bataspur|238|47
+Betsur|317|48
+Bettswamipalya|24|49
+Betshitkallu|24|49
+Bataspur|238|50
+Bhatsimar|152|51
+Bataspur|416|52
+Bettasoge|219|53
+Batsar|130|54
+Bhatsila|550|55
+Batasi|238|56
+Bhatsara|94|57
+Bateswarpur|411|58
+Batesarthan|314|59
+Bataspur|296|60
+Bhat Sawangi|363|61
+Bhatsahi|555|62
+Batasai|52|63
+Bhatasahi|555|64
+Batasingh|263|65
+Bhatasingha|235|66
+Betasing|674|67

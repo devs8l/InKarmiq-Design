@@ -1,0 +1,228 @@
+|Arsikere|Basna|Kishanganj|Dindori|Shahpur|Peeplu|Sirsi|Kangan|Haveli|Karnah|Vikas Nagar|Bhagwanpur|Bundi|Kotdwara|Poonamallee|Akbarpur|Gohana|Tapukara|Thunag|Thachi|Bhattukalan ST|Nihri|Lolab|Chhatri|Fazilka|Abohar|Malout|Theog|Haripurdhar|Bamanwas|Talawara|Sapotra|Tendukheda|Hindaun|Pipariya|Saikheda|Budhana|Meerut|Sheopur|Kishangarh|Asnawar|Patran|Chhabra|Jewar|Kupwara|Rajpura|Palam|Shikarpur|Kiraoli|Pali|Nagri|Etah|Jabera|Patan|Jasrana|Karauli|Nagpur Rural|Tilhar|Ghatigaon|Chhibramau|Bairad|Maksoodangarh|Sikandra Rao|Jalesar|Sikandra|Datia|Mohammadabad|Robertsganj|Dudhi|Bhawnathpur|Gangakhed|Bhogaon|Bankhedi|Mariahu|Harrai|Handia|Mirzapur|Lalganj|Koraon|Aurai|Sadar|Marihan|Bahari|Kusmi|Najibabad|Nagina|Dhampur|Mahmudabad|Mahasi|Bahraich|Ikauna|Gonda|Ramsanehighat|Haidergarh|Boniyar|Nagbhid|Colonelganj|Dalmau|Unchahar|Amethi|Mankapur|Domariyaganj|Harraiya|Mehnagar|Azamgarh|Shahganj|Burhanpur|Bansi|Bansgaon|Gola|Maunath Bhanjan|Ghazipur|Bhaderwah|Niwas|Majalta|Raniganj|Soraon|Tarn Taran|Ganaur|Kapurthala|Poundi Uproda|Baloda|Malihabad|Lakhimpur|Biswan|Pangi|Dondi Luhara|Bodla|Dharmsala|Multhan|Lormi|Thural|Pithora|Dharmpur|Jogindarnagar|Mandi|Bhadrota|Sundarnagar|Jahazpur|Jonk|Ramanujganj|Tyuni|Tonk Khurd|Sarangarh|Anupshahr|Moradabad|Gauriganj|Koyyuru|Ravikamatham|Chodavaram|Boipariguda|Manjhi|Jawar|Satlasana|Almora|Garkha|Parbatsar|Bihta|Narkatiaganj|Mandal|Tamkuhi Raj|Majhaulia|Ekma|Ashta|Panki|Lawalaung|Pandarak|Pathalgora|Shivamogga|Honnali|Tumakuru|Doddaballapura|Magadi|Koppa|Hosanagara|Chikmagalur|Hassan|Kunigal|Yemmiganur|Aspari|Banma Itahri|Sakleshpur|Barachatti|Bahadurganj|Goalpokhar I|Goalpokhar II|Dariapur|Sonepur|Punpun|Karai Parsurai|Dandkhora|Hilsa|Noorsarai|Shahabad|Kanakapura|Morwa|Bangarapet|Sholinghur|Mandu|Garu|Bariyatu|Pakar Tanr|Barkatha|Kawakol
+Bhanvad|661||4
+Benevides|BR||4
+Benevento|IT||4
+Banavar|219|1|3
+Benavente|ES||3
+Bhanwarpur|417|2
+Bhanwargarh|442|3
+Bhanwad|482|4
+Benwaliya|305|5
+Banwara|26|6
+Banavasi|18|7
+Benawas|640|8
+Banwat|611|9
+Banwali Baihk|641|10
+Bhanwala|569|11
+Banwala|531|12
+Bhanvarda|292|13
+Banwar|240|14
+Banavedutottam|422|15
+Bhanwarpur|464|16
+Banwasa|43|17
+Banvan|345|18
+Bhanwas|143|19
+Bhanwas|143|20
+Banawali|572|21
+Banwali|143|22
+Banwali|641|23
+Bhanwar|143|24
+Banwala|520|25
+Banwala Sadhu|520|26
+Banwala Annu|478|27
+Banewal|53|28
+Banwani|51|29
+Bhanwara|51|29
+Bhanwara|64|30
+Bhanwata|64|31
+Bhanwarpura|441|32
+Bhanwara|120|33
+Banwaripur|441|34
+Banwari|216|35
+Banwari|120|36
+Bhanwara|129|37
+Banwaripur|136|38
+Banwara|421|39
+Bhanwara|351|40
+Bhanvriya|198|41
+Banwala|104|42
+Bhanwar|442|43
+Banwaribas|563|44
+Banwali|641|45
+Banwari|104|46
+Banwas|106|47
+Banwaripur|294|48
+Bannawari|353|49
+Bhanwarkachhar|392|50
+Bhanawar|393|51
+Banwaripur|250|52
+Banwar|274|53
+Banwar|210|54
+Banwara|470|55
+Bhanwarpura|441|56
+Banwadi|481|57
+Banwaripur|60|58
+Bhanwarpura|224|59
+Bhanwargara|471|60
+Banwaripura|57|61
+Bhanwargarh|228|62
+Banwaripur|602|63
+Banwaripur|250|64
+Banwaripur|464|65
+Banwari Purwa|464|16
+Banwas|270|66
+Bhanwarkol|236|67
+Bhanwan|624|68
+Banwarjharia|624|69
+Bhanwaria|458|70
+Banwadi|106|71
+Bhanwant|146|72
+Banwari|216|73
+Banewara|200|74
+Bhanwargarh|285|75
+Bhanwargarh|348|76
+Bhanwan|135|77
+Banwari|135|78
+Banwaripur|348|79
+Banwari Khurd|348|79
+Banwari Kalan|348|79
+Banwaripur|467|80
+Banwalipur|467|80
+Banwaripur|13|81
+Banwaripur|135|82
+Banwa|135|78
+Bhanwari|55|83
+Bhanwar|55|83
+Bhanwarkhoh|55|84
+Banwaripur|301|85
+Banwala|301|86
+Banwari|301|85
+Banwaripur|301|86
+Banawali|301|87
+Benawapur|47|88
+Banwari Purwa|336|89
+Banwari|336|90
+Banwari Purwa|358|91
+Banwaria|233|92
+Bnawajpur|325|93
+Banwarganj|325|94
+Banwali|324|95
+Banwahi|587|96
+Banwari Shukul Purwa|233|97
+Bhanewe Khas|92|98
+Bhanwanmau|92|99
+Bhanewe Khurd|92|98
+Banwaripur|700|100
+Banwarpur|233|101
+Benwan|359|102
+Banwaria|319|103
+Banwan|461|16
+Banawe|337|104
+Banwari Chak|337|105
+Banwarpara|319|103
+Banwadih|200|106
+Banwari Patti|337|107
+Bhanwari|359|108
+Banwari|97|78
+Benwa Tikar|231|109
+Banwarpar|231|110
+Bhanwar Kol|466|111
+Banwaripur|236|112
+Banwa|581|113
+Bhanwarda|142|114
+Banwal|22|115
+Banwariha|97|78
+Banwarpur|97|116
+Banwari ka Purwa|348|117
+Banwalipur|524|118
+Bhanwar|43|119
+Banwalipur|185|120
+Banwadi|783
+Banwar|392|121
+Bhanwar|392|121
+Bhanwar|408|122
+Bhanwar|154|123
+Banwaripur|175|124
+Bhanwapur|175|124
+Benwaria|47|125
+Banwas|288|126
+Bhanwarmarra|653|127
+Bhanwartonk|412|128
+Benwala|188|129
+Banwar|188|130
+Bhanwar|657|131
+Banhwar|188|132
+Bhanwardadar|417|133
+Banwar|143|134
+Banwar|143|135
+Bhanwar|143|136
+Bhanwar|143|137
+Bhanwari|143|138
+Bhanwar|308|139
+Banwapara|525|140
+Bhanwarmal|651|141
+Bhanwa Khera|569|142
+Bhanwara|268|143
+Bhanwarpur|755|144
+Banwaripur|294|145
+Banawala|132|146
+Banwanra|336|89
+Banwaripur|700|147
+Bennavaram|734|148
+Bennavaram|735|149
+Bennavolu|735|150
+Banavaguda|168|151
+Banwar|66|152
+Bhanwari Kalan|63|153
+Bhanavas|147|154
+Bannawan Mania|346|155
+Banwari Basant|66|156
+Banwal|125|157
+Banwaripur|103|158
+Banwariya|105|159
+Bhanwlas|308|160
+Banwaria|360|161
+Banwa|105|162
+Banwari Amnaur|66|163
+Bhanvrasa|63|164
+Bhanwardah|110|165
+Banwar|589|166
+Banwapur|103|167
+Banwara|589|168
+Benavalli|58|169
+Banavapura|438|170
+Banavara|24|171
+Banvatti|329|172
+Banvadi|495|173
+Bhanvalli|284|174
+Benavalli|58|175
+Banavara|284|176
+Banwaripur|318|12
+Banavasi|219|177
+Bennavara|24|178
+Banavasi|162|179
+Banavanuru|162|180
+Banwa|71|181
+Banvashi|219|182
+Banwara|238|183
+Banwaria|414|184
+Banwari|504|185
+Banwari|504|186
+Banwaripur|66|187
+Banwari Chak|66|188
+Banwak|103|189
+Banwara|123|190
+Banwaridhar|411|191
+Banwaripur|123|192
+Bhanwar Bigha|123|193
+Banawan|220|194
+Banavasi|495|195
+Banwaripur|69|196
+Bennavara|170|197
+Banavaram|720|198
+Banwar|632|199
+Bhanwarbandh|398|200
+Banwar|398|201
+Bhanwartoli|395|202
+Banwari|218|203
+Bhanwar Kol|119|204

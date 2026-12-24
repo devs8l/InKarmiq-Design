@@ -1,0 +1,13 @@
+|Thana Mandi|Morni ST|Naraingarh|Sillod|Phulambri|Pukhri|Salon|Rampurhat II|Jamner|Ghaghra
+Leh|160||4||लेह
+Lae|PG||4
+Lah|87|1
+Lae|516|2
+Laha|344|3
+Leha|480|4
+Leha|480|5
+Lah|288|6
+Laha|92|7
+Laha|296|8
+Leha|205|9
+Leha|447|10

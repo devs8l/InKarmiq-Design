@@ -1,0 +1,431 @@
+|Purbasthali II|Sangrampur|Goilkera|Bahari|Great Nicobar|Antah|Amalner|Todabhim|Pachpadra|Yevla|Jalkot|Lachhmangarh|Patoda|Koida|Mandawa|Hindaun|Jhajjar|Quepem|Chanditala I|Baruipur|Ganganagar|Rajouri|Bhalwal|Sunni|Kotdwara|Jhunjhunun|Budaun|Shahabad|Baldeogarh|Thiruvananthapuram|Mukerian|Damoh|Barrackpur II|Bhandari Pokhari|Bawal|Aut|Malsisar|Thanesar|Chachyot|Ashla|Malout|Deha|Shalai|Kalsi|Laksar|Khandar|Beerpur|Sardhana|Pindwara|Nihal Singhwala|Jansath|Baghpat|Tigaon ST|Hoshiarpur|Atholi Paddar|Dadri|Joshimath|Atru|Aklera|Mantha|Pathri|Ambejogai|Dhamtari|Kanker|Berla|Patan|Palam|Naigaon Khairgaon|Dharmabad|Banda|Majholi|Kinwat|Lalitpur|Pali|Neradigonda|Aliganj|Kaimganj|Kailaras|Ghatigaon|Muktainagar Edlabad|Raver|Shivpuri|Chachaura|Tirwa|Machhlishahr|Phulpur|Martinganj|Burhanpur Nagar|Hoshangabad|Chikhaldara|Karera|Pichhore|Jalgaon Jamod|Talbehat|Shahpur|Bhainsdehi|Morshi|Akot|Akola|Bishunpura|Naraini|Wani|Utnoor|Raipur Karchuliyan|Naigarhi|Hanumana|Badlapur|Nagod|Patti|Mariahu|Pindra|Pawai|Bahoriband|Unchahara|Raghurajnagar Nagareey|Gyanpur|Bhadohi|Handia|Karchhana|Gunnor|Purwa|Kerakat|Mahasi|Payagpur|Jamunaha|Gonda|Mohanlalganj|Haidergarh|Rikhanikhal|Ramnagar|Rae Bareli|Baldirai|Sidhauli|Kanpur|Sambhal|Sohawal|Tulsipur|Bironkhal|Thailisain|Medak|Bikapur|Amethi|Nizamabad|Mau|Jaisinghpur|Akbarpur|Lambhua|Jalalpur|Kunda|Pratapgarh|Khalilabad|Sagri|Gola|Deoria|Belthara Road|Sironcha|Rithi|Manpur|Majalta|Marheen|Pathankot|Jalalabad|Mahanpur|Lalganj|Soraon|Dharkalan|Indora|Fatehpur|Palanpur|Paraswada|Firozpur|Dera Baba Nanak|Majitha|Kapurthala|Sultanpur Lodhi|Jaitaran|Shahkot|Gurdaspur|Poundi Uproda|Chalisgaon|Churah|Sihunta|Chhuriya|Pandariya|Dharmsala|Nagrota Bagwan|Bijawar|Dera Gopipur|Thanakhamria|Pathariya|Jawalamukhi|Jogindarnagar|Baldwara|Bassi Pathana|SAS Nagar Mohali|Rajim|Nuapada|Behat|Chakrata|Yamkeshwar|Chaubatta Khal|Lansdowne|Shajapur|Melchhamunda|Ramsanehighat|Araku Valley|Bhimadole|Golugonda|S Rayavaram|Siwan|Kalyanasingpur|Chandrapur|Pottangi|Bhairamgarh|Padmapur|Vepada|Vangara|Muthukur|Nagayalanka|Kapadvanj|Bayad|Barwaha|Dhoomakot|Sult|Bajpur|Betalghat|Almora|Lamgada|Nainital|Dhari|Ramgarh|Pach Deuri|Bhorey|Guthani|Darauli|Bairia|Sikta|Nandurbar|Narkatia|Motihari|Bikram|Paliganj|Aurangabad|Rafiganj|Majhgawan|Karwi|Mangalore|Manjeswaram|Chik Ballapur|Hosakote|Bantwal|Bihar|Katrisarai|Warisnagar|Mohanpur|Muhra|Chauparan|Benipur|Singhia|Hasanpur|Pipariya|Satar Kataiya|Kahara|Salkhua|Singheshwar|Barhat|Taliparamba|Kumta|Madanpur|Gurua|Forbesganj|Baisa|Goalpokhar II|Borio|Karandighi|Barsoi|Dhuraiya|Litipara|Ranishwar|Rampurhat I|Nuzendla|Narsapur|Mohammdi|Amrabad|Sinnar|Kadiri|Khajipet|Srinivaspur|Baireddipalle|Karimangalam|Gudiyatham|Konakanamitla|Nandalur|Kovur|Puthalapattu|Gangadhara Nellore|Uthukkottai|Tirukalukundram|Mananthavady|Sulthanbathery|Mavelikkara|Perundurai|Needamangalam|Papanasam|Dasapalla|Keredari|Jhalda I|Torpa|Barachatti|Chanho|Bhandra|Bharno|Jashpur|Basia|Agastheeswaram|Dharapuram|Melur|Thiruppuvanam|Tittakudi|Pappireddipatti|Thalaivasal|Parajang|Kendujhar Sadar|Ghatgaon|Gania|Fategarh|Nayagarh|Sarankul|Daru|Kawakol|Jhajha|Chakai|Jujomura|Jamankira|Rairakhol|Manamunda|Phiringia|Phulabani|Industrial|Patori|Patuk ADC
+Patos de Minas|BR||5
+Pattoki|PK||5
+Patur|350||4
+Pattukkottai|31||4||पट्टुक्कोटै
+Pataudi|225||4||पटौदी
+Patuvilayi|289||4
+Patos Fshat|AL||4
+Patuakhali|BD||4
+Patos|BR||4
+Pato Branco|BR||4
+Ptolemaida|GR||4
+Patulul|GT||4
+Pat Heung|HK||4
+Patuto|PH||4
+Pathum Thani|TH||4
+Pathum Wan|TH||4
+Petauke|ZM||4
+Patuk ADC|620||3|T
+Pathorighat Pt|271||3|T
+Patos|AL||3
+Peto|MX||3
+Petushki|RU||3
+Ptuj|SI||3
+Patuli|323|1|2
+Paturda|293|2
+Patung|52|3
+Patulkhi|55|4
+Patua|117|5
+Patonda|442|6
+Patonda|205|7
+Patoli|441|8
+Patodi|321|9
+Patode|482|10
+Patoda Khurd|367|11
+Patoda|54|12
+Patoda|297|13
+Patholi|37|14
+Patoda|196|15
+Pataunda|441|16
+Patauda|606|17
+Patau|321|9
+Fatorpa|578|18
+Patul|214|19
+Petua|501|20
+Fatuhi Labana|242|21
+Patho|87|22
+Patoni|202|23
+Patukhar|53|24
+Pathur|240|25
+Patusari|196|26
+Patora|295|27
+Patora ki Madaiyan|220|28
+Patora|220|28
+Patori|29|29
+Pattom|473|30
+Fattowal|215|31
+Patouha|274|32
+Patullia|505|33
+Patuli|423|34
+Patuhera|571|35
+Fattu ki Dhani|782
+Patons|143|36
+Patusar|196|37
+Fatupur|161|38
+Patoha|143|39
+Patog|143|40
+Pateog|143|40
+Fatuhi Khera|478|41
+Fatuhiwala|478|41
+Patolna|53|42
+Pathori|51|43
+Phateu|569|44
+Fattuwa|531|45
+Patoda|64|46
+Pataur Dangra|64|46
+Pator|421|47
+Pathauli|136|48
+Paturi|50|49
+Patto Hira Singh|518|50
+Patto Didar Singh|518|50
+Patto Jawahir Singh|518|50
+Patauli|129|51
+Patauli|561|52
+Fattupura|570|53
+Fatowal|215|54
+Patok|585|55
+Patuwas|668|56
+Paturi|287|57
+Phattukheri|442|58
+Pathupura|198|59
+Patoda|362|60
+Patoda|106|61
+Patoda|297|62
+Pataud|393|63
+Pataud|394|64
+Patora|655|65
+Patora|257|66
+Phattu Tanda|106|67
+Patoda|121|68
+Patoda Thadi|121|69
+Patoda Khurd|121|69
+Pataua|73|70
+Patauhan|274|32
+Pathuri|274|32
+Patori|210|71
+Patoda|121|72
+Patora Khurd|157|73
+Patora Kalan|157|73
+Patauwa|157|74
+Patoda Khurd|121|72
+Pattubadi Buggaram|354|75
+Pator|250|76
+Pateora|246|77
+Pataur|131|78
+Pator|224|79
+Patondi|205|80
+Patondi|205|81
+Patoran|57|82
+Patondi|228|83
+Fatuapur|471|84
+Fattupur Kalan|200|85
+Fattupur|200|85
+Patulki|348|86
+Fatuhi|337|87
+Patonda|533|88
+Pathauri|216|89
+Patulda|479|90
+Patolpura|57|91
+Pataun|57|92
+Patond|293|93
+Pathauriya|157|94
+Patauvpura|315|95
+Patoli|315|96
+Patolidhana|315|96
+Patur|479|97
+Patonda|350|98
+Patur Nandapur|350|99
+Pato|458|100
+Pataura|330|101
+Petur|1|102
+Pata Utnur|354|103
+Patauta|78|104
+Patauna|78|104
+Phatua|78|105
+Patulkhi|78|106
+Fattupur|200|107
+Patora|65|108
+Fattupur|97|109
+Fattupur|200|110
+Fattupur|13|111
+Patori|107|112
+Patohan|543|113
+Patori|543|113
+Patori Khurd|543|113
+Pathul|65|114
+Pataora|65|114
+Pathonna|65|115
+Fattupur|467|116
+Fattupur|467|117
+Fatuha|348|118
+Patulki|348|119
+Pataura|107|120
+Patulki|200|85
+Fatuhi Kalan|200|110
+Fatuhi Khurd|200|110
+Pataula Dasi|20|121
+Pataura|200|122
+Paturiah Purwa|336|123
+Patupur|336|124
+Fatuhapur|358|125
+Patholia|233|126
+Patauna|154|127
+Paturia Khera|325|128
+Patholgaon|240|129
+Phaton|124|130
+Paturian Khera|92|131
+Patulki|38|132
+Paturja|38|132
+Patoia|47|133
+Patauri|186|134
+Fatulla Sarai|702|135
+Paturia|248|136
+Patauhan Kot|463|137
+Patauhan|463|137
+Patoli|240|138
+Pathaun|240|139
+Patohan|463|137
+Patur|137|140
+Patupur|248|141
+Phatuha|700|142
+Fattupatti|337|143
+Patauri|565|144
+Paturia|248|141
+Phatua|38|145
+Patauna|461|146
+Patulki|38|147
+Patauhan Ganepur|461|148
+Patauna|337|86
+Pattupur|97|149
+Fattu ka Purwa|97|150
+Patuapar|634|151
+Patuda Kotak|337|152
+Patauda Sobhakar|337|152
+Patauhan|231|153
+Fatuhabad|97|149
+Pathauli|269|154
+Patoi|332|155
+Pattur|366|156
+Patohan|543|157
+Paturia|543|113
+Petour|559|158
+Pataur|22|159
+Patu|22|159
+Fathu Chak|180|160
+Fattu Chak|523|161
+Fattuwala|520|162
+Patoh|180|163
+Patulki|97|164
+Patulki|97|150
+Fatuhpur|348|165
+Pateora|348|119
+Patuan|523|166
+Patoli|188|167
+Patoli Pakwan|188|168
+Patosan|331|169
+Petoli|394|64
+Patora|335|170
+Fattuwala|244|171
+Fattupur Kalan|226|172
+Fattupur Khurd|226|172
+Fattu Bhila|342|173
+Fattu Dhinga|185|174
+Fattuwal|185|175
+Patus|109|176
+Fattu Chak|185|174
+Patto Kalan|193|177
+Patto Khurd|193|177
+Fattu Barkat|226|178
+Paturia|392|179
+Patonda|205|180
+Patogan|288|181
+Patolu|288|181
+Pathud Ghalto|288|182
+Patora|84|183
+Patua|412|184
+Patola|188|185
+Patola|188|186
+Patori|286|187
+Phatohru|188|188
+Patora|655|189
+Petulkapa|657|190
+Phatohru|188|191
+Patohlu|143|192
+Petu|143|192
+Phatoh|143|193
+Paton|477|194
+Paton|521|195
+Patora|656|196
+Patori|656|196
+Patora|525|197
+Pathori|72|198
+Pateuri|569|199
+Pateura|569|199
+Pathola|240|200
+Patoti|240|201
+Patholgaon|240|202
+Patotia|240|129
+Patauli|59|203
+Petupali|534|204
+Pataunja|325|168
+Patulki|325|205
+Petturguda|734|206
+Patturu|741|207
+Patauru|735|208
+Pettugollapalle Agraharam|735|209
+Fatulahi|46|210
+Patubanda|404|211
+Pattusanda|404|212
+Pattu|168|213
+Paturpara|586|214
+Pathuguda|404|215
+Paturu|377|216
+Patuvardhanam|377|217
+Pattuchira|178
+Paturivarikhandrika|118|218
+Pata Upkali|164|219
+Pathora|176|220
+Pato|663|221
+Patorimal|529|222
+Patotiya|240|223
+Patori|346|224
+Patauti|452|225
+Patori|124|226
+Pathura|346|227
+Patauli|346|228
+Pathoni|346|227
+Patori|124|229
+Phetua|124|230
+Pateuri|346|228
+Pathauli|124|231
+Phattu Chapar|232|232
+Patohwa|232|232
+Phattu Chhapar|232|233
+Pataua Khurd|46|234
+Pataua Lakhraj|46|234
+Pataua Buzrug|46|235
+Phatu Chhapar|105|236
+Patukahia|105|237
+Patonda|370|238
+Fatuha|95|239
+Pataura Tola Gorhwa|95|240
+Pataura Tola Bhataha|95|240
+Pataura Tola Lala|95|240
+Pataura Tola Mathia|95|240
+Patut|103|241
+Patauna|103|242
+Patoi|338|243
+Patoi Khurd|338|244
+Patoi|338|244
+Pataura Purwa|65|245
+Patauri|65|245
+Pataunda|565|246
+Pataunda Purwa|565|246
+Pattori|276|247
+Paturu|515|248
+Paturu|491|249
+Patur|329|250
+Pattumudi|276|251
+Patuwana|123|252
+Patoria|123|253
+Patauri|69|254
+Pathulwa|238|255
+Pethuatanr|238|255
+Patoria|238|256
+Petula|218|257
+Patori|119|146
+Fatulaha|273|258
+Pato Bilahi|69|259
+Patori|69|260
+Pathua|416|261
+Patori|71|262
+Patuwaha|71|263
+Pathok|71|264
+Patoridih|372|265
+Patori|372|265
+Patauna|549|266
+Pattuvam|289|267
+Phattubele|18|268
+Pataundhi|338|269
+Fatua Chak|238|270
+Patuatola|373|271
+Phato Pokharia|94|272
+Patua|504|273
+Patugaon|94|272
+Pataura|456|274
+Pathaur|504|275
+Pataul|504|275
+Pataul|411|276
+Pataulbari|411|276
+Phatu Chak|550|277
+Pathuria|457|278
+Patusala|397|279
+Patupahari|296|280
+Patauppalapadu|752|281
+Patur|137|282
+Pataun|175|283
+Fatuhabad|175|283
+Patur Bayal|681|284
+Patole|482|285
+Patturagutta|758|286
+Patturu|278|287
+Paturu|170|288
+Paturunattam|281|289
+Pattukatapahalli|265|290
+Paturu|781
+Patturampatti|429|291
+Pattu|429|291
+Patturuvandlapalle|98|292
+Paturu|736|293
+Paturu|118|294
+Patur|281|295
+Patturu|281|296
+Paturajuchavika|422|297
+Pattur|718|298
+Pattuli|356|299
+Patthoguni|356|300
+Pattuvilagam|473|30
+Pattur|347|301
+Pattuppalaiyam|489|302
+Pattur|437|303
+Pattukudi|31|304
+Pathuria|555|305
+Peto|218|306
+Patub|93|307
+Petoi|618|308
+Pattuka|238|309
+Patuk|81|310
+Phatutoli|399|311
+Patutoli|447|312
+Pattoli|454|313
+Patura|447|314
+Patturayanvila|187|315
+Pattutturai|629|316
+Pattur|151|317
+Pattuppatti|434|318
+Pattur|433|319
+Pattukanampatti|265|320
+Pattutturai|70|321
+Patuapalli|263|322
+Patung|179|323
+Pathursai|179|324
+Paturia|555|325
+Pathuria|555|326
+Pathuripara|555|327
+Patulisahi|555|328
+Peto|218|329
+Patori|119|330
+Patao|549|331
+Patua|549|331
+Pataua|549|332
+Patuabahal|68|333
+Pathuria|68|334
+Pathuria|68|335
+Patulipali|68|335
+Patuapali|556|336
+Patukala|402|337
+Patujhari|402|338
+Pathuria|553|339
+Patori|69|340
+Patuk|620|341

@@ -1,0 +1,229 @@
+|Bhuna ST|Geesugonda|Konta|Bajag|Tikiri|Betul|Karbook|Jammu|Lansdowne|Ismailabad ST|Prithvipur|Chhibramau|Ghuwara|Loharu|Pendra Road Gorella|Sihora|Jamai|Taoru|Nohar|Sardulgarh|Rajgarh|Paonta Sahib|Kotkhawda|Gairatganj|Begamganj|Silwani|Deori|Sohagpur|Amla|Mohkhed|Sheopur|Kareda|Dehradun|Chhabra|Joura|Kiraoli|Antagarh|Arjunda|Gunderdehi|Patan|Bemetara|Jalesar|Arvi|Vatpally|Rehli|Tendukheda|Ranjhi|Manvi|Chhapara|Seoni|Dhanora|Barghat|Devarakadra|Kaimganj|Kurai|Amritpur|Shahjahanpur|Sawayajpur|Tundla|Kalpi|Orai|Charkhari|Nasrullaganj|Saidpur|Porsa|Sadar|Bhind|Gormi|Chunar|Chandauli|Handiya|Bhatkuli|Bhimpur|Bhainsdehi|Daryapur|Chandurbazar|Nandgaon Khandeshwar|Chimur|Sawali|Laundi|Chandla|Bishrampur|Sultanpur|Chanderi|Afzalpur|Madawara|Kotar|Raniganj|Jaunpur|Narsimhapur|Narayanganj|Mirzapur|Ghansaur|Lalganj|Rewari|Fatehpur|Laharpur|Dhoomakot|Tiloi|Dalmau|Amethi|Harraiya|Bhanpur|Ghanghata|Jalalpur|Kunda|Mehdawal|Sagri|Gola|Bansgaon|Bhagwah|Bhalla|Bhella|Badwara|Ramkote|Bara|Fazilka|Mahanpur|Soegaon|Jawali|Keolari|Niwas|Ghughari|Baihar|Tarn Taran|Bhikhiwind|Bichhiya|Dindori|Birsa|Marwahi|Dharangaon|Adbhar|Mahasamund|Sandila|Bodla|Kawardha|Kangra|Pandariya|Mungeli|Lormi|Sahaspur Lohara|Kharora|Nawanshahr|Jawalamukhi|Sunni|Raipura|Ramkanda|Dewas|Kotdwara|Raigarh|Khujner|Attabira|Burla|Ambadala|Narayanpatana|Karakat|Jothari|Luni|Sult|Ramnagar|Bali|Mavli|Goh|Garud|Kasya|Bageshwar|Bhanoli|Bagli|Goriakothi|Maharajganj|Amariya|Khatima|Bikram|Dinara|Ichhawar|Pandarak|Chik Ballapur|Tirthalli|Giriak|Benipur|Alinagar|Kharagpur|Konch|Yellapura|Kundapura|Boarijor|Azamnagar|Chanchal II|Parbalpur|Jhiranya|Panyam|Barkagaon|Mandar|Barwadih|Raidih|Parajang|Biramaharajpur|Baunsuni
+Gorakhpur|231||6||गोरखपुर
+Gourcy|BF||4
+Guaraciaba do Norte|BR||4
+Guercif|MA||4
+Gorakhpur|572|1|3
+Gorrakunta|10|2|3
+Gorka|658|3
+Gorakhpur|400|4
+Gorakhpur|404|5
+Gorakhar|315|6
+Gorakapa Kachehri|695|7
+Gura Keian|202|8
+Ghura ki Dhar|240|9
+Gorkha|161|10
+Gaurakhera|728|11
+Gorakhpur|471|12
+Gorakhpura|286|13
+Gorkha ki Dhani|306|14
+Gaura Khas|779
+Gorakhpur|742|15
+Ghorakoni|210|16
+Gorakhpur|285|17
+Guarka|626|18
+Gorkhana|460|19
+Ghurkani|517|20
+Gorakhpura|345|21
+Gorkhuwala|51|22
+Gaur ka Bas|208|23
+Gorkha|88|24
+Gorkha|88|25
+Gorkhi|88|25
+Gorakhpur|88|25
+Gorkha Kalan|88|26
+Gorkha Khurd|88|26
+Gorakhpur|88|27
+Ghurkheri|216|28
+Ghurkadhana|315|29
+Gorakhpur|285|30
+Gora Kheri|421|31
+Gorkhia|308|32
+Gorakhpur|569|33
+Gorakhpura|442|34
+Ghurra ka Pura|131|35
+Gur ki Mandi|353|36
+Gaure Khasgaon|394|37
+Gorkapar|653|38
+Gorkapar|653|39
+Gorkapar|257|40
+Gorakhpur|655|41
+Gorakhpur|250|42
+Gaurkhera|9|43
+Gorekal|678|44
+Gurha Khurd|73|45
+Gurha Kalan|73|45
+Gorkha|274|46
+Gorakhpur|210|47
+Gorkal|91|48
+Gorakhpur|62|49
+Gorakhpur|62|50
+Gorakhpur|62|51
+Gorakhpur|62|52
+Gurakonda|150|53
+Gaurkhera|246|54
+Gorakhpur|62|55
+Gorakhpur|246|56
+Ghurkhera|60|57
+Gaurkhera|220|58
+Ghurkua|470|59
+Gora Kalan|206|60
+Gurha Khas Mustaqil|206|60
+Gora Khurd|206|61
+Gorkha|564|62
+Gorakhpur|63|63
+Gorkha|236|64
+Gurhe ka Pura|131|65
+Gaura Kalan|13|66
+Goar Khurd|307|67
+Goar Kalan|307|68
+Goar Kalan ka Pura|307|67
+Goar Khurd ka Pura|307|67
+Gorakhpur|135|69
+Gorkhi|135|69
+Gorkha|566|70
+Ghorakund|535|71
+Gaurkheda|479|72
+Ghorkidhana|315|73
+Ghorkidhana|315|74
+Gaurkhera|479|75
+Gaurkhera|479|76
+Gaurkhed|479|77
+Gaurkhera|587|78
+Geura Khurd|587|79
+Gurha Kalan|286|80
+Gurha Khurd|286|81
+Gurha Kalan|110|82
+Gorakhpur|88|83
+Gora Kalan|542|84
+Gaur Khurd|229|85
+Gora Khurd|157|86
+Gorakachia|157|86
+Gora Kalan|157|86
+Ghorkati|65|87
+Gorakghat|285|17
+Gorakpur|73|27
+Ghorka Mufrad|97|88
+Ghorka|97|88
+Gaura Khurd|200|89
+Gaura Kalan|200|89
+Gora Khas|200|89
+Gorakhpur|120|90
+Gorakhera|142|91
+Gurkhauli|135|92
+Gorakhpur|62|93
+Ghurakard|135|94
+Ghorkawas|571|95
+Gaura Kalan|245|96
+Gurkhapur|47|97
+Ghorkhand|240|98
+Gaurkhara|700|99
+Gaurkhari|700|99
+Gaura Khaspari|92|100
+Gurkhapur|700|101
+Gorkhi|319|102
+Gorkhar|319|103
+Ghurkuwa|319|102
+Gaura Khurd|634|104
+Gaura Kamal|461|105
+Gorkhapur|97|106
+Ghurkata|634|107
+Gorakhpur|337|108
+Gaur Khas|231|109
+Gorakh Purwa|231|110
+Gorkhan|581|111
+Guraka|581|112
+Gurekra|581|113
+Gura Kalan|543|114
+Gura Kaliyal|180|115
+Gorkha|348|116
+Ghurka|520|117
+Gorkhar|180|118
+Ghorkund|480|119
+Ghor Kallar|188|120
+Gorakhpur|62|121
+Ghorakhand|142|122
+Gorakhpur|142|123
+Gorakhpur|335|124
+Gurakhari|335|124
+Gorkha|524|125
+Ghurkwind|524|126
+Gorakhpur|142|127
+Gorakhpur|400|128
+Ghurka|524|125
+Gorakhpur|335|129
+Gaurkhoj|742|130
+Ghurkheda|205|131
+Gorkapali|754|132
+Gaurkhera|417|133
+Gaur Khera|220|134
+Gaurkapa|412|135
+Gorakhpur|412|136
+Ghurkuri|188|137
+Gaurkapa|412|138
+Gorakhpur|657|139
+Gorakhpur|657|140
+Gaurkhera|742|15
+Gorakhpur Khurd|412|141
+Gorakhpur Kalan|412|141
+Gaurkhera|89|142
+Gorakhpur|522|143
+Ghurkal|188|144
+Gurkahan|53|145
+Gurkhai|107|146
+Goreakaram|458|147
+Gorkheri|268|148
+Gorakhpur|240|149
+Gorka|90|150
+Ghora Khera|86|151
+Gorakhpura|86|151
+Gurkhapali|534|152
+Ghurkatikra|68|153
+Gaur Kummarahal|404|154
+Gorakajolla|168|155
+Gorakh Parasi|76|156
+Gorakhera|258|157
+Gura Kalan|194|158
+Gorkat|346|159
+Gorakhpur|124|160
+Gorakhpur Moti|124|160
+Gurha Kalyan Singh|109|161
+Gauorakura|23|162
+Gorkatti|338|163
+Gurkhet|450|164
+Gaurakhor|360|165
+Gorkhiura|450|166
+Ghurkun|346|167
+Gora Kheri|268|168
+Goreakothi|46|169
+Gaur Kathak|46|170
+Ghurkoni|101|171
+Gurkhura|452|172
+Gorakhri|103|173
+Ghurki|76|174
+Gorakheri|63|175
+Goarkita|103|176
+Gurkainagenhalli|491|177
+Gorkod|58|178
+Gorakod|58|178
+Ghora Katora|123|179
+Ghurka|273|180
+Gorkha|273|181
+Ghorakhor|130|182
+Gorakaranpur|206|183
+Gurkegadde|18|184
+Gorakallu|494|185
+Gorakhpur|396|186
+Gorakhpur|411|187
+Gorkola|411|187
+Gorakpur|144|188
+Gorkata Bigha|123|189
+Gorakhpur|529|190
+Gorakallu|748|191
+Gurkuda|218|192
+Gorkho|81|193
+Ghorakaram|398|194
+Gurkatoli|447|195
+Gaur Katni|263|196
+Gaurkila|635|197
+Ghorakhai|556|198

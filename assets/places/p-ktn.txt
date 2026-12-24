@@ -1,0 +1,291 @@
+|Mavelikkara|Patan|Katangi|Gondiya|Amritsar II|Duldula|Kinathukadavu|Murwara Or Katni|Chandaka|Rajaund ST|Kattangur|Lalbarra|Tamenglong West|Mandi|Karnah|Bina|Chengalpattu|Bankura II|Chachyot|Pangna|Kupwara|Ashla|Sunni|Theog|Nirmand|Kotkhai|Chaupal|Kasauli|Pachhad|Nahan|Haripurdhar|Renuka|Begamganj|Jaisinagar|Ghoda Dongri|Kareda|Dadri|Sarada|Fatehabad|Vemanpally|Choppadandi|Namchi|Ludhiana East|Payal|Rengakharkala|Hingna|Shahpura|Shikohabad|Bhogaon|Kurai|Seoni Nagar|Sepau|Jasrana|Baberu|Phulpur|Bhind|Naugarh|Prithvipur|Sakoli|Behror|Sirmour|Ramnagar|Jamai|Kareli|Raniganj|Jabera|Mirzapur|Lalganj|Badli|Sambhal|Tulsipur|Akbarpur|Basti|Padrauna|Sikanderpur|Chhatroo|Kishtwar|Niwas|Karkeli|Pathankot|Allahabad|Bara|Kukshi|Sondawa|Balaghat|Mandla|Paraswada|Ghughari|Bichhiya|Baihar|Birsa|Waraseoni|Khairlanji|Goregaon|Kirnapur|Amgaon|Lanji|Gurdaspur|Dasua|Tanda|Chhuriya|Akaltara|Khairagarh|Pithora|Sandila|Chamba|Saho|Kurkheda|Dera Gopipur|Mohla|Palampur|Nerwa|Devipatnam|Baramkela|Saraipali|Sariya|Pusour|Bheden|Hukumpeta|Prathipadu|Darbha|Jiyyammavalasa|Gummidipoondi|Dewas|Meghnagar|Haldwani|Vijaynagar|Dhari|Sitarganj|Sonbhadra Banshi Suryapur|Konch|Sheikhpura|Hubli|Haveri|Byadgi|Tumakuru|Madakasira|Koratagere|Gudibanda|Gauribidanur|Bangalore (East)|Jagalur|Davanagere|Sirdala|Chauparan|Chitradurga|Molakalmuru|Krishnarajanagara|Tarikere|Hiriyur|Chintalamanepally|Kharagpur|Tetiha Bambor|Lunawada|Belagavi|Karwara|Sirsi|Mandro|Noorsarai|Bilgram|Yelandur|Kanakapura|Pedda Thippasamudram|Karimangalam|Palakkodu|Natrampalli|Uthangarai|Chakrayapet|Tiruttani|Tiruvannamalai|Gingee|Uthiramerur|Gudalur|Sulthanbathery|Annur|Tiruppurnorth|Kangeyam|Anthiyur|Mettur|Tiruchengode|Pugalur|Palladam|Dharapuram|Thiruvidaimarudur|Valangaiman|Burmu|Lapung|Ormanjhi|Kanke|Khunti|Rahe|Bano|Rania|Anandpur|Murhu|Herhanj|Ghaghra|Bero|Kolabira|Tirunelveli|Marungapuri|Singampunari|Natham|Kodaikanal|Thiruppathur|Devakottai|Madurai East|Kariapatti|Melur|Tiruchuli|Kamuthi|Rajasingamangalam|Kalaiyarkoil|Tiruvadanai|Aravakurichi|Dindigulwest|Ariyalur|Rasipuram|Kolli Hills|Musiri|Kallakkurichi|Gobindpur Rajnagar|N T P C|Telkoi|Ghatgaon|Fategarh|Kamakshyanagar|Tumusingha|Kawakol|Jamankira|Reamal|Kisinda|Jarapada|Katan Circle
+Catania|IT||6
+Catanduva|BR||5
+Catende|BR||4
+Katanda|CD||4
+Ketanggungan|ID||4
+Catanzaro|IT||4
+Katanawa|JP||4
+Katano|JP||4
+Catandica|MZ||4
+Catanauan|PH||4
+Catano|PR||4
+Kattanam|347|1|3
+Katangi|210|2|3
+Katangi|335|3|3
+Katangi|365|4|3
+Kathanian|342|5|3
+Katan Circle|637||3|T
+Katni Nagar|543||3|T
+Katang Circle|28||3|T
+Qatana|SY||3
+Khatanga|454|6
+Kattampatti|279|7
+Katni|543|8
+Katni|426|9
+Kathana|607|10
+Katangur|122|11
+Katangjhari|335|12
+Katang|538|13
+Katanwali|611|14
+Khetan|641|15
+Ketani|73|16
+Kattankulathur|718|17
+Katnar|327|18
+Katandi|143|19
+Katanwas|143|20
+Khatni|641|21
+Katanda|143|22
+Katanda Galu|143|22
+Kathend|143|22
+Kathnol|53|23
+Kathnal|53|24
+Kathanda|163|25
+Katnanri|53|26
+Katanda|53|27
+Kathni|45|28
+Khathanji|51|29
+Khatna|51|29
+Kathana|51|30
+Kathnai|51|31
+Khatna|51|32
+Katangi|88|33
+Katangi|73|34
+Katangi|315|35
+Khatan ka Baria|308|36
+Khatana|563|37
+Katanwara|23|38
+Katankheri|572|39
+Ketanpalli|683|40
+Katnapalli|182|41
+Kateng|42|42
+Katani Kalan|153|43
+Katana|153|44
+Katani Khurd|153|43
+Katangi Kalan|412|45
+Katangi Khurd|412|45
+Katandhara|481|46
+Katangi|210|47
+Katena Harsah|470|48
+Khatana|146|49
+Katangi|62|50
+Katangi|62|51
+Katanpura|440|52
+Katana|470|53
+Khatan|330|54
+Katnai|348|55
+Katna ka Pura|307|56
+Kateni|566|57
+Katangtola|335|12
+Katniya ka Khera|728|58
+Katangdhara|313|59
+Khatan Khera|345|60
+Katna|78|61
+Katni|65|62
+Katangi|285|63
+Katangi|120|64
+Khatanpur|97|65
+Katangi|274|66
+Kathnehi|135|67
+Ketanpur|92|68
+Katani|606|69
+Kathna|702|70
+Katnihwa|463|71
+Katant|461|72
+Kathnauli|319|73
+Katnaepur|97|68
+Kathnahia|360|74
+Khatanga|332|75
+Khatangi|332|75
+Khetan|585|76
+Khattan|585|77
+Katang|142|78
+Katangi Khurd|543|8
+Katangi Kalan|543|8
+Katang Sioni|142|78
+Katangi|400|47
+Katangi|559|79
+Kathana|523|80
+Katani|523|80
+Khatangi|348|81
+Khatangia|348|82
+Katnora|266|83
+Khatamboi|580|84
+Katangi|142|78
+Katangtola|335|85
+Katangi|142|86
+Katanga|335|87
+Katang Tola|335|87
+Katangi|142|88
+Katangi|142|89
+Katanga|142|89
+Katangitola|335|90
+Katangi|335|90
+Katangi|335|91
+Katanga|335|12
+Katangtola|335|92
+Katangi|335|93
+Katangtola|365|4
+Katangi|365|94
+Katangi|335|85
+Katangdali|335|95
+Katangi|335|95
+Katangtola|335|95
+Katangtola|365|96
+Katangi|335|97
+Kathana|226|98
+Kathana|215|99
+Kathana|215|100
+Katengatola|84|101
+Katenga|84|101
+Katnai|408|102
+Katangi Khurd|743|103
+Katangi Kalan|743|103
+Katangtarai|417|104
+Khetan Khera|220|105
+Kathanna|288|106
+Kethan|288|106
+Khatan|288|107
+Katangtola|366|108
+Katangitola|366|108
+Katnor|188|109
+Katengatola|747|110
+Khatena|188|111
+Katan|53|112
+Kattanpalle|734|113
+Katangpali|755|114
+Katangpali|417|115
+Katangpali|755|116
+Kathani|90|117
+Katanpali|534|118
+Ketampalem|734|119
+Ketanagiri|756|120
+Katenar|320|121
+Katandoravalasa|753|122
+Katangudem|767
+Kettanamalli|422|123
+Khatamba|268|124
+Khatamba|199|125
+Katan Nayagaon|124|126
+Katankhanwal|124|126
+Khatana ka Baria|351|127
+Katanwar|360|74
+Katna|124|128
+Kathangri Agli|452|129
+Kathangri Pichhli|452|129
+Khatangi|639|130
+Khatnahi|238|131
+Katnikol|459|132
+Katnur|264|133
+Katenhalli|475|134
+Katenhalli|475|135
+Katanhalli|24|136
+Kethenahalli|758|137
+Katenhalli|24|138
+Katenahalli|491|139
+Katnakallu|491|140
+Katanagapalli|491|140
+Katnallur|328|141
+Katenahalli|438|142
+Katanayakanahosahalli|438|143
+Khatangi Khurd|119|144
+Khatangi|119|144
+Kathamba|218|145
+Katanahalli|283|146
+Katanaikanahalli|283|147
+Katnalu|127|148
+Katnahalli|127|148
+Katanagere|284|149
+Katanahatti|283|150
+Ketni|707|151
+Kathna|130|152
+Kathni|130|153
+Khatana Mota|662|154
+Katanbhavi|317|155
+Katnibag|18|156
+Katni|18|156
+Kattanahaklu|18|157
+Katenkala|18|157
+Katengi Mako|456|158
+Kathanpura|123|159
+Kathanpura Bazar|123|159
+Khatme Purwa|220|160
+Katnavadi|493|161
+Katandoddi|495|162
+Katnagallu|736|163
+Kattanahalli|265|164
+Kattanahalli|265|165
+Kettandapatti|722|166
+Kattanur|487|167
+Katneni Erragudi|278|168
+Kattanakulam|422|169
+Kattampundi|430|170
+Kattanjimedu|432|171
+Kattankulam|431|172
+Katambur|116|173
+Kathangath|356|174
+Kattampatti|279|175
+Kettampalaiyam|629|176
+Kattangani|629|177
+Kettanayakkanur|489|178
+Kattampatti|70|179
+Kattampalaiyam|355|180
+Kattanpatti|490|181
+Kettanur|629|182
+Kattangani|629|183
+Kattanagaram|31|184
+Kettanur|437|185
+Katangdiri|81|186
+Khatanga|81|187
+Khatanga|81|188
+Khatanga|81|189
+Khatangatoli|618|190
+Khatanga|81|191
+Khatangbera|395|192
+Khatanga|618|193
+Khatangjharla|618|193
+Khatangbera|52|194
+Khatanga|618|195
+Katang|398|196
+Khatanga|447|197
+Khatanga|81|198
+Katangmohan|401|199
+Kattampuli|469|200
+Kattanapatti|27|201
+Kathanalaganpatti|434|202
+Kattampatti|629|183
+Kattampatti|488|203
+Kattanippatti|434|202
+Kattanangarai|488|204
+Kattambur|434|205
+Kathanvayal|434|206
+Kattanambal|151|207
+Kattangulam|436|208
+Kattanippatti|151|209
+Kattanur|436|210
+Kattanpatti|436|210
+Kattanendal|83|211
+Kattanur|83|212
+Kattanikarai|434|213
+Kattangudi|83|214
+Kettampatti|490|215
+Kattampatti|488|216
+Kattankudikkadu|486|217
+Kattanachchampatti|355|218
+Kattankattuppatti|355|219
+Kattanampatti|27|220
+Kattanandal|719|221
+Katanga|455|222
+Kateni|553|223
+Katniposi|179|224
+Kateni|179|224
+Ketang|179|225
+Katangi|555|226
+Katni|263|227
+Katni|263|228
+Katni|119|229
+Katangpani|68|230
+Katangpani|599|231
+Katangkhol|68|232
+Katanga|553|233
+Katan|637|234

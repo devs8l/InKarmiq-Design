@@ -1,0 +1,56 @@
+|Akhnoor|Bhindar|Porsa|Majalta|Atholi Paddar|Mandi|Sirsi|Parwanoo|Shimla Rural|Rudraprayag|Araku Valley|Kalyanasingpur|Danta|Sakleshpur|Harnaut|Kalavai|Gingee|Vandavasi|Tindivanam|Nuagaon|Thiruppathur|Tonto|Palalahada
+San Luis Potosi|MX||6
+Sanliurfa|TR||6
+San Luis|AR||5
+San Luis Rio Colorado|MX||5
+San Lorenzo|PY||5
+San Lorenzo|AR||4
+San Lorenzo|AR||4
+Shenliu|CN||4
+San Luis de Since|CO||4
+San Luis|CU||4
+San Lorenzo de Esmeraldas|EC||4
+San al Hajar al Qibliyah|EG||4
+Sanlucar de Barrameda|ES||4
+San Luis Jilotepeque|GT||4
+San Lucas Sacatepequez|GT||4
+San Luis|HN||4
+San Lorenzo|HN||4
+San Lazzaro|IT||4
+San Lorenzo|IT||4
+San Lorenzo Acopilco|MX||4
+San Luis de la Paz|MX||4
+San Luis|PH||4
+San Leonardo|PH||4
+San Luis|US||4
+San Leandro|US||4
+San Lorenzo|US||4
+San Luis Obispo|US||4
+San Luis del Palmar|AR||3
+San Lorenzo|CO||3
+San Lorenzo de El Escorial|ES||3
+Senlis|FR||3
+Snellville|US||3
+Sanel|202|1
+Sanla ka Khera|23|2
+Sanal ka Pura|131|3
+Sanal|22|4
+Shanal|585|5
+Senal|143|6
+Sanhalli|18|7
+Shanli|45|8
+Shenal|53|9
+Sanalgaon|527|10
+San Lobod|734|11
+Sana Littapuli|404|12
+Sanali|331|13
+Sanhalli|219|14
+Sanalpur|123|15
+Sennaleri|720|16
+Sennalur|432|17
+Senal|430|18
+Senalur|432|19
+San Luni|555|20
+Sennalkudi|434|21
+San Lisia|52|22
+San Ludung|553|23

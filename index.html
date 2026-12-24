@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>InKarmiq — Astrology That Remembers, Explains and Learns</title>
+<meta name="description" content="Live Gochar, Kundli and Panchang for any city, calculated to the arc-second and explained in plain language.">
+<script>
+  // data-version picks the layout. Everyone gets V1.5. The version selector is hidden for now: to bring it back, take
+  // "hidden" off the label around #versionSelect and set the saved choice again below (SELECTOR = true).
+  // V1.5 is V1.4 with its links as floating tabs in the top bar: data-version="1.4" plus data-tabs="top".
+  // data-art picks the background: "temple" (the painting, always dark) or the older "planets"
+  // sky, which is kept in the code but no longer offered.
+  (function () {
+    var version = "1.5", SELECTOR = false;
+    if (SELECTOR) try {
+      var v = localStorage.getItem("inkarmiq-layout");
+      if (v === "1.1" || v === "1.2" || v === "1.3" || v === "1.4") version = v;
+    } catch (e) {}
+    if (version === "1.5") { version = "1.4"; document.documentElement.dataset.tabs = "top"; }
+    document.documentElement.dataset.version = version;
+    // the site's own versions, chosen in the top bar: V1.2 (artwork beside a container) or V1.3 (container under the navbar), which is ?v=1.3
+    document.documentElement.dataset.site = /[?&]v=1\.3(&|$)/.test(location.search) ? "1.3" : "1.2";
+    document.documentElement.dataset.art = "temple";
+    document.documentElement.dataset.theme = "dark";
+    // painted artwork light/dark mode: it recolours the sidebar only, and opens in light unless dark was chosen
+    var mode = "light";
+    try { if (localStorage.getItem("inkarmiq-mode") === "dark") mode = "dark"; } catch (e) {}
+    document.documentElement.dataset.mode = mode;
+    // Hindi if it was chosen before; the page stays hidden until i18n.js has swapped the text in
+    try {
+      if (localStorage.getItem("inkarmiq-lang") === "hi") {
+        document.documentElement.lang = "hi";
+        document.documentElement.dataset.translating = "";
+        setTimeout(function () { delete document.documentElement.dataset.translating; }, 3000);
+      }
+    } catch (e) {}
+    // Every page load: hide the title, text and button until script.js plays the opening
+    // sequence (data-intro goes "wait" -> "play" -> removed). If it never starts, show them anyway.
+    var root = document.documentElement;
+    if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      root.dataset.intro = "wait";
+      setTimeout(function () { if (root.dataset.intro === "wait" && root.dataset.view !== "blogs" && !document.hidden) delete root.dataset.intro; }, 6000);
+    }
+  })();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Merriweather:wght@300;600&family=Noto+Sans+Devanagari:wght@400;500;600&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
+<!-- the Om in the chakra: only that letter of Gotu -->
+<link href="https://fonts.googleapis.com/css2?family=Gotu&text=%E0%A5%90&display=block" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<section class="hero" id="hero">
+
+  <!-- painted artwork background: temple painting, same in light and dark mode. The hilltop scene below
+       is kept but hidden in styles.css. -->
+  <img class="temple" id="temple" alt="" aria-hidden="true">
+  <!-- V1.4 has its own backgrounds: a golden gradient in light mode, a blue one in dark; the version selector in script.js uses the same function -->
+  <script>
+    function paintingFor(version, mode) {
+      if (version !== "1.4") return "assets/temple-palm.webp";
+      return mode === "dark" ? "assets/slate-night.webp" : "assets/golden-light.webp";
+    }
+    document.getElementById("temple").src = paintingFor(document.documentElement.dataset.version, document.documentElement.dataset.mode);
+  </script>
+
+  <!-- painted artwork scene: the hilltop artwork (its own planets; the drawn orbit lines are hidden in styles.css) (drawn by script.js) -->
+  <svg class="scene12" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <!-- sunset artwork in light mode, night artwork in dark mode (switched in styles.css) -->
+    <image class="art-day" data-href="assets/hilltop.webp" width="1600" height="900" preserveAspectRatio="xMidYMid slice"/>
+    <image class="art-night" data-href="assets/hilltop-night.webp" width="1600" height="900" preserveAspectRatio="xMidYMid slice"/>
+    <g id="orbits12" fill="none"></g>
+  </svg>
+  <div class="vignette12" aria-hidden="true"></div>
+  <!-- V1.4: the turning chakra, with the text inside it (turned by styles.css) -->
+  <div class="chakra" aria-hidden="true"><svg class="chakra-ring" viewBox="0 0 600 600" lang="hi">
+    <defs>
+      <!-- lotus petal, one for each of the 27 nakshatras -->
+      <g id="ckPetal"><path class="c-petal" d="M272.5 51.800C274 38 294 36 300 20.500C306 36 326 38 327.5 51.8"/><path class="c-fine" d="M281 51C282 43 296 41 300 30C304 41 318 43 319 51"/><path class="c-solid" d="M300 48C295.5 44 297 39.5 300 35.500C303 39.5 304.5 44 300 48Z"/></g>
+      <!-- bud with two curls, between petals -->
+      <g id="ckBud"><path class="c-solid" d="M300 38C297 33.5 297.8 28.5 300 24C302.2 28.5 303 33.5 300 38Z"/><path class="c-fine" d="M300 48V38M300 43C295 42 290 37 291.5 32C292.5 29 296 30.5 294.8 33.200M300 43C305 42 310 37 308.5 32C307.5 29 304 30.5 305.2 33.2"/></g>
+      <!-- slim divider between two signs: a hairline with a small open bud in the middle -->
+      <g id="ckDivider"><path class="c-hair" d="M300 57V71.500M300 87.500V102M300 71.500C303.6 75.5 303.6 83.5 300 87.500C296.4 83.5 296.4 75.5 300 71.500Z"/></g>
+      <!-- old hand-printed ink: lines wander a little, edges bleed, and the ink is slightly faded in patches -->
+      <filter id="ckInk" filterUnits="userSpaceOnUse" x="-6" y="-6" width="612" height="612" color-interpolation-filters="sRGB">
+        <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="7" result="wander"/>
+        <feDisplacementMap in="SourceGraphic" in2="wander" scale="2.6" xChannelSelector="R" yChannelSelector="G" result="drawn"/>
+        <feGaussianBlur in="drawn" stdDeviation="0.22" result="soft"/>
+        <feGaussianBlur in="drawn" stdDeviation="1.4" result="bleed"/>
+        <feComponentTransfer in="bleed" result="halo"><feFuncA type="linear" slope="0.3"/></feComponentTransfer>
+        <feMerge result="ink"><feMergeNode in="halo"/><feMergeNode in="soft"/></feMerge>
+        <feTurbulence type="fractalNoise" baseFrequency="0.07" numOctaves="3" seed="21"/>
+        <feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  1.8 0 0 0 0.02" result="wear"/>
+        <feComposite in="ink" in2="wear" operator="in"/>
+      </filter>
+      <!-- the names only soften, so they stay readable -->
+      <filter id="ckSoft" filterUnits="userSpaceOnUse" x="-6" y="-6" width="612" height="612" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="0.12"/></filter>
+    </defs>
+    <g filter="url(#ckInk)">
+    <circle cx="300" cy="300" r="295"/><circle class="c-fine" cx="300" cy="300" r="285"/><circle cx="300" cy="300" r="248.5"/><circle class="c-fine" cx="300" cy="300" r="245.5"/><circle cx="300" cy="300" r="196"/>
+    <path class="c-hair" d="M300.0 14.0A10.5 10.5 0 0 1 316.6 14.5A10.5 10.5 0 0 1 333.2 15.9A10.5 10.5 0 0 1 349.7 18.3A10.5 10.5 0 0 1 366.0 21.7A10.5 10.5 0 0 1 382.0 26.0A10.5 10.5 0 0 1 397.8 31.2A10.5 10.5 0 0 1 413.3 37.4A10.5 10.5 0 0 1 428.4 44.4A10.5 10.5 0 0 1 443.0 52.3A10.5 10.5 0 0 1 457.2 61.1A10.5 10.5 0 0 1 470.8 70.6A10.5 10.5 0 0 1 483.8 80.9A10.5 10.5 0 0 1 496.3 92.0A10.5 10.5 0 0 1 508.0 103.7A10.5 10.5 0 0 1 519.1 116.2A10.5 10.5 0 0 1 529.4 129.2A10.5 10.5 0 0 1 538.9 142.8A10.5 10.5 0 0 1 547.7 157.0A10.5 10.5 0 0 1 555.6 171.6A10.5 10.5 0 0 1 562.6 186.7A10.5 10.5 0 0 1 568.8 202.2A10.5 10.5 0 0 1 574.0 218.0A10.5 10.5 0 0 1 578.3 234.0A10.5 10.5 0 0 1 581.7 250.3A10.5 10.5 0 0 1 584.1 266.8A10.5 10.5 0 0 1 585.5 283.4A10.5 10.5 0 0 1 586.0 300.0A10.5 10.5 0 0 1 585.5 316.6A10.5 10.5 0 0 1 584.1 333.2A10.5 10.5 0 0 1 581.7 349.7A10.5 10.5 0 0 1 578.3 366.0A10.5 10.5 0 0 1 574.0 382.0A10.5 10.5 0 0 1 568.8 397.8A10.5 10.5 0 0 1 562.6 413.3A10.5 10.5 0 0 1 555.6 428.4A10.5 10.5 0 0 1 547.7 443.0A10.5 10.5 0 0 1 538.9 457.2A10.5 10.5 0 0 1 529.4 470.8A10.5 10.5 0 0 1 519.1 483.8A10.5 10.5 0 0 1 508.0 496.3A10.5 10.5 0 0 1 496.3 508.0A10.5 10.5 0 0 1 483.8 519.1A10.5 10.5 0 0 1 470.8 529.4A10.5 10.5 0 0 1 457.2 538.9A10.5 10.5 0 0 1 443.0 547.7A10.5 10.5 0 0 1 428.4 555.6A10.5 10.5 0 0 1 413.3 562.6A10.5 10.5 0 0 1 397.8 568.8A10.5 10.5 0 0 1 382.0 574.0A10.5 10.5 0 0 1 366.0 578.3A10.5 10.5 0 0 1 349.7 581.7A10.5 10.5 0 0 1 333.2 584.1A10.5 10.5 0 0 1 316.6 585.5A10.5 10.5 0 0 1 300.0 586.0A10.5 10.5 0 0 1 283.4 585.5A10.5 10.5 0 0 1 266.8 584.1A10.5 10.5 0 0 1 250.3 581.7A10.5 10.5 0 0 1 234.0 578.3A10.5 10.5 0 0 1 218.0 574.0A10.5 10.5 0 0 1 202.2 568.8A10.5 10.5 0 0 1 186.7 562.6A10.5 10.5 0 0 1 171.6 555.6A10.5 10.5 0 0 1 157.0 547.7A10.5 10.5 0 0 1 142.8 538.9A10.5 10.5 0 0 1 129.2 529.4A10.5 10.5 0 0 1 116.2 519.1A10.5 10.5 0 0 1 103.7 508.0A10.5 10.5 0 0 1 92.0 496.3A10.5 10.5 0 0 1 80.9 483.8A10.5 10.5 0 0 1 70.6 470.8A10.5 10.5 0 0 1 61.1 457.2A10.5 10.5 0 0 1 52.3 443.0A10.5 10.5 0 0 1 44.4 428.4A10.5 10.5 0 0 1 37.4 413.3A10.5 10.5 0 0 1 31.2 397.8A10.5 10.5 0 0 1 26.0 382.0A10.5 10.5 0 0 1 21.7 366.0A10.5 10.5 0 0 1 18.3 349.7A10.5 10.5 0 0 1 15.9 333.2A10.5 10.5 0 0 1 14.5 316.6A10.5 10.5 0 0 1 14.0 300.0A10.5 10.5 0 0 1 14.5 283.4A10.5 10.5 0 0 1 15.9 266.8A10.5 10.5 0 0 1 18.3 250.3A10.5 10.5 0 0 1 21.7 234.0A10.5 10.5 0 0 1 26.0 218.0A10.5 10.5 0 0 1 31.2 202.2A10.5 10.5 0 0 1 37.4 186.7A10.5 10.5 0 0 1 44.4 171.6A10.5 10.5 0 0 1 52.3 157.0A10.5 10.5 0 0 1 61.1 142.8A10.5 10.5 0 0 1 70.6 129.2A10.5 10.5 0 0 1 80.9 116.2A10.5 10.5 0 0 1 92.0 103.7A10.5 10.5 0 0 1 103.7 92.0A10.5 10.5 0 0 1 116.2 80.9A10.5 10.5 0 0 1 129.2 70.6A10.5 10.5 0 0 1 142.8 61.1A10.5 10.5 0 0 1 157.0 52.3A10.5 10.5 0 0 1 171.6 44.4A10.5 10.5 0 0 1 186.7 37.4A10.5 10.5 0 0 1 202.2 31.2A10.5 10.5 0 0 1 218.0 26.0A10.5 10.5 0 0 1 234.0 21.7A10.5 10.5 0 0 1 250.3 18.3A10.5 10.5 0 0 1 266.8 15.9A10.5 10.5 0 0 1 283.4 14.5A10.5 10.5 0 0 1 300.0 14.0Z"/><!-- rim of 108 small arches, the count of a mala -->
+    <use href="#ckPetal" transform="rotate(0 300 300)"/><use href="#ckPetal" transform="rotate(13.333 300 300)"/><use href="#ckPetal" transform="rotate(26.667 300 300)"/><use href="#ckPetal" transform="rotate(40 300 300)"/><use href="#ckPetal" transform="rotate(53.333 300 300)"/><use href="#ckPetal" transform="rotate(66.667 300 300)"/><use href="#ckPetal" transform="rotate(80 300 300)"/><use href="#ckPetal" transform="rotate(93.333 300 300)"/><use href="#ckPetal" transform="rotate(106.667 300 300)"/><use href="#ckPetal" transform="rotate(120 300 300)"/><use href="#ckPetal" transform="rotate(133.333 300 300)"/><use href="#ckPetal" transform="rotate(146.667 300 300)"/><use href="#ckPetal" transform="rotate(160 300 300)"/><use href="#ckPetal" transform="rotate(173.333 300 300)"/><use href="#ckPetal" transform="rotate(186.667 300 300)"/><use href="#ckPetal" transform="rotate(200 300 300)"/><use href="#ckPetal" transform="rotate(213.333 300 300)"/><use href="#ckPetal" transform="rotate(226.667 300 300)"/><use href="#ckPetal" transform="rotate(240 300 300)"/><use href="#ckPetal" transform="rotate(253.333 300 300)"/><use href="#ckPetal" transform="rotate(266.667 300 300)"/><use href="#ckPetal" transform="rotate(280 300 300)"/><use href="#ckPetal" transform="rotate(293.333 300 300)"/><use href="#ckPetal" transform="rotate(306.667 300 300)"/><use href="#ckPetal" transform="rotate(320 300 300)"/><use href="#ckPetal" transform="rotate(333.333 300 300)"/><use href="#ckPetal" transform="rotate(346.667 300 300)"/>
+    <use href="#ckBud" transform="rotate(6.667 300 300)"/><use href="#ckBud" transform="rotate(20 300 300)"/><use href="#ckBud" transform="rotate(33.333 300 300)"/><use href="#ckBud" transform="rotate(46.667 300 300)"/><use href="#ckBud" transform="rotate(60 300 300)"/><use href="#ckBud" transform="rotate(73.333 300 300)"/><use href="#ckBud" transform="rotate(86.667 300 300)"/><use href="#ckBud" transform="rotate(100 300 300)"/><use href="#ckBud" transform="rotate(113.333 300 300)"/><use href="#ckBud" transform="rotate(126.667 300 300)"/><use href="#ckBud" transform="rotate(140 300 300)"/><use href="#ckBud" transform="rotate(153.333 300 300)"/><use href="#ckBud" transform="rotate(166.667 300 300)"/><use href="#ckBud" transform="rotate(180 300 300)"/><use href="#ckBud" transform="rotate(193.333 300 300)"/><use href="#ckBud" transform="rotate(206.667 300 300)"/><use href="#ckBud" transform="rotate(220 300 300)"/><use href="#ckBud" transform="rotate(233.333 300 300)"/><use href="#ckBud" transform="rotate(246.667 300 300)"/><use href="#ckBud" transform="rotate(260 300 300)"/><use href="#ckBud" transform="rotate(273.333 300 300)"/><use href="#ckBud" transform="rotate(286.667 300 300)"/><use href="#ckBud" transform="rotate(300 300 300)"/><use href="#ckBud" transform="rotate(313.333 300 300)"/><use href="#ckBud" transform="rotate(326.667 300 300)"/><use href="#ckBud" transform="rotate(340 300 300)"/><use href="#ckBud" transform="rotate(353.333 300 300)"/>
+    <use href="#ckDivider" transform="rotate(0 300 300)"/><use href="#ckDivider" transform="rotate(30 300 300)"/><use href="#ckDivider" transform="rotate(60 300 300)"/><use href="#ckDivider" transform="rotate(90 300 300)"/><use href="#ckDivider" transform="rotate(120 300 300)"/><use href="#ckDivider" transform="rotate(150 300 300)"/><use href="#ckDivider" transform="rotate(180 300 300)"/><use href="#ckDivider" transform="rotate(210 300 300)"/><use href="#ckDivider" transform="rotate(240 300 300)"/><use href="#ckDivider" transform="rotate(270 300 300)"/><use href="#ckDivider" transform="rotate(300 300 300)"/><use href="#ckDivider" transform="rotate(330 300 300)"/>
+    <path class="c-fine" d="M300.0 106.0A14 14 0 0 1 325.3 107.7A14 14 0 0 1 350.2 112.6A14 14 0 0 1 374.2 120.8A14 14 0 0 1 397.0 132.0A14 14 0 0 1 418.1 146.1A14 14 0 0 1 437.2 162.8A14 14 0 0 1 453.9 181.9A14 14 0 0 1 468.0 203.0A14 14 0 0 1 479.2 225.8A14 14 0 0 1 487.4 249.8A14 14 0 0 1 492.3 274.7A14 14 0 0 1 494.0 300.0A14 14 0 0 1 492.3 325.3A14 14 0 0 1 487.4 350.2A14 14 0 0 1 479.2 374.2A14 14 0 0 1 468.0 397.0A14 14 0 0 1 453.9 418.1A14 14 0 0 1 437.2 437.2A14 14 0 0 1 418.1 453.9A14 14 0 0 1 397.0 468.0A14 14 0 0 1 374.2 479.2A14 14 0 0 1 350.2 487.4A14 14 0 0 1 325.3 492.3A14 14 0 0 1 300.0 494.0A14 14 0 0 1 274.7 492.3A14 14 0 0 1 249.8 487.4A14 14 0 0 1 225.8 479.2A14 14 0 0 1 203.0 468.0A14 14 0 0 1 181.9 453.9A14 14 0 0 1 162.8 437.2A14 14 0 0 1 146.1 418.1A14 14 0 0 1 132.0 397.0A14 14 0 0 1 120.8 374.2A14 14 0 0 1 112.6 350.2A14 14 0 0 1 107.7 325.3A14 14 0 0 1 106.0 300.0A14 14 0 0 1 107.7 274.7A14 14 0 0 1 112.6 249.8A14 14 0 0 1 120.8 225.8A14 14 0 0 1 132.0 203.0A14 14 0 0 1 146.1 181.9A14 14 0 0 1 162.8 162.8A14 14 0 0 1 181.9 146.1A14 14 0 0 1 203.0 132.0A14 14 0 0 1 225.8 120.8A14 14 0 0 1 249.8 112.6A14 14 0 0 1 274.7 107.7A14 14 0 0 1 300.0 106.0Z"/><path class="c-pearls" d="M312.5 109.2h0M337.3 112.5h0M361.5 118.9h0M384.6 128.5h0M406.2 141.0h0M426.1 156.2h0M443.8 173.9h0M459.0 193.8h0M471.5 215.4h0M481.1 238.5h0M487.5 262.7h0M490.8 287.5h0M490.8 312.5h0M487.5 337.3h0M481.1 361.5h0M471.5 384.6h0M459.0 406.2h0M443.8 426.1h0M426.1 443.8h0M406.2 459.0h0M384.6 471.5h0M361.5 481.1h0M337.3 487.5h0M312.5 490.8h0M287.5 490.8h0M262.7 487.5h0M238.5 481.1h0M215.4 471.5h0M193.8 459.0h0M173.9 443.8h0M156.2 426.1h0M141.0 406.2h0M128.5 384.6h0M118.9 361.5h0M112.5 337.3h0M109.2 312.5h0M109.2 287.5h0M112.5 262.7h0M118.9 238.5h0M128.5 215.4h0M141.0 193.8h0M156.2 173.9h0M173.9 156.2h0M193.8 141.0h0M215.4 128.5h0M238.5 118.9h0M262.7 112.5h0M287.5 109.2h0"/>
+    </g>
+    <g filter="url(#ckSoft)">
+    <text transform="rotate(15 300 300)" x="300" y="79.5">मेष</text><text transform="rotate(45 300 300)" x="300" y="79.5">वृषभ</text><text transform="rotate(75 300 300)" x="300" y="79.5">मिथुन</text><text transform="rotate(105 300 300)" x="300" y="79.5">कर्क</text><text transform="rotate(135 300 300)" x="300" y="79.5">सिंह</text><text transform="rotate(165 300 300)" x="300" y="79.5">कन्या</text><text transform="rotate(195 300 300)" x="300" y="79.5">तुला</text><text transform="rotate(225 300 300)" x="300" y="79.5">वृश्चिक</text><text transform="rotate(255 300 300)" x="300" y="79.5">धनु</text><text transform="rotate(285 300 300)" x="300" y="79.5">मकर</text><text transform="rotate(315 300 300)" x="300" y="79.5">कुंभ</text><text transform="rotate(345 300 300)" x="300" y="79.5">मीन</text>
+    </g>
+  </svg>
+  <!-- V1.2: a plain Om in the middle of the chakra; it stands still -->
+  <svg class="chakra-om" viewBox="0 0 600 600" lang="hi"><text x="188.6" y="395.2">ॐ</text></svg></div>
+  <!-- light from Ganesha's raised palm (not in V1.4) to the Kundali button, always on (positioned by script.js) -->
+  <div class="palm-light" id="palmLight" aria-hidden="true"><div class="palm-beam"></div><div class="palm-glow"></div></div>
+  <!-- solid background behind the text in V1.2 and V1.3 -->
+  <div class="panel" aria-hidden="true"></div>
+  <!-- V1.2: the page's heading, for search engines and screen readers only: the Om is in its place -->
+  <h1 class="motto">Astrology<br> that remembers,<br> explains and learns.</h1>
+  <div class="side-line" aria-hidden="true"></div>
+
+  <!-- planets artwork sky: stars (dark mode), the flight path, and the passing planets; each part edited in place; built by script.js -->
+  <div class="sky" aria-hidden="true">
+    <svg class="stars" id="stars"></svg>
+    <svg class="trajectory" viewBox="0 0 100 100" preserveAspectRatio="none"><path id="trajectory"/></svg>
+    <div class="planets" id="planets"></div>
+  </div>
+
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="InKarmiq home">
+      <img class="logo logo-on-light" src="assets/logo-black.svg" alt="InKarmiq" width="2000" height="471">
+      <img class="logo logo-on-dark" src="assets/logo-white.svg" alt="" width="2000" height="471">
+    </a>
+    <!-- tab icons: Lucide house, orbit, book-open -->
+    <div class="tabs" role="tablist" aria-label="Sections" aria-orientation="vertical">
+      <button class="tab" role="tab" type="button" id="tab-home" data-tab="home" aria-selected="true" aria-controls="actions"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>Home</button>
+      <!-- a link, not a tab: it will open the transit map once that page exists -->
+      <a class="tab" id="openTransit" href="#"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.341 6.484A10 10 0 0 1 10.266 21.85"/><path d="M3.659 17.516A10 10 0 0 1 13.74 2.152"/><circle cx="12" cy="12" r="3"/><circle cx="19" cy="5" r="2"/><circle cx="5" cy="19" r="2"/></svg>Today's sky</a>
+      <button class="tab" role="tab" type="button" id="tab-blogs" data-tab="blogs" aria-selected="false" aria-controls="blog" tabindex="-1"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v16"/><path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>Blogs</button>
+    </div>
+
+    <!-- V1.4 navigation, in place of the tabs; icons: Lucide orbit, scroll-text, book-open -->
+    <nav class="nav14 v14-only" aria-label="Main">
+      <!-- phones only: opens the links as a menu. Icons: Lucide menu, x -->
+      <button class="sound-toggle menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Menu"><svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg><svg class="icon-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+      <div class="nav14-links" id="navLinks">
+      <a href="#" data-go="home"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>Home</a>
+      <a href="#" id="seeSky"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.341 6.484A10 10 0 0 1 10.266 21.85"/><path d="M3.659 17.516A10 10 0 0 1 13.74 2.152"/><circle cx="12" cy="12" r="3"/><circle cx="19" cy="5" r="2"/><circle cx="5" cy="19" r="2"/></svg>Today's sky</a>
+      <a href="#" data-go="kundali" aria-haspopup="dialog"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 12h-5"/><path d="M15 8h-5"/><path d="M19 17V5a2 2 0 0 0-2-2H4"/><path d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3"/></svg>My Kundali</a>
+      <a href="#blogs" data-go="blog"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v16"/><path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>Blog</a>
+      </div>
+      <a class="powered" href="https://inquantic.ai/">Powered by InQuantic AI</a>
+    </nav>
+
+    <div class="controls">
+      <!-- layouts: V1.1 full painting with sidebar, V1.2 solid container on the right, V1.3 sidebar with solid content, V1.4 text inside a centred chakra, V1.5 the same with tabs in the top bar -->
+      <label hidden class="version">
+        <span class="sr-only">Version</span>
+        <select id="versionSelect">
+          <option value="1.1">V1.1</option>
+          <option value="1.2">V1.2</option>
+          <option value="1.3">V1.3</option>
+          <option value="1.4">V1.4</option>
+          <option value="1.5">V1.5</option>
+        </select>
+      </label>
+      <!-- the site's versions: V1.1 is a frozen copy in v1-1/, V1.2 and V1.3 are this page with two layouts (data-site, set in the head). Not the older layouts above. -->
+      <div class="version site-version">
+        <span class="sr-only" id="siteName">Version</span>
+        <select id="siteSelect" hidden aria-labelledby="siteName">
+          <option value="1.1" data-page="v1-1/index.html">V1.1</option>
+          <option value="1.2" data-page="./" selected>V1.2</option>
+          <option value="1.3" data-page="./?v=1.3">V1.3</option>
+        </select>
+        <script>document.getElementById("siteSelect").value = document.documentElement.dataset.site;</script>
+        <button class="lang-button" id="siteButton" type="button" aria-haspopup="listbox" aria-expanded="false" aria-controls="siteList" aria-labelledby="siteName siteNow"><span id="siteNow">V1.2</span></button>
+        <ul class="lang-list" id="siteList" role="listbox" tabindex="-1" aria-labelledby="siteName" hidden></ul>
+      </div>
+      <!-- English / Hindi; the translations are in i18n.js. The icon is the first letter of each alphabet -->
+      <div class="version language">
+        <span class="sr-only" id="langName">Language</span>
+        <svg class="icon icon-lang" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><text x="-3" y="15" font-size="21">अ</text><text x="13" y="24" font-size="19">A</text></svg>
+        <select id="langSelect" hidden aria-labelledby="langName">
+          <option value="en" lang="en">English</option>
+          <option value="hi" lang="hi">हिन्दी</option>
+        </select>
+        <!-- what visitors see: a button and a list in the site's style (script.js); the select above keeps the choice -->
+        <button class="lang-button" id="langButton" type="button" aria-haspopup="listbox" aria-expanded="false" aria-controls="langList" aria-labelledby="langName langNow"><span id="langNow">English</span></button>
+        <ul class="lang-list" id="langList" role="listbox" tabindex="-1" aria-labelledby="langName" hidden></ul>
+      </div>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.900v2.600M2.500 12h2.600M18.900 12h2.600M5.300 5.300l1.800 1.800M16.900 16.900l1.800 1.800M5.300 18.700l1.800-1.800M16.900 7.100l1.800-1.800"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.200A8.200 8.200 0 0 1 9.800 4a8.200 8.200 0 1 0 10.200 10.200Z"/></svg>
+        <span class="theme-label" id="themeLabel">Light</span>
+      </button>
+      <!-- background music (assets/audio/tibetan-dreams.mp3, played by script.js); icons: Lucide volume-2 / volume-x -->
+      <button class="sound-toggle" id="soundToggle" type="button" aria-pressed="true" aria-label="Mute background music">
+        <svg class="icon-sound-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"/><path d="M16 9a5 5 0 0 1 0 6"/><path d="M19.364 18.364a9 9 0 0 0 0-12.728"/></svg>
+        <svg class="icon-sound-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"/><path d="m16.5 14.5 5-5"/><path d="m16.5 9.5 5 5"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="content">
+    <!-- "Vedic Astrology" pill removed for now; uncomment to bring it back
+    <p class="eyebrow">Vedic Astrology</p>
+    -->
+
+    <!-- V1.2: in place of the heading below, questions people really ask, one at a time (script.js) -->
+    <div class="demo" id="demo" aria-hidden="true"><p class="demo-note">Ask InKarmiq to find out</p><p class="demo-text"></p></div>
+    <!-- "v14-only" shows in V1.4 only, "v14-hide" in every other version -->
+    <h1><span class="v14-hide">Astrology that remembers, explains and learns.</span><span class="v14-only">Astrology<br class="phone-break"> that remembers,<br> explains and learns.</span></h1>
+    <!-- Hindi line removed for now; uncomment to bring it back
+    <p class="hindi" lang="hi">ज्योतिष जो याद रखे, समझाए और सीखे।</p>
+    -->
+
+    <p class="lede"><span class="v14-hide">Live Gochar, Kundli and Panchang for any city, calculated<br class="lede-break"> to the arc-second and explained in plain language.</span><span class="v14-only">Vedic astrology that answers your questions in plain language.</span></p>
+
+    <div class="actions" id="actions" role="tabpanel" aria-labelledby="tab-home">
+      <!-- icons: Lucide (lucide.dev, ISC licence): scroll-text, orbit, book-open. script.js shows the buttons that belong to the selected tab. -->
+      <button class="btn ask14 v14-only" type="button" id="askQuestion14" aria-haspopup="dialog"><svg class="icon only-1-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg><span class="only-1-2">Ask my question</span><span class="only-1-3">Ask a question</span></button>
+      <a class="btn btn-primary" id="createKundali" data-for="home" href="#" aria-haspopup="dialog"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 12h-5"/><path d="M15 8h-5"/><path d="M19 17V5a2 2 0 0 0-2-2H4"/><path d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3"/></svg>Create my Kundali</a>
+      <button class="ask-link v14-hide" type="button" id="askQuestion" aria-haspopup="dialog">Have a specific question? <span>Ask</span></button>
+    </div>
+
+  </div>
+
+  <!-- stat icons: Lucide sparkles, orbit, calendar-range, map-pin -->
+  <!-- Blog page: shown in place of the artwork when the Blogs tab is selected (script.js).
+       The posts below are placeholders. -->
+  <main class="blog" id="blog" role="tabpanel" aria-labelledby="tab-blogs" hidden>
+    <div class="blog-inner">
+      <header class="blog-head">
+        <h1>Blogs</h1>
+        <p>Notes on Vedic astrology, written to be understood. These are sample posts for now; real articles are on the way.</p>
+      </header>
+      <div class="posts">
+        <a class="post" href="#">
+          <span class="post-tag">Basics</span>
+          <h2>What a Kundali actually shows</h2>
+          <p>The twelve houses, nine grahas and the ascendant, explained without jargon, and what each one can and cannot tell you.</p>
+          <span class="post-meta">18 Dec 2026 · 6 min read</span>
+        </a>
+        <a class="post" href="#">
+          <span class="post-tag">Transits</span>
+          <h2>Reading Gochar: how transits touch your chart</h2>
+          <p>Why the same planetary movement feels different for different people, and how to read a transit against your own birth chart.</p>
+          <span class="post-meta">11 Dec 2026 · 8 min read</span>
+        </a>
+        <a class="post" href="#">
+          <span class="post-tag">Nakshatras</span>
+          <h2>The 27 Nakshatras, one line each</h2>
+          <p>A quick reference to the lunar mansions: their ruling graha, their symbol and the quality each is known for.</p>
+          <span class="post-meta">4 Dec 2026 · 5 min read</span>
+        </a>
+        <a class="post" href="#">
+          <span class="post-tag">Panchang</span>
+          <h2>Tithi, Vara, Yoga, Karana: the daily Panchang</h2>
+          <p>The five limbs of the Hindu calendar and how they are calculated for your city, not just for one reference location.</p>
+          <span class="post-meta">27 Nov 2026 · 7 min read</span>
+        </a>
+        <a class="post" href="#">
+          <span class="post-tag">Dasha</span>
+          <h2>Vimshottari Dasha in plain language</h2>
+          <p>How the 120-year planetary period system is worked out from the Moon, and what a change of period really means.</p>
+          <span class="post-meta">20 Nov 2026 · 9 min read</span>
+        </a>
+        <a class="post" href="#">
+          <span class="post-tag">Accuracy</span>
+          <h2>Why the arc-second matters</h2>
+          <p>A few seconds of arc can move a planet across a boundary. Here is how small errors in birth time and position change a reading.</p>
+          <span class="post-meta">13 Nov 2026 · 4 min read</span>
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <dl class="stats">
+    <div><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"/><path d="M20 2v4"/><path d="M22 4h-4"/><circle cx="4" cy="20" r="2"/></svg><dd>27</dd><dt>Nakshatras</dt></div>
+    <div><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.341 6.484A10 10 0 0 1 10.266 21.85"/><path d="M3.659 17.516A10 10 0 0 1 13.74 2.152"/><circle cx="12" cy="12" r="3"/><circle cx="19" cy="5" r="2"/><circle cx="5" cy="19" r="2"/></svg><dd>9</dd><dt>Grahas</dt></div>
+    <div><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M16 2v3"/><path d="M3 9h18"/><path d="M8 2v3"/><path d="M17 13h-6"/><path d="M13 17H7"/><path d="M7 13h.01"/><path d="M17 17h.01"/></svg><dd>200</dd><dt>Years of transits</dt></div>
+    <div><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg><dd>16K+</dd><dt>Cities</dt></div>
+  </dl>
+</section>
+
+<!-- Consultation pop-up, opened by "Create my Kundali". Built and driven by script.js.
+     Nothing typed here is saved or sent anywhere yet, and no payment is taken. -->
+<dialog class="consult" id="consult" aria-labelledby="consultTitle">
+  <!-- one form, two flows. data-mode="kundali" or "question"; parts marked data-only belong to one flow,
+       everything else (birth details, where to send it) is shared and keeps its values when switching -->
+  <form class="consult-form" id="consultForm" data-mode="kundali" novalidate>
+    <header class="consult-head">
+      <div class="consult-bar">
+        <h2 class="v14-hide" id="consultTitle" tabindex="-1">Ask InKarmiq</h2>
+        <h2 class="v14-only" id="sheetTitle" tabindex="-1"></h2>
+        <span class="v14-only title-info">
+          <button type="button" id="sheetInfo" aria-label="About this" aria-describedby="sheetIntro"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg></button>
+          <span role="tooltip" id="sheetIntro"></span>
+        </span>
+        <button class="consult-close" type="button" id="consultClose" aria-label="Close"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+      </div>
+      <!-- V1.4 title icons, in line with the suns: scroll-text as on the "Create my Kundali" button, message-circle-question-mark (Lucide) -->
+      <svg class="title-icon" data-for-mode="kundali" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 12h-5"/><path d="M15 8h-5"/><path d="M19 17V5a2 2 0 0 0-2-2H4"/><path d="M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3"/></svg>
+      <svg class="title-icon" data-for-mode="question" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg>
+      <p class="v14-hide">Get your complete Kundali, or a clear answer to one specific question.</p>
+      <div class="mode-tabs v14-hide" role="tablist" aria-label="What would you like?">
+        <button type="button" role="tab" id="mode-kundali" data-mode="kundali" aria-selected="true" aria-controls="consultBody">Full Kundali</button>
+        <button type="button" role="tab" id="mode-question" data-mode="question" aria-selected="false" aria-controls="consultBody" tabindex="-1">One question</button>
+      </div>
+    </header>
+
+    <div class="consult-body" id="consultBody" role="tabpanel" aria-labelledby="mode-kundali">
+      <!-- changes with the selected tab: see COPY in script.js -->
+      <div class="form-intro v14-hide">
+        <h3 id="formTitle"></h3>
+        <p id="formIntro"></p>
+      </div>
+
+      <fieldset class="step">
+        <legend><button class="step-toggle" type="button" aria-expanded="true"><svg class="step-sun" viewBox="0 0 40 40" role="img"><path class="sun-rays" d="M20.98 11.1C22.93 9.52 24.21 8.54 24.42 6.46C24.64 4.61 26.35 3.36 28.44 2.5C27.37 3.78 26.65 5 26.4 6.63C26.04 9.08 25.52 10.6 25.6 13.01ZM26.99 14.4C29.48 14.67 31.08 14.87 32.7 13.55C34.17 12.4 36.25 12.73 38.34 13.59C36.67 13.74 35.3 14.09 33.98 15.08C31.99 16.55 30.55 17.25 28.9 19.02ZM28.9 20.98C30.48 22.93 31.46 24.21 33.54 24.42C35.39 24.64 36.64 26.35 37.5 28.44C36.22 27.37 35 26.65 33.37 26.4C30.92 26.04 29.4 25.52 26.99 25.6ZM25.6 26.99C25.33 29.48 25.13 31.08 26.45 32.7C27.6 34.17 27.27 36.25 26.41 38.34C26.26 36.67 25.91 35.3 24.92 33.98C23.45 31.99 22.75 30.55 20.98 28.9ZM19.02 28.9C17.07 30.48 15.79 31.46 15.58 33.54C15.36 35.39 13.65 36.64 11.56 37.5C12.63 36.22 13.35 35 13.6 33.37C13.96 30.92 14.48 29.4 14.4 26.99ZM13.01 25.6C10.52 25.33 8.92 25.13 7.3 26.45C5.83 27.6 3.75 27.27 1.66 26.41C3.33 26.26 4.7 25.91 6.02 24.92C8.01 23.45 9.45 22.75 11.1 20.98ZM11.1 19.02C9.52 17.07 8.54 15.79 6.46 15.58C4.61 15.36 3.36 13.65 2.5 11.56C3.78 12.63 5 13.35 6.63 13.6C9.08 13.96 10.6 14.48 13.01 14.4ZM14.4 13.01C14.67 10.52 14.87 8.92 13.55 7.3C12.4 5.83 12.73 3.75 13.59 1.66C13.74 3.33 14.09 4.7 15.08 6.02C16.55 8.01 17.25 9.45 19.02 11.1Z"/><circle class="sun-disc" cx="20" cy="20" r="7.6"/></svg><span class="step-title">Birth details</span></button></legend>
+        <div class="step-fold"><div class="step-clip"><div class="step-card">
+          <!-- asked one after the other, the way a jyotish would: when, at what time, where, and only then the name -->
+          <div class="ask" data-ask="dob">
+            <label class="field">
+              <span>When were you born?</span>
+              <input type="date" name="dob" autocomplete="bday" min="1900-01-01" required>
+            </label>
+            <p class="said" role="status"></p>
+          </div>
+          <div class="ask time-col" data-ask="tob">
+            <label class="field">
+              <span>At what time?</span>
+              <input type="time" name="tob" required>
+            </label>
+            <p class="said" role="status"></p>
+            <label class="check"><input type="checkbox" name="tobUnsure"><span>Not sure of the exact time (we'll say how much it matters)</span></label>
+          </div>
+          <div class="ask" data-ask="pob">
+            <label class="field">
+              <span>Where were you born?</span>
+              <input type="text" name="pob" placeholder="City, town or village" autocomplete="off" autocapitalize="words" spellcheck="false" required>
+            </label>
+            <p class="said" role="status"></p>
+          </div>
+          <div class="ask" data-ask="name">
+            <label class="field">
+              <span>And your name?</span>
+              <input type="text" name="name" autocomplete="name" required>
+            </label>
+            <p class="said" role="status"></p>
+          </div>
+        </div></div></div>
+      </fieldset>
+
+      <fieldset class="step" data-only="question">
+        <legend><button class="step-toggle" type="button" aria-expanded="true"><svg class="step-sun" viewBox="0 0 40 40" role="img"><path class="sun-rays" d="M20.98 11.1C22.93 9.52 24.21 8.54 24.42 6.46C24.64 4.61 26.35 3.36 28.44 2.5C27.37 3.78 26.65 5 26.4 6.63C26.04 9.08 25.52 10.6 25.6 13.01ZM26.99 14.4C29.48 14.67 31.08 14.87 32.7 13.55C34.17 12.4 36.25 12.73 38.34 13.59C36.67 13.74 35.3 14.09 33.98 15.08C31.99 16.55 30.55 17.25 28.9 19.02ZM28.9 20.98C30.48 22.93 31.46 24.21 33.54 24.42C35.39 24.64 36.64 26.35 37.5 28.44C36.22 27.37 35 26.65 33.37 26.4C30.92 26.04 29.4 25.52 26.99 25.6ZM25.6 26.99C25.33 29.48 25.13 31.08 26.45 32.7C27.6 34.17 27.27 36.25 26.41 38.34C26.26 36.67 25.91 35.3 24.92 33.98C23.45 31.99 22.75 30.55 20.98 28.9ZM19.02 28.9C17.07 30.48 15.79 31.46 15.58 33.54C15.36 35.39 13.65 36.64 11.56 37.5C12.63 36.22 13.35 35 13.6 33.37C13.96 30.92 14.48 29.4 14.4 26.99ZM13.01 25.6C10.52 25.33 8.92 25.13 7.3 26.45C5.83 27.6 3.75 27.27 1.66 26.41C3.33 26.26 4.7 25.91 6.02 24.92C8.01 23.45 9.45 22.75 11.1 20.98ZM11.1 19.02C9.52 17.07 8.54 15.79 6.46 15.58C4.61 15.36 3.36 13.65 2.5 11.56C3.78 12.63 5 13.35 6.63 13.6C9.08 13.96 10.6 14.48 13.01 14.4ZM14.4 13.01C14.67 10.52 14.87 8.92 13.55 7.3C12.4 5.83 12.73 3.75 13.59 1.66C13.74 3.33 14.09 4.7 15.08 6.02C16.55 8.01 17.25 9.45 19.02 11.1Z"/><circle class="sun-disc" cx="20" cy="20" r="7.6"/></svg><span class="step-title"><span id="questionLegend">Your one question</span></span></button></legend>
+        <div class="step-fold"><div class="step-clip"><div class="step-card">
+          <div class="q-block">
+            <div class="q-area">
+              <p class="q-label" id="areaLabel">Which area of life? <span class="legend-note">(just one)</span></p>
+              <div class="chips" role="radiogroup" aria-labelledby="areaLabel">
+                <label><input type="radio" name="area" value="Career / Job" required><span>Career / Job</span></label>
+                <label><input type="radio" name="area" value="Business" required><span>Business</span></label>
+                <label><input type="radio" name="area" value="Marriage" required><span>Marriage</span></label>
+                <label><input type="radio" name="area" value="Relationships" required><span>Relationships</span></label>
+                <label><input type="radio" name="area" value="Children" required><span>Children</span></label>
+                <label><input type="radio" name="area" value="Money" required><span>Money</span></label>
+                <label><input type="radio" name="area" value="Education" required><span>Education</span></label>
+                <label><input type="radio" name="area" value="Home &amp; property" required><span>Home &amp; property</span></label>
+                <label><input type="radio" name="area" value="Abroad" required><span>Abroad</span></label>
+              </div>
+              <p class="said" role="status"></p>
+              <p class="field-error">Choose one area of life.</p>
+            </div>
+            <textarea name="question" rows="3" maxlength="200" aria-labelledby="questionLegend" aria-describedby="smartCheck" placeholder=" " required></textarea>
+            <p class="field-error">Write your question.</p>
+            <p class="hint q-hint"><span>Example: "When will I get a government job?"</span><span class="q-count">0/200</span></p>
+          </div>
+          <!-- smart check: filled in by script.js using question-check.js -->
+          <div class="smart" id="smartCheck" aria-live="polite" hidden></div>
+          <!-- further questions, each with its own area of life: built by script.js -->
+          <div id="moreQuestions"></div>
+          <button class="add-question" id="addQuestion" type="button"></button>
+          <p class="hint">We don't take health, court-case or stock-investment questions.</p>
+        </div></div></div>
+      </fieldset>
+
+      <fieldset class="step" data-only="question">
+        <legend><button class="step-toggle" type="button" aria-expanded="true"><svg class="step-sun" viewBox="0 0 40 40" role="img"><path class="sun-rays" d="M20.98 11.1C22.93 9.52 24.21 8.54 24.42 6.46C24.64 4.61 26.35 3.36 28.44 2.5C27.37 3.78 26.65 5 26.4 6.63C26.04 9.08 25.52 10.6 25.6 13.01ZM26.99 14.4C29.48 14.67 31.08 14.87 32.7 13.55C34.17 12.4 36.25 12.73 38.34 13.59C36.67 13.74 35.3 14.09 33.98 15.08C31.99 16.55 30.55 17.25 28.9 19.02ZM28.9 20.98C30.48 22.93 31.46 24.21 33.54 24.42C35.39 24.64 36.64 26.35 37.5 28.44C36.22 27.37 35 26.65 33.37 26.4C30.92 26.04 29.4 25.52 26.99 25.6ZM25.6 26.99C25.33 29.48 25.13 31.08 26.45 32.7C27.6 34.17 27.27 36.25 26.41 38.34C26.26 36.67 25.91 35.3 24.92 33.98C23.45 31.99 22.75 30.55 20.98 28.9ZM19.02 28.9C17.07 30.48 15.79 31.46 15.58 33.54C15.36 35.39 13.65 36.64 11.56 37.5C12.63 36.22 13.35 35 13.6 33.37C13.96 30.92 14.48 29.4 14.4 26.99ZM13.01 25.6C10.52 25.33 8.92 25.13 7.3 26.45C5.83 27.6 3.75 27.27 1.66 26.41C3.33 26.26 4.7 25.91 6.02 24.92C8.01 23.45 9.45 22.75 11.1 20.98ZM11.1 19.02C9.52 17.07 8.54 15.79 6.46 15.58C4.61 15.36 3.36 13.65 2.5 11.56C3.78 12.63 5 13.35 6.63 13.6C9.08 13.96 10.6 14.48 13.01 14.4ZM14.4 13.01C14.67 10.52 14.87 8.92 13.55 7.3C12.4 5.83 12.73 3.75 13.59 1.66C13.74 3.33 14.09 4.7 15.08 6.02C16.55 8.01 17.25 9.45 19.02 11.1Z"/><circle class="sun-disc" cx="20" cy="20" r="7.6"/></svg><span class="step-title">How soon do you need it?</span></button></legend>
+        <div class="step-fold"><div class="step-clip"><div class="step-card">
+          <label class="speed"><input type="radio" name="speed" value="standard" checked><span><strong>Standard · within 48 hours</strong><small>Most questions</small></span><b>No extra fee</b></label>
+          <label class="speed"><input type="radio" name="speed" value="urgent"><span><strong>Urgent · within 6 hours</strong><small>One fee for all your questions · limited slots each day</small></span><b id="urgentPrice">+₹150</b></label>
+        </div></div></div>
+      </fieldset>
+
+      <fieldset class="step" data-only="kundali">
+        <legend><button class="step-toggle" type="button" aria-expanded="true"><svg class="step-sun" viewBox="0 0 40 40" role="img"><path class="sun-rays" d="M20.98 11.1C22.93 9.52 24.21 8.54 24.42 6.46C24.64 4.61 26.35 3.36 28.44 2.5C27.37 3.78 26.65 5 26.4 6.63C26.04 9.08 25.52 10.6 25.6 13.01ZM26.99 14.4C29.48 14.67 31.08 14.87 32.7 13.55C34.17 12.4 36.25 12.73 38.34 13.59C36.67 13.74 35.3 14.09 33.98 15.08C31.99 16.55 30.55 17.25 28.9 19.02ZM28.9 20.98C30.48 22.93 31.46 24.21 33.54 24.42C35.39 24.64 36.64 26.35 37.5 28.44C36.22 27.37 35 26.65 33.37 26.4C30.92 26.04 29.4 25.52 26.99 25.6ZM25.6 26.99C25.33 29.48 25.13 31.08 26.45 32.7C27.6 34.17 27.27 36.25 26.41 38.34C26.26 36.67 25.91 35.3 24.92 33.98C23.45 31.99 22.75 30.55 20.98 28.9ZM19.02 28.9C17.07 30.48 15.79 31.46 15.58 33.54C15.36 35.39 13.65 36.64 11.56 37.5C12.63 36.22 13.35 35 13.6 33.37C13.96 30.92 14.48 29.4 14.4 26.99ZM13.01 25.6C10.52 25.33 8.92 25.13 7.3 26.45C5.83 27.6 3.75 27.27 1.66 26.41C3.33 26.26 4.7 25.91 6.02 24.92C8.01 23.45 9.45 22.75 11.1 20.98ZM11.1 19.02C9.52 17.07 8.54 15.79 6.46 15.58C4.61 15.36 3.36 13.65 2.5 11.56C3.78 12.63 5 13.35 6.63 13.6C9.08 13.96 10.6 14.48 13.01 14.4ZM14.4 13.01C14.67 10.52 14.87 8.92 13.55 7.3C12.4 5.83 12.73 3.75 13.59 1.66C13.74 3.33 14.09 4.7 15.08 6.02C16.55 8.01 17.25 9.45 19.02 11.1Z"/><circle class="sun-disc" cx="20" cy="20" r="7.6"/></svg><span class="step-title">Anything on your mind? <span class="legend-note">(optional)</span></span></button></legend>
+        <div class="step-fold"><div class="step-clip"><div class="step-card">
+          <textarea name="note" rows="2" maxlength="500" aria-label="Anything on your mind?" placeholder="A few lines about what you would like us to look at closely"></textarea>
+        </div></div></div>
+      </fieldset>
+
+      <fieldset class="step">
+        <legend><button class="step-toggle" type="button" aria-expanded="true"><svg class="step-sun" viewBox="0 0 40 40" role="img"><path class="sun-rays" d="M20.98 11.1C22.93 9.52 24.21 8.54 24.42 6.46C24.64 4.61 26.35 3.36 28.44 2.5C27.37 3.78 26.65 5 26.4 6.63C26.04 9.08 25.52 10.6 25.6 13.01ZM26.99 14.4C29.48 14.67 31.08 14.87 32.7 13.55C34.17 12.4 36.25 12.73 38.34 13.59C36.67 13.74 35.3 14.09 33.98 15.08C31.99 16.55 30.55 17.25 28.9 19.02ZM28.9 20.98C30.48 22.93 31.46 24.21 33.54 24.42C35.39 24.64 36.64 26.35 37.5 28.44C36.22 27.37 35 26.65 33.37 26.4C30.92 26.04 29.4 25.52 26.99 25.6ZM25.6 26.99C25.33 29.48 25.13 31.08 26.45 32.7C27.6 34.17 27.27 36.25 26.41 38.34C26.26 36.67 25.91 35.3 24.92 33.98C23.45 31.99 22.75 30.55 20.98 28.9ZM19.02 28.9C17.07 30.48 15.79 31.46 15.58 33.54C15.36 35.39 13.65 36.64 11.56 37.5C12.63 36.22 13.35 35 13.6 33.37C13.96 30.92 14.48 29.4 14.4 26.99ZM13.01 25.6C10.52 25.33 8.92 25.13 7.3 26.45C5.83 27.6 3.75 27.27 1.66 26.41C3.33 26.26 4.7 25.91 6.02 24.92C8.01 23.45 9.45 22.75 11.1 20.98ZM11.1 19.02C9.52 17.07 8.54 15.79 6.46 15.58C4.61 15.36 3.36 13.65 2.5 11.56C3.78 12.63 5 13.35 6.63 13.6C9.08 13.96 10.6 14.48 13.01 14.4ZM14.4 13.01C14.67 10.52 14.87 8.92 13.55 7.3C12.4 5.83 12.73 3.75 13.59 1.66C13.74 3.33 14.09 4.7 15.08 6.02C16.55 8.01 17.25 9.45 19.02 11.1Z"/><circle class="sun-disc" cx="20" cy="20" r="7.6"/></svg><span class="step-title">Where should we send it? <span class="legend-note either-hint v14-only">One of the two is required.</span></span></button></legend>
+        <div class="step-fold"><div class="step-clip"><div class="step-card">
+          <p class="hint either-hint v14-hide">One of the two is required.</p>
+          <div class="field-row">
+            <label class="field">
+              <span>WhatsApp number</span>
+              <input type="tel" name="phone" autocomplete="tel" inputmode="tel" placeholder="10-digit number" required pattern="(\+91[\s\-]?)?[6-9][0-9]{9}">
+              <span class="field-logos" aria-hidden="true"><svg class="logo-whatsapp" viewBox="0 0 24 24"><path fill="#25d366" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/><path fill="#fff" transform="translate(1.1 1.1) scale(.91)" d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.91-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.06 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.42.25-.69.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/></svg></span>
+            </label>
+            <label class="field">
+              <span>Email</span>
+              <input type="email" name="email" autocomplete="email" required>
+              <span class="field-logos" aria-hidden="true"><svg class="logo-gmail" viewBox="52 42 88 66"><path fill="#4285f4" d="M58 108h14V74L52 59v43c0 3.32 2.69 6 6 6"/><path fill="#34a853" d="M120 108h14c3.32 0 6-2.69 6-6V59l-20 15"/><path fill="#fbbc04" d="M120 48v26l20-15v-8c0-7.42-8.47-11.65-14.4-7.2"/><path fill="#ea4335" d="M72 74V48l24 18 24-18v26L96 92"/><path fill="#c5221f" d="M52 51v8l20 15V48l-5.6-4.2c-5.94-4.45-14.4-.22-14.4 7.2"/></svg><svg class="logo-yahoo" viewBox="0 0 24 24"><rect x="1" y="1" width="22" height="22" rx="5" fill="#5f01d1"/><path fill="#fff" d="M3.8 8h3.5l2 4.9 2-4.9h3.4L9.6 20H6.2l1.4-3.2zM16.9 4.5h3.7l-3 7.3h-3.7z"/><circle cx="15" cy="14.6" r="2" fill="#fff"/></svg><svg class="logo-outlook" viewBox="0 0 24 24"><rect x="7" y="3" width="16" height="17" rx="2" fill="#50b5f0"/><path fill="#1a78c8" d="M7 10.5l8 5 8-5V18a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2z"/><rect x="1" y="7" width="12" height="12" rx="1.6" fill="#0f5ba7"/><ellipse cx="7" cy="13" rx="2.7" ry="3.1" fill="none" stroke="#fff" stroke-width="1.7"/></svg><svg class="logo-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg></span>
+            </label>
+          </div>
+        </div></div></div>
+      </fieldset>
+      <fieldset class="step">
+        <legend><button class="step-toggle" type="button" aria-expanded="true"><svg class="step-sun" viewBox="0 0 40 40" role="img"><path class="sun-rays" d="M20.98 11.1C22.93 9.52 24.21 8.54 24.42 6.46C24.64 4.61 26.35 3.36 28.44 2.5C27.37 3.78 26.65 5 26.4 6.63C26.04 9.08 25.52 10.6 25.6 13.01ZM26.99 14.4C29.48 14.67 31.08 14.87 32.7 13.55C34.17 12.4 36.25 12.73 38.34 13.59C36.67 13.74 35.3 14.09 33.98 15.08C31.99 16.55 30.55 17.25 28.9 19.02ZM28.9 20.98C30.48 22.93 31.46 24.21 33.54 24.42C35.39 24.64 36.64 26.35 37.5 28.44C36.22 27.37 35 26.65 33.37 26.4C30.92 26.04 29.4 25.52 26.99 25.6ZM25.6 26.99C25.33 29.48 25.13 31.08 26.45 32.7C27.6 34.17 27.27 36.25 26.41 38.34C26.26 36.67 25.91 35.3 24.92 33.98C23.45 31.99 22.75 30.55 20.98 28.9ZM19.02 28.9C17.07 30.48 15.79 31.46 15.58 33.54C15.36 35.39 13.65 36.64 11.56 37.5C12.63 36.22 13.35 35 13.6 33.37C13.96 30.92 14.48 29.4 14.4 26.99ZM13.01 25.6C10.52 25.33 8.92 25.13 7.3 26.45C5.83 27.6 3.75 27.27 1.66 26.41C3.33 26.26 4.7 25.91 6.02 24.92C8.01 23.45 9.45 22.75 11.1 20.98ZM11.1 19.02C9.52 17.07 8.54 15.79 6.46 15.58C4.61 15.36 3.36 13.65 2.5 11.56C3.78 12.63 5 13.35 6.63 13.6C9.08 13.96 10.6 14.48 13.01 14.4ZM14.4 13.01C14.67 10.52 14.87 8.92 13.55 7.3C12.4 5.83 12.73 3.75 13.59 1.66C13.74 3.33 14.09 4.7 15.08 6.02C16.55 8.01 17.25 9.45 19.02 11.1Z"/><circle class="sun-disc" cx="20" cy="20" r="7.6"/></svg><span class="step-title">Your consent</span></button></legend>
+        <div class="step-fold"><div class="step-clip"><div class="step-card">
+          <div class="consents">
+            <div>
+              <label class="check"><input type="checkbox" name="consentUse" required><span><span id="consentUseText"></span> <em>Required</em></span></label>
+              <p class="field-error">Please tick this so we can use your details.</p>
+            </div>
+            <label class="check"><input type="checkbox" name="consentSave"><span>Save my chart for future answers and updates.</span></label>
+            <label class="check"><input type="checkbox" name="consentNews"><span>Send me offers and news on WhatsApp and email.</span></label>
+          </div>
+          <div class="privacy">
+            <p class="privacy-title" id="privacyTitle"></p>
+            <ul><li id="privacyText"></li><li class="v14-only" id="privacyUse"></li></ul>
+            <button type="button" id="privacyLang"></button>
+          </div>
+        </div></div></div>
+      </fieldset>
+      <p class="hint consult-note" id="consultNote"></p>
+    </div>
+
+    <footer class="consult-foot">
+      <dl class="breakdown" id="breakdown" hidden></dl>
+      <p class="total" aria-live="polite"><span id="totalCount"></span><strong id="totalAmount"></strong></p>
+      <button class="btn btn-primary" type="submit" id="consultSubmit">Continue</button>
+    </footer>
+  </form>
+
+  <!-- shown after the form is filled in: a summary, where the payment step will go -->
+  <section class="consult-review" id="consultReview" hidden>
+    <header class="consult-head">
+      <div>
+        <h2 id="reviewTitle" tabindex="-1">Your question is ready</h2>
+        <p class="v14-hide">Check the details below before paying.</p>
+      </div>
+      <button class="consult-close" type="button" id="reviewClose" aria-label="Close"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </header>
+    <div class="consult-body">
+      <dl class="summary v14-hide" id="summary"></dl>
+      <div class="v14-only" id="reviewSheet"></div>   <!-- V1.4: the order in sections, built by script.js -->
+      <section class="review-part">
+        <h3 class="gets-title">What you get</h3>
+        <ul class="gets" id="gets"></ul>
+        <p class="pay-note" id="payPromise"></p>
+      </section>
+      <p class="hint consult-note v14-hide">UPI · Card · Netbanking<br>Astrology is guidance, not a guarantee.</p>
+    </div>
+    <footer class="consult-foot">
+      <div class="v14-only review-price">
+        <dl class="breakdown" id="reviewBreakdown" hidden></dl>
+        <p class="total"><span id="reviewCount"></span><strong id="reviewTotal"></strong></p>
+      </div>
+      <button class="btn btn-ghost v14-hide" type="button" id="reviewBack">Edit details</button>
+      <p class="hint v14-only pay-ways">UPI · Card · Netbanking</p>
+      <button class="btn btn-primary" type="button" id="reviewPay"><span id="payLabel"></span></button>
+    </footer>
+  </section>
+
+  <!-- after paying. Prototype: the payment is simulated, so keep the .demo-note until Razorpay is connected -->
+  <section class="consult-review" id="consultDone" hidden>
+    <button class="consult-close v14-only" type="button" id="doneCross" aria-label="Close"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    <div class="consult-body done-body">
+      <span class="done-tick" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+      <h2 id="doneTitle" tabindex="-1"></h2>
+      <p class="done-text" id="doneText"></p>
+      <div class="step done-card">
+        <p class="done-order" id="doneOrder"></p>
+        <ol class="track" id="doneTrack"></ol>
+      </div>
+      <p class="hint consult-note demo-note">Preview version: no money was taken and nothing was sent.</p>
+    </div>
+    <footer class="consult-foot">
+      <button class="btn btn-ghost" type="button" id="doneAgain">Ask a new question</button>
+      <button class="btn btn-primary" type="button" id="doneClose">Done</button>
+    </footer>
+  </section>
+</dialog>
+
+<!-- V1.4 and V1.5: the finished Kundli as portrait 3:4 pages, a brand cover first. Opened by Done on the thank-you
+     screen or by Ctrl+K / Cmd+K. Content and order come from "The answer" in the team brief. It is the brief's sample,
+     the same for everyone: fill it from the real answer once charts are calculated.
+     The download is a ready-made PDF of these pages: after any change here run "node tools/make-kundli-pdf.js". -->
+<dialog class="consult reading" id="reading" aria-labelledby="readingTitle">
+  <header class="consult-head">
+    <h2 id="readingTitle" tabindex="-1">Your Kundali</h2>
+    <span class="r-tag">Sample answer</span>
+    <span class="r-count" id="readingCount" aria-hidden="true">1 / 5</span>
+    <button class="consult-close" type="button" id="readingClose" aria-label="Close"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+  </header>
+  <div class="consult-body" id="readingBody" tabindex="0" role="group" aria-labelledby="readingTitle">
+    <!-- cover: the light hero (background, chakra, title and description) with the visitor's name -->
+    <section class="r-page r-cover">
+      <div class="chakra r-wheel" id="coverWheel" aria-hidden="true"></div>   <!-- the hero's chakra, copied in by script.js -->
+      <div class="r-in">
+        <img src="assets/logo-black.svg" alt="InKarmiq" width="2000" height="471">
+        <h1>Astrology<br> that remembers,<br> explains and learns.</h1>
+        <p class="r-lede">Vedic astrology in plain language.</p>
+        <p class="r-for">Kundali report for</p>
+        <p class="r-name" id="coverName">Ankit ji</p>
+        <p class="r-small">Sample answer</p>
+      </div>
+    </section>
+    <section class="r-page"><div class="r-in">
+      <p class="r-meta"><span>For Ankit ji</span> · <span>Career / Job</span> · <span>delivered in 31 hours</span></p>
+      <h1>"When will I get a government job?"</h1>
+      <h2>Direct answer</h2>
+      <p class="r-box r-big">April to August 2027 is your strongest window. Until then, don't ease off on applications and preparation; the result comes together with the effort.</p>
+      <h3>The short version</h3>
+      <ul class="r-list"><li>Best days: 14–28 May 2027</li><li>Sutra: Mercury 5th from Saturn</li><li>Focus on written exams</li></ul>
+      <p class="r-foot"><span>Sample answer</span><span>2 / 5</span></p>
+    </div></section>
+    <section class="r-page"><div class="r-in">
+      <h2>What the chart shows</h2>
+      <figure><svg viewBox="9 9 310 222" role="img" aria-label="Example North Indian chart"><path class="r-house" d="M87 65 164 120 87 175 10 120ZM164 10H318L241 65Z"/><path class="r-line" d="M10 10H318V230H10ZM10 10 318 230M318 10 10 230M164 10 318 120 164 230 10 120Z"/><text class="r-sign" x="164" y="97" dy="0.36em">12</text><text class="r-sign" x="87" y="51" dy="0.36em">1</text><text class="r-sign" x="66" y="65" dy="0.36em">2</text><text class="r-sign" x="133.2" y="120" dy="0.36em">3</text><text class="r-sign" x="66" y="175" dy="0.36em">4</text><text class="r-sign" x="87" y="190" dy="0.36em">5</text><text class="r-sign" x="164" y="143" dy="0.36em">6</text><text class="r-sign" x="241" y="190" dy="0.36em">7</text><text class="r-sign" x="262" y="175" dy="0.36em">8</text><text class="r-sign" x="194.8" y="120" dy="0.36em">9</text><text class="r-sign" x="262" y="65" dy="0.36em">10</text><text class="r-sign" x="241" y="51" dy="0.36em">11</text><text class="r-planet r-asc" x="164" y="60" dy="0.36em" data-hi="लग्न">Asc</text><text class="r-planet" x="87" y="29" dy="0.36em" data-hi="शु">Ve</text><text class="r-planet" x="33.8" y="65" dy="0.36em" data-hi="सू">Su</text><text class="r-planet" x="77.2" y="120" dy="0.36em" data-hi="बु के">Me Ke</text><text class="r-planet" x="33.8" y="175" dy="0.36em" data-hi="मं">Ma</text><text class="r-planet" x="164" y="182" dy="0.36em" data-hi="चं">Mo</text><text class="r-planet" x="294.2" y="175" dy="0.36em" data-hi="गु">Ju</text><text class="r-planet" x="250.8" y="120" dy="0.36em" data-hi="रा">Ra</text><text class="r-planet" x="241" y="29" dy="0.36em" data-hi="श">Sa</text></svg><figcaption>Example chart, sample planet positions. Numbers mark the zodiac signs.</figcaption></figure>
+      <h3>Sutra: Mercury 5th from Saturn</h3>
+      <p>Saturn is in the 12th house. Count 1 from there: 1, 2, 3, 4, 5. Mercury sits in the fifth.</p>
+      <h3>What it means</h3>
+      <p>In the Nadi tradition Saturn is karma; Mercury 5th from it says the work involves writing, accounts and rules. Government office work fits this fully.</p>
+      <p class="r-small r-gap">Source: Bhrigu Nandi Nadi tradition</p>
+      <p class="r-foot"><span>Sample answer</span><span>3 / 5</span></p>
+    </div></section>
+    <section class="r-page"><div class="r-in">
+      <h2>Timeline</h2>
+      <ol class="r-time">
+      <li><h3>Now – March 2027</h3><p>A time to prepare. Keep applying; results will feel slow.</p></li>
+      <li class="r-best"><h3>April – August 2027</h3><p class="r-mark">Most favorable</p><p>Jupiter's transit connects with the house of karma while Mercury's antardasha runs. Strong yogas for interviews and selection.</p><p class="r-days">Best days: 14–28 May 2027</p></li>
+      <li><h3>September – December 2027</h3><p>Joining and stability. The first posting may be far from home.</p></li>
+      </ol>
+      <h2>What to do</h2>
+      <p>Focus on written exams; your Mercury is strong at writing. Start preparing for one new exam before March.</p>
+      <h3>3 simple remedies</h3>
+      <ol class="r-steps">
+      <li>On Saturdays, give food or help to someone who does hard physical work.</li>
+      <li>On Wednesdays, teach a student for an hour.</li>
+      <li>Study at a fixed time every day; Saturn is pleased by discipline.</li>
+      </ol>
+      <p class="r-foot"><span>Sample answer</span><span>4 / 5</span></p>
+    </div></section>
+    <section class="r-page"><div class="r-in">
+      <p class="r-close">The effort is yours; timing will simply support it. All the best.</p>
+      <p class="r-small">Research by Harshit Pandey · InKarmIQ</p>
+      <h2>Want to see all of 2027?</h2>
+      <p class="r-box">Year Ahead 2027 covers career, money and relationships for every month. Launch price ₹299 (then ₹399).</p>
+      <h2>Your privacy</h2>
+      <p>We keep your question and this answer for 90 days, then delete them automatically. Please download this PDF if you want to keep it. Your birth details are saved only if you chose to save your chart, and you can delete them any time from the app.</p>
+      <p class="r-small r-gap">Astrology is guidance, not a guarantee.</p>
+      <p class="r-foot"><span>Sample answer</span><span>5 / 5</span></p>
+    </div></section>
+  </div>
+  <footer class="consult-foot">
+    <button class="btn btn-ghost" type="button" id="readingAsk">Ask a new question</button>
+    <a class="btn btn-primary" id="readingSave" href="assets/inkarmiq-kundali-en.pdf" download="InKarmiq-Kundali.pdf"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></svg><span>Download PDF</span></a>
+  </footer>
+</dialog>
+
+<script src="i18n.js"></script>
+<script src="question-check.js"></script>
+<script src="places.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

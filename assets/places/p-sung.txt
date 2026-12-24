@@ -1,0 +1,286 @@
+|Wardha|Nagpur Rural|Taklech|Kashipur|Tosham|Bilgi|Phullen|Mawshynrut|Thanlon|Songsak|Singngat|Dhule|Mualnuam|Sihor|Phaltan|Jamkhed|Narkhed|Srinagar North|Akhnoor|Lansdowne|Rasulabad|Berasia|Bagshad|Morni ST|Muzaffarnagar|Ashti|Amla|Multai|Karanja|Katol|Sausar|Kalameshwar|Hingna|Dhamangaon Railway|Sangla|Poshina|Chittaurgarh|Alipur|Loni|Rabdang|Kalimpong I|Rongli|Gangakhed|Ahmadpur|Basavakalyan|Baradwar|Sindhagi|Vasmath|Loha|Deglur|Deoli|Kalamb|Hinganghat|Etah|Patiyali|Barghat|Addakal|Parseoni|Ramtek|Kuhi|Mauda|Aron|Sironj|Kulpahar|Shahganj|Pandhana|Khategaon|Sadar|Barshitakli|Chand|Betul|Anjangaon Surji|Chandur Railway|Tirodi|Sakoli|Chimur|Pauni|Lakhandur|Brahmapuri|Desaiganj Vadasa|Warora|Bhadravati|Nagbhid|Zari Jamani|Narnoor|Prabhatpattan|Jaunpur|Mariahu|Gunnor|Lalganj|Deosar|Koraon|Machhlishahr|Sasaram|Bhandara|Chandpur|Tumsar|Tirora|Umred|Samudrapur|Nandurbar|Kanpur|Washim|Hasanpur|Payagpur|Amethi|Beerwah|Bironkhal|Itwa|Chassana|Harraiya|Akbarpur|Jalalpur|Basti|Muhammadabad Gohna|Qaimoh|Dooru|Khajni|Maharajganj|Majholi|Vijaypur|Samba|Ghagwal|Maira Mandrian|Kakira|Hatod|Khudel|Jafrabad|Palanpur|Raipur|Goregaon|Sadak Arjuni|Amgaon|Birsa|Atholi Paddar|Saluni|Chamba|Tilda|Bilaspur Sadar|Kandaghat|Kalpa|Dhanaura|Gabhana|Salon|Gauriganj|Thuamul Rampur|G Madugula|Desuri|Chaukhutiya|Kosya Kutauli|Nainital|Sardarpur|Gandhwani|Koilwar|Dhari|Beawar|Vijaynagar|Begun|Pilibhit|Chhatarpur|Gauribidanur|Doddaballapura|Devanahalli|Channagiri|Nagamangala|Khagaria|Mandya|Chandrapur|Sirsi|Paraiya|Meherma|Morwa|B Pochampally|Palasi|Manch|Sriperumbudur|Sidlaghatta|Channapatna|Kolar|Mulbagal|Perundurai|Sankari|Udumalaipettai|Dharapuram|Thanjavur|Dasapalla|Karra|Bandgaon|Sisai|Jaldega|Paramathi Velur|Gobindpur Rajnagar|Raruan|Song Song|Sungro|Nagpur Urban
+Songjiang|CN||7
+Shuangyashan|CN||6
+Seongnam-si|KR||6
+Sungai Petani|MY||6
+Songnan|CN||5
+Songcheng|CN||5
+Shuangcheng|CN||5
+Songyuan|CN||5
+Shuanglonghu|CN||5
+Sunggal|ID||5
+Sungai Penuh|ID||5
+Sungailiat|ID||5
+Songnim-ni|KP||5
+Sungai Buloh|MY||5
+Songea|TZ||5
+Songadh|567||4
+Songo|AO||4
+Songlou|CN||4
+Songgang|CN||4
+Songbai|CN||4
+Shuangshi|CN||4
+Shuanglong|CN||4
+Shuangjiang|CN||4
+Shuanghe|CN||4
+Shuanggou|CN||4
+Songyang|CN||4
+Songling|CN||4
+Shuangliao|CN||4
+Songjianghe|CN||4
+Shuangyang|CN||4
+Songlingcun|CN||4
+Shuanglong|CN||4
+Shuanghekou|CN||4
+Shuangfengqiao|CN||4
+Shuanghuai|CN||4
+Shuangfeng|CN||4
+Shuanglu|CN||4
+Shuangfu|CN||4
+Shuangtang|CN||4
+Sheung Shui|HK||4
+Sonaguera|HN||4
+Sungai Raya|ID||4
+Sunagawa|JP||4
+Suong|KH||4
+Sungho 1-tong|KP||4
+Songhwa|KP||4
+Songwon|KP||4
+Songwon-up|KP||4
+Seonghwan|KR||4
+Sungkai|MY||4
+Sungai Udang|MY||4
+Sungai Besar|MY||4
+Sungai Siput|MY||4
+Sungai Lalang|MY||4
+Sungai Dua|MY||4
+Songo|MZ||4
+Sungai Simpang|SG||4
+Su-ngai Kolok|TH||4
+Songkhla|TH||4
+Sungurlu|TR||4
+Songwa|TZ||4
+Song Cau|VN||4
+Sonegaon|9|1|3
+Sonegaon|481|2|3
+Suangdoh|575||3|T
+Shuangjiang|CN||3
+Shuanglong|CN||3
+Sung Wong Toi|HK||3
+Sungai Jawi|MY||3
+Sungri|53|3
+Sunger|404|4
+Sungarpur|306|5
+Sunag|492|6
+Suangpuilawn|731|7
+Suanggiri|449|8
+Songsang|715|9
+Songsak|239|10
+Songpekmun|715|9
+Songkong|575|11
+Songir|262|12|||सोनगिर
+Songchal|575|13
+Songarh|309|14
+Songaon|483|15
+Sonegaon|364|16
+Saonga Lohara|481|17
+Shunglipura|39|18
+Sungal|202|19
+Sungriya|240|20
+Sungwanar|464|21
+Sunga|304|22
+Shaong|143|23
+Song|516|24
+Sungalpur|129|25
+Saonga|9|26
+Sonegaon|315|27
+Sonegaon|315|28
+Sonegaon|9|29
+Sonegaon|481|30
+Saonga|285|31
+Sonegaon|481|32
+Saonga|481|2
+Saongi|481|33
+Sonegaon|479|34
+Shoang|174|35
+Songarh|74|36
+Songran ki Kheri|282|37
+Sungarpur|507|38
+Sungarpur|237|39
+Song|256|40
+Sungdung|703|41
+Songllaka|751|42
+Sunegaon|106|43
+Sunegaon|367|44
+Sungthan|303|45
+Songorha|754|46
+Sungtan|302|47
+Sonegaon|363|48
+Sunegaon|121|49
+Sunagi|121|50
+Sonegaon|9|51
+Sonegaon|1|52
+Sonegaon|9|53
+Songra|250|54
+Sungarhi|612|55
+Sonegaon|62|56
+Sungarampalli|150|57
+Sonegaon|481|58
+Soneghat|481|59
+Sonegaon|481|59
+Saongi|481|60
+Saongi Khurd|481|61
+Sunagial|228|62
+Sungai|12|63
+Sungra|564|64
+Songar|200|65
+Songir|253|66
+Songaon|268|67
+Sungulpur|13|68
+Songiri|350|69
+Songar|544|70
+Sonaghati|315|71
+Songaon|479|72
+Songaon|479|73
+Sonegaon|335|74
+Sonegaon|313|75
+Sonegaon|481|60
+Sonegaon|587|76
+Sonegaon|313|77
+Sonegaon|313|78
+Sonegaon|587|79
+Saungi|366|80
+Sonegaon|587|81
+Sonegaon|587|82
+Songaon|587|76
+Saongi|587|83
+Sonegaon|1|84
+Songapur|354|85
+Saongi|315|86
+Saongi|285|31
+Saongi|481|32
+Sungulpur|200|87
+Sungulpur|200|88
+Sungaraha|107|89
+Songarha|135|90
+Songarh|622|91
+Sungahia|348|92
+Songra|200|93
+Songawan|76|94
+Sonegaon|313|95
+Sungarh|301|96
+Sonegaon|313|97
+Sonegaon|365|98
+Saongi Buzurg|481|99
+Saongi Khurd|481|99
+Saongi|9|100
+Songir Pada|370|101
+Sungawan|186|102
+Songohan|361|103
+Sungather|562|104
+Sunga|336|105
+Songi|700|106
+Shungilpur|584|107
+Sungarkhal|240|108
+Sungariya|240|108
+Sonnagar|359|109
+Songarha|700|106
+Sungri|614|110
+Songuha Badli|319|111
+Songaon|461|112
+Sungaon|461|113
+Saun Ghat|319|114
+Sunghata|319|114
+Songar|466|115
+Sungom|596|116
+Shuangarin|340|117
+Songhra|231|118
+Sonag|465|119
+Songawan|210|120
+Sunghwal|597|121
+Sungwali Mandi|597|122
+Sungwali|597|123
+Songani|202|124
+Sunghola|288|125
+Songarh|211|126
+Songuradya|211|127
+Saongi|362|128
+Songad|331|129
+Sheonagar|109|130
+Sonegaon|365|131
+Saongitola|365|132
+Saongi|365|132
+Saongi|365|133
+Songudda|335|134
+Sungul|585|135
+Sungani|288|136
+Sungal|288|137
+Sungera|89|138
+Sungal|298|139
+Sungal|45|140
+Shongthang Dogri|174|141
+Shongtong|174|141
+Songarh|562|142
+Songra|349|143
+Sunga|92|144
+Sungra|700|145
+Sungi|190|146
+Sungergad|190|146
+Songaleyi|734|147
+Sonegri|109|148
+Saungaon|346|149
+Sungari|346|149
+Sungarkhal|346|149
+Saungaon|124|150
+Sungar Khal|124|151
+Songarh|266|152
+Saongibaori|266|153
+Songhatta|305|154
+Saungaon|124|151
+Sungar Kura|124|155
+Sungarkhal|124|155
+Sheonagri|351|156
+Sheonagar|351|157
+Songar|282|37
+Songar|282|158
+Sua Nagla|792
+Sunghar|101|159
+Sungri|110|160
+Sonaganahalli|491|161
+Sunnagattihalli|329|162
+Sunnagatta|329|163
+Sunnagere|438|164
+Sunaganahalli|140|165
+Sungthia|413|166
+Sunagahalli|140|167
+Sonegaon|587|168
+Songimane|18|169
+Sungaris|238|170
+Sonaguji|396|171
+Songar|69|172
+Songudem|694|173
+Songarha|373|174
+Sungaon|451|175
+Sunguvarchatram|431|176
+Songarh|775
+Sonnaganahalli|491|177
+Sunnagatta|495|178
+Sungondahalli|170|179
+Sunnagur|170|180
+Sonnegaunipalli|781
+Sungakkaranpalaiyam|489|181
+Sungudivarudampatti|70|182
+Sungaramudakku|629|183
+Sungaliyampalaiyam|629|184
+Sungantidal|31|185
+Sunaganj|555|186
+Sungi|618|187
+Songra|52|188
+Songra|447|189
+Soang|395|190
+Sungakarampatti|355|191
+Songrai|455|192
+Sungura|138|193
+Songsong|539|194
+Sungro|3|195
+Sonegaon|481|196

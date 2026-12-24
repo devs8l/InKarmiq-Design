@@ -1,0 +1,85 @@
+|Sardarshahar|Nagrota|Duni|Arki|Rasulabad|Chachyot|Theog|Solan|Naraingarh|Rampura Phul|Kurawali|Sawayajpur|Bamori|Mainpuri|Kasganj|Martinganj|Fatehpur|Gurh|Raipur Karchuliyan|Shahnagar|Dhampur|Kaiserganj|Nawabganj|Thakurdwara|Ikauna|Budaun|Bansi|Sohawal|Harraiya|Bhiti|Mehdawal|Nizamabad|Gola|Madhuban|Bhattiyat|Khatauli|Sandila|Saluni|Pukhri|Chamba|Holi|Garhshankar|Majheen|Jawalamukhi|Ranikhet|Someshwar|Almora|Bhorey|Champawat|Bisalpur|Dehri|Obra|Fatwah|Murhu|Pakribarawan|Jamua
+Jiujiang|CN||7
+Jiuquan|CN||6
+Jiaozuo|CN||6
+Jiaozhou|CN||6
+Jiaojiang|CN||6
+Jiyuan|CN||5
+Jiutai|CN||5
+Jiupu|CN||5
+Jiaohe|CN||5
+Jiutepec|MX||5
+Zyuzino|RU||5
+Ziauddin Pur|510||4
+Jiuxian|CN||4
+Jiushan|CN||4
+Jiudian|CN||4
+Jiaoshi|CN||4
+Jiulongshan|CN||4
+Jiuhe|CN||4
+Zaio|MA||4
+Zionsville|US||4
+Zion|US||4
+Jiaogong|CN||3
+Jiuchao|CN||3
+Jiuchi|CN||3
+Jiundesar|280|1
+Jiuni Laihr|202|2
+Jyotipura|26|3
+Jiaura|45|4
+Jyunri|464|5
+Jyog|143|6
+Jyonal|53|7
+Jiun|45|8
+Jyoli|344|9
+Jiundan|310|10
+Jiuli|146|11
+Jiuri Chandramapur|220|12
+Jyonri|228|13
+Jyoti|146|14
+Ziauddinpur|612|15
+Jiuli|337|16
+Jiukara|245|17
+Jiula|78|18
+Jiula|78|19
+Jhiuna|107|20
+Jyonthi|301|21
+Jiurakhan|336|22
+Jiuri|325|23
+Jiuli|325|23
+Ziauddinpur|132|24
+Jiu Narayanpur|358|25
+Jyora|295|26
+Jiopur|359|27
+Jiupur|248|28
+Jiunarayanpur|319|29
+Jiudharpur|319|29
+Jiudharpur|461|30
+Jiupur|319|29
+Jiudhara|634|31
+Jiulal|337|32
+Jiuchhini|231|33
+Jiupar|466|34
+Jiod|288|35
+Jiyuna|129|36
+Jiuni Khera|220|37
+Jiud|288|38
+Jiun|288|39
+Jiun|288|40
+Jiunr|288|41
+Jiunpur|215|42
+Jiod|188|43
+Jiol|188|44
+Jiura|346|45
+Jyula|346|46
+Jyoli|346|47
+Jiut Chhapar|232|48
+Jiut Chhapra|232|48
+Jiuli|451|49
+Jhiura Kalianpur|101|50
+Jiut Bigha|76|51
+Ziauddinpur|338|52
+Ziauddin Chak|103|53
+Jiuri|618|54
+Jiuri|119|55
+Jiotol|235|56

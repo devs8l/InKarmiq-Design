@@ -1,0 +1,209 @@
+|Kalapipal|Amrapara|Kharah Balli|Karnah|Mauranipur|Kurwai|Bina|Ferrargunj|Junga|Dadahu|Jaisinagar|Gairatganj|Begamganj|Bankhedi|Rishabhdeo|Joshimath|Etmadpur|Mahavan|Rehli|Patan|Majholi|Panagar|Jabalpur|Karhal|Harrai|Ghatigaon|Chhibramau|Vijaypur|Shivpuri|Guna|Ashoknagar|Aron|Buxwaha|Patera|Vidisha|Vidisha Nagar|Chhatarpur Nagar|Chhatarpur|Bah|Tansen|Hatta|Chakia|Jhansi|Sheosagar|Naugarh|Bhagwanpur|Lahar|Bhander|Chandla|Pailani|Gyaraspur|Talbehat|Mainpuri|Sagar|Sirmour|Jawa|Rahatgarh|Huzur Nagar|Raipur Karchuliyan|Mangawan|Teonthar|Churhat|Amarpatan|Gurh|Bahari|Gopadbanas|Gunnor|Deori|Shahnagar|Majhgawan|Kothi|Amanganj|Pawai|Deosar|Singrauli Nagar|Mada|Dudhi|Chitrangi|Dhaurahara|Biswan|Colonelganj|Nauhatta|Bikapur|Harraiya|Bhanpur|Ghanghata|Bansi|Campierganj|Pharenda|Maharajganj|Mehdawal|Rudrapur|Vijayraghavgarh|Bandhogarh|Bari Brahamana|Majalta|Semaria|Sandila|Pukhri|Chamba|Rajsamand|Pushparajgarh|Jaithari|Mungeli|Khundian|Bilaspur Sadar|Rae Bareli|Salon|Andar|Hasanpura|Siswan|Tarari|Karakat|Salumbar|Barhara|Garhani|Kavant|Marhaura|Bagaha|Mainatanr|Gaunaha|Deogarh|Tamkuhi Raj|Katiya|Guthani|Lauriya|Jogapatti|Harsidhi|Baikunthpur|Chakia Pipra|Buxar|Simri|Bikram|Nabinagar|Nawanagar|Dawath|Dinara|Bikramganj|Rajpur|Suryapura|Obra|Hariharganj|Rafiganj|Udupi|Beltangady|Nardiganj|Hasanpur|Singhia|Kahara|Sonbarsa|Madhepura|Kutumba|Deo|Tikari|Sikti|Mahagama|Dandkhora|Kadwa|Taljhari|Rajmahal|Hardoi|Konakanamitla|Pedacherlo Palle|Goilkera|Barachatti|Sarath|Gumla|Sisai|Salem|Pappireddipatti|Bagodar|Chakai
+Ferrara|IT||5
+Prerov|CZ||4
+Perere|BJ||3
+Pharar|59|1
+Parerkola|457|2
+Parar|202|3
+Parara|641|4
+Parara|197|5
+Parariya|12|6
+Parariya|73|7
+Ferrargunj|339|8
+Parari|53|9
+Parara|51|10
+Parariya Kalan|73|11
+Pararia|88|12
+Pararia Rajadhar|88|13
+Pararia Sitaram|88|13
+Pararai|73|11
+Pararia Khurd|88|13
+Parariya|216|14
+Parera|23|15
+Parari|287|16
+Parhar|353|17
+Parhrari|139|18
+Parariya|73|19
+Parariya|210|20
+Parariya|210|21
+Pararia|210|21
+Pararia|210|20
+Parharkhera|210|22
+Pararia|210|23
+Perar|146|24
+Parariya|285|25
+Pararakau|224|26
+Pararikhera|471|27
+Pharara|421|28
+Pararkhera|57|29
+Pararia|228|30
+Parariya|542|31
+Parariya|228|32
+Pararia|286|33
+Pararidube|274|34
+Parariya|12|35
+Pararat|12|35
+Parariya|12|36
+Pararasoiya|286|37
+Parariya|286|38
+Pharera|353|39
+Phareri|353|39
+Pararaya|224|40
+Parari Udayman|274|34
+Pararibhagunt|274|41
+Pararia|566|42
+Parari|197|43
+Parari|76|44
+Pararia|566|45
+Parari|544|46
+Parari Patloiyan|544|46
+Parari Khurd|307|47
+Parari Kalan|270|48
+Parari|286|49
+Pareri|330|50
+Parariya|12|51
+Pharari|157|52
+Parariya|146|53
+Pararia|73|54
+Parari|78|55
+Pararaha|78|56
+Para Rasoi|73|57
+Parara|78|58
+Parara|78|59
+Parariya|78|59
+Pharari|78|60
+Parhari|78|61
+Parariya|55|62
+Parari|65|63
+Pararia|78|64
+Parerua|78|64
+Pararia|55|65
+Parara|55|66
+Pareri|107|67
+Parari|73|68
+Pararia|107|69
+Parari|65|70
+Pararouth|65|71
+Pararia|107|72
+Pararia Kalan|107|73
+Parariya|55|65
+Parari|55|65
+Parari|55|66
+Pararaha|622|74
+Parari|622|75
+Prarappur|622|76
+Pararawa|624|77
+Parari|622|78
+Pereri|622|78
+Parera|175|79
+Parari|175|79
+Pararia|47|80
+Pararia|233|81
+Pararia|76|82
+Pararampur|248|83
+Pararia|319|84
+Perari|319|84
+Parharpur|319|85
+Perari|634|86
+Perari Khurd|359|45
+Perari Buzurg|359|87
+Perari Khurd|359|87
+Parari|231|88
+Parara Khurd|359|45
+Parara|465|89
+Parari Khurd|465|90
+Pararia|634|91
+Parari|634|86
+Parari|269|92
+Pareri|107|69
+Pararia|543|93
+Pararia|559|94
+Pararka|597|95
+Pararti|22|96
+Parharaha|78|61
+Parhariya|78|97
+Pararia|220|98
+Parari|220|98
+Parar|288|99
+Pararon|288|99
+Parera|288|100
+Pharara ki Bhagal|443|101
+Pharara|443|101
+Parari|582|102
+Parhari|582|103
+Parerakapa|657|104
+Pharera|188|105
+Prari|298|106
+Pharharin Purwa|92|107
+Parhari|92|108
+Parhari Khurd|92|108
+Parari Lachchhi Ram|46|109
+Parari|46|110
+Parari|46|111
+Parariya|622|78
+Pararahwa|622|78
+Parariya|305|112
+Parariya|76|113
+Pararo|23|114
+Parariya|305|115
+Parariya|305|116
+Fararia|667|117
+Parari|66|118
+Parari|105|119
+Pararia|105|120
+Pararauna|105|121
+Parari|443|122
+Pararanpatti|360|123
+Pararia|232|124
+Parari|46|125
+Parari Khemra|46|109
+Pararawan|105|126
+Pararawan|105|127
+Parariya|95|128
+Pararia Malikan|232|129
+Pararia Nizamt|232|129
+Parari Harnath|95|130
+Parariya|407|131
+Parari|407|131
+Parari|407|132
+Parariya|103|133
+Pararia|338|134
+Parariya|407|135
+Parariya|76|136
+Pararitola|76|137
+Parariya|76|138
+Parariya|76|139
+Parariya|76|140
+Parariya|338|141
+Parharpar|110|142
+Parariya|338|143
+Parari|494|144
+Parari|276|145
+Pararia|119|146
+Pararia|69|147
+Pararoa Bherhar|69|148
+Parari|71|149
+Pararia|71|150
+Pararia|372|151
+Pararia|338|152
+Pararia|338|153
+Parariya|238|154
+Pararia|373|155
+Pararia Ranikatta|373|155
+Pararia|396|156
+Pararia|411|157
+Pararia|411|158
+Parerkola|456|159
+Pararia|456|160
+Parari|220|161
+Perareddipalle|98|162
+Perareddipalle|98|163
+Pararpos|52|164
+Parariya|238|165
+Pararia|557|166
+Pararhia|447|167
+Parariya|447|168
+Parara|70|169
+Pereri|265|170
+Pararia|235|171
+Pararia|549|172

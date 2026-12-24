@@ -1,0 +1,55 @@
+|Budgam|Marh|Nihri|Bagshad|Sihawal|Badlapur|Maharajganj|Sihunta|Haripur|Dharmsala|Nagrota Bagwan|Baroh|Thural|Tira Sujanpur|Nadaun|Padhar|Kotli|Dhalwan|Balh|Bilaspur Sadar|Dehar|Moman Badodiya|Nanpara|Amnour|Maner|Gaunaha|Kasya|Bhatpar Rani|Guthani|Bagaha|Magadi|Nelamangala|Bangalore (North)|Hosakote|Tribeniganj|Heggadadevanakote|Krishnarajanagara|Kunigal|Mandya|Tirumakudalu Narasipura|Srirangapatna|Alur|Asarganj|Narpatganj|Harischandrapur II|Jandaha|Tharthari|Kolar|Kotagiri
+Batahar|584|1
+Batehra|202|2
+Batahr|143|3
+Batehr|143|4
+Batehra|55|5
+Batehra|200|6
+Bhatahwa|465|7
+Bhatehr|288|8
+Bhatehr|188|9
+Batehr|188|10
+Bhatehr|188|11
+Bhatehr|188|12
+Batahn Malghuni|188|13
+Bhatehr|222|14
+Batahli|222|15
+Batehr|143|16
+Batahar|143|17
+Batahi|143|18
+Batehra|143|19
+Bhatehr|298|20
+Bhatehr|143|21
+Bhataheri|59|22
+Bhatehta|336|23
+Bhatehri|66|24
+Bhatehri|103|25
+Betahania|105|26
+Bhatahi|360|27
+Bhatahi Khurd|360|27
+Bhatahi Zamin|269|28
+Bhatahi Sewak|269|28
+Bhatahi Bhat|269|28
+Bhathahi|46|29
+Bhatahoa Birit|105|30
+Bhetahia|105|30
+Bettahalli|495|31
+Bettahallipalya|495|31
+Bettahalli|329|32
+Bettahalli|328|33
+Bettahalli|329|34
+Batahwa|371|35
+Bettahalli|127|36
+Bettahalli|127|37
+Bettahalli|24|38
+Bettahalli|140|39
+Bettahalli|127|40
+Bettahalli|140|41
+Bettahalli|219|42
+Bhatehri|130|43
+Batahua|373|44
+Betahal|144|45
+Bhathahi|15|46
+Bhatahar|123|47
+Bettahosahalli|170|48
+Bettahatti|116|49

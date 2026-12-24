@@ -1,0 +1,6 @@
+|Bharmour|Lawalaung|Simaria|Angara|Balumath
+Ha|288|1
+Hahe|589|2
+Hahe|589|3
+Hahe|81|4
+Hahe|398|5

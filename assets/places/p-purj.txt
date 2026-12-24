@@ -1,0 +1,497 @@
+|Purna|Sepau|Fatehabad|Maudaha|Machhlishahr|Rajakhera|Bah|Ambah|Porsa|Sakaldiha|Khamgaon|Bina|Fatehpur|Badlapur|Mariahu|Mirzapur|Handia|Mahasi|Kaiserganj|Bahraich|Colonelganj|Payagpur|Ikauna|Bhinga|Gonda|Nawabganj|Sirauli Gauspur|Rae Bareli|Maharajganj|Tiloi|Sultanpur|Musafirkhana|Unchahar|Narwal|Dalmau|Lalganj|Ramsanehighat|Haidergarh|Rudauli|Milkipur|Baldirai|Tarabganj|Sohawal|Amethi|Surankote|Balrampur|Tulsipur|Utraula|Mankapur|Rudhauli|Harraiya|Bhiti|Jaisinghpur|Kadipur|Lambhua|Tanda|Basti|Akbarpur|Jalalpur|Shahganj|Khalilabad|Ghanghata|Allapur|Phulpur|Burhanpur|Nizamabad|Kunda|Bara|Pratapgarh|Raniganj|Soraon|Koraon|Mohla|Balh|Darlaghat|Ramnagar|Salon|Gauriganj|Kundura|Andirakanch|Kendujhar Sadar
+Porz am Rhein|DE||5
+Pforzheim|DE||5
+Forze Armate|IT||4
+Furzedown|GB||3
+Porjavla|106|1
+Pura Jagya|440|2
+Pura Jhande|440|2
+Pura Jaswantsingh|440|2
+Pura Jagir|440|2
+Pura Jhumakrai|353|3
+Pura Jahan|223|4
+Pura Zorawarsingh|200|5
+Pura Jawahar|440|6
+Pura Jagtu|353|7
+Pura Johan|131|8
+Pura Jaisingh|131|8
+Pura Jagga|131|8
+Pura Jagmohan|773
+Pura Jaichand|353|7
+Pura Janvedsingh|353|7
+Pura Jaikan|131|9
+Pura Jomda|353|7
+Pura Jagarnath Misir|566|10
+Poraj|293|11
+Purajadu|73|12
+Pura Jairampur|245|13
+Pura Jujhanrai|200|14
+Pure Janki|200|15
+Pura Jiwan|200|15
+Purjagi|135|16
+Pura Jai Singh|348|17
+Pura Zalim|336|18
+Pura Janki Lal|336|19
+Pura Janki Brahman|336|19
+Pura Jiwan Chamar|336|19
+Pura Janwar|336|20
+Pura Jawahir Lal|336|20
+Pura Janki Parshad|336|19
+Pura Janki Pasi|336|18
+Pura Jaita|336|19
+Pura Jainarayan|336|19
+Pura Jihur Ahir|336|19
+Pura Jolahan|336|19
+Pura Jora Chamar|336|19
+Pura Jalalpur|336|19
+Pura Jagat Singh|336|19
+Pura Jangli|336|19
+Pura Jhankhar Bhit|336|19
+Pura Jagannath Singh|336|19
+Pura Jagdeo|336|19
+Pura Jit Khan|336|19
+Pura Jham Gadaria|336|19
+Pura Jhingur Singh|336|19
+Pura Jawahir Lodh|336|19
+Pura Jai Singh|336|19
+Pura Janki|336|19
+Pura Janki Ahir|336|19
+Pura Jagat Singh|233|21
+Pura Jodha Kalwar|336|22
+Pura Ajodhya Singh|336|22
+Pura Jodha Chamar|336|22
+Pura Jot Singh|336|22
+Pura Janwar|336|22
+Pura Ajodhya|336|22
+Pura Jairam Kalwar|336|20
+Pura Jokhan|336|20
+Pura Zalim Singh|336|20
+Pura Juram Gadaria|336|20
+Pura Jagannath|336|20
+Pura Jangal Gadaria|336|20
+Pura Jodhi Teli|336|20
+Pura Zamin Ali|336|20
+Pura Janak Singh|336|19
+Pura Jang Bahadur|336|19
+Pura Jawahir Lodh|336|20
+Pura Jogi|336|19
+Pura Zalim Singh|336|19
+Pura Jodha Lunia|336|19
+Pura Jumman|336|20
+Pura Jodha|336|20
+Pura Jugraj Singh|336|20
+Pura Jagarnath Murao|336|19
+Pura Juran Lohar|336|19
+Pura Jhingur Kori|336|20
+Pura Janga Singh|233|21
+Pura Jaghrahan|233|21
+Pura Zahur Shah|336|19
+Pura Ajodhia Shukul|336|19
+Pura Joga|336|20
+Pura Ajodhya Lunia|336|20
+Pura Jorai|336|20
+Pura Zalim|336|19
+Pura Jangal Singh|336|19
+Pura Ajudhia|358|23
+Pura Janki Singh|358|24
+Pura Jaila|358|23
+Pura Jaggu|233|21
+Pura Zalim Singh|233|21
+Pura Jaijairao|233|21
+Pura Jia Tiwari|233|21
+Pura Jagannath|233|25
+Pura Jit Tiwari|233|21
+Pura Jailal|233|21
+Pura Jummad|233|21
+Pura Jokhan|233|21
+Pura Jagdat|233|21
+Pura Jhafa|233|21
+Pura Jagdat Goshain|233|21
+Pura Jai Karan Singh|233|21
+Pura Jaibakhsh Singh|233|21
+Pura Jataha|233|25
+Pura Janki|233|21
+Pura Jorawar|233|25
+Pura Jogi|233|21
+Pura Jor|233|21
+Pura Jai Singh|233|21
+Pura Jurai|325|26
+Pura Jaskar Singh|325|27
+Pura Jia Dube|325|27
+Pura Jurai|325|27
+Pura Jorawar|92|28
+Pura Ajudhia|92|28
+Pura Jafar Ali Kumedan|92|29
+Pura Jararwan|92|29
+Pura Jagnath Singh|92|28
+Pura Jailal|92|29
+Pura Jama|700|30
+Pura Jagpal Singh|700|30
+Pura Zaman Khan|92|28
+Pura Jit|700|30
+Pura Jori Ahir|700|30
+Pura Jahan Khan|700|30
+Pura Zalim Singh|700|30
+Pura Juram|38|31
+Pura Jurai|700|32
+Pura Jagdat|38|31
+Pura Jafar|38|31
+Pura Jaudrai|92|33
+Pura Zilahpar|92|33
+Pura Jit|92|33
+Pura Jodna|186|34
+Pura Jaldha|233|21
+Pura Janki Parshad|233|21
+Pura Ajab|233|21
+Pura Jangbahadur|336|22
+Pura Jit Misr|336|22
+Pura Jagan|233|21
+Pura Julah|233|21
+Pura Jurai|233|21
+Pura Jurai|233|25
+Pura Jurawan|233|25
+Pura Jhauman|336|22
+Pura Jailal|336|22
+Pura Jiu Narayan|336|22
+Pura Jodha Pathak|336|22
+Pura Jia Pasi|336|22
+Pura Ajudhia|336|22
+Pura Jagat|336|22
+Pura Jerawan|336|22
+Pura Jhamal|92|28
+Pura Jawahii|92|35
+Pura Jagannath Bakhsh|92|35
+Pura Jagdishpur|92|35
+Pura Jagannath Singh|92|35
+Pura Jabar|92|35
+Pura Ajudhia Bakhsh|92|35
+Pura Jahan|92|36
+Pura Johai|92|35
+Pura Jhamai|92|35
+Pura Jaya Lal|92|35
+Pura Jawahir|245|13
+Pura Jamania|92|35
+Pura Jai Singh|92|35
+Pura Jarha|92|35
+Pura Jagraj Singh|92|35
+Pura Jurawan Singh|92|35
+Pura Jalalpur|92|28
+Pura Jaithu|92|28
+Pura Jagannath Singh|92|28
+Pura Joga|92|35
+Pura Jagannatn Singh|92|35
+Pura Jawalanagar|92|35
+Pura Jadid|92|35
+Pura Janki Parshad|92|28
+Pura Jorawar Singh|92|28
+Pura Ajraha|92|28
+Pura Jalalpur|92|33
+Pura Jura Singh|92|33
+Pura Jham Singh|92|35
+Pura Jabar Singh|92|35
+Pura Jhawalal|92|36
+Pura Jodhi|92|35
+Pura Ajhundia Singh|92|28
+Pura Zorawarganj|92|28
+Pura Zorawar|325|37
+Pura Jabar|325|37
+Pura Jit|325|38
+Pura Jair|325|38
+Pura Jhau Tiwari|325|38
+Pura Ajitan|700|32
+Pura Jagai Pande|700|32
+Pura Jugarh|700|32
+Pura Joga|700|32
+Pura Janki Tiwar|700|32
+Pura Jia Ahir|248|39
+Pura Zorawar Khan|248|39
+Pura Jhao Singh|700|32
+Pura Jit Karan|700|32
+Pura Jit Tiwari|700|32
+Pura Janki|700|32
+Pura Zabar Singh|700|32
+Pura Jhariag Gujar|248|40
+Pura Ajudhia Singh|38|41
+Pura Jaita|700|32
+Pura Janga Khan|700|32
+Pura Zalim Lal|700|32
+Pura Jhariag|700|32
+Pura Jiurakhan|248|39
+Pura Janki Parshad|248|39
+Pura Azad Khan|248|39
+Pura Jawahir Khan|248|39
+Pura Zahid Ali|700|32
+Pura Jutai|233|42
+Pura Ajudhia|248|39
+Pura Jogi|233|42
+Pura Julna|233|21
+Pura Jang Tiwari|233|21
+Pura Jagat Misr|233|42
+Pura Jagan Manni|233|42
+Pura Janwar|233|42
+Pura Jagannath|233|42
+Pura Zalim Raikoar|233|42
+Pura Ajudhia Singh|233|42
+Pura Jai Lal|233|42
+Pura Zalim Singh|233|42
+Pura Jagarwat Singh|233|42
+Pura Jamna Bagh|248|43
+Pura Jairam|700|44
+Pure Jogian|700|44
+Pura Jagdat|700|44
+Pura Jhingur|38|31
+Purjari|611|45
+Pura Ajodhya|358|24
+Pura Jawahir Umrao|358|23
+Pura Jaggan Ahir|463|46
+Pura Jogia|463|46
+Pura Ajodnia|463|46
+Pura Jallo|463|47
+Pura Jamna|233|25
+Pura Julaha|233|25
+Pura Jagdat|233|25
+Pura Janki|233|25
+Pura Jhalia|233|25
+Pura Jhapat|233|25
+Pura Jiawan|233|25
+Pura Jaddu|233|25
+Pura Ajudhia|233|25
+Pura Jogi|233|25
+Pura Jagnihwa|233|25
+Pura Jokhan|233|25
+Pura Janki Das|233|42
+Pura Zorawar Singh|233|42
+Pura Jaid|233|42
+Pura Jagru|233|25
+Pura Jhali|233|25
+Pura Joga Singh|233|25
+Pura Jagat|233|42
+Pura Jitman|233|42
+Pura Jai Singh|233|42
+Pura Jurai|233|42
+Pura Jaggu|233|25
+Pura Jamnahwa|233|25
+Pura Jagnan|233|25
+Pura Jiula|463|48
+Pura Jagannath|463|48
+Pura Jotia|233|25
+Pura Ajudhia|233|49
+Pura Julaha|233|49
+Pura Jiau Ahir|233|49
+Pura Julahwa|463|48
+Pura Jaman|463|48
+Pura Zamir Ahmad|463|48
+Pura Jhagru|233|25
+Pura Jauri|463|48
+Pura Jagatpal Singh|463|48
+Pura Jarwalia|463|48
+Pura Jaswant Lal|463|48
+Pura Jan Ali Julaha|463|48
+Pura Jokhan Lonian|463|48
+Pura Julaha|463|48
+Pura Jankinagar|463|48
+Pura Jagan Kurmi|233|49
+Pura Ajayat Singh|463|48
+Pura Jiao|463|48
+Pura Jhalia|463|48
+Pura Jarar|463|48
+Pura Jhali Malik|463|48
+Pura Jogibir|463|48
+Pura Jafar Khan|463|48
+Pura Jamnahwan|463|48
+Pura Jorai Kalwan|233|49
+Pura Jamna|233|49
+Pura Jagannath|233|49
+Pura Jarbandihan|319|50
+Pura Jhetasi|233|42
+Pura Jham|233|42
+Pura Jahli|233|42
+Pura Janwar Thakur|233|42
+Pura Jalauni|233|42
+Pura Jhingur|248|43
+Pura Jawahir|233|42
+Pura Jurawan|233|42
+Pura Jokhan Pandit|233|42
+Pura Jotmajhera|233|42
+Pura Jiulal Dube|233|42
+Pura Jailal|233|42
+Pura Jogi Kori|233|42
+Pura Jaghmohan Singh|233|42
+Pura Jitai|233|42
+Pura Jiawan Ahir|233|42
+Pura Jokhan Singh|233|42
+Pura Zamin Ali|233|42
+Pura Jokhan|233|42
+Pura Jaddu|38|31
+Poar Jot|233|49
+Pura Ajabi|319|51
+Pura Jhau|319|51
+Pura Jharihag|319|51
+Pura Jogi|461|52
+Pura Jagesar|461|52
+Pura Jokhi|461|52
+Pura Ajai|38|53
+Pura Jangli|38|54
+Pura Jia|38|55
+Pura Jagal Singh|38|54
+Pura Jurai|319|51
+Pura Jadu Singh|319|51
+Pura Jhagru|319|51
+Pura Jibodh|461|56
+Pura Jiau|461|56
+Pura Jham|461|56
+Pura Jahwari|319|57
+Pura Julaha|319|57
+Pura Jhukhia|319|57
+Pura Ajodhya|319|57
+Pura Jagarnath|461|56
+Pura Jokhan|319|57
+Pura Jadid Bharauti|461|58
+Pura Jangli|461|58
+Pura Julahan|461|58
+Pura Jasram|461|58
+Pura Juria|461|58
+Pura Jagarnath|38|54
+Pura Janga|461|59
+Pura Ajodhya|461|59
+Pura Zangali|461|56
+Pura Jaggi|461|58
+Pura Jagesar|38|54
+Pura Jugraj|38|54
+Pura Jhalia|200|60
+Pura Jagdispur|319|57
+Pura Jiawan Kharai|634|61
+Pura Jhanjwa|461|56
+Pura Azimullah|461|56
+Pura Jagdeo|319|57
+Pura Julahan|319|57
+Pura Jagan|319|57
+Pura Jagat|319|57
+Pura Jumman|634|62
+Pura Ajodhya|634|62
+Pura Jokhu|634|62
+Pura Jagai|461|63
+Pura Jangli|461|59
+Pura Jaga|337|64
+Pura Jiuli|461|59
+Pura Jorawar|337|65
+Pura Jiut|337|66
+Pura Janak|337|65
+Pure Janai|97|36
+Pure Jhaulal|97|36
+Pure Jodha|97|36
+Pure Zalimsingh|97|67
+Pura Jiwan|97|36
+Pura Ajayab|348|68
+Pure Ajmershah|97|69
+Pure Jhamraj|97|70
+Purajit Chakia|348|71
+Pura Jankitara|348|72
+Paurjhola|747|73
+Furaj|143|74
+Purjni|45|75
+Pura Jangli Parshad|336|18
+Pura Julaha|336|18
+Pura Jagannath|336|18
+Pura Zabr|325|76
+Pura Jhinga Ahir|92|28
+Pura Ajudhia Bakhsh|92|33
+Pura Jagannath|92|33
+Pura Jodha Singh|92|33
+Pura Jham Singh|92|33
+Pura Jabar Singh|92|33
+Pura Jit Singh|92|33
+Pura Jagat Singh|92|33
+Pura Jagsara|92|28
+Pura Janjari|700|30
+Pura Jaskaram Singh|92|77
+Pura Jagdai|92|77
+Pura Ajudhia Parshad|92|77
+Pura Jhau|92|77
+Pura Jashath Singh|92|77
+Pura Jit Ahir|92|28
+Pura Jugraj Singh|92|28
+Pura Jagat|92|28
+Pura Jagmohan Singh|92|77
+Pura Jodhi|92|77
+Pura Jahangir Gujar|700|30
+Pura Jmam Gujar|92|77
+Pura Jamadar|92|77
+Pura Jagannath|92|77
+Pura Jawahir|92|77
+Pura Jegannath|92|77
+Pura Jhari Pasi|92|77
+Pura Jaurakhan|92|77
+Pura Jham|92|77
+Pura Jugraj Singh|92|33
+Pura Jhabbu|700|32
+Pura Zorawarganj|700|32
+Pura Ajitan|700|30
+Pura Azim|700|30
+Pura Jodhe Rai|700|30
+Pura Zorawar|700|30
+Pura Jang Bahadur|700|30
+Pura Jageshar Bakhsh|700|30
+Pura Jaduram Pande|700|78
+Pura Jagadman Bakhsh|700|30
+Pura Jain Singh|700|30
+Pura Jorai Brahman|700|30
+Pura Jagannath|700|32
+Pura Jahli Gadaria|700|78
+Pura Zalim|700|78
+Pura Jahli|700|32
+Pura Jauram Tiwari|700|78
+Pura Jagnandan Tiwari|700|78
+Pura Jaikaran Tiwari|700|78
+Pura Zalim Singh|700|78
+Pura Jham|700|78
+Pura Ajudhia Parshad|700|32
+Pura Jita Singh|700|32
+Pura Jham Dube|700|32
+Pura Jawahir Khan|92|77
+Pura Jit Lal|92|77
+Pura Jabar Singh|92|77
+Pura Jhodhi Misr|92|77
+Pura Jagrup Ahir|97|36
+Pura Jagesharnath|97|36
+Pura Jageshar Pande|97|36
+Pura Jagannath Tiwari|92|77
+Pura Jagannath Misr|92|77
+Pura Jagatpal|97|36
+Pura Ajodhia Singh|97|36
+Pura Jagan|97|36
+Pura Jodhi Misr|97|36
+Pura Jodhin Ahir|97|36
+Pura Jugraj Bais|92|77
+Pura Jurani Ahir|92|77
+Pura Jai Singh|700|78
+Pura Jit Singh|700|78
+Pura Jhurai|97|36
+Pura Janan|97|36
+Pura Jain Tiwari|97|36
+Pura Jainkumbi|97|36
+Pura Jagannath|700|78
+Pura Jia Misr|700|78
+Pura Jhamdhar Dube|97|36
+Pura Jagarnath Misr|97|36
+Pura Jagbandhan|97|36
+Pura Jagannath Pande|700|78
+Pura Ajudhia|97|36
+Pura Jagti|97|36
+Pura Jhari|97|36
+Pura Ajudhia|700|44
+Pura Jageshar Bakhsh|700|78
+Pura Jagannath|700|44
+Pura Jabar Singh|97|36
+Pura Jagatman|97|36
+Pura Jugdhan|97|36
+Pura Jagat Singh|700|44
+Pura Jurawan|700|78
+Pura Jagar Pathak|700|78
+Pura Ajudhia Singh|700|44
+Pura Jaya|700|44
+Pura Junga Babu|97|36
+Porjaguda|168|79
+Purjaguda|168|79
+Purjasila|404|80
+Porjanpur|179|81

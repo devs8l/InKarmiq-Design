@@ -1,0 +1,22 @@
+|Nagina ST|Jevargi|Anantnag|Mandi|Puttur|Srinivaspur|Kolar|Ramgarh|Dulmi|Joda|Garu|Kisko
+Hohhot|CN||7
+Hua Hin|TH||5
+Hohen Neuendorf|DE||4
+Hoheluft-Ost|DE||4
+Hohoe|GH||4
+Huehuetenango|GT||4
+Hohenems|AT||3
+Houhai|CN||3
+Hohenstein-Ernstthal|DE||3
+Huhuka|626|1
+Hohnal|229|2
+Hohawur|340|3
+Huhu|143|4
+Huhmajal|276|5
+Huhalli|170|6
+Huhalli|170|7
+Huhua|632|8
+Hohad|632|9
+Hohundra|179|10
+Huhurkarcha|398|11
+Huahar|399|12

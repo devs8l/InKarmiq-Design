@@ -1,0 +1,175 @@
+|Bathinda|Buchireddipalem|Taranagar|Srinagar North|Lansdowne|Farooqnagar|Surajgarh|Lalitpur|Ambad|Pandhurna|Fatehpur Pundri|Ateli|Kalbog|Solan|Dadahu|Talawara|Amla|Mohkhed|Muzaffarnagar|Bulandshahr|Nandghat|Gotegaon|Itikyala|Mania|Gudur|Kanagal|Bhainsdehi|Akot|Bhagwanpur|Talbehat|Atarra|Beohari|Jamai|Jaunpur|Kairana|Mahasi|Chandpur|Amethi|Pampore|Kalanaur|Maharajganj|Bara|Tarn Taran|Tirora|Gurdaspur|Dasua|Tatgarh|Akaltara|Chhuriya|Pandariya|Mungeli|Tikken|Berla|Simga|Bassi Pathana|Fatehgarh Sahib|Mangapet|Nathavaram|Narsipatnam|Rolugunta|Makavarapalem|Tuni|Nakkapalle|Butchayyapeta|Devarapalle|Chodavaram|Kasimkota|Madhira|Dabugan|Yerrupalem|Nandapur|Narayanpatana|Pachipenta|Ramabhadrapuram|Parvathipuram|Makkuva|Badangi|Seethanagaram|Mentada|Rajam|Nellimarla|Bhamini|Seethampeta|Narasannapeta|Gummidipoondi|Gopalapuram|Pachore|Kadana|Rama|Dhari|Guthani|Baheri|Sidhwalia|Padwa|Imamganj|Rompicherla|Ramdurg|Hanagal|Roddam|Bukkapatnam|Tumakuru|Koratagere|Nelamangala|Gorantla|Obuladevaracheruvu|Tirthalli|Tarikere|Chitradurga|Hunsur|Hosdurga|Madhepur|Hassan|Chautham|Koppal|Narpatganj|Araria|Baisa|Bhawanipur|Gopalpur|Sonhaula|Kasba|Mandro|Bahadurganj|Bilgram|Borsad|Sidhout|Pedda Thippasamudram|Jandaha|Bangarapet|Porumamilla|Gopavaram|Gudipala|Tiruttani|Manihari|Keredari|Kanke|Chitarpur|Gomia|Jamalpur|Latehar|Kisko|Chanho|Duldula|Raidih|Palkot|Jaldega|Dindiguleast|Dindigulwest|Hazaribag|Barkatha|Sono|Bengabad|Mohiuddinagar
+Bucharest|RO||7
+Bochum|DE||6
+Bucheon-si|KR||6
+Bauchi|NG||6
+Boucherville|CA||4
+Baocheng|CN||4
+Buchholz in der Nordheide|DE||4
+Bocholt|DE||4
+Buchanan|LR||4
+Bochnia|PL||4
+Bucha|UA||4
+Bhucho Mandi|310|1|3
+Bochaha|128||3|T
+Buchinaidu Kandriga|759||3|T
+Bochum-Werne|DE||3
+Buchen in Odenwald|DE||3
+Buchireddipalem|118|2
+Buchas|280|3
+Buchhawar|39|4
+Buchakhal|240|5
+Buchhiguda|376|6
+Buchiya ki Dhani|196|7
+Bucha|157|8
+Bochegaon|362|9
+Buchankhapa|285|10
+Buchi|607|11
+Bochadiya|148|12
+Bochar|53|13
+Boch|45|14
+Buchhaina|51|15
+Bucholai|64|16
+Buchanwari|315|17
+Buchnai|285|18
+Bhucha Kalan|310|1
+Bhucho Khurd|310|1
+Bocha|129|19
+Bucha Nagla|294|20
+Buchipur|655|21
+Bochhar|120|22
+Bochuvengannapalle|686|23
+Bucha ka Pura|440|24
+Bocheruvu|684|25
+Buchchannagudem|122|26
+Bucharkhera|315|27
+Bochra|350|28
+Bucha|544|29
+Buchera|157|30
+Bochi Purwa|330|31
+Buchro|61|32
+Buchanwari|285|33
+Bhauchandpur|200|34
+Buchchakheri|699|35
+Bhochang Singh|336|36
+Bucha Nangal|301|37
+Bhochakwar|700|38
+Buchbagh|610|39
+Buche Nangal|226|40|||बुचे नंगल
+Bhau Chak|465|41
+Buchwa|348|42
+Bhuchar|524|43
+Bhuchar Khurd|524|43
+Bhuchar Kalan|524|43
+Buchatola|365|44
+Bhuchh|226|45
+Bhuchhian|215|46
+Bochalian|351|47
+Buchihardi|408|48
+Buchatola|84|49
+Buchipara|412|50
+Buchipara|657|51
+Bochang|143|52
+Buchibhata|655|53
+Buchipai|652|54
+Bhuchhi|477|55
+Buchra|477|56
+Buchchampeta|727|57
+Buchchammapeta|735|58
+Buchchammapalem|735|59
+Buchchammapeta|735|60
+Buchchammapalem|735|61
+Buchchi Sityyammapeta|756|62
+Buchchi Rajypeta|735|63
+Buchchayyapeta|735|64
+Buchchayyapalem|735|65
+Buchchayyapeta|735|66
+Buchchayyapeta Ghantavanipalem|735|67
+Buchreddipalem|178|68
+Buchiguda|551|69
+Buchreddipalem|178|70
+Buchchiputtu|168|71
+Buchchenaputtu|168|72
+Buchchammapadu|753|73
+Buchchammapeta|377|74
+Buchchammapeta|753|75
+Buchchammapeta|753|76
+Buchchavanivalasa|377|77
+Buchchime|753|78
+Buchchammapeta|753|78
+Buchchirajupeta|377|79
+Buchchammapeta|377|80
+Buchchannapeta|377|81
+Buchamguda|753|82
+Buchendri|753|83
+Buchipeta|40|84
+Buchireddikandigai|422|85
+Buchempeta|255|86
+Buchakheri|86|87
+Buchavada|662|88
+Bhochka|199|89
+Bochyur|124|90
+Bhochnoli|46|91
+Buchanpur|322|92
+Bucheya|232|93
+Buchi Lami|110|94
+Bochha|238|95
+Buchipapannapalem|752|96
+Bochbal|317|97
+Buchvalli|475|98
+Bucherla|758|99
+Buchayyapalle|758|100
+Buchenhalli|24|101
+Buchanhalli|24|102
+Buchanhalli|329|103
+Buchepalle|758|104
+Buchchirajupalle|758|105
+Bochuvani|58|106
+Buchenhalli|284|107
+Bochchuborahatti|283|108
+Buchahalli|127|109
+Bochanahalli|283|110
+Buchhi|152|111
+Buchauli|318|29
+Bochihalli|219|112
+Buchcha|413|113
+Bochenahalli|415|114
+Buchaha|373|115
+Bochi|373|116
+Bochagari|94|117
+Bochaiyatola|94|118
+Buchahi|314|119
+Bochaha|314|120
+Bochgaon|94|121
+Bochahi|456|122
+Bochagari|414|123
+Bochanpur|220|124
+Bochasan|405|125
+Buchammagaripalle|278|126
+Buchipalle|736|127
+Buchauli Sakrauli|15|128
+Buchepalli|170|129
+Buchchampalle|278|130
+Buchannapalli|278|131
+Buchannakhandrika|281|132
+Buchchireddipalle|422|133
+Bochahi|411|134
+Buchadih|218|135
+Buchatoli|81|136
+Bhuchungdih|632|137
+Bhochukdiha|446|138
+Bochahi|130|139
+Buchidari|398|140
+Buchitanrtoli|399|141
+Bucha Opa|81|142
+Buchidari|454|143
+Buchidari|447|144
+Buchitoli|447|145
+Buchatoli|395|146
+Buchchinayakkanpatti|488|147
+Buchchinayakkanpatti|488|148
+Bocho|218|149
+Buchai Pithauria|218|150
+Buchchi|549|151
+Buchanawadih|235|152
+Bochaha|69|153

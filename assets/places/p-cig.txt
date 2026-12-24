@@ -1,0 +1,64 @@
+|Harpanahalli|Jevargi|Goharganj|Khandwa|Chhaygaon|Nyoma|Surapur|Deori|Gotegaon|Gunnor|Kadipur|Kasya|Samba|Kathua|Kota|Atchampet|Ron|Sorab|Mundgod|Dharmavaram|Gudibanda|Kunigal|Koratagere|Gauribidanur|Bagepalli|Hassan|Hiriyur|Holenarsipur|Kowthalam|Adoni|Aspari|Alur|Khanapur|Peddapalli|Madanapalle|Bangarapet|Shoolagiri|Krishnagiri|Pulicherla|Chandragiri|Irala|Gangadhara Nellore|Naidupet|Sulthanbathery|Ghaghra|Mandar|Dhanwar
+Chigasaki|JP||5
+Chiguayante|CL||4
+Chaigou|CN||4
+Chigorodo|CO||4
+Chigurumamidi|182||3|T
+Chignahuapan|MX||3
+Chigiri|RU||3
+Chigateri|761|1
+Chigarhalli|229|2
+Chhaighara|88|3
+Chhaigaon Makhan|253|4
+Chhaygaon|189|5
+Chigul Namgole|160|6
+Chhaigaondevi|253|4
+Chigarihal|496|7
+Chhigora|73|8
+Chhaighara|120|9
+Chhigamma|107|10
+Chigudipur|38|11
+Chigauna Janubi|360|12
+Chigauna Shimali|360|12
+Chigli Mautalian|597|13
+Chigli Kiani|597|13
+Chigla Tanor|180|14
+Chigtipara|299|15
+Chigurupadu|752|16
+Chigalagundi|476|17
+Chigrikoppa|58|18
+Chigalli|18|19
+Chigicherla|758|20
+Chigaturpi|758|21
+Chiganipalya|24|22
+Chigaranhalli|24|23
+Chigatigere|491|24
+Chigaregundlapalli|491|25
+Chigatihalli|219|26
+Chigalikatte|283|27
+Chigahalli|219|26
+Chigaramhalli|219|28
+Chigahalli|219|28
+Chyagi|162|29
+Chyagi|162|30
+Chigali|162|31
+Chiglur|219|32
+Chigule|317|33
+Chigrai|680|34
+Chigaraldinne|491|21
+Chigatigalagutta|491|25
+Chigilihailu|736|35
+Chigarapura|170|36
+Chigaralapalli|487|37
+Chigaralapalli|487|38
+Chigalrapalli|487|38
+Chigaramakulapalli|281|39
+Chigaramakulapalli|759|40
+Chigarapalli|281|41
+Chigarachettuluru|281|42
+Chigurupadukandigai|759|43
+Chigurupadu|759|43
+Chigadi Vayal|356|44
+Cheigri|447|45
+Chigri|81|46
+Chiguadih|235|47

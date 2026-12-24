@@ -1,0 +1,205 @@
+|Trichur|Jagadhri|Kupwara|Pernem|Seethanagaram|Shahade|Car Nicobar|Sanku|Parkal|Khawbung|Jammu|Bhagwanpur|Tiruvottiyur|Bangalore (North)|Prithvipur|Kannauj|Madhogarh|Khargapur|Badgaon Dhasan|Raniganj|Tilakwada|Rehli|Ani|Bamanwas|Nasirabad|Muzaffarnagar|Joshimath|Dharmaram|Kataram|Pakyong|Khairagarh|Palam|Chhata|Mathura|Khurja|Suhela|Dondi|Durgkondal|Yelal|Garhakota|Chhibramau|Raghogarh|Shaligouraram|Hanamkonda|Nakrekal|Kusumanchi|Bah|Sakaldiha|Sindewahi|Secunderabad|Mungaoli|Rayaparthy|Pipariya|Churhat|Rampur Naikin|Gopadbanas|Patti|Shahganj|Rampur Baghelan|Rajatalab|Handia|Palhawas ST|Lalganj|Ikauna|Nawabganj|Dhanaura|Maharajganj|Rajapur|Surankote|Armoor|Mankapur|Tulsipur|Sohawal|Faizabad|Jagitial|Harraiya|Jaisinghpur|Campierganj|Madhuban|Pogal Paristan|Lohai Malhar|Nurpur|Depalpur|Narayanganj|Vadgam|Bagbahra|Pithora|Chamba|Manpur|Dharwala|Pushparajgarh|Holi|Baramkela|Dhoomakot|Debai|Mangapet|Rae Bareli|Nallajerla|Krosuru|Orkel|Duggirala|Malkangiri|Arrah|Bagwalipokhar|Almora|Bihta|Okhalkanda|Garud|Sikanderpur|Bageshwar|Kafligair|Bhanoli|Kekri|Udupi|Karkal|Tiryani|Bantwal|Bellampally|Fatehpur|Taliparamba|Velgatur|Piriyapatna|Kawakol|Vatakara|Sulthanabad|Virajpet|Amas|Sabour|Dagarua|Ratua I|Murarai I|Maheshpur|Rampurhat I|Tanakal|Yadamarri|Naidupet|Vythiri|Nilambur|Talappilly|Mukundapuram|Aluva|Kunnathunad|Adoor|Kollam|Pattukkottai|Murhu|Kurdeg|Kalkulam|Agastheeswaram|Srivaikuntam|Eral|Melur|Kalaiyarkoil|Rasipuram|Chandil|Barkatha|Marauna
+Percut|ID||6
+Parakou|BJ||5
+Farakka|418||4||फ़रक्का
+Prakasam|98||4|D|प्रकाशम
+Paracuru|BR||4
+Paracatu|BR||4
+Paracambi|BR||4
+Parque Do Carmo|BR||4
+Park Way|BR||4
+Parkwoods-Donalda|CA||4
+Parc-Extension|CA||4
+Ferkessedougou|CI||4
+Preaek Prasab|KH||4
+Fraccionamiento Real Palmas|MX||4
+Parque Lefevre|PA||4
+Parque das Nacoes|PT||4
+Phra Khanong|TH||4
+Farkhor|TJ||4
+Parkland|US||4
+Parkville|US||4
+Parkersburg|US||4
+Park Forest|US||4
+Park Ridge|US||4
+Park Slope|US||4
+Parkchester|US||4
+Parker|US||4
+Parkland|US||4
+Parkent|UZ||4
+Praktiseer|ZA||4
+Parakad|485|1|3
+Farakhpur|638|2|3
+Parco Lambro - Cimiano|IT||3
+Parque Industrial Ciudad Mitras|MX||3
+Fraccionamiento Ciudad Olmeca|MX||3
+Prakhon Chai|TH||3
+Park View|US||3
+Parkwood Manor|US||3
+Parkside|US||3
+Pharkian|641|3|2
+Parxem|577|4|2
+Prakkilanka|255|5
+Prakasha|370|6
+Perka|117|7
+Parkutse|617|8
+Parkor|774
+Parkaryan|617|8
+Parkal|693|9
+Farkawn|574|10
+Parkalta|202|11
+Farakhpur|531|12
+Park Town|428|13
+PrakashNagar|328|14
+Parakhera|728|15
+Pharkapur|471|16
+Parkhula|206|17
+Pharka|29|18
+Parakhas|29|19
+Pharkia|373|20
+Pherkuva|573|21
+Parrka|73|22
+Parkat|163|23
+Paraken|64|24
+Pharkia|351|25
+Farakhpur|129|26
+Pharkiyagaon|287|27
+Perakapalli|680|28
+Parkipalli|687|29
+Parakha|751|30
+Parka|743|31
+Pharkunda|106|32
+Parkham|139|33
+Parkham|139|34
+Pharakna Gangagarhi|294|35
+Parkidih|652|36
+Parkalkasa|653|37
+Parrekoro|394|38
+Perkampalle|676|39
+Parakwari|73|40
+Parakhar|471|41
+Parkand|228|42
+Perkakondawaram|122|43
+Prakasreddipet|693|44
+Perkabhavigudem|122|45
+Perkasingawaram|178|46
+Parkauli|353|47
+Prakashpur|566|48
+Parkepar|587|49
+Prakashamnagar|213|50
+Parkana|542|51
+Parked|10|52
+Parkhi|216|53
+Parkhuri|55|54
+Parkhuri|55|55
+Parkhuri|55|56
+Parkhotampur|97|57
+Para Kamal|200|58
+Parkhuria|65|59
+Parkhotampur|13|60
+Parkhotampur|348|61
+Parkhotampur|571|62
+Parkhotampur|92|63
+Parkhotampur|358|64
+Para Kaura|325|65
+Para Khalsa|562|66
+Para Khurd|92|67
+Para Kalan|92|67
+Parakon|565|68
+Parkot|611|69
+Perket|115|70
+Parak Purwa|233|71
+Parkhuri|463|72
+Para Kail|248|73
+Para Khan|248|74
+Perkapalli|690|75
+Parkas Singh|319|76
+Parkhotampur|38|77
+Parkhotampur Raghubansi|38|77
+Parkhotampur|319|76
+Parkoiya|231|78
+Parkhapur|466|79
+Prakar|613|80
+Parkoni|180|81
+Pharkunda Da Basa|188|82
+Pharkoda|211|83
+Parrakol|142|84
+Parkhadi|331|85
+Parkipali|417|86
+Parkipali|417|87
+Parkog|288|88
+Pharki|747|89
+Pharka|288|90
+Parki|582|91
+Parkhela|288|92
+Parkom|417|86
+Parkipali|755|93
+Parkidipa|755|93
+Parkandai|240|94
+Prakashpur|294|95
+Parkalgunta|727|96
+Parkhotampur Karor|92|97
+Prakasaraopalem|255|98
+Perkipadu|752|99
+Parakanamala|403|100
+Perakalapudi|227|101
+Perkonda|403|102
+Parkhotampur|305|103
+Parkot|346|104
+Pharak|346|105
+Parkhotimpur|103|106
+Parkhet|124|107
+Parkoti|450|108
+Parkhotimi Chak|332|109
+Parkhapur|332|109
+Parkot|450|110
+Parkhet|450|111
+Pharakholi|346|112
+Pharkia|351|113
+Parkal|494|114
+Parekallu|494|115
+Perakunta|707|116
+Parekunja|276|117
+Perakpalli|683|118
+Pharka|238|119
+Parakkad|289|120
+Parkal|690|121
+Parae Koppal|127|122
+Pharkipathal|119|123
+Parakkadavu|165|124
+Parkapalli|680|125
+Parakatageri|172|126
+Parkhotimpur|238|127
+Pharka|314|128
+Pharkia|94|129
+Parakaram|144|130
+Parkandi|296|131
+Parkura|457|132
+Parkandi|296|133
+Parakuvandlapalle|758|134
+Perakur|281|135
+Parakalapallikhandrika|759|136
+Parakkal|356|137
+Parakottuvayal|145|138
+Parakkad|485|139
+Parakkod|485|139
+Parakatukara|485|140
+Parakadavu|251|141
+Parakkod|251|142
+Parakkod|468|143
+Prakulattuseri|472|144
+Parakkonamseri|472|144
+Parakkalakottai|31|145
+Perka|618|146
+Parkala|395|147
+Parakod|187|148
+Paraka|187|149
+Parakrampandi|378|150
+Parkulam|378|151
+Prakasapuram|378|151
+Parakkudi|151|152
+Parakkulam|434|153
+Parakkalpudur|355|154
+Parka|455|155
+Parkudartola|218|156
+Parkonch|371|157

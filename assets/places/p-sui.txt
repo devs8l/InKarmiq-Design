@@ -1,0 +1,146 @@
+|Susner|Phulwari|Bagmundi|Suigam|Chanan|Lunkaransar|Shergarh|Sheopur|Baori|Kochinda|Tato EAC|Kawarhama|Budgam|Marh|Bawani Khera|Pangna|Kupwara|Jalog|Ani|Theog|Kalbog|Kamrau|Mitrapura|Jhadol|Kumbhraj|Namchi|Partur|Warora|Rehti|Seoni Malwa|Washim|Itarsi|Manora|Dudhi|Umarkhed|Sindkhed Raja|Jaunpur|Mariahu|Rajatalab|Sadar|Lalganj|Purwa|Chitrangi|Kaiserganj|Amethi|Surankote|Chassana|Keller|Kulgam|Akbarpur|Tral|Sallar|Anantnag|Maharajganj|Chauri Chaura|Belthara Road|Shahbad Bala|Dachhan|Kahara|Ramkote|Pratapgarh|Bhokardan|Keskal|Pithora|Gadchiroli|Bhalessa|Churah|Pushparajgarh|Bharmour|Holi|Nihri|Bilaspur Sadar|Kharar|Shimla Rural|Nerwa|Nalkheda|Chakrata|Tyuni|Shikarpur|Barapali|Machh Kund|Similiguda|Chhindgarh|Bikramganj|Dewal|Petlawad|Bijaipur|Chanpatia|Bisauli|Arkalgud|Kursakatta|Barh|Dadi|Ormanjhi|Kasmar|Fatehpur|Bariyatu|Balumath|Tandwa|Bansjor|Kamarposh Balang|Bandgaon|Tonto|Kumardungi|Barkot
+Suizhou|CN||6
+Suining|CN||6
+Shaoyang|CN||6
+Suita|JP||6
+Soyapango|SV||6
+Soyibug|584||5
+Soyo|AO||5
+Suicheng|CN||5
+Shuizhai|CN||5
+Suihua|CN||5
+Suifenhe|CN||5
+Shuifu|CN||5
+Soygaon|480||4
+Soyagaon|482||4
+Soignies|BE||4
+Suyangshan|CN||4
+Suixi|CN||4
+Shuitu|CN||4
+Shuikou|CN||4
+Shuikou|CN||4
+Shuijiang|CN||4
+Suiling|CN||4
+Soissons|FR||4
+Suibara|JP||4
+Shuya|RU||4
+Suai|TL||4
+Suitland|US||4
+Suisun|US||4
+Suitland-Silver Hill|US||4
+Soyatkalan|669|1|3
+Shaoyu|CN||3
+Shaoyun|CN||3
+Soisy-sous-Montmorency|FR||3
+Shui Chuen O|HK||3
+Sueyoshicho-ninokata|JP||3
+Suitha|103|2
+Suisa|93|3
+Suigam|331|4
+Suiabathan|550|5
+Suin|300|6
+Soyet|669|1
+Sointara|194|7
+Soin Kalan|421|8
+Soila|194|9
+Soira|68|10
+Shoi|724|11
+Soipur|324|12
+Soipur|584|13
+Sui Simbli|202|14
+Suin ki Dhani|300|6
+Sui|306|15
+Suin|143|16
+Suipur|641|17
+Sui Bagain|53|18
+Suidhar|163|19
+Soi|53|20
+Shoyal|53|21
+Suinal|51|22
+Soyala|64|23
+Suimal|23|24
+Soyali|228|25
+Suiram|42|26
+Soyanjana|362|27
+Soit|587|28
+Soyat|63|29
+Soyath|216|30
+Soyat|361|31
+Suiya|216|32
+Soyjan|361|33
+Suichatan|624|34
+Soit|1|35
+Soyandeo|293|36
+Sui|200|37
+Suitha|200|38
+Suilara|13|39
+Soyepur|13|40
+Soiya Kalan|135|41
+Sui Khera|20|42
+Suipura|622|43
+Suiya|336|44
+Suitanpur|700|45
+Suinar|611|46
+Soia Nar|614|47
+Soipathri|621|48
+Soipur|596|49
+Sui Dih|461|50
+Soyimuh|610|51
+Soipur|340|52
+Suitgund|340|53
+Soya|465|54
+Suilahia Bazar|231|55
+Suiri Pemarja|332|56
+Soimandu|340|57
+Soi Rar|585|58
+Suidaberiana|581|59
+Suiyan|180|60
+Suiyabandn|97|61
+Soigaon|362|62
+Suipara|654|63
+Suinara|417|64
+Suimara|366|65
+Suin|581|66
+Suila|288|67
+Sui|288|67
+Suini Sangam|582|68
+Suikha|288|69
+Suai|288|70
+Suin|143|71
+Soi|298|72
+Sui Mazra|521|73
+Shoila|53|74
+Soil|53|75
+Suigaon|669|76
+Shoi Khera|569|77
+Soilar Khera|569|78
+Soi|294|79
+Sointikra|534|80
+Soyilipoda|168|81
+Soyyeru Maliput|168|82
+Soyyeru|168|82
+Suikapara|658|83
+Soiraniyan|76|84
+Suya|287|85
+Soila|199|86
+Shuidat Chhapra|232|87
+Suipur|105|88
+Soi|295|89
+Suigod|219|90
+Shoirgaon|373|91
+Soima|103|92
+Suiyadih|218|93
+Suiatoli|81|94
+Suiyatoli|446|95
+Suiapara|410|96
+Suiatoli|398|97
+Suiatoli|398|98
+Soyatanr|589|99
+Suijor|790
+Suiemantoli|395|100
+Suiamba|37|101
+Soin Suin|52|102
+Suiamba|52|103
+Soipi|52|104
+Soida|599|105
+Suipadar|68|10

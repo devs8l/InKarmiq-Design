@@ -1,0 +1,199 @@
+|Koyilandi|Chengannur|Madikeri|Marwah|Suthaliya|Anand Rural|Chongkham EAC|Miao ADC|Goiliang Circle|Vythiri|Barasat II|Suchetgarh|Sridungargarh|Valigonda|Gossaigaon Pt|Bihpuria|Tal|Barkhetri|Ani|Pachhad|Lachhmangarh|Sheopur|Nasirabad|Narwana|Khanpur|Bakani|Aklera|Rajnandgaon|Kotepally|Partur|Rajpura|Ranjhi|Gohad|Firozabad|Seoni Malwa|Nuaon|Sevrai|Bahraich|Rasra|Colonelganj|Gonda|Utraula|Mankapur|Domariyaganj|Bansi|Tarabganj|Sohawal|Mehnagar|Devsar|Ghanghata|Nizamabad|Sagri|Bansgaon|Shahpura|Allahabad|Pathankot|Vadgam|Sihunta|Multhan|Vijaynagar|Agar|Kundapura|Kankipadu|Manjhi|Narsinghgarh|Dewas|Sojat|Ranikhet|Girwa|Sardarpur|Guthani|Kafligair|Pilibhit|Ghat Kusumbha|Beltangady|Karkal|Chikmagalur|Hosdurg|Bihar|Warisaliganj|Kashi Chak|Asthawan|Tan Kuppa|Rajoli|Halsi|Lunawada|Kondotty|Sulya|Khanapur|Tikari|Terhagachh|Dandkhora|Balrampur|Azamnagar|Maheshpur|Ramsar|Shahabad|Mulbagal|Chittoor|Pellakur|Thiruvallur|Tiruvannamalai|Vanur|Palakkad|Pollachi|Chirayinkeezhu|Perundurai|Modakkurichi|Sankari|Ulundurpettai|Valangaiman|Gandarvakkottai|Thanjavur|Nannilam|Sonahatu|Kulithalai|Viralimalai|Pudukkottai|Kalaiyarkoil|Devakottai|Barkagaon|Manjhari|Khajuripada|Banigochha|Nafra EAC
+Maputo|MZ||7
+Naples|IT||6
+Nepean|CA||5
+Nepalgunj|NP||5
+Neftekamsk|RU||5
+Nefteyugansk|RU||5
+Mpanda|TZ||5
+Naperville|US||5
+Mpumalanga|ZA||5
+Nepanagar|533||4
+Napasar|300||4
+Mapusa|577||4
+Mappilaiurani|378||4
+Mpanda|BI||4
+Nepomuceno|BR||4
+Mafra|BR||4
+Maple Ridge|CA||4
+Mapo|CN||4
+Meppen|DE||4
+Meftah|DZ||4
+Nefas Mewch'a|ET||4
+Neefkuceliye|ET||4
+Nea Filadelfeia|GR||4
+Neapoli|GR||4
+Naphegy|HU||4
+Mafraq|JO||4
+Maputsoe|LS||4
+Mafeteng|LS||4
+Mponela|MW||4
+Nafada|NG||4
+Meppel|NL||4
+Napier|NZ||4
+Mapun|PH||4
+Neftekumsk|RU||4
+Nefta|TN||4
+Mpwapwa|TZ||4
+Mapinga|TZ||4
+Mafinga|TZ||4
+Mafinga|TZ||4
+Mpondwe|UG||4
+Mpigi|UG||4
+Naples|US||4
+Maple Grove|US||4
+Maplewood|US||4
+Maplewood|US||4
+Maple Heights|US||4
+Napa|US||4
+Maple Valley|US||4
+Mpophomeni|ZA||4
+Mafikeng|ZA||4
+Mafemani|ZA||4
+Mpulungu|ZM||4
+Mporokoso|ZM||4
+Mpongwe|ZM||4
+Mpika|ZM||4
+Mapalo|ZM||4
+Meppayyur|165|1|3
+Meppadam|347|2|3
+Nafra EAC|6||3|T
+Neftcala|AZ||3
+Mafere|CI||3
+Mapastepec|MX||3
+Neftegorsk|RU||3
+Maposeni|TZ||3
+Maple Shade|US||3
+Napoklu|172|3
+Napaz|585|4
+Napanera|86|5
+Napad|405|6
+Mpong|643|7
+Mpen|588|8
+Mepumna|590|9
+Meppadi|356|10
+Napara|505|11
+Mapphi di Kotli|202|12
+Neprana Talav|300|13
+Naptolguda|694|14
+Nepalipara|389|15
+Nepalpara|389|15
+Nepaligaon|158|16
+Napa Kheda|80|17
+Naptipara|390|18
+Naphtan|163|19
+Mapana|51|20
+Napapara|345|21
+Napa Kherli|421|22
+Nepoli|351|23
+Nepewala|195|24
+Naponia|198|25
+Napaniya|198|26
+Napaniya|198|27
+Mapur|84|28
+Mafsidpalli|676|29
+Mapegaon Khurd|362|30
+Mapegaon Buzurg|362|30
+Nepran|104|31
+Napier Town|210|32
+Nepalsingh ka Pura|307|33
+Nepai|470|34
+Napupura|216|35
+Mapatpur|544|36
+Mafi Arazi|236|37
+Mafi|336|38
+Nafrapur|332|39
+Mafi Purwa|233|40
+Mafal Sadaria|233|40
+Nepal|233|41
+Mafia Purwa|233|41
+Mafl Zalim Singh|233|41
+Mafi|233|41
+Nepal Jot|463|42
+Nepal Kurmi|233|43
+Mafia|359|44
+Mafi Misr|359|45
+Mafi Purwa|233|46
+Mafi Mangal Das|248|47
+Nepal Goshain Purwa|233|46
+Mafi|337|48
+Napur|596|49
+Mafhipur|634|50
+Mafi|337|51
+Mafaha|337|52
+Nepal|231|53
+Maplur|400|54
+Nepal Estate|348|55
+Napwal|523|56
+Mepda|331|57
+Maputa|288|58
+Napotha|188|59
+Napara|351|60
+Napakheri|669|61
+Mep|494|62
+Neppalle|164|63
+Mafi|66|64
+Napliakheri|86|65
+Napakheri|268|66
+Napawas|109|67
+Naphan|346|68
+Napania|23|69
+Mapura|266|70
+Nepura|46|71
+Napatal|450|72
+Mafi|101|73
+Mapho|459|74
+Mapale|276|75
+Mapala|494|76
+Mapanhalli|284|77
+Mapilangad|515|78
+Mepat|515|78
+Nepura|123|79
+Mafi|119|80
+Nepura|119|81
+Nepura|123|82
+Nafadih|238|83
+Nafsanuru|686|84
+Maf|416|85
+Napania Mota|662|86
+Napania|662|86
+Mappram|145|87
+Mapala Thota|276|88
+Napoli|317|89
+Nepa|238|90
+Mafitola|414|91
+Nepra|411|92
+Nepra|411|93
+Nepra|411|94
+Nepania|457|95
+Mapuri|321|96
+Mafi|220|97
+Mapurahalli|170|98
+Mapakshi|281|99
+Mappalavarikandigai|759|100
+Mappedu|422|101
+Meppatturai|430|102
+Nappalaiyam|432|103
+Mepparamba|357|104
+Mappillaikavundanputhur|279|105
+Mepperur|473|106
+Mepudur|489|107
+Mappalaipperiyampalaiyam|489|108
+Nappalaiyam|70|109
+Meppuliyur|719|110
+Neppukkovil|437|111
+Neppugai|96|112
+Mappilainayakkanpatti|31|113
+Mappillaikuppam|437|114
+Nepra|81|115
+Nappalaiyam|490|116
+Meppudugudi|96|117
+Meppivayal|96|118
+Meppal|434|119
+Neppiyal|434|120
+Napo Kalan|218|121
+Napo Khurd|218|121
+Nepalsai|52|122
+Napakupa|402|123
+Nephari|555|124
+Nafra|6|125

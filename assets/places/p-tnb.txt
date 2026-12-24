@@ -1,0 +1,210 @@
+|Pathapatnam|Jafrabad|Madha|Mahagaon|Thembang Circle|Pernem|Patoda|Hagaribommanahalli|Thamballapalle|Indi|Jalaun|Little Andaman|Laharpur|Sidhmukh|Kasauli|Barara|Chandur Railway|Dadri|Patran|Nabha|Ausa|Palam|Aland|Nilanga|Narharpur|Kandhar|Arvi|Deoli|Babulgaon|Nagpur Rural|Hingna|Samudrapur|Hinganghat|Kinwat|Narsapur G|Bazarhatnoor|Kelapur|Zari Jamani|Kuhi|Pandhana|Martinganj|Khandwa|Motala|Sakaldiha|Barshitakli|Chikhaldara|Bhainsdehi|Ner|Amravati|Bhiwapur|Lakhandur|Sindewahi|Chamorshi|Garhwa|Chainpur|Badi|Lonar|Bela|Athner|Karwi|Manjhanpur|Umred|Nandurbar|Sakri|Umarkhed|Darhal|Balrampur|Lambhua|Mahanpur|Semaria|Shahade|Vadgam|Zira|Chalisgaon|Kasrawad|Arjuni Morgaon|Armori|Haripur|Palampur|Nagrota Bagwan|Baroh|Bhawarna|Panchrukhi|Berla|Khundian|Thural|Katoula|Baddi|Sohela|Mahasi|Rae Bareli|Tiloi|Sathupalli|Machh Kund|Pottangi|Seskhal|Gunupur|Rayagada|Padmapur|Kasinagar|Uthukkottai|Gummidipoondi|Simalwara|Santrampur|Galiyakot|Anandpuri|Rawti|Shirpur|Sindkhede|Mundargi|Pamidi|Doddaballapura|Malur|Beltangady|Rajura|Gondpipri|Meskaur|Chandwara|Rayadurg|Ballari|Sakleshpur|Chandgad|Sulya|Yellapura|Deo|Modanganj|Yawal|Gogaon|Malavalli|Banaganapalle|Kalasapadu|Mulakalacheruvu|Kolar|Bangarapet|Nallampalli|Yerragondapalem|Harur|Giddalur|Peda Araveedu|Atlur|Rajampet|Chittoor|Thamarassery|Coonoor|Kotagiri|Kanjirappally|Madukkari|Kodumudi|Pattukkottai|Gania|Dumri|Rania|Watrap|Cheranmahadevi|Kadavur|Natham|Karaikkudi|Thiruppathur|Manamadurai|Bhuvanagiri|Uthamapalayam|Kolli Hills|Veppanthattai|Perambalur|Chaibasa|Khamar|Thuraiyur|Jamankira|Gochhapada|Raikia
+Thembisa|ZA||6
+Tambaram|718||5||तांबरम
+Tambov|RU||5
+Tambacounda|SN||5
+Thana Bhawan|699||4
+Tamboril|BR||4
+Tanabi|BR||4
+Tambau|BR||4
+Tamboril|DO||4
+Tambolaka|ID||4
+Tanabe|JP||4
+Tanabe|JP||4
+Tanba|JP||4
+Tamba-Sasayama|JP||4
+Tamba|JP||4
+Thanbyuzayat|MM||4
+Tambunan|MY||4
+Tambuwal|NG||4
+Tambo Grande|PE||4
+Tambopata|PE||4
+Temblador|VE||4
+Tan Binh|VN||4
+Thembang Circle|6||3|T
+Tembedgha|MR||3
+Thambon Na Mueang|TH||3
+Temburu|40|1
+Tembhurni|362|2
+Tembhurni|44|3
+Tembhi|1|4
+Tembang|6|5
+Tamboxem|577|6
+Tambe Rajuri|297|7
+Tambarahalli|761|8
+Tamballapalle|736|9
+Tamba|302|10
+Tanba|206|11
+Tambe-e-bui|339|12
+Tambaur|47|13
+Tamba Kheri|280|14
+Tambli|45|15
+Thambar|344|16
+Tembhurni|479|17
+Tambolipur|563|18
+Tambuwala|104|19
+Tambua|104|20
+Tembhi|367|21
+Tambarwadi|367|21
+Tambalgaon|106|22
+Tambukwadi|229|23
+Tanbala|367|24
+Thanabori|394|25
+Tembhurni|121|26
+Tembhri|9|27
+Tambha|9|28
+Tambha|1|29
+Tembhar|481|30
+Tembhari|481|31
+Tambhari|9|32
+Tembha|9|33
+Tembhi|121|34
+Tembhi Tanda|121|34
+Temburni|691|35
+Tembhi|354|36
+Tembhi Khurd|1|37
+Tembhi|1|38
+Tembhri|481|39
+Tembhi Khurd|253|40
+Tambarpur|337|41
+Tembhi Kalan|253|42
+Tembhi|293|43
+Tambagarh|566|44
+Tembhi|350|45
+Tembharu|479|46
+Tembhurni|315|47
+Tembi|1|48
+Tembrusonda|479|46
+Tembha|479|49
+Tambakhani|481|50
+Tembhari|313|51
+Tambegarhi Mendha|587|52
+Tambasi|366|53
+Tenbartoli|458|54
+Thambua|110|55
+Tambakhera|88|56
+Tambela|293|57
+Temburgura|354|58
+Tembhurni|315|59
+Tambani Muafi|565|60
+Thanbha|558|61
+Tambakhani|481|62
+Tembha Pada|370|63
+Tembha|262|64
+Tembhurdara|1|4
+Tembhurdara|1|65
+Thambal|87|66
+Than Bhawani|463|67
+Than Bhawani|38|68
+Thambala|180|69
+Thanbariya|78|70
+Tembha|370|71
+Tembachuri|331|72
+Tanna Bagga|244|73
+Tembhli|370|71
+Tambole Khurd|205|74
+Tambole Budrukh|205|74
+Tembhurni|529|75
+Tambhora|365|76
+Tembha|366|77
+Thamba|188|78
+Tambar|188|79
+Thamba|188|80
+Thamba|188|81
+Thamba|188|82
+Thamba|188|83
+Tembhri|655|84
+Tambar|188|85
+Thamba|188|85
+Tambar|188|86
+Tan Bagh|143|87
+Tanbawan|45|88
+Thaneb|45|15
+Tambimunda|534|89
+Tan Bagha|336|90
+Tambarpur|92|91
+Tanbamau|700|92
+Tamburu|178|93
+Tamba|168|94
+Tamba|168|95
+Tambaguda|168|95
+Tambalabai|404|96
+Thambalaguda|404|97
+Thambaguda|404|97
+Thamba|404|98
+Tembapur|404|99
+Tembaguda|404|99
+Tambalguda|526|100
+Thambureddipalaiyam|422|101
+Thambureddipalaiyam|422|102
+Tamboria|258|103
+Tembla|662|104
+Tamboria|258|105
+Tembarwa|662|104
+Tembu|326|106
+Tambolia|80|107
+Tembha Khurd|370|71
+Tembha Budrukh|262|108
+Temblay|262|109
+Tambargundi|476|110
+Tambalapalle|341|111
+Tambenhalli|329|112
+Tambihalli|170|113
+Tamburi|276|114
+Temburvayi|587|115
+Temberwai|587|116
+Thane Bigha|119|117
+Thambh|594|118
+Tembula Virapuram|341|119
+Tambarahalli|316|120
+Tambalgeri|219|121
+Thambha|662|104
+Tambulvadi|169|122
+Tambalfazy|276|123
+Tambigiri|18|124
+Thambigha|338|125
+Thana Bigha|406|126
+Tembhi Khurd|205|127
+Tembhurna|529|128
+Tembrahalli|140|129
+Tambadapalle|748|130
+Tambalapalle|278|131
+Tamballavandlapalle|736|132
+Thambhalli|170|133
+Tambarahalli|170|134
+Tambikavundanhalli|265|135
+Tamballapalle|98|136
+Tambal|265|137
+Tamballapalle|98|138
+Tamballapalle|98|139
+Tambaliagondi|278|140
+Tambireddivaripalli|736|141
+Tenabanda|281|142
+Thambilonam|165|143
+Tambatti|116|144
+Thambanakabavu|116|145
+Tambalakadu|166|146
+Tambakkavundanpalaiyam|279|147
+Tambiranvalasu|489|148
+Tambikkinallavankottai|31|149
+Tambarjhola|555|150
+Tambagurio|235|151
+Tamba|618|152
+Tambipatti|436|153
+Tambiran Kottaram Paracheri|469|154
+Tamba Silinayakkanur|490|155
+Tambippatti|488|156
+Tambupuram|434|157
+Tambipatti|434|158
+Tambikkilan|434|159
+Tambikkunallampattanam|433|160
+Tambinayakkanpatti|435|161
+Tambapadi|355|162
+Tambai|379|163
+Tambiranpatti|379|164
+Tambo|52|165
+Tambur|553|166
+Tembadi|27|167
+Tambabahal|68|168
+Tambisuga|402|169
+Tamburubadi|402|170

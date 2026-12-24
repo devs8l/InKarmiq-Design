@@ -1,0 +1,424 @@
+|Dharwad|Alangudi|Vaniyambadi|Vadipatti|Perur|Lahar|Alampur|Talaja|Riyan Badi|Phulambri|Dharapuram|Bhalki|Mannarkad|Umrala|Budge Budge II|Nakur|Chirawa|Bhogaon|Jalalabad|Amritpur|Sawayajpur|Bharthana|Madhogarh|Jalaun|Garautha|Rasulabad|Buxwaha|Sheosagar|Sawai Madhopur|Sathankulam|Sehore|Titabor|Satyabadi|Kotkasim|Thanesar|Machil|Kupwara|Rampur|Saharanpur|Naugaon|Bijnor|Najibabad|Jansath|Gairatganj|Nadoti|Kesli|Tendukheda|Budhlada|Muzaffarnagar|Laksar|Dhaulana|Dhampur|Aonla|Chhabra|Jewar|Meerut|Parbhani|Samana|Bassi Pathana|Patiala|Pahari|Aland|Gabhana|Dondi|Biloli|Kotagiri|Firozabad|Kasganj|Krishna|Koil|Karhal|Patiyali|Jaswantnagar|Etawah|Kaddam Peddur|Masalpur|Chhibramau|Ashoknagar|Lateri|Atrauli|Sikandra Rao|Sikandra|Kalpi|Tirwa|Jasrana|Palakeedu|Ajaigarh|Palera|Batiyagarh|Goharganj|Saidpur|Fatehabad|Mugalsarai|Sirsaganj|Mehgaon|Narwar|Malkapur|Nandura|Barshitakli|Harda|Rehatgaon|Seondha|Chicholi|Bhatkuli|Anjangaon Surji|Chandurbazar|Daryapur|Fatehpur|Bansur|Baberu|Khanpur|Banda|Karwi|Machhlishahr|Shahganj|Unchahara|Bhadohi|Lalganj|Nagina|Laharpur|Mahmudabad|Rasra|Nawabganj|Chandpur|Haidergarh|Tiloi|Naugawan Sadat|Thakurdwara|Khaga|Hasanpur|Powayan|Chandausi|Sahaswan|Mankapur|Amethi|Faizabad|Tanda|Akbarpur|Jalalpur|Mehdawal|Phulpur|Burhanpur|Samba|Chail|Etapalli|Baihar|Deola|Birsa|Dasua|Tatgarh|Jalandhar II|Sandila|Sidhauli|Bhattiyat|Rup Nagar|Nabha|Behat|Agar|Garhmukteshwar|Siana|Debai|Ramsanehighat|Musafirkhana|Hukumpeta|Pentapadu|Jagdalpur|Munchingi Puttu|Peda Bayalu|Sunabeda|Bade Bacheli|Puttasing|Gidam|Burja|Kota|Biaora|Kapadvanj|Bayad|Bihta|Dhari|Budaun|Sindkhede|Bareilly|Tilhar|Dulhin Bazar|Tikari|Jehanabad|Aurangabad|Udupi|Nelamangala|Karkal|Narasimharajapura|Hosdurg|Kasaragod|Puttur|Vidyapati Nagar|Bachhwara|Bibhutpur|Wazirganj|Krishnarajpet|Heggadadevanakote|Piriyapatna|Mysuru|Salkhua|Virpur|Ponnani|Konch|Kundapura|Sabour|Kasba|Kahalgaon|Phulwari|Karandighi|Azamnagar|Kadwa|Nalhati I|Rampurhat I|Fatwah|Sahdai Buzurg|Bilgram|Kalkulam|Kadiri|Mohiuddinagar|Hosur|Malur|Denkanikottai|Bangarapet|Dharmapuri|Natrampalli|K V Kuppam|Jamunamarathoor|Harur|Kanakapura|Pullampeta|Uthukkottai|Polur|Kalasapakkam|Arani|Melmalaiyanur|Kandachipuram|Gingee|Cheyyar|Vandavasi|Maduranthakam|Uthiramerur|Marakanam|Attappadi|Mettupalayam|Alathur|Chittur|Anaimalai|Thiruvananthapuram|Avanashi|Sulur|Anthiyur|Nambiyur|Tiruppursouth|Bhavani|Kumarapalayam|Modakkurichi|Perundurai|Kangeyam|Pollachi|Udumalaipettai|Devikulam|Kurinjipadi|Virudhachalam|Udayarpalayam|Valangaiman|Mannargudi|Pattukkottai|Thirukkuvalai|Lalgudi|Thanjavur|Nagapattinam|Nannilam|Thirunallar|Bundu|Torpa|Palkot|Vembakottai|Tiruvengadam|Thiruvattar|Palayamkottai|Nanguneri|Tirunelveli|Srivaikuntam|Manmangalam|Gujiliamparai|Vedasandur|Dindiguleast|Krishnarayapuram|Marungapuri|Natham|Melur|Singampunari|Viralimalai|Srirangam|Ponnamaravathi|Thiruppathur|Kulathur|Thirumayam|Aranthangi|Madurai West|Kariapatti|Sivaganga|Thiruppuvanam|Kadaladi|Manamadurai|Tiruchuli|Karaikkudi|Devakottai|Kalaiyarkoil|Rajasingamangalam|Mudukulathur|Kilakarai|Tiruvadanai|Tiruchendur|Pugalur|Kallakkurichi|Tittakudi|Ariyalur|Thiruvennainallur|Bhuvanagiri|Kuthalam|Kattumannarkoil|Sankarankoil|Sirkali|Tiruchengode|Rasipuram|Mohanur|Sendamangalam|Pethanaickanpalayam|Kalvarayan Hills|Sankarapuram|Chinnasalem|Perambalur|Harichandanpur|Pandapara|Baudh Sadar|Thiruthuraipoondi
+Alanya|TR||6
+Alandur|718||5
+Allentown|US||5
+Alhambra|US||5
+Alangulam|721||4
+Alandi|484||4||अलन्दी
+Aland|229||4||आलंद
+Alangad|251||4
+Alankod|145||4
+Alengad|251||4
+Alampalaiyam|355||4
+Allen|AR||4
+Alenquer|BR||4
+Alem Paraiba|BR||4
+Aalen|DE||4
+Alencon|FR||4
+Allende|MX||4
+Allende|MX||4
+Allen|US||4
+Allen Park|US||4
+Alhambra|US||4
+Allanridge|ZA||4
+Alnavar|264|1|3
+Alangudi|96|2|3
+Alangayam|722|3|3
+Alanganallur|151|4|3
+Alandurai|279|5|3
+Alampur|307|6|3
+Alampur|686|7|3
+Alang|309|8|3
+Alampur|188||3|T
+Alhandra|BR||3
+Allendale|US||3
+Alniyawas|125|9
+Alland|480|10
+Alangiyam|629|11
+Alandi|303|12
+Alanallur|357|13
+Alampur|309|14
+Alampur|501|15
+Alampur|72|16
+Alampura|196|17
+Alampur|146|18
+Alampur|60|19
+Allanpur|246|20
+Alampur|220|21
+Alampur Taraia|249|22
+Alampur|206|23
+Alampur|206|24
+Alampura|197|25
+Alampurkhera|464|26
+Alampura Imla|286|27
+Alampur|76|28
+Alnar|775
+Alanpur|64|29
+Alampaiyam|786
+Alankinaru|378|30
+Alampura|63|31
+Alengi Gaon|387|32
+Alandapada|427|33
+Alampur|345|34
+Alampur|161|35
+Alan Forest|641|36
+Alan|641|37
+Alna|53|38
+Alhanpur|72|39
+Alampur|345|40
+Alampur|301|41
+Alampur Ganga|301|42
+Alampur|129|43
+Alanpur|88|44
+Alanda|441|45
+Alanpur|73|46
+Alanpur|120|47
+Alampur|517|48
+Alampura|129|49
+Alampura|531|50
+Alampur|701|51
+Alampur Gaonri|301|52
+Alampur Kot|322|53
+Alampura|442|54
+Alampur Hatla|563|55
+Alampur Buzurg|136|56
+Aland|106|57
+Alampur|104|58
+Alampur|477|59
+Alampur|104|60
+Alampur|312|61
+Alanga|229|62
+Aland Tanda|229|62
+Alampur|349|63
+Alniatola|653|64
+Alandi|121|65
+Alampur|115|66
+Alampur Kolta|470|67
+Alampur Anandipur|470|67
+Alampur|612|68
+Alampalli|726|69
+Alampur|349|70
+Alampur Deha|146|71
+Alampur|612|72
+Alampur|249|73
+Alampur Hauz|249|74
+Alampalli|691|75
+Alampur|441|76
+Almapur|220|21
+Almapur Gahlaut|471|77
+Alampur|542|78
+Alampur|12|79
+Alampur Rani|349|80
+Alampur|602|81
+Alampur Jarkhi|470|67
+Alampur Kaneta|470|67
+Alampur Fatehpur|349|80
+Alampur|464|82
+Alhnipur|464|82
+Alampur Regulator|464|82
+Alampur|206|83
+Almapur|471|84
+Alampur Pilakhtar|470|85
+Alma Palia|470|85
+Alangapuram|675|86
+Alampur|107|87
+Alampura|29|88
+Alampur|274|89
+Alampur|88|90
+Alampur|236|91
+Alampur|353|92
+Alampur|566|93
+Alampur Jhapta|470|94
+Alampura|307|95
+Alampura|57|96
+Aland|293|97
+Alampur|293|98
+Alanda|350|99
+Alanpur|535|100
+Alampur|535|101
+Alampur|270|102
+Alampur|315|103
+Alangaon|479|104
+Alampur|479|105
+Alampur|479|106
+Alampur|479|107
+Alnapur|245|108
+Alanpur|345|109
+Alampur|330|110
+Alanpur|198|111
+Alampur|73|112
+Alma Purwa|565|113
+Alampur|200|114
+Alampur|200|115
+Alampur|65|116
+Alampur|467|117
+Alampur Narhi|245|108
+Alampur|92|118
+Alampur|301|119
+Alampur|47|120
+Alampur|47|121
+Alhnanpur|47|121
+Alampur|332|122
+Alampur|325|123
+Alampur Airwa|301|124
+Almapur|325|125
+Alampur|700|126
+Alampur|325|125
+Alampur|562|127
+Alampuri|301|52
+Alampur|132|128
+Alampur|245|129
+Alampur|245|108
+Alampur|562|130
+Alampur Kainch|562|127
+Alampur|60|131
+Alampur Kundaiya|702|132
+Alampur|295|133
+Alna Jot|233|134
+Alam Purwa|700|135
+Alampur|700|135
+Alnabhari|248|136
+Alampur|461|137
+Alampur Shaikhpura|461|137
+Alampur Diha|461|138
+Alampur Akhai|461|138
+Alampur|461|138
+Alampur Gunganpur|461|139
+Alampur|634|140
+Alampur|337|141
+Alampur|337|142
+Alna|597|143
+Alampur|558|144
+Alenga|366|145
+Alna|335|146
+Alangvadi|482|147
+Alentola|335|148
+Alampur|215|149
+Alenjari|351|150
+Alampur|193|151
+Alampur|220|152
+Allennagar|47|120
+Alampur|47|153
+Allan Khar|288|154
+Alampur|325|108
+Almapur|325|108
+Alampur|75|155
+Alampur|104|156
+Alampur|72|39
+Alampur|72|157
+Alampur Khurd|72|157
+Alampura|669|158
+Alampur Bhagwantpur|701|159
+Alampur Nagla|294|160
+Alampur Kaithan|349|80
+Alampur|294|161
+Alhanmau|325|162
+Alampur|700|163
+Allamputvalasa|734|164
+Alampuram|7|165
+Alnar|320|166
+Almaputtu|734|167
+Allamput|734|168
+Allamput|734|164
+Alempodivalasa|168|169
+Alnar|591|170
+Allenganru|404|171
+Alangda|404|171
+Alnar|591|172
+Allena|40|173
+Allampadu|759|174
+Alampura|86|175
+Alampur|176|176
+Alana|663|177
+Alhanpura|103|178
+Alani|124|179
+Alampur|295|180
+Alampur Jafarabad|322|53
+alana|262|181
+Alampur|322|182
+Alampur|60|183
+Alampur|103|184
+Alampur|238|185
+Alampur|406|186
+Alampur|338|187
+Alambi|494|188
+Alnaikanhalli|329|189
+Alangar|494|190
+Alandur|284|191
+Alandatte|515|192
+Alanthangad|515|193
+Alankaru|276|194
+Alantaya|276|194
+Alampur|69|195
+Alampur|318|196
+Alampur|69|197
+Alnan|238|198
+Alambadi|140|199
+Alenahalli|140|199
+Alanahalli|127|200
+Alanhalli|127|201
+Alanhalli|127|202
+Alani|71|203
+alampur|662|204
+Alangattukavu|145|205
+Alampur Biboli|249|22
+Alampur|206|206
+Alandur|494|207
+Alankejeddu|494|207
+Alangtola|314|208
+Alampur|94|209
+Alampur|314|210
+Alampur Gonpura|103|211
+Alampur|504|212
+Alampur|411|213
+Alhanda|411|214
+Almapara|296|215
+Alampur|296|215
+Alampur|296|216
+Alampur|103|217
+Alampur|15|218
+Almapur|220|219
+Alanchi|187|220
+Alampuru|758|221
+Alampur|69|222
+Alenattam|487|223
+Alambadi|170|224
+Alenattam|487|225
+Alambadi|170|226
+Alangarai|265|227
+Alamperiyanur|722|228
+Alanganeri|429|229
+Alanjanur|430|230
+Alambadi|265|231
+Alnatta|495|232
+Allenvandlapalli|736|233
+Alangadu|422|234
+Alampundi|430|235
+Alankaramangalam|430|236
+Alantangal|430|237
+Alampatrai|432|238
+Alampadi|432|239
+Alampundi|432|240
+Alantangal|430|241
+Alampundi|430|242
+Allanur|718|243
+Alanjeri|431|244
+Alankuppam|432|245
+Alankandi|357|246
+Alangundi|279|247
+Alankombu|279|247
+Allanur|357|248
+Alankadavu|357|249
+Alankadavu|279|250
+Alnera|473|251
+Alangottukonam|473|251
+Alankod|473|251
+Alangattupalaiyam|629|252
+Alampalaiyam|279|253
+Alampalaiyam|629|252
+Alanai|489|254
+Alampalaiyam|489|255
+Alampalaiyam|629|256
+Alampalaiyam|489|254
+Alangarikavundanur|489|257
+Alangattuvalasu|355|258
+Alangattuvalasu|489|259
+Alampalaiyam|489|260
+Alambadi|629|261
+Alampalaiyam|279|262
+Alampalaiyam|629|263
+Alampatti|212|264
+Alandarkollai|433|265
+Alanduraippattu|433|266
+Alampallam|486|267
+Alangudi|437|268
+Alankottai|437|269
+Alampallam|31|270
+Alangudi|380|271
+Alambadi|27|272
+Alangudi|31|273
+Alangudi|380|274
+Alangudi|437|275
+Alangudi|184|276
+Alna|81|277
+Alangkel|618|278
+Alangkera|447|279
+Alangulam|436|280
+Alangulam|721|281
+Alamparp Kanikkudi|187|282
+Alangulam|469|283
+Alangulam|469|284
+Alankarapperi|469|285
+Alanda|378|286
+Alampalaiyam|490|287
+Alambadi|488|288
+Alampatti|488|289
+Alampatti|488|290
+Alangarippatti|490|291
+Alampatti|27|292
+Alampatti|488|293
+Alangampatti|27|292
+Alampalaiyam|629|11
+Alampatti|151|294
+Alangampatti|151|294
+Alambatti|434|295
+Alanganpatti|96|296
+Alangudi|96|296
+Alampatti|27|297
+Alampatti|96|298
+Alampatti|434|299
+Alangudi|434|299
+Alambakkam Ullur|27|272
+Alangudi Mahajanam|27|272
+Alangudipatti|96|300
+Alangappatti|96|300
+Alangudi|96|301
+Alangudi|96|302
+Alampatti|151|303
+Alangulam|436|304
+Alanganpatti|434|305
+Alangulam|434|305
+Alangulam|434|306
+Alangulam|83|307
+Alangulam|434|308
+Alangulam|436|309
+Alampatti|434|310
+Alambakkottai|434|311
+Alangudi|434|312
+Alangudi|83|313
+Alampachcheri|434|308
+Alanganur|83|314
+Alangulam|83|315
+Alangudi|434|311
+Alambadi|83|316
+Alangattakottai|83|313
+Alangulam|83|313
+Alanteri|378|30
+Alantalai|378|317
+Alampalaiyam|490|318
+Alangiri|719|319
+Alambadi|433|320
+Alanduraiyarkattalai|486|321
+Alanguppam|432|322
+Alambadi|433|323
+Alangudi|723|324
+Alangattan|433|325
+Alankulam|721|326
+Alangadu|723|327
+Alangadu|96|2
+Alanjankadu|96|2
+Alangattuppudur|355|328
+Alangattuppudur|355|329
+Alampatti|355|330
+Alanganattam|355|331
+Alangadi|70|332
+Alanur|719|333
+Alambalam|719|334
+Alambalam|719|335
+Alambadi|379|336
+Alango|179|337
+Alanapada|179|338
+Alania|556|339
+Alampur|471|77
+Alampur|301|42
+Alangadu|437|340

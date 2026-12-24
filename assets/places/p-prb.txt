@@ -1,0 +1,158 @@
+|Domjur|Himatnagar|Podalakur|Penagalur|Prabhatpattan|Tipaimukh|Doda|Jaldega|Jammu|Kalan|Jalaun|Mumbai|Dhakuakhana Pt I|Uklana ST|Karsog|Ani|Kumarsain|Theog|Bilaspur|Multai|Jhadol|Tatgarh|Dhampur|Aklera|Darjeeling Pulbazar|Namchi|Wadwani|Bass|Siwan ST|Etmadpur|Shahjahanpur|Shadhora|Sironj|Bah|Sadar|Chakia|Bhainsdehi|Chicholi|Rajpur|Barshitakli|Chainpur|Atarra|Bhogaon|Mangawan|Patti|Handia|Aurai|Lalganj|Laharpur|Dudhi|Ikauna|Colonelganj|Maharajganj|Tanda|Gauriganj|Bakshi Ka Talab|Sirauli Gauspur|Manjhanpur|Tarabganj|Lambhua|Kadipur|Muhammadabad Gohna|Jalalpur|Ghanghata|Padrauna|Jalalabad|Billawar|Pratapgarh|Kakira|Satlasana|Churah|Durgkondal|Raipur|Nanpara|Fatehpur|Biswanathpur|Rayagada|Gudari|Dewas|Balasinor|Kherwara|Ajmer|Tamkuhi Raj|Aonla|Faridpur|Pilibhit|Bisalpur|Barhampur|Piro|Baberu|Beltangady|Puttur|Kashi Chak|Babubarhi|Tarapur|Sonbarsa|Belaganj|Paraiya|Kursakatta|Terhagachh|Banmankhi|Barhara|Goradih|Bashant Rai|Dagarua|Ekangarsarai|Kadwa|Harischandrapur II|Amrapara|Gopikandar|Khargram|Mohammdi|Hardoi|B Kodur|Dasapalla|Dobhi|Chatra|Parbatta|Sarath|Raidih|Palkot|Samal Barrage|Jhumpura|Raruan|Narasinghpur|Barkatha|Marauna|Gora Bauram|Gande|Kundheigola|Handapa|Moradabad
+Parbhani|106||6||परभणी
+Perbaungan|ID||5
+Prabumulih|ID||5
+Parbatipur|BD||4
+Parabiago|IT||4
+Parbatipur|221|1|3
+Parabada|74|2|3
+Parbuk SDO|623||3|T
+Parbatsar|125||3|T
+Parbalpur|123||3|T
+Prabhagiripatnam|118|3
+Prabhagiripatnam|736|4
+Prabhat Pattan|315|5
+Parbung|715|6
+Parbal|581|7
+Parba|395|8
+Parbun|202|9
+Parbhi Nagla|60|10
+Parbatpur|206|11
+Prabhadevi|615|12|||प्रभादेवी
+Perabharigaon|158|13
+Parbhuwala|217|14
+Parbata|143|15
+Pharbog|163|16
+Parb Zawash|53|17
+Pharbona|53|17
+Parbhech|53|18
+Parbhauli Malian|638|19
+Parbhauli|638|19
+Parbiroli|315|20
+Pareb|23|21
+Parabagar|351|22
+Parbatpur|301|23
+Parbati|198|24
+Parbang|272|25
+Parbing|42|26
+Parbhani|297|27
+Prabhuwala|217|28
+Parbhawat|607|29
+Parbatpur|353|30
+Parbatpur|60|31
+Parbi|542|32
+Parbatpur|12|33
+Parbatpura|353|34
+Parbatpur|13|35
+Parbatipura|353|34
+Parbatpur|566|36
+Prabhunarayanpur|566|36
+Prabhudhana|315|37
+Prabhudhana|315|38
+Parbat Chak|407|39
+Parabhavani|350|40
+Parbatpur Chamtol|544|41
+Parbatpur|544|41
+Parbat Purwa|330|42
+Parbatpur|146|43
+Prabhatipurwa|78|44
+Parbatpur|97|45
+Parbhupur|348|46
+Parbatpur|467|47
+Parbat Khera|92|48
+Parbatpur|47|49
+Parbatwa|624|50
+Paraban|358|51
+Parbhu Pande|233|52
+Parbhunath Singh|233|52
+Parbati Khera|92|53
+Parbatpur|82|54
+Parbhanpur|700|55
+Parbatpur|154|56
+Parbatpur|325|57
+Parbubans|233|52
+Prabha|558|58
+Parbati|233|59
+Parbatpur|38|60
+Para Basupur|38|61
+Prabhutand|466|62
+Parbatpur|461|63
+Parbata|634|64
+Parbat Chhapra|360|65
+Parbhat Singhwala Hithar|520|66
+Parbhat Singhwala|520|66
+Parbhat Singhwala Uttar|520|66
+Parbot|180|67
+Parbatpur|97|68
+Prabhautamau|97|68
+Prabbar|288|69
+Parbatpura|147|70
+Paraba|288|71
+Parbheli|394|72
+Parbatpura|109|73
+Parbatipur|336|74
+Parbatpur|325|75
+Parbatpur|700|55
+Parabali|190|76
+Perabadi|404|77
+Parbush|404|78
+Parbatpura|268|79
+Parabia|662|80
+Parbila Obri|23|81
+Parbatpur|351|82
+Parbati|308|73
+Parbat Chhapra|360|83
+Parbat Bans|82|19
+Para Bahauddinpur|322|84
+Parbata|322|85
+Parbhuganj|101|86
+Parbatpur Patti|101|87
+Parbodhpur|407|88
+Parbatpur|305|89
+Para Bannu Begam|330|90
+Parabettu|276|91
+Perable|276|92
+Perabe|276|92
+Parbati|119|93
+Parbaldih|238|75
+Parbatiatol|152|94
+Parbhara|130|95
+Parbhatola|71|96
+Parbal Bigha|238|97
+Parabhua|238|98
+Parbata|373|99
+Pharhabari|414|100
+Parbatiatol|94|101
+Parbata|94|102
+Parbati|314|103
+Parbatta|396|104
+Parbati|94|105
+Par Bigha|123|106
+Parbheli|411|107
+Par Bhaluka|144|108
+Parbad|457|109
+Parbatpur|397|110
+Parbatipur|418|111
+Parbastnagar|175|112
+Parbatpur|220|113
+Prabhalavidu|278|114
+Parbatipur|555|115
+Parbatiatola|238|116
+Parbat|589|117
+Parbata|413|118
+Parbad|557|119
+Parbaldanga|557|119
+Parabtoli|447|120
+Parabtoli|447|121
+Parba Tonia|395|8
+Parabil|553|122
+Parbatipur|179|123
+Parbatipur|138|124
+Parbatipur|277|125
+Parbata|218|126
+Parbatiatola|371|127
+Parbatta|273|128
+Parbatpur|235|129
+Parbatipur|599|130
+Parbatipur|553|131
+Parbatpur|132|132

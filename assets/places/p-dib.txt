@@ -1,0 +1,169 @@
+|Handwara|Vikas Nagar|Kishni|Harsaru ST|Thunag|Karsog|Pajhota|Renuka|Chakrata|Bijnor|Karnal|Gangapur|Tamia|Pipalda|Asnawar|Mainpuri|Aliganj|Shahjahanpur|Chhibramau|Sawayajpur|Kurawali|Bhognipur|Tirwa|Garautha|Naraini|Khategaon|Sakaldiha|Rajnagar|Kargahar|Robertsganj|Sultanpur|Atarra|Koraon|Mohanlalganj|Lalganj|Shahabad|Tarabganj|Mankapur|Bironkhal|Burhanpur|Allapur|Maharajganj|Mehdawal|Pathankot|Indora|Kakira|Reodar|Bhikhiwind|Gurur|Gadchiroli|Chamba|Bhattiyat|Dareeni|Harchakian|Bodla|Dharwala|Haripur|Dera Gopipur|Majheen|Namhol|Meghnagar|Rampachodavaram|Satpuli|Debai|Gauriganj|Araku Valley|Rowthulapudi|Cheedikada|Hasanpura|Anakapalle|Atchutapuram|Kalyanasingpur|Gudari|Padmapur|Bobbili|Kasinagar|Santhakaviti|Etcherla|Srikakulam|Dammapeta|Aswaraopeta|Jeelugu Milli|Agiaon|Almora|Tamkuhi Raj|Sugauli|Bilaspur|Daraundha|Nawabganj|Konch|Makhdumpur|Kutumba|Dumaria|Amas|Harihara|Tumakuru|Bangalore (North)|Hagaribommanahalli|Rahui|Jagalur|Tan Kuppa|Narhat|Sirdala|Nawada|Pandaul|Arsikere|Mantralayam|Adoni|Misrikh|Chakarnagar|Honavar|Deo|Gurua|Thakurganj|Barhara|Barari|Dinapur Cum Khagaul|Phulwari|Modanganj|Pathargama|Tharthari|Ben|Bilgram|Sidlaghatta|Chik Ballapur|Gospadu|Pandarak|Chanho|Kanke|Sonahatu|Lawalaung|Sarath|Ghaghra|Chandwa|Kolebira|Pamidi|Tamar I|Patana|Bolagad|Bagodar|Nauhatta|Dumri|Jhajha
+Dibrugarh|260||5||डिब्रूगढ़
+Dibai|294||4
+Dibang Valley|261||4|D
+Dibba Al-Fujairah|AE||4
+Dibba Al-Hisn|AE||4
+Diebougou|BF||4
+Dibaya-Lubwe|CD||4
+Dibate|ET||4
+Dibrugarh West|260||3|T
+Dibrugarh East|260||3|T
+Dieburg|DE||3
+Dibri|641|1
+Dibli|569|2
+Dibanpur Sahini|146|3
+Daya Bihar|225|4
+Dib|143|5
+Dibh|143|6
+Dibbar|51|7
+Dibla|51|8
+Dibba|569|9
+Daibalgarh|301|10
+Dibarki|181|11
+Dibsya|64|12
+Dibudhana|285|13
+Dibri|167|14
+Dayabhav|198|15
+Dibrauli|146|16
+Dhibhia Ikhtiarpur|250|17
+Dibri|60|18
+Dibiapur|471|19
+Dibba Purwa|220|20
+Dibuiya|146|21
+Dibair|464|22
+Dibba Purwa|471|23
+Dhibkai|197|24
+Diblapur|330|25
+Dibgaon|268|26
+Dibaria|566|27
+Dibiyapurwa|286|28
+Dibhia|76|29
+Dibi|624|30
+Diba|624|30
+Diyabari|88|31
+Dibiva ka Purwa|330|32
+Deibandh|348|33
+Dibaria|154|34
+Dibhur|135|35
+Dibia Nagla|82|36
+Dibiapur|233|37
+Dibhia|233|38
+Diboli|240|39
+Dibniha|337|40
+Dibhni|461|41
+Dibuni|465|42
+Diya Bati|634|43
+Dibka|523|44
+Dibuan Dera|188|45
+Dibbar Khola|288|46
+Dibri|50|47
+Dibbipura|524|48
+Diabati|653|49
+Dibhna|366|50
+Dibri|288|51
+Dibri|288|52
+Diba|188|53
+Dibar|188|54
+Diabar|412|55
+Dibri|288|56
+Dibba Amlauta|288|56
+Dibbar|188|57
+Dib Lahr|188|58
+Dib|188|59
+Dib|298|60
+Dibher|199|61
+Dibbada|734|62
+Dib|240|63
+Dibai Khurd|294|64
+Dibra|700|65
+Dibbaguda|734|66
+Dibbapalem|756|67
+Dibbapalem|735|68
+Dibi|46|69
+Dibbapalem|735|70
+Dibbapalem|735|71
+Dibbalapadu|404|72
+Dibirisingi|404|73
+Dibiriguda|404|74
+Dibbagudavalasa|377|75
+Dibaguda|526|76
+Dibbalpeta|377|77
+Dibbalapalem|40|78
+Dibbalapalem|40|79
+Dibbagudem|689|80
+Dibbagudem|689|81
+Dibbagudem|741|82
+Dibbagudem|178
+Dibhora|773
+Dibra|305|83
+Dibdiya|346|84
+Dibni Banjarwa|360|85
+Dibuganj|95|86
+Dibdiba|82|87
+Dibi|46|88
+Dibnapur|322|89
+Dhibri|238|90
+Daia Bigha|406|91
+Dhibar|338|92
+Dibhka|238|93
+Dhibra|238|94
+Dibbadahalli|438|95
+Dibbur|24|96
+Dibbur|328|97
+Dibbadahalli|761|98
+Dibra Bigha|123|99
+Dibbbbadahalli|438|100
+Dhibar|238|101
+Dhibarpur|238|101
+Dai Bigha|119|102
+Dhibaur|119|103
+Dhibri Chak|119|104
+Dhibri Khalsa|119|104
+Dhibri Milik|119|104
+Daibhat|152|105
+Dibbur|219|106
+Dibbanadoddi|162|107
+Dibbanakallu|162|108
+Dibanpur|47|109
+Dibauli|249|110
+Dibbingal|18|111
+Dhibra|338|92
+Dhibra|338|112
+Dhibartola|338|92
+Dhibra|238|113
+Dibnath|414|114
+Dibraghani|94|115
+Dibra Hat|94|115
+Dibragoth|94|115
+Dibra|411|116
+Dhibra|103|117
+Dhibra|103|118
+Dhibar|406|119
+Dhibabandh|396|120
+Dhibrapar|123|121
+Daya Bigha|123|122
+Dibiapur|220|123
+Dibburahalli|491|124
+Dibbur|491|125
+Dibaguntla|748|126
+Dhibar|103|127
+Dibhatoli|81|128
+Dibdih|81|129
+Dibadih|81|130
+Dibutanrtola|589|131
+Dhiba|557|132
+Dhayabad|557|132
+Dhibadihtoli|447|133
+Daiabartoli|398|134
+Dibidih|790
+Dibartoli|395|135
+Dibbasanipalle|341|136
+Daibo|81|137
+Daibahari|179|138
+Dibyasinghpur Sasan|426|139
+Dhibra|235|140
+Dibra|71|141
+Dhibra|235|142
+Dhiba|549|143
+Dibiapur|60|18

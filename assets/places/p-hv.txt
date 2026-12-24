@@ -1,0 +1,155 @@
+|Man|Almora|Hirekerur|Haveri|Haveli|Kishni|Chhibramau|Karhal|Vidapanakal|Jalog|Sadhaura ST|Ludhiana East|Dhaulana|Baraut|Dhampur|Hapur|Khamanon|Afzalpur|Bhanupratappur|Deglur|Mahavan|Etawah|Mainpuri|Bhogaon|Tilhar|Sikandra|Jasrana|Kalpi|Naraini|Ambah|Porsa|Mugalsarai|Bhind|Bindki|Surapur|Hungund|Machhlishahr|Colonelganj|Umred|Samudrapur|Maharajganj|Rae Bareli|Tiloi|Khansahib|Mankapur|Medak|Tarabganj|Faizabad|Basti|Phulpur|Rudhauli|Nizamabad|Kunda|Chhatroo|Meja|Dinanagar|Dewas|Fatehpur|Dera Baba Nanak|Ajnala|Goregaon|Gurdaspur|Jawali|Pushparajgarh|Masuda|Bhadrota|Harlog|Sundarnagar|Siddhapura|Dwarakatirumala|Amet|Dhariawad|Charpokhari|Udupi|Dharwad|Hanagal|Sagar|Narpala|Tumakuru|Chikmagalur|Bihar|Mansurchak|Baheri|Benipur|Alur|Holenarsipur|Dodamarg|Ballari|Siruguppa|Kundapura|Terhagachh|Dariapur|Dhanarua|Makhdumpur|Patori|Pendlimarri|Keredari|Havelighanapur
+Howrah|221||7||हावड़ा
+Havana|CU||7
+Hwaseong-si|KR||6
+Hwado|KR||5
+Hawalli|KW||5
+Haveli Lakha|PK||5
+Haveri|475||4
+Hawai|590||4
+Haveli|484||4
+Hawr al 'Anz|AE||4
+Hawthorn South|AU||4
+Hawthorn|AU||4
+Heverlee|BE||4
+Havlickuv Brod|CZ||4
+Havirov|CZ||4
+Hvidovre|DK||4
+Hawsh 'Isa|EG||4
+Hawarden|GB||4
+Haverhill|GB||4
+Havant|GB||4
+Heavitree|GB||4
+Hwangju-up|KP||4
+Hwasong|KP||4
+Hwadae|KP||4
+Hwasun|KR||4
+Hwacheon|KR||4
+Hwawon|KR||4
+Havelian|PK||4
+Hawtah Bani Tamim|SA||4
+Havza|TR||4
+Havelock|US||4
+Havertown|US||4
+Haverhill|US||4
+Hawthorne|US||4
+Hawai'i Kai|US||4
+Hwange|ZW||4
+Hawai HQ|590||3|T
+Hawthorne|US||3
+Hewra|483|1
+Hawalbagh|346|2
+Hawal|780
+Havasbhavi|475|3
+Havanur|475|4
+Haveli|611|5
+Haveli|146|6
+Havelia|471|7
+Havilya|146|8
+Havaligi|341|9
+Hawala|53|10
+Haveli|638|11
+Hawas|153|12
+Hawal|701|13
+Hewa|561|14
+Haviwala|301|15
+Hawa Drain|701|16
+Hawara|477|17
+Havnur|229|18
+Hawarkondal|394|19
+Hawarga|121|20
+Haveli|139|21
+Hawelia|249|22
+Havelia|146|23
+Havelia|146|24
+Hawaspur|60|25
+Hawaspur|464|26
+Haveli|470|27
+Haveli|206|28
+Havei|206|28
+Hevli|330|29
+Haveli|131|30
+Haveli|131|31
+Haveli|566|32
+Hawaldarsingh ka Pura|307|33
+Haveli|245|34
+Havinahal|496|35
+Havalgi Buzurg|229|18
+Havargi|492|36
+Havelian|146|24
+Haveli|146|24
+Havelian|146|23
+Havelian|146|6
+Havellan|146|24
+Haveli|200|37
+Havildar Purwa|233|38
+Hewti|481|39
+Hewra|481|39
+Hewra|9|40
+Havildan Purwa|92|41
+Hawanchal Singh Purwa|92|42
+Havildan Purwa|700|43
+Hawanchal Dube|233|38
+Hawur|584|44
+Haveli|233|45
+Hawan Kurmi|233|45
+Hawsulapalli|137|46
+Havaldar Purwa|233|47
+Havelia|233|47
+Havelia|248|48
+Haveli|319|49
+Haveli|337|50
+Havelia|319|51
+Haveli|337|52
+Haveli|97|53
+Hawal|585|54
+Havelia|348|50
+Hawari|348|55
+Haweli|226|56
+Hawankheri|268|57
+Hawri|188|58
+Haveti Niko Sarai|226|59
+Haveliwala|342|60
+Haveli|226|59
+Hawsitola|365|61
+Haveli Harni|226|62
+Hawal|188|63
+Haweli|582|64
+Hawai|351|65
+Hawani|143|66
+Hawani|298|67
+Hawan|298|67
+Hawana|143|68
+Havinbail|18|69
+Havelilingapalem|741|70
+Hawala|443|71
+Hawala|497|72
+Hawelitola|305|73
+Havanje|494|74
+Haveripet|264|75
+Havanigi|475|76
+Havarkankoppa|58|77
+Havelisodanapalle|341|78
+Havsi|475|4
+Havalipalya|24|79
+Havare|284|80
+Haweli|123|81
+Hawaspur|318|82
+Havidih|273|83
+Havi Bhauar|273|84
+Havinakuppe|219|85
+Havinamaranahalli|219|86
+Hevale|368|87
+Havinahalu Virapuram|316|88
+Havinahalu|316|89
+Havsakere|494|90
+Hawakol Khurd|414|91
+Hawakol Kalan|414|91
+Hawakol|414|91
+Hewantpur|66|92
+Hawaldar Chak|103|93
+Havelipur|406|94
+Hawaspur|69|95
+Havaldarpeta|278|96
+Hewai|218|97
+Havelighanpur|137|98

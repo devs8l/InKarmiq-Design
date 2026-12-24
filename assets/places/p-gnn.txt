@@ -1,0 +1,21 @@
+|Visakhapatnam Rural|Bangalore (South)|Theog|Narag|Jintur|Sasni|Utraula|Patti|Kadipur|Ghazipur|Ajnala|Darlaghat|Sadar|Ratni Faridpur|Puttur|Chagalamarri|Thovala
+Gannan|CN||4
+Gnanapuram|11|1
+Gnanabharathi|328|2
+Ganana|53|3
+Ganena|51|4
+Gananaik Tanda|106|5
+Ghana Nagla|602|6
+Ghanan Dih|463|7
+Ghananpur|97|8
+Gananpur|38|9
+Gananpur|236|10
+Ghhannan Nabi Bakhsh|342|11
+Ghhannan Dullewala|342|11
+Ganana|45|12
+Gananathpur|190|13
+Ganankura|406|14
+Gananthi|276|15
+Gananti|276|15
+Gnanapuram|748|16
+Gnanam|187|17

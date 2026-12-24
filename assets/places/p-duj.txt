@@ -1,0 +1,46 @@
+|Beri|Dhauj ST|Lalitpur|Kotgarh|Bamanwas|Baghpat|Dadri|Sangla|Gandai|Majholi|Prabhatpattan|Keolari|Rikhanikhal|Payagpur|Kalamnuri|Lalganj|Karchhana|Pachora|Ajnala|Chopda|Dharangaon|Raipur|Jhalod|Khariar|Ulunda|Mihinpurwa Motipur|Mahasi|Dungarpur|Sumerpur|Dwarahat|Kukshi|Kahara|Patna Rural|Bhusawal|Hardoi|Odagaon|Hat Gamharia|Manjhari|Majhgaon|Reamal
+Duezce|TR||5
+Duzhou|CN||4
+Douz|TN||4
+Dhauj ST|570||3|T
+Dujana|606|1
+Dhauj|570|2
+Dhujri|157|3
+Doja|53|4
+Dujai|64|5
+Dhoja|561|6
+Dujana|563|7
+Dauji Dogri|174|8
+Deojari|743|9
+Dojia|210|10
+Dhojri|157|3
+Deojhiri|315|11
+Deojhir|62|12
+Dhoja Tak|240|13
+Dujare Purwa|336|14
+Deojana|363|15
+Dujai ka Purwa|97|16
+Dujnipura|348|17
+Dujkheda|205|18
+Dujowal|342|19
+Deojhiri|205|20
+Dujkheda|205|21
+Dujhoria|109|22
+Deojini Sarsaoni|409|23
+Duajhar|525|24
+Deojharan|635|25
+Dujai|336|26
+Dojan Purwa|336|27
+Dujan|258|28
+Dujana|109|29
+Deojar Gunt|346|30
+Deojhiri|266|31
+Deojaji|71|32
+Dujra|103|33
+Dujkheda|205|34
+Duja Purwa|220|35
+Dhojhola|555|36
+Deojhori|52|37
+Deojhari|52|38
+Deojhori|52|39
+Deojharan|599|40

@@ -1,0 +1,206 @@
+|Rampura Phul|Tulail|Morvi|Bk Pora|Sopore|Handwara|Kharah Balli|Katra|Mandal|Thanesar|Kannauj|Bharthana|Bawal|Kumarsain|Faridkot|Tikar|Pachhad|Nahan|Kishangarh Bas|Laksar|Sangaria|Kotra|Dhuri|Roorkee|Bathinda|Semari|Vallabhnagar|Dehradun|Joura|Gohad|Khair|Mat|Gabhana|Sakti|Gurur|Hathras|Jaswantnagar|Baseri|Bidhuna|Tirwa|Raniganj|Nizamabad|Kerakat|Sadar|Shahpur|Kochas|Mohadi|Dudhi|Ketar|Niwari|Koraon|Badlapur|Bahoriband|Aurai|Pindra|Robertsganj|Purwa|Lalganj|Mahmudabad|Mahasi|Payagpur|Colonelganj|Gonda|Haidergarh|Nawabganj|Tiloi|Moradabad|Manjhanpur|Bakshi Ka Talab|Gunnaur|Sahaswan|Amethi|Chandausi|Balrampur|Utraula|Lambhua|Kadipur|Bhanpur|Basti|Burhanpur|Phulpur|Mehdawal|Bansi|Naugarh|Pharenda|Nichlaul|Khalilabad|Ghanghata|Sagri|Gorakhpur|Bansgaon|Kunda|Barhaj|Manpur|Kathua|Billawar|Dhamtari|Paraswada|Zira|Goregaon|Kirnapur|Amgaon|Gurdaspur|Batala|Lanji|Rajnandgaon|Sandila|Garhshankar|Chamba|Chhuriya|Pandariya|Jawalamukhi|Yellapura|Bassi Pathana|Phooliya Kalan|Kandaghat|Kushalgarh|Ranka|Debai|Mihinpurwa Motipur|Rae Bareli|Kapadvanj|Luni|Ramnagar|Deogarh|Someshwar|Nainital|Garud|Sikta|Beawar|Tamkuhi Raj|Paharpur|Amariya|Khatima|Barun|Barachatti|Neem Chak Bathani|Fatehpur|Madhepur|Balia|Surajgarha|Khanpur|Misrikh|Amritsar II|Somvarpet|Guraru|Thakurgangti|Amour|Ekangarsarai|Belchhi|Jokihat|Shahabad|Hardoi|Bilgram|Chintamani|Kunigal|Bagmundi|Chainpur|Kisko|Sisai|Gumla|Bharno|Pakar Tanr|Palkot|Sasan|Nayakote|Markacho|Giridih|Jhajha|Purunakot|Baghty
+Bhagta|310|1|3
+Bagtor|583|2
+Bagathala|664|3
+Baghat Barzul|584|4
+Baghat Kanipur|584|4
+Baghat|324|5
+Bagatpur|641|6
+Bagtan|202|7
+Bhagta|614|8
+Bhagatpur|202|9
+Bagthala|161|10
+Bhagatgarha|471|11
+Bhagat Purwa|471|11
+Bhagat ka Nagla|249|12
+Bagttala|571|13
+Bagthal|53|14
+Bagthar|53|14
+Bhagthala Khurd|247|15
+Bhagthala Kalan|247|15
+Bhagteu|53|16
+Bagthan|51|17
+Bhagatwali|51|18
+Bagthala|345|19
+Bhagtanpur|531|20
+Bhagatpura|460|21
+Bagatani|23|22
+Bhagtanwala|67|23
+Bhagtonwali|531|24
+Bhagtuwanriwala Tap|310|25
+Bagthala|23|26
+Bagthal|23|27
+Baghat|569|28
+Bhagatpura|131|29
+Bhagat ka Pura|131|29
+Bagthora|307|30
+Bhagatgarhi|349|31
+Bhagat Bhakrauliya|139|32
+Bhagatgarhi|139|32
+Bhagatpur|349|33
+Bhagtudera|754|34
+Bagtarai|653|35
+Bhagtua|602|36
+Bhagtan ka Nagla|249|37
+Bagthar|440|38
+Bhagat Purwa|462|39
+Bhagat Purwa|471|40
+Bhagtan|97|41
+Bhagatpur|337|42
+Bhagtauli|200|43
+Bhagtuwa|13|44
+Bhagtandhana|315|45
+Bhagatganj|76|46
+Bhagatwada|313|47
+Bhagtiniyatola|624|48
+Baghata|458|49
+Baghat|728|50
+Bhagatpur|348|51
+Bhagatpur|200|52
+Bhagta|543|53
+Bhagtapur|467|54
+Bhagtan|467|54
+Bhagatpur|13|44
+Bhagtupur|13|55
+Bagthari|624|56
+Bhagat Khera|20|57
+Bhagat Khera|92|58
+Bagthari|200|43
+Bhagat Purwa|47|59
+Bhagtapur|336|60
+Bhagatpurwa|336|61
+Bhagat Purwa|233|62
+Bhagtin Purwa|233|63
+Bhagatpur|325|64
+Bhagtin Kunwar|325|65
+Bhagat Purwa|700|66
+Bhagatpur Tanda|132|67
+Bhagat ka Purwa|558|68
+Bhagtapur|154|69
+Bhagta Khera|154|69
+Bhagat Sabib Purwa|233|62
+Bhagat|233|62
+Bhagta Nagla|702|70
+Bhagta Nagla|295|71
+Bhagta Nagla Surji|295|71
+Bhagatpur|700|72
+Bhagtipur|700|72
+Bhagatpur|702|73
+Bhagatpur Paheli|702|73
+Bhagatpur Paili|702|73
+Bhagta|463|74
+Bhagatpur|295|71
+Bhagatpur|463|75
+Bhagtanpur|700|72
+Bhagatpur|38|76
+Baghatua|38|77
+Bhagatpur|319|78
+Bhagatpurwa|319|79
+Bhagtipur Narayanpur|38|77
+Bhagtupur|319|79
+Bhagatpur|337|80
+Bhagtauli|337|80
+Bhagatana|337|81
+Bhagatpur|634|82
+Bhagatpurwa|359|83
+Bhagta|359|84
+Bhagatpur|465|85
+Bhagatar|465|86
+Bhagatpur|97|58
+Bhagti|634|87
+Bhagta|634|87
+Bhagta|634|88
+Bhagat Patti|337|89
+Bhagatpur|337|89
+Bhagatpura|231|90
+Bhagta|231|90
+Bhagta|231|91
+Bhagat ka Pura|97|92
+Bhagatpura|269|93
+Bagtala|559|94
+Bhagat|180|95
+Bagatapar|180|96
+Bhag Thali|180|95
+Bagtarai|393|97
+Bagh Tola|335|98
+Bhagat Singhwala|244|99
+Baghatola|365|100
+Bhagatpur|335|101
+Baghatola|365|102
+Baghatpur|226|103
+Bhagtupur|226|104
+Baghatola|335|105
+Bagtarai|84|106
+Bhagat Khera|220|107
+Bhagtupur|215|108
+Bhagatpur|288|109
+Bhagatpur|84|110
+Bhagatpur|412|111
+Baghat|188|112
+Bhagatpal|18|113
+Bhagatpur|477|114
+Bagthala|308|115
+Bagetu|45|116
+Bhagatpura|326|117
+Baghatwa|458|118
+Bagthari|294|119
+Bhagatpur Ratan|132|67
+Bhagatpur|336|120
+Bhagtan Purwa|92|121
+Bhagat Muwara|176|122
+Bhagtasni|194|123
+Bhagatpur Tarial|124|124
+Bhagatpur Malial|124|124
+Bhagatpuri|792
+Bhagatpura|443|125
+Bhagtola|124|124
+Bhagtola|346|126
+Bhagtiura|124|127
+Baghatia|450|128
+Bhagatpur|105|129
+Bagtala|351|130
+Bhagat|360|131
+Bhagat|95|132
+Bhagtanian|101|133
+Baghatal Kua|452|134
+Baghtarpa|338|135
+Bhagatandidih|238|136
+Bagathia|238|137
+Bhagtoia|238|138
+Bhagta|152|139
+Bhagatpur|318|140
+Bhagatpur|416|141
+Bhagat Mota|662|142
+Bhagta Purwa|47|143
+Bhagtpura|342|144
+Bhagati|172|145
+Bagatpur|238|146
+Bagat Khutahari|396|147
+Bhagtahir|94|148
+Bagtoli|411|74
+Bhagatpur|123|149
+Baghatilha|103|150
+Bhag Turkaili|373|151
+Bhagat Baba|220|152
+Bhagatpur|220|153
+Bhagat Purwa|220|153
+Bhagtupur|220|154
+Bhagtarhalli|491|155
+Bhagtarpalya|24|156
+Bagti|93|157
+Bagtidih|93|157
+Baghatanr|110|158
+Bhagattoli|399|159
+Bhagattoli|447|160
+Bhagattoli|447|161
+Bhagattoli|447|162
+Baghtoli|447|162
+Baghattoli|395|163
+Bhagatoli|447|164
+Bhagatpali|68|165
+Bhagatpur|179|166
+Bhagtiadih|594|167
+Bhagthadih|235|168
+Bhagatari|549|169
+Bhagatpur|553|170
+Baghty|3|171

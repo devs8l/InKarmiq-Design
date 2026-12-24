@@ -1,0 +1,177 @@
+|Medininagar Daltonganj|Kotri|Zanskar|Old Ziro SDO|Hussainabad|Bayad|Mori|Kheda|Belpara|Ramgarh|Malsisar|Talbehat|Moth|Buxwaha|Dandai|Chachyot|Thunag|Kupwara|Ani|Nankhari|Kasauli|Rajgarh|Renuka|Kotkasim|Un|Saharanpur|Rampur Maniharan|Badoda|Todaraisingh|Chinour|Pichhore Or Dabra|Kumher|Baradwar|Etah|Sahawar|Karhal|Shivpuri|Suthaliya|Bidhuna|Sikandra|Derapur|Khaga|Chunar|Ron|Mihona|Indergarh|Datia|Chandurbazar|Garhwa|Teonthar|Gurh|Raipur Karchuliyan|Koraon|Mauganj|Fatehpur|Nagod|Badlapur|Unchahara|Kothi|Lalganj|Mahmudabad|Mahasi|Colonelganj|Nawabganj|Darhal|Chassana|Gonda|Mankapur|Utraula|Bhanpur|Jaisinghpur|Bikapur|Allapur|Burhanpur|Khalilabad|Kashtigarh|Niwas|Drabshalla|Pathankot|Bara|Abu Road|Bhanupratappur|Dera Baba Nanak|Matlauda|Dharamkot|Shahkot|Rani|Nakodar|Tanda|Jaswan|Birsa|Churah|Saho|Pukhri|Chamba|Sihunta|Sulah|Jawalamukhi|Nalagarh|Bilaspur Sadar|Nihri|Kalka|Tyuni|Morang|Sarangarh|Satpuli|Dhama|Tiloi|Deldar|Kishangarh|Areraj|Maharajganj|Paliganj|Nabinagar|Bikramganj|Barun|Pratappur|Madanpur|Kaluahi|Bachhwara|Neem Chak Bathani|Benipur|Ghailarh|Kharagpur|Thamarassery|Tirwa|Chhibramau|Siruguppa|Harlakhi|Dhanarua|Ekangarsarai|Taljhari|Harischandrapur I|Godda|Litipara|Mayureswar I|Shahabad|Hardoi|Morwa|Rajampet|Ojili|Papanasam|Nagapattinam|Kanke|Sonahatu|Torpa|Bano|Goilkera|Chandwa|Sisai|Thirumayam|Tamar I|Champua|Harbhanga|Raruan
+Rerma|110|1|3
+Rerapara|674||3|T
+Reriutaba|BR||3
+Rerwas|308|2
+Reru|617|3
+Reru|155|4
+Reria|110|5
+Rarodra|663|6
+Rari|17|7
+Rardhu|176|8
+Rarbahal|334|9
+Rarwan Kalan|597|10
+Rarwan Khurd|597|10
+Rara|597|10
+Rari|597|10
+Rara ki Dhani|196|11
+Rara|157|12
+Rarewaran|157|12
+Raruwa|197|13
+Rarayau|286|14
+Raro|458|15
+Rara|143|16
+Rarh|143|17
+Rariab|641|18
+Rarogua|163|19
+Rher|163|19
+Rera|53|20
+Rarodhar|45|21
+Rarwa|783
+Reri|51|22
+Rerli|51|23
+Rarwah|345|24
+Rarwa|280|22
+Rera|699|25
+Reri Malakpur|72|26
+Rera|72|27
+Rarep|421|28
+Rerlia|26|29
+Rarua|224|30
+Rarua Chak|224|30
+Rarua|224|31
+Rarah|312|32
+Rera|754|33
+Rarpatti|250|34
+Rara|612|35
+Rerapur|146|36
+Rarshri|57|37
+Rerai|86|38
+Rerha|462|39
+Raronkh|464|40
+Reria|464|41
+Rari|245|42
+Rerupur|135|43
+Rarua|307|44
+Rari|307|45
+Rarua Jiwan|270|46
+Rarua Rai|270|46
+Raruapura|270|47
+Rera|270|47
+Rerhwa|479|48
+Rerhwatola|458|49
+Rherhar|78|50
+Reruwa|78|51
+Reruwa|78|52
+Rerua|78|50
+Reruapurwa|348|53
+Rarangawan|78|54
+Rara|245|55
+Rarar|65|56
+Rari Khurd|200|57
+Rari|200|57
+Rarai|65|58
+Rarahi|65|59
+Rargaon|92|60
+Rarjitpur|47|61
+Rarhar Purwa|336|62
+Rerwa|233|63
+Rara Purwa|325|64
+Rarri|87|65
+Rari|614|66
+Rarhawa Purwa|233|67
+Rerwaria|233|68
+Rarwaria|463|69
+Rarijot|319|70
+Rarauli|38|71
+Rarauli Pachchhim Patti|248|72
+Rarauli|248|72
+Rarmon|337|60
+Rarmeshrapur|461|73
+Rerha|337|74
+Rerua|634|75
+Rar|581|76
+Rerum|142|77
+Rartle|585|78
+Rara|523|79
+Rero|348|80
+Reruo|50|81
+Rarwahi|394|82
+Rarewali|226|83
+Rer Kalan|616|84
+Rerhwan|518|85
+Rero|193|86
+Rarkana|109|87
+Reru|193|88
+Rarra|215|89
+Reri|188|90
+Raruhatola|335|91
+Rarund|288|92
+Rarenu|288|93
+Rera|288|94
+Rerh|288|95
+Rer|288|96
+Rarah|188|97
+Raria|325|55
+Rer|188|98
+Reru Jhleiwala|45|99
+Reru Uparla|45|99
+Rera|298|100
+Rera|143|101
+Reri|298|100
+Raru|516|102
+Rerhi|72|26
+Rarru|569|103
+Rarang|174|104
+Rera|755|105
+Rera|240|106
+Rarhiapali|68|107
+Rar Khan Purwa|700|108
+Raro|50|109
+Rari|351|110
+Rarhiya|95|111
+Rarhia|46|112
+Raratola|103|113
+Reriatola|338|114
+Reriya|76|115
+Rarhua|338|116
+Raro|589|117
+Rarwa|338|118
+Rarh|152|119
+Rariahi|318|120
+Rarhui|238|121
+Rarhiam|273|122
+Rariha|372|123
+Rarodih|130|124
+Rarott|165|125
+Reri|471|126
+Reri|471|127
+Raravi|316|128
+Reriahi|152|129
+Rarha Makhdumpur|103|130
+Rarha|103|130
+Rarhil|123|131
+Raro|456|132
+Rarial|144|133
+Reri|396|134
+Rargo|457|135
+Rarhtara|296|136
+Rari|220|137
+Rara|220|138
+Reriahi|69|139
+Rarsapalli|736|140
+Rarupalem|759|141
+Raramuttiraikottai|31|142
+Rarantimangalam|380|143
+Rarha|81|144
+Raradih|81|145
+Rartoli|618|146
+Rarderatoli|395|147
+Rearda|52|148
+Rerhai|398|149
+Rerwa|447|150
+Rarapuram|96|151
+Rargaon|81|152
+Raruagora|179|153
+Rerakun|556|154
+Raruan|138|155

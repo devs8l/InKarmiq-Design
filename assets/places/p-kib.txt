@@ -1,0 +1,39 @@
+|Tiptur|Spiti|Drass|Kundei|Delhi Cantonment|Tantoli|Arang|Koil|Kunda|Marwah|Kalpa|Sagar|Bade Rajpur|Koppa|Somvarpet|Siddhapura|Odagaon|Kibithoo Circle
+Cibinong|ID||6
+Qibao|CN||5
+Kibaha|TZ||5
+Cibitoke|BI||4
+Caibarien|CU||4
+Kibre Mengist|ET||4
+Cyberjaya|MY||4
+Kibuye|RW||4
+Kibungo|RW||4
+Kyabe|TD||4
+Kibondo|TZ||4
+Kibiti|TZ||4
+Kibaigwa|TZ||4
+Kiboga|UG||4
+Cibolo|US||4
+Qibray|UZ||4
+Kibithoo Circle|590||3|T
+Kibara|TZ||3
+Kibakwe|TZ||3
+Kybalchych|UA||3
+Kibbanahalli|24|1
+Kibar|159|2
+Khibar|617|3
+Kibai Konga|551|4
+Khyber Lines|514|5
+Kaibania|351|6
+Kaiabandha|89|7
+Kiblas|349|8
+Khaibarpur|97|9
+Kibar|585|10
+Kibbar Dogri|174|11
+Kibbichhalu|58|12
+Kibada|654|13
+Kibbali|284|14
+Kibbetta|172|15
+Kibballi|18|16
+Kaibalpur|555|17
+Kibithu|590|18

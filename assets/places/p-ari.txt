@@ -1,0 +1,400 @@
+|Thirumayam|Vellore|Ichhawar|Kishtwar|Rameswaram|Govardhan|Amrabad|Ernad|Lalpur|Khansahib|Dumraon|Harij|Barghat|Rangat|Karanpur|Arain|Ratua II|Muhra|Magam|Mandi|Poonamallee|Chhibramau|Matia|Nilambur|Sakleshpur|Neemrana|Kupwara|Pachhad|Shalai|Behat|Karauli|Baraut|Tamia|Dehradun|Manthani|Hapur|Rongli|Shirur Anantpal|Surapur|Sedam|Dilawarpur|Sepau|Kolaras|Guna|Lateri|Hathras|Sikandra Rao|Bidhuna|Kulpahar|Kheragarh|Sadar|Tansen|Babai|Ghazipur|Jhansi|Sirali|Chainpur|Kaimganj|Patti|Shahganj|Handia|Gyanpur|Surajgarh|Karchhana|Bahadurgarh|Biswan|Mahasi|Kaiserganj|Baldirai|Sahaswan|Bilari|Rajpora|Bikapur|Shopian|D H Pora|Mahore|Akbarpur|Basti|Muhammadabad Gohna|Jalalpur|Allapur|Nizamabad|Tral|Pahloo|Devsar|Azamgarh|Deoria|Ghosi|Pahalgam|Kokernag|Belthara Road|Chail|Mahanpur|Soraon|Baglan|Firozpur|Zira|Faridkot|Batala|Kapurthala|Mohla|Pangi|Dongargaon|Takhatpur|Krishangarh|Susner|Bheden|Sirauli Gauspur|Tiloi|Musafirkhana|Kalyanasingpur|Malkangiri|Bishamakatak|Rayagada|Vepada|Ramabhadrapuram|Kasinagar|Uthukkottai|Gummidipoondi|Ponneri|Daudnagar|Manjhi|Agiaon|Budaun|Ratni Faridpur|Dinara|Jagdishpur|Piro|Obra|Kannod|Ariari|Manjeswaram|Hirekerur|Tumakuru|Magadi|Karkal|Puttur|Kasaragod|Hisua|Sirdala|Jhanjharpur|Alur|Somvarpet|Lunawada|Kozhikode|Tirur|Shankarapatnam|Sulya|Honavar|Modanganj|Azamnagar|Makhdumpur|Nagar Nausa|Bagepalli|Srinivaspur|Kolar|B Kothakota|Ramasamudram|Patori|Krishnagiri|Nallampalli|Santhipuram|Anaicut|Chengam|Balayapalle|Ojili|Chinnagottigallu|Chandragiri|Srirangarajapuram|Gangadhara Nellore|Sholinghur|K V B Puram|Arakonam|Pellakur|Thiruvallur|Polur|Arani|Kilpennathur|Vembakkam|Vandavasi|Gingee|Viluppuram|Kancheepuram|Tindivanam|Maduranthakam|Marakanam|Vythiri|Kondotty|Perinthalmanna|Gudalur|Nanjangud|Kundah|Coonoor|Kotagiri|Pattambi|Ponnani|Kunnamkulam|Ottappalam|Mannarkad|Chalakkudy|Varkala|Chirayinkeezhu|Annur|Avanashi|Ambalappuzha|Sathyamangalam|Bhavani|Perundurai|Omalur|Edappadi|Sankari|Kodumudi|Madathukulam|Ulundurpettai|Tittakudi|Papanasam|Kumbakonam|Needamangalam|Thiruthuraipoondi|Gandarvakkottai|Nuagaon|Burmu|Ramgarh|Silli|Sarath|Gumla|Srivilliputhur|Palayamkottai|Nanguneri|Ottapidaram|Srivaikuntam|Karur|Madurai North|Kulithalai|Thottiyam|Marungapuri|Manapparai|Singampunari|Kangeyam|Melur|Tiruchirappalli West|Srirangam|Iluppur|Ponnamaravathi|Thiruppathur|Lalgudi|Pudukkottai|Alangudi|Karaikkudi|Manamadurai|Kamuthi|Kadaladi|Vilathikulam|Kalaiyarkoil|Ilayangudi|Paramakudi|Tiruvadanai|Devakottai|Rajasingamangalam|Pugalur|Aravakurichi|Tirukkoyilur|Dharapuram|Vedasandur|Athoor|Panruti|Villianur|Bhuvanagiri|Kuthalam|Kadayanallur|Sivagiri|Sirkali|Karambakudi|Salem West|Salem South|Salem|Paramathi Velur|Mohanur|Pethanaickanpalayam|Rasipuram|Kolli Hills|Musiri|Sankarapuram|Markacho|Tarasingi
+Arifwala|PK||6
+Ar Rifa'|BH||5
+Arica|CL||5
+Arish|EG||5
+Arif Wala|PK||5
+Ar Rayyan|QA||5
+Aryanah|TN||5
+Ariyalur|486||4
+Ariyankuppam|99||4
+Ariyallur|145||4
+Aribinda|BF||4
+Areia Branca|BR||4
+Areia|BR||4
+Araioses|BR||4
+Arraial do Cabo|BR||4
+Ariquemes|BR||4
+Aripuana|BR||4
+Aricanduva|BR||4
+Ariguani|CO||4
+Arris|DZ||4
+Arhribs|DZ||4
+Ar Riyad|EG||4
+Arizona|HN||4
+Ar Rayna|IL||4
+Ariel|IL||4
+Arai|JP||4
+Arida|JP||4
+Ar Riqqah|KW||4
+Arys|KZ||4
+Arivonimamo|MG||4
+Arriaga|MX||4
+Arraijan|PA||4
+Aringay|PH||4
+Arayat|PH||4
+Areeiro|PT||4
+Arima|TT||4
+Araya|VE||4
+Arimalam|96|1|3
+Ariyur|429|2|3
+Aripal|610||3|T
+Arinos|BR||3
+Areia Branca|BR||3
+Arix|CN||3
+Arheilgen|DE||3
+Ariccia|IT||3
+Arita|JP||3
+Arai|JP||3
+Ar Rayayinah|LY||3
+Ario de Rosales|MX||3
+Arya|63|3|2
+Ariz|585|4
+Ariyakundu|83|5
+Aring|139|6
+Ariman Chelka|681|7
+Arikkod|145|8
+Arikh|201|9
+Arigam|584|10
+Ariawan|407|11
+Aria|419|12
+Ari|62|13
+Arainj-laka-punga|627|14
+Arain|242|15
+Arain|351|16
+Araidanga|144|17
+Arai|238|18
+Aripanthan|584|19
+Arai|611|20
+Ariyappancheri|422|21
+Arifpur|471|22
+Arimara|234|23
+Arimanal|145|24
+Arini|219|25
+Arind|345|26
+Arayan|641|27
+Aryog|51|28
+Ari|51|29
+Arifpur|72|30
+Aribas|441|31
+Arifpurkheri|561|32
+Aritoriya|285|33
+Aryanagar|569|34
+Arinda|680|35
+Arifpur|701|36
+Aritar|751|37
+Aritar Barbati|751|37
+Ari|367|38
+Arikyal|496|39
+Ari Bahmanhalli|229|40
+Arigela|691|41
+Ari|440|42
+Aryanagar|471|22
+Ari|57|43
+Ari|228|44
+Ari|12|45
+Arianpur|602|46
+Arifpur|602|47
+Ariari|462|48
+Ari|564|49
+Ari|353|50
+Arhia|13|51
+Ari|224|52
+Ari|216|53
+Ari Paharpur|236|54
+Ari|197|55
+Arya|535|56
+Arail|544|57
+Aryarah|246|58
+Araiya Dih|97|59
+Aryanagar|200|60
+Arai|348|61
+Arai|467|62
+Aryanagar|196|63
+Arai|348|64
+Aryanagar Defence Colony|606|65
+Ariapur|47|66
+Arhipur|336|67
+Arai Khurd|336|67
+Arai Kalan|336|68
+Ari Dih|38|69
+Arai Umri|336|68
+Ariphpur Bhagta Nagla|295|70
+Arikhera|132|71
+Arihal|610|72
+Arigom|610|72
+Aryasi|248|73
+Arijan|621|74
+Arishpur|621|74
+AErijan Deosar|596|75
+Araila|97|59
+Ari Tal|614|76
+Aria|461|77
+Ariauna|461|77
+Arail|319|78
+Arail Digur Patti|319|78
+Araila|466|79
+Arai|461|80
+Aribpur|461|81
+Ariun Patti|337|82
+Arigom|610|83
+Arigutun|596|84
+Arigom|596|85
+Aria|337|86
+Araipar|269|87
+Ariasan|466|88
+Arikhar|340|89
+Ariyenbroer|340|90
+Aripur Sarayan|332|91
+Aripur|236|54
+Arai Sumerpur|558|92
+Aripar|180|93
+Aria|180|93
+Araispur|348|94
+Arail|348|64
+Arai|482|95
+Arifke|244|96
+Araianwala|244|97
+Araianwala Khurd|247|98
+Araianwali|226|99
+Aryanwala|185|100
+Arhaikatta|747|101
+Arhaikatta Dandasur|747|101
+Arich|288|102
+Ari|84|103
+Araiband|299|104
+Aria|45|105
+Araya Ka Khera|669|106
+Araiguri|534|107
+Ariamau|325|108
+Ariawan|700|109
+Arifpur|700|110
+Arisakendu|404|111
+Aringiguda|403|112
+Arisakani|404|113
+Aribi|404|114
+Arigipalem|377|115
+Arikatota|377|116
+Ariba|526|117
+Ariyapakkam|422|118
+Arigatturai|422|119
+Ariyanvayal|422|120
+Arai|338|121
+Ariawn|66|122
+Araila|305|123
+Arifpur Nawada|295|124
+Araila|407|11
+Arif Chak|406|125
+Arila Raghunathpur|76|126
+Araila|305|127
+Araidih|305|128
+Arri|338|129
+Arai Khap|338|129
+Arya|268|130
+Ariari|459|131
+Aringula|515|132
+Arikadi|515|132
+Arikatti|475|133
+Ariyur|24|134
+Arishinkunte|495|135
+Aryabettu|494|136
+Ariga Dev|276|137
+Aryapu|276|137
+Aryakochi|515|138
+Ariyapadi|515|138
+Arichap|515|138
+Ariyan|119|139
+Ariapur|119|140
+Arria|152|141
+Arikere|162|142
+Areyur|172|143
+Aritha|662|144
+Arithi|662|144
+Arayangod|165|145
+Arikkad|145|146
+Arikuntla|182|147
+Arigudi Katta|276|148
+Ariton|18|149
+Arhit|406|150
+Arihana|411|151
+Aripura|406|152
+Ariawan|123|153
+Arigepalli|491|154
+Arigevarigutta|491|154
+Arikunte|170|155
+Arinaganahalli|170|156
+Arimanupenta|736|157
+Arikela|736|158
+Arikere|170|155
+Araia|69|159
+Ariyanapalli|487|160
+Ariyakavundanhalli|265|161
+Arimuttanapalli|281|162
+Arimulai|429|163
+Ariyakunjur|430|164
+Arigepalli|759|165
+Arimanipadu|759|166
+Arigelavandlapalli|759|167
+Arigalavaripalli|759|168
+Arimakulapalle|281|169
+Arimanipalli|281|170
+Ariyun|720|171
+Arai|759|172
+Arigilavadi|720|173
+Ariapadu|759|174
+Ariyattur|422|175
+Ariyattur|422|118
+Ariyankuppam|430|176
+Ariyapadi|430|177
+Ariyattur|430|176
+Ariankuppam|430|178
+Ariyur|430|179
+Ariyapadi|430|180
+Ariyampundi|430|180
+Arintodu|430|180
+Ariyanur|432|181
+Ariyalurtirukkai|432|182
+Ariyaperumbakkam|431|183
+Ariyattur|430|180
+Arinkunam|430|180
+Ariyankuppam|432|184
+Ariyambakkam|431|183
+Ariyavakkam|422|175
+Arayapakkam|718|185
+Ariyanur|718|185
+Ariyantangal|432|186
+Arimula|356|187
+Arimbra|145|188
+Aripra|145|189
+Ariakottu|116|190
+Ariarni|768
+Ariyur|127|191
+Araihatti|116|192
+Araiyatti|116|193
+Araikkadavu|116|194
+Areyatti|116|194
+Arikkad|357|195
+Arikkad|145|196
+Ariyannur|485|197
+Ariyur Tekkummuri|357|198
+Ariyur|357|199
+Aricheri|485|200
+Ariyiraksam|473|201
+Arivarikuzhi|473|202
+Ariyappareddipudur|279|203
+Arikavundanpalaiyam|629|204
+Ariyad North|347|205
+Arikara|473|201
+Arigiyam|489|206
+Ariyakavundanur|489|207
+Ariyakkattuvalasu|489|208
+Ariyampatti|70|209
+Arichchipalaiyam|70|210
+Ariyampalaiyam|70|210
+Ariyampalaiyam|70|211
+Arikarankattur|489|212
+Ariyanachchipalaiyam|629|213
+Arinattam|719|214
+Ariyaravi|433|215
+Arayapuram|31|216
+Ariyapadaivedu|31|217
+Ariyachcheri|31|217
+Arichchapuram|437|218
+Ariyalur|437|219
+Arayanipatti|96|220
+Aripara|555|221
+Arid|81|222
+Arigada|632|223
+Aritoli|81|224
+Arai|557|225
+Aringtoli|447|226
+Ariyanayagapuram|436|227
+Arayankulam|469|228
+Araikkulam|469|228
+Ariyakulam|469|229
+Araikkulam|378|230
+Araikkulam Paracheri|378|230
+Ariyakulam|469|228
+Ariyanayakipuram|469|228
+Ariyanayakipuram|378|231
+Arikkarampalaiyam|490|232
+Araiyur|151|233
+Ariyaneri|490|234
+Ariyanampettai|27|235
+Ariyampatti|490|234
+Ariyappatti|27|236
+Ariyakkavundanpatti|27|237
+Ariyampatti Pallakkudi|27|237
+Ariyandipatti|434|238
+Ariyandivalasu|629|239
+Arittapatti|151|240
+Ariviripattanam|151|240
+Arayampatti|151|240
+Ariyamangalam|27|241
+Ariyavuerpatti|27|242
+Ariyavur|27|242
+Ariyakkonpatti|96|243
+Arinjanappatti|96|244
+Ariyandipatti|96|244
+Ariyur|96|243
+Aripuram|434|245
+Ariyur|27|246
+Ariyur|96|247
+Arayappatti|96|248
+Ariyakkudi|434|249
+Arimantapam|434|250
+Arimantapamrajakkalkudi|434|250
+Arisikkuludan|83|251
+Ariyanapuram|83|252
+Araikudi|83|251
+Ariyamangalam|83|251
+Ariyanayakipuram|378|253
+Ariyanachchi|434|254
+Ariyakurichchi|434|254
+Ariyamangalam|434|255
+Ariyalur|434|255
+Ariyandipuram|434|255
+Ariyanur|434|250
+Ariyanendal|83|256
+Araiyanur|83|256
+Ariyakudi|83|256
+Arivitti|83|257
+Ariyavanendal|434|258
+Araiyani|434|258
+Ariyappuvayal|83|257
+Ariyankottai|83|259
+Arikkarampalaiyam|490|260
+Ariyur|490|261
+Ariyur|719|262
+Arikkaranvalasu|629|263
+Arianachikudikadu|433|215
+Arichchakkavundanur|488|264
+Ariyapettanpatti|488|264
+Ariyanllur|488|265
+Ariyur|432|182
+Ariyalur|432|182
+Arisikavundanpalaiyam|433|266
+Ariyirundamangalam|433|266
+Ariyasaippetta|99|267
+Ariyagoshti|433|268
+Arivalur|723|269
+Arinayyagapuram|721|270
+Ariyur|721|271
+Aricharamangalam|723|272
+Ariyandi|96|273
+Ariyakavundanpatti|70|274
+Ariyanur|70|275
+Arisipalaiyam|70|276
+Ariyakkavundanpatti|70|276
+Ariyurpatti|355|277
+Ariyur|355|278
+Ariyampalaiyam|70|279
+Arikavundanpatti|355|280
+Ariyurnadu|355|281
+Araikkalapatti|355|281
+Araiyapuram|27|235
+Araychchi|27|282
+Ariyaperumanur|719|283
+Ariyalur|719|283
+Araia|594|284
+Ariapalli|241|285

@@ -1,0 +1,428 @@
+|Bokakhat|Diphu|Buxwaha|Nagpur Rural|Baghmara Cum Katras|Kalchini|Serchhip|Bukkapatnam|Sira|N Thingdawl|Ramsar|Vijayawada Urban|Boko|Pati|Bhoranj|Jansath|Sindhari|Badnapur|Jalgaon|Sardarshahar|Shimla Rural|Hathnoora|Uran|Khetri|Dera Bassi|Shahbad|Kurwai|Ramgarh|Bhanipura|Thanlon|Kalpa|Kawardha|Tengakhat|Kochinda|Tufanganj II|Bandipora|Nohar|Nigdu ST|Naraingarh|Babain ST|Radaur|Jagadhri|Saharanpur|Ronhat|Kamrau|Kalsi|Laksar|Niwai|Sapotra|Amla|Multai|Moga|Dharamkot|Narsan|Dayalpur ST|Bathinda|Beawar|Patran|Atru|Namchi|Bayana|Purna|Kharar|Renapur|Chhata|Basavakalyan|Rupbas|Baradwar|Kartala|Pithora|Marri Bangla Dewri|Nagri|Loha|Mukhed|Sirgapoor|Sadabad|Ambah|Mauda|Nagina ST|Muktainagar Edlabad|Shahabad|Shivpuri|Suthaliya|Sironj|Bidhuna|Sarila|Khategaon|Mauranipur|Raver|Chunar|Pichhore|Sakaldiha|Mohania|Bhainsdehi|Bhabua|Kargahar|Anjangaon Surji|Bhatkuli|Obra|Bhawnathpur|Fatehpur|Sonpeth|Bishrampur|Meral Pipra Kalan|Khaniyadhana|Valigonda|Ramannapet|Bina|Atarra|Sirmour|Beohari|Rampur Naikin|Parasia|Panna|Jaunpur|Mirzapur|Sarojani Nagar|Purwa|Laldhang|Sultanpur|Narwal|Hasanpur|Colonelganj|Amroha|Makloor|Sambhal|Pratapgarh|Utraula|Tulsipur|Kamareddy|Mankapur|Lambhua|Patti|Jalalpur|Phulpur|Basti|Allapur|Nautanwa|Bhagwah|Kundam|Chail|Gurdaspur|Dhule|Niphad|Pachora|Vaijapur|Kannad|Bichhiya|Ghughari|Firozpur|Chandvad|Pendra Road Gorella|Pasan|Chopda|Parola|Baloda|Arjuni Morgaon|Bhattiyat|Amet|Bodla|Bajag|Pushparajgarh|Lalpur Thana|Lormi|Bharwain|Nawanshahr|Basna|Jharbandha|Bagbahra|Makdon|Adbhar|Yamkeshwar|Bironkhal|Raigarh|Sariya|Ambabhona|Siana|Moradabad|Ainthapali|Sambalpur M|Nadendla|Peda Bayalu|Bishamakatak|Paderu|Unguturu|Chandrapur|Chhindgarh|Palakonda|Seethampeta|Vepada|Daudnagar|Pachore|Narsinghgarh|Ichhawar|Bayad|Kanadiya|Sanawad|Bichiwara|Dungarpur|Aspur|Kadana|Anandpuri|Suar|Bajpur|Gogunda|Ranikhet|Jhadol|Bareilly|Nawabganj|Buxar|Makhdumpur|Chainpur|Sanjhauli|Dumaria|Satwas|Patan|Naraini|Bukkaraya Samudram|Raptadu|Roddam|Yellanur|Koratagere|Doddaballapura|Devanahalli|Tirthalli|Tarikere|Meskaur|Chauparan|Challakere|Krishnarajpet|Kadur|Hosdurga|Shankarpur|Channarayapattana|Nanjangud|Dharhara|Mandya|Sakleshpur|Kharagpur|Malpur|Dodamarg|Belagavi|Chandgad|Rajura|Hospet|Udupi|Kutumba|Deo|Paraiya|Forbesganj|Sikti|Krityanand Nagar|Amour|Hilsa|Rahui|Kunigal|Channapatna|Kanakapura|Bethamcherla|Veldurthi|Duvvur|Mahanandi|Kondapuram|Nallamada|Chintamani|Galiveedu|Shoolagiri|Pulivendla|Pamur|Vinjamur|Penumuru|Gangadhara Nellore|Srikalahasti|Vembakkam|Udhagamandalam|Chamrajnagar|Mettur|Keredari|Chanho|Kanke|Khunti|Angara|Sonahatu|Rania|Bano|Jagannathpur|Raidih|Ghaghra|Gumla|Chandwa|Balumath|Tandwa|Lapung|Bansjor|Kamdara|Jaldega|Sonua|Harichandanpur|Kanpur|Fategarh|Kawakol|Bishungarh|Kishanpur|Kusheshwar Asthan Purbi|Jamui|Debagarh|Baudh Sadar|Phiringia|Sarangagarh|Khajuripada|Harbhanga|Bokhara|Karwi
+Bokaro|446||6||बोकारो
+Bukavu|CD||6
+Bouake|CI||6
+Bucaramanga|CO||6
+Bukit Rahman Putra|MY||6
+Boksburg|ZA||6
+Buxar|407||5
+Bocoio|AO||5
+Bukama|CD||5
+Bukittinggi|ID||5
+Bukan|IR||5
+Bukit Mertajam|MY||5
+Bukit Bintang|MY||5
+Bukit Jalil|MY||5
+Bukit Merah Estate|SG||5
+Bukit Batok New Town|SG||5
+Bukit Panjang New Town|SG||5
+Bokhtar|TJ||5
+Bukoba|TZ||5
+Bukhara|UZ||5
+Bhokardan|362||4
+Bhokar|121||4||भोकर
+Buco Zau|AO||4
+Boukoumbe|BJ||4
+Boca da Mata|BR||4
+Boquim|BR||4
+Boquira|BR||4
+Bocaiuva|BR||4
+Boca do Acre|BR||4
+Bocaranga|CF||4
+Baoqing|CN||4
+Buxtehude|DE||4
+Buckow|DE||4
+Bockum|DE||4
+Boca Chica|DO||4
+Boukadir|DZ||4
+Boca Suno|EC||4
+Buxton|GB||4
+Buckley|GB||4
+Boke|GN||4
+Bouknadel|MA||4
+Bukit Tengah|MY||4
+Bukit Tambun|MY||4
+Bukit Gambir|MY||4
+Bukit Indah|MY||4
+Bukit Beruntung|MY||4
+Bukit Kerinchi|MY||4
+Boaco|NI||4
+Boxtel|NL||4
+Bocaue|PH||4
+Bukit Timah|SG||4
+Bokoro|TD||4
+Bucak|TR||4
+Bukuya|UG||4
+Boca Del Mar|US||4
+Boca Raton|US||4
+Buckeye|US||4
+Bocono|VE||4
+Bokakhat|385|1|3
+Bokajan|183|2|3
+Buxwaha|286|3|3||बक्षवाहा
+Bhokra|481|4|3
+Baua Kalan|267|5|3
+Boqueirao|BR||3
+Buckingham|CA||3
+Bouca|CF||3
+Baoxing|CN||3
+Bueckeburg|DE||3
+Bucerias|MX||3
+Bukit Rambai|MY||3
+Bukit Gemuroh|MY||3
+Bukuru|NG||3
+Bocsa|RO||3
+Boksitogorsk|RU||3
+Baukau|TL||3
+Bukomero|UG||3
+Buckhall|US||3
+Bo`ka|UZ||3
+Boconoito|VE||3
+Buxa Duar|705|6
+Bukpui|536|7
+Bukkapatnam|758|8
+Bukkapatna|24|9
+Bukhmai Tuak|498|10
+Bukar|321|11
+Buckinghampet|750|12
+Boko|189|13|||बोको
+Bokhrata|532|14
+Bhukhar|222|15
+Bhukarheri|129|16
+Bhukan|321|17
+Bhokarwadi|362|18
+Bhokar|205|19
+Bukansar|280|20
+Bhukho|53|21
+Bokaiguda|678|22
+Bokadvira|369|23
+Bhukana|196|24
+Bhukhri|521|25
+Bhukar Majra|161|26
+Bukhara|12|27
+Bukhan Kani|597|28
+Bukansar|280|29
+Bukpi|715|30
+Bukhari|782
+Boktu|174|31
+Bokkakhar|412|32
+Bokuloni|260|33
+Boxma|68|34
+Boxirhat|173|35
+Bhok Baba|583|36
+Bhukarka|460|37
+Bukhapuri|181|38
+Buktuha|344|39
+Bhukri|344|39
+Bhukri|161|40
+Bukana|638|41
+Bhuaka|345|28
+Bhukhri|638|42
+Bhukari|72|43
+Bhukhyari|51|44
+Bokala|51|45
+Bhuktari|569|46
+Bukanpur|531|47
+Bokna ki Dhani|26|48
+Bukna|441|49
+Bhukhadhana|315|50
+Bukakheri|315|51
+Bukkanwala|518|52
+Bhuki Kanian|518|53
+Bukanpur|531|54
+Bukharpur|570|55
+Bhokri|310|56
+Bhokra|310|56
+Bheokhera|351|57
+Bukraha|104|58
+Bokra|442|59
+Bokrong|42|60
+Bhukipura|312|61
+Bhokarwadi|106|62
+Bhokri|521|63
+Bhokaramba|367|64
+Bukhrari|139|65
+Bokdari|303|66
+Bokholi|312|67
+Bokramura|754|68
+Bokarda|392|69
+Bhokludih|417|70
+Bhukabhat|653|71
+Bokrabeda|393|72
+Bokrakata|393|72
+Bhokmari|121|73
+Bokaskhed|121|74
+Bokasgaon|678|75
+Bhuklara|602|76
+Bhua ka Pura|131|77
+Bhokara|481|78
+Bukharaka|626|79
+Bhokri|205|80
+Bukaura|220|81
+Bhaokheri|57|82
+Bhukni|86|83
+Bhukri|12|84
+Bhaukheri|12|84
+Bhokhari|462|85
+Baukhar|223|86
+Bhukia|268|87
+Bukhara|197|88
+Bhokari|205|89
+Bhokraundh|135|90
+Bhauk|57|91
+Bhokhari|566|92
+Bhokhari|544|93
+Bokdikhapa|315|94
+Bhokhra|544|95
+Bhokhri|544|95
+Bhokhari|76|96
+Bhokari|479|97
+Bokurkhera|479|98
+Bukrakhari|624|99
+Buka|458|100
+Bhokhni|245|101
+Buktarwadi|106|102
+Bhukhla|110|103
+Bokeya|458|104
+Bukkarra|57|105
+Bokkaniguda|694|106
+Bokkallabhavi|694|107
+Bokhara|73|108
+Bhau ka Purwa|330|109
+Bhaukhari Kalan|78|110
+Bhaukhari Khurd|78|110
+Bokara|61|111
+Bokari|61|111
+Bokro|55|112
+Bhokai|285|113
+Buksaha|107|114
+Bhua Khurd|200|115
+Bhua Kalan|200|115
+Bokaria|135|116
+Bhukwa|135|116
+Bhaukapur|154|117
+Bhukan Khera|20|118
+Boksawali|531|119
+Bhukanpur|38|120
+Bukunpur|38|120
+Bhuknai|186|121
+Bukharipur|562|122
+Bhokia|233|123
+Bhukapuri|562|124
+Bokanpalli|115|125
+Buknala|702|126
+Buknapur|97|127
+Bhoksanian|463|128
+Bhukhuri|463|129
+Bukanpalli|685|130
+Buknapur|233|131
+Bokanpur|233|131
+Bukharipur|38|132
+Buklahi|97|133
+Bhaukuan|461|134
+Bhukhla|337|135
+Bhukhli|337|135
+Boknar|319|136
+Bukia|461|137
+Bokwa|465|138
+Bokhar-da-Kund|581|139
+Bhoka Deori|210|140
+Bhau ka Purwa|558|141
+Bhukhra|226|142
+Bhokar|262|143
+Bokadadara|482|144
+Bhokri|205|145
+Bhokargaon|480|146
+Bhokangaon|480|147
+Bhukkiwala|789
+Bokar|142|148
+Bhukadeori|142|149
+Bukkan Khanwala|244|150
+Bhokertek|482|151
+Bukramuda|742|152
+Bhukbhuki|392|153
+Bhokri|205|154
+Bhokarbari|205|155
+Bukrel|408|156
+Bokramunda|408|156
+Bheokhirki|365|157
+Bhukra|288|158
+Bukarda|443|159
+Bokarkhar|412|160
+Bhokadongri|400|161
+Bukayantola|582|162
+Bhukhanpur|657|163
+Bao ki Baria|351|57
+Bokrakachhar|657|164
+Bukla|444|165
+Bhukhari|522|166
+Bhukel|417|167
+Bukramunda|534|168
+Bokramura|417|169
+Bokhari|21|170
+Bokrel|754|171
+Bukandi|240|172
+Baukhand|240|173
+Bokramunda|90|174
+Bokramura|755|175
+Bhukta|534|176
+Buklana|294|177
+Bhukapur|132|178
+Bukapara|68|179
+Bukamundi|68|180
+Bukkapuram|752|181
+Bukkalaputtu|734|182
+Bukuramaska|404|183
+Bokeli|734|184
+Bokinala|164|185
+Bokkagudi|404|186
+Bhokarvada|658|187
+Bukkuru|753|188
+Bokkidiguda|753|189
+Bokkanayudupeta|377|190
+Buknapur|338|191
+Bokri|86|192
+Bukhari|86|193
+Bhukli|63|194
+Bhukhel|663|195
+Bhoka Kheri|211|196
+Bokariya Khal|529|197
+Bokla Pal|258|198
+Bhukhi|258|199
+Bokarhel|258|200
+Bhukhi|662|201
+Bhukia|326|202
+Bhukapur|82|203
+Bhukapur|452|204
+Bokhara|23|205
+Baukhola|346|206
+Bokra|23|207
+Buklani|346|206
+Bokhara|322|208
+Bukharpur|322|209
+Bukchia Kishanpur|322|209
+Boksa|407|210
+Boknari Khurd|406|211
+Boknari Kalan|406|211
+Bokea Kalan|110|212
+Bokea Khurd|110|212
+Buknawan|76|213
+Bhokaha|238|214
+Bokheri|268|215
+Bukka|110|216
+Bhau ka Purwa|330|217
+Bukkarayasamudram|341|218
+Bukkacherla|341|219
+Bokkasampalle|758|220
+Bukkapuram|341|221
+Bukkapatna|24|222
+Bokipur|329|223
+Bokipur|329|224
+Bukalapur|58|225
+Bukkambudi|284|226
+Bokhra|119|227
+Bukar|218|228
+Buklurhalli|283|229
+Bukkambudi|283|229
+Buknahelli|140|230
+Bukkamallanahalli|284|231
+Bokikere|283|232
+Bukkasagara|283|232
+Bokbiani|372|233
+Bokla|372|233
+Bukadabetta|219|234
+Buka|219|234
+Bukinakere|140|230
+Bhokkahalli|127|235
+Bokhra|130|236
+Bokkegaudanadoddi|140|237
+Bukkanpur|219|238
+Baukhra|130|239
+Bhukakutri|663|240
+Bokan Nada|662|201
+Bokarvada|368|241
+Boknur|317|242
+Bukkihal|169|243
+Bau Khera|462|85
+Bukardoka|587|244
+Bukkasagaram|761|245
+Bokkapatna|494|246
+Bhukhan Tendua|338|247
+Bukka|338|248
+Buknari|238|249
+Bokra|373|250
+Bokantari|373|251
+Bhukraha|94|252
+Bhokri|94|253
+Bhukhan Bigha|123|254
+Bhokla|123|254
+Bokna|123|255
+Bhokni|205|19
+Buksagar|24|256
+Buksagara|495|257
+Bokipura|495|258
+Bukkapuram|775
+Bukkapuram|748|259
+Bukkapuram|162|260
+Bukkayapalle|278|261
+Bukkapuram|748|262
+Bukkapatnam|278|263
+Bokkuttavandlapalle|758|264
+Bukkanahalli|491|265
+Bukkapatnamvandlapalle|736|266
+Bukkasandiram|487|267
+Bokkudupalle|278|268
+Bukkapuram|98|269
+Bukkapuram|118|270
+Bukkireddipalli|281|271
+Bukkapatnam|281|272
+Bokkasampalaiyam|759|273
+Bokkasamudram|430|274
+Bokkepuram|116|275
+Bokkepur|493|276
+Bukkampatti|70|277
+Bukru|218|278
+Bokatoli|81|279
+Bukru|81|280
+Bukatoli|618|281
+Bukuldatoli|618|281
+Buki|81|282
+Bhukuadih|81|283
+Boktoli|618|284
+Bokhatoli|395|285
+Bokolotoli|395|285
+Bokamaratoli|395|285
+Bukasai|52|286
+Bukma|447|212
+Bokta|447|287
+Bhukatoli|447|288
+Bokotoli|447|289
+Bhukutoli|398|290
+Bukru|398|291
+Bukru|589|292
+Bokronda|81|293
+Bhukagarha|447|287
+Bhukumunda|395|294
+Bokamtoli|447|295
+Bokhatoli|395|296
+Bukatoli|395|285
+Bukatoli|395|296
+Bukrotoli|395|296
+Boeka|52|297
+Bhuka|179|298
+Bokada|277|299
+Bhokilapara|555|300
+Bukar|119|301
+Bukna|218|302
+Bhukraha|371|303
+Bhokdiha|273|304
+Bukar|549|305
+Bhukabeda|599|306
+Bhuktapara|556|307
+Bokapara|402|308
+Bokapali|402|308
+Bokamaha|402|309
+Bhuktakanali|402|310
+Bukesingha|556|311
+Bokhara|48|312
+Bhau ka Purwa|565|313

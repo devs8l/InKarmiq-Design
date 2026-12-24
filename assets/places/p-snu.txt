@@ -1,0 +1,191 @@
+|Karkal|Katpadi|Dabhoi|Longding HQ|Jaisalmer|Chotila|Nakur|Shimla Rural|Kotdwara|Tiruvottiyur|Dera Bassi|Farrukhabad|Aut|Rajouri|Nihri|Pangna|Bagshad|Karsog|Ashla|Kumarsain|Theog|Nirmand|Kotkhai|Solan|Kandaghat|Morni ST|Pachhad|Pajhota|Rajgarh|Nahan|Dadahu|Renuka|Kotkasim|Ronhat|Kamrau|Kalsi|Chakrata|Rajpur|Nasirabad|Narela|Sikandrabad|Semari|Sarwar|Dehradun|Malpura|Todaraisingh|Rajpura|Mathura|Bulandshahr|Kiraoli|Shahapur|Kalburgi|Etah|Shikohabad|Patiyali|Tilhar|Sironj|Khategaon|Mauranipur|Shahgarh|Buxwaha|Jhansi|Prithvipur|Talbehat|Mandawar|Rayaparthy|Bhogaon|Sagar|Naigarhi|Kalameshwar|Kaimganj|Amanganj|Chunar|Gunnor|Bapoli|Marihan|Bahraich|Ikauna|Colonelganj|Sheosagar|Tirora|Tarabganj|Domariyaganj|Bikapur|Faizabad|Harraiya|Samba|Lohai Malhar|Indora|Nurpur|Fatehpur|Gangath|Arjunda|Gurur|Adampur|Depalpur|Churah|Saho|Dharwala|Udaipur|Beawar|Dera Gopipur|Tilda|Suhela|Bhawarna|Nadaun|Dehar|Sunni|Agar|Mawana|Rudraprayag|Bargarh Sadar|Dunguripali|Jeypore|Nandapur|Daudnagar|Ekma|Dewas|Almora|Mainatanr|Sikta|Bareilly|Basantpur|Raxaul|Faridpur|Nawabganj|Barun|Aurangabad|Akbarpur|Begusarai|Alauli|Alamnagar|Honavar|Deo|Sonhaula|Bashant Rai|Mohammdi|Shahabad|Uthiramerur|Maduranthakam|Udumalaipettai|Jagannathpur|Telkoi|Bamebari|Champua|Baria|Kusheshwar Asthan|Kishorenagar|Thakurgarh|Kasauli
+Sano|JP||5
+Sanaur|104||4||सनौर
+Senhor do Bonfim|BR||4
+Snowdon|CA||4
+Sanhui|CN||4
+San Onofre|CO||4
+Sheno|ET||4
+Sannois|FR||4
+Sanok|PL||4
+Senhora da Hora|PT||4
+Sanuru|494|1|3
+Senur|429|2|3
+Snuol|KH||3
+Shanor|16|3
+Senua|706|4
+Sanu|207|5
+Sanosra|35|6
+Sanauli|72|7
+Shanohal|53|8
+Sanogi|240|9
+Shenoy Nagar|428|10
+Sanauli|521|11
+Sanaura Ishari|246|12
+Sanaura Pirthi|246|12
+Shanos|143|13
+Sanukot|87|14
+Sanot|143|15
+Sanohal|143|16
+Snoti|143|17
+Sanoi|143|18
+Shano|143|18
+Shanog|143|19
+Senu|53|20
+Sanog|53|21
+Sanori|53|21
+Sanau|53|21
+Shanun|163|22
+Sanot|53|23
+Sanog|45|24
+Shanon|45|25
+Sanoi|516|26
+Sanoli|51|27
+Sanon|51|27
+Sanora|51|28
+Sanohat|51|29
+Sanog|51|29
+Sanoga|51|30
+Sanot|51|31
+Sanog|51|32
+Sanoda|345|33
+Sanog|51|34
+Sanoh|51|35
+shnog unia|569|36
+Sanora|569|37
+Sanog|51|38
+Sanod|351|39
+Sanoth|507|40
+Sanauta|294|41
+Sanorat|23|42
+Sanodia|351|43
+Sanot|780
+Snowdon|569|44
+Sanodia|26|45
+Sanodia|26|46
+Sanolian|104|47
+Sanora|139|48
+Sannaut|294|49
+Sanauthi|353|50
+Sanohli|773
+Sanur|496|51
+Sannur Tanda|229|52
+Sanauth|250|53
+Sanaura|470|54
+Sanoth|612|55
+Sanodi Thok|612|55
+Sanheora|60|56
+Sanoti|12|57
+Sannod|268|58
+Sanora|197|59
+Sanodha|73|60
+Sanaudha|286|61
+Sanaura Kharag|197|62
+Sanonia Khas|728|63
+Sanori|157|64
+Sanora|157|64
+Sanoli|345|65
+Sannur|10|66
+Sannur Tanda|10|66
+Sanaura|146|67
+Sanoda|73|68
+Senuwa|78|69
+Sanoli|481|70
+Sanauli|246|71
+Sanaura|107|72
+Sanaurganj|135|73
+Sanaura|107|74
+Sanauli Kalan|616|75
+Sanaulil Khurd|616|75
+Sanoha|135|76
+Sanuman Purwa|336|77
+Sanoman Singh|336|77
+Sanotan Purwa|358|78
+Sanuk Purwa|233|79
+Senuwar|76|80
+Senoli|365|81
+Sanauli Muhammadpur|233|82
+Sanonpur|359|83
+Sanaurha|248|84
+Sanaura Gaopur|248|84
+Sanaura|248|85
+Sanodih|319|86
+Sanur|597|87
+Sanor|180|88
+Sanot|180|88
+Sanor|188|89
+Sanoh|188|90
+Sanaurth|188|91
+Sanuhn|188|91
+Sanorli|188|91
+Sanuhn|188|92
+Sanoi Parli|188|91
+Sanod|653|93
+Sanod|653|94
+Sanaura|193|95
+Sanauda|211|96
+Sanol|288|97
+Shannua|288|97
+Sanoga|288|97
+Sanocha|288|98
+Snauhel|288|98
+Sanaul|288|98
+Sanoti|288|98
+Sanothi|288|99
+Sanor|159|100
+Sanua|351|101
+Sanot Khas|188|102
+Senodha|89|103
+Senodha|652|104
+Sanun|188|105
+Sanotu|222|106
+Sanora|143|15
+Sanoh|143|107
+Sanaur|53|108
+Sanauda|669|109
+Sanaudi|669|109
+Sanoi|569|37
+Sanauta|136|110
+Sanaon|527|111
+Sanuthpur|534|112
+San Nuapali|635|113
+Sano Jauna|168|114
+Sano Pujariputtu|168|115
+Senuar|338|116
+Sanuar|66|117
+Sanaud|268|118
+Sanola|346|119
+Senuaria|105|120
+Senuariya|105|121
+Sanaua|322|122
+Senurukha|46|123
+Senuariya|95|124
+Sanaura Murarpur|322|125
+Sanaura Dehzabti|322|125
+Sanaur|322|126
+Seno Khap|338|127
+Senuari|338|128
+Sanokhra|119|129
+Sanok|318|130
+Sanokhar|413|131
+Sanoti Chak|372|132
+Sanudi|18|133
+Sanauda|338|134
+Sanokhar|314|135
+Sanaur|396|136
+Sanuwa|175|137
+Sanauria|175|137
+Sanaura|175|137
+Sanaura|220|138
+Sanur|431|139
+Sanur|718|140
+Sanuppapatti|629|141
+Sano Nanda Nandpur|52|142
+Sano Kumud|179|143
+Sanhundla|179|144
+Sannoi|179|145
+San Neudi|179|146
+Sanauli|273|147
+Senumunda|553|148
+Sanhula|553|149
+Sanog|45|150

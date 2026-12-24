@@ -1,0 +1,149 @@
+|Bollapalle|Gudluru|Ramayampet|Yeldurthy|Manoharabad|Saifai|Bharthana|Bada Malhera|Jaitu|Suar|Namchi|Etah|Moth|Itarhi|Jainath|Mainpuri|Karwi|Patti|Badlapur|Gyanpur|Bhadohi|Aurai|Mirzapur|Pindra|Handia|Rajatalab|Lalganj|Biswan|Colonelganj|Haidergarh|Lansdowne|Purwa|Tiloi|Sultanpur|Khaga|Fatehpur|Kanpur|Payagpur|Lingampet|Bilsi|Mankapur|Tulsipur|Shankarampet R|Bikapur|Harraiya|Nizamabad|Kunda|Bara|Soraon|Phulpur|Sindkhede|Sirohi|Baihar|Kapurthala|Lakhimpur|Churah|Mungeli|Polavaram|Mahmudabad|Mahasi|Salon|Gauriganj|Tirukalukundram|Akividu|Chodavaram|Nandigama|Yerrupalem|Nuzvid|Seethanagaram|Merakamudidam|Rajam|Jalumuru|K Kotapadu|Kavali|Ponneri|Salumbar|Okhalkanda|Barauli|Dhule|Piro|Anantapur|Doddaballapura|Asthawan|Dharmapuri|Narayanpur|Dharmaram|Ramagiri|Forbesganj|Korha|Amdabad|Sakra|Shahabad|Kanakapura|Denkanikottai|Kondapuram|Thamballapalle|Madanapalle|Mohiuddinagar|Krishnagiri|Nallampalli|Karimangalam|Pappireddipatti|Tirupathur|Peda Araveedu|Vempalle|Galiveedu|Lakkireddipalle|Porumamilla|Podili|Addanki|Hanumanthuni Padu|Rajampet|Rapur|Rompicherla|Pulicherla|Puthalapattu|Gangadhara Nellore|Gundlupet|Mettupalayam|Madathukulam|Palani|Tiruvengadam|Tirunelveli|Vadipatti|Dindigulwest|Viluppuram|Namakkal|Pavagada|Bandgaon|Kuchai|Chaibasa
+Ramiros|AO||6
+Remigio|BR||3
+Remire-Montjoly|GF||3
+Remidicherla|752|1
+Ramayapatnam|118|2
+Ramayampet|137|3
+Ramayanpalli|137|4
+Ramayapalli|137|5
+Ramait|249|6
+Ramain|249|7
+Ramiya ka Khera|286|8
+Ramiana|247|9
+Rammiwala|82|10
+Ramiti|42|11
+Ramai Todar Shah|250|12
+Ramai Hetam Shah|250|12
+Ramayapur|249|6
+Ramaiyapura|197|13
+Ramyarpur|407|14
+Ramai|354|15
+Ramaihaer|146|16
+Ramaiyapur|565|17
+Ramaipur|97|18
+Ramipur|200|19
+Ramaipur|467|20
+Ramaipatti|467|20
+Ramaiya|467|21
+Ramaipur|467|22
+Ramaipatti|135|23
+Ramaipur|13|24
+Ramaipatti|13|24
+Ramaipur|348|25
+Ramaipur|13|26
+Ramaipur Khurd|92|27
+Ramaipur Kalan|92|27
+Ramaipur|47|28
+Ramaipur|233|29
+Ramipur|325|30
+Ramisera|240|31
+Ramaiya Khera|20|32
+Ramai|700|33
+Ramai Purwa|700|33
+Ramiapur|38|34
+Ramipur|245|35
+Ramipur|325|36
+Ramaipur|186|37
+Ramipur|233|29
+Ramayan Purwa|336|38
+Ramaipalli|685|39
+Raminagar|295|40
+Ramaipur Sani|233|41
+Ramai Dih|463|42
+Ramaipur Bhagwan|233|41
+Ramayapalli|137|43
+Ramaipur|248|44
+Ramia|319|45
+Ramai Pokhar|337|46
+Ramipur|97|47
+Ramainpura|348|48
+Ramaipur|348|49
+Ramaipur|348|50
+Rami|262|51
+Ramipura|50|52
+Ramipurtola|335|53
+Ramipur|335|53
+Ramidi|185|54
+Ramai Mubarakpur|175|55
+Ramiund|288|56
+Ramaipur|657|57
+Ramayyapeta|741|58
+Ramipur|47|28
+Ramaipur|47|59
+Ramai Purwa|336|60
+Ramipur|92|61
+Ram Misr|700|62
+Ramaipur|700|62
+Ramayapuram|718|63
+Ramayagudem|7|64
+Ramayogi Agraharam|735|65
+Ramireddipalle|750|66
+Remidicherla|178|67
+Ramayaraopeta|741|68
+Ramayyapeta|753|69
+Ramayavalasa|377|70
+Raminayuduvalasa|377|71
+Ramayyavalasa|40|72
+Ramayogi Agraharam|735|73
+Ramayapalem|118|74
+Ramayapalaiyam|422|75
+Ramireddipalaiyam|422|75
+Ramina|23|76
+Ramailgaon|124|77
+Ramai Rai|232|78
+Rami|262|79
+Ramiadtola|305|80
+Raminenipalle|341|81
+Ramiahnapalya|329|82
+Rami Bigha|123|83
+Ramaiyapalli|690|84
+Rami Chak|314|85
+Ramiapalli|680|86
+Ramayapalli|680|87
+Ramai|373|88
+Ramaili|411|89
+Ramainpur|411|90
+Ramirampur|128|91
+Ramial Purwa|220|92
+Ramainadoddi|495|93
+Ramaiyan Agraharam|487|94
+Ramireddipalle|278|95
+Ramiganivandlapalle|736|96
+Ramireddigaripalle|736|97
+Ramaiya|69|98
+Raminayinipalli|487|99
+Ramayanachinnanahalli|265|100
+Ramaiyanpatti|265|101
+Ramayanhalli|265|102
+Ramireddiyur|722|103
+Ramayapalem|98|104
+Ramireddipalle|278|105
+Ramireddipalle|736|106
+Ramayyagaripalle|736|107
+Ramayapalle|278|108
+Ramayanam Khandrika|98|109
+Ramayapalem|738|110
+Ramayapalle|98|111
+Ramireddipalli|736|112
+Ramireddipalli|118|113
+Ramireddigariaplli|281|114
+Ramireddigaripalli|281|115
+Ramireddipalli|281|116
+Ramireddikhandrika|281|117
+Ramayyagarukhandigai|775
+Ramainpur|493|118
+Ramaigoundenpudur|279|119
+Ramayanampudur|629|120
+Ramayyakavundanvalasu|488|121
+Ramayanpatti|721|122
+Ramayyanpatti|469|123
+Ramayanpatti|151|124
+Ramayyanpatti|488|125
+Ramayyampalaiyam|432|126
+Ramayipatti|355|127
+Ramayyanapalya|24|128
+Ramaibasa|52|129
+Ramaisal|455|130
+Ramaihatu|52|131
+Ramaisai|52|131

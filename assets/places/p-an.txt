@@ -1,0 +1,14 @@
+|Junnar|Kalakote|Gogunda|Sawayajpur|Desuri|Dindori|Kotli|Nainital|Puttur|Chandwa
+Ann|MM||5
+'Anah|IQ||4
+Anna|RU||3
+Ane|484|1
+Anah|87|2
+An|23|3
+Anna|220|4
+Ana|109|5
+Anha|400|6
+Ana|143|7
+Anah|124|8
+Ana|276|9
+An|398|10

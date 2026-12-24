@@ -1,0 +1,476 @@
+|Kalanaur|Bardez|Doda|Chohtan|Bhatli|Pakke Kessang EAC|Karauli|Tiruporur|Sitapur|Aluva|Sira|Sirohi|Kasaragod|Panvel|Nahan|Bandipora|Haveli|Kalakote|Suchetgarh|Duni|Bharthana|Auraiya|Jaisalmer|Pokaran|Pallu|Bhanipura|Dhoraji|Saroornagar|Dubbak|Bap|Peda Araveedu|Thailisain|Bijepur|Varkala|Karnal|Bagachnogi|Bhadra|Bagshad|Drugmulla|Ani|Theog|Kalbog|Rampur|Deha|Solan|Kandaghat|Mulana ST|Saraswati Nagar ST|Pajhota|Nohra|Pavta|Rajgarh|Jagadhri|Rajpur|Hardwar|Rampur Maniharan|Narkhed|Kalameshwar|Sardhana|Roorkee|Khekada|Meerut|Ratia|Julapalli|Nabha|Dera Bassi|Khurja|Jevargi|Loha|Mukhed|Karhal|Aliganj|Maheshwaram|Hardoi|Sikandra|Bhognipur|Khaga|Chhatarpur Nagar|Bada Malhera|Pandhana|Harda|Chakia|Daryapur|Ner|Zamania|Durgawati|Ramgarh|Washim|Mangrulpir|Kuhi|Baberu|Handia|Gyanpur|Mirzapur|Mariahu|Bhiwani|Sarojani Nagar|Bighapur|Lalganj|Nagina|Laharpur|Biswan|Mahmudabad|Rasra|Bhinga|Gonda|Chenari|Mohanlalganj|Maharajganj|Haidergarh|Naugawan Sadat|Rae Bareli|Musafirkhana|Gauriganj|Nandurbar|Sakri|Manikpur|Colonelganj|Umarkhed|Sambhal|Rudauli|Surankote|Balrampur|Tarabganj|Manjhanpur|Mankapur|Syalde|Utraula|Itwa|Bhanpur|Rajpora|Sultanpur|Harraiya|Faizabad|Mehnagar|Basti|Tanda|Kadipur|Phulpur|Ghanghata|Khalilabad|Bansi|Shahoora|Campierganj|Gorakhpur|Bansgaon|Gola|Pahalgam|Bhalla|Vijayraghavgarh|Samba|Gurdaspur|Lohai Malhar|Billawar|Raniganj|Soraon|Bara|Nurpur|Kakira|Dalhousie|Shahade|Malegaon|Bhikhiwind|Gunderdehi|Batala|Kannad|Churah|Pukhri|Saho|Dharwala|Durgkondal|Dharmsala|Nawabganj|Lad Bharol|Padhar|Kotli|Bhadrota|Saraipali|Deoli|Sinapali|Chaupal|Ronhat|Siddhapura|Melchhamunda|Sohela|Bargarh Sadar|Attabira|Gaisilet|Mihinpurwa Motipur|Ramnagar|Belaghar|Thotlavalluru|Lakkavarapukota|Allur|Ponneri|Manjhi|Kapadvanj|Lunawada|Suar|Dwarahat|Kaler|Raipur|Ranikhet|Bihta|Sahara|Sikanderpur|Bageshwar|Sindkhede|Pansemal|Amalner|Obra|Sirsi|Sorab|Kunigal|Madhugiri|Tumakuru|Doddaballapura|Bangalore (North)|Channagiri|Hosanagara|Koppa|Mudigere|Chikmagalur|Belur|Hassan|Puttur|Beltangady|Jagalur|Mohanpur|Itkhori|Kanha Chatti|Chitradurga|Bommanahal|Krishnarajpet|Krishnarajanagara|Sulya|Tarikere|Arsikere|Kiratpur|Hasanpur|Hunsur|Heggadadevanakote|Arkalgud|Channarayapattana|Nagamangala|Pandavpura|Chandgad|Srirangapatna|Mandya|Mananthavady|Belagavi|Honavar|Kundapura|Sherghati|Barachatti|Harlakhi|Kochadhamin|Makhdumpur|Ramsar|Ariyalur|Sidlaghatta|Kanakapura|Kolar|Punganur|Palakkodu|Bargur|Pochampalli|Vaniyambadi|Tirupathur|Anaicut|Thandrampet|Mundlamuru|Marripudi|K V Kuppam|Srikalahasti|Nagalapuram|Kalasapakkam|Kilpennathur|Kandachipuram|Arcot|Cheyyar|Vandavasi|Thiruvallur|Maduranthakam|Sulthanbathery|Gudalur|Chamrajnagar|Mettupalayam|Talappilly|Konni|Thiruvananthapuram|Perur|Gobichettipalayam|Nambiyur|Tiruppurnorth|Tiruppursouth|Palladam|Anthiyur|Perundurai|Kangeyam|Paramathi Velur|Sulur|Udayarpalayam|Kumbakonam|Valangaiman|Papanasam|Needamangalam|Nagapattinam|Nagri|Laikera|Kayathar|Thiruvattar|Radhapuram|Nanguneri|Srivaikuntam|Thoothukkudi|Vedasandur|Natham|Vadipatti|Madurai North|Madurai East|Manapparai|Marungapuri|Singampunari|Oddanchatram|Melur|Iluppur|Ponnamaravathi|Thiruppathur|Budalur|Alangudi|Thirumayam|Karaikkudi|Madurai South|Kalligudi|Kalaiyarkoil|Devakottai|Ilayangudi|Rajasingamangalam|Sathankulam|Eral|Tiruchendur|Aravakurichi|Dindigulwest|Athoor|Viluppuram|Kuthalam|Tharangambadi|Kadayanallur|Peravurani|Rasipuram|Namakkal|Pethanaickanpalayam|Thuraiyur|Pappireddipatti|Kalvarayan Hills|Attur|Sankarapuram|Chinnasalem|Jhinkpani|Khamar|Raruan|Hindol|Bolagad|Kusheshwar Asthan|Debagarh|Banigochha|Purunakot
+Calamba|PH||6
+Klang|MY||5
+Kallang|SG||5
+Kalna|323||4
+Kalanwali|49||4
+Kalanaur|77||4
+Kalamb|484||4
+Kallangur|AU||4
+Khalandrion|GR||4
+Kelenfoeld|HU||4
+Klangenan|ID||4
+Kelaniya|LK||4
+Klaeng|TH||4
+Kalanaur|226|1|3
+Calangute|577|2|3
+Kalna I|323||3|T
+Kalamb|1||3|T
+Kalan|60||3|T
+Qalamabad|641||3|T
+Kalamb|111||3|T
+Clanton Park|CA||3
+Calne|GB||3
+Qalansuwa|IL||3
+Khaleni|581|3
+Kelnor|321|4
+Kelendapali|534|5
+Kelangkania|725|6
+Kelan Devi|441|7
+Kelambakkam|718|8
+Kalnai|34|9
+Kallana|251|10
+Kallambella|24|11
+Kalandri|50|12
+Kalanadu|515|13
+Kalamboli|369|14
+Kala Amb|51|15
+Khelan|583|16
+Kalan|611|17
+Kalanoi|87|18
+Kaleana|202|19
+Kalandarpura|26|20
+Kalandra|249|21
+Kalanpur|462|22
+Kalan Ghat|207|23
+Kalan|207|24
+Kelniya|460|25
+Kalen ki Dhani|280|26
+Kalana|85|27
+Kalan|376|28
+Kalan|677|29
+Kelansar|194|30
+Khelana|207|24
+Kalanutala|98|31
+Kalnabad|240|32
+Kalanapali|534|33
+Kallambalam|473|34
+Kalampura|181|35
+Kalhni|143|36
+Kalhani|143|36
+Kalana|460|37
+Khelan|143|38
+Kalnagrad|641|39
+Kalang|163|40
+Khalantu|53|41
+Khalana|53|42
+Kalna|53|43
+Kalna|53|44
+Khalanti|45|45
+Kalano|45|46
+Kalani|344|47
+Kalanpur|638|48
+Khalnag|51|49
+Khalantu|51|50
+Kheleno|208|51
+Kelanpura|345|52
+Kalanaur|638|53
+Kala Amb|51|54
+Kalana Jatan|280|52
+Kalana|280|52
+Kalanjrakhera|531|55
+Kallanheri|72|56
+Khalan Godri|481|57
+Kalambha|481|57
+Kalambi|481|58
+Kalandi|136|59
+Kaland|136|59
+Kalanjan|136|59
+Kellanpur|531|60
+Kalanjari|561|61
+Kalanjri|136|62
+Kalandargarh|572|63
+Kallampalli|764
+Kallempalli|680|64
+Kalhana|104|65
+Khelan|521|66
+Kalena|294|67
+Qalandargarhi|294|67
+Kalhangargi|229|68
+Kalambar Buzurg|121|69
+Kalambar Khurd|121|69
+Kalambar|121|70
+Qalandarpur|146|71
+Kalan|250|72
+Kalandarnagar|250|72
+Kalanucheru Tanda|376|73
+Kalan Sarai|220|74
+Kalenapur|464|75
+Kalenapur|464|76
+Kalhanpur|464|76
+Kallanpur|245|77
+Kalani|286|78
+Kalan|286|79
+Kalanka|253|80
+Kelanpur|535|81
+Kalani|566|82
+Khelnagve|479|83
+Khelna|1|84
+Kalanpur|236|85
+Kalhanuan|544|86
+Kalani|544|87
+Kalamba Mahali|361|88
+Kalamba|361|89
+Kalandri|481|90
+Kalhanwan|330|91
+Kalna|348|92
+Kalanuan|467|93
+Kalna|135|94
+Khalanga|200|95
+Kelangah|306|96
+Kalanaur Kalan|77|1
+Kallan Khera|154|97
+Kalani|20|98
+Qalandar Khera|92|99
+Kalanpur Jamal|301|100
+Kalnapur|47|101
+Kalmapur|47|102
+Kalmapur|47|103
+Kalna|332|104
+Kalandar Purwa|358|105
+Kalandarpur Dewa|233|106
+Kalandarpur|233|106
+Kalan|76|107
+Kalandar Khera|154|108
+Kalandarpur|154|108
+Kalandar Khera|92|109
+Kalanpur|325|110
+Kalampur|562|111
+Kalan Garhi|92|109
+Kalandarganj|92|112
+Kalandarpur|700|113
+Kalandarpur|700|114
+Kalambi Pada|370|115
+Kalambhir|262|116
+Kalaniyan|565|117
+Kalhan|233|118
+Kalhans|233|118
+Kalambul|1|119
+Kallanpur|702|120
+Kalanpur|248|121
+Kalan|611|122
+Kalandarpur Khurd|463|123
+Kalandarpur|463|123
+Kalenan|233|106
+Kalandarpur|233|124
+Kalani|558|125
+Kalhans Purwa|233|106
+Kalandar Jot|233|126
+Kelani|346|127
+Kalan|240|32
+Kalandar Jot|463|128
+Kalania|233|126
+Kalnian|359|129
+Kalandarnagar|319|130
+Qalampor|610|131
+Kalandar|38|132
+Kalandarha|319|133
+Kalan|319|133
+Kalani Kalan|319|133
+Kalani Jot Baha|319|133
+Khalanga Kotha|319|133
+Khalanga|233|126
+Kalandarpur|248|134
+Kalandarpur|337|135
+Khalangwa|319|133
+Kalan Naugarh|319|136
+Khalanga|461|137
+Kalan|38|138
+Kalan|337|139
+Khalanga Raja|319|136
+Khalanga Rani|319|136
+Khalanga|319|136
+Kalanga Babu|634|140
+Khalanga|634|140
+Khalanga Badar|634|140
+Khalanga|634|141
+Kalnan Khor|359|142
+Khelan Gund-i-Musa|610|143
+Khalanga|231|144
+Kalenwa|634|140
+Kalani Buzurg|231|145
+Kalani|231|146
+Kalani Urf Tandwa|231|146
+Kalani|231|147
+Khelan|340|148
+Khalheni|581|149
+Khalendha|543|150
+Kalan|597|151
+Kala Nangal|226|152
+Khalnu|180|153
+Kalna|180|154
+Kalani|97|155
+Kalandarpur|348|156
+Kalan ka Pura|348|157
+Kalangan|188|158
+Kalni|288|159
+Kala Nal|288|160
+Kalambu|370|161
+Khalane|482|162
+Kalanjar Uttar|524|163
+Kalankpur|653|164
+Kale Nangal|226|165
+Kalangi|480|166
+Kalan Bahadurpur|47|101
+Kalnanpur|47|102
+Kalen|288|167
+Kalando|288|168
+Kalanun|288|169
+Kalans|288|170
+Kalangpuri|394|171
+Kalangpuritola|394|171
+Kalangan|288|170
+Kalanauta|288|170
+Kalandreh|188|172
+Kalmpur|325|173
+Kala Amb|143|174
+Kalangehr|143|175
+Khalano|143|176
+Khalanun|143|177
+Kelenda|417|178
+Kalanada|26|179
+Khalna|774
+Khalna|525|180
+Kalandla Dogri|53|181
+Khalandon|51|182
+Kalenalli|18|183
+Kelenda|534|184
+Kalangapali|534|185
+Kalangapali|534|184
+Kalangapali|534|33
+Kalangapali|534|186
+Kalangapali|534|187
+Kalangapali|534|188
+Kalandarpur|336|189
+Kalandpur|325|190
+Kalandarpur|92|112
+Kalanippakkam|718|8
+Kalangura|402|191
+Kalandibba|164|192
+Kallempudi|377|193
+Kalambhotlakhandrika|118|194
+Kalanji|422|195
+Kalan|66|196
+Kalanpara Muwara|176|197
+Kalanpur|662|198
+Kallanpur Tanda|124|190
+Kallanpur|82|199
+Khalna|346|200
+Kalandara|639|201
+Kalanada|109|202
+Kalnaun|346|203
+Kelhanpur|103|204
+Kalan ka Khera|308|205
+Kalandar Chak|332|206
+Kalana|450|207
+Khalana|262|208
+Kalamba|532|209
+Kalamb|205|210
+Kalen|338|211
+Kalana|330|91
+Kallangadi|515|13
+Kalnad|515|13
+Kalangi|18|212
+Kallambi|58|213
+Kalenahalli|24|11
+Kalnayakanhalli|24|214
+Kalenahalli|24|215
+Kalenhalli|24|216
+Kalenhalli|329|217
+Kalenhalli|328|218
+Kallenhalli|438|219
+Kelambi|58|220
+Kalanaginakatta|284|221
+Kalnagudige|284|222
+Kalenahalli|284|223
+Kalanamath|219|224
+Kalenahalli|219|225
+Kalanjila|276|226
+Kalanja|276|227
+Kallenahalli|438|228
+Kelnawadih|238|229
+Kaleanpur|589|230
+Kalea Nawadih|589|231
+Kallenahalli|283|232
+Kelanganahalli|341|233
+Kalenahalli|140|234
+Kalenahalli Koppal|127|235
+Kalenahalli|127|235
+Kalanja|276|236
+Kallenahalli|284|237
+Kallanayakanahalli|219|238
+Kalean|273|239
+Kale Narpatinagar|69|240
+Kalenahalli|127|241
+Kallambalu|127|242
+Kallenahalli|219|225
+Kalenahalli|219|243
+Kllenahalli|219|244
+Kallenahalli|140|245
+Kalenahalli|140|245
+Kalenahalli|140|246
+Kallenahalli|219|244
+Kalenahalli|219|244
+Khalnekarvadi|169|247
+Kallanakere|140|234
+Kallanakere|140|245
+Kallanahalli|140|245
+Kallanathapura|140|245
+Kalenahalli|140|248
+Kalenahalli|140|249
+Kallamputtur|356|250
+Kalanhatti|317|251
+Kalangir|18|252
+Kallanmane|18|183
+Kallanike|494|253
+Kalandara|238|254
+Kalana Kalan|238|255
+Kalna|152|256
+Kalanagin|414|257
+Kallangaon|411|123
+Kalanaur|406|258
+Kelan ka Par|321|259
+Kallankurichi|486|260
+Kalnayakanhalli|491|261
+Kallankuppe|495|262
+Kallanduru|170|263
+Kallampalle|281|264
+Kallankattur|265|265
+Kalanur|487|266
+Kalnaihalli|487|267
+Kalandira|722|268
+Kalanur|722|269
+Kalanipakkam|429|270
+Kalnatur|430|271
+Kellampalle|98|272
+Kellampalle|98|273
+Kalambattu|429|274
+Kalampalli|759|275
+Kalanjeri|759|276
+Kallandal|430|277
+Kallanai|430|278
+Kallandal|432|279
+Kalambazaar|720|280
+Kalanipakkam|430|281
+Kallankuttu|430|282
+Kallambedu|422|283
+Kallankole|718|284
+Kalanippakkam|718|284
+Kallangalu|356|285
+Kalangandi|356|285
+Kallanjeri|116|286
+Kalanhundi|493|287
+Kellamballi|493|287
+Kalampalaiyam|279|288
+Kallanpara|485|289
+Kallana Forest Bungalow|251|10
+Kalanjur|468|290
+Kallampottai|473|291
+Kalampalaiyam|279|292
+Kallankattuvalasu|489|293
+Kallankattupudur|489|294
+Kalamapalaiyam|489|294
+Kalampalaiyam|629|295
+Kallampalaiyam|629|296
+Kallampalaiyam|629|297
+Kallankattur|489|298
+Kallangulam|489|299
+Kallangattupudur|629|300
+Kallankattupudur|629|300
+Kallankattuvalasu|629|300
+Kallankuttaivalasu|355|301
+Kalangal|279|302
+Kallankulam|486|303
+Kallangudi|31|304
+Kalancheri|437|305
+Kalancheri|31|306
+Kalanjimodu|437|307
+Kallanattam|380|308
+Kelande|81|309
+Kelendamal|401|310
+Kalankaraipatti|378|311
+Kallankudi|187|312
+Kalanthamanal Sanarkudi|469|313
+Kalanthaparaikudiyiruppu|469|313
+Kalangadi|469|314
+Kalangarai|378|315
+Kallanparambu|378|316
+Kalangudi|378|315
+Kalanampatti|488|317
+Kallanur|488|317
+Kalane Tope|488|318
+Kallanai|151|319
+Kallampatti|151|320
+Kallandiri|151|321
+Kalanivasalpatti|27|322
+Kallampatti|27|323
+Kallankalaipatti|434|324
+Kallankattuvalasu|488|325
+Kallampatti|151|326
+Kallambatti|434|324
+Kallampatti|434|324
+Kallampatti|96|327
+Kalaniyapatti|96|328
+Kallampatti|96|328
+Kallampettai|434|329
+Kallanjippatti|434|329
+Kallanai|31|330
+Kalangudi|96|331
+Kalanivasal|96|332
+Kallankudi|434|333
+Kalanivasal|434|333
+Kallambal|151|334
+Kallanai|151|335
+Kallanai|434|336
+Kalangappulikottai|434|337
+Kalendal|434|338
+Kalangadankottai|434|338
+Kallankudi|434|337
+Kalangappuli|83|339
+Kalankudiyiruppu|378|340
+Kallamparai|378|341
+Kalankudiyiruppu|378|342
+Kallankattuvalasu|490|343
+Kalanjippatti|488|325
+Kalanampatti|488|344
+Kallanattanpatti|488|345
+Kalanjikuppam|432|346
+Kalanivasal|723|347
+Kalanivasal|723|348
+Klangad|721|349
+Kallampatti|721|349
+Kalanivasal Agraharam|31|350
+Kalanikkottai|31|350
+Kalanivasal|31|350
+Kallangulam|355|351
+Kalangani|355|352
+Kallangattupudur|355|301
+Kallanattam|70|353
+Kallanguttu|27|354
+Kalnad|265|355
+Kalnettu|719|356
+Kallankad|70|357
+Kallanattam|70|357
+Kalampatti|719|358
+Kallanatam|719|359
+Kelendeh|52|360
+Kalanda|553|361
+Kalanda|138|362
+Kalanda|263|363
+Kalang|426|364
+Kalnadih|273|365
+Kalanda|599|366
+Kalamba|555|367
+Khalamba|553|368
+Kalen|280|26
+Kalan|634|140

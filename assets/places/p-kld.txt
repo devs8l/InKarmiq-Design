@@ -1,0 +1,142 @@
+|Kaladhungi|Telhara|Khatav|Beri Pattan|Pawai|Aluva|Bagalkot|Chomu|Lawngtlai|Nagrota|Jammu|Lansdowne|Jaisalmer|Korba|Sailana|Rampur|Nankhari|Kamrau|Sangrur|Kishanganj|Omarga|Muddebihal|Rajnandgaon|Ardhapur|Bodhan|Panagar|Nagpur Rural|Lateri|Khirkiya|Bhikangaon|Bhainsdehi|Dhurki|Surapur|Parvathagiri|Kaddam Peddur|Jabalpur|Dudhi|Sakri|Naugawan Sadat|Makloor|Bironkhal|Syalde|Mankapur|Harraiya|Kunda|Majalta|Thandla|Vadgam|Chandvad|Kotla|Chhuriya|Darlaghat|Mawana|Rishikesh|Pauri|Nandapur|Undrajavaram|Podia|Dewas|Dhoomakot|Jalali|Sondawa|Dohad|Sahara|Jainti|Haldwani|Nawabganj|Punasa|Udupi|Sagar|Byadgi|Bhadravathi|Kunigal|Doddaballapura|Mudigere|Ichak|Jagalur|Sulya|Arsikere|Kadur|Biraul|Jagitial Rural|Arkalgud|Nagamangala|Mantralayam|Vatakara|Tirur|Boarijor|Taljhari|Amdabad|Litipara|Bakhtiarpur|Jamner|Magadi|Malavalli|Harur|Chengam|Gingee|Gudalur|Pattambi|Ponnani|Mannarkad|Kothamangalam|Kolabira|Kulithalai|Iluppur|Tiruchuli|Devakottai|Ilayangudi|Dindigulwest|Musiri|Kankadahad|Parajang|Kochinda|Barkot|Athmallik|Khajuripada
+Qeladize|IQ||5
+Kaladi|145||4
+Caldas Novas|BR||4
+Caledon|CA||4
+Caldas|CO||4
+Kladno|CZ||4
+Caldas da Rainha|PT||4
+Ceeldheer|SO||4
+Caledonia|US||4
+Caldwell|US||4
+Kaladhungi|124|1|3
+Caldera|CL||3
+Kladow|DE||3
+Caldes de Montbui|ES||3
+Caledon|ZA||3
+Khel Deshpande|350|2
+Kaledhon|483|3
+Kaldabi|87|4
+Kalda|107|5
+Kaladi|251|6|||कालडी
+Kaladgi|492|7
+Kala Dera|208|8
+Kaladan|576|9
+Kaldgiran|202|10
+Kaladabar|202|11
+Kaldhunga|240|12
+Kala Dungarwala|207|13
+Kaldamar|392|14
+Kelda|80|15
+Kaleda|53|16
+Khaldhar|53|17
+Khaldi|51|18
+Kaladi|67|19
+Khalda|442|20
+Khaldi|442|20
+Kaldeo Limbala|111|21
+Kaldevanhalli|302|22
+Kaldabri|84|23
+Kaladgaon|121|24
+Kaldurti|115|25
+Kaladumar|210|26
+Kaldongri|481|27
+Kaladeo|12|28
+Kaldhar|535|29
+Kaldha|529|30
+Kaldongri|315|31
+Khalladamar|458|32
+Kaladevabahalli|496|33
+Kalleda|10|34
+Kalleda|691|35
+Kaladei|210|36
+Kaldomri|624|37
+Kaldara Pada|262|38
+Kaladabra|562|39
+Kalleda|115|40
+Khaldhar|240|41
+Khalduwa Talla|346|42
+Khalduwa Malla|346|42
+Kale Din|233|43
+Kaladinpur|319|44
+Kaldaswapur|97|45
+Khel da Thil|22|46
+Kaldena|199|47
+Kaleda|331|48
+Kheldari|482|49
+Kaldun|188|50
+Kaldabri|84|51
+Kaldwar|45|52
+Khaladpur|136|53
+Khaldhar|569|54
+Kaldhung|240|55
+Kalladi|168|56
+Kaldhari|255|57
+Kaldipalle|403|58
+Kaladeh|268|59
+Keldhar|240|60
+Khaldhar|346|61
+Keldi|580|62
+Kaldoban Muwara|409|63
+Kaladagar|580|62
+Kaladhuda|308|64
+Kaladongra|346|65
+Kaladeo|124|66
+Keladandi|322|67
+Kaladev|253|68
+Kalladi|494|69
+Keladi|58|70
+Keladipur|58|70
+Kalledevar|475|71
+Kaladanahalu|58|72
+Kaldasipalya|24|73
+Kaldevanhalli|329|74
+Kaldevarhalli|329|74
+Kalledevargudi|284|75
+Kaladawar|218|76
+Kalledevarapura|438|77
+Kaladambe|276|78
+Kaldevarahalli|219|79
+Kalle Devarahalli|284|80
+Kaladih|273|81
+Kalleda|690|82
+Kalladakoppal|219|83
+Kaladevanahalli Hosur|140|84
+Kalladevakunta|162|85
+Kallad|165|86
+Kaladittara|145|87
+Kalladka|276|78
+Kaldigra|396|88
+Kaldi Bita|456|89
+Kala Diara|411|90
+Kaldam|457|91
+Kala Diara|103|92
+Khalad Kourd|205|93
+Khalad Budrukh|205|93
+Kalladevanhalli|495|94
+Kalladapalya|24|73
+Kaldevanhalli|140|95
+Kaladaspura|781
+Kalladippatti|265|96
+Kalladavi|430|97
+Kalladikuppam|432|98
+Kalladi|116|99
+Kalladattur|357|100
+Kaladittara|145|101
+Kalladipatta|357|100
+Kalladikkod|357|102
+Kallad|251|103
+Kelda|401|104
+Kalladai|490|105
+Kaladipatti|96|106
+Kaladipappankulam|436|107
+Kalladiyendal|434|108
+Kalladittidal|434|109
+Kaladipatti|488|110
+Kalladippatti|27|111
+Kalada|263|112
+Kalda|263|113
+Kelda|68|114
+Kelda|599|115
+Kaladhuni|553|116
+Kaladi|402|117

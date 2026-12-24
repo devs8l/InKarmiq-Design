@@ -1,0 +1,100 @@
+|Nambol|Orvakal|Uyyalawada|Chawngte|Tamenglong West|Giddalur|Khamnor|Morinda|Ghiror|Derapur|Kudra|Shahganj|Robertsganj|Maihar|Maharajganj|Rae Bareli|Kishtwar|Saho|Durgkondal|Gangavaram|Dunguripali|Ulunda|Cherla|Dumbriguda|Krosuru|Pottangi|Kapkot|Darauli|Hosdurg|Hunsur|Krishnarajpet|Kanakapura|Kaluvoya|Heggadadevanakote|Kotagiri|Kottarakkara|Kozhenchery|Kollegal|Udayarpalayam|Kanke|Torpa|Noamundi|Srirangam|Karaikkudi|Kalaiyarkoil|Paramakudi|Tiruvadanai|Sathankulam|Kolli Hills|Turumunga|Athmallik|Oyan Circle
+Uige|AO||6
+Oita|JP||6
+Uijeongbu-si|KR||6
+Uyo|NG||6
+Oyo|NG||6
+Oyama|JP||5
+Ouidah|BJ||4
+Oiapoque|BR||4
+Oeiras do Para|BR||4
+Oeiras|BR||4
+Oyo|CG||4
+Oyonnax|FR||4
+Oyem|GA||4
+Oyam|GA||4
+Oyama|JP||4
+Oiso|JP||4
+Oi|JP||4
+Oyanomachi-noboritate|JP||4
+Oyabe|JP||4
+Oizumi-gakuencho|JP||4
+Oizumimachi|JP||4
+Uiju|KP||4
+Uiwang|KR||4
+Ouislane|MA||4
+Oyan|NG||4
+Uithoorn|NL||4
+Oisterwijk|NL||4
+Oeiras|PT||4
+Oyrat|TM||4
+Uyovu|TZ||4
+Oildale|US||4
+Uychi|UZ||4
+Oyim|UZ||4
+Oinam|537|1|3
+Oyan Circle|252||3|T
+Ouinhi|BJ||3
+Oytograk|CN||3
+Oymak|CN||3
+Oyten|DE||3
+Oi Man Estate|HK||3
+Oyama|JP||3
+Oyamazaki|JP||3
+Oyugis|KE||3
+'Uyun al Jiwa'|SA||3
+Uyyalavada|162|2
+Uyyalavada|748|3
+Uiphum|576|4
+Oinamlong|538|5
+Uyyalavada|98|6
+Uiava|443|7
+Oind|75|8
+Oi|146|9
+Uinchha|464|10
+Uirapur|464|10
+Oyana|544|11
+Oina|200|12
+Oini Misra|624|13
+Oini Chaube|624|13
+Uilla|65|14
+Oi|92|15
+Oya|92|16
+Oyan|585|17
+Uil|288|18
+Uitola|394|19
+Uyyalamadugu|734|20
+Oinbasari|635|21
+Oinlachhat|635|22
+Uyyalamadugu|689|23
+Oyya|734|24
+Uyyandana|752|25
+Uyyalumamidipadu|168|26
+Uingia|450|27
+Oini|46|28
+Oyulat|515|29
+Uyigaudanahalli|127|30
+Uyigonahalli|140|31
+Uyamballi|495|32
+Uyyalapalli|118|33
+Uyamballi|127|34
+Uyilatti|116|35
+Oyur|472|36
+Uiakkad|468|37
+Uyilnattam|493|38
+Uyattappallam|486|39
+Oyana|81|40
+Uyur|618|41
+Uisia|52|42
+Uyyakkondantirumalai|27|43
+Uyyakkondan Siruvayal|434|44
+Uyyakkondan|434|44
+Oiyavandan Pudukudi|434|45
+Oiyavandan|434|45
+Oyyanendal|83|46
+Oyikkottai|83|47
+Uyarattukudiyiruppu|378|48
+Oyanguli|355|49
+Uinkola|179|50
+Oida|553|51
+Oyan|252|52

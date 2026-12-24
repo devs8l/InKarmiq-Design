@@ -1,0 +1,233 @@
+|Vijayraghavgarh|Olpad|Porompat|Diskit|Kheenvsar|Baytoo|Jamnagar Rural|Khurai|Ramganj Mandi|Ramgarh Shekawati|Julana|Gharaunda|Dhami|Lansdowne|Malsisar|Patiyali|Dataganj|Bilgram|Sawayajpur|Jalaun|Nowgong|Bilasipara Pt|Agamoni|Jaora|Bandipora|Farrukhnagar|Bhadra|Hisar|Kupwara|Theog|Nirmand|Taklech|Rohru|Dadahu|Alwar|Lachhmangarh|Kalsi|Niwai|Nadoti|Un|Sohagpur|Sangod|Nakodar|Dehradun|Dhanaulti|Nagina|Chirawa|Gabhana|Govindgarh|Jind|Iglas|Farrukhabad|Sepau|Bhognipur|Sarila|Mauranipur|Mahoba|Tansen|Chunar|Fatehpur|Kalan|Pawai|Raghurajnagar Nagareey|Sirathu|Kunda|Biswan|Chandpur|Naugawan Sadat|Rikhanikhal|Sambhal|Mankapur|Bironkhal|Thailisain|Utraula|Lambhua|Tanda|Jaisinghpur|Kadipur|Akbarpur|Shahganj|Nichlaul|Qaimoh|Sagri|Nizamabad|Chail|Rithi|Bhella|Bhalessa|Gangath|Keolari|Firozpur|Bali|Seepat|Sandila|Sitapur|Laharpur|Sidhauli|Korchi|Saluni|Dharwala|Jawali|Nawabganj|Rup Nagar|Anandpur Sahib|Nerwa|Pauri|Yamkeshwar|Kotdwara|Chaubatta Khal|Ukhimath|Pinapaka|Musafirkhana|Araku Valley|Addateegala|Chintapalle|Rajavommangi|Munchingi Puttu|Peda Bayalu|Rayagada|Jiyyammavalasa|Veeraghattam|Gummidipoondi|Rajgarh|Kanadiya|Tharali|Dhoomakot|Koilwar|Sumerpur|Ranikhet|Kaladhungi|Nainital|Mavli|Dhari|Garud|Bageshwar|Bhanoli|Pati|Bilaspur|Baheri|Aonla|Pilibhit|Kurtha|Makhdumpur|Koratagere|Tirthalli|Sringeri|Pombhurna|Puttur|Sakleshpur|Misrikh|Tirur|Kasba|Belchhi|Mohammdi|Shahabad|Mitauli|Gola Gokaran Nath|Dasapalla|Gania|Mandu|Latehar|Lohardaga|Ponnamaravathi|Tiruchendur|Kendujhar Town|Turumunga|Raruan|Patana|Barkatha|Naktideul|Khimiyang EAC|Naobaicha
+Kima Kieza|AO||6
+Cimahi|ID||6
+Kimhae|KR||6
+Ciamis|ID||5
+Kyimyindine|MM||5
+Khimki|RU||5
+Kayamkulam|347||4
+Kaimori|210||4||कीमोर
+Kaimori|210||4||कीमोर
+Kaimganj|246||4||कायमगंज
+Kaimur|544||4|D
+Cimitarra|CO||4
+Qiamdasht|IR||4
+Kimitsu|JP||4
+Kimokawa|JP||4
+Kimilili|KE||4
+Kimje|KR||4
+Kaiama|NG||4
+Kimry|RU||4
+Kimovsk|RU||4
+Kaimuki|US||4
+Kim Lien|VN||4
+Kaimur|543|1|3
+Kim|36|2|3||कीम
+Kiyamgei|603|3|3
+Khimiyang EAC|588||3|T
+Kimin SDO|631||3|T
+Qiemo|CN||3
+Kiminini|KE||3
+Kyamahungu|UG||3
+Cimarron Hills|US||3
+Kimi|160|4
+Khimsar|125|5
+Khimsar|321|6
+Khimrana|201|7
+Khimlasa|73|8
+Khimach|167|9
+Qaimsar|54|10
+Khimach Khera|195|11
+Kaimla|181|12
+Kaimli|53|13
+Kimar|240|14
+Kayamsar|196|15
+Khimai Nagla|612|16
+Kaimipur|295|17
+Kaimau|220|18
+Khimai ki Marhaiyan|220|19
+Kiamdi|206|20
+Kaimaha|286|21
+Kaimati|384|22
+Kaimari|384|23
+Kaimara|779
+Khimakhedi|80|24
+Kimsar|583|25
+Khimawali Dhani|225|26
+Kaim Khanian Gujranbas|460|27
+Kaimri|217|28
+Khimdari|641|29
+Kimti|53|30
+Kimcha|163|31
+Kim|53|32
+Kimoli|53|33
+Kimthua|51|34
+Kaimala|345|35
+Kaimla|345|36
+Kimora|569|37
+Kayamnagar Basri|26|38
+Kaima|441|39
+Kimagarh|699|40
+Khimara|216|41
+Kaimandi|167|42
+Kaimwala|193|43
+Kimari|569|44
+Kimoi|33|45
+Kimora|33|45
+Kaimnagar|301|46
+Kaimnagar Dudrajpur|301|46
+Kayamsar|196|47
+Khayamai|349|48
+Kaimasa|345|49
+Khiman Kheri|195|50
+Kaimawali|349|51
+Khimsepur|246|52
+Kaimara|440|53
+Kaimhan|464|54
+Kaimokhar|223|55
+Kaimari|197|56
+Kaimaha|564|57
+Kaimai|224|58
+Kaima|135|59
+Kaima|245|60
+Kaimgan|60|61
+Kaimuria|107|62
+Kaima|65|63
+Kaima|558|64
+Khimsara|97|65
+Kaimahra Kalan|47|66
+Kaimri|301|67
+Kaimukhia|562|68
+Kimar|240|69
+Kimsera Tok|240|69
+Kima|702|70
+Kaimi|233|71
+Kimoli|240|72
+Kimolisain|240|73
+Kimwari|240|73
+Kimoj|240|73
+Kiamdi Jot|463|74
+Kaiyam Jot|463|74
+Kaim Jot|463|74
+Kaimah|38|75
+Kaim Jot|461|76
+Khimajatpur|38|77
+Kiamuddinpur|38|75
+Kaimaspur|38|78
+Kiamuddinpur|461|79
+Kaimganj|200|80
+Kaiman|465|81
+Kaimi|465|81
+Kaimuh|596|82
+Khimanandpur|337|83
+Kiamuddinpur Patti|337|84
+Qayamuddinpur|558|85
+Kaimori|543|86
+Kiamgah|581|87
+Kimli|581|88
+Khimal|188|89
+Kimachi|62|90
+Kimawala|244|91
+Khimel|109|92
+Kaimadih|299|93
+Kaiman|220|94
+Kaiman|47|95
+Kaimara|47|96
+Kaimahra Purwa|47|96
+Kaimahra|47|96
+Kaimahra Wazirpur|47|96
+Kaimahra|47|95
+Kaimhara|47|66
+Kaimahra|47|66
+Kaima|47|97
+Kaimul|366|98
+Kaimultola|366|98
+Kimal|288|99
+Kimlahr|288|100
+Kimman|188|101
+Kaiman|325|102
+Kimi|325|102
+Kimatpur|75|103
+Kime Majra|75|104
+Kimia|53|105
+Kimoli|240|106
+Kimsari|240|107
+Kimsera|240|108
+Kimgadi|240|109
+Kimgaon|240|69
+Kimana|527|110
+Kayamgudem|689|111
+Kaima|700|112
+Kimkari|734|113
+Kimmuru|734|114
+Kimidipalle|734|115
+Kimiligadda|734|116
+Kimidipalle|734|117
+Kimidipilli|734|118
+Kyamunda|404|119
+Kimanayuduvalasa|753|120
+Kimmi|753|121
+Kimalur|422|122
+Khimakheri|86|123
+Khimana|211|124
+Kimani|287|125
+Kimukhet|240|126
+Qaimnagar|305|127
+Khimwara|109|128
+Kimkhola|346|129
+Khimua Pipal|124|130
+Kimu Khet|124|131
+Khima Khera|23|132
+Kimukan|124|133
+Kimu Tok|124|133
+Kimoli|450|134
+Kimoli|450|135
+Kimtoli|346|136
+Kimon|346|136
+Kimswar|451|137
+Kimkhet|451|137
+Kimar|451|137
+Kaimganj|82|138
+Kaimaria|322|139
+Kaimuan|322|140
+Kaimor|792
+Kaim|101|141
+Kaiman|101|141
+Kimdar Chak|639|142
+Kaiamganj|406|143
+Kyamenahalli|24|144
+Kimmane|58|145
+Kaimane|284|146
+Kimara|587|147
+Kaimana|276|148
+Kyamanhalli|219|149
+Kaima|47|150
+Kaimahrah|47|150
+Kaimalassheri|145|151
+Kaimi|94|152
+Kaima|103|153
+Kaimahra|175|154
+Kaimi|220|155
+Kaimahra|175|156
+Kaimata Banwari|175|156
+Kaim Sarai|175|156
+Kaimata Guli|175|156
+Kaimahra|175|157
+Kaimahri|175|157
+Khaiman Purwa|175|156
+Kaimi Bhur|175|156
+Kaima|555|158
+Kimhirakhani|555|159
+Kimo|632|160
+Kaima|398|161
+Kaimo|399|162
+Kimanur|96|163
+Kayamoli|378|164
+Kimurdoli|179|165
+Kimirdaposi|179|166
+Kimirda|138|167
+Kimradih|179|168
+Kimania|218|169
+Kaimsipal|68|170
+Khimiyang|588|171
+Kimin|158|172

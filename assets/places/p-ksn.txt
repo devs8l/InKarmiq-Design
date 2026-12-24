@@ -1,0 +1,131 @@
+|Dachepalle|Jhajjar|Paraswada|Daskroi|Manesar|Tikken|Bahal ST|Nilokheri|Dadri|Theog|Baghpat|Gautam Budh Nagar|Jaipur|Joura|Baddi|Kaithal|Narharpur|Revally|Achalpur|Akola|Daryapur|Kethepally|Bela|Jaunpur|Surajgarh|Obra|Machhlishahr|Bahraich|Maharajganj|Sambhal|Thailisain|Dhoomakot|Kamareddy|Lambhua|Illanthakunta|Chail|Etapalli|Charama|Khanpur ST|Bhulath|Mukerian|Sitapur|Dhanora|Dharmsala|Kangra|Nawabganj|Kotli|Yamkeshwar|Narasaraopet|Kalyanasingpur|Kashipur|Rayagada|Chhindgarh|Nizampatnam|Meghraj|Dhari|Dhaulchhina|Bhiloda|Idar|Ballia|Imamganj|Sagar|Byadgi|Karkal|Kudligi|Sonbarsa|Auraiya|Mutharam Manthani|Kundapura|Chanchal II|Pachora|Masaipet|Simhadripuram|Badvel|Udayarpalayam|Pattukkottai|Odagaon|Kolebira|Madurai North|Natham|Manapparai|Melur|Devakottai|Tisayanvilai|Puducherry|Majhgaon|Gawan|Dhanwar|Charamal|Tikabali|Chaubatta Khal|Bironkhal
+Kashan|IR||6
+Kashan|IR||6
+Khasnahzan|IQ||5
+Kasangati|UG||5
+Cassanguidi|AO||4
+Xangongo|AO||4
+Cessnock|AU||4
+Casa Nova|BR||4
+Xanxere|BR||4
+Kasangulu|CD||4
+Xanten|DE||4
+Xanthi|GR||4
+Cesena|IT||4
+Cesano Maderno|IT||4
+Cassano Magnago|IT||4
+Cesano Boscone|IT||4
+Kesennuma|JP||4
+Kesan|TR||4
+Kassambya|TZ||4
+Kasanje|UG||4
+Xenia|US||4
+Casanay|VE||4
+Kasempa|ZM||4
+Keshampet|376||3|T
+Xangri-la|BR||3
+Xambabazar|CN||3
+Cesenatico|IT||3
+Cassano d'Adda|IT||3
+Kasanda|UG||3
+Kasambya|UG||3
+Kesanupalle|752|1
+Kasni|606|2
+Kasangi|335|3
+Kasandra|352|4
+Kasan|225|5
+Kasambal|143|6
+Kasni Kalan|306|7
+Kasni Khurd|306|7
+Kasan Basti|181|8
+Kasni|668|9
+Kashna|53|10
+Kashmabad|561|11
+Kasna ki Marhaiya|563|12
+Kasna|563|12
+Kasenaplli|683|13
+Keshampura|131|14
+Kasambhowal|45|15
+Kasan|607|16
+Keshanpuri|394|17
+Keshampet|692|18
+Kasampur|479|19
+Kasampur|350|20
+Kasampur|479|21
+Kasanguda|122|22
+Khasni|354|23
+Khasanpur|200|24
+Kasni|196|25
+Kasnar|624|26
+Kasnahi|200|27
+Kasmapur|336|28
+Kasna|92|29
+Qasampur|702|30
+Kasani|240|31
+Kasana Walla|240|32
+Kasempalli|685|33
+Khasna|38|34
+Kasanapalli|679|35
+Kasendha|558|36
+Kasansur|366|37
+Kesanpuri|394|38
+Kasendhi|43|39
+Kasendah|43|39
+Khassan|185|40
+Kasana|215|41
+Kasmapur|47|42
+Kesnir|366|43
+Khas Narwana|188|44
+Khas Nadehr|188|45
+Kasambha|325|46
+Kasan|143|47
+Kasani|240|48
+Kesanapalle|752|49
+Kesanaguda|404|50
+Khas Nalpawand|767
+Kasanakhal|404|51
+Kasnadara|404|51
+Kesangi|404|50
+Kesangi|404|52
+Kasanpal|658|53
+Kasanavaripalem|738|54
+Kesanivandlapalem|738|54
+Kasana|663|55
+Kasani|124|56
+Kasan|346|57
+Kasangad|663|58
+Kasanpur|74|59
+Kashans|332|60
+Kesangha|238|61
+Kasangadde|58|62
+Kasambi|475|63
+Kasanamakki|494|64
+Kesanakere|761|65
+Kasnagar|71|66
+Kasnapur|663|55
+Keshampur|462|67
+Kesanapalli|680|68
+Kesani|494|69
+Kshempur|144|70
+Kasampura|205|71
+Kasanpalli|137|72
+Kasanuru|278|73
+Kesampalli|278|74
+Kasankottai|486|75
+Kasangadu|31|76
+Kesanda|555|77
+Kashantoli|395|78
+Kesaneri|151|79
+Kasampatti|488|80
+Kesanambalakkaranpatti|27|81
+Kesampatti|151|82
+Kesani|434|83
+Kasangathan Sanarkudi|469|84
+Kasantittu|99|85
+Kesna|52|86
+Khesnaro|235|87
+Khesnal|235|88
+Kasanda|68|89
+Keshanaju|402|90
+Kasani|240|91
+Kasani|240|92

@@ -1,0 +1,293 @@
+|Salumbar|Salon|Nawanshahr|Mangrulpir|Patan|Ichagarh|Indi|Bodhan|Wardha|Gangadtalai|Quepem|Seloo|Barrackpur II|Ganderbal|Mandi|Haveli|Mankote|Qalamabad|Arki|Dhami|Tekmal|Samrala|Chakarnagar|Valangaiman|Risod|Rajarhat|Bali Chowki|Chachyot|Thunag|Aut|Pangna|Bagshad|Kupwara|Ashla|Kumarsain|Ani|Shimla Rural|Theog|Kotkhai|Rampur|Nankhari|Jubbal|Solan|Narag|Nahan|Pachhad|Pajhota|Rajgarh|Saharanpur|Gangapur|Deoband|Ashti|Kalameshwar|Chandur Railway|Jhadol|Badgaon|Sangod|Jhalrapatan|Bhim|Sikandrabad|Patran|Joshimath|Khairagarh|Rajnandgaon|Buhana|Sindkhed Raja|Nabha|Chamkaur Sahib|Rup Nagar|Parli|Ambejogai|Baloda Bazar|Nagri|Arjunda|Abhanpur|Palam|Yavatmal|Hinganghat|Wani|Patiyali|Lakhnadon|Barghat|Hanwada|Kamptee|Nandigama|Pohri|Sawayajpur|Maksoodangarh|Bhognipur|Charkhari|Pichhore|Barshitakli|Chand|Nandgaon Khandeshwar|Bhainsdehi|Tiosa|Amravati|Murtijapur|Karanja|Washim|Arni|Lakhani|Bhander|Bhiwapur|Warora|Darwha|Bishrampur|Jaunpur|Lalganj|Jhajjar|Bighapur|Mahmudabad|Adhaura|Mohanlalganj|Tirora|Pusad|Shopian|Vemulawada|Illanthakunta|Faizabad|Tanda|Kadipur|Jalalpur|Moungri|Nagseni|Phigsoo|Ramkote|Kathua|Pathankot|Allahabad|Mukerian|Kakira|Bhokardan|Gunderdehi|Batala|Kukarmunda|Waraseoni|Khairlanji|Chandvad|Gurdaspur|Dasua|Dongargarh|Masturi|Palari|Bhatgaon|Churah|Saluni|Pukhri|Saho|Chamba|Bhattiyat|Dharwala|Kangra|Bhawarna|Holi|Baroh|Jawalamukhi|Rakkar|Dehar|Siddhapura|Parwanoo|Junga|Chirgaon|Behat|Y Ramavaram|Pauri|Mawana|Garhmukteshwar|Raigarh|Amethi|Tiruporur|Tirukalukundram|Rowthulapudi|Hussainganj|Gadiras|Paralakhemundi|Petlawad|Dhari|Guthani|Dhaulchhina|Barauli|Konch|Akorhi Gola|Madanpur|Shikaripura|Tirthalli|Pombhurna|Nawada|Chamorshi|Lakhisarai|Mysuru|Bakhri|Nanjangud|Lakshmipur|Kishanganj|Samastipur|Hardoi|Karjat|Kunigal|Vandavasi|Udayarpalayam|Odagaon|Thethaitangar|Jaldega|Budalur|Iluppur|Thirupparankundram|Kalligudi|Aruppukkottai|Sivaganga|Thiruppuvanam|Mudukulathur|Devakottai|Tirukkoyilur|Ulundurpettai|Namakkal|Pappireddipatti|Kolli Hills|Pethanaickanpalayam|Itamati|Kawakol|Sono|Chakai|Mahulpalli|Debagarh|Barkot|Purunakot
+Slough|GB||5
+Salur|753||4
+Selu|106||4
+Slutsk|BY||4
+Slonim|BY||4
+Salou|ES||4
+Salo|FI||4
+Salon-de-Provence|FR||4
+Selong|ID||4
+Selogiri|ID||4
+Selouane|MA||4
+Slupsk|PL||4
+Slobozia|RO||4
+Slobodskoy|RU||4
+Slobodka|RU||4
+Shelui|TZ||4
+Salor|UZ||4
+Salumbar|23|1|3
+Salon|92|2|3||सलोन
+Saluzzo|IT||3
+Slobozia|MD||3
+Slubice|PL||3
+Salonta|RO||3
+Slovyansk|UA||3
+Slobozhanske|UA||3
+Saloh|522|3|2
+Shelu Buzurg|361|4
+Selud|257|5
+Salukdih|455|6
+Salotgi|302|7
+Salorah|115|8
+Salod|9|9
+Sallopat|326|10
+Salauli|578|11
+Selu|9|12
+Salua|505|13
+Salura|640|14
+Saluni|611|15
+Salotri|611|16
+Salotri|611|17
+Shalon|641|18
+Salog|45|19
+Salaun|53|20
+Salojpalli|137|21
+Salaudi|153|22
+Salokhra|249|23
+Sellur|437|24
+Shelu|361|25
+Sluice Gate|505|26
+Shaloi|143|27
+Salogi|143|28
+Salaur|143|29
+Shalog|143|28
+Salut|143|29
+Salo|143|30
+Shalog|143|31
+Shalaut|143|32
+Shalubatha|641|33
+Shalogh|143|34
+Shalao|143|34
+Shalota|53|35
+Shaloa|143|34
+Salor|163|36
+Salog|53|37
+Salaunbag|53|37
+Shalog|53|38
+Shalog|53|39
+Saluna Dogri|53|40
+Shalog|53|41
+Shalu|53|41
+Salaokru|53|42
+Shalot|53|42
+Shalomna|45|43
+Shalogra|45|43
+Shalaot|51|44
+Salauni|51|45
+Saloh|51|46
+Shalogni|51|47
+Shalog|51|48
+Salot|51|47
+Salauni|72|49
+Salauna|64|50
+Saloda|64|50
+Salauni|72|51
+Salora|9|52
+Selu|481|53
+Salor Khurd|479|54
+Salukhera|23|55
+Salu|23|56
+Saloniyan|167|57
+Salotya|198|58
+Saloria|443|59
+Saloni|294|60
+Saleo|23|1
+Slona|104|61
+Salur|287|62
+Saloni|743|63
+Saloni|84|64
+Salod|196|65
+Shelu|293|66
+Saluwala|104|67
+Salho Mazra|75|68
+Salora|75|69
+Selu|297|70
+Selu|297|71
+Saloni|652|72
+Saloni|393|73
+Saloni|653|74
+Saloni|89|75
+Shelu|106|76
+Salorah Camp|115|8
+Saloda|1|77
+Selu Kate|9|9
+Selu|9|78
+Selu Khurd|1|79
+Salupura|612|80
+Selua|62|81
+Seluwa Kalan|62|82
+Salonpalli|150|83
+Selu|481|84
+Saluwandraguda|376|85
+Saloda|57|86
+Saloni|220|87
+Salota|228|88
+Selhupur|464|89
+Salua|564|90
+Salaura Asli|57|91
+Shelu Buzurg|350|92
+Shelu Khurd|350|92
+Salaunja|544|93
+Shelugund|479|94
+Selu|315|95
+Salora Buzurg|479|96
+Salor Buzurg|479|97
+Salod|479|94
+Shelu|479|94
+Salora Khurd|479|97
+Shelu|350|98
+Shelu|361|99
+Shelu Khurd|361|100
+Shelu|1|101
+Seloti|313|102
+Salon|270|103
+Seloti|481|104
+Salori|587|105
+Shelodi|1|106
+Salumdag|110|107
+Salauni Mehmanpur|200|108
+Salori|135|109
+Saludah|606|110
+Saloni|20|111
+Salona|47|112
+Salosoti|544|113
+Selhumau|154|114
+Selotpar|365|115
+Shelu Khurd|1|116
+Shelu Buzruk|1|116
+Shallut|621|117
+Salolpalli|679|118
+Salorpalli|679|119
+Saloni Babu|248|120
+Salona|461|121
+Selhupara|38|122
+Shlupal|461|123
+Saloha|22|124
+Shalog|585|125
+Saloge|581|126
+Sallolke|789
+Salor|180|127
+Salor|180|128
+Saluwal|523|129
+Salori|348|130
+Salhowal|215|131
+Salohrka|288|132
+Shelud|362|133
+Saloni|653|134
+Salho Chahal|226|135
+Shelu|567|136
+Selotpar Tola|335|137
+Selotpar|335|138
+Shelu|482|139
+Salhopur|226|140
+Salohar|215|141
+Saloni|84|142
+Saloni|299|143
+Saloni|652|144
+Saloni Khurd|755|145
+Saloni Kalan|755|145
+Salot Adwar|288|146
+Shalon|288|146
+Salon|288|146
+Salaut|288|147
+Salun|288|146
+Salora|288|148
+Salo|288|148
+Salon|288|148
+Shalun|288|149
+Shalo|288|150
+Sel Uparla|288|151
+Salun|288|152
+Salol|188|153
+Salota|288|146
+Salog|288|146
+Salaul|288|149
+Saloh|288|152
+Saloh|188|154
+Salon|288|155
+Salowa|188|156
+Saloha|188|157
+Salhun|188|158
+Salhur|789
+Salon|143|159
+Shelur|18|160
+Shalu Khurd|45|161
+Shalu Kalan|45|161
+Shalota|53|162
+Shalot|53|163
+Shaloli|792
+Saluni|72|164
+Selumalova|734|165
+Salonia|240|166
+Salaur Rasulpanah|136|167
+Salaur Khurd|136|167
+Saloni|701|168
+Salheona|90|169
+Salokhar|700|170
+Saluvankuppam|718|171
+Salur|718|172
+Salur|756|173
+Salonepur|46|174
+Selumur|658|175
+Sallo Ghati|526|176
+Salonia|199|177
+Salonia Bara|199|177
+Seluwa Kanla|124|178
+Selaur|46|179
+Saluyera|346|180
+Salona|232|181
+Salono Bigha|238|182
+Salukpur|76|183
+Salupratola|338|184
+Salur|58|185
+Saluru|58|186
+Salugudkoppa|58|186
+Selur|587|187
+Saluganj|119|188
+Selur|366|189
+Salona Chak|416|190
+Saluhundi|127|191
+Salauna|318|192
+Salhundi|127|193
+Salaun|549|194
+Selu Buzurg|1|79
+Salugoda|414|195
+Salukduba|790
+Salompur Dasraha|69|196
+Salauwa|220|197
+Shelu|369|198
+Salooni|288|147
+Salupalya|24|199
+Salukkai|430|200
+Saluppai|486|201
+Saluvanpettai|437|24
+Saluapalli|555|202
+Salutoli|395|203
+Seloiri|395|204
+Saluvampettai|31|205
+Sellukudi|96|206
+Sellur|151|207
+Saluppapillaiyarnattam|151|208
+Salukkuvarpatti|436|209
+Salur|434|210
+Saluppanodai|434|211
+Sellur|83|212
+Seluvatti|434|213
+Selugai|434|213
+Selom|719|214
+Sellur|719|215
+Seluvampatti|355|216
+Salur|265|217
+Selur|355|218
+Selur|265|217
+Selur|70|219
+Saluni|555|220
+Salukadih|119|221
+Shaloni|549|222
+Salonitanr|549|223
+Salohi|68|224
+Saloi|599|225
+Salohi|599|226
+Saluni|553|227
+Shelu|361|100

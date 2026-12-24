@@ -1,0 +1,260 @@
+|Jeelugu Milli|Bhanjanagar|Lahul|Jharia Cum Jorapokhar Cum Sindri|Garhbor|Bhaiyathan|Chaurai|Rahatgarh|Ranibundh|Shadhora|Jayal|Nowshera|Kharah Balli|Lansdowne|Bachannapet|Chirawa|Bharthana|Devanakonda|Bagshad|Kotgarh|Sikrai|Sapotra|Sohagpur|Tamia|Katol|Kalameshwar|Hingna|Modinagar|Hoshiarpur|Uchana|Chinour|Patiala|Dondi|Bemetara|Agra|Shahpura|Panagar|Ranjhi|Raichur|Koil|Harrai|Gormi|Seoni|Kurawali|Kurai|Sawayajpur|Devarakonda|Sikandra|Kulpahar|Fatehabad|Dharni|Shahpur|Akola|Dudhi|Bhiwapur|Brahmapuri|Surapur|Basoda|Kalwakurthy|Chinthapally|Ramannapet|Pali|Naigarhi|Pipariya|Kusmi|Kalan|Narsimhapur|Pawai|Nagod|Mirzapur|Koraon|Lalganj|Najafgarh|Nagina|Dhampur|Bahraich|Maharajganj|Manikpur|Amethi|Gonda|Mankapur|Syalde|Faizabad|Jaisinghpur|Sultanpur|Thangallapalli|Pharenda|Kashtigarh|Mutharam Mahadevpur|Kundam|Niwas|Bilaspur|Ghagwal|Nainpur|Bichhiya|Gondiya|Sakola|Pamgarh|Akaltara|Mahasamund|Malihabad|Chamba|Dindori|Pushparajgarh|Nandghat|Nawanshahr|Padhar|Bagbahra|Nuapada|Chaupal|Sarangarh|Saraipali|Pusour|Attabira|Salon|Araku Valley|Pottangi|Hukumpeta|Tuni|A Konduru|Vemsoor|Golugonda|Nathavaram|Madhira|Junagarh|Kundura|Kalyanasingpur|Jeypore|Paderu|Similiguda|Makkuva|Pachipenta|Ananthagiri|Podia|Malkangiri|Seethampeta|Hiramandalam|Kamavarapukota|Bapatla|Bichiwara|Kashipur|Suar|Garkha|Dhari|Kafligair|Amet|Katiya|Bhorey|Majhaulia|Medininagar Daltonganj|Mundargi|Madakasira|Bagepalli|Ballarpur|Vemanpally|Jamui|Bakhri|Adoni|Amarwara|Elkathurthy|Mutharam Manthani|Bailahongal|Tikari|Dobhi|Bahadurganj|Azamnagar|Shikaripara|Khargram|Palasi|Bilgram|Banaganapalle|Gospadu|Duvvur|Pedda Thippasamudram|Srinivaspur|Thamballapalle|Kurabalakota|Porumamilla|Veligandla|Pulicherla|Pellakur|Udumalaipettai|Narasinghpur|Dasapalla|Khunti|Gomia|Jaridih|Sonahatu|Bagmundi|Tamar I|Ichagarh|Torpa|Rania|Gudri|Murhu|Erki Tamar II|Goilkera|Dumri|Ghaghra|Gumla|Herhanj|Lohardaga|Balumath|Chandwa|Kuru|Jashpur|Kurdeg|Kersai|Thethaitangar|Kuchai|Saraikela|Parajang|Kendujhar Sadar|Pakribarawan|Kusheshwar Asthan|Chakai|Bengabad|Tikaetpali|Baudh Sadar|Phiringia|Thakurgarh
+Jilin|CN||7
+Zielona Gora|PL||5
+Jiladiguda|376||4
+Jielong|CN||4
+Zilina|SK||4
+Jilib|SO||4
+Zile|TR||4
+Jilasu|287||3|T
+Jilled Chowdergudem|376||3|T
+Zielonka|PL||3
+Jilugumilli|741|1
+Jilluba|241|2
+Jilang|159|3
+Jialgara|267|4
+Jhilwara|443|5
+Jhilmili|650|6
+Jhilmili|285|7
+Jhilla|73|8
+Jhilimunda|774
+Jhilimili|327|9
+Jhila|542|10
+Jayal|125|11
+Jila Dhak|87|12
+Jhil Pail|202|13
+Jiyalgaon|240|14
+Jialla|688|15
+Jhilali Dhani|196|16
+Jailal ka Nagla|249|17
+Jilledubudakala|162|18
+Jail|143|19
+Jailth|53|20
+Jhil Ka Mali|439|21
+Jhilpura|441|22
+Jhil Borna|216|23
+Jhilpipariya|285|24
+Jhilpa|481|25
+Jhilpi|481|26
+Jhilpi|481|27
+Jhilanwa|237|28
+Jilandari|215|29
+Jhil|195|30
+Jilleda|764
+Jhil Badera|224|31
+Jhil|104|32
+Jilawahi|653|33
+Jhilangakapa|655|34
+Jhil Gadaria|353|35
+Jilaharighat|210|36
+Jhilmili|210|37
+Jilaharighat|210|38
+Jilingera|91|39
+Jilupur Sehaur|349|40
+Jilheri|285|41
+Jiledarsingh ka Pura|307|42
+Jiledar ka Pura|307|42
+Jhilmili|62|43
+Jaili|146|44
+Zilapur|62|45
+Jhil ka Pura|782
+Jilgawan|220|46
+Jillapalli|122|47
+Jailapur Sikandra|464|48
+Jailwara|564|49
+Jhilra|353|50
+Jhilpi|479|51
+Jhilingpati|479|51
+Jhilpa|315|52
+Jileri|315|52
+Jaialpur|350|53
+Jhilimahwa|624|54
+Jhilbodi|481|55
+Jhilbori|587|56
+Jyalibench|496|57
+Jhilipur|12|58
+Jillella|681|59
+Zillah Parishad|122|60
+Zillah Parishad|694|61
+Jiloni|157|62
+Jilhari|78|63
+Jhilpiparia|216|64
+Jhil|55|65
+Jailal Nagra|60|66
+Jhilpani|120|67
+Jhilmila|107|68
+Jailpur|65|69
+Jhilwar|135|70
+Jhilli|348|71
+Jhilampur|135|72
+Jhiljhili|511|73
+Jhilmila|301|74
+Zillopur|301|75
+Jhilaura|336|76
+Jia Lal Khera|92|77
+Jialal Purwa|92|77
+Jailal Purwa|92|77
+Jhilang|565|78
+Zila Raja|700|79
+Zilla|700|79
+Jailal Jot|233|80
+Jhilahi|233|81
+Jhilgad|346|82
+Jhilmil|233|81
+Jilaudipur|248|83
+Zila|38|84
+Jilwa|38|85
+Jillela|679|86
+Jailalgarh|465|87
+Zilant|581|88
+Jilapalli|687|89
+Jhilmila|210|90
+Jilehti|142|91
+Jilahta|142|91
+Jhilmili|559|92
+Jilcha|597|93
+Jhilwani|142|94
+Jailwara|142|95
+Jhilmili|365|96
+Jhilmilitola|365|96
+Jilda|742|97
+Jhilmili|408|98
+Jhilmila|408|99
+Jhilmili|417|100
+Jilauli|154|101
+Jilanda|288|102
+Jhilmila|400|103
+Jhilmila|582|104
+Jilang|582|104
+Jhilga|655|105
+Zaildar Da Khu|522|106
+Jilhan|143|107
+Jhilmila|417|108
+Jhilmila|525|109
+Jila Dogri|53|110
+Jildi|755|111
+Jhilgitar|755|111
+Jhilmila|417|112
+Jilari|90|113
+Jhilgitar|90|113
+Jhilminda|534|114
+Ziladar Purwa|92|115
+Zila|92|115
+Zila Dharampal|97|72
+Zila|97|72
+Jilada|734|116
+Jilgul|168|117
+Jilagalbanda|734|118
+Jilladipadu|756|119
+Jillakunta|750|120
+Jayalakshmipuram|178|121
+Jilledupudi|735|122
+Jilledubudi|735|123
+Jilugumadu|178|124
+Jilingdhar|190|125
+Jilgar|168|126
+Jilleru|404|127
+Jhilimiliaguda|168|128
+Jilapilli|734|129
+Jillabode|734|118
+Jhiliaguda|168|130
+Jilleduvalasa|753|131
+Jilguvalasa|753|132
+Jilagulupadu|734|133
+Jilleruguda|403|134
+Jilleruguda|403|135
+Jilerupadu|753|136
+Jilakarapeta|40|137
+Jilledipadu|753|136
+Jillellaguden|741|1
+Jilakaragudem|741|138
+Jillellamudi|738|139
+Jailana|258|140
+Jhilangapuri|452|141
+Ziletan-ka-Mazra|82|142
+Jilkabad|66|143
+Jilang Palla|124|144
+Jail|450|145
+Jilola|443|146
+Jhilwania|232|147
+Jhil|232|148
+Jhilbalia|105|149
+Jilia Jirhitoli|110|150
+Jyalawadgi|476|151
+Jilladikunta|758|152
+Jilakarapalli|491|153
+Jillalpalli|491|153
+Jilbili|587|154
+Jilera|683|155
+Jhilmil|549|156
+Jailakh|318|157
+Jyalibenchi|162|158
+Jhilmili|285|159
+Jilugala|693|160
+Jilalapalli|680|161
+Jyalikop|317|162
+Jhilmil|238|163
+Zilapirha|238|164
+Jhiljhili|414|165
+Jhillipara|411|166
+Jhilidabar|397|167
+Jhilli|418|168
+Jhilmilia|373|169
+Jailalpur|220|170
+Jillella|748|171
+Jillella|748|172
+Jillela|278|173
+Jilimamidivandlapalle|736|174
+Jillarapalli|170|175
+Jillavandlapalle|736|176
+Jillavaripalle|736|177
+Jillavandlapalle|736|177
+Jillela|278|178
+Jillellapadu|98|179
+Jiltavaripalli|281|180
+Jilapaturu|759|181
+Jillopanayakkanpalaiyam|629|182
+Jeilippatti|629|182
+Jilinda|277|183
+Jiliberena|555|184
+Jilinda|555|184
+Jilinga|618|185
+Jilingtanr|446|186
+Jilingtanrtoli|446|187
+Jiling Sereng|81|188
+Jiling|93|189
+Jiling Sereng|81|190
+Jiling Adar|455|191
+Jilingburu|618|192
+Jilingsereng|618|193
+Jilinggutu|52|194
+Jilingkel|618|195
+Jilugara|618|196
+Jilkula|52|197
+Jhilruan|52|197
+Jilingtoli|447|198
+Jilingsera|447|199
+Jilinga|447|200
+Jhilwahitoli|398|201
+Jailkhanatoli|399|202
+Jilanga|398|203
+Jiling|398|204
+Jilinga|399|205
+Jhilmili|454|206
+Jhilripatra|395|207
+Jiluwaintoli|395|208
+Jilinga|395|209
+Jilingbera|455|210
+Jilingda|455|210
+Jilingburu|455|211
+Jhili|263|212
+Jhiliposi|179|213
+Jilwaria|119|214
+Jhiloria|273|215
+Jilingtanr|235|198
+Jilimtanr|549|216
+Jilingtanr|235|217
+Jhilmili|37|218
+Jileju|556|219
+Jailamba|402|220
+Jhilimunda|553|221

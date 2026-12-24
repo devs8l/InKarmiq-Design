@@ -1,0 +1,294 @@
+|Dharapuram|Palani|Jaladanki|Sopore|Choutuppal|Tiruvottiyur|Kishni|Sangole|Udumbanchola|Gohad|Rupbas|Yadgir|Kiraoli|Raichur|Chityal|Nekkonda|Bhognipur|Peddakothapally|Lingal|Mungaoli|Yadagirigutta|Sirpur U|Kareli|Purwa|Manikpur|Syalde|Utraula|Chinnakodur|Bijapur|Bhaderwah|Jawar|Padua|Tirukalukundram|Kaikalur|Akividu|Madugula|Cheedikada|Butchayyapeta|Yelamanchili|Rambilli|Prathipadu|Gampalagudem|Munchingi Puttu|Bandhugaon|Peda Bayalu|Mangalagiri|Konta|Gidam|Ananthagiri|Srungavarapukota|Narayanpatana|M V 79|Dattirajeru|Jiyyammavalasa|Veeraghattam|Seethampeta|Burja|Hiramandalam|Ponduru|Etcherla|Gummidipoondi|Ponneri|Sondawa|Rudrapur|Khatima|Medininagar Daltonganj|Ipur|Savalyapuram H O Kanamarlapudi|Roddam|Bukkaraya Samudram|Mudigubba|Bathalapalle|Madhugiri|Gauribidanur|Devanahalli|Gorantla|Bagepalli|Kudligi|Kadur|Pedda Kadubur|Nandavaram|Kambadur|Beerpur|Sulthanabad|Ellandakunta|Karempudi|Bangalore (South)|Kollegal|Denkanikottai|Veldurthi|Mylavaram|Koilkuntla|Rudravaram|Nandyal|Simhadripuram|Lingala|Brahmamgarimattam|Chinthakommadinne|Chintamani|Thamballapalle|Chowdepalle|Hosur|Bangarapet|Shoolagiri|Krishnagiri|Palakkodu|Dharmapuri|Venkatagirikota|Pochampalli|Tirupathur|Uthangarai|Anaicut|Polur|Vellore|Thandrampet|Yerragondapalem|Gandlapenta|Cumbum|Varikuntapadu|Addanki|Maddipadu|Atlur|Puthalapattu|Penumuru|Irala|Katpadi|Thottambedu|Tiruttani|Kalasapakkam|Tiruvannamalai|Arcot|Chetpet|Gingee|Uthiramerur|Cheyyur|Maduranthakam|Marakanam|Udhagamandalam|Mettupalayam|Avanashi|Palladam|Perur|Kollam|Sathyamangalam|Gobichettipalayam|Nambiyur|Uthukuli|Tiruppursouth|Bhavani|Modakkurichi|Kangeyam|Mettur|Sankari|Tiruchengode|Kodumudi|Paramathi Velur|Pugalur|Sulur|Udumalaipettai|Virudhachalam|Ulundurpettai|Bhuvanagiri|Andimadam|Kumbakonam|Orathanadu|Thiruvaiyaru|Sankarankoil|Srivaikuntam|Karur|Manmangalam|Krishnarayapuram|Gujiliamparai|Vedasandur|Manapparai|Dindiguleast|Kulithalai|Oddanchatram|Melur|Kodaikanal|Srirangam|Manachanallur|Musiri|Iluppur|Thiruppathur|Thirumayam|Budalur|Devakottai|Karaikkudi|Aruppukkottai|Sivaganga|Kalaiyarkoil|Mudukulathur|Tiruvadanai|Sankarapuram|Aravakurichi|Tirukkoyilur|Viluppuram|Vanur|Cuddalore|Kadayampatti|Sirkali|Salem|Mohanur|Sendamangalam|Vazhapadi|Pethanaickanpalayam|Rasipuram|Uravakonda|Gangavalli
+Chinnakkampalaiyam|629|1|3
+Chinna Kalaiyamputtur|488|2|3
+Chinnakraka|118|3
+Chinkipur|324|4
+Chinna Kondur|694|5
+Chinnakudal|428|6
+Chhinkaura|146|7
+Chinake|44|8
+Chinnakanal|212|9
+Chinkupura|307|10
+Chainkora|312|11
+Chinakar|496|12
+Chainkura|353|13
+Chinnakurum|91|14
+Chinnakaparti|122|15
+Chinna Kurpal|10|16
+Chain ka Purwa|464|17
+Chinna Karpamla|681|18
+Chinna Kottapalli|681|19
+Chinkupur|542|20
+Chinna Kandukur|694|21
+Chinna Koinur|707|22
+Chinki|120|23
+Chain Khera|20|24
+Chhinka|565|25
+Chinkhanda|346|26
+Chinku Dih|463|27
+Chinna Kodur|677|28
+Chinna Kodepal|586|29
+Chinna Kavali|586|29
+Chine-ki-Re|581|30
+Chhain Khurd|63|31
+Chinna Kondapalle|168|32
+Chinnakattuppakkam|718|33
+Chinna Kottada|741|34
+Chinna Kapavaram|7|35
+Chinna Kottapalle|735|36
+Chinna Konam|735|37
+Chinna Kandipudi|735|38
+Chinna Kokkirapalle|735|39
+Chinna Kalavalapalle|735|40
+Chinnakondrupadu|227|41
+Chinnakomira|750|42
+Chinna Kumda|734|43
+Chinna Karli|168|44
+Chinna Koravangi|734|45
+Chinnakakani|227|46
+Chinna Karkanguda|658|47
+Chinna Kardi|591|48
+Chinna Karli|591|48
+Chinna Konila|734|49
+Chinna Khandepalle|377|50
+Chinna Kumbhari|168|44
+Chinna Kemidibhadra|168|51
+Chinna Kurti|403|52
+Chinna Kada|377|53
+Chinna Kudama|753|54
+Chinna Kambaravalasa|753|55
+Chinna Kotipalle|753|56
+Chinna Kamba|753|56
+Chinna Kurumpeta|40|57
+Chinna Kollivalasa|40|58
+Chinna Kanchada|40|59
+Chinna Kongaram|40|60
+Chinnakuruviyagaram|422|61
+Chinnakavanam|422|62
+Chinna Ekuthota|178
+Chinki|580|63
+Chhinki|452|64
+Chhinki|452|65
+Chianki|110|66
+Chinnakondayapalem|752|67
+Chinnakancherla|752|68
+Chinnakodipalle|758|69
+Chinnakuntapalle|341|70
+Chinnakotla|758|71
+Chinnekuntapalle|758|72
+Chinakavajra|24|73
+Chinna Kurubarahalli|491|74
+Chinkempanhalli|329|75
+Chinnakaganapalle|758|76
+Chinnakayilapalli|491|77
+Chinnakodihalli|761|78
+Chinakanahalli|284|79
+Chinnakadaburu|162|80
+Chinnakottaliki|162|81
+Chinna Kottapalle|341|82
+Chinna Kolvai|690|83
+Chinna Kalwala|680|84
+Chinnakomatipalli|182|85
+Chinnakodamagundla|752|86
+Chinkarchi|328|87
+Chincnanur|493|88
+Chinkodipalli|487|89
+Chinnakolumalapalle|162|90
+Chinnakomarla|278|91
+Chinnakopperla|748|92
+Chinnakambaluru|748|93
+Chinnakottala|748|94
+Chinnakondapalle|278|95
+Chinnakudala|278|96
+Chinnakammavaripalle|278|97
+Chinnakampalle|278|98
+Chinnakondrapalli|491|99
+Chinnakula Tippa|736|100
+Chinnakammapalle|281|101
+Chinnakondamarri|281|101
+Chinnaketanapalle|281|101
+Chinnakondacherla|781
+Chinnakulu|487|102
+Chinnakallupalli|487|89
+Chinkote|170|103
+Chinkamanpalli|170|103
+Chinnakottur|487|104
+Chinnakanahalli|487|104
+Chinnakutibala|487|104
+Chinnakuttur|487|105
+Chinnakottur|487|105
+Chinnakottapalli|487|105
+Chinnakodiganapalli|265|106
+Chinnakamalapatti|265|106
+Chinnakurumbatti|265|107
+Chinnakongatam|281|108
+Chinnakaradiyur|487|109
+Chinnakandili|722|110
+Chinnakannalappatti|722|110
+Chinnakanakampatti|487|111
+Chinnakammiyampatti|722|110
+Chinnakasinayakkampatti|722|110
+Chinnakunichchi|722|110
+Chinnakavundanur|487|111
+Chinnakarappattu|487|111
+Chinnakunnattur|487|111
+Chinnakottur|429|112
+Chinnakuppam|429|112
+Chinnakovilur|430|113
+Chinnakottansatti|429|114
+Chinnakuyilam|430|115
+Chinnakolukula|98|116
+Chinnakkampatti|487|111
+Chinnakkagaripalle|758|117
+Chinnacumbum|98|118
+Chinnakrishnamarajupalle|118|119
+Chinnakottapalle|738|120
+Chinnakolachanakota|98|121
+Chinnakamasamudram|278|122
+Chinnakaligiri|281|123
+Chinnakaligiri|281|124
+Chinakampalli|281|125
+Chinnakaturu|429|126
+Chinnakichakuppam|429|126
+Chinnakanuparti|759|127
+Chinnakannali|759|127
+Chinnakadambur|422|128
+Chinnakalakatturu|422|128
+Chinna Kappalur|430|129
+Chinnakalur|430|129
+Chinnakangiyanur|430|130
+Chinnakallapadi|430|130
+Chinnakukkundi|720|131
+Chinnakilanur|430|132
+Chinnakallapuliyur|432|133
+Chinnakulam|431|134
+Chinnakayappakkam|718|135
+Chinnakilakkadu|718|135
+Chinnakiralvadi|718|136
+Chinnakalapettai|772
+Chinnakoluvari|432|137
+Chinnakandampalaiyam|432|137
+Chinnakunnu|116|138
+Chinnakuttai Velamhundi|279|139
+Chinnakattupalaiyam|629|140
+Chinnakodangipalaiyam|629|141
+Chinnakavundanpudur|279|142
+Chinnakavundanur|772
+Chinkarappallli|472|143
+Chinnakkada|472|143
+Chinnakombai|489|144
+Chinnakkaliyur|489|145
+Chinnakolattupalaiyam|489|145
+Chinnakavundanpalaiyam|489|145
+Chinnakavundanpalaiyam|489|146
+Chinnakoshanam|489|146
+Chinnekavundanvalasu|629|147
+Chinnakarukkupalaiyam|629|147
+Chinnakavundanpalaiyam|629|147
+Chinnekavundanpudur|629|148
+Chinnakalipalaiyam|629|148
+Chinnakavundanur|489|149
+Chinnakarukapalaiyam|489|150
+Chinnakavundanvalasu|629|151
+Chinna Kangayampalaiyam|629|151
+Chinnakavundanur|70|152
+Chinnakkavur|70|152
+Chinnakkavundanur|70|153
+Chinna Kottaippalaiyam|355|154
+Chinna Kattur|489|150
+Chinna Kavundanur|489|155
+Chinna Kavundanpalaiyam|355|156
+Chinna Karattuppalaiyam|629|151
+Chinnakilandapuram|490|157
+Chinnakuyilai|279|158
+Chinna Kumarapalaiyam|629|159
+Chinnakavundanpalaiyam|629|141
+Chinna Kattur|629|148
+Chinna Kammalappatti|279|158
+Chinnekavundanpalaiyam|629|1
+Chinnakkavundanpudur|488|2
+Chinnakandiyankuppam|433|160
+Chinnakuppam|719|161
+Chinnakappankulam|433|160
+Chinna Kuppam|433|162
+Chinnakrishnapuram|486|163
+Chinna Karuppu|31|164
+Chinna Kumulai|31|165
+Chinna Kandiyur|31|166
+Chinnakovilankulam|721|167
+Chinnakulam|378|168
+Chinna Kolattupalaiyam|490|169
+Chinnakkavundanur|490|169
+Chinna Kalipalaiyam|490|170
+Chinna Kinattuppatti|490|171
+Chinnakavundanpatti|488|172
+Chinnakinattuppatti|488|172
+Chinnakuttipatti|488|173
+Chinnakkavundanpatti|27|174
+Chinna Kallattuppatti|488|175
+Chinna Kuthupatti|488|175
+Chinnakkalippatti|488|175
+Chinna Kombaippatti|488|175
+Chinna Kolattur|490|171
+Chinna Kallai|490|176
+Chinnakavundanpatti|490|176
+Chinna Kulattuppatti|27|174
+Chinna Kadaiyur|629|151
+Chinnekavundanvalasu|629|1
+Chinnakkampatti|629|1
+Chinnakaliyappanvalasu|488|177
+Chinna Kesampatti|151|178
+Chinna Karpurampatti|151|178
+Chinna Kottampatti|151|178
+Chinnakavundarvalasu|488|2
+Chinna Kodalankadu|488|179
+Chinna Karuppur|27|180
+Chinna Kattukkulam|27|181
+Chinna Kavundanpatti|490|176
+Chinna Kodundurai|27|182
+Chinna Kurumbapatti|96|183
+Chinnakulampatti|434|184
+Chinna Kalluvayal|96|185
+Chinna Kunnakkudi|434|184
+Chinna Kangiyampatti|31|186
+Chinna Kottagudi|434|187
+Chinna Kolikkaraippatti|434|188
+Chinna Kattangudi|436|189
+Chinnakadalan|434|190
+Chinna Kiluvachchi|434|191
+Chinna Kaiyagam|83|192
+Chinna Kodakkudi|434|187
+Chinnakarai|434|187
+Chinna Kottur|434|187
+Chinnakiramangalam|83|193
+Chinnakolliyur|719|194
+Chinnakavundanpudur|490|195
+Chinna Kariyampatti|490|195
+Chinnakulappakkam|719|196
+Chinnakavundanur|490|195
+Chinnakkambanur|490|195
+Chinnakkampatti|488|177
+Chinnakkampatti Pudur|488|177
+Chinna Kulippatti|488|177
+Chinnakuppam|432|197
+Chinnakallippattu|432|197
+Chinnakaraiyamputtur|432|197
+Chinnakuppam|433|162
+Chinnakottaikuppam|432|198
+Chinnakanganankuppam|433|199
+Chinnakattuppalaiyam|771
+Chinnakavanur|70|200
+Chinna Koppiyam|723|201
+Chinna Kottaikkadu|31|165
+Chinna Kallappatti|70|202
+Chinna Kalpalaiyam|355|154
+Chinna Kalippatti|355|154
+Chinnakarichchipalaiyam|355|203
+Chinnakalipalaiyam|490|170
+Chinnakkavur|355|204
+Chinna Kudimaduvu|70|205
+Chinna Kavundapuram|70|205
+Chinna Krishnapuram|70|206
+Chinna Kakkaveri|355|207
+Chinnakavukuntla|341|208
+Chinna Karadur|70|209

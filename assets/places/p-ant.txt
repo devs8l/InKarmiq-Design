@@ -1,0 +1,338 @@
+|Pratapgarh|Chinour|Antagarh|Gandevi|Gandhidham|Trichur|Misrikh|Maitha|Kannad|Manasa|Dungarpur|Bundi|Sakhinetipalle|Nainwa|Adava|Heggadadevanakote|Dolvan|Kargil|Chevella|Saroornagar|B Pochampally|Marriguda|Jagdevpur|Lidhora|Badgaon Dhasan|Budaun|Kishni|Bilgram|Ajitmal|Santalpur|Varni|Chhatna|Purunakot|Ambabhona|Safidon|Sadhaura ST|Rajgarh|Viratnagar|Niwai|Todabhim|Sangod|Ashti|Arvi|Babulgaon|Khatauli|Aonla|Khanpur|Atru|Jalna|Ghansawangi|Dera Bassi|Sindhagi|Loha|Kubeer|Naigaon Khairgaon|Deglur|Madnoor|Sirgapoor|Kalamb|Seloo|Mat|Munipally|Doulathabad|Narayanpet|Sadabad|Kulkacharla|Chowdapur|Bichhua|Shabad|Nandigama|Kurai|Kailaras|Ghatigaon|Amritpur|Shahabad|Shahjahanpur|Thalakondapally|Sawayajpur|Kurawali|Thipparthy|Firozabad|Sikandra|Rasulabad|Bilhaur|Gaurihar|Raniganj|Phulpur|Rajakhera|Morena|Sihawal|Mehgaon|Bhatkuli|Ramgarh|Darwha|Robertsganj|Daryapur|Amravati|Karanja|Arni|Barghat|Moth|Lakhandur|Sindewahi|Sawali|Gangakhed|Surapur|Tadoor|Madgul|Atarra|Bheempur|Sirmour|Huzur|Mangawan|Mauganj|Naigarhi|Hanumana|Ralegaon|Gunnor|Patti|Amanganj|Handia|Karchhana|Chitrangi|Meja|Mahmudabad|Samudrapur|Unchahara|Rae Bareli|Sidhauli|Kunda|Salon|Sahaswan|Amethi|Bisauli|Bilsi|Bironkhal|Bhiknoor|Bhanpur|Sohawal|Jagitial Rural|Lambhua|Mau|Faizabad|Mehdawal|Khalilabad|Sahjanwa|Hata|Dhimarkheda|Bilaspur|Pathankot|Lohai Malhar|Lalganj|Bara|Koraon|Semaria|Shirpur|Yevla|Dewas|Erandol|Pachora|Nainpur|Deogarh|Bhim|Amalner|Poundi Uproda|Malihabad|Churah|Kurkheda|Garhbor|Korchi|Fatehpur|Berla|Jaipur|Saraipali|Chaupal|Sorab|Susner|Bhatli|Binika|Burdenp S|Ramnagar|Dumbriguda|Chintapalle|Koyyuru|Golugonda|Rolugunta|Paderu|Mudulipada|Munchingi Puttu|Jeypore|Gummalakshmipuram|Gunupur|Dantewada|Salur|Araku Valley|Komarada|Parvathipuram|Makkuva|Seethanagaram|Chhindgarh|Therlam|Seethampeta|Rajam|Serango|Sabbavaram|Buttayagudem|Ashta|Kapadvanj|Rohat|Sojat|Vijaynagar|Jhabua|Kukarmunda|Badnor|Amariya|Bishrampur|Nawadiha Bazar Nawadiha|Konch|Udupi|Gadag|Ranibennur|Tumakuru|Doddaballapura|Bhadravathi|Rajura|Gondpipri|Holalkere|Nawada|Koderma|Alinagar|Kadur|Channarayapattana|Pandavpura|Somvarpet|Taliparamba|Akkannapet|Anthergaon|Kadana|Korpana|Chandrapur|Sonduru|Kumta|Bodh Gaya|Thakurgangti|Kahalgaon|Modanganj|Samserganj|Chandi|Shamirpet|Bibinagar|Mohammdi|Hardoi|Gola Gokaran Nath|Kunigal|Malavalli|Kanakapura|Penagalur|Pullampeta|Gingee|Kottarakkara|Burmu|Murhu|Bhandra|Karaikkudi|Thiruvennainallur|Kudair|Tamar I|Bagodar|Dhama|Athmallik
+Antananarivo|MG||7
+Antalya|TR||7
+Antwerp|BE||6
+Antofagasta|CL||6
+Antipolo|PH||6
+Antakya|TR||6
+Antsiranana|MG||5
+Antsirabe|MG||5
+Antioch|US||5
+Anta|442||4
+Anthiyur|489||4
+Anatuya|AR||4
+Antu|CN||4
+Antequera|ES||4
+Antony|FR||4
+Antibes|FR||4
+Antigua Guatemala|GT||4
+Antakalnis|LT||4
+Antsohimbondrona|MG||4
+Antsohihy|MG||4
+Antsalova|MG||4
+Antanifotsy|MG||4
+Antalaha|MG||4
+Antiguo Cuscatlan|SV||4
+Antratsyt|UA||4
+Antelope|US||4
+Anthem|US||4
+An Trach|VN||4
+Antu|97|1|3
+Antri|224|2|3
+Antagarh|394|3|3
+Antaliya|568|4|3
+Antarjal|191|5|3
+Anthicad|485|6|3
+Ant|47|7|3
+Antonina|BR||3
+Antrim|GB||3
+'Anat al Qadimah|IQ||3
+Ant|464|8|2
+Antur|480|9
+Antri|528|10
+Antri|258|11
+Anthara|292|12
+Antarvedipalem|744|13
+Antarvedi|744|13
+Antarda|292|14
+Antarba|526|15
+Antarasante|127|16
+Antapur|567|17
+Anati|617|18
+Antaram|376|19
+Anthredigudam|376|20
+Antammagudam|694|21
+Antampet|122|22
+Antaigudam|677|23
+Antpura|29|24
+Antalira|29|25
+Antuiya|295|26
+Antpuri|146|27
+Antwa|220|28
+Antaul|462|29
+Antarnes|419|30
+Antaram|115|31
+Anturibana|327|32
+Anturli|779
+Antulia|553|33
+Antaradi|534|34
+Anta|195|35
+Antari|638|36
+Antu|51|37
+Antela|208|38
+Anatpura|26|39
+Antrero|441|40
+Antraliya|167|41
+Antora|9|42
+Antardoho|9|43
+Antargaon|1|44
+Antwara|129|45
+Antpur|322|46
+Antarwara|198|47
+Antana|442|48
+Antarwalan|362|49
+Antarwali Dai|362|50
+Antarwala Budruk|362|50
+Antala|521|51
+Antargangi|302|52
+Anteshwar|121|53
+Antharni|691|54
+Antargaon|121|55
+Antapur|121|56
+Antapur|685|57
+Antargaon|678|58
+Antargaon|1|59
+Antargaonpod|1|59
+Antargaon|9|60
+Ant Nagariya|139|61
+Antaram|678|62
+Antawaram|676|63
+Antawaram|726|64
+Antaigarhi|602|65
+Antaram|676|66
+Antampalli|676|67
+Antappaguda|376|19
+Antara|285|68
+Antareddiguda|376|69
+Antaram|376|69
+Antareddiguda|376|70
+Antarwani|62|71
+Antri|131|72
+Antri|224|73
+Antar|246|74
+Anta|220|75
+Antali|60|76
+Antaram|376|77
+Anta Khurd|60|76
+Anta Kalan|60|76
+Antu Purwa|220|78
+Antpur|146|79
+Antayagudem|122|80
+Anta Ki Marhaiya|470|81
+Antapur Ka Purwa|464|82
+Antapur|464|82
+Anta|464|83
+Antwa|186|84
+Anta|286|85
+Antri|97|86
+Antraura|348|87
+Antapura|440|88
+Antram ka Purd|131|89
+Antraila|55|90
+Anto|307|91
+Antapur|479|92
+Ant Dih|544|93
+Antargaon|1|94
+Antarba|624|95
+Antargaon|479|96
+Antur|479|97
+Antarkhed|361|98
+Antargaon|1|99
+Antratola|62|100
+Antra|62|100
+Anthari|197|101
+Antargaon|313|102
+Antargaon|587|103
+Antargaon|587|104
+Antarwali|106|105
+Antaral|496|106
+Antaram|681|107
+Antampet|376|108
+Anthua|330|109
+Antargaon|354|110
+Antaraila|78|111
+Antariya|78|112
+Antaraila|78|113
+Anti|78|114
+Antrakanda|78|114
+Antra|78|114
+Antari|78|113
+Antraila|78|115
+Antraila|78|116
+Antargaon|1|117
+Antirbidia|107|118
+Antpur|97|119
+Antarbidia|107|120
+Antraura|348|121
+Antahi|348|122
+Antari|622|123
+Antahia|348|122
+Antri Amilia|348|124
+Antrauli|47|125
+Antargaon|9|126
+Antarbedia Kalan|65|127
+Antarbedia Khurd|65|127
+Antri|92|128
+Anthapur|47|129
+Antamau|97|130
+Antri|92|131
+Antar|295|132
+Antipur|700|133
+Antaipur|295|134
+Antpur|295|135
+Antpur|240|136
+Antampalli|685|137
+Antardiha|319|138
+Antpur|248|139
+Antargaon|690|140
+Antpur|38|141
+Antri Majra|565|142
+Antpur|248|143
+Antri|634|144
+Antpur|92|131
+Antari|634|145
+Antpur|231|146
+Ant Kahua|360|147
+Antarbed|543|148
+Antaria|559|149
+Antur|523|150
+Anetar|180|151
+Anatpur|97|152
+Antpur|97|1
+Anti ka Purwa|97|1
+Antraila|348|153
+Antawa|348|87
+Antari Kalan|348|122
+Antri|348|154
+Antri Khurd|348|122
+Antariya|78|155
+Anturli|262|156
+Anturveli|482|157
+Antralya|268|158
+Anturli Khurd|205|159
+Anturli Khurd|205|160
+Anturli Budrukh|205|160
+Antarai|142|161
+Anti|443|162
+Antali|443|163
+Anturli|205|164
+Antari|392|165
+Ant|154|166
+Antund|288|167
+Antargaon|366|168
+Antargaontola|366|168
+Antaliya|443|169
+Antargaontola|366|170
+Antargaon|366|170
+Antipur|325|171
+Antargarhi|655|172
+Anathpura|208|173
+Antarla|417|174
+Antraoli|53|175
+Antaravalli|58|176
+Antraliya|669|177
+Anti|129|45
+Anterjhala|417|174
+Antrari|534|34
+Antapali|534|178
+Antarda|635|179
+Antarla|534|180
+Antrauli|325|181
+Anti Naugawan|92|128
+Antriguda|734|182
+Antarla|734|183
+Antada|734|184
+Antimamidijorlu Gadampalem|735|185
+Antlapalem|735|186
+Antilova|734|187
+Antamguda|403|188
+Antabongu|734|189
+Antigam|168|190
+Antalguda|168|190
+Antimanguda|753|191
+Antharjoli|404|192
+Antolipara|591|193
+Antivalasa|753|194
+Antuparti|734|195
+Antivalasa|753|196
+Antivalasa|753|197
+Antivalasa|753|198
+Antipeta|753|199
+Antkariras|658|200
+Antlavara|377|201
+Antikonda|753|202
+Antakapalle|377|203
+Antajhori|526|204
+Antakapalle|735|205
+Antarvedigudem|741|206
+Anturlagudem|741|206
+Antaraliya|63|207
+Antroli|176|208
+Antisar|176|208
+Antrakori|268|158
+Antan|109|209
+Anat Basni|109|210
+Anthri|74|211
+Antarbelia|199|212
+Anturli|567|213
+Antali|308|214
+Antewali Gauntia|101|215
+Antaria|110|216
+Anta Khurd|110|217
+Anta Kalan|110|217
+Anti|238|218
+Anthinabettu|494|219
+Antur|476|220
+Anterwalli|475|221
+Antarsanhalli|24|222
+Antarhalli|329|223
+Antragange|58|224
+Antargaon|587|225
+Antargaon|587|226
+Antapura|283|227
+Antitola|119|228
+Anatdih|594|229
+Antaur|273|230
+Antaragatta|284|231
+Antanahalli|219|232
+Antanhalli|140|233
+Antanahalli|172|234
+Antur|289|235
+Antakpet|677|236
+Antargaon|680|237
+Antlavada|662|238
+Antargaon|587|239
+Anturli|587|240
+Antapuram|316|241
+Antravalli|18|242
+Antiya|238|243
+Antadih|396|244
+Anti Chak|314|245
+Anatpur|406|246
+Antardipa|418|247
+Anathpur|123|248
+Antaipalli|682|249
+Antwaram|694|250
+Antarbari|175|251
+Antora|220|75
+Antha Purwa|220|75
+Antwa|220|252
+Antarbari|175|253
+Anathhalli|24|254
+Antrahalli|140|255
+Antapela|495|256
+Antkoraldoddi|495|256
+Anatapalli|736|257
+Anatasamudram|736|258
+Anattur|432|259
+Anthaman|472|260
+Anatu|81|261
+Antanda|618|262
+Antatoli|399|263
+Anattidal|434|264
+Anattur|432|265
+Antaraganga|341|266
+Antabera|81|267
+Antkadih|235|268
+Antapali|68|269
+Antarsingha|553|270

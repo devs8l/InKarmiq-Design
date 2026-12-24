@@ -1,0 +1,784 @@
+|Manikpur|Udupi|Taliparamba|Palladam|Ambasamudram|Manopad|Ottapidaram|Sadulshahar|Kundrathur|Kanjirappally|Shahpura|Jhargram|Pathardi|Bhuntar|Manigachhi|Khajauli|Sultanpur|Mania|Spiti|Bantwal|Amta I|Haldia|Sandeshkhali II|Jourian|Ladwa|Hayathnagar|Medchal|Tambaram|Prithvipur|Tikamgarh|Patiyali|Chhibramau|Bhogaon|Kishni|Kannauj|Saifai|Chakarnagar|Sanganer|Khargapur|Baldeogarh|Gossaigaon Pt|Lakhipur|Chumukedima|Sibe Circle|Jaora|Bijepur|Tirtol|Balugaon|Moonak|Pangna|Kumarsain|Malout|Faridkot|Deha|Pavta|Tehla|Bilaspur|Umreth|Chhindwara|Warud|Morshi|Ashti|Narkhed|Baghpat|Dehradun|Dhampur|Bisauli|Jirapur|Atru|Bamori|Chhabra|Namchi|Gandai|Chamkaur Sahib|Mat|Pali|Baradwar|Masturi|Narharpur|Bade Rajpur|Berla|Patan|Nawagarh|Gobra Navapara|Bichkunda|Tundla|Iglas|Panagar|Karhal|Kiraoli|Mahabubnagar Rural|Kaimganj|Ichoda|Sapotra|Farrukhabad|Kandukur|Undavelly|Bairad|Shivpuri|Sawayajpur|Shivpuri Nagar|Kolaras|Kumbhraj|Aliganj|Ashoknagar|Sironj|Rayaparthy|Koil|Atrauli|Sikandra Rao|Shaligouraram|Adda Guduru|Kattangur|Derapur|Handia|Rajnagar|Lalganj|Jhiranya|Chunar|Pichhore|Jakhania|Ghazipur|Sakaldiha|Rehatgaon|Datia|Durgawati|Chandauli|Maunath Bhanjan|Mohania|Bhabua|Mohammadabad|Sevrai|Rajpur|Kochas|Kargahar|Ner|Bhagwanpur|Moth|Pailani|Naraini|Mandawar|Ibrahimpatnam|Lingalaghanpur|Madawara|Bela|Jawa|Mauganj|Raipur Karchuliyan|Pandhurna|Fatehpur|Panna|Badlapur|Shahganj|Mariahu|Unchahara|Sirathu|Bhadohi|Aurai|Rajatalab|Sadar|Gunnor|Deosar|Machhlishahr|Pindra|Nagina|Biswan|Rasra|Ikauna|Colonelganj|Ramsanehighat|Haidergarh|Kanth|Gauriganj|Sambhal|Payagpur|Pusad|Umarkhed|Bisalpur|Makloor|Unchahar|Kunda|Gunnaur|Dalmau|Tarabganj|Amethi|Pratapgarh|Thana Mandi|Surankote|Balrampur|Gonda|Thailisain|Mankapur|Utraula|Itwa|Domariyaganj|Bhanpur|Bansi|Mehdawal|Kakapora|Bikapur|Hermain|Mallial|Bhiti|Akbarpur|Mehnagar|Lambhua|Tanda|Burhanpur|Jalalpur|Nautanwa|Devsar|Nizamabad|Gorakhpur|Maharajganj|Sagri|Gola|Rudrapur|Ghosi|Bhamragad|Anantnag East|Kaptanganj|Mughalmaidan|Niwas|Hiranagar|Teonthar|Fazilka|Pathankot|Soraon|Karchhana|Narayanganj|Nainpur|Bichhiya|Baihar|Bhikhiwind|Amritsar II|Marwar Junction|Sultanpur Lodhi|Poundi Uproda|Lalbahadur Nagar|Belgahana|Jaijaipur|Pithora|Churah|Chamba|Harchakian|Chhuriya|Dindori|Bodla|Lormi|Jaithari|Baijnath|Panchrukhi|Simariya|Kawardha|Simga|Tira Sujanpur|Pragpur|Mandi|Dehar|Jharbandha|Komna|Siddhapura|Sarangarh|Sariya|Rikhanikhal|Siana|Dhanupali|Binika|Nanpara|Mahasi|Rae Bareli|Salon|Jaggampeta|Nathavaram|Yelamanchili|Kalyanasingpur|Seskhal|Similiguda|Unguturu|Gudari|Pachipenta|Konta|Bandhugaon|Parvathipuram|Gurla|Kalimela|Amadalavalasa|Chillakur|Karakat|Baniapur|Arrah|Charpokhari|Sandesh|Dohad|Koilwar|Garud|Pach Deuri|Rashmi|Salempur|Ziradei|Bageshwar|Dhaulchhina|Harsidhi|Bhanoli|Budaun|Manjha|Ekma|Lahladpur|Kalyanpur|Barwani|Sahebganj|Ballia|Bansdih|Simri|Karpi|Kurtha|Konch|Kako|Makhdumpur|Dehri|Nabinagar|Dinara|Nokha|Bikramganj|Barhampur|Behea|Jagdishpur|Piro|Obra|Ashta|Pandarak|Sheikhpura|Ariari|Jainagar|Khaga|Kundapura|Saundatti|Ramdurg|Anantapur|Hoovina Hadagalli|Magadi|Gauribidanur|Hosanagara|Karkal|Koppa|Tirthalli|Beltangady|Puttur|Manjeswaram|Kasaragod|Nennel|Warisnagar|Vidyapati Nagar|Mohanpur|Tan Kuppa|Wazirganj|Nardiganj|Ichak|Krishnarajpet|Roh|Chalkusa|Rosera|Biraul|Kusheshwar Asthan|Garhpura|Begusarai|Sakleshpur|Pandavpura|Mysuru|Chandgad|Alur|Thimmapur Lmd|Surajgarha|Banma Itahri|Kharagpur|Sangrampur|Tarapur|Sultanganj|Kalyandurg|Madhepura|Patarghat|Kishanganj|Thalassery|Halsi|Tisri|Jamui|Virpur|Virajpet|Thamarassery|Khanapur|Belagavi|Bidhuna|Bheemadevarpalli|Sulya|Kumta|Yellapura|Ankola|Bhatkal|Kutumba|Deo|Paraiya|Barachatti|Narpatganj|Forbesganj|Araria|Naugachhia|Mahagama|Meherma|Pirpainti|Thakurgangti|Boarijor|Dariapur|Vaishali|Hajipur|Dhanarua|Katihar|Dagarua|Karandighi|Azamnagar|Barsoi|Dhuraiya|Poreyahat|Hiranpur|Maheshpur|Belaganj|Islampur|Murarai I|Pakaur|Nalhati II|Mahua|Bidupur|Nagar Nausa|Chandi|Parbalpur|Bihar|Silao|Tajpur|Harnaut|Bhusawal|Jalgaon|Jokihat|Shahabad|Hardoi|Bilgram|Chintamani|Channapatna|Maddur|Kanakapura|Kolar|Mulbagal|Kurabalakota|Ramasamudram|Mahnar|Mohiuddinagar|Sarairanjan|Malur|Denkanikottai|Krishnagiri|Palakkodu|Karimangalam|Pappireddipatti|Chengam|Addanki|Rompicherla|Polur|Tiruvannamalai|Wallajah|Melmalaiyanur|Vandavasi|Kancheepuram|Gingee|Marakanam|Mananthavady|Sulthanbathery|Vythiri|Gudalur|Nilambur|Udhagamandalam|Kundah|Coimbatore North|Pattambi|Ottappalam|Talappilly|Trichur|Aluva|Meenachil|Nedumangad|Annur|Vaikom|Karunagappally|Kollam|Gobichettipalayam|Nambiyur|Perundurai|Tiruppursouth|Bhavani|Erode|Modakkurichi|Edappadi|Paramathi Velur|Kinathukadavu|Udayarpalayam|Thiruvidaimarudur|Valangaiman|Gandarvakkottai|Odagaon|Khelari|Kanke|Kasmar|Sonahatu|Bano|Erki Tamar II|Jagannathpur|Ghagarbeda|Munger|Bariarpur|Karma Tanr Vidyasagar|Manika|Latehar|Thethaitangar|Simdega|Katarbaga|Sivakasi|Agastheeswaram|Cheranmahadevi|Palayamkottai|Gujiliamparai|Karur|Kadavur|Vedasandur|Dindiguleast|Vadipatti|Thottiyam|Kulithalai|Manapparai|Marungapuri|Singampunari|Oddanchatram|Melur|Musiri|Budalur|Srirangam|Thiruppathur|Lalgudi|Manachanallur|Pudukkottai|Iluppur|Thirumayam|Aranthangi|Karaikkudi|Vilathikulam|Tiruchuli|Kamuthi|Kadaladi|Kalaiyarkoil|Paramakudi|Devakottai|Tiruvadanai|Tisayanvilai|Sathankulam|Sankarapuram|Dindigulwest|Kandachipuram|Kattumannarkoil|Mayiladuthurai|Bodinayakanur|Andipatti|Kadayampatti|Sirkali|Tharangambadi|Karambakudi|Orathanadu|Salem|Tiruchengode|Namakkal|Mohanur|Vazhapadi|Kalvarayan Hills|Thalaivasal|Chandil|Kharsawan|Saraikela|Parajang|Champua|Pandapara|Khandapada|Bhusan Steel Limited|Gawan|Birni|Giridih|Jhajha|Gande|Kishorenagar|Biramaharajpur|Baudh Sadar|Phulabani|Phiringia|Puruna Katak|Raikia|Purunakot|Manikchak
+Manila|PH||7
+Manizales|CO||6
+Mannheim|DE||6
+Manisa|TR||5
+Manipal|494||4
+Manihari|411||4
+Maniar|332||4
+Maniyur|165||4
+Manikganj|BD||4
+Manikchari|BD||4
+Manicore|BR||4
+Manicaragua|CU||4
+Manises|ES||4
+Maniwa|JP||4
+Manica|MZ||4
+Manhica|MZ||4
+Manibaug Pasig|PH||4
+Manay|PH||4
+Mnihla|TN||4
+Manyoni|TZ||4
+Manitowoc|US||4
+Menifee|US||4
+Manyama|ZM||4
+Mani Majra|787||3
+Manikpur|565|1|3
+Manipura|494|2|3
+Maniyur|289|3|3
+Manikkapuram|629|4|3
+Manimutharu|469|5|3
+Mani|BF||3
+Manismata|ID||3
+Manyinga|ZM||3
+Manyapadu|686|6
+Maniyachchi|378|7
+Maniwali|242|8
+Manimangalam|431|9
+Manimala|166|10
+Manikpur|400|11
+Manikpara|704|12
+Manikdaundi|364|13
+Manikaran|163|14
+Manigachi|273|15
+Maniarwa|152|16
+Maniari Aliganj|38|17
+Mania|440|18
+Mani|159|19
+Mani|276|20
+Manikera|221|21
+Mani|503|22
+Manipur|505|23
+Maniwala|202|24
+Manirpur|161|25
+Manigudem|376|26
+Manirabad|682|27
+Mannivakkam|718|28
+Maniyan|728|29
+Manikpura|29|30
+Manikchauk|29|30
+Mani Nagla|612|31
+Manikapur|471|32
+Manirampur|146|33
+Manipur|146|34
+Manimau|471|35
+Manikpur|249|36
+Manai Ka Pura|249|37
+Manias|208|38
+Manikpur|29|39
+Maniputa|29|40
+Manikpur|389|41
+Manipur|291|42
+Manipur Road|739|43
+Manitiram|717|44
+Manyakhedi|80|45
+Manikchaura|534|46
+Manijanga|424|47
+Manitri|426|48
+Maniana|67|49
+Manihas|143|50
+Maniheti|53|51
+Mani Khera|478|52
+Mani Singhwala|247|53
+Manaina|53|54
+Maniyawali ki Dhani|208|55
+Manyawala|345|56
+Manipur|638|57
+Maniyakhapa|285|58
+Manidhana|285|59
+Manikpur|479|60
+Manipur|479|61
+Manikwada|9|62
+Manikwada|481|63
+Maniarbari|561|64
+Maniyarwala|569|65
+Manianwala|301|66
+Manikpur|295|67
+Maniyakheri|86|68
+Manyagan|442|69
+Manikpur|228|70
+Manyakheri|442|71
+Maniram|42|72
+Manikchauri|743|73
+Mani Mazra|75|74
+Manigarhi|139|75
+Manikpur|392|76
+Manikpur|754|77
+Manikchauri|299|78
+Manikpur|394|79
+Manikpur|654|80
+Maniari|655|81
+Manikchauri|257|82
+Manikpur|655|83
+Manikchauri|89|84
+Maniapur|685|85
+Mani Garhi|470|86
+Manikpur|775
+Mani Ka Bas|139|75
+Maninabalu|139|75
+Manipura|349|87
+Maniari Kalan|210|88
+Maniari Khurd|210|88
+Manikpur|146|89
+Manian|353|90
+Manikonda|150|91
+Manikpur|246|92
+Manikapur|354|93
+Manikpur|146|33
+Manikpura|441|94
+Manikpur|246|95
+Manyamguda|376|96
+Manibas|312
+Manyamjenu|686|97
+Manikpur|57|98
+Manik Basai|57|99
+Manimau|220|100
+Maniar|57|101
+Manipura Paraw|57|102
+Manipura Tapriya|57|102
+Manik Chok|228|103
+Manikpur|250|104
+Menai|542|105
+Manihari|12|106
+Manirampura|12|106
+Mania Tanda|10|107
+Manipur|349|108
+Manaina|349|109
+Manikpur|602|110
+Manai|349|108
+Manimadde|122|111
+Manaiahkunta|694|112
+Manikyalgudem|122|113
+Manipur|464|114
+Manaithu|348|115
+Mania|286|116
+Manikpur|337|117
+Manikhera|529|118
+Manikpur|135|119
+Manai|135|119
+Maniar|57|120
+Manihari|236|121
+Manikpur|236|122
+Manikpur Khurd|236|122
+Maniarpur|566|123
+Mannipatti|566|123
+Maniyakheri|535|124
+Manikpur|270|125
+Manikpur|794
+Manipur|544|126
+Manikpur|566|127
+Manikpur|466|128
+Maniarpur|544|129
+Manikpur Doghara|544|126
+Manihari|544|130
+Manikpur|236|131
+Manian|236|131
+Manian|236|132
+Manihar Kalan|794
+Manian|407|133
+Manikpur|407|133
+Mani|407|133
+Manipur|76|134
+Maniari|76|135
+Manikvada|1|136
+Mani|764
+Manikpur|544|137
+Manikpura|197|138
+Manila|330|139
+Manipur|330|140
+Manithi|345|141
+Manimuttalkunta|376|26
+Manyaguda|376|142
+Manikyapuram|688|143
+Manikpur|157|144
+Maniyarpur|354|145
+Manipur|78|146
+Manikawar|78|147
+Manikawar|78|148
+Menidhana|285|149
+Manipur|245|150
+Manikhera|245|150
+Manipur|107|151
+Maniarepur|200|152
+Mani Khurd|200|153
+Mani Kalan|200|153
+Manipur|200|154
+Manikpur|65|155
+Manikpur Rajjupur|558|156
+Mani Dih|467|157
+Maniganj|467|157
+Manikpur|135|117
+Manikpatti|467|157
+Manikpur|467|157
+Manikpur|467|158
+Maniaripur|13|159
+Manikpur|13|160
+Maniyaripur|13|159
+Manipur|348|115
+Manikpur|348|115
+Manikpur|13|159
+Manikpur|107|161
+Manihari|622|162
+Manipatti|200|163
+Manikpur|200|154
+Mani|13|164
+Manihupur|245|150
+Manirampur|301|165
+Manni Purwa|47|166
+Maniarpur|332|167
+Manihar Purwa|358|168
+Manni Purwa|233|169
+Mani ka Purwa|325|170
+Manipur|325|171
+Manipur|132|172
+Manipur|700|173
+Maniarpur|38|17
+Mani Purwa|233|169
+Manihari|233|169
+Manni Ahir Purwa|233|169
+Mannikhera|702|174
+Manni Tand|336|175
+Maniharan Purwa|336|175
+Manik Doho|1|176
+Maniali|1|177
+Manniyan|101|178
+Manikbandar|115|179
+Manipur Bhatehri|92|180
+Manirampur|92|180
+Manipur|92|180
+Manikpur|97|181
+Manihar Nagla|702|182
+Manikpur|702|182
+Mani Purwa|92|183
+Maniaon|233|184
+Manirampur|700|185
+Manipur Ragho|700|185
+Manipur|97|186
+Manial|87|187
+Manai|611|188
+Manik Chauk|463|189
+Mannipur|463|189
+Mannipur|233|190
+Maniyargaon|240|191
+Manni Jot|463|189
+Mani Garaha|233|192
+Mani Jot|463|193
+Maniar Purwa|463|193
+Manigarh|463|193
+Mani Jot|233|192
+Mani Purwa|233|192
+Manikaura|359|194
+Manijot|359|195
+Manikhaura|319|196
+Menhin Hardo|359|195
+Manikaura Jit|359|194
+Manikaura Kot|359|194
+Manikaura Tiwari|359|197
+Manikaura Nankar|359|197
+Manaitapur|634|198
+Maniwij|610|199
+Manikapur|248|200
+Maenihel|621|201
+Manial|690|202
+Maniarpur|248|200
+Manipur Grant|233|192
+Maniar Patti|461|203
+Manikpur|461|203
+Maniarpur|461|204
+Manikpur|461|204
+Manihan|337|205
+Maniara|337|205
+Manipur|38|206
+Mani Kaura|319|196
+Manikpur|461|207
+Maniarpur|337|208
+Maniarpur|461|209
+Manik Talab|465|210
+Manipur|97|117
+Manigorn|596|211
+Mani Patti|337|212
+Maniarpur|337|212
+Manaitapur|231|213
+Maniram|231|213
+Maniram|465|214
+Manikpur|337|215
+Manipur|231|216
+Manipura|269|217
+Maniharpur|269|217
+Manikpur Harohan|466|218
+Manikpur|466|218
+Manikpur Asna|466|218
+Mani Rajaram|366|219
+Manigam|340|220
+Manian Chhapra|360|221
+Manyum|585|222
+Manikpur|559|57
+Manikpur|142|223
+Manhiyari|180|224
+Manika|78|225
+Manikwar|78|225
+Maniwala|520|226
+Mani|523|227
+Maniharpur|97|186
+Mani ka Pura|348|228
+Mani Umarpur|348|228
+Manaiya|348|229
+Manhi|348|229
+Maniksara|142|230
+Mania|142|231
+Manikpur|142|232
+Manikpur|335|233
+Manihala|524|234
+Manian Kaharan|342|235
+Mani|109|236
+Maniala|185|237
+Manikpur|392|238
+Manikpur|84|239
+Manikpur|299|240
+Manikpur|299|57
+Maniaridih|754|241
+Manikpur|417|242
+Manni|288|243
+Maniara|288|244
+Manei|188|245
+Manikpur|84|246
+Manikpur|400|247
+Manikpur|412|248
+Manikpur|325|150
+Manikpur|657|249
+Manikpur|582|250
+Manhai|188|251
+Manilral|188|252
+Maniya|107|253
+Manikchauri|412|254
+Manikchauri|652|255
+Manai|222|256
+Maniala|188|257
+Maniana|143|258
+Mani Khetar|143|259
+Manipur|534|260
+Manikgura|525|261
+Manikmane|18|262
+Manyoti|569
+Manikpur|755|263
+Manikpur|755|264
+Manigaon|240|265
+Mania Tikri|294|266
+Manikmunda|68|267
+Manigaon|635|268
+Manikpur|336|269
+Maniri|336|270
+Manai|92|271
+Manhai Purwa|92|272
+Manyamvaripalem|756|273
+Manyapu Uratla|735|274
+Manyapalem|735|275
+Mannayiguda|404|276
+Manikyajolla|404|277
+Manya|168|278
+Manikonda|164|279
+Manipadra|404|280
+Mani Bobbilivalasa|753|281
+Manikonta|658|282
+Manikyavalasa|168|283
+Manikyavalasa|753|284
+Manipuripeta|377|285
+Manigatta|403|286
+Mannayyapeta|40|287
+Manigunta|759|288
+Manik Parasi|76|289
+Manikpura|66|290
+Mani Ramtola|305|291
+Manaini|305|292
+Maniach|305|293
+Mania Para|409|294
+Manikpur|305|295
+Maniakhet|450|296
+Maniyura|450|296
+Manik Chapra|232|297
+Manias|282|298
+Manikpur|269|299
+Manian|46|300
+Manigaon|450|301
+Maniagar|346|302
+Manikpur|95|303
+Mania|346|304
+Manikpur|295|305
+Mani|232|306
+Mani Chhapra|66|307
+Manikpur|66|308
+Manikpur|95|309
+Menimata|532|310
+Manayen|128|311
+Maniar|332|312
+Manikpur|332|313
+Manikpur|407|314
+Manirampur|639|315
+Manipakar|639|316
+Manikpur|639|316
+Maniar Bigha|238|317
+Maniar|406|318
+Maniari|406|318
+Mani Bigha|406|319
+Manikpur|76|320
+Maniardih|338|321
+Manikpur|76|322
+Manihari|76|322
+Manika|110|82
+Manipur|76|323
+Mani|76|323
+Manirampur|76|322
+Mani|76|324
+Manipur|407|325
+Maniara|305|326
+Maniktola|305|327
+Manaini|305|328
+Manikpur|338|329
+Manirampura|63|330
+Manikpur|103|331
+Maniauri|459|332
+Manipur Aima|459|333
+Maninda|459|332
+Mania|152|334
+Manipur Semariya|245|335
+Manya|494|2
+Manigere|494|336
+Manikatti|317|337
+Manihel|317|338
+Mannila|341|339
+Manihalli|761|340
+Maniganhalli|495|341
+Manivala|491|342
+Mani|58|343
+Manidarkhast|494|344
+Manigundi|494|344
+Manipar|284|345
+Manikoppa|58|346
+Maniyala|276|347
+Manichar|276|20
+Maninalkuru|276|20
+Maniya|276|348
+Manila|276|20
+Manipadi|515|349
+Mannya|515|350
+Manikkala|276|348
+Manaiguda|683|351
+Maniarpur|69|309
+Manipur|69|352
+Maniarpur|69|352
+Maniarpur|69|353
+Manik Chak|238|354
+Manikpur|238|355
+Mani Chak|238|150
+Maniani|238|356
+Maniawan|119|357
+Manai|218|358
+Manikanahalli|140|359
+Mania Chak|119|360
+Manaia|218|361
+Manain|69|362
+Manikpur|273|363
+Manaitha|273|364
+Manikpur|318|365
+Manikpur|318|366
+Maniyur|219|367
+Manigadde|219|367
+Manikyanahalli|140|368
+Manikyapura|127|369
+Manichivadi|169|370
+Manikurti|162|371
+Maniampalli|182|372
+Manikpur|416|373
+Maniara|416|373
+Mania|71|374
+Maniganhalli|219|371
+Maniar|130|375
+Mania|130|376
+Manikpur|130|377
+Manihari|314|378
+Manirevu|341|379
+Manikpur|372|380
+Manirahi|372|380
+Manikpur|71|381
+Manikpur Khurd|71|381
+Mania Gachhi|372|382
+Mannayat|289|383
+Manikpur|416|384
+Manikpur|235|385
+Maniadda|549|386
+Meni Mota|662|387
+Manibailu|172|388
+Maniyankundamalai|172|388
+Manipuram|165|389
+Mani|317|390
+Manikere|317|391
+Mani Koti|462|392
+Manikapur|693|393
+Maneyapanda|172|388
+Manibail|276|394
+Maniyamane|276|394
+Manikatta|18|395
+Manigadde|18|396
+Manikop|18|397
+Manigadde|18|397
+Manijad|18|262
+Mani|18|398
+Manibigha|338|399
+Manibigha|338|400
+Maniara|238|401
+Mani Chak|238|402
+Manikpur|373|403
+Manikpur Halhalia|373|404
+Manikpur|373|405
+Maniamor|314|406
+Manian Karharia|396|407
+Maniamar|396|407
+Mania Chak|396|408
+Manikpur|314|409
+Manikpur|396|410
+Manikpur|396|411
+Manian|396|410
+Manikpur|66|412
+Manikpur Pakri|15|117
+Manikpur|15|413
+Mani Musa|15|414
+Manik Bigha|103|415
+Mania|411|416
+Manikpur|94|417
+Manikpur|504|418
+Maniknagar|411|419
+Manaikhor|411|420
+Manitola|411|419
+Manikpur|550|421
+Manikpur|396|422
+Manidanga|457|423
+Manikpur|457|424
+Maniawan|406|318
+Maniarganj|406|319
+Manikpur|238|425
+Maniar Bigha|406|319
+Mani Chak|123|426
+Manipur|296|427
+Manikpara|784
+Manirampur|457|428
+Manipur|296|429
+Mani Bhakurahar|15|117
+Manikpur Sehan|15|137
+Manikpur|15|430
+Maniarpur|15|431
+Mani Chak|123|432
+Maniapur|123|433
+Manikpur|123|433
+Manikpur|123|434
+Mani Chak|123|435
+Maniawan|123|436
+Manipur Takia|69|437
+Manikpur|123|438
+Manyarkheda|205|439
+Manyarkheda|205|440
+Manipur Pokharia|373|441
+Manipur|220|442
+Manipur|220|443
+Manhia|220|443
+Manimau|220|444
+Maniyarmuddenahalli|491|445
+Manigandoddi|495|446
+Manigere|140|447
+Maniyambal|495|448
+Mannayadoddi|495|448
+Maniganapalli|491|445
+Manigatta|170|449
+Manikannatta|170|450
+Maniganivandlapalle|736|451
+Manivaripalle|736|452
+Manichenahalli|170|450
+Manigatta Gollahalli|775
+Manigattahalli|775
+Manikpatti|15|453
+Maniar|69|454
+Manikpur|69|455
+Manishettihalli|170|456
+Maniyambadi|487|457
+Maniyandahalli|487|458
+Maniorankottai|265|459
+Manikattiyur|265|460
+Maniyambadi|265|461
+Manikkal|430|462
+Manikeswaram|738|463
+Maniyamvandlapalli|281|464
+Manikkavalli|430|465
+Mannai|430|466
+Manimangalam|430|466
+Maniyampattu|720|467
+Maniyandampattu|432|468
+Manikkamangalam|430|469
+Maniyachi|431|470
+Maniyampattu|432|471
+Mannainpettai|432|472
+Manikolli|356|473
+Mannivayal|356|474
+Maniyangote|356|475
+Manikalhadu|116|476
+Manimulai|116|476
+Maniyani|145|477
+Maniyanpuram|116|478
+Mannikal|116|479
+Manihatti|116|479
+Maniyakarampalaiyam|279|480
+Manniperumbalam|357|481
+Manissheri|357|482
+Manikod|485|483
+Maniyankinaru|485|484
+Manikkamangalam|251|485
+Maniamkulam|166|486
+Manyukulam|166|10
+Manikkal|473|487
+Manikkamangalam|473|487
+Manikkampalaiyam|279|488
+Maniyamturuttu|166|489
+Manayil|472|490
+Manayilkulamkaraseri|472|491
+Maniyakaranpalaiyam|489|492
+Manikkanur|489|492
+Maniyakavundanpalaiyam|489|493
+Maniyakaranpalaiyam|489|494
+Manikkapurampudur|629|495
+Maniyampalaiyam|629|495
+Manikkanpalaiyam|489|496
+Maniyagaranur|489|496
+Manikkampalaiyam|489|497
+Maniyampalaiyam|489|498
+Manikkampatti|70|499
+Maniyakarampalaiyam|70|499
+Manikkanur|70|499
+Maniyanur|355|500
+Manikkanattam|355|500
+Maniampalaiyam|279|501
+Manaikkanamkottai|486|502
+Manikkudi|31|503
+Manikkamangalam|437|504
+Maniyakkaratteruvu|96|505
+Manikpatna|555|506
+Maniakot|555|506
+Manikdih|81|507
+Manitoli|81|508
+Manipur|446|509
+Maniyidih|81|510
+Manitola|395|511
+Manibera|618|512
+Manikpur|52|513
+Manikpur|138|514
+Maniar Chak|130|515
+Manikmandarkatola|130|516
+Manikpur|410|517
+Manika|398|518
+Maniktanr|398|518
+Manikpur|398|519
+Maniramtoli|395|520
+Maniramtoli|395|521
+Manikmunda|68|522
+Maniyampatti|436|523
+Manikaravila|187|524
+Manikattipottal|187|524
+Manimuttarkulam|469|525
+Manimurtiswaram|469|526
+Manikkapuram|488|527
+Manikkapuram|490|528
+Manikkapuram|490|529
+Maniyaranpatti|488|527
+Maniyarampatti|488|530
+Maniyaranpatti|488|530
+Maniyakkaranpatti|488|531
+Manikkampatti|151|532
+Maniyanji|151|532
+Maniyampatti|27|533
+Maniyakavundanpatti|490|534
+Maniyampatti|490|534
+Maniyakkaranpatti|27|535
+Manikattiyur|27|535
+Maniyankurichchi|27|536
+Maniyakaranpatti|434|537
+Maniyaranur|488|538
+Maniyampatti|151|539
+Maniyampatti|27|540
+Manaiyeripatti|31|541
+Manikandapuram|27|542
+Maniyapatti|434|543
+Manikandam|27|544
+Manikkapuram|27|545
+Manaiyadipatti|96|546
+Manikkampatti|96|547
+Maniyambalam|96|548
+Manikkamvayal|96|549
+Manivilan|96|548
+Maniyakaranpatti|434|550
+Maniyakaranpatti|378|551
+Manikkampatti|151|539
+Manikattiendal|436|552
+Manikkanendal|436|552
+Manikkanathakottai|83|553
+Manivalai|83|554
+Maniyankudi|434|555
+Mannichchiyendal|83|556
+Manivalanvayal|434|557
+Manikkanendal|434|550
+Manikarambai|434|557
+Manikkankottai|83|558
+Manikandi|83|558
+Maniankud|469|559
+Manikkankulam|378|560
+Maniyandal|719|561
+Maniyakkaranpatti|488|562
+Maninagaram|432|563
+Maniya Adur|433|564
+Mannipallam|723|565
+Maniyampatti|435|566
+Maniyaranpatti|435|567
+Maniyakkaranur|70|568
+Manairuppu|723|569
+Manikkavasal|723|569
+Manigramam|723|569
+Manikkappangu|723|570
+Manyavayal|96|571
+Manikirayavidudi|31|572
+Maniyanur|70|573
+Manikkampalaiyam|355|574
+Manikattipudur|355|575
+Maniyakaranur|355|575
+Maniyankalipatti|355|576
+Maniyagaranpudur|355|575
+Menisi|265|461
+Mannayakkanpatti|70|577
+Manikkapuram|27|540
+Maniyampalaiyam|719|578
+Manivilundan|70|579
+Maniyankurichchi|27|545
+Maniber|618|512
+Manikdih|455|580
+Manidih|455|581
+Manikbazar|455|582
+Manikmara|263|583
+Manida|179|584
+Manipur|179|585
+Manikpur|555|586
+Maniabera|263|587
+Manimahodar|235|588
+Manihari|235|589
+Manikbad|235|590
+Maniamari|235|590
+Maniktham|549|591
+Maniklalo|235|590
+Maniadih|235|592
+Manikdiha|235|592
+Manikpur|553|593
+Manikpur|635|594
+Menhimal|556|595
+Meniapaju|556|595
+Manikdei|402|596
+Maniduba|402|596
+Mniadapi|402|597
+Manikpur|556|598
+Manigisoru|402|599
+Manikjori|553|600
+Manikchak|144|601
+Maniari|38|17

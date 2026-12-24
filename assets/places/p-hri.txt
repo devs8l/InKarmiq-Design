@@ -1,0 +1,989 @@
+|Harrai|Karthikappally|Haringhata|Hoshiarpur|Harraiya|Polba Dadpur|Topchanchi|Jagatballavpur|Contai III|Baghmara Cum Katras|Khejuri I|Sanchore|Adoni|Harischandrapur I|Dharni|Kharagpur I|Abohar|Rawatbhata|Dolvan|Manali|Haripur|Nimapada|Mandasa|Miraj|Vagra|Jharia Cum Jorapokhar Cum Sindri|Patti|Jarmundi|Ramchandrapur|Koppa|Hariharpara|Hariharganj|Khanpur|Dharmasala|Harichandanpur|Lehra|Sardarshahar|Bilara|Jodiya|Bharari|Haripal|Singur|Mathurapur I|Hasnabad|Haroa|Mamdot|Kangan|Qalamabad|Singhpora|Kawarhama|Budgam|Bhaniyana|Langate|Handwara|Kalakote|Karnal|Mandal|Uri|Vikas Nagar|Bhagwanpur|Hindoli|Bundi|Malsisar|Surajgarh|Chirawa|Khanna|Amloh|Dudhan Sadhan|Pehowa|Kalka|Dera Bassi|Raipur Rani|Barara|Babain ST|Thanesar|Ladwa|Badgaon Dhasan|Dataganj|Bhogaon|Kishni|Kalan|Amritpur|Etawah|Phulera Hq Sambhar|Auraiya|Jalaun|Tirwa|Jatara|Khargapur|Ghuwara|Bahal ST|Bilasipara Pt|Kamalpur|Hiriyur|Shrirampur|Burdwan II|Jabalpur|Athmallik|Matia|Bongaon|Khoie|Safidon|Rewari|Dharuhera ST|Fatehabad|Bhadra|Hisar|Taranagar|Bhiwani|Darhal|Koteranka|Suratgarh|Ani|Faridkot|Muktsar|Jagadhri|Pajhota|Thanagazi|Majra|Paonta Sahib|Lachhmangarh|Kalsi|Rahuwas|Mandawa|Hardwar|Rishikesh|Chaksu|Lawan|Niwai|Nadoti|Sapotra|Barnala|Deori|Hindaun|Digod|Budhana|Tamia|Gadarwara|Parasia|Arvi|Bagha Purana|Khandar|Sangaria|Kishanganj|Jhalrapatan|Dhuri|Muzaffarnagar|Rajouri Garden|Model Town|Baghpat|Kotakpura|Bhim|Bhopalsagar|Sunam|Patran|Kalayat|Dehradun|Bisauli|Bakani|Jirapur|Aklera|Chhipabarod|Chhabra|Joura|Gohad|Wadwani|Nabha|Samrala|Guhla|Rup Nagar|Rajpura|Ambala Cantonment|Saha ST|Chhata|Govardhan|Solapur South|Nilanga|Kalburgi|Muddebihal|Bemetara|Loha|Naigaon Khairgaon|Iglas|Hathras|Etah|Tendukheda|Ghiror|Gormi|Dhanora|Patiyali|Mandrayal|Sarmathura|Tilhar|Shahbad|Sawayajpur|Shahjahanpur|Shahabad|Maheshwaram|Pebbair|Chhibramau|Pohri|Bairad|Rannod|Kumbhraj|Maksoodangarh|Guna|Aliganj|Lateri|Badarwas|Ashoknagar|Aron|Sironj|Sasni|Sikandra Rao|Koil|Kasganj|Bidhuna|Bhognipur|Sikandra|Kalpi|Bilhaur|Jasrana|Harsud|Khirkiya|Handia|Lalganj|Kheragarh|Morena|Hanumana|Chhatarpur Nagar|Saidpur|Porsa|Sadar|Sakaldiha|Chandauli|Ater|Chunar|Chakia|Goharganj|Pichhore|Rajnagar|Chicholi|Kasimabad|Bhabua|Buxar|Nuaon|Kochas|Kargahar|Naugarh|Bhainsdehi|Obra|Kharaundhi|Dhurki|Kandi|Fatehpur|Jevargi|Majhiaon|Chainpur|Chinthapally|Sangod|Madawara|Jawa|Huzur|Naigarhi|Mauganj|Ramnagar|Rampur Naikin|Beohari|Sarai|Jamai|Kaimganj|Raniganj|Badlapur|Machhlishahr|Jaunpur|Shahganj|Mariahu|Unchahara|Lakhnadon|Bhadohi|Gyanpur|Mirzapur|Aurai|Rajatalab|Pindra|Phulpur|Gunnor|Ghansaur|Vijayraghavgarh|Koraon|Marihan|Ghorawal|Tosham|Chitrangi|Singrauli|Dudhi|Meja|Mohanlalganj|Purwa|Kerakat|Bighapur|Mawana|Chandpur|Nagina|Laharpur|Mahmudabad|Bahraich|Mahasi|Rasra|Payagpur|Ikauna|Bhinga|Gonda|Colonelganj|Nawabganj|Dhampur|Jaspur|Rae Bareli|Maharajganj|Tiloi|Gauriganj|Khaga|Sakri|Rajapur|Amroha|Manikpur|Sidhauli|Hasanpur|Sambhal|Bisalpur|Powayan|Unchahar|Kunda|Tarabganj|Amethi|Bilari|Haveli|Surankote|Balrampur|Khansahib|Sahaswan|Chail|Mankapur|Utraula|Itwa|Domariyaganj|Bhanpur|Bansi|Rudhauli|Yellareddipet|Barbugh|Sohawal|Milkipur|Bikapur|Jaisinghpur|Kulgam|Sultanpur|Lambhua|Thuroo|Akbarpur|Mehnagar|Kadipur|Basti|Tanda|Burhanpur|Allapur|Mehdawal|Pharenda|Tral|Nautanwa|Ghanghata|Khajni|Nizamabad|Azamgarh|Sagri|Gorakhpur|Chauri Chaura|Gola|Bansgaon|Deoria|Hata|Rudrapur|Madhuban|Kasya|Padrauna|Chhatroo|Mughalmaidan|Dhimarkheda|Niwas|Bilaspur|Dindori|Majalta|Hiranagar|Marheen|Allahabad|Dinanagar|Pratapgarh|Soraon|Karchhana|Birsinghpur|Semaria|Kukshi|Sawer|Danta|Majitha|Sojat|Udaypur|Bhatgaon|Sandila|Lakhimpur|Sitapur|Nakodar|Phillaur|Nawanshahr|Atholi Paddar|Saluni|Chamba|Jawali|Bodla|Pushparajgarh|Pendra Road Gorella|Baijnath|Thural|Yellapura|Anandpur Sahib|Basna|Makridi|Fatehgarh Sahib|Sorab|Baddi|Kasauli|Jahazpur|Thandla|Ronhat|Siddhapura|Behat|Moman Badodiya|Bhatli|Bheden|Mihinpurwa Motipur|Kundapura|Biswan|Musafirkhana|Salon|Eluru|Hussainganj|Atchutapuram|Rambilli|Ambadala|Lanjigarh|Tumudibandha|Tikiri|Makdi|Gunupur|Kasinagar|Palakonda|Karakat|Ekma|Jalalpur|Nagra|Polaykala|Chikhali|Santrampur|Barhara|Jagdishpur|Suar|Bajpur|Kaladhungi|Nainital|Haldwani|Dariapur|Koilwar|Lalkuan|Sikta|Sahara|Tamkuhi Raj|Bhorey|Phulwaria|Gopalganj|Begun|Nanakmatta|Goriakothi|Barharia|Sidhwalia|Basantpur|Raxaul|Motihari|Amariya|Pilibhit|Ballia|Sikanderpur|Barun|Nabinagar|Kutumba|Nokha|Siswan|Shahpur|Piro|Aurangabad|Nawadiha Bazar Nawadiha|Dumaria|Patan|Panki|Imamganj|Pandarak|Teghra|Ladania|Baberu|Shirhatti|Hoovina Hadagalli|Ranibennur|Koratagere|Tumakuru|Karkal|Hosanagara|Tirthalli|Harpanahalli|Barachatti|Wazirganj|Sirdala|Rajauli|Barhi|Katkamsandi|Krishnarajpet|Chandwara|Domchanch|Madhubani|Khajauli|Alinagar|Tarikere|Andhratharhi|Phulparas|Kadur|Tiptur|Tardih|Pipra|Tribeniganj|Garhpura|Beltangady|Holenarsipur|Piriyapatna|Hunsur|Bithan|Dharhara|Simri Bakhtiarpur|Ghailarh|Alur|Alamnagar|Bihpur|Khaira|Misrikh|Odela|Mutharam Manthani|Virajpet|Sulya|Kumta|Deo|Gaya Town|Bodh Gaya|Chhatapur|Forbesganj|Kursakatta|Araria|Palasi|Terhagachh|Dighalbank|Kochadhamin|Baisa|Dhuraiya|Korha|Mahagama|Meherma|Thakurgangti|Baisi|Kadwa|Narpatganj|Kahalgaon|Dhanarua|Hasanganj|Mandro|Rajmahal|Karandighi|Goalpokhar II|Barsoi|Harischandrapur II|Ratua I|Godda|Amrapara|Maheshpur|Shikaripara|Pakuria|Nalhati I|Makhdumpur|Mohammad Bazar|Rampurhat I|Hiranpur|Pakaur|Murarai I|Murarai II|Samserganj|Rampurhat II|Hajipur|Daniawan|Parbalpur|Rajgir|Ben|Kalyanpur|Rahui|Harnaut|Bahadurganj|Mohammdi|Hardoi|Bilgram|Gola Gokaran Nath|Sonarpur|Barasat I|Harisinga|Chik Ballapur|Channapatna|Ramanagaram|Kanakapura|Uyyalawada|Mohiuddinagar|Nallampalli|Komarolu|Tiruttani|Vembakkam|Gudalur|Thalavadi|Valangaiman|Kumbakonam|Mannargudi|Koothanallur|Gania|Odagaon|Keredari|Burmu|Mandar|Nagri|Bero|Patratu|Ramgarh|Sonahatu|Jaridih|Silli|Shaligram Ram Narayanpur Hunterganj|Champua|Bariarpur|Sarath|Palojori|Karma Tanr Vidyasagar|Manora|Albert Ekka Jari|Manika|Bishunpur|Latehar|Balumath|Chandwa|Lohardaga|Sisai|Basia|Cheranmahadevi|Sankarapuram|Kandachipuram|Chidambaram|Pavagada|Hazaribag|Sonua|Tonto|Kharsawan|Chaibasa|Tantnagar|Palalahada|Kaniha|Talcher Sadar|Parajang|Baria|Kendujhar Town|Kendujhar Sadar|Turumunga|Banarpal|Hindol|Narasinghpur|Kanpur|Khandapada|Itamati|Nayagarh|Sarankul|Satgawan|Gawan|Dhanwar|Markacho|Birni|Suriya|Chakai|Jhajha|Sono|Bengabad|Giridih|Gande|Kochinda|Kishorenagar|Reamal|Baunsuni|Rairakhol|Baudh Sadar|Puruna Katak|Harbhanga|Tarasingi|Asnawar|Mungeli
+Haridwar|531||5||हरिद्वार
+Harij|419||4
+Harihar|438||4||हरिहर
+Harir|IQ||4
+Haripur|PK||4
+Harrisonburg|US||4
+Harrison|US||4
+Harrisburg|US||4
+Herriman|US||4
+Harrismith|ZA||4
+Harrai|285|1|3||हर्रई
+Haripad|347|2|3
+Haringhata|126|3|3
+Hariana|215|4|3
+Haraiya|319|5|3
+Haripur|214|6|3
+Hariharpur|267|7|3
+Harirampur|499||3|T
+Harischandrapur I|144||3|T
+Haripurdhar|51||3|T
+Herisau|CH||3
+Harringay|GB||3
+Harrison|US||3
+Harinarayanpur|221|8|2
+Harina Pashdal Bar|503|9|2
+Harina|267|10|2
+Hriphaw|776
+Heria Atmaram Chak|503|11
+Hariyali|204|12
+Harivanam|162|13
+Harishchandrapur|144|14
+Harisal|479|15
+Haripur Kismat|502|16
+Haripura|520|17
+Haripura|282|18
+Haripura|567|19
+Haripur|163|20
+Haripur|188|21
+Haripur|427|22
+Haripur|40|23
+Haripur|598|24
+Harinagar|311|25
+Hariladih|267|26
+Harike|524|27
+Hariharpur|397|28
+Hariharpur|651|29
+Hariharpur|284|30
+Hariharpara|418|31
+Hariharganj|110|32
+Harigarh|198|33
+Haridaspur|579|34
+Harichandanpur|179|35
+Hariau|67|36
+Hariyasar|280|37
+Hariara|194|38
+Hariana|201|39
+Hariyadhana|194|38
+Hari|298|40
+Harit|214|6
+Haripal|214|41
+Haripur|214|42
+Harindanga|501|43
+Haripur|505|44
+Haripur|505|45
+Harike Hithar|244|46
+Haripur|640|47
+Haril|641|48
+Harinor|324|49
+Haripur|324|50
+Haripura|584|51
+Hariyali Nadi|207|52
+Harayet|641|53
+Haripur|641|53
+Harinpur|641|54
+Harir ka Nakka|87|55
+Haryana|181|56
+Haripur|202|57
+Hari|324|58
+Haripur|569|59
+Haripur|531|60
+Haripura|292|61
+Haripura|292|62
+Haripura ka Bas|196|63
+Haripura|196|63
+Haripura|196|64
+Haripur|196|65
+Haripur Bas|196|65
+Hariawan Kalan|153|66
+Haripur|477|67
+Harigarh|104|68
+Harigarh|161|69
+Haripur|516|70
+Haripur Kora|521|71
+Haripur Hinduan|521|71
+Haripur|787
+Haripur|516|72
+Harioli|344|73
+Hari Singh ka Majra|161|74
+Haripur|161|75
+Haripur|161|76
+Harinagar|29|77
+Hari Nagla|295|78
+Harirampur|295|78
+Hari ki Marhaiyan|146|79
+Hariharpur|146|80
+Haripur|146|80
+Hariharpur|60|81
+Haryalpur|246|82
+Harhai|246|82
+Hariharpur Birpur|246|82
+Hari ka Nagla|249|83
+Harisingh ki Basi|208|84
+Haripura|462|85
+Haripura|206|86
+Haraipur|471|87
+Hridayanagar|29|88
+Harinagar|29|89
+Harinaga|286|90
+Hariyawas|306|91
+Haripur|384|92
+Harirambari|600|93
+Harirampur|794
+Hariyabbe|283|94
+Harigaon|364|95
+Harigram|323|96
+Harrai|210|97
+Haridakotha|553|98
+Harimura|234|99
+Harishpur|505|100
+Haritar|324|101
+Harigarh|195|102
+Harinagar|571|103
+Harinagar|571|104
+Haripur|572|105
+Haripura|460|106
+Harikot|217|107
+Haripura|280|108
+Haripur|306|109
+Hariban|87|110
+Harian|87|111
+Harisinghpura|242|112
+Haripur|163|113
+Hariyewala|247|114
+Harike Kalan|478|115
+Haripur Majri|344|73
+Haripur|638|116
+Haryuta|51|117
+Harisingh Dhani|345|118
+Haripura|345|118
+Haripur|51|119
+Hariabas|638|116
+Haripur|51|120
+Haripura|345|121
+Haripur Byas|569|122
+Haripura|439|123
+Harinathpura|196|124
+Haripur|531|125
+Haripur Khurd|531|125
+Haripur Kalan|569|126
+Haripura|208|127
+Hariyana|439|128
+Haripura|26|129
+Harirampura|441|130
+Harisinghpura|441|131
+Haripura|64|132
+Harrai|73|133
+Harinagar|441|134
+Hari ki Gwari|441|131
+Harisingh ki Pator|441|131
+Haripura|167|135
+Haryakhera|129|136
+Haridhana|285|137
+Harrai|120|138
+Haraidhana|285|139
+Harai|285|139
+Harishvada|9|140
+Haryewala|518|141
+Haripura|64|142
+Haripura|460|143
+Haripura|442|144
+Harishpura|198|145
+Haripura Dandiya|198|145
+Haripura|198|145
+Harigarh|519|132
+Herike|67|146
+Harinagar|129|147
+Harinagar|513|148
+Harijan Colony|507|149
+Hariakhera|561|150
+Hari Nau|247|151
+Harialighati|443|152
+Hariakheri|282|153
+Harigarh|67|154
+Hariau Kalan|104|155
+Hariau Khurd|104|155
+Haripur|607|156
+Hariyawala|569|59
+Haripur|569|157
+Harraipur|295|158
+Haripura|198|159
+Harigarh|86|160
+Haripura|86|160
+Haripura|198|161
+Haripura|442|162
+Haripura|442|163
+Harigyanpur|131|164
+Hariram ka Pura|307|165
+Harischandra Pimpri|297|166
+Harigarh|104|167
+Harinagar|104|167
+Harigarh Buta Singhwala|104|155
+Herian|153|168
+Harigarh Kinnan|607|169
+Haripur|75|170
+Haripur|104|171
+Harigarh|104|171
+Hari Majra|104|171
+Haripur|344|172
+Harri|344|173
+Haripura|139|174
+Haripura|139|175
+Hari Tanda|44|176
+Hari Jawalga|367|177
+Harichandranayik Tanda|229|178
+Harindral|302|179
+Hariharpur|655|180
+Harichandra Tanda|121|181
+Hari Tanda|121|181
+Harinala|121|182
+Harirampur|349|183
+Hariya Ki Nagariya|349|183
+Haraila|602|184
+Hari Singhpur|250|185
+Harrai|274|186
+Harai|146|187
+Harai|285|1
+Harichha|307|188
+Harrai|62|189
+Haripura|353|105
+Harikishan|612|190
+Haripura|441|191
+Harisingh ka Pura|440|192
+Hariharpur|60|193
+Haripura|442|194
+Hariyanagar|442|194
+Haraipur|220|195
+Haripur|60|196
+Harai|220|197
+Harijanwada|376|198
+Harijanwada|692|199
+Hariya|471|200
+Harinagar|471|200
+Hariyakheri|57|201
+Hariniwas|57|201
+Harinagar|442|194
+Harrai|57|202
+Hariharpura|60|196
+Haraia|220|195
+Haripur|57|203
+Haripura Chak|228|204
+Haripura|228|205
+Haripur|228|206
+Harigarh|228|206
+Harisinghpur|250|207
+Haripur|12|208
+Haripur|57|209
+Haripur|542|210
+Haripur|228|211
+Haripur|12|212
+Haria Nagla|602|213
+Haripur|602|214
+Haripur|602|184
+Haripur|349|215
+Hariather|612|216
+Hari Purwa|462|217
+Harisingh Marhaiyan|462|217
+Hari Ka Purwa|462|85
+Hari Purwa|464|218
+Hariharpur|464|219
+Harraipur|206|220
+Hariya|186|221
+Harijanpur|471|87
+Hariharpur|471|87
+Harisinghpur|470|222
+Haripura|253|223
+Haripura|535|224
+Haripur|348|225
+Harirampur|337|226
+Hariapura|353|227
+Harigawan|131|228
+Harrai Pratapsingh|78|229
+Harrai|286|230
+Hariharpur|236|231
+Haripura|131|232
+Hariharpur|13|233
+Hariharpur|566|234
+Haripur|566|235
+Harishankar ka Pura|307|236
+Hariharpur|135|237
+Haripur|566|238
+Harrai|88|239
+Harinagar|57|240
+Harirapurwa|286|241
+Haridhana|315|242
+Hariharpur|236|243
+Hariharpur|544|244
+Haripur|407|245
+Hariharpur|544|246
+Harihar Dihra|76|247
+Hridai Sarea|76|248
+Hariabandh|566|249
+Harimau|315|250
+Hariyari|624|251
+Hariharganj|458|252
+Harinkhara|624|251
+Hariari|458|252
+Harayya|624|251
+Haraitola|458|253
+Haripur|544|60
+Hariharpur|458|254
+Hariyapur|245|255
+Harirampur|245|255
+Harijanvada|229|256
+Harigawan|458|254
+Harigawan|458|257
+Harinamar|110|258
+Harijanapuram|122|259
+Haripura|167|260
+Harinagar|157|261
+Harihartola|78|262
+Hridai|78|262
+Hariharpur|78|263
+Hariya|78|264
+Haraiya|78|265
+Harrai|78|265
+Harrai|78|229
+Harrai|65|266
+Hariharpur|55|267
+Hariari|65|266
+Harrai|61|268
+Hariharpur|622|269
+Haryagarh|285|270
+Hariyalpur|246|271
+Harraipatti|97|27
+Hariharganj Bazar|97|272
+Haripur Pardaita|200|273
+Hariharpur|200|273
+Haraipur|200|273
+Haripur|200|274
+Harigaon|200|275
+Harirampur|200|275
+Hari ka Pura|97|27
+Haripura|200|276
+Harhi|200|276
+Hariharpur|200|275
+Haripur|200|277
+Hridaipur|200|277
+Hariharpur|200|277
+Hariharsingh|200|275
+Haraipur|200|275
+Haraichua|65|278
+Harrai|62|279
+Haripur|467|280
+Hariharpur|467|281
+Haripatti|467|281
+Haripatti|467|280
+Hari Rampur|467|281
+Haripur|135|282
+Hariaon|467|280
+Harirampur|467|280
+Harinarainpur|467|283
+Haribhanpur|13|284
+Hariharpur|135|282
+Harrai|135|282
+Hariharpur|13|284
+Harishankarpur|13|285
+Haripatti|348|286
+Harira|107|287
+Harrai|62|288
+Haraiya|543|289
+Harhipura|348|290
+Harihara|135|291
+Harihalpur|624|292
+Heriyan ki Dhani|306|293
+Haraiya|622|294
+Haraiya|622|295
+Haripur|624|296
+Harhai Purwa|348|297
+Haripurpatti|348|225
+Hari Khera|154|298
+Hari Khera|92|226
+Haripur Mirdha|92|226
+Hari Parshad Khera Khurd|20|299
+Hari Parshad Khera Kalan|20|299
+Haripur|200|300
+Hariharpur|200|300
+Hariharpur|20|301
+Hari Kishan Khera|92|226
+Haripur Naihasta|92|226
+Haripur|92|226
+Haripur|136|302
+Harinagar|301|303
+Harisingh ka Bhogla|301|304
+Harinagar|301|304
+Hariawala|301|304
+Haripur|47|305
+Haraiya|47|306
+Harhi|336|307
+Hariharpur|336|308
+Hariharpur|332|309
+Hariharpur|336|307
+Haraiya|336|310
+Harilla|358|311
+Haripur|358|312
+Haripur|233|313
+Harai Purwa|233|314
+Harai|154|298
+Haripura|325|315
+Hariana|301|316
+Hariyawala|301|316
+Haripura|452|317
+Haripur|92|318
+Hariharpur|92|319
+Hariawala|452|317
+Harianwan|92|318
+Hariharpur|700|320
+Haraiya|700|321
+Hariharpur|245|322
+Hariram Gubraura|245|322
+Harirampur Kaithaula|245|322
+Haria Amba Pada|262|323
+Haraiyapur|565|324
+Hariyana|562|325
+Harijanpur|565|326
+Harhai|565|326
+Hariharpur|47|327
+Hariana|562|328
+Hari|233|314
+Haripur|702|329
+Haria|233|313
+Harrai|101|330
+Harraiya Zamima Ganpatpur|60|331
+Hariharpur|92|332
+Hariapur|97|333
+Hari Shukul|233|334
+Hariagara|233|334
+Haripur|700|335
+Hariharpur|700|335
+Hariana|132|336
+Hari Budha|611|337
+Hari|611|338
+Hari Namnagar|463|339
+Haraiya Tarai|358|312
+Hari Dih|358|312
+Harinjgur|584|340
+Haryun|584|51
+Haripur|295|341
+Haraiya Jhunian|233|313
+Hariharpur|463|339
+Hari|233|313
+Harraipur|558|342
+Hariya|233|334
+Harinan Purwa|233|343
+Hariharnagar|463|344
+Hari Jot|359|345
+Haria|359|346
+Harijot|359|346
+Hariharpur|319|347
+Haraia|359|348
+Haraiya|359|348
+Haraia Bhaia|319|349
+Haraiya Nankar|359|348
+Haridaspalli|679|350
+Hariharpur|233|334
+Haripur|621|351
+Haripur|248|352
+Haringtonganj|248|353
+Haripur|248|354
+Harhitara|38|355
+Harigom|596|356
+Hariharpur|38|357
+Haripur Banwa|38|358
+Haripur|38|358
+Hari|614|359
+Harijan Purwa|78|262
+Haraiya|233|343
+Hari Jot|319|5
+Haripur|461|360
+Harirampur|461|360
+Haripur|337|361
+Hariharpur|337|361
+Harrai Patti|97|27
+Harihar Singh|38|362
+Haripur|38|362
+Harietpur|319|5
+Harilapur|319|363
+Hariharpur|319|5
+Haripur|461|364
+Haripalpur|319|5
+Haripur Jagdispur|461|360
+Haraiya|319|363
+Haraiya Zapti|319|363
+Haraiya Misr|319|349
+Hariharpur|319|363
+Haraiya|461|364
+Harirampur|337|365
+Hariharpur|461|366
+Harraiya|359|249
+Harraiya|359|348
+Harraiya|634|367
+Harirampur|465|368
+Hariharpur|465|368
+Hariparigom|610|369
+Haraia Khurd|465|370
+Haraia Raghubir|465|370
+Harain|465|368
+Haripur|465|319
+Hariharpur|465|319
+Haripur|97|333
+Hariharpur|97|333
+Hariharpur|634|371
+Harraiya|634|371
+Hariharpur|231|372
+Haria Urf Mathra|231|372
+Haraiya|337|373
+Haripur|337|374
+Haraiya|337|374
+Harirampur|337|375
+Haripur|337|375
+Hariharpur|231|376
+Harirampur|465|319
+Harraiya|231|376
+Harraiya|231|377
+Hariharpur|231|378
+Hariharsir Buzurg|231|379
+Haraia|231|377
+Hari Rampur|269|380
+Haripur|360|381
+Haryaipur|558|342
+Harhi Nadulwa|269|382
+Hariaon|466|383
+Harihar Patti|360|384
+Haria|360|385
+Herim Shari|585|386
+Harini|585|387
+Harrai|543|388
+Hari Singori|142|389
+Haridand|559|390
+Harridand|559|390
+Harrai Tola|400|391
+Haripur|22|392
+Haripur|180|393
+Haripur|180|394
+Hariya Chak|180|394
+Harhai|558|342
+Harijanbasti|348|395
+Haripur|226|396
+Hariharpur Kailah|97|226
+Hariharpur|97|397
+Hari Dih|348|398
+Harirampar|348|398
+Harihar Rampur|97|397
+Hari ka Pura|348|398
+Hariharpur|348|399
+Harrai|348|399
+Harihar Purwa|348|290
+Hariharpur|65|400
+Harrai Khurd|78|401
+Harrai Bari|78|401
+Hariapura|266|402
+Harial|783
+Hariakheri|211|403
+Harritikur|62|288
+Harigadh|331|404
+Harian|342|405
+Hariamali|109|406
+Hariharpur|34|407
+Harilchhapar|755|408
+Harai Khera|220|409
+Hari Khera|220|409
+Haraya|175|410
+Harihan|47|305
+Hariharpur|47|411
+Haraipur|47|305
+Haraiya|47|411
+Haraiya|47|327
+Haripur|193|412
+Haripur|193|413
+Haripur|215|4
+Harian|215|4
+Harian|522|414
+Haryol|585|415
+Hariot|585|415
+Harain|288|416
+Haripur|288|417
+Hariyan|188|418
+Harhi|412|419
+Harinchhapra|412|419
+Harai|582|420
+Harai|325|315
+Harri|742|421
+Hari|188|422
+Hari|188|423
+Harigadde|18|424
+Hariwala|75|425
+Harilchhapar|417|426
+Hari Drahl|143|427
+Haripur|477|428
+Hariyaon|104|171
+Harisi|58|429
+Har Raipur|45|430
+Haripur|45|430
+Harika Khel|45|431
+Haripur Chopher|516|70
+Haripura|308|432
+Harinagar|199|433
+Haryas|51|434
+Harigar|18|435
+Haripur|72|436
+Hariyani|59|437
+Haridihi|534|438
+Haripali|534|439
+Haripurwa|336|440
+Heri Kudru|494|441
+Haripur|47|442
+Haripal Purwa|47|442
+Hari Purwa|47|442
+Harinarayanpur|325|266
+Harimau|700|443
+Harirampur Tera|92|444
+Haripur|97|226
+Haraya|97|226
+Haripuram|741|445
+Harihans|46|446
+Haripalem|735|447
+Haripuram|735|448
+Haripur|404|449
+Hariharpur|190|450
+Haripur|402|451
+Haridaspur|404|452
+Haridabhata|404|452
+Harrigaon|654|453
+Haraipara|654|453
+Harichandraguda|404|454
+Haripuram|526|455
+Haripurampallapuram|753|456
+Hariharpur|76|457
+Hariharpur|66|458
+Hariharpur|66|459
+Hariharpur|66|460
+Harippad|347|2
+Harrai Kalan|59|461
+Harina|258|462
+Harina Muwara|662|463
+Haripur Sohan|124|266
+Haripur Tewari|124|266
+Haritola|305|464
+Harigaon|305|465
+Harirain -ka-Mazra|82|466
+Haripura|452|467
+Hari|452|467
+Haripur Parampur|124|468
+Harial|124|469
+Haripura|124|468
+Haripur Jaman Singh|124|470
+Haripur Motia|124|470
+Haripur Lalmani|124|470
+Haripur Ratan Singh|124|470
+Haripur Kunwar Singh|124|470
+Harinag|124|470
+Haripur|124|470
+Hariharpur|66|471
+Haripur|305|472
+Hariagaon|124|469
+Haripur Bachchi|124|473
+Haripur|105|474
+Haripura|308|475
+Haraia Khurd|360|385
+Haraia|360|385
+Haraia|360|476
+Hariharpur|360|476
+Hariharpur|232|477
+Harihara|232|478
+Hariharpur|232|479
+Haripura|282|480
+Haraiya|452|481
+Harraiya Kalan|82|390
+Hariharpur|46|482
+Hariharpur Lalgarh|46|483
+Hari Rai|232|484
+Hari Aman|46|485
+Haraypur|46|485
+Haraiya|95|486
+Harian Chhapra|95|487
+Harraiya|322|315
+Harraipur|101|488
+Harraiya|101|489
+Haripur|332|490
+Haripur|332|491
+Harihar Bigha|338|492
+Hariharpur|338|493
+Hariharpur|338|494
+Harihar Urdana|338|493
+Hariharpur|76|495
+Harihar Chhapra|46|496
+Hariharpur|332|490
+Hariharpur|305|497
+Hariadih|305|498
+Haritola|305|498
+Haribari|338|499
+Haraiya|110|500
+Harhi|238|501
+Haraia Kalan|110|502
+Haraia Khurd|110|502
+Hariyatoli|110|503
+Hariataritola|238|504
+Hariadih|790
+Hariharpur|103|505
+Hariharpur|318|506
+Harhi|152|507
+Haripur|330|508
+Haripur|476|509
+Harivi|761|510
+Harimatha|475|511
+Harirappanapalya|24|512
+Hariyepanhalli|24|513
+Harivanpur|24|513
+Harinjevallia|494|514
+Harikere|58|515
+Hariharpur|58|516
+Hariyammanahalli|761|517
+Haripur|69|33
+Haraia|238|518
+Hari Bigha|238|519
+Harihar Bigha|238|255
+Harinatanr|119|520
+Hariyakola|119|521
+Harila|218|522
+Harina|218|523
+Harinahalli|140|524
+Hariharapura|140|524
+Harino|594|525
+Hariharpur|594|526
+Harirampatti|152|527
+Hariswara|152|528
+Haripatti|152|241
+Haritha|273|529
+Hariyanahalli|284|530
+Haripatti|152|531
+Harri|152|531
+Hariari|152|532
+Harisamudra|284|533
+Harisamudra|24|534
+Hariharpur|273|535
+Hariharpatti|371|536
+Hariharpatti|371|537
+Harirampur|318|538
+Herike|276|539
+Hariharapura|219|540
+Harinahalli|127|541
+Harilapur|127|541
+Harinhalli|127|542
+Harhi Pokhar|69|543
+Harai Chak|130|544
+Hario|71|545
+Harinagar|71|545
+Haria|372|546
+Harihalli|219|547
+Hariharpur|372|548
+Haraili|372|144
+Hario|314|549
+Harinkhal|549|550
+Hariadih Chamartola|549|550
+Harigar Mota|662|463
+Hariharpur|47|551
+Harai Purwa|47|551
+Haraiya|220|409
+Haripur|47|551
+Haripuram|680|552
+Haripur|680|553
+Harihara|172|554
+Harihara Bhutastan|276|555
+Harita|18|556
+Haria|338|494
+Hariharbigha|338|557
+Hario|238|558
+Hariharpur|238|559
+Hariharpur|371|560
+Haripur|373|561
+Harinha|371|537
+Harira|373|562
+Haripur|373|562
+Haria|373|563
+Hariharpur|373|564
+Hariharpur|414|565
+Harhibhita|414|566
+Haripokhar|414|566
+Haribhasa|414|567
+Hariakhal|94|568
+Haribasa|414|567
+Harirampur|550|569
+Hariabhir|411|570
+Hari Karharia|396|571
+Haripur|396|572
+Haripur|396|573
+Harinkol|396|573
+Harintor|94|574
+Haripur|411|575
+Haripur Ghurna|373|576
+Hari Chak|314|577
+Haria|103|578
+Hariharpur|411|570
+Haripur|411|579
+Hariala|456|580
+Haripur|456|581
+Haripur|504|582
+Haripur|504|583
+Haripur|411|339
+Haripur|411|584
+Hariharpur|144|585
+Harinkol|144|586
+Haripur Chakwa|396|587
+Haripur|396|587
+Harinduba|457|588
+Harishpur|457|589
+Harinsing|397|590
+Haridaspur|457|589
+Haripur|457|591
+Haridaspur|296|592
+Heridih|406|593
+Harail|406|593
+Haridaspur|296|594
+Haripur|397|590
+Haripur Ghat|397|590
+Harinathpur|296|595
+Harindoba|457|596
+Harirampur|457|597
+Harinduba|296|598
+Harispur|296|599
+Haripur|418|600
+Hariganj|457|597
+Harindanga|457|597
+Harihara|457|597
+Haritoka|296|592
+Haripur|296|592
+Harirampur|296|601
+Hariharpur|15|602
+Harinagar|103|603
+Haripur|123|604
+Hariari|123|605
+Harihar Bigha|123|606
+Hariharpur|69|607
+Haripur|123|608
+Hariharpur|123|609
+Haribhasa|414|610
+Haria|94|568
+Hariharpur|175|611
+Hariawan|220|612
+Harrai|220|197
+Haripur|220|612
+Haraipur|220|613
+Hariharpur|220|613
+Harinagar Grant|175|614
+Harinavi|501|615
+Hridaypur|505|616
+Harisinga|547|617
+Haristhala|491|618
+Harisandra|495|619
+Harisandra|495|620
+Harihara|495|621
+Harivaram|748|622
+Harail|69|623
+Harichchandranur|265|624
+Harisamantunipalle|98|625
+Harichchandrapuram|422|626
+Hariharapakkam|430|627
+Herivayal|116|628
+Haripura|489|629
+Haridwaramangalam|437|630
+Harischandrapuram|31|631
+Haridranadi|437|632
+Harischandrapuram|437|633
+Haripur|555|634
+Haripur|555|635
+Harila|218|636
+Hering|81|637
+Haril|81|638
+Harhi|81|639
+Hariharpur Jamtoli|81|640
+Hariharpur|632|641
+Haritoli|632|642
+Hariband|632|378
+Harin|81|643
+Haridih|446|644
+Haribahartoli|446|644
+Harinatoli|632|378
+Haridih|81|645
+Harinchatwa|589|646
+Hariharpur|179|647
+Harinmar|130|648
+Hariharmati|557|649
+Haripur|557|650
+Harirakha|410|255
+Harinadih|410|255
+Haripur|410|255
+Hariharpur|410|651
+Hari|454|652
+Hariharpur|447|653
+Hariyakarchhatola|398|654
+Hariatoli|447|655
+Harinachhappar|398|656
+Haritoli|447|655
+Hariakhar|398|657
+Hariatoli|398|658
+Hariharpur|399|659
+Harri|447|660
+Harhitoli|398|657
+Haraiatoli|398|658
+Haritoli|447|661
+Harikesavanallur|469|662
+Hariyathakka|719|663
+Hridayapuram|432|664
+Harirajapuram|433|665
+Hariharapura|24|666
+Haringanj|218|667
+Harimara|52|668
+Harira|52|669
+Harivanja|455|670
+Harisai|455|670
+Harila|52|671
+Haripi|52|672
+Haripur|553|673
+Harichandanpur|553|674
+Hariharpur|553|675
+Haridagotha|263|676
+Hariposi|179|677
+Harirhagot|179|678
+Hariharpur|179|679
+Harichandanpur|179|680
+Harichandajami|553|681
+Hariharpur|263|682
+Harichandanpur|277|683
+Haripur|277|684
+Harichandanpur|555|685
+Haripur|555|686
+Hariharpur|555|687
+Haripur|555|688
+Hariharpur|555|688
+Harilawa|594|689
+Hariharpur|549|219
+Hariharpur|235|690
+Harinmarwa|235|691
+Hariladih|594|692
+Hariharpur|235|693
+Hareyatanrtoli|235|694
+Hariharo|549|695
+Hariradih|235|133
+Harinjhukwa|549|696
+Hariharpur|549|697
+Haridih|549|697
+Harilwatanr|235|133
+Hariyadih|235|133
+Hariaindhi|549|695
+Harinchhira|549|695
+Hariharpur|549|695
+Harintanr|549|697
+Harila|235|698
+Harilwatanr|235|698
+Harilatanr|235|698
+Hariharpur|235|699
+Hari Chak|235|699
+Hariharpur|235|700
+Harilwatanr|235|700
+Haripali|68|701
+Harirajpur|553|702
+Hariharpur|599|703
+Haridapali|556|704
+Haripur|556|704
+Haripur|68|705
+Harikrishnapur|556|706
+Haridabera|556|707
+Haridanali|553|702
+Haridanali|553|98
+Hariharpur|553|98
+Hariharpur|556|708
+Harigodo|241|709
+Haripura|198|710
+Hariharpur|657|711

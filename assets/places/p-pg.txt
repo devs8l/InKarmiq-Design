@@ -1,0 +1,291 @@
+|Gorubathan|Dhule|Phagi|Kalanwali|Pagidyala|Seoni Malwa|Ashta|Hindoli|Amanganj|Pipariya|Sivaganga|Danghiwacha|Pargwal|Mandi|Bari Brahamana|Karnah|Lansdowne|Uthukkottai|Shahgarh|Sanganer|Bijawar|Golakganj Pt|Aut|Pangna|Theog|Pachhad|Solan|Kandaghat|Rajgarh|Narag|Nohra|Dadahu|Patan|Shalai|Silwani|Hameergarh|Ludhiana West|Chamoli|Jirapur|Kumbhraj|Pegadapalli|Jaipur|Soreng|Lava|Dhamdha|Joura|Bhawanigarh|Manwath|Patiala|Govindgarh|Alewa|Dondi|Bodhan|Yelal|Firozabad|Narayankhed|Utkoor|Maganoor|Aliganj|Kaloor Thimmandoddi|Gandeed|Farrukhabad|Guna|Sironj|Piprai|Kanagal|Chinnagudur|Kannauj|Pichhore|Sakaldiha|Datia|Kasimabad|Katangi|Dudhi|Kuhi|Chanderi|Nampally|Sagar|Ramnagar|Amarpatan|Parasia|Shahnagar|Lalganj|Ghorawal|Bhandara|Birsinghpur|Chandausi|Rudauli|Surankote|Balrampur|Chassana|Utraula|Kathlapur|Bansi|Sohawal|Thuroo|Mahore|Lambhua|Harraiya|Basti|Tanda|Pharenda|Azamgarh|Khajni|Hata|Kaptanganj|Banihal|Mutharam Mahadevpur|Padrauna|Kishtwar|Bhopalpattnam|Phigsoo|Jammu|Majalta|Hiranagar|Bara|Mahanpur|Gangath|Basohli|Dharkalan|Kakira|Gurur|Shahpura|Birsa|Jharbandha|Biswan|Atholi Paddar|Saluni|Dharwala|Bhattiyat|Chhuriya|Fatehpur|Mungeli|Bharmour|Holi|Simariya|Jogindarnagar|Khundian|Thural|Jawalamukhi|Padhar|Balh|Sundarnagar|Bilaspur Sadar|Darlaghat|Shimla Rural|Nuapada|Nalkheda|Ramkanda|Adbhar|Anupshahr|Usur|Salon|Padua|Pachrukhi|Yerrupalem|Belaghar|Salur|Podia|Rajam|Awantipur Badodiya|Narsinghgarh|Biaora|Rishabhdeo|Dungarpur|Kadana|Santrampur|Syalde|Nainital|Peesangan|Kasya|Tamkuhi Raj|Kafligair|Bageshwar|Dhaulchhina|Powayan|Dumraon|Dumaria|Goh|Pratappur|Panki|Sringeri|Rebbena|Asthawan|Dalsinghsarai|Challakere|Baheri|Garhpura|Pandavpura|Chandgad|Tuggali|Lunawada|Tirur|Srirampur|Hasanparthy|Terhagachh|Goalpokhar II|Dighwara|Amour|Karandighi|Ekangarsarai|Shankarampet R|Bibinagar|Khajipet|Rayachoti|Kurabalakota|Srinivaspur|Nambulipulikunta|Pendlimarri|Gudur|Pulicherla|Srikalahasti|Wallajah|Ottappalam|Manihari|Paramathi Velur|Keredari|Patratu|Bagmundi|Simaria|Ghagarbeda|Manika|Gumla|Lapung|Thethaitangar|Palkot|Jaldega|Karur|Vedasandur|Srirangam|Mudukulathur|Kalaiyarkoil|Ilayangudi|Paramakudi|Karaikkudi|Devakottai|Tiruvadanai|Panruti|Vikravandi|Sirkali|Pethanaickanpalayam|Thuraiyur|Thalaivasal|Kuchai|Biraul|Kusheshwar Asthan Purbi|Phiringia|Tinali Paglam Circle
+Phagwara|185||5
+Pagadian|PH||5
+Paghman|AF||4
+Pagar Alam|ID||4
+Pagani|IT||4
+Pagoh|MY||4
+Pagbilao|PH||4
+Pagalungan|PH||4
+Fagaras|RO||4
+P Gannavaram|744||3|T
+Pagano|IT||3
+Phagu|703|1
+Phagne|262|2
+Phagi|208|3
+Phaggu|49|4
+Pagidyala|748|5
+Pagdhal|216|6
+Pagaria Hat|63|7
+Pagara|292|8
+Pagara|107|9
+Pagara|216|10
+Paganeri|434|11
+Fagipur|324|12
+Phagwari|202|13
+Phagwari|611|14
+Phagah|597|15
+Phagwan|641|16
+Pagari|240|17
+Pagalmedu|422|18
+Pagra|73|19
+Fagoriawala|208|20
+Pagara|73|19
+Pagaro|286|21
+Paglahat|384|22
+Phagula|143|23
+Phegal|143|24
+Phagah|53|25
+Phagu|53|25
+Phagala|51|26
+Phagari|45|27
+Phagu|45|27
+Phagora|45|28
+Phagu|51|29
+Phagu|51|30
+Phag|51|29
+Phaguni|51|31
+Phagni|51|32
+Phagar|51|32
+Phaganwas|54|33
+Phagu|51|34
+Pagara|88|35
+Phagnakhera|308|36
+Phagla|153|37
+Phaguwal|153|37
+Pagno Malla|287|38
+Pagariya|86|39
+Pagaigata|228|40
+Pegadapalli|690|41
+Pegadapalli|683|42
+Pagigaon|757|43
+Pagranbung|703|1
+Pagang|703|44
+Pagbandhi|257|45
+Pagara|131|46
+Phaguwala|67|47
+Pegargavhan|106|48
+Phagan Majra|104|49
+Pagseri|345|50
+Pegan|195|51
+Fagunda|653|52
+Pegadpalli|115|53
+Pagadepalle|676|54
+Pagdial|676|54
+Paguli|470|55
+Pagadpalli|678|56
+Pagadimarri|726|57
+Pagadabanda|726|58
+Phagnaul|250|59
+Pagunta|686|60
+Pagidyala|150|61
+Phagna Atanpur|246|62
+Pagara|228|63
+Pagrani|12|64
+Pagalpur Chak|542|65
+Pagdimarri|122|66
+Pagidipalli|684|67
+Phagua|471|68
+Pagra|57|69
+Phaguia|566|70
+Pagahi|566|70
+Pagra|270|71
+Phaguar|236|72
+Phagatola|335|73
+Pagdihwa|624|74
+Phegar|481|75
+Pagra|542|76
+Pagidipalli|122|77
+Pagara|73|78
+Pagara|65|79
+Pagara|65|80
+Pagara|285|81
+Pagra|107|9
+Pagri|107|82
+Pagar|135|83
+Pagia|624|84
+Paghora|313|85
+Pagar|65|86
+Pagona|702|87
+Pagona ki Mandaiyan|702|87
+Phagauli|248|88
+Phagla|611|89
+Phaguia|463|90
+Phagoli|614|91
+Phagauia|463|92
+Pegarla|690|93
+Pagar|359|94
+Pagrabhari|248|95
+Phagla|614|96
+Pagihal|614|97
+Pegupur|38|98
+Pagar|319|99
+Pagar|319|100
+Pagar Khas|319|100
+Pagari|319|100
+Pagahra|461|101
+Phagu Jot|465|102
+Pagra|337|103
+Pagar|231|104
+Pagra|360|105
+Pagar|360|106
+Phagmul|613|107
+Pegarapalli|687|108
+Pagra|360|109
+Phagpere|585|110
+Pegadapalli|586|111
+Phagumar|585|110
+Phagsu|581|112
+Pagwal|202|113
+Pagihal|22|114
+Pagwal|22|114
+Pagochi Chak|180|115
+Paguwar|348|116
+Paghalta|180|117
+Phagwal|188|118
+Phagoli|180|119
+Phaguli|523|120
+Phagola|288|121
+Phagunda|653|122
+Pagania|400|123
+Phagnutola|335|124
+Pagarpani|534|125
+Pegarwa|47|126
+Phagarot|585|127
+Phagrog|288|128
+Phagrotu|288|128
+Phagri|288|129
+Pagot|288|130
+Phagrutola|84|131
+Pegwa|325|132
+Phagupara|657|133
+Phagar|288|134
+Pag|288|135
+Pagra|107|136
+Phegru|143|137
+Phagurta|188|138
+Phagurta|188|139
+Phagan|188|140
+Phagan|143|141
+Phagoh|143|142
+Phagiara|143|142
+Phagla|143|143
+Phaglatan|298|144
+Phagwana|45|145
+Fagoriawala ki Dhani|208|20
+Phagera|53|146
+Pagog|53|146
+Phagla|53|146
+Pagarpani|525|147
+Pagri|107|136
+Pagara|669|148
+Phagmari|458|149
+Phaguram|754|150
+Pagauna|294|151
+Pagadipalli|586|152
+Phagupur|92|153
+Phagra|168|154
+Pagur Kothi|46|155
+Pegallapadu|178|156
+Pagarpad|402|157
+Paggam Sanneri|753|158
+Pegadapalle|403|159
+Pega|178
+Pagadithalli|377|160
+Pagrawad Kalan|59|161
+Pagrawad Khurd|59|161
+Pagaria Chor|63|7
+Pagara|86|162
+Pagari|86|163
+Pagaran|23|164
+Pagara|258|165
+Pagia Muwara|662|166
+Pagia Muwara|662|167
+Phagotia Chhana|346|168
+Phaganie Khet Malla|124|169
+Phagania Khet Talla|124|169
+Pagara|351|170
+Phagunahta|105|79
+Phagupur Bishanpura|360|171
+Pagra Parshadgir|360|172
+Pagra Padri|360|172
+Pagnakhol|450|173
+Pagna|450|174
+Pagna|346|175
+Phagunhai|60|176
+Phagutola|407|177
+Phagudih|238|178
+Phag|338|179
+Phagua|589|180
+Pagar Khurd|110|181
+Peganna|284|182
+Pagrapalli|707|183
+Pagerigudem|707|183
+Phagu Bigha|123|184
+Pagra|69|185
+Pagadalabande|283|186
+Paghari|273|187
+Paguraha|318|188
+Pagadekallahalli|140|189
+Phagrevadi|169|190
+Pagadrayi|162|191
+Pagia Mota|662|192
+Pagiawad|662|192
+Pagara|145|193
+Pagrapalli|680|194
+Pegadapalli|693|195
+Pagtola|414|196
+Pagla|504|197
+Paguraha|66|198
+Pagla|94|199
+Paglatoli|504|200
+Phaguni|123|201
+Pagdi Gowila|137|202
+Pagidipalli|694|203
+Pagadalatimmayapalle|278|204
+Pagadalapalle|736|205
+Pagadalavandlapalle|736|206
+Pegalapalli|170|207
+Pagadalavandlapalle|758|208
+Pagadalapalle|278|209
+Pagedalavaripalli|759|210
+Pagadelavaripalli|281|211
+Pagali|759|212
+Pagavali|720|213
+Pagaranallur|145|193
+Pagaravur|357|214
+Pagalbari|411|215
+Pagampalaiyam|355|216
+Pagar|218|217
+Paglitoli|632|218
+Pagrodih|93|219
+Pagar|589|220
+Phagu|138|221
+Pagar|398|222
+Phagutoli|447|223
+Phagutoli|81|224
+Phagutoli|395|225
+Pagartoli|447|226
+Phagutoli|395|227
+Paganattam|490|228
+Paganattam|488|229
+Paganur|27|230
+Pagalyaneri|83|231
+Paganjan|434|232
+Pagaivandi|434|233
+Pagaivandi|83|234
+Pagadi|434|235
+Pagaiyani|434|236
+Paganavayal|83|237
+Pagandai|433|238
+Pagandai|432|239
+Pagandaipalaiyam|432|239
+Pagasalai|723|240
+Pagadappadi|70|241
+Pagalvadi|27|242
+Pagadappadi|70|243
+Pagaridih|455|244
+Paghari|273|245
+Fagdalia|273|246
+Pagasi|402|247
+Paglam|623|248

@@ -1,0 +1,386 @@
+|Naharkatiya|Palasbari|Shirur|Powayan|Bathinda|Pindra|Kishanganj|Sitamau|Nahar ST|Borsad|Ramgarh Shekawati|Bishnupur II|Qaziabad|Vikas Nagar|Nakur|Dhami|Shimla Rural|Tiruvottiyur|Hubli|Bangalore (North)|Taranagar|Kolayat|Panchkula|Shahbad|Bina|Kurwai|Kannauj|Jalaun|Derapur|Krishnaganj|Gohpur|Udala|Bawal|Manesar|Taoru|Aut|Thachi|Nohar|Sardulgarh|Narwana|Nihri|Chachyot|Bagshad|Thunag|Karsog|Chhatri|Ashla|Ani|Kumarsain|Kotgarh|Jalog|Theog|Junga|Nirmand|Taklech|Kotkhai|Rohru|Kandaghat|Solan|Barara|Rajgarh|Pajhota|Nohra|Nahan|Mandawar|Ramgarh|Chhachhrauli|Jagadhri|Shalai|Alwar|Naugaon|Lachhmangarh|Kathumar|Bhuna ST|Laksar|Kesli|Bamanwas|Khandar|Sikrai|Pipariya|Betul|Sardhana|Moga|Kanwas|Jhalrapatan|Sonipat|Defence Colony|Modinagar|Ghaziabad|Beawar|Dehradun|Doiwala|Bakani|Bayana|Iglas|Khair|Koil|Deeg|Kharar|Mat|Khurja|Marri Bangla Dewri|Gunderdehi|Abhanpur|Loha|Kandhar|Varni|Hathras|Jalesar|Etmadpur|Agra|Banda|Etah|Sasni|Ghiror|Porsa|Chanderi|Patiyali|Mandrayal|Bichhua|Farrukhabad|Kaimganj|Ramtek|Tilhar|Joura|Amritpur|Firozpur Jhirka|Punahana|Raver|Kolaras|Suthaliya|Bahadurpur|Bidhuna|Akbarpur|Rath|Khirkiya|Sirali|Kheragarh|Rajakhera|Jhiranya|Pandhana|Khandwa Nagar|Vidisha|Nasrullaganj|Lalganj|Pichhore Or Dabra|Rehti|Harda|Seoni Malwa|Chicholi|Bhimpur|Katangi|Moth|Mahoba|Gaurihar|Basoda|Rajendranagar|Himayatnagar|Atarra|Kishni|Panna|Ajaigarh|Parasia|Fatehpur|Rajapur|Raniganj|Machhlishahr|Badlapur|Kerakat|Jabera|Handia|Rajatalab|Mariahu|Mirzapur|Meja|Purwa|Jaunpur|Colonelganj|Haidergarh|Maharajganj|Thakurdwara|Khaga|Sambhal|Chandausi|Sahaswan|Amethi|Bilari|Shahabad|Bisauli|Syalde|Mankapur|Domariyaganj|Kakapora|Bikapur|Mahore|Nizamabad|Basti|Jalalpur|Phulpur|Nichlaul|Mehdawal|Khalilabad|Gorakhpur|Bansgaon|Padrauna|Sikanderpur|Majalta|Allahabad|Petlawad|Hatod|Mhow|Danta|Gurur|Ghughari|Birsa|Bichhiya|Dera Baba Nanak|Shahkot|Mukerian|Dasua|Bilaspur|Sidhauli|Phillaur|Pukhri|Chamba|Kurkheda|Sihunta|Nagrota Surian|Pakhanjur|Dharwala|Nagrota Bagwan|Pandariya|Raipur|Pragpur|Kharora|Lagru|Khundian|Jawalamukhi|Nadaun|Nalagarh|Mandi|Bassi Pathana|Bindranavagarh Gariyaband|Mainpur|Raipura|Susner|Chando|Mawana|Tarana|Kharsia|Siana|Debai|Atrauli|Mahasi|Mahmudabad|Ramnagar|Rae Bareli|Salon|Ramsanehighat|Musafirkhana|Sadar|Katekalyan|Pachore|Khudel|Artuna|Bhikiasain|Thandla|Meghnagar|Jobat|Kukshi|Peesangan|Mandal|Pach Deuri|Katiya|Andar|Begun|Mandalgarh|Masaurhi|Ratni Faridpur|Sasaram|Itarhi|Obra|Aurangabad|Rafiganj|Pandaul|Alinagar|Madhepur|Chakarnagar|Konch|Dobhi|Kochadhamin|Baisa|Phulwari|Rajpur|Rajgir|Parbalpur|Harnaut|Amour|Mohammdi|Papanasam|Dasapalla|Bero|Khunti|Bundu|Khandapada|Phiringia|Sarangagarh|Raikia|Daringbadi
+Nahiyat al Iskandariyah|IQ||5
+Nahan|51||4
+Naharlagun|631||4||नहार्लगुन
+Nahrin|AF||4
+Neheim|DE||4
+Nahuala|GT||4
+Nahariyya|IL||4
+Nahiyat ash Shinafiyah|IQ||4
+Nahiyat Ghammas|IQ||4
+Nahiyat al Fuhud|IQ||4
+Nahavand|IR||4
+Nahorkatiya|260|1|3
+Nahira|189|2|3
+Nahar ST|571||3|T
+Naharkatiya|260||3|T
+Naharlagun EAC|631||3|T
+Nehram|AZ||3
+Nehbandan|IR||3
+Nahvre|484|3
+Nahil|60|4
+Nahianwala|310|5
+Nahian|13|6
+Nahargarh|442|7
+Nahargarh|141|8
+Nahar|571|9
+Nahapa|405|10
+Naharsar|54|11
+Nahazari|501|12
+Nahom|641|13
+Nahar|569|14
+Nahar Majra|72|15
+Nehra|53|16
+Nehwat|53|16
+Nahra|53|17
+Nehru Nagar|428|18
+Nehru Nagar|264|19
+Nehru Nagar|328|20
+Nahron ka Bas|280|21
+Naharsingh ki Dhani|300|22
+Nahan Kothi|516|23
+Nahar Majra|161|24
+Nehron|73|25
+Nahi|12|26
+Nahen|12|26
+Nahar Ghati|471|27
+Nahli|206|28
+Nahli|464|29
+Nahata|126|30
+Naharani|642|31
+Naharapada|138|32
+Nehchana|571|33
+Naharpur Kasan|225|34
+Naharpur|626|35
+Nahogi|143|36
+Nahra|143|37
+Nahrana|460|38
+Nahran|517|39
+Nehra|195|40
+Nahra|143|41
+Nahra|143|42
+Nahnao|143|43
+Nahrath|143|44
+Nehcha|143|45
+Nahra|143|46
+Nahwi|143|47
+Nehal|143|47
+Nahroba|163|48
+Nahal|53|49
+Nehri|53|50
+Nahwi|53|51
+Nehri|53|17
+Nehra|53|52
+Nahol|53|52
+Nehog|53|52
+Nahrel|53|49
+Nehara|53|53
+Nahnu|163|54
+Nahog|53|50
+Nahna|53|50
+Nahra|53|55
+Nehra|53|56
+Nahal|53|57
+Nahara|45|58
+Nahech|45|59
+Nahra|344|60
+Nehi|51|61
+Naheri|51|62
+Nehri|51|61
+Nahog|51|63
+Nehalla|51|64
+Nahar Khera|345|65
+Naharpur|345|66
+Nahartaharpur|638|67
+Naharpur|638|68
+Nahra|51|69
+Naharpur|345|70
+Naharpur|345|71
+Nahara|345|72
+Nahar Khohra|345|72
+Nahrara|345|73
+Nahla|572|74
+Nehandpur|531|75
+Naharmow|73|76
+Naharsinghpura|64|77
+Nehri|64|77
+Nahirai|64|78
+Nahar Khora|439|79
+Naharpur|72|15
+Naharwara|216|80
+Nahiya|315|81
+Nahali|136|82
+Nahal|518|83
+Nahariya|167|84
+Naharsinghi|198|85
+Nahri|793
+Nahra|43|86
+Nehrunagar|659|87
+Nahli|237|88
+Nahal|237|89
+Naharpura|351|90
+Nehru Colony|569|91
+Nehrugram|569|91
+Nahi Khurd|569|92
+Nahi Kalan|569|92
+Nahari Kalan|198|93
+Nahari Khurd|198|93
+Nahrauli|312|94
+Nehra|349|95
+Nahraula|349|96
+Nehra|349|97
+Nahra|782
+Nahra Chauth|312|98
+Nahalka|521|99
+Naharia ka Nagla|139|100
+Nehrupur|294|101
+Nahanda|653|102
+Nahanda|653|103
+Nahnachandi|89|104
+Nehrunagar|121|105
+Nehru Colony|121|106
+Nehrunagar|115|107
+Nahrai|602|108
+Naharpur|250|109
+Naharra|353|110
+Naharganj|353|111
+Naharmau|73|112
+Nehchalpur Arthra|250|113
+Nahloi|602|114
+Nahili|146|115
+Nahar ka Pura|131|116
+Naharon|542|117
+Nahin Musiyar|612|118
+Naharpura|441|119
+Naharjhiri|285|120
+Nahria|246|121
+Nahrosa|246|122
+Nahabi|481|123
+Nahrosa|60|124
+Nahalka|131|125
+Nahria|246|126
+Naharika|626|127
+Naharpur|626|128
+Nehate|205|129
+Neharwara|57|130
+Nahargarh|86|131
+Nahargarh|542|132
+Nehkai|542|132
+Neh Pipariya|12|26
+Nehra|12|26
+Nehroi|602|108
+Nehchand Purwa|462|133
+Naholi|464|134
+Nahil|146|115
+Nahdaura|223|135
+Nahali|535|136
+Nahali|535|137
+Nahorka|353|138
+Nahila|440|139
+Nahali|529|140
+Naharwadi|253|141
+Nahalda|253|142
+Neharya|12|143
+Naharkhera|63|144
+Nehula|337|145
+Nahtauli|224|146
+Nehlai|63|147
+Nahariya|535|148
+Nahalkhera|535|148
+Naharjal|535|137
+Naharkola Khurd|216|149
+Naharkola|216|149
+Naharpur|315|150
+Naharpur|315|151
+Nahlesra|335|152
+Nehrunagar|197|153
+Nahdaura|564|154
+Naharpur|286|155
+Nahariya|12|156
+Nehrunampuram|376|157
+Nehrunagar|213|158
+Nahar Purwa|330|159
+Nahgawan|146|160
+Nahari|107|161
+Naharpur|107|162
+Naheria|285|163
+Nahar Khor|245|164
+Nahra|565|165
+Naharpur|97|166
+Naharmau|200|167
+Naharpur|200|168
+Naharpatti|200|169
+Nahora|200|169
+Nahti|274|170
+Naharganj|348|171
+Nahwanipur|13|172
+Naharpur|200|173
+Naharpur|348|171
+Nahian|135|174
+Nahwai|348|175
+Nehal Khera|20|176
+Naharpur|200|177
+Nahakheri|787
+Nahnu Purwa|233|178
+Nehram Purwa|233|178
+Naharpur|325|179
+Nahria|92|180
+Naharwala|132|181
+Nahaiya|245|182
+Nehdua|565|165
+Nahwan Parsaura|233|178
+Nahrauli|702|183
+Nahraula|702|183
+Nehta|702|184
+Nehnaul Baghwala|295|185
+Nahtanpur|700|186
+Nahiyankhera|132|187
+Nahimganj|82|188
+Nahdauli|295|189
+Nahaigair|346|190
+Nahi Purwa|233|191
+Nahtuwa|359|192
+Nahom|610|193
+Naharpur|248|194
+Nahripur|248|194
+Nahoch|614|195
+Naharpur|337|196
+Naharpur|319|197
+Naharpur|461|198
+Naharpur|337|199
+Nahchhori|465|200
+Nahuni|634|201
+Nahradih Bichlapar|634|202
+Naharpur|231|203
+Naharamwapur|231|203
+Nahan|231|204
+Nahar Chhapra|360|205
+Nahilapar|332|206
+Nehri|22|207
+Nahwaiya|97|166
+Naharpur|348|208
+Naharpura|199|209
+Naharkhera|211|210
+Naharkheri|211|211
+Naharkhodra|211|211
+Naharknodra|211|211
+Nahargadh|331|212
+Nahanda|653|213
+Naharbeli|142|214
+Naharitola|335|215
+Naharganj|142|216
+Nahi Nagar|226|217
+Nahl|193|218
+Nahrpur|215|219
+Nahran Jhil|215|220
+Nahribhata|299|221
+Nahwaiya|47|222
+Nahol|193|223
+Nehon|288|224
+Nahin|288|225
+Neharpaili|366|226
+Nahati|288|227
+Nahar|188|228
+Nahgida|394|229
+Nahri|288|230
+Nehar Khola|188|231
+Nehar|188|231
+Nehalpur|412|232
+Naharpura|109|233
+Naher|188|234
+Nahardih|89|235
+Nahli|188|236
+Nahli|188|237
+Nahlan|188|238
+Nehr|222|239
+Nahar Singh|45|240
+Nehalag|143|241
+Nahalheri|477|242
+Nahi|53|51
+Nahera|53|17
+Nahera|53|53
+Nahargaon|656|243
+Nahinbiri|656|244
+Nahar Hardua|107|245
+Nahar Khera|669|246
+Nahlu|651|247
+Nahori|136|82
+Nehru|136|248
+Naharkheri|21|249
+Naharpali|90|250
+Nahcholi|294|251
+Nehtaura|132|181
+Nahari|294|252
+Nahal|349|253
+Nahun|336|254
+Naharwal|325|164
+Naharwal|47|255
+Nahrwal|325|256
+Nahamau|325|256
+Naharpar Purwa|92|257
+Nahuapur|92|258
+Nahri|325|259
+Nahargarh|700|260
+Naharpur|700|260
+Nahar Rehua|97|145
+Nehela|190|261
+Nahni Gudra|591|262
+Nahni Bedma|591|262
+Nahli|86|263
+Nahar Jhabua|211|264
+Nahali|326|265
+Nahar|346|266
+Nahoi|346|190
+Naharpura|199|267
+Naharpara|199|209
+Naharpura|199|268
+Nahargarh|109|233
+Nahatra|580|269
+Naharpura|580|269
+Nahavel|266|270
+Naharpura|351|271
+Nahri|308|233
+Nahargarh|308|272
+Nehruwa Kalan|232|273
+Naharpur|232|274
+Nehruwa Khurd|232|273
+Nahuni|46|275
+Nahargarh|282|276
+Nahargarh|308|277
+Nahwan|103|278
+Nehalpur|406|279
+Nahauna|76|280
+Nahrar|407|281
+Nahro Dehri|338|282
+Nehuti Lapura|338|283
+Nehuta|338|283
+Nahar Khap|338|284
+Nahar|152|285
+Naharpatti|273|286
+Nahri Jagannathpur|152|287
+Nahla Kali|249|288
+Nahla Gudhi|462|133
+Nehra Bojh|462|133
+Nehura|238|289
+Nehuta|238|290
+Nehalbhag|414|291
+Nehuri|94|292
+Nahara Phulwari|414|7
+Naharpura|103|293
+Nehali|532|294
+Nahu|123|295
+Nehuwan|123|296
+Nehusa|123|297
+Nahrakol|94|298
+Nahua|175|299
+Nahalkottaram|31|300
+Nahakapada|555|301
+Nahartoli|81|302
+Nehaldih|618|303
+Nehalgara|81|304
+Nehalu Kapariya|81|302
+Nahakaheta|555|305
+Nahangan|402|306
+Nahurmaha|402|307
+Nahurmaha|402|308
+Naharsoru|402|309

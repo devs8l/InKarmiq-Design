@@ -1,0 +1,349 @@
+|Mahabaleshwar|Kariasol|Rampur|Madanapalle|Chachaura|Nabagram|Kuchaman City|Nokha|Kutra|Kheenvsar|Taldangra|Meerut|Gadraroad|Nagpur Rural|Gondpipri|Sihor|Mandvi|Phagwara|Shankheshvar|Morvi|Palakkodu|Tikari|Kaliachak I|Matigara|Chandla|Makthal|Sonamukhi|Airfield Kapila Prasad|Jagannath Prasad|Chanditala II|Bhangar II|Diamond Harbour I|Pauri|Bhongir|Patiyali|Dataganj|Kannauj|Sanganer|Bidhuna|Lalpur|Algapur|Burwan|Nihalprasad|Sawer|Amdanga|Gaighata|Dharuhera ST|Manesar|Ani|Fazilka|Theog|Radaur|Rajgarh|Pavta|Sardhana|Tamia|Ashti|Katol|Babulgaon|Loni|Baghpat|Aklera|Joura|Badoni|Kiraoli|Kandhar|Biloli|Narayankhed|Arvi|Marpalle|Pebbair|Kuntala|Chand|Nagpur Urban|Ramtek|Sepau|Muktainagar Edlabad|Khandwa|Shahjahanpur|Sawayajpur|Bamori|Aron|Tundla|Rasulabad|Akbarpur|Buxwaha|Handiya|Mauranipur|Charkhari|Morena|Ambah|Nasrullaganj|Akola|Jhansi|Chicholi|Chikhaldara|Bhabua|Kochas|Naugarh|Manora|Washim|Mohadi|Obra|Prithvipur|Lakhandur|Warora|Bhadravati|Mungaoli|Lalitpur|Risod|Mohangarh|Wani|Teonthar|Jamai|Sausar|Ajaigarh|Jaunpur|Sadar|Chunar|Badhra|Dhaurahara|Biswan|Mahasi|Bahraich|Colonelganj|Gonda|Tumsar|Birsinghpur|Maharajganj|Rae Bareli|Gauriganj|Sakri|Lokeswaram|Patti|Balrampur|Bironkhal|Thailisain|Utraula|Tulsipur|Milkipur|Sultanpur|Harraiya|Mankapur|Khajni|Kunda|Panchari|Belthara Road|Pratapgarh|Karchhana|Meghnagar|Niphad|Dewas|Ghughari|Ganaur|Balaghat|Bali|Sojat|Marwar Junction|Deogarh|Chopda|Sandila|Sidhauli|Manpur|Pragpur|Shimla Rural|Jahazpur|Nuapada|Jhalod|Chainpur|Bhandaria|Samri Kusmi|Padmapur|Chaubatta Khal|Yamkeshwar|Sariya|Rengali|Hemgir|Dhama|Salon|Kaikalur|Rambilli|Biswanathpur|Kalyanasingpur|Muniguda|Ambadala|Boipariguda|Tikiri|Chandrapur|Pachipenta|Etcherla|Aswaraopeta|Venkatachalam|Gummidipoondi|Danta|Shujalpur|Sehore|Meghraj|Santrampur|Artuna|Machhor|Khedbrahma|Karpi|Petlawad|Dighwara|Phulwaria|Kuchaikote|Andar|Ganai Gangoli|Dhariawad|Barwani|Jawar|Tarhasi|Panki|Gurua|Beltangady|Rajura|Bantwal|Puttur|Shekhopur Sarai|Mohanpur|Tan Kuppa|Kanha Chatti|Hisua|Domchanch|Benipur|Kadur|Rosera|Biraul|Mokameh|Piriyapatna|Salkhua|Gudur|Khaira|Simalwara|Lunawada|Sirsi|Terhagachh|Dighalbank|Thakurganj|Karandighi|Kadwa|Azamnagar|Harischandrapur I|Bashant Rai|Barahat|Godda|Maheshpur|Shikaripara|Murarai I|Murarai II|Rahui|Baisa|Bodvad|Bongaon|Kurnool Rural|Pamulapadu|Thamballapalle|Peddapanjani|Hosur|Bestawaripeta|Buchireddipalem|Arcot|Tindivanam|Paravur|Yelandur|Kunnathunad|Avanashi|Andimadam|Orathanadu|Vedaranyam|Narasinghpur|Kanke|Bundu|Ramgarh|Dulmi|Ormanjhi|Rahe|Manoharpur|Albert Ekka Jari|Herhanj|Bariyatu|Mandar|Jharsuguda|Kolabira|Manmangalam|Madurai East|Ilayangudi|Pugalur|Viluppuram|Peravurani|Chaibasa|Nayakote|Barkot|Telkoi|Sarankul|Bolagad|Dhanwar|Mahishi|Rairakhol|Baunsuni|Tarasingi|Hanumannagar|Penchicalpet
+Panchkula|516||5||पंचकुला
+Panchla|221||4
+Panachikkad|166||4
+Panch Mahals|108||4|D
+Panchagarh|BD||4
+Panchgani|483|1|3
+Panchet|267|2|3
+Panchrukhi|188||3|T
+Phancha|53|3
+Penchupadu|736|4
+Penchi|228|5
+Panchgram|418|6
+Panchwa|125|7
+Panchun|300|8
+Panchra|37|9
+Panchori|125|10
+Panchmura|327|11
+Panchli Khurd|136|12
+Panchla Sidda|125|10
+Panchla|321|13
+Panchgaon|481|14
+Panchgaon|587|15
+Panchavada|309|16
+Panchatia|191|17
+Panchat|185|18
+Panchasar|419|19
+Panchasar|664|20
+Panchapalli|265|21
+Panchanpur|238|22
+Panchanandapur|144|23
+Panchanai|272|24
+Panchamnagar|286|25
+Panchalingal|726|26
+Panchal|327|27
+Panchagan|426|28
+Panchabhuti|241|29
+Panchgara|214|30
+Panchuria|501|31
+Panchagram|501|32
+Panchali|240|33
+Penchkaipahad|694|34
+Panchhi Nagla|612|35
+Pancham Nagla|295|36
+Panchman|471|37
+Panchala|208|38
+Panchpur|462|39
+Panchpirwa|462|39
+Panchasara Nana|201|40
+Panchgram|386|41
+Panchthupi|418|42
+Panchakendu|263|43
+Panchola|211|44
+Panchagharia|505|45
+Panchpota|505|46
+Panchaur|571|47
+Panchgaon|225|48
+Panchwi|163|49
+Panchanwali|520|50
+Panchudhar|53|51
+Panchtirthi|638|52
+Panchar|51|53
+Panchpahari|208|54
+Panchli Buzurg|136|55
+Panchadhana|285|56
+Panchala|9|57
+Panchdhar|481|58
+Panchkhed|1|59
+Panchgavhan|1|59
+Panch Lok|237|60
+Panchi|561|61
+Panchi|136|12
+Panchankheri|198|62
+Pancha ka Pura|131|63
+Panchhi ka Pura|131|63
+Panchampura|131|63
+Panchor|270|64
+Panchakki|353|65
+Panchpimpriwadi|121|66
+Panchpimpli|121|67
+Panchgaon|678|68
+Panchod|9|69
+Panchalingala|676|70
+Panchadevpadu|726|26
+Penchikalpadu|692|71
+Penchkalpahad|691|72
+Panchgaon|285|73
+Panchshilnagar|481|74
+Panchala Buzurg|481|75
+Panchala Khurd|481|75
+Panchampur|131|63
+Panchhi ka Pura|440|76
+Panchane|205|77
+Panchbaidi|253|78
+Panchauli|60|79
+Pancham Purwa|220|80
+Panchora|228|81
+Panchmarni|228|82
+Pancham Garhi|470|83
+Pancha Purwa|464|84
+Pancham Purwa|464|85
+Panchi|286|86
+Panchatalai|535|87
+Panchampura|197|88
+Panchampura|564|89
+Panchori|131|90
+Panchampura|131|91
+Panchauli|131|91
+Panchor|63|92
+Panchpimpal|350|93
+Panchampur|197|94
+Panchhi|315|95
+Panchdongri|479|96
+Panchi|544|97
+Pancha Dihri|76|98
+Panchpipra|566|99
+Panchala|361|100
+Panchmori|350|93
+Panchala|361|101
+Panchnaontola|313|102
+Panchgaon|313|102
+Panchkeria|566|99
+Panchamtola|624|103
+Panchamkhera|728|104
+Panchgaonpendhri|313|105
+Panchgaon|587|106
+Panchgaon|587|107
+Panchampur|286|25
+Panchampur|542|108
+Panchaura|157|109
+Panchamba|361|110
+Panchampura|29|111
+Panchdhar|1|112
+Panchha|78|113
+Panchmau|285|114
+Panchalkhapa|285|115
+Panchampur|107|116
+Panchhatia|200|117
+Panch Purwa|13|118
+Panchwahni Ghat|135|119
+Panchperi|624|103
+Panchgaon|668|120
+Pancham Purwa|175|121
+Pancha Purwa|47|122
+Panchu Khan|336|123
+Panchu Purwa|336|123
+Panch Alisher Purwa|336|124
+Panchupur|233|125
+Panchupur|233|126
+Panchala|313|127
+Panchali|65|128
+Pancham Singh Purwa|92|129
+Pancham Purwa|92|130
+Panchperwa|700|131
+Panchmauli Pada|262|132
+Pancham Purwa|233|125
+Panchaguda|691|133
+Panch Patti|97|134
+Panchaki|463|135
+Pancham Dih|233|126
+Panchrad|240|136
+Panchtora|240|137
+Panchu Dih|463|138
+Panchan Purwa|463|139
+Panchu Dih|463|139
+Pancham Dih|463|138
+Pancham|248|140
+Panchonpir|38|141
+Panchu Purwa|319|142
+Panchumurao Purwa|233|143
+Panchperwa|231|144
+Panchamsingh ka Purwa|97|145
+Panchari|22|146
+Panchma|332|147
+Pancho Dih|97|148
+Panchkhara|97|148
+Panchdevra|348|149
+Panchpiplia|199|150
+Panchakeshwar|482|151
+Panchtalab|268|152
+Panchhipani|142|153
+Panchamtola|142|153
+Panchhi Jatan|43|154
+Panchera|335|155
+Panchalwara|109|156
+Panchanda Khurd|109|157
+Panchetia|109|158
+Panchanda Kalan|109|157
+Panchetia|443|159
+Panchak|205|160
+Pancham Khera|220|161
+Panchampur|47|162
+Panchal Pharki|747|163
+Panch|188|164
+Panchki|53|165
+Panchan-ka-Bara|308|166
+Panchampur|525|167
+Panchmahura|409|168
+Panchlibhit|199|150
+Panchkheri|199|150
+Panchawal|651|135
+Panchoparwa|110|169
+Panchpheri|458|170
+Panchpheri|651|171
+Panchbhaya|534|172
+Panchor|240|173
+Panchur|240|174
+Panchdhar|755|175
+Panchgaon|401|176
+Panchpuria|37|177
+Panchphut|68|178
+Pancham Purwa|92|179
+Panchikalamarru|741|180
+Panchadarla|735|181
+Panchkul|190|118
+Panchkudi|190|182
+Panchokodi|404|183
+Panchokodi|404|184
+Panchubadi|404|185
+Panchyaguda|168|186
+Panchali|404|187
+Panchukaska|404|188
+Panchali|753|189
+Panchireddipeta|40|190
+Penchakalpadu|689|191
+Panchangulavarikhandrika|118|192
+Panchali|422|193
+Pancha|331|194
+Panchdatria|59|195
+Panchpipliya|63|196
+Panchal|663|197
+Pancha Muwara|662|198
+Panchora|326|199
+Panchura|346|200
+Panch Maura|74|201
+Panchu Bigha|639|202
+Panchpiplia|199|203
+Panchpatia|66|204
+Panchamwa|232|205
+Panchamwa|232|206
+Panchokhar|46|207
+Panchaura|100|208
+Panchargarh|497|209
+Panchpala|532|210
+Panchahra|338|103
+Panchhapura|63|211
+Panchrukhia|110|212
+Panchpheritoli|110|213
+Panchrukhiya|238|214
+Panchampur|779
+Panchampari|276|215
+Panchala|587|216
+Panchchaje|276|217
+Panchera|276|218
+Panchi|459|219
+Panchu Bigha|238|220
+Panch Khap|238|221
+Panchpheritoli|589|222
+Panchu|119|223
+Panchgaon|594|224
+Panchupatti|273|225
+Panchehosahalli|284|226
+Panchanahalli|284|226
+Panchupur|69|227
+Panchgachhia|273|228
+Panchmahla|103|229
+Panchvalli|127|230
+Panchbhira|71|231
+Penchikalapadu|162|232
+Panchrukhi|549|233
+Panchera|258|234
+Panch Mahuria|662|235
+Panchmuwa|662|198
+Panchling|18|236
+Panchgachhi|414|237
+Panchgachhi|414|238
+Panchgachhi|414|239
+Panchpir|504|240
+Panchgawan|411|241
+Panchkohania|411|242
+Panchla|144|243
+Panchua Kita|396|244
+Panchtekia|550|245
+Panchrukhi|396|246
+Panchanandpur|457|247
+Panchbahini|397|248
+Panchgacha|296|249
+Panchahar|296|250
+Panchitara|123|251
+Panchpaika|94|252
+Panchdevli|205|253
+Panchita|505|254
+Panchalingala|162|255
+Penchikalapalle|748|256
+Panchalamatti|736|257
+Penchupalle|281|258
+Panchakshipuram|487|259
+Penchikalapadu|98|260
+Panchedu|118|261
+Panchapandavamalai|720|262
+Panchalam|432|263
+Panachakunnumbagam|251|264
+Pancherepodu|493|265
+Panachiam|251|266
+Panchalingampalaiyam|629|267
+Panchanankarai|486|268
+Panchanadikkottai|31|269
+Panchandikkulam Nadusetti|380|270
+Panchanadikkulam Kilsetti|380|270
+Panchanadikkulam Melsetti|380|270
+Panchanadikkulam Nadusetti|380|270
+Panchama|277|271
+Panchali|81|272
+Pancha|81|273
+Panchpheriatoli|632|274
+Pancha|632|275
+Pancha|81|276
+Panchu|81|277
+Panchpai|52|278
+Panchananpur|790
+Panchi|447|279
+Panchpheritoli|398|280
+Panchpheritoli|398|281
+Panchpada|81|282
+Panchpara|401|283
+Panchubahal|401|284
+Panchamadevi|490|285
+Panchamthangipatti|151|286
+Panchati|434|287
+Panchamadevipudur|490|288
+Panchamadevi|432|289
+Panchanadipuram|31|290
+Pancho|52|291
+Penchanal|179|292
+Panchirpani|599|293
+Panchmundia|179|294
+Panchagachhia|277|271
+Panchum Mrutunjoypur|555|295
+Panchirida Paikbar|555|295
+Panchirida Raitbar|555|295
+Panchum|555|295
+Panchukot|426|296
+Panchrukhi|235|297
+Panchbhinda|71|298
+Panchaghariasahi|68|299
+Panchupali|556|300
+Panchanpalli|241|301
+Panchobh|273|302
+Penchikalpet|707|303

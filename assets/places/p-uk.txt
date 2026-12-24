@@ -1,0 +1,392 @@
+|Paraswada|Uklana ST|Songadh|Hazaribag|Ukhimath|Rajagangapur|Ratnagiri|Gunupur|Basavana Bagevadi|Abdasa|Nyoma|Guna|Maksoodangarh|Bardez|Sanguem|Chabua|Dansal|Dhami|Satpuli|Kotdwara|Okhamandal|Sarita Vihar|Bangalore (North)|Pathari|Takha|Gossaigaon Pt|Kangvai|Sivaganga|Chhaygaon|Nihri|Nahan|Naraingarh|Kamrau|Lachhmangarh|Digod|Budhana|Meerut|Gadarwara|Hingna|Yavatmal|Defence Colony|Kalkaji|Modinagar|Vikas Nagar|Bayana|Jalna|Ghansawangi|Pathri|Parbhani|Rajpura|Palam|Shirur Anantpal|Kalburgi|Masturi|Dondi|Dhamdha|Agra|Firozabad|Warora|Koil|Sirsaganj|Baseri|Farrukhabad|Kolaras|Lateri|Sironj|Munugode|Geesugonda|Kasganj|Kalpi|Khaga|Machhlishahr|Hanumana|Sihawal|Sadar|Sakaldiha|Jakhania|Akola|Digras|Karanja|Umred|Bhiwapur|Sonpeth|Gangakhed|Shahapur|Meral Pipra Kalan|Bansur|Rayaparthy|Tyonda|Churhat|Beohari|Damoh|Lakhnadon|Mirzapur|Jhajjar|Biswan|Mahmudabad|Mahasi|Sikanderpur|Adhaura|Wani|Washim|Hasanpur|Amroha|Balrampur|Gonda|Bironkhal|Thailisain|Syalde|Mankapur|Bhanpur|Kadipur|Harraiya|Akbarpur|Anantnag East|Pharenda|Azamgarh|Salempur|Lohai Malhar|Billawar|Mukerian|Charama|Akrani|Sakoli|Kirnapur|Bilaspur|Dharangaon|Bagbahra|Dharwala|Nawabganj|Khundian|Panjehra|Sajjangarh|Kupvi|Tyuni|Kharsia|Morang|Moman Badodiya|Pauri|Chakisain|Lansdowne|Atrauli|Salon|Rajavommangi|Pachrukhi|Jagdalpur|Kosagumuda|Peda Bayalu|Hukumpeta|Serango|Kapadvanj|Barwaha|Meghraj|Santrampur|Nainital|Dohad|Kukshi|Ranikhet|Ajmer|Dhari|Someshwar|Bageshwar|Darauli|Kapkot|Kafligair|Bhanoli|Raxaul|Shahade|Shirpur|Tilhar|Obra|Panki|Chewara|Ranibennur|Magadi|Chik Ballapur|Narasimharajapura|Mudigere|Bantwal|Barbigha|Wazirganj|Chandwara|Alauli|Tirumakudalu Narasipura|Lunawada|Karwara|Bhagwanpur|Harnaut|Jokihat|Mohammdi|Nongstoin|Ondal|Kollegal|Denkanikottai|Sidhout|Kadapa|Bangarapet|Nemili|Cheyyar|Vembakkam|Mananthavady|Coimbatore North|Kunnathunad|Amdabad|Nambiyur|Sankari|Madukkari|Pollachi|Udayarpalayam|Thiruvidaimarudur|Orathanadu|Mannargudi|Thiruvaiyaru|Kilvelur|Patratu|Torpa|Kanke|Ormanjhi|Namkum|Bishungarh|Dulmi|Peterwar|Bagmundi|Erki Tamar II|Barwadih|Dumri|Balumath|Basia|Kurdeg|Bano|Manur|Gujiliamparai|Thiruppathur|Ilayangudi|Sendurai|Mayiladuthurai|Shenkottai|Andipatti|Sirkali|Thuraiyur|Lalgudi|Saraikela|Manjhari|Tantnagar|Kumardungi|Barkot|Baria|Pakribarawan|Kawakol|Jhajha|Sono|Jamua|Phulabani
+Okazaki|JP||6
+Okayama|JP||6
+Okene|NG||6
+Okara|PK||6
+Oklahoma City|US||6
+Oakland|US||6
+Oakville|CA||5
+Ocana|CO||5
+Oxford|GB||5
+Okinawa|JP||5
+Oaxaca|MX||5
+Okrika|NG||5
+Okigwe|NG||5
+Ukhta|RU||5
+Oktyabrsky|RU||5
+Oceanside|US||5
+Oxnard|US||5
+Ocumare del Tuy|VE||5
+Ukhrul|541||4||उखरुल
+Okha|661||4
+Ucua|AO||4
+Ucuma|AO||4
+Ucu Seles|AO||4
+Uccle|BE||4
+Ocara|BR||4
+Oakwood Village|CA||4
+Okanagan Mission|CA||4
+Okotoks|CA||4
+Uxbridge|CA||4
+Oku|CM||4
+Okoa|CM||4
+Uxbridge|GB||4
+Uekimachi-mono|JP||4
+Okuchi-shinohara|JP||4
+Okubo-naka|JP||4
+Okegawa|JP||4
+Okaya|JP||4
+Okawa|JP||4
+Okunoya|JP||4
+Okawara|JP||4
+Ukima|JP||4
+Okino|JP||4
+Ukiha|JP||4
+Uki|JP||4
+Ukunda|KE||4
+Okcheon|KR||4
+Ukmerge|LT||4
+Oke Kan|MM||4
+Oxkutzkab|MX||4
+Ocozocoautla de Espinosa|MX||4
+Ocoyoacac|MX||4
+Ocosingo|MX||4
+Ocotlan|MX||4
+Okahandja|NA||4
+Okuta|NG||4
+Oke Mesi|NG||4
+Oke Ila|NG||4
+Ocotal|NI||4
+Oktyabr'sk|RU||4
+Okha|RU||4
+Okhtyrka|UA||4
+Oxford|US||4
+Oak Ridge|US||4
+Oakland Park|US||4
+Ocala|US||4
+Ocoee|US||4
+Oakville|US||4
+Oxford|US||4
+Oxford|US||4
+Oak Ridge|US||4
+Oakton|US||4
+Oak Forest|US||4
+Oak Lawn|US||4
+Oak Park|US||4
+Oak Park|US||4
+Okemos|US||4
+Oakdale|US||4
+Oceanside|US||4
+Oxford Circle|US||4
+Oak Creek|US||4
+Oakdale|US||4
+Oakley|US||4
+Oak Harbor|US||4
+Oxon Hill-Glassmanor|US||4
+Oakleaf Plantation|US||4
+Oak Hill|US||4
+Oqtosh|UZ||4
+Oc Eo|VN||4
+Ukwa|335|1|3||उकवा
+Uklana|217|2|3
+Ukal|567|3|3
+Okni|218|4|3
+Uklana ST|217||3|T
+Okhalkanda|124||3|T
+Ouake|BJ||3
+Oak Bay|CA||3
+O'Connor-Parkview|CA||3
+Okrouyo|CI||3
+Okromodou|CI||3
+Octeville|FR||3
+Uckfield|GB||3
+Okubo|JP||3
+Okpo|MM||3
+Ocotlan de Morelos|MX||3
+Ocna Mures|RO||3
+Okolona|US||3
+Oxon Hill|US||3
+Ocean Springs|US||3
+Ocean Acres|US||3
+Oconomowoc|US||3
+Ukiah|US||3
+Oak Grove|US||3
+Ukrainian Village|US||3
+UC Irvine|US||3
+Ukhimath|527|5|2
+O.C.L. Industrial Township|37|6|2
+Ukshi|79|7
+Ukkamba|404|8
+Ukkali|302|9
+Uker|191|10
+Ukdungle|160|11
+Ukawad|228|12
+Ukawad|228|13
+Ucassaim|577|14
+Oxel|577|14
+Oxel|578|15
+Oukchaung|777
+Oaklands|260|16
+Ukkhal Maulian|202|17
+Ukhru|53|18
+Ukhlet|240|19
+Ukhriyalgaon|240|20
+Okhamandal|661|21
+Okhla|659|22
+OaklyPuram|328|23
+Ukawad|12|24
+Ukghara|249|25
+Oksiguri|389|26
+Ukha|575|27
+Okkur|434|28
+Ukium no. 1|189|29
+Ukium No. 2|189|29
+Uklaha Mandi|217|2
+Ukri|143|30
+Okhal|51|31
+Ukhal|344|32
+Okhaltu|51|33
+Uksi|345|34
+Ukalda|167|35
+Ukauli|129|36
+Ukhlina|136|37
+Ukasia|136|37
+Ukasghat|120|38
+Ukhri|120|38
+Ukhali|481|39
+Ukande|1|40
+Okhla|659|41
+Okhla Phase I|659|42
+Ukhlarsi|237|43
+Okhaliwala|569|44
+Okliajiyapura|312|45
+Ukhli Tanda|362|46
+Ukkadgaon|362|47
+Ukalgaon|106|48
+Ukhlad|106|49
+Uksi|104|50
+Ukhadgaon|106|51
+Ukachiwadi|367|52
+Ukhli|229|53
+Okhar|299|54
+Ukari|653|55
+Okhra|257|56
+Ukharra|353|57
+Ukhra|470|58
+Ukharda|587|59
+Ukhlana|349|60
+Ukawali|349|60
+Ukhrend|470|61
+Ukhraila|779
+Okharpur|440|62
+Ukhra|246|63
+Ukawal|57|64
+Okhrikberi|228|12
+Okhalikhera|12|65
+Okhlikhera|12|66
+Ukundi|122|67
+Ukauli|349|60
+Ukal|10|68
+Ukri|612|69
+Ukasa|206|70
+Ukarua|206|70
+Okathu|245|71
+Ukni|200|72
+Uksa|78|73
+Uksa|55|74
+Ukthi|13|75
+Uknipalrai|566|76
+Ukraon|236|77
+Ukni Biramrai|566|76
+Ukli|350|78
+Ukali|1|79
+Ukarda|361|80
+Ukharwahi|481|81
+Ukhli|481|82
+Ukadgaon|106|83
+Ukhali Buzurg|106|83
+Ukhali Khurd|106|84
+Ukinal|496|85
+Okhargara|458|86
+Uklera|345|87
+Ukal|10|88
+Ukalla|12|89
+Ukaraha|55|90
+Ukasa|61|91
+Ukarpar|274|92
+Ukarpar|62|93
+Ukhdand|135|94
+Ukhalchana|606|95
+Uqbapur Khurd|47|96
+Uqbapur|47|97
+Ukai Purwa|336|98
+Ukchhi|332|99
+Ukhargara|544|100
+Ukni|1|101
+Ukli|361|102
+Ukauli|562|103
+Uksi|562|104
+Uktawa|463|105
+Ukra|233|106
+Okhalyun|240|107
+Ukhliyun|240|108
+Ukhlyon|346|109
+Ukrahwa|233|110
+Okhada|319|111
+Ukhni|38|112
+Ukraha|319|113
+Ukaspur|319|113
+Ukra|461|114
+Okur|340|115
+Ukhrahia|465|116
+Ukraunda|337|117
+Ukena|269|118
+Okhla|180|119
+Ukhoa|180|120
+Ukam|215|121
+Ukari|394|122
+Ukhal|370|123
+Ukara|313|124
+Okasi|335|125
+Uklahipara|299|126
+Ukhalvadi|205|127
+Ukarband|417|128
+Ukal|288|129
+Ukhri|325|130
+Uklahr|188|131
+Okhu|45|132
+Ukso Chhungian|104|50
+Ukhra|417|128
+Ukala|326|133
+Okhari|53|134
+Ukhrala|569|135
+Ukaripali|90|136
+Ukhyang Santang Dogri|174|137
+Ukawta|59|138
+Ukala|240|139
+Ukakhel|240|140
+Okna|240|141
+Okari|349|142
+Ukhalgadera|527|5
+Okalangarh|92|143
+Okurti|734|144
+Ukhai Purbari Patti|46|145
+Ukanpal|320|146
+Ukyapalli|551|147
+Ukkuruba|734|148
+Ukkuruba|734|149
+Ukkambaguda|404|8
+Ukkura|526|150
+Ukardi|176|151
+Okhla|529|152
+Ukeri|663|153
+Okesarpura Muwara|662|154
+Ukhreli|662|154
+Okhaldhunga|124|155
+Ukardi|409|156
+Okara|266|157
+Okhina|346|158
+Octrol Post|351|159
+Okhali|124|160
+Okali|346|161
+Okhalsaun|450|162
+Ukrenri|46|163
+Okhaldhar|450|164
+Okhalisirod|450|165
+Ukhol|450|165
+Ukali|346|166
+Ukha|95|167
+Ukhalshemb|370|168
+Ukhalvadi|262|169
+Ukhri|60|170
+Ukurmi|338|171
+Uksu|110|172
+Uksi|459|173
+Ukkund|475|174
+Ukadpalya|495|175
+Ukazdbachanhalli|491|176
+Ukkaravani|284|177
+Ukkada|284|178
+Ukkuda|276|179
+Ukhandi|459|180
+Ukhda|238|181
+Okerchuan|594|182
+Ukhraura|413|183
+Ukkalagere|127|184
+Ukardi|662|185
+Ukanhalli|18|186
+Ukunpur|457
+Okharpur Sarwan|15|187
+Ukhra|123|188
+Ukhwa|373|189
+Ukar Mohan|175|190
+Ukiam|449|191
+Ukhra|709|192
+Okkalnattam|493|193
+Okkandoddi|487|194
+Ukkayapalle|278|195
+Ukkayapalle|278|196
+Ukkunda|170|197
+Ukkarahalli|170|197
+Oclicheri|720|198
+Ukkal|430|199
+Ukkamperumbakkam|430|200
+Ukkini|356|201
+Ukkapatti|279|202
+Okkal|251|203
+Oksha|411|204
+Ukkilipalaiyam|489|205
+Okkiliyampatti|70|206
+Okkalipatti|70|206
+Okkilipalaiyam|279|207
+Okkilipalaiyam|279|208
+Okkanam|486|209
+Ukkarai|31|210
+Okkanadu Melaiyur|31|211
+Okkanadu Kilaiyur|31|211
+Ukkadai|437|212
+Okkakkudi|31|213
+Okkur|380|214
+Ukrid|632|215
+Okra|618|216
+Okhargara|81|217
+Ukrid|81|218
+Okhargaratoli|81|219
+Okharkhartoli|218|220
+Ukrid|632|221
+Okanbera|446|222
+Ukada|93|223
+Ukrimandi|618|216
+Ukili|618|224
+Ukamanr|398|225
+Ukhargarha|447|226
+Okea|398|227
+Okba|447|228
+Okotoli|395|229
+Ukauli|395|230
+Ukkirankottai|469|231
+Ukkuvarpatti|488|232
+Ukkalattanpatti|434|233
+Okkuppatti|434|28
+Ukkirapandipuram|434|234
+Ukandanayakankudikkadu|486|235
+Ukkadai|723|236
+Ukkonam|721|237
+Okkaraipatti|435|238
+Ukkadai|723|239
+Okkarai|27|240
+Ukkalur|27|241
+Ukri|455|242
+Ukumatkam|52|243
+Ukugutu|52|244
+Ukampusi|52|245
+Uktasai|52|245
+Okharsila|599|246
+Ukunda|179|247
+Ukaura|119|248
+Okhariya|119|249
+Ukharia|549|250
+Ukharia|549|251
+Okharsal|235|252
+Ukusganda|402|253
+Ukkadam|279|202

@@ -1,0 +1,219 @@
+|Hosanagara|Beltangady|Malakhera|Aklera|Shirhatti|Haripur|Manvi|Karnah|Tikamgarh|Seepat|Falakata|Chachyot|Nankhari|Naraingarh|Kalpa|Beltara|Bilha|Dhamtari|Rajnandgaon|Thanakhamria|Nawagarh|Kandhar|Mahavan|Nagpur Urban|Kurai|Shikohabad|Seoni Malwa|Bhainsdehi|Kochas|Lakhandur|Kandi|Amarpatan|Jaunpur|Ghorawal|Dhaurahara|Sasaram|Maharajganj|Haidergarh|Tirora|Rampur Baghelan|Rae Bareli|Bhanpur|Tarabganj|Bhiti|Gola|Mohalla|Karkeli|Majalta|Samba|Nurpur|Fatehpur|Gunderdehi|Bichhiya|Baihar|Gondiya|Sakri|Baloda|Bilaigarh|Jaijaipur|Basna|Mahasamund|Bhattiyat|Holi|Masuda|Kharora|Dhira|Majheen|Balh|Sirsi|Bindranavagarh Gariyaband|Siddhapura|Sarangarh|Saraipali|Chhindgarh|Barhara|Udwant Nagar|Chaukhutiya|Bhikiasain|Vallabhnagar|Nainital|Naubatpur|Sikta|Sikanderpur|Bhanoli|Kuchaikote|Champawat|Pati|Basantpur|Lakri Nabiganj|Piprakothi|Sahebganj|Rasra|Nabinagar|Guraru|Lawalaung|Katkamsandi|Harlakhi|Basopatti|Gudibanda|Bangalore (East)|Bantwal|Barachatti|Koderma|Krishnarajpet|Hunsur|Akbarpur|Pandaul|Rajnagar|Sulya|Madhubani|Babubarhi|Madhepur|Madikeri|Taliparamba|Biraul|Heggadadevanakote|Pipariya|Piriyapatna|Maddur|Simri Bakhtiarpur|Banma Itahri|Gogri|Sonbarsa|Puraini|Deo|Terhagachh|Banmankhi|Kursela|Rajaun|Mahagama|Boarijor|Thakurgangti|Parsa|Kadwa|Karandighi|Azamnagar|Barsoi|Pathargama|Shikaripara|Raghopur|Bidupur|Soegaon|Mohammdi|Malavalli|Kollegal|Mohiuddinagar|Hosur|Shoolagiri|Pochampalli|Chakrayapet|Kundah|Thalavadi|Chamrajnagar|Keredari|Gomia|Sarath|Dumri|Bishunpur|Gumla|Ghaghra|Chanho|Duldula|Pakar Tanr|Simdega|Barkatha|Birni|Ghoghardiha|Kishanpur|Gora Bauram|Kusheshwar Asthan|Sono|Pirtanr|Lakshmipur|Jhajha|Deori|Chakai|Bengabad|Gande|Giridih|Rairakhol|Chandiposh|Barkot|Kiakata|Bhanjanagar|Diphu
+Baltimore|US||6
+Balti|MD||5
+Beltline|CA||4
+Baltim|EG||4
+Bletchley|GB||4
+Baltiysk|RU||4
+Belton|US||4
+Belton|US||4
+Beltangadi|58|1|3
+Beltangadi|276|2|3
+Belthangady|276|2|3
+Belthara Road|332||3|T
+Belterra|BR||3
+Balatah|PS||3
+Balatcik|TR||3
+Balta|UA||3
+Beltsville|US||3
+Baleta|345|3
+Bhalta|198|4
+Beltikri|774
+Belhatti|476|5
+Baltal|780
+Balta|188|6
+Balatgi|91|7
+Baltharian|641|8
+Belatal|29|9
+Beltukari|299|10
+Beltali Bhandani|705|11
+Balatika Deo|143|12
+Balthana|53|13
+Baltharnal|53|13
+Balti|344|14
+Baleta Ka Bas|345|3
+Baltarang|174|15
+Beltara|299|16
+Beltukri|299|17
+Beltara|393|18
+Beltikri|84|19
+Beltara|655|20
+Beltukri|655|21
+Balatwadi|121|22
+Baltigarhi|139|23
+Belatrori|481|24
+Beltola|62|25
+Baltigarh|470|26
+Belthara|330
+Beltalai|216|27
+Belthana|315|28
+Balthari|76|29
+Belati|313|30
+Belhathtola|458|31
+Belhath|458|31
+Bhalatola|65|32
+Belhta|200|33
+Belatand|624|34
+Balthua|175|35
+Belthua|76|36
+Balet Khera|92|37
+Baltpur|325|38
+Belati Buzurg|365|39
+Belati Khurd|365|39
+Belhati|65|40
+Bela Tikai|92|41
+Baltikra|319|42
+Bala Tiwari Purwa|233|43
+Bala Tikauli|461|44
+Baltikra|465|37
+Belthar|231|45
+Baltal|581|46
+Belha Tola|559|47
+Baltowa|22|48
+Baletar|597|49
+Bhaleta|188|50
+Bela Thakuran|188|51
+Beltikri|653|52
+Beltola|142|53
+Belatola|335|54
+Bel Tola|365|55
+Beltukri|299|56
+Beltukri|408|57
+Beltikri|755|58
+Beltikri|754|59
+Beltikri|417|60
+Beltukri|417|61
+Baletra|288|62
+Balti Dodhar|288|63
+Balta ka Baria|351|64
+Beltukri|89|65
+Baleta|188|66
+Bhalath Darwaza|188|67
+Balt|143|68
+Baletot|18|69
+Balthema|656|70
+Bellatte|18|71
+Beltikri|755|72
+Beltikri|417|73
+Balatekra|658|74
+Baltola|305|75
+Beltola|305|76
+Bhaltgaon|346|77
+Belti|346|78
+Balathar|23|79
+Balet|124|80
+Bala Thakurtola|103|81
+Balthar|105|82
+Belatari|332|83
+Bhaltura|346|84
+Belthari|232|85
+Balath|451|86
+Baltari|451|87
+Balthara|46|88
+Balthari|46|89
+Balthawa|95|90
+Balthi Ghausi|128|91
+Balthi Narsingh|128|91
+Bhalatari|332|92
+Balthar|338|93
+Belatpur|238|94
+Belatanrtoli|589|95
+Belatoli|218|96
+Belatol|152|97
+Balat|152|98
+Balatimmanahalli|758|99
+Beltur|328|100
+Baltila|276|101
+Balthar|238|102
+Belatanr|594|103
+Belatur|140|104
+Belaturu|127|105
+Belatanr|119|106
+Balhatola|152|107
+Balat|152|108
+Baltaje|276|109
+Balat|152|110
+Balatitol|152|111
+Balthi|152|112
+Beltamale|172|113
+Balatt|289|114
+Balatt Dev|289|114
+Balath|273|115
+Bellattur|127|116
+Belthua|416|117
+Belathur|127|118
+Belaturdoddi|140|119
+Balthi|71|120
+Baltora|71|121
+Baltara|413|122
+Belhat|71|123
+Balatol|372|124
+Belatola|338|125
+Beltoli|414|126
+Beltari|94|127
+Balthi|411|128
+Belthara|550|129
+Beltikri|396|130
+Belthu|396|131
+Belatika|396|132
+Balhatola|66|133
+Beltekri|411|134
+Baltor|504|135
+Baltar|411|136
+Beltar|411|137
+Beltikri|396|138
+Bhelatanr|397|139
+Balatanr|15|140
+Balatanr|15|141
+Balthulvadi|480|142
+Bela Tursia|175|143
+Belaturu|140|119
+Beltur|140|144
+Belattur|493|145
+Balthara|69|146
+Belattur|487|147
+Bellatti|487|148
+Baletottam|487|149
+Balatimmayagaripalle|278|150
+Beltur|127|116
+Belthal|116|151
+Belattur|489|152
+Bellatta|493|153
+Beltu|218|154
+Belatoli|446|155
+Balthor|557|156
+Beltoli|447|157
+Balatu|447|158
+Balato|447|158
+Beltoli|447|159
+Belatoli|447|160
+Balthuruwa|81|161
+Beltongritoli|454|162
+Belatoli|395|163
+Beltoli|395|164
+Belatanrtola|218|165
+Belatanr|235|166
+Baltharwa|152|167
+Belatarha|371|168
+Balthari|273|169
+Balath|273|170
+Belatanr|549|171
+Balethan|235|172
+Belatanr|235|157
+Belatanr|549|173
+Bela Tikur|549|173
+Belatanr|549|174
+Balthar|549|171
+Belatanr|235|175
+Belatanr|549|176
+Baltharua|235|177
+Belatanr|235|178
+Baltharwa|235|179
+Belatanr|235|179
+Belataila|68|180
+Beltakocha|37|181
+Belta|599|182
+Belataila|553|183
+Balatum|241|184
+Beltola|183|185
+Beltadi|781

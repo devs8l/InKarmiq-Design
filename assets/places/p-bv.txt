@@ -1,0 +1,866 @@
+|Bawal|Sathyamangalam|Bilara|Pali|Bhawanipur|Sarupeta Pt|Sangrampur|Bhatpar Rani|Badnapur|Kangra|Vijayawada Urban|Bhawnathpur|Ahore|Kheenvsar|Jayal|Maudaha|Bagalkot|Joura|Bhawarna|Sedwa|Mahendragarh|Anantnag East|Sangameshwar|Dholera|Gaganbawada|Santhabommali|Malpura|Todaraisingh|Chohtan|Baori|Ratangarh|Nohar|Budge Budge II|Vikas Nagar|Talera|Bundi|Hindoli|Murud|Okhamandal|Mulshi|Bhanpura|Pathari|Talbehat|Tikamgarh|Dataganj|Bhogaon|Kishni|Amritpur|Kannauj|Saifai|Ajitmal|Bidhuna|Rasulabad|Rajgarh|Kamareddy|Narpatganj|Raniganj|Walwa|Sira|Gohana|Bhuna ST|Thanesar|Manethi ST|Kumarsain|Kotkhai|Theog|Nahan|Haripurdhar|Bilaspur|Shalai|Lachhmangarh|Bijnor|Hardwar|Kotkhawda|Gairatganj|Barnala|Sapotra|Budhana|Jamai|Umreth|Narkhed|Sausar|Sardhana|Sheopur|Jhadol|Jhalrapatan|Khanpur|Gangrar|Payal|Dwarka|Meerut|Ghaziabad|Dhaulana|Ratia|Nahar ST|Dhanaulti|Rampur|Bisauli|Jirapur|Khilchipur|Manohar Thana|Bamori|Chhipabarod|Siana|Nabha|Kaij|Iglas|Ambejogai|Rajpura|Shirur Anantpal|Akkalkot|Kartala|Palari|Dhamtari|Kanker|Bade Rajpur|Surapur|Muddebihal|Lingsugur|Shahapur|Rajnandgaon|Naigaon Khairgaon|Aurad|Bodhan|Etmadpur|Agra|Firozabad|Manvi|Yadgir|Budaun|Sahawar|Raichur|Koil|Gotegaon|Kiraoli|Barghat|Jaswantnagar|Aliganj|Pembi|Kaddam Peddur|Baseri|Sarmathura|Farrukhabad|Kamptee|Kurai|Kheragarh|Mania|Vijaypur|Chhibramau|Pohri|Shahjahanpur|Kurawali|Ashoknagar|Sironj|Atrauli|Nagaram|Shikohabad|Bilhaur|Tirwa|Akbarpur|Jasrana|Gaurihar|Khategaon|Khaga|Handiya|Sirali|Khirkiya|Phulpur|Martinganj|Fatehabad|Ambah|Khandwa|Raisen|Ichhawar|Chhatarpur Nagar|Saidpur|Mugalsarai|Rajnagar|Bhind|Goharganj|Dharni|Sakaldiha|Seoni Malwa|Chand|Datia|Jhansi|Kasimabad|Bhimpur|Betul|Mohania|Kargahar|Robertsganj|Chikhaldara|Obra|Maripeda|Pauni|Moth|Chandla|Mul|Banda|Bindki|Gyaraspur|Gulabganj|Thimmajipet|Kodair|Pailani|Fatehpur|Yadagirigutta|Atarra|Bela|Karhal|Koraon|Karwi|Savner|Ajaigarh|Panna|Patti|Jaunpur|Mariahu|Raghurajnagar Nagareey|Handia|Gyanpur|Bhadohi|Mirzapur|Aurai|Pindra|Sadar|Rajatalab|Chunar|Ghorawal|Marihan|Buhana|Meja|Machhlishahr|Purwa|Sarojani Nagar|Lalganj|Chandpur|Nagina|Laharpur|Mahmudabad|Sidhauli|Mahasi|Jamunaha|Ikauna|Bahraich|Bhinga|Colonelganj|Gonda|Bakshi Ka Talab|Mohanlalganj|Haidergarh|Maharajganj|Sirauli Gauspur|Ramsanehighat|Tiloi|Samudrapur|Dhoomakot|Jaspur|Rae Bareli|Moradabad|Thakurdwara|Musafirkhana|Gauriganj|Baldirai|Sultanpur|Unchahar|Nandurbar|Rajapur|Hasanpur|Dhanaura|Sambhal|Malihabad|Narwal|Kaiserganj|Umarkhed|Amroha|Tilhar|Kunda|Lingampet|Chandausi|Dalmau|Rudauli|Milkipur|Tarabganj|Sahaswan|Bilsi|Amethi|Pratapgarh|Balrampur|Tulsipur|Manjhanpur|Bironkhal|Utraula|Mankapur|Domariyaganj|Bhanpur|Rudhauli|Sohawal|Bikapur|Faizabad|Lambhua|Mau|Harraiya|Bhiti|Tanda|Jaisinghpur|Shahganj|Basti|Kadipur|Muhammadabad Gohna|Jalalpur|Allapur|Burhanpur|Naugarh|Khalilabad|Gola|Nizamabad|Sagri|Campierganj|Khajni|Soraon|Ghosi|Madhuban|Banihal|Panchari|Kasya|Ghazipur|Zamania|Bara|Pathankot|Kukshi|Barwani|Baglan|Chalisgaon|Mhow|Sawer|Malharganj|Barwaha|Chopda|Sillod|Bhokardan|Palanpur|Vadgam|Ajnala|Bichhiya|Jaitaran|Deori|Baihar|Kapurthala|Chhuikhadan|Salekasa|Sakri|Seepat|Depalpur|Shirpur|Barpali|Bamhnidih|Jaijaipur|Mahasamund|Sandila|Sitapur|Kuwaria|Pangi|Manpur|Pandariya|Nagrota Bagwan|Nawabganj|Masuda|Beawar|Baijnath|Pathariya|Berla|Baddi|Rewalsar|Dehar|Kalka|Jahazpur|Sajjangarh|Jonk|Agar|Palwal|Moman Badodiya|Sarangpur|Kotdwara|Yamkeshwar|Shajapur|Nanpara|Mihinpurwa Motipur|Salon|Jaggampeta|Prathipadu|Nidamarru|Siswan|Anakapalle|Kalyanasingpur|Kundura|Yerrupalem|Seskhal|Chintapalle|Makdi|Ranastalam|Nizampatnam|Pachore|Shujalpur|Kalapipal|Khudel|Fatepura|Santrampur|Anandpuri|Betalghat|Ramnagar|Kaladhungi|Barhara|Bajpur|Udwant Nagar|Chaukhutiya|Khedbrahma|Riyan Badi|Haspura|Daudnagar|Marhaura|Maner|Lalkuan|Nasirabad|Gaunaha|Talode|Akkalkuwa|Raipur|Mandal|Madhubani|Phulwaria|Jogapatti|Thakrahan|Mandalgarh|Begun|Sikta|Paharpur|Sugauli|Sonkatch|Sawar|Bagli|Rudrapur|Udainagar|Adapur|Narkatia|Punasa|Harsidhi|Motihari|Shahade|Taraiya|Faridpur|Bansdih|Jehanabad|Hussainabad|Nabinagar|Nokha|Aurangabad|Hariharganj|Hatpiplya|Kannod|Satwas|Rafiganj|Goh|Ariari|Kashi Chak|Shirhatti|Ron|Savanur|Ranibennur|Harihara|Tumakuru|Hindupur|Gauribidanur|Koratagere|Nelamangala|Doddaballapura|Malur|Hosakote|Harpanahalli|Honnali|Hosanagara|Tirthalli|Koppa|Kasaragod|Ballari|Kudligi|Chitradurga|Davanagere|Mansurchak|Krishnarajpet|Gobindpur|Pandaul|Arsikere|Hosdurga|Madhepur|Biraul|Birpur|Dandepally|Surajgarha|Nagamangala|Piriyapatna|Pandavpura|Bakhri|Mandya|Tirumakudalu Narasipura|Siruguppa|Halaharvi|Kothapally|Ghailarh|Saur Bazar|Singheshwar|Alur|Peapally|Kumarkhand|Kannur|Misrikh|Elkathurthy|Chityal|Hoovina Hadagalli|Koppal|Sonduru|Bailahongal|Kumta|Deo|Tikari|Chhatapur|Forbesganj|Araria|Sikti|Kochadhamin|Chausa|Rupauli|Rangra Chowk|Rajaun|Sonhaula|Krityanand Nagar|Amour|Kahalgaon|Pirpainti|Purnia East|Hasanganj|Mandro|Azamnagar|Barsoi|Amdabad|Poreyahat|Kako|Hulasganj|Pakaur|Maheshpur|Nalhati I|Nalhati II|Burwan|Kurhani|Bibinagar|Mohammdi|Hardoi|Bilgram|Mitauli|Channapatna|Bangarapet|Thamballapalle|Mulbagal|Nallampalli|Santhipuram|Komarolu|Pullampeta|Tiruttani|Walajabad|Heggadadevanakote|Udhagamandalam|Chamrajnagar|Pattukkottai|Papanasam|Burmu|Kasmar|Sarath|Tonto|Sono|Dumri|Pirtanr|Puruna Katak
+Bhavnagar|309||6||भावनगर
+Bawshar|OM||6
+Bhawana|PK||6
+Beawar|351||5
+Ba Vi|VN||5
+Bhawanipatna|190||4
+Bhawanigarh|67||4
+Bhawani Mandi|141||4
+Bhavani|489||4
+Bewar|146||4
+Bawani Khera|306||4
+Bawana|507||4
+Bhawanipur|371||4
+Beveren|BE||4
+Beverley|GB||4
+Bawku|GH||4
+Bavet|KH||4
+Beverwijk|NL||4
+Bavly|RU||4
+Bwizibwera|UG||4
+Beavercreek|US||4
+Beverly|US||4
+Beverly Cove|US||4
+Beverly Hills|US||4
+Beaverton|US||4
+Bawal|571|1|3
+Bhavanisagar|489|2|3
+Bhavra|580||3|T
+Bavla|352||3|T
+Bevere|BE||3
+Beverungen|DE||3
+Beaver Dam|US||3
+Bhawi|194|3
+Bhawari|109|4
+Bhawanipur Rajdham|94|5
+Bhawanipur|737|6
+Bhawanipur|95|7
+Bhawanipur|269|8
+Bhawani Pangri|362|9
+Bhawan|188|10
+Bhavanipuram|750|11
+Bhavnathpur|458|12
+Bhavrani|204|13
+Bhawanda|125|14
+Bhavla|125|15
+Bewar|223|16
+Bevur|492|17
+Bawri|131|18
+Bhawarna Khas|188|19
+Bawarla|321|20
+Bawanbir|293|7
+Bawana|148|21
+Bawan|340|22
+Bav River|79|23
+Bavliari|352|24
+Bavda|169|25
+Bavanapadu|40|26
+Bavri|26|27
+Bavri|26|28
+Bawari|321|29
+Bawari|194|30
+Bhavandesar|280|31
+Bhawaldesar|460|32
+Bawali|501|33
+Bawangaon|569|34
+Bhawanipura|292|35
+Bevda|292|35
+Bhawanipura|292|36
+Bavdikhera|292|36
+Bhavriyakuvan|292|35
+Bhawanipura|292|37
+Bhaweghar|369|38
+Bhavda|661|39
+Bavdhan|484|40
+Bhawanipura|141|41
+Bawaj|12|42
+Bawri|157|43
+Bawari|29|44
+Bhawani Nagla|295|45
+Bhawalpur|146|46
+Bhawanigarh|146|47
+Bhawan|246|48
+Bhawanpur|246|48
+Bhawanipur|471|49
+Bhawanipur Partab|471|49
+Bhawanipur|249|50
+Bawain|462|51
+Bhawanapur|462|52
+Bhawanipur|462|52
+Bhawanipur|464|53
+Bewar|280|54
+Bavanipet|685|55
+Bhawanipur|373|56
+Bhawaninagar|373|57
+Bhawaninagar|598|58
+Bevinahalli|24|59
+Bhawar|43|60
+Bawan|572|61
+Bhawani Khera|161|62
+Bawan Gujar|571|63
+Bhawara|53|64
+Bewan|53|65
+Bhawana|53|66
+Bhawana|53|65
+Bhawraun|51|67
+Bhawai|51|68
+Bhawanipur|638|69
+Bawuna|51|70
+Bawarika|345|71
+Bhawanipur|301|72
+Bhawanipur|531|73
+Bawanpura|208|74
+Bhawargarh|88|75
+Bhawar|64|76
+Bawari ka Pura|441|77
+Bawana|129|78
+Bhawai|285|79
+Bhawara|285|80
+Bhaewari|481|81
+Bavligori|285|82
+Bhawa Nagla|136|83
+Bawari|421|84
+Bawai|23|85
+Bhawanipura|198|86
+Bavrikheri|198|86
+Bavrikheri|198|87
+Bhawanipura|282|88
+Bawrikhera|282|88
+Bhawanipura Gujran|282|88
+Bhawani|153|89
+Bawri|511|90
+Bhawi|136|91
+Bhawanipur|237|92
+Bhawa|701|93
+Bhawanikhera|572|94
+Bawah|571|95
+Bhawan|33|96
+Bhawanipur|82|97
+Bhawanipur|295|98
+Bavrikhera|86|99
+Bavrikhera|86|100
+Bhawanipura|198|101
+Bavrikhera|228|102
+Bavrikhera|442|103
+Bhawanipura|26|27
+Bhawanta|26|28
+Bhawalpura|26|27
+Bhawanpur|136|91
+Bawanpur|136|91
+Bhawan Bahadurnagar|294|104
+Bhawani ka Pura|131|18
+Bhawanpura|131|18
+Bawra Chhota|104|105
+Bawra Bara|104|105
+Bavchi|297|106
+Bhawia Nagla|349|107
+Bhavthana|297|108
+Bhawalpur|104|109
+Bawalgaon|367|110
+Bavkarwadi|44|111
+Bewamata|392|112
+Bhawanipur|652|113
+Bhawarmarra|393|114
+Bewarti|394|115
+Bawanpuri|654|116
+Bevinahalli|496|117
+Bavur|302|118
+Bevindoni|91|119
+Bewinahalli|496|120
+Bewinahal|496|117
+Bhawarmara|84|121
+Bawalgaon|121|122
+Bawalgaon|303|123
+Bhawanipet|115|124
+Bawani|353|125
+Bawain|353|125
+Bhawan Singh|353|126
+Bhawanpur|470|127
+Bevnur|91|128
+Bewanahalli|496|129
+Bhawanipur|295|130
+Bhawaninagar|612|131
+Bevinbenchi|91|132
+Bavidoddi|91|132
+Bhawangarhi|349|133
+Bhawan Khera|349|133
+Bawli|120|134
+Bewan|353|135
+Bawali|62|136
+Bawat|249|137
+Bhawalpur|249|137
+Bhawanpur|250|138
+Bavapur|691|139
+Bavapur|691|140
+Bavripura|440|141
+Bhawanpura|440|142
+Bhawarsa|246|143
+Bhawari|481|144
+Bhawardeo|481|144
+Bawanthari|62|145
+Bhawanpura|353|146
+Bawari|353|146
+Bhawanishankar ka Pura|440|147
+Bawanwas|421|148
+Bhawani Singh|246|143
+Bhawanipur|246|48
+Bhawalpur|471|149
+Bhawanipur|471|149
+Bhawani Sarai|471|149
+Bhawkheri|57|150
+Bhawalkhera|60|151
+Bhawanipur|146|152
+Bawarikhera|542|153
+Bawulkheri|12|154
+Bhawanipur|349|155
+Bhavigudem|675|156
+Bawain|470|157
+Bhawani Purwa|462|52
+Bhawanpur|464|53
+Bhawanipur|186|158
+Bhawanipur|471|159
+Bewan|464|160
+Bhawanipur|464|160
+Bawanwali|470|161
+Bhawan Khamni|470|161
+Bhawanipur|286|162
+Bhawras|268|163
+Bhawanipur|245|164
+Bhawartalao|535|165
+Bawariya|535|166
+Bhawardi|535|167
+Bhawarda|535|167
+Bhawanigarh|97|57
+Bhawanigarh|348|168
+Bhawanipur|348|168
+Bawanpar|337|169
+Bhawanpura|353|170
+Bawaripura|131|171
+Bhavsinghpura|253|172
+Bawaliya|88|173
+Bawariachor|63|174
+Bhawanipura|286|175
+Bhawanipur|236|176
+Bhawanipur|566|177
+Bhawanipura|286|178
+Baweri|307|179
+Bawariya|88|180
+Bhawar|479|181
+Bevanda|566|182
+Bavriya|535|166
+Bhavarwani|535|166
+Bawariya|216|183
+Bawariyabapu|216|183
+Bhewar|544|184
+Bhawanipur|270|185
+Bawai|197|186
+Bhawanipur|236|187
+Bhawipur|315|188
+Bhawanitera|315|189
+Bhawanipur|544|190
+Bhawa Dih|76|191
+Bhawanipur|624|192
+Bhavai|479|193
+Bavli|62|145
+Bhawani Gadariya|624|194
+Bhavabugudam|684|195
+Bhawani|223|16
+Bhawar|313|196
+Bawari|197|197
+Bhawanipur|286|198
+Bhavarla|587|199
+Bhawani Purwa|330|200
+Bhawanipur|245|201
+Bhawankhiriya|12|202
+Bawaliya|12|203
+Bavajipalli|681|204
+Bawaipalli|681|205
+Bhawanipur|330|206
+Bawan|245|207
+Bhavupet|694|208
+Bawaipur|330|209
+Bawangura|354|210
+Bhawanipur|146|211
+Bhawanipur|146|47
+Bhawanipur|348|212
+Bawanra|245|207
+Bhawanipur|245|207
+Bhawanpur|565|213
+Bawangaon|481|214
+Bhawanipur|107|215
+Bhawanipur|107|216
+Bhawanmai|97|57
+Bhawapur|97|217
+Bhawanipur|200|218
+Bhawanipur|200|219
+Bhawpur|200|219
+Bhawanipur Misran|200|219
+Bhawanipur Koiran|200|219
+Bhawupur|65|220
+Bhawapur|348|221
+Bawai|467|222
+Bhawapur|467|222
+Bhawapur|467|223
+Bawasingh|135|224
+Bhawanipur|467|225
+Bhawani Chak|467|225
+Bhawapur|467|225
+Bhawanipur|467|223
+Bhawanipur|13|226
+Bhawanipur|135|224
+Bhewar Karmanpur|135|224
+Bhawanipur|13|227
+Bhawanibari|13|226
+Bhawanipur|348|221
+Bhawanipur|13|228
+Bhawanipur|135|229
+Bhawna|624|230
+Bhawanipur|135|231
+Bhawan|135|231
+Bhawaich|624|194
+Bhawanipura|196|232
+Bhawanipur|348|233
+Bhawanipur|200|234
+Bhawani Khera|20|235
+Bhawan Khera|154|236
+Bewal|20|235
+Bhawaninagar|20|235
+Bhawaniganj|20|235
+Bhawanipur|92|237
+Bhawanipur Gagren|301|238
+Bhawanwala|301|239
+Bhawani Sarai|47|240
+Bhawanipur|47|240
+Bhawani Purwa|47|240
+Bawarpur|47|240
+Bhawanipur|47|241
+Bhawanipur|47|242
+Bhawanipur|325|207
+Bhawani Parshad|336|243
+Bhawania|358|244
+Bawar Purwa|358|245
+Bhawanipur|336|246
+Bhawaniapur|358|247
+Bhawanianagar|358|247
+Bhawani Saran Purwa|233|248
+Bhawaniganj Bazar|233|248
+Bhawani Purwa|233|248
+Bhawanidin Purwa|233|248
+Bhawan Purwa|233|248
+Bhawani Purwa|233|249
+Bhawanipur|154|250
+Bhawanipur|154|227
+Bhawani Khera|154|251
+Bhawa Khera|154|251
+Bhawani Bakhsh Purwa|154|251
+Bhawanipur|325|252
+Bhawanigarh|92|253
+Bhawanpur|92|253
+Bhawanipur|325|254
+Bhawanipur Gaddu|301|238
+Bhawanipur Kalia|301|238
+Bhawani Bakhsh|92|253
+Bhawan Khera|325|252
+Bhawaniapur|325|255
+Bhawanipur|700|256
+Bhawanpur|9|257
+Bawani|240|258
+Bhawanipur|452|259
+Bhawani Bakhsh Khera|92|253
+Bhawaninagar|92|260
+Bhawani Khera|92|253
+Bhawan Khera|92|253
+Bhawanipur|92|253
+Bawan Buzurg|92|260
+Bhawan Purwa|92|260
+Bhawanipur|132|261
+Bhawaninagar|700|256
+Bhawalpura|132|262
+Bhawanipur|700|263
+Bhawanpur|700|263
+Bhawani Mandar|700|264
+Bhawanipur|700|264
+Bhawanipur|38|265
+Bhawani Purwa|38|265
+Bhawanipur|38|266
+Bhawanigarh|92|267
+Bhavani Pada|370|268
+Bhavali|370|268
+Bhavpur|565|269
+Bhawanipur|565|269
+Bawankheri|562|270
+Bawanpur|562|271
+Bhawalpur Bansli|702|272
+Bhawalpur Patti|702|272
+Bawain|154|250
+Bhawnipur|154|250
+Bhawan Purwa|47|242
+Bhawani Khera|154|273
+Bewainpura|186|274
+Bhawanipur|336|275
+Bhawani Purwa|336|275
+Bhawanigenj|233|248
+Bhawaniapur|233|249
+Bhawani|1|276
+Bhawalpur Mafi|562|277
+Bhawanipur|60|278
+Bawar|60|278
+Bhawanch|702|272
+Bhawanipur|702|272
+Bhawanidinpur|92|267
+Bhawanpur|97|279
+Bhawanipet|685|280
+Bhawan|702|281
+Bhawani Purwa|92|282
+Bhawanipur|248|283
+Bhawanpur|248|284
+Bhawani Purwa|233|285
+Bhawal Purwa|233|285
+Bhawanipur Khalli|295|286
+Bhawanipur Khairu|295|286
+Bhawanipur Sarai|295|286
+Bhawanipur|295|287
+Bhawanipur|700|288
+Bhawalapur|700|288
+Bhawandio|97|289
+Bhawalpur|700|288
+Bhawanipur|97|289
+Bhawapur Mahrani|700|288
+Bhawapur|700|288
+Bhawanipur|463|290
+Bhawanipur Nagla|295|98
+Bhawipur|295|98
+Bhawanipur Sisarka|295|98
+Bhawaniapur|463|290
+Bhawani Dih|463|290
+Bhawan Bhagar|463|290
+Bhawanipur Khurd|233|249
+Bhawaniapur Upadhia|233|249
+Bhawanipur Kalan|233|249
+Bhawaniapur Kalan|463|291
+Bhawanianpur|463|290
+Bhawaniapur Khurd|463|291
+Bhawanianpur|233|249
+Bhawanipur|233|249
+Bhawni ka Purwa|558|292
+Bhwirchilam|240|293
+Bawansa Malla|240|293
+Bawansa Talla|240|293
+Bhawani Jot|463|291
+Bhawanipur|463|294
+Bhawanipur|233|295
+Bhawandat Purwa|233|295
+Bhawaniganj|359|296
+Bhawanidin Pura|319|297
+Bewan Mustafa|359|296
+Bewan Husain|359|296
+Bewan Ziauddin|359|296
+Bhawadin Dih|319|298
+Bhawanipur|248|299
+Bhawaniganj|233|285
+Bhawanipur|248|300
+Bhawapur|248|300
+Bhawanipur|248|301
+Bhawapur|38|266
+Bhawani Parshad|38|302
+Bhawanipur|565|303
+Bhawani Shankar|319|304
+Bhawani Purwa|319|304
+Bhawajidpur|233|295
+Bhawanidin|233|295
+Bhawani Bakhsh|233|295
+Bhawanipur|461|305
+Bhawanpur|461|306
+Bhawalpur|461|306
+Bhewra|461|160
+Bhawapur|38|307
+Bhawanipur|38|307
+Bhawanipur|461|160
+Bewana|461|160
+Bhawanpur|38|307
+Bhawanidin Purwa|38|302
+Bewhara|337|237
+Bawalpur Chakia|337|237
+Bhawanipur|200|308
+Bhawanpur|319|304
+Bhawanipur|319|309
+Bhwapur|38|310
+Bhawanipur|466|311
+Bhawanapur|466|311
+Bhawani Patti|461|312
+Bhawanipur Umri|461|313
+Bhawanipur Jesri|337|314
+Bhawanipur|359|315
+Bhavdaspur|97|279
+Bhawaniganj|97|279
+Bhawanigarh|97|279
+Bhawanipur|97|237
+Bhawar|634|316
+Bhawanigara|634|316
+Bhawanpur|231|317
+Bhawani Patti|337|314
+Bhawanipur|337|318
+Bhawaripur Patti Binkari|337|319
+Bhawari Patti Tandanrai|337|319
+Bhawanbhari|231|320
+Bhawanipur|465|253
+Bhawanianpur|231|317
+Bhawaniapur|231|317
+Bhawajitpur|231|317
+Bhawanigarh|231|321
+Bhavnagar|97|279
+Bhawanipur|348|322
+Bhawanpur|466|323
+Bhawalipur|466|324
+Bhawani Sarai|466|324
+Bawa|613|325
+Bawat|22|326
+Bhawani|360|327
+Bawanda|236|328
+Bawanra|236|329
+Bewari|348|330
+Bhawalpur|97|289
+Bhawapur|348|322
+Bhawar|523|331
+Bhawani|523|331
+Bhavria|266|332
+Bhavti|532|333
+Bhavado|482|334
+Bhavar|205|335
+Bavriya|211|336
+Bawalyakheri|211|337
+Bhawarasla|211|338
+Bavi|529|339
+Bavi|211|336
+Bhaval|205|340
+Bhavali|205|335
+Bavon|480|341
+Bhavedi|362|342
+Bhavari|362|342
+Bhavisana|331|343
+Bawalchuri|331|344
+Bawianwala|342|345
+Bhawartal|142|346
+Bhawan|142|346
+Bawari|109|347
+Bawatola|365|348
+Bawatola|335|349
+Bhawanipur|185|350
+Bhave|743|351
+Bewartola|365|352
+Bhawakapa|299|353
+Bhawradih|299|354
+Bhawargarh|211|355
+Bhaver|262|356
+Bhawarkhol|392|357
+Bhawarmal|408|358
+Bawanbori|754|359
+Bhawa|417|360
+Bawankhera|417|360
+Bhawan Khera|220|361
+Bhawanipur|154|273
+Bhawanip|47|240
+Bhawa Purwa|47|362
+Bhawana|47|362
+Bhawanipur|47|362
+Bhawanipur Mafi|47|242
+Bawawanpur|47|242
+Bhawa|443|363
+Bhawas|288|364
+Bhawsa|747|365
+Bhawalpur|412|366
+Bhawani|188|367
+Bhawani Purwa|325|368
+Bhawanipura|351|369
+Bhawanikhera|351|369
+Bhawanikhera|351|370
+Bhawarna|188|371
+Bhawarkachhar|657|372
+Bawanlakh|655|373
+Bhawanipura|45|374
+Bhawa|143|375
+Bhawana|143|376
+Bhawana|516|377
+Bhawanipura|308|378
+Bawripara|326|379
+Bawankera|525|380
+Bhawampur|651|290
+Bhawanipura|669|381
+Bhawana|609|382
+Bawaria|609|382
+Bhawanrasa|59|383
+Bhawanipura|86|384
+Bhawanipur|240|385
+Bhawansi|240|386
+Bhawayan|349|133
+Bawliakheri|59|387
+Bawali|86|384
+Bhawanidas|336|388
+Bhawanianpur Banghusri|336|389
+Bhawaniapur|336|388
+Bhawanipur Shiuraha|336|243
+Bhawaniganj|325|254
+Bhawani Purwa|92|260
+Bhawandin Purwa|92|390
+Bawa Purwa|92|390
+Bhawan Din Purwa|92|390
+Bhawa Purwa|92|390
+Bawa Kuti|92|390
+Bhawanipur|92|390
+Bhawanianpur|325|255
+Bhawanidin|325|255
+Bhawani Parshad|325|255
+Bhawan Madar Manjha|233|248
+Bhawapur|700|256
+Bhawanigarh|700|264
+Bhawanshahpur|700|264
+Bhawalpur|92|390
+Bewal|92|390
+Bhawapur|92|390
+Bhawandin|700|264
+Bhavaram|756|391
+Bavuruvaka|756|392
+Bavayapalem|741|393
+Bawandih|46|394
+Bavuluvada|735|395
+Bawanpuru|178
+Bhawanipur|190|227
+Bevuruguda|404|396
+Bavensuguda|168|397
+Bhavanpuru|178|398
+Bevuruguda|404|399
+Bevunpalle|734|400
+Bavapara|654|401
+Bavarajupalem|40|402
+Bhavibukka|178
+Bavajipalem|738|403
+Bawaldi|86|404
+Bawarikhera|86|404
+Bawalda|86|404
+Bawanhera|59|405
+Bawarikhera|59|406
+Bawari|86|54
+Bavalya Khurd|211|407
+Bawanpuri|529|339
+Bawarikhera|529|339
+Bawawal|409|408
+Bhawanpara|662|409
+Bhawanpura|326|410
+Bhawrel|326|379
+Bawas|124|411
+Bhawanipur Andheria|124|412
+Bhawanipur Khulbi|124|412
+Bhawanipur|124|412
+Bhawanipur Chhota|124|412
+Bhawanipur Bara|124|412
+Bhawanipur Gadial|124|413
+Bhawanipur Salia|124|413
+Bhawantola|305|414
+Bhewa Nagla|452|415
+Bhawanpur|305|416
+Bawas|346|417
+Bawalia|74
+Bawal|74|418
+Bhawal|125|419
+Bhawan Bigha|338|420
+Bhawanipur|338|421
+Bhaw Bigha|338|421
+Bhawalpur|66|422
+Bhawaniatola|103|423
+Bhawanipur|124|424
+Bhawal|105|412
+Bhawanikhera|351|425
+Bhawanipur|105|426
+Bhavar|370|427
+Bhavalpur|370|428
+Bawlas|308|429
+Bawri|308|430
+Bhawsa|105|431
+Bhawani Chhapar|232|432
+Bhawanipur|105|433
+Bhawani|105|434
+Bhawansinhji ka Khera|308|435
+Bhawanipura|282|436
+Bhawanipur|105|437
+Bawariya|95|438
+Bhawanipur|95|439
+Bawai|268|440
+Bewar|295|130
+Bhawanipura|351|441
+Bawari Khera|268|442
+Bhawani|452|443
+Bawarikhera|268|444
+Bhawanipur|95|445
+Bhawnari|95|445
+Bhawanipur|95|446
+Bhawarla|253|447
+Bawria|95|448
+Bhawanipur|95|449
+Bavdiya|253|447
+Bhavartek|370|450
+Bavangaz|532|333
+Bawan|66|451
+Bhawanpur|322|452
+Bewal|322|452
+Bhawarpur|332|453
+Bhewar|406|454
+Bhawanipur|406|454
+Bhawanpura|110|455
+Bhawano Khap|338|456
+Bhawandihri|76|457
+Bhawar|338|458
+Bhawar|110|459
+Bhawarda|268|460
+Bawarikhera|268|461
+Bhawana|268|462
+Bhewanri|338|463
+Bhawanipur|338|464
+Bewan|459|465
+Bhawartola|119|466
+Bhawanipur|779
+Bhawanipur|565|213
+Bavnur|476|467
+Bevinkatti|476|468
+Bevinhalli|475|469
+Bevinhalli|475|470
+Bevinahalli|438|471
+Bevinhalli|24|472
+Bevinapalle|758|473
+Bevinhalli|491|474
+Bevinhalli|24|475
+Bhavikere|329|476
+Bevinmaradpalya|329|476
+Bevinhalli|329|477
+Bavanhalli|170|478
+Bhavapur|329|479
+Bevinahalli|761|480
+Bevinahalli|438|481
+Bhavikai|58|482
+Bavani|58|483
+Bhavikere|58|483
+Bavani|284|484
+Bevinje|515|485
+Bhavikarebail|515|485
+Bavadka|515|485
+Bevinahalli|316|486
+Bhavihalli|761|480
+Bevuru|761|487
+Bhawani Bigha|119|466
+Bevinahalli|283|488
+Bhavihalu|438|489
+Bhawanipur|69|87
+Bhawanipur|318|490
+Bhawanri Khurd|238|207
+Bhawanri Kalan|238|207
+Bevinahalli|140|491
+Bhawanpur|119|492
+Bhawara|152|431
+Bhawanipur|152|493
+Bevinahalli|219|494
+Bevinahalli|283|495
+Bhawar|152|496
+Bhawanipur|273|497
+Bhawanandpur|318|498
+Bawargudem|683|499
+Bhawani|416|500
+Baviboranakoppal|140|501
+Bavalal|127|502
+Bevinakuppe|140|503
+Bhawanipur|318|504
+Bevakalu|140|505
+Bevinahalli|127|506
+Bevinahalli|140|505
+Bevinamaradasuguru|316|507
+Bevinahalu|162|508
+Bavapet|182|509
+Bhawan|372|510
+Bhawanipur|71|511
+Bhawanipur|372|512
+Bhavasvalli|219|513
+Bavapuram|150
+Bhavipadu|748|514
+Bhawanipur Gor|372|512
+Bhawanipur|372|515
+Bavathu|289|516
+Bhevada|662|87
+Bhewara Makansingji|662|87
+Bhewara Tak|662|87
+Bhewara Phataji|662|87
+Bhawanipur|47|517
+Bhawani Purwa|47|517
+Bewra Nawalpur|462|51
+Bavupeta|693|518
+Bavasingapalli|687|519
+Bhavihalli|761|520
+Bevinahalu|415|521
+Bhavihalli|316|522
+Bhavihal|317|523
+Bhavinkatte|18|524
+Bhawanipur|338|525
+Bhawanpur|238|526
+Bhawanipur Tharha|371|527
+Bhawanipur|373|528
+Bhawanipatti|371|527
+Bhawanipur|371|527
+Bhawanbhita|373|529
+Bhawanipur|373|529
+Bhawanipur|373|530
+Bhawaniganj|414|531
+Bhawanpur|372|532
+Bhawanipur Patkaili|94|533
+Bhawanipur|314|534
+Bawakar Chak|550|535
+Bhawanipur|314|536
+Bhawanipur|94|537
+Bhawanipur|94|538
+Bhawanipur|314|539
+Bhawanipur Ghat|314|540
+Bhawanipur|94|541
+Bhawanipur|411|542
+Bhawani Chauki|456|543
+Bhawanipur|411|544
+Bhawanipur|411|545
+Bhawanipur|411|546
+Bhawanandapur|396|547
+Bhawani Bigha|406|548
+Bhawanipur|406|549
+Bhawanipur|457|550
+Bhawanipur|784
+Bhawanipur|457|551
+Bhawanipur|296|552
+Bhawanipur|296|553
+Bhawaninagar|418|554
+Bhawanipur|128|555
+Bhavi|694|556
+Bawan|175|557
+Bhawanipur|175|557
+Bhawanipur Gularia|220|558
+Bawan|220|558
+Bhawan Purwa|220|558
+Bhawanipur|220|559
+Bhawanipur|220|558
+Bhawaniganj|175|560
+Bevur|495|561
+Bhavarahalli|170|562
+Bavanasivandlapalle|736|563
+Bevuhalli|170|564
+Bevinamaradahalli|265|565
+Bavunapalli|281|566
+Bavapuram|98|567
+Bhavikadipalli|736|568
+Bavatapuram|422|569
+Bavasahibpettai|431|570
+Bavali Satram|127|571
+Bevarmund|116|572
+Bevintalpur|493|573
+Bavajikkottai|31|574
+Bhavaniyambalpuram|31|575
+Bhawanipurtoli|81|576
+Bhawanipur|446|577
+Bhawanipur|557|578
+Bawais|52|579
+Bawathan|549|580
+Bhawanand|235|581
+Bhawanipur|235|582
+Bhawanipur|556|583

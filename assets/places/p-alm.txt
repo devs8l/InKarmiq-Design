@@ -1,0 +1,227 @@
+|Ponneri|Vellore|Sindhagi|Basavana Bagevadi|Dharwala|Alamuru|Dhanaau|Badnapur|Bandhugaon|Jami|Mandirbazar|Mandal|Andole|Kalan|Kaimganj|Tirwa|Alamnagar|Abohar|Malout|Rampur|Kishangarh Bas|Meerut|Muzaffarnagar|Sardhana|Bagha Purana|Ludhiana West|Khekada|Dhanaulti|Malharrao|Mawana|Rajpura|Dera Bassi|Bulandshahr|Hinganghat|Karhal|Agra|Aliganj|Shankarpalle|Chhibramau|Nekkonda|Akbarpur|Kalpi|Phulpur|Raisen|Saidpur|Chunar|Sakaldiha|Chicholi|Zamania|Bindki|Mangawan|Raniganj|Jaunpur|Mariahu|Haidergarh|Thakurdwara|Maharajganj|Baldirai|Sandila|Sambhal|Yellareddy|Beerwah|Mankapur|Yellareddipet|Mirdoddi|Hermain|Pharenda|Campierganj|Chail|Mohammadabad|Jalalabad|Sultanpur Lodhi|Kapurthala|Gurdaspur|Tanda|Jogindarnagar|Yamkeshwar|Garhmukteshwar|Salur|Jiyyammavalasa|Ponduru|Sarubujjili|Devarapalle|T Narasapuram|Bagwalipokhar|Arain|Kekri|Pilibhit|Nawabganj|Amariya|Ballia|Atarra|Anantapur|Harpanahalli|Tirthalli|Narasimharajapura|Krishnagiri|Ajitmal|Purnia East|Dagarua|Vaishali|Patna Rural|Harischandrapur II|Hulasganj|Samserganj|Saroornagar|Shahabad|Sivakasi|Maddur|Panyam|Rudravaram|Kadapa|Srinivaspur|Mulbagal|Karimangalam|Pappireddipatti|Pernambut|Kandukur|Vedurukuppam|Vadamalapeta|Puttur|Sullurpeta|Sulthanbathery|Chirayinkeezhu|Nedumangad|Anthiyur|Pennagaram|Udumalaipettai|Kumbakonam|Kilvelur|Vembakottai|Karur|Krishnarayapuram|Oddanchatram|Mudukulathur|Devakottai|Aravakurichi|Athoor|Viluppuram|Peraiyur|Thuraiyur
+Al Mawsil al Jadidah|IQ||7
+Almaty|KZ||7
+Al Mansurah|EG||6
+Al Mahallah al Kubra|EG||6
+Al 'Amarah|IQ||6
+Al Majaz|AE||5
+Al Muharraq|BH||5
+Almirante Tamandare|BR||5
+Almendares|CU||5
+Alamar|CU||5
+Al Matariyah|EG||5
+Al Manzalah|EG||5
+Almeria|ES||5
+Al-Musayab|IQ||5
+Al Miqdadiyah|IQ||5
+Al Mahmudiyah|IQ||5
+Al Madinah|IQ||5
+Almere Stad|NL||5
+Al'met'yevsk|RU||5
+Al Mubarraz|SA||5
+Al Manaqil|SD||5
+Almora|346||4||अल्मोड़ा
+Al Hamidiyah|AE||4
+Al Muteena|AE||4
+Almeirim|BR||4
+Almenara|BR||4
+Alma|CA||4
+Alamaiti|CN||4
+Al Maraghah|EG||4
+Al Minshah|EG||4
+Al Mahmudiyah|EG||4
+Al Hamul|EG||4
+Al-Manakh|EG||4
+Almunecar|ES||4
+Almoradi|ES||4
+Almonte|ES||4
+Almendralejo|ES||4
+Almassora|ES||4
+Almansa|ES||4
+Almozara|ES||4
+Almendrales|ES||4
+Almenara|ES||4
+'Alem T'ena|ET||4
+'Alem Ketema|ET||4
+'Alemaya|ET||4
+Alamata|ET||4
+Al-Hamdaniya|IQ||4
+Al Mishkhab|IQ||4
+Al Mahawil|IQ||4
+Al Manqaf|KW||4
+Al Marj|LY||4
+Alamo|MX||4
+Alam Damai|MY||4
+Almelo|NL||4
+Alaminos|PH||4
+Almada|PT||4
+Al Mansurah|QA||4
+Al Matar al 'Atiq|QA||4
+Al Mithnab|SA||4
+Al Mash'iliyah|SA||4
+Al Mijlad|SD||4
+Al Mayadin|SY||4
+Al Malikiyah|SY||4
+Alameda|US||4
+Alamogordo|US||4
+Alamadi|422|1|3
+Alamelumangapuram|429|2|3
+Al Murar al Qadim|AE||3
+Al Mizhar First|AE||3
+Al Hammam|EG||3
+Al-Minya al-Jadidah|EG||3
+Alhama de Murcia|ES||3
+Alameda de Osuna|ES||3
+Almagro|ES||3
+Al Mahbulah|KW||3
+Al Munayzilah|SA||3
+Alamo|US||3
+Ala Moana - Kaka'ako|US||3
+Almel|302|3
+Almatti|302|4
+Almi|288|5
+Alamuru|744|6
+Alamsar|321|7
+Alamgaon|362|8
+Alamanda|168|9
+Alamanda|377|10
+Almashpur|501|11
+Alame Chak|202|12
+Almaipet|678|13
+Alamganj|60|14
+Almanpur|246|15
+Alamshah Purwa|471|16
+Alamnagar|372|17
+Alamgarh|520|18
+Alamwala|478|19
+Alamu|53|20
+Alamdika|345|21
+Alamgirpur|136|22
+Alamgirpur|129|23
+Alamgirpur|136|24
+Alamwala|518|25
+Almanwala|129|23
+Alamgir|153|26
+Alamgirpur Tokai|561|27
+Almas|33|28
+Alamkunta|687|29
+Alamgirpur Badhla|136|30
+Alamdipur|104|31
+Alamgir|521|32
+Alamgir|294|33
+Alamgirpur Nainsukh|294|33
+Alamdoh|9|34
+Alamgirpur|146|35
+Alamganj|353|36
+Alemnagar|250|37
+Alamkhanguda|376|38
+Almanpur|471|39
+Alamkhanpet|10|40
+Alam Chandpur|464|41
+Almori|206|42
+Alemau|348|43
+Alamkhera|88|44
+Almanpur|236|45
+Alamdepur|236|45
+Almanpur|135|46
+Alam Khatampur|566|47
+Alamgarh|315|48
+Alamganj|236|49
+Alam Khor|779
+Alamgonj|245|50
+Alamganj|78|51
+Almanpur|97|52
+Alamgirpur|200|53
+Alamganj|200|54
+Almanpur|325|55
+Alamgirpur|132|56
+Alamganj|92|57
+Alamau|38|58
+Alam Khera|220|59
+Alam Sarai|702|60
+Almaspur|685|61
+Alamguts|584|62
+Almi Dihwa|233|63
+Almaspur|679|64
+Almaspur|677|65
+Alamganj|621|66
+Alam Chak|465|67
+Alam Chak Kalan|231|68
+Alam Chak Khurd|231|68
+Alamchand|558|69
+Alam Chak|236|70
+Alamke|520|71
+Alam Khanwala|185|72
+Alamgir|185|73
+Alaman|226|74
+Alman|215|75
+Almara|143|76
+Almora|240|77
+Alamgirpur|701|78
+Alamnagar|701|78
+Alamandavalasa|753|79
+Alamanda|753|80
+Almajipeta|40|81
+Almajipeta|40|82
+Alamanda|735|83
+Allamcherla|741|84
+Alama|774
+Almiagaon|346|85
+Almas|351|86
+Alamu|351|87
+Alam Dandi|101|88
+Alam Dandi|322|89
+Almanpur|101|90
+Alam Chapra|332|91
+Alamganj|330|92
+Alamuru|341|93
+Alamarashikeri|761|94
+Almanepalbaskere|58|95
+Almane|58|95
+Almakki|284|96
+Alamkonda|162|97
+Alamgirpur|462|98
+Alamganj|94|99
+Alma|94|100
+Almanpur|15|101
+Alamganj|103|102
+Alamganj|144|103
+Alam Chak|406|104
+Alamsahi|418|105
+Almasguda|376|106
+Alamnagar|220|107
+Alamarathupatti|436|108
+Alamshettihalli|140|109
+Alamuru|748|110
+Alamuru|748|111
+Alamkhanpalle|278|112
+Alamagiri|170|113
+Alamgur|170|114
+Alamaradahalli|265|115
+Alamaradahalli|265|116
+Alamkuppam|429|117
+Allamvaripalem|118|118
+Allamadugu|281|119
+Alamelumangapuram|759|120
+Alamelumangapuram|759|121
+Almelugunta|759|122
+Alamula|356|123
+Alamkod|473|124
+Alamkod|473|125
+Alamarattur|489|126
+Alamaram|265|127
+Alamarattuppatti|265|127
+Alamarattur|629|128
+Alamangurichchi Vallam|31|129
+Alamalai|380|130
+Alamelumangapuram|436|131
+Alamarattuppatti|490|132
+Alamarattuppatti|490|133
+Alamarattuppatti|488|134
+Alamattangudi|83|135
+Alamvayal|434|136
+Alamarattuppatti|490|137
+Alamarattuppatti|488|138
+Alamarattukkuppam|432|139
+Allamanayakkanpatti|151|140
+Alamarattur|27|141

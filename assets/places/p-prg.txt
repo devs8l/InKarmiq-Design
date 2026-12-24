@@ -1,0 +1,161 @@
+|Chavakkad|Pavta|Pargwal|Pargi|Bokakhat|Ashti|Daund|Murud|Dera Bassi|Darhal|Bagshad|Deha|Solan|Jaisinagar|Multai|Sausar|Amber|Joshimath|Jalna|Balachaur|Baloda Bazar|Arvi|Ghatigaon|Sawayajpur|Undavelly|Kolaras|Kumbhraj|Raghogarh|Auraiya|Bada Malhera|Narwar|Moth|Gaurihar|Bhogaon|Maihar|Patti|Bhadohi|Koraon|Laharpur|Biswan|Nanpara|Mahasi|Ikauna|Ballia|Colonelganj|Rae Bareli|Khaga|Kaiserganj|Tarabganj|Sultanpur|Shopian|Bikapur|Mankapur|Harraiya|Lambhua|Basti|Burhanpur|Pharenda|Gorakhpur|Bansgaon|Hata|Wajedu|Pathankot|Nurpur|Yevla|Balod|Bhikhiwind|Jaswan|Masturi|Dongargarh|Arang|Nawanshahr|Pangi|Harchakian|Durgkondal|Nawabganj|Baijnath|Pragpur|Basna|Jalog|Bindranavagarh Gariyaband|Nuapada|Ranka|Siddhapura|Devipatnam|Gauriganj|Chintalapudi|Nizampatnam|Buttayagudem|Mavli|Bhatpar Rani|Kapkot|Jogapatti|Nautan|Bilaspur|Bareilly|Aurangabad|Rompicherla|Beltangady|Sirpur T|Gondpipri|Nagamangala|Charaut|Rangra Chowk|Sabour|Mandro|Karandighi|Rajaun|Barahat|Rampurhat I|Chopda|Hingoli|Bagepalli|Ramanagaram|Peda Araveedu|Cheyyar|Ernad|Mandar|Karra|Barkagaon|Dumri|Balumath|Kharsawan|Pirtanr|Jhajha|Lahunipara|Baudh Sadar
+Prague|CZ||7
+Paragominas|BR||5
+Freguesia do O|BR||5
+Praga Poludnie|PL||5
+Fargo|US||5
+Fergana|UZ||5
+Pergamino|AR||4
+Paraguacu Paulista|BR||4
+Paraguacu|BR||4
+Freguesia do Ribeirao da Ilha|BR||4
+Fergus|CA||4
+Praga Polnoc|PL||4
+Paragould|US||4
+Ferguson|US||4
+Farragut|US||4
+Peragam|485|1|3
+Pargwal|202||3|T
+Freguesia|BR||3
+Pergamos|CY||3
+Pragpura|208|2
+Pargoal|202|3
+Pargi|676|4
+Parghat|385|5
+Pargaon|297|6
+Pargaon|484|7
+Pargan|369|8
+Paragpur|521|9
+Pargal|87|10
+Parga|143|11
+Pargaya|53|12
+Pargyana|45|13
+Pargi|45|13
+Pargaspura|73|14
+Paregaon|315|15
+Pareghat|285|16
+Paragpura|208|17
+Pargasi|287|18
+Paregaon Tanda|362|19
+Paregaon|362|19
+Paragpur|522|20
+Paragaon|652|21
+Pargothan|9|22
+Prag ka Pura|224|23
+Phargahna|220|24
+Pragtur|686|25
+Paragarh|57|26
+Pargarh|228|27
+Pargarh|228|28
+Parghipur|462|29
+Pargaspura|286|30
+Paragarh|57|31
+Pargahna|197|32
+Pragas Bamori|286|33
+Pargawan|146|34
+Paraganj|65|35
+Pragashpur|97|36
+Pargaspur|467|37
+Parghana|348|38
+Pragi Purwa|47|39
+Pragi Purwa|47|40
+Paragi Purwa|336|41
+Parag Singh|336|42
+Parag Purwa|336|42
+Parag Purwa|358|43
+Peragra|332|44
+Pargat Purwa|358|43
+Parag Purwa|233|45
+Pargawan|92|46
+Paragdaspur|245|47
+Parag Purwa|336|48
+Parag Lodh|233|49
+Parag Pande|233|49
+Parag Purwa|38|50
+Parag Singh|38|50
+Paraguts|621|51
+Para Gharib Shah|248|52
+Prag Narayan|233|53
+Fargin March|319|54
+Prag|233|53
+Pargara|38|55
+Parag Das|319|56
+Pargaspur|337|57
+Pargapur|465|58
+Parag Tola|231|59
+Parag|231|60
+Pragpur|360|61
+Pragallapalle|727|62
+Faragarh|523|63
+Pargana|188|64
+Paregaon|482|65
+Parregura|653|66
+Paragpur|524|67
+Pragpur|188|68
+Paraghat|299|69
+Paragaon Kalan|84|70
+Paragaon Khurd|84|70
+Paragaon|89|71
+Pragpur|47|40
+Paragpur|522|72
+Pregaraon|288|73
+Pargwal|288|73
+Pargor|188|74
+Pargal|394|75
+Pargaldih|394|75
+Pragpur|325|76
+Pargian|188|77
+Pragpur|188|78
+Pargian|783
+Pargala|417|79
+Parghiana|53|80
+Paragaon|656|81
+Paregaon|525|82
+Pargawal|458|83
+Parguni|18|84
+Paragasanipadu|734|85
+Parag Kuti Bikaguria|336|42
+Prag Purwa|336|41
+Prag|336|42
+Parag Patti|700|86
+Pragadavaram|741|87
+Pragnam|738|88
+Pragadapalle|741|89
+Pargapur|23|90
+Pargasaha|269|91
+Pargar|450|92
+Pareagwa|105|93
+Parag|105|94
+Parghambarpur|82|95
+Pargawan|322|96
+Pargas Bigha|338|97
+Paragaticherla|752|98
+Pargadebettu|276|99
+Pargaon|707|100
+Pargaon|587|101
+Paregaudanakoppal|140|102
+Pargawan|48|103
+Pearegoptola|314|104
+Parghari|314|105
+Pergoda Bedo|456|106
+Pargaon|504|107
+Parghari|550|108
+Parghari|550|109
+Pargandih|296|110
+Pargaon|205|111
+Pergaon|363|112
+Paragodu|491|113
+Paregowdanpalya|495|114
+Pregallapadu|98|115
+Paragambadi|430|116
+Peragamanna|145|117
+Pareago|81|118
+Pargaon|618|119
+Pargarha|218|120
+Pargo Tilaiya|235|121
+Pargarhatoli|398|122
+Parganaitdih|455|123
+Pargotanr|235|124
+Pargaha|549|125
+Paragposi|37|126
+Pargalpur|556|127

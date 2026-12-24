@@ -1,0 +1,943 @@
+|Barjora|Orkel|Baliguda|Debra|Bali|Nanded|Baliapur|Pachim Nalbari|Vapi|Tangi|Basti|Mahesana|Adava|Dunda|Kolkata|Gopiballavpur II|Kotma|Kharagpur II|Quepem|Kanigiri|Buguda|Brahmapur Sadar|Aonla|Ballia|Bawani Khera|Kotulpur|Patan|Balipatna|Chariduar|Dharchula|Balikuda|Balijipeta|Salbani|Chabua|Kadam|Ramachandi|Garhani|Koliana|Lasadiya|Baliapal|Balianta|Garoth|Gurundia|Bhim|Igatpuri|Serampur Uttarpara|Shyampur II|Handwara|Pattan|Kharah Balli|Kalakote|Nagrota|Bahu|Kupwara|Dhami|Satpuli|Kotdwara|Mulug|Bangalore (East)|Lidhora|Kurwai|Patiyali|Dataganj|Kalan|Amritpur|Kannauj|Etawah|Phulera Hq Sambhar|Gossaigaon Pt|Taranagar|Raha|Bagora|Banapur|Garbeta II|Talasara|Narayanpur|Chhendipada|Barasat II|Tengakhat|Sissibargaon|Sadar|Jaypur|Odagaon|Gohana|Sampla|Rewari|Thunag|Bagachnogi|Sardulgarh|Tohana|Neemrana|Nihri|Bagshad|Karsog|Ani|Gidderbaha|Theog|Nankhari|Kotkhai|Sarawati Nagar|Kasauli|Morni ST|Haripurdhar|Tijara|Chakrata|Shalai|Begamganj|Digod|Kherwara|Khamnor|Girwa|Kareda|Gangrar|Dhuri|Jansath|Patel Nagar|Baghpat|Meerut|Hoshiarpur|Tanda|Mandal|Bhilwara|Sangrur|Ratia|Dehradun|Jhunjhunun|Rupbas|Ludhiana East|Mat|Khair|Baddi|Dhamtari|Lingsugur|Fatehabad|Jalesar|Jasrana|Iglas|Garhakota|Saifai|Jaswantnagar|Aliganj|Karauli|Mandrayal|Kurai|Kailaras|Shahjahanpur|Geesugonda|Auraiya|Sikandra|Akbarpur|Derapur|Charkhari|Adavidevulapalli|Khaga|Bada Malhera|Sihawal|Lalganj|Sakaldiha|Sirsaganj|Chakia|Saidpur|Jakhania|Pichhore|Batiyagarh|Rehatgaon|Talbehat|Chand|Ghazipur|Rajpur|Kudra|Dudhi|Robertsganj|Bhagwanpur|Ketar|Majhiaon|Kandi|Mohammad Ganj|Garhwa|Tyonda|Malthon|Shahgarh|Sagar|Banda|Jawa|Mangawan|Raipur Karchuliyan|Mauganj|Rampur Naikin|Jamai|Fatehpur|Raniganj|Mariahu|Jaunpur|Gunnor|Lakhnadon|Handia|Gyanpur|Aurai|Mirzapur|Rajatalab|Pindra|Chunar|Ghansaur|Sarai|Bhadohi|Machhlishahr|Kerakat|Chandpur|Biswan|Mahmudabad|Kaiserganj|Rasra|Ikauna|Tarabganj|Gonda|Dhanora|Seoni|Mohanlalganj|Haidergarh|Jaspur|Rae Bareli|Maharajganj|Tiloi|Baldirai|Colonelganj|Payagpur|Kunda|Dalmau|Amethi|Pratapgarh|Sultanpur|Balrampur|Tulsipur|Mankapur|Syalde|Utraula|Bhanpur|Milkipur|Bikapur|Lambhua|Bhiti|Jaisinghpur|Kadipur|Mehnagar|Phulpur|Khalilabad|Nichlaul|Ghanghata|Allapur|Azamgarh|Sagri|Gorakhpur|Bansgaon|Gola|Chauri Chaura|Deoria|Rudrapur|Chail|Padrauna|Salempur|Sihora|Dindori|Chilly Pingal|Samba|Hiranagar|Mahanpur|Soraon|Allahabad|Karchhana|Bara|Semaria|Indora|Kotla|Kanadiya|Sanawad|Bhikhiwind|Nainpur|Ganaur|Batala|Amritsar I|Baba Bakala|Khadur Sahib|Gurdaspur|Marwar Junction|Sandila|Garhshankar|Pangi|Churah|Arjuni Morgaon|Bhattiyat|Sihunta|Rajsamand|Jawali|Dharwala|Sulah|Dera Gopipur|Pragpur|Bhawarna|Jawalamukhi|Panjehra|Nalagarh|Rup Nagar|Makridi|Bilaspur Sadar|SAS Nagar Mohali|Masuda|Shimla Rural|Fatepura|Jhalod|Kupvi|Nalkheda|Chainpur|Mawana|Palwal|Pauri|Rikhanikhal|Anupshahr|Atrauli|Sonkatch|Melchhamunda|Burla|Bheden|Mangapet|Nanpara|Mahasi|Ramnagar|Sirauli Gauspur|Gauriganj|Padua|Araku Valley|Hukumpeta|Musunuru|Lingapalem|Rajavommangi|Rajupalem|G Madugula|Kotauratla|Narsipatnam|Rolugunta|Ziradei|Andar|Hussainganj|Ekma|Thuamul Rampur|Biswanathpur|Ambadala|Lanjigarh|Muniguda|Jagdalpur|Mathili|Boipariguda|Kashipur|Mudulipada|Lakshmipur|Rayagada|Bishamakatak|Gudari|Seskhal|Jeypore|Bhairabsingipur|Nandapur|Koraput|Pamarru|Tumudibandha|Narayanpatana|Ananthagiri|Chhindgarh|Srikakulam|Sabbavaram|Kothavalasa|Ballikurava|Muthukur|Vakadu|Nasriganj|Bayad|Rishabhdeo|Sult|Udwant Nagar|Gairsain|Ranikhet|Gogunda|Kaladhungi|Arwal|Lamgada|Dariapur|Someshwar|Bagaha|Gaunaha|Mainatanr|Talode|Raipur|Beawar|Tamkuhi Raj|Kasya|Pach Deuri|Bhorey|Bhatpar Rani|Darauli|Bageshwar|Dhaulchhina|Kuchaikote|Majhaulia|Sugauli|Areraj|Budaun|Meerganj|Bareilly|Amariya|Khandwa|Kalyanpur|Simri|Paliganj|Bikram|Naubatpur|Masaurhi|Tikari|Nabinagar|Suryapura|Dinara|Nokha|Bairia|Nawanagar|Charpokhari|Obra|Aurangabad|Dumaria|Ashta|Satwas|Tarhasi|Rafiganj|Goh|Madanpur|Amas|Guraru|Jainagar|Udupi|Mangalore|Badami|Gadag|Hanagal|Kanaganapalle|Gauribidanur|Nelamangala|Hindupur|Obuladevaracheruvu|Chilamathur|Channagiri|Koppa|Mudigere|Harsud|Bantwal|Puttur|Kasaragod|Hosdurg|Harpanahalli|Warisaliganj|Warisnagar|Shivaji Nagar|Mohanpur|Itkhori|Hisua|Rajauli|Mayur Hand|Barhi|Katkamsandi|Chitradurga|Kudligi|Gobindpur|Roh|Pakribarawan|Benipatti|Madhubani|Jhanjharpur|Sulya|Darbhanga|Pandaul|Alinagar|Lakhnaur|Tribeniganj|Gamharia|Kumarkhand|Baheri|Biraul|Hasanpur|Hassan|Arkalgud|Kunigal|Simri Bakhtiarpur|Beldaur|Alur|Sangrampur|Murliganj|Sonbarsa|Virajpet|Yellapura|Sirsi|Kundapura|Kutumba|Konch|Harlakhi|Forbesganj|Sikti|Baisa|Goalpokhar I|Goalpokhar II|Bhawanipur|Rupauli|Dhuraiya|Sonhaula|Mahagama|Meherma|Amour|Parsa|Dinapur Cum Khagaul|Fatwah|Borio|Karandighi|Kadwa|Pranpur|Azamnagar|Poreyahat|Maheshpur|Amrapara|Gopikandar|Pakuria|Ghoshi|Khizirsarai|Mohammad Bazar|Rampurhat I|Pakaur|Murarai I|Nalhati I|Sagardighi|Rampurhat II|Mayureswar I|Kurhani|Sahdai Buzurg|Rahui|Bhusawal|Kochadhamin|Mohammdi|Shahabad|Hardoi|Saharanpur|Ramanagaram|Malavalli|Denkanikottai|Duvvur|Sri Avadhutha Kasinayana|Kalasapadu|Chinthakommadinne|Ramapuram|Nambulipulikunta|Thamballapalle|Ramasamudram|Punganur|Hosur|Krishnagiri|Bangarapet|Tirupathur|Kanakapura|Anchetty|Thondur|Gandlapenta|Galiveedu|Pendlimarri|Chandra Sekhara Puram|Peda Araveedu|Ponnaluru|Pamur|Lingasamudram|Ulavapadu|Badvel|Seetharamapuram|Rajampet|Pullampeta|Obulavaripalle|Balayapalle|Yerravaripalem|Rompicherla|Chinnagottigallu|Pulicherla|Pakala|Penumuru|Yadamarri|Vedurukuppam|Karvetinagar|Narasinghpur|Dasapalla|Jagannath Prasad|Nuagaon|Keredari|Gomia|Mandu|Namkum|Bundu|Rania|Bandgaon|Dobhi|Sonua|Jagannathpur|Palojori|Tandwa|Bero|Bolba|Kamdara|Jamankira|Pavagada|Churchu|Lathikata|Goilkera|Erki Tamar II|Chakradharpur|Saraikela|Gobindpur Rajnagar|Majhgaon|Kumardungi|Lahunipara|Mahulapada|Khamar|Palalahada|Rengali Damsite|Rugudi|Kanjipani|Kendujhar Sadar|Jhumpura|Baria|Champua|Kendujhar Town|Pandapara|Telkoi|Turumunga|Raruan|Karanjia|Patana|Ghatgaon|Badamba|Kanpur|Itamati|Nayagarh Sadar|Sarankul|Parajang|Daru|Birni|Suriya|Mahishi|Tisri|Dumri|Jhajha|Deori|Chakai|Bengabad|Dhama|Mahulpalli|Kochinda|Kisinda|Reamal|Kamarposh Balang|Tikaetpali|Barkot|Debagarh|Baudh Sadar|Manamunda|Gochhapada|Daringbadi|Kishorenagar|Phulabani|Khajuripada|G. Udayagiri|Bhanjanagar|Thakurgarh|Handapa|Harbhanga|Banigochha|Gania|Tarasingi|Purunakot|Ramnagar II|Bhalai|Bali Chowki|Rasol|Balijan ADC
+Blida|DZ||6
+Balikpapan|ID||6
+Bali|221||5
+Blitar|ID||5
+Baliuag|PH||5
+Balikesir|TR||5
+Bhelai|392||4
+Ballia|318||4||बलिया
+Belize|AO||4
+Belize City|BZ||4
+Blainville|CA||4
+Bellinzona|CH||4
+Bali|CM||4
+Baliwan|CN||4
+Blieskastel|DE||4
+Balingen|DE||4
+Bel-Air|FR||4
+Blyth|GB||4
+Ballymena|GB||4
+Balai Pungut|ID||4
+Balykchy|KG||4
+Beliatta|LK||4
+Balik Pulau|MY||4
+Baleyara|NE||4
+Bel Air|PH||4
+Balayan|PH||4
+Belaya Kalitva|RU||4
+Blaine|US||4
+Bellingham|US||4
+Bel Air North|US||4
+Bel Air South|US||4
+Ballitoville|ZA||4
+Beliator|327|1|3
+Balimila|403|2|3
+Baliguda|402|3|3||बालिगुड़ा
+Baliguda|402|3|3||बालिगुड़ा
+Bali Chak|502|4|3
+Bali|109|5|3
+Balirampur|121|6|3
+Baliapur|267|7|3
+Bali Koria|390|8|3
+Balitha|14|9|3
+Balipatapur|426|10|3
+Balichandrapur|579||3|T
+Balijana|234||3|T
+Balijan ADC|631||3|T
+Bally Jagachha|221||3|T
+Blaydon-on-Tyne|GB||3
+Ballincollig|IE||3
+Balykshi|KZ||3
+Bel Air Riviere Seche|MU||3
+Beli|NG||3
+Belaya Glina|RU||3
+Belidzhi|RU||3
+Belyy Yar|RU||3
+Bellaire|US||3
+Blythe|US||3
+Balli Patti|319|11|2
+Baliyasan|147|12|2
+Bhaliapanka|526|13
+Bhali|17|14
+Beliaghata|290|15
+Beliabera|704|16
+Belia|582|17
+Beli|502|18
+Ballygunge|290|15
+Bally|578|19
+Ballipalle|98|20
+Ballipadar|241|21
+Ballipada|241|22
+Ballia|322|23
+Ballia|332|24|||बलिया
+Baliyali|306|25
+Balitha|327|26
+Balisana|419|27
+Balipatna|426|28
+Balipara|530|29
+Baling|100|30
+Balikuda|424|31
+Balijipeta|753|32
+Balijhuri|502|33
+Balijan|260|34
+Balijan|158|35
+Balighai|427|36
+Baligaon|763
+Baligaon|305|37
+Balidiha|138|38
+Balicha|23|39
+Baliapal|333|40
+Balianta|426|41
+Balia|141|42
+Balia|37|43
+Bali|443|44
+Balayaduri|482|45
+Balihati|214|46
+Balikuria|221|47
+Belyan|641|48
+Baliharan|324|49
+Balli|202|50
+Bali Babywaib|87|51
+Balli|202|52
+Belichirana|202|53
+Belia|641|54
+Bhalaya|53|55
+Baliyandari|53|55
+Bhalli|240|56
+Balli|240|57
+Balimpur|677|58
+Baligeri|328|59
+Balyara|29|60
+Belai|12|61
+Balli Nagla|612|62
+Bali Nagla|295|63
+Balia|60|64
+Balipatti Ranigaon|246|65
+Balai|471|66
+Balipur|249|67
+Balai ki Dhani|208|68
+Balimari|389|69
+Baliya|280|70
+Balikuchi|548|71
+Bali|204|72
+Balikanla|426|73
+Balibandh|502|74
+Balisankara|37|75
+Balipukhuri|158|76
+Balinali|553|77
+Balipur|505|78
+Balimora|260|79
+Baligaon|383|80
+Balikera|427|81
+Baliput|427|81
+Belia|327|82
+Balisinsa|555|83
+Bali|43|84
+Baliana|77|85
+Balir Khurd|571|86
+Balir Kalan|571|86
+Balidhar|143|87
+Balaindha|143|87
+Balidhar|143|88
+Bhalaike|517|89
+Balianwala|572|90
+Balai|345|91
+Balli|87|51
+Bhali|143|92
+Bhalingi|143|93
+Balindi|143|93
+Bali|143|94
+Balidhar|143|94
+Bali|163|95
+Bhalaiana|478|96
+Balhyot|53|97
+Beli|53|97
+Baliana|53|97
+Balihana|53|97
+Balian|53|97
+Bhalyo|53|97
+Bhali|53|98
+Beli|53|99
+Blayar|53|100
+Bhali|45|101
+Bhaliyon|516|102
+Balaina|51|103
+Baliyawas|345|104
+Balyano|569|105
+Bali|51|106
+Belai|88|107
+Balai ki Jhonpariyan|167|108
+Bhalai|23|109
+Balicha|443|110
+Balicha|23|111
+Bali|23|111
+Balia ka Khera|308|112
+Baliton ki Guar|443|44
+Baliyakhera|282|113
+Balian|67|114
+Balipura|129|115
+Balinagar|513|116
+Bali|561|117
+Beli Bazar|136|118
+Bhaliana|215|119
+Bhaliana|215|120
+Balaiyon ka Khera|308|121
+Balyakhera|308|122
+Balian|67|123
+Baliyala|572|124
+Balliwala|569|125
+Baliwal ki Dhani|196|126
+Bhalli Ka Nagla|312|127
+Baliawal|153|128
+Bhalai|139|129
+Balipur|349|130
+Beli Khol|45|131
+Balipur|139|129
+Baliara|393|132
+Bellihal|91|133
+Balipura|353|134
+Balipur|250|135
+Balipur|470|136
+Bali Ka Bas|349|137
+Balipur|349|137
+Belai|73|138
+Bhali|249|139
+Balaiapur|249|140
+Bali|250|141
+Balli|295|63
+Balia|612|62
+Balipura|250|141
+Bhalli ka Pura|441|142
+Balyan ka Pura|441|143
+Bhaliwara|62|144
+Balhaira|131|145
+Balipur|60|146
+Ballia|60|146
+Balayapalli|10|147
+Balai Ka Purwa|462|148
+Baliapur|464|149
+Balihara|464|150
+Balai Khurd|464|151
+Balai Buzurg|464|151
+Ballain|564|152
+Balinepalli|122|153
+Belain|245|154
+Balya|286|155
+Balhaiya|55|156
+Beli|337|157
+Ballipur|566|158
+Balipur|470|159
+Balia Khurd|566|160
+Balia Kalan|566|160
+Belhi|236|161
+Balipur Khas|236|162
+Balisa|57|163
+Beli|274|164
+Baliyakheri|535|165
+Bhalaitola|157|166
+Ballipur|544|167
+Ballipur|236|168
+Balipur|407|169
+Ballipur|544|170
+Baliari|624|171
+Balaitanr|624|172
+Baliari|624|172
+Baliari|544|173
+Baligarh|458|174
+Baligarh|458|175
+Baliari|458|176
+Bhali|110|177
+Baligarh|458|178
+Belei|12|179
+Bhelaiyan|73|180
+Balialpura|73|181
+Balai Sekhpura|73|182
+Belai|73|183
+Belaihantola|78|184
+Belai Guru|73|182
+Belai Ghat|73|182
+Balaitola|78|185
+Belhai|78|186
+Belhai|78|187
+Belhaiya|78|187
+Baliyari|55|188
+Bhaliam|285|189
+Balipur|245|190
+Balaipur|245|190
+Balipur|97|191
+Ballipur|200|192
+Balirampura|200|193
+Beli|107|194
+Bhaliwara|62|195
+Baliganj|348|196
+Balipur|467|197
+Balhia|135|157
+Balipur|467|198
+Balli Purwa|135|199
+Balirampur|13|200
+Balipur|13|201
+Balipur|348|196
+Ballipur|135|202
+Balipur|13|81
+Bhaliwara|62|203
+Balihat|135|202
+Bhalyatola|622|204
+Balipur|467|205
+Bali Pura|200|206
+Balaipur|200|207
+Balipur Gaonri|301|208
+Balipur Khurd|47|209
+Balipur Kalan|47|209
+Balipur|47|210
+Balidpur|325|190
+Balaiya|336|211
+Balipur Jamal|332|212
+Bhelai|332|212
+Balli Purwa|358|213
+Beli|358|213
+Bali Purwa|233|214
+Beli Pakhar|233|215
+Bhaliwara|62|216
+Bhaliwara|62|217
+Beli|154|218
+Beli Khurd|154|218
+Balia Khera|154|218
+Baliadurpur|325|219
+Bali Patti|452|220
+Bali Singh Khera|92|221
+Balaimau|92|222
+Balipur|92|222
+Balli Purwa|700|223
+Balai|92|221
+Balaipur|38|224
+Bhali Sultan|233|225
+Bhali|233|225
+Bali Purwa|336|226
+Baliapur|97|227
+Balliarpur|245|190
+Balipur|92|228
+Balipur|325|219
+Balipur|700|229
+Bhaliapur|700|229
+Bhaliapur|97|230
+Balipur Duhia Mafi|700|229
+Bhalia|38|231
+Ballipur|463|232
+Beli|463|233
+Bliurkian Purwa|233|215
+Belia|233|214
+Bhaliha|233|234
+Bhelipar|346|235
+Belai Buzurg|463|236
+Ballipur|233|234
+Beli|319|237
+Balipur|233|214
+Balipur|248|238
+Balipur|248|239
+Balipur|38|231
+Bhalaipur|38|231
+Baliram Purwa|38|240
+Balipur|38|240
+Balai|233|234
+Balipur Kirpalpur|248|239
+Balli Dih|461|241
+Balipur|38|242
+Balaipur|461|241
+Balipur|38|243
+Balipur|337|244
+Balaipur|337|245
+Balia Jagdispur|461|120
+Bali Patti|319|11
+Balai Purwa|634|246
+Balibanda Chak|465|222
+Baliwa|465|247
+Balihamau|97|227
+Balipur|97|227
+Balipur Katra|97|157
+Belhia|634|248
+Balipur|461|249
+Belaisa|337|250
+Balai|337|251
+Balia|231|252
+Bhelimpur|231|252
+Belipar|231|253
+Belhi|231|254
+Balia|231|253
+Belhi|231|255
+Baliabhar|269|256
+Ballipur|97|227
+Bhali Chaur|269|257
+Balihawan Dih|558|258
+Balia Chhapra|360|259
+Belhi|360|259
+Balia Uttar|269|260
+Balia Dakhin|269|260
+Beli|210|261
+Balhi|400|262
+Bhalyas|581|263
+Belia|581|263
+Beli|597|264
+Beliyan|180|265
+Balipur Tata|558|258
+Balhipur|558|258
+Beli|180|266
+Balipur|97|157
+Baliput|97|230
+Balaimai|348|267
+Balipur|348|245
+Beli|348|268
+Balipur|348|269
+Bali ka Pura|348|269
+Balai ka Purwa|348|270
+Belhai|78|271
+Belichangan|188|272
+Beli Akalian|783
+Beli|188|272
+Beli|188|273
+Balyakhera|211|274
+Balia|529|275
+Beli Jattan|188|272
+Ballianwala|524|276
+Bhaliwara|142|277
+Bhaliwaratola|142|277
+Bali Qutbpur|43|278
+Baliwal|226|279
+Balia Manpur|342|280
+Bhalaipur|342|281
+Bhalaipur|524|282
+Beli|226|283
+Bali|109|284
+Balai|220|285
+Balhi|47|209
+Balim|215|286
+Baliun Paddar|288|287
+Baliat|288|288
+Bhalli|288|288
+Ballitola|365|289
+Baliar|288|290
+Balli|288|291
+Balaiyon ka Gura|443|292
+Balira|188|293
+Bhali|188|273
+Balai|288|294
+Balia|188|295
+Balli|188|296
+Baliana|188|297
+Bhaliarkar|188|298
+Balhian|188|299
+Bhalli|45|300
+Bhalli|45|301
+Beli|75|302
+Beli Diawar|45|301
+Balhi|143|303
+Balhi|298|304
+Baliali|521|305
+Balia|351|306
+Balain|53|307
+Balaiya|409|308
+Balindian|409|309
+Bali|53|310
+Balayon Ka Khera|669|311
+Balhaiyatoli|110|312
+Bali|136|313
+Balai|609|314
+Balibaon|240|315
+Balioli|240|56
+Bali|240|316
+Bhelai|294|317
+Balipur|349|318
+Bhalai Kalan|268|319
+Balipata|534|320
+Bhaliapali|68|321
+Balikulunda|534|322
+Balayyagudem|727|323
+Beli|336|324
+Balai Sisaiya|336|325
+Balaipur|325|326
+Balipur|92|221
+Balhipur|325|327
+Balipur|700|328
+Bhaliapur|700|328
+Ballayaguda|168|329
+Baliguda|734|330
+Baliaguda|734|330
+Baliyaguda|734|331
+Balive|741|332
+Balaivarigudem|741|333
+Balijepadu|734|334
+Balijepalle|752|335
+Balimanusanka|734|336
+Balireddipalem|735|337
+Balighattam|735|338
+Balijipalem|735|339
+Balaipur|46|340
+Balia|46|341
+Bali|46|342
+Baliya|66|343
+Balia Patti|46|222
+Balipadar|190|344
+Balisara|190|345
+Ballipadar|404|346
+Ballijor|404|346
+Baliguda|190|347
+Ballipadar|404|348
+Balidora|404|348
+Balikonta|320|349
+Balliguda|403|350
+Balliguda|403|2
+Balligam|168|351
+Baliapodoro|168|351
+Baliguda|404|352
+Bhalyabhata|404|352
+Balliguda|403|353
+Balikund|403|353
+Baligam|168|354
+Ballijodi|168|354
+Balikambara|404|355
+Ballibhata|404|356
+Ballipanga|404|357
+Bhalyalimma|404|358
+Ballipadar|404|356
+Balia|168|359
+Baliaguda|168|360
+Balia|168|361
+Ballighati|168|362
+Balliparru|164|363
+Balligada|402|364
+Balliguda|404|357
+Ballipeta|168|365
+Balyaputtu|168|365
+Baliguda|734|366
+Baliras|658|367
+Balivada|40|368
+Balijapalem|735|369
+Balighattam|377|370
+Ballikurava|738|371
+Balijapalem|118|372
+Balireddipalem|759|373
+Ballia|76|374
+Baliadeo Muwara|663|375
+Balia|23|376
+Balyoli|346|377
+Bhelain|305|378
+Balia Ka Rehira|287|379
+Baliali|346|380
+Balia|23|381
+Bhelia Dhara|124|382
+Beli Bigha|639|383
+Balya|346|384
+Bali Chhapra|66|385
+Balai|346|386
+Balia|105|326
+Balhi|105|387
+Balia|105|388
+Balirampur|105|389
+Beli|370|390
+Beliyan ka Khera|308|112
+Baliyakhera|308|391
+Balaipura|351|392
+Balayon ka Khera|308|122
+Bhelia|360|393
+Beli|360|394
+Beli Dasaundhi|232|395
+Balia|232|396
+Belhi|269|397
+Balia|46|398
+Bali Punak|46|398
+Bali Gad|450|399
+Bhelia Tok|346|400
+Baliwan Raimal|232|401
+Balibagar|346|400
+Baliwan Sagar|232|401
+Balirampur|105|402
+Belaith|95|403
+Belhi|95|404
+Bhalai Khurd|268|319
+Ballia|295|405
+Balli|322|406
+Balhai|322|406
+Balia|322|406
+Ballia|322|407
+Balia|46|222
+Ballia|101|408
+Baliyapura|253|409
+Bali Belwa|95|410
+Balipur Ahmadpur|322|407
+Balihar|407|411
+Bali Pakar|103|412
+Baliari|103|413
+Baliaban|103|414
+Baliari|103|415
+Baliari|238|416
+Belain|338|417
+Balihar|76|418
+Ballia|76|419
+Baligawan|76|420
+Balipur|332|24
+Balihar|332|421
+Bali|407|422
+Balihari|305|423
+Balaitan Bigha|338|424
+Beli|338|425
+Balia|238|426
+Baliakheri|63|427
+Balya|268|428
+Baliari|110|429
+Balihari|338|430
+Baligawan|338|430
+Balai Bigha|338|431
+Bhelibandh|338|432
+Baliyari|238|433
+Baliya|238|434
+Balhi|589|227
+Belhi|152|435
+Baliar|494|436
+Bellairu|276|437
+Ballia|276|437
+Belikhindi|492|438
+Bellikop|476|439
+Balihalli|475|440
+Balinavanipalem|758|441
+Belikunte|491|442
+Baligere|329|443
+Balayyapalle|758|444
+Balijapalle|758|445
+Balijapalle|758|446
+Belliganodu|438|447
+Belihalli|284|448
+Balige|284|449
+Baliyapur|253|450
+Beliyuru|276|451
+Bellipadi|276|452
+Belinja|515|453
+Bellipadi|515|453
+Bellikoth|515|454
+Belayi|515|453
+Baliganuru|761|455
+Balya|276|452
+Bali|119|456
+Balipur|69|457
+Balipur|69|458
+Baliyari|238|459
+Balia|589|460
+Baliyari|119|461
+Baliya|119|462
+Balia|589|463
+Balaiawatola|218|464
+Balia|218|465
+Baliand|218|465
+Baligatte|283|466
+Belligatta|761|467
+Baliya Buzurg|119|150
+Baliya|119|468
+Baliyari|119|469
+Baliyari Buzurg|119|470
+Baliari|119|470
+Balain|152|471
+Balia|152|472
+Balia Bijauli|152|472
+Bali|152|473
+Belliya|276|474
+Balila|276|474
+Balyar|276|474
+Belhi|273|475
+Balia|152|476
+Balitha|273|477
+Baliar|152|473
+Balia|152|478
+Belhi|152|478
+Beliahi|371|479
+Belhi|372|480
+Belhi|372|481
+Belhi|273|482
+Balia|273|483
+Baliar|69|484
+Bellikoppal|219|485
+Bali Kapparavalli|219|486
+Belligere|24|487
+Balhi|71|488
+Balaitha|413|489
+Baliganhalli|219|490
+Balia|130|491
+Bhelai|372|492
+Balia|71|493
+Balitola|549|149
+Balyamandur|172|494
+Baligadde|18|495
+Baligeri|18|496
+Baligadde|494|497
+Belain|338|498
+Balia|338|498
+Beli|238|499
+Bali|238|416
+Ballitola|238|434
+Bhala Itharwa|152|500
+Belai|373|501
+Baligarh|373|502
+Baliamani Kamaldah|94|503
+Balia|504
+Baliharpur|94|503
+Balichuka|504|504
+Baligora|504|505
+Balia|94|506
+Balia|94|507
+Balias|550|508
+Balipur|314|509
+Bhelaidih|396|510
+Baliaghat|396|511
+Balia|396|510
+Baliganj|94|512
+Baligaon|66|513
+Balai Chak|15|157
+Balli Chak|103|514
+Bali|103|515
+Balidih|456|516
+Baliadighi|504|517
+Baliamani|504|517
+Baliharpur|411|518
+Baliatha|411|519
+Balia|411|518
+Ballipara|411|520
+Baliapara|411|520
+Belia Kita|396|521
+Bhelai|550|508
+Bhelai|457|522
+Balidih|457|523
+Balia|397|524
+Bhelaighati|397|524
+Balidih|457|525
+Beliadanga|457|522
+Beliapathor|457|522
+Baliapatra|457|522
+Baliakatra|457|525
+Belai|406|526
+Baliari|238|527
+Baliharpur|296|528
+Balia|296|529
+Beliadanga|457|530
+Baliharpur|457|530
+Baliara|296|531
+Belia|296|531
+Bhelian|296|532
+Belaipara|418|533
+Balaigram|296|534
+Bhelian|296|535
+Balia|128|536
+Balia|15|537
+Balia Bigha|123|538
+Beli|205|539
+Balia|414|540
+Bhalia Khera|175|541
+Bali Khera|220|542
+Balia|220|542
+Balli Purwa|220|543
+Bhalaiya|220|543
+Baliharpur|220|543
+Bhalaiya Purwa|220|543
+Baliakheri|72|544
+Belikotnur|495|545
+Ballihonnaga|140|546
+Beliam|487|547
+Balayapalle|278|548
+Balayapalle|278|549
+Balijepalle|278|550
+Balijapalle|278|551
+Balijapalle|736|552
+Balireddigaripalle|736|552
+Balijipalle|758|553
+Balireddivaripalle|736|554
+Balijapalle|736|555
+Balisapalle|281|556
+Baliganapalli|487|557
+Beliatti|487|547
+Balinayakkanahalli|487|547
+Baliganur|487|558
+Baliganahalli|170|559
+Baliganahalli|775
+Balinayakkanur|722|560
+Balipura|495|561
+Ballipatti|487|562
+Balijapalle|278|563
+Balijapalie|758|564
+Balijapalle|736|565
+Balayagaripalle|278|566
+Balireddipalle|278|566
+Ballipalle|98|567
+Balijepalle|98|568
+Balireddipalem|98|569
+Balijepalem|98|570
+Balijepalem|118|571
+Ballipalem|118|572
+Balayapalli|278|573
+Balayapalli|118|574
+Balireddigaripalli|736|575
+Balijepalli|736|575
+Balijipalli|736|576
+Balijepalli|736|576
+Balijepalli|736|577
+Balayapalle|759|578
+Balijapalli|759|579
+Balireddigaripalli|759|579
+Balireddivaripalli|281|580
+Balijapalli|759|581
+Balijapalli|281|580
+Balijapalli|281|582
+Balireddigaripalli|281|582
+Balijipalli|281|582
+Balireddigaripalli|759|583
+Balijepalli|281|584
+Balijapalli|281|585
+Balaikuppam|281
+Balijamandivengalapalli|281|586
+Baligadi Irlakhandriga|281|587
+Baliravarikhandriga|422
+Baliput|277|588
+Balimara|555|589
+Balisahi|241|590
+Bhaliapadar|555|591
+Bhaliapadar|555|83
+Baliachatara|555|83
+Bhaliadihi|555|83
+Balia|218|592
+Balia|446|593
+Baliadih|632|594
+Baligarhatoli|81|595
+Balidih|81|596
+Balaitoli|618|597
+Baliadih|52|598
+Balimoh|238|599
+Balaipos|52|600
+Baliadi|52|601
+Beliapur|557|602
+Bali|589|603
+Balirampur|81|604
+Baliajor|395|605
+Balitoli|447|606
+Balichuan|68|607
+Bellibatlu|24|608
+Balipani|52|598
+Bhaliadih|52|598
+Bali|218|609
+Balitoli|218|609
+Baliam|37|610
+Balia|52|611
+Balikera|618|612
+Bhaliadih|52|613
+Bhelaidih|455|614
+Balidih|455|615
+Baliposi|455|614
+Baliaposi|52|616
+Baliapada|52|616
+Baliband|52|617
+Balidaskand|52|617
+Bhaliadih|37|618
+Bheliadih|37|618
+Balipari|37|619
+Baliposi|553|620
+Baliposi|553|621
+Bhaliabeda|553|622
+Baliasai|179|623
+Balibahar|553|621
+Bhaliadal|179|624
+Balisaon|179|625
+Baliposi|179|626
+Baliband|179|626
+Baliposi|179|627
+Balisor|179|628
+Baliadih|179|625
+Bhaliadih|179|625
+Baliagarh|179|625
+Balidiha|179|625
+Balianipasi|179|629
+Bali|179|624
+Baliposi|179|630
+Balijuri|179|631
+Balibandh|52|616
+Baliaposi|179|632
+Baliposi|179|632
+Bhaliadiha|138|633
+Balisai|138|634
+Baliposi|138|634
+Balituta|179|635
+Baliband|179|635
+Bhaliadarh|179|635
+Balidand|179|636
+Bhaliadiha|179|635
+Balikiari|277|588
+Balidihi|277|588
+Bhelai|277|637
+Balijhari|277|638
+Balisahi|277|588
+Balikudia|555|639
+Balipatna|555|640
+Bhaliadih|555|641
+Balisahi|263|642
+Balia|218|643
+Baliari|235|644
+Balidih|235|645
+Baliari|235|645
+Ballia|71|646
+Baliari|235|647
+Balia|235|644
+Balidih|235|644
+Balidih|235|648
+Balio|549|649
+Baliadih|549|649
+Baliari|235|650
+Baliadabar|549|651
+Baliadih|235|652
+Balaidih|235|652
+Bhalitikra|68|653
+Balibandh|68|81
+Balijor|68|654
+Balimal|68|654
+Baliamal|68|654
+Bali Turai|68|654
+Balimal|68|655
+Balibura|68|655
+Bhaliakuan|68|656
+Balikutha|68|656
+Balikiari|68|656
+Balita|599|657
+Bhaliadihi|599|657
+Balijori|599|657
+Balimunda|599|657
+Bhaliasar|553|77
+Baliposh|37|618
+Balisura|37|658
+Balitakudar|37|659
+Balinali|599|660
+Baliposi|599|661
+Baliposi|599|660
+Balidohali|556|662
+Bhaliapadar|556|663
+Balipadar|402|664
+Baligada|402|665
+Balijereng|553|666
+Bhaliapadar|556|662
+Balipata|556|662
+Balipur|556|662
+Baliato|402|667
+Balisugri|402|668
+Bhaliapara|402|668
+Balingia|402|669
+Balingia|241|670
+Balipata|553|671
+Belainali|553|672
+Bhaliagora|556|673
+Balichhatra|555|674
+Bhaliapader|555|674
+Baliberna|555|674
+Bhalisahi|555|675
+Balikia|241|676
+Baliapotta|241|676
+Balisai|241|676
+Balijerang|553|677
+Balipata|553|77
+Balisai|503|678
+Bhalai|288|679
+Bali Chowki|143|680
+Balimi|263|681
+Balijan|631|682
+Baliposi|138|633

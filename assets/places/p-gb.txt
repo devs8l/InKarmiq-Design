@@ -1,0 +1,114 @@
+|Devadurga|Sindhagi|Tezpur|Bayad|Mandirbazar|Sandeshkhali II|Behat|Hubli|Khurai|Budaun|Shikaripura|Raipur|Kamrau|Chakrata|Jamai|Poshina|Jhadol|Sangrur|Atholi Paddar|Chhuikhadan|Devkar|Gabhana|Palari|Pithora|Arjunda|Patan|Bhimbhauri|Hathras|Joura|Punahana|Ragunathpally|Meral Pipra Kalan|Sirmour|Shahganj|Gunnor|Colonelganj|Nawabganj|Boniyar|Tiloi|Manikpur|Tarabganj|Bhinga|Mankapur|Rajpora|Patti|Maharajganj|Nichlaul|Bhaderwah|Barhi|Kathua|Lalganj|Pathankot|Bagbahra|Dera Gopipur|Pandariya|Nagrota Bagwan|Panchrukhi|Kharar|Turekela|Ramnagar|Narsipatnam|Paderu|Pottangi|Lunawada|Jobat|Amariya|Pilibhit|Raghunathpur|Imamganj|Shivamogga|Nelamangala|Tirthalli|Mudigere|Belur|Bejjur|Arkalgud|Krishnarajpet|Bidhuna|Koppal|Sulya|Mohammdi|Hardoi|Bundu|Peterwar|Telkoi|Nayagarh Sadar|Phulabani|Phiringia
+Gboko|NG||6
+Gabela|AO||5
+Gaborone|BW||5
+Gbongan|NG||5
+Gabes|TN||5
+Gebze|TR||5
+Gabrovo|BG||4
+Gabane|BW||4
+Gbadolite|CD||4
+Gbapleu|CI||4
+Gabiadji|CI||4
+Gebre Guracha|ET||4
+Gbawe|GH||4
+Gabu|GW||4
+Gebog|ID||4
+Gbarnga|LR||4
+Gabriel Leyva Solano|MX||4
+Gebiley|SO||4
+Gbabam|CI||3
+Gbolouville|CI||3
+Gabur|91|1
+Gabsavalagi|302|2
+Gabharu|530|3
+Gabat|663|4
+Gabaichara|776
+Gabbaria|501|5
+Gabbaria|505|6
+Gabli|72|7
+Gabbur|264|8
+Gabhiriya Buzurg|73|9
+Gabhwai|295|10
+Gabbur|58|11
+Gaboud|89|12
+Gabhar|51|13
+Gabela|569|14
+Gablidhana|285|15
+Gebri|74|16
+Gablabera|23|17
+Ghabdan|67|18
+Gablan|585|19
+Gabra|743|20
+Gabradih|655|21
+Gabhana|349|22
+Gabod|652|23
+Gabod|417|24
+Gabditola|653|25
+Gabdi|653|25
+Gabhra|257|26
+Gabda|655|27
+Gabrari|602|28
+Gabdupura|131|29
+Gabanspur|626|30
+Gabbeta|688|31
+Gabardaha|458|32
+Gabhuani|78|33
+Gabhiran|200|34
+Gabhora|107|35
+Gabji Purwa|233|36
+Ghabari|325|37
+Gebbewar|324|38
+Gebaran Purwa|700|39
+Gabdelah|565|40
+Gabhaura|233|41
+Gabbapur Kalan|358|42
+Gabnapur|233|43
+Gabarpur|610|44
+Ghabra|97|45
+Gabarua|465|46
+Gabhaiya|465|47
+Gabarwa|465|46
+Ghebra|581|48
+Gabda|543|49
+Ghabriyali|180|50
+Gabi Khas|97|51
+Ghebe|523|52
+Gabdi|257|26
+Gabaod|417|53
+Gabar|585|19
+Ghabroli|188|54
+Gabboda|412|55
+Gabhla Andrar|188|56
+Ghabar|188|57
+Gaba Mazra|521|58
+Gabhara|334|59
+Gabraha|325|60
+Gabbada|735|61
+Gabbangi|734|62
+Gabadaru|168|63
+Gabhlawalu Muwara|662|64
+Gabri Salai|580|65
+Gaebojh|101|66
+Gaebojh|101|67
+Gabhirar|46|68
+Gabal Bigha|238|69
+Gabbur|58|70
+Gabbur|329|71
+Gabadi|58|72
+Gabbahalli|284|73
+Gabbalagodu|219|74
+Gabai|707|75
+Gabbali|219|76
+Gabegaudanahalli|140|77
+Ghabcharia|462|78
+Gabbur|415|79
+Gabladka|276|80
+Gabmanpur|175|81
+Gabrauna|220|82
+Gabharia|81|83
+Gabhurmachra|446|84
+Gabogoda|179|85
+Gabadih|555|86
+Gabarnala|402|87
+Gebiri|402|88

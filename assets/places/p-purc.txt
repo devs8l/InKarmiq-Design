@@ -1,0 +1,379 @@
+|Sepau|Baseri|Sawayajpur|Sironj|Fatehabad|Rajakhera|Ambah|Bah|Ater|Sakaldiha|Raniganj|Machhlishahr|Patti|Handia|Koraon|Kaiserganj|Bahraich|Colonelganj|Payagpur|Haidergarh|Mohanlalganj|Nawabganj|Sirauli Gauspur|Rae Bareli|Maharajganj|Tiloi|Amethi|Sultanpur|Unchahar|Gonda|Ikauna|Ramsanehighat|Dalmau|Lalganj|Fatehpur|Musafirkhana|Rudauli|Tarabganj|Gauriganj|Balrampur|Tulsipur|Mankapur|Utraula|Sohawal|Faizabad|Bhiti|Lambhua|Kadipur|Shahganj|Harraiya|Tanda|Basti|Akbarpur|Jalalpur|Rudhauli|Khalilabad|Ghanghata|Phulpur|Nizamabad|Burhanpur|Kunda|Belthara Road|Pratapgarh|Soraon|Karchhana|Mihinpurwa Motipur|Mahasi|Ramnagar|Salon|Shujalpur|Maker|Ratni Faridpur|Bhind|Tantnagar
+Forchheim|DE||4
+Pura Chandu|440|1
+Pura Chandi|440|2
+Pura Chitaura|440|1
+Pura Chheda|220|3
+Pura Chak|12|4
+Pura Chari|353|5
+Pura Chamaran|440|6
+Pura Chauhan|440|6
+Pura Chandrahansa|131|7
+Pura Chhide|131|7
+Pura Chinche|131|7
+Pura Chhatauli|353|8
+Pura Chamaran|353|8
+Pura Chobe|353|8
+Pura Chakkarpan|353|8
+Pura Chhidu|353|8
+Pura Chak|307|9
+Pura Cheta Dube|566|10
+Pura Charan|97|11
+Pura Chandan|97|11
+Pura Chak Narayan|200|12
+Pura Chiranjio|97|13
+Pura Chandel|348|14
+Pura Chain|348|15
+Pure Chandel|348|15
+Pura Chauhanan|336|16
+Pura Chand Khan|336|16
+Pura Chokhe|336|16
+Pura Chain|336|17
+Pura Chhedi Murao|336|17
+Pura Chaturi|336|17
+Pura Chandia|336|17
+Pura Chhitan Gadaria|336|17
+Pura Chamar|336|16
+Pura Chamaran|336|16
+Pura Chaudhri|336|16
+Pura Chikwan|336|16
+Pura Chain|336|16
+Pura Chhoti Singh|336|16
+Pura Chunnu|336|16
+Pura Chatur|233|18
+Pura Chhatri|336|16
+Pura Chiraiya Tanr|336|16
+Pura Changi Singh|336|16
+Pura Chheda|336|16
+Pura Chatar Behnna|336|19
+Pura Chhedan Chamar|336|16
+Pura Chhatar Singh|233|18
+Pura Chamaran|233|18
+Pura Charhandha|233|18
+Pura Charan Murao|336|19
+Pura Chamararan|336|17
+Pura Chhedi Ram|336|17
+Pura Chand Khan|336|17
+Pura Chamaran|336|19
+Pura Chandarpal|336|17
+Pura Chamaran|336|17
+Pura Chhedi|336|16
+Pura Chheda Singh|336|16
+Pura Chain Ahir|336|16
+Pura Chandidip|336|16
+Pura Chitta Zabar Sikli|336|17
+Pura Chainhan|336|19
+Pura Chain|336|19
+Pura Chhutkau|336|19
+Pura Chalwa|233|18
+Pura Chak|336|16
+Pura Chhedi Behna|336|17
+Pura Chet Lal|233|18
+Pura Chhotai|233|18
+Pura Chikni|233|18
+Pura Chopa Singh|233|18
+Pura Chhatarpal Singh|233|18
+Pura Chhotani|325|20
+Pura Chaudhri|154|21
+Pura Chamar|325|22
+Pura Chamaran|325|22
+Pura Chela|325|22
+Pura Chirbedi|325|23
+Pura Chamaran|325|23
+Pura Chaube|325|23
+Pura Chauhan|325|20
+Pura Chheda Mian|325|20
+Pura Chandarman|325|20
+Pura Chandarpal|92|24
+Pura Chamarahi|92|24
+Pura Chamaran|92|25
+Pura Chhetu|92|25
+Pura Chohan|92|24
+Pura Achli|92|25
+Pura Chhanga|92|25
+Pura Chaube|700|26
+Pura Chandan Singh|92|25
+Pura Chheda Khan|92|24
+Pura Chandai|700|26
+Pura Chain Singh|700|26
+Pura Chet|700|27
+Pura Cheta|38|28
+Pura Chanar|38|28
+Pura Chandka|38|28
+Pura Chur|92|29
+Pura Chamru|233|18
+Pura Chatri|233|18
+Pura Chabile Gadaria|233|18
+Pura Chain|233|18
+Pura Chhanga|336|19
+Pura Chain Kunwar|233|30
+Pura Chaudhri|336|19
+Pura Chaube|233|18
+Pura Chamar|336|19
+Pura Chhabi Lal|336|19
+Pura Chamar|358|31
+Pura Chamar|233|30
+Pura Chanal|233|30
+Pura Chhat|233|18
+Pura Chama|336|19
+Pura Chhitan|336|19
+Pura Chaubhaiya|336|19
+Pura Achal Das|325|32
+Pura Achal Singh|92|33
+Pura Achai|92|33
+Pura Chamaran|92|34
+Pura Chamrauli|92|33
+Pura Chamrauli|245|35
+Pura Chohan|92|33
+Pura Chamaran|92|33
+Pura Chainpur|92|33
+Pura Chhitan|92|33
+Pura Chain Singh|92|33
+Pura Chandar Bhan Singh|92|24
+Pura Chhichhaura|92|33
+Pura Chamaran|92|24
+Pura Chandi|92|33
+Pura Chiti|92|33
+Pura Chak Bib|92|33
+Pura Chaube|325|32
+Pura Chamaran|325|32
+Pura Chhatardhari|325|32
+Pura Chauhan|325|32
+Pura Chandi|325|20
+Pura Achli|325|20
+Pura Chehrada|325|20
+Pura Chaudhri|700|36
+Pura Chhituram Shukul|700|36
+Pura Chandgarh|700|36
+Pura Chhitan|700|36
+Pura Chauri|700|36
+Pura Chandka Pande|700|36
+Pura Achli|700|36
+Pura Chhedi|700|36
+Pura Chain Ahir|248|37
+Pura Chhtai Awasthi|248|37
+Pura Chain|248|37
+Pura Chhalha|248|37
+Pura Chanwar Singh|248|37
+Pura Chhedi Singh|233|38
+Pura Chhanga|233|18
+Pura Chob Chohan|233|18
+Pura Chhanagar Tiwari|233|18
+Pura Achhabar Singh|233|38
+Pura Changar|233|38
+Pura Chhauli|233|38
+Pura Chohan|233|38
+Pura Chandal|233|38
+Pura Chhutku Murao|233|38
+Pura Chhitu|233|38
+Pura Chandka|700|39
+Pura Chaube|700|27
+Pura Chirai|700|27
+Pura Chandi|97|13
+Pura Chand|700|27
+Pura Chamar|700|27
+Pura Chandka|700|27
+Pura Chamar|38|28
+Pura Achraj|358|31
+Pura Chhanga Ahir|463|40
+Pura Chandan Jot|463|41
+Pura Chhitan|463|41
+Pura Chindal|233|30
+Pura Chaudhri|233|30
+Pura Chugul|233|30
+Pura Chamar|463|40
+Pura Chhoti|233|30
+Pura Chauhan|233|30
+Pura Chatai|233|30
+Pura Chhalai|233|30
+Pura Chiriapur|233|30
+Pura Chhablal|233|30
+Pura Chakari Das|233|38
+Pura Chaitu|233|38
+Pura Chain|233|30
+Pura Chhedi|233|30
+Pura Chulai|233|30
+Pura Chheda|233|42
+Pura Chapartala|233|30
+Pura Chhangur|233|30
+Pura Chandi|233|30
+Pura Chamaran|233|42
+Pura Chhangu|233|30
+Pura Chaudhri|463|43
+Pura Chaube|233|42
+Pura Chitai Misr|233|30
+Pura Chitai|233|30
+Pura Chinku Ahir|463|43
+Pura Chai|463|43
+Pura Chatsahawa|463|43
+Pura Charan|233|42
+Pura Chaura|463|43
+Pura Chain Kurmi|463|43
+Pura Chaltu|233|42
+Pura Chati|463|43
+Pura Chhinku|463|43
+Pura Chauka|463|43
+Pura Chamaran|463|43
+Pura Chitewa|463|43
+Pura Chaudhri|233|42
+Pura Chhab Lal|233|38
+Pura Chopai Tiwari|233|38
+Pura Chamar Tola|233|38
+Pura Chandargarha|233|38
+Pura Chahlawa|233|38
+Pura Chonrwa|233|38
+Pura Chhanga|248|44
+Pura Chhitai Tiwai|233|38
+Pura Chhatai|233|38
+Pura Chhanga Kori|233|38
+Pura Chahin|233|38
+Pura Chauhan|233|38
+Pura Chaugar Pande|233|38
+Pura Chirkut Murao|233|38
+Pura Chitaha|233|38
+Pura Chahi|233|38
+Pura Chai|233|38
+Pura Chamar|233|38
+Pura Chakia|233|38
+Pura Chak Makha|233|38
+Pura Charanjit Pande|248|45
+Pura Chothia|38|28
+Pura Chain|700|27
+Pure Chhaman|97|13
+Pure Chauban|97|13
+Pura Charanju Sundarpur|97|13
+Pura Chetan|248|45
+Pura Chaube|461|46
+Pura Chamar|38|47
+Pura Charanju|97|13
+Pura Chamar|38|48
+Pura Chohan|38|48
+Pura Chamar|200|49
+Pura Chamaran|319|50
+Pura Chunti|461|51
+Pura Chhotak|461|51
+Pura Chaube|461|51
+Pura Chamaran|461|51
+Pura Chauthaiya|461|51
+Pura Chamarah|319|52
+Pura Chamaran|319|52
+Pura Chamar|319|52
+Pura Chauhan|461|51
+Pura Chandan Khain|461|53
+Pura Chandwa|461|53
+Pura Chutkan|461|53
+Pura Changa|461|53
+Pura Chakis|461|53
+Pura Chamar|461|53
+Pura Chaube|461|54
+Pura Chauraha|461|53
+Pura Chikri|461|51
+Pura Chitai|461|54
+Pura Chhapia|319|55
+Pura Chhata|634|56
+Pura Chandlia|634|56
+Pura Chakia|461|51
+Pura Chikhur|319|52
+Pura Chhang|319|52
+Pura Chahi|319|52
+Pura Chamaran|634|57
+Pura Chhotkan|634|56
+Pura Achhar|461|54
+Pura Chital|337|58
+Pura Chanda|337|59
+Pura Chitu|337|58
+Pura Chaube|337|60
+Pura Chhatar|337|60
+Pure Chhattu|97|34
+Pure Chaube|97|34
+Pure Chiraunji|97|61
+Pure Chhatta|97|61
+Pura Chhimi|97|34
+Pure Chaini|97|61
+Pura Chintaman|332|62
+Pure Acharj|97|63
+Pure Chandu|97|63
+Pura Chakia|348|64
+Pure Chian|97|63
+Pura Chandrabhansingh|348|65
+Pura Chamar|336|66
+Pura Chamaran|336|67
+Pura Chhedi|336|67
+Pura Chhanga|336|16
+Pura Chapti|325|68
+Pura Chedi|92|24
+Pura Chorhan|92|29
+Pura Chak Pachaur|92|24
+Pura Achalpur|92|24
+Pura Chhatarpal Singh|92|69
+Pura Chandai|92|69
+Pura Chandi Singh|92|69
+Pura Chandka Bakhsh|92|69
+Pura Chaudhri|92|69
+Pura Chuni Bargadhi|92|69
+Pura Chhue|92|69
+Pura Chain Tiwari|92|69
+Pura Charan Kurmi|92|69
+Pura Changa Mahtu|233|18
+Pura Chauhan|700|26
+Pura Chitai|700|39
+Pura Chandka Bakhsh|700|39
+Pura Chhiti Thakurain|700|36
+Pura Chamaran|700|36
+Pura Chandu Pasi|700|39
+Pura Churai Dube|700|39
+Pura Chhatau Lodh|700|39
+Pura Charan Pande|700|39
+Pura Chamaran|700|39
+Pura Chandi Singh|700|39
+Pura Chupe Dube|700|39
+Pura Chita Singh|700|39
+Pura Chaube|700|39
+Pura Charai Ahir|700|39
+Pura Chamar|700|39
+Pura Chatta|700|39
+Pura Chaudhri|700|39
+Pura Chaube|700|36
+Pura Chhedi Pasi|700|36
+Pura Chandai Pasi|700|36
+Pura Chopai Misr|700|36
+Pura Chhabba|700|36
+Pura Chakia|92|69
+Pura Chhedi|92|69
+Pura Chamaran|92|69
+Pura Chauhan|92|69
+Pura Chandail|92|69
+Pura Chandi Tiwari|97|34
+Pura Chauhan|97|34
+Pura Chandoria|97|34
+Pura Chob Singh|97|34
+Pura Charha|97|34
+Pura Achhal Singh|92|69
+Pura Chandra Sheikar|92|69
+Pura Charai Gadaria|92|69
+Pura Chandika|92|69
+Pura Chandia Misr|92|69
+Pura Chanda|97|34
+Pura Chain|97|34
+Pura Chaini|97|34
+Pura Chita Rai|97|34
+Pura Chamaran|97|34
+Pura Chandika|700|39
+Pura Chhama Pande|700|39
+Pura Chitai Misr|700|39
+Pura Chhattu Tiwari|700|39
+Pura Chhata Dube|97|34
+Pura Chaudhri|97|34
+Pura Chhedi Ram|700|39
+Pura Chandka Singh|700|39
+Pura Chandi|97|34
+Pura Chandu Singh|700|27
+Pura Chatka|700|39
+Pura Chaitau Chauhan|700|27
+Pura Chani|97|34
+Pura Chitora|59|70
+Pure Chhapra|66|71
+Paur Chak|406|72
+Poracheri Vayal|771
+Pura Chamaran|307|73
+Purchiasai|52|74

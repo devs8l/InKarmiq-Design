@@ -1,0 +1,186 @@
+|Patratu|Todabhim|Meluri|Manchal Circle|Lepakshi|Raisinghnagar|Bameng ADC|Gida|Bangapani|Jaisinghnagar|Lhungtin|Pali|Bamori|Car Nicobar|Jaithari|Thelkoloi|Tizit|Thingbu Circle|Great Nicobar|Lephripara|Theog|Pachhad|Reni|Jagadhri|Tijara|Un|Payal|Bhim|Aklera|Chhabra|Darjeeling Pulbazar|Samrala|Ghiror|Ambah|Mauda|Punahana|Bahadurpur|Sirali|Raniganj|Bhainsdehi|Betul|Haidernagar|Garhwa|Huzur|Shahganj|Mirzapur|Najibabad|Ikauna|Jaisinghpur|Lalganj|Bhanpur|Azamgarh|Phulpur|Bichhiya|Ghughari|Baihar|Birsa|Poundi Uproda|Mahasamund|Harchakian|Dharwala|Lormi|Pushparajgarh|Tikken|Solan|Morang|Musafirkhana|Lanjigarh|Boipariguda|Rayagada|Gummalakshmipuram|Kadana|Barhara|Sumerpur|Kuwaria|Chanpatia|Lasadiya|Aurangabad|Simaria|Misrikh|Dhamdaha|Rajpur|Nancowry|Chanho|Angara|Ichagarh|Noamundi|Bishunpur|Khelari|Kuru|Bharno|Lapung|Karra|Kuchai|Chandil|Jhinkpani|Tisri|Dhanwar|Chakai|Madhupur|Mahulpalli|Kochinda|Leporiang Circle
+La Paz|BO||7
+Lapu-Lapu City|PH||6
+La Plata|AR||5
+Laferrere|AR||5
+Le Plateau-Mont-Royal|CA||5
+La Pintana|CL||5
+La Paz|MX||5
+Lafiagi|NG||5
+Lafia|NG||5
+Lafayette|US||5
+Lepa Rada|730||4|D
+La Paz|AR||4
+Lapao|BR||4
+Lapa|BR||4
+Lapa|BR||4
+La Prairie|CA||4
+La Pobla de Vallbona|ES||4
+Lepe|ES||4
+La Felguera|ES||4
+Llefia|ES||4
+la Prosperitat|ES||4
+La Paz|ES||4
+Leppaevaara|FI||4
+Lappeenranta|FI||4
+Le Puy-en-Velay|FR||4
+Le Plessis-Robinson|FR||4
+Le Petit-Quevilly|FR||4
+Le Perreux-sur-Marne|FR||4
+Lepaera|HN||4
+Lafey|KE||4
+La Piedad de Cabadas|MX||4
+La Paz Centro|NI||4
+La Peca|PE||4
+La Paz|PH||4
+Le Port|RE||4
+La Possession|RE||4
+Lefortovo|RU||4
+Le Plateau|SN||4
+Laplace|US||4
+La Porte|US||4
+Lafayette|US||4
+La Presa|US||4
+La Puente|US||4
+Lafayette|US||4
+Lafayette|US||4
+La Porte|US||4
+La Fria|VE||4
+Lephalale|ZA||4
+Lapanga|632|1|3
+Lephripara|37||3|T
+Leporiang Circle|631||3|T
+La Falda|AR||3
+La Punta|AR||3
+Lafleche|CA||3
+Le Plateau|CA||3
+La Plata|CO||3
+La Pineda|ES||3
+Le Pre-Saint-Gervais|FR||3
+Le Pontet|FR||3
+Le Plessis-Trevise|FR||3
+Le Pecq|FR||3
+La Pomme|FR||3
+La Fleche|FR||3
+La Paz|HN||3
+Le Francois|MQ||3
+La Providencia Siglo XXI|MX||3
+Lapai|NG||3
+Lapy|PL||3
+La Palma|US||3
+La Paz|UY||3
+La Paragua|VE||3
+Leposaviq|XK||3
+Lapavali|441|2
+Lephori|102|3
+Lepanglat|590|4
+Lepakshi|758|5
+Lapur Bara|242|6
+Lapung|254|7
+Lapundra|321|8
+Lapthal|100|9
+Lapri|61|10
+Laphurak|711|11
+Lapha|392|12
+Lapchora|228|13
+Lapate|117|14
+Lapata|582|15
+Lapanga|68|16
+Lapa|133|17
+Lap|636|18
+Laful|117|19
+Lephripada|37|20
+Lafa|392|12
+Laphu|53|21
+Lafyog Tikri|51|22
+Lapala|345|23
+Lapra|773
+Lapra|638|24
+Lapala|345|25
+Laprana|699|26
+Lapran|153|27
+Lapsi ka Baria|443|28
+Lapsiya|198|29
+Lapakna|442|30
+Lapcha Basti|272|31
+Lapon|153|32
+Lapgawan|146|33
+Lepa|131|34
+Lapka|481|35
+Laphuri|626|36
+Laptora|542|37
+Laphangdhana|535|38
+Lapkari|97|39
+Lapa|315|40
+Lapajhiri|315|41
+Lapeya|110|42
+Lapo|458|43
+Lapta|78|44
+Lapri|200|45
+Lapsi|135|46
+Laptapur|301|47
+Lapokhi|358|48
+Lapan|779
+Lapta|38|49
+Laphia|337|50
+Lapsi|319|51
+Lapsipur|337|52
+Leptua|348|53
+Laphra|142|54
+Lafratola|142|54
+Lapti|142|54
+Laphantola|142|55
+Laphan|142|55
+Lapti|335|56
+Lafra|335|57
+Lepra|392|58
+Laphin Khurd|417|59
+Laphin Kalan|417|59
+Lapiana|188|60
+Lapo|288|61
+Lapti|657|62
+Lapati|582|63
+Lapas|143|64
+Leper Asylum|45|65
+Lapo Dogri|174|66
+Lapya Dogri|174|66
+Lapkana|700|67
+Leptaguda|190|68
+Lepaguda|168|69
+Leppanna|404|70
+Lappiti|753|71
+Lapania|662|72
+Laphuspur|305|73
+Lapod|109|74
+Lapsiakhera|443|75
+Lapathi|105|76
+Lapapa|23|77
+Lapuratola|338|78
+Lepo|589|79
+Lafkaiya|47|80
+Laptolia|94|73
+Laptolia Gharari|94|81
+Lapangaon|532|82
+Lapat|117|83
+Lepsar|81|84
+Lepsar|81|85
+Lapsadih|455|86
+Lepatanr|455|86
+Lapang|52|87
+Lapu|447|88
+Lapra|81|89
+Lapur|399|90
+Lapratoli|447|91
+Lapung|81|92
+Lapa|618|93
+Lapsa|455|94
+Lapta|455|94
+Lapaibera|455|95
+Lapuabasa|52|96
+Lapariar|235|97
+Lapmiatanrtoli|235|98
+Laparia|549|99
+Laphritanr|557|100
+Lapada|68|101
+Lepeikani|68|102
+Leporiang|631|103

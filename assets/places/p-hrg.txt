@@ -1,0 +1,81 @@
+|Kangan|Sitapur|Jalalabad|Jagadhri|Hoshiarpur|Gohad|Ausa|Bulandshahr|Marri Bangla Dewri|Berla|Umri|Shikohabad|Bhogaon|Sironj|Chainpur|Fatehpur|Mirzapur|Meja|Nagina|Dhampur|Musafirkhana|Colonelganj|Tilhar|Gunnaur|Bilsi|Utraula|Bhanpur|Pulwama|Lambhua|Harraiya|Bikapur|Bijbehara|Bansgaon|Ghosi|Kokernag|Sihora|Sandila|Pakhanjur|Khamanon|Raghunathnagar|Siddhapura|Agar|Mihinpurwa Motipur|Gairsain|Goh|Bariyatu|Udupi|Mundgod|Shikaripura|Honnali|Harihara|Hosanagara|Shivamogga|Ballari|Bihar|Asthawan|Kanha Chatti|Hassan|Nagamangala|Sakleshpur|Alur|Somvarpet|Sulya|Belaganj|Bashant Rai|Mahnar|Nanjangud|Chanho|Ramgarh|Peterwar|Lawalaung|Latehar|Chandwa|Giridih
+Hargeysa|SO||6
+Harganyiwan|640|1
+Hargam|47|2
+Hargurian|60|3
+Hargarh|638|4
+Hargarh|215|5
+Hargovind ka Pura|307|6
+Haregaon|367|7
+Harganpur|294|8
+Hargahan|653|9
+Hargaon|655|10
+Haregaon|121|11
+Harganpur|470|12
+Harganpur|146|13
+Harganakheri|12|14
+Hargaon|544|15
+Harganpur|245|16
+Hargarh|135|17
+Hargarh|348|18
+Harganpur|301|19
+Hargaon Chandan|301|19
+Harganpur|301|20
+Hargadwa|700|21
+Hargawan|233|22
+Hargobindpur|60|23
+Hargobindpur|702|24
+Harganpur|295|25
+Hargobind Singh Dih|463|26
+Hargonbind Pura|319|27
+Hergam|610|28
+Haragi|38|29
+Hargaon|319|30
+Hargobind|248|31
+Her Gund Chahal|340|32
+Hargana|231|33
+Hargawan|466|34
+Hera Guwas|340|35
+Hargarh|210|36
+Hargaon|220|37
+Hargarh|394|38
+Hargana|477|39
+Hargaona|651|40
+Hargadde|18|41
+Hargi|18|41
+Hargankheri|669|42
+Hargada|336|43
+Hargad|287|44
+Hargawan|338|45
+Hargaritoli|398|46
+Herga|494|47
+Herga Dev|494|47
+Hargnalli|18|48
+Haragi|58|49
+Haragavalli|58|49
+Harganahalli|438|50
+Haraganahalli|438|51
+Heragal|58|52
+Harage|58|53
+Haraganadona|316|54
+Hargawan|123|55
+Hargawan|123|56
+Hargartoli|589|57
+Heraganahalli|219|58
+Heraganahalli|140|59
+Haragarahalli|219|60
+Hergalale|219|61
+Haraga|172|62
+Haragudi Mattha|219|60
+Hargaji|276|63
+Hargawan|238|64
+Hargawan|396|65
+Hargobindpur|15|66
+Harganpur|127|67
+Hargaritoli|81|68
+Hargadhadih|632|69
+Hargajratoli|446|70
+Hargaritola|589|71
+Hargaritoli|398|72
+Hargarwatoli|398|73
+Hargarha|235|74

@@ -1,0 +1,14 @@
+|Bagshad|Sidhauli|Majitha|Ramsar|Sendurai|Kumbakonam|Vedaranyam|Nannilam|Nanguneri|Mayiladuthurai
+Nagqu|CN||4
+Nagakute|JP||4
+Nagcarlan|PH||4
+Naga Kot|143|1
+Nage Khera|47|2
+Nag Khurd|342|3
+Nage ka Par|321|4
+Nagakkuli|486|5
+Nagakkudi|31|6
+Nagakkudiyan|380|7
+Nagakkudi|437|8
+Nagakulam|469|9
+Nagakkudi|723|10

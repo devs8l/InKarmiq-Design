@@ -1,0 +1,192 @@
+|Obra|Chauparan|Chaupal|Chopra|Sojat|Lawnu Circle|Pernem|Choppadandi|Suar|Kotdwara|Tikamgarh|Etawah|Badgaon Dhasan|Bhopalgarh|Tapukara|Nilokheri|Bagshad|Kupwara|Nakur|Ghoda Dongri|Tamia|Umreth|Amla|Karanja|Sheopur|Ludhiana East|Baghpat|Jirapur|Kumbhraj|Majalgaon|Patran|Lolab|Samana|Bodri|Kelapur|Maregaon|Patharia|Sahawar|Damoh|Harrai|Mahur|Arni|Chachaura|Raghogarh|Lateri|Aron|Sironj|Chandur|Buxwaha|Baldeogarh|Raisen|Bijawar|Chakia|Datia Nagar|Batiyagarh|Patera|Dharni|Bhainsdehi|Naugarh|Badi|Pathari|Korpana|Sirmour|Gopadbanas|Fatehpur|Panna|Shahnagar|Patti|Jabera|Pindra|Sadar|Pawai|Deosar|Sarai|Jaunpur|Mariahu|Purwa|Samudrapur|Rae Bareli|Thakurdwara|Gunnaur|Kanth|Amroha|Chandausi|Bironkhal|Syalde|Mankapur|Harraiya|Lambhua|Mehnagar|Phulpur|Maharajganj|Lalganj|Ghosi|Padrauna|Soraon|Amalner|Goregaon|Gurdaspur|Batala|Tatgarh|Chhuikhadan|Desaiganj Vadasa|Lakhimpur|Chamba|Sundarnagar|Deoli|Behat|Chainpur|Rampachodavaram|Pauri|Chakisain|Yamkeshwar|Chaubatta Khal|Koil|Atrauli|Thuamul Rampur|Koraput|Machh Kund|Nandapur|Pachipenta|Ashta|Morwa Hadaf|Santrampur|Anandpuri|Machhor|Dohad|Nainital|Kosya Kutauli|Dhari|Garud|Bhatpar Rani|Mairwa|Kanda|Bhanoli|Tamkuhi Raj|Nandurbar|Bareilly|Sikanderpur|Rajpur|Piro|Panki|Simaria|Tiryani|Wazirganj|Satgawan|Jhanjharpur|Lunawada|Misrikh|Sidhauli|Mananthavady|Thakurganj|Baisa|Dagarua|Baisi|Harischandrapur I|Ghoshi|Krishnagiri|Ratu|Lapung|Gola|Jhalda I|Latehar|Khandapada|Markacho|Chakai
+Chofu|JP||5
+Chopda|205||4||चोपडा
+Chaupimarca|PE||4
+Chau Phong|VN||4
+Chopan|624|1|3||चोपन
+Chauparan|218|2|3
+Chopinzinho|BR||3
+Chopera|ES||3
+Chaupal|53|3|2
+Chopra|504|4
+Chopra|109|5
+Chopnyu|706|6
+Chopdem|577|7
+Chopadandi|182|8
+Chaupura|82|9
+Chopra|240|10
+Chopra|29|11
+Chaupula|249|12
+Chopra|29|13
+Chhopla|194|14
+Chaupanki|345|15
+Chopri|181|16
+Chhopal|143|17
+Chhupur|641|18
+Chaopura|72|19
+Chopna|315|20
+Chopna|285|21
+Chopantekri|285|22
+Chopna|315|23
+Chopan Heti|9|24
+Chopna|421|25
+Chupki|153|26
+Chopra Maheshpur|561|27
+Chopniya|86|28
+Chopna|228|29
+Chopanwadi|297|30
+Chupki|104|31
+Chhupur|641|32
+Chupki|104|33
+Chuapara|299|34
+Chopan|1|35
+Chopan|1|36
+Chopra|274|37
+Chaupara|612|38
+Chaupra Khurd|274|39
+Chopna ka Dhana|285|40
+Chopna|285|40
+Chauphuli|121|41
+Chauphuli|1|42
+Chopan Khurd|228|43
+Chopan Kalan|228|43
+Chopni|228|43
+Chopra|228|44
+Chopna|12|45
+Chopna|228|46
+Chopna|12|47
+Chopparivarigudem|122|48
+Chopra|286|49
+Chaupra|29|50
+Chaupra|88|51
+Chopra|286|52
+Chuppepur|566|53
+Chaupara|270|54
+Chopra|274|55
+Chopra|274|56
+Chaupra|779
+Chopan|479|57
+Chopni|315|58
+Chopan|315|58
+Chuppepur|566|59
+Chaupan Marhaiya|88|60
+Chopra|12|61
+Chopan|587|62
+Chaupara|78|63
+Chauphal|55|64
+Chaufarwa|245|65
+Chopura|107|66
+Choupra|107|67
+Chaupai|97|68
+Chopra|274|69
+Chuppipur|13|70
+Chuppepur|13|71
+Chaupara|107|72
+Chopri|622|73
+Chophaljhariya|622|74
+Chaupatwa|200|75
+Chupe Pura|200|76
+Chaupai|20|77
+Chopan|9|78
+Chaupara Khera|92|79
+Chaupura|92|79
+Chaupura|132|80
+Chaopur|702|81
+Chaopura|132|82
+Chupka|562|83
+Chopa Sobhapur|702|84
+Choparyun|240|85
+Chauparalagaon|346|86
+Chopta|240|85
+Chhopai Purwa|233|87
+Chuphoah|319|88
+Chuphoa|319|88
+Chauparia|38|89
+Chopal|337|90
+Chaupherwa|319|88
+Chauphala|337|91
+Chauparia|465|92
+Chopsingh ka Purwa|97|93
+Chaupur|466|94
+Chauparia|360|95
+Chopman ka Purwa|348|96
+Chopdai|205|97
+Chopa|365|98
+Chopra|226|99
+Chhopanwali|226|100
+Chaupalabaria|351|101
+Chopandih|743|102
+Chop|366|103
+Chuapur|175|104
+Chophar|288|105
+Chhoapra|143|106
+Chopra|26|107
+Chopri|26|107
+Chopari|53|3
+Chuflan|53|3
+Chaupur|72|108
+Chauparia|110|109
+Chupparapalem|734|110
+Chopra|240|111
+Choprion|240|111
+Chupra|240|112
+Chopra|240|113
+Chopra|240|114
+Chaupur|349|115
+Chaupur Hauz|349|116
+Chopguda|190|117
+Chchoppora|168|118
+Choppa|168|119
+Choppadi|168|119
+Choppramba|168|120
+Choppadanavalasa|753|121
+Choppalle|178
+Chaupariya|63|122
+Chopra Bujrag|108|123
+Chopra Khurd|662|124
+Chopri|326|125
+Chopiya|346|126
+Chopatdevi Para|409|127
+Chupra|124|128
+Chopra|124|129
+Chaupani|124|130
+Chauphon|450|131
+Chhopna|450|131
+Chupwapura|269|132
+Chupchupwa|46|133
+Chaupau|450|134
+Chupra|346|135
+Chaupatia|360|136
+Chaupala|370|137
+Chaupara Shimali|322|138
+Chaupara Janubi|322|138
+Chaupri|332|139
+Chaupathitola|407|140
+Chauptahi|305|141
+Chauphal|110|142
+Chope|589|143
+Chopri|707|144
+Chhoptahra|238|145
+Chhoptaha|238|65
+Chua Pahari|594|146
+Chaupta|152|147
+Chaupara|152|147
+Chopra|662|148
+Chauparia|47|149
+Chauparia|47|150
+Choppeyil|356|151
+Chopalghati|414|152
+Chopar|94|153
+Chopra|94|154
+Chopara|94|155
+Chaupaldanga|144|156
+Chopaha|406|157
+Choparti|487|158
+Chuptoli|81|159
+Chupatoli|81|160
+Chopadaru|632|161
+Chaupad|93|162
+Chope|398|163
+Chaupalli|555|164
+Chopnadih|594|165
+Chophla|549|166

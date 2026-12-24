@@ -1,0 +1,225 @@
+|Kharsawan|Shahade|Patapur|S Rayavaram|Pathapatnam|Dharoor|Banki|Kangan|Lalitpur|Bilgram|Etawah|Takha|Bharthana|Ghuwara|Krushna Prasad|Bharatpur|Mangalpur|Silwani|Umreth|Mangrol|Sheopur|Jhalrapatan|Preet Vihar|Aonla|Chhabra|Khair|Ausa|Mathura|Beltara|Pali|Saragaon|Muddebihal|Sahaspur Lohara|Nanded|Sadabad|Chincholi|Damoh|Budaun|Raichur|Dhanwada|Narsimhapur|Ghatanji|Kheragarh|Vijaypur|Farrukhabad|Punahana|Pebbair|Shikohabad|Auraiya|Akbarpur|Bhognipur|Palera|Bada Malhera|Chhatarpur|Bijawar|Mugalsarai|Jhansi|Rajnagar|Nandgaon Khandeshwar|Mohammadabad|Kochas|Dudhi|Ner|Surapur|Penpahad|Talbehat|Mangawan|Mauganj|Huzur|Churhat|Shahnagar|Lalganj|Mahmudabad|Sadar|Colonelganj|Amethi|Tarabganj|Shahoora|Mau|Gorakhpur|Sikanderpur|Vijayraghavgarh|Nowrozabad|Shahpura|Allahabad|Bara|Meja|Palanpur|Danta|Mandla|Bichhiya|Birsa|Baihar|Chhuikhadan|Lalbahadur Nagar|Pithora|Bajag|Pandariya|Bhatapara|Chhura|Bagbahra|Jhalod|Nuapada|Komna|Ranka|Y Ramavaram|Sarangarh|Banaharapali|Hukumpeta|Addateegala|Peddapuram|Koyyuru|Bhimavaram|Mogalthur|Vissannapet|Bishamakatak|Vijayawada Rural|Raighar|Mentada|Kothuru|Sarubujjili|Naguluppala Padu|Ongole|Singarayakonda|Kotha Patnam|Ulavapadu|Kavali|Vetapalem|Allur|Vidavalur|Indukurpet|Muthukur|Thotapalligudur|Kota|Ponneri|Pedapadu|Kapadvanj|Bayad|Lunawada|Dungarpur|Sajjangarh|Kaladhungi|Begun|Udainagar|Vadali|Baheri|Motihari|Shirpur|Bareilly|Khatima|Pilibhit|Ballia|Dehri|Santhamaguluru|Karwi|Kanaganapalle|Bathalapalle|Bibhutpur|Hasanpur|Pakuria|Shikaripara|Nalhati I|Patepur|Pusa|Shahabad|Hardoi|Chik Ballapur|Banaganapalle|Yellanur|B Kodur|Srinivaspur|Mulakalacheruvu|Thamballapalle|Baireddipalle|Denkanikottai|Vaniyambadi|Rayachoti|Konakanamitla|Tarlupadu|Kanigiri|Penagalur|Venkatachalam|Rompicherla|Puthalapattu|Srirangarajapuram|Gangadhara Nellore|Ernad|Dasapalla|Ichagarh|Torpa|Khelari|Lapung|Nanguneri|Ulundurpettai|Khuntpani|Khandapada|Nayagarh Sadar|Odagaon|Parajang|Tikabali|Handapa|Bagepalli
+Petapa|GT||5
+Pethapur|243||4
+Fatepura|409||3|T
+Patapo|PE||3
+Patpat|455|1|2
+Phatepur|370|2
+Patpara|779
+Patapur|241|3
+Pata Polavaram|735|4
+Patapatnam|40|5
+Patapalem|686|6
+Fathpur|277|7
+Pethapur|640|8
+Patpara|157|9
+Patta Purwa|220|10
+Pattapura|249|11
+Pattapura|249|12
+Pattapura|249|13
+Pathapur|286|14
+Fatepur|427|15
+Patpartola|746|16
+Patapur|579|17
+Patha Ponri|88|18
+Patpara|285|19
+Patpara|442|20
+Patpara|421|21
+Patpariya|198|22
+Patparganj|509|23
+Patparaganj|322|24
+Patpari|442|25
+Patparipura|353
+Patpar Nagla|349|26
+Fatepur|367|27
+Patparganj|139|28
+Patpari|299|29
+Patpara|392|30
+Petpurwa|408|31
+Fattepur|302|32
+Patpar|412|33
+Phatepur|121|34
+Patpara|602|35
+Patpalli|229|36
+Patpara|274|37
+Patparaganj|295|38
+Fatepur|91|39
+Patapalli|726|40
+Pathapura|120|41
+Patapangra|1|42
+Patparra|157|9
+Patparganj|353|43
+Patparipura|353|43
+Patpara|421|44
+Patparaganj|246|45
+Patpadwas|626|46
+Patapalli|692|47
+Petpura|470|48
+Patepur|462|49
+Patepur|464|50
+Patepur|464|51
+Patpara|29|52
+Pathapur|286|53
+Pathapur|286|54
+Pathapur|286|55
+Patpara|566|56
+Patpara|197|57
+Pathapurwa|286|58
+Pathapura|286|55
+Phattepur|479|59
+Patepur|236|60
+Petphorua|76|61
+Phatpakhna|624|62
+Patha Purwa|779
+Phattapur|1|63
+Fatepur|496|64
+Pettapahad|675|65
+Patha Pachaura|157|66
+Patpara|78|67
+Patpara|78|68
+Patparahatola|78|69
+Patpara|55|70
+Patpari|107|71
+Patpara|135|72
+Fathapur|47|73
+Patha Purwa|154|74
+Pate Purwa|233|75
+Patapur|700|76
+Patperganj|233|77
+Petpur|610|78
+Patpara|565|79
+Patpar|231|80
+Phatpur|332|81
+Patpara|543|82
+Patpara|559|83
+Patpara|400|84
+Patpar|348|85
+Patpara|348|86
+Patparia Purwa|348|87
+Fatepur|331|88
+Pethapur|331|89
+Patpara|142|90
+Patparsingarpur|142|90
+Patpeda|142|90
+Patparatola|142|91
+Patpara|142|91
+Patpara|335|92
+Patpari|335|93
+Patpar|743|94
+Patpar|84|95
+Patparpali|417|96
+Patparabarsod|400|97
+Patpari|412|98
+Patpar|652|99
+Patparpali|656|100
+Patparpali|417|101
+Petpara|409|102
+Patparpali|525|103
+Patpani|525|104
+Petphorwatoli|458|105
+Patapalle|734|106
+Pat Purana|755|107
+Phatapali|401|108
+Pattepalle|734|109
+Patapadu|734|110
+Pata Peddapuram|756|111
+Pata Padi|734|112
+Pata Pusalamuru|7|113
+Patapadu|7|114
+Pata Putrela|750|115
+Phatapara|190|74
+Pattapadar|404|116
+Patapadu|750|117
+Pattapara|551|118
+Patapadu|377|119
+Patapadu|40|120
+Patapadu|40|121
+Pattapuvallapalem|98|122
+Patapadu|98|123
+Pattapupalem|98|124
+Pattapupalem|98|125
+Pattapupalem|118|126
+Pattapupalem|118|127
+Pata Pandillapalle|738|128
+Pathapettah|118|129
+Pattapupalem|118|130
+Pattapupalem|118|131
+Patapalem|118|132
+Pattapupalem|118|132
+Pathapalem|118|133
+Pattapupalem|759|134
+Pathepalli|422|135
+Pata Peddapadu|741|136
+Fatepura|176|137
+Fatepura|663|138
+Phatepura|662|139
+Patapur|258|140
+Fatepura|258|140
+Patapur|326|141
+Patta Pani|124|142
+Fatepur|282|143
+Patpari|268|144
+Fatepur|74|145
+Patparaganj|322|146
+Patparia Moran|95|147
+Patparia Hal|95|147
+Phatepur|262|148
+Patparaganj|322|149
+Patpura|452|150
+Patpuraganj|101|151
+Patpar|332|152
+Patpokhar|332|152
+Patpura|76|153
+Pattepuram|738|154
+Phata Purwa|565|155
+Patapalem|758|156
+Pattepuram|758|157
+Patpara|69|158
+Patpara|152|58
+Patepur|69|159
+Patepur|15|72
+Patpahari|457|160
+Patpahari|397|161
+Pattapara|296|162
+Patepur|15|163
+Patepur|69|164
+Patapur|220|165
+Patta Purwa|220|166
+Pata Purwa|220|166
+Patha Peresandra|491|167
+Patapadu|748|168
+Patapalle|341|169
+Pataprabhalavidu|278|170
+Pathapalli|170|171
+Patapalle|736|172
+Pattapureddivaripalle|736|173
+Patapalli|170|171
+Patapeta|281|174
+Patapete|487|175
+Pathapettai|722|176
+Patapalle|736|177
+Patapadu|98|178
+Pattepuram|98|179
+Pathapadu|98|180
+Pathapat|736|181
+Patapalem|118|182
+Patapalem|281|183
+Petapalli|281|184
+Patapalaiyam|281|185
+Patapalaiyam|281|186
+Pattappiriyam|145|187
+Patpur|555|188
+Patpur|455|189
+Patpur|618|190
+Petpetraheratoli|81|191
+Phatepur|81|192
+Pattapillaipudur|469|193
+Pattappettai|719|194
+Petapeti|52|195
+Petapalli|555|196
+Petapalli|555|197
+Petapalli|555|198
+Patpur|263|199
+Pettaponga|402|200
+Patapathar|553|201
+Patapalya|491|202

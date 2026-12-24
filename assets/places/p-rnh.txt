@@ -1,0 +1,4 @@
+|Jewar|Patiyali|Shahpur
+Ranehra|563|1
+Ranehti|612|2
+Ranehr|188|3

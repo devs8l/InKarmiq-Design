@@ -1,0 +1,134 @@
+|Amta II|Baramkela|Barabani|Bidasar|Dindori|Baglan|Choutuppal|Jaisalmer|Samserganj|Deganga|Rayagada|Karsog|Deha|Chaupal|Saikheda|Patran|Dhampur|Bakani|Kumbhraj|Khair|Majalgaon|Saragaon|Arjunda|Dondi|Kaimganj|Patiyali|Auraiya|Maharajpur|Bardiha|Malthon|Lalganj|Purwa|Bighapur|Mahmudabad|Maharajganj|Nawabganj|Rae Bareli|Tiloi|Dalmau|Khaga|Tilhar|Colonelganj|Darhal|Syalde|Khajni|Kunda|Nowrozabad|Chilly Pingal|Nurpur|Fatehpur|Mukerian|Saho|Dharmsala|Palampur|Mandap|Jahazpur|Meghnagar|Agar|Nalkheda|Pauri|Satpuli|Bhatli|Sadar|Ambadala|Bandhugaon|Hatpiplya|Kushalgarh|Pati|Jawar|Kotwa|Karpi|Ratni Faridpur|Makhdumpur|Nabinagar|Kutumba|Aurangabad|Rafiganj|Goh|Konch|Madanpur|Imamganj|Meskaur|Nawada|Narhat|Biraul|Gurua|Bodh Gaya|Thakurganj|Rajaun|Goradih|Korha|Vaishali|Modanganj|Taljhari|Harischandrapur I|Kathikund|Pakaur|Murarai I|Rampurhat I|Kurhani|Ormanjhi|Khunti|Bandgaon|Shaligram Ram Narayanpur Hunterganj|Gogri|Bhandra|Mandar|Lapung|Palkot|Hat Gamharia|Puruna Katak|Zikzak|Dondi Luhara|Dhuraiya
+Jiaxing|CN||7
+Jixi|CN||6
+Jiexiu|CN||5
+Jixian|CN||4
+Zikhron Ya'aqov|IL||4
+Jiquilpan de Juarez|MX||4
+Jaicos|BR||3
+Jicin|CZ||3
+Jhikra|221|1
+Jhikipali|755|2
+Jeikhan|763
+Jaykaynagar|709|3
+Jyak|280|4
+Jaikhera|482|5
+Jaikhedan|482|6
+Jiyakeswaram|694|7
+Jiye ki Nadi|207|8
+Jaykrishnapur|418|9
+Jhikra|505|10
+Jaykaypur|404|11
+Jikhri|143|12
+Jikh|53|13
+Zik|53|14
+Jhikoli|120|15
+Jaikhera|120|15
+Jaikhar|104|16
+Zikriwala|301|17
+Jhikria|198|18
+Jhikani|228|19
+Zikarpur|349|20
+Jayakwadi|297|21
+Jhika|408|22
+Jhika|653|23
+Jhikatola|653|24
+Jaiku|246|25
+Jaikishan|612|26
+Jaikaran Purwa|462|27
+Jhikmau|286|28
+Jikabukcham|458|29
+Jhikni|73|30
+Jaikar Kalan|135|31
+Jaikar Khurd|135|31
+Jia Khera|20|32
+Jia Khera|20|33
+Jaikampur|47|34
+Jia Khera|92|35
+Zikaria|325|36
+Jaiki Purwa|92|37
+Jaikishan Purwa|700|38
+Jaiki ka Purwa|92|39
+Jaikipar|245|40
+Zikripur|60|41
+Jaikaran Singh|233|42
+Jhikka Khet|87|43
+Jaikhal|346|44
+Jikhini|231|45
+Jiya ka Pura|97|46
+Jhikatal|559|47
+Jikyas|581|48
+Jhikli Khanni|188|49
+Jhikkawal|188|49
+Jhikla Chhatar|188|50
+Jhiklapind|215|51
+Jhikraut|288|52
+Jhikli Barol|188|53
+Jhikka|188|53
+Jia Khas|188|54
+Zikhiani|143|55
+Jikli|308|56
+Jaikot|199|57
+Jhikriya|669|58
+Jhikriya ka Khera|669|58
+Jhikriya|669|59
+Jaikholi|240|60
+Jaikot|240|61
+Jhikjhiki|534|62
+Jhikimiki|190|63
+Jhikimiki|404|64
+Jayakota|168|65
+Jhikrakhera|268|66
+Jhikli|326|67
+Jhikola|451|68
+Jhikri|63|69
+Jaikaran|95|70
+Jhiktia|639|71
+Jaikaran Bigha|406|72
+Jhiktoria|406|73
+Jhikatia|338|74
+Jhikatia|338|75
+Jhikatiya|338|76
+Jhikatiya|338|77
+Jhikatiya|338|78
+Jaikishun Bigha|238|79
+Jhikatiya|338|80
+Jhikatiya Kalan|238|81
+Jhikatiya|238|81
+Jhikatiya Salis|238|81
+Jikavandlapalli|775
+Jhikatia|119|82
+Jhiktaura|119|83
+Jhikarua|119|84
+Jaikishanpur|273|85
+Jhikatiya|238|86
+Jhikatiya|238|87
+Jhika|414|88
+Jhikta|550|89
+Jaikhut|314|90
+Jhiktia|411|91
+Jhiktahia|15|92
+Jaikishurn Bigha|406|93
+Jhikra Harankol|456|94
+Jhikadanga|144|95
+Jhikra|397|96
+Jaikistopur|457|97
+Jhikarhati|457|97
+Jhikarhati|296|98
+Jaykrishnapur|296|99
+Jhikti|128|100
+Jhiktitoli|81|101
+Jiki|618|102
+Jikilata|618|102
+Jikilota|52|103
+Jhikatiya|589|104
+Jhiktiya|413|105
+Jhiko|399|106
+Jhikpur|81|107
+Jhiki|81|108
+Jhikirma|447|109
+Jikilata|52|110
+Jiakata|556|111
+Zikzak|674|112
+Jhikatola|653|113
+Jhikta|550|114

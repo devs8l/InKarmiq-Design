@@ -1,0 +1,282 @@
+|Sausar|Narela|Wardha|Margherita|Bhuragaon|Kuakonda|Baloda|Muktsar|Sendhwa|Khed|Akola|Kaij|Pandhana|Karanja|Hadgaon|Burgampahad|Gossaigaon Pt|Dehradun|Kotdwara|Gajwel|Kosagumuda|Asifabad|Morangi|Bijni Pt|Koteranka|Saikheda|Ashti|Prabhatpattan|Amla|Pandhurna|Katol|Mohkhed|Nagpur Rural|Babulgaon|Yavatmal|Ghaziabad|Gangadhara|Bheemaram|Khair|Jadcherla|Bhoothpur|Ghansawangi|Pathri|Selu|Latur|Palam|Mat|Akkalkot|Baloda Bazar|Arjunda|Dondi|Kanker|Keskal|Durg|Loha|Nanded|Mudkhed|Tanoor|Mukhed|Biloli|Deglur|Naigaon Khairgaon|Pedda Kodapgal|Kangti|Aurad|Nizamsagar|Shankarampet A|Chincholi|Etah|Arni|Dhamangaon Railway|Seloo|Deoli|Hingna|Hinganghat|Mominpet|Sedam|Koilkonda|Bhainsa|Narsapur G|Ichoda|Kelapur|Nagpur Urban|Mauda|Kamptee|Kurai|Koil|Atrauli|Jalesar|Jasrana|Huzurnagar|Burhanpur Nagar|Khandwa|Rehti|Malegaon|Bhatkuli|Nandgaon Khandeshwar|Betul|Bhainsdehi|Amravati|Chandurbazar|Achalpur|Murtijapur|Darwha|Khairlanji|Mohadi|Sakoli|Lakhani|Kuhi|Bhiwapur|Chimur|Pauni|Lakhandur|Brahmapuri|Warora|Bhadravati|Banda|Ner|Kinwat|Gairatganj|Farooqnagar|Parvathagiri|Sindhagi|Adilabad Rural|Wani|Bela|Mangawan|Rampur Naikin|Kalameshwar|Lakhnadon|Maihar|Bhandara|Tirora|Umred|Dhoomakot|Umarkhed|Mudhole|Mugpal|Gandhari|Lingampet|Havelighanapur|Boinpalli|Siddipet Urban|Bhopalpattnam|Sihora|Yevla|Dharangaon|Sillod|Bhokardan|Keolari|Gunderdehi|Ajnala|Goregaon|Kirnapur|Deori|Amalner|Gogaon|Khargone|Aundhi|Suhela|Kharora|Yamkeshwar|Ramnagar|Pottangi|Araku Valley|Hukumpeta|Ananthagiri|Junagarh|Sadar|Thuamul Rampur|Kundura|Munchingi Puttu|Konta|Bade Bacheli|Sukma|Darbha|Burja|Bhikangaon|Sult|Chaukhutiya|Sondawa|Nainital|Bageshwar|Jainti|Shirpur|Magadi|Koratagere|Gondpipri|Dahegoan|Davanagere|Kudligi|Tan Kuppa|Kadur|Chintalamanepally|Dharmapuri|Krishnarajpet|Pandavpura|Akkannapet|Korpana|V Saidapur|Phulambri|Jamner|Hardoi|Bagepalli|Chintamani|Kunigal|Kanakapura|Kadiri|Peddamandyam|Srinivaspur|Chowdepalle|Anekal|Bangarapet|Gudupalle|Ramakuppam|Polur|Porumamilla|Arakonam|Nawadih|Lohardaga|Goilkera|Pandapara|Fategarh|Baudh Sadar
+Burgas|BG||5
+Burgos|ES||5
+Borgerhout|BE||4
+Burgdorf|DE||4
+Burg bei Magdeburg|DE||4
+Burglesum|DE||4
+Bourges|FR||4
+Bourg-en-Bresse|FR||4
+Burgess Hill|GB||4
+Borgo San Paolo|IT||4
+Borgomanero|IT||4
+Burgos|PH||4
+Borgaon|285|1|3
+Bhorgarh|507|2|3
+Borgaon|9|3|3
+Borgolai Grant No.11|391|4|3
+Bhuragaon Rev. Town|545|5|3
+Buragaon EAC|6||3|T
+Burgampahad|689||3|T
+Burgdorf|CH||3
+Burghausen|DE||3
+Bourg-les-Valence|FR||3
+Bourg-la-Reine|FR||3
+Burgersdorp|ZA||3
+Burgam|591|6
+Burgahan|408|7
+Bura Gujar|478|8
+Borghat|532|9
+Borgbar|79|10
+Borgaon Manju|350|11|||बोरगाँव मंजु
+Borgaon Manju|350|11|||बोरगाँव मंजु
+Borgaon Buzurg|297|12
+Borgaon|253|13
+Borgaon|9|14
+Borgaon|121|15
+Borgaon|764
+Borgampad|689|16
+Bhauraguri|389|17
+Bhurgaon|569|18
+Borgaon|240|19
+Boragpalli|677|20
+Borgam|551|21
+Burgguia|707|22
+Borghoria|385|23
+Borgaon|546|24
+Baur Gali|87|25
+Bhaurgarh|120|26
+Borgaon|9|27
+Borgaon|315|28
+Borgaon|315|29
+Borgaon|285|30
+Bhorgadh|481|31
+Borgaon|285|32
+Borgondi|481|31
+Borgaon|481|31
+Borgaon Khurd|285|1
+Borgaon|481|33
+Borgaon|1|34
+Borgaon|1|35
+Bhurgarhi|237|36
+Burgapalli|182|37
+Burgapalli|683|38
+Bhurgarhi|349|39
+Burgupalli|150|40
+Burgupalli Tanda|150|41
+Borgaon Tanda|362|42
+Borgaon Khurd|362|42
+Borgavhan|106|43
+Borgaon Jahagir|106|44
+Borgaon Tanda|367|45
+Borgaon|106|46
+Bhurgarhi|139|47
+Boregaon|44|48
+Borgaon|44|48
+Burgahan|652|49
+Borgahan|653|50
+Borgaon|653|51
+Borgaon|394|52
+Borgaon|654|53
+Boregaon|257|54
+Borgaon|121|55
+Borgaon Telango|121|56
+Borgaon Nandari|121|57
+Borgaon|691|58
+Borgaon|121|59
+Borgaon|303
+Borgaon|121|60
+Borgaon|121|61
+Borgaon Thadi|121|62
+Burgapalli|685|63
+Borgi Tanda|678|64
+Borgi|678|64
+Borgi Janwada|303|65
+Burgul|685|66
+Burgupalli|137|67
+Burgpalli|229|68
+Bhurgarha|250|69
+Borgaon|1|70
+Borgaon|479|71
+Borgaon Savli|9|3
+Borgaon Nandora|9|72
+Borgaon|9|73
+Borgaon|481|74
+Borgaon|9|72
+Borgaon|9|75
+Burgapalli|676|76
+Buragapalli|229|77
+Burgupalli|150|78
+Boregaon|691|79
+Burgapalli|691|80
+Boregaon|354|81
+Borgaon|1|82
+Borgapur|481|83
+Borgaon|481|84
+Borgaon|481|85
+Borgaon|62|86
+Bhuragarhi|349|87
+Burhagaom|349|88
+Bhurgadda|250|89
+Bhurgadda|470|90
+Burgugadda|675|91
+Borgaon|533|92
+Borgaon Khurd|253|93
+Borghati|63|94
+Borgaon|361|95
+Borgaon|479|96
+Borgaon|479|97
+Borgaon|315|98
+Borgaon|315|99
+Borgaon|479|100
+Borgaon Mohan|479|101
+Borgaon Peth|479|102
+Borgaon Talni|479|102
+Borgaon Dori|479|102
+Borgaon|350|103
+Borgaon Khurd|350|11
+Borgaon|1|104
+Bhaurgarh|335|105
+Borgaon|313|106
+Borgaon|313|107
+Borgaon|313|108
+Borgaon|481|109
+Borgaon|481|110
+Borgaon|587|111
+Boregaon|587|111
+Borgaon Buzurg|313|112
+Borgaon|313|112
+Borgaon|313|113
+Borgaon|587|114
+Borgaon|587|115
+Borgaon Bhonsle|587|115
+Borgaon|587|116
+Bhuragarh|330|117
+Borgaon|1|118
+Borgaon|121|119
+Burhaganj|88|120
+Burgul|376|121
+Burgumdla|10|122
+Borgi|302|123
+Borgaon|354|124
+Borgaon|1|125
+Borgaon|354|126
+Burhgawan|78|127
+Burhgauna|55|128
+Borgaon|481|129
+Bhorgarhi|62|130
+Burhagar|65|131
+Borgaon|313|132
+Borgaon|365|133
+Borgaon|481|134
+Borgaon Majra|481|134
+Buragarh|240|135
+Borgaon|1|136
+Borgaon|691|137
+Borgaon|115|138
+Burgul|685|139
+Burguda|685|140
+Burgapalli|137|141
+Burgapalli|679|142
+Burgapalli|677|143
+Burguda|586|144
+Buragarh|210|145
+Borgaon|482|146
+Borgaon Khurd|205|147
+Borgaon Budrukh|205|147
+Borgaon|480|148
+Borgaon Sarvani|480|148
+Borgaon|362|149
+Borgaon Taru|362|149
+Bhorgondi|62|150
+Borgahan|653|151
+Bhure Gil|342|152
+Borgaon|365|153
+Borgaon|335|154
+Borgaon|365|155
+Borgaon|205|156
+Borgaon|529|157
+Borgaon|529|158
+Boregaon|747|159
+Bhaurgarh|652|160
+Burgahan|89|161
+Burgaon|240|162
+Burgaon|240|19
+Buragaura|325|163
+Burgalpadu|168|164
+Burgaput|734|165
+Burgal|734|166
+Burga|734|167
+Burguvayi|689
+Boreguda|190|168
+Boreguda|190|169
+Boreguda|190|170
+Boraguda|168|171
+Burgam|734|172
+Burgudem|658|173
+Burgalanka|658|173
+Boragapara|591|174
+Burgudem|658|175
+Borguda|658|175
+Burgihat|320|176
+Burgatekra|658|175
+Boragavalasa|40|177
+Burgapalle|178
+Borgaon|529|178
+Borgaon|346|179
+Boragaon|346|180
+Boragoan|346|180
+Burgaon|580|181
+Borgaon|124|182
+Burgad|450|183
+Burguna|450|183
+Borgaon|450|183
+Bhurgaon|450|183
+Boragaon|346|184
+Borgaon|262|185
+Borgondanpalya|495|186
+Buraganahalli|24|187
+Borgaon|587|188
+Borgaon|707|189
+Boragondanahalli|438|190
+Boragatta|761|191
+Burh Gijoi|238|192
+Boraganhalli|284|193
+Burgudem|707|194
+Burgapalli|690|195
+Boregaudanahalli|140|196
+Boregaudanahalli|140|197
+Burgapalli|677|198
+Borgaon|587|199
+Burgupalli|182|200
+Borgaon|480|201
+Borgaon Kasari|480|148
+Borgaon Khadak|362|149
+Borgaon Budrukh|205|202
+Borgaon Khurd|205|202
+Burgahna|220|203
+Borgaon|775
+Buragamadaga|491|204
+Buragamakanhalli|491|205
+Boregowdanpalya|24|206
+Boregaudandoddi|495|207
+Buragapalle|758|208
+Boragantlapalle|736|209
+Buragamakalapalli|170|210
+Buragalavandlapalle|281|211
+Buragkunte|328|212
+Buragkonte|328|212
+Buragmakanhalli|170|213
+Buragalapalli|281|214
+Buragamakulapalli|281|215
+Burgur|430|216
+Buragamanupalle|278|217
+Buragamanimottur|720|218
+Burgora|446|219
+Burgaon|399|220
+Burguan|52|221
+Borhagarh|179|222
+Boragaon|555|223
+Buragora|556|224
+Bhuragaon|545|5
+Borgaon|481|83

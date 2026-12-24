@@ -1,0 +1,361 @@
+|Ghaghra|Patran|Gagret|Srinagar North|Khargone|Sakola|Kandhar|Jirapur|Jhalrapatan|Ajnala|Ghanghata|Kadam|Basanti|Narbal|Mandi|Dansal|Gharaunda|Un|Talera|Satpuli|Merta|Kalyanpur|Khanna|Bhogaon|Sanganer|Rajgarh|Ghograpar Pt|Manasa|Manora|Belpara|Mansa|Koteranka|Lolab|Chhatri|Fazilka|Gidderbaha|Malout|Nankhari|Kalbog|Pachhad|Mulana ST|Viratnagar|Ramgarh|Saharanpur|Nagina ST|Silwani|Gadarwara|Ladpura|Umreth|Tapa|Jagraon|Phillaur|Meerut|Gautam Budh Nagar|Sangrur|Joshimath|Khanpur|Atru|Chhipabarod|Jintur|Samrala|Khamanon|Chamkaur Sahib|Guhla|Patiala|Ambala|Rajpura|Pahari|Deeg|Loha|Naigaon Khairgaon|Fatehabad|Jabalpur|Jasrana|Shikohabad|Ghatigaon|Punahana|Chhibramau|Chandampeta|Rasulabad|Phulpur|Sevrai|Mohania|Dudhi|Obra|Nagaruntari|Sagma|Bhawnathpur|Fatehpur|Pandu|Bishrampur|Gandimaisamma Dundigal|Rajendranagar|Baraily|Nagarkurnool|Maddur|Jawa|Badlapur|Jaunpur|Mariahu|Pawai|Kothi|Mirzapur|Pindra|Lalganj|Loharu|Sarai|Koraon|Machhlishahr|Boniyar|Vijayraghavgarh|Kanpur|Umarkhed|Tarabganj|Gunnaur|Amethi|Surankote|Itwa|Bansi|Shopian|Mahore|Thuroo|Akbarpur|Basti|Campierganj|Maharajganj|D H Pora|Mehdawal|Sahjanwa|Burhanpur|Chauri Chaura|Deoria|Rudrapur|Gool|Banihal|Panchari|Kokernag|Belthara Road|Mughalmaidan|Manpur|Gangath|Pathankot|Indora|Tarn Taran|Mandla|Dhamtari|Kalanaur|Khadur Sahib|Baba Bakala|Sojat|Jalandhar II|Mukerian|Dasua|Khairagarh|Hoshiarpur|Atholi Paddar|Pangi|Churah|Pukhri|Chamba|Saho|Bhattiyat|Shahpur|Pushparajgarh|Bharmour|Kangra|Dharmsala|Baijnath|Panchrukhi|Haripur|Kawardha|Garhshankar|Thural|Dhira|Tira Sujanpur|Nadaun|Baroh|Tikken|Padhar|Balh|Sundarnagar|Phooliya Kalan|Daurakochali|Behat|Moman Badodiya|Mawana|Palwal|Kharsia|Tonk Khurd|Ramnagar|Doraguda|Bishamakatak|Konta|Pachore|Sult|Behea|Arrah|Betalghat|Someshwar|Chapra|Garud|Gaunaha|Ajmer|Mandal|Madhubani|Tamkuhi Raj|Rashmi|Sikanderpur|Dhaulchhina|Lasadiya|Dhariawad|Pati|Ramgarhwa|Raxaul|Bareilly|Ballia|Makhdumpur|Sasaram|Dinara|Bansdih|Barhampur|Manatu|Chewara|Sheikhpura|Tirthalli|Asifabad|Sirdala|Hunsur|Jainagar|Bakhri|Murliganj|Misrikh|Sherghati|Raniganj|Araria|Sonepur|Mandro|Litipara|Hiranpur|Mohammad Bazar|Pakaur|Murarai II|Rahui|Champawat|Mohammdi|Gudibanda|Panyam|Nagri|Khunti|Murhu|Patratu|Ormanjhi|Kanke|Gomia|Gola|Rahe|Peterwar|Bagmundi|Manoharpur|Bandgaon|Chatra|Gogri|Sarath|Bishunpur|Latehar|Raidih|Sisai|Tandwa|Bero|Kurdeg|Kamdara|Kuchai|Chakradharpur|Ichagarh|Chaibasa|Tantnagar|Adityapur Gamharia|Ghagarbeda|Kundheigola|Kanjipani|Parajang|Raruan|Karanjia|Daru|Tisri|Dhanwar|Markacho|Bagodar|Suriya|Dumri|Deori|Chakai|Bengabad|Jujomura|Phulabani|Bhanjanagar|Banigochha
+Gagnoa|CI||5
+Gaggenau|DE||4
+Gagny|FR||4
+Gagarin|RU||4
+Gage Park|US||4
+Gagarin Shahri|UZ||4
+Ghaghra|447|1|3
+Ghagga|104|2|3
+Gaganbawada|169||3|T
+Ghagwal|597||3|T
+Gagny|CI||3
+Gagret|444|3|2
+Gagarzoo|39|4|2
+Ghegava|529|5
+Ghaghra|742|6
+Ghagardarwadi|121|7
+Gagurni|86|8
+Gagraun|198|9
+Gaggo Mahl|342|10
+Gagargarh|634|11
+Gagaldubi|158|12
+Gagramari|501|13
+Gagribal|39|4
+Gagharpur|584|14
+Gagrian|611|15
+Gagahpur|202|16
+Gagsina|181|17
+Gagor|699|18
+Gagos|292|19
+Ghaghsi|240|20
+Gagrana|125|21
+Gaga|661|22
+Gaggar Mazra|153|23
+Gagarpur|146|24
+Gegha|208|25
+Gagarwas|280|26
+Gagnikhat|390|27
+Gaganyakhedi|528|28
+Ghaghara|454|29
+Ghagara|334|30
+Gaguwala|517|31
+Gagrot|87|32
+Gagal|641|33
+Gagan|143|34
+Gaganke|520|35
+Ghagga|478|36
+Gaggar|478|37
+Ghaghalti|53|38
+Gagar|53|39
+Gagar Shakol|51|40
+Gaganheri|344|41
+Gagarkal ki Dhani|208|42
+Ghegholi|345|43
+Ghaghond|72|44
+Ghaghas|626|45
+Gagaur|280|26
+Gaganwara|88|46
+Ghagrola Kalan|120|47
+Ghagrola Khurd|120|47
+Ghagtana|167|48
+Ghagartalai|285|49
+Gaganwara|120|47
+Ghagrola|120|47
+Gagewal|519|50
+Gag Kalan|153|51
+Gagra|153|51
+Gag|193|52
+Gagaul|136|53
+Ghaghaula|563|54
+Gaggarpur|67|55
+Ghagria|287|56
+Ghaghravta|198|57
+Ghaghonya|442|58
+Gagchana|442|59
+Gagadgavhan|106|60
+Gagadgavhan Tanda|106|60
+Gagra|153|61
+Gagarwal|477|62
+Gagun|75|63
+Gagarpur|607|64
+Gagrola|104|65
+Ghagru|344|66
+Ghaggar Sarai|104|67
+Ghaghwari|312|68
+Ghaghor|312|69
+Ghagdarwadi|121|70
+Gaglegaon|121|71
+Ghagpura|353|72
+Gagritola|210|73
+Ghaghau|470|74
+Gagai|470|75
+Ghaghau|470|75
+Ghegholi|224|76
+Gagarbas|626|77
+Gagin|471|78
+Gagillapuram|122|79
+Ghagu|464|80
+Ghagau|470|74
+Gagaur|348|81
+Gagaran|236|82
+Gheghia|544|83
+Ghagra|624|84
+Ghaghiya|624|85
+Ghaghara|458|86
+Gagariaghat|458|86
+Ghaghari|458|87
+Ghaghara|458|88
+Ghaghaura|245|89
+Gagankeri|110|90
+Ghaghua|110|91
+Gagilapur|682|92
+Gaganpahad|376|93
+Gaganwara|88|94
+Gagalpalli|681|95
+Gagilapuram|677|96
+Gagahana|78|97
+Ghaghauli|245|89
+Ghagarpara|200|98
+Gaeghat|200|99
+Gagaura|200|100
+Gagota|107|101
+Gagowah|65|102
+Gaganda|210|73
+Ghagharpur|200|100
+Gago|135|103
+Gag Kalan|13|104
+Gag Khurd|13|104
+Gagari|135|105
+Gagarwas|306|106
+Ghaghitola|622|107
+Ghagsahi|348|108
+Ghagaria|200|109
+Gegason Khurd|92|105
+Gegason|92|105
+Ghagsi|325|89
+Gagarhil|324|110
+Ghagharaunta|543|111
+Ghaghu Khera|186|112
+Gaganmal|1|113
+Ghagra|233|114
+Ghag Semar|702|115
+Ghaghu Ghar|700|116
+Gagar Bhata|611|117
+Gagapur|359|118
+Ghaghuwa|359|119
+Gagiriu|621|120
+Gagar Mandu|614|121
+Gagar|614|122
+Ghaghupur|461|123
+Gagar Gadh|319|124
+Gagar Gadn|634|11
+Gagargarh|319|124
+Gagarwain|780
+Ghaghwa|231|125
+Ghagharua Kharesri|465|126
+Ghagharua|465|126
+Gagar Mandu|596|127
+Ghaghra|634|128
+Ghaghsara|231|129
+Gagor|337|130
+Gagra|231|131
+Gagrade|269|132
+Gaeghat|269|133
+Gaghar|613|134
+Gagarsola|613|134
+Gagar|613|134
+Gagarmandu|613|135
+Gagarnag|613|135
+Gaganpur|22|136
+Gaegarmandu|340|137
+Ghaghila|332|138
+Gagarinmar|585|139
+Ghagrar|559|140
+Gagwal|188|141
+Gagroli|523|142
+Gagwal|188|143
+Gagnara|188|89
+Gagar Mal|342|10
+Gaggobua|524|144
+Ghagha Tola|142|145
+Ghagha|142|145
+Gagra|393|146
+Gaggar|342|10
+Gagowali|226|147
+Ghagge|524|148
+Gagrewal|524|148
+Gaggarbhana|342|149
+Gagora|109|150
+Ghag|193|151
+Ghagratola|774
+Gaganji-ka-Thala|215|152
+Ghagowal|215|152
+Gag Sultan|215|153
+Gag Jallo|215|153
+Ghagra|743|154
+Gaggar|215|152
+Gagnuli|215|155
+Gagyot|585|156
+Gagot|585|156
+Gagoi Adwar|288|157
+Gagrun|288|158
+Gegana|288|159
+Gagla|288|160
+Ghagrauta|288|161
+Ghagar|288|162
+Gagal|188|163
+Gagratola|582|164
+Gaglas|288|165
+Ghagratola|582|164
+Gagal|188|166
+Gagli|188|167
+Gagaur|325|89
+Gagal|288|165
+Gagoti|188|168
+Gagahan|188|169
+Gager|188|170
+Gegra|412|171
+Gagun Guruki|215|172
+Ghagon|215|172
+Ghaghait|188|173
+Gagoti|188|174
+Gagla|222|175
+Gagal|222|176
+Gaglu|188|177
+Gaggwan|143|178
+Ghagwana|143|179
+Ghagtian|143|179
+Gagal|143|180
+Gagwahan|143|181
+Gegua|308|182
+Ghagri|624|84
+Ghaghra|651|183
+Ghagrauli|72|184
+Gagornikhera|59|185
+Gagsauna|136|186
+Ghagaut|609|187
+Ghaghra|90|188
+Gagurnia|268|189
+Gagaura|325|190
+Gagiapur|325|190
+Gagdakuti Koral|404|191
+Gaganamoti|404|192
+Gaganpalli|658|193
+Gager|86|194
+Gagin|346|195
+Ghagha|305|196
+Gheghta|305|197
+Ghagroti|124|198
+Gagil|346|199
+Gheghta|66|200
+Gagrigal|450|201
+Gheghaulia|105|202
+Gegal|351|203
+Gegas|308|204
+Ghaghwa|105|205
+Gagalwa|360|206
+Gegpura|282|207
+Gaeghat|332|208
+Gagair|346|209
+Ghagwa Jagdish|360|206
+Ghagri|23|210
+Gagri|497|211
+Gagar|451|212
+Gagurayat|95|213
+Ghagar|95|214
+Gaegattha|322|215
+Ghagarauli|332|216
+Ghaghan Bigha|406|217
+Gaeghat|76|218
+Gaganpurwa|76|219
+Gaeghat|332|220
+Gaeghat|407|221
+Ghaghri|110|222
+Gagaura|459|223
+Gagari|459|224
+Gagoli|58|225
+Ghagarugura|707|226
+Ghaghat|119|227
+Gagenahalli|127|228
+Ghaghdih|594|229
+Ghaghara|318|230
+Ghagha|372|231
+Ghagpur|47|232
+Ghaghpur|47|232
+Ghaghar|238|233
+Ghaghri|238|233
+Ghaghri|373|234
+Ghaghri|373|235
+Gheghata|66|236
+Ghagra|456|237
+Ghagra Chhota|457|238
+Ghagra Bara|457|238
+Ghagorjani|457|239
+Ghaga|296|240
+Gaganpahari|457|241
+Gaganpur|296|242
+Gaganpura|123|243
+Ghagal|451|244
+Gaghpur|175|245
+Geggilarallahalli|491|246
+Gaggaturu|748|247
+Gagitoli|81|248
+Ghagra|618|249
+Ghagra|618|250
+Ghaghra|632|251
+Gegda|632|251
+Gagari|81|252
+Gagi|81|253
+Ghagratoli|618|249
+Gagli|446|254
+Ghaghra|632|255
+Ghaghradih|81|256
+Gagi|446|257
+Gagi|93|258
+Ghagra|52|259
+Ghaghari|618|250
+Ghagri|52|260
+Ghaghratanrtola|589|261
+Gagaut|413|262
+Ghagarjori|557|263
+Ghaghar|410|89
+Ghaghra|447|264
+Ghaghri|398|265
+Ghaghratoli|447|266
+Ghaghra|447|267
+Ghaghra|589|268
+Ghagratoli|454|29
+Ghagra|454|29
+Ghaghra|81|269
+Ghagmundatoli|395|270
+Gagiatoli|447|271
+Gagamarcha|455|272
+Ghagra|52|260
+Ghagra|52|273
+Ghagri|455|274
+Ghagri|52|275
+Ghagra|52|276
+Ghagi|455|277
+Ghagarbera|138|278
+Ghagra|599|279
+Ghagra|179|280
+Ghagramunda|263|281
+Ghagi|138|282
+Ghagarda|138|283
+Ghaghra Khurd|218|284
+Ghaghra|235|285
+Gagartoli|235|286
+Gaganpur|235|286
+Gagresingha|594|287
+Ghaghra|235|288
+Ghagratanr|235|289
+Gagodih|235|290
+Ghagra|235|291
+Ghagara|549|292
+Ghagra|235|293
+Gagarbahal|68|294
+Gagarpadar|402|295
+Gagaripodoro|241|296
+Ghagaragupa|555|297
+Ghagarbeda|138|278

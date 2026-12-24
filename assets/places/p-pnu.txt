@@ -1,0 +1,169 @@
+|Thalassery|Anklesvar|Loha|Mohol|Penumuru|Tadepalle|Karapa|Penuganchiprolu|Kherwara|Barabani|Dhaulchhina|Deeg|Dhami|Bilgram|Chhatarpur|Salumbar|Jawad|Chachyot|Aut|Bagshad|Nihri|Ani|Kotgarh|Junga|Nankhari|Rampur|Solan|Theog|Pachhad|Ronhat|Kalsi|Gharaunda|Pipariya|Sangod|Ludhiana West|Bhopalpattnam|Joura|Bhawanigarh|Patiala|Mahur|Shadhora|Gaurihar|Kheragarh|Mehgaon|Datia|Akot|Daryapur|Robertsganj|Pauni|Nagbhid|Mothkur|Kalameshwar|Shahganj|Ghorawal|Thakurdwara|Tiloi|Rajapur|Narwal|Kaiserganj|Bisauli|Thailisain|Chail|Soraon|Wajedu|Ramkote|Kanadiya|Baba Bakala|Churah|Chamba|Amet|Baroh|Rewalsar|Ghumarwin|Phooliya Kalan|Shimla Rural|Gangavaram|Mandavalli|Burgampahad|S Rayavaram|Gampalagudem|Kalyanasingpur|Seskhal|Bishamakatak|Duggirala|Narayanpatana|Pachipenta|Bobbili|Katekalyan|Therlam|Palakonda|Gurla|Rajam|Kothuru|Seethampeta|Ponduru|Nellore Rural|Gummidipoondi|Danta|Desuri|Ranikhet|Nainital|Garud|Railmagra|Kapkot|Pati|Idar|Ramagiri|Chennekothapalle|Bagepalli|Gondpipri|Manvi|Krishnagiri|Vatakara|Thamarassery|Bhatkal|Kahalgaon|Valigonda|Shahabad|Hardoi|Penumantra|Denkanikottai|Kondapuram|Pennagaram|Marripudi|Rapur|Buchireddipalem|R K Pet|Yerpedu|Vijayapuram|Kunnathunad|Karthikappally|Thiruvananthapuram|Latehar|Natham|Pavagada|Khandapada|Lakshmipur|Jujomura|Naktideul|Phulabani|Phiringia|Chakapada
+Phnom Penh|KH||7
+Pano Aqil|PK||5
+Penukonda|758||4
+Penugonda|7||4
+Panorama Hills|CA||4
+Fano|IT||4
+Fenoarivo Atsinanana|MG||4
+Panuco|MX||4
+Panauti|NP||4
+Panauti|NP||4
+Panoor|289|1|3
+Penumuru|281||3|T
+Penuballi|178||3|T
+Panorama|GR||3
+Fenoarivo Be|MG||3
+Penonome|PA||3
+Phanom Sarakham|TH||3
+Panoli|311|2|2
+Penur Buzurg|121|3
+Penur|44|4
+Penumur|281|5
+Penumaka|227|6
+Penuguduru|756|7
+Penuganchiprolu|750|8
+Panuva|23|9
+Panuria|709|10
+Panuanaula|346|11
+Panhori|312|12
+Panoi|53|13
+Panog|53|13
+Panaura|220|14
+Panautha|286|15
+Panod|23|16
+Panoli|528|17
+Panukhri|143|18
+Panao|143|19
+Panotar ki Dhar|143|20
+Phanaula|143|21
+Paneo|163|22
+Paneoli|53|23
+Panokhal|163|22
+Phaneot|53|24
+Panoli|53|25
+Panori|53|26
+Panuh|45|27
+Panoli|53|28
+Panor|51|29
+Panog|51|30
+Panuwa|569|31
+Panauri|181|32
+Panori|216|33
+Panohera|167|34
+Panohar|153|35
+Penukuduru|586|36
+Pannu ka Pura|131|37
+Panuan|67|38
+Panaundian|104|39
+Panola|121|40
+Panauwa|542|41
+Panuwa|286|42
+Panauta|353|43
+Panaua|307|44
+Panuha|270|45
+Panori|350|46
+Panora|479|47
+Pannuganj|624|48
+Panaora|624|48
+Fanoli|313|49
+Panoli Mendha|587|50
+Panoli|587|50
+Panukabanda|694|51
+Pan Ubali|481|52
+Panauli|200|53
+Panauli|624|54
+Panuwala|132|55
+Panhona|700|56
+Panauti|565|57
+Panauri|186|58
+Panu Purwa|336|59
+Panori|295|60
+Panau|240|61
+Pannoi|558|62
+Pannupur|348|63
+Penugolu|727|64
+Panoli|180|65
+Panor|211|66
+Pannuan|342|67
+Phanaota|288|68
+Panola|288|69
+Panotiya|443|70
+Panol|188|71
+Panaul|143|72
+Panolu|143|72
+Panoh|298|73
+Panotia|308|74
+Panog|53|75
+Panukuratipalem|734|76
+Penumakalanka|741|77
+Penupaka|689|78
+Penugollu|735|79
+Penugolanu|750|80
+Penupaska|404|81
+Panubadi|404|82
+Pannuguda|404|83
+Penumuli|227|84
+Panubadi|168|85
+Panukuvalasa|753|86
+Panukuvalasa|377|87
+Penugundi|591|88
+Panukuvalasa|377|89
+Panukuvalasa|753|90
+Penubarti|377|91
+Penubaka|377|92
+Penugotivada|40|93
+Panukuvalasa|753|94
+Penubarti|40|95
+Penubarti|118|96
+Pannur|422|97
+Panudra|331|98
+Panota|109|99
+Panor|346|100
+Panota|124|101
+Panothal|450|102
+Panotia|443|103
+Panaur|450|104
+Panu ka Ghara|23|16
+Panauli|451|105
+Panota|295|60
+Panol|74|106
+Penubolu|758|107
+Penukondavanipalle|758|108
+Penumale|491|109
+Panora|587|110
+Pannuru|91|111
+Penumada|162|112
+Panur|289|1
+Panothu|165|113
+Panur|165|114
+Pennupal|18|115
+Pannu Chak|314|116
+Panumativanigudem|694|117
+Panaura|220|118
+Panuan Bar|220|119
+Penumantra|7|120
+Pnunsainandoddi|487|121
+Penuzuvvi|278|122
+Pannurnattam|265|123
+Pannuru|98|124
+Penuballigopasamudram|118|125
+Penuballi|118|126
+Pannuru|422|127
+Penumallam|759|128
+Penumallamkattubadipalem|759|128
+Pannuru|281|129
+Pannorkod|251|130
+Panur Vadakkumbhagam|347|131
+Panur|347|131
+Panur|473|132
+Panutoli|398|133
+Pannuvarpatti|488|134
+Pennobanahalli|24|135
+Panusahupatna|555|136
+Panot|549|137
+Panupali|68|138
+Panunali|68|139
+Penupara|402|140
+Penupara|402|141
+Panurusai|402|142

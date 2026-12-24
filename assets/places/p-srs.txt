@@ -1,0 +1,335 @@
+|Bhomag|Bhatgaon|Banmankhi|Nowgong|Tushura|Nakur|Kapadvanj|Visavadar|Anand Rural|Isagarh|Sardarshahar|Laroka|Hindoli|Maheshwaram|Etawah|Takha|Bhind|Kalpi|Tahrauli|Bahal ST|Manasa|Balangir|Pehowa|Khanpur ST|Balsamand ST|Barwala|Ani|Fazilka|Faridkot|Nirmand|Rohru|Narag|Pachhad|Dadahu|Kalsi|Bamanwas|Todabhim|Tiosa|Sausar|Vijaynagar|Badoda|Rai ST|Jahazpur|Aonla|Sarwar|Chirawa|Murar|Partur|Dera Bassi|Ambala Cantonment|Mathura|Aland|Khurja|Masturi|Palari|Mahavan|Panagar|Sahawar|Koil|Sirsaganj|Amarwara|Ambah|Kiraoli|Chanderi|Kaimganj|Kurai|Rupbas|Tilhar|Joura|Kailaras|Sepau|Karahal|Sawayajpur|Shahabad|Raghogarh|Suthaliya|Orai|Akbarpur|Jasrana|Moth|Rath|Gaurihar|Khaga|Khirkiya|Jaunpur|Ichhawar|Saidpur|Mugalsarai|Sadar|Porsa|Chunar|Karera|Datia|Bhander|Nandgaon Khandeshwar|Mangrulpir|Obra|Prithvipur|Talbehat|Naraini|Bardiha|Ranka|Raisen|Lonar|Bela|Beohari|Kareli|Patti|Badlapur|Tendukheda|Pawai|Lakhnadon|Ghansaur|Marihan|Bahari|Singrauli Nagar|Bhiwani|Mariahu|Dhaurahara|Payagpur|Nawabganj|Haidergarh|Birsinghpur|Bakshi Ka Talab|Narwal|Hingoli|Ramsanehighat|Sahaswan|Chassana|Manjhanpur|Syalde|Milkipur|Bikapur|Faizabad|Harraiya|Jaisinghpur|Kadipur|Nizamabad|Muhammadabad Gohna|Khajni|Allapur|Bansgaon|Gola|Ghosi|Rudrapur|Panchari|Bhagwah|Murwara Or Katni|Sleemnbad|Doda|Kundam|Shahpura|Manpur|Guruharsahai|Bara|Kushalgarh|Keolari|Niwas|Dhamtari|Bichhiya|Birsa|Sultanpur Lodhi|Gurdaspur|Lanji|Dharamkot|Pasan|Sakri|Premnagar|Kasdol|Malkharoda|Lakhimpur|Bajag|Pushparajgarh|Fatehpur|Palampur|Lormi|Thural|Dharmpur|Rewalsar|Hurda|Deoli|Fatepura|Sajjangarh|Jangla|Mori|Susner|Sardhana|Adbhar|Moman Badodiya|Padmapur|Satpuli|Pusour|Bargarh Sadar|Ukhimath|Rampur|Jharsuguda|Bheden|Biramaharajpur|Ramnagar|Mahasi|Salon|Musafirkhana|Hukumpeta|Siwan|Munchingi Puttu|Gunupur|Pachipenta|Regidi Amadalavalasa|Kasinagar|Sarangpur|Pachore|Kadana|Santrampur|Arrah|Paliganj|Dohad|Peesangan|Almora|Naubatpur|Sonkatch|Kekri|Barauli|Basantpur|Motihari|Faridpur|Khatima|Itarhi|Hariharganj|Kadur|Dahegoan|Muhra|Pandaul|Chautham|Sikandra|Misrikh|Kutumba|Jalalgarh|Litipara|Kathikund|Shikaripara|Nalhati I|Raja Pakar|Shahjahanpur|Hardoi|Ramapuram|Yerpedu|Nagari|Lapung|Khunti|Sonua|Champua|Jagannathpur|Palojori|Thethaitangar|Bolba|Kamdara|Laikera|Sirkali|Kendujhar Sadar|Baria|Kendujhar Town|Turumunga|Karanjia|Patana|Ghatgaon|Narasinghpur|Domchanch|Jhajha|Chakai|Tikaetpali|Debagarh|Phiringia|Baudh Sadar|Saraswati Nagar ST
+Serres|GR||4
+Sarasota|US||4
+Saraswati|419||3|T
+Saraswati Vihar|512||3|T
+Saraswati Nagar ST|638||3|T
+Serasa|BN||3
+Sarstedt|DE||3
+Sersandu|614|1
+Sarsiwa|755|2
+Sarsi Istamrar|94|3
+Sarseir|286|4
+Sarsbal|334|5
+Sarsawa|72|6
+Sarsan|176|7
+Sarsai|192|8
+Sarsa|405|9
+Saraskheri|542|10
+Sarsar|280|11
+Sarsala|87|12
+Sarsod|292|13
+Saraswatiguda|376|14
+Sarsai Helu|249|15
+Sarsai Nawar|249|16
+Sarsai|307|17
+Sarsai|206|18
+Sarsainra|197|19
+Sarsi|306|20
+Sarsi|528|21
+Saraspita|334|22
+Sarsa|161|23
+Sarsadh|43|24
+Sarsana|217|25
+Sarsaud|217|26
+Shershapanvi|163|27
+Sareshwala|520|28
+Sher Singhwala|247|29
+Sharshao|163|30
+Seras|53|31
+Sarsu|51|32
+Sersheog|51|33
+Sarsu|51|34
+Sarsona|569|35
+Sarsali|64|36
+Sarsena|441|37
+Sarsi|479|38
+Sarasaori|285|39
+Sarsau|74|40
+Sarsali|421|41
+Sersa|43|42
+Sarsia|308|43
+Saraspur|322|44
+Sarsunda|351|45
+Shersingh ki Dhani|196|46
+Saraspura|224|47
+Shreshti|362|48
+Shreshti Tanda|362|48
+Sarsini|521|49
+Sarseri|344|50
+Sersa|139|51
+Sarsana|217|26
+Sarsamba|229|52
+Sarsal|294|53
+Sarseni|299|54
+Sarseni|652|55
+Saras|139|56
+Sarsuwan|210|57
+Sarsawan|612|58
+Sarsaul|349|59
+Sarsauli|470|60
+Sarasdol|285|61
+Sarsai Ban|612|58
+Sarsai Naro|612|58
+Sarset|612|58
+Sarsi|131|62
+Sarsa|353|63
+Sarsela|542|64
+Sarsa|246|65
+Sarasdol|62|66
+Sarsonda|312|67
+Sarsawa|60|68
+Sarsaini|131|69
+Saraswahi ka Pura|131|70
+Sarsa|440|71
+Sarsilli|421|72
+Sarsai|220|73
+Saresar|220|73
+Sarsi|220|74
+Sarsahela|228|75
+Sarsiabe|86|76
+Sarsela|206|18
+Sarsokhi|206|77
+Sarsi|464|78
+Sarsaila|470|79
+Sersa|197|80
+Sarsai|223|81
+Sarsenda|223|81
+Sarsand|286|82
+Sarsand|773
+Sarsauli|245|83
+Sarsud|535|84
+Sarsaunda|200|85
+Saras|63|86
+Sarsai|236|87
+Saresar|566|88
+Sarsaul|13|89
+Saraskapura|131|90
+Sarsa|135|91
+Sarsod|57|92
+Sarsona|57|92
+Sersa|270|93
+Sarsai|270|94
+Sarsi|479|95
+Sarsiboth|361|96
+Sarsa|624|97
+Sarsaura|728|98
+Sarsenr|157|99
+Sarsuwah|330|100
+Sarsatia|458|101
+Serasam|458|102
+Sarsoda|88|103
+Sarswati|293|104
+Sarsana|354|105
+Sarsi|61|106
+Sarasdol|120|107
+Sarsala|120|107
+Sarsi Dih|97|108
+Sarsi|97|108
+Sarsi Kham|97|108
+Sarsatpur|97|108
+Sarsara|200|109
+Sarsaila|274|110
+Sarasbagli|274|110
+Sarsela|107|111
+Sarasdol|62|112
+Sarsaundi|13|89
+Sarsawabar|135|91
+Sarasdol|62|113
+Sarsawa|135|114
+Sarson|135|114
+Sarsa|55|115
+Saraswah|622|116
+Sarsa Ghogra|306|117
+Sar Sara Muafi|200|118
+Sar Sara Khas|200|118
+Sarsawa|175|119
+Sarsa|336|120
+Sarsaundi|325|121
+Sarsanda|325|121
+Sarsa|325|122
+Sarsaha|65|123
+Sarsai Khurd|245|83
+Sarsai Buzurg|245|83
+Sarsawa|154|124
+Sarsi|186|125
+Sarsam Khurd|363|126
+Sarsam Buzarg|363|126
+Sarsa|325|127
+Sarsotha|295|128
+Sarsot|614|129
+Sarsawan|558|130
+Sarson Malla|346|131
+Sarson Talla|346|131
+Sarsonpur|248|132
+Saresar|248|133
+Sara Sura|248|133
+Sarsinda|248|134
+Sarsua|248|133
+Sarsaraon|319|135
+Sarsi|319|135
+Sarsarah|319|135
+Saresar|38|136
+Sarsawa|38|137
+Sarsena Khalsa|337|138
+Sarsia|319|135
+Sarsena|466|139
+Sarsai Kasht Pathak|231|140
+Shershiampur|461|141
+Sarsopar|231|142
+Sarsara Buzurg|231|143
+Sarsara Khurd|231|143
+Sarason|466|144
+Sarhasbah|269|145
+Sarsala|22|146
+Saras|581|147
+Sarswahi|210|57
+Saraswahi|543|148
+Saraswahi|543|149
+Saras|581|150
+Sarsi|581|150
+Sarswan|210|151
+Saraswahi|400|152
+Sarasdoli|400|152
+Saraswahi|559|153
+Sher Signhwala|244|154
+Sarsendi|348|155
+Sarsona|326|156
+Sarasdol|62|157
+Saraswahi|142|158
+Sarsonpuri|393|159
+Sarsa|400|152
+Sarsi|400|152
+Sarasdoli|142|160
+Sarasdole|335|161
+Sher Singhwala|185|162
+Sarspur|226|163
+Sarasati|335|164
+Sarsari|518|165
+Sarasmar|392|166
+Sarseni|299|167
+Sarastal|650|168
+Sarasdol|652|169
+Sarasdol|754|170
+Sarsawan|175|171
+Sarsatola|400|172
+Sarsatola|582|173
+Sarsehtu|325|174
+Sarsawa|188|175
+Sarasdol|657|176
+Seras|188|177
+Sarsikhan|143|178
+Sarsalu|143|179
+Sarsunda|308|180
+Sarsiri|26|181
+Saraswa|409|182
+Sarsapara|326|183
+Sarsel|326|156
+Serasa|53|184
+Saras|17|185
+Sarsi|669|186
+Sarsua|136|187
+Saraskela|754|188
+Sarsodiya|59|189
+Sarsi|59|189
+Sarasmal|534|190
+Sarsori|240|191
+Sarasmal|90|192
+Sarsara|534|193
+Sersi|527|194
+Sarasmal|635|195
+Sarasmal|401|196
+Saraspali|534|197
+Sarasdadar|635|198
+Sarsandh|325|199
+Sarsat|336|200
+Sarsawah|325|199
+Sher Shah Purwa|92|201
+Saresar|700|202
+Saraspalem|734|203
+Sarsa|46|204
+Sersang|734|205
+Sarasavabhadra|404|206
+Sarasapadu|753|207
+Sarasanapalle|377|208
+Sarsangiguda|526|209
+Saraskheri|86|210
+Saraskheri|86|211
+Sarsuva|662|212
+Sarsadi|662|212
+Sarsan Moti|662|213
+Sarsan Harani|662|213
+Sarsan Nani|662|213
+Sarsan Ranani|662|213
+Sarsawa|662|213
+Sarsiwan|305|214
+Sarsi|103|215
+Sarastalai Para|409|216
+Sarsiri|351|217
+Sarson|346|218
+Sarasat|103|219
+Sarsoda|268|220
+Sarsari|351|221
+Sarsia|232|222
+Sarea Sirikant|46|223
+Sarsaula|95|224
+Sarsawa|322|225
+Sara Saria|452|226
+Sarasti|407|227
+Sarsauli|338|97
+Sarsot|110|228
+Sarasvatipura|284|229
+Sarsala|707|230
+Saresartola|238|174
+Sarsu|238|231
+Sarso|152|232
+Sarsawa|413|233
+Sarsa|549|234
+Sarsai|47|235
+Sarsa|338|236
+Sarsi|338|236
+Sarsauti|94|3
+Sarsauni|94|237
+Sarsa|457|238
+Sarsabad|397|239
+Sarsajol|397|240
+Sarasdanga|397|240
+Saraswatipur|296|241
+Sarsai|15|242
+Sarsawan|60|243
+Sarsaiya|220|244
+Sarsaua|220|244
+Saraswatipalle|736|245
+Sarasavarikhandrika|759|246
+Sarasvativilasapuram|281|247
+Sarsa|81|248
+Sarasom|618|249
+Saraspos|52|250
+Sarasposi|179|251
+Saraswatipur|52|252
+Sarsa|557|253
+Sarasbad|557|253
+Sarasbinda|395|254
+Saraslungri|395|255
+Sarasomba|447|256
+Saraspali|401|257
+Sarasmal|401|257
+Sarasvativilagam|723|258
+Saraskula|179|259
+Sarasinga|179|260
+Sarasbelda|179|261
+Sarasposi|179|262
+Sarasposi|138|263
+Saraskula|179|264
+Sarasposi|179|265
+Saraswatipara|179|264
+Sarasahi|277|266
+Sersingha|594|267
+Sarsuba|549|268
+Sarsa|549|269
+Sarasbadia|549|269
+Sarsara|37|270
+Sarashposi|599|271
+Srasananda|402|272
+Sarsara|556|273
+Saraswati Nagar|638|274

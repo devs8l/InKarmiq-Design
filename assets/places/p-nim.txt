@@ -1,0 +1,640 @@
+|Honnali|Saspol|Samserganj|Khatav|Indapur|Phagi|Abhanpur|Sangamner|Daloda|Digapahandi|Dhar|Bundi|Dudhi|Shahpur|Malegaon|Taljhari|Khendela|Maulasar|Rajgarh|Misrikh|Bhanipura|Ratangarh|Nakur|Bangalore (South)|Chirawa|Ambala|Prithvipur|Pali|Tikamgarh|Banda|Jaipur|Madhogarh|Shahgarh|Nohar|Kalpi|Barasat I|Kasrawad|Bhiwani|Pavta|Viratnagar|Thanagazi|Kotkasim|Tijara|Lalsot|Ramgarh Shekawati|Laksar|Silwani|Malarna Doongar|Sapotra|Todabhim|Beerpur|Antah|Muzaffarnagar|Sohagpur|Ghoda Dongri|Pipariya|Saikheda|Jamai|Betul|Warud|Sausar|Kalameshwar|Chandur Railway|Gogunda|Sheopur|Kanwas|Jhalrapatan|Deogarh|Gangrar|Tigaon ST|Semari|Beawar|Mandal|Amargarh|Dadri|Dahina ST|Bakani|Atru|Aklera|Bamori|Chhabra|Todaraisingh|Jewar|Bulandshahr|Gorubathan|Khairagarh|Joura|Deolgaon Raja|Sindkhed Raja|Patiala|Khair|Pehowa|Dudhan Sadhan|Rajpura|Punahana|Kaman|Rajaund ST|Khurja|Dhamdha|Dharsiwa|Umri|Etmadpur|Agra|Deoli|Wardha|Kalamb|Warora|Patera|Damoh|Patan|Shahpura|Jabalpur|Amarwara|Gohad|Kaimganj|Zari Jamani|Savner|Ramtek|Parseoni|Mauda|Kheragarh|Bari|Karahal|Farrukhabad|Pahari|Firozpur Jhirka|Muktainagar Edlabad|Khalwa|Shivpuri|Raghogarh|Maksoodangarh|Narketpally|Tundla|Kanagal|Bidhuna|Auraiya|Garautha|Buxwaha|Khategaon|Khirkiya|Mauranipur|Jhiranya|Batiyagarh|Rajakhera|Pandhana|Vidisha Nagar|Nepanagar|Burhanpur|Nasrullaganj|Sadar|Bah|Mugalsarai|Seondha|Rehti|Budni|Hoshangabad|Jalgaon Jamod|Bodvad|Pichhore|Khaniyadhana|Nandura|Motala|Khamgaon|Hatta|Harda|Rehatgaon|Sirali|Indergarh|Seoni Malwa|Itarsi|Maunath Bhanjan|Niwari|Bhabua|Kochas|Kargahar|Kudra|Sheosagar|Anjangaon Surji|Achalpur|Chandurbazar|Amravati|Nandgaon Khandeshwar|Tirodi|Obra|Dhurki|Bhagwanpur|Dandai|Lakhani|Sawali|Garhwa|Danda|Bishrampur|Maheshwaram|Motakonduru|Atmakur S|Talbehat|Madawara|Malthon|Wani|Ajaigarh|Jawa|Beohari|Multai|Patti|Narsimhapur|Gunnor|Raghurajnagar Nagareey|Handia|Bhadohi|Mirzapur|Rajatalab|Pindra|Chunar|Badhra|Bondkalan ST|Meja|Purwa|Badli|Najibabad|Nagina|Biswan|Mahmudabad|Kaiserganj|Nawabganj|Haidergarh|Bhandara|Maharajganj|Dhampur|Rampur Baghelan|Sultanpur|Khaga|Nawapur|Kalamnuri|Sambhal|Bilari|Rudauli|Pratapgarh|Manjhanpur|Tarabganj|Utraula|Mankapur|Harraiya|Jaisinghpur|Mehnagar|Lalganj|Lambhua|Bhanpur|Jalalpur|Pharenda|Sahjanwa|Bansgaon|Gorakhpur|Madhuban|Mutharam Mahadevpur|Bahoriband|Sihora|Bilaspur|Chail|Bara|Dinanagar|Phulpur|Allahabad|Kotar|Sindkhede|Dhule|Niphad|Maheshwar|Soegaon|Kannad|Jafrabad|Akrani|Waraseoni|Tirora|Chandvad|Kirnapur|Marwar Junction|Lanji|Salekasa|Chalisgaon|Vaijapur|Masturi|Amalner|Chopda|Dharangaon|Khargone|Barpali|Arjuni Morgaon|Bilaigarh|Malihabad|Laharpur|Dhanora|Fatehpur|Marwahi|Masuda|Simga|Nawanshahr|Peesangan|Bhinay|Sawar|Jhalod|Boden|Behat|Ranka|Tyuni|Rampachodavaram|Dabhra|Moradabad|Bijapur|Mahasi|Salon|Ramsanehighat|Gauriganj|Pottangi|Addateegala|Koyyuru|Gudem Kotha Veedhi|Dummugudem|Prathipadu|Chitrakonda|Kalyanasingpur|Gudari|Peda Bayalu|Hukumpeta|Salur|Araku Valley|Komarada|Malkangiri|Jiyyammavalasa|Seethampeta|Cheepurupalle|Palakonda|Hiramandalam|Etcherla|Kothavalasa|Daudnagar|Buttayagudem|Jeelugu Milli|Jangareddigudem|Polaykala|Barwaha|Punasa|Sahar|Udwant Nagar|Garhbor|Rama|Goh|Konch|Jobat|Koilwar|Sahara|Pach Deuri|Jogapatti|Bairia|Begun|Sugauli|Dhariawad|Bisauli|Satwas|Udainagar|Baheri|Manjha|Shirpur|Ballia|Tikari|Jehanabad|Sasaram|Tilouthu|Hussainabad|Nabinagar|Kutumba|Medininagar Daltonganj|Chainpur|Nilambar Pitambarpur Lesliganj|Akorhi Gola|Barhampur|Suryapura|Nawadiha Bazar Nawadiha|Imamganj|Panki|Rafiganj|Madanpur|Amas|Pratappur|Banke Bazar|Pandarak|Bindki|Chennekothapalle|Dharmavaram|Hindupur|Wankidi|Shekhopur Sarai|Tan Kuppa|Bodh Gaya|Mohanpur|Chauparan|Neem Chak Bathani|Muhra|Meskaur|Roh|Satgawan|Domchanch|Madhubani|Madhepur|Singhia|Begusarai|Ghat Kusumbha|Halsi|Holenarsipur|Pandavpura|Dharhara|Lakshmipur|Sikandra|Khaira|Jamui|Chhibramau|Ajitmal|Rajura|Hariharganj|Deo|Belaganj|Gaya Town|Sherghati|Dobhi|Gurua|Bhargama|Rajaun|Boarijor|Meherma|Thakurgangti|Punpun|Masaurhi|Daniawan|Dhanarua|Dandkhora|Azamnagar|Bausi|Bashant Rai|Maheshpur|Nalhati I|Pakaur|Parbalpur|Rajgir|Silao|Tajpur|Harnaut|Chandi|Yawal|Bhagwanpura|Jalgaon|Chohtan|Phulambri|Bhokardan|Jamner|Nimmanapalle|Chik Ballapur|Rayachoti|Chintamani|Karimangalam|Vaniyambadi|Darsi|Podili|Kanigiri|Srikalahasti|Manihari|Patratu|Ormanjhi|Rahe|Bundu|Sonahatu|Silli|Tamar I|Shaligram Ram Narayanpur Hunterganj|Senha|Gumla|Sisai|Jashpur|Simdega|Thethaitangar|Bano|Aravakurichi|Pappireddipatti|Pethanaickanpalayam|Kuchai|Chaibasa|Gobindpur Rajnagar|Saraikela|Khamar|Karanjia|Narasinghpur|Motunga|Kawakol|Gawan|Tisri|Dhanwar|Suriya|Sono|Tundi|Giridih|Kishorenagar|Nimdih|Aurangabad
+Niamey|NE||7
+Nimach|782||5
+Nimes|FR||5
+Nimaj|109||4
+Neemuch|782||4||नीमच
+Nyemo|CN||4
+Niimi|JP||4
+Nyamira|KE||4
+Nyamata|RW||4
+Niamtougou|TG||4
+Nyamti|438|1|3
+Nima|CN||3
+Nyamuswa|TZ||3
+Nyamunuka|UG||3
+Nimu|160|2
+Nimtita|418|3
+Nimsod|483|4
+Nimsakhar|484|5
+Nimora|208|6
+Nimora|89|7
+Nimon|364|8
+Nimod|141|9
+Nimnan|779
+Nimmakhandipenth|241|10
+Nimkhera|266|11
+Nim Ka Khera|292|12
+Nimia Dih|624|13
+Nimiya|315|14
+Nimgaon|482|15
+Nimgachi|456|16
+Nimera|54|17
+Nimod|125|18
+Nima|280|19
+Nimakhandipenta|241|10
+Naimisharanya|47|20
+Nimrasar|280|21
+Nimanarayan|280|22
+Nai Majra|72|23
+Nimhans|328|24
+Nimwali Dhani|196|25
+Niamatpur|344|26
+Nimta|728|27
+Nimkhera|157|28
+Nimkhera|29|29
+Nimon|73|30
+Nimnara|208|31
+Nimgaon|206|32
+Nimkhera|73|33
+Nimla|460|34
+Niamatpur|206|35
+Nimdaria|505|36
+Nimrani|529|37
+Nimriwali|306|38
+Nimtawali Dhani|208|39
+Nimli|208|40
+Nimwala Guarah|345|41
+Nimlaka|345|42
+Nimli|345|43
+Nimwaj|439|44
+Nimma ki Dhani|54|45
+Nima ka Bas|280|19
+Niyamatpur|531|46
+Nimnapur|88|47
+Nimod|64|48
+Nimoda|441|49
+Nimjhari|441|49
+Naimino Ka Pura|441|50
+Nimach|421|51
+Naya Amalsira|442|52
+Niamun|129|53
+Nimanmurha|216|54
+Nimdhana|315|55
+Nimghan|216|56
+Nimach|120|57
+Nimdhana|285|58
+Nimjhiri|315|59
+Nimoti|285|58
+Nimthana|479|60
+Nimni|285|61
+Nimji|481|62
+Nimla|479|63
+Nimgavhan|479|63
+Nimach Mata ka Khera|23|64
+Nimoda Pir|421|65
+Nimkhera|167|66
+Nimoda|198|67
+Nimjhar|443|68
+Nimwahaida|282|69
+Nimdikhera|282|69
+Nimka|570|70
+Nimri|23|71
+Nimrikhera|351|72
+Nim ka Khera|308|73
+Niamatpur|745|74
+Nimli|668|75
+Nimaut|571|76
+Nimkhera|198|77
+Nimoda|442|78
+Nimkhera|198|79
+Nimera|228|80
+Nimthur|442|81
+Niyamatpur|442|81
+Nimkhera|442|81
+Nimera|26|82
+Nimka Shahjahanpur|563|83
+Nimchana|294|84
+Nimchana ki Marhaiyan|294|84
+Nim|703|85
+Nimtara|743|86
+Nimas|131|87
+Nimkhed|293|88
+Nimkhed|293|89
+Naya Moti Bagh|104|90
+Nimkhera|349|91
+Nimwala|161|92
+Nimwala|104|93
+Naya Muhammadpur|104|94
+Nimka|626|95
+Nimla|312|96
+Nimwala|607|97
+Niamatabad|294|98
+Nimtara|257|99
+Nimora|89|100
+Nimtek|121|101
+Nim Kalan|353|102
+Nai Mandi|353|103
+Nimgavhan|9|104
+Nimgaon|9|105
+Nimgavhan|1|106
+Nimsad|587|107
+Nimarmunda|274|108
+Nimkhera|274|109
+Nimi|210|110
+Nimkhera|210|111
+Nimtoro|210|111
+Nimkhera|210|112
+Nimdhana|285|113
+Nimdanda|307|114
+Nim|246|115
+Nimni|1|116
+Nimtalai|481|117
+Nimtola|481|118
+Nimkhera|481|119
+Nimkhera|481|120
+Nimena|353|121
+Nimkachcha|131|87
+Nimkhera|440|122
+Nimaniyan|421|123
+Niamatpur|246|124
+Niamatpur Thakuran|246|124
+Nimli|312|125
+Nimkhera|626|126
+Nimkheda|205|127
+Niamatnagar|246|124
+Nimkhera|253|128
+Nimdanda|57|129
+Nimkheri|228|130
+Nimkheri|228|131
+Nimmani|122|132
+Niamatpur|470|133
+Nimmalagudem|122|134
+Nimjana|462|135
+Niamatpur|462|136
+Nimgahna|197|137
+Nimani|286|138
+Nimanpur|268|139
+Nimkhera|535|140
+Nimkhera Maufi|535|140
+Nimsarai|535|140
+Nimoni|197|141
+Nimseti|529|142
+Nimkhera|274|143
+Nimchar|73|33
+Nimdanda|440|144
+Nimkhera|253|145
+Nimkhiriya|12|146
+Nimna|533|147
+Nimgaon|533|148
+Nima Kheri|63|149
+Nimnagaon|63|149
+Nimota|63|149
+Niman|13|150
+Nimdanda|353|151
+Niamatabad|566|152
+Nimdanda|270|153
+Nimkheri|63|154
+Nimkheri|63|155
+Nimton|63|155
+Nimsariya|216|156
+Nimakrad|293|157
+Nimkhed|205|127
+Nimkhed|205|158
+Nimghana|57|159
+Nimkhera|57|160
+Nimkhed|293|161
+Nimgaon|293|161
+Nimkhed|293|162
+Nimkawhala|293|163
+Niml|274|143
+Nimarmunda|274|164
+Nimgaon|535|165
+Nimacha Kalan|535|166
+Nimdhana|535|167
+Nimyagaon|535|166
+Nimona|270|168
+Nimanpur|216|169
+Nimkhera|216|170
+Niyamunpur|466|171
+Nimkhera|728|172
+Nimi|544|173
+Nimian|76|174
+Nim Dihra|76|175
+Nimura|76|175
+Nimia|544|176
+Nimia|76|177
+Nimkhed|479|178
+Nimdari|479|179
+Nimkund|479|179
+Nimkhera|479|180
+Nimkhera|479|181
+Nimgavhan|479|182
+Nimtola|335|183
+Nimiya Dih|624|184
+Nimdamar|624|184
+Nimiya Sukath|624|13
+Nimiatola|458|185
+Nimiyan|544|186
+Nimyatikar|458|187
+Nimgaon|313|188
+Nimdela|587|107
+Nimgaon|587|189
+Nimnipar|330|30
+Nimiyandih|458|190
+Nimia|458|191
+Nimla|110|192
+Nimmaguda|376|193
+Nimchauni|728|172
+Nimchauni Khirak|728|172
+Nimoda|57|160
+Nimmatotagudem|694|194
+Nimmekal|675|195
+Nimkhera|157|196
+Nimtoriya|157|197
+Nimkhera|157|197
+Nimkhera|73|198
+Nimuakhera|73|33
+Nimuakhera|779
+Nimar|1|199
+Nimaha|107|200
+Nimihanpurwa|78|201
+Nimiya|61|202
+Nimanwara|315|203
+Niamatpur Dhilauli|246|115
+Niamatpur Bhaksi|246|115
+Niamatpur Bhakusi|246|115
+Nima|97|204
+Nimkhera|120|205
+Nima|107|206
+Nimuapati|274|109
+Nimi|65|207
+Nimi|348|208
+Nimaksar|467|209
+Nimi|467|209
+Nimi Gaharwar|135|210
+Nimni|13|211
+Nimaich|13|212
+Niyamatpur Khurd|135|213
+Niyamatpur Kalan|135|213
+Nimer|668|214
+Nimari|668|215
+Nimi|348|216
+Nimaicha|20|217
+Nimtikar|20|217
+Nimana|606|218
+Niamatpur|301|219
+Niamatpur Ishkipura|301|220
+Niamatpur|301|220
+Niamatpur|47|221
+Niamatpur|47|222
+Niamatpur|336|223
+Naimau|325|224
+Niamatpur|325|225
+Niamatbagh|325|224
+Niamatpur|325|224
+Nimgaon|313|226
+Nimlapur|92|227
+Niamtabad|301|228
+Nimua|65|229
+Nim Tikar|92|227
+Nimarpur|38|230
+Nimiyapur|245|231
+Nimdarda|370|232
+Nimia Purwa|336|223
+Nimtok|363|233
+Nimwalibasti|702|234
+Nimsar|702|234
+Niyamatpur|132|235
+Nimamau|325|225
+Naiyamau|248|236
+Nimha|97|204
+Nimhara|97|237
+Nimdabha|97|237
+Niamatpur|132|235
+Nimri|132|235
+Nimtapur|558|238
+Niamatpur|233|239
+Niamat Jot|463|240
+Niamat Purwa|233|241
+Naya Murai Purwa|233|239
+Nim Dand|319|242
+Niamatpur|319|242
+Nimawan|38|243
+Niamatpur|337|244
+Niamatabad|337|245
+Nimar Purwa|38|246
+Niamatpur|319|247
+Nimtini|461|248
+Niamatullahpur|337|148
+Niamatpur|465|249
+Nimi|97|245
+Niamatganj|231|250
+Nimwadih|337|148
+Nimdanr|231|251
+Niamatpur|231|252
+Nimdand|466|253
+Nimmagudem|687|254
+Nimkhera|543|255
+Nimdhora|210|256
+Nimha Tola|559|257
+Nimha|558|258
+Nayemiyan ka Purwa|558|258
+Nimi|348|259
+Niamta|226|260
+Nimi Khurd|348|261
+Nim Sarai|348|262
+Nimaha|65|263
+Nimgul|262|264
+Nimshaodi|482|15
+Nimkhedi|262|265
+Nimgul|262|265
+Nimgaon Wakada|482|266
+Nimgule|482|15
+Nimgulevadi|482|15
+Nimsar|529|267
+Nimtoka|529|267
+Nimgul|529|267
+Nimkhedi|480|268
+Nimdongri|480|269
+Nimkhed|362|270
+Nimdari|370|271
+Nimgaon|335|272
+Nimgaon|365|273
+Nimgavan|482|274
+Nimdewara|335|275
+Nimli|109|276
+Nimtola|335|277
+Nimtola|365|278
+Nimdale|262|265
+Nimkheda|205|279
+Nimgaon|480|280
+Nimtara|299|281
+Nimjhiri|205|282
+Nimgavhan|205|283
+Nimkheda|205|283
+Nimutola|743|86
+Nimkheda|205|284
+Nimgul|529|285
+Nimgaon|392|286
+Nimgaon|365|287
+Nimtola|365|287
+Nimtarai|755|288
+Nimhar Khera|154|289
+Niamunpur|47|290
+Nimochi|47|290
+Niamunpur Bahadurpur|47|290
+Nimgaon|366|291
+Nimanwara|366|291
+Nimgaontola|366|291
+Niamatpur|325|292
+Nimdha|742|293
+Nimgarh|351|294
+Nimtara|652|295
+Nai Mazara|522|296
+Niamatpur|104|94
+Nimrithala|351|297
+Nimera|351|298
+Nimhara ki Dhani|208|31
+Nimera-ki-Dhani|351|299
+Nimera|351|299
+Nimkheri|409|300
+Nimna|525|301
+Niamatpur|72|302
+Nimiatoli|458|303
+Nimga|569|304
+Nimmalapalem|734|305
+Nimuhi|754|306
+Niamatpur Ikrautia|132|307
+Naimed|586|308
+Nimhara|336|309
+Nimata Purwa|92|310
+Niamatpur|325|311
+Nimi|700|312
+Nimihaihar|97|245
+Nimalpadu|168|313
+Nimmalapalem|734|314
+Nimmalapalem|734|315
+Nimmalapalem|734|316
+Nimmagadda|734|315
+Nimmalagondi|734|316
+Nimmalagudem|689|317
+Nimmagaddavaripalem|227|318
+Nimmaguda|403|319
+Nimmagadda|734|316
+Nimmajolla|404|320
+Nimili|404|321
+Nimmagutta|734|322
+Nimmalgondi|734|323
+Nimalguda|168|313
+Nimmalapadu|753|324
+Nimmalapadu|168|313
+Nimmalapadu|734|325
+Nimmalapadu|753|326
+Nimalimetta|403|327
+Nimmalavalasa|753|328
+Nimmalavalas|753|329
+Nimmalavalasa|377|330
+Nimuru|753|331
+Nimmalapadu|40|332
+Nimmavanipeta|40|333
+Nimmalapalem|377|334
+Nimmalagudem|178
+Niman|338|335
+Nimmalapadu|741|336
+Nimmalagudem|741|337
+Nimmalagudem|741|336
+Nimmalagudem|741|338
+Nimkheri|59|339
+Nimi Khurd|529|340
+Nimi|529|340
+Nimarkhedi|253|341
+Nima|305|342
+Nima|305|343
+Nimri|443|344
+Nimkhodra|199|345
+Niman|338|346
+Nimri|238|347
+Nimthal|580|348
+Naya Muhammadpur|305|349
+Nimkhera|308|350
+Nimuia|232|351
+Nimuia|105|352
+Nimuia|105|353
+Nimoda|282|354
+Nimai|95|355
+Nima ka Khera|497|356
+Nimri|497|356
+Nimtholi|295|357
+Nimlai|268|358
+Nim Khera|268|359
+Niamatpur|322|360
+Nimanpur|268|359
+Nimuiyan|232|361
+Nimjhari|262|362
+Nimiyapokhara|332|363
+Nimsar|238|364
+Nima|406|365
+Nima|76|366
+Nimiyadih|76|367
+Nimhat|110|368
+Nima|338|369
+Niman|338|370
+Nima Jodh|338|369
+Nimia|110|371
+Nimiatanr|110|372
+Nimian|110|372
+Nimia|110|110
+Nimia|110|373
+Nimiya|76|366
+Niman|76|374
+Nimej|407|375
+Nima|76|376
+Nima|110|377
+Nimiadih|238|378
+Nimasa|268|358
+Nimlay|268|358
+Nima Chak|110|379
+Nima Mamrez|338|380
+Niman|338|380
+Niyamatpur|338|346
+Nimra|338|346
+Niman Hundraha|338|380
+Niman|338|381
+Niman|238|382
+Niman|238|378
+Nima Katu|589|383
+Nimatanr|238|384
+Nimwabad|103|385
+Nimdapur|245|386
+Nyamaddala|758|387
+Nimmalakunta|758|388
+Nimkampalle|758|389
+Nimguda|707|390
+Nimi|459|391
+Nimatanrtola|238|392
+Niman|238|393
+Nima|238|394
+Nimiatanrtoli|238|394
+Nimi|238|292
+Nima|218|395
+Nim Chak|238|396
+Niman|238|397
+Nim Chak|119|398
+Niman|119|398
+Neyamatpur|238|292
+Nima Kathara|119|399
+Nimadih|594|400
+Nimadih|594|401
+Nima|152|402
+Nima|152|403
+Nimi|69|404
+Niman|318|405
+Nim Chak|459|406
+Nima|416|407
+Nayamanahalli|219|408
+Nyamanahalli|140|409
+Nimiatanr|130|410
+Nimora|549|411
+Nima|549|412
+Nimatanr|549|413
+Nim Nawada|549|414
+Nim Nawada|549|413
+Nimarang|549|414
+Niamatpur|47|20
+Niamatpur|471|415
+Niamatpur|462|416
+Nimni|587|417
+Nimlewa|110|418
+Nimidih|338|419
+Niamatpur|338|419
+Nima|338|370
+Niamatpur|238|420
+Nima|238|421
+Nimhara|238|422
+Niman|238|422
+Nimiatanr|238|423
+Nimo Bigha|238|423
+Nima|238|424
+Nimahar|238|393
+Niamatpatti|373|425
+Niman|550|426
+Nima Kalan|396|427
+Nima|396|428
+Nimtola|396|427
+Niamat Chak|396|429
+Nima|103|430
+Niamatpur|103|431
+Niamatpur|103|432
+Niamat Chak|103|430
+Niman|103|433
+Nimakol|411|434
+Nima|411|434
+Nimaul|411|435
+Nima|550|436
+Nimaha|396|437
+Nimdanga|457|438
+Nimdanga|296|439
+Nimjola|784
+Naya Amtala|457|440
+Nimchua|457|438
+Nimi|103|432
+Nimi|123|441
+Nima|123|442
+Niamatnagar|123|443
+Niamatganj|69|444
+Niamatpur|123|445
+Nimakol|123|446
+Nimgaon|205|447
+Nimvadi|529|448
+Nimgaon Budrukh|205|449
+Nimrani ji Dhani|321|450
+Nimikhed|480|451
+Nimgaon|362|452
+Nimghati|205|453
+Nimkhedi|205|453
+Nimmanapalle|736|454
+Nimkayilhalli|491|455
+Nimmalavandlapalle|736|456
+Nimmakayilapalli|775
+Nimmakailapalli|491|457
+Nimmangarai|265|458
+Nimmanapalli|781
+Nimmiyampattu|722|459
+Nimmareddipalle|98|460
+Nimmavaram|98|461
+Nimmamaheswarapuram|98|462
+Nimmaralapalli|759|463
+Nima|411|464
+Nimi|632|465
+Nimuajara|81|466
+Nimtoli|81|467
+Nimtoli|81|468
+Nimdih|81|469
+Nimua|81|470
+Nimdih|81|471
+Nimtanr|589|472
+Nimtoli|399|473
+Nimtoli|447|474
+Nimra|447|475
+Nimgaon|454|476
+Nimtoli|395|477
+Nimtoli|395|478
+Nimtur|395|479
+Nimindapatti|490|480
+Neimankade|265|481
+Neyyamalai|70|482
+Nimdih|455|483
+Nimdih|52|484
+Nimdih|455|485
+Nimdih|455|486
+Nimihata|553|487
+Nimribeda|553|487
+Nimti|138|488
+Nimasahi|277|489
+Nimidha|263|490
+Nimdih|119|491
+Nimadih|235|492
+Nimatoli|235|493
+Nimadih|235|494
+Nimatanrtoli|235|495
+Nima|235|493
+Nimatila|549|496
+Nimatanr|549|496
+Nimari|549|496
+Nimtanr|267|497
+Nimkiatanr|235|498
+Nimitira|553|499
+Nimdih|455|500
+Niman|338|501
+Nima|238|423

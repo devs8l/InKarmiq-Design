@@ -1,0 +1,143 @@
+|Ghorawal|Vadodara Rural|Kurwai|Bhind|Chaurai|Kamrau|Jamai|Hingna|Roorkee|Aonla|Baradwar|Nagri|Sindhagi|Patan|Pitlam|Panagar|Seoni|Barghat|Nagpur Rural|Hathin|Shivpuri|Nai Sarai|Badarwas|Kusumanchi|Kanagal|Barshitakli|Bhimpur|Robertsganj|Chimur|Sawali|Telkapally|Mangawan|Ramnagar|Kusmi|Harrai|Narsimhapur|Lakhnadon|Sadar|Maihar|Deosar|Chitrangi|Sarai|Maham|Jhajjar|Lalganj|Rasra|Sheosagar|Nawabganj|Bakshi Ka Talab|Narwal|Colonelganj|Dalmau|Milkipur|Khansahib|Balrampur|Gonda|Mankapur|Amethi|Mau|Bikapur|Birsinghpur|Nainpur|Keolari|Gurdaspur|Adampur|Tanda|Gadchiroli|Durgkondal|Pangi|Lalpur Thana|Kawardha|Bilaspur Sadar|Sajjangarh|Palwal|Tonk Khurd|Mahasi|Penuballi|Narasaraopet|Yerrupalem|Rajam|Ulavapadu|Jangareddigudem|Koyyalagudem|Sanawad|Jaitaran|Chanpatia|Baheri|Ballia|Dinara|Khaga|Saundatti|Parigi|Koratagere|Nelamangala|Bagepalli|Bangalore (East)|Tirthalli|Asifabad|Belur|Mayur Hand|Hosdurga|Arkalgud|Krishnarajpet|Mandya|Tirumakudalu Narasipura|Tetiha Bambor|Kundurpi|Sono|Akkannapet|Konch|Sirsi|Dobhi|Silao|Manoharabad|Maddur|Kanakapura|Srinivaspur|Bangarapet|Lakkireddipalle|Maddipadu|Manubolu|Renigunta|Shaligram Ram Narayanpur Hunterganj|Bhuj
+Ghorawal|624|1|3
+Gorwa|16|2
+Ghurawali|12|3
+Ghurawar|307|4
+Ghorawadi|285|5
+Ghurwa|51|6
+Ghorawari Khurd|285|7
+Ghorawari Kalan|285|7
+Gaurwada|481|8
+Ghorawala|531|9
+Gurwa|322|10
+Gurhwa|754|11
+Ghorawar|393|12
+Goravagundagi|302|13
+Gurwaindih|257|14
+Gaurawaram Khurd|685|15
+Gaurawaram Tanda|685|15
+Ghurwa|210|16
+Ghurwada|62|17
+Ghurwara|62|18
+Gorewara|481|19
+Ghurawali|609|20
+Gurawal|57|21
+Ghurwar Kalan|542|22
+Ghurwar Khurd|57|23
+Gurvayigudem|178|24
+Gauravaram|122|25
+Gorvha|350|26
+Gurwa|315|27
+Gaurwa|624|28
+Gorwat|587|29
+Ghorewahi|587|30
+Gaurawaram|681|31
+Gurhwa|78|32
+Gurhwabhairantola|78|32
+Gurhwa|65|33
+Gurwadhar|55|34
+Ghorawari|285|35
+Gurwara|120|36
+Ghorawari|285|5
+Ghurwara|62|37
+Gurwat|13|38
+Ghorwai|65|39
+Gurhawa|624|1
+Gurwal|624|1
+Gorwa|622|40
+Gorhawar|622|41
+Gurwani|622|42
+Gorvi Colony|622|41
+Gorvi|622|41
+Gurawar|77|43
+Gurawar|606|44
+Gaurwa|135|45
+Gurwa|622|41
+Gurawa|332|46
+Gorwar|76|47
+Gurhwa Gwari|325|48
+Gurwamau|154|49
+Ghurwa Khera|186|50
+Gaurwa Kalan|233|51
+Gaurawa|233|51
+Gaurwa Janipur|233|51
+Ghorwara|92|52
+Ghurwal|248|53
+Guravet Kalan|584|54
+Guravet Khurd|584|54
+Gurhwa|463|55
+Gaurwa Kanungo|233|56
+Gaurwa|233|57
+Ghorawa|700|58
+Gurwa|565|59
+Gurwa|233|57
+Gurwa|248|60
+Gorwa|97|45
+Gurhwa|65|61
+Ghurwara|142|62
+Ghurwara|62|63
+Ghorewal|226|64
+Ghorewali|193|65
+Ghorewaha|215|66
+Gurwala|366|67
+Gurwandi|394|68
+Ghurwal|288|69
+Gurwaindabri|657|70
+Ghorewara|412|71
+Gurawar|298|72
+Ghorwara|326|73
+Gurwari|609|74
+Gorwa|268|75
+Gorhwa|336|76
+Gauravaram|178|77
+Guravayapalem|752|78
+Gauravaram|178|79
+Guravam|377|80
+Guravareddipalem|118|81
+Guravaigudem|741|82
+Gauravaram|741|83
+Ghurwa|529|84
+Gorawar|109|85
+Gurwalia Biswas Bandobasti|105|86
+Gurwalia Biswas|105|86
+Gurwara|322|87
+Gurwa|332|88
+Ghorwanchh|76|89
+Gurwal|245|90
+Gorvankol|317|91
+Goravanahalli|758|92
+Goravanhalli|24|93
+Guravanhalli|329|94
+Goravanhalli|329|94
+Goravandlapalli|491|95
+Goravigere|328|96
+Guravalli|58|97
+Ghurweli|707|98
+Goravanahalli|219|99
+Gurwadih|589|100
+Goravanakallu|283|101
+Goravigondanahalli|283|101
+Goravanahalli|219|102
+Goravi|140|103
+Goravale|140|104
+Goravanahalli|127|105
+Goarwadih|130|106
+Guravapalle|341|107
+Gorwadih|549|108
+Gourweli|677|109
+Gurawati|206|110
+Gurvalli|18|111
+Ghorwadih|238|112
+Gorawan|123|113
+Gaurawaram|137|114
+Goravanhalli|140|115
+Gorvanpura|495|116
+Goravimakalapalli|170|117
+Gauravanhalli|170|118
+Gurvayagaripalle|736|119
+Guravareddipalem|98|120
+Gurvindapudi|118|121
+Guravarajupalli|759|122
+Gorwali|589|123
+Ghurwasalon|549|108
+Gorewali|191|124

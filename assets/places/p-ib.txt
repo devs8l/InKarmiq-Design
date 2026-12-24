@@ -1,0 +1,251 @@
+|Ibrahimpatnam|Alipur|Raybag|Pernem|Etalin|Karnah|Thurkapally|Narsapur|Bangalore (South)|Dudhan Sadhan|Dera Bassi|Lidhora|Kannauj|Nandavaram|Bawal|Tapukara|Nakur|Saharanpur|Tijara|Firozpur Jhirka|Hardwar|Baraut|Roorkee|Bhagwanpur|Laksar|Dadri|Dhampur|Chhabra|Kataram|Khurja|Deglur|Banswada|Munipally|Raichur|Koil|Marikal|Sirsaganj|Koilkonda|Mohammadabad|Chevella|Rupbas|Jalesar|Bilhaur|Etah|Nizamabad|Lalganj|Sakaldiha|Jakhania|Saidpur|Motala|Bhatkuli|Ballia|Chenari|Chandur Railway|Bindki|Shahapur|Rajendranagar|Rajapur|Ragunathpally|Akkalkot|Sindhagi|Badlapur|Jaunpur|Mariahu|Sadar|Chandpur|Dhanaura|Bijnor|Kasimabad|Nawabganj|Khaga|Naugawan Sadat|Amroha|Bilari|Rae Bareli|Sahaswan|Ikauna|Manjhanpur|Sohawal|Chegunta|Narayanaraopet|Chinnakodur|Mehnagar|Jalalpur|Akbarpur|Phulpur|Kadipur|Muhammadabad Gohna|Nautanwa|Sagri|Kunda|Soraon|Chail|Ghosi|Allahabad|Kapurthala|Dasua|Tanda|Gogaon|Laharpur|Fatehpur|Garhshankar|Nawanshahr|Fatepura|Behat|Debai|Jharsuguda|Ramsanehighat|Gudem Kotha Veedhi|Nakkapalle|Etcherla|Karakat|Bairia|Baniapur|Arrah|Goh|Naubatpur|Bihta|Paharpur|Bikram|Paliganj|Ratni Faridpur|Kutumba|Piro|Aurangabad|Navalgund|Sagar|Belur|Ballari|Noorsarai|Rajauli|Benipur|Hassan|Nanjangud|Chhorahi|Barauni|Gollapalli|Arkalgud|Sakleshpur|Tarapur|Misrikh|Amritsar II|Bharthana|Gangawati|Siruguppa|Sabour|Vaishali|Phulwari|Hajipur|Kako|Hulasganj|Raghopur|Desri|Bind|Mohammdi|Bilgram|Ramanagaram|Krishnagiri|Vontimitta|Udhagamandalam|Murhu
+Ibadan|NG||7
+Yibin|CN||6
+Ibague|CO||6
+Ebute Ikorodu|NG||6
+Ibb|YE||6
+Ibirite|BR||5
+Ebolowa|CM||5
+Ibarra|EC||5
+Ibaraki|JP||5
+Ebetsu|JP||5
+Ebina|JP||5
+'Ibri|OM||5
+Ibanda|UG||5
+Yeola|482||4||येभ्ल
+Ibrahimpatnam|750||4
+Ibimirim|BR||4
+Ibiapina|BR||4
+Ibotirama|BR||4
+Ibiuna|BR||4
+Ibitinga|BR||4
+Ibiruba|BR||4
+Ibirapitanga|BR||4
+Ibipora|BR||4
+Ibicarai|BR||4
+Ibia|BR||4
+Ibatiba|BR||4
+Ibate|BR||4
+Ibaiti|BR||4
+Yabayo|CI||4
+Yebao|CN||4
+Yebaishou|CN||4
+Ibbenbueren|DE||4
+Eberswalde|DE||4
+Ibshaway|EG||4
+Ibiza|ES||4
+Ibi|ES||4
+Eibar|ES||4
+Ibiza|ES||4
+Yabelo|ET||4
+Ibnat|ET||4
+Ebbw Vale|GB||4
+Ibo Town|GM||4
+Ebebiyin|GQ||4
+Eboli|IT||4
+Yabu|JP||4
+Ibusuki|JP||4
+Ibara|JP||4
+Ebara|JP||4
+Ebano|MX||4
+Ibi|NG||4
+Ibra'|OM||4
+Iba|PH||4
+Yby Yau|PY||4
+Yablonovskiy|RU||4
+Yabrud|SY||4
+Ibrahimpatan|376|1|3
+Ibrahimpur|507|2|3
+Ibrahimpatnam|376||3|T
+Ibrahimpatnam|690||3|T
+Ibitita|BR||3
+Ibitiara|BR||3
+Ibirama|BR||3
+Ibipeba|BR||3
+Ibicui|BR||3
+Ibicoara|BR||3
+Ebilassokro|CI||3
+Ebersbach an der Fils|DE||3
+Eberbach|DE||3
+Yabase|JP||3
+Ibi|JP||3
+Yabuki|JP||3
+Ebisu|JP||3
+Ebino|JP||3
+Ebaye|MH||3
+Ibeto|NG||3
+Eibergen|NL||3
+Yebarhatti|317|3
+Ibrampur|577|4
+Ibrahimpatan|690|1
+Ibniyi|261|5
+Ibkot|641|6
+Ibrahimpur|694|7
+Ibrahimabad|137|8
+Ibbalur|328|9
+Ibrahimpur|104|10
+Ibrahimpura|521|11
+Ibe Ka Khirk|29|12
+Ibrahimpur|471|13
+Ibharampuram|162|14
+Ibrahimpur|571|15
+Ibanpur|345|16
+Ibrahimi|72|17
+Ibrahimpura|72|18
+Ibrahimpur|345|19
+Ibrahimbas|626|20
+Ibrahimpur|531|21
+Ibrahimpur Majra|561|22
+Ibrahimabad Gaonri|561|22
+Ibrahimpur|531|23
+Ibrahimpur|531|24
+Ibrahimpur|531|25
+Ibadulpur|563|26
+Ibrahimpur Narayan|301|27
+Ibrahimpura|442|28
+Ibrahimpalli|687|29
+Ibrahimpur|294|30
+Ibrahimpur|121|31
+Ibrahimpet|685|32
+Ibrahimpur|678|33
+Ibrahimdoddi|91|34
+Ibrahimpur|349|35
+Ibrahimpatnam|726|36
+Ibrahimpur|470|37
+Ibrahimpalli|150|38
+Ibrahimabad|150|39
+Ibrahimnagar|150|38
+Ibrahimpalli|376|40
+Ibrahimpur|312|41
+Ibrahimnagar|250|42
+Ibrahimpur Raus|186|43
+Ibrahimpur Nagaria|250|44
+Ibrahimpur|337|45
+Ibrahimpur|337|46
+Ibrahimpur|566|47
+Ibrahimpur|236|48
+Ibrahimpur|236|49
+Ibrahimpur|293|50
+Ibrahimpur|479|51
+Ibrahimpur|332|52
+Ibrahimpur|76|53
+Ibrahimpur|479|54
+Ibrahimpur Nawabad|245|55
+Ibrahimpur|496|56
+Ibrahimbagh|376|57
+Ibrahimpalli|150|58
+Ibrahimpuram|688|59
+Ibrahimpur|44|60
+Ibrahimpur|302|61
+Ibrahimpur|200|62
+Ibrahimabad|200|63
+Ibrahimpur|200|64
+Iblispur|13|65
+Ibrahimpur|301|66
+Ibrahimpur|562|67
+Ibrahimpur Khandsal|301|68
+Ibrahimpur|236|69
+Ibrahimabad|325|70
+Ibrahimpur|325|70
+Ibrahimpur|245|71
+Ibrahimpur|562|72
+Ibrahimpur Bhawanipur|562|73
+Ebzabad|562|73
+Ibrahimpur|132|74
+Ibrahimpur|92|75
+Ibrahimpur Faizganj|295|76
+Ibrahimpurgarhi|295|76
+Ibrahimpur|358|77
+Ibrahimpur|558|78
+Ibrahimpur Deoli|248|79
+Ibrahimpur|248|79
+Ibrahimpatan|137|80
+Ibrahimpur|677|81
+Ibrahimnagar|677|82
+Ibrahimpur|337|83
+Ibrahimpur|461|84
+Ibrahimpur|461|85
+Ibrahimpur|337|86
+Ibrahimpur|38|87
+Ibrahim Chak|466|88
+Ibrahimpur|465|89
+Ibrahimpur|337|90
+Ibrahimpur|97|91
+Ibrahimpur|348|92
+Ibrahimpur Naugira|558|93
+Ibrahimabad|466|94
+Ibrahimpur|558|93
+Ibrahimpur Bamhrauli|348|95
+Ibrahimpur|348|86
+Ibban|185|96
+Ibrahimpur|215|97
+Ibrahimpur|215|98
+Ibrahimpura|529|99
+Ibrahimpur|47|100
+Ibrahimpur|325|101
+Ibrahimpur Kalan|325|70
+Ibrahimabad|325|101
+Ibrahimpur|215|102
+Ibrahimpur|522|103
+Ibhapan|409|104
+Ibrahimpur|72|105
+Yabapur|294|106
+Ib|401|107
+Ibrahimpur|325|108
+Ebul|734|109
+Ibrahimpeta|178
+Ibraisupeta|735|110
+Ibrahimbada|40|111
+Ibrahimpur|76|112
+Ibrahimabad|332|113
+Ibrahimpur|66|114
+Ibrahimnagar|305|115
+Ibrahimpur|338|116
+Ebrahimpur|103|117
+Ebrahimpur|103|118
+Ibrahimpur|95|119
+Ibrahimpur|103|120
+Ibrahimpur|103|121
+Ibrahimpur|406|122
+Ibrahimpur|338|123
+Ibrahimpur|305|124
+Ibrahimpur|338|125
+Ibrahimpur|264|126
+Yebbadi|58|127
+Ibbidu|219|128
+Ibharampuram|316|129
+Ibrahimpur|123|130
+Iba Bigha|119|131
+Ibrahimpur|273|132
+Ibbane|219|133
+Ibbajala|127|134
+Ibrahimpur|318|135
+Ibrahimpur|318|136
+Ibrahimpalli|690|137
+Ebbadi|219|138
+Ibbadi|219|139
+Ibrahimpur|130|140
+Ibrahimpur|47|141
+Ibban Kalan|342|142
+Ibban Khurd|342|142
+Ibrahimpur|249|143
+Yabbalu|415|144
+Ibharampuram|316|145
+Ibrahimpur|314|146
+Ibrahimpur|15|147
+Ebadullah Chak|103|148
+Ibrahimganj|15|149
+Ibrahimpur|406|150
+Ibrahimpur|406|151
+Ibrahimabad|15|152
+Ibrahimpur Shiudarshan|15|153
+Ibrahimpur|123|154
+Ibrahimpur|175|155
+Ibrahimpur|220|156
+Ibrahimbagh|775
+Ibbalakhalli|495|157
+Ebbari|487|158
+Ibrampalli|278|159
+Yebakadmund|116|160
+Ebbanadu|116|160
+Eburah|618|161

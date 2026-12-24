@@ -1,0 +1,340 @@
+|Narsimhapur|Gonda Twisa|Luni|Banke Bazar|Fatehpur|Shahjahanpur|Budgam|Kunzar|Karnah|Nakur|Hindoli|Dwarka|Surajgarh|Ambala|Kurwai|Bina|Khurai|Jalalabad|Ajitmal|Chhibramau|Silchar|Badnapur|Bhatli|Pangna|Kupwara|Behat|Hardwar|Rahatgarh|Baraut|Warud|Dharamkot|Jewar|Gautam Budh Nagar|Malerkotla|Bhawanigarh|Dhampur|Devkar|Majalgaon|Koil|Mathura|Jevargi|Nawagarh|Madnoor|Dharmabad|Chincholi|Etah|Sahawar|Gabhana|Gandeed|Patiyali|Kaimganj|Kurawali|Aliganj|Pandhana|Aron|Nai Sarai|Ashoknagar|Sironj|Lateri|Piprai|Bahadurpur|Iglas|Auraiya|Akbarpur|Chandla|Naraini|Khaga|Harsud|Bhikangaon|Khandwa|Batiyagarh|Charkhari|Gulabganj|Vidisha|Vidisha Nagar|Sadar|Porsa|Chunar|Jakhania|Chandauli|Barshitakli|Patera|Mohammadabad|Amravati|Daryapur|Bindki|Tyonda|Narsapur|Sangod|Sagar|Mauganj|Huzur Nagar|Gopadbanas|Shahganj|Bighapur|Purwa|Lalganj|Najafgarh|Nagina|Bijnor|Biswan|Payagpur|Ikauna|Colonelganj|Seoni|Nawabganj|Maharajganj|Chandpur|Kanth|Rae Bareli|Thakurdwara|Sultanpur|Hasanpur|Bilari|Sambhal|Gunnaur|Chandausi|Musafirkhana|Atrauli|Shahabad|Utraula|Bhanpur|Tarabganj|Bikapur|Mahore|Faizabad|Tanda|Basti|Ghanghata|Azamgarh|Allapur|Khajni|Sagri|Gorakhpur|Madhuban|Belthara Road|Chail|Akrani|Maheshwar|Niwas|Ghughari|Zira|Bichhiya|Balaghat|Nakodar|Khairagarh|Malihabad|Sidhauli|Dindori|Pushparajgarh|Pandariya|Bajag|Sahaspur Lohara|Basna|Sarawati Nagar|Nerwa|Dhanaura|Siana|Debai|Moradabad|Khujner|Sasan|Bheden|Mihinpurwa Motipur|Salon|Ramsanehighat|Tiloi|Narasapuram|Similiguda|Kurupam|Vangara|Serango|Jalalpur|Pachore|Shujalpur|Garhani|Sondawa|Bhatpar Rani|Sonkatch|Budaun|Bilaspur|Milak|Meerganj|Pati|Punasa|Ballia|Naubatpur|Ratni Faridpur|Nawada|Roh|Misrikh|Shaligram Ram Narayanpur Hunterganj|Mohanpur|Barhara|Kasba|Pirpainti|Kadwa|Hulasganj|Raghopur|Jhiranya|Bilgram|Ardhaveedu|Pellakur|Gummidipoondi|Pranpur|Rania|Kanha Chatti|Kersai|Andipatti|Kanpur|Barkatha|Kawakol|Dhanwar
+Rostov-on-Don|RU||7
+Rosario|AR||6
+Rosetta|EG||6
+Rustenburg|ZA||6
+Ruse|BG||5
+Rosemont-La Petite-Patrie|CA||5
+Rostock|DE||5
+Reus|ES||5
+Rustavi|GE||5
+Russeifa|JO||5
+Rosarito|MX||5
+Rustaq|OM||5
+Rosario|PH||5
+Roseville|US||5
+Rusera|69||4
+Roshanpura|511||4
+Rosera|69||4
+Rustaq|AF||4
+Rosario de Lerma|AR||4
+Rosario de la Frontera|AR||4
+Roeselare|BE||4
+Russas|BR||4
+Rosario|BR||4
+Rosario do Sul|BR||4
+Rosedale-Moore Park|CA||4
+Ruesselsheim am Main|DE||4
+Roesrath|DE||4
+Rosenheim|DE||4
+Roskilde|DK||4
+Rosa Zarate|EC||4
+Rosas|ES||4
+Rosny-sous-Bois|FR||4
+Rushden|GB||4
+Rhosllannerchrugog|GB||4
+Rossendale|GB||4
+Rosh Ha'Ayin|IL||4
+Rossano Stazione|IT||4
+Rosignano Marittimo|IT||4
+Roosendaal|NL||4
+Rosales|PH||4
+Rosiorii de Vede|RO||4
+Rostov Veliky|RU||4
+Rostokino|RU||4
+Rossosh'|RU||4
+Rossosh'|RU||4
+Roslavl'|RU||4
+Roshal'|RU||4
+Rusanivka|UA||4
+Russellville|US||4
+Roswell|US||4
+Ruston|US||4
+Rosenberg|US||4
+Rose Hill|US||4
+Roselle|US||4
+Roslindale|US||4
+Roseville|US||4
+Rosemount|US||4
+Roseville|US||4
+Roselle|US||4
+Rosedale|US||4
+Rosemead|US||4
+Rosemont|US||4
+Roswell|US||4
+Roseburg|US||4
+Rusape|ZW||4
+Rosera|120|1|3
+Rosario Oeste|BR||3
+Rosana|BR||3
+Roseau|DM||3
+Roses|ES||3
+Rosolini|IT||3
+Rosignano Solvay-Castiglioncello|IT||3
+Roseto degli Abruzzi|IT||3
+Rosso|MR||3
+Ruskin|US||3
+Rosedale|US||3
+Rossville|US||3
+Roosevelt|US||3
+Rossville|US||3
+Rosamond|US||3
+Rushyabari|600|2
+Rusa|788
+Rosia|194|3
+Roshanganj|238|4
+Roshan|54|5
+Rausar Kothi|60|6
+Rus|584|7
+Rusripur|324|8
+Rosinar|641|9
+Roshanpur|72|10
+Rosanda|292|11
+Roshanpura|511|12
+Roshanpura|196|13
+Roshanpur|344|14
+Rusiya|12|15
+Rusalla|73|16
+Rusalla|73|17
+Rustampur|60|18
+Roshangpur|462|19
+Rauseh|471|20
+Rosekandi|291|21
+Roshangaon|362|22
+Rushipali|534|23
+Ruswala|143|24
+Rosinar Baihk|641|25
+Roshanpur Pelon|72|26
+Roshanabad|531|27
+Rusalla|73|28
+Rustam ki Begi|72|10
+Rustampur|561|29
+Roshankheda|479|30
+Roshanwala|518|31
+Rustampur|563|32
+Roshanpur|563|33
+Rustamgarh|745|34
+Roshanwala|67|35
+Roshan Zamirpur|301|36
+Ruse|655|37
+Roshanpuri|297|38
+Rustampur|349|39
+Rustam Ka Nagla|139|40
+Rosangi|229|41
+Ruse|655|42
+Rushegaon|685|43
+Roshangaon|121|44
+Rustampur|229|45
+Rustamgarh|250|46
+Roshannagar|612|47
+Rustampur Dhola|349|48
+Rustampur Akhan|349|39
+Rustampur Elam|349|39
+Rustampur Sakat Khan|349|39
+Rausu|139|40
+Rusumpalli|150|49
+Rustampur|612|50
+Rustamnagar|246|51
+Rausinghpur|146|52
+Rustamnagar|250|53
+Raushanabad|246|51
+Rustumpur|253|54
+Roshanpur|60|6
+Rausarpur|60|6
+Rusia|228|55
+Rusalla|228|55
+Rusalli Khurd|228|55
+Rustampur|146|52
+Rusalla Buzurg|542|56
+Rusalla Khura|542|56
+Rusalla Buzurg|542|57
+Rusalli Kalan|228|55
+Rusalla Aberaj|12|58
+Rusalli Sahu|12|59
+Rusiya|12|59
+Rusalla|542|60
+Rusalli|542|61
+Rusallihat|12|58
+Rusallighat|12|58
+Rusalli Dama|12|58
+Rustampur Gotna|349|62
+Rustampur Khojan|349|62
+Roshnapur|462|63
+Roshanmau|464|64
+Rausa|286|65
+Roshnabad|330|66
+Roshanpur|245|67
+Rosar|253|68
+Roshiya|529|69
+Roshiya|253|70
+Rusando|274|71
+Roshanpura|564|72
+Roshanhar|253|54
+Rusalli Chaubisa|12|73
+Rusalli|12|74
+Rusalla|12|75
+Rustampur|13|76
+Rose ka Pura|131|77
+Roshnahar|135|78
+Rustampur|236|79
+Reosan|566|80
+Rustumabad|350|81
+Rusalli|274|82
+Reosara|236|83
+Reosa|479|84
+Rustampur|479|85
+Rustampur|245|86
+Roshanganj|12|87
+Rustumpet|137|88
+Rosalya|167|89
+Rusalla|73|90
+Rausara|78|91
+Rausar|78|92
+Rausar|55|93
+Rustampur|200|94
+Roshan Khera|20|95
+Roshanganj|20|96
+Rausa|337|97
+Roshan Mandi|511|12
+Roshan Vihar|511|98
+Roshanpur|301|99
+Rustampur Bazid|301|100
+Reosa|47|101
+Rusohan|47|101
+Roshan Chak|336|102
+Rustamnagar|358|103
+Rosik Purwa|233|104
+Rosan|62|105
+Rustam Purwa|325|106
+Rustam Khera|92|107
+Rustamganj|92|107
+Rustampur|301|108
+Roshanpur|301|108
+Roshanpur Jagir|301|108
+Rustampur|132|109
+Rustam Khera|92|110
+Roshan Singh Purwa|92|110
+Roshanpur|132|111
+Rusha Dih|38|112
+Rustampur|245|67
+Roshanpur Tikari|245|67
+Rustampur|562|113
+Rustampur Sarai|132|114
+Rustampur Niawali|702|115
+Rustampur|132|114
+Rustampur|702|116
+Rustamgarh Ugia|702|117
+Rustamgarh|700|118
+Rustamnagar|349|119
+Rustamnagar|132|114
+Rustamnagar|82|120
+Rustamnagar Dih|463|121
+Rustamnagar|463|121
+Rustampur|319|122
+Rusa|233|123
+Rusia Muafi|248|124
+Rusuwali|614|125
+Roshannagar|248|126
+Rustampur|461|127
+Rausinghapar|319|128
+Rustampur|461|64
+Roshangarh|461|64
+Rustampur Akhai|461|64
+Rustampur|634|129
+Roshanpur|337|130
+Rustampur|461|131
+Roshanpur|461|131
+Roshnapur|231|132
+Roshanganj|337|133
+Rustampur|231|134
+Roshanpur|466|135
+Rausanra|332|136
+Rusahai|558|137
+Roshmal Khurd|370|138
+Roshmal Budrukh|370|138
+Rosyawari|529|139
+Rausar|142|140
+Rosra|142|141
+Roshan Shahwala|244|142
+Rusa|142|143
+Roshna|335|144
+Roshanwala|193|145
+Ruse|743|146
+Rusena|154|147
+Rustampur|47|148
+Rusa|400|149
+Raosarkhar|582|150
+Ruse|412|151
+Rusa|400|152
+Roshanpur|325|5
+Roshannagar|325|106
+Ruse|412|153
+Rosara|417|154
+Rosanda-ki-Jhonpria|292|11
+Reoshala|53|155
+Rusla|53|156
+Reoshtigaon|53|156
+Rustampur|562|157
+Rausla|294|158
+Roshanpur|294|159
+Rustampur Tigri|132|160
+Rustampur Badhmar|132|160
+Rusipali|534|23
+Roshiya|86|161
+Rusapali|68|162
+Rusra|534|163
+Rustampur|336|164
+Rustampur|92|110
+Rustam Singh Purwa|92|165
+Roshan Lal|325|166
+Roshanganj|700|167
+Rustumbada|7|168
+Rosaiputtu|168|169
+Rosani|767
+Rusayavarguda|753|170
+Rusingi|377|171
+Rosingi|526|172
+Russi|66|173
+Rosiya|86|174
+Rustampur|59|175
+Roshantola|305|176
+Rosan|580|177
+Rustam Bahiari|269|178
+Roshnabad|268|179
+Roshannagar|295|180
+Rustampur|82|181
+Rustampur|82|182
+Rustamnagar|322|183
+Rosar|532|184
+Roshanpura|253|185
+Rausinghpur|332|186
+Rustampur|332|186
+Rostampur|103|187
+Rustam Chak|406|188
+Rosana|238|5
+Rustampur|119|189
+Rustampur|119|190
+Rausinghpur|47|191
+Roshan Chak|589|192
+Roshan Chak|238|193
+Rosatampur|94|194
+Raushabagh|94|195
+Rusabari|94|195
+Roshanpur|314|196
+Roshanganj|411|197
+Rustampur|406|198
+Rustampur|15|199
+Rosia|529|200
+Roshanpur|220|201
+Rustumnagaram|98|202
+Rosanuru|759|203
+Roshanagaram|422|204
+Rosnamal|411|205
+Rushutoli|618|206
+Rosna|589|207
+Rusutoli|395|208
+Rosanappatti|435|209
+Rusipada|277|210
+Rausa|218|211
+Rustampur|119|212
+Rosoiatanr|235|213

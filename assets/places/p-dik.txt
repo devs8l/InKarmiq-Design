@@ -1,0 +1,128 @@
+|Chunar|Pithampur|Kaprada|Dunguripali|Phuloni|Sibsagar|Dzongu|Shahpura|Jodhpur|Lansdowne|Talbehat|Bina|Khurai|Bhogaon|Madhogarh|Badgaon Dhasan|Indapur|Gossaigaon Pt|Kushmundi|Khandapada|Ajas|Kotkasim|Neemrana|Theog|Nahan|Nakur|Tijara|Baraily|Kishanganj|Dharamkot|Kanwas|Tigaon ST|Samalkha|Baraut|Jirapur|Rangpo|Gohad|Kalamb|Afzalpur|Jabalpur|Shikohabad|Tilhar|Shahbad|Akbarpur|Garautha|Mahoba|Maharajpur|Gormi|Jhansi|Nagaruntari|Gyaraspur|Atarra|Sarangpur|Lakhnadon|Aurai|Bahraich|Jamunaha|Rasra|Ikauna|Nawabganj|Rikhanikhal|Rae Bareli|Tiloi|Sirauli Gauspur|Kaiserganj|Payagpur|Dalmau|Sohawal|Manjhanpur|Syalde|Sultanpur|Basti|Kunda|Khalilabad|Ghanghata|Khajni|Pogal Paristan|Sawer|Sidhauli|Churah|Chakrata|Tyuni|Srinagar|Pauri|Yamkeshwar|Unchahar|K Kotapadu|Ramnagar|Jhabua|Jobat|Bihta|Raipur|Chittaurgarh|Salumbar|Ballia|Baberu|Hubli|Lakhnaur|Dariapur|Jalgaon|Mundlamuru|Bero|Lapung|Manoharpur|Hat Gamharia|Banigochha
+Dikirnis|EG||5
+Dixinn|GN||5
+Dikhil|DJ||4
+Daik-u|MM||4
+Dikwa|NG||4
+Dix Hills|US||4
+Dyker Heights|US||4
+Dickinson|US||4
+Dixiana|US||4
+Diksmuide|BE||3
+Dikodougou|CI||3
+Dickson|US||3
+Dickinson|US||3
+Dixon|US||3
+Dixon|US||3
+Dikshitpur|135|1|2
+Dikthan|266|2
+Dikshal|14|3
+Diksera|635|4
+Dikrum|183|5
+Dikhomukh|56|6
+Dikchu|113|7
+Dhikola|308|8
+Daikra|194|9
+Dikhet|240|10
+Dikshatbara|157|11
+Dhai Kalan|73|12
+Dhikua|73|13
+Dikhatmai|146|14
+Dikauli|206|15
+Dikoli|29|16
+Diksal|484|17
+Daikarguri|389|18
+Dikul|499|19
+Dyke|555|20
+Dikarbal|583|21
+Daika|345|22
+Dhikwar|345|23
+Dikhtali|53|24
+Dikhauli|51|25
+Dhika Kalan|72|26
+Dhika Khurd|72|26
+Dhika Tabra|72|26
+Daika|345|27
+Diyakhera|88|28
+Dhikoniya|442|29
+Dhaya Kalan|518|30
+Dhikoll|167|31
+Dhaikola|570|32
+Dikadla|616|33
+Dhikana|561|34
+Daikheri|86|35
+Dikling|751|36
+Dikhtan ka Pura|307|37
+Diksal|111|38
+Diksangi|229|39
+Diakhera|210|40
+Dikhtauli|470|41
+Diakhera|60|42
+Dhikwani|442|43
+Daya ka Purwa|464|44
+Dhikauli|197|45
+Dhikwaha|564|46
+Dhikpura|286|47
+Dikhtan ka Pura|307|48
+Dhikauli|197|49
+Deikhoh|458|50
+Diyakheri|12|51
+Dikhitwara|330|52
+Dayakheri|86|53
+Diakhera|62|54
+Dikshitpur|467|55
+Dikauli|336|56
+Dikauli|358|57
+Dhikwari|332|58
+Dikra|358|59
+Dhikauli|325|60
+Dhikoliya|240|61
+Dhikala|240|10
+Dikhtan Khera|92|62
+Diktan Purwa|700|63
+Dhikwa|325|64
+Dikauli Kalan|336|65
+Dikchitpurwa|336|66
+Dikhtan Purwa|92|67
+Dai ka Tal|248|68
+Dai ka Pura|558|69
+Dhika|346|70
+Dhayakichar|346|70
+Dikhauli|38|71
+Diktauli|319|72
+Dikhtan ka Purwa|97|73
+Diktauli|634|74
+Dikhauta|634|75
+Dhikunadah|231|76
+Dikhal|613|77
+Dayakhera|211|78
+Dikauli|47|79
+Dikriund|288|80
+Diktu Khera|569|81
+Dai Khera|569|82
+Dhikawalgaon|240|83
+Dikoli|240|84
+Daikatal|240|85
+Dikaulia|336|65
+Dikhian Purwa|92|86
+Dikhtan Purwa|92|86
+Dikshatula Agraharam|735|87
+Dhikuli|124|88
+Dhikal|199|89
+Daikakun|580|90
+Dikuli|103|91
+Dhikani|308|92
+Daikhera|282|93
+Dhika Dhol|23|94
+Dhikwar|332|95
+Dikshit Purwa|330|96
+Dikappa|264|97
+Daia Kharwar|152|98
+Dhika|66|99
+Diksai|205|100
+Dhikshatulapalem|98|101
+Dikatoli|81|102
+Dikutoli|81|103
+Diku Ponga|52|104
+Diku Balkand|52|105
+Dikri|555|106

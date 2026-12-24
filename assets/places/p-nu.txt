@@ -1,0 +1,21 @@
+|Nuh|Mandawa|Ratangarh|Nohra|Dadahu|Kamrau|Ronhat|Shalai|Rajpur|Bharatpur|Ghiror|Jalesar|Kochas|Karchhana|Dera Gopipur|Darlaghat|Bilaspur Sadar|Nerwa|Khedbrahma|Tarari
+Nuh|626|1|3
+Nua|196|2|3
+Naua|280|3
+Nau|51|4
+Nao|51|5
+Nao|51|6
+Nao|51|7
+Nao|51|8
+Nau|51|9
+Noh|312|10
+Nao|146|11
+Nuh|250|12
+Naua|76|13
+Naua|348|14
+Nu|188|15
+Neo|45|16
+Noa|298|17
+Nao|53|18
+Nau|74|19
+Naua|305|20

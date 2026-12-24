@@ -1,0 +1,381 @@
+|Maharajganj|Tandwa|Becharaji|Bachhwara|Allapur|Chandla|Kusheshwar Asthan|Bikaner|Narsimhapur|North Lakhimpur|Naharlagun EAC|Nohar|Ratangarh|Minakhan|Haveli|Narbal|Marh|Panipat|Dhami|Kotdwara|Yeldurthy|Prithvipur|Mohangarh|Khurai|Jatara|Dataganj|Amritpur|Kannauj|Etawah|Garautha|Khargapur|Ghuwara|Bokakhat|Hatta|Tijara|Bali Chowki|Chachyot|Pangna|Suratgarh|Theog|Morni ST|Dadahu|Thanagazi|Chhachhrauli|Bathinda|Kanwas|Mavli|Amber|Shahpura|Baraut|Jhalrapatan|Hapur|Chhata|Kalburgi|Bharatpur|Muddebihal|Sahaspur Lohara|Berla|Kandhar|Kalher|Tundla|Yavatmal|Garhakota|Patan|Yadgir|Jasrana|Shikohabad|Sirsaganj|Sahawar|Pali|Patiyali|Patancheru|Bichhua|Parseoni|Kailaras|Kandukur|Pohri|Powayan|Shivpuri Nagar|Kolaras|Guna|Sironj|Nakrekal|Sikandra|Neredugommu|Tirwa|Bilhaur|Naraini|Khaga|Mauranipur|Kulpahar|Khategaon|Mugalsarai|Chhatarpur|Mehgaon|Babai|Pichhore|Sakaldiha|Jhansi|Ghoda Dongri|Mohammadabad|Chausa|Mohadi|Robertsganj|Tirumalayapalem|Pauni|Bhander|Banda|Surapur|Aurad|Peddakothapally|Bachannapet|Ramannapet|Baberu|Talbehat|Madawara|Sagar|Kotar|Raipur Karchuliyan|Bankhedi|Amarpatan|Patti|Kothi|Badlapur|Raghurajnagar Nagareey|Bhadohi|Pindra|Sadar|Pawai|Gunnor|Sarojani Nagar|Purwa|Dhampur|Chitrangi|Biswan|Mahmudabad|Jamunaha|Maunath Bhanjan|Rasra|Colonelganj|Nawabganj|Mohanlalganj|Boniyar|Sultanpur|Rajapur|Malihabad|Anupshahr|Kunda|Unchahar|Musafirkhana|Amethi|Bilari|Balrampur|Gonda|Tarabganj|Bikapur|Mahore|Harraiya|Mehnagar|Kadipur|Mankapur|Basti|Ghanghata|Bansi|Pharenda|Qaimoh|Lalganj|Badwara|Manpur|Pratapgarh|Karchhana|Ajnala|Mandla|Tarn Taran|Dongargarh|Ratanpur|Baloda|Bhatgaon|Phillaur|Dharwala|Bajag|Nagrota Bagwan|Fatehpur|Mungeli|Pendra|Simga|Baldwara|Sirsi|Kandaghat|Fatepura|Komna|Y Ramavaram|Meerut|Pauri|Satpuli|Moman Badodiya|Nanpara|Mahasi|Salon|Biswanathpur|Lanjigarh|Jodamba|Gudari|Bhairamgarh|Aswaraopeta|Tangutur|Dehri|Dungarpur|Chikhali|Santrampur|Ramnagar|Kaladhungi|Sumerpur|Gairsain|Ranikhet|Girwa|Haldwani|Bihta|Lalkuan|Someshwar|Deogarh|Lamgada|Aonla|Turkaulia|Sikanderpur|Tikari|Piro|Jagdishpur|Obra|Tarhasi|Panki|Banke Bazar|Hamirpur|Ramgarh Chowk|Halsi|Katkamsandi|Karkal|Manjeswaram|Mundgod|Badami|Nallamada|Gorantla|Tumakuru|Madhugiri|Chik Ballapur|Doddaballapura|Devanahalli|Tirthalli|Sringeri|Chikmagalur|Khanpur|Chauparan|Holenarsipur|Krishnarajanagara|Madhubani|Baheri|Phulparas|Hosdurga|Sakleshpur|Krishnarajpet|Nagamangala|Khagaria|Alur|Somvarpet|Settur|Sonbarsa|Jamui|Kadana|Virpur|Chakarnagar|Belagavi|Takha|Hagaribommanahalli|Khanapur|Paraiya|Chhatapur|Forbesganj|Goalpokhar II|Mandro|Baisi|Karai Parsurai|Amrapara|Kurhani|Tajpur|Abdullapurmet|Mohammdi|Sidlaghatta|Channapatna|Malavalli|Magadi|Kanakapura|Kolimigundla|Allagadda|Kadapa|Chintamani|Kolar|Mulbagal|Punganur|Konakanamitla|Vedurukuppam|Gundlupet|Chatra|Latehar|Ghaghra|Bariyatu|Chanho|Manora|Kersai|Basia|Motunga|Domchanch
+Bachuan|CN||5
+Bechar|DZ||5
+Bhachau|191||4
+Bachhraon|562||4
+Bacheli|591||4
+Bacchus Marsh|AU||4
+Bach Mai|VN||4
+Bachhrawan|92|1|3
+Bachra|589|2|3
+Becharaji|147|3|3
+Bachupally|682||3|T
+Bechem|GH||3
+Bachwara|318|4
+Bachhuapar|461|5
+Bachhaun|286|6
+Bachauli|273|7
+Bachhasar|300|8
+Bachai|120|9
+Bachagaon|158|10
+Bacha|631|11
+Bachusar|460|12
+Bachhraro|280|13
+Bachra|505|14
+Bachiawali|611|15
+Bachapur|584|16
+Bachial|202|17
+Bachpari|616|18
+Bachharag|53|19
+Bachhell|240|20
+Bachnaipalli|137|21
+Bachhora|728|22
+Bachhaunda ka Khirk|29|23
+Bachhau|73|24
+Bachhaunra|29|25
+Bachhaura Ahmadnagar|295|26
+Bachi|295|26
+Bachheli|295|26
+Bechapatti|246|27
+Bachharjapur|471|28
+Bachhpura Itawan|249|29
+Bachheh|197|30
+Bachhora|29|31
+Bachhraoni|286|32
+Bachagaon|385|33
+Bachhoda|29|31
+Bachhama|274|34
+Bachala|345|35
+Bachhar|143|36
+Bachhua|143|37
+Bachikar|143|38
+Bachhrara|242|39
+Bachchu|53|40
+Bachhro|516|41
+Bechar ka Bagh|51|42
+Bachhri|345|43
+Bachchon|638|44
+Bachak|310|45
+Bachhihera|167|46
+Bacheri|23|47
+Bachpari|208|48
+Bachhkhera|308|49
+Bachhor|561|50
+Bacholi|198|51
+Bachlauta|701|52
+Bachhwan|139|53
+Bachnal|229|54
+Bacchamdi|312|55
+Bachihal|302|56
+Bacheri|412|57
+Bacheri|655|58
+Bachoti|121|59
+Bachapalli|678|60
+Bachhgaon|470|61
+Bechkhera|1|62
+Bachhlaun|73|63
+Bachhia|210|64
+Bachawar|496|65
+Bachhamai|470|66
+Bachhlai|470|67
+Bachhemai|470|68
+Bachmai|612|69
+Bachheli|470|68
+Bachhlapur|157|70
+Bachhuiya|612|71
+Bachguda|678|72
+Bachhakuhi|285|73
+Bachhera|481|74
+Bachekha|131|75
+Bachpalli|376|76
+Bachhora|57|77
+Bachuia|60|78
+Bachhora|57|79
+Bachhoriya|57|80
+Bachauda|228|81
+Bachakheri|12|82
+Bachuvanigudem|122|83
+Bachhet Kachhar|464|84
+Bachapur|122|85
+Bachharjapur|471|86
+Bachhna|186|87
+Bachhlan Khera|330|88
+Bachhrauli|245|89
+Bachera|197|90
+Bachhechhar Khurd|564|91
+Bachhechhar Kalan|564|91
+Bachhkhai|268|92
+Bechupur|566|93
+Bachhroniyan|286|94
+Bachhrauli|307|95
+Bachhwara|216|96
+Bachron|57|97
+Bachhauli|566|98
+Bachhaman|274|34
+Bachhoni|197|99
+Bacha|315|100
+Bachanwari|315|100
+Bachaoli Buzurg|197|99
+Bachaoli Khurd|197|99
+Bachhalpur|236|101
+Bechan Purwa|407|102
+Bachhera|313|103
+Bachhaunda|624|104
+Bachchod|178|105
+Bachewari|313|106
+Bachhondna|270|107
+Bachhaura|330|108
+Bachhehi|330|88
+Bechabal|496|109
+Bachimatti|496|109
+Bachepalli|303|110
+Bacharam|681|111
+Bachchannapet|688|112
+Bachuppal|694|113
+Bechanwara|73|24
+Bachhaundha|330|114
+Bachhraoni|157|115
+Bachrai|157|70
+Bachhrauni|157|116
+Bachlon|73|117
+Bachhaura|65|118
+Bachhai|78|119
+Bachawani|216|120
+Bachhara|65|121
+Bachpur|97|122
+Bachwai|65|123
+Bachhuwar|200|124
+Bachhari|200|124
+Bachia|65|125
+Bachpatti|467|126
+Bachaura|13|127
+Bacchia|13|127
+Bachhaon|13|128
+Bachhon|107|129
+Bachharwara|107|130
+Bachan Khera|154|131
+Bachhaura|20|132
+Bachhaulia|20|132
+Bachhiwala|301|133
+Bachnar|622|134
+Bachhi Purwa|47|135
+Bachhwapur|47|135
+Bachhepur|47|135
+Bachhal Purwa|47|136
+Bachhilpur|47|136
+Bechu Purwa|358|137
+Bachhpur|466|138
+Bachharja|332|139
+Bachhoria|233|140
+Bachheta|325|141
+Bachan Khera|154|142
+Bachi|324|143
+Bachanpur|38|144
+Bachhauti Purwa|245|89
+Bachhran|565|145
+Bachwa Khera|154|146
+Bachu Singh Purwa|233|140
+Bachhian|233|140
+Bachchikhera|294|147
+Bachhiyani|60|78
+Bechuram Tiwari ka Purwa|97|148
+Bachhaiyapur|92|149
+Bachkamau|700|150
+Bachopur|700|151
+Bechhanga|700|151
+Bachhal Bhur|132|152
+Bechan Dih|463|153
+Bechu Barkat|233|154
+Bachi Bacha|463|153
+Bechaupur|463|153
+Bachwapur|233|155
+Bachhaipur|233|154
+Bachhmapur Parsia|463|153
+Bachi Misr Purwa|233|155
+Bachhrampur|248|156
+Bachala|614|157
+Bachhaipur|319|158
+Bachhanpur|319|158
+Bachhawal|337|159
+Bachhapara|38|160
+Bachhaiya|38|160
+Bachhiadand|233|161
+Bachhmanpur|319|158
+Bachwapur|319|162
+Bachhria|38|160
+Bachhaipur|634|163
+Bachla Khor|359|164
+Bachhgangpur|465|165
+Bachhri Tola|465|165
+Bachur|596|166
+Bachhaul|97|167
+Bachhandamau|97|148
+Bachhrauli|97|148
+Bachholi|543|168
+Bachaha|559|169
+Bachhuha|97|170
+Bachkepura|348|171
+Bachiwind|342|172
+Bachheragondi|142|173
+Bachra|524|174
+Bacheraband|84|175
+Bachhali Khura|299|176
+Bachhaund|408|177
+Bachhaurdih|755|178
+Bachrowal|193|179
+Bachhrala|288|180
+Bachhargaontola|400|181
+Bachhargaon|400|181
+Bachhun|188|182
+Bachhrauli|325|183
+Bachrajmau|325|183
+Bachhera|657|184
+Bachharwar|742|185
+Bachhera|652|186
+Bachhwan|143|187
+Bachgaon|18|188
+Bacha|45|189
+Bachkaria|409|190
+Bachhadarha|525|191
+Bachlur|734|192
+Bechola|136|193
+Bachwar|240|194
+Bachheli|240|195
+Bachhania|59|196
+Bechu Ahir|336|197
+Bachhwaria|47|135
+Bechangarh|336|198
+Bachaupur|92|149
+Bechugarh|700|150
+Bachhaul Khurd|92|199
+Bachka|190|200
+Bachkathopa|190|201
+Bachalapodoro|403|202
+Bechhudi|404|203
+Bechapal|586|204
+Bachavarigudem|689|205
+Bachchurajamalepalem|98|206
+Bechan Bigha|76|207
+Bhacheria|258|208
+Bhachedia|258|209
+Bechar Metana Muwara|662|210
+Bachatpur Basai|124|211
+Bachinagar|124|212
+Bachatpur|124|212
+Bhachunda|109|213
+Bachhuaban|287|214
+Bachhan|346|215
+Bechabangar|124|212
+Bachipurra|124|212
+Bacheri|23|216
+Bachhinagar Number Two|124|217
+Bachhinagar Number One|124|217
+Bechutola|103|218
+Bachipur|124|219
+Bachhradi|346|220
+Bhachrariya|443|221
+Bachkharai|346|222
+Bachhiai|452
+Bachera|322|223
+Bachhruiya|322|223
+Bechu|95|224
+Bachhapar|332|225
+Bachi Bigha|238|226
+Bachri|305|227
+Bachri|305|228
+Bachhiyatola|338|229
+Bachli Selari|110|230
+Bachdohar|110|231
+Bechu Bigha|238|232
+Bachkom|589|148
+Bachehi ka Dera|223|233
+Bachha Bigha|416|234
+Bachha|416|235
+Bachra|218|236
+Bechanadi|494|237
+Bachuvalike|515|238
+Bachanki|18|239
+Bachingud|492|240
+Bachalamane|58|117
+Bachinavaripalle|758|241
+Bachinapalle|758|242
+Bachendra|24|243
+Bachenahalli|24|244
+Bachchenahalli|491|245
+Bacchalli|329|246
+Bachahalli|491|245
+Bachihalli|329|246
+Bachhalli|329|246
+Bachhalli|329|247
+Bachahalli|329|247
+Bechavalli|58|248
+Bachinakoppa|284|249
+Bachiganahalli|284|250
+Bachhar|69|251
+Bachhauli|69|251
+Bachhsi|218|252
+Bachanahalli|219|253
+Bachahalli|127|254
+Bhachhi|152|255
+Bhachhi Asli|273|256
+Bachhauni|152|257
+Bachavara|283|258
+Bacharhalli|219|259
+Bachahalli|140|260
+Bachikoppal|140|261
+Bachhauta|413|262
+Bachhalli|219|259
+Bachanhalli|219|263
+Bachalli|172|264
+Bachchupalle|341|265
+Bachhaur|71|266
+Bhachhihar|549|267
+Bachkaria|662|268
+Bachawa Mota|662|269
+Bachrohi|249|270
+Bachi|317|271
+Bachrohi|249|272
+Bachigondanahalli|761|273
+Bacholi|317|274
+Bachheria|238|275
+Bachha|371|276
+Bachha Bhag|373|277
+Bachhagari|504|278
+Bacha|456|279
+Bachhardah|94|280
+Bechu Bigha|123|281
+Bechutola|457|282
+Bachhuman|128|283
+Bach|69|284
+Bacharam|376|285
+Bachgawan|175|286
+Bachchireddipalli|491|245
+Bachchanahalli|491|287
+Bachihalli|491|287
+Bachahalli|495|288
+Bachanhalli|140|289
+Bachenhatti|495|290
+Bachahalli|495|291
+Bachalhallidoddi|495|291
+Bechiraku|748|292
+Bachepalle|748|293
+Bachapuram|748|293
+Bachatipalle|278|294
+Bachuwarahalli|491|295
+Bachikallahalli|170|296
+Bachimakalahalli|170|297
+Bachinapalle|281|298
+Bachchalikurapadu|98|299
+Bachamvandlakhandriga|281|300
+Bachanhalli|493|301
+Bachahalli|493|301
+Bachdag|589|302
+Bachra|398|303
+Bachhwatoli|447|304
+Bachra|398|305
+Bachhau|81|306
+Bechtoli|454|307
+Bachhia Khachhi|395|308
+Bachhetoli|447|309
+Bachhuribank|263|310
+Bachhaidih|594|311

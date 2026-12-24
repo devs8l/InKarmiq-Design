@@ -1,0 +1,208 @@
+|Eluru|Somvarpet|Igatpuri|Sanis|Kumta|Bina|Kumbhraj|Dhaniakhali|Surankote|Shivampet|Kalan|Kolabira|Gohana|Karsog|Kumarsain|Theog|Rampur|Narag|Pajhota|Rajgarh|Ronhat|Shalai|Silwani|Digod|Delhi Cantonment|Dadri|Patiala|Ahmadpur|Mat|Lakhnadon|Derapur|Bhognipur|Badoni|Timarni|Ramgarh|Khairlanji|Kandi|Basoda|Kinwat|Revally|Sarangpur|Mavala|Sirathu|Manjhanpur|Koraon|Lalganj|Fatehpur|Chandpur|Sultanpur|Maihar|Payagpur|Khaga|Gauriganj|Bilari|Bhanpur|Lambhua|Ghanghata|Burhanpur|Khalilabad|Gola|Ghosi|Bhaderwah|Dinga Amb|Kathua|Mukerian|Indora|Baloda|Udaypur|Sandila|Dehar|Fatehgarh Sahib|Baddi|Shimla Urban|Pauri|Melchhamunda|Denduluru|Chintapalle|Nathavaram|Kotauratla|Mathili|Gunupur|Salur|Srungavarapukota|Rajam|Srikakulam|Ponneri|Jagdishpur|Nainital|Mairwa|Kanda|Budaun|Bhagwanpur Hat|Taraiya|Panapur|Piro|Chewara|Ariari|Roddam|Shivamogga|Chik Ballapur|Devanahalli|Belur|Krishnarajanagara|Piriyapatna|Bailahongal|Gurua|Azamnagar|Sendhwa|Bagepalli|Amadagur|Mulakalacheruvu|Ramasamudram|Mulbagal|Baireddipalle|Pochampalli|Uthangarai|Peda Araveedu|Pedacherlo Palle|Rapur|Irala|Penumuru|Polur|Kilpennathur|Vembakkam|Maduranthakam|Tirukalukundram|Bhavani|Sankari|Kumbakonam|Papanasam|Bano|Bhandaria|Peshrar|Ghaghra|Kurdeg|Raidih|Thethaitangar|Pakar Tanr|Palkot|Gumla|Basia|Kolebira|Vedasandur|Gujiliamparai|Viralimalai|Marungapuri|Bodinayakanur|Melur|Srirangam|Iluppur|Tiruchuli|Sivaganga|Sendurai|Ariyalur|Viluppuram|Panruti|Vikravandi|Kuthalam|Orathanadu|Paramathi Velur|Chakradharpur|Saraikela|Kusheshwar Asthan|Bengabad|Charamal|Jarapada
+Sanya|CN||7
+Shenyang|CN||7
+San Nicolas de los Garza|MX||6
+San Nicolas de los Arroyos|AR||5
+Saanich|CA||5
+Shanhaiguan|CN||5
+San Isidro|AR||4
+San Isidro|AR||4
+San Ignacio de Velasco|BO||4
+San Ignacio|BZ||4
+San Isidro|CR||4
+San Isidro|ES||4
+Senigallia|IT||4
+San Nicola la Strada|IT||4
+Sanyoonoda|JP||4
+San Isidro|MX||4
+San Isidro|PE||4
+San Nicolas|PH||4
+San Ildefonso|PH||4
+Snina|SK||4
+Snizhne|UA||4
+Sanivarapupeta|741|1|3
+San Ignacio de Sabaneta|DO||3
+San Isidro|ES||3
+Sanyang|GM||3
+San Nicandro Garganico|IT||3
+Sanniquellie|LR||3
+Senica|SK||3
+Senirkent|TR||3
+Sanivarsante|172|2|2
+Shenit|482|3
+Sanis|3|4
+Sanikatta|18|5
+Sanai|73|6
+Sanai|228|7
+Saniaspur|214|8
+Sanai|611|9
+Shanidnagar|137|10
+Sanipur Tanda|787
+Sanai|60|11
+Sanyasipali|401|12
+Senipura|43|13
+Sanhi|143|14
+Shanaila|53|15
+Sanain|53|16
+Sanai|53|17
+Sanairi|51|18
+Shanai|51|19
+Saniyo|51|20
+Sanaili|51|21
+Sanail|51|22
+Sanaidar|88|23
+Sanija|167|24
+Sannaiyat Lines|514|25
+Seni|563|26
+Sanianheri|104|27
+Seni|367|28
+Sanyar Ki Marhi|139|29
+Sanaikachhar|62|30
+Sanihanpur|464|31
+Sanaya Salbahan|464|32
+Sanayakhera|464|32
+Sanai|270|33
+Sanyasiya|535|34
+Senisaraiya|544|35
+Sanytola|335|36
+Sanni|458|37
+Sanai|12|38
+Shaniwarpet|121|39
+Shanaipalli|692|40
+Senili|86|41
+Sanyargaon|354|42
+Sanyara Mitthepur|558|43
+Sanai|558|44
+Sanaidongri|62|30
+Sanaihwan|348|45
+Seni|92|46
+Senipur Malauni|245|47
+Sanipura|301|48
+Saniasiwala|132
+Sanaibhar|38|49
+Sannai|65|50
+Sanyasijot|336|51
+Senipur|245|52
+Senipur|700|53
+Sanai|132|54
+Sanichra|319|55
+Sanairampur|38|56
+Sanichra Pande|634|57
+Sanichra|634|57
+Shani|337|58
+Sanichra|634|59
+Sanichara|231|60
+Sanaipur|466|61
+Sanye|581|62
+Saniyal|180|63
+Saniyari|180|64
+Sanial|215|65
+Sanial|188|66
+Sanicharadih|408|67
+Sani Barra|34|68
+Sanai|220|69
+Sanihan|143|70
+Sanipur|477|71
+Seniwala|45|72
+Sniwoan|53|73
+Seni Khal|240|74
+Sanion|240|74
+Sanimal|534|75
+Sanigudem|741|76
+Sanivaram|734|77
+Sanyasiraju Agraharam|735|78
+Sanyasirajupeta|735|79
+Saniguda|403|80
+Sannaiguda|404|81
+Sanyasipuram|404|81
+Sanyasirajupeta|753|82
+Sanyasipalem|377|83
+Sanyasi Gudi|377|83
+Sanyasipeta|377|84
+Sanivada|40|85
+Sennivakkam|422|86
+Saniyatola|305|87
+Sanitarium|124|88
+Seni Chhapra|46|89
+Sani Udyar|450|90
+Sanai|295|91
+Sani Bagahi|46|92
+Sani Khairarti|66|93
+Sani Ramdaspur|66|94
+Saneyan|305|95
+Seani|459|96
+Sanaiya|459|97
+Sanipalle|758|98
+Sannivasa|58|99
+Shannivasapura|491|100
+Sanyasihalli|329|101
+Sanyasihalli|219|102
+Sanyasipura|127|103
+Sanyasipur|127|104
+Sanikop|317|105
+Seni Chak|238|106
+Sanicharpur|411|107
+Senia|532|108
+Sanivandlapalli|491|109
+Sanivaripalle|758|110
+Sanivandlapalle|736|111
+Sanipalle|736|112
+Sanyasihalli|170|113
+Sanipalle|281|114
+Sanippatti|487|115
+Saniachikottai|487|116
+Sanikavaram|98|117
+Sanichennupalle|98|118
+Sanayapalem|118|119
+Sanitapalli|281|120
+Senireddipalli|281|120
+Sanniyasipalli|281|121
+Sanikkavadi|430|122
+Sanippundi|430|123
+Seniyanallur|430|124
+Saniyaneri|718|125
+Sanikkalani|718|126
+Sanyasippatti|489|127
+Sanniyasippatti|70|128
+Sanyasimangalam|31|129
+Sennimangalam|31|129
+Sanniyasimantapam|31|130
+Sanikatoli|395|131
+Saneya|458|132
+Sanai|399|133
+Sanitangar|447|134
+Saniatoli|395|135
+Sanaitoli|447|136
+Sanitoli|395|137
+Sanitoli|395|138
+Sanaidih|447|139
+Sanitoli|447|140
+Sanitoli|447|141
+Sanikatoli|395|142
+Sanippatti|488|143
+Senaipatti|488|144
+Sanyasiparaippatti|488|143
+Seniyapatti|96|145
+Seniyapatti|27|146
+Sanniyasipuram|435|147
+Sanippatti|151|148
+Saniyakkudi|27|149
+Sanyasippatti|27|149
+Senai Ayyanarkovil|96|150
+Sennilakkudi|436|151
+Sanipatti|434|152
+Sanyasinallur|486|153
+Sennivanam|486|154
+Sannimedu|432|155
+Seniyappettai|433|156
+Sanyasipettai|433|156
+Sanyasikuppam|432|157
+Senniyanallur|723|158
+Senniyavidudi|31|159
+Sanippatti|355|160
+Sanaikuti|52|161
+Seni Sidma|455|162
+Sanichara|273|163
+Sanijambad|235|164
+San Hindol|68|165
+San Hinsar|553|166

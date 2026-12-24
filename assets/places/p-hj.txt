@@ -1,0 +1,396 @@
+|Hajo|Mukerian|Hajin|Chorasi|Karad|Jandaha|Nathusari Chopta|Khujner|Jalah Pt|Bansur|Goghat II|Mamdot|Budgam|Qalamabad|Jammu|Karnah|Bhagwanpur|Hardwar|Bundi|Narnaul|Jhunjhunun|Malerkotla|Dudhan Sadhan|Tikamgarh|Dataganj|Bhogaon|Kannauj|Kishni|Jaswantnagar|Etawah|Madhogarh|Orai|Chhibramau|Tirwa|Biridi|Olpad|Rewari|Kotkasim|Fatehpur Pundri|Pangna|Kupwara|Alwar|Naugaon|Lachhmangarh|Chakrata|Bijnor|Nakur|Karauli|Kairana|Baraut|Bathinda|Narsan|Jansath|Dadri|Defence Colony|Meerut|Jewar|Dasua|Bhilwara|Hansi|Rampur|Aonla|Bulandshahr|Hapur|Patiala|Khair|Khurja|Mudkhed|Dharmabad|Nasurullabad|Etmadpur|Yelal|Etah|Sirsaganj|Koil|Ghiror|Sahawar|Kaimganj|Bhainsa|Nagpur Rural|Farooqnagar|Sepau|Tilhar|Shahabad|Pahari|Punahana|Shivpuri|Aliganj|Shadhora|Bahadurpur|Hathras|Tundla|Mahabubabad|Bidhuna|Auraiya|Sikandra|Rasulabad|Bhognipur|Gaurihar|Kulpahar|Martinganj|Sadar|Saidpur|Bah|Chunar|Chakia|Bhind|Karera|Jakhania|Jhansi|Maunath Bhanjan|Kasimabad|Ramgarh|Talbehat|Naraini|Achampet|Fatehpur|Jaunpur|Sirathu|Mariahu|Najibabad|Nagina|Laharpur|Biswan|Mahmudabad|Bahraich|Rasra|Ikauna|Colonelganj|Bakshi Ka Talab|Mohanlalganj|Nawabganj|Haidergarh|Sirauli Gauspur|Dhampur|Tiloi|Thakurdwara|Jaspur|Rae Bareli|Maharajganj|Sultanpur|Sandila|Kanpur|Kaiserganj|Hasanpur|Sambhal|Unchahar|Dalmau|Ramsanehighat|Sohawal|Yellareddy|Bilari|Khansahib|Budaun|Tulsipur|Utraula|Mankapur|Tarabganj|Pampore|Shahoora|Jaisinghpur|Hermain|Lambhua|Kadipur|Tanda|Akbarpur|Jalalpur|Phulpur|Shahganj|Muhammadabad Gohna|Allapur|Nizamabad|Tral|Pharenda|Anantnag|Sagri|Azamgarh|Gorakhpur|Ghosi|Belthara Road|Ghazipur|Soraon|Pathankot|Firozpur|Sultanpur Lodhi|Hoshiarpur|Phagwara|Saho|Ambagarh|Mandap|Bassi Pathana|Sunni|Sorab|Behat|Tarana|Makdon|Sarangpur|Siana|Shikarpur|Debai|Mahasi|Salon|Rayagada|Bishamakatak|Gunupur|Jawar|Sajjangarh|Barhara|Bajpur|Raipur|Maker|Hurda|Sikanderpur|Andar|Rudrapur|Bilaspur|Bareilly|Kalyanpur|Baheri|Amariya|Faridpur|Naubatpur|Karpi|Ratni Faridpur|Barun|Nabinagar|Rafiganj|Madanpur|Ariari|Udupi|Nelamangala|Warisnagar|Narhat|Sirdala|Chauparan|Hunsur|Warisaliganj|Barauni|Piriyapatna|Nanjangud|Munger|Beldaur|Misrikh|Bharthana|Chandgad|Konch|Ajitmal|Bhatkal|Kundapura|Gopalpur|Purnia East|Pirpainti|Katihar|Balrampur|Azamnagar|Harischandrapur I|Kako|Islampur|Nalhati II|Rampurhat II|Mayureswar I|Khargram|Raghopur|Fatwah|Nagar Nausa|Ghatkesar|Bommalaramaram|Chohtan|Gola Gokaran Nath|Ramanagaram|Mahanandi|Patori|Mohiuddinagar|Bestawaripeta|Kanigiri|Hanumanthuni Padu|Sahibganj|Namkum|Gomia|Peterwar|Manora|Jashpur|Kolebira|Giridih|Karhal|Kutumba
+Heze|CN||7
+Hezhou|CN||7
+Hazaribagh|218||5||हज़ारीबाग
+Hajipur|15||5||हाजीपुर
+Hejiang|CN||5
+Haeju|KP||5
+Haji Zeynalabdin|AZ||4
+Hajiganj|BD||4
+Hejing|CN||4
+Hezuo|CN||4
+Haje|CZ||4
+Hjorring|DK||4
+Hazebrouck|FR||4
+Hazel Grove|GB||4
+Hajduszoboszlo|HU||4
+Hajduboszormeny|HU||4
+Hajiawa|IQ||4
+Hajjiabad|IR||4
+Hajjiabad|IR||4
+Hazro City|PK||4
+Hajira|PK||4
+Hajnowka|PL||4
+Hajin|SY||4
+Hazelwood|US||4
+Hazleton|US||4
+Hajjah|YE||4
+Hajo|189|1|3
+Hajipur|215|2|3
+Hajan|583|3|3
+Hajira INA|36|4|3
+Hajarmachi|483|5|3
+Hajin|583||3|T
+Hajipur|683||3|T
+Hajdunanas|HU||3
+Haji Shah|PK||3
+Hazel Park|US||3
+Hazel Dell|US||3
+Hazorasp|UZ||3
+Hazrat Jandaha|15|6
+Hazira|49|7
+Hazaripura|86|8
+Hajua|552|9
+Hajipur|345|10
+Hajipur|214|11
+Hazara Singhwala|244|12
+Hajibagh|584|13
+Hajan|641|14
+Hajuri Bagh|202|15
+Hajinar|641|16
+Hajitara|641|16
+Hazara Tongia|531|17
+Hazara|531|18
+Hajari Bhairu ki Jhonpariyan|292|19
+Hajipur|148|20
+Hejampura|196|21
+Hajurgarh|745|22
+Hajipur|104|23
+Hajurinagar|29|24
+Hazara|295|25
+Hazratpur|295|25
+Hazara|146|26
+Hazratpur|471|27
+Hajipur Nera|146|28
+Hazratpur|249|29
+Hajju ka Nagla|249|30
+Hajipur|206|31
+Hazratpura|206|32
+Hazratpur|471|33
+Hajipur|471|34
+Hajipur|424|35
+Hazira|36|36
+Hazira|36|4
+Hazariwas|571|37
+Hajipur|345|38
+Hajnaka|345|38
+Hajwana|607|39
+Hej|143|40
+Hajibal|641|41
+Hajipur|345|42
+Hajipur|345|43
+Hajipur|345|44
+Haja|569|45
+Hajipur|301|46
+Hajipur|72|47
+Hazaripura|441|48
+Hajipur|699|49
+Hazurabadgarhi|561|50
+Haji Ratan|310|51
+Hazarpur|531|52
+Hajipur Jahangirpur|129|53
+Hajipur|129|53
+Hajipur|563|54
+Hazrat Nizamuddin|659|55
+Hajipur|136|56
+Hazratpur|563|54
+Hajipur|563|57
+Hajipur|215|58
+Hazarikhera|308|59
+Hajampur|217|60
+Hajinagar|82|61
+Hazratpur|82|61
+Hajipur|322|62
+Hazratpur Abhaipur|294|63
+Hajipur|701|64
+Haji Majra|104|65
+Hajiyapur|349|66
+Hazratpur|294|67
+Hazratpur|294|63
+Hazratpur Puthri|294|67
+Hajapur Tanda|121|68
+Hajapur|121|68
+Hajapur|121|69
+Hajipur|685|70
+Hajju Garhi|353|71
+Hajipur|353|71
+Hajipur|676|72
+Hazratpur|250|73
+Hajipur Baijua|470|74
+Hajipur Chohata|349|75
+Hajipur Fateh Khan|349|75
+Hajiganj|146|76
+Hajipur|146|76
+Hajipur Nera|146|76
+Hajipur Khera|353|71
+Hajipur|612|77
+Hazratganj|246|78
+Hazugal|691|79
+Hazaripahar|481|80
+Hajipur|246|78
+Hajipalli|376|81
+Hajipur|440|82
+Hajipur|60|83
+Haju|246|78
+Hajipur|220|84
+Hajisaymir Ka Bas|312|85
+Hajipur|626|86
+Hazirpur|471|33
+Hazikheri|57|87
+Hajipur|250|88
+Hajipur|542|89
+Hajukheri|542|90
+Hajipur|602|91
+Hazratpur|470|92
+Hazratnagar|250|73
+Hajari Tanda|684|93
+Hazianpur|462|94
+Haziapur|462|95
+Hazirpur|464|96
+Hajianpur|471|34
+Hazimabad|464|97
+Hajipur|464|98
+Hajipur|286|99
+Hazari Ka Khura|564|100
+Hazarimalpur|337|101
+Hajia|13|102
+Hajipur|236|103
+Hajarpura|353|104
+Hajipur|13|102
+Hazipatti|135|105
+Hajipur|135|105
+Hajipur|566|106
+Hajurisingh ka Pura|307|107
+Hajinagar|57|108
+Hajipur|236|109
+Hajipura|197|110
+Hajipur|466|111
+Hajipur Baresar|236|112
+Hajipur|236|112
+Hajra|544|113
+Hazaria|157|114
+Hazaripur|330|115
+Hajipur|681|116
+Hajipurgang|245|117
+Hajianpur|246|78
+Hazratpur|246|78
+Hazipur|200|118
+Hajipur Patauna|558|119
+Hajipur|200|120
+Hajipur Gang|245|117
+Hazipur|301|121
+Haji Husainpur|301|122
+Hajipur|47|123
+Hazratpur|47|123
+Hajipur|47|124
+Hajatpur|47|125
+Hajipur|47|125
+Haji Bilai|336|126
+Hajauli|332|127
+Hazaria|358|128
+Hazaria Kuti|358|128
+Hazari Purwa|233|129
+Haji Chak|154|130
+Hazratpur|154|131
+Hazratpur|325|132
+Hajipur Siainnagar|325|133
+Hazari Purwa|325|134
+Hajipur|301|135
+Hazariganj|700|136
+Haji Nagla|132|137
+Hajiro|452|138
+Hajipur|92|139
+Hajipur|92|140
+Haji Patti|38|141
+Hajipur|325|117
+Hajipur Basahia|220|142
+Hajipur|186|143
+Hajipur|336|144
+Hazurganj|562|145
+Hajipur|562|145
+Hajibera|702|146
+Hazratpur|60|83
+Haji|702|146
+Hazikpur|702|146
+Hazratnagar Garhi|702|146
+Hazaribagh|92|147
+Hazratpur|92|148
+Hajipur|325|149
+Hajipur|248|150
+Hajipur|685|151
+Hajipur|132|152
+Hajan|584|153
+Hazratganj|295|154
+Haji Dih|463|155
+Haji Mubarak Ali|463|156
+Haji Purwa|463|156
+Haji Jot|463|156
+Haji Dih|463|156
+Haji Jot|233|157
+Haji Purwa|233|157
+Hazaria|233|158
+Hajipur Singhpur|248|150
+Hazratpur|233|158
+Hejra Dih|233|158
+Hajbal|610|159
+Hajdarpur|610|160
+Hajipur|38|161
+Hajpur|621|162
+Hajiganj Bazar|38|163
+Hajipur|38|164
+Hajipur Bardar|38|164
+Hajipur|461|165
+Hajilpur|461|165
+Hajipur Malwi|461|166
+Hajipur|461|167
+Hajpura|461|166
+Hajimpur|337|168
+Hajipur|200|169
+Hajipur|466|170
+Hajiapur|461|165
+Hajpur|461|167
+Hajipur|461|171
+Hajipur Kudrat|337|168
+Hajipur|337|172
+Hazarimalpur|337|172
+Hajannar|610|173
+Hajkut|780
+Hajijot|465|174
+Hazratpur|465|140
+Hajpur|340|175
+Hajiapur|337|176
+Haji Patti|337|176
+Hajipur|337|177
+Hazaripur|231|178
+Hajipur|337|176
+Hajipur Urna|466|179
+Hajiapur|332|180
+Hajipur|236|181
+Hajiganj|348|182
+Hajjipur|523|183
+Hajipur|348|168
+Haji Chhimba|244|184
+Hajiwali|244|184
+Hazara Silla|185|185
+Hajjipur|185|185
+Hezam|215|58
+Haji Khanpur|215|186
+Hezam|215|165
+Haji Sarai|220|142
+Hajipur|220|142
+Hajipur|185|187
+Hajian|288|188
+Hajjutola|747|189
+Hazratpur|325|117
+Haji Sahib|325|132
+Hajipur|325|132
+Hjolag|143|190
+Hajipur|477|191
+Hajar|53|192
+Hejje|58|193
+Hajipur|72|194
+Hazikheri|21|195
+Hazarpura|21|196
+Hajipur|86|197
+Hajipur|294|198
+Hazratpur|294|199
+Hajipur|294|200
+Hazratnagar|82|165
+Hazara|47|125
+Hazaria|336|201
+Hazratpur|325|134
+Hajipur|92|202
+Hajipurwa|46|140
+Hajarudangu|404|203
+Hajarudangu|404|204
+Hajarundagu|404|205
+Hajipur|63|206
+Heja|326|207
+Hajipur|305|208
+Hazira|452|209
+Hajiwas|109|210
+Hajarpur|66|211
+Hajias|308|212
+Haji Chak|332|213
+Hajhujipur|46|214
+Hazratpur Pachtaur|295|154
+Hajipura|452|215
+Hazratpur Mintarpur|82|216
+Hajipur|322|217
+Hazratpur|322|62
+Hajipur|95|218
+Hajinagar|322|219
+Hajipura|101|220
+Hajipur Khajuria|322|221
+Hajipur|103|222
+Hajipur|639|223
+Hajampur|406|224
+Hajamganj|338|225
+Hazari|338|226
+Hajipur|338|227
+Hajipur|338|228
+Hazratpur Mandrochani|459|229
+Hejamadi|494|230
+Hajipalya|329|231
+Hajpurwa|69|232
+Hazratpur|119|233
+Haji Dhab|119|233
+Hajra Khap|119|234
+Hajipur|119|234
+Hazari Dhamna|218|235
+Hejjodlu|127|236
+Hajiapur|119|237
+Hajipur|119|237
+Hajipur|318|238
+Hajaman Koppal|127|239
+Hejjige|127|240
+Haji Subhan|130|241
+Hajinagar|413|242
+Hajipur|47|243
+Hajipur|249|244
+Hajagoli|169|245
+Hazratpura|206|246
+Hazratpur|462|247
+Hajipura|462|95
+Hejla|18|248
+Hejalu|494|249
+Hajipur|314|250
+Hajirganj|94|251
+Hajurnagar|314|252
+Hajipur|411|253
+Hajiar|411|254
+Hajinagar|411|255
+Hajat Takiya|144|256
+Hajipur|406|257
+Haji Sarai|406|257
+Hajipur Charnatai|123|258
+Hazarpur|296|259
+Hazarpur|296|260
+Hazipur|296|261
+Hazra|418|262
+Hazarbati|418|262
+Hajpurwa|15|263
+Hajipur|103|264
+Hajipur|123|265
+Hajpurwa|69|218
+Haji Aliguda|682|266
+Hajipet|694|267
+Haji Juma ki Dhani|321|268
+Hazratpur|175|269
+Hejal|495|270
+Hajibupuram|748|271
+Hazrat Shiura|69|272
+Hazratpur|69|273
+Hazaratgudem|98|274
+Hajispuram|98|275
+Hajipuram|98|276
+Hajipur|456|277
+Hajam|81|278
+Hazari|446|279
+Hazaritanr|446|280
+Hazarpat|454|281
+Hazaritoli|454|282
+Hajaribera|395|283
+Hazaribad|235|284
+Hajipur|146|285
+Hazari|338|286

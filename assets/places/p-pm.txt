@@ -1,0 +1,176 @@
+|Gyalshing|Bukkapatnam|Spiti|Pamidi|Pamgarh|Thadlaskein|Pamarru|Manvi|Markook|Punasa|Rajapeta|Bangalore (North)|Kolayat|Budaun|Jalaun|Mawphlang|Kamporijo Circle|Venkatapuram|Sangamner|Kotgarh|Sadhaura ST|Kamrau|Gyaraspur|Sohagpur|Sadulshahar|Sheopur|Girwa|Ramganj Mandi|Ludhiana West|Hoshiarpur|Hameergarh|Bhopalsagar|Reodar|Malpura|Kalimpong I|Chevella|Farrukhabad|Peddamandadi|Chhibramau|Sironj|Kattangur|Rasulabad|Batiyagarh|Raisen|Sihawal|Chakia|Chandauli|Banda|Fatehpur|Madugulapally|Sirpur U|Sagar|Mangawan|Bikaner|Jaunpur|Bahadurgarh|Lalganj|Kaiserganj|Tiloi|Utraula|Tulsipur|Harraiya|Bhiti|Jaisinghpur|Ghanghata|Gorakhpur|Gola|Kaptanganj|Gool|Bhopalpattnam|Nagri|Zira|Sultanpur Lodhi|Bassi Pathana|Dhami|Devipatnam|Khatauli|Yamkeshwar|Usur|Rae Bareli|Musafirkhana|Gauriganj|Undi|Aswapuram|Madugula|Kotauratla|Narasaraopet|Rambilli|Pedanandipadu|Thotlavalluru|Pamidimukkala|Pedaparupudi|Bhairamgarh|Podia|Therlam|Jeelugu Milli|Bapatla|Indukurpet|Vakadu|Maredumilli|Railmagra|Sikanderpur|Aonla|Goh|Amas|Anantapur|Nallamada|Madhugiri|Nelamangala|Magadi|Amadagur|Davanagere|Bantwal|Chitradurga|Halsi|Arkalgud|Patarghat|Sonbarsa|Madanpur|Araria|Barsoi|Harischandrapur II|Harischandrapur I|Godda|Amrabad|Vempalle|Pamulapadu|Gudibanda|Sanjamala|Rayachoti|Kolar|B Kothakota|Srinivaspur|Malur|Venkatagirikota|Karimangalam|Komarolu|Varikuntapadu|Nuzendla|Podili|Kodavalur|Thavanampalle|Maduranthakam|Paramathi Velur|Mannargudi|Thiruthuraipoondi|Ichagarh|Kamuthi|Pavagada|Lakshmipur
+Pematangsiantar|ID||5
+Pemalang|ID||5
+Pamulang|ID||5
+Pamanukan|ID||5
+Pamuru|98||4
+Pammal|718||4
+Famailla|AR||4
+Famagusta|CY||4
+Pemangkat|ID||4
+Pameungpeuk|ID||4
+Pamekasan|ID||4
+Pamur|98||3|T
+Pamiers|FR||3
+Pemayangtse|8|1
+Pamudurti|758|2
+Pamo|159|3
+Pamidi|341|4
+Pamgarh|408|5
+Pamdkhar|209|6
+Pamarru|164|7
+Pamankallur|91|8
+Pamalparti|677|9
+Pamakheri|253|10
+Famalparti|677|9
+Pamkunta|694|11
+FM Cariappa Rd|328|12
+FM CariappaRd|328|12
+Pemaramjat ki Dhani|300|13
+Pemi Nagla|295|14
+Pamman|206|15
+Pamsanngul|177|16
+Pemir|729|17
+Pamunuru|727|18
+Pemgiri|364|19
+Pamlahi|53|20
+Pamuwala|638|21
+Pamta|51|22
+Pamariya|12|23
+Pamli|216|24
+Pama Dhani|242|25
+Pemsar|421|26
+Pemsar ke Tapre|421|26
+Pamad|23|27
+Pamakheri|167|28
+Pamal|153|29
+Pamali|153|29
+Phamian|215|30
+Phamriyakhera|308|31
+Pemakhera|282|32
+Pamera|50|33
+Pemun|26|34
+Pemling|703|35
+Pamana|376|36
+Pamarkheria|246|37
+Pamreddipalli|692|38
+Pem Nagaria|471|39
+Pema|471|39
+Pamakheri|12|40
+Pamangundla|122|41
+Pamak Purwa|464|42
+Pemukheri|274|43
+Pemat|88|44
+Pamariya|55|45
+Pemanpur|566|46
+Pamti|566|47
+Pamarpur|330|48
+Pamrauli|245|49
+Pamulpad|122|50
+Pamalawada|707|51
+Pamakheri|73|52
+Pamar|78|53
+Pemmau Katra|245|49
+Pemrajpur|245|49
+Pemasar|300|54
+Pemrajpur|200|55
+Pamala|606|56
+Pemchak|92|57
+P Mahabir Kahar|336|58
+Pemgarhi|700|59
+Pemnagar|463|60
+Pemnagar|463|61
+Pamwanpur Pande|319|62
+Pamauli|461|63
+Pemanpur|38|64
+Pemanpur Khurd|634|65
+Pemanpur Kalan|634|65
+Pemanpur|231|66
+Pemgarh Urf Itauwa|231|67
+Pemli|360|68
+Famrot|613|69
+Pamgal|586|70
+Pamwal|180|71
+Phemiwala|244|72
+Pamman|185|73
+Pamaur|477|74
+Pamati|53|75
+Pamugandi|734|76
+Pamnauli|129|77
+Pama|240|78
+Pamer|586|79
+Pemrajpur|92|80
+Pemgarh|700|81
+P Madan|700|82
+Pamulaparru|7|83
+Pamulapalle|689|84
+Pamulabanda|735|85
+Pamulavaka|735|86
+Pamidipadu|752|87
+Pamachandrapuram|735|88
+Pamidivaripalem|227|89
+Pamululanka|164|90
+Pamidimukkala|164|91
+Pamulapadu|164|92
+Pamra|586|93
+Pamugatta|403|94
+Pamulavalasa|377|95
+Pamulavarigudem|741|96
+Pemallapalem|738|97
+Pamulavaripalem|118|98
+Pamanji|759|99
+Pamuleru|734|100
+Pemakhera|443|101
+Pema Chak|332|102
+Pamari|322|103
+Pemrajpur|322|103
+Pema|338|104
+Pamarganj|238|105
+Pamurayi|341|106
+Pamulakuntapalle|758|107
+Pemmayyanapalya|24|108
+Pemmanhalli|329|109
+Pemmanhalli|495|110
+Pemavandlapalle|758|111
+Pamenahalli|438|112
+Pammubail|276|113
+Pamarahalli|283|114
+Pemdiha|416|115
+Pemhalli|219|116
+Pama|71|117
+Paman|71|118
+Peman|338|119
+Pemnagar|373|120
+Pamra|411|121
+Pemai|144|122
+Pema|144|123
+Pamdaha|396|124
+Pamregadi|681|125
+Pamuluru|278|126
+Pamulapadu|748|127
+Pemmanahalli|491|128
+Pamireddipalle|748|129
+Pemmadapalle|736|130
+Pemmasettihalli|170|131
+Pamurivandlapalle|736|132
+Pamatampalli|170|133
+Pemmadoddi|170|134
+Pamuganipalli|281|135
+Pamandapatti|265|136
+Pamurapalle|98|137
+Pamurupalle|118|138
+Pamidipadu|752|139
+Pamulapadu|98|140
+Pemmareddipalem|118|141
+Paminivallavuru|281|142
+Pammayampattu|718|143
+Pamandapalaiyam|355|144
+Pamani|437|145
+Pamani|437|146
+Pamea|455|147
+Pammanendal Karisalkulam|83|148
+Pammanendal|83|148
+Pemmanahalli|24|149
+Pemadih|549|150
+Pamna|549|150
+Pamunuru|775

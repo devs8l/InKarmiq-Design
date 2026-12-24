@@ -1,0 +1,309 @@
+|Karvir|Najafgarh|Pokaran|Kudligi|Ujiarpur|Narwana|Lephripara|Pernem|Qaziabad|Dhami|Chirawa|Khurai|Shahgarh|Kishni|Bhind|Kotkasim|Nohar|Taranagar|Rajouri|Fazilka|Jalog|Shimla Rural|Kotkhai|Naraingarh|Jansath|Barnala|Harrai|Hameergarh|Raipur|Parbhani|Ausa|Ahmadpur|Chakur|Nilanga|Chhata|Kaithal|Basavakalyan|Hardibazar|Aurad|Sirgapoor|Etmadpur|Hathras|Patan|Sirsaganj|Maganoor|Koil|Ghiror|Amarwara|Etah|Kiraoli|Saifai|Bhogaon|Barghat|Amritpur|Mainpuri|Bahadurpur|Fatehabad|Moth|Rath|Charkhari|Maharajpur|Saidpur|Sadar|Mau|Jakhania|Barshitakli|Chakia|Itarsi|Amravati|Ballia|Itarhi|Kochas|Kudra|Katangi|Rampur|Bindki|Banda|Fatehpur|Darwha|Tahrauli|Jawa|Beohari|Parasia|Nagod|Patti|Kothi|Jaunpur|Mariahu|Lakhnadon|Gyanpur|Pindra|Gunnor|Bapoli|Deosar|Purwa|Kerakat|Dhaurahara|Mahasi|Gonda|Colonelganj|Nawabganj|Baldirai|Sultanpur|Nandurbar|Kaiserganj|Hasanpur|Gauriganj|Amethi|Domariyaganj|Tarabganj|Harraiya|Mankapur|Bhiti|Basti|Jalalpur|Shahganj|Khalilabad|Allapur|Sahjanwa|Ghanghata|Bansgaon|Gola|Kaptanganj|Chail|Kunda|Rudrapur|Barhaj|Ghosi|Rithi|Karkeli|Bara|Teonthar|Birsinghpur|Depalpur|Khudel|Pachora|Gurur|Shahpura|Sakri|Champa|Chalisgaon|Laharpur|Sihunta|Lalpur Thana|Rakkar|Nagri|Fatepura|Gokavaram|Pauri|Belpahar|Tiloi|Hasanpura|Daraundha|Kalyanasingpur|Rayagada|Nasriganj|Bhikiasain|Bajpur|Sondawa|Sahar|Marhaura|Badnor|Bhilwara|Tamkuhi Raj|Katiya|Bageshwar|Jogapatti|Chanpatia|Bettiah|Majhaulia|Budaun|Lakri Nabiganj|Shahade|Kesaria|Pilibhit|Nabinagar|Bansdih|Bairia|Barhampur|Jagdishpur|Chaugain|Piro|Tarhasi|Hamirpur|Manjeswaram|Ramdurg|Hirekerur|Honnali|Doddaballapura|Tumakuru|Beltangady|Chikmagalur|Jagalur|Nawada|Baheri|Manigachhi|Bithan|Jamui|Tirur|Bharthana|Sulya|Ballari|Gaya Town|Naugachhia|Baisi|Nalhati II|Anjad|Silao|Kalyanpur|Shahabad|Nuh|Azara|Kunigal|Channapatna|Kondotty|Kodungallur|Burmu|Mandar|Sarath|Dumri|Manora|Balumath|Khandapada|Ichak|Kusheshwar Asthan Purbi|Khaira|Lakshmipur|Jhajha|Bengabad|Jamua|Gande|Phiringia|Jalalabad
+Ujjain|21||6||उज्जैन
+Oujda|MA||6
+Ojo de Agua|MX||6
+Ujpest|HU||5
+Uji|JP||5
+Uzhhorod|UA||5
+Ujhani|295||4
+Ozar|482||4||ओझर
+Ozoir-la-Ferriere|FR||4
+Ujszeged|HU||4
+Ozd|HU||4
+Ujpalota|HU||4
+Ujlipotvaros|HU||4
+Uozu|JP||4
+Ujiie|JP||4
+Ozu|JP||4
+Ojiya|JP||4
+Oji|JP||4
+Ozu|JP||4
+Ojima|JP||4
+Oji|JP||4
+Uzgen|KG||4
+Ouezzane|MA||4
+Ojinaga|MX||4
+Ozubulu|NG||4
+Ozezebiri|NG||4
+Ozamiz City|PH||4
+Ozorkow|PL||4
+Ujescisko-Lostowice|PL||4
+Uzice|RS||4
+Uzlovaya|RU||4
+Ozery|RU||4
+Ozerki|RU||4
+Ozersk|RU||4
+Uzumlu|TR||4
+Uzunkoeprue|TR||4
+Ozone Park|US||4
+Ujalaiwadi|169|1|3
+Ojili|759||3|T
+Ozhukarai|99||3|T
+Ujani Majuli Circle|708||3|T
+Ujar|AZ||3
+Ozumba de Alzate|MX||3
+Uzhur|RU||3
+Ojus|US||3
+Ozark|US||3
+Ojwah|511|2|2
+Ujlan|207|3
+Ujjini|761|4
+Ujiarpur|69|5
+Ujhana|195|6
+Ujalpur|37|7
+Ozorim|577|8
+Ujar|641|9
+Ojar|53|10
+Ojtu|196|11
+Ojawali Dhani|196|11
+Ujnet|73|12
+Ujnethi|73|13
+Ujagarpur|146|14
+Ojha|307|15
+Ujauli|345|16
+Ujalbas|460|17
+Ojharia|280|18
+Ojhan|87|19
+Ojhanwali|520|20
+Ojaru|53|21
+Ojar|53|22
+Ojar|53|23
+Ujjal Majri|783
+Ujjal Majri|344|24
+Ojiali Kalan|129|25
+Oazi Kondli|64|26
+Ojhaldhana|285|27
+Ojhara|308|28
+Ojena|109|29
+Ujan Majri|607
+Ujal Amba|106|30
+Ujani|367|31
+Ujna|367|32
+Ujlam|367|33
+Ujer|367|34
+Ujmani|139|35
+Ujana|607|36
+Ujlamwadi|303|37
+Ujlam|303|37
+Ojhain|392|38
+Ujni|303|39
+Ujalampahad|678|40
+Ujrai|353|41
+Ujhnera|602|42
+Ujarond|210|43
+Ujrai Khera|470|44
+Ujrai|470|44
+Ujjal|726|45
+Ujarra|349|46
+Ujiari|146|47
+Ojhadhana|285|48
+Ujaipur|250|49
+Ujrai|353|50
+Ujhiani|249|51
+Ujhia|146|52
+Ozhatola|62|53
+Ujramau|246|54
+Ujhaiya|146|55
+Ojharpur|542|56
+Ujhaoli|353|57
+Ujayarpura|197|58
+Ujneh|223|59
+Ujneri|564|60
+Ujra|286|61
+Ujrauti|236|62
+Oazaopur|13|63
+Ujhawal|307|64
+Ojhipur|236|65
+Ujaleshvar|350|66
+Ujari Katwan|566|67
+Ojhapur|216|68
+Ojharkhed|479|69
+Ujia|332|70
+Ujiarpur|407|71
+Ojhwalia|76|72
+Ujhaulia|544|73
+Ujarbopli|335|74
+Ujari Danrwan|544|75
+Ujagar Dera|245|76
+Ujrehta|330|77
+Ojhikhargsenpur|245|78
+Ujona|1|79
+Ujyan|197|80
+Ojhapurwa|78|81
+Ujara Bara|61|82
+Ojhakhairi|285|83
+Ujnehi|65|84
+Ojhla|97|85
+Ojha Purwa|97|85
+Ujaroundha|65|86
+Ojhapur|200|87
+Ojhapur|200|88
+Ojhan Muhalla|200|88
+Ujhera|62|89
+Uj Mungarha|467|90
+Ojhapur|467|90
+Ujainiyapur|13|91
+Ujnehi|107|92
+Ujah|616|93
+Ujaini|622|94
+Ojhiya Khera|20|95
+Ujhanian|200|96
+Ojhapur|245|78
+Ojhawai|175|97
+Ujagar Purwa|336|98
+Ojha Purwa|233|99
+Ojha Purwa|233|100
+Ujedipur|325|101
+Ujaipur|325|101
+Ujha Purwa|38|102
+Ujhaipur|38|103
+Ojharda|370|104
+Ojer Purwa|336|105
+Ujhari|562|106
+Ujaini|700|107
+Ujapur|700|108
+Ujaini Jamal|233|99
+Ujaini Kalan|233|99
+Ujari Dihwa|233|99
+Ujainian|359|109
+Ujha Purwa|233|110
+Ujjainpur|38|102
+Ujaini|319|111
+Ujiar|233|112
+Ujiapara|461|113
+Ujarpur|461|113
+Ojhania|319|114
+Ojhaganj|319|111
+Uji|319|111
+Ojhipur|461|115
+Ujrauti|200|116
+Ujrauthi Kalan|634|117
+Ujainpur|319|114
+Ujaria Kadipur|461|118
+Ujikhor|231|119
+Ojha Patti|634|120
+Ujarpar|231|121
+Ujhauli|231|122
+Ujarpur|360|123
+Ujehni Aimma|558|124
+Ujehni Khalsa|558|124
+Ojha ka Purwa|97|125
+Ujri|269|126
+Ujra Mahaon|269|127
+Ojipur|466|128
+Ujarpura|543|129
+Ujan|559|130
+Ojhapatti|348|131
+Ojha Purwa|78|132
+Ujeni|65|133
+Ujavla|211|134
+Ujjaini|211|135
+Ojhar|205|136
+Ojhagahan|653|137
+Ojhatola|400|138
+Ujaipur|299|139
+Ujbhatti|408|140
+Ojhar|205|141
+Ujagirpur|47|142
+Oja Kuppa|288|143
+Ujaria|325|101
+Ujiarpur|657|144
+Ujher|188|145
+Ujrawan|393|146
+Ujaria|409|147
+Ozubanda|255|148
+Ujjari|240|149
+Ujalpur|401|150
+Ojhapurwa|175|97
+Ujarwara|325|78
+Ujhaini|700|151
+Ojhapur|700|107
+Ujraha|46|152
+Ujain|46|153
+Ujjiguda|404|154
+Ujjaguda|404|155
+Ojhwaliya|76|156
+Ujrar|346|157
+Ujhani Dauli|452|158
+Ujhar|580|159
+Ojhauliya|305|160
+Ujari Senduari|66|161
+Ojena|308|162
+Ojagar|308|163
+Ojhaulia|360|164
+Ojhaulia|232|165
+Ujera|450|166
+Ujeoli|450|166
+Ojhauliya|105|167
+Ujradih|105|168
+Ujjain Tola|105|169
+Ojhauliya|105|170
+Ujhauli|295|171
+Ojha|295|171
+Ujjain|46|172
+Ojharta|370|173
+Ojhwaliya|95|174
+Ojhainian|101|175
+Ujaini|338|176
+Ojhatola|332|177
+Ojhauli|332|178
+Ojhwaliya|332|70
+Ojhwaliya|407|179
+Ojhwaliadera|332|178
+Ujiyarpur|305|180
+Ojhabarawan|407|181
+Ojhwaliyatola|305|182
+Ujain Dehra|305|182
+Ojha Patra|110|183
+Ujneri|223|184
+Ujar Ulvar|515|185
+Ujjenikop|317|186
+Ujanipur|475|187
+Ujjanipura|438|188
+Ujani|329|189
+Ojenhalli|329|189
+Ojenhalli|24|190
+Ujiradka|276|191
+Ujani|284|192
+Ujire|276|191
+Ujjappa Vaderhalli|438|193
+Ujlat Bigha|119|194
+Ujaina|273|195
+Ujan|273|196
+Ujan|69|197
+Ujhandi|549|198
+Ozhur|145|199
+Ujhani|249|200
+Ujrukodibail|276|201
+Ujjalpeta|316|202
+Ojhatanr|238|203
+Ujhani|314|204
+Ujain|94|205
+Ujirpur|296|206
+Ujauni|532|207
+Ujarpur|123|208
+Ojhatola|69|209
+Ujagar Purwa|220|210
+Ujina|626|211
+Uzankuri|608|212
+Ujani|24|213
+Ujanhalli|495|214
+Ozhukkur|145|215
+Oozhathum Kadava|485|216
+Ojhasaram|81|217
+Ujri|81|218
+Ojhadih|557|219
+Ujratoli|447|220
+Ujbektoli|454|221
+Ojatoli|398|222
+Ujulang|555|223
+Ujrahi Dighi|218|224
+Ujua|273|225
+Ojwadih|549|226
+Ojhadih|549|227
+Ojhatoli|549|228
+Ojhadih|235|229
+Ojhadih|235|230
+Ojhadih|235|231
+Ujumuspa|402|232
+Ujera|60|233

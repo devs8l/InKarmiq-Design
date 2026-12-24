@@ -1,0 +1,332 @@
+|Sarupathar|Bhuj|Rugudi|Rajula|Nagina|Rup Nagar|Ratangarh|Mandi|Tangmarg|Nagrota|Vikas Nagar|Amloh|Panchkula|Jaswantnagar|Rasulabad|Bhoirymbong|Bodla|Karimganj|Bhadrak Rural|Sardarshahar|Naraingarh|Majra|Silwani|Udaipura|Nadoti|Sapotra|Harrai|Roorkee|Dadri|Ratia|Dehradun|Bilaspur|Rampur|Atru|Chhabra|Pakyong|Patiala|Shahzadpur ST|Hodal|Beltara|Baradwar|Sakti|Sonakhan|Marri Bangla Dewri|Bade Rajpur|Dhamdha|Patan|Arvi|Sagar|Danyantinagar|Shahpura|Narsimhapur|Porsa|Seoni Nagar|Etawah|Aliganj|Shahabad|Chhibramau|Shahjahanpur|Chachaura|Badarwas|Fatehabad|Tirwa|Akbarpur|Sikandra|Machhlishahr|Martinganj|Kheragarh|Bah|Ambah|Saidpur|Lalganj|Ater|Chakia|Seoni Malwa|Maunath Bhanjan|Kasimabad|Ghazipur|Bhainsdehi|Itarhi|Tirodi|Obra|Adhaura|Ramna|Sawali|Pailani|Bhogaon|Deori|Jaunpur|Sirathu|Mirzapur|Pindra|Bahari|Najibabad|Nawabganj|Samudrapur|Thakurdwara|Moradabad|Dhanaura|Rae Bareli|Balrampur|Gonda|Bironkhal|Tulsipur|Utraula|Mankapur|Bansi|Tarabganj|Pulwama|Lambhua|Bhiti|Harraiya|Jalalpur|Azamgarh|Campierganj|Maharajganj|Sahjanwa|Ghanghata|Khalilabad|Khajni|Sagri|Bansgaon|Gola|Gorakhpur|Rudrapur|Padrauna|Belthara Road|Madhuban|Kishtwar|Barwaha|Gurur|Charama|Dhamtari|Belgahana|Akaltara|Poundi Uproda|Khairagarh|Champa|Baloda|Barpali|Kasdol|Biswan|Phillaur|Churah|Kawardha|Fatehpur|Lormi|Pendra Road Gorella|Garhshankar|Basna|Saraipali|Dehar|Fatehgarh Sahib|Mainpur|Jahazpur|Paikamal|Khariar|Sinapali|Raipura|Adbhar|Malkharoda|Raigarh|Dabhra|Chaubatta Khal|Melchhamunda|Yamkeshwar|Kotdwara|Pusour|Sariya|Shikarpur|Bhatli|Loisinga|Bargarh Sadar|Binika|Dunguripali|Brajarajnagar|Banaharapali|Bheden|Vemsoor|Sadar|Lanjigarh|Hukumpeta|Suar|Garhani|Tamkuhi Raj|Kasya|Bijaipur|Bhatpar Rani|Guthani|Chanpatia|Bagli|Amariya|Faridpur|Tilhar|Rafiganj|Shaligram Ram Narayanpur Hunterganj|Laukaha|Asthawan|Bibhutpur|Kharagpur|Chautham|Banma Itahri|Misrikh|Chhapara|Auraiya|Sulthanabad|Supa|Yellapura|Raniganj|Punpun|Sahibganj|Borio|Amrapara|Litipara|Gopikandar|Mohammad Bazar|Rampurhat I|Hilsa|Sarairanjan|Hardoi|Yerravaripalem|Dasapalla|Odagaon|Erki Tamar II|Jhalda I|Anandpur|Manoharpur|Bishunpur|Kisko|Duldula|Raidih|Pakar Tanr|Thethaitangar|Laikera|Tonto|Hat Gamharia|Chaibasa|Tantnagar|Baria|Kendujhar Sadar|Turumunga|Narasinghpur|Gania|Khandapada|Itamati|Nayagarh|Nayagarh Sadar|Sarankul|Charamal|Kochinda|Reamal|Banei|Subalaya|Baudh Sadar|Phiringia|Baliguda|Nuagaon|Kishorenagar|Phulabani|Thakurgarh|Tarasingi|Chhendipada
+Barpeta|381||4||बारपेटा
+Barpali|534||4
+Barpeta Road|381||4||बरपेटा रोड
+Barra Funda|BR||4
+Barpathar|385|1|3
+Beerpur|421||3|T
+Beerpur|690||3|T
+Bharapur|191|2
+Barpoda|179|3
+Barpatoli|343|4
+Barhapura|301|5
+Barapind|75|6
+Bharpalsar|280|7
+Barapathar|611|8
+Barapathar|324|9
+Barphar|202|10
+Bharapur|569|11
+Bharpurgarh|477|12
+Bara Ferozepur|516|13
+Bharpura|249|14
+Barapur|464|15
+Bara Pani|448|16
+Barpani|412|17
+Barapunjee Pt I|388|18
+Barapada|423|19
+Bara Patlisar ki Dhani|280|20
+Bharapur|344|21
+Bharapur|51|22
+Barraponri|88|23
+Barapata|88|24
+Bara Plchanod|441|25
+Bharpura|441|26
+Barpura|285|27
+Bharapur Bhauri|531|28
+Barhpura|563|29
+Bharpur|572|30
+Barapatthar|569|31
+Barhpura|82|32
+Barhpura Sharki|82|33
+Barapati|442|34
+Barpara|442|35
+Bara Pathing|751|36
+Bherpura|104|37
+Bara Phul|75|6
+Berpura|344|38
+Bera Patti|609|39
+Barpali|299|40
+Barpelhadih|754|41
+Barpali Kalan|754|42
+Bherapali|754|42
+Barpani|652|43
+Barrapara|653|44
+Barhapara|654|45
+Barhapur|257|46
+Barpeladih|257|47
+Barphata|9|48
+Barpani|73|49
+Barpati|274|50
+Bharpura|210|51
+Barpani|120|52
+Barpura|131|53
+Barapathar|62|54
+Barhpura|249|55
+Bharapura|250|56
+Barpur|220|57
+Bharapur|471|58
+Barapur|60|59
+Barpura|228|60
+Barapur|57|61
+Bharapur|353|62
+Barapur|471|63
+Bharapur|471|63
+Bhara Purwa|464|64
+Barhapur|464|64
+Bharpura|464|65
+Barapura|200|66
+Barepur|337|67
+Barpura|353|68
+Barapura|353|69
+Barphara|131|70
+Barapura|131|70
+Bharpur|236|71
+Bharpur Pichhwar|337|72
+Barepur|236|71
+Barpura|353|69
+Barepura|353|69
+Barpura|307|73
+Barpuri|307|73
+Bhar Purwa|566|74
+Barpura|216|75
+Barpur|466|76
+Bharpura|236|77
+Barapur|236|77
+Bharpura|236|78
+Barhapur|315|79
+Barhapur Dhana|315|79
+Bhar Parasi|407|80
+Barpani|335|81
+Barap|624|82
+Barap|544|83
+Barpani|458|84
+Bharpalli|587|85
+Bara Purwa|330|86
+Bharapur|146|87
+Bara Pokhari|773
+Barpani|73|88
+Barpur|200|66
+Barpur|200|89
+Barrepatti|200|89
+Bar Pukra|558|90
+Bharpatti|135|91
+Bharpura|135|91
+Barapur|135|91
+Barepur|13|92
+Barpan|55|93
+Barpurwa|92|72
+Bharapura|13|92
+Barhapura|301|94
+Bara Purwa|325|95
+Barfa|9|96
+Barhapur Ehtamali|132|97
+Barhpura Mazra Kuri|132|98
+Barhpura|562|99
+Bharapur|562|99
+Bara Purwa|92|100
+Bharhapara|463|101
+Bhar Purwa|233|102
+Bharrapur|233|102
+Bharhapara|233|102
+Bharpur|240|103
+Bhar Purwa|463|104
+Bhar Purwa|463|105
+Bhar Purwa Patwari|463|105
+Bhar Purwa|233|106
+Bharpurwa|233|106
+Barapat Jot|359|107
+Bharhapara|233|108
+Barapur|610|109
+Berapur|38|110
+Bharpurwa|461|111
+Bharpura|319|112
+Barapur|38|110
+Barapera|319|112
+Barepur|461|113
+Bharpura|337|114
+Barh Purwa|231|115
+Bharpatia|465|116
+Bharpahi|231|117
+Barparwa|634|118
+Bharpurwa|634|119
+Bhar Purwa|231|117
+Barparwa|231|120
+Barpar Bargah|231|120
+Bhera Pakar|634|118
+Barpar|231|120
+Bar Purwa|231|120
+Bar Purwa Mustakil|231|120
+Bar Purwa Ahtimali|231|120
+Bharepur|337|121
+Barpurwa|231|115
+Barpar|465|116
+Barpar Pande|231|122
+Barpurwa|231|120
+Barpar Mafi|231|123
+Barpar|231|123
+Bar Purwa|231|123
+Bharpurwa|231|124
+Bharpura|231|123
+Bherapakar Sakrauli|269|125
+Bherapakar Kalan|269|125
+Bharpatti|360|126
+Bharpatia|360|126
+Bharpura|332|127
+Bharpura|466|128
+Bharpurwa|332|127
+Barpadar|585|129
+Barapur|97|72
+Berphad Khurd|529|130
+Berphad Buzurg|529|130
+Barpara|653|131
+Barpara|394|132
+Barpani|393|133
+Barpali|299|134
+Barpali|299|32
+Barpali|408|135
+Barpalitola|392|136
+Barpelatola|743|137
+Barpali|408|138
+Barpali|408|139
+Barpali|392|140
+Barpali|652|141
+Berha Purwa|47|142
+Barapind|193|143
+Bharpi|288|144
+Barpelatola|412|145
+Barhapur|325|146
+Bharhapur|325|146
+Barepur|325|95
+Berapara|657|147
+Barpara|742|148
+Barapur|215|149
+Barpeladih|417|150
+Bare Pandhi|417|151
+Barpat|143|152
+Bara Patarai|477|153
+Bharapur|656|154
+Barapal-ki-Jhonpria|308|155
+Barpali|534|156
+Barparia|534|156
+Barpadar|525|157
+Barpadar|525|158
+Bharpura|107|159
+Bare Pandarmura|754|160
+Barpali|754|161
+Barpali|90|162
+Barapipal|754|163
+Bharpur|240|164
+Barpadar|534|165
+Bharpur|240|166
+Bharpur|240|167
+Barpali|90|168
+Barpali|755|169
+Bharpura|294|170
+Barpadar|534|171
+Barpadar|334|172
+Barpadar|534|173
+Barpadar|635|174
+Barpadar|635|175
+Barpali|401|176
+Barpali|401|177
+Barpadar|534|178
+Berepalle|178|179
+Barpara|190|180
+Barapalli|190|181
+Barpaguda|767
+Barapalle|734|182
+Barapura|82|183
+Barap|305|184
+Bharpatia|360|185
+Bharpatia|360|186
+Bharpurwa|232|187
+Bhera Pakar|269|188
+Barpalia|46|189
+Bharpatia|794
+Bharpatia|105|190
+Barpura|268|191
+Barhepura|101|192
+Barhepura Muttasil Khoh|322|95
+Barhepur Ilaka Dhimipur|322|95
+Barhepur|322|193
+Barhepur|60|194
+Bhara Pachpera|101|192
+Barhepura Ilaka Bahar|322|95
+Bar Pisani|338|82
+Barpa|338|195
+Barapur|589|196
+Barapatti|152|197
+Barepur|123|198
+Bharpura|69|199
+Bar Pukharia|130|200
+Bharphora|413|201
+Barpokharia|71|202
+Bare Para|47|203
+Barpani|62|204
+Bharrapur|462|205
+Barapeta|680|206
+Barepur|249|55
+Barpali|18|207
+Barepal|18|208
+Barhepara|373|209
+Barepur|103|210
+Bara Pachgarh|456|211
+Bara Pagaro|456|212
+Barpokhar|411|101
+Barapahari|457|213
+Bara Pokhar|457|214
+Barapathar|397|215
+Bherapathar|296|216
+Barapahari Chak|296|217
+Bharra Pokhar|123|218
+Barepura|69|219
+Barepur|220|220
+Barepureddivaripalli|759|221
+Barapalli|555|222
+Barapurikia|555|222
+Barpurikia|555|223
+Berapara|618|224
+Bara Phuhara|93|225
+Barpani|52|226
+Barpos|52|227
+Barpat|447|228
+Barpanitoli|399|229
+Barpani|454|230
+Barpani|447|231
+Barpani|395|232
+Barpani|395|233
+Barpan|401|234
+Bara Purnapani|52|235
+Bara Pungsia|52|236
+Bara Pukharia|52|237
+Bara Pokhria|52|238
+Baraposi|179|239
+Barapasi|179|240
+Barapasi|179|241
+Barpoda|179|239
+Barapalli|277|242
+Baraporikha|555|243
+Barapalli|555|244
+Bar Pandusar|555|245
+Barapalli|555|246
+Barpatna|555|245
+Barapala|555|247
+Barput|555|248
+Barpali|68|180
+Barpati|68|249
+Barpank|68|250
+Barapali|599|251
+Barpara|37|252
+Barpos|37|252
+Barpadar|635|253
+Barapal|556|254
+Barapadar|556|254
+Barapara|402|255
+Barpalli|402|256
+Brephama|402|257
+Baraposi|553|258
+Barapadar|553|258
+Barapara|402|259
+Barapali|553|260
+Barpalli|241|261
+Barpada|553|262

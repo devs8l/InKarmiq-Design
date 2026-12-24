@@ -1,0 +1,258 @@
+|Dhaniakhali|Chanditala II|Mangalvedhe|Walwa|Bagnan I|Khalilabad|Lalbahadur Nagar|Dewas|Baruipur|Magrahat II|Nowshera|Bhalwal|Gharaunda|Kandukur|Kandi|Raipole|Rajapeta|Karhal|Rahui|Haroa|Kotkasim|Manesar|Bali Chowki|Kupwara|Kumarsain|Fazilka|Theog|Shimla Rural|Deha|Nirmand|Kalbog|Nerwa|Junga|Pajhota|Rajgarh|Dadahu|Chhachhrauli|Shalai|Ronhat|Kalsi|Bijnor|Hardwar|Baraut|Deoband|Hauz Khas|Gautam Budh Nagar|Modinagar|Hisar|Jewar|Mat|Jind|Alewa|Devadurga|Loha|Mukhed|Deglur|Pedda Kodapgal|Sedam|Jalesar|Mathura|Shahabad|Aliganj|Piprai|Hathras|Jasrana|Seoni Malwa|Chainpur|Indergarh|Orchha|Mohania|Mohammadabad|Achalpur|Obra|Dudhi|Mohammad Ganj|Secunderabad|Mahroni|Kishni|Naigarhi|Sohagpur|Jaunpur|Raipura|Bapoli|Karchhana|Mariahu|Chandpur|Nagina|Najibabad|Bahraich|Ikauna|Tarabganj|Gonda|Boniyar|Kanth|Maharajganj|Amethi|Sirauli Gauspur|Colonelganj|Payagpur|Sohawal|Surankote|Budgam|Chassana|Balrampur|Utraula|Mankapur|Faizabad|Kakapora|Mirdoddi|Harraiya|Chauri Chaura|Hata|Banihal|Ramban|Pogal Paristan|Ghazipur|Sleemnbad|Badwara|Dindori|Drabshalla|Allahabad|Lohai Malhar|Billawar|Indora|Nurpur|Hatod|Kasrawad|Matlauda|Bhim|Phillaur|Phagwara|Chamba|Dalhousie|Ambagarh|Pushparajgarh|Nawabganj|Lormi|Nawanshahr|Padhar|Bassi Pathana|Rohru|Chakrata|Dabhra|Sarangarh|Baramkela|Raigarh|Anupshahr|Moradabad|Rampur|Fatehpur|Rae Bareli|Ramsanehighat|Seethanagaram|Vangara|Arrah|Rama|Nainital|Bairia|Majhaulia|Baheri|Bilaspur|Amariya|Sitarganj|Turkaulia|Faridpur|Tikari|Akorhi Gola|Hussainabad|Barhampur|Barun|Hariharganj|Kannod|Ichhawar|Banke Bazar|Chennekothapalle|Shikaripura|Nelamangala|Magadi|Kunigal|Warisnagar|Jagalur|Mohanpur|Chitradurga|Akbarpur|Jainagar|Madhubani|Manigachhi|Hiriyur|Khudabandpur|Naokothi|Bejjanki|Kharagpur|Khaira|Ramagiri|Ellandakunta|Karwara|Deo|Krityanand Nagar|Jalalgarh|Patna Rural|Katihar|Azamnagar|Harischandrapur II|Hulasganj|Islampur|Nalhati I|Khargram|Chehra Kalan|Noorsarai|Sakra|Jokihat|Mohammdi|Mahnar|Ichagarh|Sisai|Dindigulwest|Kharsawan|Saraikela|Kanjipani|Patana|Suriya|Manamunda
+Begampur|512||4
+Bagnolet|FR||4
+Bagneux|FR||4
+Bagnoli|IT||4
+Bagan Serai|MY||4
+Bagnan|214|1|3
+Begampur|214|2|3
+Bagnan I|221||3|T
+Baganpara Pt|552||3|T
+Bagnols-sur-Ceze|FR||3
+Begampur|44|3
+Bagni|598|4
+Bagnan|221|5
+Baghnagar|634|6
+Baghnadi|84|7
+Bagana|268|8
+Begampur|501|9
+Bagnar|501|10
+Baganoti|87|11
+Baghani|202|12
+Begampur|181|13
+Begampet|376|14
+Begampet|678|15
+Begampet|677|16
+Begampett|694|17
+Begampur|146|18
+Bhagan Bigha|123|19
+Baganati|505|20
+Bhagana|345|21
+Begampur|345|21
+Baghanki|225|22
+Bagnal|143|23
+Bagnuwali|641|24
+Bagen|53|25
+Beganwali|520|26
+Bagna|53|27
+Bagna Kalan|53|28
+Bagna|53|29
+Bagnal|53|27
+Bagani|163|30
+Baghna|163|30
+Bagen|53|31
+Bagna|53|32
+Baghanji|53|33
+Bagna|51|34
+Baghna|51|35
+Bagana|51|36
+Bhagna|51|36
+Bagna|51|36
+Begampur|638|37
+Bagna|51|38
+Bhagnari|51|39
+Bagnaul|51|39
+Bagan|51|38
+Bagana|569|40
+Bhagen|301|41
+Begampur|531|42
+Begamabadgarhi|561|43
+Beganpur|72|44
+Begampur|508|45
+Begampur|563|46
+Begamabad|237|47
+Bhagana|217|48
+Begamabad|563|49
+Begampur|139|50
+Baganwala|195|51
+Baghana|195|52
+Bagandambali|91|53
+Bhagna Tanda|121|54
+Bhagnur|121|55
+Bagan Takli|121|56
+Begampet|685|57
+Beganhalli|229|58
+Begampur Mewatian|250|59
+Begampur|139|60
+Begampur|220|61
+Begampur|250|62
+Begampur|542|63
+Baghna|602|64
+Begampur|250|59
+Bhagner|470|65
+Beganiya|216|66
+Bhaganda|544|67
+Bhaganpura|270|68
+Bagan|728|69
+Baghni|544|70
+Bagend|236|71
+Bag Ambara|479|72
+Baghnar|624|73
+Baghnari|624|73
+Baghnaritola|624|74
+Begampur|110|75
+Begampet|213|76
+Bhagnagar|157|77
+Bhagnagar|146|78
+Bhagniya|78|79
+Begania|216|80
+Beganganj|200|81
+Baghnarwa|107|82
+Begampur Taharpur|616|83
+Bhaganpur|348|84
+Baghnari|200|85
+Bagandhara|200|81
+Begampur|301|86
+Begampur Haru|301|87
+Begampur|301|88
+Begampur|336|89
+Baghnan|358|90
+Bhagan Purwa|233|91
+Bhagan Purwa|233|92
+Bagna|324|93
+Bhagnala|240
+Begampur|132|94
+Bhagan Purwa|92|95
+Bhaganpur|700|96
+Bhagani Purwa|325|97
+Bhagan|233|98
+Bhagan Purwa|336|99
+Bhagan Singh Purwa|233|91
+Begam Bagh|248|100
+Bagnuwali|611|101
+Bagandar|584|102
+Bagan Kot|614|103
+Baghani|463|104
+Bhagan Jot|463|105
+Bhagan Ahir|233|106
+Begampura|248|107
+Begambagh|610|108
+Begampur|248|100
+Begampet|677|109
+Bhagan|233|106
+Bhagan Purwa|319|110
+Baghnera|319|110
+Bhagnapur|233|106
+Baghnagar Bazar|634|6
+Bhagnia|465|95
+Bhagne|231|111
+Baghnath|360|112
+Bagan|613|113
+Bagna|613|114
+Bagen|613|115
+Begampur|236|116
+Bhaganwara|543|117
+Bhaganwara|543|118
+Began Tola|400|119
+Bhagnaun|585|120
+Begampur|348|121
+Begam Bazar|348|121
+Baggan|180|122
+Baggan|180|123
+Baghnal|188|124
+Baghni|188|125
+Baghan da Basa|188|125
+Bagana|211|126
+Begandi|529|127
+Begampur Bapnaut|616|128
+Baghana|443|129
+Begampur|193|130
+Baghana|185|131
+Bhagna|288|132
+Baghani|288|133
+Bagnara|747|134
+Bhaganwa|400|119
+Baghni|582|135
+Bagan|582|135
+Bhagantipur|325|136
+Baghnibhanwar|657|137
+Begampur|522|138
+Baghan|143|139
+Bhaganpur|477|140
+Baghna|53|28
+Bagana|53|141
+Bagni|569|142
+Baghnipali|754|143
+Baghanpur|755|144
+Baghanpur|755|145
+Baghanpur|90|146
+Begampur|294|147
+Begampur|132|148
+Baghhandi|635|149
+Bhagnapur|325|150
+Bhagan Ahir Purwa|92|151
+Baganpur|325|152
+Bhagni Purwa|233|98
+Baggandoravalasa|753|153
+Bhagemmapeta|377|154
+Begampur|305|155
+Begamabad|773
+Bagnera|199|156
+Baghni|124|157
+Baghambarpur|105|158
+Baghambarpur|105|159
+Bhagna Dandi|322|160
+Begamabad|82|161
+Bagnera Bagneri|101|162
+Baganpur|452|163
+Begampur|95|164
+Bhagnapur|322|165
+Baghani Bigha|238|166
+Bagen|76|167
+Begampura|110|168
+Bagen|407|169
+Bagnaha|338|170
+Baghna|110|171
+Bagankhera|268|172
+Bagankhera|63|173
+Bhagandih|238|174
+Bagampalle|758|175
+Baganakatte|58|176
+Baggenhalli|329|177
+Baganigere|495|178
+Bagenhalli|24|179
+Begampur|69|180
+Baggenahalli|438|181
+Baghnagri|238|182
+Bagenhalu|283|183
+Baghnan|119|184
+Bhagandih|594|185
+Bhagnagri|152|186
+Baghnochi|273|160
+Baghant|273|187
+Bagganadu|283|188
+Begampur|318|189
+Begampur|318|190
+Begampet|677|191
+Begampur|130|192
+Baghnor|549|193
+Begampet|680|194
+Begampadu|182|195
+Bagni|18|196
+Bhaganbigha|338|197
+Begampur|94|198
+Begampur|94|199
+Begampur|103|200
+Baghniabari|411|201
+Bagnocha|411|202
+Bagnocha|144|203
+Begani|406|204
+Begampur|123|205
+Baganpara|296|206
+Baganpara|418|207
+Beghampatti|15|208
+Begampur|123|209
+Baghnagri|128|210
+Bagnagar|373|211
+Bhagnapur|175|212
+Bagh Nocha|15|213
+Bagantoli|455|214
+Baghni|447|215
+Begampur|488|216
+Begnadih|455|217
+Begnadih|455|218
+Begnadihi|179|219
+Begna|179|220
+Baghanal|235|221
+Bagnapari|549|193
+Baghnadi|556|222

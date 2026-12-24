@@ -1,0 +1,83 @@
+|Jevargi|Ganderbal|Handwara|Bap|Osian|Kralpora|Jubbal|Rohru|Kalsi|Tiosa|Arain|Vidisha|Mugalsarai|Sadar|Chandauli|Sakaldiha|Ghoda Dongri|Amravati|Robertsganj|Gopadbanas|Mariahu|Kalanaur|Gonda|Nawabganj|Tarabganj|Khansahib|Bansi|Shopian|Kulgam|Kadipur|Harraiya|Rudhauli|Sahjanwa|Chauri Chaura|Kasimabad|Phigsoo|Budhana|Parola|Laharpur|Sidhauli|Atholi Paddar|Palwal|Ramsanehighat|Nagra|Karpi|Amnour|Bihta|Ramnagar|Aonla|Baniapur|Belur|Mantralayam|Maheshpur|Sakra|Darsi|Karra|Gumla|Duldula|Raidih|Pakar Tanr|Palkot|Bansjor|Kuchai|Rugudi|Kusheshwar Asthan|Dumri
+Katsushika|JP||6
+Katsina|NG||6
+Katsuta|JP||5
+Caetes|BR||4
+Katsuyama|JP||4
+Katsuren-haebaru|JP||4
+Katsuragi|JP||4
+Katsina-Ala|NG||4
+Khetsamsenok|TH||4
+Katesh|TZ||4
+Katsuura|JP||3
+Katsangavi|229|1
+Katsan|640|2
+Katswar|641|3
+Khetasar|194|4
+Khethasar|194|5
+Katshom|641|6
+Katasu|53|7
+Ketsari|53|8
+Khatasa|569|9
+Katsura|479|10
+Katsura|351|11
+Katsara|12|12
+Katesar|566|13
+Katesar|13|14
+Katesar Khurd|13|14
+Katesar Kalan|13|14
+Katsila|566|15
+Katsil|566|16
+Katasur|315|17
+Katsur|479|18
+Katas|624|19
+Kathas|55|20
+Katesar|200|21
+Katesrah|77|22
+Katsawa|233|23
+Katesar|325|24
+Katha Sobans|233|25
+Katspuran|584|26
+Katswar|584|26
+Kathsaraia Buzurg|359|27
+Kathsaraia Khurd|359|27
+Kath Sarai|359|27
+Katsidur|621|28
+Katsauhalan|596|29
+Katsari|38|30
+Katas|319|31
+Katesar|319|32
+Katsahra|231|33
+Katsikra|231|34
+Katsar|236|35
+Khatasu|581|36
+Katas|129|37
+Katsar|205|38
+Katesar|47|39
+Kat Sarayan|47|40
+Khatasar|585|41
+Katesra|609|42
+Kheta Sarai|325|43
+Katesar Buzurg|66|44
+Katesar|639|45
+Katsa|66|46
+Katesar|103|47
+Katsikri|105|48
+Katsari|322|49
+Katsa|66|50
+Kattesomanahalli|219|51
+Katsapuram|162|52
+Katsala|457|53
+Katesar|128|54
+Kattasingaripalem|98|55
+Katsimla|618|56
+Katasaru|447|57
+Katasaru|454|58
+Katasaru|447|59
+Katasaru|395|60
+Katasrutoli|447|61
+Katasarutoli|395|62
+Katsdih|455|63
+Katasai|179|64
+Khetas Kalna|273|65
+Katsaruwa|235|66

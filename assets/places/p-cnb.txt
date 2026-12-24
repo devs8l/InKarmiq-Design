@@ -1,0 +1,137 @@
+|Thovala|Mandi|Manjakote|Katra|Chevella|Hubli|Mumbai Suburban|Tehri|Dharmpur|Koteranka|Theog|Chaupal|Nirmand|Solan|Junga|Nahan|Dadahu|Renuka|Kotakpura|Ellenabad|Morena|Joura|Shirur Anantpal|Bidar|Sakaldiha|Mangrulpir|Jamai|Patti|Thuroo|Etapalli|Kannad|Tarn Taran|Khadur Sahib|Zira|Pithampur|Chalisgaon|Gadchiroli|Armori|Bhalai|Saho|Chamba|Harchakian|Dhira|Pragpur|Nadaun|Naina Devi|Panjehra|Makridi|Jogindarnagar|Dehar|Bilaspur Sadar|Darlaghat|Kasauli|Jonk|Khariar|Rampur|Ongole|Kotha Patnam|Vidavalur|Allur|Kota|Bagwalipokhar|Kafligair|Magadi|Kasaragod|Challakere|Tirumakudalu Narasipura|Kannur|Palakurthy|Thalassery|Thamarassery|Tirur|Virajpet|Dagarua|Mohammad Bazar|Chik Ballapur|Malur|Ramasamudram|Anekal|Bangarapet|Shoolagiri|Gudiyatham|Gudur|Gudipala|Pellakur|Naidupet|Mananthavady|Vythiri|Ernad|Udhagamandalam|Pattambi|Trichur|Aluva|Alathur|Kuttanad|Kottarakkara|Thiruvananthapuram|Kothamangalam|Cherthala|Nuagaon|Thiruvattar|Agastheeswaram|Devakottai|Aravakurichi|Idukki|Tarak Lengdi Cicle
+Chamberi|ES||5
+Chamba|288||4||चंबा
+Chambly|CA||4
+Chambas|CU||4
+Chambery|FR||4
+Chamblee|US||4
+Chambersburg|US||4
+Chambishi|ZM||4
+Chembagaramanpudur|187|1|3
+Chambang Circle|644||3|T
+Chhambar Kinar|611|2
+Chamba|87|3
+Chhambar|611|2
+Chhamb|611|2
+Chamba|614|4
+Channaballi|376|5
+Chanbasweshwar Nagar|264|6
+Chembur|230|7|||चेंबूर
+Chamba|33|8
+Chambi|143|9
+Chambi Tarar|87|10
+Chambal|53|11
+Chambi|53|12
+Chambi|163|13
+Chambagha|45|14
+Chambi|53|15
+Chamba|51|16
+Chamba|51|17
+Chambi|51|18
+Chambeli|247|19
+Chamba Bas|49|20
+Chambal Colony|131|21
+Chambal Colony|131|22
+Chambarga|367|23
+Chambol|303|24
+Chhanbandia|566|25
+Chambhai|361|26
+Chenbalbhata|285|27
+Chambhu|97|28
+Chamba|614|29
+Chennabodi|366|30
+Chhambar|226
+Chambharvadi|480|31
+Chambal|524|32
+Chamba Khurd|524|33
+Chamba Kalan|524|32
+Chamb|244|34
+Chambal Baroda|266|35
+Chambhardi Khurd|205|36
+Chambhardi Budrukh|205|36
+Chambhardatola|366|37
+Chambharda|366|38
+Chambio|288|39
+Chambi|288|40
+Chambi|288|41
+Chhanb|188|42
+Chambi|188|43
+Chamba|188|44
+Chamba Khas|188|44
+Chamba|222|45
+Chamb|298|46
+Chamba|45|47
+Chhamb|143|48
+Chhamb|143|49
+Chhanb|143|2
+Chambi|143|2
+Chanba|143|50
+Chanb|298|51
+Chambi|298|51
+Chambiara|298|51
+Chhambla|45|52
+Chamba|45|52
+Chanbian|45|53
+Chanabera|525|54
+Chanabera|525|55
+Chanabera|635|56
+Chembadipalem|98|57
+Chembadipalem|98|58
+Chambidipalem|118|59
+Chambadipalem|118|60
+Chembadipalem|759|61
+Chhana Bilwal|346|62
+Chan Bauri|450|63
+Chanbairanpalya|495|64
+Chembalgaya|515|65
+Chennabasavanahatti|283|66
+Chennabasayyanahundi|127|67
+Chembilod|289|68
+Chanabanda|680|69
+Chembra|289|70
+Chambad|289|70
+Chembra|165|71
+Chembra|145|72
+Chembebeliyur|172|73
+Channabari|94|74
+Chambubera|296|75
+Chambahalli|491|76
+Chambe|170|77
+Chambakuru|736|78
+Chambenhalli|328|79
+Chambenhalli|170|80
+Chembarasanapalli|487|81
+Chambarasanhalli|170|80
+Chembedu|429|82
+Chembadipalem|759|83
+Chembetikamatampalli|281|84
+Chembidu|759|85
+Chembadipalem|759|86
+Chambagapara|356|87
+Chembinttatta|356|88
+Chembili|165|71
+Chembrassheri|145|89
+Chembanatham|116|90
+Chembalangad|357|91
+Chembra|357|91
+Chembuthara|485|92
+Chambannur|251|93
+Chembrakulam|357|94
+Chembagacheri Mekku|347|95
+Chembumpuram|347|95
+Chembanam|472|96
+Chembagamangalam|473|97
+Chembilippad|473|97
+Chembakonam|473|97
+Chembikod|251|98
+Chembagacherikarippadam|347|99
+Chhanabania|555|100
+Chembrankonam|187|101
+Chembamvila|187|1
+Chembagapuram|187|1
+Chembegaramanputtantura|187|102
+Chembagaramanpudur|187|102
+Chembiyankoppai|434|103
+Chembuttukkarai Odai|490|104
+Chembalamkudi|212|105
+Chambang|644|106

@@ -1,0 +1,112 @@
+|Lalpur|Bolani|Spiti|Handwara|Vikas Nagar|Kotdwara|Kumarsain|Tehla|Renuka|Badgaon|Pakyong|Gaurihar|Marihan|Mahmudabad|Musafirkhana|Pulwama|Sultanpur|Kadipur|Kunda|Madhuban|Soraon|Belgahana|Sakti|Atholi Paddar|Saho|Nawabganj|Mahasi|Hukumpeta|Koyyuru|Bhimavaram|Chintapalle|G Madugula|Peda Bayalu|Ramgarh|Muhra|Surajgarha|Simaria|Karra|Khunti|Silli|Ichagarh|Bano|Gudri|Anandpur|Manjhari|Kumardungi|Lahunipara|Nayagarh|Islamnagar Aliganj|Dumri|Chakai|Pirtanr|Rairakhol
+Los Angeles|US||7
+Lusaka|ZM||7
+Lausanne|CH||5
+Los Angeles|CL||5
+Lushui|CN||5
+L'Hospitalet de Llobregat|ES||5
+Los Mochis|MX||5
+Los Banos|PH||5
+Lusail|QA||5
+Los Teques|VE||5
+Los Rastrojos|VE||5
+Los Puertos de Altagracia|VE||5
+Losal|54||4||लोसल
+Lushnje|AL||4
+Los Polvorines|AR||4
+Lustenau|AT||4
+Lusambo|CD||4
+Los Andes|CL||4
+Loushanguan|CN||4
+Lueshun|CN||4
+Lushar|CN||4
+Lushan|CN||4
+Los Patios|CO||4
+Los Palacios|CU||4
+Lusan|DE||4
+Loschwitz|DE||4
+Los Palacios y Villafranca|ES||4
+Los Llanos de Aridane|ES||4
+Los Barrios|ES||4
+Los Realejos|ES||4
+Los Rosales|ES||4
+Los Angeles|ES||4
+Loos|FR||4
+Los Reyes Acozac|MX||4
+Los Reyes Acaquilpan|MX||4
+Los Reyes de Salgado|MX||4
+Losser|NL||4
+Leusden|NL||4
+Losino-Petrovskiy|RU||4
+Lushoto|TZ||4
+Lost Mountain|US||4
+Los Altos|US||4
+Los Banos|US||4
+Los Gatos|US||4
+Los Dos Caminos|VE||4
+Lusaka West|ZM||4
+Los Toldos|AR||3
+Los Vilos|CL||3
+Los Alamos|CL||3
+Losheim|DE||3
+Los Alcazares|ES||3
+Los Reyes de Juarez|MX||3
+Lospalos|TL||3
+Los Lunas|US||3
+Lus|201|1
+Losarda|179|2
+Losar|159|3
+Laosa|641|4
+Lusipur|569|5
+Loshan|240|6
+Losti|53|7
+Loshta|53|7
+Losal|345|8
+Lust|51|9
+Losing|23|10
+Lusen|780
+Lusing|751|11
+Lausi|286|12
+Lusa|135|13
+Losahaipur|47|14
+Losai Purwa|700|15
+Luswain|610|16
+Losaha|38|17
+Losra|38|18
+Losnapur|97|19
+Laua Sath|466|20
+Lusnapur|348|21
+Lusda|299|22
+Lausra|754|23
+Losen|585|24
+Lushwar|288|25
+Losari|325|26
+Laus Pura|336|27
+Lusanpur|700|15
+Loselput|734|28
+Lusam|734|29
+Losari|7|30
+Losingi|734|31
+Luasingi|734|31
+Luasingi|734|32
+Luasingi|734|33
+Lusgiani|124|34
+Losigh Hani|238|35
+Losghani|416|36
+Losadag|589|37
+Lusatoli|618|38
+Lusatoli|618|39
+Losera|81|40
+Lushadih|455|41
+Loasokra|395|42
+Losodtoli|52|43
+Loasokra|52|44
+Loasai|52|45
+Loasai|52|46
+Lusi|37|47
+Lausena|555|48
+Losinghani|549|49
+Lusio|235|50
+Losinghna|549|51
+Lushiadih|235|52
+Lusra|68|53

@@ -1,0 +1,469 @@
+|Pattan|Patan|Perundurai|Sulur|Rasipuram|Mandasa|Pathanapuram|Karaikal|Canacona|Pali|Kadiri|Patna Rural|Jamunaha|Baikunthpur|Patana|Kolar|Mangalore|Bhusawar|Gorubathan|Savner|Rajgarh|Badnor|Bamori|Lakhnadon|Mendhar|Handwara|Sonawari|Kunzar|Budgam|Laroka|Nowshera|Marh|Bangalore (South)|Dudhan Sadhan|Banda|Kalan|Bidhuna|Jaisalmer|Sira|Tapukara|Chachyot|Hisar|Nigdu ST|Rajouri|Theog|Taklech|Pajhota|Dadahu|Kishangarh Bas|Kotkasim|Reni|Saharanpur|Kamrau|Shalai|Ronhat|Naugaon|Firozpur Jhirka|Chakrata|Rajpur|Kalsi|Gairatganj|Silwani|Rehli|Kesli|Gadarwara|Un|Rampur Maniharan|Badi|Babai|Sohagpur|Tamia|Amarwara|Mohkhed|Meerut|Atru|Aklera|Chhabra|Kumbhraj|Hapur|Joura|Sengaon|Ambala|Kalburgi|Bhatapara|Pithora|Etah|Damoh|Patera|Jabera|Kasganj|Harrai|Narsimhapur|Boath|Zari Jamani|Kaimganj|Kurai|Farrukhabad|Chhibramau|Pohri|Shahbad|Guna|Suthaliya|Aron|Maksoodangarh|Sironj|Bahadurpur|Kurwai|Kanagal|Jalesar|Rath|Raniganj|Bijawar|Lalganj|Gulabganj|Raisen|Rajnagar|Saidpur|Sadar|Sirsaganj|Mugalsarai|Chandauli|Rehti|Hatta|Chand|Bhimpur|Kochas|Sasaram|Robertsganj|Rampur|Chandla|Garhwa|Niwari|Nalkheda|Mohangarh|Madawara|Bela|Narnoor|Bhogaon|Sagar|Semaria|Sirmour|Raipur Karchuliyan|Mangawan|Gurh|Ramnagar|Rampur Naikin|Parasia|Deori|Majhgawan|Nagod|Mariahu|Gunnor|Pawai|Raipura|Mirzapur|Bighapur|Bijnor|Biswan|Bahraich|Rasra|Ikauna|Bhinga|Colonelganj|Gonda|Keolari|Kanth|Birsinghpur|Maharajganj|Thakurdwara|Rajapur|Hingoli|Kaiserganj|Payagpur|Tarabganj|Sahaswan|Domariyaganj|Itwa|Bansi|Pulwama|Baldirai|Jaisinghpur|Sultanpur|Mau|Harraiya|Mehnagar|Kadipur|Lambhua|Basti|Akbarpur|Jalalpur|Shahganj|Tanda|Allapur|Phulpur|Nizamabad|Mehdawal|Naugarh|Srigufwara|Kunda|Gorakhpur|Sagri|Hata|Soraon|Chail|Ghosi|Gola|Panchari|Kokernag|Pogal Paristan|Belthara Road|Bahoriband|Dhimarkheda|Kundam|Bhella|Manpur|Bunjwah|Pratapgarh|Kathua|Karchhana|Kushalgarh|Malegaon|Indore|Mhow|Ghansaur|Ajnala|Ghughari|Khairlanji|Hoshiarpur|Chalisgaon|Sandila|Lakhimpur|Armori|Bhattiyat|Chhuriya|Jawali|Mohla|Churah|Dindori|Bajag|Dharmsala|Fatehpur|Bharmour|Jaithari|Lad Bharol|Amanganj|Nandghat|Anandpur Sahib|Shimla Rural|Behat|Sarangarh|Tonk Khurd|Khujner|Unchahar|Rudauli|Gauriganj|Gandepalle|Tadepalligudem|Chandarlapadu|Ambadala|Lanjigarh|Kalyanasingpur|Reddigudem|Gudari|Nuzvid|Kotagarh|Chandrapur|Gidam|Sukma|Laveru|Karlapalem|Thotapalligudur|Morwa Hadaf|Bagidora|Arrah|Suar|Jaitaran|Raipur|Garkha|Someshwar|Kishangarh|Madhubani|Salempur|Ganai Gangoli|Harsidhi|Pati|Lakri Nabiganj|Ramgarhwa|Kalyanpur|Sindkhede|Faridpur|Kalinagar|Bisalpur|Dehri|Nabinagar|Aurangabad|Madanpur|Maudaha|Hosakote|Karkal|Chikmagalur|Kadur|Roh|Biraul|Lakhisarai|Alur|Arkalgud|Pandavpura|Chandgad|Bihariganj|Thalassery|Vatakara|Jiwati|Ballari|Amour|Fatwah|Karandighi|Rampurhat II|Islampur|Tripuranthakam|Mohammdi|Hardoi|Mitauli|Batote|Banaganapalle|Kolimigundla|Srinivaspur|Mulbagal|Baireddipalle|Pochampalli|Pappireddipatti|Polur|Thavanampalle|Tiruttani|Tindivanam|Ernad|Attappadi|Paravur|Cherthala|Avanashi|Uthukuli|Bhavani|Anthiyur|Kumarapalayam|Sankari|Tiruchengode|Kinathukadavu|Dharapuram|Kilvelur|Mannargudi|Tarasingi|Goilkera|Masalia|Satbarwa|Manika|Palkot|Cheranmahadevi|Dindiguleast|Madurai East|Viralimalai|Natham|Iluppur|Thiruppathur|Alangudi|Karaikkudi|Thiruppuvanam|Ilayangudi|Paramakudi|Mudukulathur|Tisayanvilai|Vanur|Chidambaram|Salem West|Kallakkurichi|Saraikela|Bamebari|Turumunga|Hindol|Narasinghpur|Khandapada|Fategarh|Gawan|Daringbadi|Barharwa
+Patna|103||7||पटना
+Pathankot|523||5||पठानकोट
+Patan|419||5
+Patan|NP||5
+Pattambi|357||4
+Patnagarh|334||4
+Pathanamthitta|468||4
+Patancheru|678||4
+Pattani|TH||4
+Patnos|TR||4
+Pattan|324|1|3
+Patan|210|2|3
+Patan|257|2|3
+Patan|483|2|3
+Pettampalaiyam|489|3|3
+Pattanam|279|4|3
+Pattanam|355|5|3
+Patan Veraval|665||3|T
+Pethanaickanpalayam|70||3|T
+Patna Rural|103||3|T
+Pattangi|40|6
+Pattanapuram|472|7
+Pattanachcheri|184|8
+Patnem|578|9
+Patnar|559|10
+Patnam|758|11
+Patna City|103|12
+Patna|358|13
+Patna|453|14
+Patna|179|15
+Patna|170|16
+Patna|276|17
+Pathena|312|18
+Paten|703|19
+Patansaongi|481|20
+Patan Kalan|86|21
+Patan|54|2
+Patan|308|22
+Patan|228|23
+Patan|110|2
+Patan|62|24
+Pathana Tir|611|25
+Patani Behk|641|26
+Petha Naugam|583|27
+Patan Shirpur|324|28
+Pathanpura|584|29
+Patha ni Gai|87|30
+Patani|87|31
+Patnehal|202|32
+Patnageri|328|33
+Pathan Majra|104|34
+Patan|73|35
+Patna Deokali|60|36
+Patna Bela|462|37
+Pathaniwala|207|38
+Patnaikanhalli|24|39
+Patan Khurd|345|40
+Patan Kalan|345|40
+Pathan|143|41
+Patan|217|42
+Patanpuri|181|43
+Pathan Mohra|87|44
+Patandu|53|45
+Patena|53|46
+Patentu|51|47
+Patandi|51|48
+Patan Ki Dhani|345|49
+Patan Mewan|345|49
+Patan|345|50
+Patan|345|51
+Patni|72|52
+Patna|72|52
+Pathna|51|53
+Patna|51|54
+Patano|51|55
+Patan|51|54
+Patne|51|53
+Patan|345|56
+Patan|626|57
+Patangna|569|58
+Pathna|51|59
+Patan|569|60
+Patan|88|61
+Patna|88|62
+Patna|73|63
+Patna|73|64
+Patna Khurd|73|64
+Patna|120|65
+Pathanpura|699|66
+Patni Partappur|699|66
+Pathanpura|72|67
+Patni|88|68
+Patni|216|69
+Pattan|216|70
+Patan|285|71
+Patniya|285|72
+Pataniya Chiman|285|73
+Pathanpura|136|74
+Patna|442|75
+Patan Khema|198|76
+Patanuda|198|76
+Patna|442|77
+Patnabari|228|78
+Patna Dasela|701|79
+Pathanpura|131|80
+Pathana|787
+Patanda|363|81
+Pathan Majra|344|82
+Pattan|229|83
+Patan|652|84
+Patandadar|417|85
+Patnakakari|73|63
+Pathanpur|250|86
+Patna Buzurg|274|87
+Patna|274|88
+Patna|274|89
+Patna|210|2
+Patna|612|90
+Pataniya|285|91
+Patniya|120|92
+Patnapur|354|93
+Patan|1|94
+Fatanpur|246|95
+Patan|62|96
+Patanja|246|97
+Fatenagar|471|98
+Patanpur|57|99
+Patan|442|100
+Patna|228|101
+Patanpur|86|102
+Patan|228|103
+Patan|228|104
+Patan|12|105
+Patan|542|106
+Fatanpur|12|107
+Pata Narsimbatla|122|108
+Patna|250|109
+Pathnauri|223|110
+Fatanpur|97|111
+Patan|286|112
+Pathanpur|337|113
+Patni|12|114
+Patandev|88|115
+Patnaipurwa|286|116
+Patna|236|117
+Patnapur|13|118
+Patna Karkha|470|119
+Patnuwa|566|120
+Patna|566|121
+Patni|63|122
+Pathanpur|236|117
+Patan|274|123
+Patna|544|124
+Patan|286|116
+Patan|315|125
+Patna|76|126
+Patnawan|76|127
+Patna|624|128
+Patna|544|129
+Patna|286|130
+Pathantol|458|131
+Pathanipura|728|132
+Patna|669|133
+Patnapur|29|134
+Patna|157|135
+Patan|354|136
+Patnapur|354|137
+Pathanwali|146|138
+Patan|73|139
+Patna|78|140
+Patna|78|141
+Patna|78|142
+Patna|78|143
+Patna|78|144
+Patna|65|145
+Patna|55|146
+Pathnakhuri|285|147
+Patna|73|148
+Patangar|65|149
+Patna|65|149
+Patna|65|150
+Pathan ka Pura|200|151
+Patna|107|152
+Patna|107|153
+Patna|274|87
+Patna|107|154
+Patan Tola|62|24
+Fattanpur|200|151
+Pathanpatti|135|155
+Patan|20|156
+Fatanpur|301|157
+Patni|47|158
+Patna|47|158
+Pathanan Purwa|336|159
+Pathan Purwa|336|159
+Patna|336|159
+Patna|332|160
+Pathanan Purwa|358|161
+Patna|358|162
+Pathank Purwa|233|163
+Pathan Purwa|233|163
+Patan Purwa|233|163
+Pathan Purwa|233|164
+Patan|62|165
+Pathangi|132|166
+Patni|65|149
+Patna|65|167
+Pathangaon|92|168
+Fatanpur|132|169
+Patna|565|170
+Patan|363|171
+Pathan Purwa|336|172
+Pathan|233|163
+Pathanajot|233|164
+Patanjot|336|173
+Patna|336|173
+Patanha|336|173
+Pathan Purwa|233|174
+Phatanpur Nagla|295|175
+Patna|358|161
+Patna|359|176
+Patna|359|177
+Patni|359|178
+Pathan Purwa|359|178
+Pathan|610|179
+Patna|38|180
+Pathanipur|38|181
+Patna Dube|38|182
+Patna|38|182
+Patni Purwa|565|183
+Pathan Purwa|319|184
+Patna Singela|38|181
+Patna Harbans|38|181
+Pathantola|38|181
+Patna|337|185
+Patna|38|186
+Pathanipur|38|187
+Patna|319|184
+Pathanpur|319|188
+Pathanpur|461|189
+Pathanpur|461|190
+Patan|200|191
+Patnaiya|200|191
+Patna Mubarakpur|461|192
+Patna Mubarakpur|461|193
+Fatanpur|337|194
+Pathan Tola|337|194
+Fatanpur|337|195
+Patni Mafi|634|196
+Patna|634|196
+Pathanpura|359|197
+Petha Nambal|340|198
+Patna|97|199
+Patania|231|200
+Patna|337|201
+Pattan|360|202
+Patni|360|202
+Patna|348|203
+Pathan Purwa|558|204
+Patna Misrauli|360|202
+Pathan ka Purwa|348|203
+Patni Buzurg|466|205
+Patna|231|206
+Patna|466|205
+Patan|22|207
+Phatan|340|208
+Pathan|613|209
+Patnari Kirtpur|332|210
+Patna|543|211
+Patna|543|212
+Patna Khurd|210|213
+Patna Kalan|210|213
+Pathan|581|214
+Patna|559|215
+Patnazi|585|216
+Pathan ka Purwa|97|217
+Patten|180|218
+Pathanpura|348|219
+Patan|326|220
+Patane|482|221
+Phatankheri|211|222
+Pathan Piplya|211|223
+Patan|62|224
+Pathan Nangal|342|225
+Patantola|142|226
+Patanrola|142|226
+Patan|142|226
+Patnipani|142|226
+Pathan Tola|335|227
+Pattanwala|215|228
+Patne|205|229
+Pathan Khera|220|230
+Patna|175|231
+Patanwara|366|232
+Patangan|288|233
+Pathandhorgi|84|234
+Patan|188|235
+Patan Warwi|747|236
+Patan|747|236
+Patantola|747|236
+Pathan|288|237
+Patantola|400|238
+Patan|400|239
+Patni|188|240
+Patna|325|241
+Patanghala|288|242
+Patan|582|243
+Patnun|143|244
+Patna|286|112
+Patna|107|245
+Patnakapa|655|246
+Fatenpur Bunga|75|247
+Patnarla|417|85
+Fatenohi|53|248
+Pathanpura|72|249
+Pathanpur|72|249
+Pat Nawa|755|250
+Phatanpur|268|251
+Patan Khurd|86|252
+Pathania Purwa|92|253
+Pathan Purwa|248|254
+Pathanpur|700|255
+Pata Nayakampalle|756|256
+Pattempalem|7|257
+Patempadu|750|258
+Patnaballi|190|118
+Patna|404|259
+Patangpadar|190|260
+Pattanpadar|404|261
+Patanaguluru|750|262
+Pattankudi|404|263
+Pata Narasapeta|741|264
+Patangijadi|402|265
+Pattangudi|404|266
+Patnam Surekhi|591|267
+Patna|658|268
+Patannapeta|40|269
+Pata Nandayapalem|738|270
+Patanakkavaripalem|118|271
+Pattananarikuppam|775
+Pathanpur|108|272
+Patan|326|273
+Pathanpur|305|274
+Pathanwala Mazra|82|275
+Patan|109|276
+Patan|109|277
+Fatanpur|66|278
+Patnir Gotha|346|279
+Patan|351|280
+Patansingh|105|281
+Patnaiji|269|282
+Patna|269|282
+Pathangaon|100|283
+Pathan Patti|95|284
+Patangaon|451|285
+Pathan|46|286
+Patni|95|287
+Patna|95|288
+Patan|262|289
+Patna|322|290
+Fatenganj|101|291
+Patania|101|292
+Patanawa|76|293
+Patna|338|294
+Patanwan|338|295
+Patna|338|296
+Pathan Bigha|338|296
+Patanpur|223|297
+Pettanhalli|329|298
+Pattanahitlu|494|299
+Patna|284|300
+Patnagere|284|301
+Patangi|119|189
+Phatna|119|302
+Patanhalli|284|301
+Patania|273|303
+Patner|416|304
+Pattana|219|305
+Patnahosahalli|219|306
+Patnegere|140|307
+Patne|169|308
+Patni|372|309
+Pattanur|289|310
+Pathentheru|165|311
+Patna|462|37
+Patan|587|312
+Pattanaserugu|316|313
+Pathantoli|94|314
+Patanpura|103|315
+Patnaur|504|316
+Patna|296|317
+Pathan Bigha|123|318
+Pataannasamudram|98|319
+Patna|175|320
+Patna|220|321
+Pathan Purwa|220|321
+Patna|175|322
+Patnitop|613|323
+Patanagaram|748|324
+Petnikota|748|325
+Patha Nelavanki|170|326
+Petandahalli|170|327
+Patnapalle|281|328
+Pattanur|487|329
+Pettanur|265|330
+Pattankovitur|430|331
+Pattanur|430|331
+Patnam|281|332
+Pattanampuram|422|333
+Pattantangal|422|333
+Pattanam|432|334
+Pathanapuram|145|335
+Pattanapuram|145|335
+Pattanakal|357|336
+Pattanam|251|337
+Pattanakkad|347|338
+Pattampalaiyam|629|339
+Pettampalaiyam|629|340
+Pettanayakkanur|489|341
+Pettampalaiyam|489|342
+Pettampalaiyam|355|343
+Pattanaswamipatti|70|344
+Pettampatti|355|345
+Pattanam Pudur|279|4
+Pattanam|279|346
+Pettampatti|629|347
+Pattanavarnattam|380|348
+Pattan Kottagam|437|349
+Patangi|241|350
+Pathangam|241|350
+Patnia|52|351
+Patanpur|397|352
+Pathantoli|110|353
+Patna|398|354
+Pathantoli|447|355
+Pattankadu|469|356
+Pettanpatti|488|357
+Pattanam|151|358
+Pattanappatti|96|359
+Pattanam|488|360
+Pattampatti Pallakkudi|96|361
+Pattanampatti|434|362
+Pattampatti|96|363
+Pettanendal|434|364
+Pettanendal|434|365
+Pattanamkudi|434|364
+Pattanendal|434|366
+Pattanendal|83|367
+Pattanam|83|368
+Pattancheri|469|369
+Pattanur|432|370
+Pattanachcheri|433|371
+Pattanur|70|372
+Pettanur|719|373
+Pathanmara|455|374
+Patna|179|375
+Patnaria|179|376
+Patnari|179|376
+Pathanipota|263|377
+Patna|263|377
+Patanda|277|378
+Pathansahi|277|378
+Patna Kiajhar|555|379
+Patnabandhadwer|555|380
+Patna|235|381
+Pathandih|235|148
+Patangi|402|382
+Pathna|456|383

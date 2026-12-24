@@ -1,0 +1,417 @@
+|Nayagarh|Naigarhi|Mehkar|Bhor|Sarai|Jabalpur|Koregaon|Tilhar|Mohanlalganj|Parner|Kubeer|Nighasan|Patan|Jhabua|Mangolkote|Naigaon Khairgaon|Nayagram|Bamebari|Narasinghpur|Aurai|Vijaypur|Sonepur|Narsimhapur|Badoda|Phulambri|Mumbai|Rajouri|Bundi|Nainwa|Hindoli|Deoli|Bahadurgarh|Lansdowne|Ambala|Barwala ST|Talbehat|Mahroni|Dataganj|Kalan|Chhibramau|Jalalabad|Amritpur|Bharthana|Bhind|Mauranipur|Rasulabad|Badgaon Dhasan|Roha|Ramkrishna Nagar|Nigdu ST|Rewari|Dharuhera ST|Neemrana|Theog|Kotkhai|Nerwa|Parwanoo|Pachhad|Kishangarh Bas|Rajgarh|Reni|Jagadhri|Shalai|Rajpur|Tijara|Majra|Kalsi|Rahuwas|Jansath|Najibabad|Silwani|Udaipura|Baraily|Begamganj|Kesli|Deori|Todabhim|Un|Saharanpur|Wazeerpur|Digod|Sohagpur|Bankhedi|Gadarwara|Amla|Narkhed|Katol|Babulgaon|Khandar|Pipalda|Jhadol|Vijaynagar|Girwa|Kishanganj|Kanwas|Khanpur|Ramganj Mandi|Jhalrapatan|Khatauli|Baghpat|Meerut|Ghaziabad|Sikandrabad|Rania|Beawar|Jahazpur|Nahar ST|Dehradun|Bakani|Aklera|Asnawar|Jirapur|Atru|Chhabra|Khair|Aheri|Bayana|Bhitarwar|Kaij|Rup Nagar|Bulandshahr|Kiraoli|Manvi|Jalesar|Dhamangaon Railway|Wani|Patharia|Damoh|Tendukheda|Majholi|Bahoriband|Gotegaon|Etah|Chhapara|Seoni|Sirsaganj|Lalitpur|Patiyali|Aliganj|Mandrayal|Sarmathura|Kurai|Ramtek|Barghat|Kheragarh|Kailaras|Dhaulpur|Ghatigaon|Shahabad|Shahjahanpur|Muktainagar Edlabad|Pohri|Shahbad|Shivpuri|Sawayajpur|Guna|Atrauli|Bhognipur|Ajaigarh|Palera|Nowgong|Maharajpur|Bijawar|Rajakhera|Timarni|Nasrullaganj|Rehti|Pichhore|Nandura|Karera|Jhansi|Batiyagarh|Hatta|Khaniyadhana|Rajnagar|Bhander|Datia|Seoni Malwa|Betul|Athner|Achalpur|Darwha|Daryapur|Katangi|Obra|Pauni|Mahoba|Gaurihar|Pathari|Chainpur|Boath|Niwari|Badi|Sangod|Mungaoli|Pali|Bela|Huzur|Jamai|Jaunpur|Pawai|Gunnor|Jabera|Chhindwara|Chaurai|Sirathu|Handia|Mirzapur|Shahnagar|Maihar|Deosar|Singrauli Nagar|Kalanaur|Jhajjar|Mariahu|Nagina|Dhampur|Mahmudabad|Sadar|Kothi|Birsinghpur|Rae Bareli|Tanda|Tiloi|Manjhanpur|Naugawan Sadat|Fatehpur|Payagpur|Kanth|Sambhal|Unchahar|Sahaswan|Sultanpur|Bilari|Gonda|Bikapur|Bhiti|Shahganj|Jalalpur|Mehdawal|Gorakhpur|Belthara Road|Rithi|Usur|Kundam|Dhimarkheda|Badwara|Bilaspur|Karkeli|Majalta|Teonthar|Bhattiyat|Soegaon|Dindori|Bichhiya|Matlauda|Akrani|Vaijapur|Kannad|Sandila|Laharpur|Chamba|Ambagarh|Udaipur|Holi|Jaithari|Raipur|Masuda|Takhatpur|Nadaun|Sirsi|Kekri|Patera|Laldhang|Siana|Moradabad|Salon|Siswan|Koraput Town|Bikramganj|Gangadtalai|Sojat|Machhor|Ramnagar|Suar|Bhim|Bhikiasain|Kaladhungi|Haldwani|Peesangan|Ramgarh|Kishangarh|Roopangarh|Badnor|Bhorey|Bagaha|Begun|Gopalganj|Paharpur|Sarwar|Sawar|Bagli|Kesaria|Kurtha|Jawar|Konch|Shiggaon|Akbarpur|Hosdurga|Ghoghardiha|Sultanganj|Misrikh|Sidhauli|Siddhapura|Dobhi|Thakurganj|Bausi|Hiranpur|Suti I|Nalhati I|Murarai II|Raghunathganj I|Sahdai Buzurg|Bind|Yawal|Poornagiri|Hardoi|Bilgram|Gandlapenta|Shoolagiri|Sholinghur|Paramathi Velur|Parbatta|Lohardaga|Kendujhar Town|Baria|Lakshmipur|Gidhaur|Chakapada
+Niigata|JP||6
+Neyagawa|JP||5
+Nyagatare|RW||5
+Nigel|ZA||5
+Naya Gaon|521||4
+Niagara Falls|CA||4
+Niagara|CA||4
+Nyagan|RU||4
+Nigde|TR||4
+Niagara Falls|US||4
+Nayagarh|555|1|3
+Naigarhi|78|2|3
+Nigdu ST|181||3|T
+Nayagarh Sadar|555||3|T
+Naigaon Khairgaon|121||3|T
+Niagara-on-the-Lake|CA||3
+Nigran|ES||3
+Nigg|GB||3
+Naigaon Dattapur|293|3|2
+Nyagzu|160
+Nigudghar|484|4
+Nigri|622|5
+Nigari|210|6
+Nigri|483|7
+Nigohi|60|8
+Nigohan|154|9
+Nighoj|364|10
+Nighwa|691|11
+Nighasan|175|12
+Nigda|483|13
+Nigaria|199|14
+Nigan|323|15
+Naigaon|121|16
+Nayagram|704|17
+Nayagarh|179|18
+Nayagarh|277|19
+Nayagaon|128|20
+Nayagaon|421|21
+Nayagaon|66|22
+Nayagaon|782
+Nayagaon|120|23
+Nayagaon|421|24
+Naigavhan|480|25
+Naigaum|615|26
+NiganaI|87|27
+Nayagaon|292|28
+Nayagaon|292|29
+Nayagaon|292|30
+Nayagaon ka Jhonpara|26|31
+Nayagaon|606|32
+Nigana|240|33
+Nayagaon|344|34
+Nayagaon|516|35
+Nigoi|157|36
+Naigawan|157|37
+Naigawan|295|38
+Nayagaon|60|39
+Nigoh Khas|471|40
+Nayagaon|60|41
+Nigar|246|42
+Nayagaon|246|42
+Nigo Ekarpur|249|43
+Nigo Buapur|249|43
+Naiagaon Garhia|307|44
+Naiagaon|307|44
+Nayagaon|197|45
+Nigohya|464|46
+Nayagaou|29|47
+Nigdi|369|48
+Nayagram|388|49
+Nigdhu|181|50
+Nayagaon|571|51
+Niganiawas|571|52
+Nayagaon|345|53
+Nayagaon|53|54
+Nayaghar|53|55
+Nigah|53|56
+Nayagram|45|57
+Nigali|51|58
+Nayagaon|345|59
+Nayagaon|345|60
+Nayagaon|345|61
+Nayagaon|638|62
+Nigali|51|63
+Nigali|51|64
+Nayagaon Tihli|345|65
+Nayagaon|51|66
+Nigali|792
+Nigai|569|67
+Nayagaon|439|68
+Nayagaon|129|69
+Nayagaon|301|70
+Nigri|88|71
+Nayagaon|88|72
+Nayagaon Khurd|88|73
+Nayagaon|88|74
+Naigarhia|88|74
+Nayagaon|73|75
+Nigahari|73|76
+Nayagaon|441|77
+Nayagaon|699|78
+Nayagaon|72|79
+Nayagaon|64|80
+Nayagaon|167|81
+Nayagaon|216|82
+Nayagaon|216|83
+Nayagaon|120|84
+Nayagaon|315|85
+Naygaon|481|86
+Nayegaon|481|86
+Nayegaon|481|87
+Nayagaon|1|88
+Nayagram Ranwara|64|89
+Nayagaon|167|90
+Naiagaun|23|91
+Naiagaun|74|92
+Naya Gurha|23|93
+Nayagaon|442|94
+Nayagaon|167|95
+Nayagaon|198|96
+Nayagaon|167|97
+Nayagaon|198|98
+Nayagaon|129|99
+Nayagaon|561|100
+Nayagaon|136|101
+Nigrawathi|237|102
+Nayagaon|294|103
+Nigrana|49|104
+Nayagaon|351|105
+Nayagaon|308|106
+Nayagaon|571|107
+Nayagaon|569|108
+Nayagaon|198|109
+Nayagaon|198|110
+Nayagaon|198|111
+Nayagaon|86|112
+Nayagaon|442|113
+Nayagaon|442|114
+Nigauna|349|115
+Naigundam|366|116
+Nayagaon Khurd|312|117
+Nayagaon|224|118
+Naygaon|297|119
+Nigola|349|115
+Nayagaon|75|120
+Nayagaon|294|121
+Nayaghar|353|122
+Nayagaon|773
+Nigdoni|91|123
+Nigdoni Hosur|91|123
+Naigaonwadi|121|16
+Nigha|250|124
+Naigaon|479|125
+Naigaon|1|126
+Naiguwan|274|127
+Nayagaon|274|128
+Nayagaon|274|129
+Nayagaon|210|130
+Nayagaon|543|131
+Nigjhar|543|131
+Naigawan|210|130
+Nayagaon|210|6
+Nayagaon|120|132
+Nigoh Hasanpur|250|133
+Nayegaon|62|134
+Nayagaonparasiya|62|135
+Nai Garhi|470|136
+Naigaon Khurd|157|137
+Nayagaon|157|137
+Naigawan|612|138
+Nayagaon|250|139
+Nayagaon|441|140
+Nayagaon|440|141
+Nayagaon|62|142
+Nayagaon|481|143
+Nayagaon|62|144
+Nayagaon|353|145
+Nayagaon|60|8
+Nayagaon|131|146
+Nayagaon|440|147
+Nayagaon|224|148
+Naiagaon|246|42
+Nayagaon|220|149
+Nayagaon|60|150
+Nayagaon|205|151
+Nayagaon|57|152
+Nayagaon|442|153
+Nayagaon|57|154
+Nigauna Makrandpur|60|150
+Nayagaon|220|155
+Nayagaon|228|156
+Naigarhi|349|157
+Nigohi|464|158
+Nigahra|107|159
+Nayagaon|29|160
+Naigawan|286|161
+Nayagaon|286|161
+Naigawan|286|162
+Nayagaon|286|163
+Nayagaon ka Purwa|286|163
+Nayagaon|440|164
+Nayagaon|535|165
+Nayagaon|63|166
+Nayagaon|63|167
+Nayagaon|57|168
+Nayagaon Tapara|57|168
+Naigaon|293|169
+Nayaghar|57|170
+Naigawan|197|171
+Nayagaon|274|172
+Nayagaon|274|173
+Nayagaon|57|174
+Nayagaon|286|175
+Nayagaon|270|176
+Nayagaon|270|177
+Nayagaon|216|178
+Nayagaon|315|179
+Nayagaon|315|180
+Nayegaon|479|181
+Naygaon|1|182
+Naygaon|479|183
+Nayagaon|335|184
+Nigain|624|185
+Naigaon|313|186
+Nighawi|313|186
+Naigawan|564|187
+Nigwapokhari|286|188
+Nayagaon|12|189
+Nigartoli|110|190
+Nigni|354|191
+Naigawan Khirak|728|192
+Naigawan|728|192
+Nayagaon|88|193
+Nayagaon Khande|88|73
+Nayagaon|167|194
+Naigarhi|542|195
+Nayagaon|157|196
+Nigrala|354|197
+Nayagaon Kalan|88|73
+Niga|78|198
+Naiagaon|285|199
+Nigasi|295|38
+Naiagaon|107|159
+Nayagaon|73|76
+Naiganj|200|200
+Naigawan|120|132
+Nayagaon|107|201
+Naigawan|107|202
+Naiagaon|274|128
+Naiagaon|274|203
+Naigawan|543|131
+Naiagaon|543|131
+Naigaon|285|204
+Naigaon|285|205
+Nighwawan|558|206
+Nigejpur|348|207
+Nigura Bansingh|135|208
+Nigura Tejsingh|135|208
+Nigura Dipchand|135|208
+Nigura Rebaisingh|135|208
+Nigura Chaube|135|208
+Nayegaon|107|201
+Nayegaon|107|209
+Nigatpur|135|208
+Nayagaon|107|202
+Nayagaon|65|210
+Nigorikhari|622|211
+Nigahi|622|212
+Niganah|77|213
+Nayagaon|606|214
+Nigoh|200|215
+Nayagaon|301|216
+Nayagaon|301|217
+Naiya Gharia|47|218
+Naiyagaon|154|219
+Nayagaon|65|220
+Nayagaon|65|221
+Nigaura|65|221
+Nayagaon|92|222
+Nayagaon|82|223
+Nigohan|700|224
+Nigaha|558|225
+Nayagaon|562|226
+Naiyagaon|325|227
+Nigoh|336|228
+Nighi|132|229
+Nayagaon|702|230
+Nigohan|92|231
+Nayagaon|295|232
+Nigolia Tilokpur|38|233
+Nayagaon|132|234
+Nayaganj|295|232
+Nayagaon|233|235
+Nighanwan|248|236
+Nighiawan|461|237
+Naiganj|200|238
+Nighra|461|239
+Nighuri|634|240
+Nayagaon|231|241
+Nigahwan|332|242
+Naigawan|543|243
+Nayagaon|586|244
+Nigwani|210|130
+Naigain|210|245
+Nigai|543|246
+Naigaon|210|245
+Nigahra|543|247
+Nigahari|559|248
+Naigaon|559|249
+Nigal|22|250
+Nigura|78|251
+Nighali|288|252
+Naygaon|480|253
+Nigal|188|227
+Nayagaon|400|254
+Naigaon|142|255
+Nayagaon|616|256
+Nigdi|370|257
+Naigavhan|480|258
+Naygaon|480|259
+Nai Garhi|220|260
+Nigauna|47|261
+Nigal|288|262
+Niganchua|747|263
+Nigwani|400|254
+Nighori|400|254
+Nai Garhi|325|227
+Nigohaq|325|227
+Nigasj|159|264
+Nayagraon|288|265
+Nigora|582|266
+Nayagaon|109|267
+Nayagaon|351|268
+Nayagaon|351|92
+Nigarband|299|269
+Nigahrra|222|270
+Naigar|18|271
+Nayagaon|351|272
+Nayagaon|274|273
+Nigrajpur|72|79
+Naiagaon|136|101
+Nayagaon|531|274
+Nayagaon|294|275
+Nayagaon|132|276
+Nigohi|92|277
+Nayagaon|46|278
+Nigamanuguda|168|279
+Niga|76|280
+Nayagaon|326|281
+Nayagaon|109|282
+Nigrali|346|283
+Nayagaon Chauhan|124|284
+Naiyagaon|82|223
+Nayagaon Najibabad|82|285
+Nayagaon|443|286
+Nigrali|346|287
+Nayagaon Chandan Singh|124|288
+Nigaltiya|124|289
+Nayagaon|351|290
+Nigrar|124|291
+Nayagaon Sammal|124|289
+Nayagaon|105|284
+Nayagaon|351|292
+Nayagaon|351|293
+Nayagaon|308|294
+Nayagaon|232|295
+Nayagawan|105|296
+Nayagaon|282|297
+Niga Raut|232|298
+Nayagaon|95|299
+Nayagaon|351|300
+Nayagaon|351|301
+Nayagaon|268|302
+Nayagaon|95|303
+Nighwan|639|304
+Nayagaon|63|305
+Nighai|238|306
+Nigundi|475|307
+Niganar Forest|87|27
+Nigari|119|308
+Nayigere|283|309
+Nighma|152|310
+Nayagaon|314|311
+Nighwamau|47|312
+Nai Garhi|47|313
+Naigaon Buzurg|1|126
+Naigar|18|314
+Nigri|238|315
+Nayaganj|414|316
+Nayagaon|550|317
+Nayagram|457|318
+Nayagram|418|319
+Nayagram|296|320
+Nayagram|296|321
+Night|418|322
+Nayagaon Dumri|15|323
+Nayagaonganj|15|323
+Nayagaon|15|323
+Nigraian|123|324
+Naygaon|205|325
+Nigali|451|326
+Nayagaon|220|327
+Nayagaon Habibpur|220|327
+Nayagaon|220|328
+Nigadi|758|329
+Nayaganapalli|487|330
+Nayaganpalaiyam|720|331
+Nayaganur|355|332
+Nayagaon|413|333
+Nigni|399|334
+Naigaon|179|335
+Naigoda|179|335
+Nayagaon|179|336
+Nigoria|549|337
+Nayagaon|549|338
+Nayagodo|402|339

@@ -1,0 +1,315 @@
+|Sasni|Rajura|Seskhal|Thingsulthliah|Karahal|Kolaras|Vasai|Kunnathur|Khalsi|Sasan|Diskit|Itikyala|Doddaballapura|Palari|Kuchaikote|Talala|Amdanga|Barasat II|Balakote|Qila Darhal|Rohtak|Hoshiarpur|Alibag|Tiruvottiyur|Bangalore (North)|Sawayajpur|Kalakote|Bagshad|Kotkhai|Solan|Renuka|Mandawa|Malarna Doongar|Saikheda|Gadarwara|Amla|Hingna|Yavatmal|Ludhiana East|Preet Vihar|Matenhail|Bhitarwar|Parbhani|Patiala|Lohara|Basavakalyan|Sindhagi|Basavana Bagevadi|Chincholi|Ghatanji|Wardha|Hinganghat|Patharia|Koil|Narayanpet|Kareli|Mahavan|Aliganj|Karauli|Kuhi|Kurwai|Nalgonda|Moth|Orai|Shahgarh|Jakhania|Datia|Kudra|Bhainsdehi|Daryapur|Obra|Sakoli|Banda|Fatehpur|Tendukheda|Singrauli|Purwa|Bahadurgarh|Kaiserganj|Sidhauli|Manjhanpur|Thailisain|Akbarpur|Kadipur|Basti|Phulpur|Naugarh|Nichlaul|Allapur|Khajni|Gorakhpur|Barhaj|Arnas|Panchari|Gool|Shahbad Bala|Belthara Road|Barwaha|Kannad|Sillod|Palanpur|Afzalpur|Zira|Pasan|Pamgarh|Malihabad|Saho|Kangra|Bharwain|Tilda|Jawalamukhi|Nadaun|Yellapura|Anandpur Sahib|Padhar|Bilaspur Sadar|Krishangarh|Singvad|Sajjangarh|Siddhapura|Y Ramavaram|Sagar|Moman Badodiya|Chaubatta Khal|Bargarh Sadar|Nandivada|Ekma|Thuamul Rampur|Rayagada|G Konduru|Gantyada|Gurla|Kothuru|Sarubujjili|Santhakaviti|Satlasana|Udwant Nagar|Bali|Dhari|Bhorey|Bhatpar Rani|Kanda|Shahade|Baheri|Lahladpur|Chakia Pipra|Sikanderpur|Nabinagar|Patan|Manatu|Pratappur|Santhamaguluru|Ariari|Sarmera|Mangalore|Navalgund|Hanagal|Ramagiri|Roddam|Obuladevaracheruvu|Shirhatti|Honnali|Tumakuru|Parigi|Madhugiri|Hosakote|Harpanahalli|Davanagere|Holalkere|Kudligi|Chitradurga|Arsikere|Tiptur|Hasanpur|Channarayapattana|Krishnarajpet|Vidapanakal|Gonegandla|Kharagpur|Kawakol|Manthani|Sindhnur|Khanapur|Honavar|Borio|Goalpokhar II|Dhuraiya|Maheshpur|Jandaha|Bagepalli|Kunigal|Malavalli|Ramanagaram|Kanakapura|Srinivaspur|Mulbagal|Palakkodu|Anaicut|Vemula|Porumamilla|Nandalur|Rajampet|Obulavaripalle|Chandragiri|Gudipala|Thottambedu|Pichatur|Arakonam|Thiruvallur|Chengalpattu|Sulthanbathery|Thiruvananthapuram|Kollam|Kumbakonam|Nagapattinam|Mandu|Erki Tamar II|Torpa|Rania|Chatra|Herhanj|Latehar|Chandwa|Ghaghra|Lapung|Basia|Agastheeswaram|Dharapuram|Lalgudi|Sathankulam|Vikravandi|Sankarapuram|Pavagada|Khuntpani|Adityapur Gamharia|Tantnagar|Nayakote|Pandapara|Kankadahad|Khandapada|Fategarh|Nayagarh|Dumri|Rengali Damsite|Phulabani|Phiringia|Daringbadi|Khajuripada|Bantala
+Sasaram|76||5||सासाराम
+Saskatoon|CA||5
+Shashamane|ET||5
+Sasebo|JP||5
+Sasolburg|ZA||5
+Sasvad|484||4
+Sassandra|CI||4
+Seesen|DE||4
+Sasel|DE||4
+Sestao|ES||4
+Sastamala|FI||4
+Sesvete|HR||4
+Sesto San Giovanni|IT||4
+Sesto Fiorentino|IT||4
+Sassuolo|IT||4
+Sassari|IT||4
+Sasayama|JP||4
+Sasaguri|JP||4
+Seskine|LT||4
+Sasmuan|PH||4
+Sesimbra|PT||4
+Sasovo|RU||4
+Sestroretsk|RU||4
+Seaside|US||4
+Sesheke|ZM||4
+Sasni|602|1|3
+SAS Nagar Mohali|521||3|T
+Seskhal|404||3|T
+Saspol|160||3|T
+Sasan|68||3|T
+Sesena|ES||3
+Sashalom|HU||3
+Sestu|IT||3
+Sestri Levante|IT||3
+Sashiki|JP||3
+Sashiogi|JP||3
+Sasazuka|JP||3
+Sassenheim|NL||3
+Sasti|587|2|2
+Sesikhallu|404|3
+Sesawng|374|4
+Sesaipura|421|5
+Sesai Buzurg|57|6
+Sasupada|670|7
+Sasthankotta|472|8
+Saspul Goempa|160|9
+Sason|68|10
+Sasoma|160|11
+Sasnur|686|12
+Saslu|329|13
+Sasha|652|14
+Sasamusa|232|15
+Sasa|665|16
+Sasipur|505|17
+Sasan|505|18
+Sashuta|611|19
+Sasalkot|87|20
+Sasroli|77|21
+Sasan|215|22
+Sasaune|369|23
+Shastri Nagar|428|24
+Seshadripuram|328|25
+Sasainya Purwa|220|26
+Sasan Gir|665|16
+Sasan|87|27
+Sasan|143|28
+Shast|53|29
+Shashal|45|30
+Shashnog|51|31
+Shesu|196|32
+Sesa|64|33
+Sasbahu|120|34
+Sesadabar|120|35
+Sasabad|315|36
+Sasundra|315|36
+Shesnagar|481|37
+Shastrinagar|1|38
+Sasrali|153|39
+Shastrinagar|509|40
+Sasroli|606|41
+Sasan|224|42
+Saspur|106|43
+Sasi Brahmana|787
+Sasi Gujran|104|44
+Sastur|111|45
+Sastapur|303|46
+Sasabal Tanda|302|47
+Sasabal|302|47
+Sasanur|302|48
+Sasargaon|229|49
+Sasargaon Tanda|229|49
+Sasani|1|50
+Sastabad|9|51
+Sasti|9|52
+Sasa|274|53
+Sasroi Nagla Dhak|349|54
+Sasanpalli|726|55
+Sasbahu|120|56
+Sesaigarhi|139|57
+Sasautia Doshpur|250|58
+Sasautia Jagdesh|250|58
+Saserhi|441|59
+Sasegaon|481|60
+Sesai Khurd|57|6
+Sheshan Pipariya|12|61
+Seshammagudem|122|62
+Sesa|197|63
+Sesa|206|64
+Sasan|73|65
+Sesuapar|236|66
+Sasnan|236|66
+Sasuti|270|67
+Sasantpur|270|67
+Sasna|544|68
+Sasoda|315|69
+Sasan Buzurg|479|70
+Sasan Ramapur|479|70
+Sasnai|624|71
+Sasra|313|72
+Shastri Nagar|330|73
+Sesaimafi|73|73
+Sesrajpur|245|74
+Sasna Kalan|274|75
+Sasna Khurd|274|75
+Sasan|622|76
+Sasudhi Khera|20|77
+Shastrinagar|606|78
+Sasna|336|79
+Sesna|47|80
+Sesa|558|81
+Sasaun|240|82
+Saspana|461|83
+Sasna|38|84
+Sasna|319|85
+Sashan|337|86
+Sasni|359|87
+Sespur|465|88
+Sasna|461|89
+Shaspar Khurd|231|90
+Saspur|231|91
+Sasraon|269|92
+Sasal|614|93
+Sasar|22|94
+Sasal|613|95
+Saskhudan|340|96
+Sasna Bahadurpur|332|97
+Sasliya|529|98
+Sasegaon|480|99
+Sasurvad|480|100
+Sasam|331|101
+Sheshgiriwadi|229|102
+Sastwali|244|103
+Sasin|392|104
+Sasaha|408|105
+Saspan|154|106
+Sasoli|215|22
+Shashled|288|107
+Sasan|188|108
+Sasan|444|109
+Sasaholi|89|110
+Sasan|188|111
+Sasan|222|112
+Sasan Renthal|222|112
+Sasvigadde|18|113
+Saskaur|75|114
+Sast|143|115
+Sasauti|298|116
+Shashal|45|117
+Sasakpura|409|118
+Sasawadla|326|119
+Sashiguli|18|120
+Saskri|17
+Shashan|792
+Sesharayi|734|121
+Sasaravalli|58|122
+Sastakheri|59|123
+Sasaun|240|124
+Sastupali|534|125
+Seshadripuram|164|126
+Sasna|66|127
+Sesurni|190|128
+Sesikhallu|404|129
+Seshadripuram|750|130
+Sasanabilli|377|131
+Sastayapeta|377|132
+Sastripeta|40|133
+Sastulpeta|40|134
+Seshadripuram|377|135
+Sespur|147|136
+Sasram|305|137
+Sesli|109|138
+Sasbani|124|139
+Sasai|232|140
+Sasna|269|141
+Sasaula|450|142
+Sasda|370|143
+Sesain|322|144
+Sasana Kishunpur|66|145
+Sashi Jagirha|95|146
+Sasna|332|147
+Sasna|338|148
+Shesanpurwa|110|149
+Sastirwatoli|110|150
+Sasgara|589|151
+Seshachalapatirayanivaripalem|738|152
+Sasbahana|459|153
+Sasranwan|459|153
+Sasaur|123|154
+Sasgoli|58|122
+Sashihitlu|276|155
+Sasvihalli|264|156
+Sheshgiri|475|157
+Seshadribhatrahalli|758|158
+Seshapuram|758|159
+Seshayyagaripalle|758|160
+Sasalvada|476|161
+Sasavehalli|438|162
+Saslu|24|163
+Seshapurani|758|159
+Sasanakota|758|164
+Sastripalya|24|165
+Sasekunte|24|163
+Shastripalya|329|13
+Sasvigatta|328|25
+Sesimakanahalli|329|166
+Sasavihalli|761|167
+Sastrihalli|438|168
+Sasalu|283|169
+Sasalavada|761|170
+Sasaluhatti|283|171
+Sasivalu|219|172
+Shastripalya|24|173
+Sasan|69|174
+Sasalpura|219|175
+Sasalu|140|176
+Sasikummalakota|341|177
+Seshareddipalle|162|178
+Sasan|130|179
+Sastani|119|180
+Shasturlapalli|680|181
+Sasalmari|91|182
+Sashalli|91|182
+Shastarvadi|317|183
+Saslimakki|18|184
+Sheshigoli|18|184
+Sasra|456|185
+Sasarkol|504|186
+Sasan|550|187
+Sasajoli|457|188
+Sastaul|15|189
+Sheshadripalli|491|190
+Sastripalya|24|191
+Sasiyalpura|140|192
+Seshagirihalli|495|193
+Sasalapura|495|194
+Seshapura|170|195
+Seshapura|170|196
+Sastramutlu|265|197
+Seshamarajakottayi|429|198
+Seshannapalle|278|199
+Seshampalli|278|200
+Seshugaripalli|736|201
+Seshannagaripalli|736|202
+Seshakkagaripalli|736|203
+Seshapuram|759|204
+Seshachalapuram|281|205
+Seshanayudukhandrika|759|206
+Seshampet|759|207
+Seshamarajupeta|720|208
+Seshachalapuram|422|209
+Sastrambakkam|718|210
+Sasimala|356|211
+Sastodattudesam|473|212
+Sastamangalam|473|212
+Sasthan Kovil|472|213
+Seshambadi|31|214
+Seshamulai|380|215
+Sesamo|632|216
+Sasang|618|217
+Sasangbera|618|218
+Sasanpiritoli|618|219
+Sesang|589|220
+Sasang|398|221
+Sasang|398|222
+Sasang|398|223
+Sasantoli|447|224
+Sasantoli|81|225
+Sasia|447|226
+Sastankovilvila|187|227
+Seshayyampalaiyam|629|228
+Seshasamudram|27|229
+Sastavinallur|378|230
+Seshanganur|432|231
+Seshasamudram|719|232
+Sasalakunte|24|233
+Sasangutu|52|234
+Sasar|455|235
+Sase|52|236
+Sasandi|179|237
+Sason|179|238
+Sasaposi|263|239
+Sasan|555|240
+Sasan|555|241
+Shashiapalli|555|242
+Sasarkho|235|243
+Sasamara|553|244
+Sesakera|402|245
+Sasipadar|402|246
+Seskajori|402|246
+Sasimaha|402|246
+Sasimaha|402|247
+Sasubohubandh|402|248
+Saskedi|402|248
+Sasan Bazar|553|249

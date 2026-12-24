@@ -1,0 +1,146 @@
+|Bermo|Sanguem|Karnah|Papannapet|Chowtakur|Madhogarh|Bidhuna|Rajupalem|Kanjhawala|Bhadra|Kishangarh Bas|Lachhmangarh|Badi|Bayana|Patan|Abhanpur|Kurud|Narsimhapur|Baseri|Kheragarh|Sepau|Kalpi|Phulpur|Patera|Peddavangara|Korpana|Jamai|Panna|Deosar|Jamunaha|Umarkhed|Lingampet|Chandausi|Domariyaganj|Basti|Mehnagar|Campierganj|Barhaj|Alirajpur|Ghansaur|Lalbarra|Dindori|Lanji|Laharpur|Marwahi|Basna|Simariya|Morang|Sarangarh|Atrauli|Sohela|Bhatli|Bargarh Sadar|Lakhanpur|Banaharapali|Hirakud|Attabira|Ulunda|Bheden|Biramaharajpur|Bijapur|Hukumpeta|Ananthagiri|Medikonduru|Jagdalpur|Mathili|Boipariguda|Munchingi Puttu|G Madugula|Peda Bayalu|Katekalyan|Dattirajeru|Malkangiri|Amadalavalasa|Maddipadu|Nainital|Tamkuhi Raj|Kapkot|Jogapatti|Kichha|Konch|Bukkaraya Samudram|Karkal|Arkalgud|Bharthana|Chakarnagar|Jammikunta|Sabour|Thakurgangti|Mohammad Bazar|Murarai II|Maheshpur|Yawal|Gadivemula|Muddanur|Pulivendla|Srinivaspur|B Kothakota|Punganur|Chowdepalle|Ramasamudram|Gangavaram|Palamaner|Baireddipalle|Nallampalli|Ramapuram|Porumamilla|Tallur|Udayagiri|Pulicherla|Kollam|Erode|Perundurai|Mettur|Tarasingi|Odagaon|Palojori|Pakar Tanr|Thethaitangar|Marungapuri|Kodaikanal|Kulithalai|Chakradharpur|Kendujhar Town|Kanpur|Kochinda|Subalaya|Phiringia|Khajuripada
+Corpus Christi|US||6
+Koraput|168||4||कोरापुट
+Corfu|GR||4
+Curepipe|MU||4
+Koerfez|TR||4
+Kurpania|446|1|3
+Koraput Town|168||3|T
+Coorparoo|AU||3
+Kuarpur|779
+Curpem|578|2
+Khorpara|641|3
+Korpak|137|4
+Korpol|678|5
+Kurepura Kanar|206|6
+Kurpura|462|7
+Korrapadu|278|8
+Khor Punjab|512|9
+Kurpani|460|10
+Khora Pipli|345|11
+Khorpuri|345|12
+Khurpatni|88|13
+Kaurapura|312|14
+Khorpa|257|15
+Khorpa|89|16
+Korapar|393|17
+Khurpa Kalan|120|18
+Khaurpura|440|19
+Khorpura|353|20
+Korhpura|440|21
+Khor Patreta|206|22
+Kurapur|348|23
+Kuarpurhata|274|24
+Korpaili|684|25
+Korpana|587|26
+Korpani|285|27
+Kuarpur|107|28
+Khorapani|622|29
+Kure Purwa|358|30
+Korpa Khurd|1|31
+Korpul|685|32
+Kurh Fatehgarh|702|33
+Khurpahwa|359|34
+Kurha Patti Daryao|319|35
+Kurha Patti Pirthi|319|35
+Kurhapar|337|36
+Koerpurwa|231|37
+Kur Parsia|269|38
+Khurpai|580|39
+Kurapar|62|40
+Khurpudi|335|41
+Khurpar|400|42
+Korapa|335|43
+Kuarpur|47|44
+Khurpa|742|45
+Khurapali|417|46
+Kuarpur|107|47
+Kurpo Dogri|174|48
+Korrapani|755|49
+Koarpur|349|50
+Kurapali|534|51
+Kurapara|534|52
+Kurapara|534|53
+Kurapara|401|54
+Kurapara|401|55
+Kurapara|68|56
+Kurapara|534|57
+Kurapara|635|58
+Kurapali|534|59
+Kurapara|635|60
+Korepal|586|61
+Korrapadu|734|62
+Koraparti|734|63
+Korrapadu|227|64
+Korpal|320|65
+Korapalle|403|66
+Koraputtu|168|67
+Koraput|734|68
+Korapalle|734|69
+Korapalle|734|70
+Koraput|734|62
+Korapal|591|71
+Korapa|377|72
+Korapalle|403|73
+Korapam|40|74
+Koerpalem|98|75
+Khurpa Tal|124|76
+Koerpatti|360|77
+Koerpatti|794
+Kaurapani|450|78
+Kuarpatti|105|79
+Khurpia|452|80
+Korap|238|81
+Korrapadu|341|82
+Kurapadi|494|83
+Korapur|219|84
+Kuarapur Bhatpur|249|85
+Kuarpur|249|86
+Korapalli|182|87
+Kurpat|314|88
+Kurpatti|396|89
+Korapukur|296|90
+Kurapara|296|91
+Kuarpur|457|92
+Korapara|296|91
+Korpavli|205|93
+Korrapoluru|748|94
+Korrapadu|278|95
+Korrapadu|278|96
+Kurapalli|170|97
+Kurappalle|736|98
+Kurappalle|281|99
+Kurappalle|281|100
+Kurapalle|281|100
+Kurappalle|736|101
+Kurappalle|281|102
+Kurappalle|281|103
+Kurappalle|281|104
+Korappalli|265|105
+Kurapalle|736|106
+Korrapatipalle|278|107
+Korapativaripalem|98|108
+Kurrapalli|118|109
+Kurapapalli|281|110
+Kurapalli|281|110
+Korapuram|472|111
+Kurappalaiyam|489|112
+Kurappalaiyam|489|113
+Korapallattukadu|70|114
+Korapallattikattur|70|114
+Korapalli|241|115
+Korpitha|555|116
+Korapara|557|117
+Kurpani|395|118
+Kurpani|395|119
+Khurpadanr|395|119
+Korappatti|27|120
+Korappur|488|121
+Korappatti|490|122
+Kurapiri|52|123
+Khurpa|179|124
+Kaurpur|277|125
+Kurapara|68|126
+Kurapara|635|127
+Kurapali|402|128
+Kurpali|402|129

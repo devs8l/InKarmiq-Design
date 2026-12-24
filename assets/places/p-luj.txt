@@ -1,0 +1,29 @@
+|Phek Sadar|Pajhota|Unchahara|Dudhi|Pulwama|Atholi Paddar|Churah|Dharwala|Nerwa|Bandgaon|Tikabali
+Luzhou|CN||6
+Luziania|BR||5
+Luojiang|CN||5
+Loja|EC||5
+Loa Janan|ID||5
+Lujan|AR||4
+Lujan de Cuyo|AR||4
+Luzilandia|BR||4
+Luzern|CH||4
+Laojunmiao|CN||4
+Luojing|CN||4
+Loja|ES||4
+Luzhniki|RU||4
+Lozova|UA||4
+Luz|BR||3
+Loznica|RS||3
+Lozaphohemi|102|1
+Lojla|51|2
+Loujir|65|3
+Lojhara|624|4
+Lujhera|624|4
+Lojur|610|5
+Lauj|585|6
+Lujnda|288|7
+Loa Jot|288|8
+Loja|53|9
+Loajagda Mamla|52|10
+Lujuramunda|402|11

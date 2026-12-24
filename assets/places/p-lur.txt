@@ -1,0 +1,183 @@
+|Lormi|Dadra And Nagar Haveli|Patnagarh|Spiti|Chandia|Jodhpur|Lauriya|Barahat|Laroka|Watergam|Mandi|Mandal|Auraiya|Baldeogarh|Badgaon Dhasan|Jaisalmer|Bhanipura|Pathalgaon|Nambol|Thunag|Rajouri|Jubbal|Nohra|Chakrata|Chomu|Dhanaulti|Bakani|Bhitarwar|Govardhan|Iglas|Narsimhapur|Kiraoli|Khategaon|Handia|Hanumana|Sakaldiha|Mohania|Dandai|Mangawan|Mauganj|Rampur Naikin|Panna|Mariahu|Mirzapur|Sadar|Maihar|Marihan|Singrauli Nagar|Kerakat|Chenari|Sultanpur|Manikpur|Amethi|Tarabganj|Akbarpur|Basti|Kadipur|Aripal|Kulgam|Burhanpur|Banihal|Sallar|Barhi|Hiranagar|Billawar|Kathua|Mandla|Baihar|Bichhiya|Birsa|Masturi|Churah|Chhuriya|Fatehpur|Vijaynagar|Ramanujganj|Balrampur|Tyuni|Sardhana|Kharsia|Shajapur|Sarangarh|Ambabhona|Attabira|Dunguripali|Burla|Gauriganj|Karakat|Ashta|Dewal|Garhbor|Mavli|Areraj|Ekma|Lawalaung|Itkhori|Mayur Hand|Begusarai|Penchicalpet|Balia|Kahara|Kharagpur|Sangrampur|Narayanpur|Chhapara|Dagarua|Karra|Mandu|Anandpur|Gudri|Sarath|Chainpur|Raidih|Chanho|Bharno|Duldula|Thethaitangar|Bansjor|Kamdara|Jaldega|Barkagaon|Hat Gamharia|Kumardungi|Barkatha|Gawan|Birni|Supaul|Sono|Gande
+Lauro de Freitas|BR||5
+Lauri|286||4
+Lorena|BR||4
+Luorong|CN||4
+Luruaco|CO||4
+Lorica|CO||4
+Lurup|DE||4
+Loerrach|DE||4
+Lorca|ES||4
+La Orotava|ES||4
+Lloret de Mar|ES||4
+Lormont|FR||4
+Lorient|FR||4
+Lordegan|IR||4
+Loreto|IT||4
+Loreto|MX||4
+La Orilla|MX||4
+La Oroya|PE||4
+Loralai|PK||4
+Loures|PT||4
+Lordelo do Ouro|PT||4
+Laurel|US||4
+Laurelton|US||4
+Lorain|US||4
+Lormi|657|1|3
+Lauriya|105||3|T
+Lora del Rio|ES||3
+Lourdes|FR||3
+Laur|PH||3
+Laurel|US||3
+Laurinburg|US||3
+Laurel|US||3
+Lorton|US||3
+Luari|595|2
+Lorma|334|3
+Lori|159|4
+Lorha|559|5
+Lordi|194|6
+Lauriya Nandangarh|105|7
+Laurhia Khurd|550|8
+Loran|87|9
+Lorihom|324|10
+Loran|611|11
+Lor Khanba|780
+Lora|202|12
+Lori|462|13
+Luriyao|29|14
+Luriyakhera|29|15
+Loriwali Talai|207|16
+Lorsar|280|17
+Lorri|194|6
+Lorage|454|18
+Lourembam|537|19
+Luri|143|20
+Lurkot|87|21
+Lorti|53|22
+Loarna|51|23
+Leora|569|24
+Lorli|569|24
+Lorwara|208|25
+Loarkha|33|26
+Loraknera|198|27
+Lorhi|224|28
+Loriyapatti|139|29
+Loria|349|30
+Lurhata|120|31
+Loria|353|32
+Loras|268|33
+Lori Dih|348|34
+Lorhi|78|35
+Lorhwa|566|36
+Lur Purwa|544|37
+Lora|458|38
+Lauri|78|39
+Laur|78|40
+Lorhauta|55|41
+Lurihai|107|42
+Lorika|200|43
+Lauria|135|44
+Lorhan|13|45
+Lurhauti|65|46
+Lorika|135|47
+Lurkutia|135|47
+Luri|622|48
+Lurkhuri|200|49
+Leurawa|200|49
+Laurpitai|76|50
+Lorakpur|38|51
+Laureha Muafi|565|52
+Lurianpur|700|53
+Lorhia Ghata|233|54
+Lorpur Palhan|461|55
+Laurikpur|319|56
+Lorpur Tajan|461|55
+Lorpur|38|57
+Lorinar|780
+Luragom|610|58
+Lurao|610|58
+Lor|596|59
+Laure Patti|337|60
+Leur|613|61
+Luru|613|61
+Loer|340|62
+Lorin|613|61
+Lurmi|543|63
+Lora Mera|180|64
+Lurotu|180|65
+Lurptu|180|66
+Lurun|188
+Lurhia|142|67
+Lora|335|68
+Luri|142|69
+Lorapathra|335|70
+Lormi|335|70
+Lorhabor|299|71
+Lorke|288|72
+Lurkabor|84|73
+Lauraha|325|74
+Lori|351|75
+Lurgi|651|76
+Lurghuta|651|77
+Loria|569|78
+Laori Haranpur|136|79
+Lorhajhar|90|80
+Lorakheri|59|81
+Lurka|755|82
+Lurupali|534|83
+Lurupali|534|84
+Lurkibera|635|85
+Lurukhai|68|86
+Lorikpur|700|87
+Loribandh|76|88
+Loras Kalan|63|89
+Loras Khurd|63|89
+Lora|287|90
+Lor|443|91
+Lora Thamla|23|92
+Lauriya|95|93
+Lauari|66|94
+Leoriatoli|589|95
+Lorja|589|95
+Loram|589|96
+Lauriadih|589|97
+Lurban|318|98
+Lorpalli|707|99
+Loranga|318|100
+Lurba|71|101
+Lauria|130|102
+Laurhia|130|103
+Lurdipur|314|104
+Lurgi|62|105
+Lauria|94|106
+Laurhia Buzurg|550|8
+Lorubirutoli|618|107
+Lorwatanrtoli|632|108
+Lorponda|52|109
+Lorai|52|110
+Lorwadangal|557|111
+Loramba|447|112
+Luru|447|113
+Lurkutoli|447|112
+Luru|447|112
+Lurukonatoli|447|113
+Lurngi|81|114
+Lorantoli|447|115
+Loro|454|116
+Lurkutoli|395|117
+Lorgotoli|395|117
+Lorobahar|395|118
+Lorwatoli|447|119
+Lurkutoli|447|119
+Lorojortoli|395|120
+Lurunga|218|121
+Loari|52|122
+Loari|52|123
+Leora|218|124
+Loriatanr|235|125
+Lauria|235|125
+Leora|235|126
+Laurh|371|127
+Lurki|549|128
+Lorhia|235|129

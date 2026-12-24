@@ -1,0 +1,410 @@
+|Fatehabad|Aliganj|Farrukhabad|Baseri|Joura|Sepau|Machhlishahr|Rajakhera|Porsa|Ambah|Morena|Bah|Kochas|Raniganj|Badlapur|Jaunpur|Bahraich|Mahasi|Kaiserganj|Colonelganj|Payagpur|Ikauna|Gonda|Tarabganj|Nawabganj|Mohanlalganj|Sirauli Gauspur|Rae Bareli|Maharajganj|Tiloi|Gauriganj|Musafirkhana|Sultanpur|Manjhanpur|Rajapur|Salon|Dalmau|Lalganj|Ramsanehighat|Haidergarh|Rudauli|Milkipur|Amethi|Bhinga|Balrampur|Tulsipur|Mankapur|Utraula|Jaisinghpur|Lambhua|Harraiya|Tanda|Bhiti|Akbarpur|Kadipur|Patti|Shahganj|Basti|Jalalpur|Phulpur|Rudhauli|Khalilabad|Ghanghata|Allapur|Burhanpur|Nizamabad|Kunda|Sahjanwa|Pratapgarh|Soraon|Karchhana|Mihinpurwa Motipur|Biswan|Unchahar|Haspura|Nabinagar|Chik Ballapur|Kolar|Sonua|Lapung
+Pura Hardasi|353|1
+Purahar Bulaqinagar|250|2
+Purehitthok|246|3
+Pura Hira|440|4
+Pura Hardeo|440|4
+Purahitan ka Pura|131|5
+Pura Hanse|440|6
+Pura Harikishan|353|1
+Pura Harsu|200|7
+Pura Hira|353|1
+Pura Harsukh|353|1
+Pura Hariballam|773
+Pura Hanuman|440|8
+Pura Harchand|131|9
+Pura Harkarn|440|8
+Pura Hatirati|131|10
+Pura Hansraj|131|11
+Pura Haitsingh|131|9
+Pura Ahiran|353|12
+Purahra|76|13
+Pura Hiraman|97|14
+Pura Harisaran|97|14
+Pura Harnarayan|200|7
+Pura Holrai|200|15
+Pura Hemu|200|16
+Pura Harraipur|336|17
+Pura Harrajpur|336|17
+Pura Holi Gadaria|336|18
+Pura Hanumant Singh|336|19
+Pura Harkishun|336|19
+Pura Holi Chamar|336|18
+Pura Ahiran|336|17
+Pura Ahiman Singh|336|17
+Pura Haricharan Upadhia|336|19
+Pura Haribhan Singh|336|19
+Pura Hajai Chamar|336|19
+Pura Hathi Singh|336|19
+Pura Halla Kurmi|336|19
+Pura Hardauli Kaisma|336|19
+Pura Harcharan Tiwari|336|19
+Pura Hingai|336|19
+Pura Ahiran|336|19
+Pura Hazari Sheikh|336|19
+Pura Hata|336|19
+Pura Hulas|336|19
+Pura Harcharan|336|19
+Pura Hanuman Singh|336|19
+Pura Haji|336|19
+Pura Hazari Singh|336|19
+Pura Hardawar|233|20
+Pura Hansa|233|20
+Pura Ahir|233|20
+Pura Holi|336|21
+Pura Harksihan|336|21
+Pura Haidar|336|21
+Pura Hanuman|336|21
+Pura Hanuman Barhai|336|21
+Pura Ahiran|336|21
+Pura Halla|336|21
+Pura Hakdar Khan|336|17
+Pura Holi Pasi|336|21
+Pura Husaini|336|21
+Pura Hira Singh|336|17
+Pura Har Bhagat|336|17
+Pura Hulas Ahir|336|21
+Pura Hulas|336|21
+Pura Hullas|336|19
+Pura Haidar|336|19
+Pura Hetam Khan|336|19
+Pura Ahir|336|17
+Pura Haidar|336|17
+Pura Hardin|336|17
+Pura Hardyal|336|21
+Pura Harcharan|336|21
+Pura Hata|336|21
+Pura Hira|233|20
+Pura Hardwar|336|17
+Pura Hari Murao|336|21
+Pura Hanwant Singh|336|19
+Pura Hazari|336|19
+Pura Hiraman|358|22
+Puraha Bazar|233|20
+Pura Havidar Rasul Khan|233|20
+Pura Hata|233|20
+Pura Haridwar|233|20
+Pura Ahir|233|23
+Pura Hari|233|20
+Pura Ahir|233|24
+Pura Harihar Chhatar|233|20
+Pura Hanuman Dat|233|20
+Pura Hardat|233|23
+Pura Har Gobind|233|20
+Pura Hira Nand|233|20
+Pura Har Parshad|233|24
+Pura Hemraj|233|23
+Pura Ahata|233|20
+Pura Har Parshad|233|20
+Pura Hardat Pandit|233|20
+Pura Hemnath|233|20
+Pura Hanuman Singh|233|23
+Pura Hadi Husain|233|23
+Pura Haud|325|25
+Purahia|154|26
+Pura Hath|325|27
+Pura Ahiran|325|27
+Pura Hulasi|92|28
+Pura Hathi|92|28
+Pura Harbans Singh|92|28
+Pura Hulas|92|29
+Pura Hulli Lodh|92|29
+Pura Hiralal|92|28
+Pura Hanwant Singh|92|29
+Pura Ahmad Ali Khan|92|28
+Pura Harpal Singh|92|29
+Pura Hiraman|92|29
+Pura Hindu Singh|700|30
+Pura Hari|700|30
+Pura Hoshiar Singh|700|30
+Pura Hirbal|700|31
+Pura Ahiran|700|31
+Pura Hir|700|31
+Pura Ahiran|700|32
+Pura Hiralal|38|33
+Pura Ahir|38|33
+Pura Hanuman|38|33
+Pura Hula|38|33
+Pura Harnam|38|33
+Pura Ahir|558|34
+Pura Hallakewat|565|35
+Pura Hardat|779
+Pura Ahir|336|19
+Pura Hiralal Tiwari|233|20
+Pura Hari Ram|336|21
+Pura Ahir|336|21
+Pura Harbhajan|336|21
+Pura Hardin|233|20
+Pura Hola|233|20
+Pura Hanuman|233|23
+Pura Hazuri|233|20
+Pura Hanuman|233|20
+Pura Hawaldar|233|23
+Pura Hisab|233|23
+Pura Harkhu|233|23
+Pura Hans Ram|336|21
+Pura Harpal|233|23
+Pura Ahmad Khan|233|20
+Pura Hinchha|233|23
+Pura Hullapur|92|28
+Pure Harbans|92|36
+Pura Hawanchal Singh|92|28
+Pura Hira Singh|92|28
+Pura Harbanslal Tiwari|92|37
+Pura Harbanslal Tiwari|92|38
+Pura Hanuman Singh|92|37
+Pura Hajiapur|92|37
+Pura Hulasi|92|37
+Pura Hulaspur|92|37
+Pura Himmat Bahadur|92|37
+Pura Hira Lal|92|37
+Pura Ahiran|92|28
+Pura Hazari|92|28
+Pura Hiru|92|28
+Pura Hanuman|92|28
+Pura Ahiran|92|37
+Pura Ahir|92|28
+Pura Hondia|325|39
+Pura Hasan|325|40
+Pura Ahlad|325|40
+Pura Hannu Singh|325|40
+Pura Hindu Singh|325|40
+Pura Harbar Khan|700|32
+Pura Hasan Khan|700|32
+Pura Harlal Tiwari|700|32
+Pura Hanwant Singh|248|41
+Pura Hulasi Gujar|700|32
+Pura Husain Bakhsh|700|32
+Pura Haiyat|700|32
+Pura Hinsit Tiwari|700|32
+Pura Hindu Singh|248|42
+Pura Ahir|248|41
+Pura Hemai|248|41
+Pura Hirai Pasi|248|41
+Pura Husain|248|41
+Pura Hamza Ali|248|41
+Pura Hira Brahman|248|41
+Pura Hindu Singh|248|41
+Pura Hamai|233|20
+Pura Ahiran|233|24
+Pura Holi|233|24
+Pura Ahdin Mali|233|20
+Pura Hatha|233|20
+Pura Ahiran|233|20
+Pura Hindu Chohan|233|24
+Pura Ahiran Singh|233|24
+Pura Harpal|233|24
+Pura Hanwant Singh|233|24
+Pura Hazuri Singh|233|24
+Pura Hardat Tiwari|233|24
+Pura Harkara|233|24
+Pura Hetram Tiwari|233|24
+Pura Harlal|700|31
+Pura Ahir|700|43
+Pura Hirdai|700|43
+Pura Holmand|700|43
+Pura Ahiran|358|44
+Pura Ahiran|358|22
+Pura Hemraj|463|45
+Pura Hulai|358|22
+Pura Haricharan|233|23
+Pura Halbal Jot|233|23
+Pura Ahiran|463|46
+Pura Hafiz|463|45
+Pura Ahiran|463|45
+Pura Ahlad|233|23
+Pura Hara|233|23
+Pura Hargobind|233|23
+Pura Husain Khan|233|23
+Pura Halai|233|23
+Pura Hardwar|233|23
+Pura Harayan|233|23
+Pura Hata|233|24
+Pura Hirdan|233|24
+Pura Hola|233|23
+Pura Harhar|233|23
+Pura Ahiran|233|23
+Pura Ahir|233|47
+Pura Ahiran|233|47
+Pura Harbhajan|233|24
+Pura Harnam|233|24
+Pura Harnath Singh|233|23
+Pura Hindu Singh|233|47
+Pura Hira|233|47
+Pura Hirdan|233|47
+Pura Hatai|463|48
+Pura Habibullah|463|48
+Pura Ahiran|463|48
+Pura Hulas|233|47
+Pura Hararwa|463|48
+Pura Husain Bakhsh|463|48
+Pura Hanumanth|233|47
+Pura Hadauni|233|47
+Pura Hewanchal|233|24
+Pura Hathi Lal|233|24
+Pura Ahlad|233|24
+Pura Hanumanth|233|24
+Pura Haribhajan|233|24
+Pura Hanuman|233|24
+Pura Hulas|233|24
+Pura Hathi Dube|233|24
+Pura Hubdar Singh|233|24
+Pura Hanuman Barhai|233|24
+Pura Hankar Singh|233|24
+Pura Hasan|233|24
+Pura Hapsi|233|24
+Pura Havildar|233|24
+Pura Hupdar Singh|233|24
+Pura Ahbaran Singh|233|24
+Pura Hargobind|233|24
+Pura Hatua|233|24
+Pura Hindu Singh|233|24
+Pura Hala Kahar|233|24
+Pura Harkan|38|33
+Pura Ahir|38|49
+Pura Harhai|38|50
+Pura Hindu|319|51
+Pura Hashim|319|51
+Pura Hemdhar|319|51
+Pura Hemraj|319|51
+Pura Hari Ram|461|52
+Pura Ahiran|461|53
+Pura Halkampi|461|53
+Pura Hardat|461|54
+Pura Ahiran|38|49
+Pura Ahiran|38|50
+Pura Ahiran|38|55
+Pura Ahir|97|56
+Pura Holi|97|56
+Pura Ahir|38|50
+Pura Ahir|38|55
+Pura Ahir|200|57
+Pura Hardas|38|55
+Pura Hardin|319|51
+Pura Ahirap|319|51
+Pura Ahir|319|51
+Pura Hubdar Singh|319|51
+Pura Ahiran|319|51
+Pura Hankar|461|54
+Pura Ahir|319|58
+Pura Haklaha|319|58
+Pura Hunsepur|461|52
+Pura Hasanpur|461|54
+Pura Ahir|461|59
+Pura Ahir|461|54
+Pura Harpur|461|54
+Pura Ahiran|461|59
+Pura Ahtia|38|55
+Pura Huzri|200|57
+Pura Harbans|200|57
+Pura Hirai|337|60
+Pura Hasni|319|61
+Pura Ahirauli|634|62
+Pura Ahira|319|58
+Pura Ahiran|461|52
+Pura Ahir|461|52
+Pura Harpal|319|58
+Pura Ahiran|634|63
+Pura Ahir|634|63
+Pura Harcharah|634|63
+Pura Hulas|634|63
+Pura Ahir|461|64
+Pura Ahir|337|65
+Pura Harkhu|461|64
+Pura Ahir|337|60
+Pura Hardatta|337|60
+Pura Hadi|337|60
+Pura Hatia|337|60
+Pura Hardat|461|59
+Pura Hardas|461|59
+Pura Ahiran|337|60
+Pura Hashim|337|60
+Pura Harju|337|66
+Pura Ahiran|337|66
+Pura Hardu|337|65
+Pura Ahiran|337|65
+Pura Ahir|337|66
+Pur Ahiran|337|66
+Pura Hansraj|337|66
+Pura Ahira|337|65
+Pura Holi|337|66
+Pure Harkesh|97|67
+Pura Hiranand|97|38
+Pura Harju|97|38
+Pure Harkishan|97|38
+Pura Ahir|231|68
+Pura Ahmansingh|97|38
+Pure Hurha|97|69
+Pura Hasan Ali|348|70
+Pura Hinauti|348|71
+Pura Horanga|336|72
+Pura Hari|47|73
+Pura Hingan|336|18
+Pura Hindu Singh|336|18
+Pura Harbhajan|92|74
+Pura Hanuman Singh|92|28
+Pura Ahir|92|36
+Pura Hanuman|92|36
+Pura Harbakhsh|92|28
+Pura Hanuman Singh|92|36
+Pura Hazari Lal|700|30
+Pura Hahuman Singh|92|36
+Pura Hasan Gujar|92|36
+Pura Hulas|700|30
+Pura Hariar Singh|92|36
+Pura Haidar Ali|700|32
+Pura Harpal Singh|700|32
+Pura Hari Singh|700|32
+Pura Ahlad Singh|700|30
+Pura Harpal Singh|700|30
+Pura Haji|700|30
+Pura Hakim Ali Ahmad|700|30
+Pura Hanuman|700|30
+Pura Hasan|700|31
+Pura Haveli|700|30
+Pura Hemai Pasi|700|32
+Pura Hira Lal|700|32
+Pura Hardat|700|31
+Pura Hindu Singh|700|31
+Pura Hari Narayan Singh|700|31
+Pura Hansa|700|31
+Pura Hulai|700|32
+Pura Hansa Singh|700|31
+Pura Hubdar|700|32
+Pura Haji|700|32
+Pura Hami|700|32
+Pura Ahiran|92|36
+Pura Ahiran|97|38
+Pura Havildar|97|38
+Pura Hardin Pande|97|38
+Pura Hathi Ram|92|36
+Pura Hulas Gujar|92|36
+Pura Hira Lal|97|38
+Pura Hencha|97|38
+Pura Hulas|97|38
+Pura Hindu Singh|92|36
+Pura Hanuman Singh|97|38
+Pura Hula|97|38
+Pura Hansu|97|38
+Pura Hulasi Kumbi|97|38
+Pura Hansai|97|38
+Pura Hem Tiwari|700|31
+Pura Havildar|700|31
+Pura Himmat|700|31
+Pura Hazari Chauhan|700|31
+Pura Hanuman|97|38
+Pura Hem Pandit|700|31
+Pura Hulasi|700|43
+Pura Har Bakhsh|700|43
+Pura Hulas|700|31
+Pura Hem Nath|700|31
+Pura Ahiran|700|43
+Pura Ahiran Hanumanganj|700|43
+Pura Hanuman Tiwari|97|38
+Purahra|338|75
+Purahra|338|76
+Purahalli|491|77
+Purahalli|170|78
+Porahat|52|79
+Porahtoli|81|80
+Pura Hathi|336|19

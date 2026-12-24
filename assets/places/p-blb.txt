@@ -1,0 +1,200 @@
+|Jaitpur|Badkhal|Bhusawar|Baruipur|Mandirbazar|Saifai|Pali|Raibania|Odagaon|Dadri|Kalanaur|Kishangarh Bas|Digod|Shahdara|Jewar|Koil|Patiala|Guhla|Nagri|Abhanpur|Kosgi|Harrai|Nagpur Urban|Kurwai|Akbarpur|Martinganj|Babai|Chikhaldara|Bhagwanpur|Ketar|Jevargi|Pathari|Khaniyadhana|Jaunpur|Mariahu|Bhadohi|Bighapur|Lalganj|Laharpur|Mahmudabad|Nanpara|Maharajganj|Thakurdwara|Unnao|Colonelganj|Gunnaur|Dalmau|Rae Bareli|Amethi|Tarabganj|Itwa|Bansi|Harraiya|Mehnagar|Lambhua|Basti|Rudhauli|Jakhania|Nichlaul|Khajni|Bansgaon|Kaptanganj|Chauri Chaura|Maunath Bhanjan|Padrauna|Sikanderpur|Majitha|Marwahi|Pasan|Thural|Raigarh|Bhatli|Bargarh|Bargarh Sadar|Lakhanpur|Sasan|Mahasi|Salon|Gauriganj|Koyyuru|Chintapalle|Biswanathpur|Lanjigarh|Makdi|Dattirajeru|Khujner|Arrah|Garhani|Jhabua|Kaler|Haspura|Goh|Karpi|Bhitaha|Bhatpar Rani|Phulwaria|Jogapatti|Kuchaikote|Barauli|Harsidhi|Motihari|Amariya|Sonbhadra Banshi Suryapur|Makhdumpur|Dehri|Hussainabad|Nabinagar|Kargahar|Bairia|Amas|Rafiganj|Sorab|Karkal|Narasimharajapura|Kalyanpur|Samastipur|Ujiarpur|Wazirganj|Hisua|Phulparas|Lakhnaur|Hasanpur|Tarapur|Patarghat|Misrikh|Chandgad|Tikari|Gurua|Sherghati|Harlakhi|Basantpur|Sikti|Terhagachh|Bahadurganj|Banmankhi|Meherma|Mandro|Taljhari|Azamnagar|Kathikund|Khizirsarai|Ekangarsarai|Shikaripara|Samserganj|Pakaur|Rampurhat I|Patepur|Palasi|Gola Gokaran Nath|Sarairanjan|Nuagaon|Khandapada|Shaligram Ram Narayanpur Hunterganj|Sarath|Balumath|Sankarankoil|Manur|Barkagaon|Tamar I|Saraikela|Jhumpura|Baria|Pandapara|Nayagarh Sadar|Nayagarh|Tisri|Jhajha|Sono|Charamal|Kochinda|Baudh Sadar|Bhanjanagar
+Balbala|DJ||6
+Belabo|CM||4
+Balbriggan|IE||4
+Baalbek|LB||4
+Belebey|RU||4
+Balabanovo|RU||4
+Bela Bela|ZA||4
+Balboa|CO||3
+Belbahara|61|1
+Ballabgarh|570|2
+Ballabgarh|312|3
+Balbalia|501|4
+Ballabhpur|501|5
+Balbhadrapur|249|6
+Balabahat|157|7
+Balbaspur|774
+Balabhadrapur|333|8
+Balabhadrapur|555|9
+Ballabhgarh|563|10
+Ballab|77|11
+Ballabhgram|345|12
+Ballabhpura|167|13
+Balbirnagar|660|14
+Ballabnagar|563|15
+Balbhaddarpur|349|16
+Balbehra|104|17
+Balbehra|607|18
+Belbhadar|393|19
+Belbhata|89|20
+Balabhadrayapalli|726|21
+Balbuddi|285|22
+Balabhaupeth|481|23
+Balbantpur|12|24
+Balbhadrapur|464|25
+Balbhadrapur|337|26
+Balabhet Khurd|216|27
+Balabhet|216|27
+Balabhent|216|27
+Bela Budruk|479|28
+Balbhadrapur|544|29
+Belabar|458|30
+Balbatti|229|31
+Bhalbamora|12|32
+Belbavrin|57|33
+Balbhadarpur|200|34
+Balbhadarpur|200|35
+Balbhadrapur|467|36
+Balbhadarpur|467|36
+Balbhaddar Khera|20|37
+Balbhaddar Khera|92|38
+Balbalpur|47|39
+Balbaliapur|47|40
+Balbhaddarpur|336|41
+Balbhadar Khera|92|42
+Ballabhgarh|132|43
+Balbadhar Khera|92|42
+Balbadar|20|44
+Belbharia|233|45
+Bel Baba|702|46
+Balbhadarpur|92|47
+Bela Bhela|92|48
+Bala Baraula|92|48
+Balbhaddarpur|700|49
+Belbharia|233|50
+Balbharia|359|51
+Belbharia|359|52
+Belbharia|319|53
+Bhelbharia|319|53
+Bela Bagh|461|25
+Balbhadrapur|337|54
+Balbhaddarpur|38|55
+Bela Buzurg|319|56
+Belbharia|319|57
+Bhala Buzurg|236|58
+Belbharia|465|42
+Belbharia|465|59
+Bhelabhar|231|60
+Bela Buzurg|231|60
+Balbhadra Chak|231|60
+Bela Berbhan|231|61
+Balbhadar Chhapra|360|62
+Bal Buzurg|231|63
+Belabandh|466|64
+Balbharia|360|65
+Balbaghar|332|66
+Bal Bawa|342|67
+Balbahara|742|68
+Balbahara|392|69
+Bhalbhatpur|47|39
+Balh Bhurian|188|70
+Balbhadarpur|90|71
+Belbahali|534|72
+Belbahali|534|73
+Belbahali|534|74
+Balbhadradera|401|75
+Balbaspur|68|76
+Balbhadar|336|41
+Balbahadur Singh|336|77
+Bala Bawa Purwa|92|78
+Balbhaddarpur|700|79
+Balbahadurpur|700|79
+Balabhadram|734|80
+Balabhadram|734|81
+Belbeta|190|82
+Balbhadrapur|190|83
+Balbhadrapurpadar|190|83
+Belbattar|654|84
+Balabhadrarajupuram|377|85
+Balbirpura|86|86
+Balbatra|305|87
+Balbandh|305|88
+Balban|199|89
+Bala Bigha|639|90
+Bela Bigha|338|91
+Bala Bigha|338|92
+Bala Bigha|639|93
+Bala Bigha|338|91
+Belbaniya|105|94
+Balbhadar Chack|269|95
+Balbhadar Parsa|232|96
+Belbanwa|105|97
+Bel Banwa|232|98
+Balbani|232|99
+Belbatia|95|100
+Belbanwa|95|101
+Bela Bhanwar|101|102
+Bela Bigha|639|103
+Bala Bigha|406|104
+Balbhadarpur|76|105
+Belbigha|110|106
+Belbigha|338|107
+Balbhaddarpur|76|108
+Belbhadar Chhapra|332|109
+Bel Bigha|238|110
+Bela Bigha|338|111
+Ballebailu|58|112
+Balabi|494|113
+Balebettu|494|113
+Balebilalu|284|114
+Balbhadarpur Khajuri|69|115
+Balbhadarpur|69|116
+Balbhadarpur Gau|69|117
+Bela Bigha|238|118
+Bhala Bigha|119|119
+Bala Bigha|119|25
+Bala Bakhar|152|120
+Balbhadarpur|152|121
+Balbhadarpur|69|122
+Belbihma|130|123
+Balba|71|124
+Balbhaddarpur|47|125
+Belebhat|169|126
+Bala Bigha|238|127
+Bel Bigha|238|128
+Bel Bigha|238|129
+Bhala Baingra|152|130
+Balbhadarpur|371|131
+Belbari|373|132
+Belbari|414|133
+Belbari|414|134
+Belabadan|94|135
+Belbadda|396|136
+Balbadri|456|137
+Belbathan|456|138
+Belbari|411|139
+Belbuni|397|140
+Bala Bigha|238|141
+Bala Bigha|123|142
+Belbani Upar|397|143
+Belbani Nemo|397|143
+Balbalpara|418|144
+Ballabhpur|457|145
+Belebari|296|146
+Balbhadarpur Puraina|15|147
+Belbari|373|148
+Belbojhi|175|149
+Balbahadurpur Mahsi|69|150
+Belbani|555|151
+Balbhadarpur|555|152
+Balbalua|589|153
+Balabad|557|154
+Balbal|398|155
+Balabhadraramapuram|721|156
+Balabhadraramapuram|469|157
+Belabeltaul|218|158
+Belbera|81|159
+Balabandha|455|160
+Balbhadrapur|179|161
+Bala Borah|179|162
+Balbhadrapur|179|163
+Balabhadrapur|555|164
+Belabani|555|165
+Belbana|235|166
+Belbhinda|549|167
+Belabathan|549|168
+Balbaspur|68|169
+Belbura|68|170
+Baelbera|556|171
+Balabadi|241|172

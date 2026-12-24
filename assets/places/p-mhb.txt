@@ -1,0 +1,153 @@
+|Tiruporur|Mahavan|Chiplun|Mahabaleshwar|Shamli|Tikamgarh|Mihona|Hisar|Baraut|Kalpa|Dhampur|Aonla|Mutharam Mahadevpur|Bulandshahr|Patiala|Jukkal|Yedapally|Seloo|Bhogaon|Raghogarh|Rasulabad|Morena|Mugalsarai|Bhind|Kochas|Sawali|Pailani|Yadagirigutta|Rayaparthy|Bhadohi|Sadar|Purwa|Lalganj|Najibabad|Bahraich|Rasra|Payagpur|Ikauna|Bhinga|Colonelganj|Gonda|Maharajganj|Rae Bareli|Sultanpur|Sindewahi|Kaiserganj|Utraula|Mankapur|Tarabganj|Milkipur|Lambhua|Jaisinghpur|Faizabad|Mehnagar|Azamgarh|Pharenda|Gorakhpur|Bansgaon|Hata|Ghosi|Haripur|Kalka|Bijepur|Mihinpurwa Motipur|Mahasi|Salon|Ramsanehighat|Raighar|Rajgarh|Sahar|Karpi|Maner|Phulwaria|Jogapatti|Tamkuhi Raj|Panapur|Tikari|Nabinagar|Nokha|Sasaram|Karakat|Barun|Goh|Atarra|Majhgawan|Tandur|Kalyanpur|Tan Kuppa|Gobindpur|Ramagiri|Bhupalpally|Kutumba|Paraiya|Kochadhamin|Rupauli|Sonepur|Hajipur|Ben|Amberpet|Shahabad|Mitauli|Dasapalla|Bano|Manjhari|Parajang|Chakai|Bengabad|Biramaharajpur
+Mahbubnagar|150||5
+Mahabad|IR||5
+Mahbubabad|684||4
+Mahabalipuram|718|1|3
+Mahaban|139|2|3
+Mahabaleshwar|79|3|3
+Mahabaleshwar|483|4|3
+Mahabubnagar Urban|150||3|T
+Mahabubnagar Rural|150||3|T
+Mahebourg|MU||3
+Mahabatpur|699|5
+Mahabirpura|29|6
+Mahabirganj|307|7
+Mahabir Colony|217|8
+Mahabatpur|561|9
+Mehbar|174|10
+Mahabatpur|301|11
+Mahabatganj|322|12
+Mahbubpalli|687|13
+Mahabalipur|349
+Mahabatpurgarhi|294|14
+Mahabatpur|104|15
+Mahbubpur|685|16
+Mahbubati Farm|115|17
+Mahabal|9|18
+Mahabatpur|146|19
+Mahabir Ashram|228|20
+Mahbubpur|464|21
+Maheba ka Pura|131|22
+Mahabalpur|566|23
+Maheba|307|24
+Mahabirganj|76|25
+Meha Buzurg|587|26
+Mahbara|330|27
+Mahbubpet|694|28
+Mahbubnagaram|10|29
+Mahbubpur|467|30
+Mahabirnagar|13|31
+Mahabal Khera|20|32
+Mahabir Khera|92|33
+Mahabatpur Nathe|301|34
+Mahabatpur Baloch|301|34
+Mahbub Chak|336|35
+Mahabali Purwa|336|35
+Mahbamna|332|36
+Mahabir|336|37
+Mahabali Purwa|358|38
+Mahabala Purwa|358|38
+Mahabali Purwa|358|39
+Mahabir Purwa|358|39
+Mahabir|358|38
+Mahabir Pande|233|40
+Mahabir Purwa|233|41
+Mahbub Khera|92|42
+Mahabal Khera|92|42
+Mahabirganj|92|42
+Mahabatganj|92|43
+Mahbubganj|92|42
+Mahabalganj|92|42
+Mahabir|38|44
+Mahabal Pura|38|44
+Mahbori|587|45
+Mahabiran Purwa|336|46
+Mahabali Purwa|336|46
+Maha Birahman|233|40
+Mahabir Parasari Purwa|233|40
+Mahabir Tiwari Purwa|233|40
+Maha Brahman|233|40
+Mahabali|233|40
+Mahabali Purwa|336|37
+Mahabir Chaube|233|40
+Mahabir Singh|233|40
+Mahabir|233|40
+Mahabali Khatak|358|38
+Mahab Ali|463|47
+Mahabir Purwa|463|47
+Mahabir Purwa|233|48
+Mahabir Kurmi|233|48
+Mahabir Kalwar|233|48
+Mahabir|233|48
+Mahabir Parshad|233|48
+Mahabir Purwa|233|49
+Mahabrahman|248|50
+Mahabatpur|38|44
+Mahabir|38|51
+Mahabir|38|52
+Mahabir Dube|233|48
+Mahbubganj|248|53
+Mahbal Tanda|337|54
+Mahabalpur|337|55
+Mahabirpur|465|56
+Mahabirgarh|465|56
+Mahabirpur|231|57
+Mahabir Chhapra|231|57
+Mahabir|231|58
+Mehabar|465|42
+Mahabir Tola|360|59
+Mahabir Chhapra|360|59
+Mahabalpur|466|60
+Maheba|188|61
+Mahbatpur|516|62
+Mahaberna|534|63
+Mahabullahpur|336|64
+Mahabali Pande Purwa|336|65
+Mahabir|336|65
+Mahabli|336|35
+Mahabali Purwa|336|65
+Mahabir Bakhsh Purwa|92|66
+Mahabirpur|325|67
+Mahabhatta|551|68
+Mahabal|86|69
+Mahabirganj|305|70
+Mahabir Bigha|639|71
+Mahabirtola|103|72
+Mahaber|232|73
+Mahabirpur|105|74
+Mahabal Rai|360|75
+Mahabir Panre|66|76
+Mahea Bigha|238|77
+Mahabirganj|338|78
+Mahabirtola|76|79
+Mahabirganj|76|80
+Mahabirganj|76|81
+Mahabir Bigha|338|82
+Mahabirgaj|338|82
+Mahabir Bigha|338|83
+Mahabrahman Purwa|330|84
+Mahabir Purwa|65|85
+Mahbubabad|683|86
+Mahbalipur|69|87
+Maha Bigha|238|88
+Mahbhara|119|89
+Mahbubpalli|680|90
+Mahbubpalli|687|91
+Mahabirganj|338|92
+Mahabir Bigha|238|93
+Mahabbatpur|414|94
+Mahabala|94|95
+Mahabatpur|66|96
+Mahabatpur|15|97
+Maha Bigha|123|98
+Mahbub Mint|213|99
+Mahbubpur|220|100
+Mahabatnagar|175|101
+Mahabirsahi|555|102
+Maha-buang|395|103
+Mahaburu|52|104
+Mahabirod|263|105
+Mahabadia|549|106
+Mahabank|235|107
+Mahabirpali|635|108
+Mahabal Purwa|92|43

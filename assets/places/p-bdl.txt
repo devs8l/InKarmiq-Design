@@ -1,0 +1,230 @@
+|Badgaon|Kurai|Jasdan|Badli|Badlapur|Dasua|Kishangarh Renwal|Narharpur|Handwara|Vijaypur|Satpuli|Kotdwara|Jhunjhunun|Amloh|Malerkotla|Dataganj|Kannauj|Bap|Nokha|Baghbor|Dadri|Malout|Nirmand|Jubbal|Solan|Mandawar|Shalai|Muzaffarnagar|Ghoda Dongri|Mohkhed|Raikot|Barnala|Hoshiarpur|Bhilwara|Dhuri|Moonak|Ghansawangi|Khamanon|Patiala|Dudhan Sadhan|Morinda|Kaman|Mathura|Bass|Aurad|Basheerabad|Yadgir|Patiyali|Punahana|Guna|Koil|Khaniyadhana|Chandauli|Kasimabad|Daryapur|Mohangarh|Bindki|Fatehpur|Machhlishahr|Sirathu|Bhadohi|Pindra|Sadar|Bhiwani|Bighapur|Jaunpur|Biswan|Bahraich|Nanpara|Ikauna|Colonelganj|Mohanlalganj|Lansdowne|Rae Bareli|Sultanpur|Khaga|Kaiserganj|Payagpur|Ramsanehighat|Rudauli|Musafirkhana|Tarabganj|Amethi|Pratapgarh|Bhinga|Khawas|Manjhanpur|Utraula|Mankapur|Domariyaganj|Baldirai|Lambhua|Jaisinghpur|Bhanpur|Basti|Akbarpur|Jalalpur|Nizamabad|Kunda|Mohammadabad|Samba|Ghagwal|Soraon|Phulpur|Akrani|Maheshwar|Pachora|Indora|Dantiwada|Ghughari|Ajnala|Kalanaur|Shahkot|Tanda|Mukerian|Jaswan|Ratanpur|Vaijapur|Jalgaon|Khargone|Sitapur|Sidhauli|Garhshankar|Pukhri|Chamba|Jawali|Dharwala|Kawardha|Haripur|Dera Gopipur|Jawalamukhi|Anandpur Sahib|Padhar|Khanna|Kharar|Fatehgarh Sahib|Behat|Shajapur|Junagarh|Bakavand|Machh Kund|Karakat|Biaora|Kalapipal|Barwaha|Bajpur|Chapra|Nainital|Padrauna|Budaun|Phooliya Kalan|Ratni Faridpur|Aurangabad|Pandarak|Shekhopur Sarai|Kudligi|Chauparan|Narhat|Nardiganj|Satgawan|Matihani|Chautham|Koheda|Kumta|Madanpur|Jagdishpur|Dhuraiya|Pirpainti|Meherma|Ekangarsarai|Litipara|Shikaripara|Nagar Nausa|Gola Gokaran Nath|Kolar|Heggadadevanakote|Burmu|Rahe|Tamar I|Senha|Bhandra|Palkot|Sarangagarh|Khajuripada
+Badlapur|32||5||बदलापूर
+Badalona|ES||5
+Bedele|ET||4
+Bedla|23|1|3
+Bad Laasphe|DE||3
+Bad Lippspringe|DE||3
+Bad Langensalza|DE||3
+Bedlington|GB||3
+Badalpar|62|2|2
+Bhadli|85|3
+Bhadla|85|3
+Badli|606|4
+Badlapur|200|5
+Badla|215|6
+Badhal|208|7
+Badal|394|8
+Badalpur|641|9
+Badali|597|10
+Badel|240|11
+Bhadalikhal|240|12
+Badalwas|196|13
+Bhadalthua|477|14
+Badla|745|15
+Bhadeli|295|16
+Badle Purwa|471|17
+Bhadla|194|18
+Bhadla|300|19
+Badlapathar|381|20
+Badal|668|21
+Badal|478|22
+Badal|163|23
+Badhal|53|24
+Badhel|45|25
+Badliana|45|25
+Badli Dhani|345|26
+Badli|345|26
+Bhedal|51|27
+Badhal Khurd|129|28
+Badalpur|315|29
+Badaldhana|285|30
+Badhel|153|31
+Bhaddalwadh|519|32
+Badala|215|33
+Bhadalikhera|308|34
+Badalbar|67|35
+Bhaddalwad|67|35
+Badalgarh|67|36
+Bhadli|362|37
+Badla|477|38
+Badli|104|39
+Badla|104|40
+Badali|75|41
+Badli|312|42
+Bhadal|139|43
+Badala|217|44
+Badalgaon|303|45
+Badlapur|676|46
+Badal|496|47
+Badli|612|48
+Badli|626|49
+Badli|228|50
+Badli|349|51
+Badli Khera|779
+Badli|57|52
+Bhadalpura|566|53
+Badhalpur|236|54
+Badhalgawhan|479|55
+Badlihar|29|56
+Badalwapur|245|57
+Badalpur|245|58
+Badalpatti|200|5
+Badlapur Khurd|200|5
+Badlupura|200|59
+Badlepur Nandsenj|558|60
+Badli ka Pura|467|61
+Badalpur|13|62
+Badalpura|13|63
+Badala|306|64
+Badlu Khera|20|65
+Badalpur|200|66
+Badli Purwa|47|67
+Badal Purwa|336|68
+Badal Purwa|336|69
+Badla Purwa|358|70
+Badal Purwa|358|70
+Badalpur|233|71
+Badli|233|71
+Badli Khera|154|72
+Badlu Khera|154|72
+Badalkhola|240|73
+Badalgarh|92|74
+Badalpur|38|75
+Badaliyapur|245|76
+Badlu Sheikhpur|336|77
+Badlu Purwa|336|77
+Badal Purwa|233|71
+Badli Purwa|233|71
+Badli Purwa|336|78
+Badlipur|325|79
+Badela|248|80
+Badalgarh|700|81
+Badlipur|248|80
+Badal Purwa|248|80
+Badlipur|233|71
+Badli Purwa|233|82
+Badlapur|700|83
+Badlu|97|84
+Bhadla Murdabad|358|85
+Badalpur|358|85
+Badhal|87|86
+Badlepur|558|87
+Badlu Purwa|463|88
+Badalpur Chaukharia|463|88
+Badalpur|463|88
+Badal Purwa|233|89
+Badal Ahir|233|89
+Badalia Purwa|359|90
+Badlepur|38|91
+Badli|38|92
+Bhadla|38|93
+Badlupur|319|94
+Badal Chak|319|95
+Badalpur|461|96
+Badlahi|461|97
+Badal Patti|337|98
+Badli ka Purwa|97|99
+Badlawan ka Purwa|97|99
+Badlu Chak|236|100
+Badla|597|101
+Badala|597|101
+Badla|597|102
+Badli ka Pura|348|103
+Badlapur|348|103
+Badalpur|348|103
+Badalpur|348|104
+Badlapada|370|105
+Badla|370|105
+Bhedliya|529|106
+Bhadali|205|107
+Badala|188|108
+Badal|188|58
+Bhadli|331|109
+Badaldahar|142|110
+Bhadal|342|111
+Bhadal|226|112
+Badli|193|113
+Badala Pukhta|215|114
+Badala|215|115
+Badhal|188|116
+Badal Mahal|299|117
+Bhadli|480|118
+Bhadli Khurd|205|119
+Bhadli|529|120
+Badal Purwa|47|121
+Badalnagar|47|122
+Badal Purwa|47|67
+Badala Malu|215|33
+Badla|215|33
+Badhel|215|123
+Bhaddal|288|124
+Badhala|288|125
+Badhela|188|126
+Bhadlun|288|127
+Bhedli|412|128
+Badhalu|188|129
+Badhal|188|130
+Badhalu|188|131
+Badhal|75|132
+Badhala|143|133
+Bhadla Uncha|153|134
+Bhadla Nicha|153|134
+Badali|521|135
+Badala|521|135
+Badali|477|136
+Badali Maiki|477|136
+Badalpur|72|137
+Badlia Gujar|59|138
+Badal|336|69
+Badaldei|190|139
+Badeli|190|63
+Badlawand|320|140
+Badelu|168|141
+Badladih|76|142
+Badalkheri|86|143
+Baddalpur|59|144
+Bhadlipura|529|145
+Badel|529|145
+Badalpuri|452|146
+Bhadal|764
+Badlutola|66|147
+Badalpura|66|147
+Badlaut|124|148
+Badalpatti|360|149
+Badhal|295|150
+Badla|308|151
+Badal Bigha|406|152
+Badli|338|153
+Badlu Chak|103|154
+Bhadeli|459|155
+Badeladaku|761|156
+Bhadel|218|157
+Badalpur|119|158
+Badlu Bigha|119|159
+Bhadali|594|160
+Badalpura|318|161
+Badla Ghat|413|162
+Badlapalli|677|163
+Badal|18|164
+Badalbigha|338|165
+Badlu Chak|314|166
+Badali Chak|550|167
+Badluganj|314|168
+Badla Chak|396|169
+Badalpur|123|170
+Badalpur|457|171
+Badalpara|397|172
+Badal Bigha|123|173
+Bhadli Budrukh|205|119
+Badlapur|175|174
+Beddali|170|175
+Bedalpur|127|176
+Badlutatoli|81|177
+Badalu|81|178
+Badla|81|179
+Badla|399|180
+Bedal|399|181
+Badhlatatoli|447|182
+Badali|402|183
+Badlasai|402|184

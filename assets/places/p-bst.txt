@@ -1,0 +1,279 @@
+|Bastar|Doddaballapura|Dhaniakhali|Bestawaripeta|Bardez|Jalandhar II|Saraipali|Deoband|Nising ST|Basta|Chandpur|Kathumar|Tilhar|Jalaun|Palera|Belagavi|Mandi|Nihri|Bagshad|Firozpur|Rohru|Dadahu|Dharamkot|Baghpat|Meerut|Dhaulana|Bayana|Ambala|Pahari|Sindhagi|Etmadpur|Sahawar|Kiraoli|Chevella|Kailaras|Lateri|Sikandra Rao|Firozabad|Tirwa|Martinganj|Chhatarpur|Seondha|Maunath Bhanjan|Kudra|Kargahar|Prithvipur|Mungaoli|Jangoan|Talbehat|Rajnagar|Kusmi|Fatehpur|Shahganj|Mariahu|Mirzapur|Gharaunda|Chitrangi|Pataudi|Pindra|Mawana|Laharpur|Rasra|Kaiserganj|Ikauna|Colonelganj|Sadar|Nawabganj|Mohanlalganj|Naugawan Sadat|Haidergarh|Dhanaura|Sidhauli|Sahaswan|Gonda|Manjhanpur|Utraula|Mankapur|Itwa|Bhanpur|Rudhauli|Jaisinghpur|Harraiya|Bhiti|Patti|Phulpur|Basti|Muhammadabad Gohna|Nizamabad|Burhanpur|Khalilabad|Khajni|Gola|Bansgaon|Hata|Chauri Chaura|Madhuban|Sikanderpur|Bijapur|Venkatapuram|Shahpura|Karchhana|Nurpur|Niwas|Zira|Pendra Road Gorella|Bamhnidih|Sandila|Siddhapura|Tyuni|Sagar|Gauriganj|Manuguru|Lanjigarh|Kakiriguma|Bastanar|Allur|Marhaura|Karpi|Amnour|Bhatpar Rani|Bageshwar|Kanda|Dhari|Budaun|Baniapur|Ramgarhwa|Panapur|Pilibhit|Kurtha|Jehanabad|Dehri|Barun|Konch|Madanpur|Imamganj|Khajauli|Hosanagara|Mudigubba|Puttaparthi|Tumakuru|Tirthalli|Chikmagalur|Chitradurga|Shivaji Nagar|Hasanpur|Singhia|Kusheshwar Asthan|Hassan|Mysuru|Channarayapattana|Maddur|Mandya|Simri Bakhtiarpur|Kallur|Kundurpi|Sonbarsa|Honavar|Kumta|Bhatkal|Gaya Town|Goalpokhar II|Kishanganj|Kochadhamin|Thakurganj|Chausa|Sonhaula|Thakurgangti|Dighwara|Pranpur|Barsoi|Harischandrapur II|Harischandrapur I|Dhuraiya|Hiranpur|Maheshpur|Chehra Kalan|Tharthari|Harnaut|Poornagiri|Gola Gokaran Nath|Chik Ballapur|Chintamani|Sidlaghatta|Magadi|Kollegal|Yelandur|Anekal|Mylavaram|Veeraballe|Rayachoti|T Sundupalle|Bagepalli|Kolar|Galiveedu|Mulakalacheruvu|B Kothakota|Mulbagal|Baireddipalle|Hosur|Vemula|Nambulipulikunta|Lakkireddipalle|Vontimitta|Penagalur|Obulavaripalle|Chillakur|Yerravaripalem|Rompicherla|Pulicherla|Pakala|Champua|Samri|Dumri|Jashpur|Pakar Tanr|Tisri|Baunsuni|Tikabali|Saraiya
+Basti|319||5||बस्ती
+Bastos|BR||4
+Bastia|FR||4
+Best|NL||4
+Bastar|320|1|3
+Bashettihalli|329|2|3
+Bestawaripeta|98||3|T
+Bastia umbra|IT||3
+Bhastara|214|3
+Bestavarapeta|98|4
+Bastora|577|5
+Basti Shekh Darwesh|193|6
+Bastipali|417|7
+Bastam|72|8
+Bastali|181|9
+Basta|333|10
+Bashta|301|11
+Baseth|345|12
+Basti Nagla|60|13
+Bastepur|206|14
+Basatgawan|29|15
+Bastawad|317|16
+Bastan|143|17
+Bashtahr|143|18
+Beshta|143|19
+Basti Kambohwali|244|20
+Bestari Basa|53|21
+Bhastar|51|22
+Basti Kumharan|518|23
+Basa Tikri|561|24
+Basa Tikri|136|25
+Basatpur|701|26
+Bastarawali|312|27
+Basti Lalpura|344|28
+Bas Taiula|312|29
+Bastihal|302|30
+Bas Tali|353|31
+Bastarmau|612|32
+Bastai|353|33
+Bastipuram|376|34
+Bastauli|131|35
+Bastauli ka Pura|131|35
+Bastu|12|36
+Bastoi|602|37
+Basat|470|38
+Basta|471|39
+Basti Kapuri|337|40
+Basata|286|41
+Basturi|270|42
+Basti|466|43
+Bastalwa Kalan|544|44
+Bastalwa Khurd|76|45
+Basati Khirk|728|46
+Basat|542|47
+Basatnagaru|688|48
+Bastgawan|157|49
+Bastrawan|157|49
+Basata|286|50
+Bastua|55|51
+Bastapur|245|52
+Basti|200|53
+Basti|200|54
+Basthan|135|55
+Basti Jhiwran|181|56
+Bastali|622|57
+Bastpur|225|58
+Basatpura|13|59
+Bastaura Naurang|136|60
+Bastipur|47|61
+Basti|332|62
+Bastaura|332|62
+Basti Murao|336|63
+Basti Purwa|358|64
+Basti Purwa|233|65
+Basathar|154|66
+Basti|325|67
+Bastauli|154|68
+Bastia|154|68
+Bastapur|562|69
+Basti|325|70
+Bastiganj|325|70
+Bastauri Muafi|562|71
+Bastinagar|47|72
+Basti Goshain|233|65
+Bastoi Sikri|295|73
+Bastuiya|295|73
+Basti|233|74
+Basti Tara|558|75
+Basti|463|76
+Basti Khas|233|77
+Basti Bargadwa|359|78
+Basti Ragho|233|77
+Basti Doma|233|77
+Basti Alawal|319|79
+Basti Nathu|319|79
+Bastpur|319|80
+Bastipur|38|81
+Basthanwa|319|82
+Basthanwan|319|82
+Bastapur|461|83
+Bastipur|461|83
+Basti Sar Dih|97|84
+Basthanwan|319|79
+Basti|337|85
+Basti Khas|319|86
+Basti Chak|466|87
+Basti|466|87
+Basti|337|88
+Basti Bhejbal|337|89
+Basti Dewa|634|90
+Bastia|231|91
+Bastia Mahmud|231|92
+Bastia Yakub|231|92
+Bastupar|231|93
+Bastia Ramcharan|231|92
+Bestapur|360|94
+Bastiwa Tola|231|95
+Basti|466|96
+Bastiwors Nighian|466|96
+Basti|332|97
+Bastipara|586|98
+Bestagudem|727|99
+Bastara|400|100
+Bastar|348|101
+Basa Thandian|188|102
+Basa Tutarwan|188|102
+Basti Chamrewanwali|244|20
+Basti Usmanwali|244|20
+Basti Wakilwali|244|20
+Basti Matar|244|20
+Basti Khatrian|244|20
+Bastara|142|103
+Bastara Tola|142|103
+Bastari|142|103
+Basti Mochian|524|84
+Basti Ganda Singh|244|20
+Basti Narain Singh|524|84
+Basti Kishan Singh|244|20
+Basti Bahuwali|244|104
+Basti Kambohwali|244|104
+Basti Khushal Singh|244|104
+Basti Dewlandi|244|104
+Basti Bagh Ali|244|20
+Basti Karim Bakhsh|244|104
+Basti Mandala|244|104
+Basti Zira|244|104
+Basti Ibrahim Khan|193|6
+Basti|742|105
+Bastanpur|408|106
+Bastapur|220|107
+Bastipur|47|72
+Bastikoppa|18|108
+Bastil|569|109
+Basti|58|110
+Bastaura Rani|562|71
+Bastidai|700|111
+Bestagudem|689|112
+Bastapara|190|113
+Bastaguda|168|114
+Bastanar|320|115
+Bestagudem|178
+Bastypalem|118|116
+Basatpurtola|66|117
+Basatanrtola|639|118
+Basatpur|66|119
+Basti Chhapar|269|120
+Baset|450|121
+Bastoli|450|122
+Bastam|124|123
+Bastara|295|124
+Basatpur|66|125
+Basti Semra|95|126
+Basatpur|66|127
+Basthanan|101|128
+Basatpur|639|129
+Basatpur|406|130
+Bastipur|76|131
+Basatpur|338|132
+Basatpur|238|133
+Basatpur|338|134
+Baseta|238|135
+Basti|152|136
+Baste|58|137
+Bestapapannapalle|758|138
+Bestalapalle|758|139
+Bastimatta|24|140
+Bestarpalya|24|140
+Bastikoppa|58|141
+Basti|58|141
+Basthi|284|142
+Bastihalli|283|143
+Basatpur Gariba|69|144
+Basatpur|69|145
+Basti|69|146
+Basatpur|273|147
+Bastihalli|219|148
+Bestara Koppal|127|149
+Basthihalli|219|150
+Basthihallikoppal|219|150
+Bestarakoppal|140|151
+Bestarakoppal|140|152
+Basatpur|71|153
+Bastipadu|162|154
+Bestarapalle|341|155
+Bhasti|71|156
+Bastvad|317|16
+Basti|18|157
+Bastikeri|18|158
+Bastigalamigte|18|159
+Basti|18|159
+Basatpur|238|160
+Basatpur|504|161
+Basatpur Maruatoli|414|162
+Bastakolaha|414|163
+Basta|414|164
+Basatha|372|165
+Bastikia|314|166
+Basta|396|167
+Basti|66|168
+Basatpur|66|168
+Bastaul|411|169
+Bastadangi|504|161
+Basatpur|411|170
+Basta|144|171
+Basatpur|144|171
+Basatpur|144|172
+Basta|550|173
+Bastadih|457|174
+Basta Mustajiri|457|175
+Basta Khas|457|175
+Basta Chhit|457|175
+Basta|457|175
+Basti|15|176
+Basta|123|177
+Basti|123|178
+Bastia|451|179
+Bastauli|175|180
+Basettihalli|491|181
+Bestarhalli|491|182
+Basettihalli|491|183
+Bestarpalya|495|184
+Bastipuram|493|185
+Basthipura|493|186
+Bestamanhalli|328|187
+Bestavemula|278|188
+Bestapalle|736|189
+Bestapalle|736|190
+Bestapalle|736|191
+Bestalapalli|491|192
+Bestarahalli|170|193
+Bestapalle|736|194
+Bestapalle|736|195
+Bestapalle|736|196
+Bestarahalli|170|197
+Bestavanipalle|281|198
+Basti|487|199
+Bestavaripalle|278|200
+Bestapalle|758|201
+Bestapalle|736|202
+Bestapalli|278|203
+Bestavanpalli|736|204
+Bestapalli|736|205
+Bestupalem|759|206
+Bestapalli|759|207
+Bestapalli|281|208
+Bestapalli|281|209
+Bestapalli|759|210
+Bastapur|179|211
+Basatoli|651|212
+Basatoli|447|213
+Bastha|454|214
+Basatpur|395|215
+Bastikurha|235|216
+Bastampur|556|217
+Bastabui|402|218
+Bastingia|402|218
+Basti|319|79
+Basatpur|128|219

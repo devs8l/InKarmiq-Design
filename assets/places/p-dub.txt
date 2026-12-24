@@ -1,0 +1,992 @@
+|Doboka|Nelamangala|Bighapur|Colonelganj|Bansi|Para|Sagar|Dumaria|Rairangpur|Melchhamunda|Sawai Madhopur|Sinnar|Sikrai|Harraiya|Madhuban|Beri|Dubbak|Nallajerla|Budni|Dobhi|Tendukheda|D H Pora|Sikandra Rao|Soro|Orchha|Musabani|Deobhog|Chakrata|Kaithal|Polba Dadpur|Ganderbal|Kunzar|Baramulla|Mandi|Uri|Handwara|Vikas Nagar|Nakur|Talera|Dhami|Lansdowne|Kotdwara|Shankarpalle|Maheshwaram|Saha ST|Lalitpur|Dataganj|Tilhar|Bhogaon|Jalaun|Bidhuna|Baldeogarh|Khargapur|Nafra EAC|Gohpur|Kalyanpur|Chennur|Vadali|Bamori|Huzur|Raipur|Bangalore (North)|Hindol|Barasat I|Sabang|Shahganj|Aloosa|Kalinganagar|Rohtak|Bali Chowki|Bhadra|Balsamand ST|Narwana|Koteranka|Bagshad|Drugmulla|Kupwara|Sunni|Deha|Theog|Nirmand|Rampur|Junga|Pajhota|Renuka|Alwar|Rajgarh|Kamrau|Paonta Sahib|Rahuwas|Kotkhawda|Ramgarh Pachwara|Rehli|Wazeerpur|Hindaun|Badi|Jamai|Tamia|Amla|Multai|Khamnor|Sheopur|Dharamkot|Payal|Atholi Paddar|Kalayat|Nainbag|Dehradun|Dhanaulti|Suar|Dahegoan|Jirapur|Chhipabarod|Karimnagar|Choutuppal|Narayanpur|Chinour|Ludhiana East|Majalgaon|Nilanga|Arang|Dondi Luhara|Dondi|Antagarh|Narharpur|Patan|Nawagarh|Yelal|Shahpura|Koil|Karhal|Narsimhapur|Patiyali|Gotegaon|Lakhnadon|Barghat|Addakal|Zari Jamani|Kaimganj|Farrukhabad|Kurai|Joura|Mania|Dhaulpur|Sepau|Karahal|Pohri|Vijaypur|Sawayajpur|Hardoi|Bhitarwar|Raghogarh|Munugode|Khila Warangal|Chandur|Sikandra|Bhognipur|Naraini|Buxwaha|Rajapur|Phulpur|Handia|Martinganj|Nasrullaganj|Kerakat|Sadar|Mugalsarai|Rajnagar|Bah|Seondha|Chunar|Chakia|Mihona|Itarsi|Saidpur|Chandauli|Datia|Chand|Chainpur|Buxar|Rajpur|Chikhaldara|Malegaon|Robertsganj|Dudhi|Naugarh|Obra|Dhurki|Bhagwanpur|Bindki|Kandi|Majhiaon|Mohammad Ganj|Garhwa|Ameenpur|Achampet|Khanpur|Sangod|Ramannapet|Madugulapally|Sirmour|Panna|Naigarhi|Teonthar|Mangawan|Raipur Karchuliyan|Hanumana|Mauganj|Kusmi|Karwi|Devendranagar|Deori|Maihar|Raniganj|Patti|Nagod|Badlapur|Mariahu|Amanganj|Sirathu|Ghansaur|Mirzapur|Aurai|Marihan|Rajatalab|Meja|Lalganj|Ghorawal|Surajgarh|Lakhimpur|Dhaurahara|Laharpur|Mahmudabad|Bahraich|Mahasi|Jamunaha|Ikauna|Mohammadabad|Tarabganj|Gonda|Keolari|Bhabua|Nawabganj|Mohanlalganj|Tiloi|Haidergarh|Boniyar|Rikhanikhal|Maharajganj|Baldirai|Musafirkhana|Gauriganj|Sultanpur|Manikpur|Kaiserganj|Dalmau|Gunnaur|Sahaswan|Amethi|Bhinga|Balrampur|Chassana|Sirikonda|Mau|Mankapur|Bironkhal|Syalde|Utraula|Tulsipur|Itwa|Bhanpur|Domariyaganj|Chadoora|Milkipur|Bikapur|Jaisinghpur|Lambhua|Mahore|Basti|Akbarpur|Rudhauli|Khalilabad|Ghanghata|Burhanpur|Jalalpur|Nizamabad|Mehdawal|Campierganj|Pharenda|Kunda|Sahjanwa|Gorakhpur|Khajni|Allapur|Sagri|Bansgaon|Gola|Kaptanganj|Chauri Chaura|Soraon|Rudrapur|Khari|Panchari|Aheri|Bhamragad|Hata|Mutharam Mahadevpur|Padrauna|Belthara Road|Sikanderpur|Bhagwah|Sihora|Narayanganj|Katni Nagar|Chandia|Manpur|Nagseni|Samba|Marheen|Bara|Dinanagar|Etapalli|Karchhana|Koraon|Semaria|Pathankot|Alirajpur|Gandhwani|Akrani|Maheshwar|Nainpur|Niwas|Gurur|Bhanupratappur|Majitha|Tarn Taran|Ghughari|Bichhiya|Sonipat|Batala|Dera Baba Nanak|Gurdaspur|Lalbahadur Nagar|Kapurthala|Sakola|Pasan|Birsa|Belgahana|Bilaigarh|Bhatgaon|Sandila|Sidhauli|Churah|Chamba|Bhattiyat|Aundhi|Shahpur|Mohla|Chhuriya|Dharwala|Pandariya|Pushparajgarh|Bajag|Lalpur Thana|Marwahi|Dera Gopipur|Kawardha|Nandghat|Simga|Suhela|Nadaun|Naina Devi|Rup Nagar|Dehar|Bilaspur Sadar|Parwanoo|Mainpur|Fatepura|Boden|Khariar|Raipura|Y Ramavaram|Bhandaria|Makdon|Tarana|Dabhra|Sariya|Pauri|Jakhanikhal|Satpuli|Chaubatta Khal|Pusour|Debai|Moradabad|Barapali|Raigarh|Bhatli|Ukhimath|Sarangpur|Khujner|Bheden|Mangapet|Rae Bareli|Unchahar|Araku Valley|Bakavand|Boipariguda|Jeypore|Hukumpeta|Kundei|Tumudibandha|Kotagarh|Mentada|Konta|Aswaraopeta|Nagra|Shujalpur|Biaora|Udainagar|Kapkot|Dhoomakot|Arrah|Barhara|Agiaon|Garhani|Chaukhutiya|Ranikhet|Bhikiasain|Bhavra|Nainital|Kosya Kutauli|Arwal|Almora|Kukshi|Naubatpur|Haldwani|Someshwar|Garud|Bageshwar|Lauriya|Ramnagar|Narkatiaganj|Mainatanr|Pach Deuri|Tamkuhi Raj|Katiya|Bijaipur|Bhatpar Rani|Phulwaria|Darauli|Kanda|Ganai Gangoli|Kuchaikote|Chanpatia|Lasadiya|Harsidhi|Areraj|Champawat|Pati|Bhanoli|Dhari|Bareilly|Baniapur|Adapur|Baikunthpur|Chakia Pipra|Panapur|Paroo|Bisalpur|Pilibhit|Ballia|Simri|Dumraon|Paliganj|Sonbhadra Banshi Suryapur|Tilouthu|Nabinagar|Dinara|Nawanagar|Suryapura|Nilambar Pitambarpur Lesliganj|Bansdih|Barhampur|Behea|Charpokhari|Aurangabad|Hariharganj|Chhatarpur|Panki|Guraru|Madanpur|Gurua|Imamganj|Pandarak|Baberu|Ramagiri|Magadi|Tirthalli|Wankidi|Kagaznagar|Tandur|Asthawan|Kannepally|Nennel|Warisnagar|Fatehpur|Meskaur|Sirdala|Mayur Hand|Barhi|Chalkusa|Manigachhi|Pipra|Baheri|Shivaji Nagar|Bithan|Begusarai|Alauli|Sulthanabad|Barhat|Lakshmipur|Dharhara|Madhepura|Tarapur|Amritsar II|Chakarnagar|Sirpur U|Tekumatla|Dharwad|Barun|Belaganj|Gaya Town|Dighalbank|Terhagachh|Kochadhamin|Kishanganj|Rupauli|Naugachhia|Sonhaula|Barari|Boarijor|Dagarua|Pirpainti|Dhanarua|Modanganj|Mandro|Borio|Barsoi|Azamnagar|Harischandrapur II|Barahat|Poreyahat|Godda|Pathargama|Litipara|Gopikandar|Islampur|Shikaripara|Mayureswar I|Maheshpur|Farakka|Hajipur|Sahdai Buzurg|Ben|Sakra|Pusa|Rahui|Balapur|Jokihat|Baisa|Shahjahanpur|Mohammdi|Shahabad|Bangalore (South)|Thamballapalle|Mohiuddinagar|Denkanikottai|Pamur|Kandukur|Kaligiri|Anumasamudrampeta|Gania|Nagri|Kanke|Murhu|Angara|Tamar I|Peterwar|Ichagarh|Torpa|Shaligram Ram Narayanpur Hunterganj|Jagannathpur|Sarath|Palojori|Satbarwa|Albert Ekka Jari|Latehar|Manika|Kuru|Ghaghra|Khelari|Chandwa|Bhandra|Manora|Duldula|Kurdeg|Thethaitangar|Pakar Tanr|Thelkoloi|Jaldega|Bano|Kolabira|Sasan|Manoharpur|Erki Tamar II|Chakradharpur|Kuchai|Goilkera|Chandil|Chaibasa|Saraikela|Tantnagar|Manjhari|Majhgaon|Samal Barrage|Bamebari|Telkoi|Pandapara|Ghatgaon|Patana|Bantala|Narasinghpur|Tumusingha|Barkatha|Tisri|Markacho|Suriya|Kishanpur|Kusheshwar Asthan|Simri Bakhtiarpur|Giridih|Dumri|Pirtanr|Jhajha|Sono|Gidhaur|Chakai|Bengabad|Gande|Mahulpalli|Baudh Sadar|Phulabani|Gochhapada|Sarangagarh|G. Udayagiri|Handapa
+Dubai|AE||7
+Dublin|IE||7
+Dubai Marina|AE||5
+Dubai Investments Park|AE||5
+Dubreka|GN||5
+Dubrajpur|296||4
+Dhubri|384||4||धुबरी
+Deoband|72||4||देवबंद
+Dubai Internet City|AE||4
+Dubai Festival City|AE||4
+Dubai International Financial Centre|AE||4
+Dubai Silicon Oasis|AE||4
+Doebling|AT||4
+Dubbo|AU||4
+Doboj|BA||4
+Dobrich|BG||4
+Duobao|CN||4
+Duoba|CN||4
+Doebeln|DE||4
+Dubti|ET||4
+Dubrovnik|HR||4
+Dobo|ID||4
+Dubasari|MD||4
+Dubna|RU||4
+Dobryanka|RU||4
+Duba|SA||4
+Dubravka|SK||4
+Dubnica nad Vahom|SK||4
+Doba|TD||4
+Dubno|UA||4
+Dobropillya|UA||4
+Dubuque|US||4
+Dublin|US||4
+Dublin|US||4
+Doboka|647|1|3
+Dubai Sports City|AE||3
+Dobrush|BY||3
+Dubendorf|CH||3
+Duuban|ET||3
+Dubovka|RU||3
+Dublin|US||3
+Dobbaspet|329|2|2
+Dubai|20|3|2
+Dubai|233|4|2
+Dubai|359|5|2
+Dubra|93|6
+Dublat|501|7
+Dublabera|445|8
+Dublabera|138|9
+Dublabahal|534|10
+Dubi|64|11
+Dubere|482|12
+Dubbi|439|13
+Dubaulia|319|14
+Dubari|466|15
+Dubaldhan|606|16
+Dubak|677|17
+Dubacherla|255|18
+Dobi|63|19
+Dobhi|238|20|||डोभी
+Dobhi|120|21
+Dob Dabyan|596|22
+Dhubai|602|23
+Dhobimu|333|24
+Dhobe|630|25
+Dhobani|445|26
+Deobhog|656|27
+Deoban|569|28
+Deoban|607|29
+Dubi Bheri|214|30
+Dhobipur|640|31
+Doeban|324|32
+Dobgah|324|33
+Doba|611|34
+Doba Sar Jaran|324|35
+Doba|641|36
+Dobri|569|37
+Dubhar Kishanpur|72|38
+Dobaraibavdl ka Jhonpara|292|39
+Dhobo ki Chayali|53|40
+Dobar|240|41
+Dobha|240|42
+Doba|240|41
+Dhobipet|376|43
+Dubacherla|376|44
+Dobbasapete|329|2
+Dubli|344|45
+Dhobankheri|157|46
+Dubri|295|47
+Dhubla Karimnagar|60|48
+Dhobia Kalan|146|49
+Dhobia Khurd|146|49
+Dhubiha|146|49
+Dubra|206|50
+Dubha|462|51
+Dhubuan|29|52
+Dubdaipurwa|29|53
+Dubbin|6|54
+Dubia Barigaon|642|55
+Dhobgawan|69|56
+Dubapalli|683|57
+Dobhara|74|58
+Dobra|228|59
+Dobra|304|60
+Dublala|327|61
+Dobbespet|328|62
+Dhobaninadar|263|63
+Dubgaria|505|64
+Dubrajpur|502|65
+Dobhi|200|66
+Doban|583|67
+Duburi|579|68
+Dobh|77|69
+Dobha|143|70
+Dobi|460|71
+Dobhi|217|72
+Dhobi|195|73
+Doba|87|74
+Doba|143|75
+Doban|641|76
+Doba|641|77
+Doba|53|78
+Doba|53|79
+Dubaihri|53|80
+Doba|163|81
+Dobi|53|82
+Dob|53|83
+Doblu|53|83
+Dobka|51|84
+Duballi|51|85
+Doba|345|86
+Dubbi|345|87
+Dhubyari|51|88
+Dobnal|51|88
+Dubri|51|89
+Dob|439|90
+Dobla Bara|208|91
+Dobla Chhota|439|92
+Dobhi|73|93
+Dubkhera|120|21
+Dob|64|94
+Dubbi|441|95
+Dubtalai|88|96
+Dobridhana|285|97
+Dhobiwara|285|98
+Dob|285|98
+Dobridhana|285|98
+Dubandhana|315|99
+Dob|315|100
+Dubon|443|101
+Dubri|421|102
+Doburji|518|103
+Doburji|153|104
+Dubas|585|105
+Dubal|607|106
+Dhobighat|33|107
+Dhobighat|569|108
+Dobhalwala|569|108
+Dubra|33|109
+Dubiyana|569|108
+Dhobipura|82|110
+Dubbapalli|707|111
+Dob|86|112
+Dobra|86|112
+Dobra|442|113
+Dubbapalli|182|114
+Dubbagundla Tanda|694|115
+Dubbalagudem|694|116
+Dubha|224|117
+Dubhi|224|117
+Doaba|153|118
+Dubbathadi|297|119
+Doblewadi|367|120
+Dhobghati|89|121
+Dubchera|653|122
+Dhobedand|653|123
+Dhobni|653|123
+Dhobapara|394|124
+Dhobapara|394|125
+Deo Baloda|257|126
+Dhobni Kalan|655|127
+Dhobni Khurd|655|127
+Dubacherla|676|128
+Dobhi|210|129
+Dhubia|349|130
+Dhobai|146|131
+Dhubghat|120|132
+Dhubiyai|612|133
+Dobh|120|134
+Dhubiya|62|135
+Dhobisarra|62|136
+Dubbapalli|150|137
+Dublipod|1|138
+Dhubhatipod|1|138
+Dhobaya|246|139
+Dubka|246|140
+Dhobisarra|62|141
+Dhobisarratola|62|141
+Dhobi ka Pura|131|142
+Dhobini|131|142
+Dobati ka Pura|440|143
+Dobati|440|143
+Dubra|440|144
+Dubepura|440|145
+Dobn|421|146
+Dobh Kund|421|146
+Dobha|57|147
+Dubera|421|148
+Dubri|246|139
+Dhobani|421|148
+Dubaha|220|149
+Dubghatia|220|150
+Dhobat|224|151
+Dob|228|152
+Dubbakalva|122|153
+Dobagarh|349|130
+Dubakunta|10|154
+Dubbayigudem|122|155
+Dubki|464|156
+Deobarmapur|464|157
+Dobha|464|157
+Dubra|330|158
+Doba|286|159
+Dube ka Purwa|565|160
+Dhobaha|348|161
+Dubepura|348|162
+Dubanwan|337|163
+Dubra|337|163
+Dobhan|63|164
+Dube Ka Pura|200|165
+Dubkia|13|166
+Dhobahi|13|166
+Dhobitola|566|167
+Dhubiyai|286|168
+Dhobai|353|169
+Doba|353|169
+Dhubyai|270|170
+Dhobahi|135|171
+Dubepur Muafi|566|172
+Dubepur Nilami|566|172
+Dubepur|566|172
+Dubka|307|173
+Dobh|216|174
+Dhobikhapa|216|174
+Dubaitha|236|175
+Dubaulia|566|176
+Dhobiya|270|177
+Dhobaha Pachhimpatti|544|178
+Dhobaha Purabpatti|544|178
+Dobhri|544|179
+Dubaha|270|177
+Dubauli|407|180
+Dhobahi|407|181
+Dobanballa|479|182
+Dubalvel|361|183
+Dhobitola|62|141
+Dhobahi|624|184
+Dhobahan|624|184
+Dubatia|624|184
+Duba|624|185
+Dhobahi|566|186
+Dubepur|624|184
+Dhobi|624|184
+Dubauliya|624|184
+Dubatiya|624|187
+Dubwa|624|187
+Dhobani|458|188
+Dubauli|544|189
+Dhoba|245|190
+Dubri|330|158
+Dube Ghataliua|458|191
+Dube Tahle|458|192
+Duba|110|193
+Dubemarhatiya|458|194
+Dubakunta|678|195
+Dubba Tanda|681|196
+Dobra|198|197
+Dobra|167|198
+Dobri|167|198
+Dubbak|694|199
+Dubbagudem|122|200
+Dubgawan|78|201
+Dubaha|78|60
+Dobha|107|202
+Dubaha|78|203
+Dubgawan|78|204
+Dubgawan|78|203
+Dubahai Kalan|78|205
+Dubahai Khurd|78|205
+Dubgawan|78|205
+Dubaha|78|206
+Dubiya|78|203
+Dubgawan|78|207
+Dubgawan|78|208
+Dubi|78|60
+Dubari|55|209
+Dhobansarra|285|97
+Dhobighat|285|97
+Dubari|565|210
+Dubki|107|211
+Dubanhia|107|211
+Dobhi|73|212
+Dhoba|65|213
+Dubepatti|97|214
+Dubauli|97|215
+Dubauli Parsan|97|215
+Dubaiha|65|216
+Dubauli|200|217
+Dubepura|200|217
+Dubepura|200|66
+Duban|200|218
+Dobakhera|120|134
+Dobha|107|219
+Deobhita|558|220
+Dobhi|62|221
+Deobara|348|162
+Dubaha|348|162
+Dubepur|348|162
+Dubaha|135|222
+Dubrapahari|135|222
+Dubepur|467|223
+Dubepur|200|218
+Dubha|467|223
+Dubani|135|222
+Dubepur|135|222
+Dhobahi|135|222
+Dubepur|135|224
+Dubepura|135|222
+Dubepur|13|225
+Dube Purwa|13|166
+Dubepur|348|226
+Dubhki Khurd|348|162
+Dubhki Kalan|348|162
+Dhobapur|135|227
+Dhobaha Deoghata|135|227
+Dubar Kalan|135|227
+Dubar Khurd|135|227
+Dubkhili|624|228
+Dobra|196|229
+Dob|624|187
+Dubai Pura|200|218
+Dube Pura|200|218
+Dobhi|200|165
+Dubepur|20|3
+Dubkhi|245|190
+Dhobi Purwa|175|230
+Dhobi Purwa|175|231
+Dubhai|47|232
+Dubsena|47|233
+Dobha|336|234
+Dhobia|336|235
+Dhobar|336|235
+Dhobi Purwa|358|236
+Dhobi Purwa|358|237
+Dubiha|236|238
+Dhobiha|336|234
+Dub Khurd|358|237
+Dub Kalan|358|237
+Dubar Purwa|358|237
+Dhobha|358|237
+Dhobian Purwa|358|237
+Dubha|233|4
+Dhobi Purwa|233|4
+Dube Purwa|233|4
+Dhobi Purwa|233|239
+Dhobha Rai|233|4
+Dhobi Purwa|233|240
+Dube Purwa|233|240
+Dobh|62|241
+Dubauli|544|242
+Dubbarha|325|243
+Dubhipur|325|243
+Dhobia Khera|154|244
+Dubepur|700|245
+Dhobaya|325|246
+Dobagiran|324|247
+Dobriya|240|248
+Dubehi|65|213
+Dube Bazar|92|249
+Dube Purwa|38|250
+Dube Purwa|700|251
+Dubepur|700|252
+Dhobipur|38|253
+Dhobahra|565|254
+Dhobi Purwa|336|255
+Dube Purwa|336|255
+Dobahan Purwa|233|4
+Dubarkori Purwa|233|4
+Dubawal|233|240
+Deobbari|233|240
+Dhobinjhala|92|256
+Dube Purwa|233|239
+Dubari Kalan|702|257
+Dubari Khurd|702|257
+Dhobarkhera|295|258
+Dubepur|700|259
+Dube Patti|97|215
+Dube Purwa|358|260
+Dubar Purwa|358|260
+Dubar Purwa|463|261
+Dobata|614|262
+Dubak|115|263
+Dubolia|463|261
+Dubauli|233|239
+Dubari|565|264
+Dubauli|233|265
+Dubepur|233|265
+Dhobha|233|240
+Doaba|233|239
+Dhobighat|240|266
+Dubliyakot|346|267
+Dobha|463|268
+Dubauli|463|268
+Dubha|463|268
+Dhobaha|463|268
+Dubauli Purwa|233|265
+Dhobi Purwa|233|265
+Dubruiya Khurd|463|268
+Dhobaha|463|269
+Dobail Tiwari|359|270
+Dubauli|319|271
+Dhobha|359|272
+Deobharia|359|270
+Dobail Pande|359|270
+Dubauli|359|5
+Dubaulia|359|5
+Deobharia|359|5
+Dubhra|359|5
+Dubra|233|239
+Dube Shukul Purwa|233|239
+Dubepur|233|239
+Deobagh|584|273
+Dubhiara|248|274
+Dubawan|248|275
+Dubauli|248|275
+Dubepur|248|275
+Dubepur|38|250
+Dhobi Bhar|38|250
+Dubaulia|38|276
+Dubepur|38|253
+Dube Purwa|38|253
+Dube Purwa|700|259
+Dube Purwa|38|277
+Dube Purwa|97|215
+Dubri|614|278
+Dubi|565|264
+Dhobi Purwa|319|14
+Dubra Nirbahan|319|14
+Dubaulia Dube|319|14
+Dube Purwa|319|14
+Dhobahi|319|14
+Dube Purwa|233|265
+Dubhra Bodhi|319|14
+Dubewa|319|14
+Dubaulia|248|275
+Dubepur|38|276
+Dobauli|38|277
+Dobhaun|337|227
+Dhobaha|319|14
+Dubauli|319|14
+Dubaula|319|14
+Dubauli|319|279
+Dubakhra|319|279
+Dubhara Chaube|319|279
+Dubauli Misr|319|14
+Dubra|461|280
+Dubkhar|461|280
+Duban|200|66
+Dubaha|200|66
+Dhobaha|319|271
+Dubauli|319|281
+Dubaulia|634|282
+Dubehna|319|279
+Dubauli Khurd|319|279
+Dubauli Kalan|319|279
+Dubauli|634|283
+Dubauli|337|284
+Dubauli|461|285
+Dubripur|337|161
+Dubaitha Gopal Rai|337|286
+Dubkhi|337|286
+Dhobaha|359|186
+Dhobaha|634|287
+Dubauli|231|288
+Deobilaspur|465|289
+Dubaulia|465|289
+Dubauli|465|249
+Dube ka Purwa|97|290
+Dubki|97|290
+Dobhai|231|291
+Dubai Rajpur|231|292
+Dhobaiya|634|282
+Dhobkhara|634|283
+Dubauli|634|282
+Dubauli|231|293
+Dubaria|231|293
+Dubauli|461|294
+Dubhar|231|293
+Dhobauli|231|293
+Dubawe|337|284
+Dubaulia|337|286
+Dobarhan Khurd|337|295
+Dubauli|231|292
+Dhobauli Gaharwar|231|296
+Dobauli|231|292
+Dhobhi|231|292
+Dubauli|231|297
+Dubri Pura|231|297
+Dubauli|231|296
+Dube Pura|231|297
+Dhobauli|231|297
+Dhobahiya|360|298
+Dubiari|231|292
+Dubauli|231|299
+Deobarpatti|97|290
+Dhubia|348|300
+Dubepur|97|290
+Deobarpur|97|290
+Dube|269|301
+Dubauli|269|301
+Dubari Singh|466|15
+Dubdalau|613|302
+Dubgabag|22|303
+Dubi Gali|22|303
+Dubbaguda|366|304
+Dubbaguda|366|305
+Dubauli|360|306
+Dubauli|360|298
+Dubalpadu|687|307
+Dubauli|360|308
+Dobsar|332|309
+Dubauli|332|310
+Dobaggi|581|311
+Dubiaro|210|312
+Dobhi|142|313
+Dhoaba|543|314
+Dobhi|400|129
+Duba|400|129
+Dubbar|559|315
+Dobha|559|316
+Dobhati|585|317
+Duboh|597|318
+Dobli|180|319
+Dubha|348|320
+Doburji|226|321
+Dube ka Purwa|97|227
+Dubepur|348|300
+Dubahi|348|300
+Dhobaguda|366|322
+Dubrajpur|348|323
+Dubhawan|348|323
+Dubhawan ka Talao|348|323
+Dubna|348|323
+Dubawal|348|161
+Deobhat|348|324
+Dubaha|78|325
+Dhobra|523|326
+Doaba|226|321
+Dublajhari|580|327
+Dhobria|266|328
+Dubhti|370|329
+Dubgule|482|183
+Dhubatia|529|330
+Dobhi|142|331
+Dobha|142|332
+Dobhi|142|332
+Dhobanpuri|653|333
+Dubchera|653|333
+Dhobaheure|394|334
+Doburji|342|335
+Doburji|524|336
+Doblian|524|336
+Dobli|524|215
+Dhobabar|142|337
+Duba|142|338
+Dobheta|43|339
+Doburji|226|340
+Doburji|226|341
+Doburji|226|342
+Dhobisarad|365|212
+Dobkasa|84|343
+Doburji|185|344
+Dubetola|742|345
+Dhobghal|392|346
+Dhobghat|335|347
+Dhobighat|299|348
+Daubandhan|755|349
+Dhobni|755|350
+Dhobi Khera|220|351
+Dhobah|175|230
+Dobha|47|352
+Dhubdhi|585|105
+Dhobwas Adwar|288|353
+Dob|288|353
+Dobi|288|353
+Dobola|288|354
+Dob|288|354
+Dobhu|288|355
+Dhoblatola|747|356
+Dhobitola|365|212
+Dobh|188|357
+Dhobedand|747|358
+Dhobni|84|359
+Dhobni|142|338
+Dobal|288|360
+Dhobghati|412|361
+Dhobe|582|362
+Dhubai|400|363
+Dobata|325|243
+Dhobghati|657|364
+Dhobhar|742|365
+Dubanda|188|366
+Dubha|412|367
+Dhobghati|655|368
+Dhobni|652|369
+Dhobnidih|652|370
+Dobbar|222|371
+Dobehta|298|372
+Doburzi|75|373
+Doba|143|374
+Dobha|298|375
+Dobi|298|375
+Dobia|45|376
+Dhobapara|656|377
+Dobarjia|409|378
+Dhobghat|525|379
+Dhobai|525|379
+Deobahal|525|380
+Dobha|107|381
+Dhobitola|110|179
+Dubela|734|382
+Dubiathi|458|383
+Dobra|21|384
+Dubli|21|385
+Dhobnipali|754|386
+Dhobnipali|755|387
+Dobela|240|388
+Dob|240|388
+Dobri|240|389
+Dobal|240|390
+Dobhal|240|391
+Dublan|240|266
+Daubhathli|90|392
+Dubla Khera|294|393
+Dhobiwali Milk|132|394
+Dhubapali|534|395
+Deobahal|90|396
+Dublang|534|397
+Dhobra|527|398
+Dobra Zamindar|86|399
+Dubli|86|400
+Dobra Jogi|86|399
+Dhubenpali|534|401
+Dubbagudem|727|402
+Dhubia|336|234
+Dhobi|336|235
+Dhobin Purwa|47|233
+Dube Purwa|47|233
+Dube Purwa|92|403
+Dhobha|92|404
+Dhobha Khurd|92|404
+Dobarangini|734|405
+Dhobiguda|320|406
+Dobbiagat|168|407
+Dubili|168|408
+Dubbakar|734|409
+Deubharandu|551|410
+Dubbingi|402|411
+Duabada|402|412
+Dubbagudivalasa|377|413
+Dubbatota|658|414
+Dubbatoka|689|415
+Dhobdiha|76|181
+Dubaulia|66|285
+Dhobwal|66|416
+Dubaria|59|417
+Dobra|86|418
+Dhobghatta|268|419
+Dubar|450|420
+Doba|240|421
+Dobriyalsar|240|421
+Duba Tandola|240|421
+Dhobaha|305|422
+Dube Chapra|305|423
+Dhobha|305|424
+Dubauli|305|425
+Dhobri|305|424
+Dubsil|346|267
+Dobri|346|426
+Doba Puranian|346|427
+Dubhana|346|427
+Dob|346|428
+Dobni Para|580|429
+Dubani|124|430
+Dobha|124|431
+Dhobi Bigha|639|432
+Doba|346|433
+Dobni|266|434
+Dhobia Kalapur|103|435
+Dob|124|430
+Dobra|124|430
+Dobail Bara|124|436
+Doba Khata|346|437
+Doba|450|438
+Doba|450|439
+Dhobini|105|440
+Dubauliya|105|441
+Dhobaha|105|442
+Dhobni|105|443
+Dubaulia|232|444
+Dubha|360|445
+Dubauli|360|445
+Dube Pachamwa|232|446
+Dhobwal|232|447
+Dubauli|269|448
+Dube Batarha|232|449
+Dubaulia|232|449
+Dobhia|46|450
+Duba|46|450
+Dobargarh|450|451
+Dubaulia|105|440
+Dhobni|105|440
+Dubkuri|100|452
+Dube Kharea|232|453
+Dubaulia|232|453
+Dubaulia|105|454
+Dobricha|23|455
+Dube|95|456
+Dhobia|95|457
+Dubchaura|451|458
+Dubruk|451|459
+Doboli|451|459
+Doba|346|460
+Doba Chak|124|461
+Dubari|322|462
+Dhobwalia|46|249
+Dhobwal|66|463
+Dub|95|464
+Dubaha|95|464
+Dubawli|232|465
+Dhobauliya|95|466
+Dubauli|66|467
+Dhobwal|66|467
+Dhobraj Raut|66|467
+Dubauli|128|468
+Dubawat|322|243
+Dobah|101|469
+Dobaha|101|470
+Dhobawa|332|310
+Dubrauli|332|471
+Dobari|101|469
+Dubahanr|332|471
+Dubha|407|472
+Dubauli|407|472
+Dubhki|407|473
+Dhobra|103|474
+Dube Bigha|639|475
+Dubauli|76|476
+Dhobdiha|338|477
+Dubauli|76|478
+Dubauli|407|479
+Dobariya|76|480
+Dhobdhiha|110|481
+Dube Chhap|332|482
+Dubauli|407|483
+Dubwaltola|305|484
+Dubauli|305|484
+Dhobdiha|305|485
+Dube Dehra|305|485
+Dhobaul|338|486
+Dubat|238|8
+Dubridih|110|487
+Dhobidih|110|488
+Dhub|110|489
+Dobur|238|490
+Dhobdiha|338|491
+Dhobibandhtola|338|491
+Dhobara|338|491
+Duba|238|492
+Dubahal|238|493
+Dobhawan|103|494
+Dhobi Chak|103|494
+Duben Purwa|330|158
+Duben Purwa|330|495
+Dubbarapalle|758|496
+Dubakottige|495|497
+Dobisara|58|498
+Dubbagura|707|499
+Dubbagura|707|500
+Dubbagudem|683|501
+Dhobi Bigha|123|502
+Dubagudem|707|111
+Dubbagudem|683|503
+Dubbapalli|683|504
+Dhobepur|69|505
+Dubba|238|506
+Dhobni|119|507
+Dubri Bigha|119|508
+Dobhatanr|238|506
+Dubi|589|509
+Dhobiapahri|218|510
+Dhobiadih|218|511
+Dubhaul|273|512
+Dubiahi|371|513
+Dubauli|273|514
+Dhubiahi|69|515
+Dubepur|69|515
+Dhobauli|69|516
+Dhobauli|318|517
+Dubiahi|413|518
+Dubapalli|680|519
+Dobatia|549|520
+Dubratari|549|521
+Dhobiakura|130|522
+Dubiahi|372|523
+Dhobai Chak|130|524
+Dhobaidih|130|524
+Dubedih|549|156
+Doburji|342|525
+Dhubaiai|249|526
+Dobah|462|51
+Dube|707|527
+Dubbiyal|687|528
+Dubbanmardi|264|529
+Dubaulatola|338|530
+Dhobnitoli|110|487
+Deo Bigha|238|531
+Dubi|238|492
+Dubahal|238|532
+Dhobinia|373|214
+Dubetoli|414|533
+Dubri|414|534
+Dubatoli|414|533
+Dubri Khas|414|533
+Dubra|414|535
+Dubatol|94|423
+Dubailgang|372|536
+Dobha|94|537
+Dhobgidh Rupauli|94|537
+Dhobania|314|538
+Dobhi|314|539
+Dobinaghat|411|540
+Dhobatanr|396|541
+Dubaili|94|542
+Duba|94|542
+Dhobinia|314|543
+Dubauli|314|543
+Dubkulla|103|544
+Dhobri|406|545
+Dhobna|456|546
+Dobri|396|541
+Dobni|456|547
+Dubi Subhi|411|548
+Dubra|411|549
+Dubol|144|550
+Dubridih|550|551
+Dhobia|396|552
+Dubrajpur|550|551
+Dubrajpur|396|553
+Dhobdiha|396|554
+Dhobapahari|457|555
+Dhobachapar|397|556
+Dhobidiha|123|557
+Dhobaghati|397|558
+Dhobhanpur|296|559
+Dhobna|457|560
+Dubribona|418|561
+Dubrajpur|457|560
+Dhobghati|15|562
+Dubha|15|563
+Dhubag|123|564
+Dubaha Buzurg|128|565
+Dhobgawan|69|566
+Deo Bigha|123|567
+Dhobi Ghat|376|568
+Duba|373|569
+Dhobinia|373|569
+Dhobinia|94|570
+Dubghatia|60|571
+Dobha|175|572
+Dhobian Purwa|220|573
+Dhobiguda|775
+Dobele|328|574
+Dobbalaguttapalle|736|575
+Dubaha|69|576
+Dubbuingowdan Doddi|487|577
+Dubagunta|98|578
+Dubagunta|118|579
+Dubagunta|118|580
+Dubagunta|118|581
+Dhobaburei|555|582
+Dubatoli|81|583
+Dublia|81|584
+Dubutoli|618|585
+Dublaberatoli|81|586
+Dubla|81|587
+Dubudih|81|587
+Dhobitoli|446|588
+Dubrajpur|455|589
+Dhobisoso|618|590
+Dhobe|589|591
+Daobera|52|592
+Dubchanchar|557|593
+Dubia|557|594
+Dubrajpur|557|594
+Duba|110|179
+Duba|110|595
+Dhobari|447|596
+Dhobatola|398|597
+Deobar|398|598
+Dubiahi|398|597
+Dhobiajharan|398|597
+Dubang|399|599
+Dhobni|447|600
+Dhub|81|601
+Dubitoli|398|602
+Doba|399|599
+Dhobali|399|603
+Dhubri|454|604
+Dobtoli|454|604
+Deobahal|454|605
+Dobartoli|395|606
+Dob|454|605
+Dobipani|395|606
+Deobahargindra|395|607
+Dobhayan|395|608
+Dobhapani|395|608
+Deobahar|395|607
+Dhubenchhapar|68|609
+Dubiatoli|395|610
+Dhobitoli|395|611
+Dhubenbud|401|612
+Dhubepali|68|613
+Dhobil|52|614
+Dhoba|618|615
+Dhobasai|52|616
+Dauberaburu|455|617
+Dhobanara|52|616
+Dhobadia|52|618
+Dubrajpur|455|619
+Dobakhera|455|619
+Dhobatama|455|619
+Doborosai|52|620
+Dubmusai|455|621
+Dhobadiha|455|621
+Dobrobasa|52|622
+Dhobila|52|623
+Dhobadhobin|52|624
+Dhobapal|553|625
+Dhubna|179|626
+Dublapal|179|627
+Deobandh|179|628
+Dhubapitna|179|629
+Dubaipant|179|630
+Dhobaninandar|553|631
+Deobhuin|277|632
+Dhobabahali|263|633
+Dhobari|218|634
+Dhobaniatanrtola|218|634
+Duba|235|635
+Dhobiadih|594|636
+Dhubadih|594|636
+Dhobari|235|637
+Dubiahi|371|638
+Dubaha|273|639
+Dhobia|71|640
+Dhobiasingha|235|641
+Dubukitanr|235|642
+Dubedih|235|643
+Dubiabera|235|643
+Dhobiakura|549|644
+Dubedih|549|645
+Dhobghat|549|646
+Dubardih|549|647
+Duba|549|645
+Dhobanni|235|648
+Dubrajpur|235|648
+Dhobana|235|649
+Dhobidih|235|641
+Dhobapara|68|650
+Deobandh|556|651
+Dubgarh|402|652
+Dobarkani|402|653
+Dobartuta|402|653
+Doberisai|402|652
+Dhobasahi|402|654
+Dubghati|402|652
+Dubenaju|402|655
+Dhobakia|402|655
+Dhobataila|553|656
+Dubapalli|775

@@ -1,0 +1,206 @@
+|Madanpur Rampur|Birsa|Lakhimpur|Thembang Circle|Khoupum|Lalitpur|Kalan|Ramgarh|Pallu|Bagachnogi|Bali Chowki|Chhatri|Theog|Nither|Solan|Morni ST|Dadahu|Renuka|Chakrata|Dhanaulti|Patiala|Bhokar|Biloli|Ambah|Farrukhabad|Hardoi|Rannod|Derapur|Garhwa|Tyonda|Banda|Jawa|Naigarhi|Badlapur|Jaunpur|Tendukheda|Bhadohi|Mariahu|Deosar|Bhiwani|Badli|Boniyar|Unchahara|Sakri|D H Pora|Mankapur|Faizabad|Phulpur|Basti|Muhammadabad Gohna|Gola|Chandia|Kathua|Karchhana|Nurpur|Fatehpur|Paraswada|Bilaspur|Pamgarh|Churah|Pukhri|Dareeni|Dera Gopipur|Lormi|Dadasiba|Pragpur|Bharwain|Kawardha|Lagru|Kotli|Padhar|Sundarnagar|Bilaspur Sadar|Shimla Rural|Chaupal|Srinagar|Mihinpurwa Motipur|Bahraich|Rajavommangi|Pedakurapadu|Raghunathpur|Biswanathpur|Belaghar|Paderu|Padmapur|Sabbavaram|Kovur|Manjhi|Chanpatia|Paharpur|Lahladpur|Panapur|Akorhi Gola|Bairia|Doddaballapura|Bagepalli|Bangalore (North)|Bangalore (East)|Tirthalli|Samastipur|Rajnagar|Tardih|Gora Bauram|Tribeniganj|Singhia|Penchicalpet|Dharhara|Chautham|Simri Bakhtiarpur|Sonbarsa|Kharagpur|Tetiha Bambor|Asarganj|Jamui|Misrikh|Hukeri|Deo|Puraini|Maker|Kasba|Kahalgaon|Goalpokhar II|Barsoi|Maheshpur|Mayureswar I|Patori|Yadamarri|Keredari|Silli|Bandgaon|Sonua|Karon|Mudukulathur|Vedasandur|Barkatha|Chakai
+Lagos|NG||7
+Lages|BR||5
+Lagarto|BR||5
+Laghouat|DZ||5
+Leganes|ES||5
+Legaspi|PH||5
+Legnica|PL||5
+La Gi|VN||5
+Lago da Pedra|BR||4
+Lagoa Seca|BR||4
+Lagoa Grande|BR||4
+Laguna|BR||4
+Lagoa Vermelha|BR||4
+Lagoa Santa|BR||4
+Lagoa da Prata|BR||4
+Lago Sul|BR||4
+Lago Norte|BR||4
+Lagdo|CM||4
+Lage|DE||4
+Laguna de Duero|ES||4
+Le Grand-Quevilly|FR||4
+Lagny-sur-Marne|FR||4
+La Garenne-Colombes|FR||4
+La Garde|FR||4
+Le Gosier|GP||4
+Lagkadas|GR||4
+La Gomera|GT||4
+Laguna City|HK||4
+Legnano|IT||4
+Legnago|IT||4
+Lagos de Moreno|MX||4
+Legionowo|PL||4
+Lagos|PT||4
+L'govskiy|RU||4
+La Goulette|TN||4
+LaGrange|US||4
+League City|US||4
+Laguna|US||4
+Laguna Beach|US||4
+Laguna Hills|US||4
+Laguna Niguel|US||4
+La Guardia|VE||4
+Lagunillas|VE||4
+Lagunillas|VE||4
+La Guaira|VE||4
+La Grita|VE||4
+Lagru|188||3|T
+Lagoa Nova|BR||3
+Lagoa do Itaenga|BR||3
+Lagoa do Carro|BR||3
+Lagoa da Canoa|BR||3
+Lagoa Real|BR||3
+Lagoa Formosa|BR||3
+la Guineueta|ES||3
+Legazpi|ES||3
+Laguna Verde|HK||3
+Lagymanyos|HU||3
+Laguilayan|PH||3
+Lagawe|PH||3
+La Grange|US||3
+Laguna Woods|US||3
+Legara|190|1
+Lagma|335|2
+Lagcha|175|3
+Lagam|6|4
+Lagairong|712|5
+Lagon|157|6
+Lagela|60|7
+Lagwal|597|8
+Legani Dhani|460|9
+Lagwari|143|10
+Lagriana|143|11
+Lagnai|143|12
+Lagal|53|13
+Lagoni|163|14
+Laghech|45|15
+Lagnasu|516|16
+Laghan|51|17
+Lagnu|51|18
+Laga Pokhri|569|19
+Lagarasu|33|20
+Lagwalgaon|33|20
+Lagroi|104|21
+Laglud|121|22
+Laghul|121|23
+Lagadiya|131|24
+Laguna Bari|246|25
+Lagwahi|220|26
+Lagda|57|27
+Lagartha|464|28
+Lagma|458|29
+Lagdha|12|30
+Lagdeura|330|31
+Lagunihantola|78|32
+Laagarpurwa|78|33
+Laggupur|200|34
+Laggopur|200|35
+Lagra|274|36
+Laganbari|467|37
+Lagdharpur|200|38
+Lagburva|622|39
+Leghabhanan|306|40
+Leghaban|306|40
+Lagarpur|606|41
+Lagama|324|42
+Lagargawan|65|43
+Lagadvohal|262|44
+Lagapur|596|45
+Lagpati|233|46
+Lagchauwa|248|47
+Laggupur|337|48
+Lagni|319|49
+Lagunhi|319|49
+Laggupur|466|50
+Lagunahi|231|51
+Lagwari|559|52
+Laget|180|53
+Lagdahia|348|54
+Lagor|188|55
+Lagra|188|56
+Lagma|335|57
+Lagara|299|58
+Lagra|408|59
+Laga|288|60
+Lagetu|288|61
+Lag|188|62
+Lagrial|188|63
+Lagra|657|64
+Lag|188|65
+Lag Badhran|188|66
+Lag Tharan|188|66
+Lag Dhado|188|66
+Lagbar|444|67
+Laghan|412|68
+Lagru Telkar|188|69
+Lagdhar|143|70
+Lagdhar|143|71
+Lag|143|72
+Laghat|298|73
+Lagha|53|74
+Lagru|53|74
+Lagaut|53|75
+Laga Leon|240|76
+Lagdiha|336|77
+Lagar Ram|336|78
+Lagarayi|734|79
+Lagadapadu|752|80
+Lagusa|46|81
+Lagdakhola|190|82
+Lagdili|402|83
+Lagisipalle|734|84
+Laguda|404|85
+Lagisettipalem|735|86
+Leguntapadu|118|87
+Laguni|66|88
+Lagunaha|105|89
+Laguniya|95|90
+Laguni|66|91
+Laguni|66|92
+Lagesar Bigha|76|93
+Lagan Ahirtola|332|94
+Lagmenhalli|329|95
+Lagumaddepalli|491|96
+Laggeri|328|97
+Lagamenhalli|328|98
+Lagadamane|58|99
+Lagunia Raghukanth|69|100
+Lagunia Surajkanth|69|100
+Lagadih|152|101
+Lagma|273|102
+Lagwa Bais|273|103
+Lagaunia|371|104
+Lagma|69|105
+Laggaon|707|106
+Lagma|130|107
+Lagma|413|108
+Lagma|71|109
+Lagmapatti|71|110
+Lagma|71|110
+Lagnia|130|111
+Lagma|130|112
+Lagma|130|113
+Lagma|549|114
+Laguchi|47|115
+Lagmapur|317|116
+Laghartola|338|117
+Lagochha|372|118
+Lagunia|66|119
+Lagan|94|120
+Lagma|314|121
+Laguwan|504|122
+Lagwan|411|123
+Lagan|457|124
+Lagchituri|296|125
+Lagunia|69|126
+Lagadapativuru|281|127
+Laglagpiadih|218|128
+Lagam|81|129
+Lagura|52|130
+Lagiasai|52|131
+Lagwan|557|132
+Lagal|83|133
+Leguvanampatti|488|134
+Laganwa|218|135
+Lagma|549|136

@@ -1,0 +1,95 @@
+|Suwasara|Golanthara|Rapar|Chorasi|Tiruvottiyur|Surajgarh|Bhanipura|Bagidora|Makdon|Koteranka|Chhatri|Kumarsain|Solan|Pachhad|Gairatganj|Digod|Gangrar|Bhilwara|Dhampur|Bakani|Saja|Kubeer|Bhainsa|Yadgir|Dhanora|Parseoni|Shahbad|Kolaras|Shaligouraram|Ghuwara|Raniganj|Gulabganj|Chausa|Daryapur|Khanpur|Lalganj|Syalde|Bansi|Harraiya|Padrauna|Lohai Malhar|Ghughari|Dongargarh|Jawali|Dhira|Tarana|Sarangarh|Ponduru|Pali|Ranikhet|Dohad|Begun|Dumraon|Hoovina Hadagalli|Sonduru|Wazirganj|Khaira|Tikari|Chandi|Channapatna|Kanakapura|Chintamani|Sankari|Herhanj|Thirumayam|Mudukulathur|Tisayanvilai|Karambakudi|Saraikela
+Suwon|KR||7
+Soweto|ZA||7
+Sao Vicente|BR||6
+Shaowu|CN||5
+Suwaylih|JO||5
+Sao Vicente Ferrer|BR||4
+Suva|FJ||4
+Sowme'eh Sara|IR||4
+Showt|IR||4
+Suwa|JP||4
+Showa|JP||4
+Soavinandriana|MG||4
+Suwalki|PL||4
+Suvorov|RU||4
+Sovetsk|RU||4
+Sovetskiy|RU||4
+Sovetskaya Gavan'|RU||4
+Shovot|UZ||4
+Suva Reka|XK||4
+Suwasra|141|1|3
+Suvani|241|2|3
+Sao Vicente Ferrer|BR||3
+Suvorovskaya|RU||3
+Sovetsk|RU||3
+Suwanee|US||3
+Suvi|191|3
+Suvali|36|4
+Sowcarpet|428|5
+Sovrani Dhani|196|6
+Suwana ki Dhani|280|7
+Suwala|326|8
+Suwas|21|9
+Sowarian|87|10
+Suwan|143|11
+Sowera|53|12
+Sowari|53|12
+Sovar|45|13
+Sowat|51|14
+Suwagarh|88|15
+Suwana|167|16
+Suwaniya|282|17
+Suwana|308|18
+Suawala|301|19
+Suwakhol|198|20
+Suwartala|655|21
+Sownli|691|22
+Sowna|691|23
+Sowrashtrahalli|496|24
+Suwadongri|62|25
+Suwardhra|481|26
+Suwas|442|27
+Suwataur|57|28
+Sowllagudem|122|29
+Suwara|286|30
+Suwansa|97|31
+Suwakheri|12|32
+Suwan Bandh|407|33
+Sovndad Hirapur|479|34
+Suwalya|198|35
+Sheowa Khera|92|36
+Suwaghol|346|37
+Suwa Dand|359|38
+Suwarbarwa|319|39
+Sauwa Dih|360|40
+Sowal|180|41
+Suwarjhartola|142|42
+Suwartola|84|43
+Sowarka|188|44
+Sowar Bhati|188|45
+Suwarkota|21|46
+Suwatal|755|47
+Suvaripeta|40|48
+Sowania|109|49
+Sauwa|346|50
+Suwalidungri Para|409|51
+Suwawa|282|52
+Sowan|407|53
+Suwarpaharitola|794
+Sovinahalli|761|54
+Sovenahalli|316|55
+Sowa|238|56
+Suwarkor|549|57
+Sowal|238|58
+Sauwan|123|59
+Sowkardoddi|495|60
+Sowkardoddi|495|61
+Sovanhalli|491|62
+Soviriyampatti|70|63
+Suwardharitoli|398|64
+Sowriyarpuram|96|65
+Suvattan|83|66
+Suviseshapuram|469|67
+Sowriyarpattanam|96|68
+Sowanpur|455|69

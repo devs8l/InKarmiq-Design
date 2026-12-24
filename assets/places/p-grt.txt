@@ -1,0 +1,148 @@
+|Sailana|Ganderbal|Sunni|Lar|Chachyot|Rajouri|Kalakote|Koteranka|Lalpora|Chhatri|Nirmand|Nankhari|Rampur|Kalsi|Katol|Dhanaulti|Bhopalpattnam|Sikri|Seoni|Barghat|Burhanpur Nagar|Sadar|Saidpur|Pichhore|Maunath Bhanjan|Tirodi|Lakhandur|Meral Pipra Kalan|Bishrampur|Jaunpur|Pindra|Mahmudabad|Sakri|Malihabad|Payagpur|Gauriganj|Baldirai|Bhiti|Khalilabad|Ghanghata|Sagri|Gola|Ramban|Barhaj|Alirajpur|Dharkalan|Nurpur|Indora|Lalbarra|Waraseoni|Salekasa|Baihar|Birsa|Laharpur|Pukhri|Chamba|Dharmsala|Palampur|Nagrota Bagwan|Sulah|Bharmour|Haripur|Thural|Tira Sujanpur|Sundarnagar|Kushalgarh|Nuapada|Chaubatta Khal|Tonk Khurd|Ukhimath|Attabira|Nanpara|Fatehpur|G Madugula|Pachrukhi|Bihta|Dhari|Shirpur|Barhampur|Hosanagara|Terhagachh|Mohammdi|Denkanikottai|Amdabad|Bero|Itki|Torpa|Ormanjhi|Kanke|Namkum|Rania|Bano|Peshrar|Chainpur|Gumla|Senha|Kisko|Lohardaga|Kairo|Bharno|Jashpur|Talasara|Thethaitangar|Palkot|Basia|Kuchai|Bantala|Banarpal|Sono|Deori|Giridih
+Greater Noida|563||5||ग्रेटर नोएडा
+Greater Noida|563||5||ग्रेटर नोएडा
+Greater Sudbury|CA||5
+Geretsried|DE||4
+Great Yarmouth|GB||4
+Great Sankey|GB||4
+Great Malvern|GB||4
+Geertruidenberg|NL||4
+Great Kills|US||4
+Great Falls|US||4
+Greater Northdale|US||4
+Greater Grand Crossing|US||4
+Great Nicobar|117||3|T
+Greater Napanee|CA||3
+Gartenstadt|DE||3
+Great Wyrley|GB||3
+Great Bend|US||3
+Gretna|US||3
+Great Falls|US||3
+Greater Upper Marlboro|US||3
+Garethi|80|1
+Gartabal|640|2
+Gratnar|780
+Gerthi|53|3
+Greater Kailash|787
+Gratabal|640|4
+Gharat Ropa|143|5
+Garatbara|87|6
+Garat|87|7
+Garatbara|87|8
+Gratnar|641|9
+Ghartehar|143|10
+Garta Agi|163|11
+Ghartolah|53|12
+Gartor|53|13
+Gareta|569|14
+Gharatwada|481|15
+Garheth|33|16
+Gartul|586|17
+Garh Teski|312|18
+Garthiya|62|19
+Garhtola|62|20
+Garthal|533|21
+Garthauli|13|22
+Garthauli|236|23
+Garetha|57|24
+Garthauli|466|25
+Garratola|335|26
+Ghartora|313|27
+Garhatu|458|28
+Ghartiya|110|29
+Garetha|200|30
+Garthaman|13|31
+Gharthari Khurd|47|32
+Gharthari Kalan|47|32
+Garhtola|544|13
+Gartad Pada|262|33
+Garh Thamba|154|34
+Ghartharia|336|35
+Ghartholia Kalan|700|36
+Ghartholia Khurd|700|36
+Garthauli|38|37
+Gartauli|461|38
+Garthauli|634|39
+Gartaulia|634|39
+Garthaulia|634|40
+Ghartauli|337|41
+Gartholi|231|42
+Gratuged|613|43
+Garthauli|269|44
+Garath|580|45
+Greta|523|46
+Gharthara|188|47
+Gharatu|188|48
+Garra Tola|335|49
+Garra Tola|335|50
+Garratola|365|51
+Garratola|335|52
+Garratola|335|53
+Gretpur|47|54
+Gharethar|288|55
+Gharat Behi|288|56
+Ghartehr|188|57
+Ghartholi|188|57
+Gharthun|188|58
+Ghartholi|188|59
+Ghartholi|188|60
+Gharat Got|288|61
+Garthun|188|60
+Gharat|188|62
+Gharthun|188|63
+Gharthol|222|64
+Ghartoli|143|65
+Ghartara|326|66
+Garhtor|525|67
+Garhtoli|240|68
+Gharatkheri|268|69
+Garthura|527|70
+Gartiapali|534|71
+Gharthapura|336|72
+Ghartharia|325|73
+Garturu|734|74
+Gharthaulia|46|75
+Gartoli|103|76
+Gharta|124|77
+Gartad|262|78
+Garhatha Kalan|407|79
+Garhatha Khurd|407|79
+Garte|58|80
+Garratoli|414|81
+Garatpur|175|82
+Gertiganpalli|772
+Gerhatti|487|83
+Garathtola|411|84
+Garhatoli|81|85
+Garhatoli|81|86
+Gartoli|618|87
+Garhtoli|81|88
+Garhatoli|81|89
+Garhatoli|81|90
+Garhatoli|618|87
+Garatoli|618|91
+Garhtola|395|92
+Garatu|399|93
+Garhatoli|399|93
+Garhatoli|447|94
+Gartoli|447|95
+Gartoli|399|96
+Garhtoli|399|97
+Garhatoli|399|98
+Garhtoli|447|95
+Gartoli|399|99
+Garhatoli|447|100
+Garatoli|447|100
+Garhatoli|454|101
+Garhatoli|37|102
+Garhatoli|395|103
+Garhatoli|447|104
+Garhatoli|447|105
+Geretoli|395|92
+Garhatoli|395|92
+Garatola|455|106
+Gartaras|553|107
+Garh Talmul|553|108
+Garhtanr|549|109
+Garhatanr|235|110
+Garatanr|235|111

@@ -1,0 +1,261 @@
+|Beohari|Bhikangaon|Kargil|Pipar Shahar|Darak Circle|Tharad|Budge Budge II|Maira Mandrian|Qila Darhal|Bari Brahamana|Peren|Deoni|Sarupathar|Gossaigaon Pt|Dahina ST|Nangal Rajawatan|Bijnor|Khanpur|Semari|Namchi|Rabdang|Thimmajipet|Khair|Sikri|Pahari|Khurja|Kundei|Chanderi|Kurai|Shamshabad|Bairad|Atrauli|Kulpahar|Jakhania|Saidpur|Bhainsdehi|Achalpur|Aurad|Mahroni|Akkalkot|Maihar|Sakri|Sirauli Gauspur|Hasanpur|Mankapur|Bironkhal|Syalde|Chadoora|Shahganj|Allapur|Bhopalpattnam|Billawar|Lohai Malhar|Kathua|Dharkalan|Zira|Sultanpur Lodhi|Birsa|Saluni|Mohla|Bajag|Pithora|Devipatnam|Maredumilli|Y Ramavaram|Rampachodavaram|Pusour|Loisinga|Bijepur|Ukhimath|Bhasma|Gaisilet|Hukumpeta|Koyyuru|Pedapadu|Addateegala|Kirlampudi|Gudem Kotha Veedhi|Rajavommangi|Dummugudem|Chatrai|G Madugula|Makavarapalem|Ravikamatham|Narala|Malkangiri|Boipariguda|Kundura|Reddigudem|Munchingi Puttu|Bandhugaon|Seskhal|Nandapur|Peda Bayalu|Paderu|Pottangi|Nuzvid|Baliguda|Ananthagiri|Darbha|Nellimarla|Veeraghattam|Bhamini|Buttayagudem|Nallajerla|Bageshwar|Pipra|Satwas|Panki|Chennekothapalle|Madhugiri|Tumakuru|Maddikera East|Peapally|Canacona|Ankola|Dighalbank|Rajapeta|Hardoi|Kondapuram|Talupula|Pedda Thippasamudram|Srinivaspur|Thamballapalle|Galiveedu|Mulakalacheruvu|B Kothakota|Chakrayapet|Lakkireddipalle|Odagaon|Namkum|Khunti|Erki Tamar II|Murhu|Chitarpur|Angara|Rahe|Bundu|Tamar I|Gomia|Bishungarh|Silli|Bagmundi|Sonahatu|Ichagarh|Torpa|Rania|Gudri|Anandpur|Goilkera|Jagannathpur|Noamundi|Lohardaga|Ghaghra|Sisai|Manora|Kamdara|Bano|Jharsuguda|Kuchai|Chakradharpur|Khuntpani|Chaibasa|Tonto|Kharsawan|Gobindpur Rajnagar|Hat Gamharia|Manjhari|Ghagarbeda|Kumardungi|Kaniha|Samal Barrage|Champua|Kendujhar Sadar|Turumunga|Majhgaon|Giridih|Jujomura|Mahulpalli|Kisinda|Baudh Sadar|Gochhapada|Phiringia|Puruna Katak|Chakapada|Raikia|G. Udayagiri|Banigochha|Dasapalla|Tarasingi
+Bauru|BR||6
+Borujerd|IR||5
+Borough Park|US||5
+Boronia|AU||4
+Boromo|BF||4
+Borujen|IR||4
+Burunday|KZ||4
+Burauen|PH||4
+Borongan|PH||4
+Borovichi|RU||4
+Burao|SO||4
+Boraure|VE||4
+Borum|631||3|T
+Baoro|CF||3
+Borotou-Koro|CI||3
+Burutu|NG||3
+Boroon|PH||3
+Borovskiy|RU||3
+Borodino|RU||3
+Buruwa|61|1
+Borut|529|2
+Buruqqu|617|3
+Borunda|194|4
+Boru|5|5
+Bhorol|331|6
+Burul|501|7
+Burui|202|8
+Buroth|87|9
+Buroi|597|10
+Boaroami|500|11
+Borul|367|12
+Borhula|385|13
+Borobinnyakhata- II|389|14
+Buroli|571|15
+Bauron ki Dhani|439|16
+Bhuruwala|301|17
+Boroli|198|18
+Burauli|23|19
+Burul|42|20
+Burung|256|21
+Borugadda Tanda|681|22
+Borola|349|23
+Bhuru ka Bas|312|24
+Bhuru ka Bas|312|25
+Baurauli|312|25
+Borauli|294|26
+Burukamohalai|551|27
+Burhauli|542|28
+Burukganj|62|29
+Bhurukunta|376|30
+Burhauni|57|31
+Baurauli|349|32
+Buraura|564|33
+Bhaurupur|236|34
+Burhauli|236|35
+Bhurudhana|315|36
+Burudghat|479|37
+Borul|303|38
+Burogaon|157|39
+Boroti Khurd|44|40
+Boroti Buzurg|44|40
+Burhruwa|65|41
+Burudkha|262|42
+Bhoru Kol|325|43
+Buraoli|562|44
+Burhror|233|45
+Baurau|240|46
+Burursapani|346|47
+Boru|584|48
+Burhupur|200|49
+Burhua|200|49
+Bauraon|461|50
+Burugudem|774
+Borugudapara|586|51
+Burota|180|52
+Borung|180|53
+Buroi|180|54
+Burunpur|523|55
+Bhoru|244|56
+Bhurowal|185|57
+Bhaurutola|335|58
+Bhuraul|288|59
+Baurutola|747|60
+Bhuruatola|400|61
+Burodih|417|62
+Burugudem|734|63
+Burugupadu|734|64
+Burugapalem|734|65
+Burugubanda|734|66
+Burodipa|90|67
+Buromunda|334|68
+Buromal|534|69
+Buruwa|527|70
+Burobhagar|37|71
+Buromunda|534|72
+Burochhapar|534|72
+Buruguvalasa|734|73
+Burugavada|734|65
+Burugapalem|734|74
+Burugagudem|741|75
+Borunagudem|734|76
+Burugapudi|756|77
+Burugupakalu|734|78
+Burugapalem|734|79
+Burugulu|689|80
+Burugagudem|741|81
+Burusingi|734|82
+Burugupalem|735|83
+Burugupalem|735|84
+Bhuruti|190|85
+Boroja|403|86
+Boroguda|168|87
+Borogam|168|88
+Borogam|168|87
+Burugagudem|750|89
+Burugumetta|734|90
+Boroloda|734|90
+Boruputtu|168|91
+Burusubadi|404|92
+Buruguvidi|734|82
+Boruputtu|168|93
+Burugaput|734|94
+Burugechettu|734|95
+Borubanda|168|96
+Buruvancha|741|97
+Burudakia|402|98
+Buruga|734|99
+Burungpal|320|100
+Burugapeta|377|101
+Buruga|753|102
+Buruguvaya|178
+Burujholi|753|103
+Baurusingi|753|103
+Burudugudem|767
+Buruguvada|178
+Burugvada|741|104
+Burugugudem|741|104
+Burugugudem|255|105
+Burosia|450|106
+Burhronga|110|107
+Burut|268|108
+Borodiri|110|109
+Burujukuntapalle|758|110
+Borogunte|24|111
+Burugmarapalya|24|112
+Buruzula|162|113
+Burugala|748|114
+Borus|578|115
+Boroli|18|116
+Burujtola|414|117
+Burugpalli|694|118
+Bhuruwa|220|119
+Burugpalli|775
+Buruzupalle|278|120
+Burujupalle|758|121
+Burujupalle|736|122
+Burugahalli|170|123
+Burujupalle|736|124
+Burujupalle|736|125
+Burujupalle|736|126
+Burujupalle|736|127
+Burujupalle|278|128
+Burujupalle|736|129
+Burudei|555|130
+Burutoli|81|131
+Buruhatu|618|132
+Burudih|618|132
+Burudih|618|133
+Buruhatutoli|618|134
+Borobing|632|135
+Burugoratoli|81|136
+Burudih|81|137
+Bhorongadih|81|138
+Burutoli|81|138
+Burudih|81|138
+Burudih|81|139
+Boroatanr|446|140
+Borotoli|218|141
+Burudih|81|142
+Burudih|93|143
+Buruhatu Sundrup|81|144
+Buruhatu|455|145
+Burudih|455|145
+Burutoli|618|146
+Boroe|618|147
+Buru Lumin|52|148
+Burungkel|52|148
+Borotika|52|149
+Buru Kenduda|52|149
+Buru Kasai|52|149
+Buru Tulunda|52|149
+Buru Ichinda|52|149
+Buruma|618|134
+Buruhatu|618|134
+Buruhadah|618|134
+Burudih|618|134
+Buru Kaim|52|148
+Buru Goilkera|52|148
+Buru Hundru|52|150
+Buru Duia|52|150
+Buruhatu|52|151
+Burusai|52|152
+Burhu Barantpur|399|153
+Burhu|447|154
+Burutoli|447|155
+Borokona|454|156
+Buruhatu|447|157
+Boroseta|395|158
+Buru Irge|395|158
+Buruhonjer|395|158
+Buroturen|395|158
+Buromal|401|159
+Buru Raika|52|152
+Burugara|455|160
+Burudih|52|161
+Buru Nalita|52|161
+Bhurudih|81|139
+Buruhatu|52|162
+Borodore|52|163
+Buru Siringsia|52|164
+Buruhatu|52|164
+Burusigu|81|139
+Buruhatu|81|139
+Buruhatu|455|160
+Burunglohar|455|160
+Burudih|455|165
+Borobil|52|163
+Buruhatu|52|163
+Burujol|52|163
+Burudih|455|166
+Buru Baljori|52|167
+Buru Marcha|52|168
+Burusai|52|168
+Buruhatu|52|167
+Buruhatu|138|169
+Buruhatu|52|170
+Burubahal|553|171
+Burukuna|553|172
+Bhorobhadarpur|179|173
+Burudih|179|174
+Bhurumraj|179|175
+Buruikuti|52|176
+Boro|235|177
+Buromal|68|178
+Burodihi|68|179
+Burubuda|68|180
+Buromal|68|180
+Burubuda|556|181
+Borogoba|402|182
+Burungivali|402|183
+Burubuda|556|184
+Borodokholo|402|185
+Boropalli|402|185
+Boropalli|402|186
+Burupati|402|187
+Burupalu|555|188
+Buruburia|402|185
+Bhuruda|555|188
+Burusahi|555|189
+Burudupalli|241|190

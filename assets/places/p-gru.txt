@@ -1,0 +1,344 @@
+|Garoth|Garautha|Etalin|Rampura|Barrackpur II|Sidli Pt|Kathumar|Garu|Nowgong|Tibi|Rerapara|Barrackpur I|Nowshera|Akhnoor|Bhalwal|Kargil|Bagshad|Shimla Rural|Jhunjhunun|Prithvipur|Lidhora|Khurai|Budaun|Kulpahar|Baldeogarh|Tufanganj II|Gossaigaon Pt|Bilasipara Pt|Balijana|Bijni Pt|Gurugram|Mandi|Thunag|Aut|Nihri|Kumarsain|Theog|Nither|Nankhari|Rampur|Kalbog|Kotkhai|Chaupal|Tikar|Solan|Morni ST|Pachhad|Shahzadpur ST|Ladwa|Rajgarh|Ramgarh Shekawati|Kotkhawda|Deori|Todabhim|Harrai|Dayalpur ST|Manohar Thana|Joura|Kharar|Patiala|Chakur|Kalburgi|Saja|Sikandra Rao|Shikohabad|Phulpur|Batiyagarh|Shahgarh|Buxwaha|Bada Malhera|Martinganj|Chunar|Pichhore|Sakaldiha|Khamgaon|Sheosagar|Robertsganj|Obra|Dandai|Meral Pipra Kalan|Moth|Bishrampur|Bina|Banda|Lalitpur|Atarra|Malthon|Madawara|Gurh|Naigarhi|Rajapur|Nagod|Shahganj|Unchahara|Bhadohi|Aurai|Marihan|Mirzapur|Lalganj|Chitrangi|Mariahu|Kerakat|Sihawal|Rasra|Colonelganj|Tarabganj|Gonda|Amarpatan|Thakurdwara|Sultanpur|Khaga|Hasanpur|Hingoli|Kaiserganj|Sohawal|Sahaswan|Patti|Amethi|Bilsi|Manjhanpur|Utraula|Domariyaganj|Bikapur|Siddipet Urban|Harraiya|Tanda|Basti|Jalalpur|Campierganj|Shahoora|Bansgaon|Zamania|Doda|Bhalla|Kishtwar|Lohai Malhar|Basohli|Soraon|Semaria|Pathankot|Kakira|Bhattiyat|Fatehpur|Jind|Salhewara|Akaltara|Sidhauli|Biswan|Nawanshahr|Churah|Saluni|Chhuriya|Chamba|Saho|Pukhri|Korchi|Sihunta|Holi|Dharmsala|Nagrota Bagwan|Amanganj|Jawalamukhi|Tira Sujanpur|Panjehra|Jogindarnagar|Bassi Pathana|Jalog|Junga|Mamlig|Chirgaon|Tyuni|Shajapur|Satpuli|Pusour|Phirangipuram|Sadar|Nandapur|Ananthagiri|Garugubilli|Bondapalle|Seethampeta|Laveru|Chodavaram|Jothari|Dungarpur|Gairsain|Mavli|Vallabhnagar|Amnour|Garud|Narkatiaganj|Bhorey|Kanda|Bisauli|Ballia|Tikari|Itarhi|Sasaram|Sanjhauli|Rafiganj|Pratappur|Shaligram Ram Narayanpur Hunterganj|Kunda|Koratagere|Gudibanda|Tirthalli|Narhat|Padma|Roh|Warisaliganj|Halsi|Arkalgud|Nagamangala|Srirangapatna|Mandya|Satar Kataiya|Kanekal|Kalyandurg|Narpatganj|Goalpokhar II|Goradih|Dariapur|Taljhari|Azamnagar|Litipara|Amrapara|Fatwah|Samastipur|Bakhtiarpur|Amour|Ramanagaram|Kolar|Bangarapet|Kuppam|Voletivaripalem|Chitvel|Vandavasi|Palladam|Namkum|Dharapuram|Lalgudi|Nayagarh|Mahishi|Jamui|Phiringia|Handapa|Tarasingi|Garudeshwar
+Grogol|ID||5
+Garut|ID||5
+Groningen|NL||5
+Grozny|RU||5
+Gharaunda|181||4||घरौंडा
+Gharroli|509||4
+Gharonda Neemka Bangar|509||4
+Garupa|AR||4
+Garopaba|BR||4
+Garoua Boulai|CM||4
+Garoua|CM||4
+Gross-Umstadt|DE||4
+Gross-Gerau|DE||4
+Gronau|DE||4
+Gropiusstadt|DE||4
+Grao de Murviedro|ES||4
+Grugliasco|IT||4
+Grottaglie|IT||4
+Grosseto|IT||4
+Gero|JP||4
+Gros Islet|LC||4
+Grootfontein|NA||4
+Groot IJsselmonde|NL||4
+Gerona|PH||4
+Grodzisk Mazowiecki|PL||4
+Grudziadz|PL||4
+Garoowe|SO||4
+Grombalia|TN||4
+Grove City|US||4
+Garot|141|1|3
+Garautha|197|2|3||गरौठा
+Garud|450||3|T
+Garuva|BR||3
+Grossostheim|DE||3
+Grossenhain|DE||3
+Grobenzell|DE||3
+Grumo Nevano|IT||3
+Grottaferrata|IT||3
+Groesbeek|NL||3
+Gharo|PK||3
+Groves|US||3
+Grosse Pointe Woods|US||3
+Groot-Brakrivier|ZA||3
+Grunli|261|3
+Gharod|528|4
+Garui|505|5
+Garubhasa|546|6
+Garu|345|7
+Garu|398|8
+Garrauli|286|9
+Garohi|460|10
+Garobadha|674|11
+Garulia|505|12
+Grauri|87|13
+Grund Gala|87|13
+Garora|202|14
+Gharorwan|202|15
+Grugurdo|617|16
+Garoth|143|17
+Gharog|53|18
+Garodiyan ki Dhani|196|19
+Garroli|728|20
+Garrauli|29|21
+Garholi|73|22
+Garhaulidhiraj|73|22
+Garhaulidhiraj Khurd|73|22
+Garhaula|73|22
+Garaulia|295|23
+Garrauli|564|24
+Garaura|564|24
+Garho|564|24
+Garrauli|29|25
+Garumara Chara|173|26
+Garopara|389|27
+Garopara|384|28
+Garobhatkhoa|234|29
+Gerukabari|546|30
+Garauli Kalan|225|31
+Garauli Khurd|225|31
+Gharaun|143|32
+Garaun|143|33
+Gharuni|143|34
+Gharot|143|35
+Ghareot|53|36
+Garaun|53|37
+Garoli|53|37
+Gharoli|163|38
+Garoti|53|39
+Gharola|53|40
+Garaog|53|41
+Graug|53|42
+Gharoli|53|43
+Garot|53|44
+Garhong|45|45
+Garog|45|45
+Gharon|516|46
+Garona|51|47
+Gharauli|344|48
+Garaula|161|49
+Garol|51|50
+Garundwa|54|51
+Garurwansi|208|52
+Gerua Khurd|88|53
+Gherauli|441|54
+Garrupathar|285|55
+Gharora|570|56
+Garoli|198|57
+Gharaur|131|58
+Gharuwan|521|59
+Garauli|104|60
+Gharul|367|61
+Garur Buzurg|229|62
+Garua|655|63
+Garaula|602|64
+Garaura|470|65
+Garaur|348|66
+Garaula|274|67
+Garroli|73|68
+Garori|286|69
+Gharauli|286|70
+Garopur|337|71
+Garaundi|135|72
+Garhroli|57|73
+Garopur|566|74
+Garruwa|274|67
+Gerugaon|293|75
+Garura|76|76
+Garaura|624|77
+Gerui|624|77
+Garaon|624|78
+Gerua|458|79
+Garua Soti|458|80
+Garuka|197|81
+Gerua|110|82
+Garholi|73|83
+Garaunti|330|84
+Garauli|157|85
+Garaon|330|86
+Garolagosain|73|87
+Garoli|73|87
+Garholi Kalan|157|88
+Gharholi Khurd|157|88
+Garroli Maf Hirapur|157|88
+Gerui|78|89
+Geruari|78|89
+Geruari|78|90
+Geruvari Khurd|78|89
+Geruvari Kalan|78|89
+Garauli|565|91
+Garoha|65|92
+Garothan|200|93
+Garout|65|94
+Garaura|467|95
+Gharaon|467|96
+Gharaunda|467|96
+Garauli|467|96
+Garulpur|467|96
+Gerua|135|97
+Garauli|135|98
+Garhua|135|99
+Geruahi|135|97
+Garhor|622|100
+Garopur|200|101
+Garauli|337|99
+Gharaupur|200|102
+Garuah|55|103
+Garu|622|100
+Garhurva|332|104
+Gharuk Purwa|233|105
+Gharuk Purwa|233|106
+Gharukan Purwa|233|107
+Gharuk Purwa|233|107
+Gharukan Purwa|233|105
+Garoli|65|94
+Garauli|65|108
+Garhuwala|132|109
+Garhupur|38|110
+Garolepur|245|111
+Gharaut|562|112
+Garoli|363|113
+Garaulia|233|105
+Gharuk Purwa|336|114
+Gharukan Purwa|233|106
+Gharukpur|248|115
+Garhauliya Patti Tasaul|295|116
+Gharauli|97|117
+Garauli|700|118
+Garhauli|295|119
+Garauli|558|120
+Garhua|558|120
+Gharaula|463|121
+Garohia|359|122
+Garauli|248|123
+Garu Chellapalli|677|124
+Gharuk Purwa|319|125
+Gherua|461|126
+Garauna|319|127
+Garopur|461|128
+Gerui Buzurg|231|129
+Gerui Khurd|231|129
+Graogund|610|130
+Gerua Parsaunan|231|131
+Gerua|231|131
+Garua Maqsudpur|236|132
+Grondi|581|133
+Graundi|581|134
+Garoba|585|135
+Geru|180|136
+Garoli|180|137
+Gharaura|97|99
+Gharaundpur|348|138
+Geruwar|78|139
+Gharota|523|140
+Ghrun|288|141
+Gronrha|288|142
+Gharoli|188|143
+Gharonda|195|144
+Gerukhadan|743|145
+Gerughati|764
+Garhola|408|146
+Garurianpur|47|147
+Garauli|47|148
+Garupur|522|149
+Gharog|288|150
+Garaun|288|151
+Gerughat|84|152
+Garoli|288|153
+Gharon|288|154
+Garu|288|154
+Garun|288|153
+Garon|288|154
+Gharauta|288|155
+Garholi|366|156
+Garauntha|288|153
+Garoru|288|157
+Gharotha|288|157
+Gharoti|288|157
+Gharotu|288|154
+Gharol|288|158
+Gharoh Khas|188|159
+Gharopra|188|159
+Gherun|188|160
+Gharau|288|158
+Garokhar|107|161
+Gharun|188|162
+Garoru Ranautan|222|163
+Garoru Ghuman|222|163
+Gharoti|45|164
+Garauru|143|165
+Gharon|143|165
+Garuhi|143|165
+Garaulian|477|166
+Graon|53|167
+Garhog|53|18
+Garhot|53|168
+Garu|45|169
+Garaog|53|168
+Garori Koli|53|170
+Garuch|569|171
+Garroli|59|172
+Gherua Talla|240|173
+Gherua Malla|240|173
+Garh Umaria|90|174
+Garudachalapalem|227|175
+Garudaguda|190|176
+Geruputtu|168|177
+Garugubilli|734|178
+Garugubilli|753|179
+Garudabilli|377|180
+Garuguji|753|181
+Garugubilli|40|182
+Garugubilli|735|183
+Gerui|622|100
+Garo Vejania|258|184
+Gara Upla|258|185
+Garot|287|186
+Garho|23|187
+Garoli|23|188
+Garauli|66|189
+Garur|450|190
+Garurha|105|191
+Garuraha|232|192
+Garunwan Sarmoli|450|193
+Garoia|295|194
+Gharauli|332|195
+Garaur|238|196
+Garuabandh|407|197
+Garura|76|198
+Garura|76|199
+Gerua|338|200
+Gerua|589|201
+Gerua|589|202
+Garo|589|203
+Garugadoddi|24|204
+Gerumaradahalli|491|205
+Gerugallu|58|206
+Garo Bigha|119|207
+Garukurha|218|208
+Garura|119|209
+Garua|119|210
+Gerua Pursanda|416|211
+Garudanahalli|219|212
+Garudapura|140|213
+Garudanahalli|140|213
+Garudana Koppal|140|214
+Garudanahalli|140|215
+Garuha|71|216
+Garudachedu|341|217
+Garudapuram|341|218
+Garurha Bishunpur|373|219
+Gerua|504|220
+Garautia|314|221
+Garauna|66|222
+Garauna|15|99
+Garudhab|456|223
+Garura|411|224
+Garopahari|457|225
+Garopahari|457|226
+Garho Chak|103|227
+Garuara|69|228
+Geruari|103|229
+Gerua|94|230
+Garubaidoddi|495|231
+Garudapalya|170|232
+Garudanahalli|170|232
+Garudanapalya|170|232
+Garudakempanhalli|170|233
+Garudadrihalli|170|233
+Gerusubayikottam|281|234
+Garugupalem|118|235
+Garugampalli|736|236
+Garudapuram|430|237
+Garudapalaiyam|629|238
+Garurpiritoli|81|239
+Garudankottai|629|240
+Garudamangalam|27|241
+Gharuala|555|242
+Garaul|71|243
+Garo Nawada|549|244
+Gerupara|402|245
+Garud|553|246
+Geroda|241|247
+Garudeshwar|573|248

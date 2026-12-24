@@ -1,0 +1,25 @@
+|Uran|Khansahib|Katra|Arnia|Karsog|Kamrau|Banihal|Hiranagar|Fatehgarh Churian|Sidhauli|Saho|Chamba|Bhawarna|Jogindarnagar|Namhol|Bisauli|Aonla|Thiruvananthapuram|Uthukuli|Peterwar
+Chenzhou|CN||6
+Chenjiaba|CN||4
+Chanaje|369|1|3
+Chhanz|584|2
+Chanjan|614|3
+Chanaz|202|4
+Chanjohari|143|5
+Chanjot|51|6
+Chhanna Jattan|789
+Chanjlu|613|7
+Chanjal|180|8
+Chanjian Kalan|226|9
+Chanjian Khurd|226|9
+Chhanjan|47|10
+Chanjera|288|11
+Chanjel|288|12
+Chanjehr|188|13
+Chanjara|143|14
+Chanjota|298|15
+Chanjri|295|16
+Chanjri Balkishanpur|322|17
+Chenjerittala|473|18
+Chenjeriyampalaiyam|629|19
+Chanajara|446|20

@@ -1,0 +1,267 @@
+|Sakri|Nizamabad|Nalbari|Katigora|Dibrugarh West|Hajo|Nafra EAC|Karanpur|Mangaon|Narayankhed|Nizampatnam|Roing HQ|Vangoor|Daspur I|Bihpuria|Nizar|Ratua II|Mathurapur II|Beerwah|Payal|Kharkhoda|Nakur|Panipat|Pudur|Bachupally|Sadasivpet|Khetri|Dudhan Sadhan|Budaun|Patiyali|Jalalabad|Jalaun|Tirwa|Maitha|Mikirbheta|Bajali Pt|Chenga|Tengakhat|Barama Pt|Mankachar|Banekuchi|Lalbarra|Haldibari|Gohana|Taoru|Shimla Rural|Sadhaura ST|Ramgarh|Ramgarh Pachwara|Nirjharna|Bijnor|Bankhedi|Gadarwara|Deoband|Narsan|Jansath|Defence Colony|Modinagar|Hapur|Sikandrabad|Hoshiarpur|Garhmukteshwar|Risod|Ambala|Khurja|Chitapur|Ardhapur|Nizamsagar|Etmadpur|Sedam|Arvi|Etah|Jasrana|Shikohabad|Koil|Jaswantnagar|Moosapet|Kurawali|Bhogaon|Farrukhabad|Sawayajpur|Chhibramau|Tilhar|Shahjahanpur|Kumbhraj|Aliganj|Gundlapally|Sikandra Rao|Kasganj|Danthalapalle|Chunar|Saidpur|Durgawati|Achalpur|Atarra|Pali|Karhal|Kaimganj|Sirathu|Aurai|Machhlishahr|Kanjhawala|Lalganj|Nagina|Dhaurahara|Mahmudabad|Fatehpur|Bahraich|Sadar|Sarojani Nagar|Mohanlalganj|Nawabganj|Haidergarh|Jaspur|Tiloi|Kashipur|Musafirkhana|Khaga|Amroha|Gunnaur|Navipet|Bisauli|Bilsi|Manjhanpur|Konaraopet|Itwa|Dubbak|Nizampet|Bikapur|Akbarpur|Azamgarh|Tanda|Jalalpur|Shahganj|Ghanghata|Muhammadabad Gohna|Jakhania|Phulpur|Allapur|Burhanpur|Shangus|Ghazipur|Chail|Firozpur|Vadgam|Niwas|Ajnala|Zira|Ghughari|Bichhiya|Baba Bakala|Muzaffarnagar|Khatauli|Kapurthala|Jalandhar II|Pithampur|Lakhimpur|Biswan|Sitapur|Sidhauli|Rajpura|Nasirabad|Siana|Shajapur|Ramnagar|Ramsanehighat|Hasanpura|Pachrukhi|Kapadvanj|Haldwani|Nainital|Naubatpur|Jawar|Bilaspur|Baheri|Pilibhit|Paliganj|Dulhin Bazar|Bikram|Kako|Dinara|Barhampur|Rafiganj|Goh|Barahiya|Nelamangala|Krishnarajanagara|Roh|Manakondur|Kundurpi|Misrikh|Amritsar I|Jiwati|Gaya Town|Goalpokhar II|Jalalgarh|Dighwara|Dhanarua|Kadwa|Maheshpur|Jehanabad|Shikaripara|Suti II|Patna Rural|Fatwah|Barh|Mohammdi|Shahabad|Hardoi|Mitauli|Angara|Kasmar|Erki Tamar II|Shaligram Ram Narayanpur Hunterganj|Sisai|Khaira|Phulwari
+Neijiang|CN||7
+Nizhniy Novgorod|RU||7
+Nizamabad|115||6||निज़ामाबाद
+Nizhny Tagil|RU||6
+Niiza|JP||5
+Nijmegen|NL||5
+Nizhnekamsk|RU||5
+Nizhnevartovsk|RU||5
+Nyzhnodniprovsk|UA||5
+Nijlen|BE||4
+Nijar|ES||4
+Nizza Millefonti|IT||4
+Nijverdal|NL||4
+Nijkerk|NL||4
+Nizwa|OM||4
+Nizhnyaya Tura|RU||4
+Nizhniy Lomov|RU||4
+Nizhneudinsk|RU||4
+Nizip|TR||4
+Nizhyn|UA||4
+Nizampur|262|1|3
+Nizamabad|337|2|3
+Niz-Bahjani|390|3|3
+Niz Katigorah Pt III|291|4|3
+Niz - Mankata|260|5|3
+Niz-Hajo|189|6|3
+Nizamabad North|115||3|T
+Nizamsagar|685||3|T
+Nizamabad Rural|115||3|T
+Nizahon II|CI||3
+Nizhnyaya Salda|RU||3
+Nizhnesortymskiy|RU||3
+Nyzhnya Telychka|UA||3
+Nizau|6|7
+Nizampur|242|8
+Nizampur|369|9
+Nizampet|678|10
+Nizampatnam|738|11
+Nizamghat|623|12
+Nizamabad|681|13
+Nij Narajol|502|14
+Nij Laluk|158|15
+Nijhar|567|16
+Nijgaon Paranpur|144|17
+Nij Khari|501|18
+Nijul|584|19
+Nizampur|153|20
+Nizampur Majra|43|21
+Nizampur|72|22
+Nizampur|616|23
+Nizampet|676|24
+Nizampet|682|25
+Nizampur|678|26
+Nizampura|196|27
+Nizampur|104|28
+Nizampur|295|29
+Nizamabad|295|29
+Niazi Ka Nagla|612|30
+Nizampur|60|31
+Nizampur|206|32
+Nizampur|471|33
+Nijamatpur|464|34
+Nij Charaibahi|545|35
+Niz Saldah|737|36
+Niz Chenga|381|37
+Niz Barala|737|36
+Niz Tengakhat|260|38
+Niz Namati|552|39
+Niz chirakhowa|649|40
+Niz Banekuchi|390|41
+Nijli|335|42
+Nijtaraf|173|43
+Nizampur|43|44
+Nizampur Khurd|43|21
+Nizampur|626|45
+Naya Jubbar|53|46
+Nizampur|638|47
+Nizamnagar|345|48
+Nizampura|439|49
+Nijharna|439|50
+Nijabatpura|301|51
+Nijarkhera|216|52
+Nijor|120|53
+Nizampur Ramunpur|72|54
+Nizampur|531|55
+Nizampur|129|56
+Nizamuddin West|659|57
+Nizamuddin|237|58
+Nizampur|701|59
+Nizampur|294|60
+Naizian|215|61
+Niazpur Khaya|701|62
+Nizampur|361|63
+Nizampur|344|64
+Nizampur|294|65
+Nizam Bazar|229|66
+Nijhampurwadi|121|67
+Nizamsagar Colony|685|68
+Nizamatpur|353|69
+Nijalinganagar|229|70
+Nijampur|9|71
+Niaznagar|250|72
+Nizampur|470|73
+Nizampur Garuma|470|74
+Nijabatpur Borna|349|75
+Nizampur|249|76
+Nijalapur|150|77
+Nizampur|146|78
+Nizampur|146|79
+Nizampur|246|80
+Nizampur|220|81
+Nizampur|471|82
+Nizampur|60|83
+Nizampur|60|84
+Niazpur|60|84
+Nizampur|228|85
+Nizamabad|250|86
+Nizamnagar|122|87
+Nijamatpur|602|88
+Nijra Khas|602|88
+Nizampur|612|89
+Nijanapuram|684|90
+Nizampur|250|72
+Nizamuddinpur|135|91
+Nizampur|236|92
+Niazpur|544|93
+Nizampur|479|94
+Nizamat Purwa|330|95
+Nai Jamunia|157|96
+Nizampur|146|97
+Nizamuddinpur|246|98
+Nizampur Naugira|558|99
+Nizampur|467|100
+Nizamuddinpur|200|101
+Nizampur Rashidpur|512|102
+Nizam Khera|92|103
+Nizampur|301|104
+Nizampur|175|105
+Nizamabad|47|106
+Nizampur|325|107
+Nizampur|336|108
+Nizampur Malhaur|154|109
+Nizampur Majhgawan|154|110
+Nizampur|154|111
+Nizampur|325|112
+Nizamabad|325|113
+Nizamgarh|452|114
+Nizam Pakar|700|115
+Nijra|452|116
+Nizamuddinpur|700|117
+Nizamuddinpur|245|118
+Nizam Nagla|562|119
+Nizampur|702|120
+Nizampur Saindri|562|119
+Nizampuram|115|121
+Nizammai|558|99
+Nizam ka Purwa|558|99
+Nizamuddinpur Shah|295|122
+Nizampur|295|123
+Nizampur|558|124
+Nizamabad|679|125
+Nizamabad|359|126
+Nizampet Khurd|677|127
+Nizampet|137|128
+Niazpur|248|129
+Nizampur|461|130
+Nizamuddinpur|461|130
+Nizamuddinpur|337|131
+Nizampur Gobari|337|103
+Nizampur|461|132
+Nizampur|461|133
+Nizampur|200|134
+Nizampur|634|135
+Nizampur|337|131
+Nizampur|466|136
+Nizamuddinpur|236|137
+Nizampur|337|138
+Nizamuddin Patti|337|2
+Nizampur|461|139
+Nizampur|337|140
+Nijhai|340|141
+Nizampur|236|142
+Nizampur Puraini|558|143
+Nizamwala|244|144
+Nijampur|331|145
+Naijhar|142|146
+Nizampura|342|147
+Nizamuddinwala|244|148
+Naijhar|142|149
+Naijhartola|142|150
+Nijjar|342|151
+Nyajupura|129|152
+Nizampur|129|153
+Nizampur|185|154
+Nijran|193|155
+Nijampura|266|156
+Nizampur|175|157
+Nizampur Nakti|175|157
+Nizamabad|47|158
+Nizampur|47|159
+Nizamabad|47|159
+Nizamabad|47|160
+Nizamganj|325|107
+Nizampur|104|161
+Nizampura|351|162
+Nizampur|701|62
+Nizampur|294|163
+Nijamari|59|164
+Nizampur|325|165
+Nizamuddinpur|325|165
+Nizamabad|325|166
+Nizampur|46|167
+Nizampur|46|168
+Nijamia M.|176|169
+Naijola|124|170
+Naijola|124|171
+Nizampur|103|172
+Nizamari|63|173
+Nizampur|295|122
+Nizampur Paohtaur|295|29
+Nizamnagar|82|174
+Niaznagar|322|175
+Nizampur Mafi|322|175
+Nizamdandi|101|176
+Nijhra|103|177
+Nizampur|103|178
+Nizampur|103|179
+Niazipur|406|180
+Niyazipur|76|181
+Niazipur|407|182
+Nizampur|338|183
+Nizampur|338|184
+Nizampur|416|185
+Nijagal|329|186
+Nijaganhalli|127|187
+Nizamat Kathara|119|188
+Nijatigudem|182|189
+Nijavalli|341|190
+Nizampur|47|191
+Nizampur|342|192
+Nijjarpura|342|192
+Nizamgondi|587|193
+Niazipur|238|194
+Nizampur|504|195
+Nij Gehuma|94|196
+Nizam Chak|66|197
+Nizamat|103|198
+Nijhra|411|199
+Nijhor|457|200
+Nizamuddinpur|406|201
+Nijhor|397|202
+Nizampur|418|203
+Nizampur|103|204
+Niazipur|103|205
+Nizampur|103|206
+Nizampur|175|207
+Nizampur|220|208
+Nizampur|220|209
+Nizampur|175|210
+Naya Jargatoli|81|211
+Nayajaratoli|446|212
+Nijkel|618|213
+Nijra|589|214
+Nijma|447|215
+Nijuara|549|216
+Nizampur|103|217

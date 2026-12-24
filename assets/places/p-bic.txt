@@ -1,0 +1,446 @@
+|Bichhiya|Bhicholihapsi|Girwa|Jaisalmer|Chhapara|Ghatiya|Bichkunda|Bichhua|Punahana|Shahpura|Pushparajgarh|Jhadol|Begun|Bichiwara|Mauzamabad|Contai I|Qaziabad|Keran|Hindoli|Gajwel|Malsisar|Pehowa|Ambala|Thanesar|Budaun|Dataganj|Kalan|Amritpur|Jalalabad|Kannauj|Sanganer|Auraiya|Jalaun|Rasulabad|Satwas|Ichhawar|Gohana|Barwala|Karsog|Shahzadpur ST|Mandawar|Pratap Nagar ST|Dadahu|Tijara|Lachhmangarh|Bamanwas|Ramgarh Pachwara|Begamganj|Jaisinagar|Barnala|Silwani|Khandar|Tendukheda|Saikheda|Todabhim|Baghpat|Sohagpur|Ghoda Dongri|Amla|Bankhedi|Jamai|Parasia|Multai|Pandhurna|Mohkhed|Sausar|Savner|Sheopur|Bhim|Dhaulana|Khurja|Rishabhdeo|Rampur|Atru|Khair|Chhuikhadan|Joura|Guhla|Sahaspur Lohara|Khairagarh|Jalesar|Etmadpur|Mahavan|Mat|Hathras|Iglas|Rehli|Etah|Majholi|Kareli|Harrai|Amarwara|Sadabad|Gotegaon|Patiyali|Aliganj|Lakhnadon|Agra|Seoni|Etawah|Kurawali|Kaimganj|Karauli|Farrukhabad|Kurai|Mania|Shahbad|Chhibramau|Koil|Fatehabad|Sikandra|Derapur|Akbarpur|Khaga|Handiya|Martinganj|Rajakhera|Porsa|Ambah|Bah|Chandauli|Bhind|Ron|Itarsi|Narwar|Datia Nagar|Patera|Sirali|Timarni|Bhander|Durgawati|Khalwa|Bhimpur|Chikhaldara|Amravati|Tirodi|Robertsganj|Maripeda|Majhiaon|Pailani|Neemrana|Sultanpur|Rahatgarh|Mainpuri|Hanumana|Churhat|Amarpatan|Bahari|Baberu|Deori|Bikaner|Narsimhapur|Raniganj|Jaunpur|Jabera|Chaurai|Sirathu|Gyanpur|Ghansaur|Chitrangi|Deosar|Lalganj|Biswan|Bahraich|Mahasi|Colonelganj|Gonda|Keolari|Nawabganj|Dhoomakot|Majhgawan|Maharajganj|Baldirai|Kanpur|Kanth|Tilhar|Bisalpur|Sambhal|Gunnaur|Chandausi|Rudauli|Tarabganj|Bilari|Shahabad|Bilsi|Utraula|Sult|Balrampur|Bikapur|Sohawal|Harraiya|Kadipur|Bhanpur|Jalalpur|Bansi|Mehdawal|Khajni|Sagri|Gorakhpur|Gola|Hata|Kunda|Rudrapur|Bahoriband|Panagar|Sihora|Dhimarkheda|Kundam|Murwara Or Katni|Sleemnbad|Bandhogarh|Jawa|Allahabad|Mhow|Indore|Gurur|Mandla|Raipur|Tanda|Hoshiarpur|Lalbahadur Nagar|Salekasa|Sakola|Poundi Uproda|Pithampur|Salhewara|Dongargaon|Jaijaipur|Sandila|Chhuriya|Pangi|Bhattiyat|Ambagarh|Dindori|Pandariya|Fatehpur|Mungeli|Lalpur Thana|Lormi|Beawar|Hatta|Takhatpur|Yellapura|Basna|Bagbahra|Fatepura|Ramkanda|Srinagar|Anupshahr|Bhatli|Ambabhona|Ramnagar|Unchahar|Salon|Gudari|Garividi|Sajjangarh|Bajpur|Sandesh|Chaukhutiya|Vallabhnagar|Arwal|Chapra|Badnor|Tamkuhi Raj|Sikanderpur|Haldwani|Nanakmatta|Baheri|Bareilly|Barauli|Ishupur|Pilibhit|Naubatpur|Nabinagar|Dinara|Nilambar Pitambarpur Lesliganj|Nawanagar|Dumaria|Pratappur|Koratagere|Tumakuru|Magadi|Parigi|Gauribidanur|Devanahalli|Wazirganj|Nardiganj|Krishnarajanagara|Krishnarajpet|Hunsur|Chanan|Arkalgud|Nagamangala|Holenarsipur|Munger|Mandya|Raichur|Adoni|Surajgarha|Saur Bazar|Khaira|Kochadhamin|Sonhaula|Phulwari|Borio|Litipara|Pakuria|Tharthari|Rajgir|Mohammdi|Mitauli|Gudibanda|Kolar|Ramanagaram|Amadagur|Gundlupet|Karra|Murhu|Patratu|Ormanjhi|Khunti|Mandu|Bundu|Bano|Rania|Noamundi|Masalia|Albert Ekka Jari|Manika|Latehar|Simaria|Hat Gamharia|Tantnagar|Joda|Markacho|Sono|Lakshmipur|Chakai|Lahunipara|Debagarh
+Baicheng|CN||6
+Bicholim|577||4||बिचोलिम
+Baichihe|CN||4
+Beichengqu|CN||4
+Baicheng|CN||4
+Bichena|ET||4
+Bichhia|142|1|3
+Bicholi Hapsi|211|2|3
+Baychester|US||3
+Bichri|23|3|2
+Bichiyon|207|4
+Bichhua|62|5
+Bichrod|21|6
+Bichkunda|685|7
+Bichhua|285|8
+Bichhor|626|9
+Bichhia|400|10
+Bicharpur|582|11
+Bichabhera|23|12
+Bhichor|282|13
+Bichhiwara|258|14
+Bichun|208|15
+Bichania|503|16
+Bicharwar|641|17
+Bichiwal|641|18
+Bichri|292|19
+Bichgaon|677|20
+Bichalabas|196|21
+Bichki|161|22
+Bichpuri|344|23
+Bichganwan|161|24
+Bichaula|295|25
+Bichaula|295|26
+Bichola|60|27
+Bichpuria|246|28
+Bichola|60|29
+Bichpuri|471|30
+Bichpari|208|31
+Bichauli|462|32
+Bichauli|206|33
+Bicholiya|464|34
+Bichauli|464|34
+Bichkuwa|268|35
+Bichhawi|285|8
+Bichholi|63|36
+Bichpari|43|37
+Bichpari|217|38
+Bichkari|143|39
+Bichpari|344|40
+Bichli|344|40
+Bichla|345|41
+Bichpari|638|42
+Bichhna|51|43
+Baicha|51|43
+Bichpuri|345|44
+Bichgavan|345|45
+Bichpuri|64|46
+Bichha|439|47
+Bichhua|88|48
+Bichuwa|73|49
+Bichhochh|64|50
+Bichbua Jagir|88|48
+Bichhua|88|51
+Bichpuri ka Tapra|64|52
+Bichpuri Gujran|64|52
+Bichhua|120|53
+Bichhua|120|54
+Bichpuri|441|55
+Bichpuri Mishran|64|52
+Bichpari Kanoli|561|56
+Bichhua|216|57
+Bichhuwa|315|58
+Bichchhukhan|315|59
+Bichhua|216|60
+Bichpura|216|60
+Bichhuwa|285|61
+Bichhuwa|285|62
+Bichhua|315|59
+Bichhua|315|63
+Bichhua Sani|285|64
+Bichhua Kalan|285|64
+Bichhuwa|285|65
+Bichhwi|285|66
+Bichhwa|481|67
+Bichpari|421|68
+Bichhudara|443|69
+Bichpura|701|70
+Bichat|294|71
+Bichwara|23|72
+Bichaula|82|73
+Bichhalas|442|74
+Bichpuri|349|75
+Bicharpur|743|76
+Bichpai|131|77
+Bichpai ka Pura|131|77
+Bichhlan|607|78
+Bichaula|294|71
+Bicharpur|412|79
+Bicharpur|743|80
+Bichhaipura|250|81
+Bichpuri|250|81
+Bichpuri|353|82
+Bichpuri|139|83
+Bichpuri|139|84
+Bichpuri|602|85
+Bichpuri|349|86
+Bichhiya|73|87
+Bichola|250|88
+Bichhiya|210|89
+Bichhi|210|89
+Bichua|210|10
+Bichaula|349|86
+Bichua Kalan|120|90
+Bichua Khurd|120|90
+Baichhapar|285|91
+Bichhuwa|285|91
+Bichhua|285|92
+Bichpuri|602|93
+Bichhua|120|94
+Bichhiya|120|94
+Bichaula|612|95
+Bichhand Paharpur|250|96
+Bichhura|62|97
+Bichpuri|353|98
+Bichhuwa|62|99
+Bicharpur|249|100
+Bichhora Gang|250|96
+Bichanpur|250|96
+Bichpuri|250|96
+Bichhwan|146|101
+Bichauli|246|102
+Bichpuri|441|103
+Bichhwi Tola|285|8
+Bichpura|246|104
+Bichhlaiya|246|102
+Bichhua|62|105
+Bichola|440|106
+Bichi|442|107
+Bichpuri|246|104
+Bichh Purwa|471|108
+Bichhia|146|101
+Bichpuri|349|109
+Bichpari|250|88
+Bichola|353|110
+Bichhiapur|464|111
+Bichhaoli|464|111
+Bichauli|464|112
+Bichhi Purwa|464|113
+Bichhiawan|245|114
+Bichhola|535|115
+Bichhiyapur|337|116
+Bichaula|440|117
+Bichpuri|440|117
+Bichpari|131|118
+Bichola|131|119
+Bich ka Pura|353|120
+Bichhia Kalan|566|121
+Bichhia Khurd|566|121
+Bichola|353|120
+Bichholi|307|122
+Bichhauli|307|123
+Bichhua|216|124
+Bichi|57|125
+Bichhya|270|126
+Bichhua|274|127
+Bichauli|535|115
+Bichpuri|535|128
+Bichpuri Raiyatwari|535|128
+Bichhapur|535|129
+Bichhreta|270|130
+Bichhiya|544|131
+Bichpuri|253|132
+Bichchhutekri|315|133
+Bichhukhera|479|134
+Bichchutikdigaon|479|135
+Bichhua|335|136
+Bichhi|624|137
+Bichhpai|624|137
+Bichhia Gosha|624|137
+Bichrajpalli|684|138
+Bichhiya|544|73
+Bichchibandh|544|73
+Bichchhi|458|139
+Bichhwahi|330|140
+Bichpari|345|141
+Bichhua|88|142
+Bichhpuri|73|143
+Bichhiya|146|144
+Bichhaharhata|78|145
+Bichhipater|55|146
+Bichhian|65|147
+Bichhia|55|148
+Bichhua|285|61
+Bichbahri|285|61
+Bichhaunda|330|149
+Bichpuria|60|27
+Bichhua|73|150
+Bichhwal|300|151
+Bichhua|120|90
+Bichhua|120|152
+Bichhaur Khas|97|153
+Bichhlapur|200|154
+Bichhia|274|155
+Bichhia|274|127
+Bichhua Khurd|62|97
+Bichhua Kalan|62|97
+Bichhua|285|156
+Bichhaura|558|157
+Bichhia|467|158
+Bichhua|62|159
+Bichhiya|624|137
+Bichhiya|622|160
+Bichhi|622|161
+Bhichkaura|92|162
+Bichi|622|160
+Bichpuri|47|163
+Bichhla|336|164
+Bichai Murao|336|164
+Bichhpari|336|165
+Bichai Purwa|233|166
+Bichai Dubi Purwa|233|166
+Bichli Purwa|233|167
+Bichhua|62|168
+Bichhlanga|325|169
+Bichli Khiyunai|240|170
+Bichhabagar Tok|240|170
+Bichhiyan|65|171
+Bichtali Purwa|92|172
+Bichora|38|173
+Bichhar|245|114
+Bichhigaon|186|174
+Bichhian Purwa|233|166
+Bichhuri|233|167
+Bichpuri|132|175
+Bichhauli|60|176
+Bichpuri|101|177
+Bichhauli|702|178
+Bichpuri|702|178
+Bichpuri Bhur|702|179
+Bichaula|702|180
+Bichala|248|181
+Bichla Purwa|233|182
+Bichaula Bhur|702|179
+Bichaula|132|183
+Bichaita|702|180
+Bichaula Dhoki|132|183
+Bichpuri Laiji|82|184
+Bichaula|295|185
+Bichwapur|463|186
+Bichlapurwa|233|167
+Bhichilmi|346|187
+Bichia Dih|463|188
+Bichaupur|463|186
+Bichau Purwa|463|186
+Bichla Dih|463|186
+Bichhiwa|463|186
+Bichhu Purwa|233|182
+Bichhauli|248|189
+Bichhaipur|248|189
+Bichhia|248|190
+Bichaulia|319|191
+Bichhnaiya Pande|319|191
+Bichhia Misr|319|191
+Bichaupur|248|189
+Bichhwa|38|192
+Bichhia Asre|319|193
+Bichhaila|461|194
+Bichaupur|359|195
+Bichaupur|634|196
+Bichhtui|231|197
+Bichhwapar|337|198
+Bichhaura|337|198
+Bichaupur|231|199
+Bichla|231|200
+Bichaupur|360|201
+Bichhlapur|97|202
+Bichla|269|203
+Bichhia|543|204
+Bichhua|210|205
+Bichhia|210|206
+Bichhia|543|207
+Bichua|210|208
+Bichhia|543|209
+Bichhua|543|210
+Bichhua|543|209
+Bichhua|543|207
+Bichhua Tola|559|211
+Bichia|78|212
+Bichle ka Purwa|348|213
+Bhicholi|211|214
+Bicholi Mardana|211|215
+Bichua|62|168
+Bichuanadi|62|168
+Bichchhibahra|653|216
+Bichhua|142|217
+Bichua|142|217
+Bicheri|109|218
+Baich|215|219
+Baich|215|220
+Bichhitola|84|221
+Bicharpur|365|222
+Bichrapara|742|223
+Bichhipara|392|224
+Bhicholi|266|225
+Bicharpur|743|226
+Bicharpur Nawagaon|84|227
+Bichhia|754|228
+Bichehta|220|229
+Bicharpur|84|230
+Bichhi Thao|288|231
+Bichhne Nal|288|232
+Bicharpur|747|233
+Bichhia|400|234
+Bicharpur|412|235
+Bichwarpur|325|236
+Bichwas|288|231
+Bicharpur|657|237
+Bicharpur|657|238
+Bicharpur|657|239
+Bichuchora|351|240
+Bichhuwakhera|274|241
+Bicharpur|299|242
+Baichgod|18|243
+Bichhia|417|244
+Bichhua|417|244
+Bichhla|417|245
+Bhichor|409|246
+Bichhuatola|274|241
+Bichlatoli|458|247
+Bichili|240|248
+Bichola|294|249
+Bichhua|534|250
+Bichhna|534|251
+Bichalka|325|252
+Bichla|325|252
+Bichiabadi|92|253
+Bichi Purwa|92|254
+Bichhalakota|404|255
+Bichurajupeta|377|256
+Bichhawara Dharka|326|257
+Bichpuri|452|258
+Bichhiaon|305|259
+Bhichlam|346|260
+Bichawera|23|261
+Bichlagaon|639|262
+Bichli Badhar|66|263
+Bichhudara|308|264
+Bichliha|360|265
+Bichhi Bojh|332|266
+Bichai Malli Khata|124|267
+Bichai Talli Khata|452|268
+Bichai|452|268
+Bichwa|452|268
+Bichpuri|322|269
+Bichra Balkishan|322|270
+Bichhruiya|295|25
+Baichu Rai|232|271
+Bichla|66|272
+Bichhaura|322|269
+Bichhulia|295|26
+Bichauria|101|273
+Bichhedi|103|274
+Bichkurwa|338|275
+Bichhiawan|76|276
+Bichlatanr|110|277
+Bichhili Bharauli|407|278
+Bichlatanr|794
+Bichlitanr|238|279
+Bichhakheri|268|35
+Bichkilla|589|280
+Baichenahalli|24|281
+Baichapur|24|282
+Baichanhalli|24|282
+Baichapura|24|281
+Baichapur|495|283
+Bichaganapalle|758|284
+Baichapura|491|285
+Baichareddihalli|491|285
+Bichakanhalli|329|286
+Baichapura|329|286
+Bichha|238|287
+Bichla Bigha|119|288
+Bichanahalli|127|289
+Bichenahalli|140|290
+Bichaganahalli|127|291
+Bichhwe|416|292
+Baichanahalli|219|293
+Bichanahalli|140|294
+Bichenahalli|219|295
+Bichagaon|130|296
+Bichanahalli|140|297
+Bichala|91|298
+Baichigeri|162|299
+Bichlatola|416|300
+Bichla|71|301
+Bichhwe|549|111
+Bichkorwa|549|302
+Bichnalmane|18|243
+Baichakutti|414|303
+Bichlatola|314|304
+Bichladih|103|305
+Bichpura|456|306
+Bichmahal|457|307
+Bichpahari|457|308
+Bichlaganj|123|309
+Bichhakol|123|310
+Bichpari|175|311
+Bichhinia|220|184
+Bichhia|175|312
+Bichiganahalli|491|313
+Bichgondanhalli|170|314
+Bychapura|495|283
+Baichalli|495|315
+Bichchalavandlapalle|758|316
+Bichanhalli|493|317
+Bichagara|618|318
+Bichna|618|319
+Bicha|632|320
+Bichitoli|81|321
+Bichagutu|618|322
+Bichkhanwatoli|632|323
+Bichahatu|81|324
+Bichatola|395|325
+Bichitanr|632|200
+Bichaburutoli|618|326
+Bichagutu|52|327
+Bichkora|397|328
+Bichhra|447|329
+Bichhiyabandhtola|398|330
+Bichlidag|398|330
+Bichhitongri|398|331
+Bichitongritoli|589|332
+Bichasai|52|333
+Bichaburu|52|333
+Bichagutu|52|334
+Bichakhundi|179|335
+Bichanabati|277|174
+Bicharia|594|336
+Bichhagarh|549|337
+Bichlatol|549|338
+Bichwajor|549|339
+Bichgarha|549|339
+Bichkorwa|549|339
+Bichanapati|37|340
+Bichhakhani|599|341

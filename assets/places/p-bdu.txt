@@ -1,0 +1,495 @@
+|Tapa|Ludhiana West|Bhadesar|Andhratharhi|Musabani|Malarna Doongar|Badwara|Billawar|Guna|Port Blair|Badoni|Kundhit|Narayanpur|Sirauli Gauspur|Atru|Fatehabad|Rajouri|Dareeni|Naraingarh|Atarra|Chanditala I|Diamond Harbour II|Barasat I|Matlauda|Shimla Rural|Pauri|Mahroni|Kalan|Auraiya|Bidhuna|Khargapur|Badgaon Dhasan|Tengakhat|Rampura|Bawal|Chachyot|Barwala|Nihri|Bagshad|Pilibanga|Kumarsain|Rohru|Kandaghat|Pachhad|Morni ST|Raipur Rani|Dadahu|Firozpur Jhirka|Vikas Nagar|Kalsi|Rahuwas|Rajgarh|Udaipura|Mitrapura|Todabhim|Shamli|Sausar|Bichhua|Meerut|Dharamkot|Kareda|Muzaffarnagar|Modinagar|Gautam Budh Nagar|Narwana|Malpura|Rupbas|Indergarh|Patiala|Koil|Rajpura|Khurja|Akkalkot|Nilanga|Sahaspur Lohara|Nawagarh|Biloli|Sadabad|Arvi|Mat|Etah|Damoh|Gotegaon|Sahawar|Patiyali|Aliganj|Sawayajpur|Shahabad|Chhibramau|Aron|Ashoknagar|Tirwa|Jasrana|Moth|Chandla|Khaga|Phulpur|Ghuwara|Martinganj|Vidisha|Mugalsarai|Sadar|Porsa|Chakia|Karera|Jakhania|Ghazipur|Handiya|Talbehat|Rehatgaon|Chandauli|Datia|Sevrai|Bhainsdehi|Betul|Chainpur|Mohammadabad|Kudra|Robertsganj|Gaurihar|Bindki|Gangakhed|Haidernagar|Untari Road|Basoda|Garhwa|Bhalki|Mungaoli|Baberu|Bela|Bhogaon|Sagar|Jaisinagar|Sagar Nagar|Naigarhi|Teonthar|Gopadbanas|Kusmi|Patti|Nagod|Mariahu|Mirzapur|Rajatalab|Handia|Ghansaur|Koraon|Marihan|Mada|Meja|Machhlishahr|Kerakat|Pindra|Kapeshera|Najibabad|Laharpur|Dhaurahara|Bahraich|Payagpur|Rasra|Ikauna|Gonda|Keolari|Mohanlalganj|Dhoomakot|Tiloi|Musafirkhana|Gauriganj|Mul|Rajapur|Amroha|Narwal|Kaiserganj|Hasanpur|Colonelganj|Kunda|Rudauli|Tarabganj|Sahaswan|Amethi|Bilsi|Manjhanpur|Tulsipur|Itwa|Bansi|Bikapur|Faizabad|Lambhua|Harraiya|Tanda|Jalalpur|Akbarpur|Shahganj|Basti|Ghanghata|Burhanpur|Frisal|Kokernag|Nizamabad|Azamgarh|Sagri|Bansgaon|Gola|Panchari|Ramban|Padrauna|Belthara Road|Madhuban|Mughalmaidan|Murwara Or Katni|Dinga Amb|Ramkote|Bara|Pratapgarh|Soraon|Karchhana|Nurpur|Bhattiyat|Indora|Balaghat|Paraswada|Fatehgarh Churian|Khanpur ST|Gondiya|Batala|Shahkot|Dongargarh|Birsa|Masturi|Malihabad|Sitapur|Hoshiarpur|Garhshankar|Saluni|Churah|Saho|Chamba|Dera Gopipur|Khadgaon|Bodla|Pandariya|Dharwala|Fatehpur|Pendra Road Gorella|Haripur|Baroh|Jawalamukhi|Baldwara|Sundarnagar|Bilaspur Sadar|Darlaghat|Ranka|Shajapur|Rishikesh|Yamkeshwar|Kotdwara|Thailisain|Satpuli|Chaubatta Khal|Siana|Atrauli|Ukhimath|Rae Bareli|Salon|Bakavand|Mudulipada|Seskhal|Gunupur|Vizianagaram|Palakonda|Srikakulam|Ekma|Baniapur|Kapkot|Gadarpur|Dwarahat|Nainital|Riyan Badi|Haspura|Kosya Kutauli|Amnour|Parsa|Bihta|Ramgarh|Someshwar|Kafligair|Mandal|Bhorey|Mairwa|Ziradei|Kanda|Tamkuhi Raj|Ganai Gangoli|Kuchaikote|Jainti|Pati|Kichha|Idar|Ballia|Chakki|Dulhin Bazar|Naubatpur|Masaurhi|Ratni Faridpur|Makhdumpur|Sasaram|Tilouthu|Hussainabad|Kutumba|Patan|Siswan|Obra|Rafiganj|Imamganj|Pandarak|Ghat Kusumbha|Nallamada|Hosanagara|Rajura|Manjeswaram|Asthawan|Ujiarpur|Teghra|Kanha Chatti|Nardiganj|Nawada|Baheri|Gora Bauram|Khudabandpur|Kharagpur|Madhepura|Misrikh|Belagavi|Konch|Honavar|Deo|Tikari|Boarijor|Barari|Lalganj|Sonepur|Kadwa|Jandaha|Hilsa|Chandi|Parbalpur|Samastipur|Palasi|Hardoi|Gola Gokaran Nath|Mitauli|Hatkanangle|Indpur|Komarolu|Kondapuram|Santhipuram|Seetharamapuram|Kanigiri|Gopavaram|Chinnagottigallu|Mananthavady|Panthalur|Odagaon|Nagri|Bano|Dobhi|Lohardaga|Bariyatu|Sisai|Kamdara|Jaldega|Barkagaon|Chaibasa|Tantnagar|Kendujhar Town|Jashipur|Karanjia|Jainagar|Sono|Dhama|Phiringia|Athmallik|Handapa
+Bedok New Town|SG||5
+Bhadohi|467||4||भदोही
+Baduria|505||4
+Bhadauni|119||4
+Bad Oldesloe|DE||4
+Bad Oeynhausen|DE||4
+Bad Honnef|DE||4
+Bad Homburg vor der Hoehe|DE||4
+Bedugul|ID||4
+Badulla|LK||4
+Bedong|MY||4
+Badou|TG||4
+Bhadaur|519|1|3
+Baddowal|153|2|3
+Badod|669||3|T
+Badoda|421||3|T
+Badoni|270||3|T
+Bad Duerkheim|DE||3
+Badhoevedorp|NL||3
+Baddomalhi|PK||3
+Bhadura|282|3
+Bhaduar|152|4
+Bhadua|445|5
+Bhadoti|64|6
+Bhadora|543|7
+Bhaddu|180|8
+Bhadaura|228|9
+Beadonabad|339|10
+Badaun Kalan|270|11
+Badupur|410|12
+Badulahati|158|13
+Bado Sarai|325|14
+Badora|442|15
+Badopal|572|16
+Badogam|780
+Badoab|780
+Badhun|87|17
+Badhun|188|18
+Badhauli|344|19
+Badausa|330|20
+Bhadua|214|21
+Bhadura|501|22
+Badu|505|23
+Bhadaur|616|24
+Baddo|53|25
+Bedulgaon|240|26
+Bhadora|157|27
+Badhura|60|28
+Bhadaura|462|29
+Bhadaura|462|30
+Badora|29|31
+Bhadora|29|32
+Bhadoi Pachali|260|33
+Badodiya Buzurg|528|34
+Badhoj|571|35
+Badhu|143|36
+Badon|217|37
+Badho|143|38
+Badeogshao|143|39
+Badeog|143|39
+Bhaduwanwali Dhani|460|40
+Badeog|53|41
+Bhadoli|53|42
+Badon|45|43
+Badhog|51|44
+Badua|516|45
+Bhadaur|516|46
+Bhadon|51|47
+Bedhon|51|47
+Badopur|626|48
+Bhadogi|569|49
+Badau|569|50
+Badoh|439|51
+Baduriwala Johra|280|52
+Bhadaun|88|53
+Bhedoli ka Bara|64|54
+Bhedoli|64|54
+Bhadoli|441|55
+Badheo|699|56
+Bhedoni|285|57
+Badosa|285|58
+Bhadaura|136|59
+Badowal|518|60
+Badu|308|61
+Bhadauli|129|62
+Bhadoli|237|63
+Badoli|563|64
+Bhadaula|237|63
+Badowala|195|65
+Badolao|26|66
+Badhauli|136|59
+Badauda|312|67
+Bhadauna|270|68
+Badungarh|104|69
+Badon|349|70
+Badauli Gujran|104|71
+Bhadaura|294|72
+Badole Budrukh|44|73
+Badole Khurd|44|73
+Badauli|294|72
+Badur|367|74
+Bhadutola|412|75
+Bhadora|655|76
+Badur|121|77
+Bhaduri|602|78
+Bedhona|9|79
+Bhadod|9|79
+Badhaun|139|80
+Bhadongarhi|250|81
+Bhadua|250|81
+Bhadaun|250|81
+Bhaduali|274|82
+Bhadauli|274|82
+Badhauli Fateh Khan|349|70
+Bedu|120|83
+Badupur|612|84
+Bhadola|612|85
+Bhaduya Math|250|86
+Bhadaurian|220|87
+Bhadeona|220|88
+Bhadeoni|220|88
+Badhaura|471|89
+Bhador|228|90
+Bhadon|542|91
+Bhadusi|471|92
+Bhadon|470|93
+Bedaura|197|94
+Badua Khera|286|95
+Bhadauhan|245|96
+Badaura|348|97
+Bhadaura|286|98
+Bhadon|337|99
+Bhadaura|12|100
+Bhadaura|353|16
+Bedo Vyas|566|101
+Bhadau|13|102
+Bhadauli|131|103
+Bedauli|566|104
+Badhora|57|105
+Badopur|236|106
+Bhadaura|236|106
+Badhupur|236|107
+Bhadumra|270|11
+Bedauli|236|107
+Bhadugaon|535|108
+Bhadona|157|109
+Bhadugaon|535|110
+Bhadaulia|566|111
+Bhadeora|270|112
+Bhadaura|236|113
+Bhadugaon|315|114
+Badora|315|115
+Bhadus|315|115
+Bhadaura|544|116
+Baddopur|236|117
+Bhadaura|236|117
+Bhadaula|544|118
+Bhadoin|624|119
+Bhadohi|624|119
+Badaura Kalan|286|120
+Bhaddupur|245|121
+Badaoni|106|122
+Bhadua|110|123
+Bhaduma|110|124
+Badua|12|125
+Bhaduma|458|126
+Bhadua|458|126
+Bado Tanda|303|127
+Badhauli|542|128
+Badauli|330|129
+Badhauli|330|20
+Bhedoda|354|130
+Bhadaura|146|131
+Badora|73|132
+Badauwa|73|133
+Badona|73|134
+Badaua|78|135
+Bedauliha|78|136
+Bedua|55|137
+Bhadaura|55|138
+Bhadeora|97|139
+Bhadauna|97|139
+Badhao|65|140
+Badauwan|200|141
+Badeora|135|142
+Badeora Chaube|135|142
+Bedaur|135|142
+Bhadauhar|135|142
+Bedauli Kalan|135|142
+Bedauli Khurd|135|142
+Bedua|13|143
+Bedauli|13|102
+Badhauli|348|144
+Bhadua Tola|62|145
+Badaua Kalan|348|146
+Badaua Khurd|348|146
+Badaua|348|146
+Bhadauhan|135|147
+Badhaura|622|148
+Bhadeora|348|149
+Badaur|348|146
+Bhadeona|200|150
+Bhadaura|200|151
+Baddupura|200|151
+Bhadeoli|13|152
+Badosra|511|153
+Badhaula|301|154
+Bedora|47|155
+Badorian Purwa|175|156
+Bhadauli|336|157
+Bhadauli Chak|336|158
+Bhadaura|332|159
+Bedaura|358|160
+Bhadur Purwa|358|160
+Bhadua Tahar|233|161
+Bhado Tola|62|162
+Bhadua Khera|154|163
+Badolkhola|240|164
+Badhauna|700|165
+Bhadaur|700|166
+Bedauli|700|167
+Bhadurni|587|168
+Bhadaura|565|169
+Badaunian|562|170
+Baduapura|186|171
+Bhadaundi|336|172
+Bhadaura|562|173
+Badu Purwa|233|174
+Bedaura|336|158
+Bhadeon Bangar|97|175
+Badulpur|248|176
+Bhadaura|233|177
+Bado Purwa|233|177
+Badhauli Sagarpur|295|178
+Bhadaon|700|179
+Bedo Patti Sobhipur|97|139
+Badhauli|295|180
+Bhaddurpur|558|181
+Bhadaulia|233|161
+Bhadoi|463|182
+Badolgaon|240|164
+Bhadokhar Bhadokhari|359|183
+Badurgahna|359|184
+Bedauli|248|185
+Bhadokhar|248|186
+Bedauli|38|187
+Bedo Para|38|187
+Bhadoi|319|188
+Bhadauli Buzurg|248|186
+Bhadauli Khurd|248|186
+Badhupur Bazar|38|187
+Badhupur|38|187
+Badhaulipur|319|188
+Badokhar|319|188
+Badosar|319|188
+Baddupur|461|189
+Bhadoi|461|190
+Baddopur|461|191
+Baddopur|200|192
+Badhaura|319|193
+Bedukhor|634|194
+Bedui|337|195
+Bhedaura|337|195
+Badur|596|196
+Badul|340|197
+Bhadauli|337|198
+Badopur Shiushankar|337|199
+Bhadupur|337|199
+Bhadaura|337|200
+Badokhar|337|200
+Bedauli Mohan|231|201
+Bedauli Pattan Singh|231|201
+Bhadaura|231|202
+Badhota|22|203
+Badhaul|613|204
+Badhaulia|360|205
+Badhaulia Khurd|360|205
+Bhadaura|332|206
+Bhadaura Hosiar Rai|466|207
+Badhu Sarai|236|107
+Bhadeon|236|107
+Baddhupur|236|106
+Badun|585|208
+Bhadora|543|209
+Badoli|180|210
+Badhu|180|211
+Badhua|348|212
+Bhadohin|97|213
+Bhadausi|97|213
+Bhadeora|348|214
+Bhadeora|348|215
+Baduhi|188|216
+Baduni|188|216
+Baduni|288|217
+Badukhar|188|218
+Bhadutola|335|219
+Bhadukota|335|220
+Baddowal Kalan|226|221
+Baddowal Khurd|226|221
+Bhadauti Khas|43|222
+Bhadoti|43|222
+Bhadutola|365|223
+Badowal|226|224
+Bhadu|193|225
+Bhadutola|84|226
+Bhadutola|335|227
+Bhadora|299|228
+Bhadauria Khera|154|229
+Badeora|47|230
+Bhadeona|47|230
+Badowal|215|231
+Badon|215|232
+Bhedog|288|233
+Badhaula|288|234
+Badhaota|288|235
+Badona|288|236
+Badaula|288|236
+Badhopal|188|237
+Bhadur|747|238
+Baddo|412|239
+Badaura|412|240
+Badhor|288|241
+Badauwan|325|242
+Badupur|325|242
+Bhadora|742|243
+Baddun|188|244
+Badohrkar|188|245
+Badoli|188|246
+Badaul|188|246
+Badon|143|247
+Badhu|143|248
+Badhu|143|38
+Badhu Dogri|143|38
+Badhu|298|249
+Badog|45|250
+Badhog|53|25
+Bhadua|458|251
+Bhadoni|59|252
+Badogal|569|253
+Badoli Palli|240|254
+Badoli Walli|240|254
+Badaun|240|254
+Badoli|240|255
+Bhadoliakhet|240|256
+Badoli|240|257
+Bhaduli|240|258
+Badolgaon|240|257
+Badun|240|257
+Bhadora|294|259
+Bhadori Ashrafpur|294|259
+Badhauli|349|260
+Badaul|349|260
+Bedula|527|261
+Bhadokhar|92|262
+Bedhauna|92|263
+Bhadaurian|700|179
+Beda Umargam|320|264
+Badurguda|403|265
+Bedu|404|266
+Badu|404|267
+Baddukundupeta|377|268
+Baddumasingi|753|269
+Baddumasingivalasa|753|269
+Badullapeta|40|270
+Bedupur|66|271
+Bedauli|66|272
+Bhadung|450|273
+Badullanagar|452|274
+Badholi|346|275
+Bhadauni|124|276
+Badauli|125|277
+Badhu Bigha|338|278
+Beduli|124|279
+Bedaulia|66|280
+Bedaulia|66|281
+Bedauli|103|282
+Bhadoti|124|283
+Badhona|346|284
+Badoli|450|285
+Bhadu|308|286
+Bhadohi|232|287
+Badauli|46|288
+Bedaulia|46|289
+Bhadaur|450|273
+Bhadaura|450|290
+Bedupur|360|291
+Badoli Sera|100|292
+Bedua|232|293
+Bhaduli|346|294
+Bhadulia|451|295
+Badaura|452|296
+Badoli|74|297
+Bedauli|332|298
+Bedua|332|298
+Bedauli|407|299
+Baduri|103|300
+Bedauli|103|301
+Badaulitola|103|302
+Bedauli|406|303
+Badora Bigha|406|304
+Bhadokhara|76|305
+Bhadokhara|76|306
+Bedaulia|110|307
+Bedaulia|338|308
+Baduriatola|110|309
+Bhadaur|46|310
+Bhadua|338|311
+Bhadoki Kalan|338|312
+Baddopur|338|312
+Bhaduki|338|312
+Bedauli|238|313
+Badhautatoli|589|175
+Badopur|103|314
+Bhadaur|103|314
+Bhadausi|459|315
+Bhadaus|459|315
+Badausa Sani|779
+Badulapalle|758|316
+Badunkoppa|58|317
+Bedoda|587|318
+Badur|515|319
+Bedauli|123|320
+Bedaulia|69|321
+Bedulia|318|322
+Bhadua|589|323
+Bhadaur|119|324
+Bhado Khara|119|325
+Badhaul|273|326
+Bedaulia|152|4
+Bhadaun|273|327
+Bedaulia|318|328
+Bhadaura|130|329
+Bhadaul|372|330
+Badauwanhar|47|331
+Bhadurvadi|317|332
+Baduan|206|333
+Badhua|462|29
+Badoli|18|334
+Bedauli|338|308
+Bhadokhar|338|335
+Bedauli|238|333
+Bedauli|238|336
+Bador|396|337
+Beduabehar|411|338
+Baduala|66|281
+Bedauli|15|339
+Badurahi|66|340
+Bhadaura|103|302
+Badoua|411|341
+Bedaulia|15|342
+Bhadaul|123|343
+Badowatola|123|343
+Badaura|123|344
+Badauni|123|345
+Bedaulia|69|346
+Bhadauna|373|347
+Bhadaura|220|88
+Bhadeora|220|348
+Badudipur|220|348
+Badodipur|220|348
+Bhadurganj|175|349
+Bhadeopur|175|350
+Bhadole|169|351
+Bheduasole|327|352
+Bedusupalle|98|353
+Beduduru|278|354
+Badumakulapalli|281|355
+Bedusupalle|118|356
+Baduguleru|98|357
+Bedusupalli|278|358
+Baddulavandlapalli|759|359
+Baduvakalam|356|360
+Badugarhatti|116|361
+Badhulipur|555|362
+Badutoli|81|363
+Badulungtoli|395|364
+Bedauli|238|365
+Bhadopara|399|366
+Baduitoli|398|367
+Bhadauli|447|368
+Bhaduratoli|447|369
+Bhadutoli|395|370
+Bhaduli Pipradih|218|371
+Baduri|52|372
+Baduri|52|373
+Bhaduribhara|179|374
+Badomenta|138|375
+Bhadubera|138|376
+Badulia|594|377
+Badulladih|549|378
+Baduapali|68|379
+Badurgam|402|380
+Badubandha|553|381
+Badhula|553|382

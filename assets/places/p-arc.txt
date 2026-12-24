@@ -1,0 +1,24 @@
+|Kodumudi|Ganderbal|Kawarhama|Shahzadpur ST|Patan|Rajapur|Khairagarh|Manatu|Sakleshpur|Mandya|Maddur|Ramanagaram|Chittur|Punalur|Perundurai|Mettur|Tiruvengadam|Kulithalai|Rajapalayam|Sarankul
+Archway|GB||5
+Arachchalur|489|1|3
+Archena|ES||3
+Arch|640|2
+Archanderhama|324|3
+Archheri|344|4
+Archna|210|5
+Archha Barethi|565|6
+Archedabri|743|7
+Ara Chauki|110|8
+Archalli|219|9
+Archinagere|140|10
+Arechakanhalli|140|11
+Archikanhalli|495|12
+Archinakunnu|357|13
+Archai|472|14
+Archchampalaiyam|489|15
+Arachamarattur|70|16
+Arachipattimelanatham|721|17
+Arachchampatti|490|18
+Arachchikkuppam|772
+Arachiuttu|436|19
+Archar|555|20

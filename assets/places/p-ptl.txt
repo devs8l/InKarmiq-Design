@@ -1,0 +1,251 @@
+|Petlawad|Pathalgaon|Berasia|Patna Rural|Tiruchengode|Marpalle|Kadam|Dondi|Bhadravati|Sandeshkhali II|Nowshera|Bhalwal|Bari Brahamana|Satpuli|Nandigama|Manchal|Ibrahimpatnam|Talbehat|Mohangarh|Tikamgarh|Orai|Ghuwara|Golakganj Pt|Agamoni|Sardarshahar|Manali|Bilaspur|Farrukhnagar|Sirsa|Hisar|Bawani Khera|Koteranka|Nihri|Bagshad|Firozpur|Kotkasim|Renuka|Ronhat|Rahuwas|Jamai|Gadarwara|Harrai|Kalameshwar|Sadulshahar|Vijaynagar|Hameergarh|Rai ST|Modinagar|Meerut|Dehradun|Aklera|Bakani|Atru|Kotapally|Dhamtari|Mahavan|Ambah|Chand|Shabad|Pohri|Aron|Sikandra Rao|Peddavoora|Maharajpur|Rehti|Mehgaon|Datia Nagar|Sirali|Rajnagar|Chicholi|Mohania|Kargahar|Mohadi|Dandai|Chandla|Ameenpur|Alair|Lingalaghanpur|Mangawan|Tendukheda|Lakhnadon|Lalganj|Mirzapur|Sadar|Chunar|Mawana|Haidergarh|Rikhanikhal|Baldirai|Sakri|Dhoomakot|Syalde|Sohawal|Kakapora|Maharajganj|Gorakhpur|Ghosi|Khari|Chenani|Bijapur|Majalta|Billawar|Bara|Thandla|Nainpur|Paraswada|Majitha|Balaghat|Baihar|Gondiya|Salekasa|Badnagar|Ambagarh|Dharmsala|Lalpur Thana|Mandap|Shimla Rural|Nuapada|Behat|Mori|Palwal|Dewas|Pauri|Chaubatta Khal|Nanpara|Unguturu|Golugonda|Narasaraopet|Biswanathpur|Kalyanasingpur|Lanjigarh|Boipariguda|Bishamakatak|Bhairamgarh|Padmapur|Pottangi|Srungavarapukota|Jami|Kota|Koduru|Shujalpur|Bayad|Meghraj|Artuna|Danta|Chaukhutiya|Gairsain|Dwarahat|Nainital|Kaladhungi|Kosya Kutauli|Almora|Sardarpur|Bihta|Dhari|Garud|Kanda|Pati|Buxar|Tilouthu|Barhampur|Nawadiha Bazar Nawadiha|Manatu|Sheikhpura|Ariari|Pathalgora|Ladania|Mangalore|Kushtagi|Bangalore (East)|Tirthalli|Gondpipri|Bibhutpur|Chauparan|Kanha Chatti|Narhat|Chandwara|Koderma|Jainagar|Babubarhi|Chhorahi|Matihani|Sakleshpur|Deo|Sherghati|Bodh Gaya|Dinapur Cum Khagaul|Borio|Kishanganj|Makhdumpur|Silao|Veldurthi|Yeldurthy|Poornagiri|Mohammdi|Anthiyur|Channapatna|Bagepalli|Shoolagiri|Sydapuram|Venkatagiri|Kotagiri|Keredari|Bishungarh|Peterwar|Chatra|Bishunpur|Senha|Chandwa|Manapparai|Kodaikanal|Thiruverumbur|Hat Gamharia|Balimi|Gawan|Dhanwar|Birni|Bagodar|Khaira|Lakshmipur|Manamunda|Baudh Sadar|Raikia|Bhilwara
+Petaling Jaya|MY||6
+Petlad|405||4
+Phatthalung|TH||4
+Petaluma|US||4
+Petlawad|199|1|3
+Pathalgaon|454|2|3
+Patel Nagar|513||3|T
+Pathalgora|589||3|T
+Patalpani|304|3|2
+Patalpur|304|3|2
+Pataliputra Housing Colony|103|4|2
+Pattalur|355|5
+Patlur|676|6
+Pathalipam|158|7
+Pateli|653|8
+Patala|587|9
+Patlabota|505|10
+Pathlan|87|11
+Patel|202|12
+Patli|597|13
+Patli|240|14
+Patelguda|376|15
+Patelcheruvu|376|16
+Patelguda|376|17
+Pathla|157|18
+Pathele Ka Khirk|29|19
+Pathlakhera|29|20
+Patelnagar|206|21
+Pathlakhera|286|22
+Petla Bhati|384|23
+Petla Maidhya|384|24
+Petla|384|23
+Petla Ujan|384|23
+Patlisar Bara|280|25
+Patlisar Purohitan|280|25
+Patlisar Chhota|280|25
+Patlikuhl|163|26
+Patel Para|299|27
+Patli|225|28
+Patli Dabar|49|29
+Patelnagar|217|30
+Patelnagar|306|31
+Patli|87|32
+Patli|143|33
+Patelas|143|34
+Patlog|143|34
+Patli|244|35
+Patlia|345|36
+Patal|51|37
+Patela|51|38
+Patalwas|439|39
+Pathalpuji|285|40
+Patlon|120|41
+Patalpani|285|42
+Pethaldongri|481|43
+Patli|242|44
+Patelona|74|45
+Patliyas|308|46
+Patla|43|47
+Patla|237|48
+Patelnagar|136|49
+Patelnagar|569|50
+Patali|569|50
+Patlio|198|51
+Patlikhera|198|51
+Patliya Gujran|198|52
+Patlya|442|53
+Patliya|198|51
+Pata Alugaon|683|54
+Patelgura|393|55
+Patlauni|139|56
+Patel ka Pura|131|57
+Patlon|285|58
+Patelgudam|376|59
+Patelpura|57|60
+Patleshwar|228|61
+Fatelipur|602|62
+Patel Tanda|122|63
+Patel ka Purwa|286|64
+Pattalai|63|65
+Patlokhari|307|66
+Pathla Gird Datia|270|67
+Patalda|535|68
+Patelon ka Purwa|286|69
+Patalda|315|70
+Patelwa|544|71
+Pathalpura|76|72
+Phatalatola|313|73
+Pathalpani|458|74
+Patli|286|75
+Patelgudem|678|76
+Patelguda|694|77
+Patelguda|688|78
+Patal|78|79
+Patela|78|79
+Patloni|274|80
+Patlon|62|81
+Patlontola|62|81
+Patloki|135|82
+Patlukia|135|83
+Patelnagar Colony|13|84
+Patlukia|135|85
+Patelnagar|136|86
+P Tala|325|87
+Patal|240|88
+Patela|38|89
+Petla|262|90
+Pateliya|240|91
+Patalgaon|346|92
+Patela|248|93
+Patalbagh|610|94
+Patalkuin|465|95
+Patalkuiyan|231|96
+Patla|466|97
+Pathalan|613|98
+Phatla|22|99
+Patelpara|586|100
+Patlhari|22|101
+Patlari|180|102
+Patelnagar|348|103
+Patli|199|104
+Patel Tola|142|105
+Pateltola|335|106
+Patel Tola|335|106
+Patalpura|342|107
+Pateltola|335|108
+Pateltola|335|109
+Pateltola|365|110
+Pateltola|365|111
+Patlauda|21|112
+Pateli|747|113
+Pethlu|188|114
+Patalkundi|657|115
+Patel|143|116
+Patli|53|117
+Patalghutkuri|525|118
+Patlokhar|72|119
+Patlasu|17|120
+Patli Khurd|609|121
+Patloda|268|122
+Patal|240|123
+Patal|240|14
+Patlion|240|124
+Phatalgaon|240|14
+Patal Kuti|336|125
+Pata Ellamilli|741|126
+Pata Ellavaram|735|127
+Petlurupalem|752|128
+Pathalbai|190|129
+Patalamba|404|130
+Patloma|190|131
+Pettaladi|168|132
+Petlaguda|404|130
+Pattalamba|404|133
+Patliguda|586|134
+Pathalibandh|404|135
+Pata Lavudi|168|136
+Pata Alagubilli|377|137
+Petlapalem|377|138
+Patlupalem|759|139
+Patalavaripalem|164|140
+Patlavda|59|141
+Patel Muwara|663|142
+Patelo na Dhudha|663|143
+Patelia|326|144
+Patlia|331|145
+Patal|240|91
+Patalgaon|346|146
+Patal|287|147
+Patal|346|148
+Patli|124|149
+Patlia|124|150
+Patli|124|151
+Patlya|346|152
+Patlaudia|266|153
+Patlochia|103|154
+Pataliya|124|155
+Patli|450|156
+Patal|450|157
+Phatlamoho|532|158
+Patelawa|407|159
+Patluka|76|160
+Patalpura|407|161
+Patalganga|110|162
+Pathalgarwa|110|163
+Pathlaphar|459|164
+Pathlautia|459|165
+Pathalgara|589|166
+Pathalghara|152|167
+Patla|276|168
+Patlachinti|415|169
+Pathalli|328|170
+Pattalamane|58|171
+Patalwada|587|172
+Patalia|69|173
+Pathalgara|218|174
+Pathel|589|175
+Patal Bigha|119|176
+Pathalgarwa|218|174
+Pathalgara|594|177
+Pathaldiha|594|178
+Pathalkudwa|594|179
+Patelatola|152|180
+Patla|318|181
+Pathaltola|318|182
+Patli|87|11
+Patla|219|183
+Patal Ganga|338|184
+Pathlautiya|238|185
+Pathalgarh|238|186
+Patlapur|103|187
+Patlohara|456|188
+Patalwa|414|189
+Patalganga|406|190
+Pathla Tilha|123|191
+Patlavidu|752|192
+Patlopalli|137|193
+Patli Khas|451|194
+Patheli|175|195
+Patlur|489|196
+Patlu|495|197
+Patalavaripalli|491|198
+Pathalapalli|487|199
+Patallapalli|118|200
+Petluru|759|201
+Pettala|116|202
+Patal|218|203
+Pathal Chiduwatoli|218|204
+Pathalchiruatanrtoli|446|205
+Pathalgarwatola|589|206
+Pathlautiatanr|589|206
+Pat Lodatoli|447|207
+Patlo|399|208
+Pathlahitoli|398|209
+Pattalattanur|27|210
+Pattalankadu|488|211
+Pattalappettai|27|212
+Pataloa|52|213
+Patla|263|214
+Pathaldiha|235|215
+Pathaldiha|235|216
+Pathaldiha|235|217
+Pathaldiha|235|218
+Pathalkicho|549|219
+Pathalghata|549|220
+Patlipara|556|221
+Patalipara|556|222
+Patalipanga|402|223
+Patliyas|308|224
+Patelguda|775

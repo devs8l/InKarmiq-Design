@@ -1,0 +1,156 @@
+|Nowshera|Sanjamala|Ahore|Poogal|Tarn Taran|Ratangarh|Srinagar North|Kotdwara|Kalan|Jalalabad|Sanganer|Tirwa|Bidhuna|Lohawat|Baytoo|Dhekiajuli Pt|Aut|Sadhaura ST|Behat|Loni|Hoshiarpur|Dadri|Rajpura|Mat|Bulandshahr|Beltara|Nawagarh|Shikohabad|Patiyali|Shahjahanpur|Chhibramau|Sawayajpur|Shahabad|Hardoi|Atrauli|Charkhari|Mahoba|Timarni|Rampur Naikin|Bhinga|Colonelganj|Gonda|Chandpur|Boniyar|Dhampur|Kaiserganj|Bilari|Tarabganj|Ikauna|Khansahib|Mankapur|Bironkhal|Balrampur|Utraula|Bansi|Chassana|Thuroo|Tanda|Pharenda|Srigufwara|Qazigund|Sahjanwa|Khajni|Gorakhpur|Gola|Maunath Bhanjan|Nowrozabad|Dinanagar|Mahanpur|Pathankot|Gangath|Bhikhiwind|Bichhiya|Dindori|Amgaon|Gurdaspur|Mukerian|Churah|Shahpur|Harchakian|Pushparajgarh|Pendra Road Gorella|Kota|Takhatpur|Dera Gopipur|Padhar|Mihinpurwa Motipur|Mahmudabad|Mahasi|Dewas Nagar|Bagwalipokhar|Pushkar|Akkalkuwa|Sonkatch|Budaun|Dataganj|Tilhar|Khatima|Rolla|Biraul|Misrikh|Amritsar II|Ghoshi|Noorsarai|Bilgram|Gudibanda|Anekal|Malur|Dasapalla|Odagaon|Kanke|Banarpal|Phulabani|Chakapada|Tikabali|Tarasingi
+Nossa Senhora do Socorro|BR||5
+Nossa Senhora de Fatima|CN||5
+Neuss|DE||5
+Nusantara|ID||5
+Nossa Senhora das Dores|BR||4
+Nossa Senhora da Gloria|BR||4
+Nusle|CZ||4
+Neustrelitz|DE||4
+Neustadt an der Weinstrasse|DE||4
+Neustadt am Ruebenberge|DE||4
+Neusaess|DE||4
+Neustadt/Nord|DE||4
+Neustadt/Sued|DE||4
+Noshiro|JP||4
+Nosy Varika|MG||4
+Nushki|PK||4
+Naushahra Virkan|PK||4
+Nusaybin|TR||4
+Naushahra|87|1|3
+Neustadt in Holstein|DE||3
+Naousa|GR||3
+Naushahro Firoz|PK||3
+Nossam|748|2
+Nosra|204|3
+Naushehra|300|4
+Naushehra Pannuan|524|5
+Nosaria|280|6
+Noushera|39|7
+Nausin|240|8
+Naushera|60|9
+Nausara|60|10
+Nausinghpura|208|11
+Naushera|471|12
+Naushahra|462|13
+Nosar|194|14
+Nausar|321|15
+No 2 Surjyapur|530|16
+Nuser|143|17
+Naushahra|638|18
+Naushera Tatarpur|72|19
+Nusratabad Kharkhari|237|20
+Naushera|215|21
+Nosowa|668|22
+Naushahra|104|23
+Nausherpur|139|24
+Nausana|294|25
+Neosa|299|26
+Neosa|655|27
+Naushehra|470|28
+Nausana|612|29
+Naushera|60|30
+Nausara|471|31
+Nausara|60|30
+Naushahra|60|30
+Nausia Gauntia|60|30
+Nausia|60|30
+Naushahra|220|32
+Naushahra|220|33
+Naushahra|220|34
+Nosha|349|35
+Nausara|564|36
+Nausara|564|37
+Nausar|535|38
+Nausa|55|39
+Nausana|60|9
+Naushahra|358|40
+Naushera|233|41
+Naushera|233|42
+Nausaunagar|301|43
+Naushahra|324|44
+Nausin Nangal|301|45
+Naushera|336|46
+Naushehra|233|41
+Naushahra|233|42
+Nausana Shekhupur|132|47
+Naushera|233|48
+Nausana Seondara|132|47
+Naushahra|358|49
+Nusagam|584|50
+Naushahra|233|48
+Nausi|233|42
+Naushahra|233|51
+Nausain|240|52
+Neosha|463|53
+Naushehra|463|54
+Neusa|359|55
+Nhosi|614|56
+Nusinga|614|57
+Nausara|461|58
+Nausagar|465|59
+Naushahar|340|60
+Nus Badrangund|340|61
+Neosa|231|62
+Neosa|231|63
+Nausar|231|64
+Neosa|231|65
+Nausemar|466|66
+Naosemari|559|67
+Naushahra|226|68
+Naushehra|226|68
+Naushehra|180|69
+Naushehra|523|70
+Naushehra Nalbandah|523|70
+Noshera|783
+Naushahra|188|71
+Naushahra Dhala|524|5
+Naushahra Havelian|524|5
+Naushahra|524|72
+Neosa|142|73
+Neosa|400|74
+Nausari|365|75
+Naushahra|226|76
+Naushahra|215|77
+Naushahra Shimli|215|77
+Naosira|288|78
+Naushahra|188|79
+Naushahra|188|80
+Neosa|582|81
+Neosa|742|82
+Neosa|299|83
+Neosa|299|84
+Noshera|188|85
+Nosa|143|86
+Nausar Gomtiha|336|87
+Nausahra|47|88
+Naushehra|336|89
+Nausrabad|268|90
+Nausar|346|91
+Nosar|351|92
+Nuslibari|370|93
+Nosrabad|268|94
+Naosarabad|268|94
+Naushera|295|95
+Nausana|295|96
+Nausanan|60|97
+Nau Sar|452|98
+Nosehalli|758|99
+Nausta|273|100
+Naushahra|47|101
+Naushahra|342|102
+Nausahra|406|103
+Nosra|123|104
+Nausajia|220|105
+Nosakuntedinhe|491|106
+Noshenur|328|107
+Noshenurgolhalli|328|107
+Noshigeri|170|108
+Nuasahi|555|109
+Nuasahi|555|110
+Nauasoso|81|111
+Nuasahi|553|112
+Nuasai|402|113
+Nuasai|402|114
+Nuasai|402|115
+Nuasahi|241|116

@@ -1,0 +1,237 @@
+|Jagdishpur|Hubli|Karkal|Dharwad|Tumakuru|Holagunda|Narasimharajapura|Dholera|Jaisalmer|Fatehpur Pundri|Hussainganj|Jorhat West|Hojai|Srinagar North|Kawarhama|Bangalore (North)|Kishni|Kalan|Takha|Garautha|Gossaigaon Pt|Kaliabor|Kamporijo Circle|Patrasayer|Sakleshpur|Kupwara|Pachhad|Pajhota|Jagadhri|Behat|Laksar|Gangapur|Nakur|Budhana|Kotra|Bhagwanpur|Gautam Budh Nagar|Baghpat|Hapur|Khurja|Khair|Chitapur|Mahavan|Tilhar|Maheshwaram|Farrukhabad|Sironj|Atrauli|Sikandra Rao|Jalesar|Tundla|Kerakat|Jhansi|Amravati|Kasimabad|Bindki|Surapur|Shahapur|Sagar|Fatehpur|Mariahu|Sadar|Payagpur|Nawabganj|Mohanlalganj|Sambhal|Bisauli|Beerwah|Utraula|Domariyaganj|Dubbak|Shopian|Jagitial Rural|Tanda|Shahganj|Pharenda|Belthara Road|Kokernag|Madhuban|Ghazipur|Chhatroo|Doda|Phulpur|Dinanagar|Firozpur|Bhulath|Malihabad|Nagrota Bagwan|Thural|Lagru|Basna|Sirsi|Ramnagar|Salon|Biaora|Paliganj|Haspura|Daudnagar|Karpi|Bhatpar Rani|Sikanderpur|Bikram|Akorhi Gola|Barun|Banke Bazar|Hosanagara|Kundapura|Mangalore|Navalgund|Badami|Kushtagi|Shirhatti|Magadi|Tirthalli|Sringeri|Bhadravathi|Belur|Davanagere|Channagiri|Krishnarajanagara|Hosdurga|Tarikere|Arsikere|Shivaji Nagar|Heggadadevanakote|Arkalgud|Piriyapatna|Hunsur|Srirangapatna|Nanjangud|Channarayapattana|Mandya|Somvarpet|Misrikh|Ajitmal|Virajpet|Khanapur|Honavar|Ankola|Supa|Yellapura|Gurua|Dobhi|Goradih|Dagarua|Kahalgaon|Vaishali|Dinapur Cum Khagaul|Punpun|Modanganj|Baisi|Kako|Mohammad Bazar|Kurhani|Parbalpur|Neem Chak Bathani|Patepur|Rahui|Uppal|Shahabad|Maddur|Malavalli|Ramanagaram|Srinivaspur|Chintamani|Mulbagal|Gundlupet|Mansahi|Chamrajnagar|Khunti|Torpa|Rania|Balumath|Kuchai|Karanjia|Habibpur
+Hebi|CN||6
+Habra|505||5
+Habikino|JP||5
+Hebron|PS||5
+Hebbagodi|328||4||हेब्बगोडी
+Habiganj|BD||4
+Habirbari|BD||4
+Hebian|CN||4
+Heba|CN||4
+Hebao|CN||4
+Haabersti|EE||4
+Hebburn|GB||4
+Habhab|IQ||4
+Habaswein|KE||4
+Habbouch|LB||4
+Habibpur|314|1|3
+Habra I|505||3|T
+Hebsur|264|2
+Hebri|494|3
+Hebli|264|4
+Hebbur|24|5
+Hebbetti|162|6
+Hebbe|284|7
+Hebatpur|352|8
+Habur|207|9
+Habri|607|10
+Habibnagar|46|11
+Habialgaon|387|12
+Habaipur|647|13
+Habak Homher|39|14
+Habak|39|14
+Haba Kadal|39|14
+Habaktiung|324|15
+Hebbal|328|16
+HBR Layout 5th Block|328|16
+Hebbal Kempapura|328|16
+Habi|146|17
+Habibullahpur Amritpur|60|18
+Habalia|249|19
+Habilia|249|19
+Habupura|197|20
+Habrubil|389|21
+Habe|548|22
+Hebeng|729|23
+Habibpuskarini|327|24
+Hebbasale|219|25
+Haebal|641|26
+Habi|51|27
+Haban|51|28
+Habibpur|638|29
+Habibpur|72|30
+Habibpur Kari|531|31
+Habibpur|64|32
+Habibpur|72|33
+Habibpur Sikri|129|34
+Habanno|23|35
+Habibpur Nawada|531|36
+Habibpur|563|37
+Habibpur Nagla|561|38
+Habashpur|701|39
+Habibpur|294|40
+Habibpur|349|41
+Habbal|229|42
+Habibpur|139|43
+Habibpur|60|44
+Habibullaguda|376|45
+Habbapur|246|46
+Habibganj|12|47
+Habibpur|349|48
+Habibpur|602|49
+Habibullahpur|250|50
+Habibpur|470|51
+Habsai|200|52
+Hebda|197|53
+Habibnagar|479|54
+Habipur|236|55
+Habibpur|245|56
+Hebbal Khurd|496|57
+Hebbal Buzurg|496|57
+Hebali|496|58
+Habla|73|59
+Habibpur|245|60
+Habipur|200|61
+Habibganj|13|62
+Habra|336|63
+Habipur|325|60
+Habwanipur|325|64
+Habuapur|154|65
+Habibpur|154|65
+Habibpur|325|60
+Habibpur|702|66
+Habibpur Dajram|295|67
+Habar|584|68
+Habibpur|463|69
+Habibpur|359|70
+Habsipur|677|71
+Habarpur|621|72
+Habsipuram|690|73
+Habibpur|461|74
+Habibpur|200|75
+Habibpur|465|76
+Habsapur Chak|332|77
+Habilmandu|340|78
+Habibpur Niamatpur|466|79
+Habsapur|332|77
+Habibullah Chak|236|80
+Habur|585|81
+Habrakh|581|82
+Habaspur|348|83
+Habibpur|348|83
+Habibpur|226|84
+Habike|244|85
+Habibke|244|85
+Habibwala|244|85
+Habibwal|185|86
+Habba Khera|154|87
+Habibpura|188|88
+Heb|188|89
+Habroj|188|90
+Habekanta|417|91
+Hebballi|18|92
+Hebbasi|58|59
+Hebbali|58|59
+Habibpur|325|93
+Habrapur|92|94
+Habipura|86|95
+Habsapur|103|96
+Habaspur|338|97
+Habu Bigha|338|98
+Habiganj|639|99
+Habib Chak|269|100
+Habib Chak|332|101
+Habaspur|103|102
+Habaspur|103|96
+Habbupur|76|103
+Habaspur|338|104
+Habbu Chak|338|98
+Habibganj|238|105
+Hebbige|58|106
+Hebburli|58|106
+Hebbadi|494|107
+Habyangadi|276|108
+Hebbal|264|109
+Hebballi|492|110
+Habalakatti|415|111
+Hebbatti|18|92
+Hebbirige|58|59
+Hebbail|58|106
+Hebbal|476|112
+Hebbak|24|5
+Hebbatanhalli|24|5
+Hebbalpalya|495|113
+Hebalalu|495|113
+Hebbagal|58|114
+Hebbarabettu|494|3
+Hebbail|58|114
+Hebbige|284|115
+Hebbandi|58|116
+Hebbalu|219|117
+Hebbal|438|118
+Hebbalgere|438|119
+Hebbal|127|120
+Hebbal Koppal|127|120
+Hebballi|283|121
+Habbanalalu|284|122
+Hebbur|284|122
+Hebbaranhalli|219|123
+Habka|69|124
+Hebbalaguppe|127|125
+Hebbal Hole|127|125
+Hebbalekoppal|219|126
+Hebbale|219|126
+Hebbasur|127|120
+Habbatur Koppal|127|127
+Habbattur|127|127
+Hebbankuppe|127|128
+Hebbadihundi|140|129
+Hebbadi|140|129
+Hebya|127|130
+Hebbalalu|219|131
+Habbadamaranahalli|140|132
+Hebbakavadi|140|132
+Hebsale|219|25
+Hebbanhalli|219|25
+Hebbuluse|172|133
+Hebbale|172|133
+Hebbail|219|25
+Haburan Purwa|47|134
+Hablia|462|135
+Hebbale|172|136
+Habanhatti|317|137
+Habgaleti|18|138
+Hebankeri|18|138
+Hebbul|18|139
+Hebal|18|140
+Hebar Kumri|18|141
+Hebbarmane|18|141
+Hebbarkeri|18|139
+Hebre|18|92
+Hebbail|18|138
+Habibpur|238|142
+Habibpur|238|143
+Habibpur|314|144
+Habka|94|145
+Habipur|314|146
+Habibpur|15|147
+Habaspur|103|148
+Habibpur|103|149
+Habibalipur|406|150
+Habdang|94|151
+Habibpur|406|152
+Habrapahari|296|153
+Habibpatti|128|154
+Habipur|123|155
+Habi Chak|238|156
+Habibpur|15|157
+Habanpura|123|158
+Habshiguda|682|159
+Habdapur|220|160
+Hebbahalli|140|161
+Hebbaraldoddi|140|161
+Hebani|140|162
+Hebkodi|495|163
+Hebbatta|170|164
+Hebbri|491|165
+Hebbani|170|166
+Hebbal|493|167
+Habar Pachbarga|411|168
+Hebsur|493|169
+Habudih|618|170
+Habo|618|171
+Hebentoli|618|172
+Hebna|398|173
+Habanghatu|455|174
+Habradhara|138|175
+Habibpur|144|176

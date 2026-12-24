@@ -1,0 +1,290 @@
+|Raninagar I|Hurda|Sikanderpur|Kudligi|Hura|Nanjangud|Tuljapur|Indi|Bolani|Yangte Circle|Haveli|Vikas Nagar|Bangalore (East)|Panchkula|Budaun|Bagribari Pt|Tirthalli|Bongaigaon Pt|Mungaoli|Patkura|Neemrana|Kumarsain|Shalai|Chakrata|Nichar|Shikarpur|Gabhana|Basavakalyan|Dondi|Antagarh|Nagri|Surapur|Etah|Yadgir|Kuhi|Joura|Shahbad|Bhitarwar|Kannauj|Budni|Hoshangabad|Jakhania|Saidpur|Mohania|Bhabua|Waraseoni|Naugarh|Ketar|Bishunpura|Garhwa|Majhgawan|Mariahu|Mirzapur|Rajatalab|Ghansaur|Kerakat|Chitrangi|Unchahar|Sakri|Akbarpur|Nichlaul|Padrauna|Mughalmaidan|Nagseni|Hiranagar|Budgam|Billawar|Kakira|Dhule|Mukerian|Dhanora|Atholi Paddar|Chamba|Korchi|Manpur|Rengakharkala|Dera Gopipur|Nadaun|Padhar|Sirsi|Sorab|Ranka|Saraipali|Boriguma|Jeypore|Koraput|Peda Bayalu|Nandapur|Gidam|Kuakonda|Narayanpatana|Tarari|Bagli|Garhbor|Rama|Mavli|Haldwani|Kanda|Dugnakuri|Kuchaikote|Areraj|Bilaspur|Milak|Kichha|Paliganj|Jehanabad|Tilouthu|Dehri|Hussainabad|Medininagar Daltonganj|Patan|Piro|Dumaria|Satwas|Simaria|Sagar|Kundapura|Savanur|Shivamogga|Honnali|Koratagere|Bangalore (North)|Nelamangala|Devanahalli|Hosanagara|Sringeri|Karkal|Mudigere|Chikmagalur|Sakleshpur|Ballarpur|Tarikere|Rahui|Itkhori|Neem Chak Bathani|Rajauli|Katkamsandi|Holalkere|Chitradurga|Challakere|Hosdurga|Kadur|Tiptur|Hassan|Kunigal|Maddur|Tirumakudalu Narasipura|Somvarpet|Koppal|Kumta|Bhatkal|Tikari|Harlakhi|Hilsa|Azamnagar|Maheshpur|Daniawan|Islampur|Noorsarai|Saroornagar|Kanakapura|Malur|Bangarapet|Gundlupet|Kotagiri|Barkagaon|Ratu|Ormanjhi|Namkum|Khunti|Gomia|Bano|Jhalda I|Bagmundi|Tamar I|Ichagarh|Lawalaung|Goilkera|Barwadih|Satbarwa|Garu|Gumla|Herhanj|Kisko|Peshrar|Balumath|Chandwa|Kuru|Chanho|Kolebira|Bandgaon|Hazaribag|Dadi|Chakradharpur|Kharsawan|Saraikela|Khuntpani|Hat Gamharia|Bamebari|Champua|Pakribarawan
+Hortolandia|BR||5
+Hurghada|EG||5
+Hortaleza|ES||5
+Horta-Guinardo|ES||5
+Huaraz|PE||5
+Horlivka|UA||5
+Haora|221||4|D
+Hurlingham|AR||4
+Hornsby|AU||4
+Hurstville|AU||4
+Horizonte|BR||4
+Horad Zhodzina|BY||4
+Horki|BY||4
+Horgen|CH||4
+Huerth|DE||4
+Horn|DE||4
+Hoerde|DE||4
+Horb am Neckar|DE||4
+Horsens|DK||4
+Horsholm|DK||4
+Horta|ES||4
+Huruta|ET||4
+Horsham|GB||4
+Horley|GB||4
+Hornchurch|GB||4
+Hura|IL||4
+Horyuji|JP||4
+Horikiri|JP||4
+Hoeryong|KP||4
+Hoorn|NL||4
+Horten|NO||4
+Huaral|PE||4
+Horishni Plavni|UA||4
+Horn Lake|US||4
+Hurst|US||4
+Hurda|308||3|T
+Horsham|AU||3
+Horizontina|BR||3
+Horni Mecholupy|CZ||3
+Hoerstel|DE||3
+Huercal-Overa|ES||3
+Horwich|GB||3
+Horsforth|GB||3
+Horizon Hills|MY||3
+Huarmey|PE||3
+Horasan|TR||3
+Horodok|UA||3
+Horodok|UA||3
+Horizon City|US||3
+Hurricane|US||3
+Hurshi|418|1
+Hurara|308|2
+Hurdeea|332|3
+Huralihalu|761|4
+Hura|93|5
+Hura|127|6
+Horti|111|7
+Horti|302|8
+Horomoto|179|9
+Hora|644|10
+Hora Improvi|611|11
+Horawala|569|12
+Hormavu|328|13
+Huripur|516|14
+Huriai|295|15
+Hauriajhora|389|16
+Horabail|58|17
+Huramara|382|18
+Hurairi|542|19
+Hurasahi|425|20
+Huriya Khurd|345|21
+Huriya Kalan|345|21
+Horu|53|22
+Hurlog|51|23
+Hora|569|24
+Huri|174|25
+Hurthala|294|26
+Hursena|349|27
+Hurki|303|28
+Hurratola|653|29
+Hurra Penjori|394|30
+Hurawadih|393|31
+Horhatti|496|32
+Horchi|250|33
+Horanchi|496|34
+Hurpa|481|35
+Horipura|773
+Horabarha|131|36
+Horapura|442|37
+Horsipura|224|38
+Hor Purwa|471|39
+Hora|63|40
+Horiapipar|216|41
+Hurmuzpur|236|42
+Horilpur|236|43
+Horilpatt|236|42
+Horilpur|544|44
+Horilpur|544|45
+Hurkitola|335|46
+Horila|566|47
+Hurka|458|48
+Hurhi|458|49
+Hur|458|50
+Hureri|542|19
+Hurdwai|65|51
+Horaia|200|52
+Hurua|135|53
+Huraiya ke Pura|13|54
+Hur|62|55
+Hurhuri|200|56
+Horia Pura|200|56
+Hurma|622|57
+Huresra|92|58
+Horesa|92|58
+Hordana|262|59
+Horilpur|461|60
+Horilapur|465|61
+Horilapur|360|62
+Horine|585|63
+Huramul|585|63
+Horne|585|63
+Horanmarg|585|64
+Hor|180|65
+Hur|584|66
+Hordu|180|67
+Horha|288|68
+Horpada|262|69
+Hora|215|70
+Horakasa|366|71
+Huriangwar|585|72
+Hurel|366|71
+Haura|288|73
+Hurukdumma|366|74
+Horela|366|74
+Hurwe|747|75
+Hureli|747|75
+Hurudongar|412|76
+Hor|188|77
+Haor|222|78
+Hurang|143|79
+Haur|143|79
+Horalli|18|80
+Horabail|58|81
+Hurdag|458|82
+Hurarkhar|417|83
+Horodaputtu|168|84
+Hordoli|168|85
+Horidaputtu|168|86
+Hurmgonda|734|87
+Horodiputtu|168|88
+Haurnar|591|89
+Haurnar|591|90
+Hurlikota|168|91
+Hurrua|305|92
+Horiyakho|268|93
+Hurra ka Gurha|443|94
+Hurinali|199|95
+Huran ka Dhana|23|96
+Horai Khatta|124|97
+Huram|450|98
+Hurali|450|99
+Hornada|232|100
+Horil Chhapra|95|101
+Hurmatnagar Tanda|82|102
+Hurmatnagar|82|103
+Horipura|452|104
+Horil Bigha|103|105
+Horilganj|406|106
+Hurka|76|107
+Hurka|76|108
+Horil|110|109
+Hurhurkatola|110|110
+Huribar Soita|110|111
+Huruhansa|110|111
+Hurrahitola|305|112
+Hurmeth|238|113
+Hordi|268|114
+Hurdaga|110|111
+Hurmur|589|115
+Hurnali|589|115
+Hurige|58|116
+Hurli|58|116
+Hornadi|494|117
+Hurali|58|81
+Huralikoppa|58|81
+Horabailu|58|81
+Hurlikop|475|118
+Horabail|58|119
+Hurulihalli|438|120
+Huralagere|24|121
+Huralichikkanhalli|328|122
+Huralihalli|329|123
+Huralgurki|329|124
+Hormov|328|13
+Horalkoppa|58|125
+Horani|58|17
+Hurlumavinsara|58|17
+Hurli|58|17
+Horane|284|126
+Hurkkya|494|127
+Horanadu|284|128
+Horakere|284|129
+Horapet|284|129
+Horahatti|284|128
+Huradi|219|130
+Hurusti|587|131
+Huralihalli|284|132
+Hurrahia|123|133
+Hurhia|589|134
+Hurnali|589|134
+Hori Bigha|238|135
+Horila|119|136
+Horeya|218|137
+Horakeredevarapura|283|138
+Horagantera Malige|283|139
+Hornayanroppa|283|140
+Hurrahi|119|60
+Huralihalli|283|141
+Hurakanahalli|284|142
+Huralihalli|24|143
+Horhatte|219|130
+Horikoppal|219|144
+Hurali Borasandra|24|145
+Huragalavadi|140|146
+Horalahalli|127|147
+Horavale|172|148
+Horatattanahalu|415|149
+Horbag|18|150
+Horulisal|18|151
+Hurlumakki|494|117
+Hurrahi|238|152
+Hurrahi|152|153
+Horil Bigha|123|154
+Hura Hajra|411|155
+Hurgurpara|457|156
+Horil Bigha|103|157
+Horil Bigha|123|158
+Horil Bigha|123|159
+Hurabai|376|160
+Huryandoddi|495|161
+Huralgere|170|162
+Huralihalli|170|163
+Horiyal|493|164
+Huradhalli|493|164
+Horasolai|116|165
+Horam Sibadih|218|166
+Hurhuri|81|167
+Horadag|81|168
+Horhap|81|169
+Hurdatoli|81|169
+Huringdag|81|169
+Hurua|81|169
+Hurlung|618|170
+Hurlung|446|171
+Hurda|395|172
+Hurlung|93|173
+Hurumda|93|174
+Hurundih|81|175
+Hurlung|455|176
+Hurpi|395|172
+Hurdag|589|177
+Horo|52|178
+Horilong|398|179
+Horilong Colliery|398|179
+Hurmur|110|180
+Hurdag|398|181
+Hurhuria|447|182
+Hur|398|183
+Hurtanrtola|398|183
+Huradtoli|399|184
+Hurmur|399|185
+Hurkutoli|447|182
+Horatanr|398|186
+Hurutoli|398|187
+Hurhad|399|188
+Hurhuri|81|189
+Haurutoli|395|190
+Hurangda|52|191
+Hurhuru|218|192
+Horomachatoli|218|193
+Hurangda|52|194
+Hurangda|455|195
+Huringdih|455|196
+Hor Lor|52|197
+Hurangda|455|196
+Hurdupsai|52|198
+Hurlajori|179|199
+Hurdurampur|179|200
+Horil Khap|119|201

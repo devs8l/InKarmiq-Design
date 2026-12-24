@@ -1,0 +1,283 @@
+|Uthukuli|Sarkaghat|Nakodar|Vazhapadi|Tuipang|Lanka|Palia|Mohanur|Jaisalmer|Shaker Chiktan|Kumbhalgarh|Jourian|Marh|Jammu West|Duni|Bangalore (South)|Raipur Rani|Prithvipur|Khurai|Mahroni|Badgaon Dhasan|Budaun|Derapur|Khargapur|Baldeogarh|Ghuwara|Bodla|Lunglei|Tapukara|Pangna|Karsog|Rampur|Barara|Tijara|Silwani|Jaisinagar|Deori|Todabhim|Babai|Ghoda Dongri|Jamai|Arvi|Sheopur|Bamori|Roorkee|Gautam Budh Nagar|Dehradun|Dhampur|Suar|Jhalrapatan|Aklera|Todaraisingh|Gandai|Hingoli|Iglas|Patiala|Mat|Baloda Bazar|Palari|Abhanpur|Etmadpur|Hathras|Rehli|Patharia|Panagar|Sirsaganj|Harrai|Chhapara|Mahavan|Barghat|Keolari|Kinwat|Ramtek|Sepau|Mania|Dhaulpur|Amritpur|Kolaras|Guna|Maksoodangarh|Kurwai|Jalesar|Chunar|Pichhore|Talbehat|Barshitakli|Ballia|Kandi|Hathnoora|Khanpur|Pali|Gudihatnoor|Panna|Chandla|Amla|Sausar|Fatehpur|Patti|Jaunpur|Amanganj|Meja|Dhanaura|Kaiserganj|Bahraich|Bakshi Ka Talab|Nawabganj|Chandpur|Thakurdwara|Tanda|Sultanpur|Hasanpur|Amroha|Mahmudabad|Mahagaon|Moradabad|Tilhar|Atrauli|Shahabad|Balrampur|Gonda|Tulsipur|Faizabad|Jaisinghpur|Akbarpur|Basti|Maharajganj|Chauri Chaura|Gola|Salempur|Marwah|Kishtwar|Lalganj|Etapalli|Mhow|Sillod|Gunderdehi|Paraswada|Firozpur|Balaghat|Gondiya|Amgaon|Baihar|Pendra|Bilaspur|Khairagarh|Janjgir|Barpali|Lawan|Mahasamund|Lakhimpur|Pangi|Aundhi|Rajsamand|Dera Gopipur|Basna|Rajim|Jangla|Chaupal|Saharanpur|Tyuni|Padmapur|Pauri|Sohela|Ramnagar|Thuamul Rampur|Dungarpur|Dewal|Bajpur|Ranikhet|Katiya|Sikanderpur|Paharpur|Faridpur|Bareilly|Dulhin Bazar|Nawadiha Bazar Nawadiha|Lawalaung|Kundapura|Sorab|Wankidi|Kashi Chak|Tan Kuppa|Gobindpur|Buggaram|Bakhri|Deo|Sonhaula|Pirpainti|Godda|Murarai II|Barh|Bagepalli|Pennagaram|Tirupathur|Gudiyatham|Anaicut|Thandrampet|Katpadi|Walajabad|Pollachi|Valparai|Paramathi Velur|Udumalaipettai|Madathukulam|Palojori|Chainpur|Herhanj|Chandwa|Simdega|Pakar Tanr|Agastheeswaram|Srivaikuntam|Krishnarayapuram|Kadayampatti|Salem West|Namakkal|Kolli Hills|Kalvarayan Hills|Tamar I|Manjhari|Parajang|Kendujhar Town|Pandapara|Sono|Giridih|Jujomura|Gochhapada|Phiringia
+Serekunda|GM||6
+Sherkot|301||4
+Sarkhej|352||4
+Sreekaryam|473||4
+Sarcelles|FR||4
+Sarakhs|IR||4
+Sarqant|KZ||4
+Sharqpur Sharif|PK||4
+Saraqib|SY||4
+Sarkisla|TR||4
+Sarkikaraagac|TR||4
+Searcy|US||4
+Sarkar Periyapalaiyam|629|1|3
+Saraktash|RU||3
+Sarka Ghat|143|2|2
+Sharakpur|193|3|2
+Sarkar Valappadi|70|4
+Sherak|160
+Serkawr|633|5
+Sarkher Basti|647|6
+Sarkharia|785
+Sarkhana|175|7
+Sarkar Valavandi|355|8
+Sarkari Tala|207|9
+Saraks|617|10
+Saerakhera|443|11
+Sarkampur|202|12
+Sarkampur|202|13
+Sar Rakwalan|202|14
+Sarka Jhonpara|26|15
+Sarakki|328|16
+Sarkpur|516|17
+Sarka|728|18
+Sarkhadi|73|19
+Sarkora|157|20
+Sarkakhera|29|21
+Sarki|295|22
+Sarkonda|464|23
+Sarkanpurpara|29|24
+Sarkanpur|29|24
+Sarkai|29|25
+Sarkana|286|26
+Sarekha|412|27
+Serkawn|375|28
+Sare Kalan|345|29
+Sara Khurd|345|29
+Ser Khurd|143|30
+Ser Kalan|143|30
+Sarkol|143|31
+Sharkot|53|32
+Sharkpur|344|33
+Sarkanpur|345|34
+Sarra Kalan|88|35
+Sarkhari|73|36
+Sarkhera|73|37
+Sarakari|88|35
+Sarra Khurd|88|35
+Serakar|441|38
+Sarrakesli|216|39
+Sarakwara|315|40
+Sareknadhana|285|41
+Sarkaspur|9|42
+Sara ka Para|421|43
+Sarkhera|228|44
+Sarkari Tahirpur|531|45
+Sharkpur|563|46
+Sarkhet|569|47
+Sarakthal|301|48
+Sarkara Chatru|301|48
+Sarkari|82|49
+Sarakua|198|50
+Sarkandi Khurd|198|51
+Sarkandiya|198|51
+Sarkandi Kalan|198|51
+Sarkobas|26|52
+Sarrakapa|743|53
+Sarkali|363|54
+Sarkoria|349|55
+Sharaqpur|789
+Sarkapra|104|56
+Sarkiriya|139|57
+Sarkipar|652|58
+Sarkipar|652|59
+Sarkhi|89|60
+Serkha|353|61
+Sarkoriya|349|55
+Sherkhan|602|62
+Sarra Kalan|73|63
+Sarkhari|274|64
+Sarkhandi|210|65
+Sarkh|470|66
+Sarekhadhana|285|67
+Sarekhatola|62|68
+Sarkund Khera|139|69
+Sarekha Kalan|62|70
+Sarekha Khurd|62|71
+Sarkhani|121|72
+Sarakha|481|73
+Sareki|440|74
+Sarkana|440|74
+Sarkholi|440|75
+Sarkankhera|440|76
+Serakhar|246|77
+Sarkhandi|57|78
+Sarkhandi|228|79
+Sarkhoh|228|79
+Serkhera|228|80
+Sarkhandi|12|81
+Sarkoria|602|62
+Sarkari|250|82
+Sarkohia|135|83
+Sarki Tapriyan|57|84
+Sarkhari|157|85
+Sarkinhi|350|86
+Sara Kota|332|87
+Sarekha|62|70
+Sarki|458|88
+Sarkoni|458|88
+Sherkhanpalli|678|89
+Sarkhandiya|198|90
+Sarkhari|157|91
+Sarakvai|354|92
+Sarkoha|107|93
+Sarakar|286|94
+Sarekadol|315|95
+Sarkikhapa|285|96
+Sarki|245|97
+Sarkhalpur|97|98
+Sarkoni|200|99
+Sarakar|107|100
+Sarkhandi|348|101
+Sharakpur|562|102
+Sarkitpur|336|103
+Sarkhanan|336|104
+Sarekha|62|71
+Sarkhun Purwa|154|105
+Sarkona|325|106
+Sarakthal|301|107
+Sarakthal Madho|301|48
+Sarkara Parampur|132|108
+Sarkara Khas|132|108
+Sarkara Karim|132|108
+Sarakthal|82|109
+Sarkunda|38|110
+Sarkundi Dih|38|110
+Sarkara|562|102
+Sarkara Khurd|562|111
+Sarkara Kamal|562|112
+Sarkari Mundi|562|112
+Sarkari Aziz|562|112
+Sarkhoia|47|113
+Sarkinhi|1|114
+Sarkai|132|115
+Sarkapur|60|116
+Sarak ka Nagla|349|117
+Sarkara|82|118
+Sarkahwa|463|119
+Sarkand|233|120
+Sarkahwa|463|121
+Sarkhilwa|248|122
+Sherkhanpur|38|123
+Sarkhane|461|124
+Sarkohia|319|125
+Sarkaiya|465|126
+Sarak Koiran|231|127
+Sarkara|231|128
+Sarkara|269|129
+Sarkund|585|130
+Sarkut|585|131
+Sarkan ka Pura|97|132
+Sarkhera|366|133
+Serkund|211|134
+Sarkheda|480|135
+Sarekha|653|136
+Sarekha Pateli|335|137
+Sher Khanwala|244|138
+Sarekha|335|139
+Serkatola|365|140
+Serka|365|140
+Sarkartola|365|141
+Sarekha|335|142
+Sarkhor|742|143
+Ser Kandhi|188|97
+Sarkanda|299|144
+Saraktalai|743|145
+Sarkhon|408|146
+Sarkadi|392|147
+Sarkhor|652|148
+Sarekel|417|149
+Saraktora|417|149
+Sarkhanpur|175|150
+Sarkund Adwar|288|151
+Sarkhera|747|152
+Sarkela|443|153
+Sarkikachhar|412|27
+Sarkapra Jhikka|188|154
+Sarkapra Uparla|188|154
+Sarkanda|417|155
+Sarkada|656|156
+Sharkeli|53|157
+Sarkali|53|158
+Sarkari Kumar|72|159
+Sarkari Shekh|72|159
+Ser Khera|569|160
+Sarkatpali|534|161
+Sarkiana|240|162
+Sarkanda|534|163
+Sarkari|82|109
+Sarkara|132|115
+Sarkanda|47|113
+Sarkauli|325|164
+Serkapai|190|165
+Sarken|258|166
+Sarkot|287|167
+Sarkara|452|168
+Sarkari|452|168
+Sarka|346|169
+Sarkarahi|232|170
+Sarkanda|332|171
+Sarea Khas|95|172
+Sarakpur|295|22
+Sarkara|101
+Sarkhara|322|173
+Sarkhara|322|174
+Sarkara|322|106
+Sarkuna|103|175
+Sarkahitola|110|176
+Serka|589|177
+Sarkandi|245|97
+Sarkal|494|178
+Sarekoppa|58|179
+Sarkepalli|707|180
+Sarkatti|119|181
+Sarkanda|238|182
+Sarkanda|119|183
+Sherkonda|690|184
+Sara Kothi|318|185
+Sarakar|338|186
+Sarkunda|314|187
+Sarkanda|314|188
+Sarkanda|396|189
+Sarakdanga|296|190
+Sarkatti|103|191
+Sherkhankote|491|192
+Sarakkayhalli|265|193
+Serkanur|722|194
+Sarakuppam|429|195
+Serakattupettai|429|196
+Serkanattam|430|197
+Serkadu|429|198
+Serkadu|431|199
+Sarkarporavipalaiyam|279|200
+Sarkarpathi|279|201
+Sarkar Kondalam|355|202
+Sarkarpudur|629|203
+Sarkar Kannadiputtur|629|204
+Sarkanda|557|205
+Sarkhi|447|206
+Serka|398|207
+Serak|398|208
+Saraktoli|395|209
+Sarkhutoli|395|210
+Sarakkalvila|187|211
+Serakulam|378|212
+Sarakkudikkiyur|490|213
+Serakapillaiyur|70|214
+Sarkar Gollappatti|70|215
+Sarkar Uduppam|355|216
+Sarkar Nattamangalam|355|216
+Sarkar Nattarmangalam|70|4
+Serkampalatti|355|217
+Serkkalur|719|218
+Sarakhtoli|81|219
+Sarkand|52|220
+Sarkishorpal|263|221
+Sarkudar|179|222
+Sarkadiha|179|223
+Sarkanda|549|224
+Sarakbad|235|225
+Sar Khand|68|226
+Sraki|402|227
+Srakipara|402|228

@@ -1,0 +1,33 @@
+|Raisen|Vidisha|Kargil|Jaipur|Fatehpur Pundri|Karsog|Barnala|Rampur Maniharan|Narwana|Chhata|Sahjanwa|Dhamtari|Rani|Chamba|Pushparajgarh|Narala|Kashipur|Gunupur|Bichiwara|Andar|Lakshmipur|Porumamilla|Nambiyur|Khuntpani
+Sanchor|204||4
+Shancheng|CN||4
+Sanchazi|CN||4
+Sanchuan|CN||4
+Sanchaba|GM||4
+San Chaung|MM||4
+Sanchez-Mira|PH||4
+Sanchi|88|1|3
+Shan Chaung|MM||3
+Sanchi|12|2
+Sanacha|617|3
+Sanchoti|208|4
+Sanch|607|5
+Shanachi|143|6
+Sancholi|64|7
+Sanchlu|72|8
+Sancha Khera|195|9
+Sancholi|139|10
+Sanchar|231|11
+Senchua|393|12
+Sanchori|109|13
+Sanch|288|14
+Sanchara|582|15
+Sana Chiching|190|16
+Sana Chekna|404|17
+Sana Achhava|404|18
+Sanchia|258|19
+Sanchipur|46|20
+Sanchaura|549|21
+Sancherla|278|22
+Senchelapalaiyam|489|23
+San Chiru|52|24

@@ -1,0 +1,139 @@
+|Gharghoda|Tirumakudalu Narasipura|Sangamner|Bhudargad|Jainagar|Dharwad|Akhnoor|Dataganj|Jalaun|Hosdurga|Shrigonda|Mohkhed|Karsog|Pachhad|Warud|Bakani|Jirapur|Kalamb|Sakti|Dhamdha|Bhokar|Ralegaon|Maregaon|Patan|Gotegaon|Mainpuri|Harrai|Chhapara|Zari Jamani|Shivpuri|Kalpi|Rajakhera|Dharni|Bhainsdehi|Athner|Tirodi|Lakhani|Bhiwapur|Chamorshi|Baberu|Rahatgarh|Atarra|Semaria|Pipariya|Huzur Nagar|Savner|Narsimhapur|Jabera|Tendukheda|Patera|Jabalpur|Meja|Mirzapur|Lakhnadon|Dhanora|Kamareddy|Bansi|Maharajganj|Belthara Road|Malegaon|Poundi Uproda|Mahasamund|Bagbahra|Churah|Chamba|Kurkheda|Mungeli|Takhatpur|Pithora|Tikken|Nuapada|Morang|Sarangarh|Attabira|Barapali|Banaharapali|Gaisilet|Rae Bareli|Gadiras|Sukma|Dammapeta|Udainagar|Nainital|Bareilly|Baheri|Nawabganj|Satwas|Panki|Tumakuru|Channagiri|Tirthalli|Fatehpur|Chandwara|Tarikere|Kadur|Bejjur|Somvarpet|Khaira|Hospet|Araria|Terhagachh|Kasba|Amdabad|Gogaon|Denkanikottai|Gundlupet|Itki|Khunti|Gomia|Bundu|Dumri|Jaridih|Silli|Torpa|Senha|Bariyatu|Raidih|Thethaitangar|Mandu|Harichandanpur|Satgawan|Gawan|Markacho|Birni|Charamal|Barkot|Kishorenagar
+Garges-les-Gonesse|FR||4
+Gragnano|IT||4
+Gharghoda|90|1|3||घरघोडा
+Gargeswari|127|2|3
+Gargzdai|LT||3
+Ghargaon|364|3
+Gargoti|169|4
+Gargi|594|5
+Garag|264|6
+Gargal|202|7
+Gargat Nagla|295|8
+Garhgawan|206|9
+Garaga|283|10
+Ghargaon|364|11
+Gargoti Temni|285|12
+Gargal|143|13
+Garghon|51|14
+Garegaon|479|15
+Garaghondi|285|12
+Garagaon|198|16
+Gargach|86|17
+Ghargaon|111|18
+Garhgorhi|754|19
+Garaghat|257|20
+Gargotwadi|121|21
+Gargoti|1|22
+Gargoti|1|23
+Garaghat|210|24
+Garaghat|120|25
+Gargai Kalan|146|26
+Gargai Khurd|146|26
+Garhagarh|285|27
+Garaghat|62|28
+Gargotipod|1|29
+Garaghat|57|30
+Garhgawan|206|31
+Gher Gadaria|440|32
+Garga Malur|479|33
+Garagohan|315|34
+Gargur|315|35
+Garragosai|335|36
+Garhegaon|313|37
+Gareghat|481|38
+Ghargaon|366|39
+Garg ka Purwa|330|40
+Garaghat|73|41
+Garg Purwa|330|42
+Ghargpur|330|42
+Gargantola|78|43
+Garaghat|216|44
+Gargantola|78|45
+Garhegaon|481|46
+Gargata|120|47
+Garaghat|274|48
+Garaghat|274|49
+Garaghat|274|50
+Garhagorakhpur|210|51
+Gargawan|348|52
+Gargeri|135|53
+Garhghatia|62|54
+Garaghat|62|55
+Gargul|685|56
+Gargajwa|359|57
+Gargatia|465|58
+Gargajpur|332|59
+Garegaon|482|60
+Garagoda|392|61
+Garaghat|392|61
+Garaghat|417|62
+Garaghat|417|63
+Gara Got|288|64
+Ghargaraon|288|65
+Gargara|366|66
+Garaghat|657|67
+Garaghat|299|68
+Garhgaon|417|69
+Garhgraon|143|70
+Gargarbahal|525|71
+Gargyam Dogri|174|72
+Gharaghati|755|73
+Gargardala|534|74
+Gargardala|534|75
+Gargarbahal|401|76
+Ghargharimal|534|77
+Gharghira Purwa|92|78
+Garga|658|79
+Gargargudem|658|80
+Gargi Lanka|689|81
+Garaghati|268|82
+Gargaon|124|83
+Garganja|322|84
+Gargaya|322|85
+Gargaya|322|86
+Garagaon|268|87
+Gargoriya|589
+Garhgaon|110|88
+Gargadkuppe|24|89
+Garaga|438|90
+Gergal|58|91
+Garaga|58|91
+Ghargoha|238|92
+Garagargi|594|93
+Garagadahalli|284|94
+Garagadahalli|284|95
+Garginbailu|283|10
+Geragudem|707|96
+Garagandur|172|97
+Gargonr|549|98
+Garaga|761|99
+Gargaddi|373|100
+Gargaon|414|101
+Gargata|94|102
+Gheragaon|411|103
+Garaghat|529|104
+Gergur|487|105
+Garaganhalli|493|106
+Gargaon|81|107
+Gargaon|618|108
+Geragoratoli|446|109
+Ghargrabera|81|110
+Garga|235|111
+Gargarkochatoli|446|112
+Gargaon|81|113
+Garganji|618|114
+Garhgaon|399|115
+Gargoma|398|116
+Gargarlungra|447|117
+Gargarbahar|395|118
+Gargali|632|119
+Gargadbahal|179|120
+Gargahia|594|121
+Gargi|235|122
+Garagdiha|594|123
+Geragi|594|123
+Garaguru|235|124
+Gargadbahal|68|125
+Gargadbahal|599|126
+Gargadbahal|553|127

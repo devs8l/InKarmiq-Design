@@ -1,0 +1,81 @@
+|Shamli|Chhibramau|Etawah|Saharanpur|Bhanupratappur|Budaun|Kaimganj|Kurai|Farrukhabad|Sahawar|Ghazipur|Karhal|Gyanpur|Aurai|Bhadohi|Handia|Purwa|Biswan|Mahmudabad|Ikauna|Bhinga|Mohanlalganj|Gauriganj|Malihabad|Sidhauli|Bisalpur|Rudauli|Gonda|Milkipur|Lambhua|Jaisinghpur|Kadipur|Harraiya|Allapur|Azamgarh|Ajnala|Mukerian|Sihunta|Palampur|Haripur|Dera Gopipur|Bassi|Mahasi|Morwa Hadaf|Machhor|Pach Deuri|Dhaulchhina|Bisauli|Baheri|Amariya|Nawabganj|Bareilly|Faridpur|Tilhar|Kargahar|Ghoghardiha|Marauna|Misrikh|Terhagachh|Barhara|Baisi|Murarai I|Shahabad|Mohammdi|Mitauli|Sarath|Tisri
+Harare|ZW||7
+Harar|ET||5
+Harare Western Suburbs|ZW||3
+Harhar Fatehpur|699|1
+Harharpur|471|2
+Harharpur|249|3
+Harara Kheri|72|4
+Harharpani|394|5
+Harharpur Narsinghpur|295|6
+Harharpur|246|7
+Harharpur|62|8
+Harharpur|246|9
+Harharpur|612|10
+Harhari|236|11
+Harer|146|12
+Harharpur|467|13
+Harharpur|467|14
+Harharganj|467|13
+Harharpur|467|15
+Harharpur|348|16
+Harara|20|17
+Harharpur|47|18
+Hararmau|47|19
+Harharpur|47|19
+Harharpur|358|20
+Harharpur Bazar|358|21
+Harharpur|358|21
+Harharpur Patsa|154|22
+Harharpur|700|23
+Harharpur|154|24
+Harharpur|47|25
+Harharpur|101|26
+Harharpur|248|27
+Harhara Chak|233|28
+Harharpur|248|29
+Harharpur|38|30
+Harharpur|38|31
+Harharpur|38|32
+Harharpur|319|33
+Hararidih|461|34
+Harharpur|337|35
+Harar Khurd|342|36
+Harar Kalan|342|36
+Harar Rajputan|342|36
+Hararbara|215|37
+Harar Ghat|288|38
+Hararpat|188|39
+Harar|188|40
+Harar|188|41
+Harari ki Dhani|208|42
+Harari|208|42
+Harera Ghat|336|43
+Harera|108|44
+Harara|346|45
+Hararwa Kalan|232|46
+Harara|346|47
+Harharpur|295|48
+Harharpur|322|49
+Harharpur Bahirua|322|49
+Harharpur Dhora|101|50
+Harharpur Chaudhri|322|51
+Harharpur Hasan|101|50
+Harharpur|322|52
+Harharpur Hajipur|322|53
+Harharpur Matkala|322|51
+Harharpur Simra|60|54
+Harharpur Taluka Madhpuri|60|54
+Hararampur|76|55
+Harari|152|56
+Harari|371|57
+Harharpur|47|58
+Hararia|414|59
+Hararahi|94|60
+Harharia|94|61
+Hararampur|296|62
+Harharpur|220|63
+Harharpur|175|64
+Harharpur|175|65
+Harerakha|557|66
+Harhara|235|67

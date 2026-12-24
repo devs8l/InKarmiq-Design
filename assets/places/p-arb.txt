@@ -1,0 +1,63 @@
+|Baduria|Kotkhai|Gangakhed|Tuljapur|Pithora|Bemetara|Mungeli|Jalesar|Khaga|Banda|Jamai|Gonda|Balrampur|Mankapur|Basti|Tanda|Maharajganj|Kunda|Pithampur|Dongargarh|Sagar|Raigarh|Kasimkota|Dhariawad|Katkamsandi|Udupi|Nargund|Byadgi|Honnali|Nelamangala|Bangalore (North)|Harpanahalli|Karkal|Beltangady|Bhadravathi|Bantwal|Chitradurga|Holalkere|Tarikere|Misrikh|Yellapura|Barhara|Rampurhat I|Dharmasala|Kollegal|Kolar|Thirumayam|Itamati|Sono|Tikabali
+Arabkir|AM||5
+Arba Minch|ET||5
+Arabi|ET||5
+Arbroath|GB||4
+Ar Rabiyah|KW||4
+Arbutus|US||4
+Arbutus Ridge|CA||3
+Arbatache|DZ||3
+Arbalia|505|1
+Arbal|53|2
+Arbujwadi|106|3
+Arabali|111|4
+Arbichapmangaon|417|5
+Arabandha|655|6
+Arabandha|657|7
+Arabgarh|250|8
+Arabganj|245|9
+Arbai|330|10
+Arebas|285|11
+Arbarwa|233|12
+Arbarwa|463|13
+Arbaraha|233|12
+Arbarwa|233|14
+Arbapur|319|15
+Arabpur|461|16
+Arbarhawa|465|17
+Arbar ka Purwa|97|18
+Arabakapura|266|19
+Arbira|84|20
+Araballi|58|21
+Arbahal|90|22
+Arabupalem|735|23
+Arbara|497|24
+Arabhusai|218|25
+Arabi|494|26
+Arban|476|27
+Arabgond|475|28
+Arabagatte|438|29
+Arebammanhalli|329|30
+Arebannimangala|328|31
+Arebasapuram|761|32
+Arbi|494|33
+Arabi|276|34
+Arabilache|58|35
+Arebettu|276|36
+Arabbi|276|34
+Arabugatte|283|37
+Arabagatte|283|38
+Arabala|284|39
+Arabganj|47|40
+Arbail|18|41
+Arbana Chakla|94|42
+Arabuni|296|43
+Araboni|296|43
+Arabal|579|44
+Arbeikere|493|45
+Arabikottanuru|170|46
+Arabikere|493|45
+Arbutapuram|96|47
+Arbandh|555|48
+Arbaria|549|49
+Arabaka|402|50

@@ -1,0 +1,414 @@
+|Kesaria|Shahapur|Karanpur|Bharuch|Bikaner|Munipally|Sapotra|Nilanga|Honavar|Latur|Tal|Nandgaon|Biloli|Sakri|Kankavli|Ladpura|Shamshabad|Patancheru|Ramchandrapuram|Gudhagorji|Saha ST|Barara|Thanesar|Prithvipur|Kurwai|Jalalabad|Bidhuna|Rasulabad|Sandila|Kurhani|Doom Dooma|Ramgarh|Shamli|Dhamangaon Railway|Meerut|Sadulshahar|Kumbhalgarh|Rampura Phul|Nasirabad|Kareda|Gangrar|Gidderbaha|Tantoli|Kotri|Dehradun|Rampur|Aonla|Kekri|Khair|Parli|Gangakhed|Omarga|Gabhana|Kiraoli|Kalburgi|Muddebihal|Lingsugur|Durg|Mukhed|Arvi|Mat|Hathras|Sirsaganj|Mahur|Aliganj|Sarmathura|Chevella|Kamptee|Shabad|Kurai|Chhibramau|Mainpuri|Koil|Thipparthy|Atrauli|Kasganj|Jajireddygudem|Neredugommu|Buxwaha|Phulpur|Lalganj|Bijawar|Seondha|Karera|Khamgaon|Rehatgaon|Rajnagar|Chand|Jhansi|Zamania|Chikhaldara|Murtijapur|Barshitakli|Robertsganj|Naugarh|Kharaundhi|Bhagwanpur|Sawali|Naraini|Banda|Jevargi|Darwha|Khaniyadhana|Lonar|Suryapet|Jirapur|Hungund|Karhal|Kishni|Mauganj|Fatehpur|Sirathu|Mariahu|Sadar|Handia|Ghorawal|Chitrangi|Machhlishahr|Sarojani Nagar|Purwa|Bahadurgarh|Mahmudabad|Kaiserganj|Colonelganj|Adhaura|Nawabganj|Mohanlalganj|Maharajganj|Sirauli Gauspur|Nagpur Rural|Samudrapur|Jaspur|Nagbhid|Gauriganj|Khaga|Osmanabad|Manikpur|Bakshi Ka Talab|Sidhauli|Sambhal|Gunnaur|Mahagaon|Rudauli|Shahabad|Bilsi|Dharpally|Bironkhal|Bhanpur|Bansi|Bikapur|Gangadhara|Harraiya|Bhiti|Akbarpur|Tanda|Muhammadabad Gohna|Jakhania|Kunda|Khalilabad|Sahjanwa|Maunath Bhanjan|Kasya|Ghazipur|Manpur|Drabshalla|Raniganj|Soraon|Allahabad|Mukerian|Bhavra|Barwani|Yevla|Sawer|Patan|Budhana|Kapurthala|Mhow|Bhagwanpura|Dongargarh|Bhatgaon|Malihabad|Desaiganj Vadasa|Sitapur|Kurkheda|Jawali|Ambagarh|Nagrota Bagwan|Dhira|Masuda|Beawar|Vijaynagar|Pathariya|Majheen|Padhar|Bassi|Basna|Rajim|Bindranavagarh Gariyaband|Jahazpur|Jhalod|Sajjangarh|Boden|Ramchandrapur|Tarana|Bahin ST|Saraipali|Satpuli|Dhanaura|Debai|Hemgir|Bheden|Mahasi|Ramnagar|Salon|Tiloi|Dwarakatirumala|Chandarlapadu|Ambadala|Muniguda|Kotagarh|Bakavand|Darbha|Yerrupalem|Kankipadu|Kollipara|Gummalakshmipuram|Konta|Gadiras|Seethampeta|Etcherla|Biaora|Santrampur|Artuna|Anandpuri|Koilwar|Rani|Thandla|Petlawad|Kavant|Jhabua|Goh|Karpi|Raipur|Peesangan|Narkatiaganj|Kuwaria|Bhim|Bhilwara|Dhariawad|Bisauli|Meerganj|Idar|Ekma|Amariya|Bareilly|Faridpur|Tilhar|Ballia|Piro|Jagdishpur|Daudnagar|Imamganj|Hamirpur|Ariari|Hosanagara|Mangalore|Sorab|Shikaripura|Haveri|Tumakuru|Nelamangala|Tirthalli|Karkal|Sringeri|Harsud|Beltangady|Tarikere|Chikmagalur|Pombhurna|Harpanahalli|Gora Bauram|Hasanpur|Piriyapatna|Channarayapattana|Mysuru|Chautham|Sangrampur|Sikandra|Misrikh|Ramagiri|Ankola|Siddhapura|Madanpur|Gaya Town|Harlakhi|Kahalgaon|Maker|Dighwara|Mandro|Taljhari|Litipara|Mahua|Rajgir|Patepur|Yawal|Gajwel|Markook|Jokihat|Mohammdi|Hardoi|Vidyapati Nagar|Malur|Bangarapet|Thottambedu|Tiruttani|Bhavani|Nagri|Ormanjhi|Erki Tamar II|Peterwar|Sonua|Raidih|Simaria|Manora|Jashpur|Thethaitangar|Laikera|Ponnamaravathi|Kuchai|Gobindpur Rajnagar|Kanjipani|Fategarh|Sarankul|Tati Jhariya|Dhanwar|Kusheshwar Asthan|Birni|Mahulpalli|Jamankira|Debagarh|Tikaetpali|Phulabani
+Qasr Bin Ghashir|LY||5
+Ksar El Kebir|MA||5
+Kasrawad|529||4
+Kasaragod|515||4
+Ksar el Boukhari|DZ||4
+Ksar Chellala|DZ||4
+Qasr-e Qand|IR||4
+Caserta|IT||4
+Qasr al Qarabulli|LY||4
+Ksar|MR||4
+Ksar Hellal|TN||4
+Kasserine|TN||4
+Kesariya|95|1|3
+Kasara|32|2|3
+Kesrisinghpur|242|3|3
+Keesara|682||3|T
+Cesario Lange|BR||3
+Qasr-e Shirin|IR||3
+Casarano|IT||3
+Qasr Khiyar|LY||3
+Keshrol|311|4
+Kesardesar|300|5
+Kesaram|678|6
+Kaserh|441|7
+Kasarsirsi|367|8
+Kasarkod|18|9
+Kasarjaola|367|10
+Kasari|80|11
+Kasari|482|12
+Kesaralli|121|13
+Kasare|262|14
+Kasarda|368|15
+Kasar|167|16
+Kasaram|376|17
+Kasaram|678|18
+Kasareddipalli|678|19
+Keshripura|196|20
+Kesri|344|21
+Kaserla Kalan|344|22
+Kaserla Khurd|344|22
+Kaserla|161|23
+Keshriganj|728|24
+Kesarganj|12|25
+Keseri Khurd|60|26
+Keseri Kalan|60|26
+Kashera|462|27
+Kesripur|464|28
+Khasraul|220|29
+Kesrawandih|128|30
+Keseruguri|391|31
+Keseruguri Gaon|391|31
+Kesroli|345|32
+Kesroli Ka Bas|345|32
+Kaserwa Khurd|699|33
+Kaserwa Kalan|699|33
+Kasarkhed|479|34
+Kaserukhera|136|35
+Kesra Dhani|242|36
+Kesar|443|37
+Kesar Singhwala|310|38
+Kesarpura|351|39
+Kesarpura|308|40
+Kaseri|282|41
+Kesharpura|282|41
+Kesar Singhwala|478|42
+Kesarpura|351|43
+Kesarpura|308|44
+Kesarwala|569|45
+Kesarpur|82|46
+Kesarpur|322|47
+Kesarpura|351|48
+Kesripur|349|49
+Kasarwadi|297|50
+Kasarwadi|106|51
+Kasarajavalaga|111|52
+Kaseru|349|53
+Kasar Balkund|367|8
+Kesariya Nagla|353|54
+Kesarhatti|229|55
+Kesaratti|302|56
+Kesaratti|91|57
+Kasaridih|257|58
+Kasarwadi|121|59
+Kasrali|121|13
+Kasarkheda|9|60
+Kasera|139|61
+Keshargarhi|602|62
+Kesri|470|63
+Kasarpeth|121|64
+Kesarpur|250|65
+Kashariyapura|440|66
+Kesaram|376|67
+Khasara|481|68
+Kesaram|376|69
+Kesardiya|62|70
+Kashari|471|71
+Kesarpur|146|72
+Kaseri|349|73
+Kesrajpalli|122|74
+Kaser|349|75
+Kaseri|612|76
+Kasarlapad|675|77
+Kasarajupalli|122|78
+Kasera|286|79
+Kasrawi|348|80
+Kasara|337|81
+Kasrawa|337|81
+Kasar|286|82
+Kaserua|270|83
+Kasra|57|84
+Kasarkhed|293|85
+Kasarni|535|86
+Kesaripura|286|87
+Kesari|544|88
+Kesaripur|197|89
+Kesarwa|794
+Kaserapokhra|236|90
+Kesarpur|479|91
+Kasarkhed|350|92
+Kasarkhed|350|93
+Kasari|624|94
+Kesar|566|95
+Kaserwa|458|96
+Kaser|544|97
+Kesargaon|587|98
+Kesarwahi|587|98
+Kesarwa|330|99
+Kesriya Purwa|330|100
+Kasarbhosgi|229|101
+Kesarpur|1|102
+Kasera|57|103
+Kasari|293|104
+Kasrabad|675|105
+Kesaram|675|105
+Kesarpura|86|106
+Kesarbhavi|492|107
+Kesarpenti|492|107
+Kesripur|146|108
+Kesripur|146|109
+Kesara|78|110
+Kesarwa|245|111
+Kasari|558|112
+Kaseru|200|113
+Kesaripur|13|114
+Kasari|348|115
+Kasari|624|116
+Kasar|622|117
+Kaserwa|200|118
+Khasarwara|154|119
+Kasrohi Khera|20|120
+Kasror|20|120
+Kesri Khera|20|120
+Kasar|606|121
+Kesarwara|47|122
+Kesarpur|336|123
+Keshri Singh|233|124
+Kesraura Khurd|544|125
+Kesraura Kalan|544|125
+Kesaria|325|126
+Kesari Khera|154|127
+Kesri Khera|92|128
+Kesar Khera|92|128
+Kasrela|325|129
+Khasarmari|481|130
+Kasarpeth|9|131
+Kesaripur|452|132
+Kasrawan|92|128
+Kasarala|587|133
+Kasrawan|700|134
+Kasraon|245|135
+Kaseruwa|245|135
+Kasarwari|111|136
+Kesar Pada|567
+Kaseruva|565|137
+Keshrawan|154|138
+Kesarmau Kalan|154|138
+Kesripur|47|139
+Kesarmau Khurd|154|138
+Kaserua|702|140
+Kesarpur|702|141
+Kasar Behela|1|142
+Kasreta|245|135
+Kasari|248|143
+Kesarpur|82|144
+Kasera|295|145
+Kesarpur|295|145
+Kesaram|115|146
+Kasartakhet|240|147
+Kesrinagar|319|148
+Khesrahi|359|149
+Khesraha|359|149
+Kaserwa Buzurg|248|150
+Kaserwa Khurd|248|150
+Kasaram|182|151
+Kesaria|319|152
+Kasrha|461|153
+Kaserua|461|154
+Kesrai|319|152
+Keshra|461|155
+Kasari|466|156
+Kesarua|236|157
+Khasraupur|461|155
+Kashar|97|158
+Kesri|634|159
+Kasraul|231|160
+Kasra|466|161
+Kesrari Gidha|360|162
+Kasarpur|236|163
+Kaseru|559|164
+Kashra|585|165
+Kaserua|97|166
+Kasari|348|167
+Kasari Masari|348|168
+Kasrawa Kalan|348|80
+Kasrawa Khurd|348|80
+Kasraon|215|169
+Kesrid Ka Phata|580|170
+Kasaravad|532|171
+Kasarkhed|482|172
+Kesripura|211|173
+Kesra|257|174
+Kaserwa|129|175
+Kesarpur|185|176
+Kesarbardi|211|177
+Kasarpura|529|178
+Kasari|84|179
+Kesra|755|180
+Kesripur|220|29
+Kesripur|154|181
+Kasari|366|182
+Kasrela Deoria|47|183
+Kesaria|47|183
+Kasari|366|184
+Kasarbori|366|184
+Kasrali|188|185
+Kesritola|747|186
+Khas Ronkhar|188|187
+Khas Rajiana|188|187
+Khas Rajhun|188|188
+Kesarpura|351|189
+Kesarpura|351|190
+Kesarpura|351|191
+Kesarua|657|192
+Kasar|188|193
+Kashara|143|194
+Kesharpura|208|195
+Kesritola|417|196
+Kaserudih|656|197
+Kasarwai|656|198
+Kaseru|656|198
+Kesarpura|308|199
+Kesarphaldia|409|200
+Kasarwari|326|201
+Kesrajpur|525|202
+Kasraia|651|203
+Kaseru Bagsar|136|35
+Kesarpur Nipania|21|204
+Kaserwa Khera|609|205
+Kesratal|417|206
+Kesarpur|240|207
+Kesra|562|208
+Kaserwa|562|208
+Kaser Kalan|294|209
+Kaser Khurd|294|209
+Kesarjhima|37|210
+Kesripali|534|211
+Kesri Purwa|336|212
+Kesripur|325|111
+Kesaripur|325|213
+Kesarpur|325|213
+Kesaria Khurd|92|214
+Kesaria Kalan|700|215
+Kasaranenivarigudem|741|216
+Kasarabada|750|217
+Kesar|404|218
+Kesarapadu|404|219
+Kesariguda|402|220
+Khas Rampal|320|221
+Kesarpal|320|222
+Kasaram|178|223
+Kasaravanilanka|164|224
+Kasaranenivaripalem|227|225
+Kesari|753|226
+Kasaram|658|227
+Kasarpara|658|228
+Kesarijodu|753|229
+Kesaraopeta|40|230
+Kasaram|178
+Kesaram|178
+Keshriyabeh|86|231
+Kesarpara Muwara|662|232
+Kesarpur|326|233
+Kesharpura|326|234
+Khesrahiya|305|235
+Kesargarh|109|236
+Kasarpura|199|237
+Kasarbarli|199|238
+Kasarwar|667|239
+Kesaria|199|240
+Keshar Bigha|338|241
+Kesar Bigha|639|242
+Kesarpur|109|243
+Kesarpura|351|244
+Kesaria|105|245
+Kesharpura|308|243
+Kesarpura|443|246
+Kesarpura|443|247
+Kesharpura|308|248
+Kesarpura|497|249
+Kaser Gataia|295|250
+Kesarpur|322|251
+Kesarpur|74|252
+Kesari|66|253
+Kesarpur Sahrai|101|254
+Kesarpur|322|255
+Kesarpur|322|256
+Kasrak|60|257
+Kesarua|332|258
+Kaser|305|259
+Kesari|305|260
+Kesrarhi|338|261
+Khesra|238|262
+Keshri ka Dera|223|263
+Kasar|459|264
+Kesre|58|265
+Kesargadde|276|266
+Kasaraguppe|58|267
+Kesarukatte|58|268
+Kesrhalli|475|269
+Kesarimadavu|24|270
+Kasargatta|329|271
+Kesare|58|265
+Kasaravalli|58|272
+Kesarkonda|58|272
+Kesrani|494|273
+Kesare|58|272
+Kesarakodagi|284|274
+Kasrawad|253|275
+Kasralli|276|276
+Kesarkoppa|284|277
+Kesarike|284|278
+Kasargata|587|279
+Kasargata Tola|587|279
+Kesarahalli|761|280
+Kasraund|273|281
+Keshrora|69|282
+Kesarkere|127|283
+Kasaranhalli|219|284
+Kesare|127|285
+Kasraiya|413|286
+Kasraiya|130|287
+Khesartola|549|288
+Kesripur|47|289
+Kesaram|680|290
+Kesarmane|18|291
+Kesranikop|18|292
+Kesrala|18|292
+Khesar|338|293
+Kesru Dharampur|238|294
+Kasera|152|295
+Kaseratol|152|295
+Kasera|784
+Kasri|314|296
+Kesritola|66|297
+Kesarpur|66|298
+Kasari|456|299
+Kasari|456|300
+Kesripahar|457|301
+Khesrahia|15|302
+Kesri Bigha|123|303
+Khesrahi|15|304
+Kasarkheda|205|305
+Kasaram|677|306
+Kasareddipalli|677|307
+Kesarra|373|308
+Kasrawar|175|309
+Kasrawan Purwa|220|310
+Kasrawan|220|310
+Kasari|220|310
+Khesraha|69|311
+Kesargeri|170|312
+Kesaranhalli|170|313
+Kasaram|759|314
+Kasarajupeta|422|315
+Kesarimangalam|489|316
+Kesaro|81|317
+Kesarbera|81|318
+Kesaribera|618|319
+Kasrabera|446|320
+Kasruan|52|321
+Kesratoli|447|322
+Kasari|589|323
+Kasera|454|324
+Kesratoli|454|325
+Kesra|454|325
+Kesra|447|322
+Kesartoli|395|326
+Kesarbud|401|327
+Kesarappatti|96|328
+Kasrauli|455|329
+Keshargaria|455|330
+Kesra|179|331
+Kesharsingh|555|332
+Kesarpur|555|333
+Kesra|218|334
+Khesarma|235|335
+Khesraha|273|336
+Khesra|235|337
+Kesarbudi|68|338
+Kasara|68|339
+Kasarloi|599|340
+Kasara|37|341
+Kesaripara|402|342

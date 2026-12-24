@@ -1,0 +1,183 @@
+|Shimla Rural|Pen|Zawlnuam|Sechu Zubza|Falakata|Mahidpur|Kargil|Bhogaon|Rasulabad|Daspur II|Chachyot|Sardulgarh|Taranagar|Drugmulla|Faridkot|Deha|Taklech|Chaupal|Pahari|Kalsi|Jaisinagar|Poshina|Goriwala ST|Jhadol|Hardwar|Amber|Dhanaulti|Dhampur|Rampur|Jirapur|Rupbas|Kupwara|Bulandshahr|Kiraoli|Devadurga|Yelal|Kelapur|Porsa|Shahabad|Lateri|Akbarpur|Jasrana|Gaurihar|Jakhania|Chandauli|Dandai|Garhwa|Khaniyadhana|Narsimhapur|Aurai|Lalganj|Mahmudabad|Bakshi Ka Talab|Powayan|Dalmau|Surankote|Gonda|Harraiya|Faizabad|Tanda|Jalalpur|Basti|Ghanghata|Muhammadabad Gohna|Allapur|Naugarh|Kunda|Rudrapur|Doda|Ghagwal|Kathua|Teonthar|Billawar|Basohli|Dharkalan|Sindkhede|Patti|Mahasamund|Sidhauli|Biswan|Lalpur Thana|Marwahi|Pendra Road Gorella|Pathariya|Tilda|Jaipur|Sanganer|Mori|Hasanpur|Mahasi|Ramnagar|Salon|Chodavaram|Devarapalle|Bhim|Haldwani|Ramgarh|Nainital|Vijaynagar|Bhorey|Kanda|Baheri|Faridpur|Pratappur|Peddapappur|Tumakuru|Doddaballapura|Devanahalli|Bangalore (East)|Kudligi|Muhra|Krishnarajpet|Channarayapattana|Nagamangala|Pattikonda|Santrampur|Misrikh|Kishanganj|Rupauli|Krityanand Nagar|Barari|Dariapur|Dhuraiya|Magadi|Kalasapadu|Sidhout|Bangarapet|Karimangalam|Chamrajnagar|Uthukuli|Pollachi|Dharapuram|Madathukulam|Dasapalla|Torpa|Shaligram Ram Narayanpur Hunterganj|Jagannathpur|Panki|Bariyatu|Kurdeg|Simdega|Jaldega|Dindiguleast|Tiring|Baria|Nayagarh Sadar|Parajang|Gande|Subalaya|Jotana
+Zhaotong|CN||6
+Jutiapa|GT||5
+Joetsu|JP||5
+Zoetermeer|NL||5
+Zottegem|BE||4
+Juatuba|BR||4
+Zhutuo|CN||4
+Zhutang|CN||4
+Juticalpa|HN||4
+Zutphen|NL||4
+Jothari|258||3|T
+Jutou|CN||3
+Jutogh|53|1|2||जुतोघ
+Zotirpada|369|2|2
+Zotlang|474|3
+Jotsema|171|4
+Joteswar Hat|705|5
+Jotawad|21|6
+Zuti|617|7
+Jot|146|8
+Jot|464|9
+Jot Ghanashyam|502|10
+Jhaot|143|11
+Jotana Khurd|517|12
+Jothra|280|13
+Joata|641|14
+Jhotiwala|247|15
+Jot|53|16
+Jotudhar|53|17
+Jotla|53|18
+Jothal|53|16
+Jotri Pipal|312|19
+Jotripahari|312|19
+Jutiyaya|569|20
+Jotpur|73|21
+Jotasen|74|22
+Jhoti Khera|49|23
+Jotana|23|24
+Jotigarh|531|25
+Jaota|208|26
+Jhoti|33|27
+Jot Hema|301|28
+Juthia|82|29
+Jutiyakheri|86|30
+Jotrauli|312|31
+Joata|641|32
+Jot Rohallahbas|312|19
+Jot Gomati|312|19
+Jot Sadaruddin|312|19
+Jot Dariya|312|19
+Jot Gulab|312|19
+Jauth|294|33
+Jautana|353|34
+Jutamaradi|91|35
+Jutpalle|676|36
+Jhotingdharapod|1|37
+Jautai|131|38
+Jothupur|220|39
+Jaoti|12|40
+Jotish|464|41
+Jotpur|470|42
+Jutela|286|43
+Jhotna|236|44
+Jutthipur|566|45
+Jhotar|458|46
+Juti|458|47
+Jhutri|57|48
+Jotkhera|120|49
+Jot Pasian Kalan|467|50
+Jot Pasian Khurd|467|50
+Jhotharha Khera|92|51
+Jotpur|47|52
+Joti|154|53
+Jotpur|154|53
+Jhotupur|60|54
+Jutiamau|92|55
+Jhotianwali|611|56
+Jotia|233|57
+Jot Bakhsh|319|58
+Jot Asre|319|58
+Jotkhipur|319|58
+Jotia|248|59
+Jot Afzal|461|60
+Jot Awasthi|461|60
+Jot Dharamdas|461|60
+Jotipur|461|61
+Jot Puranpur|319|62
+Jot Kalan|634|63
+Jot Kalu|634|63
+Jutkhapur|634|63
+Jotpahar|466|64
+Jotpur Julahpur|461|65
+Juthahi|359|66
+Jot ka Purwa|97|67
+Jot Khajuha|269|68
+Jot Bankat Dudhnath|269|68
+Jot Semrauna|269|68
+Jhota|581|69
+Jutwal|597|70
+Jothana|180|71
+Jhotia|78|72
+Jutha|180|73
+Jhuta|180|74
+Jhutiali|523|75
+Jhotvada|262|76
+Joti Shahwala|524|77
+Jeotara|417|78
+Jeoti|47|79
+Jotpur|47|80
+Jotpur|657|81
+Juathal|742|82
+Jotipur|742|83
+Jota|657|84
+Jota|89|85
+Jhotwara|208|86
+Jothranwala|208|87
+Jotlu|53|1
+Jutar|17|88
+Jhotha|562|89
+Jot Chandpara|336|90
+Jotpur|325|91
+Jot Bhadai Airedth|92|92
+Juttada|735|93
+Juttadavanipalem|735|94
+Jutia ka Gudha|443|95
+Jhotial Khatta|124|96
+Jhutia|124|97
+Jhutia|124|98
+Jhutpur|124|96
+Jhutha ka Baria|351|99
+Jotsi Tola|232|100
+Jhutoli|450|101
+Jotpur|322|102
+Jotpur|322|103
+Jotdih|589|104
+Juturu|341|105
+Jotomaranhalli|24|106
+Jotipur|329|107
+Juttanhalli|329|108
+Jotipur|328|109
+Juttulingayyanahalli|761|110
+Jota|238|111
+Jothanapura|140|112
+Juttanahalli|219|113
+Juttanahalli|140|114
+Juturu|162|115
+Jotangia|662|116
+Jotpur|47|117
+Jotaili|372|118
+Jhauatola|94|119
+Jotlakhai|94|120
+Jotramrai|411|121
+Jhauatola|66|122
+Jotha|550|123
+Jot Purwa|220|39
+Juttanahalli|495|124
+Jotivaripalle|278|125
+Joti|278|126
+Jotanpalli|170|127
+Jothipatti|265|128
+Jotigaudanapura|493|129
+Jothipalaiyam|629|130
+Jottampatti|279|131
+Jotiyampatti|629|132
+Jottampatti|629|133
+Jhutamara|555|134
+Jotratoli|618|135
+Jutha|589|136
+Joteasai|52|137
+Jotang|110|138
+Juthatanrtoli|398|139
+Jotatoli|395|140
+Jototoli|395|141
+Jototoli|395|142
+Jottampatti|488|143
+Jutta|138|144
+Jothpur|179|145
+Jautukapatna|555|146
+Jautukoposi|263|147
+Jotpur|235|148
+Jotesingha|635|149
+Jotana|147|150

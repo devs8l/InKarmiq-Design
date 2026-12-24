@@ -1,0 +1,369 @@
+|Dodamarg|Raikot|Parbatsar|Hoshiarpur|Basia|Ispur|Rohat|Chittaurgarh|Manali|Basheerabad|Pokaran|Sepau|Datia|Sridungargarh|Lunkaransar|Beri Pattan|Bari Brahamana|Narnaul|Sunni|Kotdwara|Bangalore (North)|Khurai|Budaun|Dataganj|Kishni|Shahabad|Kannauj|Jaipur|Bidhuna|Rawti|Rampura|Safidon|Gurugram|Tapukara|Chachyot|Fatehabad|Assandh|Neemrana|Karsog|Abohar|Nirmand|Solan|Kotputli|Thanagazi|Kishangarh Bas|Alwar|Lachhmangarh|Najibabad|Bijnor|Begamganj|Niwai|Gharaunda|Nakur|Un|Vijaynagar|Ramganj Mandi|Bhim|Jagraon|Ludhiana West|Jansath|Dadri|Khekada|Salumbar|Reodar|Aonla|Todaraisingh|Bulandshahr|Kheragarh|Bhawanigarh|Chamkaur Sahib|Iglas|Gabhana|Chhata|Kiraoli|Hardibazar|Sakti|Arjunda|Nagri|Sahaspur Lohara|Devkar|Durg|Etmadpur|Homnabad|Agra|Sasni|Narayanpet|Patiyali|Chowdapur|Kaimganj|Katangi|Mania|Ghatigaon|Farrukhabad|Amritpur|Nagina ST|Firozpur Jhirka|Kolaras|Shahbad|Bairad|Sawayajpur|Raghogarh|Sikandra Rao|Tundla|Firozabad|Peddavoora|Batiyagarh|Buxwaha|Nizamabad|Rajakhera|Morena|Bah|Mugalsarai|Seondha|Bhitarwar|Jakhania|Jhansi|Indergarh|Bhimpur|Waraseoni|Dudhi|Gyaraspur|Nampally|Bansur|Kandukur|Bachannapet|Rahatgarh|Sagar|Raniganj|Shahganj|Badlapur|Mariahu|Jaunpur|Lalganj|Loharu|Machhlishahr|Mahmudabad|Bahraich|Kaiserganj|Haidergarh|Kashipur|Sultanpur|Mau|Hasanpur|Bakshi Ka Talab|Payagpur|Ramsanehighat|Rudauli|Gunnaur|Bisauli|Syalde|Kammarpally|Bansi|Tarabganj|Sohawal|Jaisinghpur|Bhiti|Azamgarh|Mehnagar|Basti|Jalalpur|Mehdawal|Ghanghata|Phulpur|Sahjanwa|Khajni|Deoria|Ghosi|Madhuban|Kushalgarh|Dalhousie|Mhow|Gurur|Patan|Paraswada|Birsa|Amgaon|Bhulath|Pendra|Pasan|Bilaspur|Sarangarh|Sidhauli|Phillaur|Holi|Pushparajgarh|Nawabganj|Pendra Road Gorella|Masuda|Haripur|Dera Gopipur|Dadasiba|Bharwain|Pathariya|Suhela|Garhshankar|Lagru|Anandpur Sahib|Jogindarnagar|Darlaghat|Kharar|Bassi Pathana|SAS Nagar Mohali|Sirsi|Malkharoda|Satpuli|Dhanaura|Siana|Atrauli|Gauriganj|Hukumpeta|Lanjigarh|Boipariguda|Gummalakshmipuram|Gunupur|Puttasing|Pali|Jaitaran|Beawar|Almora|Rashmi|Bhatpar Rani|Jainti|Meerganj|Kichha|Bisalpur|Manjhi|Bairia|Piro|Saundatti|Chennekothapalle|Shikaripura|Nallamada|Madhugiri|Chik Ballapur|Karkal|Madhepur|Sultanganj|Sikandra|Chakarnagar|Konch|Bhatkal|Dinapur Cum Khagaul|Punpun|Baisi|Maheshpur|Pakuria|Samserganj|Rampurhat I|Chandi|Gola Gokaran Nath|Chapad|Mudigubba|Thamballapalle|Rayachoti|Bestawaripeta|Donakonda|Pamur|Darsi|Gudluru|Seetharamapuram|Rajampet|Kondapuram|Yerravaripalem|Gangadhara Nellore|Murhu|Joda|Jagannathpur|Balumath|Madurai North|Tamar I|Kanpur|Jujomura|Tikabali|Chakapada|Budhana
+Basirhat City|505||5
+Basingstoke|GB||5
+Basildon|GB||5
+Basi|477||4
+Basi|521||4
+Basi|208||4
+Bassila|BJ||4
+Basyun|EG||4
+Basirpur|PK||4
+Besikduezue|TR||4
+Bassi Pathana|477||3|T
+Basirhat II|505||3|T
+Bheshi|368|1
+Bassian|153|2
+Bassi|125|3
+Basi Kalan|215|4
+Basia|447|5
+Basi|444|6
+Basai|787
+Basi|109|7
+Basi|282|8
+Bashist|163|9
+Bashirabad|676|10
+Basei|207|11
+Basai Nawab|440|12
+Basai|270|13
+Bassi|300|14
+Bassi|300|15
+Basin|87|16
+Basi Kalan|597|17
+Basi Maiyan|300|14
+Bashipur|148|18
+Bashialru|53|19
+Basyur Guni|240|20
+Basyur Baman|240|20
+Bashyam Nagar|328|21
+Basiyagond|73|22
+Basiani|295|23
+Basi|295|24
+Basait|146|25
+Bhasira|220|26
+Basirapur Bhat|471|27
+Basi Kalan|208|28
+Bashi|462|29
+Basindra Khas|80|30
+Basi Block|528|31
+Basini|195|32
+Basai|225|33
+Bassai|345|34
+Basi|143|35
+Basin|572|36
+Basi|181|37
+Basai|345|38
+Bashaich|143|39
+Basiyan|520|40
+Basi|163|41
+Basi|45|42
+Basai|208|43
+Basijogiyan|345|44
+Bassi|345|45
+Bassi Dhani|345|45
+Bassi Kalan|345|45
+Bassi Jagota|345|46
+Bas Sikaryan|345|47
+Basairi|345|47
+Basi Kotla|301|48
+Basi Ruhansi|301|49
+Basiya|88|50
+Bassi|26|51
+Basi Akbarpur|181|52
+Basi|72|53
+Basi|699|54
+Basai|74|55
+Basyaheri|167|56
+Bashian|443|57
+Basian|153|58
+Basaimi|153|59
+Basaich|129|60
+Basi|563|61
+Basi|561|62
+Basi Bazid|215|4
+Basi Ballo Khan|215|4
+Basi Panj Bhaian|215|4
+Basi Walidad|215|4
+Basi Wahid|215|4
+Basi Umr Khan|215|4
+Basi Kale Khan|215|4
+Basi Babu Khan|215|4
+Basi Ghulam Hussain|215|4
+Basi Kikran|215|4
+Basi Mustafa|215|4
+Basi Bahian|215|4
+Basi Ballo|215|4
+Basi Kaso|215|4
+Basi Siala|215|4
+Basi Nau|215|4
+Basi Khizar Khan|215|4
+Basi Khwaja|215|4
+Basi Jana|215|4
+Basi Muda|215|4
+Basi Maruf|215|4
+Basi Hussainpur|215|4
+Bassi|23|63
+Basia|50|64
+Bashi ki Gaontia|322|65
+Basi|26|66
+Basaich|294|67
+Basai Jagner|353|68
+Basihark|67|69
+Basi|75|70
+Basai|349|71
+Basai|349|72
+Basai Dahra|773
+Basai Shergalh|139|73
+Basai Khurd|139|73
+Basaindua|294|67
+Basaiya Rajput|353|74
+Basibar|392|75
+Basinpath|754|76
+Basin|754|76
+Basin|653|77
+Basikhai|393|78
+Basinjhori|412|79
+Basin|655|80
+Basin|257|81
+Bas Inda|353|82
+Bas Hira|353|82
+Bashirapur|303|83
+Basai Chhoti|353|84
+Basai Qazi|602|85
+Basireddipalli|726|86
+Basai|612|87
+Basaia Raimal|353|74
+Basaia Jotraj|353|74
+Basiredipalli|676|88
+Basaikhera|246|89
+Basi|335|90
+Basai|773
+Basaiya|353|68
+Basai Khairagarh|353|68
+Basai Lalu|440|91
+Basai|224|92
+Basirpur Tarai|246|93
+Basaikpur|246|94
+Basitnagar|220|26
+Basai Khanzada|626|95
+Basai Meo|626|96
+Basai|57|97
+Basai|442|98
+Basai|57|99
+Basilia|220|100
+Bashirgarh|228|101
+Basai Bawas|602|102
+Basai Nagla|602|102
+Basai|470|103
+Basai Muhammadpur|470|104
+Basai Bari|353|36
+Basai Chhoti|353|36
+Basireddipalle|122|105
+Basiya|274|106
+Basai|286|107
+Basiraha|337|108
+Basai Khurd|353|68
+Basai Kalan|353|68
+Basai Ghiaram|440|109
+Basai Harchand|131|110
+Basiya|131|110
+Basai Bhadauria|353|111
+Basai Arela|353|111
+Basai Gujar|353|111
+Basila|566|112
+Basaimalak|270|113
+Basaijeeb|270|113
+Basai|224|114
+Basila|236|115
+Basai|197|116
+Basith|270|117
+Basinda|315|118
+Basi|335|119
+Basitola|335|119
+Basiniya|624|120
+Basin|624|120
+Basiya Gajar|12|121
+Basiya Kalan|12|121
+Basiya Khurd|12|121
+Bashirbagh|213|122
+Basi|345|123
+Bhashyamwaniguda|376|124
+Basireddipalli|688|125
+Basiya|73|126
+Basia Bhansa|73|127
+Basiaganj|73|126
+Basirpur|97|128
+Basirha|97|128
+Bashirpur|200|129
+Basiraha|200|130
+Basirpur|200|131
+Basirpur|200|132
+Basaipur|135|133
+Bashirwas|306|134
+Basirha|200|135
+Basaitha|200|135
+Basirpur|301|48
+Basain|47|136
+Bashirganj|336|137
+Basaiya Madho Ram|336|138
+Basaiya Hira Lal|336|138
+Basin Purwa|325|139
+Basai|452|140
+Bhasain|38|141
+Basingha|565|142
+Basi Sainsoli|562|143
+Basi Kalan|562|143
+Basina|154|144
+Besia|336|145
+Basaikpur|325|146
+Basidpatti|248|147
+Basita|702|148
+Basai|295|149
+Basai Malli|346|150
+Basai Talli|346|150
+Bashirabad|115|151
+Basitha|359|152
+Basin Purwa|233|153
+Basaitpur Kalan|248|154
+Basaitpur Khurd|248|154
+Basaikpur|38|155
+Basiniha Kothi|565|142
+Basaitpur|461|156
+Basit|337|157
+Basila|337|158
+Basia|319|159
+Basia|461|160
+Bashia|634|161
+Basia Jot|634|162
+Basai Ashrafpur|337|163
+Besia|461|160
+Basia|231|164
+Basiakhor|231|165
+Basirpur|337|157
+Besi|269|166
+Basiaram Kasht|466|167
+Basiaram|466|167
+Besain Dubari|466|168
+Basi|326|169
+Basi|288|170
+Basipipri|211|171
+Basin|653|172
+Basin|257|173
+Basi|335|174
+Basinkhar|335|175
+Basipar|365|176
+Bassi|185|177
+Basi|443|57
+Basinpatpara|742|178
+Basin|392|179
+Basia|299|180
+Basinpali|755|181
+Basai Dih|47|182
+Basian|193|183
+Basi Daulat Khan|215|4
+Basi Kazian|215|4
+Basind|288|184
+Bashi|582|185
+Bashirganj|325|186
+Basirpur|325|186
+Basinpat|742|187
+Bassi|351|188
+Basi|188|189
+Basi|188|190
+Basi Hatti|188|191
+Basi Jhalon|444|192
+Basi Bhatolan|444|192
+Basin|657|193
+Basin|652|194
+Basyala|215|195
+Basin|188|196
+Bassi|75|197
+Basi|143|198
+Basiana|45|199
+Basian|521|200
+Basian Badwan|477|201
+Basi Isa Khan|521|202
+Basi Banda|521|202
+Bhasi|18|203
+Basin|393|78
+Basin|754|204
+Basinbahra|755|181
+Bashiur|240|205
+Bassai|562|206
+Basi|294|207
+Basi|349|208
+Basayatpur|700|209
+Basaikpur|700|209
+Basaivara|734|210
+Basigam|190|211
+Besiguda|168|212
+Basingi|753|213
+Basingi|404|214
+Basingiguda|404|214
+Basidda|404|215
+Basingorjangu|404|215
+Basi|109|216
+Basi|109|217
+Bassi|351|218
+Basyur|346|219
+Basi|282|220
+Basi|269|221
+Basyan|346|222
+Basai|322|223
+Basia Khera|295|23
+Basiara|452|224
+Basai Rampur|322|186
+Basinga|101|225
+Basai Purainian|101|225
+Bashishtnagar Mahajj|66|226
+Bashishtnagar|332|227
+Baseyan|305|228
+Basidoni|317|229
+Basinapalle|758|230
+Basayahalli|58|231
+Basireddigaripalle|758|232
+Basayanahalli|24|233
+Basayyagarihalli|491|234
+Basirbettu|494|235
+Basipatti|152|236
+Basia Chak|314|237
+Basaia|549|238
+Basaiya|249|239
+Basit|206|240
+Beshi|18|241
+Basaithi Math|373|128
+Basaithi|373|128
+Bhasim Chak|103|242
+Basiawan|103|243
+Bhasia|94|244
+Basitpur|457|245
+Basikund|457|246
+Bhasai Paikar|418|247
+Basaipara|296|248
+Bhasin Bigha|123|249
+Basaigapur|175|250
+Basivireddipalle|278|251
+Basireddipalle|758|252
+Basireddipalle|736|253
+Basivireddipalle|736|254
+Basinepalle|98|255
+Basireddipalle|98|256
+Basireddipalle|98|257
+Basireddipalle|98|258
+Basireddipalem|118|259
+Basinenipalli|118|260
+Basinayudugaripalli|736|261
+Basireddipalle|118|262
+Basireddigaripalli|759|263
+Basivireddipalle|281|264
+Basila|81|78
+Basilemba|618|265
+Basitika|179|266
+Basira|52|267
+Basia|398|268
+Basingapuram|151|269
+Basiakocha|81|270
+Basilihata|277|271
+Basiapara|68|272
+Basiamba|402|273
+Basipura|402|274
+Basi|129|275

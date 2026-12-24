@@ -1,0 +1,396 @@
+|Thiruppathur|Palani|Salem West|Jagatballavpur|Narayangarh|Alewa|Bari Sadri|Tali ADC|Himatnagar|Bharuch|Kalavad|Venkatagirikota|Meja|Challakere|Kheda|Bk Pora|Khour|Nagrota|Kharkhoda|Kotdwara|Pehowa|Mauranipur|Talbehat|Lalitpur|Tikamgarh|Banda|Kalan|Sawayajpur|Kannauj|Garautha|Tirwa|Bada Malhera|Ghuwara|Shahgarh|Prithvipur|Baska|Dharuhera ST|Fatehabad|Churu|Kupwara|Naugaon|Rahatgarh|Niwai|Jaisinagar|Deori|Sohagpur|Pipariya|Bankhedi|Gadarwara|Tamia|Harrai|Girwa|Gangrar|Hoshiarpur|Tantoli|Beawar|Raipur|Ratia|Nagina|Bakani|Kekri|Parbhani|Omarga|Hardibazar|Durg|Abhanpur|Kandhar|Damoh|Shahpura|Shikohabad|Kareli|Narsimhapur|Saifai|Etawah|Chanderi|Mahur|Kaddam Peddur|Parseoni|Shahjahanpur|Chhibramau|Sironj|Devarakonda|Gudur|Kusumanchi|Tirumalagiri Sagar|Buxwaha|Raniganj|Phulpur|Martinganj|Saidpur|Sadar|Sakaldiha|Mugalsarai|Badoni|Karera|Pichhore|Hatta|Datia|Chakia|Mohammadabad|Chausa|Obra|Maudaha|Jhansi|Nagaruntari|Sonpeth|Jevargi|Kinwat|Niwari|Silwani|Malthon|Sagar|Rampur Naikin|Huzur|Tendukheda|Mariahu|Pawai|Pindra|Handia|Marihan|Machhlishahr|Laharpur|Kaiserganj|Rasra|Chenari|Chandpur|Boniyar|Manjhanpur|Malihabad|Balrampur|Bhanpur|Bansi|Keegam|Shahoora|Raikal|Arnia|Mankapur|Harraiya|Jakhania|Nizamabad|Naugarh|Khalilabad|Allapur|Rudrapur|Banihal|Kasya|Marwah|Rithi|Ghagwal|Bara|Dinanagar|Baglan|Gurur|Dera Baba Nanak|Mukerian|Poundi Uproda|Beltara|Mahasamund|Jharbandha|Churah|Mungeli|Anandpur Sahib|Komna|Raipura|Agar|Tyuni|Sarangarh|Pusour|Siana|Bhatli|Rampur|Brajarajnagar|Lakhanpur|Attabira|Bheden|Nanpara|Tirukalukundram|Penuballi|Vissannapet|Raghunathpur|Mathili|Mudulipada|Malkangiri|Chhindgarh|Jeelugu Milli|Bairia|Dhoomakot|Sult|Agiaon|Gairsain|Jalali|Bhikiasain|Nainital|Garud|Badnor|Sahara|Mandal|Ganai Gangoli|Bhanoli|Bagli|Dhule|Faridpur|Dumraon|Ratni Faridpur|Tilouthu|Nabinagar|Piro|Jagdishpur|Ichhawar|Rafiganj|Pratappur|Gidhaur|Kundapura|Manjeswaram|Navalgund|Savanur|Tumakuru|Davanagere|Tirthalli|Sakleshpur|Kasipet|Puttur|Warisaliganj|Kannepally|Ujiarpur|Kanha Chatti|Chauparan|Andhratharhi|Chikmagalur|Arsikere|Chiknayakanhalli|Hiriyur|Hassan|Krishnarajpet|Mandya|Kallur|Peddapalli|Sonepur|Dagarua|Kadwa|Kumbhalgarh|Harnaut|Morwa|Poornagiri|Shahapur|Magadi|Kanakapura|Kolar|Bangarapet|Pennagaram|Palakkodu|Dharmapuri|Bargur|Tirupathur|Ambur|Vaniyambadi|Vellore|Markapur|Uthangarai|Yerravaripalem|Kilpennathur|Arcot|Arani|Vembakkam|Tindivanam|Walajabad|Maduranthakam|Sulthanbathery|Mettupalayam|Coimbatore North|Perur|Karthikappally|Kangeyam|Tiruchengode|Modakkurichi|Pugalur|Udayarpalayam|Papanasam|Kudavasal|Ariyalur|Gandarvakkottai|Thanjavur|Nannilam|Nagapattinam|Rania|Bansjor|Bhasma|Kolabira|Sasan|Kayathar|Vadipatti|Madurai East|Manapparai|Melur|Manachanallur|Thirumayam|Lalgudi|Mudukulathur|Aravakurichi|Dharapuram|Thiruvidaimarudur|Idukki|Sirkali|Paramathi Velur|Mohanur|Namakkal|Kolli Hills|Harur|Chinnasalem|Veppanthattai|Hazaribag|Saraikela|Palalahada|Samal Barrage|Dhanwar|Gande|Laikera|Mahulpalli|Kochinda|Debagarh|Tikaetpali|Kiakata|Baudh Sadar|Phulabani|Banigochha|Naikanidihi|Nikirai
+Nice|FR||6
+Nicosia|CY||5
+Nikopol|UA||5
+Nicobar|117||4|D
+Nikki|BJ||4
+Niquelandia|BR||4
+Niakaramandougou|CI||4
+Nikaia|GR||4
+Nicastro|IT||4
+Nikko|JP||4
+Nikaho|JP||4
+Niksic|ME||4
+Naic|PH||4
+Nikulino|RU||4
+Nikol'skoye|RU||4
+Nikol'sk|RU||4
+Nikolayevsk-on-Amure|RU||4
+Nykoeping|SE||4
+Niakoul Rab|SN||4
+Niksar|TR||4
+Nixa|US||4
+Neykuppai|434|1|3
+Neykkarappatti|488|2|3
+Neykkarappatti|70|3|3
+Nikte Kodum Circle|5||3|T
+Nayakote|179||3|T
+Nicoya|CR||3
+Niquero|CU||3
+Nykobing Falster|DK||3
+Nikshahr|IR||3
+Nikol'skoye|RU||3
+Nikolayevsk|RU||3
+Nikel|RU||3
+Nyakabindi|TZ||3
+Nicetown-Tioga|US||3
+Naikuli|221|4|2
+Nikursini|502|5
+Nikuran|195|6
+Nikum|282|7
+Niktak|644|8
+Nikoda Mota|74|9
+Nikora|311|10
+Nikava|201|11
+Nayakkaneri|281|12
+Naya Kohdar|348|13
+Nayakanhatti|283|14
+Naika|176|15
+Naikpur|584|16
+Nikkar|202|17
+Nikki Seri|202|18
+Naya Khanda|43|19
+Naikhana Chhota|240|20
+Naikhana Bara|240|20
+Nikka Siana|161|21
+Nayak ka Khirk|197|22
+Nayakhera|157|23
+Nayakhera|157|24
+Nayakhera|29|25
+Nayakhera|73|26
+Nikra|60|27
+Nikawanpur|220|28
+Nikauwan Purwa|471|29
+Naikhera|197|30
+Naikapur|471|31
+Nayakhera|286|32
+Nayakhera|286|33
+Nayakhera|73|34
+Nayakhera|728|35
+Nikashi|552|36
+Nikhri|571|37
+Nikhatia|572|38
+Nayak ki Dhani|280|39
+Nikri Dudhi|641|40
+Nikach|345|41
+Nayakhera|73|42
+Nai Kothi|26|43
+Naya Kuwan|26|43
+Nayakhera|73|44
+Nayakhera|88|45
+Nayakhera|216|46
+Nayakhera|216|47
+Nayakhera|216|48
+Nayakhera|120|49
+Naya Khera|285|50
+Nikai|285|51
+Nayakhera|23|52
+Nayakhera|282|53
+Nikiwal|215|54
+Nayakhera|351|55
+Nayakhera|351|56
+Nai Khurd|351|56
+Nai Kalan|351|56
+Nayakhera|109|57
+Nikuwana|572|58
+Nikirpur Dami|301|59
+Nayakhera|198|60
+Naiki|351|61
+Naikwadi|106|62
+Naiknagar|111|63
+Nayakpara|392|64
+Nikum|257|65
+Naikbandha|89|66
+Nayakbori Tanda|121|67
+Nayakhera|274|68
+Nayakhera|210|69
+Naikpur|470|70
+Nayakheda|120|71
+Nayakheda|120|72
+Naikpur|249|73
+Naikpur|249|74
+Nayakhera|542|75
+Nayakwari|121|76
+Naikpugudem|691|77
+Nayakund|481|78
+Nikra|60|79
+Nikwa|471|80
+Nikari|220|28
+Naikan|12|81
+Naik Tanda|122|82
+Nikao|470|70
+Nayakpalli|684|83
+Naikangudem|178|84
+Naik Tanda|122|85
+Naiakhera|286|86
+Naikot|97|87
+Naikot|348|88
+Nikasipur|337|89
+Naikot|236|90
+Naik Dih|236|90
+Naikot|13|91
+Naikot|566|92
+Naikot|566|93
+Nikaura|270|94
+Nayakhera|57|95
+Nayakhera|57|96
+Nayakhera|274|97
+Nayakhera|270|98
+Nikandopur|566|99
+Nikrozepur|236|100
+Nikris|407|101
+Naikatola|624|102
+Naikaha|624|102
+Naik Purwa|223|103
+Nayakhera|197|104
+Nayakhar|458|105
+Naikota|106|106
+Nikalkod|229|107
+Nayakhera|121|108
+Nayakhera|728|109
+Naya Khera|88|110
+Nayakhera|779
+Nayakhera|73|111
+Nayakhera|73|112
+Naikin|55|113
+Naikin|78|114
+Naiakhera|274|115
+Nayakhera|274|115
+Nayakpur|200|116
+Nayakhera|107|117
+Naikot|13|118
+Naikipur|348|119
+Nikarka|135|120
+Nikamuddinpur|200|121
+Naikman Pura|200|116
+Nai Khera|47|122
+Nikaundi Shahpur|336|123
+Nikaunda|336|123
+Nikasi|332|124
+Nayakpur|76|125
+Naik Nagla|301|126
+Nikhaura|324|127
+Nikhoda|558|128
+Nikraudpur|154|129
+Naikaha Dih|463|130
+Nikorha|319|131
+Nikhoria Shukulpurwa|359|132
+Nikas|621|133
+Niklur|610|134
+Naikpalli|690|135
+Nikki Kul|202|136
+Naikhania|233|137
+Naikpara|319|138
+Nayak Dih|236|139
+Nikamuddinpur|337|140
+Niksauli|359|141
+Nikhrapar|634|142
+Nikaspur|461|143
+Nai Khas|269|144
+Nikbare|613|145
+Naika Chhapra|360|146
+Nayak|585|147
+Nayakhera|543|148
+Nikki Mutthi|597|149
+Naika|348|150
+Nikka|226|151
+Naika|348|88
+Nikvel|482|152
+Naikura|653|153
+Niko Sarai|226|154
+Niku Chak|215|155
+Naikpara|392|156
+Naikpara|299|157
+Naikbandha|417|158
+Naikpara|534|159
+Nikor Got|288|160
+Nikhanju|288|160
+Naikurum|657|161
+Nikowal|75|162
+Nayakpara|525|163
+Nayakhera|107|164
+Nayakherasamgi|669|165
+Nikhari Khera|569|166
+Naikaintar|755|167
+Naikpara|90|168
+Nikhob|294|169
+Naikpara|534|170
+Naikanpali|635|171
+Naikdihi|401|172
+Niktimal|401|172
+Naikdera|401|173
+Naikenpali|534|174
+Naikpali|534|175
+Nikohipura|336|176
+Neikuppi|718|177
+Nayakgudem|178|178
+Nayakangudem|178|178
+Nayakagudem|750|179
+Naikangudem|750|179
+Nikhti Kalan|46|180
+Naikoguda|403|181
+Naikoguda|403|182
+Naikoguda|403|183
+Naikras|658|184
+Naikangudem|741|185
+Nika Raitola|332|186
+Naikana|240|187
+Naikana|346|188
+Nikapur|305|189
+Nikakhal|287|190
+Naikhola|346|191
+Naikana|346|192
+Naikana|124|193
+Naikana|450|194
+Naikana Khumtiya|450|194
+Naya Khera|308|57
+Naikon ka Baria|308|195
+Nayakhera|308|196
+Nayakhera|308|197
+Naikana|100|198
+Naikana|346|199
+Naikhera|351|61
+Nayakhunt|268|200
+Nikumbha|262|201
+Nikasua|322|202
+Nikhura|407|203
+Naika|406|204
+Naikagaon|76|205
+Naikatola|338|206
+Naiktola Jangal Mahal|305|207
+Naikatola|305|208
+Nayakhera|63|209
+Naia Khaptola|338|210
+Naiki|338|210
+Naik Bigha|589|211
+Nayakhap|589|212
+Naikambli|494|213
+Naikap|515|214
+Naikanur|264|215
+Nayikerur|475|216
+Nayakanpalya|24|217
+Nayakanahalli|438|218
+Nikkaragod|58|219
+Nikahalli|219|220
+Naikagudem|683|221
+Naikuli|276|222
+Naikatola|119|223
+Naikarpet|683|224
+Nikaspur|69|225
+Naiki Hesag|589|226
+Nayakhap Sirma|218|227
+Nikta|152|228
+Naikarahatti|284|229
+Naikarhatti|219|230
+Nayakarahatti|219|230
+Nayakarapalya|24|231
+Naikarahatti|283|232
+Nayakanahalli|219|233
+Nayakanahalli|140|234
+Nayakanahalli|140|235
+Nikhanahalli|219|220
+Nayakallu|162|236
+Naikpalli|680|237
+Naikinakatte|494|213
+Naikatola|66|238
+Nikhrail|94|239
+Nikhra|411|240
+Nayakhera|443|241
+Naya Khanda|123|242
+Nikaspur|69|243
+Naik Got|451|244
+Naikal|496|245
+Nayakampalya|495|246
+Naikanhalli|495|247
+Nayakanahalli|170|248
+Nayakanahalli|170|249
+Nayakkanhalli|265|250
+Nayakkanur|265|251
+Nayakkanhalli|265|252
+Nayakkanur|487|253
+Nayakkanur|722|254
+Nayakkaneri|722|255
+Nayakkanur|722|256
+Nayakkanur|429|257
+Nikarampalle|98|258
+Nayakkanur|487|259
+Naikaldoddi|495|247
+Nayakunivaripalli|759|260
+Neikuppam|430|261
+Nayakampalaiyam|720|262
+Nayakkanpalaiyam|430|263
+Nayakampalaiyam|430|264
+Neikuppi|432|265
+Nayakkanpettai|431|266
+Neykuppam|431|266
+Nayakkankuppam|431|266
+Neykuppai|718|267
+Naykatti|356|268
+Nayakkannur|279|269
+Nayakkanpalaiyam|279|270
+Nayakkanur|279|270
+Nayakkanpalaiyam|279|271
+Nyakkanal|347|272
+Neikkaranpalaiyam|629|273
+Neykarpatti|355|274
+Nayakkanpalaiyam|489|275
+Neikuppam|490|276
+Nayakanaippiriyal|486|277
+Neykkunram|31|278
+Neykkunram|437|279
+Nayakkanpalaiyam|486|280
+Nayakkampettai|31|278
+Nayakkarpatti|96|281
+Neykkalinjankottai|31|282
+Neykkuppai|437|283
+Neykkuppai|437|279
+Neykkuppai|380|284
+Naiktoli|618|285
+Naikutoli|395|286
+Naikpara|37|287
+Naiktikra|401|288
+Naikpara|68|289
+Nayakkarpudukkudi|378|290
+Nayakkanpatti|151|291
+Nayakkanpatti|151|292
+Nayakkanur|27|293
+Nayakkankalattuppatti|27|293
+Nayakkampatti|151|294
+Neykkuppai|27|295
+Neyakonam|96|296
+Neykuppai|27|297
+Naikkamarpatti|83|298
+Nayakkanvalasu|490|299
+Nayakkanpudur|629|300
+Nayakkarpalaiyam|486|280
+Neykkannam|31|301
+Neykkuppai|31|301
+Naikankudi|212|302
+Nayakankuppamsembadateruvu|723|303
+Naykadikkumpudur|355|274
+Nayakkanpalaiyam|355|304
+Neykarappatti|355|305
+Nayakkanur|355|306
+Nayakkankombai|355|307
+Nayikutti|265|308
+Naykuppam|719|309
+Neykuppai|379|310
+Neykulam|27|297
+Nayakhap|218|311
+Naiksai|455|312
+Naikanipali|553|313
+Naikaninali|553|314
+Naikadih|235|315
+Naikdih|235|316
+Naik Bandpali|401|317
+Niktimal|401|317
+Niktimal|68|318
+Niktimal|68|319
+Niktimal|599|320
+Niktimal|37|321
+Naikpara|553|322
+Naikpara|556|323
+Nikininda|402|324
+Nayakgaon|555|325
+Naikanidihi|423|326
+Nikirai|425|327

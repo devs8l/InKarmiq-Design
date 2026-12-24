@@ -1,0 +1,86 @@
+|Mandi|Farooqnagar|Hayathnagar|Pokaran|Kamrau|Dehradun|Aonla|Bamori|Mahadevpur|Kotapally|Mat|Birkur|Pitlam|Kodangal|Mohammadabad|Pangal|Hathras|Mothey|Anumula|Chandauli|Kochas|Beohari|Nandipet|Ramsanehighat|Lingampet|Tadwai|Papannapet|Ramareddy|Mankapur|Kadipur|Lalganj|Sahjanwa|Khajni|Bansgaon|Zamania|Bhopalpattnam|Sidhauli|Jogindarnagar|Ramchandrapur|Ranka|Madugula|G Madugula|Reddigudem|Vidavalur|Dewas|Sult|Raipur|Almora|Dhari|Garud|Someshwar|Bageshwar|Shahade|Pati|Adapur|Kalyanpur|Baheri|Suryapura|Jagdishpur|Mangalore|Asifabad|Rebbena|Tan Kuppa|Fatehpur|Nardiganj|Madhepur|Manakondur|Tirur|Dumaria|Kochadhamin|Hajipur|Rayachoti|Tirupathur|Sangam|Uthiramerur|Vythiri|Barari|Sisai|Palkot|Kusheshwar Asthan Purbi
+Ann Arbor|US||5
+Anar|IR||3
+Anarnath|611|1
+Annaram|376|2
+Annaram|376|3
+Anari ki Dahar|207|4
+Anarwala|207|4
+Anrog|51|5
+Anarwala|569|6
+Anrudhpur|322|7
+Anarad|228|8
+Annaram|687|9
+Annaram|683|10
+Anardagarhi|139|11
+Annaram|685|12
+Annaram Kalan|685|13
+Annaram|676|14
+Annareddipalli|150|15
+Annaram|692|16
+Anradhpur|602|17
+Annarigudem|675|18
+Annaram|122|19
+Anrudhpur|566|20
+Anhari|76|21
+Anhara|61|22
+Annaram|115|23
+Anarpatti|325|24
+Annareddipalli|685|25
+Annaram|685|26
+Annaram|137|27
+Annaram|685|28
+Anraurpur|233|29
+Anrudhpur|38|30
+Anhera|97|31
+Anrilapar|231|32
+Anrudhpur|231|33
+Anrrauli|231|34
+Anharipur|236|35
+Annaram|586|36
+Anrodhpur|47|37
+Anarupa|143|38
+Anrudpur|651|39
+Anhar|458|40
+Anredi|735|41
+Anaraba|734|42
+Annaraopeta|750|43
+Annareddipalem|118|44
+Anarthia|268|45
+Anheri|346|46
+Anarkhera|109|47
+Anryakot|346|48
+Anaroa|124|49
+Anarpatta|450|50
+Anarban Khata|346|51
+Anarsa|450|52
+Aneriya|450|52
+Anrad|370|53
+Anarpa|451|54
+Anhara|95|55
+Anhra Chapra|95|56
+Anrudhpur|322|57
+Anhar|76|58
+Anharibagh|305|59
+Anarka|276|60
+Annaram|707|61
+Annaram|707|62
+Anar Chak|238|63
+Anar Chak|238|64
+Anarpur Pakariya|119|65
+Anhara|152|66
+Annaram|182|67
+Annara|145|68
+Anarban|238|69
+Anarkali|414|70
+Anrra|15|71
+Annarajugaripalle|736|72
+Aneri|722|73
+Annareddipalem|118|74
+Anarampundi|431|75
+Anarivayal|356|76
+Anarkol|411|77
+Anriyatoli|447|78
+Anriatoli|447|79
+Anrahi|273|80
+Annaram|775

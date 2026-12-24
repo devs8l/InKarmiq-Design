@@ -1,0 +1,439 @@
+|Buguda|Adampur|Malakhera|Mysuru|Vijainagar|Manuguru|Chadoora|Lailunga|Payum Circle|Kesinga|Mormugao|Kamptee|Bhograi|Bhognipur|Kalyanpur|Bhogapuram|Jintur|Vasmath|Panhala|Podia|Ghoda Dongri|Sardarshahar|Bhanipura|Bhangar II|Bhagwanpur|Nakur|Bangalore (North)|Amloh|Nabha|Kurwai|Khurai|Tikamgarh|Chhibramau|Bilgram|Kannauj|Tirwa|Ajra|Moran|Sissibargaon|Titabor|Taoru|Nohar|Barwala|Malsisar|Nilokheri|Karsog|Theog|Shimla Rural|Kotkhai|Solan|Morni ST|Nahan|Bilaspur|Radaur|Pajhota|Rajgarh|Nohra|Deha|Jagadhri|Dadahu|Chakrata|Bijnor|Hardwar|Un|Sadulshahar|Moga|Rampura Phul|Sangrur|Defence Colony|Dadri|Amber|Dhuri|Sironcha|Aheri|Kumbhraj|Bulandshahr|Chinour|Manwath|Khair|Rup Nagar|Rajpura|Chhata|Gabhana|Khurja|Bilaigarh|Bhanupratappur|Lingsugur|Devadurga|Palam|Chincholi|Wardha|Raikode|Etah|Jasrana|Kosgi|Ghiror|Sirsaganj|Kareli|Patiyali|Agra|Etawah|Neradigonda|Mandrayal|Shabad|Joura|Shahjahanpur|Khalwa|Lateri|Nai Sarai|Gundlapally|Hathras|Tundla|Kasganj|Atrauli|Neredugommu|Akbarpur|Maudaha|Fatehabad|Sadar|Mugalsarai|Ghazipur|Nuaon|Bhimpur|Betul|Robertsganj|Achalpur|Lakhani|Manchal|Ramannapet|Afzalpur|Karhal|Kishni|Rajnagar|Koraon|Mariahu|Mirzapur|Kerakat|Chandpur|Najibabad|Nagina|Lalganj|Biswan|Bahraich|Haidergarh|Dhampur|Jaspur|Khaga|Hingoli|Sandila|Narwal|Hasanpur|Sahaswan|Khansahib|Balrampur|Syalde|Tarabganj|Milkipur|Faizabad|Kadipur|Ghanghata|Burhanpur|Kulgam|Drabshalla|Vijaypur|Majalta|Dinanagar|Billawar|Basohli|Kathua|Dharkalan|Nurpur|Bhattiyat|Akrani|Barwaha|Sanawad|Indora|Tarn Taran|Ganaur|Zira|Dharamkot|Dasua|Churah|Chamba|Korchi|Ambagarh|Kotla|Mohla|Dharwala|Bharmour|Haripur|Pragpur|Tira Sujanpur|Anandpur Sahib|Nalagarh|Darlaghat|Krishangarh|Kalka|Sanganer|Kupvi|Behat|Tyuni|Mori|Morang|Rishikesh|Srinagar|Yamkeshwar|Ambabhona|Dhanaura|Attabira|Lingapalem|Bhimadole|Pedavegi|Pithapuram|Chodavaram|Atchutapuram|Rambilli|Mathili|Dantewada|Chhindgarh|Jalumuru|Shujalpur|Kapadvanj|Punasa|Kadana|Santrampur|Bhikiasain|Dhanpur|Jaitaran|Karpi|Sonbhadra Banshi Suryapur|Someshwar|Kafligair|Lamgada|Kekri|Baheri|Bisalpur|Patan|Imamganj|Pratappur|Gurua|Shaligram Ram Narayanpur Hunterganj|Lawalaung|Ipur|Ghat Kusumbha|Kalghatgi|Hirekerur|Raptadu|Pavagada|Puttaparthi|Yadiki|Shikaripura|Tumakuru|Nelamangala|Gorantla|Chik Ballapur|Tirthalli|Chikmagalur|Chitradurga|Challakere|Hassan|Tribeniganj|Buggaram|Nagamangala|Piriyapatna|Chandgad|Khagaria|Tirumakudalu Narasipura|Nanjangud|Sakleshpur|Arkalgud|Veldurthi|Dhone|Tiryani|Siruguppa|Dharwad|Belaganj|Sampatchak|Purnia East|Kadwa|Taljhari|Murarai I|Keesara|Chohtan|Shahabad|Mohammdi|Gola Gokaran Nath|Barhait|Gudibanda|Channapatna|Malavalli|Bethamcherla|Tadpatri|Mylavaram|Nallamada|Brahmamgarimattam|Chinthakommadinne|Sidhout|Rayachoti|Obuladevaracheruvu|Mulakalacheruvu|Srinivaspur|Madanapalle|Chowdepalle|Bangarapet|Shoolagiri|Krishnagiri|Palakkodu|Kuppam|Ramakuppam|Talupula|Cumbum|Pedacherlo Palle|Ponnaluru|Tallur|Yerravaripalem|Chinnagottigallu|Nagari|Gudalur|Gundlupet|Chamrajnagar|Anthiyur|Sulur|Dasapalla|Medininagar Daltonganj|Mahuadanr|Kersai|Bolba|Pakar Tanr|Thethaitangar|Gumla|Raidih|Palkot|Bano|Kolabira|Katarbaga|Kulithalai|Paramakudi|Kuchai|Lahunipara|Kendujhar Town|Turumunga|Fategarh|Dhanwar|Tisri|Dumri|Gande|Jamankira|Gochhapada|Sarangagarh|Thakurgarh|Tarasingi|Bogole
+Bogota|CO||7
+Bogor|ID||7
+Bogura|BD||6
+Buguma|NG||5
+Bogorodskoye|RU||5
+Bo GJe|VN||5
+Bugojno|BA||4
+Bogande|BF||4
+Bogo|CM||4
+Bogenhausen|DE||4
+Bougara|DZ||4
+Bougaa|DZ||4
+Boghni|DZ||4
+Bognor Regis|GB||4
+Bougouni|ML||4
+Bogale|MM||4
+Bogd|MN||4
+Bougadoum|MR||4
+Bogue|MR||4
+Bugo|PH||4
+Bogo|PH||4
+Bougado|PT||4
+Buguruslan|RU||4
+Bugulma|RU||4
+Bogorodsk|RU||4
+Bogoroditsk|RU||4
+Bogotol|RU||4
+Bogdanovich|RU||4
+Bugarama|RW||4
+Bugarama|TZ||4
+Bugiri|UG||4
+Bugembe|UG||4
+Buguda|241|1|3
+Bhogpur|193|2|3
+Bhugor|345|3|3
+Bogadi|127|4|3
+Bhogaon|146||3|T
+Bognonzra|CI||3
+Bouguenais|FR||3
+Bogovinje|MK||3
+Boguszow-Gorce|PL||3
+Bogatynia|PL||3
+Boguchar|RU||3
+Bugaragara|RW||3
+Bugian|242|5
+Bugga|689|6
+Bugam|584|7
+Boguldega|90|8
+Bogu|645|9
+Bogor|190|10
+Bogmalo|578|11
+Bhugaon|481|12
+Bhogriwala|787
+Bhograi|333|13
+Bhognipur|464|14
+Bhogat|661|15
+Bhogapuram|377|16
+Bhogaon|106|17
+Bhogaon|363|18
+Bhogaon|169|19
+Bhogamguda|403|20
+Bhogaikhapa|315|21
+Bhaogarh|782
+Bhogan|280|22
+Boghera|280|23
+Bhogalt|501|24
+Buglandar|780
+Bugawala|531|25
+Bhogi Majra|72|26
+Bugle Rock|328|27
+Buga Kalan|477|28
+Buga Khurd|104|29
+Bhugawali|12|30
+Bhugawali|73|31
+Bugpura|29|32
+Bhogpur Nigoh|471|33
+Bhogaitapur|220|34
+Bhugaitapur|471|35
+Bhogela|471|36
+Bugte Alur|169|37
+Bogadol|763
+Bogaigaon|260|38
+Boginadi|383|39
+Bogar Gaon|387|40
+Bhogipur|626|41
+Bhograna|460|42
+Bugana|217|43
+Bhogatpura|196|44
+Bhugtipur|181|45
+Baog|143|46
+Bogra|53|47
+Bhog|53|47
+Bogna Khurd|53|48
+Bhog|53|49
+Bhogri|45|50
+Bhogpur|516|51
+Bhogpur|51|52
+Bhogpur|638|53
+Bhogpur|638|54
+Bhog|51|55
+Bogal|51|56
+Bhaug|51|56
+Bhog|51|57
+Bhog|53|58
+Bogariyah|51|52
+Bhogpur|638|59
+Bhogar|51|60
+Bhog|569|61
+Baug|569|61
+Bhogpur Patti Abdullah|301|62
+Bhogpur|531|63
+Bhogi Mazra|699|64
+Buglawali|242|65
+Bughipura|518|66
+Buggran|310|67
+Buggar|67|68
+Bhogal|659|69
+Bhogpur|563|70
+Boglia|208|71
+Bugra|67|72
+Bhogpur|82|53
+Bogatagudem|366|73
+Bogatagudem|366|74
+Bhogipura|228|75
+Bogapuram|366|73
+Bhogpur|294|76
+Bhograthpura|224|77
+Bhogaon|106|78
+Bhogpur|349|79
+Bhugalan|75|80
+Bhoglan|104|81
+Bhogaon|139|82
+Bhogpur|349|83
+Bhogpur|294|84
+Bhogdihi|755|85
+Bogar|394|86
+Bhogapur|91|87
+Bhogiramagudda|91|88
+Bhogaon|106|89
+Bhog Lingadhalli|229|90
+Bhugaon|9|91
+Buglapalli|678|92
+Bhogpur|250|93
+Bhogpur|470|94
+Bhogaram|726|95
+Bhogai|146|96
+Bhogapur|470|97
+Bhugwara|120|98
+Bhogpur|612|99
+Bhogwantpur|250|93
+Bhogipura|353|100
+Bhogalpura|353|100
+Bhogipur|249|101
+Buggaram|354|102
+Buggaram Khurd|354|102
+Bugrar|441|103
+Buggoniguda|376|104
+Bhogi ka Pura|131|105
+Bogiapur|60|106
+Bhogawar|253|107
+Bhugai|12|108
+Bhogawali|542|109
+Bogguladona|122|110
+Bhogaon|602|111
+Bhau Garhi|470|112
+Bhogpur|612|113
+Bhogipur|349|114
+Bugga Tanda|122|115
+Bhoganianpur|464|116
+Bhogisagar|464|14
+Bhugaicha|223|117
+Bhogpura|353|118
+Bhogpur|13|119
+Bhogwar|566|120
+Bogna|236|121
+Bhoganpur|544|122
+Bugadi|315|123
+Bhogitera|315|124
+Bhogar|624|125
+Bhugaon|479|126
+Bhugaon|313|127
+Bugga Tanda|376|128
+Bhogaram|694|129
+Bogunhalli|229|130
+Bhogpur|146|131
+Bhogwantpur|146|132
+Bugalia|286|133
+Bhogan|348|134
+Bhogirathpur|200|135
+Bhogaon|135|136
+Bhogipatti|200|137
+Bhogpur|301|138
+Bhogpur|301|139
+Bhogli|301|140
+Beogna|135|141
+Bhogi Purwa|47|142
+Bhogajot|336|143
+Bhugla|325|144
+Bhogpur|301|140
+Bhogpur|301|145
+Bhogpur|452|146
+Bhogalpur|245|147
+Bhugaon|363|148
+Bhogipur|220|149
+Bhogipur|186|150
+Bhogpura|562|151
+Bhogajit|295|152
+Bugtsul|584|153
+Bugur|584|153
+Bhogai Jot|463|154
+Bughani|346|155
+Baugara|233|156
+Bhogia Tali|248|157
+Bhogipur|248|158
+Bhugatria|38|159
+Bhogi|38|159
+Bhogipur|634|160
+Bhogaicha|337|161
+Bugom|596|162
+Bhugrane|585|163
+Buguna|597|164
+Bugdoar|22|165
+Bugna|226|166
+Bugrota|180|167
+Bugurun|180|168
+Bhogapur Dhaman|97|141
+Bugot|180|169
+Bugroli|523|170
+Bhugnara|188|171
+Bugoth|288|172
+Bhugnar|288|172
+Bhogvada Budrukh|370|173
+Bhogasa|529|174
+Bhogaon Nipani|529|175
+Bhogaon Sipani|529|175
+Bhogarwan|188|176
+Bhoga|524|177
+Bhogipur|43|178
+Bhogvada Khurd|370|173
+Boghewala|244|179
+Bhogewala|518|180
+Bhogia|215|181
+Bhugneota|288|182
+Bhauga|288|182
+Boga|288|183
+Bogatola|366|184
+Bogatola|747|185
+Bhogta|188|186
+Bogatola|747|187
+Bhoga|288|188
+Bhog|288|189
+Baughta|188|190
+Bu Gali|188|191
+Bhog|222|192
+Bhogipur|75|193
+Bhogpur|45|194
+Bughar|45|195
+Bhaogri|45|196
+Bhogpur|516|197
+Bugsala|208|198
+Bhog|53|48
+Bhugad Dogri|53|199
+Bhogpur Gokalpur|72|200
+Bogeya|569|61
+Bogano|569|201
+Bugiar|17|202
+Bhogto Dogri|174|203
+Bhogpur|569|204
+Bugani|240|205
+Bhogpur|240|206
+Bugbugi|534|207
+Bhogpur|562|208
+Bugbuga|534|209
+Bhogolu|741|210
+Bhogapuram|741|211
+Bhogapuram|741|212
+Bhogamudani Kotturu|756|213
+Bhogapuram|735|214
+Bhogapuram|735|215
+Bhogapuram|735|216
+Bogam|403|217
+Bhogam|591|218
+Bogan|658|219
+Bogadalipeta|40|220
+Bhogipur|59|221
+Bhuglia Muwara|176|222
+Bhogawan|253|223
+Bugadh|662|224
+Bhugardi Nani|662|225
+Baughar|346|226
+Boghadwa|409|227
+Bogani|109|228
+Bhogapur|639|229
+Bhugan Bigha|639|230
+Bugarh|346|231
+Bugari|450|232
+Bughan|346|233
+Bogla|351|234
+Bhugsaura|82|53
+Bhogpur|322|235
+Bhogapur|101|236
+Bhoga|110|237
+Bhogtadih|238|238
+Bhogtadih|589|239
+Bhugtoriya|238|240
+Bhogtadih|589|241
+Bhogtadih|589|242
+Boggaram|752|243
+Bao Ghat|459|244
+Bhogenagarkop|264|245
+Bhogavi|475|246
+Boginayanipalle|341|247
+Bugadur|24|248
+Buggapalle|758|249
+Bogalakatta|341|250
+Bhogi|58|251
+Bugdanhalli|24|252
+Bugadihalli|329|253
+Buganapalle|758|254
+Bhogaparti|491|255
+Bogarakoppa|58|256
+Bogase|284|257
+Bugdihallli|284|257
+Bogarahatti|283|258
+Bhoganahalli|283|259
+Bogarahalli|219|260
+Bhugla|371|261
+Bugaram|690|262
+Bogadi|140|263
+Bhoganhalli|127|264
+Bhugatahalli|127|4
+Bhogli|169|265
+Bograha|413|266
+Bugatana Koppal|127|267
+Bhogayyanahundi|127|268
+Bugadhalli|219|269
+Bogargere|219|270
+Bogolu|162|271
+Bugganipalle|748|272
+Bugga|707|273
+Bogguru|316|274
+Bogur|264|275
+Bogula Bigha|238|276
+Bhogipur|103|277
+Bhogakariat|94|278
+Bhogaon|411|279
+Boga|456|280
+Bhogpur|296|281
+Bhogarpara|296|281
+Bhogawaram|682|282
+Bhughriya|321|283
+Bhogipur|220|284
+Bhogipur Sewaram|175|285
+Bhogipur Phatak|175|285
+Bhogipur Manai|175|285
+Bhogiapur|175|285
+Bhogipur Grant|220|284
+Bhogipur Purwa|220|284
+Bhogiapur|220|284
+Bhogiapur|175|286
+Bhognadih|456|287
+Bhogenahalli|491|288
+Bugadardoddi|495|289
+Bugathalli|140|290
+Bugganipalle|748|291
+Bhogasamudram|341|292
+Boggulakatta|278|293
+Bogguladasaripalle|278|293
+Boggulapalle|758|294
+Boggulavaripalle|278|295
+Bogadapalle|278|295
+Bogguletipalle|278|296
+Boggaravandlapalle|278|297
+Buggalapalle|278|296
+Bogampalle|736|298
+Boganipalle|758|299
+Bogumvanipalle|736|300
+Bhogamvaripalli|170|301
+Boggatavaripalle|736|302
+Bogativaripalle|281|303
+Boginhalli|170|304
+Boggalhalli|775
+Bogipuram|487|305
+Boganapalli|487|306
+Buganahalli|265|307
+Bogguppalli|281|308
+Bugundlapuram|281|309
+Bogapativaripalle|758|310
+Bogolu|98|311
+Bogalavaripalle|98|312
+Boganampadu|98|313
+Bogasamudramvaripalem|98|314
+Boggalavanellapalli|759|315
+Boggalavandlapalli|759|315
+Bogivandlapalli|759|316
+Boggulavandlapalli|759|316
+Buggaagraharam|281|317
+Boggulakhandrika|772
+Bogadi|116|318
+Bhogval-Vadiyanpur|127|268
+Boganhundi|493|319
+Bogapur|493|320
+Boganayakkanur|489|321
+Bogampatti|279|322
+Bhogabari|555|323
+Bhogara|555|323
+Bhogu|110|324
+Bugludih|398|325
+Baugatoli|395|326
+Bhogtatoli|395|327
+Bhogotoli|395|328
+Bhugtatoli|395|329
+Bhogta|395|328
+Bhogtatoli|395|329
+Bhogtatoli|447|330
+Bogatoli|447|331
+Bhogtatoli|447|332
+Bhogtatoli|395|333
+Bhograpali|401|334
+Bughiakani|68|335
+Boganayakkanpatti|490|336
+Bogalur|83|337
+Baogutu|455|338
+Buguda|37|339
+Bogamunda|179|340
+Bhogabandh|179|341
+Bhogarha|555|342
+Bhogtadih|235|343
+Bhogtadih|235|344
+Bughandih|235|345
+Bhogtialohari|235|346
+Bhograpali|68|347
+Bogali|402|348
+Bogapari|402|349
+Bhogra|553|350
+Buguda|555|323
+Bhogoda|241|351
+Bogole|118|352

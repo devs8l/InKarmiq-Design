@@ -1,0 +1,616 @@
+|Jirania|Mauranipur|Ranikhet|Rani|Rohini|Raniwara|Itarsi|Reni|Uran|Ghansawangi|Dudhi|Gangakhed|Nohar|Behea|Hindoli|Ghoda Dongri|Rishikesh|Phulabani|Bengtol|Mankapur|Bhairabsingipur|Dharni|Palasbari|Makrana|Tulsipur|Raniganj|Madanpur|Imamganj|Jesar|Mal|Ranibundh|Dumka|Ranni|Taranagar|Jangipara|Nowshera|Vikas Nagar|Nakur|Prithvipur|Tikamgarh|Tahrauli|Nowgong|Shahgarh|Bada Malhera|Bondkalan ST|Pushparajgarh|Keshpur|Jaora|Chhaygaon|Garoth|Dhenkanal Sadar|Agar|Baleshwar M|Balangir|Daspur II|Sabour|Kotkasim|Taoru|Malout|Parwanoo|Pachhad|Alwar|Bilaspur|Bijnor|Hardwar|Silwani|Bamanwas|Sapotra|Kesli|Badi|Sohagpur|Tamia|Gadarwara|Amla|Babulgaon|Kherwara|Dharamkot|Nihal Singhwala|Deoband|Ludhiana West|Saraswati Vihar|Bhilwara|Dhuri|Doiwala|Jirapur|Aklera|Partur|Koil|Kharar|Dera Bassi|Sikri|Khurja|Arang|Rajnandgaon|Marri Bangla Dewri|Balod|Bhanupratappur|Charama|Nagri|Sahaspur Lohara|Majholi|Patan|Ranjhi|Firozabad|Narsimhapur|Amarwara|Ambah|Karhal|Arni|Lalitpur|Patiyali|Mandrayal|Parseoni|Joura|Karahal|Nagina ST|Firozpur Jhirka|Bahin ST|Pohri|Sawayajpur|Rannod|Ghatigaon|Chachaura|Guna|Rasulabad|Derapur|Sikandra|Bhognipur|Khaga|Naraini|Phulpur|Laundi|Rajnagar|Timarni|Nasrullaganj|Jakhania|Sirsaganj|Bah|Ater|Bhind|Chandauli|Harda|Seoni Malwa|Indergarh|Bhimpur|Jhansi|Khalwa|Mohammadabad|Rajpur|Lalbarra|Khairlanji|Obra|Mohangarh|Chinia|Gaurihar|Chandla|Majhiaon|Midjil|Khanpur|Banda|Bhogaon|Sagar|Panna|Mangawan|Fatehpur|Baberu|Kaimganj|Devendranagar|Deori|Patti|Shahganj|Mariahu|Raipura|Lalganj|Mirzapur|Rajatalab|Sadar|Handia|Chunar|Ghansaur|Ghorawal|Sarojani Nagar|Hasanganj|Mohanlalganj|Najibabad|Biswan|Laharpur|Mahmudabad|Mahasi|Jamunaha|Bahraich|Ikauna|Bhinga|Colonelganj|Gonda|Keolari|Nawabganj|Maharajganj|Haidergarh|Dhampur|Rae Bareli|Thakurdwara|Tiloi|Gauriganj|Baldirai|Manjhanpur|Malihabad|Kaiserganj|Sirauli Gauspur|Payagpur|Gunnaur|Tilhar|Kunda|Rudauli|Milkipur|Tarabganj|Amethi|Moradabad|Balrampur|Bironkhal|Thailisain|Utraula|Itwa|Sultanpur|Shopian|Lambhua|Harraiya|Bhiti|Jaisinghpur|Mehnagar|Azamgarh|Kadipur|Basti|Akbarpur|Rudhauli|Muhammadabad Gohna|Nautanwa|Mehdawal|Khalilabad|Sahjanwa|Khajni|Allapur|Burhanpur|Nizamabad|Bansgaon|Gorakhpur|Gola|Sagri|Kaptanganj|Soraon|Rudrapur|Bhamragad|Kutru|Hata|Ghazipur|Sihora|Kundam|Nowrozabad|Pathankot|Manikpur|Thandla|Dharkalan|Gangath|Ajnala|Amritsar II|Talode|Tarn Taran|Jaitaran|Sojat|Gurdaspur|Tanda|Chhuriya|Lalbahadur Nagar|Pasan|Rengakharkala|Ratanpur|Kota|Dongargarh|Korba|Bilaigarh|Sakti|Sandila|Churah|Saluni|Haripur|Kangra|Bodla|Lormi|Masuda|Pendra Road Gorella|Takhatpur|Nawanshahr|Bassi|Chhura|Jhalod|Jonk|Sinapali|Kupvi|Ronhat|Simariya|Chakrata|Mawana|Hathin|Kharsia|Tonk Khurd|Sarangarh|Kirtinagar|Rudraprayag|Raigarh|Shikarpur|Rajgarh|Hirakud|Karakagudem|Nanpara|Mihinpurwa Motipur|Ramnagar|Ramsanehighat|Musafirkhana|Salon|Pottangi|Thuamul Rampur|Ambadala|Kosagumuda|Jeypore|Kashipur|Kalyanasingpur|Bishamakatak|Bandhugaon|Rayagada|Nandapur|Koraput|Similiguda|Kalapipal|Balasinor|Kadana|Bagidora|Danta|Dhoomakot|Bajpur|Paliganj|Agiaon|Betalghat|Rawti|Nainital|Dariapur|Kukarmunda|Katiya|Bhatpar Rani|Bijaipur|Hathua|Guthani|Majhaulia|Bareilly|Shahade|Daraundha|Harsidhi|Amalner|Simri|Dulhin Bazar|Dinara|Bairia|Tarari|Majhgawan|Giriak|Bachhwara|Chauparan|Hisua|Rajauli|Shivaji Nagar|Garhpura|Surajgarha|Khagaria|Kharagpur|Uravakonda|Kumarkhand|Misrikh|Konch|Bidhuna|Auraiya|Paraiya|Sherghati|Harlakhi|Kochadhamin|Murliganj|Rajaun|Sonhaula|Kahalgaon|Boarijor|Amour|Phulwari|Patna Rural|Purnia East|Katihar|Pranpur|Kadwa|Mandro|Borio|Goalpokhar II|Karandighi|Harischandrapur I|Chanchal I|Pathargama|Hiranpur|Kathikund|Shikaripara|Kako|Ekangarsarai|Rampurhat I|Farakka|Maheshpur|Khargram|Nalhati I|Islampur|Samastipur|Bakhtiarpur|Toopran|Jokihat|Bilgram|Mitauli|Sabarmati|Narasinghpur|Nuagaon|Itki|Angara|Nawadih|Rania|Sarath|Mahuadanr|Garu|Bishunpur|Kuru|Bero|Duldula|Thethaitangar|Pakar Tanr|Sasan|Katarbaga|Kamuthi|Aruppukkottai|Tiruchendur|Koida|Telkoi|Champua|Baria|Harichandanpur|Fategarh|Khandapada|Motunga|Barhi|Kawakol|Tisri|Dumri|Jhajha|Bengabad|Giridih|Gande|Debagarh|Gochhapada|Kishorenagar|Baudh Sadar|Puruna Katak|Thakurgarh|Handapa|Athmallik|Harbhanga|Tarasingi|Raninagar II|Dobhi
+Ranipet|720||5
+Raniganj|709||5
+Raniganj|213||5
+Ranyah|IQ||5
+Renigunta|759||4||रेणिगुंट
+Rania|49||4
+Renyi|CN||4
+Ranipur|PK||4
+Ranyah|SA||4
+Ranir Bazar|4|1|3
+Ranipur|197|2|3
+Ranikhet|346|3|3
+Rani|109|4|3
+Rani Khera|512|5|3
+Ranibennur|475||3|T
+Ranikor|673||3|T
+Raninagar I|418||3|T
+Ranibundh|327||3|T
+Ranishwar|397||3|T
+Renningen|DE||3
+Reni|UA||3
+Raniwara|204|6|2
+Ranipur|216|7|2
+Reni|345|8
+Ranyad|369|9
+Rani Unchegaon|362|10
+Ranitali|624|11
+Rani Sawargaon|106|12
+Ranisar|460|13
+Rani Sagar|305|14
+Ranipura|292|15
+Ranipur|315|16
+Rani Pokhri|569|17
+Ranipathar|402|18
+Ranikhata|546|19
+Rani Jot|233|20
+Raniguda|168|21
+Ranigohan|479|22
+Ranigodam|189|23
+Ranigaon|125|24
+Raniganj|463|25
+Raniganj|233|20
+Raniganj|373|26
+Raniganj|97|26
+Raniganj|338|27
+Raniganj|238|28
+Ranigam|309|29
+Ranichera|203|30
+Ranibandh|327|31
+Ranibahal|397|32
+Rani|468|33
+Renibas|280|34
+Ranimpur|214|35
+Rani|87|36
+Ranigarh|569|37
+Ranipur Barsi|72|38
+Raniganj|728|39
+Ranipur|29|40
+Ranyara|197|41
+Ranipura|286|42
+Ranipur|73|43
+Ranital|286|44
+Ranila|668|45
+Ranaikapa|582|46
+Raniar|502|47
+Ranayara|80|48
+Rani|189|49
+Ranayara|141|50
+Ranipal|263|51
+Ranayra Rathor|669|52
+Ranital-Kupari|333|53
+Ranipali|334|54
+Ranichak|502|55
+Rani Talab|314|56
+Raniwas|345|57
+Raniaki|626|58
+Raniwala|478|59
+Rani ka Gaon|45|60
+Rani ka Bagh|51|61
+Ranikhera|345|62
+Ranipur|638|63
+Ranipur|301|64
+Ranipur|531|65
+Rani Majra|531|65
+Ranipura|88|66
+Ranila|64|67
+Ranipura|441|68
+Ranipura|73|69
+Raniala Dialpur|72|38
+Ranipura Khurd|88|70
+Ranigohan|216|71
+Reni Khera|285|72
+Ranikachhar|285|72
+Ranikamar|120|73
+Rani Dahar|120|73
+Ranidongri|315|74
+Rani Umravati|1|75
+Rani|23|76
+Raniala|518|77
+Rania|518|78
+Rani Majra|72|79
+Ranian|153|80
+Ranibagh|512|81
+Raningpura|308|82
+Ranike|67|83
+Ranikhet|569|84
+Ranipura|86|85
+Ranipura|198|86
+Raniwahegaon|362|87
+Ranihal|349|88
+Rani Majra|521|89
+Rani Majra|521|90
+Ranyala|312|91
+Raniaoli|294|92
+Ranisagar|89|93
+Ranitarai|84|94
+Ranitarai|653|95
+Ranitarai|653|96
+Ranidongri|394|97
+Ranidongri|394|98
+Ranigaon|393|99
+Ranidhara|412|100
+Ranitaldevnagar|210|101
+Ranital|210|102
+Ranipur|210|103
+Ranipura|470|104
+Ranipipariya|120|105
+Ranikamat|285|106
+Ranipura|131|107
+Ranipur|146|108
+Ranidhanara|1|109
+Rani Bagh|157|110
+Rani Damar|612|111
+Ranipura|441|112
+Ranibori|481|113
+Ranipura|131|114
+Ranipura|421|115
+Ranika|626|116
+Raniyali|626|117
+Ranyala|626|116
+Ranyala Khurd|609|118
+Ranipura|57|119
+Ranikhera|220|120
+Ranipura|57|121
+Ranighati|224|122
+Rani ka Khejra|228|123
+Raniganj|228|124
+Rani Nagla|349|88
+Rana Itaha|464|125
+Ranipur|464|126
+Ranipur|464|127
+Ranian|464|128
+Ranipur Bahera|245|129
+Rani Khera|330|130
+Ranipur|245|129
+Reni|348|131
+Ranipur|286|132
+Ranipur|286|133
+Ranikhera|286|44
+Ranipura|286|44
+Ranhai Khurd|535|134
+Ranipura|63|135
+Ranipur|236|136
+Rani Baha|470|137
+Rani Bagh|353|138
+Ranipura|353|138
+Ranipura|307|139
+Ranipura|307|140
+Ranian|566|141
+Ranyakheri|535|142
+Ranhai Kalan|535|142
+Ranipur|216|143
+Ranipura|270|144
+Ranikhera|315|145
+Rani Laxminagar|197|146
+Ranijhiri|253|147
+Ranipur|236|148
+Ranni|407|149
+Ranikothar|335|150
+Ranimohgaonghat|335|151
+Ranimohgaonghattola|335|151
+Ranidih|624|152
+Ranipura|29|153
+Ranicheri|458|154
+Rani Bagh|286|155
+Ranipur|286|156
+Ranitoli|458|157
+Ranipeta|150|158
+Ranipura|157|110
+Raniyakheri|198|159
+Ranipura|73|160
+Ranipur|146|161
+Ranipura|73|162
+Ranibag|107|163
+Ranipurwa|78|164
+Ranipur|245|165
+Ranipur|330|166
+Ranipur Gaur|246|167
+Ranipur|107|163
+Raniganj|107|168
+Ranipur|107|168
+Ranital|73|169
+Ranipindrai|120|105
+Ranipur|97|170
+Ranipur|200|171
+Ranimau|200|171
+Ranipur|200|172
+Ranipatti|200|172
+Ranipura|107|173
+Ranibari|135|174
+Ranibari|135|175
+Rani Chaukia|135|175
+Rani Bazar|13|176
+Ranipur|13|177
+Rania Dih|348|178
+Ranipur|348|178
+Ranipur|135|179
+Rani Tola|62|180
+Rani Tara|624|181
+Ranibari|624|11
+Ranipur|154|182
+Ranipur|20|183
+Rani Khera|154|184
+Ranipur|92|174
+Raniganj|92|174
+Rani Khera|92|174
+Ranipur|301|185
+Rani Kota|301|185
+Rani Purwa|47|186
+Rani Purwa|47|187
+Ranni|47|188
+Ranipur|336|189
+Ranipur|358|190
+Ranipur|336|191
+Ranipur Kazi|358|192
+Ranipur|358|193
+Raniapur|233|194
+Ranijot|233|195
+Rani Jot|233|195
+Ranikhari|62|196
+Rani Khera|325|197
+Rani Khera|92|198
+Rani Khera|154|182
+Raniganj|325|197
+Raniamau|325|199
+Raniganj|325|199
+Ranipur|325|199
+Rani Khera|325|199
+Rani Nagal|301|200
+Rani Durgaj Kunr Khera|92|198
+Rani Khera|92|201
+Rani Purwa|92|198
+Rani Nagal|132|202
+Rani Purwa|92|201
+Rani Khera|700|203
+Rani Purwa|700|203
+Ranibharospur|700|204
+Ranipur|38|205
+Ranipur|558|206
+Rannipara|154|207
+Rani Kathwar|336|208
+Raniganj|336|208
+Rani|336|208
+Rani Purwa|325|209
+Rani Purwa|233|194
+Raniapur Gobrai|336|210
+Ranipur Tilak|336|210
+Raniapur|233|195
+Ranipur|336|210
+Raniganj|702|211
+Rani Khiria|60|212
+Ranimau|97|213
+Ranipur|248|214
+Ranikpur|248|215
+Ranipur|233|216
+Rani Sagar|700|204
+Rani Katra|700|217
+Ranipur|700|217
+Raniather|132|218
+Raniapur|358|193
+Rani Jot|463|219
+Ranipur|463|219
+Raniapur|358|192
+Ranipur|233|195
+Ranianpur|233|195
+Ranihat|240|220
+Raniyas|240|221
+Rani Jot|463|25
+Ranipur|463|222
+Raniganj Bazar|233|20
+Rani Jot|359|223
+Ranipur Kachhi|233|216
+Ranipur Pahari|233|216
+Ranitara|38|224
+Ranipur Kaeshpur|621|225
+Raniganj|38|224
+Raniganj|97|170
+Ranipur|38|226
+Ranipur|319|227
+Ranipur Chhatar|319|227
+Ranigaon|319|227
+Raniapur|233|20
+Raniapurwa|233|20
+Ranipur|233|20
+Raniwa Bikarmajit|461|228
+Ranipur Grant|461|228
+Raniwa|461|228
+Ranipur Durbas|319|227
+Ranipur Khurd|319|227
+Ranipur Lad|319|227
+Ranipur|461|228
+Raniganj|38|229
+Ranipur Rajmon|337|230
+Ranipur|337|231
+Ranipur|337|230
+Ranipur Kaith|38|232
+Ranipur|38|232
+Ranipur|319|233
+Ranipur|461|234
+Ranipur|319|235
+Raniganj|319|233
+Ranipur|466|236
+Ranipur|465|198
+Ranipur|465|237
+Rani Baghia|97|174
+Raniganj Bazar|97|174
+Ranipur|634|238
+Ranipar|634|239
+Ranipur|231|240
+Ranidiha|231|241
+Ranipur|231|241
+Ranimau|461|242
+Ranipur|337|243
+Ranipur|337|244
+Ranipur|231|245
+Ranidiha|231|246
+Rani Beg|231|246
+Ranipur|231|247
+Ranipur|337|248
+Ranipur Suthni|231|247
+Rani Kaf|360|249
+Rani ka Purwa|348|250
+Ranipur|269|251
+Ranipodur|366|252
+Ranibodali|586|253
+Ranipar|360|254
+Ranipur|236|255
+Ranital|210|256
+Ranipur|210|257
+Ranidadar|559|258
+Raniganj|97|174
+Reni Satkhariya|97|26
+Raniya|348|250
+Ranipur|523|259
+Ranipur|565|260
+Rani|199|261
+Rani Pokhar|523|262
+Raniana|188|263
+Ranian|342|264
+Ranike|342|265
+Ranitarai|257|102
+Ranipur|370|266
+Raniwala|524|267
+Raniwal|109|268
+Raniadhemra|109|269
+Rani Kalan|109|4
+Rania|226|270
+Ranipind|215|271
+Ranitalao|84|272
+Ranitalao|84|273
+Ranimar|392|274
+Raniguda|412|275
+Ranibachhali|299|276
+Ranisagar|299|277
+Ranigaon|299|276
+Raniganj|84|278
+Ranaikhet|392|279
+Ranigarh|755|280
+Ranigaon|754|281
+Rani Khera|220|282
+Rani Khera|154|207
+Ranipur|47|187
+Ranikot Adwar|288|283
+Ranhaitar|288|284
+Ranial|188|285
+Rani Tal|188|286
+Ranidahra|412|287
+Ranigaon|657|288
+Ranisagar|351|289
+Ranijhap|742|290
+Ranidera|299|291
+Raniwal|522|292
+Raniawas|208|293
+Ranipartiya|656|294
+Raniar Gujarwali|409|295
+Raniar|409|295
+Ranidarha|525|296
+Ranimunda|525|297
+Ranidongri|525|297
+Ranai Dogri|53|298
+Ranyat|51|299
+Ranipura|107|300
+Ranaira ka Khera|669|52
+Ranairarathor|669|52
+Ranithat|569|301
+Rani Nagla|136|302
+Ranika|609|303
+Ranisagar|90|304
+Ranayal Gadri|268|305
+Ranisagar|755|306
+Ranihat|33|307
+Ranigarh|527|308
+Raniguda|90|309
+Raniwala|294|310
+Renaich Narmadpur|294|310
+Rani Nagal|132|218
+Ranipura|86|311
+Ranibandh|68|312
+Ranipeta|689|313
+Ranipurwa|336|314
+Ranipur|336|315
+Ranipur|336|314
+Rani Purwa|336|189
+Ranimau|325|316
+Raniganj|325|316
+Rani Katra|325|209
+Ranipur|325|317
+Ranimau|248|214
+Ranimau|325|317
+Raniganj Bazar|700|318
+Rani Bazar|700|203
+Ranipur|700|204
+Raniganj|700|204
+Rani Purwa|700|204
+Raniganj|700|318
+Ranipur|92|319
+Reni|168|320
+Ranikota|190|177
+Ranidumer|190|321
+Ranipinda|404|322
+Raniguda|551|323
+Raniputtu|168|324
+Ranigam|404|325
+Ranipadar|404|326
+Ranibanda|404|327
+Ranikuppa|404|327
+Raniputtu|168|328
+Raniguda Atipatigumma|404|329
+Ranijambu|404|327
+Ranibhata|404|327
+Raniputta|168|330
+Raniguda|168|331
+Ranikona|168|332
+Ranayal|59|333
+Raenia Muwara|662|334
+Raninal Muwara|662|335
+Rnia|326|336
+Ranivada|331|337
+Rani Umri|331|337
+Ranihat|240|338
+Rani Nagal|452|339
+Ranipur|103|340
+Ranni|305|341
+Ranibagh|124|342
+Ranising|80|343
+Rani Kota|124|344
+Ranipur|66|345
+Ranibagh|124|344
+Ranaichi|567|346
+Ranipur|232|347
+Ranipur Nizamat Doem|232|347
+Ranipur Nizamat|232|347
+Ranighat|269|348
+Ranipur|232|349
+Rani Sariswa|232|350
+Ranigari|46|351
+Ranibari|105|352
+Ranipur|322|353
+Ranipur|370|354
+Ranibari|46|355
+Rani Chhapra|95|356
+Ranaich|205|357
+Rani Sighanpura|407|358
+Rani Talab|103|359
+Raniganj|103|359
+Ranni|76|360
+Raniganj|332|361
+Ranni|305|362
+Ranidih|338|27
+Ranipur|238|28
+Ranipur|65|363
+Rani Purwa|330|166
+Ranitola|123|364
+Ranitol|318|365
+Rani|318|365
+Ranik|218|366
+Ranipur|119|367
+Raniwans|119|368
+Raniparti|69|369
+Rani Chak|318|370
+Rani Bagicha|416|371
+Rani Shakarpura|413|372
+Ranisagar|130|373
+Renimakulapalle|341|374
+Ranipatti|372|375
+Rani Khera|47|376
+Ranipura|206|377
+Ranipur|462|378
+Ranipur|462|379
+Rani Bigha|238|380
+Rani Bigha|238|377
+Rani Chak|238|381
+Ranipatti|152|382
+Rani|414|383
+Ranipatti|372|384
+Ranitalao|314|56
+Ranitikar|550|385
+Rani Bamia|314|386
+Ranipur|314|387
+Ranidih|396|388
+Rani|94|389
+Rani Diara|314|387
+Ranipur|103|390
+Ranipur|103|391
+Ranipatra|94|392
+Ranighat|411|393
+Ranibari|94|392
+Raniganj|411|394
+Ranikola|411|395
+Raniganj|411|395
+Ranidih|456|396
+Ranidih|456|397
+Ranibathan|456|397
+Ranipur|504|398
+Raniganj|504|399
+Ranipura|144|400
+Raniabari|144|400
+Rani Kamat|144|401
+Ranipur|396|402
+Ranipur|457|403
+Ranipahari|397|404
+Ranai|397|405
+Ranipur|406|406
+Ranipur|123|407
+Ranaipahari|397|405
+Ranighat|296|408
+Ranigaon|296|408
+Ranipur|296|408
+Ranikola|457|403
+Ranipur|418|409
+Ranipur|457|410
+Raninagar|418|411
+Raninagar|296|412
+Ranipur|123|413
+Ranitola|69|414
+Rani Sarai|103|415
+Raniratnam|137|416
+Ranitol|373|417
+Rani|373|417
+Rani Khera|220|418
+Rani Bihar|175|419
+Ranip|352|420
+Ranibhuin|277|421
+Ranigaria|555|422
+Rani Khatanga|81|423
+Ranidih|81|423
+Ranijhariatoli|81|424
+Ranikurhatoli|446|425
+Rania|618|426
+Ranibandh|557|427
+Ranichua|398|428
+Ranimahua|398|429
+Ranitola|447|430
+Ranitongritoli|399|431
+Ranitoli|81|432
+Raniband|454|433
+Ranaitola|454|433
+Ranikudar|395|434
+Ranikhol|395|435
+Ranikhinda|68|436
+Ranimahul|68|437
+Ranisetupuram|83|438
+Ranisetupuram|436|439
+Ranimaharajahpuram|378|440
+Ranisal|37|441
+Ranibeda|179|442
+Ranipur|179|443
+Ranipur|179|444
+Ranipada|179|445
+Ranichheli|555|446
+Ranipara|555|447
+Rani Bania|263|448
+Ranichunwa|218|449
+Ranibazar|119|450
+Ranigadar|119|450
+Ranigadar|235|451
+Ranipinda|235|452
+Ranikura|549|453
+Raniatanr|235|454
+Ranidih|235|455
+Ranitanr|235|456
+Ranigola|599|457
+Ranisivali|402|458
+Ranimilka|402|458
+Raniakata|553|459
+Ranisahi|556|460
+Ranigani|556|461
+Ranibandha|553|462
+Ranibhuin|553|463
+Ranipakal|553|464
+Ranisahi|556|465
+Ranikiari|241|466
+Ranidantakathia|553|462
+Raninagar|418|467
+Rani Chak|238|468

@@ -1,0 +1,11 @@
+|Lalitpur|Ani|Theog|Taklech|Banda|Rajnagar|Tarabganj|Khalilabad|Sandila|Bangarapet
+Genchwara|157|1
+Ganchwa|163|2
+Ganech|53|3
+Gencha|53|4
+Ganchha|330|5
+Ghanchu|286|6
+Ghancha Bikapur|233|7
+Ghenchuwa|634|8
+Ganechpur|220|9
+Ganacharipura|170|10

@@ -1,0 +1,296 @@
+|Parbatsar|Parwanoo|Chawngte|Debagarh|Nevasa|Parbalpur|Bamori|Forbesganj|Nokha|Ghatanji|Bidasar|Paravada|Vikas Nagar|Lansdowne|Shankarpalle|Tiruvottiyur|Mahroni|Mohangarh|Banda|Dataganj|Kalan|Durgkondal|Jaora|Kashi Chak|Chachyot|Nilokheri|Rajouri|Kumarsain|Raipur Rani|Jagadhri|Kamrau|Shalai|Bankhedi|Jamai|Yavatmal|Kherwara|Barnala|Mansa|Dhuri|Reodar|Bilaspur|Soreng|Siana|Parbhani|Bhanupratappur|Magarlod|Rajnandgaon|Patan|Palam|Majholi|Koil|Harrai|Nagpur Urban|Kondurg|Joura|Shahjahanpur|Maksoodangarh|Chachaura|Lateri|Aron|Nellikudur|Mahabubabad|Narsimhulapet|Kanagal|Auraiya|Neredugommu|Bhognipur|Khaga|Khirkiya|Palera|Maharajpur|Raisen|Rajnagar|Jakhania|Chandauli|Barshitakli|Batiyagarh|Jhansi|Kargahar|Manora|Karanja|Mangrulpir|Pusad|Bishrampur|Tyonda|Badi|Tadoor|Telkapally|Parvathagiri|Sarai|Raniganj|Mariahu|Mirzapur|Phulpur|Handia|Meja|Ghorawal|Purwa|Sarojani Nagar|Bighapur|Laharpur|Dudhi|Bahraich|Kaiserganj|Colonelganj|Adhaura|Majhgawan|Sultanpur|Sidhauli|Payagpur|Musafirkhana|Amethi|Bisauli|Budaun|Tarabganj|Ramayampet|Harraiya|Bikapur|Jaisinghpur|Bhiti|Basti|Muhammadabad Gohna|Allapur|Maharajganj|Nizamabad|Azamgarh|Gola|Sagri|Kunda|Madhuban|Kasya|Mughalmaidan|Sleemnbad|Bharath Bagla|Manpur|Bara|Pathankot|Pratapgarh|Soraon|Kathua|Thandla|Dhamtari|Kapurthala|Sandila|Malihabad|Phillaur|Amet|Mohla|Chhuriya|Bodla|Fatehpur|Simariya|Mahasi|Unchahar|Yeleswaram|Peravali|Kasimkota|Gadiras|Podia|Amadalavalasa|Ponneri|Ashta|Kadana|Anandpuri|Nainital|Jhabua|Rama|Nathdwara|Mavli|Jobat|Dhari|Bhatpar Rani|Bhilwara|Meerganj|Baheri|Faridpur|Nawabganj|Amariya|Bisalpur|Aurangabad|Konch|Madanpur|Katkamsandi|Jainagar|Kanaganapalle|Singanamala|Hirekerur|Magadi|Dahegoan|Mayur Hand|Roh|Benipatti|Tiptur|Madhepur|Shivaji Nagar|Adoni|Maddikera East|Kahara|Murliganj|Thalassery|Iritty|Koyilandi|Tirur|Khanapur|Madhogarh|Sulya|Karwara|Sonepur|Hilsa|Maheshpur|Ghoshi|Palasi|Kochadhamin|Vemuru|Tanakal|Chowdepalle|Bangarapet|Pernambut|Lakkireddipalle|Podili|Pulicherla|Venkatagiri|Yerpedu|Nindra|Sholinghur|Satyavedu|Polur|Vandavasi|Arakonam|Vanur|Ottappalam|Ambalappuzha|Vaikom|Kollam|Gobichettipalayam|Perundurai|Virudhachalam|Orathanadu|Mannargudi|Kudavasal|Garu|Dumri|Bharno|Thiruvattar|Agastheeswaram|Thovala|Radhapuram|Kangeyam|Oddanchatram|Aranthangi|Eral|Kunnam|Ulundurpettai|Kattumannarkoil|Kuthalam|Kolli Hills|Gamharia
+Pervouralsk|RU||5
+Pravyi Bereh|UA||5
+Peravurani|31||4
+Parvatipuram|753||4
+Paravur Tekkumbhagam|472||4
+Paravai|151||4
+Parvathipuram Manyam|753||4|D
+Pervomaysk|UA||4
+Perevalsk|UA||4
+Parvatsar|125|1|3
+Parwanoo|45|2|3||परवाणू
+Farward Kahuta|611||3
+Paravur|251||3|T
+Parvomay|BG||3
+Preveza|GR||3
+Parva I|576|3|2
+Parva III|576|3|2
+Parva II|576|3|2
+Pravasuni|599|4
+Pravara Sangam|364|5
+Parwalpur|123|6
+Parwai|228|7
+Parwaha|373|8
+Parwa|300|9
+Parwa|1|10
+Parewra|280|11
+Paravada|735|12
+Parwal Nawa|569|13
+Parwari|240|14
+Parweda|376|15
+Peravallur|428|16
+Parwan|157|17
+Parwar|29|18
+Parwar|73|19
+Parvin Nagla|295|20
+Pharwa|60|21
+Pharwa Khurd|60|21
+Perawari|394|22
+Parvalia|80|23
+Parvaliya|80|23
+Parwatipur|119|24
+Peerwala|569|13
+Parwara|143|25
+Parwala|181|26
+Pharwala|87|27
+Parwa Salota|53|28
+Parwala|516|29
+Parwalon|638|30
+Parwa|51|31
+Pherwala|51|32
+Parav|216|33
+Parwatghoghri|285|34
+Parva|1|35
+Perwi|23|36
+Pharwai|519|37
+Pharwain|517|38
+Pharwai|67|39
+Perwa|50|40
+Parewa|82|41
+Parvatia|757|42
+Parwana Mahmudpur|294|43
+Parwa|106|44
+Parwi|394|45
+Parwari|393|46
+Parewadih|84|47
+Parewadih|257|48
+Parwa|106|49
+Parwar|210|50
+Parhawali|349|51
+Parewadhana|285|52
+Parwatinagar|481|53
+Parvatapur|376|54
+Parwatpura|131|55
+Parwezpur|60|56
+Parewa|228|57
+Parewa|228|58
+Parwaria|12|59
+Parewa|228|60
+Parvatamgudem|684|61
+Parvatgiri|684|62
+Parvatgudem|684|63
+Parvatagiri|122|64
+Parwaha|462|65
+Perwal|122|66
+Paraw|464|67
+Parwezpur|245|68
+Parwan|535|69
+Parwa|29|70
+Parwaha|286|71
+Parwariya|88|72
+Parwa|286|73
+Parewan|236|74
+Parwa|236|74
+Parewa|566|75
+Parva|350|76
+Perwara|274|77
+Parwai|197|78
+Parwalia|76|79
+Parva|361|80
+Parva|361|81
+Parva|361|82
+Parva|1|83
+Parwar|773
+Parwalghat|110|84
+Perwasa|12|85
+Parewa|88|86
+Parvataipalli|681|87
+Parvatapur|681|88
+Parvatgiri|10|89
+Parewapathar|622|90
+Parhawa|97|91
+Parewa|200|92
+Parwa|135|93
+Parwezabad|348|94
+Parwa|348|95
+Parwa|348|96
+Parwaniyan|624|97
+Parwa Khera|20|98
+Parwar Pachchhim|154|99
+Parwar Purab|154|99
+Parwapur|20|100
+Parewa|47|101
+Parewa|624|102
+Parewa Khan|336|103
+Pharwapur|336|104
+Parwanpur|233|105
+Parwania|544|106
+Parewa|65|107
+Perwapur|38|108
+Parwar Bhar|38|108
+Parewa Jal|47|109
+Parwani Purwa|336|110
+Parwezpur|700|111
+Parwanipur|700|112
+Parweznagar|295|113
+Parwala Nagla|295|114
+Parwar Purwa|233|115
+Parvatapuram|137|116
+Parwa Para|319|117
+Parwarpara|248|118
+Parwa|248|118
+Parwan Patti|38|119
+Parwar Bhari|461|120
+Parewa|319|121
+Parwa|466|122
+Parwardih|461|123
+Parwahia|465|124
+Parwezabad|337|125
+Parwardih|337|126
+Parwarpar|231|127
+Parewa Rudpur|337|128
+Parewa|97|129
+Parwezpur|466|130
+Parwarpar|360|131
+Parewatar Muridpur|360|131
+Prawur|585|132
+Parwar|543|133
+Parwas|581|134
+Parwar|559|135
+Parwezabad|348|136
+Pharwal|523|137
+Parwana|97|138
+Parwezpur|348|139
+Parwan|180|140
+Parwara|199|141
+Parewadih|393|142
+Parvez Nagar|185|143
+Parwan Khera|220|144
+Parwan Singh Khera|154|145
+Parwar Bhari|47|109
+Pharwala|193|146
+Parvati|443|147
+Parwidih|747|148
+Parewadih|84|149
+Parvatola|412|150
+Parwar Bhari|325|151
+Parwar|107|152
+Parwani|336|153
+Parwa Har|92|154
+Peravaram|756|155
+Peravali|255|156
+Parvatapuram|178
+Paravadapalem|735|157
+Parvaras|658|158
+Perwai|403|159
+Parvatiswarunlpeta|40|160
+Peravallur|422|161
+Parwa|63|162
+Parvatpura|662|163
+Parwali|326|164
+Parewa|124|165
+Parwat|199|166
+Parewa|199|167
+Parawal|443|168
+Parwa|23|169
+Parwa|580|170
+Parwara|124|171
+Perwa|269|172
+Parvatipura|308|173
+Parewa Muhammad Ali Khan|322|174
+Parewa|322|175
+Parewa|295|20
+Parewa|322|176
+Parewa Kurmian|322|177
+Parewa Sadat|322|177
+Parewa|101|178
+Parewa Koiyan|322|177
+Parewa|101|179
+Parewa Anun|101|179
+Parewa Turraha|101|179
+Parrawan|338|180
+Parrawan|238|181
+Parrawan|338|182
+Parwatari|218|183
+Parwa|152|184
+Parvatidevarapalle|758|185
+Peravali|341|186
+Parvat Sidgeri|475|187
+Parvatpur|495|188
+Parvatanpalya|495|188
+Parvatipet|707|189
+Parwaria Uttarwari|589|190
+Parwaria Dakhinwari|589|190
+Parewatola|119|191
+Parwaritola|152|192
+Paravagondanahalli|24|193
+Parwalpur|152|194
+Parwana|69|195
+Parvatapuram|162|196
+Peravali|162|197
+Parwania|71|198
+Parwa|372|199
+Peravur|289|200
+Peravur|289|201
+Peravaccheri|165|202
+Paravannur|145|203
+Paravannangadi|145|203
+Parvad|317|204
+Parwar|206|205
+Parvathamakki|276|206
+Paravada|18|207
+Parvezabad|66|208
+Parwarpur|123|209
+Prawanpara|457|210
+Parawan|406|211
+Parwar Bigha|123|209
+Parwakhori|373|212
+Parwa|414|213
+Peravali|738|214
+Parvagundlapalle|758|215
+Paravandlapalle|281|216
+Paravanhalli|170|217
+Paravakkal|429|218
+Parvatareddigaripalle|736|219
+Parvathipuram|98|220
+Peravaripalli|281|221
+Paravolukhandrika|759|222
+Paravolu|759|222
+Paravirapuram|759|223
+Parvatipuram|281|224
+Paravattur|720|225
+Pravalavarneswarapuram|759|226
+Parvatiagaram|430|227
+Parvatampundi|430|228
+Paravanmedu|720|229
+Peravur|432|230
+Paravakkod|357|231
+Paravur|347|232
+Paravamturuttu|166|233
+Paravurkambolam|472|234
+Paravalayu|489|235
+Paravalasu|489|236
+Paravallur|433|237
+Paravattur|31|238
+Paravakkottai|437|239
+Paravakkarai|437|240
+Parewatanr|398|241
+Perwantoli|447|242
+Parwal|447|243
+Pravala Kanikkudi|187|244
+Parvatigramam|187|245
+Parvatipudur|187|246
+Paravartottam|469|247
+Paravarnattam|629|248
+Paravalasu|629|248
+Paravalasu|488|249
+Paravakkottai|96|250
+Paravarkudi|378|251
+Paravay|379|252
+Paravanandal|719|253
+Paravilagam|433|254
+Peravur|723|255
+Paravattuppatti|355|256
+Paravar|355|256
+Parwaha|372|257

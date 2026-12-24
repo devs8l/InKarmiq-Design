@@ -1,0 +1,221 @@
+|Zanskar|Bairad|Chintamani|Bihpuria|Borduria Circle|Gogamukh|Neemuch|Dahanu|Amla|Gangrar|Chachaura|Shirpur|Talode|Hindoli|Pipalda|Tharad|Tinsukia|Kegaon|Bandipora|Chachyot|Ramgarh|Mitrapura|Katol|Tiosa|Mangrol|Kishanganj|Khanpur|Aklera|Manohar Thana|Rangpo|Wadwani|Rup Nagar|Jind|Bemetara|Nandghat|Seloo|Maregaon|Garhakota|Seoni Nagar|Bichhua|Ramtek|Parseoni|Badarwas|Aron|Maksoodangarh|Auraiya|Chandampeta|Maudaha|Ichhawar|Khategaon|Rehti|Goharganj|Malegaon|Zamania|Chikhaldara|Bhimpur|Chausa|Akot|Achalpur|Tirodi|Khairlanji|Obra|Bhiwapur|Chimur|Arjuni Morgaon|Chandrapur|Brahmapuri|Gangakhed|Jadcherla|Sangod|Baran|Jainath|Ramnagar|Jamai|Ghorawal|Deosar|Chitrangi|Warora|Nandurbar|Sakri|Vasmath|Bironkhal|Utraula|Itwa|Rudhauli|D H Pora|Itarsi|Khajni|Gola|Maharajganj|Campierganj|Gorakhpur|Deoria|Rudrapur|Salempur|Bunjwah|Thandla|Alirajpur|Maheshwar|Sillod|Amgaon|Lanji|Khairagarh|Shivrinarayan|Sakoli|Bhatgaon|Desaiganj Vadasa|Armori|Ambagarh|Kawardha|Deoli|Gangadtalai|Agar|Y Ramavaram|Tarana|Raigarh|Bijepur|Bheden|Nandapur|Hukumpeta|Paderu|Prathipadu|Chintapalle|Boipariguda|Munchingi Puttu|Peda Bayalu|G Madugula|Sukma|Makkuva|Garugubilli|Gantyada|Regidi Amadalavalasa|Santhakaviti|Maredumilli|Pachore|Bayad|Shehera|Danta|Rani|Ratlam Nagar|Dohad|Sondawa|Rama|Punasa|Patan|Hirekerur|Tumakuru|Chikmagalur|Wankidi|Kagaznagar|Pombhurna|Kudligi|Hiriyur|Hosdurga|Nagamangala|Raichur|Sonbarsa|Manopad|Mandamarri|Bahadurganj|Pedda Thippasamudram|Peddapanjani|Gudiyatham|Konakanamitla|Doravarisatram|Tarasingi|Khunti|Rahe|Bundu|Bagmundi|Palkot|Laikera|Bandgaon|Chakradharpur|Tamar I|Lahunipara|Bamebari|Giridih|Rairakhol|Banei|Subalaya|Phulabani|Thakurgarh|Bordumsa ADC
+Bordj el Kiffan|DZ||5
+Bordj Bou Arreridj|DZ||5
+Bordeaux|FR||5
+Bordj Menaiel|DZ||4
+Bordj Ghdir|DZ||4
+Bordj el Bahri|DZ||4
+Bordon|GB||4
+Burdur|TR||4
+Boardman|US||4
+Bordumsa ADC|588||3|T
+Burdenp S|534||3|T
+Borduria Circle|28||3|T
+Burdwan II|323||3|T
+Bur Dubai|AE||3
+Borda da Mata|BR||3
+Bordj Zemoura|DZ||3
+Burdun Goempa|617|1
+Burda|57|2
+Buradagunte|491|3
+Borduttighat|158|4
+Borduria|28|5
+Bordoloni|383|6
+Bordia|528|7
+Bordi|670|8
+Bordehi Khas|315|9
+Borda|282|10
+Borda|228|11
+Boradi|262|12
+Borad|370|13
+Borda|292|14
+Borda|167|15
+Bhordu|331|16
+Bordubi|391|17
+Borda|190|18
+Burdaij|583|19
+Burdhata|143|20
+Bhurdi Ka Bas|345|21
+Borda|64|22
+Bordoh|481|23
+Borda|479|24
+Borda|442|25
+Borda|442|26
+Borda|198|27
+Borda|198|28
+Borda|198|29
+Burdang|751|30
+Bordevi|297|31
+Bordar Kalan|75|32
+Bura Dehar|195|33
+Boarda|655|34
+Bordih|655|35
+Bordharan Colony|9|36
+Borda|1|37
+Bhourdahar|73|38
+Bordai|62|39
+Bordi|285|40
+Borda|481|41
+Borda|481|42
+Burha Dongar|57|43
+Burha Dongar|228|44
+Bordha|228|45
+Burhadana|462|46
+Buradagattu Tanda|122|47
+Bora Dera|223|48
+Bordi Kalan|63|49
+Borda|268|50
+Bordi|63|51
+Borda|88|52
+Bordi|361|53
+Burha Dih|236|54
+Bordha|479|55
+Bordhana|315|56
+Burha Dih|407|57
+Bordi|350|58
+Bordi|479|59
+Bordongri|335|60
+Burdwari|335|61
+Bauradih|624|62
+Bord Kalan|481|63
+Bordha|587|64
+Borde Karar|365|65
+Borda|587|66
+Bordha|587|67
+Borda|106|68
+Bureddipalli|150|69
+Borda|167|70
+Borda|442|71
+Burdium|354|72
+Bordaha|65|73
+Bordehi Khurd|285|74
+Baura Dih|624|75
+Burhadand|622|76
+Burdi|622|77
+Borda|587|78
+Borda|764
+Bhordar Pada|370|79
+Bhorda Pada|262|80
+Borda|363|81
+Bhaurad|240|82
+Bhura Dih|463|83
+Baur Dih|359|84
+Baurdiha|319|85
+Burdalau Rahniandar|596|86
+Bordha|216|87
+Baurdih|231|88
+Baurdih Buzurg|231|89
+Baurdih Khurd|231|89
+Bhurdhaili|465|90
+Bhurdhaili|231|91
+Baurdih|231|92
+Burhadih|231|92
+Baur Dih|269|93
+Baur Dih|269|94
+Baur Dih|269|95
+Burdhar|585|96
+Bordi|199|97
+Borda|580|98
+Bordawda|529|99
+Bordala|480|100
+Buradyatola|365|101
+Bordi|335|102
+Boerdih|743|103
+Borda|408|104
+Borda|313|105
+Borda|365|65
+Boradih|755|106
+Bordha|366|107
+Bordha|366|108
+Bordih|747|109
+Bordehi|412|110
+Borda|26|111
+Bordabra|326|112
+Burhadungar|669|113
+Buradavalasa|734|114
+Borda|21|115
+Bordaputi|90|116
+Bordadhakar|21|115
+Bordamanda|21|115
+Burhadarha|534|117
+Burda|534|118
+Borda|168|119
+Burdapad|767
+Burdagummi|734|120
+Burdapadu|734|121
+Buradakota|734|114
+Buradakota|756|122
+Buradavidi|734|123
+Burdiputtu|168|124
+Buradagunta|734|125
+Buradagunta|734|126
+Buradamamidi|734|123
+Buradavidi|734|127
+Bordaput|734|126
+Buradamamidi|734|126
+Buradamamidi|734|121
+Bordavalasa|168|119
+Burdagudem|658|128
+Buradagaddavalasa|753|129
+Burada Venkatapuram|753|130
+Buradapadu|377|131
+Burada|377|132
+Buradapeta|377|133
+Buradagudem|178
+Boradigudem|178
+Burdamamidi|734|134
+Burda|86|135
+Bordi|663|136
+Bordi|108|137
+Bhuradaur|326|112
+Bordiala|331|138
+Bordi|109|139
+Borda|80|140
+Bordi|409|141
+Bhorda|580|142
+Bhuradabra|199|143
+Bordhar|253|144
+Bordi Khurd|63|49
+Boradah|110|145
+Buradikatti|475|146
+Buradgatta|24|147
+Buradahalli|284|148
+Borda|707|149
+Burdagura|707|150
+Borda|587|151
+Boredevaragudda|761|152
+Burdakunte|283|153
+Buradekatte|283|154
+Buradagunte|140|155
+Burdinne|91|156
+Bhauradihi|71|157
+Burdipadu|686|158
+Burdagudem|683|159
+Bhauradah|414|160
+Burdapalli|775
+Bureddihalli|491|3
+Buradavandlapalle|736|161
+Bordimpeta|281|162
+Bordilanpet|429|163
+Buradapalem|98|164
+Burdamadugu|759|165
+Bordungi|241|166
+Burhadih|618|167
+Burhadih|81|168
+Burhadih|81|169
+Burda|93|170
+Boradih|447|171
+Buradihi|401|172
+Bordihi|52|173
+Boradoro|52|174
+Burhadih|81|175
+Bordih|37|176
+Burda|179|177
+Bauradih|235|178
+Burda|68|179
+Bordih|37|180
+Bordakata|635|181
+Buradani|402|182
+Burdu|402|182
+Buoradihi|553|183
+Bordumsa|588|184

@@ -1,0 +1,247 @@
+|Ghosi|Anuppur|Chhota Udaipur|Goh|Barasat I|Villgam|Mandi|Panipat|Narnaul|Bhind|Rasulabad|Berasia|Deobhog|Patharkandi|Rewari|Dadri|Darhal|Ani|Muktsar|Gidderbaha|Theog|Junga|Rajgarh|Thanagazi|Kamrau|Kesli|Deogarh|Muzaffarnagar|Ghaziabad|Dhaulana|Dhuri|Chhipabarod|Iglas|Siwan ST|Kaithal|Bulandshahr|Pali|Keskal|Sadabad|Patharia|Damoh|Majholi|Patan|Karhal|Porsa|Savner|Rupbas|Kalan|Jalalabad|Bamori|Auraiya|Bhognipur|Konch|Maudaha|Ambah|Lalganj|Chunar|Chakia|Indergarh|Dudhi|Robertsganj|Obra|Kharaundhi|Adhaura|Garhwa|Huzur Nagar|Mauganj|Prabhatpattan|Mariahu|Raipura|Gyanpur|Bhadohi|Mirzapur|Sadar|Meja|Ghorawal|Sarai|Koraon|Mahmudabad|Bahraich|Ramsanehighat|Payagpur|Gunnaur|Sambhal|Bilari|Tarabganj|Sahaswan|Patti|Amethi|Mankapur|Bikapur|Harraiya|Tanda|Basti|Bhanpur|Mehdawal|Ghanghata|Maharajganj|Sahjanwa|Burhanpur|Gorakhpur|Khajni|Thuroo|Sikanderpur|Zamania|Sevrai|Kundam|Dindori|Nurpur|Lalbarra|Bhikhiwind|Ghughari|Mukerian|Chamba|Sihunta|Harchakian|Jawali|Baijnath|Palampur|Bhawarna|Dera Gopipur|Bharwain|Nandghat|Lagru|Jawalamukhi|Thural|Majheen|Nalagarh|Jogindarnagar|Makridi|Kotli|Balh|Rewalsar|Namhol|Shimla Rural|Komna|Boden|Nerwa|Chaupal|Kupvi|Shajapur|Fatehpur|Rae Bareli|Salon|Gauriganj|Ekma|Makdi|Gulana|Kashipur|Bajpur|Kasya|Katiya|Baheri|Bilaspur|Bareilly|Nanakmatta|Narkatia|Nawabganj|Bansdih|Bisalpur|Jehanabad|Basopatti|Punasa|Bhagwanpur|Mohanpur|Nardiganj|Mayur Hand|Andhratharhi|Ghanshyampur|Kishanganj|Puraini|Bahadurganj|Harischandrapur II|Rajgir|Mohammdi|Ramgarh|Erki Tamar II|Kamdara|Jaldega|Kumardungi|Biramaharajpur|Kishorenagar|Pratapgarh
+Dohad|409||5
+Dohar|BD||4
+Dohazari|BD||4
+Dohrighat|466|1|3
+Deohra|582|2|3
+Deohati|667|3
+Deohara|338|4
+Dohari|505|5
+Duhom|641|6
+Dohagali|611|7
+Dohar|616|8
+Dohar Kalan|148|9
+Dohar Khurd|148|9
+Dohai|307|10
+Deohariapur|464|11
+Dohaya|304|12
+Dohel|656|13
+Duhalia Pt 1|388|14
+Dohki|571|15
+Dohka|668|16
+Dohki|668|16
+Dohra Kanna|87|17
+Deuhri|163|18
+Duhgoshil|163|18
+Deohri|163|18
+Duhga|163|18
+Dohak|478|19
+Dohewala|478|20
+Dohan|53|21
+Dohai|53|22
+Dohar|51|23
+Duharmala|345|24
+Duhar|345|24
+Duhila|51|25
+Dohana|51|25
+Duhli|73|26
+Doha ka Bas|443|27
+Doheli|129|28
+Dohai|237|29
+Duhri|701|30
+Dohirpur Razakpur|701|30
+Dohla|67|31
+Dohni|442|32
+Dohora|349|33
+Dohar|607|34
+Deohra|607|35
+Duhili|294|36
+Duhiapara|392|37
+Dohlapara|654|38
+Dohin|602|39
+Duhav|274|40
+Duhli|274|41
+Dohtari|210|42
+Dohtara|210|42
+Duhara|210|43
+Deohli|146|44
+Dauhrota|131|45
+Dohanghat|481|46
+Dauharda ka Pura|312|47
+Dohelia|60|48
+Duhi Jadid|60|49
+Doharda|228|50
+Dauhin|462|51
+Dohrapur|464|52
+Dhohar Chhota|206|53
+Dhohar Bara|206|53
+Dohri|223|54
+Dohnar Khera|779
+Dohra|131|55
+Dohri|131|55
+Duhuru|337|56
+Dohri|135|57
+Duhi Kalan|135|57
+Duhi Khurd|135|57
+Duhi|566|58
+Dohar|270|59
+Deohar|624|60
+Deohar|624|61
+Dohar|624|62
+Dohri|458|63
+Dohar|544|64
+Dohopal|458|65
+Dohi|78|66
+Duhi|78|67
+Dohlan|315|68
+Duhawar|200|69
+Dohli|107|70
+Duhia|467|71
+Duhiabhan|467|72
+Duhia|467|72
+Duhauwa|135|73
+Duhia|13|74
+Doharia|348|75
+Duhia|348|75
+Deohatta|348|75
+Dohar|135|56
+Dohtawa|135|73
+Dohari|624|76
+Dhauhani|622|77
+Dohta|348|78
+Doharapur|47|79
+Duhru|336|80
+Doharia|325|81
+Dohelwa|336|82
+Dohri|702|83
+Doheli|702|84
+Dohri|132|85
+Dohari Jit|233|86
+Deohara Sheikhpur|295|87
+Deohari Imrat|295|87
+Duhia|97|88
+Duhia|700|89
+Dauhrana|233|90
+Douhrin|233|90
+Dohra|233|90
+Duhiya|248|91
+Dohia|97|88
+Duharia|319|92
+Duhuwa Misr|319|92
+Duhuwa Pande|319|92
+Deohulia|233|90
+Duhi Arazi Karib Pura Chetan|319|92
+Duhwa|319|92
+Duhia Famrawan|461|93
+Duhwa|319|94
+Deohat|461|93
+Duhwa|319|95
+Duhwa|634|96
+Daohri|319|94
+Duhwa|634|97
+Duhihwa|465|98
+Doharia Kalan|231|99
+Doharia Khurd|231|99
+Duhia Kalan|634|97
+Duhia Bargah|634|97
+Duhia Khurd|634|97
+Deohata|337|100
+Doharia|231|101
+Doharia Bazar|231|101
+Doharia Prannath|231|102
+Duhia Dohar|231|101
+Doharia|231|102
+Doharia Bansdeo|231|102
+Duhia|231|101
+Daohan|614|103
+Duha Behra|332|104
+Duhia|236|105
+Duhila|236|106
+Deohara|210|107
+Dohania|400|108
+Duhga|188|109
+Dohra|335|110
+Duhal Kuhna|524|111
+Duhal Nau|524|111
+Deohara|142|112
+Dohar|215|113
+Duhlal|783
+Duhlal|215|113
+Duheli|288|114
+Dohar|288|115
+Dohara|288|115
+Duhki|188|116
+Duhngi|188|117
+Duhki|188|118
+Dohal|188|119
+Dohki|188|118
+Duhgni|188|120
+Duhk|188|121
+Duhl Bhatwalan|444|122
+Duhl Bingwalan|444|122
+Dohtara|655|123
+Dohdru|188|124
+Dohg|188|125
+Duhk Khurd|188|126
+Duhk Kalan|188|126
+Duhk|188|127
+Duhgi Maithal|45|128
+Dohra|45|128
+Dohg|143|129
+Dohg|143|130
+Dohg Drahl|143|130
+Duhan|143|131
+Duhak|143|7
+Dohndi|143|132
+Dohlag|143|133
+Duhli|298|134
+Doher|53|135
+Dohalpara|525|136
+Dohnapali|525|137
+Dohchi|53|138
+Dohchi|53|139
+Dohchi|53|140
+Deohura|59|141
+Duhai|325|142
+Dohari|92|143
+Duhai Purwa|92|143
+Dohari|92|144
+Dhuhil|700|145
+Dohar|66|146
+Deoharpara|654|147
+Dohivada|168
+Deuhura|59|148
+Deohari Wakil|452|149
+Deohari Parsa|452|149
+Deohari|452|150
+Deohapatti|360|151
+Duhauna|232|152
+Deohari|322|153
+Doharia|82|154
+Dohna|322|155
+Deoharia|322|155
+Dohara|322|155
+Doharia|322|155
+Dohri|452|156
+Duho Suho|95|157
+Deoharia Jagir|322|158
+Dohra|452|156
+Duhimusi|332|159
+Deohna|101|160
+Dohia|406|161
+Dohenan|332|159
+Duhbi Bazar|152|162
+Dohad|253|163
+Dohta|318|164
+Duhobar|238|165
+Dohra|119|166
+Duhai|589|167
+Deohar|152|168
+Dohatha|273|169
+Dohatwar|372|170
+Dohbisubi|372|171
+Dohalia|414|172
+Dohar|414|172
+Dohta|414|170
+Dohra|144|173
+Dohji|15|164
+Duhaisuhai|123|174
+Dohak|175|175
+Dohakatu|632|176
+Dauhrang|618|177
+Dauhatoli|447|178
+Dhuohpatoli|395|179
+Duhuri|52|180
+Duhulpali|635|181
+Dohali|553|182
+Duhia|97|183

@@ -1,0 +1,200 @@
+|Bagli|Palanpur|Nakodar|Guhla|Manvi|Hosur|Qila Darhal|Nowshera|Bangalore (North)|Sidhmukh|Thunag|Mansa|Adampur|Rajouri|Lalpora|Ashla|Moga|Nankhari|Kalbog|Dadahu|Wazeerpur|Baraily|Gadarwara|Kumbhalgarh|Mavli|Bhopalsagar|Atru|Samrala|Arjunda|Saja|Nawagarh|Etmadpur|Gotegaon|Panagar|Majholi|Kasganj|Gormi|Ambah|Joura|Pohri|Farrukhabad|Chhibramau|Nasrullaganj|Saidpur|Sadar|Ater|Babai|Shahpur|Chausa|Rajpur|Naugarh|Chikhaldara|Chainpur|Robertsganj|Bindki|Basoda|Garhwa|Sindhagi|Bhogaon|Mangawan|Jamai|Karwi|Pawai|Patera|Amarwara|Lakhnadon|Chunar|Lalganj|Marihan|Sarai|Biswan|Seoni|Keolari|Sidhauli|Payagpur|Gonda|Thana Mandi|Surankote|Syalde|Baldirai|Thuroo|Harraiya|Jaisinghpur|Jalalpur|Maunath Bhanjan|Khajni|Azamgarh|Sagri|Gorakhpur|Sirathu|Bharath Bagla|Dindori|Bara|Pithampur|Bichhiya|Shahpura|Ghughari|Firozpur|Zira|Bilaigarh|Pangi|Kuwaria|Rajsamand|Garhbor|Dharmsala|Takhatpur|Panjehra|Jogindarnagar|Balh|Dehar|Masuda|Baddi|Shimla Rural|Komna|Boden|Dudhi|Chaupal|Ramkanda|Mori|Sagar|Doiwala|Kotdwara|Dhoomakot|Gogunda|Bhim|Amet|Rama|Jobat|Lauriya|Nabinagar|Dinara|Piro|Tarhasi|Atarra|Harpanahalli|Hosakote|Mohanpur|Chamrajnagar|Tarapur|Kadana|Terhagachh|Kochadhamin|Kahalgaon|Kadwa|Goalpokhar II|Karandighi|Dhuraiya|Mohammad Bazar|Murarai II|Nalhati II|Champawat|Gola Gokaran Nath|Srinivaspur|Kolar|Shoolagiri|Nallampalli|Ramakuppam|Udhagamandalam|Sahibganj|Perundurai|Karra|Mandu|Tandwa|Sisai|Jashpur|Kurdeg|Simdega|Jamankira|Gawan|Barhat|Giridih|Phiringia
+Bhagalpur|314||6||भागलपुर
+Bagalkot|492||5||बागलकोट
+Baghlan|AF||5
+Begles|FR||4
+Baglun|NP||4
+Bagli|268|1|3
+Bhagal Jagana|331|2|3
+Baglan|482||3|T
+Baglar Mahallesi|TR||3
+Bagale|ZA||3
+Baghela|193|3|2
+Bhagal|607|4
+Bagalvad|91|5
+Bagalur|487|6
+Bagla|87|7
+Bagla|87|8
+Bagaluru Rd|328|9
+Bhagela|280|10
+Bhagliara|143|11
+Baglanwali|517|12
+Bagla|217|13
+Baglian|87|14
+Baglalin Pathar|641|15
+Baglidhar|143|16
+Baghelewala|518|17
+Bagalti|53|18
+Bhagalta|53|18
+Baghal|53|19
+Bagla|51|20
+Baglai|64|21
+Bagalbara|88|22
+Baglai|120|23
+Bhagal|443|24
+Bhagal|23|25
+Bhagal|282|26
+Bagli|442|27
+Bagla|153|28
+Bagli Kalan|153|28
+Bagli Khurd|153|28
+Bagheli|653|29
+Bagleri|655|30
+Baghlikapa|655|31
+Bagal Musa|353|32
+Baglai|120|33
+Bagheli|210|34
+Bagheli|210|35
+Bhagela|612|36
+Baghele ka Pura|307|37
+Baghel|131|38
+Baghel|131|39
+Baglon|57|40
+Bagh Lakhola|246|41
+Baghelan Purwa|471|42
+Bagalikhera|63|43
+Baghela|236|44
+Bagheli|13|45
+Bhagalpur|13|45
+Baghelan ka Pura|307|46
+Bagalkheri|216|47
+Baglon|216|47
+Bagla|315|48
+Baghelwa|407|49
+Baghelwa|407|50
+Bhagelpur|566|51
+Baglinga|479|52
+Bhagalpur|544|53
+Bhagelpur|624|54
+Bhaglapur|245|55
+Bagali|12|56
+Bhagalpur|458|57
+Baglur|302|58
+Baghela|146|59
+Baghala|78|60
+Baghela|78|60
+Baglijhut|285|61
+Baglai|565|62
+Baghal|107|63
+Bagalwara|274|64
+Bagla|285|65
+Baglai|62|66
+Bhagalpur|135|67
+Baghelan|135|68
+Bhagalpur|135|69
+Bagheliyatola|622|70
+Baghalia|47|71
+Baglai|62|72
+Baglai|62|73
+Baghelawala|773
+Baglapara|47|74
+Bagalia Purwa|336|75
+Baglaha|233|76
+Bagla|87|77
+Bagla|611|78
+Baghelwa|233|76
+Baghlahi|233|76
+Bhaglwari|346|79
+Bhagla|38|80
+Bhagli|614|81
+Bhagla Arazi|319|82
+Baghela|38|83
+Bhaglapur|461|84
+Bagli|466|85
+Baghela|231|86
+Bagh Lakraon|337|87
+Baghela|337|88
+Baglot|231|89
+Baghalia|231|86
+Baghelapur|558|90
+Bagla|581|91
+Bagela Tola|400|92
+Baghla|348|93
+Bhagliya|266|94
+Bhagal|331|2
+Bagli|142|95
+Bagli|400|96
+Bagli|142|97
+Baghel Singwala|244|98
+Baghelewala|244|99
+Baglota|755|100
+Bhaglian Adwar|288|101
+Bhagal|443|102
+Bhagal|443|103
+Bhagal|443|104
+Bagli|188|105
+Baghelikapa|299|106
+Baglehr|45|107
+Bagla|143|108
+Bagla|143|109
+Baglu Rourd|143|110
+Beglias|351|111
+Bhagal|45|112
+Bagli|53|113
+Baglinun|53|113
+Bagheli|53|113
+Baglengra|525|114
+Baglor|525|115
+Baghlattah|624|116
+Baglan|53|117
+Bagalta Nadi|458|118
+Begal|17|119
+Begalu|58|120
+Bhaglana|569|121
+Bageli|240|122
+Baglianadanda|240|123
+Bagal|23|124
+Bagal|443|125
+Bagal|443|126
+Baglabat|199|127
+Begalgaon|580|128
+Baghlochna|105|129
+Bhagli|338|130
+Baghelpur|76|131
+Bhagalpur|305|132
+Bagla|110|133
+Baghelabari|330|134
+Bagali|761|135
+Bagalur|328|9
+Bagalkunti|328|9
+Baglur|329|136
+Baghlatti|238|137
+Bagali|493|138
+Bhagalpura|130|139
+Bhaglia|662|140
+Baglahgi|414|141
+Bhagal|414|142
+Bagalbari|414|142
+Bhagalpura|314|143
+Baghela|411|144
+Bhagalpur|504|145
+Bagela|504|146
+Bhagalpur|550|147
+Bhagalpur|296|148
+Bhagal|296|149
+Bhagal Dighi|296|150
+Baghela|451|151
+Baghel|175|152
+Bagalahalli|170|153
+Beggalihosahalli|170|154
+Beggalibelachenahalli|170|154
+Begli|487|155
+Bagalahalli|265|156
+Bagalanattam|281|157
+Bagalkodumund|116|158
+Bhagalpur|456|159
+Bagalayipalaiyam|489|160
+Bhagalpur Juljula|618|161
+Baghaltatoli|632|162
+Bhaglatoli|447|53
+Baghlatatoli|589|163
+Bagaltoli|447|164
+Bhagalpur|454|165
+Baghlatatoli|395|166
+Baghlata|395|167
+Baglat|68|168
+Baghlaria|235|169
+Bhaglu|549|170
+Bagluatanr|235|171
+Bagali Uparsai|402|172
+Bagali|402|172

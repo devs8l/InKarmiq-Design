@@ -1,0 +1,536 @@
+|Mysuru|Chanan|Pandharpur|Balesar|Shrigonda|Tumakuru|Ron|Thandla|Gandhwani|Jalor|Barwaha|Indragarh|Dharchula|Athani|Jourian|Pargwal|Mandi|Vikas Nagar|Panchkula|Sanganer|Parner|Gadraroad|Bailahongal|Balrampur|Korba|Khargapur|Bawal|Rewari|Aut|Manethi ST|Sundarnagar|Kupwara|Junga|Morni ST|Naraingarh|Majra|Pratap Nagar ST|Nakur|Laksar|Shamli|Karanja|Mangrol|Kherwara|Salumbar|Khatauli|Dhuri|Sangrur|Dehradun|Aklera|Rup Nagar|Gangakhed|Kaithal|Lohara|Gabhana|Pali|Dondi Luhara|Kalburgi|Muddebihal|Abhanpur|Maregaon|Tendukheda|Koil|Sahawar|Auraiya|Naraini|Khaga|Phulpur|Martinganj|Khaknar|Sakaldiha|Chunar|Itarsi|Chandauli|Chandurbazar|Robertsganj|Obra|Dhurki|Bhagwanpur|Rampur|Dandai|Chitapur|Haidernagar|Bishrampur|Chainpur|Suryapet|Afzalpur|Jevargi|Kotar|Sirmour|Raipur Karchuliyan|Mangawan|Gopadbanas|Jamai|Machhlishahr|Badlapur|Mariahu|Jaunpur|Rajatalab|Mirzapur|Pindra|Sadar|Ghansaur|Ghorawal|Sarai|Chitrangi|Sarojani Nagar|Pataudi|Kerakat|Fatehpur|Dhaurahara|Dudhi|Mahasi|Ikauna|Rasra|Payagpur|Bahraich|Colonelganj|Gonda|Naugawan Sadat|Haidergarh|Purwa|Sultanpur|Sidhauli|Pusad|Mankapur|Utraula|Itwa|Domariyaganj|Bhanpur|Rudhauli|Bansi|Mallial|Nizamabad|Harraiya|Faizabad|Kadipur|Basti|Akbarpur|Jalalpur|Mehdawal|Khalilabad|Ghanghata|Naugarh|Pharenda|Nautanwa|Maharajganj|Nichlaul|Sahjanwa|Khajni|Sagri|Campierganj|Gorakhpur|Bansgaon|Gola|Hata|Kaptanganj|Chauri Chaura|Deoria|Rudrapur|Soraon|Kasya|Padrauna|Jabalpur|Niwas|Dhimarkheda|Badwara|Bilaspur|Mohalla|Pathankot|Dharkalan|Karchhana|Bhattiyat|Dharampuri|Varla|Balaghat|Firozpur|Kurud|Baihar|Shahpura|Kirnapur|Gurdaspur|Lalbahadur Nagar|Rengakharkala|Khargone Nagar|Barpali|Pamgarh|Biswan|Pangi|Churah|Kotla|Jawali|Durgkondal|Pushparajgarh|Kawardha|Baroh|Nawabganj|Jaithari|Dadasiba|Anandpur Sahib|Balh|Bilaspur Sadar|Ranka|Kharsia|Rishikesh|Raigarh|Dhanaura|Garhmukteshwar|Rajgarh|Tiloi|Raghunathpur|Jagdalpur|Chillakur|Karakat|Kaler|Virpur|Dungarpur|Jothari|Bagidora|Suar|Chhota Udaipur|Nainital|Jaitaran|Garkha|Ramnagar|Lauriya|Gaunaha|Ajmer|Narkatiaganj|Mainatanr|Tamkuhi Raj|Katiya|Bhorey|Bijaipur|Rashmi|Bhatpar Rani|Nautan|Thakrahan|Bairia|Kuchaikote|Chanpatia|Ramgarhwa|Raxaul|Nandurbar|Dhariawad|Bareilly|Sugauli|Adapur|Turkaulia|Piprakothi|Kotwa|Jehanabad|Ratni Faridpur|Sasaram|Nabinagar|Medininagar Daltonganj|Dinara|Nawanagar|Daudnagar|Imamganj|Manatu|Goh|Banke Bazar|Harlakhi|Mangalore|Shiggaon|Navalgund|Badami|Hanagal|Haveri|Gauribidanur|Malur|Davanagere|Koppa|Belur|Alur|Kasaragod|Warisaliganj|Barbigha|Meskaur|Hisua|Sirdala|Roh|Rajnagar|Darbhanga|Benipur|Ghoghardiha|Arsikere|Tiptur|Marauna|Nauhatta|Gora Bauram|Arkalgud|Nagamangala|Srirangapatna|Simri Bakhtiarpur|Satar Kataiya|Madhepura|Salkhua|Singheshwar|Belagavi|Koppal|Sirsi|Barun|Madanpur|Tikari|Dobhi|Sursand|Basopatti|Madhwapur|Araria|Bahadurganj|Kishanganj|Thakurgangti|Purnia East|Dagarua|Hilsa|Dhanarua|Katihar|Dandkhora|Barsoi|Goraul|Nagar Nausa|Noorsarai|Tharthari|Harnaut|Islampur|Silao|Rajgir|Raver|Bhusawal|Sidlaghatta|Srinivaspur|Bargur|Rayachoti|Hanumanthuni Padu|Veligandla|Kanigiri|Rompicherla|Srirangarajapuram|Venkatagiri|Khelari|Khunti|Ormanjhi|Angara|Rahe|Rania|Chatra|Sarath|Satbarwa|Barwadih|Manika|Ghaghra|Herhanj|Chandwa|Bariyatu|Balumath|Kisko|Bhandra|Kunkuri|Duldula|Jashpur|Raidih|Kersai|Simdega|Thethaitangar|Basia|Kolebira|Jaldega|Hazaribag|Churchu|Barkagaon|Bishungarh|Islamnagar Aliganj|Gawan|Dhanwar|Supaul|Munger|Deori|Giridih|Dumri|Pirtanr|Sono|Gande|Mansahi
+Balvanera|AR||5
+Bella Vista|DO||5
+Belawan|ID||5
+Bellevue|US||5
+Bella Vista|AR||4
+Bell Ville|AR||4
+Balwyn North|AU||4
+Bela Vista de Goias|BR||4
+Bela Vista|BR||4
+Bela Vista|BR||4
+Belleville|CA||4
+Belleville|CI||4
+Belleville|CI||4
+Bhalwal|PK||4
+Bella Vista|US||4
+Bellview|US||4
+Belleville|US||4
+Ballwin|US||4
+Belvidere|US||4
+Bellevue|US||4
+Belleville|US||4
+Belvata|127|1|3
+Bhalwal|202||3|T
+Bella Vista|AR||3
+Bela Vista do Paraiso|BR||3
+Belle Vale|GB||3
+Bellavista|PE||3
+Belev|RU||3
+Belvedere Park|US||3
+Bellwood|US||3
+Bellevue|US||3
+Bhelwa|550|2
+Bhalavani|44|3
+Belwa|194|4
+Belvandi Budrukh|364|5
+Bellavi|24|6
+Belavaniki|476|7
+Balwasa|199|8
+Balwari Moti|266|9
+Balwara|204|10
+Balwada|529|11
+Balwan|292|12
+Balwakot|100|13
+Balwad|317|14
+Bhalwal Brahmanan|202|15
+Bhalwal Molu|202|16
+Bhalwala|611|17
+Belawala|569|18
+Belwali|516|19
+Balawala|208|20
+Bhalawna|364|21
+Balewa|321|22
+Belvadi|317|23
+Bhelwadih|651|24
+Bhelwatar|392|25
+Balwantpura Khas|29|26
+Balawas|571|27
+Balawas Ahir|571|28
+Bhalwan|143|29
+Balwari|571|30
+Balwas|143|31
+Ballewali Baihk|641|32
+Bhalawag|53|33
+Belwali|516|34
+Belwala|344|35
+Bhalwala|51|36
+Balawala|638|37
+Balwantpur|72|38
+Balawali|531|39
+Balwa|699|40
+Bhalewadi|9|41
+Balwan Kheri|442|42
+Balwal|23|43
+Balav|23|44
+Bhalwa|129|45
+Bhalwan|67|46
+Balwahar Khurd|67|47
+Balawala|569|48
+Belwa|198|49
+Belawali|75|50
+Belwadi|106|51
+Balwanti|607|52
+Belwadi|111|53
+Balwant Nagla|349|54
+Bhelwatikra|392|55
+Bhalwani|653|56
+Balewad|229|57
+Balavat|302|58
+Bhelwadih|89|59
+Bhalewadi|1|60
+Belwara|274|61
+Bhelawali|349|62
+Balwantpur|612|63
+Balwantpur|462|64
+Balwar Khera|330|65
+Belawan|245|66
+Balwantpur|245|66
+Belhawan|348|67
+Belwana|337|68
+Balwara|533|69
+Belwani|566|70
+Bhalwa|135|71
+Belawara|216|72
+Belwani|566|73
+Bhalewari|479|74
+Bhalwahi Raja|624|75
+Bhalwahi Pande|624|75
+Bhelwakhari|624|76
+Belwadamartola|458|77
+Bhelwariya|544|78
+Belawan|544|79
+Belwatikartola|458|80
+Belwadgi|229|81
+Belwatikar|110|82
+Belwadamar|110|83
+Belwadamar|110|84
+Balwemla|675|85
+Belwad|229|86
+Balwandgi|229|87
+Bhalwar|65|88
+Belwa|78|89
+Belwa|78|90
+Belwa|78|91
+Belwapaikan|78|91
+Bhalwa|55|92
+Bhalwadhana|285|93
+Belwar|200|94
+Balwarganj|200|94
+Belawan|200|94
+Belawan|200|95
+Belwa|200|96
+Belwaramsagar|200|97
+Belwa|13|98
+Belwa|135|99
+Belwan|135|99
+Belwa|13|100
+Belwaria|13|101
+Belwari|135|71
+Belwani|62|102
+Belwaniyan|624|103
+Belwa|624|103
+Belwani|622|104
+Belhawa|622|105
+Balwant Khera|154|106
+Balawas Zamanpur|571|28
+Balewa|225|107
+Balwa Bijaipur|200|108
+Balwara|245|109
+Belwa Moti|175|110
+Belwatia|624|111
+Belwadah|624|111
+Belwari|336|112
+Belwa Khatib|358|113
+Belwanian|332|114
+Belwa|336|115
+Belwa|336|116
+Belwa|358|113
+Belwa Nohar|233|117
+Belwa|233|118
+Balwapur|562|119
+Balhwapur|325|120
+Balwa Khera|20|121
+Balwand|38|122
+Bhalewan|245|109
+Balwantpur|325|109
+Balwantpur|47|123
+Balwant Singh Purwa|233|117
+Belwa Padam|336|115
+Belwa Bhan|233|118
+Belwa Bazar|233|118
+Belwa Phulpur|233|118
+Balwa Kakra|233|118
+Balwadi|1|124
+Belwa Dammar|463|24
+Belwa Binhoni|463|24
+Belwa Shukul|233|118
+Belwa Sultan Jot|463|24
+Belwa|463|24
+Belwa Bahuta|233|118
+Balwa|233|118
+Belwa|233|125
+Belwar Dih|463|126
+Belwa|359|127
+Belwa|359|128
+Bhelwaha|359|127
+Belwa|319|129
+Belwanwan|359|128
+Belwa Kundahi|319|130
+Belwa Lagunahi|359|131
+Balvantapuram|690|132
+Belwarpar|337|133
+Belwaria|319|134
+Balwa Purwa|319|134
+Balwa Bachgoti|319|134
+Balwa Rudni|319|134
+Belwa|248|135
+Belwa|337|133
+Bhalwahi|38|136
+Balwa|38|136
+Balwa|319|134
+Belwaria Jangle|319|134
+Belwa Dand|319|129
+Belwadand|319|137
+Belwajor|319|134
+Bhelwal|319|137
+Balwajor|319|134
+Balwa|461|138
+Balwa|461|139
+Belwa Sengar|634|140
+Belwa|634|141
+Belwa Dandi|634|142
+Belwa Bishunpur|337|133
+Belwanuwan|359|131
+Belwa|359|143
+Belwa Danri|465|144
+Belwa|465|144
+Belwa Khurd|465|145
+Belwa|465|146
+Belwa|465|147
+Belwa Khurd|465|146
+Belwa Tikar|465|146
+Belwa Misr|634|140
+Belwa Ahiran|634|140
+Belwa Keotan|634|140
+Belwa Thakurai|634|140
+Belwalian|634|141
+Balwa|231|148
+Belwa Danri|634|142
+Belwa Danri|231|148
+Belwadandi|231|149
+Belwa Dandi|231|149
+Bhelwana|337|150
+Bhalwai|337|150
+Belhawa|231|151
+Balwahia|231|152
+Belwa Raipur|231|152
+Bhalwahwa|231|152
+Bhalwan|465|146
+Balawa|231|151
+Belwa|231|152
+Bhalwan|231|149
+Belwa Khurd|231|153
+Belwa Buzurg|231|153
+Belwar|231|152
+Bhalwani|231|154
+Bhalwan|231|153
+Belwa|360|155
+Belwa Barauli|465|146
+Belwa|360|156
+Belwa Sudama|360|155
+Belwa|231|157
+Belwa|269|158
+Belwa Muafi|269|158
+Belwa Dube|269|159
+Balwan ka Purwa|348|160
+Belwa|231|154
+Belwa|269|159
+Belwa Durga Rai|360|161
+Belwa|360|161
+Belwa|360|162
+Belwa Babu Ram|360|162
+Belwa Misir|360|162
+Balwara|210|163
+Bhalwara|142|164
+Bhalwarah|543|165
+Bhalwara|543|166
+Bhalwara|559|167
+Bhalwano|581|168
+Balawar|523|169
+Balewa|523|170
+Belwat|348|171
+Belwa|348|171
+Baleva|523|170
+Balwahr|288|172
+Balwari|266|173
+Balvadi|532|174
+Bhalewara|335|175
+Bhallewalian Thoan|244|176
+Bhelwadih|393|177
+Bhelwatola|335|178
+Bhalwara|400|179
+Balewala|244|176
+Bhalwa|335|180
+Balwanda|226|181
+Bhelwatola|84|182
+Bhelwantola|412|183
+Balvadi|529|184
+Bhelwaguri|392|185
+Bhalwahi|408|186
+Belwa Bahadurpur|47|187
+Balwantpur|47|187
+Balwas|288|188
+Balwas|288|189
+Balwar|188|190
+Balwat|188|190
+Bhalwa|188|191
+Bhelwapani|394|192
+Bhalwar|582|193
+Bhelwabhaur|412|194
+Balwana|188|195
+Balwapur|325|196
+Bhelawa|582|197
+Balwal|188|198
+Balwal|75|199
+Bhalwani|143|200
+Bhalwar|298|201
+Belwadamar|458|202
+Bhelwadihi|90|203
+Balawala|569|204
+Bhelwatikra|90|205
+Balwapur|562|206
+Balwapur|701|207
+Balwatpura|86|208
+Balwapur|336|112
+Belwa Hasanpur|700|209
+Belwar|46|210
+Belvanbatta|320|211
+Ballavolu|759|212
+Belwai|76|213
+Belawan|639|214
+Balwantpura|86|208
+Balwakhant Muwara|662|215
+Balwara|258|216
+Balwania|258|217
+Balawara|326|218
+Belwala|82|219
+Balwa|667|220
+Belwa Khan|124|221
+Balwantgarh|109|222
+Belwania|66|223
+Balwari|266|9
+Belwa Mokarari|105|224
+Belwa|105|224
+Belwa|105|225
+Belwa|105|226
+Balwanta|351|227
+Balwal|105|226
+Belwania|105|228
+Belwa|105|228
+Belwania|105|229
+Bhalwa Khurd|360|161
+Belwa|360|230
+Balwadih|360|161
+Belwa Khurd|360|161
+Balewa|360|161
+Belwa Dube|232|231
+Belwa Tiwari|232|231
+Belwa Alamdas|360|161
+Balwa|232|232
+Belwa|232|233
+Belwa Thakurai|232|232
+Belwa Misir|232|232
+Balwantpura|282|234
+Balwan|269|235
+Balwa|46|236
+Belwaripatti|105|237
+Balwa|105|238
+Balwa|360|230
+Belwari Patti|232|239
+Belwa Tiwari|232|239
+Belwa|232|239
+Belwa Bandobasti|105|240
+Belwa Piparpanti|95|241
+Belwa|95|242
+Balvand|370|243
+Belvi|497|244
+Belwa|322|245
+Bhalwahi|95|242
+Belwa|95|246
+Belwa|95|247
+Belwa Rai Tola Nariarwa|95|248
+Belwa Rai Khas|95|248
+Belwatia|95|249
+Belwa Rai Tola|95|248
+Belwa Madho|95|250
+Balwa|406|251
+Balwa|406|252
+Belwa|76|253
+Belwa|338|254
+Belwatikar|110|255
+Belvaiya|76|256
+Bhelwaniya|407|257
+Belwa|338|258
+Bhalwahi|238|259
+Belwatanr|110|260
+Bhelwandi|338|261
+Belwadih|238|262
+Belwatari|238|262
+Belwar|238|259
+Balwaha|152|263
+Belaval|276|264
+Belvalkop|475|265
+Belawatigi|264|266
+Belvalkop|492|267
+Belvatti|475|268
+Belvigi|475|269
+Bellavipalya|24|6
+Bellavarlahalli|491|270
+Ballevalapalli|491|270
+Bellavi|170|271
+Belavanur|438|272
+Belvadi|284|273
+Balwari Chota|266|9
+Bellavara|219|274
+Bellavara|219|275
+Balavantadka|515|276
+Balwatola|119|277
+Balwapar|459|278
+Belwan|119|279
+Bhelwa|119|280
+Bhelwatanr|119|281
+Bhelwatola|119|282
+Belwatola|119|277
+Belhwar|152|283
+Belwa|273|284
+Belawan|273|285
+Bhelwa|152|286
+Belavali|219|287
+Belavattahalli|219|287
+Balavanerla|24|288
+Belwa|371|289
+Balwa|71|290
+Belwara|273|291
+Belavadi|219|292
+Ballawalli|140|293
+Belavadi|140|294
+Belavadi|127|1
+Belwara|71|295
+Bhelwa|71|296
+Bhelwa|372|297
+Bhelwa|71|298
+Bellavi|219|292
+Bhelwa|372|299
+Belvatti|317|300
+Belvinahal|415|301
+Balvalli|18|302
+Bhelwa|338|303
+Belwa|338|304
+Belwa Karhara|238|305
+Bhelwa|238|306
+Bhalwahi|48|307
+Balwahatol|152|263
+Bhalwahi|152|308
+Balwa|152|309
+Belwat|373|310
+Balwatola|373|310
+Belwa|373|310
+Balwabari|414|311
+Belwa|414|312
+Belwa Kashipur|414|312
+Bhalwa|396|313
+Belwari|94|314
+Balwa|94|315
+Belwa|94|315
+Balwapar|123|316
+Balwapar|103|317
+Belwa|411|318
+Belwa|94|314
+Balwa|411|319
+Belawari Unchaipur|94|315
+Belwa Dangi|411|320
+Belwa|411|320
+Belwar|15|321
+Balwa|123|322
+Balwapar|123|323
+Balwa Chak|123|324
+Balwapar|123|325
+Balwapar|123|326
+Balwa Chak|123|327
+Balwa|123|328
+Balvadi|205|329
+Belvhal|205|330
+Balavanhalli|491|331
+Balevaripalli|170|332
+Belavaratti|487|333
+Balavandlapalle|736|334
+Balavenkatapuram|98|335
+Ballavaram|98|336
+Balavenkatapuram|98|337
+Balavobulareddipalli|281|338
+Ballavaradappanayudikhandriga|281|339
+Ballavarikhandrika|759|340
+Bhelwatanr|81|341
+Belwadag|618|342
+Bhelwatoli|81|343
+Bhelwatoli|81|344
+Bhelwajaratoli|81|345
+Bhelwatoli|81|345
+Bhelwatoli|618|346
+Belwatanrtola|589|347
+Balawa|557|348
+Belwatanr|110|349
+Belwahi|398|350
+Bhelwatala|447|84
+Belwatanr|398|351
+Bhelwadih|447|352
+Belwatikartoli|398|353
+Belwatoli|398|354
+Belwatikartoli|398|355
+Belwatoli|398|355
+Belwatikar|398|356
+Bhalawatoli|399|357
+Balwahi|398|354
+Bhelwahi|398|354
+Belwahi|398|354
+Belwadih|398|356
+Balwatoli|399|358
+Bhelwatoli|454|359
+Bhelwatoli|454|360
+Bhelwadih|454|361
+Bhelwadanr|454|361
+Bhelwatoli|447|362
+Bhelwatoli|395|363
+Bhelwatoli|395|364
+Bhelwatoli|395|365
+Bhelwatoli|447|366
+Bhelwatoli|395|367
+Bhelwatoli|395|368
+Bhelwara|218|369
+Belwatanrtoli|218|370
+Bhelwatanrtoli|218|371
+Bhelwara|218|372
+Bhalwana|549|373
+Bhelwa|235|374
+Balwagarha|235|375
+Bhalwa|371|376
+Bhelwa|130|377
+Bhelwaghati|235|378
+Bhelwadih|235|379
+Bhalwahi|235|379
+Bhelwadih|235|380
+Bhelwadih|235|381
+Bhelwa|549|382
+Bhelwatanr|235|383
+Balwa|411|384

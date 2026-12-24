@@ -1,0 +1,236 @@
+|Sanjeli|Anklesvar|Umbergaon|Sanjhu|Malhargarh|Sanjamala|Marri Bangla Dewri|Shaker Chiktan|Handwara|Dhami|Tiruvottiyur|Bangalore (North)|Budaun|Dataganj|Bilgram|Island|Bawal|Bagshad|Kotkhai|Rampur|Rohru|Kandaghat|Narag|Chakrata|Ramgarh Shekawati|Jaisinagar|Baraut|Bondkalan ST|Narayankhed|Garhakota|Shahjahanpur|Sawayajpur|Sironj|Murtijapur|Ameerpet|Kalwakurthy|Peddakothapally|Malthon|Bhogaon|Shahganj|Sirathu|Bapoli|Bighapur|Purwa|Kanth|Sambhal|Gunnaur|Gonda|Utraula|Tulsipur|Chadoora|Pulwama|Bhiti|Akbarpur|Phulpur|Jakhania|Nizamabad|Shahoora|Khalilabad|Gorakhpur|Maharajganj|Banihal|Kundam|Marheen|Karchhana|Nurpur|Indora|Baihar|Muzaffarnagar|Dhule|Sidhauli|Churah|Holi|Nawabganj|Simga|Shimla Urban|Siana|Sadar|Lanjigarh|Belaghar|Jagdalpur|Bishamakatak|Kurupam|Koyyalagudem|Singvad|Barhara|Dariapur|Ziradei|Salumbar|Garladinne|Bathalapalle|Putlur|Bukkaraya Samudram|Madhugiri|Hindupur|Chilamathur|Gudibanda|Ballari|Chauparan|D Hirehal|Bhagwanpur|Alauli|Devanakonda|Misrikh|Sirsi|Raniganj|Kasba|Kadwa|Hardoi|Kanakapura|Jammalamadugu|Duvvur|Palakkodu|Giddalur|Nellore Rural|Puthalapattu|Uthukkottai|Thiruvallur|Arcot|Kalavai|Vikravandi|Tindivanam|Paramathi Velur|Sulur|Udumalaipettai|Nuagaon|Budalur|Karaikkudi|Pugalur|Sirkali|Salem|Perambalur|Erki Tamar II|Tonto|Barkot|Pandapara|Kishorenagar
+Shenzhen|CN||7
+San Jose|CR||6
+San Jose del Monte|PH||6
+San Juan|PR||6
+San Jose|US||6
+San Justo|AR||5
+San Juan|AR||5
+San Juan Sacatepequez|GT||5
+San Juan del Rio|MX||5
+San Jose del Cabo|MX||5
+San Juan|PH||5
+San Jose|PH||5
+San Juan|PH||5
+San Juan de los Morros|VE||5
+Sanza Pombo|AO||4
+San Justo|AR||4
+San Jose de Metan|AR||4
+San Jose de los Cerrillos|AR||4
+San Javier|CL||4
+Shenjiamen|CN||4
+Shanji|CN||4
+Sanzhuang|CN||4
+Sanjiao|CN||4
+Sanjiang|CN||4
+Sanjiao|CN||4
+Sanjianzai|CN||4
+Shenzhen City Centre|CN||4
+San Juan Nepomuceno|CO||4
+San Juan del Cesar|CO||4
+San Jacinto|CO||4
+San Jose del Guaviare|CO||4
+San Juan|CR||4
+San Jose|CR||4
+San Jose de las Lajas|CU||4
+San Juan de la Maguana|DO||4
+San Jose de Ocoa|DO||4
+San Juan de Aznalfarache|ES||4
+San Javier|ES||4
+San Jose Pinula|GT||4
+Sanjo|JP||4
+San Juan Ixtayopan|MX||4
+San Jeronimo Chicahualco|MX||4
+San Juan de los Lagos|MX||4
+San Jose Iturbide|MX||4
+San Jose del Castillo|MX||4
+San Jose del Valle|MX||4
+San Jeronimo Cuatro Vientos|MX||4
+San Jose Guadalupe Otzacatipan|MX||4
+San Jorge Pueblo Nuevo|MX||4
+San Juan|PE||4
+San Jose|PH||4
+San Jose|PH||4
+Snezhinsk|RU||4
+Senja|SG||4
+Sanzhi|TW||4
+San Juan|US||4
+San Jacinto|US||4
+San Juan Capistrano|US||4
+San Jose de Mayo|UY||4
+San Juan Bautista|VE||4
+San Jose de Barlovento|VE||4
+San Jose de Guanipa|VE||4
+San Joaquin|VE||4
+San Josecito|VE||4
+Sanjeli|409|1|3
+Sanjali|311|2|3
+Sanjan|14|3|3
+Sanjhauli|76||3|T
+Sanjamala|748||3|T
+San Javier|AR||3
+San Jorge|AR||3
+Shenzhenwan|CN||3
+San Juan de Uraba|CO||3
+San Juan de Dios|CR||3
+San Juan de Flores|HN||3
+San Jose de Colinas|HN||3
+San Jose Village|MP||3
+San Juan Zitlaltepec|MX||3
+San Jose del Quince|MX||3
+San Jose de los Olvera|MX||3
+San Juan Bautista|PY||3
+Sanju|125|4
+Sanjit|141|5
+Sanjemula|748|6
+Sanjari|653|7
+Sanjak|617|8
+Sanzipura|641|9
+Sanj|53|10
+Senj|53|10
+Sanjivarayanpet|428|11
+Sanjay Nagar|328|12
+Sanjivini Nagar|328|12
+Senjni|295|13
+Sanjarpur|295|14
+Sanjalpur|220|15
+Sanjenbam|711|16
+Sanjarpur|571|17
+Sanjaut|143|18
+Senj|53|19
+Shanjal|53|20
+Sanjar|53|21
+Sanj|45|22
+Senj|45|22
+Sanjet|51|23
+Senj|569|24
+Senjthala|569|24
+Sanjasar|54|25
+Sanjara|73|26
+Sanjarpur Kairwa|561|27
+Sanjarwas|668|28
+Sanjarpur|787
+Sanjivaraopet|678|29
+Sanjra|73|30
+Senjna Am Khera|60|31
+Senjhna Mathu|60|31
+Sanjhara|220|32
+Sanjar|12|33
+Sanjapur|350|34
+Sanjivareddinagar|213|35
+Sanjapuram|681|36
+Sanjivapuram|681|37
+Sanjra|73|38
+Sanjapur|146|39
+Shanjarpur|200|40
+Sanjaiti|558|41
+Sanjoli|616|42
+Sanjhamau|20|43
+Sanjar Khera|20|44
+Shanjarpur Sultanpur|132|45
+Senjna|702|46
+Senjna ki Mandaiyan|702|46
+Senjna Ahiran|702|47
+Sanjarpur|295|13
+Sanjhawal Dih|233|48
+Sanjhawal|233|48
+Sanjhwal|463|49
+Sanjhwal|463|50
+Sanjhwal Dih|463|50
+Sanzipur|584|51
+Sanziwotur|610|52
+Sanjhwa|461|53
+Sanjarpur|461|54
+Sanjhauli|461|54
+Sanjhaulia|461|54
+Sanjai|337|55
+Sanjogpur|236|56
+Sanjarpur|337|57
+Senzan|610|58
+Sanjhauli|634|59
+Sanjhai|231|60
+Sanjahi|231|60
+Sanjai|465|61
+Sanjiu|613|62
+Sanjari|210|63
+Sanjwan|180|64
+Sanjai|348|65
+Sanjor|188|66
+Sanjuwan|188|67
+Sanjhari|335|68
+Sanjak|129|69
+Sanjiri|262|70
+Sanjha|47|71
+Sanjwar|288|72
+Sanj|288|73
+Senjna|325|74
+Sanjari|652|75
+Sanjauli|53|76
+Senjna Jhayan|294|77
+Senjna Rani|294|77
+Sana Jamkona|190|78
+Sana Jankiheju|190|79
+Sanjirpani|402|80
+Sanjkur|320|81
+Sana Janta|404|82
+Sanjuvayi|753|83
+Sanjivapuram|741|84
+Sanjeli Ganji|409|85
+Sanjoel|305|86
+Sanjha|66|87
+Sanjalpur|46|88
+Sanjela|23|89
+Sanjivapuram|341|90
+Sanjivapuram|758|91
+Sanjivapuram|341|92
+Sanjivapuram|341|93
+Sanjivapura|24|94
+Sanjivarayanipalle|758|95
+Sanjivarayanipalle|758|96
+Sanjivarayanapalli|491|97
+Sanjivarayanikota|316|98
+Sanjha|218|99
+Sanjivarayanakota|341|100
+Sanjat|318|101
+Sanjhauti|413|102
+Sanjuvarayamgundu|162|103
+Sanjarabad|47|104
+Sanjoginkeri|18|105
+Sanjhaili|373|106
+Sanjheli|94|107
+Sanjhaili|411|108
+Sanjura|220|109
+Shanjarpur|220|15
+Sanjivanayakandoddi|495|110
+Sanjivupalle|278|111
+Sanjivareddipalle|278|112
+Sanjivakaragadahalli|265|113
+Sanjivaraopeta|98|114
+Sanjivarnayudipeta|118|115
+Sanjivarayanipalli|281|116
+Senjiagaram|422|117
+Senjikandigai|422|118
+Senji|422|118
+Sanjivirayanpettai|720|119
+Senjivipuram|720|120
+Senjipudur|432|121
+Senjikunnattur|432|121
+Senjikottamangalam|432|122
+Senjadayapalaiyam|355|123
+Senjeri|279|124
+Senjeri Ayyampalaiyam|279|124
+Senjellappakavundanpudur|629|125
+Senjeri Puttur|279|124
+Sanjiri|555|126
+Sanjivipuram|31|127
+Senjai|434|128
+Senjerivalasu|490|129
+Sanjivarayanattam|723|130
+Sanjiviriyanpatti|70|131
+Senjeri|379|132
+Senjani|618|133
+San Jhinkpani|52|134
+Sanjhupra|599|135
+Sanjuli|179|136
+Sanjamura|553|137
+Senjna|702|47

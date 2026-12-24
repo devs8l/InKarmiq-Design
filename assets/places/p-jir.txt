@@ -1,0 +1,474 @@
+|Old Ziro SDO|Jiran|Prithvipur|Jirapur|Alibag|Sapotra|Lakhipur|Tezu HQ|Gird|Rayagada|Gadiras|Daporijo HQ|Khalwa|Sarmathura|Pohri|Peeplu|Chikhaldara|Amber|Deganga|Srinagar North|Budgam|Thanesar|Jalalabad|Bidhuna|Baldeogarh|Ghuwara|Rajgarh|Masturi|Kundam|Bhadrak Rural|Basirhat I|Agarpada|Hajin|Kangan|Ashla|Ani|Zira|Chaupal|Nirmand|Chhachhrauli|Tijara|Begamganj|Bassi|Baraily|Nadoti|Kesli|Deori|Tendukheda|Todabhim|Nakur|Sohagpur|Pipariya|Saikheda|Bankhedi|Tamia|Jamai|Gadarwara|Chhindwara|Amla|Mohkhed|Sausar|Kanwas|Ramganj Mandi|Jhalrapatan|Atru|Manohar Thana|Bamori|Kumbhraj|Bulandshahr|Gandai|Bayana|Joura|Ghansawangi|Koil|Nalagarh|Mathura|Aland|Gabhana|Durgkondal|Dhamtari|Bemetara|Mukhed|Kelapur|Etah|Patharia|Jharasangam|Shahpura|Jabalpur|Dhanwada|Harrai|Amarwara|Narsimhapur|Gotegaon|Chhapara|Lalitpur|Chand|Kurai|Kailaras|Farrukhabad|Kaman|Chhibramau|Suthaliya|Maksoodangarh|Devarakonda|Sasni|Sikandra Rao|Firozabad|Atrauli|Auraiya|Kalpi|Derapur|Khategaon|Khaga|Khandwa|Mahoba|Maharajpur|Nepanagar|Raisen|Burhanpur Nagar|Sadar|Sakaldiha|Chunar|Itarsi|Chandauli|Sirali|Harda|Rehatgaon|Seoni Malwa|Chicholi|Shahpur|Betul|Kasimabad|Bhimpur|Bhainsdehi|Chainpur|Digras|Khairlanji|Obra|Chinnagudur|Mohangarh|Bhawnathpur|Parli|Aurad|Gulabganj|Gairatganj|Vidisha|Atarra|Sirmour|Amarpatan|Ramnagar|Beohari|Kaimganj|Shahnagar|Kothi|Machhlishahr|Mariahu|Jaunpur|Unchahara|Aurai|Bhadohi|Handia|Mirzapur|Gunnor|Vijayraghavgarh|Lalganj|Karchhana|Purwa|Fatehpur|Mahmudabad|Colonelganj|Chandpur|Dhampur|Sultanpur|Maihar|Manikpur|Sidhauli|Gonda|Unchahar|Gunnaur|Chandausi|Tarabganj|Sahaswan|Gauriganj|Amethi|Balrampur|Sult|Mankapur|Keller|Rajpora|Bikapur|Lambhua|Mahore|Jawa|Faizabad|Basti|Azamgarh|Burhanpur|Bijbehara|Salon|Ghanghata|Sagri|Gorakhpur|Chauri Chaura|Maunath Bhanjan|Pogal Paristan|Ghazipur|Ranjhi|Dhimarkheda|Sleemnbad|Barhi|Karkeli|Samba|Bara|Allahabad|Mukerian|Alirajpur|Maheshwar|Nainpur|Balaghat|Paraswada|Sadak Arjuni|Kalwan|Kirnapur|Kapurthala|Salekasa|Pasan|Vaijapur|Chhuikhadan|Parola|Udaypur|Lakhimpur|Pukhri|Sihunta|Ambagarh|Mohla|Pandariya|Lormi|Bharmour|Kawardha|Pendra Road Gorella|Amanganj|Simga|Khundian|Basna|Bhadrota|Sanganer|Jahazpur|Chhura|Mainpur|Boden|Saharanpur|Tarana|Yamkeshwar|Anupshahr|Shikarpur|Debai|Baramkela|Bijepur|Bhatli|Mihinpurwa Motipur|Padua|Paderu|Chintapalle|G Madugula|Ziradei|Rambilli|Lanjigarh|Belaghar|Kundura|Andirakanch|Kashipur|Nandapur|Pottangi|Gudari|Dantewada|Pachipenta|Mentada|Ramabhadrapuram|Ranastalam|Shujalpur|Sanawad|Chaukhutiya|Deogarh|Rama|Jobat|Kukshi|Gandhwani|Kafligair|Talode|Dugnakuri|Lauriya|Dhaulchhina|Sindkhede|Paharpur|Chomu|Punasa|Ballia|Bikram|Makhdumpur|Kesath|Patan|Satwas|Amas|Pratappur|Majhgawan|Sorab|Rolla|Harpanahalli|Tirthalli|Asthawan|Barbigha|Sirdala|Shankarpur|Bhagwanpur|Hasanpur|Beluguppa|Patarghat|Murliganj|Bihpur|Misrikh|Palakurthy|Hospet|Dharwad|Harlakhi|Forbesganj|Baisa|Boarijor|Hajipur|Mandro|Sahibganj|Karandighi|Harischandrapur II|Litipara|Rampurhat I|Farakka|Jhiranya|Mohammdi|Hardoi|Giddalur|Kaligiri|Thalavadi|Kollegal|Ormanjhi|Kanke|Khunti|Gomia|Peterwar|Erki Tamar II|Bandgaon|Shaligram Ram Narayanpur Hunterganj|Lawalaung|Jagannathpur|Panki|Latehar|Simaria|Bariyatu|Sisai|Bharno|Jashpur|Kurdeg|Palkot|Bano|Laikera|Ariyalur|Tonto|Tamar I|Tiring|Kamarposh Balang|Harichandanpur|Kankadahad|Sarankul|Sono|Chandiposh|Tikaetpali|Sarangagarh|Kishorenagar|Puruna Katak|Tikabali|Athmallik|Tarasingi|Diphu|Jirang|Jirania
+Jiroft|IR||5
+Zira|244||4||ज़ीरा
+Jirapur|86||4
+Jiribam|710||4
+Zirndorf|DE||4
+Jirapa|GH||4
+Zyrardow|PL||4
+Jayrud|SY||4
+Ziro|155|1|3
+Jiran|528|2|3
+Jiraun Kasba|728|3|3
+Ziro HQ|155||3|T
+Jairampur ADC|588||3|T
+Jiraba|BD||3
+Jirkov|CZ||3
+Zir Ab|IR||3
+Zhirnovsk|RU||3
+Ziar nad Hronom|SK||3
+Zirapur|86|4
+Zirad|369|5
+Jirota|441|6
+Jirighat|291|7
+Jirigam|156|8
+Jirena|224|9
+Jirang|526|10
+Jirampal|658|11
+Jiram|19|12
+Jhirpa|253|13
+Jhirna|301
+Jhiri|440|14
+Jhiri|57|15
+Jhirana|26|16
+Jhira|479|17
+Jairampura|208|18
+Jaira|505|19
+Ziarat|39|20
+Ziarat|584|21
+Jirbiri|161|22
+Jyar|728|3
+Jira Rahimpur|60|23
+Jiraon|462|24
+Jhiri|29|25
+Jhiriyakhera|286|26
+Jiram ki Dhani|280|27
+Jairamnagar|299|28
+Jayrampur|763
+Jhirna|210|29
+Jiragambhira|423|30
+Jirakpur P|505|31
+Jirina|423|32
+Zirimanz|583|33
+Zairikhan|640|34
+Jair|143|35
+Jair|163|36
+Zira Nau|244|37
+Jairna|53|38
+Jhiara|163|39
+Jhiriwala|783
+Jairampur|638|40
+Jhiroli|345|41
+Jhiroli Ka Bas|345|41
+Jhiriya|88|42
+Jhiriyarani|88|42
+Jhirpani|88|42
+Jairam ka Bas|208|43
+Jirawara|88|44
+Jirna|441|45
+Jhirlakhera|73|46
+Jhiria|73|46
+Jhiria|73|47
+Jhiri|120|48
+Jirrsi Ka Pura|441|49
+Jairam Ka Pura|441|49
+Jairampur|72|50
+Jiran|216|51
+Jhiriya|216|52
+Jhiriya|120|53
+Jhiriyajhora|216|54
+Jhirpa|285|55
+Jhiriya|216|54
+Jirola|285|56
+Jhirno|120|57
+Jhirlinga|285|58
+Jairnadhana|315|59
+Jiradhana|315|59
+Jhirikhapa|315|59
+Jhiriya|285|60
+Jirola|285|61
+Jhairi|167|62
+Jhaira|167|62
+Jhiri|167|63
+Jhirnya|198|64
+Jirod|442|65
+Jhiri|198|66
+Jhiri|228|67
+Jhiri|228|68
+Jiraothi|294|69
+Jiratola|743|70
+Jhirka|312|71
+Jiraina|131|72
+Jiradgaon|362|73
+Jirauli Dor|349|74
+Jhiran|45|75
+Jirauli|139|76
+Jirhalli|229|77
+Jairana|349|78
+Jairampara|394|79
+Jhiria|393|80
+Jhiria|655|81
+Zirga|121|82
+Jira|1|83
+Jirsami|250|84
+Jhira|274|85
+Jirlapalli|678|86
+Jhirna|210|87
+Jhiri|210|88
+Jayaram Tanda|726|89
+Jhirpi|285|90
+Jhirpani|285|91
+Jhiri Khurd|120|92
+Jhiri Kalan|120|92
+Jhiri Kalan|120|93
+Jhiri Khurd|120|93
+Jyarat Chhapara|62|94
+Jiron|157|95
+Jhiriya|285|96
+Jirewara|62|97
+Jhiriyatola|62|97
+Jairampura|131|98
+Jiragaur|246|99
+Jirahera|312|100
+Jairampur|471|101
+Jhiri|86|102
+Jhirnia|228|103
+Jairam Tanda|122|104
+Jirauli|602|105
+Jirauli|349|74
+Jirauli Kalan|602|106
+Jirauli Khurd|602|106
+Jiria|470|107
+Jirauli|349|108
+Jirhaulia|462|109
+Jairampur|206|110
+Zirepur|464|111
+Jhirnya|268|112
+Jairampur|245|113
+Jhirniya|253|114
+Jhir|564|115
+Jiarra|286|116
+Jhirpanjariya|533|117
+Jhirpajariya|533|117
+Jhirniyan|88|118
+Jhiri|533|119
+Jairampur|13|120
+Jairampur|566|121
+Jairampur|135|122
+Jhirmau|216|123
+Jairampur|566|124
+Jhirpi|535|125
+Jhiri|535|126
+Jhirikheri|535|127
+Jirahaber|216|128
+Jhirnapura|216|128
+Jhiriyadoh|315|129
+Jhirna|216|123
+Jhiriyadol|315|130
+Jhirna|315|131
+Jairampur Bhangwal|236|132
+Jhirna|315|133
+Jirudhana|315|133
+Jhirna Dhana|315|134
+Jairampur|544|135
+Jhiri|315|134
+Zirput|1|136
+Jhiriya|335|137
+Jhiriyatola|335|137
+Jhirgadandi|624|138
+Jayyaram|684|139
+Jirauni Bhitara|728|3
+Jirra|29|140
+Jirhula|458|141
+Jirlawadi|297|142
+Jirga Khurd|303|143
+Jirga Buzurg|303|143
+Jhirniya|12|144
+Jhirniyan|88|145
+Jhirniya|12|146
+Jairamwari|330|147
+Jhiriya|78|148
+Jhiramta|216|51
+Jhiria Kothar|65|149
+Jhiria|65|149
+Jhiriya|65|150
+Jhiriya|61|151
+Jhiriyatola|61|151
+Jhirna|285|90
+Jhirpani|285|55
+Jirkhapur|246|152
+Jhiri|73|47
+Jiria|107|153
+Jirwar Bari|65|154
+Jirwar Chhoti|65|154
+Zirakpur|200|155
+Jairampur|200|156
+Jirtapur|200|156
+Zirakpur|200|156
+Jairampur|200|157
+Jiaramau|200|156
+Jhirmila|107|153
+Jhiri|285|58
+Jhiria|65|158
+Jairampur|467|159
+Jairampur|467|160
+Ziraat Rameshwar|348|161
+Jhirehri|348|161
+Jairampur|135|162
+Jhiria|107|163
+Jhiria|543|164
+Jhirigaha|135|165
+Jhiri Lachhipur|348|166
+Jairajpur|20|167
+Jirwapur|245|168
+Jiaripur|47|169
+Jiari Purwa|47|169
+Jairam Jot|233|170
+Jhiran|301|171
+Jai Rampur Sankli|301|172
+Jairampur|38|173
+Jhirraha|65|174
+Zirah|565|175
+Jairamnagar|47|176
+Jairam Tiwari|233|170
+Jairam Purwa|233|177
+Jairampur|92|178
+Jairamnagar|702|179
+Jairoi Hayatnagar|702|180
+Jai Ram Purwa|233|181
+Jiretha|295|182
+Jairampur|700|183
+Jairampur|700|184
+Jairampur|463|185
+Jairaj|346|186
+Jairam Kurmi|233|187
+Zirakan|621|188
+Zirgund|610|189
+Jirua|248|190
+Jairampur|38|191
+Jhir Danda|614|192
+Jirauhan|78|193
+Zira Bhari|233|187
+Jirakpur|248|194
+Jhirua Kamalpur|337|165
+Jairampur|319|195
+Jairampur|337|196
+Jairampur|337|197
+Zirpara|340|198
+Jairampur Pande|92|199
+Jairampatti|634|200
+Zirakpur|337|196
+Jairajpur|337|201
+Jairampur Katkat|231|202
+Jai Ram Kol|231|203
+Jairamgarh|466|204
+Zirad|613|205
+Jairampur|236|206
+Jirgon|236|206
+Jhiria|210|207
+Jhirri|543|208
+Jhiria|543|209
+Jhirna|543|208
+Jhirni Tola|210|29
+Jhiria|210|29
+Jhiria|543|210
+Jirhuli|559|211
+Jir|597|212
+Jiarampura|348|213
+Jairampur|348|214
+Jhiring|215|215
+Jhiri|580|216
+Jir|226
+Zirat|529|217
+Jhirniya|529|217
+Jirat|529|217
+Jhiria|142|218
+Ziriatola|335|219
+Jhiria|335|220
+Jhirkutola|365|221
+Jhiratola|365|221
+Jirvade|482|222
+Jhiriatola|335|223
+Jairampur|185|224
+Jhiriatola|365|225
+Jhirrigobar|392|226
+Jiri|480|227
+Jirotola|743|70
+Jhiria|743|228
+Jirali|205|229
+Jhirmiti|34|230
+Jiaram Purwa|175|231
+Jairampur|47|176
+Jhaira|288|232
+Jiar|288|233
+Jirratola|747|234
+Jirratola|747|235
+Jhiria Kalan|412|236
+Jhiria|657|237
+Jirgauta|288|238
+Jhirna|412|239
+Jhiria Khurd|412|236
+Jhirwan|657|237
+Jhirnapondi|742|240
+Jhirata|107|241
+Jhirauni|412|239
+Jhiria|652|242
+Jiara|188|243
+Jiradabri|417|244
+Jhir|143|245
+Jirota|208|246
+Jira|308|247
+Jirar|656|248
+Jirar|656|249
+Jhirnikhol|525|250
+Jairampur|72|251
+Jiratitoli|110|135
+Jhirnia|21|252
+Jairi|240|253
+Jairampur|294|254
+Jirajpur|294|255
+Jairampur|294|255
+Jairampur|294|256
+Jirapali|755|257
+Jhirlipali|534|258
+Jiratara|534|259
+Jairam Purwa|336|260
+Jairampur|47|169
+Jira|168|261
+Jirakonda|734|262
+Jirgametta|734|263
+Jirayi|734|264
+Jiradei|46|265
+Jirayati Chintuva|735|266
+Jiragam|190|267
+Jhiripani|402|268
+Jiraguda|168|269
+Jhirigam|404|270
+Jhirigumma|404|271
+Jayaramguda|404|10
+Jireluputtu|168|272
+Jirejira|168|273
+Jirguda|404|10
+Jira|404|274
+Jhirka|591|275
+Jirikavalasa|753|276
+Jirikavalasa|377|277
+Jirikivalasa|377|278
+Jirupeta|40|279
+Jhirniakhera|59|280
+Jiroth|529|281
+Jai Ram Khata|346|186
+Jai Ram Ki Baklial|346|282
+Jiran|443|283
+Jhiraodia|199|284
+Jhiri Chota|580|285
+Jhiri Bara|580|285
+Jhirpinia|266|286
+Jira|266|287
+Jhiroli|450|288
+Jhiri|370|289
+Jyarti|450|290
+Jiria|105|291
+Jhirkot|346|292
+Jhirva|262|293
+Zirani|95|294
+Jhira|208|295
+Jhirniya|253|296
+Zirabasti|332|297
+Jirayantanr|103|298
+Jairampur|406|299
+Jairampur|407|300
+Jirwatanr|110|301
+Jhirniya|268|302
+Jairam Khap|238|303
+Jirabar|589|304
+Jirwar|65|305
+Jirlekoppa|58|306
+Jirigenahalli|758|307
+Jirlahalli|761|308
+Jirahalli|58|309
+Jiar|123|310
+Jairampur|459|311
+Jirwatari|119|312
+Jirwa|372|313
+Jairampur|318|314
+Jir|69|315
+Jirrahalli|341|316
+Jirwa|71|317
+Jairampur|372|318
+Jairampur Nankar|314|319
+Jairampur|47|320
+Jhiri|62|94
+Jeyaram|680|321
+Jiriganuru|761|322
+Jirigivad|264|323
+Jiraul|152|324
+Jhirwa Purwari|373|325
+Jhirwa Pachhiari|373|325
+Jairampur|94|326
+Jirli|396|327
+Jhirwa Mal|15|328
+Jairam Chak|15|328
+Jirlikarharia|456|329
+Jhirikbhita|456|329
+Jirbabari|456|330
+Jairampur|504|331
+Jairampur|144|332
+Jirli|457|333
+Jayrampur|296|334
+Jayrampur|418|335
+Jhirna|529|336
+Jirabojhi|175|337
+Jhiria Purwa|220|338
+Jayarampuram|98|339
+Jirravaripalem|118|340
+Jirgahalli|489|341
+Jiraganallur|493|342
+Jirabar|81|343
+Jhiri|81|343
+Jhiri|81|344
+Jiarapa|618|345
+Jhirki|446|346
+Jhirki|446|347
+Jairampiri|618|348
+Jirai|52|349
+Jirhulia|589|350
+Jiraun|589|351
+Jirpani|52|352
+Jiro|110|353
+Jirmi|447|135
+Jairagi|447|135
+Jhirniatola|589|351
+Jirmaniatanr|398|354
+Jirua Khurd|589|355
+Jhirmatkuma|398|356
+Jirhulatoli|398|356
+Jaira|447|357
+Jairatoli|447|358
+Jirhul|447|358
+Jirgum|454|359
+Jhirkamunda|395|360
+Jiramtoli|447|361
+Jhirgatoli|395|362
+Jhirlapali|401|363
+Jayarampuram|486|364
+Jhirjhor|52|365
+Jaiardih|81|366
+Jirai|138|367
+Jhirpani|37|368
+Jirang|179|369
+Jhirimiri|263|370
+Jiripara|555|371
+Jirodih|235|47
+Jirhulia|549|372
+Jhirpani|37|373
+Jhirdapali|37|374
+Jirdigia|402|375
+Jairat|553|376
+Jirad|556|377
+Jiringia|402|378
+Jirad|553|379
+Jiripoda|241|380
+Jirsong Asong|183|381
+Jirang|448|382
+Jirania|4|383

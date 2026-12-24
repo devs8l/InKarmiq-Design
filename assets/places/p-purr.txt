@@ -1,0 +1,678 @@
+|Pindra|Sawayajpur|Bhind|Madhogarh|Shalai|Mandrayal|Phulpur|Bah|Rajakhera|Ambah|Morena|Sadar|Porsa|Sakaldiha|Chamorshi|Koraon|Patti|Machhlishahr|Badlapur|Jaunpur|Handia|Aurai|Gyanpur|Meja|Bahraich|Jamunaha|Mahasi|Kaiserganj|Payagpur|Colonelganj|Tarabganj|Gonda|Haidergarh|Mohanlalganj|Sirauli Gauspur|Ramsanehighat|Rae Bareli|Lalganj|Maharajganj|Tiloi|Musafirkhana|Gauriganj|Sultanpur|Khaga|Unchahar|Hasanpur|Salon|Dalmau|Fatehpur|Milkipur|Rudauli|Amethi|Pratapgarh|Ikauna|Balrampur|Manjhanpur|Mankapur|Utraula|Rudhauli|Faizabad|Harraiya|Tanda|Akbarpur|Bhiti|Lambhua|Shahganj|Basti|Bhanpur|Jalalpur|Ghanghata|Nizamabad|Kunda|Madhuban|Bara|Raniganj|Kirnapur|Kurkheda|Padmapur|Mihinpurwa Motipur|Shujalpur|Sahar|Barhi|Deori
+Pura Raghunathpur|13|1
+Pura Rohan|220|2
+Pura Rora|307|3
+Pura Rathauran|206|4
+Phurar|51|5
+Phurar|792
+Pura Rama|441|6
+Pura Ratan|220|2
+Pura Rudra Shah|348|7
+Pura Ronu|353|8
+Pura Ramsingh|440|9
+Pura Rundh|131|10
+Pura Rithaura|131|11
+Pura Raiji|13|12
+Pura Ramnath|131|13
+Pura Arbi|131|10
+Pura Radhey|566|14
+Pura Radhe|353|8
+Pura Rehti Ram|353|8
+Pura Ramlal|353|8
+Phurara|366|15
+Pura Ramnath|348|16
+Pura Ramchere|97|17
+Pura Ramsahai|200|18
+Pura Ramdeo|200|19
+Pura Ramj|200|20
+Pura Rudhai|348|21
+Pura Raghunath|467|22
+Pura Ramgulam|467|22
+Pura Rup|467|23
+Pura Raja|467|23
+Pura Ramchare|348|24
+Pura Ramdhan|348|24
+Pura Risalsingh|467|22
+Pura Risal|467|22
+Puraruchai|348|16
+Pura Rasulpur|336|25
+Pura Arazi|358|26
+Pura Roshan Lal Gadaria|336|27
+Pura Roshan Lal Kurmi|336|27
+Pura Ram Dasi|336|28
+Pura Ram Adhin|336|28
+Pura Ram Narayan|336|28
+Pura Ramdat Murao|336|25
+Pura Ram Charan|336|25
+Pura Ram Adhin|336|25
+Pura Ram Daya|336|28
+Pura Ram Charan|336|28
+Pura Ramparshad Kurmi|336|28
+Pura Ramuanpur|336|28
+Pura Ramtaria Rupai|336|28
+Pura Ramteria Hata|336|28
+Pura Ramterhia Barhai|336|28
+Pura Ramterhia Kurmi|336|28
+Pura Raghubir Tiwari|336|28
+Pura Raghunandan|336|28
+Pura Ramdin|336|28
+Pura Ramkishan|336|28
+Pura Raghu Gadaria|336|28
+Pura Ramdhan Lodh|336|28
+Pura Raghubir Singh|336|28
+Pura Raigarh|336|28
+Pura Riazun Karnatak|336|28
+Pura Ramadhin|336|28
+Pura Raghubir|336|28
+Pura Ram Kishan Kumhar|336|28
+Pura Rajab|336|28
+Pura Ram Kishan|336|28
+Pura Araru|336|28
+Pura Rana Singh|336|28
+Pura Ramadhin Singh|336|28
+Pura Ram Sudh|336|28
+Pura Ranan|336|28
+Pura Radhe|336|29
+Pura Ran|233|30
+Pura Rupai|233|30
+Pura Rai Sahib|233|30
+Pura Ramdas Lunia|336|29
+Pura Ram Parshad|336|29
+Pura Roshan Teli|336|29
+Pura Rameshar Singh|336|29
+Pura Rup Singh|336|29
+Pura Ramma Das|336|29
+Pura Rambali Singh|336|29
+Pura Radhanagar|336|28
+Pura Raghubar Singh|336|29
+Pura Ram Bakhsh|336|29
+Pura Rani|336|29
+Pura Ram Nidh|336|29
+Pura Ratan Murao|336|29
+Pura Ramai|336|29
+Pura Rupan Kalwar|336|29
+Pura Ram Harakh|336|29
+Pura Ram Kishun|336|29
+Pura Raghubir|336|25
+Pura Ram Kumar|336|25
+Pura Ramadhin|336|25
+Pura Ramdin Lunia|336|25
+Pura Radhe|336|25
+Pura Arjun Singh|336|25
+Pura Ram Parshad|336|25
+Pura Ramsaran|336|25
+Pura Ramdhan|336|25
+Pura Ramai|336|25
+Pura Raghubar Lodh|336|25
+Pura Raghubir Pandit|336|25
+Pura Ramjiwan|336|25
+Pura Ram Narayan|336|25
+Pura Ram Nath|336|28
+Pura Ram Singh|336|28
+Pura Ramkishan|336|29
+Pura Ramasre|336|28
+Pura Ram Asre|336|28
+Pura Raza Khan|336|28
+Pura Ram Bakhsh|336|28
+Pura Ram Bakhsh Goria|336|28
+Pura Raghubar Singh|336|28
+Pura Ramtaria Bhawanidin|336|28
+Pura Ratan Singh|336|25
+Pura Ramdhan Tiwari|336|29
+Pura Ram Sahai|336|29
+Pura Ram Sahai|336|28
+Pura Ramratan|336|28
+Pura Radhe Pandit|336|28
+Pura Raja Singh|233|30
+Pura Rahim Halwai|336|25
+Pura Ram Jiawan|336|28
+Pura Arjun|336|28
+Pura Ram Lala|336|29
+Pura Ram Autar|233|30
+Pura Ramcharan|336|29
+Pura Ramdhan Lodh|336|25
+Pura Raghu Bansi|336|28
+Pura Ram Charan Lunia|336|25
+Pura Ram Lala|233|30
+Pura Ramadat|233|30
+Pura Ramparsan|233|30
+Pura Rathiwan|233|30
+Pura Ramdulare|233|30
+Pura Ramnidh|233|30
+Pura Ram Charan|233|30
+Pura Ramdhan|233|30
+Pura Raghubir Dube|233|30
+Pura Ramsahai|233|30
+Pura Ram Singh|233|30
+Pura Raghunandan|233|30
+Pura Ramjiwan|233|30
+Pura Ramphal|233|30
+Pura Ram Dat|233|30
+Pura Ram Singar Singh|233|30
+Pura Rameshwar|233|30
+Pura Rambari|233|30
+Pura Rambakhsh|233|30
+Pura Ramsumran|233|30
+Pura Ram Dayal|233|31
+Pura Ram Dayal|233|30
+Pura Raghubir|233|31
+Pura Ram Kumar|233|31
+Pura Ram Nath|233|30
+Pura Ram Din|233|30
+Pura Ram Sudh|233|30
+Pura Razawand|233|30
+Pura Ram Sarup|233|32
+Pura Rama Nand|233|32
+Pura Ramdin|233|32
+Pura Raghunath|233|32
+Pura Ram Dat|233|32
+Pura Ram Asri|233|30
+Pura Rameshwar Singh|233|30
+Pura Ram Cheri|233|30
+Pura Ramadhin|233|32
+Pura Ram Nawaz|233|30
+Pura Raghubans|233|30
+Pura Raja|233|32
+Pura Rani|233|30
+Pura Raghu Misr|233|30
+Pura Ragho Singh|325|33
+Pura Raja Sahib|154|34
+Pura Risaldar|325|35
+Pura Ramaldin|325|36
+Pura Rudh|325|33
+Pura Rampur|92|37
+Pura Ram Bakhsh|92|37
+Pura Raja Rampal|92|37
+Pura Ramparshad|92|37
+Pura Ramdin|92|37
+Pura Raghubir|92|38
+Pura Rana Sahib|92|37
+Pura Raghubar Bakhsh|92|37
+Pura Raghubir Bakhsh|92|37
+Pura Rampal Singh|92|37
+Pura Ram Narayan|92|39
+Pura Rani Sahib|92|39
+Pura Raja Sahib|92|39
+Pura Rauna|92|39
+Pura Raja Rampal Singh|92|37
+Pura Rameshwardatt Pandit|92|39
+Pura Ramzanali Khan|92|37
+Pura Raghubir Singh|92|37
+Pura Ranicharan|92|37
+Pura Rustam Khan|92|37
+Pura Rajgir|92|37
+Pura Raza Husain|92|37
+Pura Rustam Singh|92|39
+Pura Ramdas|92|39
+Pura Rani|700|40
+Pura Raja|700|40
+Pura Raghunath|700|40
+Pura Rustam Khan|700|40
+Pura Rajai|700|40
+Pura Rajkumar|700|40
+Pura Rud|700|40
+Pura Raja Sahib|700|40
+Pura Reori|700|40
+Pura Ram Ghulam|92|39
+Pura Ramdin|700|41
+Pura Ramdat|700|42
+Pura Raghu|700|41
+Pura Rikhi|38|43
+Pura Reot|38|43
+Pura Araru|245|44
+Pura Rup|92|45
+Pura Ram Parshad|233|30
+Pura Ram Dayar|233|30
+Pura Ramdir|336|28
+Pura Ramdat|233|30
+Pura Ram|233|30
+Pura Ramdin|233|30
+Phaorara ki Mandaiyan|562|46
+Phaorara|562|46
+Pura Ram Charn Misr|233|30
+Pura Ram Adhin|336|29
+Pura Ramdas|336|29
+Pura Arjun|336|29
+Pura Rambali|336|29
+Pura Ramadhin|336|29
+Pura Rangan|233|30
+Pura Ramdas|233|30
+Pura Ramzan|233|30
+Pura Rani|233|32
+Pura Ramlal|233|32
+Pura Ram Parshad|233|32
+Pura Raja Ram|336|29
+Pura Raja|336|29
+Pura Raghubir Misar|336|29
+Pura Ram Adhin|233|32
+Pura Ram Lal|233|32
+Pura Raghubi|336|29
+Pure Rudi|92|45
+Pure Rani|92|45
+Pure Ramnagar|92|45
+Pure Rani|92|47
+Pura Raghunath Singh|92|37
+Pura Raja|92|48
+Pura Rakhanlal|92|48
+Pura Ramdin Misr|92|38
+Pura Raju Ahir|92|38
+Pura Ramadhar|92|38
+Pura Rana|92|48
+Pura Ramnagar|92|48
+Pura Rauti Singh|92|48
+Pura Reuti Singh|92|48
+Pura Rasulpur|92|48
+Pura Ranjit|245|49
+Pura Ramnath|92|48
+Pura Ramau Dikhit|92|48
+Pura Rekwaran|92|37
+Pura Rati|92|37
+Pura Rana Sahib|92|48
+Pura Ram Ghulam|92|37
+Pura Rod Singh|92|37
+Pura Raghuraj Singh|92|37
+Pura Raja Chandar|92|37
+Pura Ramdayal|92|48
+Pura Raja Tiwari|92|45
+Pura Ram Singh|325|33
+Pura Ram Dayal|700|41
+Pura Ram Suchit Shukul|700|41
+Pura Razawand|700|41
+Pura Raja|700|41
+Pura Ramzani|700|41
+Pura Ram Rai|700|41
+Pura Risal Singh|700|41
+Pura Raghunath Singh|700|41
+Pura Raghuram Shukul|700|41
+Pura Roshan Laj|700|41
+Pura Ramparshad Barhai|700|41
+Pura Ramdat Bhat|700|41
+Pura Ram|700|41
+Pura Raghunandan Dube|700|41
+Pura Rani|700|41
+Pura Raunak Fakir|700|41
+Pura Rup Pasi|700|41
+Pura Ram Das|700|41
+Pura Rangua Ghat|700|41
+Pura Rustam Ali Khan|248|50
+Pura Roshan Khan|700|41
+Pura Ramparshad Tiwari|248|50
+Pura Rajpal|248|50
+Pura Ramdin Pandit|248|51
+Pura Ramdin|248|51
+Pura Ram Dayal Lunian|233|30
+Pura Ram Dat|233|31
+Pura Ramkisben|233|30
+Pura Ruppi|233|30
+Pura Rajkuar|233|30
+Pura Randani|233|30
+Pura Ramdin Dube|233|30
+Pura Ram Das|233|31
+Pura Ramjiwan|233|31
+Pura Ram Din|233|31
+Pura Raghunath Singh|233|31
+Pura Arjan Singh|233|31
+Pura Ram Saran|233|31
+Pura Rudai|233|31
+Pura Raghubir Singh|233|31
+Pura Arhna|233|31
+Pura Ramu Ahir|233|31
+Pura Ramkewal Singh|233|31
+Pura Raghuban Singh|233|31
+Pura Ramsaran|233|31
+Pura Ranjit Lala|233|31
+Pura Raghia Ram|233|31
+Pura Ratan|233|31
+Pura Rajia|700|52
+Pura Rambakhsh|700|52
+Pura Ram Parshad|700|52
+Pura Ramlal|700|52
+Pura Raghubar|700|52
+Pura Ramsarup|700|52
+Pura Rama|700|52
+Pura Ram Nawaz|97|53
+Pura Ramdeo|97|17
+Pura Ram Nawaz|700|52
+Pura Ramdayat|700|52
+Pura Rambakhsh|97|17
+Pura Ramdhani|358|54
+Pura Ramdayal|463|55
+Pura Rani Jot|463|55
+Pura Ram Singh|463|55
+Pura Ramjiawan|463|55
+Pura Ramsudh|463|55
+Pura Ram Asre|233|32
+Pura Ram Dhapi|233|32
+Pura Raja|463|55
+Pura Ram Charan|233|32
+Pura Ratan|463|55
+Pura Ram Dhani|233|32
+Pura Ramjiawan|233|32
+Pura Ranjit|463|55
+Pura Ram Dhan|463|55
+Pura Ram Dih|233|32
+Pura Rehari|233|32
+Pura Raghu|233|32
+Pura Rehra|233|32
+Pura Ramuannur|233|32
+Pura Ramdhan|233|32
+Pura Ram Kumar|233|32
+Pura Ram Bhagat|233|32
+Pura Raghubir|233|32
+Pura Ramnath|233|32
+Pura Ram Sahal|233|32
+Pura Rampat|233|32
+Pura Rambali|233|31
+Purari Purwa|233|32
+Pura Ramdas|558|56
+Pura Ram Sahal|233|31
+Pura Rasiawan|233|31
+Pura Ramhiawan|233|32
+Pura Raghubar|233|32
+Pura Rajaram|233|32
+Pura Ram Autar|233|57
+Pura Ramanand|233|31
+Pura Ram Rup|233|32
+Pura Ram Nath|233|32
+Pura Raja|233|57
+Pura Ramautar|233|32
+Pura Ram Sahai|233|32
+Pura Ranjit|233|32
+Pura Ram Kola|233|32
+Pura Ramsukh|233|32
+Pura Ramghulam|233|57
+Pura Ramdat|233|57
+Pura Ramjiawan|233|57
+Pura Raja Ram|233|57
+Pura Raghubar|233|57
+Pura Ramcharan|233|32
+Pura Ram Sahai|463|58
+Pura Ramjiawan Kurmi|463|58
+Pura Ramdat|463|58
+Pura Ram Bakhsh Barhai|463|58
+Pura Ramautar Pande|463|58
+Pura Rasul|463|58
+Pura Ramcharan|463|58
+Pura Ram Dat|463|58
+Pura Raghunath|463|58
+Pura Ram Karia|233|57
+Pura Ramdin|463|58
+Pura Ram Bakhsh|463|58
+Pura Rambal Dube|463|58
+Pura Rajab Khan|463|58
+Pura Ramanand|463|58
+Pura Raghubir|463|58
+Pura Raghu Kurmi|463|58
+Pura Rudahi|233|57
+Pura Raghuraj Singh|233|57
+Pura Ram Charan|233|57
+Pura Raghubar|463|58
+Pura Ramdas Kurmi|233|57
+Pura Ramcharan|233|57
+Pura Ramdhani|319|59
+Pura Ram Parshad|233|31
+Pura Ram Bakhsh|233|31
+Pura Ram Din|248|60
+Pura Ramdhan|248|60
+Pura Ramjiawan|233|31
+Pura Ram Ratan|233|31
+Pura Rajkishori|233|31
+Pura Raghunath Das|233|31
+Pura Ramautar|233|31
+Pura Ram Singh|233|31
+Pura Ramnagar|233|31
+Pura Ram Murao|233|31
+Pura Radhe Sonar|233|31
+Pura Ramsahai|233|31
+Pura Ramna|233|31
+Pura Ram Bhadr|233|31
+Pura Ramdham Ahir|233|31
+Pura Ramgarib|233|31
+Pura Ramdin Murao|233|31
+Pura Raman Tiwari|233|31
+Pura Ram Narain|233|31
+Pura Raghunath|233|31
+Pura Ramphal|233|31
+Pura Arjun Singh|233|31
+Pura Ramdhan|233|31
+Pura Ratan Murao|233|31
+Pura Ramdin Lunia|233|31
+Pura Ramrupwa|233|31
+Pura Ram Sahai|233|31
+Pura Ram Ghulam Chai|233|31
+Pura Rachhpal|233|31
+Pura Ram|319|61
+Pura Ram Sarup|233|31
+Pura Raghunandan Tiwari|233|31
+Pura Ramzan Ali|233|31
+Pura Roshan Sai|233|31
+Pura Ramnidh|233|31
+Pura Rangile|233|31
+Pura Ram Lal|233|31
+Pura Ramdas|233|31
+Pura Ram Autar|233|31
+Pura Raghunath Tiwari|233|31
+Pura Raghu Shukul|233|31
+Pura Ranapali|248|60
+Pura Raghubar Pande|248|60
+Pura Ram Autar|700|52
+Pura Ramanand|461|62
+Pura Arazi|319|61
+Pura Rikha|319|61
+Pura Ram Singh|319|61
+Pura Rambali|461|63
+Pura Ramhet|461|64
+Pura Ramtahl|461|64
+Pura Rali|38|65
+Pura Ram Singh|200|66
+Pura Rasiawan|319|61
+Pura Ram Charan|319|61
+Pura Rei|319|61
+Pura Ramiautan Singh|319|61
+Pura Ratas|319|61
+Pura Arkhaia|319|67
+Pura Rai|319|68
+Pura Raghunath|319|67
+Pura Ranjit|319|61
+Pura Ramcharan|461|62
+Pura Ramphal|461|62
+Pura Radal|461|63
+Pura Radhan|461|62
+Pura Ramu|461|62
+Pura Raja|319|67
+Pura Raghu|319|67
+Pura Rajghat|319|67
+Pura Ramcharnai|319|67
+Pura Ramjas|319|67
+Pura Ramdin|319|67
+Pura Ram Ghulam|461|63
+Pura Rangdaria|461|63
+Pura Rahman|461|63
+Pura Ramphal|461|63
+Pura Ramraj|461|63
+Pura Rura|461|69
+Pura Ram Krishan|461|69
+Pura Ramjit|461|69
+Pura Ramlal|461|63
+Pura Ram|461|62
+Pura Reoti|461|62
+Pura Raghubir|461|62
+Pura Ratan|200|66
+Pura Rajkumar|200|66
+Pura Rangai|200|66
+Pura Ram Mangal|319|67
+Pura Ramharan|319|67
+Pura Rengu|319|67
+Pura Ramphal|319|67
+Pura Raikwar|319|67
+Pura Ramdat|461|62
+Pura Ram Bharos|461|62
+Pura Ratan|319|67
+Pura Ram Lal|319|67
+Pura Rani|319|67
+Pura Rehar|319|67
+Pura Ramjiawan|319|67
+Pura Ram Harak|634|70
+Pura Raghu Pande|319|67
+Pura Ramjit|319|67
+Pura Ramdil|634|70
+Pura Ram Bharose|634|70
+Pura Ramdhan|634|70
+Pura Ramcharan|634|70
+Pura Rauza|634|70
+Pura Rajkumar|461|69
+Pura Rambaran|461|69
+Pura Arjun|337|7
+Pura Ramji|337|7
+Pura Ramwaran|461|69
+Pura Ram Sarup|461|69
+Pura Ramdin|337|71
+Pura Rudi Ram|337|7
+Pure Ramchand|97|38
+Pure Rama|97|72
+Pure Rup|97|72
+Pure Rup|97|38
+Pura Rawne|97|38
+Pura Ramdhan|466|73
+Pura Raghunand|466|73
+Pura Ramai|348|74
+Pura Rani|97|38
+Pure Ramchand|97|53
+Pure Raju|97|53
+Pura Ramsahai|97|75
+Purarghat|335|76
+Purara Kanhartola|366|77
+Purara|366|77
+Purerkhar|534|78
+Pura Ramdhan Kurmi|336|79
+Pura Ramsahai|336|27
+Pura Raghu Pande|336|27
+Pura Ram Narayan|336|27
+Pura Rameshar Pande|336|27
+Pura Rupa|336|27
+Pura Rambakhsh|336|27
+Pura Raja|336|27
+Pura Raghurai Singh|92|37
+Pura Raj Bahadur|92|37
+Pura Ragharaj Singh|92|45
+Pura Ram Partab Singh|92|45
+Pura Raja Sahib|92|45
+Pura Ram Bakhsh|92|45
+Pura Rojhaya Bhikham Shah|92|45
+Pura Raniganj|92|45
+Pura Raipur|92|45
+Pura Ramparshad|92|45
+Pura Rati Bhan|92|47
+Pura Ramdin|92|47
+Pura Ram Din Thakur|92|47
+Pura Ram Bakhsh|700|40
+Pura Raja Sahib|92|37
+Pura Risal|92|37
+Pura Ramadhin|92|37
+Pura Rambarak|92|47
+Pura Ram Bakhsh|92|47
+Pura Ram Parshad|92|37
+Pura Rahu|92|47
+Pura Ramcharan|92|47
+Pura Raja|92|47
+Pura Rup|92|47
+Pura Rokha|92|47
+Pura Rerwa|92|47
+Pura Raghunath Singh|92|47
+Pura Rae|92|47
+Pura Raj Kumar Lala|92|47
+Pura Ruru|92|47
+Pura Ramdat|92|47
+Pura Rar Gujar|700|40
+Pura Rati|92|47
+Pura Rachair|92|47
+Pura Rani|92|47
+Pura Raman|92|47
+Pura Rai Sahib|92|47
+Pura Ramdin|325|35
+Pura Razamand Khan|700|40
+Pura Ram Singh|700|40
+Pura Ram Lautan|700|40
+Pura Ara Singh|700|40
+Pura Ram Autar Tiwari|700|41
+Pura Rodi|700|41
+Pura Risal Singh|700|40
+Pura Raza Husain|700|40
+Pura Rajkishor|700|42
+Pura Raghunath Misr|700|41
+Pura Ranjit Singh|700|42
+Pura Rahmani Thakurain|700|41
+Pura Raghubar Pande|700|42
+Pura Ranjil|700|42
+Pura Ram Bahadur Singh|700|42
+Pura Ram Saran Das|700|42
+Pura Raja|700|42
+Pura Raghunath|700|42
+Pura Ram Autar|700|41
+Pura Ramadhin Tiwari|700|42
+Pura Raghubir Singh|700|42
+Pura Rambha|700|42
+Pura Ranipur|700|42
+Pura Raja Madho Singh|700|42
+Pura Ramdin|700|42
+Pura Ram Dat|700|42
+Pura Ramdayal|700|42
+Pura Ramdin Pande|700|42
+Pura Ram Nawaz|700|42
+Pura Rani|700|42
+Pura Ram|700|42
+Pura Ram Dayal|700|42
+Pura Razawand Singh|700|41
+Pura Rautan|700|41
+Pura Ram Sarub|700|41
+Pura Risal|700|41
+Pura Rachlal Pande|700|41
+Pura Ramparsbad|92|47
+Pura Rani Sahib|92|47
+Pura Riasat Husain|92|47
+Pura Arjun|92|47
+Pura Raja Sahib|92|47
+Pura Rai Shiupal Singh|92|47
+Pura Ram Ghulam|97|38
+Pura Raja|97|38
+Pura Radhe Ahir|97|38
+Pura Ramparshad|97|38
+Pura Ram Singh|92|47
+Pura Ramnand|92|47
+Pura Ramzan|92|47
+Pura Ram Das|97|38
+Pura Risal Ahir|97|38
+Pura Ram Bakhsh Singh|97|38
+Pura Rawai|97|38
+Pura Ramdin|97|38
+Pura Raghu Singh|97|38
+Pura Ramdhan|97|38
+Pura Rai|92|47
+Pura Ramdin Singh|92|47
+Pura Randit|97|38
+Pura Ram Badal|97|38
+Pura Raghubir|97|38
+Pura Ram Bharose|97|38
+Pura Raghunath|97|38
+Pura Ranjit|97|38
+Pura Ram Bakhsh|700|42
+Pura Rupa|97|38
+Pura Ramnawaz|97|38
+Pura Ram Singh|97|38
+Pura Ram Narayan|700|42
+Pura Raghubar|97|38
+Pura Ram Bakhsh Ahir|700|52
+Pura Rani Sahai|700|52
+Pura Ramdth Shukul|700|52
+Pura Rohini|700|42
+Pura Ramparshad|700|42
+Pura Ram Sewak|700|42
+Pura Ramdin Tiwari|700|52
+Pura Ram Sewak Shukul|700|52
+Pura Ram Ghulam Singh|97|38
+Pura Rama Singh|92|47
+Pura Rudai|97|38
+Pura Raipur|59|80
+Purhara|305|81
+Purhara|218|82
+Purhara|235|83

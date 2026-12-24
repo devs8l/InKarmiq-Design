@@ -1,0 +1,202 @@
+|Mayong|Mancherial|Chikmagalur|Badwara|Khadganva|Murarai I|Cherla|Sangdupota Basar Nello Circle|Watergam|Pargwal|Pokaran|Sagar|Rapur|Barasat II|Ani|Nirmand|Dadahu|Shalai|Chakrata|Sohagpur|Hoshiarpur|Bhilwara|Afzalpur|Nagri|Devadurga|Varni|Chincholi|Tendukheda|Majholi|Bhogaon|Farrukhabad|Bairad|Kumbhraj|Sikandra Rao|Sangem|Kalpi|Maudaha|Shahpur|Datia|Dandai|Pailani|Surapur|Bhalki|Aurad|Pali|Malthon|Indi|Gopadbanas|Badlapur|Sirathu|Aurai|Majhgawan|Unchahara|Rae Bareli|Thakurdwara|Ramnagar|Colonelganj|Bikapur|Bhanpur|Gangtok|Allapur|Kashtigarh|Mughalmaidan|Sihora|Chandia|Hiranagar|Soraon|Phulpur|Allahabad|Bhokardan|Gurdaspur|Mukerian|Akaltara|Churah|Dharwala|Tikken|Sirsi|Kalka|Dhami|Komna|Khariar|Siana|Ukhimath|Salon|Paderu|Anakapalle|Kasimkota|Ananthagiri|Chitrangi|Charpokhari|Deogarh|Hameergarh|Guthani|Dhari|Maharajganj|Ballia|Naubatpur|Manjhi|Behea|Aurangabad|Pratappur|Saundatti|Shirhatti|Savanur|Honnali|Madhugiri|Belur|Krishnarajpet|Tarikere|Ladania|Kadur|Maddur|Mandya|Kollegal|Ballari|Krishnagiri|Simri Bakhtiarpur|Chautham|Kharagpur|Tarapur|Beluguppa|Dharwad|Sikti|Terhagachh|Bahadurganj|Kochadhamin|Kishanganj|Dagarua|Hasanganj|Kadwa|Goalpokhar II|Azamnagar|Harischandrapur II|Pathna|Hiranpur|Fatwah|Magadi|Channapatna|Bangalore (South)|Kanakapura|Veeraballe|B Kothakota|Natrampalli|Uthangarai|Tirupathur|Anchetty|Sholinghur|Gundlupet|Udhagamandalam|Manihari|Pranpur|Kuttanad|Sulur|Vedaranyam|Bharno|Lapung|Gangavalli|Kanpur|Jamui|Naktideul|Sarangagarh
+Taguig|PH||7
+Tegucigalpa|HN||6
+Taguatinga|BR||5
+Tegal|ID||5
+Taganrog|RU||5
+Taganskiy|RU||5
+Teghra|318||4
+Tage'erqi|CN||4
+Tegel|DE||4
+Tagawa|JP||4
+Tagajo-shi|JP||4
+Tegina|NG||4
+Tegelen|NL||4
+Tagudin|PH||4
+Tagoloan|PH||4
+Tagbina|PH||4
+Tagbilaran City|PH||4
+Tagaytay|PH||4
+Tegheria|545|1|3
+Teegalpahad|683|2|3
+The Gap|AU||3
+Teguise|ES||3
+Tagas|PH||3
+Thegur|284|3|2
+Thagwa|543|4
+Thagaon|746|5
+Tegharia|296|6
+Tegada|689|7
+Tagengs|631|8
+Thaggund|324|9
+Tagwal|202|10
+Tgsuri Thalli|207|11
+Tagarthi|58|12
+Tegacherla|118|13
+Teghoria|505|14
+Thegamukh|786
+Tagehi|163|15
+Tagor|163|16
+Thagrog|51|17
+Tagyari|51|18
+Tagari|569|19
+Tagra Borna|216|20
+Taggar|215|21
+Thagon ka Khera|308|22
+Teggalli|229|23
+Tegna|393|24
+Teggehal|91|25
+Tagalapalli|115|26
+Tegaltippi|229|27
+Tagra|274|28
+Tagbaher|210|29
+Tegama|146|30
+Tagipur|246|31
+Thagosa|57|32
+Tagaria Khurd|228|33
+Tagaria Kalan|228|33
+Thegpur|602|34
+Tegarajpalli|10|35
+Tagarepur|206|36
+Tagari|223|37
+Tagno|315|38
+Taga|270|39
+Thagmanwatola|458|40
+Tagra Dera|330|41
+Teggihalli|496|42
+Tegampur|303|43
+Tegampur|303|44
+Thagari|157|45
+Tagar Bagaunia|73|46
+Teggihalli|302|47
+Tagiyaware Ka Tapra|73|46
+Tagwa|55|48
+Thegua|200|49
+Tegain|558|50
+Thegipur|467|51
+Tagi|65|52
+Tagartola|65|53
+Thagpura|92|54
+Tagali|132|55
+Tagala|132|55
+Tegna|65|56
+Tagai Pada|567
+Tega Singh|233|57
+Tegnahan|233|57
+Thagwapur|248|58
+Thagawa|319|59
+Thegu|256|60
+Thegipur|461|61
+Tegun|581|62
+Tagud|585|63
+Tagwan|210|64
+Tagra Tola|559|65
+Thagli|180|66
+Thagaha|348|67
+Thegahi ka Pura|348|68
+Tagorenagar|348|69
+Tegalkheda|362|70
+Tagapur|226|71
+Tagar|215|72
+Tagar Khurd|215|72
+Taga|408|73
+Thageda Phar|288|74
+Taggi|288|75
+Tegar|143|76
+Tagginbalgar|18|77
+Tagra Kaliram|783
+Tagra Kangan|516|78
+Tagra Harisingh|516|78
+Tagra Sahu|516|78
+Tagra Hasua|516|78
+Tagra Hakimpur|516|78
+Tagiali|53|79
+Thagpali|525|80
+Thagpali|525|81
+Tagrabpur Ladpur|294|82
+Thaglasi|527|83
+Thagiapur|92|84
+Tagaram|734|85
+Tagarampudi|735|86
+Tegada|735|87
+Tegalamada|734|88
+Thegarahwa|622|89
+Thegua|305|90
+Tegi|443|91
+Thagan ka Khera|308|22
+Tagria|308|92
+Thegwalia|46|93
+Teguniya|124|94
+Teghra|46|95
+Taghrauli|332|96
+Tegraila Chhotka|103|97
+Tegraila Barka|103|97
+Teghra|66|98
+Teghra|305|99
+Theghwa|338|100
+Theghu Khap|338|100
+Tegam|589|101
+Teggihal|317|102
+Tegin Bavnur|476|103
+Teggihalli|475|104
+Teggihalli|438|105
+Taggihalli|24|106
+Tagadur|284|3
+Tagare|219|107
+Theganahalli|140|108
+Tagginahalli|284|109
+Teghra|152|110
+Tagginahalli|284|111
+Tagadur|140|108
+Taggahalli|140|112
+Thaggahalli|140|113
+Tagarapuram|493|114
+Tagginabudehalu|316|115
+Taggedoddi|162|116
+Teghra|71|117
+Tegrahi|71|117
+Tegachhi|413|118
+Teghra|130|119
+Teghra|130|120
+Tagguparti|341|121
+Tegur|264|122
+Tegharia|373|123
+Tegharia|414|124
+Tegharia|414|125
+Tegharia|414|126
+Tegharia|414|127
+Teghra|94|128
+Thegwa|411|129
+Tegachhia|411|130
+Teghra|504|131
+Teghra|411|132
+Tegjaghat|144|133
+Tegra|456|134
+Tagutola|457|135
+Thegua|103|136
+Tagachaguppe|495|137
+Tagachageri|495|138
+Tagachakuppi|495|137
+Tagachkuppe|328|139
+Tegadegaudandoddi|495|140
+Tagattapalle|736|141
+Tagorupalle|736|142
+Thagarasigunta|722|143
+Tagarappatti|487|144
+Thagarakuppam|722|145
+Taggati|487|146
+Thagarakuppam|720|147
+Taglur|493|148
+Tegili|116|149
+Teghra|411|150
+Teghra English|411|151
+Tagazhi|347|152
+Tegani|279|153
+Tagattur|380|154
+Tegratoli|447|155
+Tegratoli|81|156
+Tagarappudur|70|157
+Tagilo|277|158
+Thegua|549|159
+Tagianisha|68|160
+Taganaju|402|161

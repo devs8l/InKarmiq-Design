@@ -1,0 +1,872 @@
+|Ramnagar|Ramanujganj|Ramannapet|Singur|Jagatballavpur|Bheden|Deori|Ganganagar|Aonla|Allapur|Bichhiya|Ramnagar I|Ramna|Sonduru|Ramanujnagar|Payyannur|Gunupur|Kuttanad|Ankola|Thiruvallur|Arkalgud|Musunuru|Bishnupur I|Baruipur|Kulpi|Jammu|Hindoli|Tonk|Duni|Panipat|Chevella|Malsisar|Barara|Shahbad|Thanesar|Lalitpur|Mohangarh|Tikamgarh|Jalalabad|Dataganj|Kalan|Bhogaon|Kishni|Shahabad|Sawayajpur|Etawah|Madhogarh|Garautha|Bidhuna|Badgaon Dhasan|Palera|Chhatarpur|Agastheeswaram|Bilasipara Pt|Silchar|Lakhipur|Gaighata|Safidon|Bawal|Sardarshahar|Sardulgarh|Fatehpur Pundri|Nigdu ST|Malout|Kotputli|Kotkasim|Rajpur|Tijara|Kathumar|Najibabad|Hardwar|Ramgarh Pachwara|Kotkhawda|Niwai|Un|Baghpat|Sohagpur|Jamai|Jaitu|Talwandi Sabo|Maur|Roorkee|Narsan|Muzaffarnagar|Shahdara|Preet Vihar|Bhim|Bhawanigarh|Sangrur|Hansi|Ganaur|Tapri|Dhampur|Ghaat|Rampur|Milak|Sironcha|Bakani|Chhipabarod|Kumbhraj|Jewar|Darjeeling Pulbazar|Bulandshahr|Gohad|Jalna|Mat|Iglas|Govardhan|Patiala|Rajpura|Ausa|Mathura|Chhata|Mahavan|Lohara|Gabhana|Khurja|Kundei|Loha|Etmadpur|Chincholi|Fatehabad|Firozabad|Yavatmal|Samudrapur|Etah|Bahoriband|Ranjhi|Shikohabad|Budaun|Kasganj|Sahawar|Koil|Koilkonda|Gotegaon|Patiyali|Porsa|Agra|Hanwada|Chanderi|Aliganj|Kaimganj|Shankarpalle|Nawabpet|Nagpur Urban|Farrukhabad|Shamshabad|Rupbas|Shahjahanpur|Tilhar|Kolaras|Raghogarh|Lateri|Sironj|Ragunathpally|Kodakandla|Sasni|Hathras|Sikandra Rao|Shaligouraram|Khazipet|Tundla|Warangal|Atrauli|Jajireddygudem|Atmakur S|Nuthanakal|Danthalapalle|Munagala|Derapur|Auraiya|Sikandra|Peddavoora|Tirwa|Jasrana|Moth|Sarila|Raniganj|Machhlishahr|Phulpur|Charkhari|Rajnagar|Morena|Sihawal|Maharajpur|Lalganj|Bah|Mugalsarai|Sadar|Bijawar|Ater|Mehgaon|Rehti|Budni|Narwar|Karera|Pichhore|Khaniyadhana|Datia Nagar|Sakaldiha|Ghazipur|Chakia|Orchha|Niwari|Zamania|Digras|Tumsar|Bhander|Tyonda|Gyaraspur|Jangoan|Nellikudur|Suryapet|Rahatgarh|Atarra|Nalkheda|Jirapur|Sindhagi|Kotar|Raipur Karchuliyan|Amanganj|Hanumana|Churhat|Patti|Badlapur|Jaunpur|Mariahu|Pawai|Lakhnadon|Jabalpur|Handia|Bhadohi|Mirzapur|Pindra|Meja|Purwa|Bighapur|Pataudi|Kerakat|Mawana|Dhaurahara|Laharpur|Biswan|Mahmudabad|Bahraich|Kaiserganj|Rasra|Ikauna|Payagpur|Bhinga|Colonelganj|Gonda|Nawabganj|Haidergarh|Naugawan Sadat|Jaspur|Rae Bareli|Maharajganj|Thakurdwara|Tiloi|Tanda|Baldirai|Musafirkhana|Gauriganj|Mau|Manjhanpur|Amroha|Sidhauli|Sambhal|Bilari|Kunda|Salon|Gunnaur|Bisauli|Dalmau|Sohawal|Tarabganj|Sahaswan|Amethi|Pratapgarh|Chandausi|Balrampur|Bilsi|Vailpoor|Utraula|Tulsipur|Mankapur|Itwa|Bhanpur|Bansi|Gambhiraopet|Bikapur|Sultanpur|Lambhua|Jaisinghpur|Chandurthi|Mallial|Konaraopet|Thangallapalli|Siddipet Urban|Chinnakodur|Harraiya|Faizabad|Akbarpur|Bhiti|Kadipur|Basti|Shahganj|Pharenda|Campierganj|Sahjanwa|Burhanpur|Nizamabad|Gorakhpur|Chauri Chaura|Gola|Hata|Rudrapur|Deoria|Salempur|Eturunagaram|Sihora|Vijayraghavgarh|Samba|Chail|Bara|Dinanagar|Soraon|Allahabad|Khargone|Baba Bakala|Sultanpur Lodhi|Bali|Mukerian|Udaypur|Sandila|Malihabad|Lakhimpur|Dharwala|Bajag|Fatehpur|Beawar|Sanganer|Jahazpur|Devipatnam|Makdon|Gokavaram|Rampachodavaram|Doiwala|Debai|Shikarpur|Moradabad|Mahasi|Pottangi|Lingapalem|Dwarakatirumala|Bapulapadu|Yeleswaram|Unguturu|Tadepalligudem|Nathavaram|Koyyuru|Kruthivennu|Narasapuram|Gampalagudem|Tiruvuru|Vemsoor|Vissannapet|Chandarlapadu|Kotauratla|Makavarapalem|Payakaraopeta|Nakkapalle|Kasimkota|Atchutapuram|Biswanathpur|G Konduru|Nuzvid|Gudivada|Pamarru|Garugubilli|Bobbili|Therlam|Gajapathinagaram|Jiyyammavalasa|Rajam|Kurupam|Kothuru|Kasinagar|Burja|Srikakulam|Vetapalem|Parchur|Kovur|Gummidipoondi|Nasriganj|Buttayagudem|Koyyalagudem|Jalalpur|Ichhawar|Barwaha|Bairia|Koilwar|Jagdishpur|Bajpur|Sandesh|Chaukhutiya|Karpi|Bihta|Maner|Narkatiaganj|Mainatanr|Ajmer|Tamkuhi Raj|Bijaipur|Bhorey|Guthani|Darauli|Ziradei|Mandalgarh|Begun|Majhaulia|Nautan|Harsidhi|Bilaspur|Bareilly|Baheri|Pilibhit|Amariya|Faridpur|Bisalpur|Raghunathpur|Nabinagar|Nilambar Pitambarpur Lesliganj|Nokha|Bikramganj|Ballia|Nawanagar|Dawath|Tarari|Obra|Ghoswari|Teghra|Sheikhpura|Jainagar|Ladania|Kalghatgi|Kundgol|Mundargi|Bathalapalle|Gudibanda|Agali|Nelamangala|Tumakuru|Kunigal|Magadi|Madhugiri|Chilamathur|Devanahalli|Bagepalli|Malur|Channagiri|Beltangady|Shivamogga|Sirpur T|Belur|Warisnagar|Samastipur|Ujiarpur|Mohanpur|Bodh Gaya|Holalkere|Krishnarajpet|Hunsur|Benipatti|Madhubani|Manigachhi|Babubarhi|Arsikere|Tiptur|Ghanshyampur|Chamorshi|Shankarpur|Sira|Shivaji Nagar|Biraul|Hasanpur|Cheria Bariarpur|Begusarai|Chanan|Alur|Holenarsipur|Bithan|Simri Bakhtiarpur|Nagamangala|Balia|Mandya|Chigurumamidi|Ghailarh|Beldaur|Sakleshpur|Somvarpet|Kharagpur|Saur Bazar|Madhepura|Murliganj|Sonbarsa|Koheda|Velgatur|Misrikh|Ron|Ajitmal|Ellandakunta|Yellapura|Aurangabad|Paraiya|Belaganj|Gurua|Madhwapur|Kumarkhand|Bhargama|Sikti|Banmankhi|Sameli|Krityanand Nagar|Amour|Dagarua|Barari|Dighwara|Sampatchak|Dhanarua|Fatwah|Hasanganj|Pranpur|Kadwa|Harischandrapur I|Dhuraiya|Hiranpur|Pakaur|Maheshpur|Murarai I|Bakhtiarpur|Sakra|Athmalgola|Barh|Machavaram|Uppal|Kondapak|Bibinagar|Palasi|Mohammdi|Hardoi|Bilgram|Gola Gokaran Nath|Vaniyambadi|Sidlaghatta|Ramanagaram|Denkanikottai|Lingala|Gandlapenta|Chennur|Bangarapet|Mulakalacheruvu|Mulbagal|Baireddipalle|Anekal|Shoolagiri|Krishnagiri|Karimangalam|Tirupathur|Anaicut|Ponnaluru|Nandalur|Bogole|Puthalapattu|Gangadhara Nellore|Katpadi|Yerpedu|Pallipattu|Uthukkottai|Wallajah|Marakanam|Vanur|Sriperumbudur|Mettupalayam|Coimbatore North|Talappilly|Amdabad|Pollachi|Anaimalai|Avanashi|Nambiyur|Mettur|Erode|Perundurai|Kangeyam|Kumarapalayam|Paramathi Velur|Tiruppursouth|Virudhachalam|Papanasam|Koothanallur|Thanjavur|Ariyalur|Chatra|Jamalpur|Barwadih|Tandwa|Bhasma|Vembakottai|Sankarankoil|Kayathar|Srivaikuntam|Kadavur|Gujiliamparai|Vedasandur|Dindiguleast|Krishnarayapuram|Manapparai|Melur|Periyakulam|Nilakkottai|Lalgudi|Madurai East|Madurai South|Aruppukkottai|Ettayapuram|Vilathikulam|Manamadurai|Rajasingamangalam|Tisayanvilai|Sathankulam|Sankarapuram|Aravakurichi|Kallakkurichi|Tittakudi|Athoor|Alathur|Viluppuram|Panruti|Bhuvanagiri|Sivagiri|Andipatti|Peraiyur|Namakkal|Sendamangalam|Attur|Gangavalli|Chinnasalem|Veppur|Chakradharpur|Thuraiyur|Birni|Chakai|Narkatia|Babain ST|Kodumudi
+Ramna Maidan|BD||5
+Ramenki|RU||5
+Ramnagar|124||4
+Ramnagar|105||4
+Ramnagar|13||4
+Ramanathapuram|83||4||रामनाथपुरम
+Ramanayyapeta|756||4
+Raman|310||4
+Ramanattukara|165||4
+Ramanagara|495||4|D
+Remanso|BR||4
+Ramnicu Valcea|RO||4
+Ramnicu Sarat|RO||4
+Ramenskoye|RU||4
+Ramnagar|22|1|3
+Ramnagar|325|1|3
+Ramanuj Ganj|651|2|3
+Ramanapeta|694|3|3
+Ramnagar|214|4|3
+Ramanagaram|495||3|T
+Ramnagar I|503||3|T
+Ramanathbati|221|5|2
+Remenda|534|6
+Ramnitanr|235|7
+Ramnagar|242|8
+Ramnagar|322|9
+Ramnagar|461|10
+Ramnagar|142|11
+Ramnagar|503|12
+Ramna|458|13
+Ramandrug|316|14
+Ramanujnagar|650|15
+Ramantali|289|16
+Ramannaguda|404|17
+Ramankari|347|18
+Ramanguli|18|19
+Ramanjeri|422|20
+Ramanathpura|219|21
+Ramanakkapeta|741|22
+Ramnagar|501|23
+Ramnagar|501|24
+Ramnagar|501|25
+Ramnagar|202|26
+Ramnagar|292|27
+Ramniwas|292|27
+Ramnagar|26|28
+Ramnagar|26|29
+Ramnagar|616|30
+Ramannaguda|376|31
+Ramniwas ki Dhani|196|32
+Ramnagar|344|33
+Ramnagar|161|34
+Ramnagar|161|35
+Ramnagar|157|36
+Ramnagar|29|37
+Ramnagar|29|38
+Ramnagar|60|39
+Ramnagar|295|40
+Ramnagar|60|41
+Ramnagar Garhia|146|42
+Ramnagaria|146|42
+Ramnagar|146|43
+Ramnagar|220|44
+Ramnagaria|220|45
+Ramnagar|220|45
+Ramnagar|249|46
+Ramnagar|206|47
+Ramanipur|206|47
+Ramnagar|197|48
+Ramnagar|462|49
+Ramnagar Malhausi|462|49
+Ramnagar|29|50
+Ramnagar|29|51
+Ramnagar|286|52
+Ramanathichan Puthur|187|53
+Ramnathpur|384|54
+Ramnagar|291|55
+Ramnagar|291|56
+Ramnagar|505|57
+Ramnagar|195|58
+Ramnagar|571|59
+Ramnagar Bas|280|60
+Ramanandi|517|61
+Ramana Ramani|607|62
+Ramana Ramani|181|63
+Ramnagar|478|64
+Ramnagar|208|65
+Ramnagar|345|66
+Ramnagar|51|67
+Ramnagar Upala|345|68
+Ramnagar Nichala|345|68
+Ramnagar|345|69
+Ramnagar|301|70
+Ramnagar|531|71
+Ramnagar|439|72
+Ramnagar|208|73
+Ramnagar|26|74
+Ramnagar ki Dhani|26|74
+Ramnagar|73|7
+Ramnagar Luharan|699|75
+Ramnagar|561|76
+Ramnagar|216|77
+Ramnagri|285|78
+Ramana Albel Singh|247|79
+Raman Mandi|310|80
+Ramana|247|79
+Ramanwas|310|81
+Ramnagar Camp|531|82
+Ramnagar|531|83
+Ramnagar|129|84
+Ramnagar|660|85
+Ramnagar|509|86
+Ramna ki Nadi|443|87
+Ramnagar|67|88
+Ramnagor Sibian|67|89
+Raman|217|90
+Ramnagar|43|91
+Ramni|174|92
+Ramnagar|301|93
+Ramni|287|94
+Ramnagar|82|95
+Ram Nagaria|82|96
+Ramannapet|366|97
+Ramniwas|198|98
+Ramnagar|442|99
+Ramnagar|228|100
+Ramanujapuram|366|97
+Ramner|563|101
+Ramman|272|102
+Ramnagar|294|103
+Ramanpura|307|104
+Ramnagar|307|104
+Ramnagar|362|105
+Ram Nagla|139|106
+Ramnagariya|349|107
+Ramnagar|139|108
+Ramnagar|104|109
+Ramnagar|104|110
+Ramnaikwadi|367|111
+Ramnagar|139|112
+Ramnagar|139|113
+Ramnagar|139|114
+Ramnagar|111|115
+Ramnagar|349|116
+Ramnagar|294|117
+Ramannaguda|551|118
+Ramnechiwadi|121|119
+Ramnakiwadi|121|119
+Ramnagar|353|120
+Ramangud Tanda|229|121
+Ramangud|229|121
+Ramnagar|353|122
+Ramnagar|470|123
+Ramnagar Tanda|1|124
+Ramnagar|1|124
+Ramnagar|9|125
+Ramnagar|349|107
+Ramnagar|250|126
+Ramandpur|250|126
+Ramnagar|543|127
+Ramnagar|210|128
+Ramnagar Rajpur Balai|470|129
+Ramnagar|470|129
+Ramnagar|295|130
+Ramnagar|612|131
+Ramnagar|612|132
+Ramnagar|349|133
+Ramannapalli|150|134
+Ramnagar|120|135
+Ramnagar|612|136
+Ramnagar|131|137
+Ramnagar|353|138
+Ramanapalli|150|139
+Ramnagar|542|140
+Ramnagar|250|141
+Ramnagar|246|142
+Ramnagar|146|42
+Ramnagaria|250|141
+Ramantapur|376|143
+Ramannaguda|676|144
+Ramnagar|481|145
+Ramnagar|246|146
+Ramanujapuram|376|147
+Ramnagar|312|148
+Ramnagar|782
+Ramanpur Muafi|60|149
+Ramanpur|60|150
+Ramna Gulzar Bagh|246|146
+Ramanpur|220|45
+Ramanpur Lal|220|45
+Ramanpur Barkatpur|60|149
+Ramnagar|57|151
+Ramnagar|228|152
+Ramnagar|12|153
+Ramnagar|12|154
+Ramannapet|688|155
+Ramannagudem|688|156
+Ramnagar|602|157
+Ramanpur|602|158
+Ram Nagla|602|158
+Ramnagar|602|159
+Ramanujapuram|122|160
+Ramnagar|693|161
+Ramnagar|470|162
+Ramnagi|470|123
+Ramannapet|10|163
+Ramnagar|349|164
+Ramnagla|349|164
+Ramannagudem|675|165
+Ramannagudem|675|166
+Ramannagudem|675|167
+Ramanujapuram|684|168
+Ramnagar|675|169
+Ramannagudem|675|169
+Ramnagar|464|170
+Ramnagar|462|171
+Reman|464|172
+Ramnagar|464|172
+Ramannagudem|122|173
+Ramnagar|471|174
+Ramnagar|470|175
+Ramnagar|197|176
+Ramnagar|223|177
+Ramanpur|97|178
+Ramnagar|97|178
+Ramnagar Babu|200|179
+Ramnathpatti|348|180
+Ramnagar|564|181
+Ramnagar|286|182
+Ramnagar|131|183
+Ramnagar|55|184
+Ramnagar|286|185
+Ramnagar|337|186
+Ramnari|353|187
+Ramni ka Pura|353|187
+Reman|566|188
+Ramna|13|189
+Ramnagar|286|190
+Ramnagar|307|191
+Ramnagar|307|192
+Ramnagar|63|193
+Ramnagar|63|194
+Ramnagar|57|195
+Ramnagar|57|196
+Ramnagar|57|197
+Ramnagar|57|198
+Ramnagar|270|199
+Ramnipur|566|200
+Ramnathpur|236|201
+Ram Mando|566|202
+Ramnagar|728|203
+Ramnagar|728|204
+Ramnarayanpur|236|205
+Ramnagar|1|206
+Ramnagar|313|207
+Ramner|270|208
+Ramnagar|12|209
+Ramnagar|12|210
+Ramancherla|688|211
+Ramanjapuram|684|212
+Ramannagudem|684|212
+Ramannagudem|675|213
+Ramnagar|73|214
+Ramnath Purwa|330|215
+Ramnagar|669|216
+Ramnagar|86|217
+Ramanhalli|302|218
+Ramnaitola|65|219
+Ramnagar|65|219
+Ramnai|78|220
+Ramnagar|107|221
+Ramnagari|78|222
+Ramnagar|55|223
+Ramanpur Jassu|246|142
+Ramnagar|97|224
+Ramnagar Updhan|200|225
+Ramnagar|200|225
+Ramnagra|200|179
+Ramnipur|200|225
+Ramnagar|200|226
+Ramnagar|200|227
+Ramniwari|120|135
+Ramna|107|228
+Ramnagri|62|229
+Ramanpura|210|230
+Ramnathi|348|231
+Ramnagar|348|231
+Ramenpur|467|232
+Ramnagar|135|233
+Ramnagar Sikri|135|233
+Ramanpur|13|234
+Ramnagar|13|234
+Ramnathpur|348|180
+Ramnagar|107|228
+Ramnagar|348|235
+Ramnagar|200|179
+Ramnathpur|200|179
+Ramnagar|467|232
+Ramnagar|20|236
+Ram Nath Khera|20|237
+Ram Narain Khera|20|236
+Ramnagar|225|238
+Ramnagar Chak|200|239
+Ramnagarkheri|136|240
+Ramanwala|301|70
+Ramnagar|175|241
+Ramnagar|47|242
+Ramnagra|47|243
+Ramanbhari|47|243
+Ramnagra|47|244
+Ramnath Purwa|336|245
+Ramanjot|336|245
+Ramnagra|336|246
+Ramnagar|332|247
+Ramnagra|358|248
+Ramnagar|358|248
+Ram Narayan|336|249
+Ramnagra|358|250
+Ram Manorath Purwa|233|251
+Ramanpur|233|251
+Ram Nath Purwa|233|251
+Ramnath Purwa|233|251
+Ramnagar|233|252
+Ram Newal|233|251
+Ramna|325|253
+Ramnagar|325|253
+Ramnagar|325|254
+Ramnagar|562|255
+Ramnagar Jaspur|452|256
+Ram Narayan Khera|92|257
+Ramni Khera|92|257
+Ramnagar|92|257
+Ramnagar|92|258
+Ramnawala|132|259
+Ramnagar|700|260
+Ramnagar|132|259
+Ramnagar Latifpur|82|261
+Ramnand Purwa|38|262
+Ramnagar|700|263
+Ramnid|700|264
+Ramnidh|700|264
+Ramnagar|38|262
+Ramnand|700|263
+Ramnagar|565|265
+Ramnagar|558|266
+Ramnagar|562|267
+Ramnagra|47|268
+Ramnagar|47|268
+Ram Nawaz|233|251
+Rammanjot|336|249
+Ramnagra|336|249
+Ram Manjha|336|249
+Ramnagra|233|252
+Ramnagar|702|269
+Ramnagar Mazra|132|270
+Ramnagar|97|271
+Ramnagar|92|272
+Ramnagar|702|273
+Ramnagar Mandaiyan|295|274
+Ramnagar|92|275
+Ramner Muhiuddinpur|92|257
+Ramnagar|248|276
+Ram Narayan|233|251
+Ram Nawaz|233|277
+Ramanand Purwa|233|277
+Ramanpur|233|277
+Ramanpur|248|276
+Ramnagar Majra Nadha|295|278
+Ramnagar Mafi|700|279
+Ramnathpur|700|279
+Ramnagar|97|280
+Ramnand|700|279
+Ramnagar|700|279
+Ramnagar|132|270
+Ramnagar|358|250
+Ramnagar Charai Dih|358|250
+Ramnagar Charai Dih|358|248
+Ramnagar|702|281
+Ramnagar|463|282
+Ramnagra|463|282
+Ramnagar|295|283
+Ramanapeta|115|284
+Ramnagra Jadid|233|252
+Ramnagar Jhinan|233|252
+Ramnagar Chhatarpal|463|282
+Ramnagar|463|285
+Ramnagar Bankat|233|252
+Ramnagra|463|286
+Ramanand Purwa|463|285
+Ramnagaria|463|285
+Ramnagra|463|285
+Ramnagar|233|287
+Rammanohar Das|233|287
+Ramnagra|359|288
+Ram Narayan Lal|233|287
+Ramnagar Katwatia|319|289
+Ramnagar|319|289
+Ramnagar|359|290
+Ram Niwazpur|359|290
+Ramanjapur|679|291
+Ram Niwaz Purwa|233|277
+Ramnagar|248|292
+Ramanpur|38|262
+Ramnagar|38|293
+Ramanpur|38|293
+Ramnathpur|38|294
+Ramanpur|38|294
+Ramnagar|38|294
+Ramanand|38|295
+Ramanpur|97|224
+Ramanapeta|679|296
+Ramanapeta|690|297
+Ramannapet|679|298
+Ramannapalli|679|299
+Ramannapalli|677|300
+Ramanpatla|677|301
+Ramannapalli|677|301
+Ramancha|677|301
+Ramnagar|319|302
+Ramnagar|248|303
+Ramanpur|248|303
+Ramna|319|302
+Ramnagar|461|304
+Ramnathpur|461|305
+Ramanpur|38|295
+Ramnagar|461|305
+Ramni|461|305
+Ramanpur|461|304
+Ramnathpur|38|295
+Ramnagar|38|306
+Rammanpur|461|261
+Ramnagar|319|307
+Ramnagar Sonthia|38|306
+Ramnagar|200|308
+Ramnagar|337|180
+Ramanpur|337|180
+Ramnagar|465|309
+Ramnagar|231|310
+Ramnagar|465|258
+Ramnagar|97|186
+Ramnagar|231|311
+Ramnathpur|337|312
+Ramnipur|337|313
+Ramnagar|231|314
+Ramangar|231|314
+Ramnagar Karanjaha|231|315
+Reman|231|316
+Ramanbari|231|316
+Ramnagar|231|316
+Ramnagar|360|317
+Ramnagar|231|315
+Ramnagar|269|318
+Ramnagar|269|319
+Ramnagar|269|320
+Ramannagudem|727|321
+Ramnagar|727|321
+Ramnagar|210|322
+Ramna|543|323
+Ramnagar|597|324
+Ramnagar|558|325
+Ramnagar|348|326
+Ramnagar|226|327
+Ramnagar Umei|348|328
+Ramnagar|348|180
+Ramna|348|328
+Ramnagar Gansiari|348|328
+Ramnagar|789
+Ramman ka Purwa|348|329
+Ramanpur|348|180
+Ramangaon|529|330
+Ramnagar|783
+Ramana Chak|342|331
+Raman|185|332
+Ramnia|109|333
+Ram Nagar|215|334
+Ramnangal|215|334
+Ramnagar|34|335
+Ramnagar|220|336
+Ramnagar Khera|220|336
+Ramnagar|154|337
+Ramanpur|175|338
+Ramnagar|175|338
+Ramnagar|47|243
+Ramnair Pani|288|339
+Ramnagar|400|340
+Ramnagartola|400|340
+Ramnagar|325|341
+Ramankhera|351|342
+Ramnagar|45
+Ramnagar|208|343
+Ramnagar|308|344
+Ramanapalle|734|345
+Ramanayyapeta|734|345
+Ramnagar|21|346
+Ramnagar|136|240
+Ramannapalem|255|347
+Ramannapalem|734|348
+Ramnagar Danda|569|349
+Ramnagar|294|350
+Ramnagar|294|351
+Ramnagar Mazra|132|352
+Ramanpur Kirhauli|336|353
+Ram Mandi|325|341
+Ramnarayan Singh Purwa|92|272
+Raman Purwa|92|272
+Ramnagar Kot|92|272
+Ramanijolla|168|354
+Ramangapuram|741|355
+Ramannagudem|741|356
+Ramanagudem|164|357
+Ramanayyapeta|756|358
+Ramanagudem|741|359
+Ramannagudem|7|360
+Ramannapalem|735|361
+Ramanapalle|734|362
+Ramanamudi|164|363
+Ramannapalem|7|364
+Ramannapalem|750|365
+Ramannapalem|750|366
+Ramannapalem|178|367
+Ramanagaram|750|368
+Ramannapeta|750|369
+Ramanapalem|734|362
+Ramannapalem|735|370
+Ramannapalem|735|371
+Ramannapalem Agraharam|735|370
+Ramannapalem|735|372
+Ramanayyapeta|735|373
+Ramannapalem|735|374
+Ramannapeta|735|375
+Ramana|190|376
+Ramannapalem|750|377
+Ramangudem|741|378
+Ramanapudi|164|379
+Ramanapudi|164|380
+Ramanayuduvalasa|753|381
+Ramannadoravalasa|377|382
+Ramanna Agraharam|377|383
+Ramannapeta Agraharam|377|384
+Ramanayuduvalasa|753|385
+Ramanujulupeta|377|386
+Ramannaguda|753|387
+Ramanagaram|40|388
+Ramanaguda|526|389
+Ramanaguda|40|390
+Ramanarasupeta|40|391
+Ramannagudem|7
+Ramannapalle|738|392
+Ramanayapalem|738|392
+Ramanayapalem|738|393
+Ramannapalem|118|394
+Ramanayakankandigai|422|395
+Ramannapalem|178
+Ramnath Bigha|76|396
+Ramannagudem|741|397
+Ramannapalem|741|397
+Ramannapalem|741|356
+Ramanujapuram|741|356
+Ramanujapuran|741|398
+Ramnagar|66|399
+Ramnagar|63|400
+Ramana|529|401
+Ramnagar|332|402
+Ramnagar|305|403
+Ramnagar|305|404
+Ramnagar|452|405
+Ramansanr|305|406
+Ramnagaon|346|407
+Ramnath Bigha|639|408
+Ramnagar|103|409
+Ramnagar|103|410
+Ramna|105|411
+Ramnagri|105|412
+Ramner Dhani|351|413
+Ramnagar|360|414
+Ram Nagar|360|414
+Ramnagar|232|415
+Ramnagar|232|416
+Ramnagar|46|417
+Ramnagar|46|418
+Ramnagar Kakaria Dih|46|418
+Ramnagar|46|419
+Ramnath|360|414
+Ramnagar|308|420
+Ramnagar|282|421
+Ramnagar Bankat|105|422
+Ramnagar|105|423
+Ramnagar|95|424
+Ramnagar|82|425
+Ramnagar|452
+Ramnagaria|82|425
+Ramnagar|322|426
+Ram Nagaria|322|253
+Ramnagar|322|427
+Ramnagar|101|428
+Ramnagar|101|429
+Ramnagar|322|253
+Ramnagar|322|430
+Ram Nagra|60|150
+Ramnagar Jagatpur|101|431
+Ram Nagaria|101|431
+Ramnagar|46|432
+Ramnagar|338|433
+Ramanad Dabra|110|434
+Ramnagar|76|435
+Ramna Dihra|76|436
+Ramnagar|332|437
+Ramnagar|407|438
+Ramnagar|76|439
+Ramnagar|305|440
+Ramnagar|338|441
+Ramnatanr|794
+Ramnagar|103|442
+Ramnagar|318|443
+Raman Bigha|459|444
+Ramna|152|445
+Ramnagar Kauhan|245|341
+Ramnagar|152|446
+Ramanhal|264|447
+Ramankop|264|448
+Ramenhalli|476|449
+Ramanjulapalle|758|450
+Ramanahatti|758|451
+Ramanahalli|758|452
+Ramanahalli|329|453
+Ramanhalli|24|454
+Ramenhalli|24|454
+Ramanpalya|24|455
+Ramanhalli|495|456
+Ramanahalli|24|457
+Ramannapalle|758|458
+Ramanhalli|329|459
+Ramanodupalli|491|460
+Ramanhalli|170|461
+Ramenahalli|438|462
+Ramanatota|276|463
+Ramenkoppa|58|464
+Ramannapalli|707|465
+Ramenahalli|219|466
+Ramnagar|69|467
+Ramnathpur|69|468
+Ramnagar|69|469
+Ramna Chak|238|470
+Ramnagar|238|471
+Ramnagar|238|341
+Ramenahalli|283|472
+Ramanahalli|140|473
+Ramenahalli|127|474
+Ramnager|152|475
+Ramnagar|152|476
+Ramnagar|152|182
+Ramnagar|273|477
+Ramnipatti|152|478
+Ramanahalli|219|479
+Ramanahalli|24|480
+Ramnagar|273|481
+Ramanghatta|366|482
+Ramnagar|372|483
+Ramanahalli|24|484
+Ramnagar|69|485
+Ramnagar|273|486
+Ramnagar|273|427
+Ramnagar|69|487
+Ramnagar|318|488
+Ramnagar|318|489
+Ramnagar|416|490
+Ramanahalli|219|491
+Ramenahalli|219|21
+Ramenahalli|219|492
+Ramanakoppal|140|473
+Ramenhalli|127|474
+Ramnagar|69|493
+Ramnagar|71|494
+Ramenahalli|140|495
+Ramnathpur|318|496
+Ramanahalli|140|497
+Ramencha|182|498
+Ramnagar|372|499
+Ramnagar|413|500
+Ramanhalli|219|501
+Ramenahalli|172|502
+Ramanhalli|219|491
+Ramanka|130|503
+Ramnagar|71|504
+Ramnagar|372|505
+Ramni|372|506
+Ramnagar|71|507
+Ramantola|71|507
+Ramannapet|677|508
+Ramnur|690|509
+Ramnagar|47|510
+Ramnagar|307|511
+Ramnagaria|462|49
+Ramnagar|462|512
+Ramannapalli|182|513
+Ramanmane|18|514
+Ramanbigha|338|515
+Ramna|238|516
+Ramanand Bigha|238|517
+Ramnagar|238|518
+Ramnager Kajra|152|519
+Ramnagar|372|520
+Ramna|373|521
+Ramnagar|373|522
+Ramnagar Farsahi|94|523
+Ramnagar|94|523
+Ramnagartola|411|524
+Ramnagar|94|525
+Ramni Kalan|94|526
+Ramnagar|94|526
+Ramni Khurd|94|526
+Ramnagar|94|527
+Ramnagar|411|528
+Ramnagar|66|529
+Ramnagar|103|530
+Raman Bigha|103|531
+Ramnagar|103|532
+Ramnagar Bansi|411|533
+Ramnikol|411|534
+Ramnagar|411|535
+Ramnagar|144|536
+Ramandiha|550|537
+Ramnathpur|457|538
+Ramnagar|457|538
+Ramnathpur|457|539
+Ramnathpur|457|540
+Ramnagartola Bahirgram|457|539
+Ramnagartola|457|539
+Ramnagar|296|541
+Ramnagar|103|542
+Ramnagar|128|543
+Ramnagar Diara|103|544
+Ramnagar Karari|103|544
+Ramnagar|103|545
+Ramannapad|752|546
+Ramantapur|682|547
+Ramanpalli|677|548
+Ramanabhavi|694|549
+Ramnagar|373|550
+Ramanpur Nankari|60|149
+Ramanpur|60|149
+Ramanpur|175|551
+Ramnagar|220|552
+Ramanpur Rohilia|220|552
+Ramanpur|220|552
+Ramnagar|220|553
+Ramnagar|175|551
+Ramnagar|175|554
+Ramman Purwa|175|554
+Ramanaickenpettai|722|555
+Ramenahalli|491|556
+Ramanhalli|495|557
+Ramandoddi|487|558
+Ramanutiapalle|278|559
+Ramannagaripalle|758|560
+Ramanapalle|278|561
+Ramanupadi|491|460
+Ramanayakanahalli|170|562
+Ramanayanikota|736|563
+Ramanatapura|170|564
+Ramanallur|170|564
+Ramanapalle|281|565
+Ramanaikanhalli|328|566
+Ramandoddi|487|567
+Ramenattam|487|568
+Ramanahalli|265|569
+Ramannanur|722|570
+Ramanayanikuppam|429|571
+Ramannapalem|98|572
+Ramanapalli|736|573
+Ramanujarayunikhandrika|118|574
+Ramanayyagaripalli|281|575
+Ramanayanipalli|281|576
+Ramanathapuram|429|577
+Ramanujapalli|759|578
+Ramanayudukhandriga|422|579
+Ramanadapuram|422|580
+Ramankovil|422|20
+Ramanathapuram|720|581
+Ramanadapuram|432|582
+Ramanadhopuram|432|583
+Ramanujapuram|431|584
+Ramanujapuram|422|20
+Ramampalaiyam|279|585
+Ramanathapuram|279|586
+Ramansatti|485|587
+Ramnagar|411|588
+Ramanathapuram|279|589
+Ramanathapuram|279|590
+Ramanamudalipudur|279|590
+Ramanathapuram|629|591
+Ramanayakkanpudur|489|592
+Ramanathapalaiyam|629|591
+Ramanpatti|70|593
+Ramanathapurampudur|489|594
+Ramanayakkanur|489|595
+Ramanayakkavundanpalaiyam|489|595
+Ramanathapuram|629|596
+Ramanapuram|355|597
+Ramanathapuram|355|598
+Ramampalaiyam|629|599
+Ramanathapuram|433|600
+Ramanujapuram|31|601
+Ramanathapuram|437|602
+Ramanathankovil|437|602
+Ramanathapuram|31|603
+Ramanallur|486|604
+Ramna|589|605
+Ramnagar|130|606
+Ramandag|398|607
+Ramnitanr|589|608
+Remenda|37|609
+Ramanpatti|436|610
+Ramanathapuram|721|611
+Ramanathapuram|378|612
+Ramanpurdur|187|53
+Ramanadapuram|187|53
+Ramanpudur|187|53
+Ramanujampudur|378|613
+Ramanathapuram|378|613
+Ramanathapuram|490|614
+Ramanayakkanur|488|615
+Ramanathapuram|488|615
+Ramanathapuram|488|616
+Ramanchettippatti|488|617
+Ramanadapuram|490|618
+Ramanampatti|27|619
+Ramanathapuram|151|620
+Ramanathapuram|435|621
+Ramanayakkanpatti|488|622
+Ramanathapuram|27|623
+Ramanathapuram|151|624
+Ramankulam|151|625
+Ramanayakkanpatti|436|626
+Ramanutta|378|627
+Ramanathapuram|378|628
+Ramanendal|434|629
+Ramanathamadai|83|630
+Ramaneri|469|631
+Ramankudiyiruppu|469|631
+Ramanathapuram|378|632
+Ramaneri Sanarkudi|469|631
+Ramanathapuram|719|633
+Ramanadapuram|490|634
+Ramanayakkanpuram|490|634
+Ramanathapuram|490|634
+Ramanathapuram|719|635
+Ramanattam|433|636
+Ramanathapuram|488|637
+Ramanathapuram|379|638
+Ramanathapuram|432|639
+Ramanathapuram|433|640
+Ramanathapuram|772
+Ramanathapuram|433|641
+Ramanadhapuram|721|642
+Ramanathapuram|435|643
+Ramanathpuram|151|644
+Ramanayakkanpatti|355|645
+Ramanathapuram|355|646
+Ramanayakkanpalaiyam|70|647
+Ramanathapuram|70|648
+Ramanathapuram|719|649
+Ramanathapuram|433|650
+Ramnali|52|651
+Ramanathapuram|27|652
+Ramnagar|235|653
+Ramnidih|549|654
+Ramnagar|95|655
+Ramnagar|161|656
+Ramanathapuram|489|657
+Ramanayakkanur|488|616

@@ -1,0 +1,20 @@
+|Khuldabad|Baunsuni|Sardhana|Shahpura|Mhow|Sadar|Lanjigarh|Tikiri|Bishamakatak|Kotagarh|Punasa|Nokha|Manjeswaram|Alur|Karwara|Raikia
+Badajoz|ES||5
+Bad Zwischenahn|DE||4
+Bedzin|PL||4
+Bhadji|480|1
+Badajharkata|556|2
+Badhjewra|136|3
+Badjhar|400|4
+Bada Jam|211|5
+Bada Jamkona|190|6
+Bada Jankiheju|190|7
+Badajhodia|404|8
+Bada Janta|404|9
+Badajulgu|402|10
+Bhadjikhera|253|11
+Badjoga|76|12
+Badaje|515|13
+Bedjavalli|219|14
+Bad Jug|18|15
+Badajeri|402|16

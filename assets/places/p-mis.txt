@@ -1,0 +1,511 @@
+|Misrikh|Kalghatgi|Dhekiajuli Pt|Samaguri|Maheshwaram|Turuvekere|Khour|Bhalwal|Ranbir Singh Pura|Vikas Nagar|Jinnaram|Bangalore (North)|Jhunjhunun|Kannauj|Ajitmal|Tirwa|Tlangnuam|Ani|Firozpur|Deha|Kamrau|Majra|Hardwar|Sapotra|Faridkot|Maur|Ghaziabad|Dadri|Rampur|Antagarh|Bichkunda|Jalesar|Mat|Etah|Patiyali|Ambah|Mania|Sawayajpur|Shahabad|Chhibramau|Shahjahanpur|Koil|Firozabad|Auraiya|Akbarpur|Hamirpur|Hanumana|Sadar|Bhind|Mau|Chakia|Chandauli|Jhansi|Maunath Bhanjan|Durgawati|Mohania|Mohammadabad|Buxar|Sevrai|Kudra|Kochas|Sheosagar|Pusad|Robertsganj|Obra|Chandla|Kandi|Majhiaon|Medchal|Mangawan|Naigarhi|Sirmour|Mauganj|Churhat|Gopadbanas|Fatehpur|Kalan|Raniganj|Patti|Badlapur|Machhlishahr|Mariahu|Jaunpur|Bhadohi|Handia|Mirzapur|Lalganj|Aurai|Rajatalab|Meja|Chunar|Koraon|Ghorawal|Kerakat|Chitrangi|Dhaurahara|Laharpur|Mahmudabad|Jamunaha|Sikanderpur|Rasra|Ikauna|Colonelganj|Gonda|Mohanlalganj|Nawabganj|Kanth|Rae Bareli|Kashipur|Musafirkhana|Gauriganj|Baldirai|Sultanpur|Sidhauli|Bakshi Ka Talab|Kaiserganj|Tilhar|Powayan|Unchahar|Kunda|Rudauli|Tarabganj|Sohawal|Amethi|Pratapgarh|Balrampur|Bilsi|Mankapur|Utraula|Tulsipur|Shohratgarh|Domariyaganj|Bansi|Faizabad|Jaisinghpur|Bikapur|Lambhua|Nangnoor|Harraiya|Shahganj|Kadipur|Bhanpur|Basti|Tanda|Rudhauli|Khalilabad|Ghanghata|Azamgarh|Muhammadabad Gohna|Jalalpur|Burhanpur|Phulpur|Pharenda|Nichlaul|Maharajganj|Qaimoh|Mehdawal|Sahjanwa|Khajni|Sagri|Bansgaon|Gola|Hata|Kaptanganj|Chauri Chaura|Rudrapur|Barhaj|Madhuban|Ghosi|Belthara Road|Banihal|Padrauna|Kasya|Bhaderwah|Chail|Bara|Soraon|Karchhana|Birsinghpur|Batala|Khadur Sahib|Balaghat|Baihar|Poundi Uproda|Lawan|Shivrinarayan|Sandila|Sitapur|Churah|Deori|Jawali|Mohla|Anandpur Sahib|Sarkaghat|Sirsi|Chaupal|Kupvi|Doiwala|Mawana|Nanpara|Mahasi|Biswan|Sirauli Gauspur|Pedaparupudi|Konta|Chhindgarh|Mentada|Gurla|Regidi Amadalavalasa|Sarubujjili|Nagaram|Gummidipoondi|Karakat|Daudnagar|Jangareddigudem|Chapra|Gulana|Jodhpur|Agiaon|Tamkuhi Raj|Bhitaha|Katiya|Pach Deuri|Bijaipur|Bhorey|Bhatpar Rani|Nautan|Hathua|Phulwaria|Guthani|Darauli|Ziradei|Jogapatti|Kuchaikote|Chanpatia|Raxaul|Areraj|Harsidhi|Sangrampur|Ramgarhwa|Piprakothi|Mashrakh|Bansdih|Ballia|Dumraon|Simri|Naubatpur|Ratni Faridpur|Jehanabad|Makhdumpur|Sasaram|Nabinagar|Itarhi|Chainpur|Nilambar Pitambarpur Lesliganj|Nokha|Dinara|Sanjhauli|Rajpur|Shahpur|Behea|Piro|Charpokhari|Tarhasi|Rafiganj|Madanpur|Sarmera|Karwi|Sorab|Shikaripura|Shivamogga|Magadi|Devanahalli|Bibhutpur|Kanha Chatti|Meskaur|Sirdala|Chauparan|Chitradurga|Gobindpur|Madhubani|Babubarhi|Hassan|Chiknayakanhalli|Tiptur|Hiriyur|Garhpura|Luxettipet|Sultanganj|Sikandra|Jamui|Koheda|Bidhuna|Supa|Kutumba|Deo|Tikari|Gurua|Thakurgangti|Paterhi Belsar|Jandaha|Sakra|Bakhtiarpur|Champawat|Mudigubba|Srinivaspur|R K Pet|Vandavasi|Mansahi|Dadi|Kanke|Nawadih|Silli|Ichagarh|Chatra|Champua|Sarath|Bishunpur|Lohardaga|Tandwa|Mudukulathur|Kolli Hills|Pandapara|Gora Bauram|Kusheshwar Asthan|Pirtanr|Bengabad|Lahunipara|Pughoboto|Kako
+Meishan|CN||7
+Mysuru|127||6||मैसूरु|Mysore
+Mysuru|127||6||मैसूरु|Mysore
+Mississauga|CA||6
+Misratah|LY||6
+Miskolc|HU||5
+Mishima|JP||5
+Misato, Saitama|JP||5
+Miass|RU||5
+Mysore|127||4|D
+Misserete|BJ||4
+Missao Velha|BR||4
+Mission|CA||4
+Mishan|CN||4
+Maisi|CU||4
+Misburg|DE||4
+Meissen|DE||4
+Misburg-Nord|DE||4
+Mislata|ES||4
+Mi'eso|ET||4
+Maisons-Laffitte|FR||4
+Maisons-Alfort|FR||4
+Maison Blanche|FR||4
+Missira|GW||4
+Misterbianco|IT||4
+Misawa|JP||4
+Miyashiro|JP||4
+Missour|MA||4
+Misantla|MX||4
+Myszkow|PL||4
+Myslowice|PL||4
+Myski|RU||4
+Misungwi|TZ||4
+Mission|US||4
+Mission Bend|US||4
+Missouri City|US||4
+Mishawaka|US||4
+Mission|US||4
+Mission Viejo|US||4
+Missoula|US||4
+Misrikh|47|1|3
+Meise|BE||3
+Mayesbrook|GB||3
+Misilmeri|IT||3
+Mishohirajo|JP||3
+Myslenice|PL||3
+Mission Hill|US||3
+Misroli|779
+Mishrikot|264|2
+Misamari|530|3
+Misa|548|4
+Maisaram|376|5
+Maisandra|24|6
+Misal|202|7
+Misriala|202|8
+Maisian|202|9
+Misras Patti|569|10
+Maisaram|678|11
+Mysore Road Tolgate|328|12
+Misarpura|196|13
+Misripur|471|14
+Misran Purwa|471|14
+Mishrapur Pratapsingh|462|15
+Misarpur|471|16
+Mission Vengthlang|374|17
+Mishta|163|18
+Misriwala|244|19
+Mishrot|53|20
+Mishwa|51|21
+Misarwala|51|22
+Misarpur|531|23
+Misran ki Jhonpri|441|24
+Misriwala|247|25
+Maisar Khana|310|26
+Misbahpur|237|27
+Misri|668|28
+Misrinagar Shimali|82|29
+Mishrapural|782
+Misapara|394|30
+Mishankalali|685|31
+Misauli|250|32
+Misa Kalan|250|32
+Misri|139|33
+Misri|250|34
+Mayasur|612|35
+Misarpura|612|35
+Misurani ka Pura|131|36
+Mishriya ka Pura|440|37
+Mishran ka Purwa|220|38
+Misripur|220|39
+Misrapur|471|40
+Misripur|60|41
+Misripur|349|42
+Misa Khurd|250|32
+Misiriapura|470|43
+Mishripur|462|44
+Misri Purwa|471|16
+Misharpur|464|45
+Misripur|223|46
+Misargawan|78|47
+Misirpura|13|48
+Mishran ka Pura|307|49
+Mishrisingh ka Pura|307|50
+Misirpur|566|51
+Misirpura|566|52
+Mishranagar|197|53
+Misrauli|466|54
+Misirpura|544|55
+Misraulia|544|56
+Misrpura|236|57
+Misrauli|236|57
+Misraulia|236|57
+Misraulia|407|58
+Mishraulia|236|59
+Misraulia|544|60
+Misraulia|76|61
+Misraulia|76|62
+Maismal|1|63
+Misraulia|624|64
+Misri|624|65
+Mishra ka Khora|286|66
+Misraulia|458|67
+Misir Bigha|458|68
+Maisammaguda|682|69
+Maisireddipalli|682|69
+Misara|78|70
+Misira|78|71
+Misira|78|72
+Misirgawan|78|71
+Misirgawan|78|73
+Misirgawan|78|70
+Misergama|55|74
+Misirgawan|55|75
+Misramau|245|76
+Misan|245|76
+Misri Nagla|60|77
+Misruddinpur|97|78
+Misrauli|97|79
+Misriyaon|200|80
+Misrainpatti|200|81
+Misirmau|200|81
+Misrauli|200|80
+Misirpura|200|80
+Misran|200|82
+Misirpur|200|82
+Misirpur|200|83
+Misrainpur|467|84
+Misri|348|85
+Misharpur|135|86
+Misirpura|135|87
+Misirpur|135|86
+Misirpur|467|88
+Misrauti|200|82
+Misran|467|88
+Misirpura|200|82
+Misardhap|135|86
+Misrauli|135|86
+Misirpur|13|89
+Misirpur|348|90
+Misirpura|135|91
+Misirpur|348|92
+Misirpura|78|47
+Misirpatti|135|87
+Misra|624|93
+Misrapurwa|624|93
+Misirtali Purwa|348|90
+Misir Khera|92|87
+Misrana|200|94
+Misr Khera|92|87
+Misergumu|622|95
+Misran Purwa|175|96
+Misrpur|47|97
+Misrkha|47|98
+Misri Chak|358|99
+Misrauli|332|100
+Misrauli|332|101
+Misr Bankati|358|102
+Misr Purwa|358|102
+Misr Purwa|233|103
+Misran Purwa|233|103
+Misraulia Kanungo|233|104
+Misa|154|105
+Misku Purwa|325|106
+Misripur|325|106
+Mishripur|132|107
+Misr Khera|92|108
+Misarwala|452|109
+Misrpur|700|110
+Misrpur|700|111
+Misr Purwa|38|112
+Mistwa|38|113
+Misrpur|38|113
+Misrpur|47|114
+Misripur|154|115
+Misni|47|114
+Misr Purwa|336|116
+Misr|233|103
+Misru Singh|233|103
+Misraulia|233|104
+Misripur|60|117
+Misripur Buzurg|60|118
+Misripur|60|118
+Mishrapur|92|119
+Mishrapur|97|120
+Misa|248|121
+Misr Purwa|233|122
+Misri Lal|248|123
+Misrpur|700|124
+Misrauli|700|124
+Misran Purwa|97|125
+Misrauli|97|125
+Misr Purwa|463|126
+Mishripur|295|127
+Misraulia|463|126
+Misraulia Baburam|233|104
+Misr Jot|233|104
+Misraulia Mafi|233|104
+Misranpurwa|233|104
+Misraulia Goshain|233|128
+Misraulia|463|129
+Misraulia|463|130
+Misraulia Lakhpat Rai|233|128
+Misrauha Kalan|233|128
+Misraulia Khurd|233|128
+Misrauli|233|128
+Misraulia|359|131
+Misraulia|359|132
+Misraulia Taufir|359|133
+Misraulia|359|133
+Misrauli|248|123
+Misinia|248|134
+Misrauli|38|135
+Misrane|38|113
+Misraiya|248|136
+Misrani|38|113
+Misran|700|124
+Misrauli|38|113
+Misrpur|38|137
+Misran Purwa|38|137
+Misrpur|97|79
+Misrauli|38|137
+Misranpur|38|137
+Misran|38|137
+Maisempalli|677|138
+Misraulia Durbasa|319|139
+Misraulia Ghis|319|139
+Misraulia|319|139
+Misraulia|233|128
+Misrane|248|136
+Misr Purwa|38|137
+Misrpur|200|140
+Misrpur Dinkha|38|141
+Misr Purwa|319|139
+Misraulia|319|142
+Misraulia|319|143
+Misraulia Khurd|319|139
+Misraulia|461|144
+Misrpur|38|141
+Misidi Patti|38|141
+Misrana|200|140
+Misraulia Bhaia|319|145
+Misr Purwa|319|143
+Misraulia|634|146
+Misraulia|634|147
+Missi Bermua|337|148
+Misrauli|466|149
+Misraulia|461|150
+Misraulia|337|151
+Misrauli|461|150
+Misrana|337|152
+Misrana|461|150
+Misrauli|337|152
+Misraulia|465|153
+Misraulia|465|154
+Misrauli|465|155
+Mishpur|596|156
+Mishraul|97|87
+Misrainpur|97|87
+Misraulia Parag|634|157
+Misraulia Pandit|634|157
+Misraulia Misr|634|157
+Misrauli|231|158
+Misrauli|337|151
+Misrpur|231|159
+Misrpur Surja|337|160
+Misraulia|231|161
+Misraulia|231|162
+Misrauli|231|162
+Misrauli|231|161
+Misrauli|360|163
+Misrauli|360|164
+Misraulia|231|165
+Misir Dayalpur|97|120
+Misri Dhara|360|163
+Misraulia|269|166
+Misrauli|269|167
+Misrauli Ramchartar Misir|466|168
+Misrauli Ram Nidh Misir|466|169
+Misrauli Chak|332|170
+Misdila|613|171
+Misrauli|360|172
+Misrauli|360|173
+Misrauli|332|170
+Maisu|581|174
+Misrapur Dahia|558|175
+Mishrapur|348|176
+Mishrapur|97|87
+Misirmau|97|125
+Misirpur|97|125
+Mishran|348|177
+Misirpatti|348|177
+Mishra Bandh|348|176
+Mishra Mazra|348|92
+Mishrapura|348|178
+Misargama|65|179
+Misarpur|226|180
+Misriwal|524|181
+Misiatola|335|182
+Misiatola|335|183
+Misia|392|184
+Misraindih|652|185
+Misda|408|186
+Misri Khera|220|187
+Misra Khera|220|187
+Maisinghpur|47|188
+Misrapur|47|114
+Maisa|288|189
+Mispirri|365|190
+Maiskar|188|191
+Mispiri|747|192
+Misewal|75|193
+Mishran|143|194
+Misgundli|18|195
+Mishliuna|53|196
+Mishot|53|197
+Misarwala|569|198
+Misripur|136|199
+Misrain Pura|336|200
+Misr|336|201
+Misran Purwa|47|202
+Misr Purwa|47|98
+Misran Purwa|92|108
+Misrpur|325|203
+Misrganj|700|110
+Misrauli|700|110
+Mayas|700|111
+Misrauli|700|111
+Misraulia|46|155
+Maisavaripalem|164|204
+Mismagudiam|658|205
+Misiras|658|206
+Misipara|658|206
+Misalapeta|377|207
+Misalapeta|377|208
+Misgondi|774
+Misalapeta|377|209
+Missalapeta|40|210
+Misalavaripalem|738|211
+Maisettisattiram|422|212
+Misrauliya|76|213
+Misir Bigha|338|214
+Maisanagudem|741|215
+Misraulia|66|150
+Misraulia|66|216
+Misarkheri|59|217
+Maiasni|194|218
+Misrauliya|305|219
+Misrauli|360|220
+Misrpatti|360|172
+Maisarwa|360|220
+Misraulia|105|221
+Misrauli|232|222
+Misrauli|232|223
+Misir Bandhaura|232|224
+Misrauli|232|225
+Misrauli|269|226
+Misraulia|794
+Misrauli Arazi|269|226
+Misir Chak|46|227
+Misrauli Khap|46|227
+Misrauli Khas|46|227
+Misrauli|232|228
+Misir Batarha|232|229
+Misr|269|226
+Misir Chhapra|46|230
+Misrauli|46|230
+Misraulia|46|231
+Misrauli Chak|332|100
+Misrauli Lakheraj|46|232
+Misrauli|46|232
+Misrauliya|105|233
+Misar|360|220
+Misrain Chak|232|234
+Misir Bherihari|105|227
+Misralia|105|235
+Miskar Tola|105|235
+Misraulia|105|235
+Misir|95|236
+Misrauliya|95|237
+Misir|95|238
+Misir Tola|95|239
+Misrauliya|95|240
+Miskar|95|241
+Misir|66|242
+Misrauli|332|243
+Misanauri|332|244
+Misrauli|407|245
+Misrauliya|407|246
+Misri Chak|103|247
+Misraulia|406|248
+Misraulia Bigha|406|248
+Misir Bigha|406|249
+Misirganj|406|249
+Misraulia|406|250
+Misripur|76|251
+Misrbigha|338|252
+Misr Tendua|338|252
+Misrauliya|407|253
+Misrtola|110|254
+Misrdih|110|255
+Misrauliya|76|256
+Misrauliya|76|257
+Misrauliya|76|258
+Misrauliya|76|259
+Misrauli|332|244
+Misrauliya|305|260
+Misrauli|305|261
+Mishirtola|305|262
+Misrauliyatola|305|263
+Misir Patra|110|264
+Misir Bigha|338|265
+Misir Khap|338|266
+Misia|123|267
+Mishra ka Purwa|565|268
+Maisavi|58|269
+Mayiseettikoppa|58|270
+Maisavalli|58|271
+Maisandra|495|272
+Mayisandra|329|273
+Misiganhalli|328|12
+Misraulia|69|274
+Misirdih|589|275
+Misir Chak|119|276
+Misir Chak|119|277
+Maisakhar|218|278
+Myasarahatti|283|279
+Misir Chak|119|280
+Mishartola|152|281
+Misraulia|152|282
+Mayasamudra|219|283
+Maisurpalya|24|284
+Miselimmanahalli|24|285
+Mayisamudra|283|286
+Maisna|318|287
+Misalgudem|764
+Mission|683|288
+Misarpur|314|289
+Misirdih|549|290
+Misir Manda|549|291
+Misir Bigha|549|291
+Maisampalli|677|292
+Misrapur|47|1
+Misrabad|471|40
+Misarpur Partab Singh|462|15
+Misripur|462|293
+Misripur|462|15
+Maisoda|18|294
+Misrbigha|338|295
+Misrbigha|338|296
+Misir Bigha|238|297
+Misir Bigha|238|298
+Misri Chak|238|298
+Misirgangti|396|299
+Misir Bigha|406|250
+Misraulia Jagdish|15|300
+Misraulia Afzalpur|15|300
+Misraulia|15|301
+Misraulia Chapra Faridpur|128|302
+Misi|103|303
+Misan|451|304
+Misai Purwa|220|39
+Misalavandlapalle|758|305
+Misaganapalli|170|306
+Misaragantapuram|422|307
+Misanallur|430|308
+Misiria|411|309
+Misrain Morha|218|310
+Misir Gonda|81|311
+Misirdih|446|312
+Misirhutang|81|313
+Maisudih|81|313
+Maysara|455|314
+Misraul|589|315
+Maisarpur|179|316
+Misradih|557|317
+Misrtola|447|318
+Misartoli|399|319
+Misrol|589|320
+Misirtoli|399|319
+Misal|83|321
+Mission Settlement|355|322
+Misarmal|179|323
+Misrauli|273|324
+Missi|273|325
+Misradih|235|326
+Misirdih|235|327
+Misarpali|37|328
+Mishilimi|0|329
+Misrauli|466|169
+Misir Bigha|406|330

@@ -1,0 +1,23 @@
+|Kumbakonam|Anelih|Pukhri|Siddhapura|Rambilli|Sagar|Yellapura|S Mydukur|Kolar|Attappadi|Chalakkudy|Sankarankoil|Srirangam|Khandapada|Parajang|Handapa
+Anliu|CN||5
+Anlu|CN||4
+Anlong|CN||4
+Anlan|CN||4
+Anloga|GH||4
+Anlong Veaeng|KH||4
+Annal Agraharam|31|1|3
+Anelih|261|2
+Anela|288|3
+Anlebail|18|4
+Analapeta|735|5
+Analukoppa|58|6
+Analgar|18|7
+Annaluru|278|8
+Analakunte|170|9
+Anali|357|10
+Annallur|485|11
+Analur|721|12
+Analai|27|13
+Anlapata|555|14
+Anlakata|263|15
+Analaberni|553|16

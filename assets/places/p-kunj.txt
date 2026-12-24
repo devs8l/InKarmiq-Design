@@ -1,0 +1,205 @@
+|Manjeswaram|Sankari|Puttur|Kunzar|Pithampur|Karnal|Atru|Lailunga|Bhadra|Lansdowne|Jaisalmer|Devikulam|Khordha Sadar|Theog|Pachhad|Naraingarh|Radaur|Shalai|Vikas Nagar|Nadoti|Mohkhed|Chhindwara Nagar|Badgaon|Bhagwanpur|Khanpur|Manohar Thana|Meerut|Govardhan|Khair|Dondi|Jalesar|Sadabad|Iglas|Jaswantnagar|Bhogaon|Tilhar|Kumbhraj|Suthaliya|Etah|Jasrana|Sihawal|Khaniyadhana|Handiya|Bhabua|Panna|Matenhail|Karchhana|Purwa|Biswan|Mahmudabad|Nawabganj|Nagina|Sakri|Payagpur|Dalmau|Thailisain|Tarabganj|Mankapur|Bironkhal|Keegam|Pulwama|Azamgarh|Jalalpur|Nizamabad|Campierganj|Pahalgam|Kishtwar|Chalisgaon|Kannad|Kalanaur|Churah|Mohla|Baddi|Komna|Siddhapura|Ranka|Rampachodavaram|Chaubatta Khal|Pusour|Ukhimath|Biramaharajpur|Kalyanasingpur|Seskhal|Jeypore|Bade Bacheli|Bandhugaon|Katekalyan|Malkangiri|Daudnagar|Jawar|Bhikiasain|Raipur|Dhaulchhina|Nainital|Garud|Bhanoli|Jainti|Mashrakh|Karpi|Nawanagar|Majhgawan|Udupi|Mangalore|Sorab|Tirthalli|Beltangady|Roh|Jainagar|Alamnagar|Sulya|Kundapura|Dhanarua|Hasanganj|Litipara|Niwali|Hardoi|Kuppam|Katpadi|Uthukkottai|Thiruvallur|Arani|Arcot|Vanur|Kotagiri|Coimbatore North|Paravur|Pollachi|Perundurai|Mettur|Paramathi Velur|Udayarpalayam|Orathanadu|Narasinghpur|Murhu|Namkum|Ichagarh|Palojori|Gumla|Bharno|Simdega|Palkot|Kolebira|Thiruvattar|Agastheeswaram|Kulathur|Karaikkudi|Vilathikulam|Manamadurai|Devakottai|Tiruvadanai|Ulundurpettai|Aravakurichi|Dharapuram|Vedasandur|Dindigulwest|Kattumannarkoil|Peravurani|Tiruchengode|Namakkal|Thottiyam|Kuchai|Khamar|Bamebari|Khandapada|Fategarh|Sarankul|Tisri|Pirtanr|Chakai|Naktideul|Nuagaon|Subalaya|Phulabani|Chakapada|Aheri
+Quanzhou|CN||7
+Keonjhargarh|179||4
+Kunjah|PK||4
+Kunjatturu|515|1|3
+Kunjanpalaiyam|70|2|3
+Konaje|276|3|3
+Konjic|BA||3
+Kuenzelsau|DE||3
+Kunzell|DE||3
+Konz|DE||3
+Khonj|IR||3
+Kunzar|324|4|2
+Kunjrod|266|5
+Kunjpura|181|6
+Kunjer|442|7
+Kunjara|90|8
+Kunji|460|9
+Kunjoli|240|10
+Kunjalri Dhani|207|11
+Kunjithanny|212|12
+Konjed|775
+Kunjuri|426|13
+Kunjla|53|14
+Kunja|51|15
+Kunjala|344|16
+Kunjel Jattan|638|17
+Kunjel Kambohan|638|17
+Khunj|51|18
+Kunja Grant|569|19
+Kunja|569|19
+Kunjya ka Pura|441|20
+Kunjela|441|20
+Khunjhir Khurd|285|21
+Khunajhir Kalan|285|21
+Khunajhir|285|22
+Kunji ka Gurha|23|23
+Kunja Bahadurpur|531|24
+Kunjer|198|25
+Kunjra|198|26
+Kunjri|198|26
+Khunjahanpur|136|27
+Kunjera|139|28
+Kunjgarhi|349|29
+Kunjamtola|653|30
+Kunjkanhar|653|30
+Kunjalpur|250|31
+Kunjalpur|602|32
+Kunjilpur|349|33
+Kunjpur|249|34
+Kunjalpur|146|35
+Kunjalpur|60|36
+Kunjakhera ka Chak|228|37
+Kunjakhera|228|37
+Kunjanpur|86|38
+Kunjpur|250|39
+Kunjpur|470|40
+Kunjhun|55|41
+Kunjwaha|57|42
+Kunjargaon|535|43
+Kunj|544|44
+Khunja|198|25
+Kunjban|107|45
+Kunjiah|606|46
+Kunjal Pura|348|47
+Kunj Khera|20|48
+Kunj Behari Purwa|47|49
+Kunja Bihari|47|50
+Kunjharia|325|51
+Kunjeta|301|52
+Cunjal Pada|262|53
+Kunjibharia Khurd|336|54
+Kunjibharia Kalan|336|54
+Kunjpur|92|55
+Kunj|240|56
+Khunjwa|233|57
+Kunjalpur|233|58
+Kunjholi|240|59
+Kunj Bihari Purwa|233|57
+Kunzu|621|60
+Kunzpur|610|61
+Kunji|337|62
+Khonjhia|461|63
+Kunjiari|337|64
+Kunjalgarh|231|65
+Kunzagam|340|66
+Koenzwas|340|66
+Kunjai|585|67
+Kunjar|205|68
+Kunjkheda|480|69
+Kunjar|226|70
+Koanjias Adwar|288|71
+Kunjamtola|747|72
+Kunjahal|45|73
+Kunjalpara|525|74
+Kunji|18|75
+Keonjhitola|458|76
+Kunjamvidhi|734|77
+Kunj|240|78
+Kunjedabri|90|79
+Kunjeti|527|80
+Kunjapali|635|81
+Konjangibadi|404|82
+Kunjabadi|404|83
+Konjaiguda|168|84
+Kunjhamipara|591|85
+Kunjiri|168|86
+Kunjhiras|591|87
+Konjili|403|88
+Kunjagudem|178
+Kunji Bigha|338|89
+Kunjara|63|90
+Kuna Jhuna|346|91
+Koneja|109|92
+Koneja ki Baria|109|92
+Kunjartora|346|93
+Kunja|124|94
+Kunja Jhali|450|95
+Kunja|346|96
+Kunj|346|93
+Kunjh|346|97
+Kunji Tola|66|98
+Kunj Bigha|639|99
+Kunjnara|407|100
+Kunj Bihari ka Purwa|65|101
+Kunjal|494|102
+Kunjatabailu|276|103
+Konaje|276|103
+Kunaji|58|104
+Kunaje|58|105
+Kunjambhe|276|106
+Kunjaru Dev|276|3
+Kunaj|119|107
+Kaunjhiadih|594|108
+Kunjauri|372|109
+Kunjathadi|276|110
+Kunjali|494|111
+Kunjal Chak|103|112
+Kunjra|411|113
+Kunjbona|457|114
+Kunjri|532|115
+Kunjan Purwa|220|116
+Kunjegauniyuru|281|117
+Konjanur|429|118
+Kunjaram|422|119
+Kunjantangal|422|120
+Kunjantangal|430|121
+Kunjirappanthangal|720|122
+Kunjimangalam|432|123
+Kunjapanai|116|124
+Kunjur|279|125
+Kunjithy|251|126
+Kunjupalaiyam|279|127
+Kunjaramadaipudur|489|128
+Kunjanur|70|2
+Kunjandiyur|70|129
+Kunjampalaiyam|355|130
+Kunjaveli|486|131
+Kunjanteruvu|31|132
+Kunjabanpur|277|133
+Kunjla|618|134
+Koenjari|81|135
+Kunjaban|455|136
+Kunjora|557|137
+Koenjara|447|138
+Kunjali|447|139
+Keonjhi|395|140
+Koenjali|447|141
+Konjoga|395|142
+Kunjankuzhi Kanikkudi|187|143
+Kunjanvilakudiyiruppu|187|144
+Konjampatti|96|145
+Konjakkudi|434|146
+Kunjiyapuram|378|147
+Kunjikkaranendal|434|148
+Kunjayapuram|378|147
+Konjanivayal|434|149
+Kunjankulam|83|150
+Kunjaram|719|151
+Kunjampatti|490|152
+Kunjampatti|629|153
+Kunju Virampatti|488|154
+Kunjanampatti|488|155
+Kunjimedu|433|156
+Kunjankudiyiruppu|31|157
+Kunjampalaiyam|355|158
+Kunjanur|355|159
+Kunjampalaiyam|355|159
+Kunjayur|27|160
+Kunjadih|455|161
+Kunjam|553|162
+Kunjarbar|179|163
+Kunjabeli|555|164
+Kunjabiharipur|555|164
+Kunjbiharipur Sasan|555|165
+Kunjabanpalli|555|166
+Kunjalpur|235|167
+Kaunjhia|235|168
+Kaunjhi|549|169
+Kunjamura|68|170
+Konjamendi|402|171
+Kunjamanhul|635|172
+Kunjukhol|402|173
+Konjaguda|402|174
+Konjed|366|175

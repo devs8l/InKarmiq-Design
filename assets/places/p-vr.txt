@@ -1,0 +1,956 @@
+|Salcete|Bhavnagar|Alibag|Gangavalli|Nagpur Rural|Akrani|Udupi|Andimadam|Thiruvattar|Palsana|Kannur|Ferrargunj|Dahi|Okhamandal|Madha|Diskit|Kankrej|Desaiganj Vadasa|Madanpur|Warisnagar|Ambad|Umarpada|Himayatnagar|Ramtek|Lunawada|Khatav|Armori|Kalwan|Amreli|Dooru|Sanguem|Bardez|Amritsar II|Ponda|Bicholim|Tiruvannamalai|Bhokardan|Sindkhede|Sakri|Rapar|Varla|Mohol|Dindori|Varikuntapadu|Majura|Kopargaon|Wardhannapet|Nagaram|Pernem|Mahad|Kasinagar|Orvakal|Santalpur|Varadaiahpalem|Dharangaon|Pandua|Ganderbal|Zachaldara|Villgam|Handwara|Kunzar|Magam|Budgam|Danghiwacha|Dangarpora|Kupwara|Mandi|Jakhanikhal|Satpuli|Valigonda|Wargal|Kulcharam|Tiruvottiyur|Hubli|Jhunjhunun|Khambhalia|Bhalki|Daund|Kurkheda|Varkala|Kralpora|Abohar|Firozpur|Zira|Nirmand|Ramgarh|Tiosa|Pandhurna|Sausar|Savner|Kalpa|Kotakpura|Pindwara|Badgaon|Jhalrapatan|Bathinda|Jaitu|Mavli|Kanod|Reodar|Joshimath|Bamori|Kataram|Sironcha|Jalna|Majalgaon|Partur|Pathri|Sengaon|Purna|Ambejogai|Ausa|Gangakhed|Palam|Ahmadpur|Omarga|Kalburgi|Arjunda|Arang|Nanded|Kubeer|Kandhar|Mukhed|Varni|Yavatmal|Dhamangaon Railway|Ralegaon|Seloo|Wardha|Hinganghat|Maregaon|Ranjhi|Maganoor|Arni|Mahur|Bazarhatnoor|Bhogaon|Kelapur|Parseoni|Kuhi|Kamptee|Joura|Kondamallepally|Nalgonda|Auraiya|Mattampally|Bhikangaon|Bodvad|Malkapur|Nandura|Motala|Buldana|Khamgaon|Barshitakli|Nandgaon Khandeshwar|Amravati|Mohania|Darwha|Manora|Akot|Daryapur|Anjangaon Surji|Chandurbazar|Morshi|Akola|Mangrulpir|Washim|Digras|Lalbarra|Tumsar|Robertsganj|Warora|Chimur|Chandrapur|Sonpeth|Jevargi|Ner|Bishrampur|Chinthapally|Sindkhed Raja|Motakonduru|Hungund|Bheempur|Tamsi|Wani|Utnoor|Bela|Mauganj|Rampur Naikin|Kalameshwar|Patti|Machhlishahr|Handia|Gyanpur|Pindra|Phulpur|Bhandara|Samudrapur|Osmanabad|Nawapur|Nandurbar|Dhanaura|Hingoli|Kalamnuri|Pusad|Umarkhed|Hadgaon|Mahagaon|Amroha|Khansahib|Gonda|Ibrahimpatnam|Chadoora|Barbugh|Thoguta|Mirdoddi|D H Pora|Sircilla|Boinpalli|Kadipur|Bijbehara|Devsar|Sagri|Ramban|Bhopalpattnam|Kishtwar|Gurdaspur|Dinanagar|Alirajpur|Shirpur|Dhule|Chalisgaon|Malegaon|Bhadgaon|Pachora|Jalgaon|Erandol|Sillod|Jafrabad|Palanpur|Vadgam|Sirohi|Bhikhiwind|Kanker|Paraswada|Tarn Taran|Sultanpur Lodhi|Dera Baba Nanak|Kalanaur|Majitha|Waraseoni|Shahade|Khadur Sahib|Gondiya|Desuri|Sakoli|Deola|Kirnapur|Amgaon|Batala|Beas|Kapurthala|Lanji|Chopda|Phulambri|Arjuni Morgaon|Phagwara|Dhanora|Dharwala|Etapalli|Deori|Rajsamand|Korchi|Mohla|Manpur|Ambagarh|Fatepura|Jhalod|Sajjangarh|Chaubatta Khal|Musafirkhana|Pottangi|Kamavarapukota|Ganapavaram|Palacole|Atchampet|G Madugula|Cheedikada|Pedanandipadu|Munchingi Puttu|Chintapalle|Paderu|Mangalagiri|Thotlavalluru|Movva|Rayagada|Gunupur|Padmapur|Gadiras|Ranastalam|Narasannapeta|Devarapalle|Kotha Patnam|Indukurpet|Vidavalur|Thotapalligudur|Chillakur|Gummidipoondi|Tarari|Kapadvanj|Bayad|Balasinor|Virpur|Bichiwara|Dungarpur|Kherwara|Simalwara|Aspur|Santrampur|Kadana|Chikhali|Anandpuri|Artuna|Kushalgarh|Danta|Kapkot|Sondawa|Dohad|Khedbrahma|Jhadol|Kukshi|Gandhwani|Akkalkuwa|Sikanderpur|Jogapatti|Dhari|Baheri|Barwani|Khategaon|Hamirpur|Karkal|Mangalore|Shirhatti|Kushtagi|Sorab|Sagar|Hanagal|Raptadu|Peddapappur|Tadpatri|Hirekerur|Bathalapalle|Tumakuru|Magadi|Madhugiri|Gauribidanur|Doddaballapura|Chik Ballapur|Obuladevaracheruvu|Devanahalli|Malur|Hosanagara|Tirthalli|Narasimharajapura|Chikmagalur|Rajura|Kasipet|Mul|Kasaragod|Hoovina Hadagalli|Hagaribommanahalli|Kudligi|Bachhwara|Challakere|Sira|Hassan|Payyannur|Hunsur|Nagamangala|Mysuru|Nanjangud|Kodumur|Devanakonda|Koheda|Kalyandurg|Piriyapatna|Khanpur|Vatakara|Mananthavady|Kozhikode|Tirur|Satari|Chandgad|Korpana|Asifabad|Nadikuda|Karwara|Honavar|Supa|Dobhi|Harischandrapur I|Bhagwanpur|Bhusawal|Soegaon|Markook|Sangrampur|Bagepalli|Gudibanda|Sidlaghatta|Maddur|Channapatna|Bangalore (South)|Kanakapura|Sri Avadhutha Kasinayana|S Mydukur|T Sundupalle|Pedda Thippasamudram|Srinivaspur|Kolar|Thamballapalle|Mulbagal|Venkatagirikota|Denkanikottai|Shoolagiri|Pennagaram|Bangarapet|Krishnagiri|Kuppam|Bargur|Harur|Pappireddipatti|Tirupathur|Gudiyatham|Anaicut|Komarolu|Atlur|Gopavaram|Penagalur|Rajampet|Kaluvoya|Yerravaripalem|Pulicherla|Yadamarri|Chittoor|Gangadhara Nellore|Palasamudram|Vijayapuram|Ojili|Thiruvallur|Arani|Thandrampet|Kalavai|Gingee|Kancheepuram|Tindivanam|Walajabad|Cheyyur|Vythiri|Sulthanbathery|Nilambur|Attappadi|Kotagiri|Coimbatore North|Ponnani|Trichur|Talappilly|Chalakkudy|Paravur|Chittur|Kuttanad|Kanjirappally|Kottarakkara|Kollam|Chirayinkeezhu|Annur|Kothamangalam|Perur|Cherthala|Mavelikkara|Karunagappally|Sathyamangalam|Gobichettipalayam|Nambiyur|Avanashi|Tiruppursouth|Uthukuli|Bhavani|Sankari|Perundurai|Kangeyam|Omalur|Haveli|Mettur|Tiruchengode|Modakkurichi|Kodumudi|Sulur|Kinathukadavu|Dharapuram|Udumalaipettai|Palani|Virudhachalam|Koothanallur|Ariyalur|Nagapattinam|Mannargudi|Karaikal|Sankarankoil|Rajapalayam|Tiruvengadam|Agastheeswaram|Thoothukkudi|Karur|Aravakurichi|Gujiliamparai|Vedasandur|Kadavur|Thottiyam|Krishnarayapuram|Kulithalai|Singampunari|Ponnamaravathi|Oddanchatram|Nilakkottai|Srirangam|Marungapuri|Thirumayam|Thiruppathur|Karaikkudi|Budalur|Pudukkottai|Kariapatti|Madurai East|Sivaganga|Tiruchuli|Mudukulathur|Kamuthi|Devakottai|Ilayangudi|Pugalur|Kallakkurichi|Veppur|Kunnam|Panruti|Cuddalore|Bhuvanagiri|Chidambaram|Mayiladuthurai|Peerumade|Kadayanallur|Andipatti|Kadayampatti|Sirkali|Vazhapadi|Namakkal|Manmangalam|Sendamangalam|Kalvarayan Hills|Manachanallur|Thuraiyur|Sankarapuram|Thalaivasal|Lalgudi|Alathur|Veerakeralamputhur|Veeravasaram|Arvi|Paramakudi
+Varanasi|13||7||वाराणसी|Banaras
+Warsaw|PL||7
+Warangal|693||6||वारंगल
+Varna|BG||6
+Varzea Grande|BR||6
+Warder|ET||6
+Veracruz|MX||6
+Warri|NG||6
+Wroclaw|PL||6
+Vereeniging|ZA||6
+Wardha|9||5||वर्धा
+Veraval|665||5
+Warisan|AE||5
+Varzea Paulista|BR||5
+Varginha|BR||5
+Warrington|GB||5
+Weru|ID||5
+Varamin|IR||5
+Verona|IT||5
+Verhunskyi|UA||5
+Warren|US||5
+Vryheid|ZA||5
+Warud|479||4||वरुड
+Warora|587||4||वरोरा
+Waris Aliganj|119||4
+Waraseoni|335||4
+Vrindavan|139||4
+Vriddhachalam|433||4
+Varkala|473||4||वर्कला
+Varangaon|205||4
+Wari|481||4
+Varappuzha|251||4
+Warangal Rural|10||4|D
+Werribee|AU||4
+Warrnambool|AU||4
+Waregem|BE||4
+Verviers|BE||4
+Vratsa|BG||4
+Warnes|BO||4
+Vertentes|BR||4
+Varzea Alegre|BR||4
+Varzea Alegre|BR||4
+Vargem Grande|BR||4
+Veranopolis|BR||4
+Vera Cruz|BR||4
+Varzea da Palma|BR||4
+Vargem Grande do Sul|BR||4
+Vera Cruz|BR||4
+Vera Cruz|BR||4
+Vargem Grande Paulista|BR||4
+Varennes|CA||4
+Verdun|CA||4
+Vernon|CA||4
+Vernier|CH||4
+Vertientes|CU||4
+Varadero|CU||4
+Vrsovice|CZ||4
+Wertheim|DE||4
+Wersten|DE||4
+Wernigerode|DE||4
+Werne|DE||4
+Wermelskirchen|DE||4
+Werl|DE||4
+Werdohl|DE||4
+Werder|DE||4
+Werdau|DE||4
+Warstein|DE||4
+Warendorf|DE||4
+Waren|DE||4
+Warburg|DE||4
+Vreden|DE||4
+Versmold|DE||4
+Verl|DE||4
+Verden|DE||4
+Varel|DE||4
+Werota|ET||4
+Were Ilu|ET||4
+Vartiokylae|FI||4
+Vertou|FR||4
+Versailles|FR||4
+Vernon|FR||4
+Verdun|FR||4
+Wrexham|GB||4
+Warwick|GB||4
+Veroia|GR||4
+Vrilissia|GR||4
+Varazdin|HR||4
+Verrettes|HT||4
+Veresegyhaz|HU||4
+Varpalota|HU||4
+Vercelli|IT||4
+Varese|IT||4
+Verbania|IT||4
+Warabi|JP||4
+Weert|NL||4
+Wrzeszcz|PL||4
+Wrzesnia|PL||4
+Wrzeszcz Dolny|PL||4
+Wrzeszcz Gorny|PL||4
+Vrsac|RS||4
+Vranje|RS||4
+Vrbas|RS||4
+Vereshchagino|RU||4
+Verkhnyaya Salda|RU||4
+Verkhnyaya Pyshma|RU||4
+Verkhniy Ufaley|RU||4
+Vrangel'|RU||4
+Varberg|SE||4
+Vranov nad Toplou|SK||4
+Vrakuna|SK||4
+Warin Chamrap|TH||4
+Varash|UA||4
+Wright|US||4
+Warner Robins|US||4
+Vernon Hills|US||4
+Warren|US||4
+Warwick|US||4
+Vero Beach South|US||4
+Vermont Square|US||4
+Vryburg|ZA||4
+Vrede|ZA||4
+Verena|ZA||4
+Vredendal|ZA||4
+Vredenburg|ZA||4
+Verna|578|1|3
+Vartej|309|2|3
+Varsoli|369|3|3
+Varca|578|1|3
+Veeraganur|70|4|3||वीरागनुर
+Wardhamna|481|5|3
+Varphalia|370|6|3
+Varamballi|494|7|3
+Varadarajampettai|486|8|3
+Verukulambu|187|9|3
+Vareli|36|10|3
+Varam|289|11|3
+Veerakeralamputhur|721||3|T
+Warwan|585||3|T
+Vararamachandrapuram|734||3|T
+Veeraghattam|753||3|T
+Veerullapadu|750||3|T
+Varikuntapadu|118||3|T
+Veerapunayunipalle|278||3|T
+Varadaiahpalem|759||3|T
+Veernapalli|679||3|T
+Warangal|10||3|T
+Wargal|677||3|T
+Veeraballe|736||3|T
+Vera|AR||3
+Warwick|AU||3
+Warragul|AU||3
+Wervik|BE||3
+Varjota|BR||3
+Varzelandia|BR||3
+Vargem Alta|BR||3
+Vrouo|CI||3
+Wardenburg|DE||3
+Varkaus|FI||3
+Verrieres-le-Buisson|FR||3
+Verneuil-sur-Seine|FR||3
+Warminster|GB||3
+Ware|GB||3
+Vari|GR||3
+Varnamkhvast|IR||3
+Veracruz|PA||3
+Veruela|PH||3
+Warah|PK||3
+Vermoim|PT||3
+Vaernamo|SE||3
+Warichaphum|TH||3
+Varto|TR||3
+Verkhnodniprovsk|UA||3
+Verkhnya Telychka|UA||3
+Vero Beach|US||3
+Warrensburg|US||3
+Warren Township|US||3
+Warrenton|ZA||3
+Vredefort|ZA||3
+Wrightmyo|339|12
+Warwania|266|13
+Varwala|661|14
+Warvad|44|15
+Warshi|160|16
+Warsara|331|17
+Warsa|366|18
+War Khas|338|19
+Warisnagar|69|20
+Waris|160|16
+Wari Godri|362|21
+Wari|36|22
+Warhona|121|23
+Waregaon|481|24
+Wardhari|662|25
+Wardhangarh Fort|483|26
+Wardha|366|27
+Verul|482|28
+Versara|343|29
+Vernag|340|30
+Verlem|578|31
+Verla|577|32
+Verka|342|33
+Verem|577|32
+Verem|577|34
+Verdi|577|35
+Veraiyur|430|36
+Varud|362|37
+Varshi|262|38
+Varse|262|39
+Varnu Wandh|191|40
+Varla|532|41
+Varkute|44|42
+Varkheda|482|43
+Variguntapadu|118|44
+Variao|36|45
+Vari|364|46
+Vardannapet|10|47
+Vardamankot|675|48
+Varconda|577|49
+Varandha|369|50
+Varanasi|526|51|||वाराणसी
+Varakuru|162|52
+Varahi|419|53
+Varadayyapalaiyam|759|54
+Varad Budrukh|205|55
+Varsoli|764
+Warbasini|214|56
+Warapahu|640|57
+Warapur|641|58
+Warapur|641|59
+Warapura|641|60
+Warapur|324|61
+Waripur|324|61
+Warihom|584|62
+Warasangham|584|63
+Warbpura|584|63
+Warpura|584|63
+Varbug|324|64
+Waripur|324|64
+Warapur|324|65
+Warpur|641|60
+Warapur|641|66
+Waranpathri|611|67
+Wargadi|240|68
+Varali|240|69
+Verkhal|240|69
+Warkatpalli|694|70
+Warga|677|71
+Warigurtam|137|72
+Varadancheri|428|73
+Varur|264|74
+Warispura|196|75
+Warch|160|16
+Varthara|661|76
+Warjarkhor|303|77
+Warvand|484|78
+Wargaon|366|79
+Varkkallai|473|80
+War Sun|641|81
+Varnau Forest|641|66
+Waryam Khera|520|82
+Wara Jawahir Singhwala|244|83
+Wara Wariam Singhwala|244|84
+Warnala|244|84
+Vaera|163|85
+Waraspur|345|86
+Varud|479|87
+Varkhed|479|87
+Warda|285|88
+Varadahi|285|89
+Warpani|481|90
+Varha|479|87
+Varastang|174|91
+Wara Daraka|247|92
+Waron|50|93
+Wara Pohu Wandian|244|84
+Varla|23|94
+Vrindaban|198|95
+Warkandi|310|96
+Wara Bhaika|247|97
+Wari|23|98
+Warni|23|99
+Warka|50|100
+Warkan|50|100
+Warosi|287|101
+Vardha|228|102
+Verapur|687|103
+Vardali|366|104
+Warud|362|105
+Varud|362|105
+Warula Tanda|297|106
+Warula|297|106
+Warphalwadi|362|107
+Warphal|362|107
+Warkhed|106|108
+Warud Chakrapan|363|109
+Warkheda|363|109
+Warud Saman|363|109
+Warud Kazi|363|109
+Varpud|106|110
+Varnau|641|66
+Warwati|297|111
+Warwada|367|112
+Warwati|106|113
+Warkhed|106|114
+Warwati Tanda|367|115
+Warwati|367|115
+Varnalwadi|111|116
+Warnal|229|117
+Wararsakri|653|118
+Warka|89|119
+Warkhed|121|120
+Warni|691|121
+Warwat|121|122
+Wartala|121|123
+Warni|115|124
+Varihadi|1|125
+Varud|1|125
+Varud Bagaji|479|126
+Varna|1|127
+Varuda|9|128
+Varad|9|129
+Varud|9|130
+Varud|9|129
+Wardha|1|127
+Warud|1|131
+Wright Town|210|132
+Varkur|726|133
+Warud|1|134
+Warsa|121|135
+Wardhamannur|354|136
+Warkhera|146|137
+Warha|1|138
+Warada|481|139
+Waregaon|481|90
+Waregaon|481|140
+Waroda|481|5
+Warghat|481|24
+Waroda|481|141
+Warambha|481|141
+Varsaini|131|142
+Waroli|205
+Vartyoni Tanda|122|143
+Varijalbhavi|122|144
+Waripur Mafi|462|145
+Vardhamanigudem|122|143
+Vardhapuram|675|146
+Wari|529|147
+Warkhed Khurd|205|148
+Warkhed Buzruk|205|148
+Warkhed|293|149
+Wari|293|150
+Wargaon|293|150
+Warud|293|151
+Warwand|293|152
+Warna|293|153
+Varkhed|350|154
+Varkhed Buzurg|350|154
+Varkhed Khurd|350|154
+Varud|479|155
+Varvad|479|156
+Varsinghpur|544|157
+Varud|1|158
+Varoli|361|159
+Warula|350|160
+Varur|350|160
+Warud Buzurg|479|161
+Varad|479|156
+Warud Khurd|479|162
+Waruli|479|163
+Warha|479|164
+Wardhi|479|156
+Varudi|350|165
+Varud Buzurg|361|166
+Varud Khurd|361|166
+Vard|361|159
+Var|361|167
+Varandli|1|168
+Waratola|335|169
+Warpindkepar|313|170
+War|624|171
+Warar|587|172
+Wardha|587|172
+Warsi|587|173
+Warwat|587|174
+Wargaon|106|175
+Wargaon Tanda|106|113
+Warvi|229|176
+Varchanhalli|229|176
+Varjai|1|177
+Warsula|110|178
+Varkol|122|179
+Wardadi|293|180
+Wartur|694|181
+Vargoddini|492|182
+Warur|354|183
+Warura|354|184
+Warjhadi|1|185
+Wargaon|1|185
+Waroli|354|186
+Warur|354|187
+Warha|78|188
+Varaun|55|189
+Waroda|481|190
+Warha|1|127
+Warud|1|127
+Wari Khurd|97|191
+Wari|200|192
+Wari|348|193
+Wari|467|194
+War|13|195
+Wari|348|196
+Vardh|313|197
+Werli|313|170
+Wardha|481|5
+Waranga|481|5
+Wargaon|481|5
+Wargaon|9|198
+Warnawari|111|199
+Warud|111|199
+Vardha|370|200
+Varul|370|201
+Varsus|262|39
+Vardhana|262|39
+Warisabad|562|202
+Warorgoli|363|203
+Waranga|363|204
+Wargaon|363|204
+Wargaon Qila|363|204
+Warud|1|205
+Warud Bibi|1|206
+Warola|121|207
+Warudi|1|208
+Warad|1|208
+Warispur|562|209
+Warispur Kalan|562|209
+Waragam|584|210
+Warajan|233|211
+Warsakunda|690|212
+Waripur|584|213
+Waripur|621|214
+Vardarajpur|677|215
+Verareddipalli|677|216
+Warapur|596|217
+Wari|97|191
+Wardarajpalli|679|218
+Vardapalli|679|219
+Wari|38|220
+Wari|337|196
+Wargund|340|221
+Waril|596|222
+Warpur|596|222
+Wari Barhardih|337|223
+Waroti|613|224
+Varadiam|366|104
+Vardeli|586|225
+Warzakhain|585|226
+Warrai|585|226
+Waryah|226|227
+Wara Rawalan|226|228
+Wara|226|228
+Wari|580|229
+Veri|370|6
+Varkhedi Khurd|370|6
+Varkhedi Budrukh|370|6
+Varda|262|38
+Varvada|262|38
+Varul|262|38
+Varul|262|230
+Varkhede|262|231
+Varkhede Budrukh|205|232
+Varkhede Khurd|205|232
+Varhane|482|233
+Varkhedi|205|234
+Varsad|205|235
+Varli|205|236
+Varkhedi|205|237
+Veroli Budrukh|205|235
+Veroli Khurd|205|235
+Varkhedi Khurd|205|235
+Varsada|205|235
+Varud|480|238
+Varud|362|239
+Varkhedi|362|239
+Warwaria|331|240
+Warsara|331|241
+Wara Ladhewala|342|33
+Varal|50|242
+Warnala|524|243
+Varnavada|331|241
+Varvadia|331|241
+Vareli|50|242
+Warchegondi|394|244
+Warurgota|335|245
+Varian|524|246
+Warian|185|247
+Waryah|244|84
+Wariswala|244|84
+Waryamwala|244|83
+Varaich|226|248
+Varaich|226|249
+Variam Nangal|342|250
+Wara|335|251
+Vardha|370|252
+Vring|524|253
+Wariah|185|247
+Wara Kalirwan|244|84
+Warad|365|254
+Varka|109|255
+Warad|313|256
+Varasi|482|257
+Varandi|482|28
+Wara|335|258
+Warad|365|259
+Waryah|226|260
+Varaich|226|227
+Varaich|342|261
+Warsai Chak|226|260
+Waryah|185|262
+Wardha|335|263
+Wari|335|263
+Var|262|231
+Varthan|205|232
+Varad|205|264
+Vardi|205|264
+Vargavhan|205|264
+Varegaon|480|265
+Warvi|365|266
+Waregaon|365|266
+Warhona|366|79
+Wargaon|366|27
+Wariah|185|267
+Warvi|366|79
+Warkekasa|366|268
+Weri|288|269
+Warsa Khurd|366|270
+Warsa Kalan|366|270
+Warekasa|365|271
+Ver|443|272
+Wargaon|366|273
+Warwitola|747|274
+Warma|747|275
+Wargaon|366|268
+Warmagarh|366|270
+Wararmundi|747|276
+Warchakutum|747|276
+Waruna Rawalwala|409|277
+Waruna Makwanewala|409|277
+Warod|409|278
+Warlipara|326|279
+War|240|280
+Warsiganj|700|281
+Vardagunta|168|282
+Varisettigudem|741|283
+Varadarajapuram Agraharam|741|284
+Varidhanam|7|285
+Varavakallu|752|286
+Varagalapadu|734|287
+Varahapuram|735|288
+Varagani|227|289
+Vardaguda|734|290
+Vartanapalle|734|291
+Vartanpalle|734|292
+Verlapalem|227|293
+Varamasivarilanka|164|294
+Varlapudi|164|295
+Varada|404|296
+Varamada|404|297
+Varbal|404|297
+Varrai|404|298
+Varapa|404|297
+Vermapara|658|299
+Varisam|40|300
+Varahanarasimhapuram|40|301
+Varahanarasimhapuram Agraharam|40|300
+Varada|735|302
+Varadareddipalem|98|303
+Varanasivarikhandrika|118|304
+Variniponnapudi|118|305
+Varigonda|118|306
+Varakavipudi|118|306
+Varagall|759|307
+Verkadu|422|308
+Vararamachandrapuram|178
+Warsi|305|309
+Varad Khurd|205|55
+Warali|176|310
+Warna|663|311
+Wardhara|176|310
+Waroli Muwara|662|312
+Waratha Muwara|662|313
+Verania|662|25
+Warsata|258|314
+Wardan Pal|258|315
+Warla|23|316
+Ver|258|314
+Warin|258|314
+Varanda|258|317
+Wardia|258|318
+Vareth Moti|662|319
+Vareth Nani|662|320
+Warinda|258|321
+Warajhampa|662|320
+Waria|662|319
+Waret|326|322
+Warwas|409|277
+Wardia|326|322
+Wardia|326|323
+Wari Para|326|279
+Warlipara|326|324
+Vera|331|325
+Warak|450|326
+Warda|580|327
+Wardali|580|327
+Warwara|409|328
+Vartol|74|329
+Varlapadar|23|330
+Vara|23|98
+Varni|23|98
+Warkach|266|331
+Waripura|266|332
+Warvi|266|332
+Waripura|266|331
+Varibari|370|333
+Warain Chak|332|334
+Warai|105|335
+Varul|370|252
+Varvad|370|201
+Wari|124|336
+Waris Patti|322|337
+Varjhadi|262|38
+Varliapani|532|338
+Varpada|262|230
+Varsus|262|38
+Varvhada|262|230
+Varud|262|38
+Var|262|38
+Varkheri|268|339
+Wartola Bardi|338|19
+Wartola Bahri Khap|338|19
+Verma ka Dera|223|340
+Varanga|494|341
+Varunku|276|342
+Varvi|476|343
+Varikal|415|344
+Vrittikoppa|58|345
+Varadamula|58|346
+Varadi|475|347
+Varimadugu|341|348
+Varadayapalle|341|349
+Varadayapalle|341|350
+Varaha|475|351
+Varadapuram|758|352
+Vardanhalli|24|353
+Vardoballi|495|354
+Varadanahalli|24|355
+Varavari|491|356
+Vardanhalli|329|357
+Varmellenhalli|491|358
+Varchireddipalle|758|359
+Vardenhalli|329|360
+Vardenhalli|170|361
+Varakod|58|362
+Varamballi|58|362
+Varimane|58|363
+Vartikere|58|363
+Warte|58|363
+Varli|58|363
+Varigadde|58|362
+Varkati|284|364
+Varandur|284|365
+Warur|587|366
+Waripet|683|367
+Wergaon|587|368
+Verlam|515|369
+Varakanahalli|761|370
+Varlahalli|761|371
+Varandurga|761|372
+Warisnagar|318|373
+Varavu|283|374
+Varadapura|24|375
+Varatigere|219|376
+Varayil|289|377
+Varanakod Ambala|771
+Varanchi|127|378
+Varadalapura|219|376
+Varahasandra|140|379
+Varuna|127|380
+Varakodu|127|380
+Varahalli|127|381
+Varakuru|162|382
+Varamapuram|162|383
+Varimukkala|162|383
+Varkal|677|384
+Varla|341|385
+Verur Koppa|127|386
+Verara Mota|662|387
+Varsada|662|320
+Verama|662|25
+Wari|662|25
+Wardala Mota|662|25
+Wardala Nana|662|25
+Wari Gorara|662|25
+Warodar Nana|662|25
+Warodar Mota|662|25
+Varisshiyakuni|165|388
+Varikkoli|165|388
+Varayal|356|389
+Varpal|342|33
+Varpal Khurd|342|33
+Varathur|165|390
+Varanakkara|145|391
+Varguriem|577|392
+Vargaon|169|393
+Vargaon|587|394
+Wariguda|707|395
+Varkol|693|396
+Varadapuram|761|371
+Varangadde|18|397
+Varankeri|18|398
+Varlihanjoli|18|399
+Warman|238|400
+Wari|238|400
+Wari|144|401
+Warispur Patti|15|402
+Warispur Mal|15|402
+Varad Budrukh|205|236
+Varad Khurd|205|236
+Varad|205|403
+Varkhedi|480|404
+Wardrajpuram|677|405
+Varkhedi|480|238
+Varad Khurd|205|148
+Varad Budrukh|205|148
+Warwat Bakal|293|406
+Warla|361|167
+Warari|363|203
+Varadayagaripalli|491|407
+Varlakonde|491|408
+Varasandra|491|409
+Vardaganahalli|491|409
+Varadhalli|491|358
+Vardanaikanhalli|491|409
+Varadoballi|495|354
+Varadegowdandoddi|140|410
+Varagarahalli|495|411
+Vardenhalli|495|354
+Varaturnarsinvapur|328|412
+Varahasandra|328|412
+Varagerihalli|495|413
+Varikunta|278|414
+Varadayapalle|278|415
+Varanasivaripalle|736|416
+Varikesavunipalle|736|417
+Varatanahalli|170|418
+Varadenahalli|170|419
+Varikulavaripalle|736|420
+Varadapura|170|421
+Varadaganahalli|170|421
+Verrinagepalle|281|422
+Varaganapalli|487|423
+Varadapuram|487|424
+Verigondanahalli|265|425
+Vardapura|170|361
+Varadapalli|170|361
+Vardapur|170|426
+Varasandiram|487|427
+Varattanahalli|487|427
+Vardakuppam|281|422
+Varamanuru|281|428
+Varatanapalli|487|429
+Varabam|487|429
+Varunatirtham|265|430
+Varasettipatti|265|431
+Varaikuttai|722|432
+Varadapalaiyam|429|433
+Varadalampattu|429|434
+Varadanapalle|98|435
+Varadarazupalli|278|436
+Varikunta|278|436
+Varikunlavaripalli|278|437
+Varadayapalli|736|438
+Varadayyagaripalli|736|439
+Verrubhotlapalli|118|440
+Varanasivaripalli|759|441
+Varadappanayanipeta|281|442
+Varigapallli|281|443
+Varadarajulapalli|281|443
+Varadarajulapalli|281|444
+Varadarejulapalli|281|444
+Varatturu|281|445
+Vardarajupuram|281|445
+Varadarazulapuram|281|445
+Varadappanayudikhandigai|281|445
+Verluguddipalli|281|446
+Varadarajakhandriga|281|447
+Varadareddikandigai|759|448
+Varadayyakhandrika|759|54
+Varadapuram|422|449
+Varavavtangal|430|450
+Varakur|430|451
+Varadarayapuram|720|452
+Varikkal|432|453
+Varadapuram|431|454
+Varagupattu|432|455
+Varanavasi|431|456
+Varadapuram|431|456
+Veralur|718|457
+Varadi Vayal|356|389
+Varakolli|356|458
+Varripera|356|458
+Varikkeri|356|459
+Varakkotu|145|460
+Varagambadi|357|461
+Warbreccan|116|462
+Varappalaiyam|279|463
+Verur|145|464
+Varadiyam|485|465
+Varavur|485|466
+Varandarapilli|485|467
+Verapoli|251|468
+Variamadam|357|469
+Varakaki|347|470
+Warikyam|166|471
+Varandukottukonam|472|472
+Varikaltotam|472|473
+Veruvukonam|473|474
+Varadayyampalaiyam|279|475
+Varapatti|251|476
+Veraliyur|279|477
+Varalapadi|279|477
+Varanattubhagam|347|478
+Varanam|347|478
+Varenikal|347|479
+Varavita|472|480
+Varattuchira|472|473
+Varattukkaraipudur|489|481
+Varappanankadu|489|482
+Varappalaiyam|489|482
+Varappanankadu|489|483
+Varappalaiyam|489|483
+Varnasipalaiyam|629|484
+Varanavasipalaiyam|629|484
+Varakuttaipalaiyam|629|485
+Varappalaiyam|629|486
+Varadanallur|489|487
+Varudikattur|70|488
+Varappalaiyam|489|489
+Varadappakkavundanpudur|629|490
+Varadaiyampalaiyam|629|490
+Varukkalipalaiyam|629|490
+Varakuttaparateruyu|70|491
+Warche Tarade|484|492
+Varlakuliyur|70|493
+Varappallattur|70|493
+Varanallampalaiyam|70|488
+Varadampatti|70|488
+Varudampatti|70|488
+Varappalaiyam|355|494
+Varakkalampalaiyam|489|495
+Veruppampalaiyam|489|496
+Varuntiyampalaiyam|489|496
+Varappatti|279|497
+Varadanur|279|498
+Varappalaiyam|279|497
+Verivadampalaivam|629|499
+Varappalaiyam|629|499
+Varadarajapuram|629|500
+Varadappanayakkanpatti|488|501
+Vriddhagirikuppam|433|502
+Variyankaval|486|8
+Verkkudi|437|503
+Varappankurichchi|486|504
+Varakudi|380|505
+Varisapattu|437|506
+Varuppur|184|507
+Varachchakudi|184|507
+Varagunaramapuram|721|508
+Varagunaramapuram|436|509
+Varaganur|721|510
+Varagumaramapuram|721|510
+Varagappapuram|721|510
+Variyur|187|511
+Varadarajapuram|378|512
+Varttagareddipatti|378|512
+Varappatti|490|513
+Varikkalpatti|490|514
+Vartalappatti|490|514
+Varadarajapuram|488|515
+Varappatti|488|516
+Veriyampatti|490|517
+Varavanai|490|517
+Varadarajapuram|27|518
+Varagur|490|519
+Varagur|490|517
+Varindippatti|490|520
+Varanappatti|434|521
+Varappur|434|521
+Varuppatti|96|522
+Varattukkaraipati|629|490
+Varagirikkottai|488|523
+Veriyappanayakkanpatti|488|524
+Varagantidal|27|525
+Varadakkonpatti|27|526
+Variyappatti|96|527
+Veriyampatti|434|528
+Variyanvayal|434|529
+Varagur|31|530
+Varappur|96|531
+Varikkappallam|96|527
+Varalotti|436|532
+Varaganeri|151|533
+Varichchiyur|151|533
+Varkulattuppatti|434|534
+Varisaiyur|436|535
+Variyankuttam|83|536
+Varadarajapuram|83|537
+Variyankudi|434|538
+Varundi|434|539
+Varadarajapuram|490|540
+Verichchinampatti|490|514
+Varadappatti|490|514
+Varanjaram|719|541
+Varambanur|433|542
+Veriyampatti|488|516
+Veriyappur|488|523
+Varagur|379|543
+Varanavasi|486|504
+Varinjippakkam|433|544
+Varakalpattu|433|545
+Vargantaikkal|433|546
+Varagur|433|547
+Varadambattu|723|548
+Varayattumottai|212|549
+Varadaiyangramam|721|550
+Varadarajapuram|435|551
+Varadakavundanur|70|552
+Varisaippattuvadagal|723|553
+Varumbali|70|554
+Varappalaiyam|355|555
+Varappalaiyam|490|556
+Varadakavundanur|265|431
+Varadarajapuram|355|557
+Vargaur|355|557
+Varam|719|558
+Varadarajapuram|27|559
+Varadarajapuram|27|560
+Varagur|719|561
+Varagur|70|562
+Varadappanur|719|541
+Varakuppai|27|563
+Varaguppadi|379|564
+Veerakeralampudur|721|565
+Veeravasaram|7|566
+Wardha|9|567
+Varavani|83|568

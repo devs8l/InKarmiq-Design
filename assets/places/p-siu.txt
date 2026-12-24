@@ -1,0 +1,414 @@
+|Tato EAC|Dadahu|Sopore|Mumbai|Diskit|Sainthia|Maharajganj|Kamrej|Dangarpora|Siot|Lansdowne|Surajgarh|Gudhagorji|Lidhora|Jaisalmer|Wakching|Mauranipur|Taranagar|Thana Mandi|Theog|Rohru|Solan|Kandaghat|Barara|Nahan|Nohra|Chakrata|Mandawa|Rajgarh|Malsisar|Todabhim|Dhampur|Kalimpong I|Patiala|Sawayajpur|Bhitarwar|Aron|Shikohabad|Auraiya|Gaurihar|Sadar|Bhander|Chunar|Baberu|Afzalpur|Bhogaon|Karwi|Gotegaon|Mirzapur|Mohanlalganj|Jaunpur|Kerakat|Pindra|Fatehpur|Laharpur|Biswan|Mahmudabad|Mahasi|Bahraich|Ikauna|Kaiserganj|Kasimabad|Colonelganj|Jamunaha|Bhinga|Tarabganj|Gonda|Sheosagar|Sasaram|Nawabganj|Haidergarh|Chandpur|Tiloi|Majhgawan|Rae Bareli|Khaga|Sandila|Bakshi Ka Talab|Sidhauli|Kanpur|Payagpur|Bisalpur|Dalmau|Pratapgarh|Utraula|Bironkhal|Thailisain|Syalde|Tulsipur|Mankapur|Domariyaganj|Bhanpur|Bansi|Bikapur|Faizabad|Baldirai|Sultanpur|D H Pora|Lambhua|Harraiya|Bhiti|Tanda|Jaisinghpur|Basti|Akbarpur|Shahganj|Phulpur|Ghanghata|Allapur|Nizamabad|Naugarh|Pharenda|Campierganj|Khalilabad|Mehdawal|Khajni|Sagri|Azamgarh|Gorakhpur|Gola|Bansgaon|Chenani|Dhimarkheda|Pathankot|Teonthar|Bhattiyat|Jalandhar II|Nawagarh|Malihabad|Misrikh|Atholi Paddar|Churah|Saluni|Bhalai|Telka|Jogindarnagar|Padhar|Balh|Dehar|SAS Nagar Mohali|Sunni|Rudraprayag|Chaubatta Khal|Ukhimath|Nanpara|Mihinpurwa Motipur|Unchahar|Salon|Sirauli Gauspur|Rudauli|Gauriganj|Lalganj|Ekma|Kosagumuda|Karpi|Gairsain|Ranikhet|Almora|Someshwar|Okhalkanda|Bageshwar|Garud|Andar|Dugnakuri|Jogapatti|Lamgada|Dhari|Mashrakh|Sahebganj|Faridpur|Bansdih|Nabinagar|Bairia|Jainagar|Ladania|Kalyanpur|Roh|Sikandra|Sonepur|Hajipur|Jehanabad|Pakuria|Shikaripara|Rampurhat I|Barharwa|Hiranpur|Raghopur|Mohammdi|Shahabad|Hardoi|Mitauli|Gola Gokaran Nath|R K Pet|Arakonam|Patratu|Simaria|Satbarwa|Manika|Palkot|Kalaiyarkoil|Tarasingi|Siyum ADC|Seyochung
+Sioux Falls|US||5
+Siuri|296||4
+Sheopur|421||4||श्योपुर
+Siuliban|267||4
+Saioua|CI||4
+Siu Lek Yuen|HK||4
+Siofok|HU||4
+Shiozawa|JP||4
+Shiojiri|JP||4
+Shiogama|JP||4
+Siauliai|LT||4
+Sayula|MX||4
+Siocon|PH||4
+Shyorongi|RW||4
+Sioux City|US||4
+Shi Yomi|724|1|3
+Siyum ADC|19||3|T
+Siu Sai Wan Estate|HK||3
+Sayo|JP||3
+Shioiri|JP||3
+Siuna|NI||3
+Syosset|US||3
+Siyun|51|2
+Siuni|779
+Siul|324|3
+Sion|615|4|||शीव
+Shyok|160|5
+Shiur|296|6
+Shiugarh|92|7
+Shioni|36|8
+Shiu|324|9
+Siot|87|10
+Syulia|240|11
+Syorampura|196|12
+Syonathpura|196|13
+Siaoni|29|14
+Siuli Tibba|207|15
+Shiong|133|16
+Siaori|197|17
+Shyopura|280|18
+Saiuwo|280|18
+Siot|87|19
+Syog|53|20
+Siao|53|21
+Shior|45|22
+Siaula|45|23
+Siun Majra|344|24
+Siun|51|25
+Shiu|51|2
+Shiu|51|26
+Syaunka|569|27
+Shyopura|196|28
+Shyopura|280|29
+Shyopura|196|30
+Shyosingh Ka Pura|441|31
+Shiupuri|301|32
+Siyokbir|703|33
+Siona|104|34
+Shiurajpur|220|35
+Syau|224|36
+Shyopur|228|37
+Siaori|470|38
+Syokarpur|462|39
+Syohar|286|40
+Siaoni Khurd|197|17
+Sion|13|41
+Syora|270|42
+Siur|135|43
+Siyun|330|44
+Siur|229|45
+Siuna|146|46
+Shiucharan Purwa|565|47
+Siuni|120|48
+Siorani|135|49
+Siumau|135|49
+Siu Khera|154|50
+Shiupur|200|51
+Shiurampur Khurd|200|52
+Shiurampur Kalan|200|52
+Shiupur|13|53
+Siupur|245|54
+Shiupur|47|55
+Shiupuri|47|56
+Shiurakh Kalan|47|57
+Shiurakh Khurd|47|57
+Shiurajwali|47|57
+Shiupur|47|57
+Shiupur Deoria|47|57
+Shiudin|336|58
+Shiudin Purwa|336|59
+Shiupur|336|59
+Shiu Sahai Purwa|336|59
+Shiugarh|336|59
+Shiuratan Purwa|358|60
+Shiupura|336|61
+Shiurajpur|336|61
+Siori|236|62
+Shiugarh|233|63
+Shiurajpur|358|64
+Shiu Charan Purwa|358|60
+Shiubalak Purwa|358|65
+Shiudin Purwa|233|63
+Shiu Purwa|233|63
+Shiu Shankar Purwa|233|63
+Shiunagar|233|63
+Shiunandan Singh|233|63
+Shiu Bakhsh Purwa|233|63
+Shiu Parshad|233|63
+Shiunarayan|233|63
+Shiulal Purwa|233|66
+Shiu Bakhsh Purwa|233|67
+Shiuraj Purwa|233|63
+Shiu Parshad Purwa|233|66
+Shiudin Purwa|233|67
+Shiuratan|233|63
+Shiu Dat Purwa|233|63
+Shiupat Singh|233|63
+Shiu Dayal Purwa|233|63
+Shiusagar|76|68
+Shiupur Chitauli|76|69
+Shiupuri|154|41
+Shiular|154|50
+Shiu Lal Purwa|325|70
+Shiupuri|154|50
+Shiunarayan Singh Purwa|325|71
+Shiunam|325|71
+Shiuli|92|7
+Shiudayal Khera|92|7
+Shiugarh|325|70
+Siau|301|72
+Shiugarn|325|71
+Shiuganj|92|7
+Shiugarh|700|73
+Shiurajpur|325|71
+Saiaura|65|74
+Shiubans Khera|92|7
+Shiuraj Bali Khera|92|7
+Shiu Bakhsh Purwa|92|75
+Shiudin Khera|92|7
+Shiupur|92|7
+Shiubakhsh Purwa|92|7
+Shiudayal Purwa|92|7
+Shiu Parshad Purwa|92|75
+Shiuraj Singh Purwa|92|7
+Shiuratanganj|700|73
+Shiu Bakhsh Purwa|92|7
+Shiupur|700|73
+Shiupur|245|54
+Shiurasipur|245|76
+Shiuadi|220|77
+Shiupur|220|77
+Shiupuri|154|78
+Shiu Singhpur|47|79
+Shiudinpur|47|79
+Shiupur|325|54
+Shiu Dinpur|47|79
+Shiu Palpur|47|79
+Shiu Gobindpur|47|79
+Shiupuri|47|79
+Shiuganj|186|80
+Shiu Charan Purwa|336|61
+Shiu Bakhsh|233|63
+Shiutal Singh|233|63
+Shiudas Purwa|233|63
+Shiu Singh Purwa|233|63
+Shiu Din|233|63
+Shiupal Misr|233|63
+Shiudat Singh|233|63
+Shiudat Purwa|336|81
+Shiudaha|336|81
+Shiupur|336|81
+Shiupuri Nawadia|101|82
+Shiupuri|92|83
+Shiudin Purwa|92|83
+Shiunand|233|63
+Shiu Singh|233|63
+Shiudin|233|63
+Shiu Pande Pura|233|66
+Shiu Barat Purwa|233|66
+Shiupur|233|66
+Shiudarshan|97|84
+Shiugarh Khurd|358|65
+Shiupur|358|65
+Shiupura|358|60
+Shiugarh|233|67
+Shiupurwa|233|67
+Shiupuria|233|67
+Shiunath|233|67
+Shiupur Mahant|463|85
+Shiupura|233|67
+Shyonala|240|86
+Syunsi|240|86
+Syunsal|240|87
+Syauniya|346|88
+Shiupur|463|89
+Shiudin Purwa|463|85
+Shiupur|463|85
+Shiudin|463|85
+Shiutahal Purwa|233|90
+Shiugarh|463|85
+Shiucharan Dih|463|85
+Shiulal Purwa|463|85
+Shiunath|233|90
+Shiudat|233|90
+Shiunath Purwa|233|90
+Shiupur|233|90
+Shiulal Kurmi|233|90
+Shiuharain Kurmi|233|90
+Shiuratan Purwa|233|90
+Shiunandan|233|90
+Shiudat Purwa|233|90
+Shiu Bihari|359|91
+Shiupur|359|91
+Shiudin Pura|319|92
+Shiudayal Pura|319|92
+Shiupur|359|93
+Shiudayal Purwa|233|66
+Shiudarsan Purwa|233|66
+Shiunath Purwa|233|66
+Shiuratan Purwa|233|66
+Shiudayalganj|233|66
+Shiutar Sarwara|248|94
+Shiudaspur|248|95
+Shiurampur|248|94
+Siura|38|96
+Shiunagar|38|97
+Siur Chamrakha|38|97
+Shiuparshad|248|94
+Siungur|596|98
+Shiulal Purwa|38|99
+Shiuraj|38|99
+Shiurajpur|233|90
+Shiurajpur|319|100
+Shiughulam Purwa|319|100
+Shiuram Purwa|319|100
+Shiudas Jot|319|100
+Shiulagan|233|90
+Shiubarsa|233|90
+Shiucharanganj|461|101
+Shiugarh|248|95
+Shiupur|461|102
+Shiu Sarai|248|95
+Siuantri|38|103
+Shiurajpur|461|101
+Shiudayalganj|461|101
+Shiu Jot|319|100
+Siuwa|319|92
+Shiupur|319|92
+Shiugarh|319|92
+Shiupur|319|100
+Shiupura|319|104
+Shiurajpur|461|105
+Shiupur|200|106
+Shiurajpur|200|106
+Shiupur|337|107
+Shiupur|319|104
+Shiurampur|634|108
+Shiutara|461|109
+Shiurajpur|337|110
+Shiu Ghulam|359|93
+Shiupur|359|111
+Shiubakhsh Chak|465|112
+Shiu Kot|465|112
+Shiubaran Jot|465|112
+Shiupur Karmahwa|231|113
+Shiunathpur|231|113
+Shiurajpur|465|112
+Shiudanpur|465|112
+Shiunath Jot|465|112
+Shiusara|634|114
+Siurahi|634|115
+Shiubakhri|634|114
+Shiulahia|231|113
+Shiushankarpur|634|114
+Shiupur|231|116
+Shiuraj Patti|461|109
+Shiupur|337|117
+Shiurampur|337|110
+Shiuli|337|110
+Shiurajpur|337|118
+Siuli|337|118
+Shiupur|231|113
+Shiupur|231|119
+Shiupur Jungle|231|119
+Shiughat Jot|231|119
+Shiu Chak Jot|231|119
+Shiupur|231|120
+Shiurajpur|231|121
+Shiurampur|231|121
+Siuna|22|122
+Siuri Dih|236|62
+Siuni|543|123
+Sionti Narot Tarf|523|124
+Siyaur|78|125
+Siolo Bhaoli Kala Chak|523|124
+Sionti|523|124
+Siula|288|126
+Sayaul|193|127
+Siunr|408|128
+Shiu Nath|220|77
+Shiupuri|220|77
+Shiunagra|220|77
+Shiupuri|154|129
+Shiupur|154|129
+Shiudin Khera|220|77
+Shiupalpur|47|130
+Shiusinghpur|47|79
+Shiuthana|47|56
+Siundha|47|56
+Siog|585|131
+Sioga|288|132
+Siunra|288|132
+Shiunwai|288|132
+Siul|288|133
+Siunr|288|134
+Siula|288|135
+Shiurajpur Khurd|154|78
+Shiupuri|325|70
+Siongi|325|54
+Shiudinpur|325|54
+Siyuri|143|136
+Sion|143|137
+Siohli|143|138
+Siun|143|139
+Siau|521|140
+Siaung|53|141
+Shiupuri|527|142
+Sioli|240|143
+Syur|527|144
+Shiu Singhpur|336|145
+Shiuparshad|336|58
+Shiucharan Purwa|336|146
+Shiupur|336|58
+Shiugarh|336|58
+Shiu Narayan|336|58
+Shiuraj Purwa|325|54
+Shiurajpur|325|54
+Shiugolam Purwa|47|57
+Shiurajpur|92|75
+Shiuraj Singh Purwa|92|147
+Shiuhanj|92|148
+Shiupur|92|148
+Shiuki|325|149
+Shiu Lal|248|150
+Shiu Ghulam Singhpur|700|73
+Shiupur|700|151
+Shiuain|700|151
+Shiugarh|700|151
+Shiugarh|97|152
+Shiulal Tiwari|97|152
+Shiuka Tara|97|152
+Siuri|66|153
+Shiude|46|7
+Siuniguda|551|154
+Shiunagar|639|155
+Siuni|287|156
+Siun|346|157
+Syura|346|158
+Syun|346|157
+Syunarakot|346|159
+Syunari|124|160
+Siuni|450|161
+Siunrinsera|450|162
+Siuri|46|163
+Siuniura|450|161
+Syuni|450|164
+Shiurajpur|105|165
+Siuri|346|166
+Shyuntar|124|167
+Siuri|66|168
+Shiunagar|128|169
+Shiupuri|322|170
+Shiurajpur|322|170
+Shiu Rampur|332|171
+Shiusagar|338|172
+Shiupur|332|173
+Shiunagar|152|174
+Shionagar|152|175
+Shiunandanpur|69|176
+Siur|119|177
+Shiudih|549|178
+Shiupur|66|179
+Shiorampur Dumri|15|180
+Shiunand|406|181
+Siulibona|457|182
+Siulibana|397|183
+Siulbona|296|184
+Siurah|296|184
+Siulidanga|456|185
+Siulidanga|457|186
+Shiuparsad|15|187
+Shiupuri|175|188
+Shiunagri|220|189
+Shiu Bakhsh P|220|190
+Shiupuri|220|190
+Shiubakhshpur|220|190
+Shiupur|220|190
+Shiupuri|175|191
+Shiurajpur|175|191
+Shiurajpur|175|192
+Siudappanurkhandriga|422|193
+Seyyuri|720|194
+Siur|632|195
+Siuria|589|196
+Siuri|110|197
+Shiudhara|398|198
+Shiucharantola|398|198
+Siunatoli|447|199
+Siurani|434|200
+Siuli|241|201
+Siyum|19|202
+Seyochung|619|203
+Shiupur|47|79

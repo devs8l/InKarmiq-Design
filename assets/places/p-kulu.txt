@@ -1,0 +1,440 @@
+|Kullu|Bardez|Aruppukkottai|Koloriang HQ|Mormugao|Mangalore|Jaisinghnagar|Sabalgarh|Sallar|Antagarh|Manohar Thana|Churhat|Kaluahi|Dechu|Baytoo|Kollur|Kundapura|Pharenda|Kalburgi|Allahabad|Ponda|Sanguem|Bhalwal|Kargil|Dehradun|Ramchandrapuram|Jhunjhunun|Dudhan Sadhan|Kurwai|Pali|Chhibramau|Auraiya|Chincholi|Chitapur|Srirangam|Nannilam|Hatta|Shahpura|Sadar|Bandipora|Morni ST|Rahatgarh|Begamganj|Silwani|Katol|Sheopur|Rampura Phul|Kanwas|Atru|Chhabra|Kumbhraj|Kotapally|Ambala|Mahavan|Basavakalyan|Muddebihal|Shahapur|Tanoor|Banswada|Deoli|Tendukheda|Majholi|Kasganj|Utkoor|Ambah|Joura|Kheragarh|Sepau|Firozpur Jhirka|Muktainagar Edlabad|Shahjahanpur|Raghogarh|Chachaura|Maksoodangarh|Lateri|Aron|Sironj|Devaruppula|Atrauli|Ichhawar|Saidpur|Chunar|Patera|Bhainsdehi|Bhabua|Digras|Robertsganj|Bardiha|Nagaruntari|Meral Pipra Kalan|Chinia|Mohammad Ganj|Ner|Gyaraspur|Nawabpet|Khanpur|Yadagirigutta|Alair|Malthon|Afzalpur|Huzur|Sagar|Semaria|Devendranagar|Amarpatan|Rampur Naikin|Atarra|Baberu|Gunnor|Unchahara|Badlapur|Amanganj|Jabera|Manjhanpur|Bhadohi|Lalganj|Deosar|Gopadbanas|Singrauli|Biswan|Payagpur|Kaiserganj|Adhaura|Kanpur|Colonelganj|Balrampur|Gonda|Utraula|Tulsipur|Mankapur|Bhanpur|Bansi|Awantipora|Teonthar|Azamgarh|Tanda|Jalalpur|Basti|Ghanghata|Nizamabad|Naugarh|Pahloo|Khalilabad|Sahjanwa|Campierganj|Gola|Chauri Chaura|Barhaj|Rudrapur|Madhuban|Kashtigarh|Murwara Or Katni|Samba|Lohai Malhar|Billawar|Karchhana|Kakira|Ajnala|Kapurthala|Churah|Saho|Bhattiyat|Bhatapara|Nadaun|Rajpura|Wadrafnagar|Haripurdhar|Raipura|Ramkanda|Agar|Moman Badodiya|Pauri|Satpuli|Rajgarh|Lakhanpur|Attabira|Bellamkonda|Daraundha|Kalyanasingpur|Gudari|Peda Bayalu|Serango|Dummugudem|Ponneri|Khujner|Narsinghgarh|Sult|Sahar|Almora|Marhaura|Garud|Katiya|Pati|Dhari|Udainagar|Baniapur|Motihari|Nawabganj|Hariharganj|Chainpur|Dumaria|Patan|Panki|Madanpur|Karwi|Manjeswaram|Hosanagara|Haveri|Gauribidanur|Doddaballapura|Bagepalli|Davanagere|Tirthalli|Koppa|Mudigere|Chikmagalur|Kasaragod|Mohanpur|Chauparan|Jagalur|Challakere|D Hirehal|Barhi|Sulya|Babubarhi|Krishnarajanagara|Waddepally|Ponnani|Satari|Koppal|Ballari|Gurua|Bodh Gaya|Kursakatta|Bashant Rai|Pathargama|Islampur|Ben|Yerragondapalem|Mitauli|Maholi|Kunigal|Channapatna|Bangalore (South)|Bethamcherla|Gospadu|Rajupalem|Srinivaspur|Shoolagiri|Palakkodu|Karimangalam|Pennagaram|Bangarapet|Tirupathur|Thandrampet|Kaluvoya|Dakkili|Manubolu|Palasamudram|Nemili|Tirukkoyilur|Arani|Kundrathur|Vanur|Gudalur|Panthalur|Sulthanbathery|Attappadi|Pattambi|Chittur|Chirayinkeezhu|Thiruvananthapuram|Chamrajnagar|Sulur|Kollam|Gobichettipalayam|Kodumudi|Pollachi|Kangeyam|Udumalaipettai|Palani|Madathukulam|Udayarpalayam|Pattukkottai|Purunakot|Karra|Dadi|Ormanjhi|Torpa|Chatra|Shaligram Ram Narayanpur Hunterganj|Bishunpur|Ghaghra|Balumath|Sisai|Gumla|Chanho|Simdega|Palkot|Basia|Jaldega|Kolabira|Laikera|Jamankira|Cheranmahadevi|Kadavur|Viralimalai|Dharapuram|Melur|Marungapuri|Thiruppathur|Paramakudi|Kandachipuram|Sendurai|Sirkali|Sonua|Tiring|Kendujhar Sadar|Palalahada|Telkoi|Parajang|Chalkusa|Tati Jhariya|Kawakol|Suriya|Dumri|Barhat|Gidhaur|Barkot|Gochhapada|Banigochha|Nirmand
+Colombo|LK||6
+Columbus|US||6
+Colorado Springs|US||6
+Colombo|BR||5
+Colonia del Valle|MX||5
+Colonia Lindavista|MX||5
+Queluz|PT||5
+Kolomna|RU||5
+Kulob|TJ||5
+Columbus|US||5
+Columbia|US||5
+Columbia|US||5
+Colonelganj|233||4
+Colon|AR||4
+Colonia Caroya|AR||4
+Colon|AR||4
+Coelho Neto|BR||4
+Colorado|BR||4
+Quellon|CL||4
+Colon|CU||4
+Colombia|CU||4
+Collo|DZ||4
+Colomiers|FR||4
+Colombes|FR||4
+Colomba|GT||4
+Colomadu|ID||4
+Cologno Monzese|IT||4
+Kolonnawa|LK||4
+Kolokani|ML||4
+Colonia Nativitas|MX||4
+Colonia del Sol|MX||4
+Colon|PA||4
+Kolobrzeg|PL||4
+Kolo|PL||4
+Kolomyagi|RU||4
+Kolomenskoye|RU||4
+Kulu|TR||4
+Kolomyya|UA||4
+Columbia Heights|US||4
+Columbus|US||4
+Columbia|US||4
+Columbus|US||4
+Columbia|US||4
+Columbus|US||4
+Columbine|US||4
+Colonia del Sacramento|UY||4
+Colon|VE||4
+Coloncito|VE||4
+Kulu|163|1|3||कुलु
+Colovale|577|2|3
+Kullursandai|436|3|3
+Koloriang HQ|620||3|T
+Kollur|738||3|T
+Colonia Wanda|AR||3
+Colonia Leopoldina|BR||3
+Colorado do Oeste|BR||3
+Coulommiers|FR||3
+Colomoncagua|HN||3
+Kollo|NE||3
+Kulunda|RU||3
+Colonial Heights|US||3
+Columbia Heights|US||3
+Colonia|US||3
+Columbia City|US||3
+Koolauloa|US||3
+Co Loa|VN||3
+Koloriang|620|4|2
+Quelossim|578|5
+Kulur Kudru|276|6
+Kulua|61|7
+Kulholi|131|8
+Kolur|340|9
+Kolur|394|10
+Kolukheri|198|11
+Koludih|55|12
+Koluahi|152|13
+Kolu Pabuji|194|14
+Kolu|321|15
+Kolluru|738|16
+Kollur|494|17
+Kolhui|465|18
+Kollur|229|19
+Colonelganj|348|20
+Colombi|577|21
+Colomba|578|22
+Kulorwan|202|23
+Kulumbur|617|24
+Kolhupani|569|25
+Kollur|678|26
+Kulod Khurd|196|27
+Kulod Kalan|196|27
+Kolu Majra|104|28
+Koluwa|12|29
+Kulua|157|30
+Kullukhera|471|31
+Kulhupur|462|32
+Kollur|229|33
+Kolhunduba|794
+Kollur|229|34
+Kulumani|27|35
+Kollumangudi|437|36
+Kuluwakalan|274|37
+Kulon|210|38
+Kolhudih|55|12
+Kulundi|68|39
+Kulurs|583|40
+Kolon|516|41
+Koluwa|73|42
+Koluwa|88|43
+Kolua|88|44
+Kolhu|481|45
+Kolu Khera|421|46
+Kauloke|310|47
+Koloni|167|48
+Kolona|167|48
+Kolukhet|569|25
+Kolukhera|442|49
+Kolukheri|442|50
+Kolukheri|228|51
+Kolu|683|52
+Kolu Majra|344|53
+Kulu Ka Nagla|139|54
+Kollur|303|55
+Kollur Pahad|303|55
+Kollurwadi|303|55
+Kolur|302|56
+Kolur Tanda|302|56
+Kollur|496|57
+Kolur|691|58
+Kollur|685|59
+Kolona|9|60
+Kuluva|274|61
+Kulhuwa|210|62
+Colonelganj|612|63
+Kollur|726|64
+Kolhua|131|65
+Kollur Tanda|678|26
+Koludanda|131|66
+Kolua|353|67
+Kolua|440|68
+Koluwa|440|68
+Koludera|626|69
+Kolode|205|70
+Khulauli|60|71
+Koluwa|228|72
+Koluwalor|228|73
+Koluadang|228|72
+Kolukhan|228|74
+Kolua|12|75
+Koluwa|228|76
+Kuluwakhera|12|77
+Kuluwa|12|77
+Kolukonda|688|78
+Khulauli|349|79
+Kolukheri|63|80
+Kolhuaghat|236|81
+Kolaund|135|82
+Kolhua|135|82
+Kulua|274|83
+Kolhudhana|315|84
+Kolaunj|544|85
+Kolura|1|86
+Koluha|624|87
+Kolhuwa|624|87
+Kolhua|458|88
+Kolua|458|89
+Kolodohar|458|90
+Kolhuwatola|458|91
+Kolhua|110|92
+Kolura|1|93
+Koluwa|12|94
+Kollur|150|95
+Kolukheri|198|96
+Kollunkunta|694|97
+Kollur|694|98
+Kuluwa|73|99
+Kollur|229|100
+Kullu|78|101
+Kolua|73|99
+Kolua|73|102
+Kullu|78|103
+Kuluwa|107|104
+Kulluha|65|105
+Kolhua|55|106
+Kullu Khera|330|107
+Kulaura|330|108
+Kulua|107|109
+Koloha|65|110
+Kolhua|200|111
+Kuluwa|107|112
+Kuluwa|274|113
+Kulauli|558|114
+Kolhua Pandepur|467|115
+Kuluha|135|116
+Kolhua|13|39
+Kolhua|135|116
+Kolhua|622|117
+Kolhuwa|55|118
+Kulhui|622|119
+Kulhaura|47|120
+Kulhua|336|121
+Kolhua|336|122
+Kuluha|544|123
+Kolhua|544|123
+Kulhauli|186|124
+Kulhaur|233|125
+Kulhui|463|126
+Kolhuwa|463|126
+Koluha|558|114
+Koluhwa|558|114
+Kulhua|233|127
+Kolhui Bidhauni|463|128
+Kolhuia|463|129
+Kulhui Gharib|233|130
+Kolhui|319|131
+Kolho Khurd|359|132
+Kolhoi|359|132
+Kolhoi Buzurg|359|132
+Kulul|610|133
+Koluha|78|134
+Kolhukhor|337|135
+Kolua|461|136
+Kolhupara|461|137
+Kolhuwa|319|138
+Kolhugara|634|139
+Kolhua|337|140
+Kolhua|359|141
+Khulur|596|142
+Kolhua Lakar|634|143
+Kolhui|231|144
+Kolhua|634|143
+Koluhi|231|144
+Kolhua|231|145
+Kolhua|231|146
+Kolhua|231|147
+Kolhuwa|231|146
+Kulhuwa|269|148
+Kolhua|269|149
+Kolhua Khas|466|150
+Kuluhand|581|151
+Kulhua|543|152
+Kulhowa|597|153
+Kolhua|565
+Kulod|180|154
+Khuloh|180|155
+Kuloran|180|154
+Kolhua|348|156
+Kolaura|78|103
+Kholu|288|157
+Kaulowala|342|158
+Kaulo Talwandi|185|159
+Kulunda|288|160
+Khulotun|288|161
+Kuloh|288|162
+Kholua|652|163
+Kulur|222|164
+Kaulo Mazra|104|165
+Kolhuwa|651|166
+Kolau|51|167
+Kuluwa|107|168
+Kaualeora|458|169
+Kolukheri|669|170
+Kolluru|178
+Kolur|58|102
+Kolukheri|59|171
+Kolaun|240|172
+Kolugaon|240|173
+Kolu Kheri|86|174
+Kulutikra|401|175
+Kulunda|534|176
+Kolluru|752|177
+Kolhua|46|178
+Kulumuju|190|39
+Kolumayi|404|179
+Kollupadu|404|180
+Kuluba|734|181
+Kulonga|526|182
+Kollurukunta|689|183
+Kollur|422|184
+Kolur|422|184
+Kolukher|86|185
+Kolukheri|86|174
+Kolukheri|86|186
+Kulauli|346|187
+Kaulo Dehri|305|188
+Kulaun|346|189
+Kolhua|66|190
+Kulaon|450|191
+Kolhuar Bagahi|232|192
+Kolota|451|193
+Kolond|124|194
+Kolughatta|268|195
+Kolhua|66|196
+Koluharwa|95|197
+Kolhua|322|198
+Kolhuara|110|199
+Kolhua Khurd|110|200
+Kolhubar|238|201
+Kolhua|110|202
+Kolhua|110|203
+Kolhua|338|204
+Kolhuwa Muafi|565|205
+Kolaunha|565|205
+Kullurthe Deven|276|6
+Kolluru|276|6
+Kuluru|515|206
+Kullukoppa|58|207
+Kolur|475|208
+Kulumehalli|491|209
+Kolur|329|210
+Kolluvaripalli|491|211
+Kolukunte|438|212
+Kullumane|58|213
+Kuluru|58|213
+Kuluru|284|214
+Kolur|284|215
+Kolur|284|216
+Kolote|515|217
+Kolur|438|212
+Kolhuatanr|238|218
+Kolhua|218|219
+Kulobanahalli|438|220
+Kaulurhatti|283|221
+Kulluru|341|222
+Kolhua Khurd|218|223
+Kolhua Kalan|218|223
+Kolucharu|276|224
+Kulhua|152|225
+Kolur|127|226
+Koludinne|686|227
+Kololambu|145|228
+Quelaudem|577|229
+Koluru|415|230
+Koluru|316|231
+Kulauna|238|232
+Kolhaura|238|233
+Kolhua|373|234
+Kolhunda|396|235
+Kolhua|396|236
+Kolhuatola|123|237
+Kolhua|123|238
+Kolukula|98|239
+Kulhaura|175|240
+Kulhaura|47|241
+Kulumepalya|24|242
+Koluru|495|243
+Kolur|328|244
+Kolumalapalle|748|245
+Kulluru|748|246
+Kulluru|278|247
+Kollur|170|248
+Kullu|487|249
+Kolluppatti|265|250
+Kollupatti|265|251
+Kolluppatti|265|252
+Kulur|170|253
+Kullukottal|722|254
+Kollukuduppai|430|255
+Kolundampattu|430|255
+Kulluru|118|256
+Kollupalle|759|257
+Kolaunkuduru|118|258
+Kollureddikhandriga|281|259
+Kollumedu|720|260
+Kolundirampattu|719|261
+Kolukkappantope|430|262
+Kulungachcheri|431|263
+Koluvari|432|264
+Kolur|116|265
+Kolukunnu|116|266
+Kolur|356|267
+Kulukkur|357|268
+Kulukkallur|357|269
+Kulukkapara|357|270
+Kolluvila|473|271
+Kollumuri|473|272
+Kullur|493|273
+Kollupalaiyam|279|274
+Kollurvila|472|275
+Kollukattipalaiyam|489|276
+Kolukkattuvalasu|489|277
+Kollupalaiyam|279|278
+Kolumanguli|629|279
+Kollupalaiyam|629|280
+Kolumaikondan|488|281
+Kolumam|629|282
+Kulottunganallur|486|283
+Kollukkadu|31|284
+Kulusur|553|285
+Kulhutu|618|286
+Kolhuatoli|218|287
+Koalu|81|288
+Kolhutoli|618|289
+Kullu|589|290
+Kolhua|589|291
+Kolhukona|447|292
+Kuloband|447|293
+Kolhukonatoli|447|200
+Kolutola|398|294
+Kolhu|447|295
+Kolhudera|447|296
+Kullu|81|297
+Kulukera|395|298
+Kulukera|447|299
+Kulusera|447|300
+Kulaoratoli|395|301
+Kulupali|401|302
+Kuluthmal|401|303
+Kulunda|68|304
+Kolumadai|469|305
+Kollutinnippatti|490|306
+Kollumettupatti|96|307
+Kulukkupalaiyam|629|308
+Kolluvarunampatti|151|309
+Kulundampatti|27|310
+Kollugudippatti|434|311
+Koluvur|83|312
+Kollur|432|313
+Kulumur|486|314
+Kollur|723|315
+Kulhuwatanrtoli|218|287
+Kulunda|52|316
+Kulugutu|138|317
+Kolurumunda|179|318
+Khuluri|553|319
+Kulungapal|179|320
+Kualo|263|321
+Kolhua Kudar|218|322
+Kolhu|218|323
+Kolhuar|119|324
+Kuludih|235|325
+Kolhuwa|235|326
+Kholochuwan|235|326
+Kolhua Kawal|549|327
+Kolhua|549|328
+Khulundikudar|599|329
+Kolojhora|402|330
+Kulurukumpa|555|331
+Kulu|163|332

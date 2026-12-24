@@ -1,0 +1,183 @@
+|Sathyamangalam|Sakola|Akaltara|Khour|Suchetgarh|Ramgarh|Tiruttani|Kartala|Theog|Chhachhrauli|Dharamkot|Jagraon|Hardwar|Parbhani|Biloli|Marpalle|Adda Guduru|Pedda Adesherlapally|Kalpi|Kannod|Sirali|Itarsi|Shahpur|Bhainsdehi|Chicholi|Chikhaldara|Robertsganj|Meral Pipra Kalan|Untari Road|Pandu|Majhauli|Shahnagar|Pawai|Dhanora|Ghorawal|Ikauna|Adhaura|Thakurdwara|Tiloi|Pratapgarh|Balrampur|D H Pora|Bikapur|Akbarpur|Jalalpur|Maharajganj|Kaptanganj|Gurdaspur|Etapalli|Niphad|Dera Baba Nanak|Ajnala|Khadur Sahib|Pasan|Pendra Road Gorella|Udaypur|Yellapura|Sinapali|Dudhi|Polavaram|Dabhra|Sarangarh|Pusour|Raigarh|Lakhanpur|Ulunda|Hukumpeta|Tiruporur|Lingapalem|Kotananduru|Nakkapalle|Ballikurava|Chilakaluripet H O Purushotha Patnam|Biswanathpur|Malkangiri|Kashipur|Mudulipada|Doraguda|Tikiri|Chandrapur|Lakshmipur|Srungavarapukota|Garugubilli|M V 79|Kurupam|Seethampeta|Muthukur|Jangareddigudem|Sanjeli|Udainagar|Faridpur|Bathalapalle|Honnali|Tumakuru|Dahegoan|Barhi|Manigachhi|Krishnarajpet|C Belagal|Koyilandi|Tirur|Sirsi|Kundapura|Channapatna|Mulakalacheruvu|Srinivaspur|Mulbagal|Denkanikottai|Shoolagiri|Gudupalle|Nallampalli|Pernambut|Mundlamuru|Atlur|Puthalapattu|Arakonam|Gummidipoondi|Gudalur|Sulthanbathery|Attappadi|Udhagamandalam|Chittur|Kothamangalam|Modakkurichi|Mettur|Sankari|Paramathi Velur|Dharapuram|Needamangalam|Thiruthuraipoondi|Nagapattinam|Ichagarh|Torpa|Barwadih|Manika|Garu|Chainpur|Gumla|Ghaghra|Lohardaga|Vembakottai|Nanguneri|Vadipatti|Kulithalai|Srirangam|Lalgudi|Kulathur|Alangudi|Karaikkudi|Thiruppuvanam|Vilathikulam|Kalaiyarkoil|Rajasingamangalam|Tisayanvilai|Kandachipuram|Tirukkoyilur|Vedasandur|Viluppuram|Villianur|Vanur|Kadayampatti|Tiruchengode|Namakkal|Tamar I|Khamar|Gawan
+Kotamobagu|ID||5
+Kotma|582||4
+Kotamangalam|251||4
+Kot Mumin|PK||4
+Kot Malik Barkhurdar|PK||4
+Kothamangalam|489|1
+Kotmi Kalan|742|2
+Kotmi|408|3
+Kot Maira|202|4
+Kothe Megan|202|5
+Kothe Manhasan|597|6
+Kottamandur|422|7
+Kotmer|392|8
+Kutmari|53|9
+Kot Mushtarka|638|10
+Kot Muhammad Khan|518|11
+Kot Mana|153|12
+Kota Muradnagar|531|13
+Kotamwadi|106|14
+Kotta Machnur|121|15
+Kotmarpalli|676|16
+Kotamarti|694|17
+Kottamgadda|122|18
+Khutmali|206|19
+Kothmir|268|20
+Kothmi|535|21
+Kotmi|216|22
+Kotmi|315|23
+Kotmi|315|24
+Kotmi|315|25
+Kotmi|479|26
+Keotam|624|27
+Kotam|458|28
+Kutmu|110|29
+Kutmu|110|30
+Kotma|55|31
+Kutmi|107|32
+Kutmi|107|33
+Kutmeli|62|34
+Kutma|624|35
+Kot Mubarakpur|358|36
+Kotamdag|544|37
+Kotha Mahmud|132|38
+Kutmara|700|39
+Kot Madar Bakhsh|97|40
+Kot Manka|463|41
+Kut Mandu|596|42
+Kot Mahendra Singh|248|43
+Kot Mubarakgarh|461|44
+Kuthman|461|45
+Kota Makundpur|465|46
+Kutamarg|596|42
+Khuta Maidan|360|47
+Kot Mohan Lal|226|48
+Kotmi|366|49
+Kotamgaon|482|50
+Kot Maulvi|226|51
+Kot Mughal|342|52
+Kot Mahmud Khan|524|53
+Kotmitola|742|2
+Kotmarra|392|54
+Kotmi Khurd|742|55
+Kotmi|34|56
+Kuthman|188|23
+Kotemane|18|57
+Kotamal|525|58
+Khotamahua|624|59
+Kotta Mamidigondi|741|60
+Kotmi|754|61
+Kotmara|755|62
+Kotmara|90|63
+Kotmar|90|64
+Khutmunda|401|65
+Kutmenda|635|66
+Kottam|734|67
+Kottamedu|718|68
+Kotta Mudicherla|741|69
+Kotham|756|70
+Kotta Manabolupalem|735|71
+Kotta Mallayapalem|738|72
+Kotta Maddirala|752|73
+Kutamal|190|74
+Kottametta|403|75
+Kutamal|404|76
+Kottamguda|403|77
+Kutamal Koral|404|78
+Kutmi|404|79
+Kuttama|404|80
+Kuttamari|168|81
+Kottam Agraharam|377|82
+Kottamramnayuduvalasa|753|83
+Kottametta|403|84
+Kutam|753|85
+Kotta Mandigam|767
+Kotam|753|86
+Kottamolluru|118|87
+Kottamuddalagudem|741|88
+Kota Muwara|409|89
+Kothmir|268|90
+Kotha Makhan|322|91
+Kutemkunta|758|92
+Kote Mallur|438|93
+Kotmaranhalli|24|94
+Kotmir|707|95
+Kutma|218|96
+Kutmatoli|218|96
+Kotma|273|97
+Kotmaranhalli|140|98
+Kottamudumala|162|99
+Kothamangalam|165|100
+Kuttammakkal|145|101
+Kotemane|18|102
+Kotemane|494|103
+Kotamanhalli|495|104
+Kottamalapalle|736|105
+Cuttamithavaripalli|170|106
+Kottamangala|170|107
+Kottamgunte|170|107
+Kotemuchchandirani|487|108
+Kottamakunti|487|109
+Kotamaganapalli|281|110
+Kottamanahalli|265|111
+Kottam|281|110
+Kottamarikuppam|429|112
+Kotta Makkenavaripalem|98|113
+Kottamvaripalli|278|114
+Kutamvaripalli|281|115
+Kottamottur|720|116
+Kottamarikuppam|422|117
+Kotamadu|116|118
+Kutmad|356|119
+Kottamalai|357|120
+Kotamudi|116|121
+Kottamangalam|357|122
+Kuttamveli|251|123
+Kottamattipalaiyam|489|124
+Kottamedu|70|125
+Kottamedu|70|126
+Kottametpudur|489|124
+Kottamangalam|355|127
+Kottamuttampalaiyam|629|128
+Kottamangalam|437|129
+Kottamangalam|437|130
+Kottamangalam|380|131
+Kotam|784
+Kutam|455|132
+Kutamtoli|618|133
+Kutmu|398|134
+Kutmu|398|135
+Kotam|398|136
+Kotam|447|137
+Kotam|447|138
+Kotamati|447|139
+Kutmu|399|140
+Kottamadakki|436|141
+Kuttamkulam|469|142
+Kottamedu|151|143
+Kottamedu|490|144
+Kottamangalam|27|145
+Kottamangalam|27|146
+Kottamangalappatti|96|147
+Kottamangalam|96|148
+Kottamangalam|434|149
+Kottam|434|150
+Kottamedu|378|151
+Kotamutti|434|152
+Kottamangalam|83|153
+Kuttam|469|154
+Kottamarudur|432|155
+Kottamodu|719|156
+Kuttamnayakkanur|488|157
+Kuttam|488|157
+Kottamangalam|432|158
+Kottamedu|99|159
+Kottamedu|432|160
+Kottamedu|70|161
+Kuttamudi|355|162
+Kuttamukkampatti|355|163
+Kotamati|81|164
+Kotam|455|132
+Keutamunda|553|165
+Khotmanai|235|166

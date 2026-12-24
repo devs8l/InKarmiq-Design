@@ -1,0 +1,263 @@
+|Kunnam|Karbook|Bangiriposi|Indukurpet|Darjeeling Pulbazar|Poo|Labpur|Indragarh|Bandipora|Budgam|Indri|Budaun|Patiyali|Dataganj|Amritpur|Garautha|Korba|Tapukara|Ani|Nirmand|Solan|Sikri|Deoband|Tatgarh|Aonla|Meerganj|Lava|Samrala|Nabha|Kaman|Kharar|Pali|Barpali|Muddebihal|Raipur|Keolari|Kailaras|Bhognipur|Ambah|Pichhore|Jhansi|Ramgarh|Bhimpur|Bardiha|Chandla|Hussainabad|Sirmour|Patti|Badlapur|Narsimhapur|Nagina|Rasra|Bhinga|Gonda|Bisauli|Sahaswan|Jaisinghpur|Mau|Harraiya|Bhanpur|Basti|Jalalpur|Barhaj|Samba|Nandgaon|Paraswada|Deori|Salekasa|Mukerian|Badnagar|Mahasamund|Dera Gopipur|Bodla|Bajag|Palampur|Baijnath|Jogindarnagar|Mandi|Darlaghat|Baddi|Jharbandha|Nerwa|Raigarh|Sohela|Bijepur|Dhama|Gaisilet|Rajavommangi|Chintapalle|Junagarh|Sadar|Bishamakatak|Munchingi Puttu|Peda Bayalu|Komarada|Seethampeta|Kothuru|Burja|Garhani|Tamkuhi Raj|Mairwa|Amber|Baheri|Nawabganj|Nabinagar|Obra|Tarari|Rafiganj|Basopatti|Jainagar|Warisnagar|Mansurchak|Mohanpur|Sirdala|Madhubani|Benipur|Manigachhi|Pandaul|Alinagar|Biraul|Babubarhi|Ghoghardiha|Lakhnaur|Ghanshyampur|Tribeniganj|Shivaji Nagar|Singhia|Hasanpur|Matihani|Pipariya|Begusarai|Khagaria|Dandari|Jamalpur|Dharhara|Satar Kataiya|Kahara|Sonbarsa|Salkhua|Chautham|Murliganj|Madhepura|Kumarkhand|Chakarnagar|Koppal|Kutumba|Tikari|Kursakatta|Barhara|Rupauli|Naugachhia|Gopalpur|Kahalgaon|Taljhari|Pranpur|Barahat|Dhuraiya|Litipara|Shahabad|Vidyapati Nagar|Nandalur|Pullampeta|Arcot|Purunakot|Patratu|Kanke|Namkum|Bundu|Khunti|Ichagarh|Erki Tamar II|Barwadih|Bishunpur|Latehar|Peshrar|Ghaghra|Kurdeg|Idukki|Goilkera|Tamar I|Markacho|Supaul|Mahishi|Barhat|Tikabali|Kusheshwar Asthan
+Labe|GN||5
+Labuan Bajo|ID||5
+Leblon|BR||4
+Labrea|BR||4
+Lebu|CL||4
+Labranza|CL||4
+Labuleng|CN||4
+Lebrija|ES||4
+La Bonanova|ES||4
+Labasa|FJ||4
+Le Bouscat|FR||4
+Le Blanc-Mesnil|FR||4
+Labuhan Deli|ID||4
+Lebaksiu|ID||4
+Labuan|ID||4
+Lebedinovka|KG||4
+Labutta|MM||4
+La Barca|MX||4
+Labis|MY||4
+Labuan|MY||4
+La Banda|PE||4
+Lebork|PL||4
+Lebedyan'|RU||4
+Labinsk|RU||4
+Labytnangi|RU||4
+Le Bardo|TN||4
+Lebedyn|UA||4
+Lebanon|US||4
+Lebanon|US||4
+Lebanon|US||4
+Lebohang|ZA||4
+Lebowakgomo|ZA||4
+Labbaikkudikkadu|379|1|3
+Lebachhara|695|2|3
+Laboulaye|AR||3
+Labrador|AU||3
+Lebbeke|BE||3
+La Baie|CA||3
+Lebach|DE||3
+la Barceloneta|ES||3
+La Bordeta|ES||3
+La Baule-Escoublac|FR||3
+La Blancarde|FR||3
+La Breita|PE||3
+Labo|PH||3
+Lebanon|US||3
+Lebanon|US||3
+Labattoir|YT||3
+Labania|138|3|2
+Lebur Bit ? I|118|4|2
+Lhabap|160
+Lebong Canttonment|272|5
+Labrang|174|6
+Labpur|296|7
+Laban|292|8
+Lab Kachal|583|9
+Labartal|584|10
+Labkarl|181|11
+Labhari|295|12
+Labher|612|13
+Labhari|295|14
+Labhera|246|15
+Labhera|197|16
+Labaid|392|17
+Labarar|345|18
+Labhong|163|19
+Labola|163|20
+Labighot|45|21
+Laban|312|22
+Labkari|72|23
+Laburi|351|24
+Labhari|322|25
+Labhera Porehat|322|26
+Labha|703|27
+Labangarh|153|28
+Labana|104|29
+Lebra|312|30
+Labangarh|521|31
+Labdapara|392|32
+Labed|392|33
+Lebageri|302|34
+Labhandih|89|35
+Labhantola|62|36
+Labhkaran|131|37
+Labarsi|464|38
+Labhera|131|39
+Labhera|57|40
+Leba|197|41
+Labedahi|544|42
+Labedahan|544|42
+Labada|315|43
+Lebri|458|44
+Labraha|286|45
+Labsera|110|46
+Labhauli|78|47
+Labeda|97|48
+Labidahi|200|49
+Laberi|120|50
+Labdipur|301|51
+Labkara|332|52
+Labedpur|358|53
+Leburwa|233|54
+Labhari|295|55
+Labedpur|295|56
+Labedpur Chondhar|233|54
+Labdeha|38|57
+Labhane da|597|42
+Labaid|565|58
+Labdaha|319|59
+Labdahia|319|59
+Labrapur|319|59
+Lebrapur|319|60
+Labnapar|319|61
+Labhapur|461|62
+Labkani Isar|269|63
+Labkani Ganga|269|63
+Labkani Basu|269|63
+Labli|597|64
+Labana|482|65
+Labhantola|335|66
+Labhantola|365|67
+Labhan Dharni|365|68
+Labar|215|69
+Labaicha|21|70
+Labhra Khurd|417|71
+Labra Kalan|417|71
+Labantha|188|72
+Labda|412|73
+Labeda|400|74
+Labankar|188|75
+Labol|188|76
+Labankhari|143|77
+Labana|143|78
+Labreta|45|79
+Labanar Garhi|45|80
+Labantand|534|81
+Labrog|53|82
+Lebra|90|83
+Lebri|534|84
+Labandand|534|85
+Labdera|68|86
+Lebri|534|87
+Labbarti|734|88
+Labbangi|734|89
+Labnipur|190|90
+Labaniasur|190|91
+Labanikunthi|404|92
+Labrapodoro|734|93
+Labser|734|94
+Labesu|753|95
+Labbaguda|753|96
+Labba|40|97
+Labham|40|98
+Leburu|118|4
+Labadagudem|178
+Labhuani|305|99
+Labanian|360|100
+Labhri|46|101
+Labana|208|102
+Labeda|322|103
+Labedi|322|103
+Labhera|322|104
+Labhri|338|105
+Labadna|338|106
+Labna|305|107
+Labhditola|338|108
+Labtola|152|109
+Labtoli|152|110
+Labahatta|69|111
+Labhtol|318|112
+Lebura|238|113
+Labni|119|114
+Labtolia|152|115
+Labtolia|273|103
+Labani|273|116
+Labtolia|273|116
+Labtolia|273|117
+Labtoli|152|118
+Labtoli|273|119
+Labtolia|273|119
+Labtolia|273|120
+Labtoli|152|121
+Labkatol|152|121
+Labtolia|152|121
+Labtoli|152|122
+Labtolia|152|123
+Labtolia|273|124
+Labdihi|371|125
+Labkatola|69|126
+Labhran|273|120
+Labtola|69|127
+Labtolia|69|128
+Labkipara|318|129
+Labkipara|416|130
+Labhar Chak|318|129
+Labhtolia|318|131
+Labhkatol|318|129
+Labtolia|318|131
+Labhgaon|413|132
+Labtolia|318|133
+Labtoli|318|133
+Labtoli|130|134
+Labkatola|130|135
+Labtola|71|136
+Labtolia|71|137
+Labtolia|71|138
+Labtolia|71|139
+Labtolia|413|132
+Labtolia|413|140
+Labtola|372|141
+Labtol|372|141
+Labtolia|372|142
+Labtolia|372|143
+Labedi|249|144
+Lebigeri|415|145
+Labhri Khurd|338|146
+Labhri|338|146
+Lebura|338|146
+Labhra|238|147
+Labtolia|373|148
+Labtolia|94|149
+Labtolia|94|150
+Labtola|94|150
+Labtolia|314|151
+Labtolia|314|152
+Labtolia|314|153
+Leba|456|154
+Labha|411|155
+Labokhar|550|156
+Labkitola|550|157
+Lebdaghati|457|158
+Labdhaghati|457|158
+Labhi|220|159
+Labtanr|69|160
+Lebakamangamambapuram|736|161
+Lebaka|736|161
+Lebakavandlapalli|736|162
+Labbaipettai|720|163
+Labangi|553|164
+Labga|632|165
+Labed|81|166
+Labgatoli|81|167
+Labga|81|168
+Labodag|618|169
+Laba|455|170
+Lebed|618|171
+Labhar|398|172
+Labga|447|173
+Labarpur|398|174
+Leban|399|175
+Labsar|447|176
+Labdera|395|177
+Labbepara|212|178
+Labenta|52|179
+Laboda|81|180
+Labo|618|171
+Labania|594|181
+Labtol|371|182
+Labtola|71|183
+Labhet|549|184
+Labaropodoro|402|185
+Labtola|273|186

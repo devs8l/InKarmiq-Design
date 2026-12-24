@@ -1,0 +1,242 @@
+|Lahul|Vadnagar|Samal Barrage|Dewas|Nagri|Mangko|Shahabad|Singrauli Nagar|Sahaswan|Kangan|Langate|Hindoli|Bundi|Saifai|Jalaun|Singla|Thunag|Malakhera|Chhachhrauli|Bijnor|Niwai|Mahwa|Rampur Maniharan|Multai|Sheopur|Jhalrapatan|Meerut|Sarada|Semari|Dhampur|Joura|Badoni|Fatehgarh Sahib|Patiala|Palam|Sakti|Etmadpur|Koil|Sirsaganj|Jaswantnagar|Ghatanji|Kurawali|Farrukhabad|Kailaras|Mania|Kannauj|Ashoknagar|Dharmasagar|Kasganj|Auraiya|Tirwa|Derapur|Konch|Naraini|Phulpur|Palera|Laundi|Bijawar|Baldeogarh|Lalganj|Mehgaon|Sakaldiha|Bhatkuli|Jhansi|Chicholi|Mohania|Lakhani|Asif Nagar|Malthon|Talbehat|Karhal|Ajaigarh|Panna|Majhgawan|Nagod|Kothi|Sirathu|Handia|Biswan|Bahraich|Sikanderpur|Sirauli Gauspur|Haidergarh|Kanth|Ramnagar|Thakurdwara|Baldirai|Sakri|Sandila|Bakshi Ka Talab|Payagpur|Sambhal|Bilsi|Rudauli|Tarabganj|Bilari|Vailpoor|Zainapora|Sultanpur|Patti|Jaisinghpur|Kadipur|Basti|Tanda|Jalalpur|Burhanpur|Allapur|Anantnag|Azamgarh|Gorakhpur|Madhuban|Panchari|Bhamragad|Kishtwar|Raniganj|Bhokardan|Majitha|Akrani|Kapurthala|Sadak Arjuni|Mukerian|Pasan|Poundi Uproda|Seepat|Pithampur|Malkharoda|Sitapur|Sidhauli|Phillaur|Fatehpur|Nawabganj|Mungeli|Baroh|Jamwa Ramgarh|Nuapada|Mawana|Dewas Nagar|Gabhana|Atrauli|Moradabad|Bijepur|Banaharapali|Mahasi|Hukumpeta|Ambadala|Kashipur|Munchingi Puttu|Gudari|Pottangi|Vuyyuru|Gudivada|Srikakulam|Amadalavalasa|Daudnagar|Kapadvanj|Banswara|Arwal|Raipur|Dhariawad|Faridpur|Bhagwanpur Hat|Basantpur|Pati|Ballia|Nabinagar|Nokha|Ashta|Rafiganj|Banke Bazar|Ladania|Bangalore (North)|Bihar|Pandavpura|Chandgad|Saur Bazar|Misrikh|Shaligram Ram Narayanpur Hunterganj|Forbesganj|Jokihat|Patna Rural|Hilsa|Islampur|Rampurhat I|Sakra|Raghopur|Mitauli|Egra I|Kanakapura|Racherla|Kadapa|Kolar|Nambulipulikunta|Kondapuram|Melmalaiyanur|Anthiyur|Sriperumbudur|Goilkera|Chainpur|Gumla|Chandwa|Raidih|Pudukkottai|Bhuvanagiri|Uthamapalayam|Phulabani|Raikia|Sipajhar|Saipung
+Siping|CN||6
+Sipe Sipe|BO||4
+Sifra|ET||4
+Shipley|GB||4
+Saipan|MP||4
+Sipitang|MY||4
+Sipalay|PH||4
+Shipting|159|1|2
+Sipor|147|2
+Sipur|553|3
+Sipra|268|4
+Siphonpara|393|5
+Shipungrr|25|6
+Seifni|82|7
+Saipur|622|8
+Saifullahganj|295|9
+Saipathar|640|10
+Sipahian Yaru|641|11
+Saipura|292|12
+Saipura|292|13
+Siapur Babu|249|14
+Sipura Mustaqil|206|15
+Shipura|333|16
+Sipan|143|17
+Saipur|345|18
+Sipianwala|638|19
+Saifpur Banjar|301|20
+Shipura|26|21
+Saipur|439|22
+Saifpur|72|23
+Sipawa|315|24
+Siyapur|421|25
+Sipar|198|26
+Shipura|136|27
+Sipur|23|28
+Sipur|23|29
+Sipahiwala|301|30
+Saiapur|131|31
+Saipura|270|32
+Saifulpur|477|33
+Saifudipur|104|34
+Sipegaon|106|35
+Sipahimura|754|36
+Siput|353|37
+Saifuddinpur|353|37
+Sipahra Bhanpur|349|38
+Saifpure|470|39
+Saipai|249|14
+Siapur Itgawan|249|40
+Saiphal|1|41
+Saipura|146|42
+Saipura|246|43
+Saipura|131|44
+Siypura|440|45
+Saiapur|471|46
+Saipara|542|47
+Saipet|693|48
+Sipur|612|49
+Saipur|462|50
+Siapur|462|50
+Siyapur|471|51
+Saifabad|464|52
+Saipura|206|53
+Sipahiya|330|54
+Saif Khanpur|348|55
+Saipura|29|56
+Saipura|286|57
+Saipura Kalan|286|58
+Saipura|29|59
+Saifpur|337|60
+Saipura|286|58
+Sayapura|307|61
+Saifpur|566|62
+Sipgaon|479|63
+Sipri Bazar|197|64
+Siplai|315|65
+Siapokhar|544|66
+Sipewara|313|67
+Saifabad|213|68
+Sipur|73|69
+Sipur Khurd|73|69
+Saipura|157|70
+Saypura|146|71
+Saipur|146|71
+Saipura|107|72
+Sipura|107|73
+Saipura|107|73
+Saipura|65|74
+Saipur|65|75
+Saipura|65|76
+Sipah|558|77
+Saifabad|348|78
+Sipauli|47|79
+Sipur|336|80
+Sipai|332|81
+Saifpur|325|82
+Saipur|325|83
+Saifpur|132|84
+Sipka|124|85
+Siftapur|132|86
+Siflipur|38|87
+Sipli Pada|262|88
+Sipur|220|89
+Sipaha|154|90
+Sipahia Purwa|336|91
+Saifkhan Sarai|702|92
+Saifullahganj|295|93
+Saif Saraiyan|325|83
+Sipahia|248|94
+Sia Purwa|233|95
+Sipattar Ke Gher|295|9
+Saifpur Chittu|132|96
+Saifpur|295|93
+Saipeta|115|97
+Saiyapur|233|95
+Saipur|621|98
+Saifullahganj|38|99
+Saiyapur|97|100
+Sipah|38|101
+Sipahi|38|101
+Saifabad Khas|97|100
+Si Pura|38|102
+Saifabad|319|103
+Saifanpur|461|104
+Sipah|461|105
+Sipar Patti|337|106
+Sipah|461|107
+Sipah|337|106
+Sipin|340|108
+Saifpur|337|109
+Sipahia|231|110
+Sipah Ibrahimabad|466|111
+Sipaur|22|112
+Sipanpalli|366|113
+Sipach|585|114
+Saiparsapla|180|5
+Sipah|97|115
+Saifkhanpur|348|55
+Sipah|348|55
+Shipor|362|116
+Sipariwind Kalan|342|117
+Sipariwind Khurd|342|117
+Sipna|370|118
+Saifabad|185|119
+Sipitola|365|120
+Siprian|215|121
+Sipat|392|122
+Sipat|392|123
+Sipat|299|124
+Sipraj|266|125
+Sipat Khurd|754|126
+Sipat Kalan|754|126
+Siapur|220|89
+Sipah|47|127
+Sipahia|47|128
+Saifabad|193|129
+Sipaha|325|130
+Sipahia|325|131
+Sipahi|657|132
+Sippan Pat|188|133
+Saipura|208|134
+Saipala|525|135
+Saifpur|136|136
+Siyapura|268|137
+Siapur|349|138
+Saifpur|349|139
+Saifpur Palla|132|140
+Saipali|534|141
+Siapali|401|142
+Sipahia Peoli|336|143
+Sipatpur|47|79
+Sipahia Hulas|336|143
+Sipahia|325|82
+Sipuruoddu|734|144
+Sipapadar|404|145
+Shipijor|404|146
+Sippargundi|734|147
+Sipariguda|404|148
+Sipayiputtu|168|149
+Sayapuram|164|150
+Sipudi|164|151
+Sipuram|40|152
+Sipanayudupeta|40|152
+Sippavanipeta|40|153
+Sipah|338|154
+Sipai Muwara|176|155
+Siapur|326|156
+Sipah|639|157
+Saipuri|109|158
+Saipura|497|159
+Sipahia|322|160
+Sipar|46|161
+Sipah|46|162
+Sipahi Duali|532|163
+Shiypur Diar|332|164
+Saya Parbat|338|165
+Siput|76|166
+Saipura|63|167
+Saifganj|338|168
+Saifganj|238|169
+Sipahgiri|152|170
+Sipahgiri Bazar|152|170
+Sayappanhalli|328|171
+Sipah|123|172
+Sayappanahalli|140|173
+Sipur|169|174
+Sipahi|71|175
+Sipatpur|47|176
+Saipur|589|177
+Saifganj|373|178
+Saifullah|373|179
+Sipara|103|180
+Sipara|123|181
+Saifabad|123|182
+Saipur|296|183
+Sipahi|128|184
+Saifabad|15|185
+Sipaha|175|186
+Shipur|503|187
+Sipura|495|188
+Shayapalle|98|189
+Sayipet|278|190
+Sipuru|170|191
+Sayapagaripalle|758|192
+Sayipeta|118|193
+Siyyapundi|432|194
+Sipanahatti|489|195
+Sipcot-Hi-Tech-SEZ|431|196
+Sipua|52|197
+Sifritoli|447|198
+Sipur|447|199
+Sipatoli|398|200
+Sipringabartoli|447|201
+Sippukkaranpatti|96|202
+Siyappadi|433|203
+Sipalakottai|435|204
+Sipajori|402|205
+Saipader|402|205
+Sipaiju|402|206
+Sipajhar|271|207
+Saipung|671|208

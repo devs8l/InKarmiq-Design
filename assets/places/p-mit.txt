@@ -1,0 +1,449 @@
+|Ladnu|Najafgarh|Egarkund|Okhamandal|Phillaur|Bagepalli|Gudur|Talaja|Koida|Bajju|Nawa|Ahore|Mandal|Bavla|Bhiwani|Kamjong|Agra|Lunkaransar|Basanti|Rajouri|Khour|Jammu|Dehradun|Rampur Maniharan|Lalpur|Siwani|Bap|Kurwai|Shahjahanpur|Bilgram|Badgaon Dhasan|Pokaran|Sardarshahar|Mitauli|Bhandari Pokhari|Dharuhera ST|Tapukara|Rajgarh|Kupwara|Malout|Renuka|Mandawa|Sidhmukh|Mitrapura|Tamia|Babulgaon|Poshina|Kalanwali|Ellenabad|Pipalda|Sheopur|Sarada|Baghpat|Dhaulana|Hoshiarpur|Reodar|Nagina|Atru|Jaipur|Gird|Samrala|Patiala|Saha ST|Mat|Bulandshahr|Palam|Etmadpur|Yadgir|Karhal|Amarchintha|Chanderi|Aliganj|Pudur|Shahabad|Hathin|Farrukhabad|Tilhar|Sawayajpur|Kolaras|Guna|Sironj|Hathras|Jalesar|Firozabad|Fatehabad|Munagala|Kannauj|Jasrana|Naraini|Rajakhera|Jhiranya|Bah|Bhander|Maunath Bhanjan|Bhabua|Itarhi|Tumsar|Obra|Atmakur S|Bindki|Lingsugur|Suryapet|Fatehpur|Badlapur|Shahganj|Mariahu|Handia|Mirzapur|Lalganj|Najibabad|Bijnor|Dhaurahara|Laharpur|Mahasi|Kaiserganj|Colonelganj|Sheosagar|Nawabganj|Mohanlalganj|Chandpur|Dhampur|Tiloi|Sultanpur|Dhanaura|Naugawan Sadat|Aundha Nagnath|Amroha|Sambhal|Tarabganj|Gunnaur|Amethi|Chandausi|Bilari|Bisauli|Bironkhal|Balrampur|Utraula|Bansi|Sohawal|Pulwama|Faizabad|Bikapur|Kulgam|Mankapur|Harraiya|Tanda|Mehnagar|Azamgarh|Lambhua|Kadipur|Phulpur|Ghanghata|Mehdawal|Maharajganj|Banihal|Khajni|Bansgaon|Chauri Chaura|Chail|Belthara Road|Padrauna|Madhuban|Ghazipur|Mughalmaidan|Bara|Thandla|Bhattiyat|Zira|Batala|Kapurthala|Gurdaspur|Badnagar|Jalgaon|Churah|Saho|Mahmudabad|Jawalamukhi|Nalagarh|Mandi|Bilaspur Sadar|Ramanujganj|Gangavaram|Sardhana|Hodal|Pauri|Kotdwara|Laldhang|Satpuli|Raigarh|Bargarh|Khujner|Mangapet|Ramnagar|Gampalagudem|Atchampet|G Madugula|Hasanpura|Pachrukhi|Chilakaluripet H O Purushotha Patnam|Peda Bayalu|Nuzvid|Mathili|Konta|Venkatachalam|Kovur|Thotapalligudur|Kota|Gummidipoondi|Shujalpur|Pachore|Kherwara|Sult|Chhota Udaipur|Haldwani|Garkha|Bihta|Dhari|Gaunaha|Bageshwar|Kuchaikote|Baheri|Shirpur|Bisalpur|Ballia|Tilouthu|Dehri|Jagdishpur|Barun|Ashta|Konch|Guraru|Madanpur|Manatu|Savalyapuram H O Kanamarlapudi|Kushtagi|Sagar|Bangalore (East)|Harihara|Hosanagara|Tirthalli|Beltangady|Tan Kuppa|Madhubani|Sulya|Puttur|Siruguppa|Nandavaram|Kannur|Misrikh|Mananthavady|Chakarnagar|Shankarapatnam|Koppal|Kutumba|Thakurgangti|Amour|Patna Rural|Sampatchak|Naubatpur|Karandighi|Barsoi|Nalhati I|Murarai II|Silao|Veldurthi|Tripuranthakam|Rentachintala|Jaisalmer|Sidlaghatta|Banaganapalle|Nandyal|Allagadda|Obuladevaracheruvu|S Mydukur|Sidhout|Rayachoti|Chintamani|Bangarapet|Madanapalle|Ramasamudram|Mulbagal|Punganur|Chowdepalle|Peddapanjani|Baireddipalle|Malur|Krishnagiri|Gudupalle|Ramakuppam|Bargur|Kuppam|Vaniyambadi|Giddalur|Chinthakommadinne|Galiveedu|Racherla|Markapur|Konakanamitla|Chandra Sekhara Puram|Kanigiri|Podili|Pedacherlo Palle|Lingasamudram|Mundlamuru|Ponnaluru|Hanumanthuni Padu|Gudluru|Marripadu|Vontimitta|Rajampet|Pullampeta|Vinjamur|Podalakur|Dakkili|Ojili|Rompicherla|Chinnagottigallu|Penumuru|Chittoor|Karvetinagar|Pallipattu|Katpadi|R K Pet|Yerpedu|K V B Puram|Arakonam|Naidupet|Doravarisatram|Tada|Nagalapuram|Satyavedu|Sulthanbathery|Kuttanad|Tamar I|Karra|Bano|Dobhi|Barwadih|Satbarwa|Sisai|Bhandra|Simdega|Srivilliputhur|Dharapuram|Singampunari|Karaikkudi|Devakottai|Tisayanvilai|Kattumannarkoil|Katamdag|Fategarh|Chakai|Gande|Phulabani|Banigochha
+Mitte|DE||5
+Mit Ghamr|EG||5
+Mito|JP||5
+Mytishchi|RU||5
+Mityana|UG||5
+My Tho|VN||5
+Mitrovice|XK||5
+Mithepur|659||4
+Maitland|AU||4
+Mitu|CO||4
+Mit Salsil|EG||4
+Mit Abu Ghalib|EG||4
+Mitcham|GB||4
+Mytilene|GR||4
+Miyata|JP||4
+Mitsuke|JP||4
+Mitsukaido|JP||4
+Mitoyo|JP||4
+Myitkyina|MM||4
+Mithi|PK||4
+Mitha Tiwana|PK||4
+Meethari Marwar|125|1|3||मीठड़ी मारवाड़
+Mitraon|511|2|3
+Maithon|267|3|3
+Mithapur|661|4|3
+Maitha|464||3|T
+Mitcham|AU||3
+Mittweida|DE||3
+Mitry-Mory|FR||3
+Mitake|JP||3
+Mitras Poniente|MX||3
+Maitland|US||3
+Mitchell|US||3
+Mithra|193|5|2
+Mittemari|491|6
+Mittatukuru|759|7
+Mitivirdi|309|8
+Mitihurda|37|9
+Mithria|300|10
+Mithri|125|11
+Mithri|204|12
+Mithapur|352|13
+Mithapur|352|14
+Mitha Khari|777
+Mitathal|306|15
+Meiti|714|16
+Maithan|353|17
+Mitharia|300|18
+Mithakhali|501|19
+Mitthi Dhara|87|20
+Mitra|202|21
+Mithin|202|22
+Mitthi Behri|569|23
+Mitragarh|72|24
+Mithoi|201|25
+Mithi ki Dhani|306|26
+Mithriya|194|27
+Mithauli|12|28
+Mitha|60|29
+Mitmitpur|220|30
+Mithlakhera|29|31
+Mithi|306|26
+Mitria|207|32
+Mittasar|280|33
+Mitauli|175|34
+Mituani|423|35
+Miter ki Dhani|571|36
+Mithiawas|345|37
+Mithri|280|38
+Mithabagh|641|39
+Mithri Budhgir|478|40
+Maithu|51|41
+Mithwas|196|42
+Mithari Kesarsingh|280|38
+Mithari Balwantsingh|280|38
+Mitthi|280|43
+Mittarpura|64|44
+Mitakota|285|45
+Mitnapur|1|46
+Mitarwara|74|47
+Mithri|49|48
+Mithanpur|49|49
+Mithod|167|50
+Mithepura|421|51
+Mithori|23|52
+Mitli|561|53
+Mithanpura|701|54
+Mithewal|215|55
+Mitan|50|56
+Mithupur|301|57
+Mayta|442|58
+Mittapalli|683|59
+Maithana|224|60
+Mitewal|153|61
+Mithu Majra|104|62
+Mithapur|344|63
+Mithauli|139|64
+Maithna Jagatpur|294|65
+Mithapur|106|66
+Mitauli|353|67
+Mitta Tipadampalli|496|68
+Mithepur|146|69
+Mittanandimalla|692|70
+Mithakhera|542|71
+Mitaulia|250|72
+Mittakankal|676|73
+Mitepur|60|29
+Mithnapur|220|74
+Mithaka|609|75
+Mitpura|246|76
+Mithapur|246|76
+Mitarpur Barua|60|77
+Mithauli|220|78
+Mitauji Khurd|57|79
+Mitauji Kalan|57|79
+Mitepura|228|80
+Mithepur|12|81
+Mithanpur|602|82
+Mitai|602|82
+Mitraul|250|83
+Mithana|470|84
+Mithpura|353|85
+Mittagudem|675|86
+Mitarsenpur|471|87
+Mitpura|470|88
+Mito|330|89
+Mithauli|440|90
+Mitawal|529|91
+Mitaoli|353|92
+Maithana|270|93
+Mittupur|466|94
+Mithapur|544|95
+Mitanpura|407|96
+Mitewani|313|97
+Mitihiniyan|624|98
+Mithonpalli|675|99
+Maithana Pahuj|270|93
+Mitaiyapur|245|100
+Mittikellur|91|101
+Mittagudem|675|102
+Mithanpur Khurana|245|103
+Mitawan|200|104
+Mithnepur|200|105
+Mithepar|200|106
+Mitthupur|348|107
+Mitai|135|108
+Mitapur|624|98
+Mithui|348|107
+Mithanpur Kirtu|245|103
+Mithapur Barhaia|92|109
+Mithari|301|110
+Mithan Kunwar|301|111
+Mitaula|175|112
+Mithaura|47|113
+Mitkahwa|336|114
+Mithaura|336|115
+Mithia Purwa|233|116
+Mitahia|233|116
+Mitanda|76|117
+Mitla|325|118
+Mita Khera|154|119
+Mitauli|154|119
+Mitapur|325|118
+Mithanpur|301|120
+Mithal|301|120
+Mithepur|301|121
+Mitha Purwa|700|122
+Mithnipur|38|123
+Mithanpur|562|124
+Mitthepur Kalan|562|125
+Mitripur|336|115
+Maitha|363|126
+Mitkaha|233|116
+Mithanpur|562|127
+Mithouli|702|128
+Maitan Purwa|233|129
+Mithanpur|702|130
+Mithia|700|131
+Maithra|702|132
+Mithanpur|702|132
+Mithanpur Ballu|132|133
+Mittarpur Ahrola|82|74
+Mitrauli|295|134
+Maithra|295|134
+Maithana|240|135
+Maithana Ghat|240|135
+Mithu Dih|463|136
+Maitahwa|463|137
+Mithaul Buzurg|359|138
+Mithaul Khurd|359|138
+Mithu Ahir Pura|248|139
+Mithia|233|129
+Mitirgom|610|140
+Mitrsenpur|248|141
+Mitanpur|248|142
+Mitauli|248|142
+Maitpur|596|143
+Mitahia|700|131
+Mithu|233|144
+Mitaiput|319|145
+Mitai Jot|248|141
+Mithipur|461|146
+Mithanpur Karia|337|147
+Mittupur|337|148
+Mithipur|38|149
+Mithanpur|38|150
+Mitarsenpur|200|105
+Mitasoti|319|145
+Mittupur|337|151
+Mittupur|200|105
+Mitahna|634|152
+Mitholia|634|153
+Mithaura|465|154
+Mithwain|613|155
+Mithna|634|152
+Mithauli|231|156
+Mitrsenpur|337|148
+Mitanpur Khurd|231|157
+Mitanpur Buzurg|231|157
+Mitha Bel|231|158
+Mitwapur|558|159
+Mithnua|332|160
+Mithaha|360|161
+Mitupur|466|162
+Mithapara|236|163
+Mitawoin|585|164
+Mithai ka Pura|348|165
+Miathi|199|166
+Mithyar|288|167
+Mitthe|244|168
+Maitla|226|169
+Mithra|185|170
+Mitha|185|170
+Mitha|226|171
+Mithikheri|21|172
+Mitavli|205|173
+Mitiund|288|174
+Mithiara|288|175
+Mitai|325|118
+Mitaura|47|176
+Mithurara|325|103
+Mit|188|177
+Maithal|45|178
+Mitthidhar|143|179
+Mitrma|298|180
+Mitgain|651|181
+Mittalapalem|734|182
+Mitepur|136|183
+Mitnaul|609|184
+Maithana|240|185
+Mitamir|240|186
+Mithiberi|531|187
+Mait|240|188
+Mithumunda|90|189
+Maitrapara|534|190
+Mitthu Kheri|86|191
+Mittagudem|727|192
+Mithaura|336|114
+Mitthan Lal|336|114
+Mithaura|47|176
+Mithpur|325|193
+Mitharia|700|122
+Mittaigudem|750|194
+Mittagudem|178
+Mittapalem|752|195
+Mittalapadu|734|196
+Mitwar|46|197
+Mithanpura|46|198
+Mittapalem|752|199
+Mittaputtu|734|200
+Mittagudem|741|201
+Mittuguda|403|202
+Maita|658|203
+Mittapalem|118|204
+Mittapalem|118|205
+Mittapalem|118|206
+Mittapalem|759|207
+Mittakuppam|422|208
+Mittavada|178
+Mitera|59|209
+Mitthanpur|86|210
+Mithimaori|23|211
+Maithani|346|212
+Mithibor|667|213
+Mitha Aonla|124|214
+Mithepur|66|215
+Mithapur|103|216
+Maitoli|124|217
+Maitoligaon|124|217
+Mitni|105|218
+Mitryadai|450|219
+Mithua|232|220
+Miti Dandi|322|221
+Mitapur Jagir|322|221
+Mitgaon|262|222
+Mitipur|322|221
+Mitepur|101|223
+Mithwar|332|224
+Mitarsenpur|101|223
+Mitarsenpur|76|225
+Mithopur|76|226
+Mithatola|305|227
+Mitraj|338|228
+Mitthupura|63|229
+Mithapur|238|230
+Mithapur|238|231
+Mithaujatola|338|232
+Mitar|110|233
+Mittapalem|752|234
+Mitlakod|415|235
+Mitlikoppa|58|236
+Mitganhalli|328|237
+Mittapallivandlapalli|491|6
+Mitlakatte|438|238
+Maitalli|58|239
+Maiti|58|239
+Mitlagodu|58|240
+Mittila|276|241
+Mitlagod|58|240
+Mittarabi|276|241
+Mittotubail|276|241
+Mitipal Chak|238|242
+Mitauli|152|243
+Mittilabailu|276|244
+Mithanaje|276|245
+Mittesuguru|316|246
+Mittesompuram|162|247
+Mitalot|289|248
+Mithaipur|47|249
+Mittale|356|250
+Mitehti|249|251
+Mittapalli|182|252
+Mittikallu|415|253
+Mitarsenpur|338|254
+Mitankita|396|255
+Maitra|94|256
+Mithapur|103|257
+Mitan Chak|103|258
+Mitan Chak|103|259
+Mithapur|504|260
+Mithapur|411|261
+Mitra Dighi|296|262
+Mitrapur|296|263
+Miteawan|123|264
+Mittamidipalle|752|265
+Mittapalem|98|266
+Mittagudipadu|752|267
+Mithrao|207|268
+Mitan Purwa|220|30
+Mittanahalli|491|269
+Mittapalle|748|270
+Mitnala|748|271
+Mittapalle|748|272
+Mittapalle|758|273
+Mittamanipalle|278|274
+Mittamidapalle|278|275
+Mittapalle|278|275
+Mittavanipalle|736|276
+Mittahalli|491|277
+Mittamalapalli|170|278
+Mittacheruvumarri|736|279
+Mittamarripalle|736|279
+Mittapalle|736|280
+Mittahalli|170|281
+Mittur|170|281
+Mittachintavaripalle|281|282
+Mittapalle|281|283
+Mitturupalle|281|283
+Mittakembadi|736|280
+Mittapalle|281|282
+Mittapalle|281|284
+Mitturu|281|182
+Mittapalle|281|285
+Mitganhalli|170|286
+Mitiganhalli|170|286
+Mitapalli|170|278
+Mittahalli|487|287
+Mitturu|281|288
+Mittapalli|281|289
+Mittapalli|487|290
+Mittapalli|281|291
+Mittanakuppam|722|292
+Mittamidepalle|98|293
+Mittamidapalle|278|294
+Mittapalle|736|295
+Mitta|98|296
+Mittamidipalle|98|297
+Mittapalle|98|298
+Mittapalem|98|299
+Mittamudipalle|98|300
+Mittapalem|98|301
+Mittamidipalle|98|302
+Mittapalem|118|303
+Mittabuchreddipalem|98|304
+Mittapalem|98|305
+Mittapalem|98|306
+Mittapalem|118|307
+Mittapalem|118|308
+Mittapalli|278|309
+Mittapalli|736|310
+Mittamidipalli|736|310
+Mittakammapalli|736|311
+Mittapalem|118|312
+Mittamidipalli|118|313
+Mittapalem|759|314
+Mittapalem|759|315
+Mittamudipalli|281|316
+Mittamvaripalli|759|317
+Mittur|281|318
+Mitturu|281|319
+Mittakhandriga|281|320
+Mitturu|422|321
+Mitturu|429|322
+Mitturu|422|323
+Mittamudikhandrika|759|324
+Mittakhandriga|759|325
+Mittapettai|720|326
+Mittapalaiyam|720|326
+Mittapalem|759|327
+Mittapalem|759|328
+Mittakhandrika|759|329
+Mittapalem|759|330
+Mittakandigai|759|331
+Mithalur|356|332
+Mitramkari|347|333
+Mithudih|81|334
+Mitkora|618|335
+Mithitoli|395|336
+Mitgparwa|238|337
+Mithha|398|338
+Mitrahitoli|110|339
+Mithutoli|447|340
+Maithnutola|399|341
+Mayatoli|395|342
+Mayattevanpatti|436|343
+Mittuppatti|629|344
+Mittanpatti|434|345
+Mittiravayal|434|346
+Mittiravayal|434|347
+Mittarkulam Kavundarkudi|469|348
+Mittarkulam Sanarkudi|469|348
+Meyyattur|433|349
+Meyatu|218|350
+Mituani|555|351
+Mitani|549|352
+Mithatoli|235|353
+Mitankuti|402|354
+Mitigadu|555|355

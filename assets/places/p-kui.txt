@@ -1,0 +1,653 @@
+|Koida|Manjeswaram|Qaimoh|Lonar|Jaisalmer|Potka|Lunkaransar|Hawai HQ|Pandariya|Koyyuru|Koyyalagudem|Nyoma|Vadodara Rural|Anthiyur|Suriya|Chingai|Garabandha|Kunkuri|Nancowry|Koilkuntla|Koilkonda|Nanpur|Haspura|Jaisinghnagar|Fazilka|Harisinga|Khoirabari|Mudulipada|Spiti|Nohar|Hajin|Nowshera|Siot|Nagrota|Karnah|Vikas Nagar|Tiruvottiyur|Bhanpura|Jalalabad|Gossaigaon Pt|Naobaicha|Sangaikot|Etcherla|Kartala|Bharatpur|Aloosa|Lar|Sadulshahar|Karsog|Kumarsain|Ani|Abohar|Malout|Kalbog|Kandaghat|Pachhad|Pajhota|Nohra|Renuka|Malakhera|Haripurdhar|Ronhat|Chakrata|Nadoti|Bamanwas|Dabwali|Bilaspur|Aklera|Parli|Mathura|Sahaspur Lohara|Mat|Porsa|Gormi|Devarakadra|Kaimganj|Baseri|Amritpur|Shahabad|Pahari|Kannauj|Shivpuri|Shahjahanpur|Bilgram|Koil|Madugulapally|Gurrampode|Akbarpur|Orai|Gaurihar|Buxwaha|Jhiranya|Kulpahar|Kerakat|Sadar|Bijawar|Khaniyadhana|Datia|Chainpur|Shahpur|Chikhaldara|Athner|Tirodi|Robertsganj|Prithvipur|Moth|Nagaruntari|Kandi|Haidernagar|Untari Road|Pandu|Huzur|Semaria|Raipur Karchuliyan|Churhat|Jamai|Raniganj|Jaunpur|Shahganj|Mariahu|Kothi|Bhadohi|Gyanpur|Aurai|Meja|Pindra|Rajatalab|Koraon|Ghorawal|Dhaurahara|Mahmudabad|Maharajganj|Tirora|Majhgawan|Rikhanikhal|Vijayraghavgarh|Kaiserganj|Bhinga|Manjhanpur|Gonda|Utraula|Bansi|Mehdawal|Chadoora|Pulwama|Thuroo|Mehnagar|Azamgarh|Tanda|Jalalpur|Khalilabad|Phulpur|Pharenda|Nichlaul|Khajni|Gorakhpur|Campierganj|Kaptanganj|Chauri Chaura|Gola|Rudrapur|Barhaj|Bhamragad|Padrauna|Salempur|Mangapet|Kishtwar|Chandia|Bandhogarh|Nagseni|Chail|Pratapgarh|Karchhana|Birsinghpur|Dharkalan|Narayanganj|Keskal|Ghughari|Baihar|Balaghat|Sadak Arjuni|Gurdaspur|Lalbahadur Nagar|Sakola|Jaswan|Ratanpur|Khairagarh|Lawan|Sandila|Sidhauli|Saluni|Pukhri|Saho|Sihunta|Bodla|Kangra|Lormi|Jaithari|Kawardha|Fatepura|Mainpur|Nalkheda|Devipatnam|Rampachodavaram|Y Ramavaram|Saraipali|Srinagar|Pauri|Rudraprayag|Chaubatta Khal|Dhoomakot|Bhatli|Brajarajnagar|Cherla|Musafirkhana|Dumbriguda|Penuballi|Kalluru|Ambadala|Muniguda|Lanjigarh|Malkangiri|Mathili|Boipariguda|Seskhal|Peda Bayalu|Gunupur|Padmapur|Gudari|Kuakonda|Makkuva|Salur|Darbha|Katekalyan|Sukma|Kalimela|Gurla|Padmanabham|Tokapal|Pusapatirega|Bhogapuram|Motu|Abu Road|Jawar|Bayad|Danta|Gadarpur|Agiaon|Dwarahat|Kaler|Almora|Barhara|Kosya Kutauli|Dhari|Bageshwar|Garud|Narkatiaganj|Deoria|Tamkuhi Raj|Bhatpar Rani|Phulwaria|Guthani|Jogapatti|Thakrahan|Dhaulchhina|Bhanoli|Areraj|Nanakmatta|Bagli|Faridpur|Manjha|Goriakothi|Kalyanpur|Baheri|Powayan|Belaganj|Jehanabad|Makhdumpur|Tilouthu|Dehri|Nabinagar|Hussainabad|Kutumba|Hariharganj|Rajpur|Dinara|Nawanagar|Patan|Nilambar Pitambarpur Lesliganj|Akorhi Gola|Tarhasi|Rafiganj|Gurua|Banke Bazar|Imamganj|Shaligram Ram Narayanpur Hunterganj|Kunda|Ariari|Ghat Kusumbha|Basopatti|Kundapura|Udupi|Mangalore|Kundgol|Hoovina Hadagalli|Puttaparthi|Devanahalli|Beltangady|Bantwal|Hosdurg|Koutala|Puttur|Giriak|Katrisarai|Asthawan|Barbigha|Mohanpur|Wazirganj|Muhra|Fatehpur|Chauparan|Barhi|Mayur Hand|Padma|Roh|Nawada|Babubarhi|Rajnagar|Sulya|Manigachhi|Jhanjharpur|Lakhnaur|Laukaha|Madhepur|Rosera|Biraul|Garhpura|Naokothi|Chintalamanepally|Alauli|Dharhara|Gogri|Kannur|Khaira|Virpur|Iritty|Koyilandi|Kozhikode|Ponnani|Konch|Barun|Deo|Tikari|Paraiya|Basantpur|Bahadurganj|Thakurganj|Rupauli|Mahagama|Dariapur|Punpun|Balrampur|Kadwa|Karandighi|Harischandrapur I|Kako|Hulasganj|Nalhati I|Goraul|Parbalpur|Champawat|Mohammdi|Gola Gokaran Nath|Kumbhalgarh|Mahnar|Karimangalam|Uthangarai|Jamunamarathoor|Thandrampet|Seetharamapuram|Rajampet|Thiruvallur|Chetpet|Walajabad|Paravur|Palakkad|Chirayinkeezhu|Kunnathur|Kollam|Mavelikkara|Karunagappally|Nambiyur|Ratu|Nagri|Lapung|Karra|Ormanjhi|Gomia|Chitarpur|Nawadih|Ichagarh|Murhu|Anandpur|Erki Tamar II|Goilkera|Noamundi|Champua|Hat Gamharia|Manika|Garu|Ghaghra|Bishunpur|Tandwa|Kersai|Jashpur|Simdega|Bolba|Ambasamudram|Nanguneri|Karur|Devikulam|Dindigulwest|Udayarpalayam|Panruti|Vanur|Sivagiri|Tonto|Chakradharpur|Tamar I|Saraikela|Chaibasa|Lahunipara|Palalahada|Telkoi|Kendujhar Sadar|Kankadahad|Turumunga|Karanjia|Tumusingha|Parajang|Pipra|Nauhatta|Deori|Bengabad|Gande|Giridih|Jujomura|Charamal|Laikera|Kochinda|Naktideul|Phiringia|Baudh Sadar|Tikabali|Chakapada|Bhanjanagar|Tarasingi|Koyu EAC|Khoyrasol|Coimbatore North
+Coimbatore|279||7||कोयंबटूर
+Quito|EC||7
+Kollam|472||6||कोल्लम|Quilon
+Cuito|AO||6
+Cuiaba|BR||6
+Coyoacan|MX||6
+Qui Nhon|VN||6
+Quilmes|AR||5
+Quillacollo|BO||5
+Queimados|BR||5
+Quilpue|CL||5
+Quilicura|CL||5
+Quibdo|CO||5
+Khuy|IR||5
+Coimbra|PT||5
+Koidu|SL||5
+Koyilandy|165||4
+Koynanagar|483||4||कोयनानगर
+Cuimba|AO||4
+Cuilo|AO||4
+Quipungo|AO||4
+Quibala|AO||4
+Quissecula|AO||4
+Quitilipi|AR||4
+Quixere|BR||4
+Quixeramobim|BR||4
+Quixada|BR||4
+Queimadas|BR||4
+Cuite|BR||4
+Quiterianopolis|BR||4
+Quissama|BR||4
+Quirinopolis|BR||4
+Quijingue|BR||4
+Queimadas|BR||4
+Quinte West|CA||4
+Quintero|CL||4
+Quillota|CL||4
+Coihueco|CL||4
+Coyhaique|CL||4
+Cuijiaji|CN||4
+Kuiya|CN||4
+Kuoyiqi|CN||4
+Quinchia|CO||4
+Quimbaya|CO||4
+Quickborn|DE||4
+Coin|ES||4
+Quintana|ES||4
+Kuyera|ET||4
+Quimper|FR||4
+Quinze-Vingts|FR||4
+Coity|GB||4
+Coyah|GN||4
+Cuilapa|GT||4
+Quimistan|HN||4
+Koysinceq|IQ||4
+Coyotepec|MX||4
+Coyula|MX||4
+Quillabamba|PE||4
+Quiapo|PH||4
+Quinta Do Conde|PT||4
+Kuybyshev|RU||4
+Quincy|US||4
+Quincy|US||4
+Cuyahoga Falls|US||4
+Quibor|VE||4
+Kuils River|ZA||4
+Koira|37|1|3
+Koipadi|515|2|3
+Quimoh|596|3|3
+Koida|37||3|T
+Coimbatore North|279||3|T
+Koil|349||3|T
+Koya|189||3|T
+Khoie|324||3|T
+Koilwar|305||3|T
+Koyu EAC|717||3|T
+Quixelo|BR||3
+Quipapa|BR||3
+Quitandinha|BR||3
+Quispamsis|CA||3
+Kouibly|CI||3
+Quillon|CL||3
+Cuiyun|CN||3
+Quisqueya|DO||3
+Coishco|PE||3
+Kui Buri|TH||3
+Khao Yoi|TH||3
+Koyali|293|4|2
+Khuifatoojanwali@Khadoojanwali|207|5|2
+Kuyali|445|6
+Kuinana|300|7
+Kuimbum|590|8
+Kui|412|9
+Koyyuru|734|10
+Koyyalagudem|741|11
+Koyuel|160|12
+Koyali|16|13
+Koilnattam|489|14
+Koiridih|235|15
+Koiri|541|16
+Koipuram|526|17
+Koinjara|454|18
+Koi-mekeah|117|19
+Koilkuntla|748|20
+Koilkonda|150|21
+Koili|48|22
+Koilawan|338|23
+Koilari|61|24
+Koi-hoa|117|19
+Khui Khera|520|25
+Khuiyala|207|5
+Khoirabari|547|26
+Khoirabari|547|27
+Koiraputtu|403|28
+Kauirik|159|29
+Khuia|460|30
+Koil Khera|520|25
+Khui Sultanpur|583|31
+Khui|87|32
+Khui diDheri|87|33
+Khui|202|34
+Kuisuri|641|35
+Kuili|569|36
+Koyambedu|428|37
+Koyala|141|38
+Koila Gyanpur|60|39
+Koila|60|39
+Khuiwala Toba|207|5
+Khoiraghutu|389|40
+Khuiarpom|158|41
+Khoinoi|575|42
+Koyyam|40|43
+Koi|392|44
+Koilara|746|45
+Kuyil|583|46
+Koipur|640|47
+Koylanwali Dhani|242|48
+Khoirdi|143|49
+Kui|53|50
+Kui|163|51
+Khoi|163|51
+Kuidhar|163|51
+Khuyan Sarwar|520|52
+Koilanwali|478|53
+Kuinal|53|54
+Koyal|45|55
+Kuina Katli|51|56
+Koyal|51|57
+Koilar|51|58
+Kuil|51|56
+Koyra|51|59
+Koirwawal|345|60
+Koilu|51|61
+Koilanu|51|62
+Kuinthal|569|63
+Khoya|569|63
+Khoyali|441|64
+Koyela|64|65
+Khuiyan|49|66
+Kuiyan|82|67
+Khoyrakagaon|198|68
+Koyal|297|69
+Koyla|139|70
+Koilari|412|71
+Koyal|139|72
+Khoyla|131|73
+Kuiyan|307|74
+Koilsagar|150|75
+Kuiyan Dhir|246|76
+Kuiyan Sant|246|76
+Kuiya|440|77
+Kuian|246|78
+Kuiyan|220|79
+Khoyara Ka Bas|312|80
+Kuilia Kiray|471|81
+Khoiya|57|82
+Koilahapatti|60|83
+Kuiya|60|83
+Koilai|220|84
+Khoia Nagla|349|85
+Koyalpahad|122|86
+Koyigurabavi|122|87
+Kuitkhera|464|88
+Kuian|206|89
+Kuiyon|286|90
+Koila|286|91
+Khoi|529|92
+Khoi|564|93
+Koilari|200|94
+Koilon|13|95
+Kuiyan|286|96
+Koyala|57|97
+Kuiya|270|98
+Koindi|544|99
+Koyalbuddhi|315|100
+Kuikhera|479|101
+Koyalari|315|102
+Koylari|335|103
+Koili|624|104
+Koylo|728|105
+Koili|728|105
+Kuiya|197|106
+Koindi|458|107
+Koiriyadih|458|108
+Koiriyadih|110|109
+Koiriadih|110|110
+Koiriyadih|110|111
+Kuian|78|112
+Kuian|78|113
+Kuiyan Khurd|78|114
+Kuiyan Kalan|78|114
+Koiliha|55|115
+Koialwari|285|116
+Kuiankhera|246|76
+Koyam|97|117
+Kuinanmau|200|118
+Koiri Diha|200|119
+Koiran|200|120
+Quisara|65|121
+Koilara|467|122
+Koirauna|467|123
+Koilara|467|124
+Koilari|348|125
+Koilar|13|126
+Koiran|13|95
+Koilahwa|13|95
+Koiran|13|126
+Koili|13|127
+Koilriha|348|128
+Kuilaria|624|129
+Khoiri|200|120
+Kuian|175|130
+Koi|47|131
+Koili Khera|92|132
+Koilari|365|133
+Koilari Tola|365|133
+Koilashpur|65|134
+Kuirali|240|135
+Koyalari|543|136
+Koili|336|137
+Koilahwa|358|138
+Koili ka Purwa|558|139
+Kuian Bankat|233|140
+Koiripur|233|140
+Koinra|463|141
+Koiridiha|359|142
+Koil Pakar|634|143
+Kuiltrah|584|144
+Koyil|610|145
+Koi|614|146
+Koirana|461|88
+Koilari Khurd|337|147
+Koilari Buzurg|337|147
+Koidari|337|148
+Koirana|461|149
+Koinda|461|150
+Koilsa|634|151
+Koirana|337|152
+Koiladanr|465|153
+Kuian|465|132
+Kuian|465|154
+Kui Kol|634|151
+Kuin Kol|231|155
+Kuin|231|155
+Koilahwa|231|156
+Kuin|231|157
+Kuin|231|156
+Kuin Chaur|360|158
+Kuirani|231|159
+Koili Khal|231|160
+Koiri|269|161
+Kuin Chaur|269|162
+Kuian|269|162
+Koianguda|366|163
+Koyar|366|163
+Kuian|360|164
+Kuinchauri|269|165
+Koyagudem|727|166
+Koai|585|167
+Koilari|559|168
+Koilari|559|169
+Koindan|585|170
+Koihalapur|558|171
+Koilia|97|172
+Kuin|348|173
+Koilaha|348|173
+Khuinyan|65|174
+Kui|523|175
+Kui|142|176
+Kuye|654|177
+Koindotola|142|178
+Koilartola|142|178
+Koilikhapa|335|179
+Koyalgarh|335|180
+Koilari|365|181
+Koile Kalan|226|182
+Koikora|84|183
+Koilartikra|742|184
+Koi|188|185
+Koilaripara|299|186
+Koiliabhata|299|67
+Koili Kaohhar|743|187
+Koida|652|188
+Koili|220|189
+Koili Khera|220|189
+Koyalgaon|47|190
+Koila|288|191
+Kuil|288|192
+Kointru|288|193
+Kuil|288|191
+Kuithiari|288|194
+Koilari|412|195
+Koilari|412|9
+Khui|188|196
+Koilari|657|197
+Koilari|582|198
+Koilari|412|199
+Koidubhan|409|200
+Koiba|656|201
+Khoiriya|669|202
+Koyala Viravaram|734|203
+Koyyalagudem|734|204
+Koinur|734|205
+Koilbahal|417|206
+Koirali|240|207
+Kuisu|240|207
+Kui|240|208
+Koili|527|209
+Kui|240|210
+Kuina|240|211
+Koilanga|767
+Kuisira|534|212
+Koilaga|401|213
+Koyyuru|689|214
+Koilara Mubarakpur|700|215
+Koyamamidi|734|216
+Koyagudem|178|217
+Koyagudem|178|218
+Koyal|404|219
+Koitha|404|220
+Koyesguda|190|221
+Koiluguda|403|222
+Koirapolle|403|222
+Koiraguda|403|222
+Koiluguda|403|223
+Koilarigumma|168|224
+Khoiraguda|404|225
+Kuiba|734|226
+Koira|404|227
+Koilkota|404|228
+Koiraguda|404|229
+Koyanapara|591|230
+Koyakondavalasa|753|231
+Koyapadu|753|232
+Koyyakondavalasa|753|232
+Koyyanapeta|753|231
+Koikamari|320|233
+Koya Gondi|591|234
+Koya Vekur|658|235
+Koiguda|403|222
+Koimetta|403|236
+Koyanapeta|377|237
+Koyyapeta|11|238
+Koyapal|320|239
+Koyanar|320|233
+Koyaguda|403|222
+Kuyyipeta|377|240
+Koyyapeta|377|241
+Koyyanayudupeta|40|43
+Kuyiguru|178
+Koinda|178
+Koyagonda|403|242
+Kui|50|243
+Khoyara|63|244
+Kui Muwara|663|245
+Koyalapura|331|246
+Kui Kheri|452|247
+Koiritola|305|248
+Kui|346|249
+Koyadharia|409
+Koil|639|250
+Koirala|346|251
+Koirali|346|251
+Kuia|305|252
+Kuira|124|253
+Koidal|124|254
+Koirali|450|255
+Kuil|450|256
+Koirgawan|105|257
+Koiran|269|258
+Koilaswa|794
+Koilaswa Khurd|269|258
+Quini Goshain|360|259
+Quini Bariarpur|360|259
+Quini|360|259
+Kuin Chaur|269|260
+Koila Dewa|232|261
+Koir|46|262
+Khoi|450|255
+Kuirali|450|255
+Koirgawan|105|263
+Koiripatti|105|264
+Koirali|346|265
+Koiri|360|259
+Koirali|346|266
+Koiri|95|267
+Koithaulia|452|268
+Koylakund|268|269
+Kuian Khera|322|270
+Koini|232|271
+Koiri|46|272
+Koir Ganwan|95|273
+Koila Belwa|95|273
+Kuian Khera|322|274
+Kuiyan Ram Sahai|322|270
+Kuiyan Rampur|322|270
+Kuian Maholia|60|275
+Koiri Bigha|238|276
+Koiri Bigha|406|277
+Kuihra|238|276
+Koili|406|278
+Koidih|76|279
+Koiri Bigha|76|280
+Koiribigha|338|281
+Koiridih|338|281
+Koiridih|110|282
+Koiritola|110|282
+Koiribigha|338|283
+Koiridih|110|284
+Koiritoli|407|285
+Koiriya|76|286
+Koiritoli|407|287
+Koiriadih Khurd|110|288
+Koirihadih Kalan|110|288
+Koiritola|110|289
+Koiritola|76|290
+Koiriadih|110|291
+Koilaspur|338|292
+Koiri Bigha|238|293
+Koiri Bigha|238|294
+Kuinbar|238|295
+Koiriya|790
+Koiriya|589|296
+Koilidhorha|589|297
+Koita|589|297
+Koinda|459|298
+Koila|459|299
+Koiriatola|152|300
+Koiriapatti|152|300
+Koiath|494|301
+Koikadi|494|301
+Kuigrama|494|302
+Koikude|276|303
+Kuyibyal|264|304
+Koyilaragatti|761|305
+Koyalagutlapalle|758|306
+Koyara|329|307
+Kuoyadi|276|308
+Koila|276|309
+Koyangodechal|515|310
+Koithi|707|311
+Koila|276|312
+Koyyuru|276|308
+Kuyindila|276|312
+Koiri Bigha|123|313
+Koiri Bigha|123|314
+Koiri Bigha|123|315
+Koiri Bigha|459|316
+Koilwan|69|273
+Koilakund|69|273
+Koiri Chak|238|317
+Koiritola|238|317
+Koilidih|238|318
+Koiria Chak|238|319
+Koiri|238|319
+Koiri Bigha|119|88
+Koina Kahi|238|320
+Koili Kalan|218|321
+Koili Khurd|218|321
+Koili|218|322
+Koili|589|323
+Koiriadih|218|324
+Koiri Bigha|119|325
+Koiri Bigha|119|326
+Koiritol|152|327
+Koilpar|152|328
+Koilakh|152|328
+Koikinakudel|276|329
+Koyingaje|276|329
+Koyakoli|276|329
+Koiri|273|330
+Koil Khaha|273|330
+Koiriapatti|152|331
+Koiriapatti|152|332
+Koiria|152|331
+Koiritola|152|327
+Koiritola|152|333
+Koiri|152|334
+Koiritola|69|335
+Koilajan|273|336
+Koiria|318|337
+Koiri|318|338
+Koyapalli|707|339
+Koiladih|413|340
+Koilo|130|341
+Koila|413|342
+Koyadu|289|343
+Koiritola|549|344
+Koila|662|345
+Quilur|289|346
+Koyakkad|165|347
+Koyimanna|165|348
+Koyappalli Ambalam|145|349
+Kuinthodu|276|329
+Koipadi|276|312
+Koiriya Madanpur|238|350
+Koiribigha|338|351
+Koiritola|338|283
+Koyar Khap|338|352
+Koiribigha|338|352
+Koiri Bigha|238|353
+Koiri Bigha|238|354
+Koiri Bigha|589|296
+Koyali|371|355
+Koithi|373|117
+Koimari|414|356
+Koilpur|414|356
+Koia|414|357
+Koili Simra|94|358
+Koila|396|359
+Koila|66|360
+Koiri Bigha|103|361
+Koitor|411|362
+Koia|411|363
+Koitor|504|364
+Koilpara|144|365
+Koiri Bigha|406|366
+Koiri Bigha|406|278
+Koiri Bigha|406|367
+Koigora|296|368
+Koirgawan|15|369
+Koiri Bigha|123|370
+Kuyah|451|371
+Kuian Khera|175|372
+Koyalchha|175|372
+Kuian|220|79
+Kuila|220|79
+Koilar|220|84
+Koi|220|84
+Koilajar|175|372
+Kuian Dih|175|373
+Quila Kumbhalgarh|443|374
+Koilabad|15|375
+Koilur|265|376
+Kuilaganapalli|487|377
+Koilanur|430|378
+Kuyilam|430|379
+Koyyalapadu|118|380
+Koilavaripalli|736|381
+Koyambakkam|422|382
+Koikhantangal|430|383
+Koyambakkam|431|384
+Koyituruttu|251|385
+Koyilpalaiyam|357|386
+Koikkavid|473|387
+Koipuram|473|387
+Koikkabhagam|472|388
+Koyikkal|472|389
+Koippalli Karanma|347|390
+Koyivila Tekkekara|472|391
+Koyivila Vadakkekara|472|391
+Koyipuram|472|389
+Koyakkattuvalavu|489|392
+Koiritoli|81|393
+Koiritoli|81|394
+Koisara|81|395
+Koisaratoli|81|395
+Koiritoli|618|396
+Koilari|81|397
+Koiyotanr|446|398
+Koihara|632|399
+Koiriberatoli|446|400
+Kuidih|455|401
+Koyongsar|618|402
+Koinjoli|52|403
+Koyongsartoli|618|402
+Koil|618|404
+Kuiatta|618|404
+Kuira|52|405
+Kuidsai|52|406
+Kointa|179|407
+Kuia|52|408
+Kui|110|99
+Koiriyadih|110|99
+Kui|398|409
+Koili|398|409
+Kui|398|410
+Koilapattoli|447|411
+Koinartoli|447|412
+Kuio|447|99
+Koilara|589|413
+Koinara|81|395
+Koyuntoli|395|414
+Koinartoli|454|415
+Koiritoli|395|416
+Koinartoli|395|417
+Koyilkulam|469|418
+Koyilammalpuram|469|419
+Koyampalli Agraharam|490|420
+Koyampalli|490|420
+Koyilur|212|421
+Kuyyavanayakkanpatti|488|422
+Koyilakkottai|486|423
+Kuyilappalaiyam|433|424
+Kuyilappalaiyam|432|425
+Koyilpatti|721|426
+Kuilsuta|52|427
+Kuilamba|618|404
+Kuituka|52|428
+Koijanigarha|81|429
+Koira|455|430
+Kuidburu|52|431
+Koisahi|37|432
+Koira|553|433
+Koilisuta|179|434
+Kois|179|435
+Kuai|263|436
+Koinda|179|437
+Koinabera|138|438
+Koirakon Pansahi|263|439
+Khoiraposi|263|440
+Koiriani|371|441
+Koilaman|71|442
+Koilajor|235|443
+Koiridih|235|444
+Koiridih|235|445
+Koimara|235|446
+Koinsar|68|447
+Koilipadar|68|448
+Kuilapara|401|449
+Kuilarijor|68|450
+Koing|68|451
+Koilari|402|452
+Koilisuta|556|453
+Koinjoro|402|454
+Koirasai|402|455
+Khoiroputtu|241|456
+Koindi|241|457
+Khoirasai|241|457
+Koyu|717|458
+Khoyrasol|296|459
+Coimbatore Bazaar|279|460

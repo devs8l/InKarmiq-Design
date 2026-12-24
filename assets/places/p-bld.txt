@@ -1,0 +1,420 @@
+|Baldeogarh|Mahavan|Pilibhit|Parsa|Mehnagar|Bamebari|Tumakuru|Narayangarh|Ladnu|Jasdan|Junagarh|Tehla|Wadhwan|Kasdol|Haflong|Lunkaransar|Haripal|Srinagar North|Bundi|Kotdwara|Lalitpur|Lidhora|Dataganj|Kalan|Jatara|Beldaur|Punpun|Banapur|Karnal|Morni ST|Alwar|Malakhera|Kamrau|Nadoti|Deori|Beerpur|Amla|Kishanganj|Dahina ST|Joshimath|Khanpur|Asnawar|Atru|Chhipabarod|Sarwar|Gohad|Bhawanigarh|Ambala|Sikri|Shikarpur|Pithora|Nawagarh|Umri|Aurad|Kurawali|Nagpur Urban|Ramtek|Parseoni|Jalalabad|Amritpur|Khandwa|Sawayajpur|Akbarpur|Derapur|Ghuwara|Hanumana|Malkapur|Chand|Chikhaldara|Betul|Robertsganj|Obra|Maripeda|Bhagwanpur|Brahmapuri|Mohammad Ganj|Muddebihal|Rampur Naikin|Pawai|Ghorawal|Sarojani Nagar|Lalganj|Purwa|Bijnor|Biswan|Mahasi|Kaiserganj|Ikauna|Colonelganj|Nauhatta|Mohanlalganj|Maharajganj|Chandpur|Rae Bareli|Musafirkhana|Gauriganj|Amethi|Maihar|Dhanaura|Sidhauli|Sirauli Gauspur|Mahagaon|Umarkhed|Moradabad|Rudauli|Tarabganj|Bhinga|Balrampur|Utraula|Gonda|Mankapur|Tulsipur|Itwa|Sultanpur|Bikapur|Lambhua|Bhiti|Harraiya|Basti|Shahganj|Bhanpur|Ghanghata|Jalalpur|Burhanpur|Pharenda|Khalilabad|Khajni|Sagri|Bansgaon|Hata|Deoria|Barhaj|Rudrapur|Panchari|Bari Brahamana|Billawar|Soraon|Jobat|Nurpur|Mhow|Pachora|Jawali|Dantiwada|Sirohi|Kukarmunda|Jaitaran|Mukerian|Chalisgaon|Dongargarh|Jaijaipur|Baradwar|Bhatgaon|Sandila|Churah|Sihunta|Nagrota Surian|Durgkondal|Pushparajgarh|Pendra Road Gorella|Beawar|Mandi|Baldwara|Saraipali|Shimla Rural|Chhura|Komna|Kupvi|Malkharoda|Dabhra|Raigarh|Shajapur|Hemgir|Nanpara|Kundapura|Bahraich|Fatehpur|Munchingi Puttu|Gummalakshmipuram|Nasriganj|Khudel|Arrah|Kavant|Kotra|Karpi|Almora|Nagra|Amnour|Gandhwani|Garud|Bhatpar Rani|Sikanderpur|Bageshwar|Jogapatti|Nautan|Nandurbar|Lakri Nabiganj|Daraundha|Adapur|Shirpur|Tilhar|Ballia|Bisalpur|Paliganj|Ratni Faridpur|Kurtha|Jehanabad|Itarhi|Tarari|Pandarak|Sheikhpura|Ariari|Chewara|Sarmera|Naraini|Laukaha|Karkal|Gadag|Madhugiri|Koratagere|Belur|Kasaragod|Giriak|Warisaliganj|Asthawan|Kudligi|Neem Chak Bathani|Wazirganj|Meskaur|Hisua|Muhra|Nardiganj|Narhat|Sirdala|Rajauli|Nawada|Pakribarawan|Roh|Babubarhi|Phulparas|Pipra|Barahiya|Chanan|Jamui|Channarayapattana|Adoni|Chippagiri|Saur Bazar|Kharagpur|Tarapur|Shambhuganj|Puraini|Sulya|Deo|Gurua|Amas|Sherghati|Bodh Gaya|Goalpokhar II|Bashant Rai|Korha|Boarijor|Meherma|Amour|Hajipur|Ekangarsarai|Dandkhora|Kadwa|Azamnagar|Barsoi|Dhuraiya|Godda|Hulasganj|Shikaripara|Mohammad Bazar|Hiranpur|Pakaur|Murarai II|Burwan|Rampurhat II|Tharthari|Chandi|Noorsarai|Islampur|Ben|Parbalpur|Bihar|Patepur|Rahui|Mohammdi|Shahabad|Hardoi|Gola Gokaran Nath|Mitauli|Coonoor|Mettupalayam|Manihari|Odagaon|Keredari|Gomia|Dumri|Nawadih|Peterwar|Rania|Manoharpur|Karma Tanr Vidyasagar|Peshrar|Gumla|Raidih|Jaldega|Laikera|Saraikela|Kendujhar Sadar|Turumunga|Fategarh|Kawakol|Islamnagar Aliganj|Dhanwar|Markacho|Suriya|Mahishi|Lakshmipur|Chakai|Bengabad|Gande|Kolabira|Mahulpalli|Kochinda|Banei|Lahunipara|Kiakata|Puruna Katak|Ramsanehighat|Rajgir
+Beldanga|418||4
+Baldivis|AU||4
+Baladruz|IQ||4
+Balad|IQ||4
+Beledweyne|SO||4
+Beled Hawo|SO||4
+Baldwin|US||4
+Baldwin Park|US||4
+Baldeogarh|29|1|3||बलदेवगढ
+Baldeogarh|29|1|3||बलदेवगढ
+Baldev|139|2|3
+Baldirai|38||3|T
+Beldanga I|418||3|T
+Baldwin|US||3
+Baldeopur|101|3|2
+Bheldi|66|4
+Belha Dih|337|5
+Beldha|179|6
+Beldara|24|7
+Belda|502|8
+Baldu|125|9
+Baldhoi|85|10
+Baldhiamal|190|11
+Baldeogarh|345|12
+Baldanu|35|13
+Baldakachhar|652|14
+Baladhan|114|15
+Baladesar|300|16
+Baladbandh|214|17
+Baladevi|39|18
+Baldevpura|292|19
+Bhelda Bara|240|20
+Baladhana|157|21
+Baldaura|29|22
+Baldev Nagla|295|23
+Baldevpura|60|24
+Baldevpura|29|25
+Beldaur|413|26
+Beldarichak|103|27
+Baledihi|426|28
+Baldhi|181|29
+Baldwala|516|30
+Bala Dehra|345|31
+Baldevbas|345|31
+Baldeopura|345|32
+Baldhwa|51|33
+Baldeopura|441|34
+Beldhana|73|35
+Baldeopura|421|36
+Beldhana|315|37
+Balda|442|38
+Baldhan Kalan|571|39
+Baldhan Khurd|571|39
+Baldora|287|40
+Baldevpura|198|41
+Baldiya|198|42
+Baldevpura|442|43
+Baldevpura|442|44
+Baldeopura|351|45
+Baldevsingh ka Pura|307|46
+Balad Kalan|67|47
+Balad Khurd|67|47
+Baldevnagar|344|48
+Baldevwas|312|49
+Baldevgarh|294|50
+Baldidih|417|51
+Beldehra|655|52
+Beldara|121|53
+Beldhal|303|54
+Bheldara|146|55
+Bhaldarpura|481|56
+Belda|481|57
+Beldongri|481|58
+Beldongri Khadan|481|58
+Baldeopur|60|59
+Baldeo Ahir|246|60
+Balduadongri|253|61
+Baldeo Purwa|220|62
+Baldev Purwa|464|63
+Baldi ka Purwa|464|64
+Bhelda|286|65
+Baldhadragarh|78|66
+Belad|293|67
+Bhela Dih|544|68
+Beladoh|479|69
+Baldhana|315|70
+Baldharla|624|71
+Beldaha|624|72
+Baladharmaram|684|73
+Beldih|544|74
+Beldati|587|75
+Baldihri|110|76
+Balad Khurd|303|54
+Balad Buzurg|303|54
+Baldini|302|77
+Beldaha|55|78
+Bhaldehi|315|37
+Beldabahar|107|79
+Bal Dih|624|80
+Baldeo Bakhsh Khera|154|81
+Baldi Khera|92|82
+Baldi Khera|20|83
+Baldeo Bakhsh Khera|20|83
+Baldia|301|84
+Baldi Purwa|47|85
+Baldeopur|47|85
+Baldi Singh|336|86
+Baldi Purwa|336|86
+Baldi Purwa|336|87
+Baldi Lunia|336|87
+Beldaran Purwa|358|88
+Baldi Purwa|233|89
+Baldan Purwa|233|89
+Belduria|76|90
+Baldi Khera|154|91
+Baldi Khera|92|92
+Baldeo Khera|92|92
+Baldana Safipur|301|93
+Baladin Purwa|92|94
+Baldupur|92|94
+Baldeoganj|92|92
+Baldi Purwa|92|94
+Baldipur|700|95
+Baldipur|700|96
+Baldanpur|700|97
+Beldara|65|98
+Baldana|562|99
+Baldana Hirasingh|562|99
+Baldeonagar|47|100
+Baldi Singh|325|101
+Baldan Lodh|233|89
+Baldeo Singh|233|89
+Beldari|1|102
+Baldi|1|103
+Baldepur|132|104
+Baldeogarh|700|95
+Baldi Purwa|248|105
+Baldin Singh|233|106
+Baldeonagar|358|107
+Baldeonagar|463|108
+Baldan Dih|463|108
+Baldan Purwa|463|108
+Baldi Dih|463|108
+Bala Dih|463|108
+Baldeenagar|463|109
+Balda|233|110
+Baldeo Purwa|233|111
+Baldeonagar|463|112
+Beldar Jot|359|113
+Bela Danri|38|114
+Bale Dih|248|115
+Beldandi|38|116
+Bala Diha|461|117
+Bal Dih|337|82
+Baldan Ahir Purwa|319|118
+Beladi|319|119
+Beldait|200|120
+Balediha|319|121
+Belduha Sanichra|634|122
+Beldari Jot|634|122
+Belduha|634|122
+Baldipur|461|123
+Bheladand|337|124
+Baldan Jot|465|125
+Baldeo Jot|465|125
+Beldaripur|634|126
+Beladih|634|126
+Beldoha|634|126
+Beldaripur|231|127
+Beldand|337|128
+Beldanr|231|127
+Bela Domdand|231|129
+Beladar Purwa|231|129
+Beladar|231|129
+Baldiha|360|130
+Beldaria|269|131
+Beldand|269|132
+Beldiha|269|133
+Balda|22|134
+Baladen|597|135
+Beldarah da Suta|180|136
+Bala Dih|348|137
+Baladmung|580|138
+Baldun|188|139
+Balda|211|140
+Balad Budrukh|205|141
+Balad Khurd|205|141
+Bhalad|188|142
+Bhaldi|331|143
+Balda|50|144
+Balda|567|145
+Baldabera|109|146
+Balhada|215|147
+Beldaryadi|205|148
+Baldeotola|84|149
+Beladula|754|150
+Belhadih|754|151
+Beladula|755|152
+Beldih|417|51
+Baldeo Khera|220|153
+Baldi Purwa|47|100
+Baldeopur|47|100
+Baladh|288|154
+Baldoi|288|155
+Baldoa|188|156
+Beldo|394|157
+Baldongar|582|158
+Baldahar|742|159
+Balad|351|160
+Bhaled|143|161
+Baldwara|143|162
+Beldih|417|163
+Baldina|53|164
+Beldihi|656|165
+Balda|525|166
+Bal Dogri|53|167
+Belhadih|754|168
+Beladula|754|169
+Beladula|90|170
+Baldia|59|171
+Beldihi|37|172
+Baldupurwa|336|173
+Baldirampurwa|336|173
+Beladi|494|174
+Baldi|336|86
+Baldeo|336|86
+Baldipurwa|336|175
+Baldipur|325|176
+Baldan Purwa|336|86
+Balde Mahara Purwa|336|86
+Baldi Murao Purwa|92|94
+Baldeo|700|96
+Ballada|734|177
+Belladu|753|178
+Balada|767
+Baldeo Bigha|76|179
+Beldarpura|211|180
+Bheldumra|305|181
+Baladgaon Borda|667|182
+Baldara|23|183
+Beldari Bigha|639|184
+Baldgad|346|185
+Baldiha|66|186
+Baldiha|66|187
+Belda|266|188
+Baldi Gwar|450|189
+Baldiha|269|190
+Baldeo Chak|332|191
+Baldori|450|192
+Baldiha|105|193
+Baldeo Panditwa|105|194
+Baldana|370|195
+Baldiha|46|196
+Baldih|46|197
+Beldari Tola|46|197
+Beldarwa|95|198
+Balda|262|199
+Baldeoganj|60|200
+Beladih|332|201
+Bela Dandi|101|202
+Baldeopur|101|202
+Beldhari Chak|103|203
+Beldar Bigha|406|204
+Beldari Bigha|639|205
+Beldaritola|406|206
+Beldari Bigha|406|206
+Baladeva|407|207
+Beldehri|305|208
+Beldari Bigha|103|209
+Beldari Bigha|459|210
+Beldaritola|459|211
+Beldari|459|212
+Beldaritola|459|212
+Beldaritola|123|213
+Baldev ka Purwa|330|214
+Beldari|152|215
+Beladi|494|216
+Beladhadi|476|217
+Beladamadugu|24|218
+Beladhalli|24|219
+Baladka|494|216
+Baladakallu|219|220
+Belledhal|515|221
+Beldari|123|222
+Beldari|119|223
+Beldaritola|119|223
+Beldari|123|224
+Beladari|761|225
+Beldari Bigha|238|226
+Beldari|238|227
+Beldaritola|238|227
+Beldari|119|228
+Beldaritola|119|229
+Beldaritola|238|230
+Beldaritola|119|231
+Beldaritola|119|232
+Beldaritola|119|228
+Beldaritola|119|233
+Beldaritola|238|176
+Beladih|119|234
+Beldaritola|119|235
+Beldari|119|235
+Beldaritola|119|63
+Beldari|119|236
+Beldih|119|237
+Beldari|152|238
+Beldaritol|152|238
+Beldaritola|152|215
+Beldaritol|152|239
+Beldara|371|240
+Baldeotola|416|241
+Beldaritola|416|242
+Beldaritola|549|243
+Baladare|219|244
+Baladuru|162|245
+Beldona|162|246
+Beldari|71|247
+Beldara|130|248
+Beladih|130|249
+Beldari|550|250
+Beldaritola|372|251
+Baladih|549|243
+Baledibail|276|252
+Beladih|338|253
+Beldar Bigha|238|254
+Beldar Bigha|238|255
+Beldih|238|256
+Beladih|238|257
+Baldiabhasa|504|258
+Beldiha|396|259
+Bheldi|411|260
+Beldiha|790
+Beldiha|396|261
+Beldara Chak|396|262
+Beldartola|94|263
+Baladhari|15|264
+Beldaritola|103|27
+Beldari Bigha|123|265
+Beldari|103|27
+Beldiha|411|266
+Beldartoli|411|267
+Beldartola|411|108
+Baldiagachhi|411|108
+Baldaria|504|258
+Baldiagachhi|411|268
+Baldogachhi|411|269
+Beldiha|550|270
+Beldiha|396|271
+Beldari Bigha|406|272
+Beldanga|397|273
+Beldanga|296|274
+Beldiha|457|275
+Beldanga|457|276
+Beldanga|296|277
+Beldanga|418|278
+Beldanga|296|279
+Beldari|123|280
+Beldhana Chandpur|123|281
+Beldaritola|123|282
+Beldari Bigha|123|281
+Beldari Bigha|123|282
+Beldari Bigha|123|283
+Beldar Bigha|123|283
+Beldari|123|284
+Beldari Bigha|123|284
+Beldari|123|285
+Beldaritola|123|286
+Bela Adam|15|287
+Beladargah|15|287
+Beldari Bigha|123|288
+Baldeota|175|289
+Baldso Purwa|220|290
+Baldeopur|220|291
+Baldeo Purwa|220|291
+Baldeo Purwa|175|292
+Baldeo Purwa|175|293
+Ballada|116|294
+Belladi|279|295
+Baldabari|411|296
+Belduar|555|297
+Baledeori|218|298
+Beldih|446|299
+Baledih|235|300
+Baldewnagar|446|301
+Beldih|446|302
+Beldartoli|618|303
+Baldungri|52|304
+Bheladangal|410|176
+Beldangal|410|305
+Baladih|399|306
+Bhaldam Chatti|447|307
+Beldhowatoli|447|308
+Baldega|395|309
+Beldongri|401|310
+Baldeopur|455|311
+Belda|179|312
+Baldipasi|179|313
+Baldia Nuagaon|555|314
+Beldaritola|119|315
+Balda|549|316
+Beldaradih|235|317
+Beladih|594|318
+Balhedih|235|319
+Beldakar|71|320
+Beldaritola|549|321
+Beldari|549|321
+Beladih|549|322
+Beldih|235|323
+Beldih|235|324
+Beldungri|401|325
+Baladmara|68|326
+Baladbandha|68|327
+Beldih|37|328
+Baldiha|37|329
+Beladula|553|330
+Baldasahi|556|331
+Baldi|325|332
+Beldari|123|333
+Beldari Bigha|123|333

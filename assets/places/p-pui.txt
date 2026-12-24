@@ -1,0 +1,120 @@
+|Kodungallur|Harur|Darak Circle|Nafra EAC|Alibag|Kargil|Chingai|Phullen|Baldeogarh|Peren|Kangvai|Balangir|Reodar|Joshimath|Palam|Nanded|Etmadpur|Chimur|Lakhandur|Raghurajnagar Nagareey|Boniyar|Pahloo|Drabshalla|Kishtwar|Sirohi|Mahasi|Tiruporur|Peda Bayalu|Machh Kund|Makkuva|Barhara|Narkatiaganj|Pach Deuri|Madanpur|Mangalore|Thalassery|Mananthavady|Tirur|Aurangabad|Pakuria|Bhikangaon|Denkanikottai|Arakonam|Kilpennathur|Nemili|Aluva|Kottarakkara|Mettur|Orathanadu|Palayamkottai|Manmangalam|Madurai East|Manapparai|Viralimalai|Ponnamaravathi|Kulithalai|Karaikkudi|Thiruverumbur|Aruppukkottai|Devakottai|Veppur|Ariyalur|Thiruvennainallur|Viluppuram|Kadayanallur|Sankarankoil|Namakkal|Paramathi Velur|Sankarapuram|Hat Gamharia|Kaniha|Bamebari|Ghatgaon|Lahunipara|Debagarh|Naktideul|Bhanjanagar|Athmallik
+Pointe-Noire|CG||7
+Puyang|CN||7
+Fuyang|CN||7
+Puyang|CN||6
+Puyang Chengguanzhen|CN||5
+Fuyu|CN||5
+Pho Yen|VN||5
+Point Cook|AU||4
+Pouytenga|BF||4
+Pointe-Claire|CA||4
+Point Douglas|CA||4
+Poyang|CN||4
+Fuyang|CN||4
+Fuyuan|CN||4
+Fuyu|CN||4
+Puyo|EC||4
+Poitiers|FR||4
+Poissy|FR||4
+Paoy Paet|KH||4
+Point Pedro|LK||4
+Foya Kamara|LR||4
+Poykovskiy|RU||4
+Poinciana|US||4
+Puyallup|US||4
+Poytug'|UZ||4
+Poyya|485|1|3
+Pauini|BR||3
+Fuyun|CN||3
+Fuyong|CN||3
+Poio|ES||3
+Pointe-a-Pitre|GP||3
+Point Fortin|TT||3
+Point Breeze|US||3
+Point Pleasant|US||3
+Poyyapatti|265|2
+Poyom|5|3
+Pointong|6|4
+Poinad|369|5
+Poin|617|6
+Poi|541|7
+Phuaibuang|731|8
+Puiwagarhi|29|9
+Phuitomi|500|10
+Phoipi|575|11
+Puintala|334|12
+Poitra|50|13
+Poiyan|287|14
+Puyani|106|15
+Puyni|121|16
+Poiya|353|17
+Puyardand|587|18
+Puyar|313|19
+Poinua|65|20
+Poinda|65|20
+Phuilonwali|324|21
+Puinpur|596|22
+Puitnag|585|23
+Pui|585|24
+Puiperi|585|24
+Poidara|50|25
+Phuiwaria|336|26
+Puyiluppai|718|27
+Poipalle|734|28
+Poibeda|168|29
+Poipilli|734|28
+Poimala|753|30
+Phuia|305|31
+Poia|105|32
+Poia Girdhar|232|33
+Poia Rup|232|33
+Poay|338|34
+Poidelu|276|35
+Poyanad|289|36
+Poyilur|289|36
+Poyari|289|36
+Poyil|356|37
+Poyilassheri|145|38
+Poiwan|338|39
+Phuiopani|457|40
+Poi|529|41
+Poidoddi|487|42
+Poyyapakkam|720|43
+Poyyanandal|430|44
+Poykainellur|720|45
+Poikadu|251|46
+Puyappalli|472|47
+Poyyanur|70|48
+Poyyundakottai|31|49
+Poiyilan Pacheri|469|50
+Poikkaranpalaiyam|490|51
+Poykkaraippatti|151|52
+Poygaippatti|27|53
+Poyyamani|96|54
+Poyyamamanipatti|96|55
+Poyyamani|490|56
+Poyyalur|434|57
+Poyyakudi|27|58
+Poyyavayal|434|57
+Poyyanaikkulam|436|59
+Poyyamoli|434|60
+Poyinappadi|433|61
+Poyyur|486|62
+Poyyadanallur|486|62
+Poyyarasur|432|63
+Poyyapakkam|432|64
+Poigai|721|65
+Poigaikulam|721|66
+Poyyeripalaiyam|355|67
+Poyyeri|355|68
+Poykkunam|719|69
+Pauinpi|52|70
+Poipal|553|71
+Poipani|179|72
+Puipani|179|73
+Poigaon|37|74
+Poipani|599|75
+Poipani|68|76
+Poitagam|241|77
+Puichandia|553|78

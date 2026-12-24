@@ -1,0 +1,458 @@
+|Mhow|Kundrathur|Wadrafnagar|Lakhimpur|Bahin ST|Sikrai|Sheopur|Gaya Town|Jhadol|Manpur|Shankargarh|Ferrargunj|Kanchanpur|Narsinghgarh|Armori|Tiruchendur|Lunkaransar|Nowshera|Nakur|Satpuli|Lansdowne|Yeldurthy|Talbehat|Shahgarh|Budaun|Bhogaon|Chhibramau|Amritpur|Kannauj|Bharthana|Madhogarh|Auraiya|Rasulabad|Khargapur|Bhanipura|Kadana|Sehore|Bantala|Brahmagiri|Sidhmukh|Reni|Kamrau|Sikri|Ramgarh|Rahuwas|Chirawa|Najibabad|Gyaraspur|Begamganj|Mitrapura|Niwai|Gangapur|Yavatmal|Sardhana|Badgaon|Sarada|Nasirabad|Ramganj Mandi|Banera|Kishangarh Renwal|Kanina|Dhampur|Aonla|Asnawar|Aklera|Jirapur|Khanpur|Chhabra|Chhipabarod|Sarwar|Todaraisingh|Khair|Mawana|Bulandshahr|Gandai|Sahaspur Lohara|Bayana|Joura|Gohad|Murar|Chinour|Buhana|Payal|Khamanon|Iglas|Govardhan|Baddi|Sindhagi|Nawagarh|Firozabad|Etah|Damoh|Tendukheda|Kasganj|Maddur|Ambah|Gormi|Dharoor|Aliganj|Sarmathura|Kaimganj|Farrukhabad|Ramtek|Sepau|Pohri|Sawayajpur|Shahjahanpur|Hardoi|Shivpuri|Ghatigaon|Bamori|Kumbhraj|Maksoodangarh|Sironj|Devaruppula|Sikandra Rao|Shikohabad|Thungaturthy|Bidhuna|Sikandra|Kalpi|Bilhaur|Tirwa|Khaga|Nowgong|Morena|Khandwa|Gulabganj|Raisen|Chhatarpur|Chhatarpur Nagar|Mugalsarai|Pichhore|Khaniyadhana|Jhansi|Hatta|Rajnagar|Maunath Bhanjan|Prithvipur|Mohania|Bhabua|Kochas|Arni|Robertsganj|Bishunpura|Kandi|Madawara|Mainpuri|Karhal|Raipur Karchuliyan|Koraon|Fatehpur|Raniganj|Badlapur|Mariahu|Sirathu|Bhadohi|Meja|Rajatalab|Pindra|Loharu|Bighapur|Lalganj|Kerakat|Chandpur|Laharpur|Mahmudabad|Mahasi|Bhinga|Nawabganj|Sirauli Gauspur|Haidergarh|Maharajganj|Dhoomakot|Maihar|Kashipur|Rae Bareli|Thakurdwara|Gauriganj|Bakshi Ka Talab|Payagpur|Kanth|Bisalpur|Ramsanehighat|Rudauli|Tarabganj|Amethi|Moradabad|Bisauli|Utraula|Tulsipur|Bikapur|Jaisinghpur|Harraiya|Lambhua|Mehnagar|Shahganj|Rudhauli|Ghanghata|Muhammadabad Gohna|Allapur|Phulpur|Pharenda|Mehdawal|Sagri|Gorakhpur|Ghazipur|Kasimabad|Mohammadabad|Murwara Or Katni|Kundam|Badwara|Bara|Mahanpur|Thandla|Bhokardan|Palanpur|Balaghat|Paraswada|Lalbarra|Gurdaspur|Lanji|Tanda|Depalpur|Poundi Uproda|Bhatgaon|Mahasamund|Sandila|Biswan|Sidhauli|Misrikh|Dindori|Pushparajgarh|Kawardha|Mungeli|Amanganj|Kota|Tilda|Masuda|Deoli|Ranka|Makdon|Saraipali|Siana|Shikarpur|Attabira|Bijepur|Ulunda|Bheden|Ramnagar|Koyyuru|Dattirajeru|Gantyada|Laveru|Baniapur|Nagra|Abu Road|Poshina|Bayad|Meghraj|Dungarpur|Danta|Arrah|Suar|Dhanpur|Jaitaran|Amnour|Parbatsar|Ajmer|Haldwani|Mainatanr|Bagaha|Katiya|Andar|Salumbar|Lasadiya|Amber|Hatpiplya|Baheri|Bareilly|Faridpur|Ishupur|Pilibhit|Ballia|Bikramganj|Gurua|Sheikhpura|Yelbarga|Lepakshi|Mangalore|Giriak|Bihar|Asthawan|Sirdala|Akbarpur|Singheshwar|Bejjur|Halsi|Chanan|Kharagpur|Khaira|Thalassery|Mananthavady|Chakarnagar|Benipatti|Vaishali|Dariapur|Paterhi Belsar|Ekangarsarai|Goraul|Mahua|Hilsa|Tajpur|Chandi|Bhusawal|Bollapalle|Pullalacheruvu|Palasi|Mohammdi|Veeraballe|Denkanikottai|Harur|Tallur|Polur|Vembakkam|Vandavasi|Tindivanam|Chengalpattu|Cheyyur|Nilambur|Alathur|Aluva|Chalakkudy|Kuttanad|Avanashi|Karunagappally|Kumarapalayam|Tiruchengode|Kumbakonam|Papanasam|Kudavasal|Gandarvakkottai|Karra|Nawadih|Manoharpur|Sarath|Palojori|Peshrar|Cheranmahadevi|Palayamkottai|Marungapuri|Singampunari|Melur|Musiri|Iluppur|Ponnamaravathi|Thirumayam|Thirumangalam|Sivaganga|Karaikkudi|Tiruvadanai|Tisayanvilai|Sendurai|Panruti|Mohanur|Pethanaickanpalayam|Kalvarayan Hills|Harichandanpur|Turumunga|Kanpur|Sarankul|Bhusan Steel Limited|Barkatha|Islamnagar Aliganj|Tisri|Athmallik
+Memphis|US||6
+Manfalut|EG||5
+Manp'o|KP||5
+Manapparai|27||4
+Mamfe|CM||4
+Mampong|GH||4
+Manfredonia|IT||4
+Mampikony|MG||4
+Manapla|PH||4
+Mamporal|VE||4
+Manpur|211|1|3
+Manappakkam|431|2|3
+Manapakkam|431|2|3
+Manafwa|UG||3
+Mamafubedu|ZA||3
+Manpura|651|3
+Manpur|175|4
+Manpur|609|5
+Manpur|439|6
+Manpur|421|7
+Manpur|238|8
+Manpur|23|9
+Manpur|559|10
+Manpur|651|11
+Manpur|747|10
+Manpur|339|12
+Manpui|112|13
+Manpichhori|86|14
+Manapur|366|15
+Manappad|378|16
+Manapursar|300|17
+Manpur|87|18
+Manpur|72|19
+Manpur|240|20
+Manpur|240|21
+Manapalli|137|22
+Manpura|157|23
+Manpur|73|24
+Manpur Kanchaura|295|25
+Manpur Biku|146|26
+Manpur|471|27
+Manpura|246|28
+Manpur|471|29
+Manphul ka Nagla|249|30
+Manpura|206|31
+Manpur|462|32
+Manpur|464|33
+Manpur Gajain|464|33
+Manpasar|29|34
+Manapursar|280|35
+Manpar|662|36
+Manpura|63|37
+Manpur|553|38
+Manapada|427|39
+Manpura|280|40
+Manpura|345|41
+Manpur|51|42
+Manapuri|312|43
+Manpur|792
+Manpur Dewra|792
+Manpur|345|44
+Manpura|439|45
+Manphura|196|46
+Manpurlal|301|47
+Manpur|12|48
+Manpur|88|49
+Manpur|64|50
+Manpuria|26|51
+Manpur|64|52
+Manpur Thali|72|19
+Manpur|1|53
+Manpuri|136|54
+Manpura|23|55
+Manpura|23|56
+Manpura|351|57
+Manpura|167|58
+Manpura|308|59
+Manpura|208|60
+Manpur|148|61
+Manpur Raja|301|62
+Manpur|322|63
+Manpura|198|64
+Manpura|198|65
+Manpura|86|66
+Manpura|198|67
+Manpura|442|68
+Manpura|442|69
+Manpuria|351|70
+Manpura|26|71
+Manpur|349|72
+Manpur|136|73
+Manpur|294|74
+Manpur|743|75
+Manpur|412|76
+Mannapura|312|77
+Manpur Prathi|131|78
+Manpal ka Pura|131|78
+Manpur Kamra|307|79
+Manpur|224|80
+Manpur|224|81
+Manpura|196|82
+Manpur|153|83
+Manpur|477|84
+Manpur|349|85
+Manpur|139|86
+Manpura|45|87
+Mannapur|302|88
+Manpur|655|89
+Manpur|470|90
+Manpur|250|91
+Manpura|274|92
+Manpura|274|93
+Manpur|612|94
+Mannapur|726|95
+Manpur Rajputi|131|96
+Manpura|307|97
+Mannapuram|686|98
+Manpura|250|99
+Manpur|146|26
+Manpura|440|100
+Manpura|246|101
+Manpur Hari|146|26
+Manpur Sanjan|246|102
+Manapur|481|103
+Manpur|131|78
+Manpur|440|104
+Manpur|57|105
+Manpara|220|106
+Manpur Malkapur|60|107
+Manpur|220|108
+Manpur|57|109
+Manpur|224|110
+Manpur|228|111
+Manpura|228|112
+Manpura|228|113
+Manpur|12|114
+Manpahad|688|115
+Manpur|602|116
+Manphul|470|117
+Manapuram Tanda|675|118
+Mana Purwa|462|119
+Manpur|464|120
+Manpur|206|121
+Manpur|186|122
+Manna Purwa|471|123
+Manpur|245|124
+Manpura|286|125
+Manphul ka Pura|131|96
+Manpur|131|126
+Manpura|253|127
+Manpur|12|128
+Manpur|88|129
+Manpura|286|130
+Manpura|286|131
+Manapur|566|132
+Manpura|57|133
+Manpur|57|133
+Manpura|57|134
+Manpur|197|135
+Manpura|274|136
+Manpur|286|137
+Manpur|466|138
+Manpura|728|139
+Manposar|728|139
+Manpur|544|140
+Manpur|544|141
+Manpura|76|142
+Manpur|1|143
+Manpur|624|144
+Manpur|458|145
+Manpura|458|146
+Manpura|157|147
+Manpur|146|148
+Manpur|146|149
+Manpur|78|150
+Manpur|348|151
+Manpur|245|152
+Manpur|97|153
+Manapur|200|154
+Mampur|200|154
+Manapuri|200|155
+Manapur|200|155
+Manpur Gaura|558|156
+Manapur|467|157
+Manpur|348|158
+Manapur|13|159
+Manapur|13|160
+Manfara|306|161
+Mana Pura|200|155
+Manpur|20|162
+Manpur|92|163
+Mampur|200|164
+Manpur|301|47
+Manpur|301|165
+Manpur|47|166
+Manpur|47|167
+Manpur|336|168
+Man Purwa|336|168
+Man Purwa|358|169
+Manpur|325|170
+Manpura|325|170
+Manpur|325|171
+Manpur|325|172
+Manpur|92|173
+Mannapani|240|174
+Manpur|65|175
+Manpur|452|176
+Manpur|92|177
+Manpur Khurd|92|173
+Manpur Kalan|92|173
+Manpur Sabit|132|178
+Manpur Datram|132|178
+Manapur|700|179
+Manpur|154|180
+Man Purwa|336|181
+Manpur Muzaffarpur|132|182
+Manpur Marauri|101|183
+Manpur Jalalpur|101|183
+Manpur|325|184
+Manapur|248|185
+Manpur|248|185
+Manna Purwa|233|186
+Mana Patti|700|187
+Manpur|132|188
+Manpur|295|189
+Manapar Bahera|463|190
+Manpur|463|191
+Manapur|248|192
+Mana Patti|38|193
+Mampur|248|192
+Manapur|38|193
+Manpur|319|194
+Mampur|38|195
+Manpur|337|196
+Manapur|38|195
+Manpur|200|197
+Man Patti|319|198
+Manpur|634|199
+Manpur|466|200
+Mampur|461|201
+Manpur|337|202
+Manapar|465|203
+Manpur|634|204
+Manpur|337|205
+Manpura|231|206
+Mamapar|231|206
+Manpur|236|207
+Mampur|236|208
+Manpur|236|209
+Manpur|543|210
+Menpathari|210|211
+Manpur|543|212
+Manpur|348|213
+Manpar|180|214
+Manpur|180|214
+Manpur|199|215
+Manapur|362|216
+Manpur|331|217
+Manpur|335|218
+Manpurtola|335|218
+Manpur|335|219
+Manpur|335|220
+Manepur|226|221
+Manpur|335|222
+Manpur|215|223
+Manpura|211|224
+Manpur|392|225
+Manpasar|755|226
+Manpuri|417|227
+Manpur|417|227
+Menapur|220|228
+Manpur|220|228
+Manpur|47|229
+Man Purwa|47|229
+Manpara Khurd|47|230
+Manpara|47|230
+Manpur|47|230
+Menapur|47|229
+Manpur|47|231
+Manpur|400|232
+Manpur|582|233
+Manpur|412|234
+Mamapur|325|170
+Manpur|325|152
+Manpur|657|235
+Manpura|107|236
+Manpur|299|237
+Manpahari|299|237
+Manpur|89|238
+Manpura|351|239
+Manpur|26|240
+Manpur|458|241
+Manpura|21|242
+Manpali|417|243
+Manpur|294|244
+Manpur|294|245
+Manpur Narayanpur|132|188
+Manpur|82|223
+Manapara|534|246
+Manpur|534|247
+Manpur|635|248
+Manpur|534|249
+Manapur|325|152
+Mampur|325|250
+Manpur|325|250
+Manpur Sahewa|92|177
+Mampa|734|251
+Manpur|46|173
+Manapuram|377|252
+Manapuram|377|253
+Mannapeta|40|254
+Manpur|66|255
+Manpur|66|256
+Manpur|50|257
+Mama Pi Pli|74|258
+Manpura|663|259
+Manpur|663|260
+Manpur|258|261
+Manpur|331|262
+Manpur|305|263
+Manpur Shimali|82|264
+Menpur|409|265
+Manpura|109|266
+Manpur|66|267
+Manpura|125|268
+Manpura Danri|351|269
+Manpur Uttar|124|270
+Manpur Purab|124|270
+Manpur Pachham|124|270
+Manpur|105|271
+Manpur|105|272
+Manpur|232|273
+Manpur Pateji|46|274
+Manpura|23|275
+Manpur|23|275
+Manpura|23|276
+Manpura|208|277
+Mana Piplio|268|278
+Manpur|322|279
+Manpuria Dalel|322|280
+Manpur|322|280
+Manpur Chakatia|322|280
+Manpur|322|281
+Man Pursauli|66|282
+Manpur|101|283
+Manpur Tilok Singh|322|281
+Manpur Hatwa|101|283
+Manpur|332|284
+Manpura|101|183
+Manpur|101|183
+Manpur|76|285
+Manpur|238|286
+Manpur|459|287
+Manpur ka Purwa|65
+Manpur|779
+Mannapur|415|288
+Manepalle|758|289
+Manapital|276|290
+Manpur|123|291
+Manpur|123|292
+Manpur|123|293
+Manpur|238|152
+Manpur|119|294
+Meanpur|119|295
+Manpur|372|296
+Manepalli|707|297
+Manpur|416|298
+Manpur|416|299
+Manpur|130|300
+Manpur|549|120
+Manpur|549|301
+Menapram|289|302
+Menappuram|356|303
+Manpur|249|304
+Manpur|206|31
+Manpaur|152|305
+Manpura|15|306
+Manpur|66|307
+Manpur|15|163
+Manpura|15|308
+Manpur|123|309
+Manpura|15|310
+Manpur|15|311
+Manpurwa|123|312
+Manpura|69|313
+Manpur|123|314
+Manpur|205|315
+Mannepallepadu|752|316
+Manepalle|98|317
+Manpura|373|318
+Manpur|60|107
+Manepara|175|319
+Manna Purwa|220|108
+Menpalavandlapallle|736|320
+Manapalli|487|321
+Mampatti|265|322
+Mannepalle|98|323
+Manappakkam|430|324
+Manapakkam|430|325
+Mampattu|430|326
+Mampakkam|432|327
+Manappakkam|718|328
+Manapakkam|718|329
+Mampuzha|145|330
+Mannapadam|357|331
+Mannapra|357|331
+Mampira|251|332
+Mampra|485|333
+Mampalakari|347|334
+Manappalaiyam|629|335
+Manappalli Takku|472|336
+Manappalli Vadakku|472|336
+Mampalaiyam|355|337
+Mampalaiyam|355|338
+Manpachchapalaiyam|355|338
+Manappadaividu|31|339
+Manappadugai|31|340
+Manapparavai|437|341
+Manappatti|96|342
+Manpur|618|343
+Manpur|446|344
+Manpur|52|345
+Manapur|557|346
+Manpur|557|347
+Manhepat|399|348
+Manaparanallur|469|349
+Manappadaividu|469|350
+Manpanjampatti|27|351
+Manappatti|434|352
+Manappachcheri|151|353
+Manappatti|151|353
+Mampatti|434|352
+Manappalaiyam|27|354
+Mampatti|96|355
+Manappatti|96|356
+Mamapatti|96|357
+Manappatti|96|357
+Manappatti|151|358
+Manappatti|434|359
+Manappatti|434|360
+Manappingai|83|361
+Manapuram|469|362
+Manappattur|486|363
+Manappakkam|433|364
+Manappattu|772
+Manappalli|355|365
+Mamparagundam|70|366
+Manparchi|719|367
+Manapur|179|368
+Manpur|179|369
+Manapur|277|370
+Manpur|555|371
+Manpur|263|372
+Manpur|218|373
+Manpur|549|374
+Manpur|235|375
+Manpur|553|376

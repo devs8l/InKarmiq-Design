@@ -1,0 +1,386 @@
+|Barsur|Govardhan|Nakodar|Raghogarh|Jaisalmer|Barsoi|Barshitakli|Bikaner|Jaisinghpur|Harrai|Mandla|Garu|Kolebira|Barsahi|Nising ST|Barrackpur II|Gaighata|Lar|Nilokheri|Nakur|Rampur Maniharan|Satpuli|Lansdowne|Murud|Ambala|Takha|Konch|Gudha Malani|Bhuntar|Chhendipada|Bali Chowki|Fatehpur Pundri|Dadri|Karsog|Drugmulla|Chhatri|Ani|Nither|Kotgarh|Taklech|Kotkhai|Rohru|Pachhad|Naraingarh|Ladwa|Radaur|Chaupal|Dadahu|Udaipura|Sagar|Begamganj|Kesli|Deori|Gharaunda|Shamli|Baghpat|Betul|Ashti|Tiosa|Narkhed|Hameergarh|Jansath|Mehrauli|Sangla|Dehradun|Aonla|Khanpur|Mulchera|Etapalli|Chirawa|Surajgarh|Indergarh|Patiala|Patran|Manwath|Chamkaur Sahib|Morinda|Kharar|Jind|Bawani Khera|Bharatpur|Baloda Bazar|Lawan|Dondi|Nagri|Loha|Ardhapur|Mukhed|Jalesar|Wardha|Sahawar|Chhapara|Kurawali|Mauda|Sawayajpur|Kolaras|Sasni|Sikandra Rao|Kasganj|Auraiya|Orai|Handia|Palera|Bada Malhera|Lalganj|Mugalsarai|Seoni Malwa|Kasimabad|Ghazipur|Zamania|Robertsganj|Dhurki|Tahrauli|Sawali|Bindki|Atarra|Fatehpur|Mohammad Ganj|Bishrampur|Khaniyadhana|Chanderi|Jawa|Gurh|Rampur Naikin|Majhauli|Gopadbanas|Sarai|Patti|Badlapur|Mariahu|Amanganj|Rajatalab|Marihan|Ghorawal|Meja|Jaunpur|Mohanlalganj|Badli|Biswan|Colonelganj|Seoni|Maharajganj|Ramsanehighat|Baldirai|Bisalpur|Dalmau|Musafirkhana|Sohawal|Tarabganj|Amethi|Balrampur|Khansahib|Manjhanpur|Syalde|Mankapur|Utraula|Lambhua|Harraiya|Tanda|Akbarpur|Jalalpur|Basti|Muhammadabad Gohna|Sahjanwa|Khajni|Nizamabad|Gorakhpur|Gola|Kaptanganj|Doda|Mohalla|Gurdaspur|Raniganj|Pathankot|Karchhana|Kushalgarh|Dharkalan|Nurpur|Dindori|Alewa|Khatauli|Marwar Junction|Kasrawad|Basna|Sandila|Sidhauli|Jalandhar I|Phillaur|Pangi|Ambagarh|Dongargaon|Dondi Luhara|Bajag|Pushparajgarh|Kangra|Dhira|Nalagarh|Balh|Rewalsar|Chaubatta Khal|Rudraprayag|Rikhanikhal|Shikarpur|Ukhimath|Burla|Gaisilet|Ramnagar|Salon|Paderu|Chhindgarh|Narsinghgarh|Udainagar|Jothari|Fatepura|Almora|Ranikhet|Parbatsar|Someshwar|Asind|Kasya|Nautan|Darauli|Mairwa|Lasadiya|Pati|Budaun|Dhule|Faridpur|Rasra|Bansdih|Sikanderpur|Tikari|Dinara|Kochas|Ballia|Shahpur|Behea|Nawanagar|Piro|Jagdishpur|Maudaha|Ariari|Koppa|Tan Kuppa|Barachatti|Sirdala|Hazaribag|Andhratharhi|Madhepur|Singhia|Surajgarha|Piriyapatna|Simri Bakhtiarpur|Saur Bazar|Tetiha Bambor|Sonbarsa|Parbatta|Misrikh|Dumaria|Guraru|Dhuraiya|Falka|Boarijor|Purnia East|Mandro|Ekangarsarai|Nalhati I|Rampurhat I|Bilgram|Gania|Dasapalla|Jagannath Prasad|Namkum|Khunti|Sonahatu|Peterwar|Erki Tamar II|Sarath|Kisko|Sasan|Kuchai|Sonua|Kharsawan|Chandil|Lahunipara|Khamar|Parajang|Bantala|Kanpur|Sarankul|Dhanwar|Kusheshwar Asthan|Pirtanr|Bengabad|Reamal|Phiringia|Barsar|Burdwan II|Lolab
+Brasilia|BR||7
+Brest|BY||6
+Barshi|44||5||बर्शि
+Barasat|505||5
+Brasilandia|BR||5
+Brest|FR||5
+Beersheba|IL||5
+Brescia|IT||5
+Brasov|RO||5
+Berasia|304||4||बेरासिया
+Brasschaat|BE||4
+Beersel|BE||4
+Barras|BR||4
+Brasilia de Minas|BR||4
+Bras|BR||4
+Brasileia|BR||4
+Brasil Novo|BR||4
+Bressuire|FR||4
+Bearsden|GB||4
+Berastagi|ID||4
+Bresso|IT||4
+Baras|PH||4
+Berestyn|UA||4
+Berestovskyi|UA||4
+Barstow|US||4
+Barstow Heights|US||4
+Barsur|591|1|3
+Barsana|139|2|3
+Barasat I|505||3|T
+Beerse|BE||3
+Brasilandia de Minas|BR||3
+Brasnorte|BR||3
+Bressanone|IT||3
+Bara Sidhpur|193|3|2
+Bharsula|228|4
+Bersiala|207|5
+Barsoi|411|6
+Barsi Takli|350|7
+Barsinghsar|300|8
+Barsinghpur|38|9
+Bar Salaiya|285|10
+Barra Sagar|142|11
+Baresanr|398|12
+Barasloia|395|13
+Barasahi|138|14
+Baras|181|15
+Barasat|505|16
+Barasat|505|17
+Barsu|640|18
+Barsalu|181|19
+Barsi|72|20
+Barsa|72|21
+Barsuri|240|22
+Barswar|240|23
+Barsiv|369|24
+Bersan|344|25
+Barsera|249|26
+Barsesi|206|27
+Barsan|321|28
+Barsat|228|4
+Barshaini|163|29
+Barasahi|553|30
+Bara Seri|143|31
+Barsana|607|32
+Barsana|668|33
+Barsoli|143|34
+Barsandot|641|35
+Barsag|143|36
+Bhares|163|37
+Bara Sharshah|163|38
+Barhasa|53|39
+Barshol|53|40
+Barsari|53|41
+Beraseli|53|42
+Barasara|51|43
+Bares|51|43
+Barsu Majra|344|44
+Barsami|161|45
+Barsan|638|46
+Baras|53|47
+Baras ka Dhala|51|48
+Bersala|88|49
+Bersala|73|50
+Bersala|88|51
+Bersala|73|52
+Bersala|73|53
+Barsat|181|54
+Bharsi|699|55
+Barsia|561|56
+Barsali|315|57
+Bharasvada|9|58
+Bharaswadi|479|59
+Bharsingi|481|60
+Barsoliya|308|61
+Bera Asa|129|62
+Bera Sadat|129|62
+Ber Sarai|508|63
+Barsering|174|64
+Barasi|569|65
+Bara Sirsa|322|66
+Barser Sikandarpur|322|66
+Baresi|198|67
+Baraswada|366|68
+Barsewada|366|69
+Barsaro ki Dhani|196|70
+Barsari ka Bas|196|71
+Bharsula|270|72
+Barsat|104|73
+Bras|104|74
+Bharaswada|106|75
+Barsalpur|75|76
+Bara Samana|75|77
+Bara Sartanpur|75|76
+Barsalpur|521|78
+Barsola|195|79
+Barsi|306|80
+Barso|312|81
+Bharsela|652|82
+Bharsela|652|83
+Barsatola|653|84
+Bharsionadih|393|85
+Baraswada|121|86
+Barasgaon|121|87
+Baraswadi|121|88
+Bara Shamspur|250|89
+Barha Sonegaon|9|90
+Barsaunda|612|91
+Barsala|62|92
+Bareshwar Nath|146|93
+Barsi|481|94
+Barsuia|220|95
+Berasiya|57|96
+Barsai|602|97
+Barsamai|602|98
+Barsoli|602|98
+Bharsaulijangal|612|99
+Bharsoli|612|99
+Bharsain|462|100
+Bharsunda|206|27
+Barsar|206|101
+Baresta Kalan|348|102
+Baresta Khurd|348|102
+Barsana|29|103
+Barsat|286|104
+Barsawan|337|105
+Barsala|779
+Bharsaria|566|106
+Barasel|216|107
+Baresar Khas|236|108
+Barsara|236|109
+Baresar|236|110
+Bharsahi|624|111
+Barsoti|458|112
+Barsa|197|113
+Barsagarh|587|114
+Bharsa|245|115
+Barsanda Khurd|330|116
+Barsanda Buzurg|330|116
+Bharsawan|245|117
+Bara Silatola|110|118
+Barsila|110|119
+Bharsula|57|120
+Barasia|542|121
+Barsaina|78|122
+Barsaita|78|123
+Barsajoha|55|124
+Baresar|55|124
+Barseni|55|125
+Barseni|55|126
+Bharseri|622|127
+Barsara|245|117
+Barra Sarai|97|128
+Barsara|200|129
+Barsathi|200|130
+Bharsat|200|130
+Barsobha|107|131
+Barasta|13|132
+Barsaita|135|133
+Barsota|624|134
+Barsot|624|134
+Bharsera|622|127
+Barsetha|348|135
+Bharsawan|200|136
+Bharsawa|154|137
+Barsa|606|138
+Barsaitpur|92|105
+Bara Singha|47|139
+Baresar|236|108
+Bharsanda|233|140
+Barsala|62|141
+Barsingh Khera|92|142
+Barsari|325|143
+Barsari Chob Singh Purwa|92|142
+Barsanwan|38|144
+Brasin|38|144
+Barsi Bale|101|145
+Baras|92|146
+Bharsana|92|146
+Barsinda|700|147
+Baresarpur|248|148
+Barsendi|248|148
+Barsara|233|149
+Barseri Purwa|233|149
+Barsara Mafi|700|150
+Barsahia|463|151
+Bras|584|152
+Bharsawan|558|153
+Bharsoli|346|154
+Bersal|346|154
+Barsania Lakhpat Rai|233|155
+Barasa Ahir|233|155
+Barsania|233|155
+Barhasai|463|156
+Bharhsara|38|144
+Barsuma|38|9
+Barasan|38|157
+Bharsari|38|157
+Barsanda|38|157
+Barsawan|319|158
+Barsaon|461|159
+Bharsare|38|9
+Bharsari|461|159
+Barsanwan|461|160
+Bharsar|461|160
+Barsait|461|161
+Barsaon|319|162
+Baraswan|466|163
+Barsiha|231|164
+Bharsanr|231|164
+Bharsi|231|165
+Barsara Khalsa|337|166
+Barsara Aima|337|166
+Barsait|231|167
+Bharsara|231|168
+Bharsi Buzurg|231|168
+Bharsi Khurd|231|168
+Barsaini|231|167
+Bharsand|360|169
+Bharsand Narain|360|169
+Barsal|581|170
+Barasil|581|170
+Barshalo|581|171
+Barsola|226|172
+Barsanda|97|173
+Barsun|523|174
+Barswal|348|175
+Barsala|326|176
+Barsudal|523|177
+Barswala|188|178
+Barhaspur|142|11
+Barsinghatola|400|179
+Barsan|195|180
+Barsu|129|181
+Barsan|109|182
+Barsalai|529|183
+Bare Sajapali|417|184
+Barsara|220|185
+Barsapur|47|186
+Barsal|193|187
+Bhar Singhpura|193|188
+Barsal|288|189
+Bharsena|747|190
+Barsantola|84|191
+Barsutola|653|192
+Barsingha|400|179
+Barsod|400|193
+Barsodh|582|194
+Barsawalkar|188|195
+Barsola|188|196
+Bersan|45|197
+Barsu|143|198
+Barsawan|143|199
+Barsu|240|200
+Barsori|527|201
+Barsunda|240|22
+Barsu|240|202
+Barasu|294|203
+Barasu|527|204
+Bare Singhari|68|205
+Barsahajbahal|534|206
+Bharsawan|325|207
+Bharas Rae Purwa|92|208
+Barsingi|734|209
+Barsipara|658|210
+Barsiras|658|210
+Berasia|86|211
+Barsawra|268|212
+Barsawara|258|213
+Bar Sulera|409|214
+Barsimi|346|215
+Barsila|346|216
+Barsima|346|215
+Bharsia|125|217
+Barsil|346|218
+Barasni|308|219
+Bharsandwa|360|220
+Barsatpur|360|220
+Bara Shikuara|46|221
+Bharsanda|46|222
+Baraso|46|223
+Beras|23|224
+Barsi|451|225
+Barsua|295|226
+Barsula|262|227
+Barsia|322|228
+Barsandi|332|229
+Barsanri|332|230
+Barsandi|332|231
+Barsari|332|230
+Barsiwan|238|232
+Bharsara|76|233
+Bharsara|76|234
+Bharsaunta|332|235
+Barsaun|305|236
+Bharsanda|305|237
+Barasath|407|238
+Bharsar|305|239
+Bharsara|305|240
+Bharsawan|223|241
+Barsa|459|242
+Barsige|284|243
+Barsauna|238|244
+Barsiwan|238|244
+Barsuddi|238|245
+Barsot|119|246
+Bharsanda|119|246
+Barasi|218|247
+Barsam|152|248
+Barsham|152|249
+Bharson|69|250
+Bara Singarpur|416|251
+Barse Koppal|127|252
+Barse|127|252
+Barsam|71|253
+Barsam|71|254
+Barsunda|130|255
+Bara Singhia|71|256
+Barsam|71|256
+Bharson|413|257
+Barsindhia|47|258
+Barsatia|238|259
+Barsohada|238|260
+Barsar|550|261
+Bharsia|411|262
+Bara Simra|396|263
+Bara Sripur|396|263
+Barsauni|94|264
+Bara Salibandha|456|265
+Barsiawan|123|266
+Barsar|296|267
+Barasal|296|268
+Barhas|220|269
+Barasiliga|555|270
+Barasahi|555|271
+Barsahi|241|272
+Barsa|81|85
+Barsidagtoli|81|273
+Bar Sarle|618|274
+Barsaldih|81|275
+Barasinghatoli|446|276
+Bharsudih|618|277
+Barasol|557|278
+Barasakuwa|399|279
+Barsapali|68|280
+Bara Segoi|455|281
+Berasai|52|282
+Bara Supaisai|455|283
+Barsira|455|284
+Barsua|37|285
+Barsada|553|286
+Barasai|263|287
+Bera Sasan|553|288
+Barasingha|277|289
+Barasa|277|289
+Barsahi|555|290
+Barsinghi Kalan|235|291
+Barsinghi Khurd|235|291
+Barsanda|273|292
+Barasingha|235|293
+Barasuli|235|294
+Bara Simloi|599|295
+Barasai|402|296
+Barsar|222|297
+Barsul|323|298
+Barsandot|641|299

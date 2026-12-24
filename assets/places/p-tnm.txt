@@ -1,0 +1,30 @@
+|Thana Mandi|Darhal|Niwas|Satari|Derapur|Punalur|Darsi|Rajgarh|Chanakya Puri|Mat|Garhwa|Akbarpur|Kartala|Chengalpattu|Ponduru|Almora|Maddur|Lunawada|Naidupet|Kalasapakkam|Perur|Uthukuli|Udayarpalayam|Thirukkuvalai|Orathanadu|Thiruppathur|Vikravandi|Thiruvennainallur|Sivagiri
+Thanna Mandi|87|1|3
+Thannamang|87|2
+Than Amgaon|142|3
+Tanem|577|4
+Thenamau|464|5
+Thenmala|472|6
+Tanamchintala|98|7
+Thanmathoi|280|8
+Teen Murti|514|9
+Thana Amarsingh|139|10
+Tenmatali|458|11
+Tanna Manna|461|12
+Tenmanbhauna|392|13
+Tenmelpakkam|718|14
+Tanem|40|15
+Thana Matena|346|16
+Tanameladoddi|140|17
+Thana Mota|662|18
+Tannamala|759|19
+Ten Madimangalam|430|20
+Tennamanallur|279|21
+Tenmugakangayampalaiyam|629|22
+Tennamanallur|486|23
+Tenmarudur|380|24
+Tennamanadu|31|25
+Tenmavilipatti|434|26
+Tennamadevi|432|27
+Tenmangalam|432|28
+Tenmalai|721|29

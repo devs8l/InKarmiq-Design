@@ -1,0 +1,128 @@
+|Rajpura|Rup Nagar|Labpur|Phulambri|Upleta|Basanti|Shahabad|Amritpur|Bharthana|Mandalgarh|Chachyot|Sidhmukh|Bagshad|Karsog|Kumarsain|Theog|Deha|Raipur Rani|Naraingarh|Pajhota|Dadahu|Renuka|Chhachhrauli|Haripurdhar|Bijnor|Laksar|Begamganj|Babulgaon|Dhuri|Sengaon|Nabha|Dirba|Sunam|Patiala|Bulandshahr|Kalburgi|Arang|Chandur|Garidepally|Naraini|Rajakhera|Khategaon|Bhatkuli|Chandurbazar|Akola|Khairlanji|Sakoli|Churhat|Rampur Baghelan|Kerakat|Najibabad|Biswan|Nawabganj|Dhanaura|Colonelganj|Kunda|Tarabganj|Gunnaur|Gonda|Utraula|Keegam|Shopian|Kulgam|Anantnag|Sahjanwa|Kakira|Dantiwada|Chandvad|Daulatpur Chowk|Deori|Saluni|Churah|Chamba|Dhira|Sunni|Devipatnam|Rudauli|Koyyuru|G Madugula|Gunupur|Konta|Nasriganj|Pachore|Dewas|Banswara|Arrah|Jalali|Amnour|Jainti|Budaun|Baheri|Shahade|Simri|Nabinagar|Chhatarpur|Devanahalli|Pombhurna|Shivaji Nagar|Piriyapatna|Bidhuna|Guraru|Goradih|Markapur|Kanigiri|Porumamilla|Kondapuram|Rompicherla|Khunti|Kamdara|Gora Bauram|Jujomura|Ganoda
+Genoa|IT||6
+Ganaur|43||4
+Ganh Hao|VN||4
+Ghanaur|104|1|3
+Ghanaula|75|2|2
+Ganutia|296|3
+Ganori|480|4
+Ganod|85|5
+Genokhali|501|6
+Ghanu Nagla|220|7
+Ganua|246|8
+Ganu ka Nagla|249|9
+Ghenoli|308|10
+Ganoi|143|11
+Ghanau|280|12
+Ghanoti|143|13
+Gano|143|14
+Ganeog|53|15
+Ganori|53|16
+Ganog|53|17
+Ganoli|516|18
+Ghanauli|344|19
+Ganoh|51|20
+Ganu|51|21
+Ganog|51|22
+Ganauli|638|23
+Ganaula|638|23
+Ganoli|51|24
+Ghanuwala|301|25
+Ganauli|531|26
+Genhuras|88|27
+Ganori|1|28
+Ghanauri Khurd|67|29
+Ghanaur Kalan|67|29
+Ghanaur Khurd|67|29
+Ghanodi|363|30
+Ghanurki|104|31
+Ghanaur Rajputan|67|32
+Ghanaur Jattan|67|33
+Ganaur|104|34
+Ghanauri Khera|104|1
+Ganaura Shaikh|294|35
+Ganaura|294|35
+Gannunayik Tanda|229|36
+Ganaud|89|37
+Ganugapalli|122|38
+Ganugabanda|675|39
+Ganaura Khera|330|40
+Ghanopura|440|41
+Ganora|268|42
+Ganoja|479|43
+Ganori|479|43
+Ganoja|479|44
+Ganori|350|45
+Gannutola|335|46
+Ghanor Tuyapar|335|46
+Ghanor|779
+Ghannod|313|47
+Ganaur|55|48
+Ganaochi|65|49
+Ganauli|200|50
+Ganaura|301|51
+Ganuanpur|47|52
+Ganaura|325|53
+Ganaura|562|54
+Ganaulia|233|55
+Ganau ka Purwa|97|56
+Ghanaulia|233|57
+Ganupura|702|58
+Ganoaulia|233|59
+Gannu Dih|463|60
+Ganaupur|621|61
+Ganaupur|621|62
+Ganau Soragom|596|63
+Ganur|340|64
+Ganauri|231|65
+Ganor|288|66
+Ganodra|331|67
+Ganur|482|68
+Ganun|444|69
+Gannutola|365|70
+Ganua|288|71
+Ganod|288|72
+Ganotha|288|73
+Ghanun|188|74
+Ghanor|783
+Ganu Mazra|75|2
+Ganun|53|75
+Ganugulagondi|734|76
+Ganauli|248|77
+Ganugulu|734|78
+Ganugurolu|734|79
+Ganulanka|404|80
+Ganugulava|658|81
+Ganauri Bigha|76|82
+Genhukheri|86|83
+Ghanoria|268|84
+Ganau|326|85
+Ganauli|305|86
+Ganoli|346|87
+Ganaura|66|88
+Ganoh|346|89
+Ganaura|295|90
+Ganu Nagla|322|91
+Ganora|370|92
+Ganauli|407|93
+Ganoritoli|338|94
+Ganu|338|94
+Ghanudih|110|95
+Genur|329|96
+Ghanoti|587|97
+Ganauli|69|98
+Ganur|127|99
+Ganunpur|462|100
+Ganauritilha|238|101
+Ganaura|314|102
+Ganugapenta|98|103
+Ganugapenta|98|104
+Ganugapenta|278|105
+Ganugapenta|118|106
+Ganugachinta|281|107
+Ganeor|618|108
+Ghanuwantoli|447|109
+Ganauni|273|110
+Ghenupali|68|111
+Ganoda|326|112
+Ghanauri|67|29

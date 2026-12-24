@@ -1,0 +1,221 @@
+|Bibinagar|Penchicalpet|Bibipet|Lonar|Bhanjanagar|Indri|Jhunjhunun|Dudhan Sadhan|Thanesar|Budaun|Chhibramau|Kakatpur|Pehowa|Tapukara|Bhadra|Naraingarh|Kotkasim|Jagadhri|Ronhat|Chaksu|Kairana|Deoband|Maur|Bathinda|Patiala|Rajpura|Nilanga|Jind|Kalher|Hingna|Mat|Jaswantnagar|Farrukhabad|Shahjahanpur|Chachaura|Sikandra|Bhognipur|Etah|Maudaha|Gaurihar|Nizamabad|Sadar|Chunar|Dharni|Jakhania|Maunath Bhanjan|Chikhaldara|Mohammadabad|Ballia|Haidernagar|Yadagirigutta|Chivemla|Fatehpur|Patti|Badlapur|Jaunpur|Shahganj|Lakhnadon|Sirathu|Handia|Aurai|Mirzapur|Machhlishahr|Sarojani Nagar|Purwa|Kerakat|Bijnor|Mahmudabad|Bahraich|Kaiserganj|Payagpur|Jamunaha|Ikauna|Bakshi Ka Talab|Mohanlalganj|Haidergarh|Naugawan Sadat|Rae Bareli|Maharajganj|Sindhagi|Colonelganj|Kalamnuri|Pusad|Gunnaur|Kanth|Kunda|Bilsi|Utraula|Mankapur|Sohawal|Faizabad|Jaisinghpur|Bikapur|Bhiti|Lalganj|Kadipur|Lambhua|Tanda|Jalalpur|Phulpur|Mehnagar|Muhammadabad Gohna|Sagri|Gola|Ghosi|Madhuban|Belthara Road|Ramban|Nagseni|Samba|Sawer|Ghansaur|Keolari|Muzaffarnagar|Tirora|Sakoli|Kapurthala|Sandila|Lakhimpur|Sidhauli|Kharar|Rishikesh|Anupshahr|Nanpara|Ramnagar|Nawabganj|Salon|Sirauli Gauspur|Rudauli|Tiloi|Bayad|Udwant Nagar|Haspura|Garkha|Bagaha|Dhaulchhina|Bhanoli|Bilaspur|Bareilly|Aonla|Tilhar|Kalinagar|Paliganj|Rajpur|Rafiganj|Ariari|Bibhutpur|Nawada|Sulya|Alur|Misrikh|Bharthana|Bidhuna|Auraiya|Korpana|Narpatganj|Terhagachh|Dinapur Cum Khagaul|Masaurhi|Fatwah|Kako|Paterhi Belsar|Bidupur|Rahui|Mohammdi|Mitauli|Atlur|Tarasingi|Barachatti|Hat Gamharia|Azamgarh
+Beibei|CN||5
+Bibirevo|RU||5
+Bibir Hat|BD||4
+Bieby|CI||4
+Biebrich|DE||4
+Biberach an der Riss|DE||4
+Biba|EG||4
+Bibiani|GH||4
+Bibai|JP||4
+Byblos|LB||4
+Bayburt|TR||4
+Bibinagar|694|1|3
+Baibli|CI||3
+Bibo|CN||3
+Baybay|PH||3
+Bibra|707|2
+Bibipet|685|3
+Bibi|293|4
+Baibali|241|5
+Bibipur|181|6
+Bibipur Jatan|181|6
+Bibasar|196|7
+Bibipur|104|8
+Bibipur|161|9
+Bibipur|295|10
+Bibipur|471|11
+Bibhutipur|427|12
+Bibipur Kalan|161|13
+Bibipur|345|14
+Bibipur|460|15
+Bibipur|344|16
+Bibi Rani|345|17
+Bibipur|638|18
+Bhib|51|19
+Bibi ka Barh|208|20
+Bibipur Jalalpur|699|21
+Bibipur|72|22
+Bhai Bakhtawar|310|23
+Bibiwala|310|24
+Bibipur|104|25
+Bibipur|104|26
+Bibral|367|27
+Bibipur|195|28
+Bibipet|678|29
+Bibi|481|30
+Bibawali|139|31
+Bibamau|249|32
+Bibia Jalalpur|471|11
+Bibipur|246|33
+Bibipur|60|34
+Bibakheri|228|35
+Bibanpur|464|36
+Bibapur|464|37
+Bibipur|250|38
+Bibhuni|223|39
+Bibona|286|40
+Bibiyapur|286|40
+Bibipur|337|41
+Bibiaon|13|42
+Bibipokhar|135|43
+Bibamal|479|44
+Bibipur|236|45
+Bibipur Udhran|466|46
+Biba|479|47
+Bibipur|236|48
+Bibipur|332|49
+Bhai Bigha|110|50
+Bibkhed|293|4
+Bibinagaram|694|51
+Bibigudem|675|52
+Bibipur|245|53
+Bibiapur|97|54
+Bibipur|97|54
+Bibipur Bar Dih|97|54
+Bibipur|200|55
+Bibipur|200|56
+Bibipur|200|57
+Bibi|62|58
+Bibipur|558|59
+Bibipur|348|60
+Bibipur|467|61
+Bibi Khamaria|135|62
+Bibibari|348|60
+Biibipur|348|60
+Bibipur Hatia|699|21
+Bibipur|200|63
+Bibipur|154|64
+Bibipur|20|65
+Bibi Khera|20|65
+Bibipur Ghat|200|56
+Biban Mau|200|66
+Baibalpur|301|67
+Bibipur|47|68
+Bibekpur|47|68
+Bibipur|336|69
+Bibipur|336|70
+Bibiapara|336|70
+Bibhauli|466|46
+Bibiapur|336|71
+Baibhi|358|72
+Baibhi|358|73
+Bibipur|154|74
+Bibipur|154|75
+Bibipur|325|76
+Bibra Khurd|562|77
+Bibiapur Thana|325|76
+Bibiapur Ghat|325|76
+Bibiapur|325|76
+Bibra Kalan|562|77
+Bibipur|92|78
+Bibipur|92|79
+Bibi Ingalgi|302|80
+Bibiapur Goshain|233|81
+Bibiapur|233|81
+Bibgohan|363|82
+Bibthar|363|82
+Bibi|1|83
+Bai Bhur|702|84
+Bibipur|132|85
+Bibiyapur|97|86
+Bibipur Mutfarkat|92|78
+Bibiganj Mazra|295|87
+Bai Bhit|463|88
+Bhaiya Barri Purwa|233|89
+Bibipur|248|90
+Bibiapur|248|91
+Bibipur Shukul|38|92
+Bibipur|248|93
+Bibipur Sitkawan|461|94
+Bibipur|461|94
+Bibharpur|38|92
+Bibipur Shukur|38|92
+Bibipur|337|95
+Bibipur|38|96
+Bibipur|38|97
+Bibharpur|97|54
+Bibipur|461|98
+Bibipur|461|99
+Bibiganj|337|100
+Bibiganj|200|57
+Bibipur|337|101
+Bibipur|466|102
+Bibipur|466|46
+Bibipur|337|100
+Bibipur|337|103
+Bibipur|231|104
+Bibipur|466|105
+Bibipur|466|106
+Bibipur|332|107
+Biba|613|108
+Bibbe|585|109
+Bibehat|597|110
+Bibiapur|97|95
+Bibikheri|211|111
+Bibhari|62|112
+Bibhari|62|113
+Bibipur|129|114
+Bibitola|365|115
+Bhibsantola|313|116
+Bibri|185|117
+Bibipur|220|118
+Baibahi|175|119
+Bibipur|47|120
+Bibipur|325|53
+Bibipur|521|121
+Bibiwala|569|122
+Bibiana|294|123
+Bibipur|702|84
+Baibahi|336|124
+Bibahi|336|124
+Bibiapur|325|125
+Bibiapur|325|126
+Bibianpur|92|127
+Bibipur|92|127
+Bibiapur|325|128
+Bibipur|248|129
+Bibi Miran|700|130
+Bibipura|663|131
+Bibiganj|305|132
+Bibi Bigha|338|133
+Bibipur|66|134
+Bibi Bankatwa|105|135
+Bibhan Chak|346|136
+Bibri|346|137
+Bibra|82|138
+Bibiapur Kaithan|322|139
+Bibani|322|140
+Bibiapur Chaudhri|322|139
+Baibaha|60|141
+Baibaha|101|142
+Bibipur|103|143
+Bibiganj|76|144
+Bibipur|338|145
+Bai Bigha|459|146
+Bibhutpur|69|147
+Bibipura|119|148
+Baya Balpa|276|149
+Byaba|219|150
+Bibipur|47|151
+Bibauli|249|152
+Bibipur|462|153
+Baibaha|462|153
+Bibdour|462|154
+Bibigaon|587|155
+Bibiganj|373|156
+Bibiganj|414|157
+Bibiganj|103|158
+Bibipur|103|159
+Bibipur|103|160
+Bibipur|406|161
+Bibipur|15|162
+Bibharpur|15|163
+Bibipur|123|164
+Bibipur|175|165
+Baibaha|175|166
+Bibsahibpet|278|167
+Bhibitiakhal|241|168
+Bibi Pesra|238|169
+Baiburu|52|170
+Bibipur|337|171

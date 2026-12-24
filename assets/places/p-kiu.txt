@@ -1,0 +1,140 @@
+|Nyoma|Lakhisarai|Aloosa|Shamli|Shimla Rural|Kannauj|Chachyot|Thunag|Kumarsain|Theog|Nirmand|Nither|Pachhad|Kamrau|Shalai|Delwara|Rongli|Machhlishahr|Garhwa|Gaurihar|Tyonda|Banda|Koraon|Beohari|Kaiserganj|Ramsanehighat|Khansahib|Koteranka|Utraula|Mankapur|Itwa|Bhanpur|Khalilabad|Qazigund|Gorakhpur|Nagseni|Teonthar|Nurpur|Premnagar|Churah|Dharwala|Holi|Jawalamukhi|Balh|Kapkot|Poornagiri|Bantwal|Puttur|Balayapalle|Pakar Tanr|Kalaiyarkoil|Kiusam
+Kyoto|JP||7
+Ciudad Nezahualcoyotl|MX||7
+Ciudad Juarez|MX||7
+Qionghai|CN||6
+Ciudad Victoria|MX||6
+Ciudad Lopez Mateos|MX||6
+Ciudad Benito Juarez|MX||6
+Ciudad General Escobedo|MX||6
+Ciudad Obregon|MX||6
+Ciudad Apodaca|MX||6
+Ciudad del Este|PY||6
+Ciudad Guayana|VE||6
+Ciudad Bolivar|VE||6
+Ciudad de Las Heras|AR||5
+Qiaotou|CN||5
+Kaiyuan|CN||5
+Kaiyuan|CN||5
+Ciudad Camilo Cienfuegos|CU||5
+Ciudad Lineal|ES||5
+Ciutat Vella|ES||5
+Kyauktan|MM||5
+Kyaukpyu|MM||5
+Ciudad Valles|MX||5
+Ciudad Madero|MX||5
+Ciudad del Carmen|MX||5
+Ciudad de Villa de Alvarez|MX||5
+Ciudad Guzman|MX||5
+Ciudad Delicias|MX||5
+Ciudad Acuna|MX||5
+Ciudad Lazaro Cardenas|MX||5
+Ciudad Ojeda|VE||5
+Kyustendil|BG||4
+Qiuji|CN||4
+Qiongshan|CN||4
+Qionghu|CN||4
+Qiaotou|CN||4
+Qiaoguan|CN||4
+Ciudad Bolivar|CO||4
+Ciudad Real|ES||4
+Ciutadella|ES||4
+Ciudad Vieja|GT||4
+Ciudad Choluteca|HN||4
+Kiyosu|JP||4
+Kiyose|JP||4
+Kyotanabe|JP||4
+Kyotango|JP||4
+Kyongsong|KP||4
+Kyosai|KR||4
+Kyonpyaw|MM||4
+Kyauktan|MM||4
+Kyauktaga|MM||4
+Kyaukse|MM||4
+Kyaukpadaung|MM||4
+Kyaukme|MM||4
+Ciudad Rio Bravo|MX||4
+Ciudad de Huajuapan de Leon|MX||4
+Ciudad Mante|MX||4
+Ciudad Serdan|MX||4
+Ciudad Mendoza|MX||4
+Ciudad Fernandez|MX||4
+Ciudad Sabinas Hidalgo|MX||4
+Ciudad Melchor Muzquiz|MX||4
+Ciudad Hidalgo|MX||4
+Ciudad Constitucion|MX||4
+Ciudad Altamirano|MX||4
+Ciudad de Allende|MX||4
+Ciudad Sandino|NI||4
+Ciudad Satelite|PE||4
+Kayonza|RW||4
+Kiomboi|TZ||4
+Kayunga|UG||4
+Ciudad Piar|VE||4
+Ciudad Bolivia|VE||4
+Kyurdarmir|AZ||3
+Ciyun|CN||3
+Ciudad Nueva|DO||3
+Ciudad Jardin|ES||3
+Ciudad Universitaria|ES||3
+Kyauktaw|MM||3
+Kyo Kone East|MM||3
+Ciudad de Huitzuco|MX||3
+Ciudad Miguel Aleman|MX||3
+Ciudad Guadalupe Victoria|MX||3
+Ciudad de Armeria|MX||3
+Kyonon|160|1
+Kiul|416|2
+Kiuhnus|583|3
+Khiaori|699|4
+Kiuru|53|5
+Khyoraj Purwa|471|6
+Khayogi|143|7
+Kyolinal|143|8
+Kiongal|53|9
+Kyor|53|10
+Kiundhar|163|11
+Kyun|163|12
+Khayoh|51|13
+Kiyuwna|51|14
+Kyontha|51|15
+Kioli|443|16
+Kyongsa|751|17
+Kyontakpura|200|18
+Khaiuri|458|19
+Kyolaha|286|20
+Khaiuri|12|21
+Kyotra|330|22
+Khiuli Kalan|348|23
+Khiuli Khurd|348|23
+Kyotiha|61|24
+Kaio Bagh|336|25
+Kiuli|325|26
+Kyunur|584|27
+Khiori|87|28
+Kiuthan Purwa|463|29
+Kiaon|233|30
+Kiutali|359|31
+Khaiuri|233|30
+Kiuwa Zabti|319|32
+Khiutia|634|33
+Kiuh|340|34
+Kiunara|231|35
+Khyulpat|585|36
+Khaiuri|78|37
+Kior Gharian|188|38
+Kior Brahmanan|188|38
+Khiodrapani|650|39
+Kiora|288|40
+Kiunr|288|41
+Kiur|288|42
+Kiori|188|43
+Khiur|143|44
+Khiunrapani Chak|450|45
+Kaiol|451|46
+Keiyyur|276|47
+Keyyuru|276|48
+Kayyuru|759|49
+Kaiontoli|395|50
+Kayaodai|434|51
+Kiusam|619|52

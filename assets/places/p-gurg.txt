@@ -1,0 +1,202 @@
+|Mangaon|Lingsugur|Vasmath|Goregaon|Sengaon|Allahabad|Indri|Kalyanpur|Budaun|Jalalabad|Mumbai Suburban|Mainpur|Sanna|Sunni|Kotkasim|Mohkhed|Deoband|Tapri|Aonla|Bisauli|Datia|Keskal|Sirgapoor|Nizamsagar|Panagar|Kamptee|Ramtek|Tilhar|Farrukhabad|Bhognipur|Khaga|Morena|Sihawal|Chhatarpur|Sirali|Shahpur|Bhainsdehi|Darwha|Achalpur|Morshi|Murtijapur|Robertsganj|Bhawnathpur|Pailani|Narnoor|Jawa|Raipur Karchuliyan|Gurh|Handia|Lalganj|Chitrangi|Machhlishahr|Dhaurahara|Rasra|Keolari|Sheosagar|Rajapur|Narwal|Powayan|Bisalpur|Dalmau|Chandausi|Mallial|Jaisinghpur|Harraiya|Mankapur|Akbarpur|Tanda|Jalalpur|Khajni|Maharajganj|Bhopalpattnam|Pratapgarh|Birsinghpur|Kanker|Ghughari|Sultanpur Lodhi|Chopda|Kasdol|Sihunta|Manpur|Khadgaon|Durgkondal|Nawabganj|Bemetara|Nagri|Ranka|Gangavaram|Yamkeshwar|Pusour|Tonk Khurd|Bhatli|Nanpara|Biswan|Usur|Rae Bareli|Pottangi|Cheedikada|Kamavarapukota|Pachrukhi|Ambadala|Gudari|Kakiriguma|Konta|Malkangiri|Buttayagudem|Bagwalipokhar|Padrauna|Bageshwar|Kanda|Sugauli|Siswan|Sagar|Anantapur|Tumakuru|Koratagere|Nelamangala|Magadi|Lepakshi|Hosanagara|Asifabad|Belur|Dahegoan|Tan Kuppa|Krishnarajanagara|Manigachhi|Andhratharhi|Phulparas|Matihani|Holenarsipur|Salkhua|Tarapur|Sultanganj|Deo|Basantpur|Araria|Forbesganj|Bahadurganj|Kochadhamin|Mahagama|Korha|Parsa|Purnia East|Borio|Bausi|Mahua|Hardoi|Kolar|Ramnagar|Mahnar|Patori|Shoolagiri|Mansahi|Burmu|Mandar|Ormanjhi|Bundu|Torpa|Anandpur|Latehar|Herhanj|Kisko|Lohardaga|Bhandra|Jashpur|Raidih|Pakar Tanr|Palkot|Kuchai|Sonua|Majhgaon|Karanjia|Biramaharajpur|Phiringia|Kiakata|Khajuripada
+Gurugram|225||6||गुरुग्राम|Gurgaon
+Georgetown|GY||5
+Gorgan|IR||5
+George Town|MY||5
+George|ZA||5
+George Town|428||4
+Georgetown|CA||4
+Georgsmarienhuette|DE||4
+George Town|KY||4
+Georgiyevsk|RU||4
+Georgetown|US||4
+Georgetown|US||4
+Goregaon|369|1|3
+Gorgonzola|IT||3
+Gheorgheni|RO||3
+Guergentepe|TR||3
+Gurgunta|91|2
+Gurgaon|363|3
+Goregaon|365|4
+Goregaon|363|5
+George Town|348|6
+Gorgarh|181|7
+Gurgat|661|8
+Gurgaon|295|9
+Gurgaon|60|10
+Goregaon East|230|11
+Gaurgaon|656|12
+Gurguri|454|13
+Ghorgar|53|14
+Gurgachka|345|15
+Goreghat|285|16
+Gurgajpur|72|17
+Goragudan|174|18
+Gurgaon|322|19
+Gurgaia|295|20
+Goraghat|270|21
+Gaurgaon|654|22
+Gaurgaon|678|23
+Gaurgaon|775
+Gurgui|685|24
+Gurgawan|210|25
+Goreghat|481|26
+Goreghat|481|27
+Gurgawan|60|28
+Gurgujpur|246|29
+Gurgia Bahadurpur|60|28
+Gurgaon|464|30
+Gurgaula|245|31
+Ghurghan|131|32
+Gorgaon|55|33
+Gaurgaon|286|34
+Ghorga Khurd|535|35
+Gurgunda|315|36
+Goregaon|315|37
+Goregaon|1|38
+Ghorgaon|479|39
+Ghorgohan|479|40
+Goregaon|350|41
+Ghoraghar|624|42
+Gorganwan|458|43
+Gurgawar|330|44
+Ghorgaon|354|45
+Gurguda|78|46
+Gorgaon|78|47
+Gurgi|78|48
+Gurgaon|348|49
+Gurgi|135|50
+Gurgawan|622|51
+Gurguji|200|52
+Gurghatta Khurd|175|53
+Gurgujpur|332|54
+Ghurghundi|62|55
+Ghorghat|76|56
+Gurgaula|565|57
+Gurguriapur|186|58
+Gurgawan|60|59
+Gurgia|60|59
+Gurgawan|101|60
+Gurgajpur|92|61
+Gurgaon|702|62
+Gorregudem|690|63
+Guregaon|38|64
+Gaura Goshain|319|65
+Gurgaon|233|66
+Gurgauna|461|67
+Gaura Gujar|461|68
+Ghurgaha|461|69
+Gaurganj|231|70
+Ghurghurwa|465|71
+Goragunda|586|72
+Ghurghat|97|73
+Gurgawan|65|74
+Gaurgaon|394|75
+Ghoreghat|142|76
+Georgepur|185|77
+Gorgavla Budrukh|205|78
+Gorgavla Khurd|205|78
+Guragarh|652|79
+Gorgu|288|80
+Ghoragaontola|747|81
+Ghoragaon|747|82
+Goragdalli|394|83
+Gaurguj|325|84
+Ghoreghat|655|85
+Goregaon|393|86
+Ghoragaon|393|86
+Gaurgara|458|87
+Goragummi|734|88
+Ghurgadi|240|89
+Gurgahan|90|90
+Gurgaria Surdas|268|91
+Gaurgaon|534|92
+Gurghatta|336|93
+Gurgujpur|47|94
+Guragangudem|586|95
+Gurgi Purwa|92|96
+Goragutalu|168|97
+Gurgumamidi|735|98
+Georgepuram|741|99
+Ghorgahiya|46|100
+Gaurguda|404|101
+Gurga|404|102
+Gorguda|168|103
+Gorgonda|658|104
+Gorreguda|403|105
+Gurragunta|403|105
+Gurgipalle|741|106
+Gorgaon|346|107
+Ghurghatia|360|108
+Gurguja|450|109
+Ghorgar|450|110
+Gorgawan|95|111
+Gurganwan|322|84
+Ghurghat|46|112
+Gorgod|58|113
+George Town|341|114
+Gauragondanahalli|24|115
+Gauragonahalli|24|116
+Goragatta|329|117
+Gorgeshvarpur|495|118
+Gaurganahalli|758|119
+Goragal|58|120
+Gurgiri|707|121
+Gurgihalli|219|122
+Goregutta|707|123
+Gurganj|238|124
+Goragundi|127|125
+Gorgaon|273|126
+Gurgawan|152|127
+Gurgawan|152|128
+Gurgawan|318|129
+Goragundi|219|130
+Gurgawan|71|131
+Gorgawan|130|132
+Ghorghat|314|133
+Gurgaia|338|134
+Ghorhaghat|371|135
+Ghurghura|373|136
+Ghoraghat|373|137
+Gurgaon|414|138
+Gurgaon|414|139
+Gorgawan|396|140
+Gorgaon|411|141
+Gorganwan|66|142
+Ghorghat|94|143
+Gorgama|456|144
+Gorgawan|550|145
+Gorgawan|15|146
+Gurguja|220|147
+Guraginjagurki|170|148
+Ghoraghat Khaira|105|149
+Gorgawan|15|150
+Gurgawan|69|151
+Gorraguriki|487|152
+Gurgawan|411|153
+Gurgain|81|154
+Gurgurjari|81|155
+Gurgain|81|156
+Gurgurchuantoli|81|157
+Gurgurchuan|618|158
+Gurgaon|52|159
+Ghora Ghat|790
+Gurgu|398|160
+Gurgurtoli|398|161
+Gurguriatoli|399|162
+Gurguriatoli|399|163
+Gurgurtoli|399|163
+Gurgurtoli|399|164
+Goraghat|454|165
+Gurguttoli|447|166
+Gurgutoli|395|167
+Gurgura|447|168
+Gurgudiri|455|169
+Gurguria|52|170
+Gurgaon|52|171
+Ghora Ghaguri|138|172
+Gaurgarh|635|173
+Gurgan|402|174
+Ghoragadi|553|175
+Ghoragadu|402|176
+Goregaon|230|11

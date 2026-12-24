@@ -1,0 +1,76 @@
+|Trichur|Kiphire Sadar|Khordha Sadar|Jalesar|Zachaldara|Qaziabad|Pokaran|Tamenglong West|Fazilka|Bassi|Poshina|Ater|Mahmudabad|Jamunaha|Bhinga|Kaiserganj|Colonelganj|Beerwah|Khansahib|Tarabganj|Shahpura|Firozpur|Pali|Sagar|Thuamul Rampur|Rayagada|Pilibhit|Devanahalli|Beltangady|Puttur|Bihar|Piriyapatna|Tirur|Udupi|Kottayam|Banaganapalle|Kaligiri|Vijayapuram|Cheyyur|Marakanam|Mananthavady|Tirurangadi|Sulthanbathery|Pattambi|Aluva|Konni|Meenachil|Thiruvananthapuram|Palayamkottai|Kunnam|Panruti|Kendujhar Sadar|Kendujhar Town
+Kaifeng|CN||7
+Kipushi|CD||5
+Ciputat|ID||5
+Cypress|US||5
+Kaipamangalam|485||4
+Cipolletti|AR||4
+Kipamba|CD||4
+Qipan|CN||4
+Cifuentes|CU||4
+Qift|EG||4
+Kifisia|GR||4
+Kifri|IQ||4
+Kiffa|MR||4
+Cypress Hills|US||4
+Cypress|US||4
+Kaiparamba|485|1|3
+Kiphire|619|2|3
+Kiphire Sadar|619||3|T
+Cipo|BR||3
+Caiaponia|BR||3
+Kippax|GB||3
+Cieplice Slaskie Zdroj|PL||3
+Kaipadar|426|3|2
+Kaipur|250|4
+Khaipur|641|5
+Khaipur|641|6
+Khiptan ki Bah|207|7
+Kaiphundai|538|8
+Khippanwali|520|9
+Khaipuriya|208|10
+Ciapron|74|11
+Khipona|307|12
+Khai Purwa|47|13
+Kifayatpur|358|14
+Kaiyapur|358|15
+Khai Purwa|336|16
+Khai Purwa|233|17
+Khaipur|584|18
+Khaipur|584|19
+Kheia Purwa|233|20
+Khaipani|400|21
+Khai Phemeki|244|22
+Kaiyapara|392|23
+Kippalubage|58|24
+Kippadi|58|24
+Kiyapadar|190|25
+Kyapadu|404|26
+Kifait Nagar|101|27
+Kyapanhalli|329|28
+Kipari|276|29
+Kaipangala|276|30
+Kaipur|123|31
+Kaifaspur|127|32
+Kaippakancheri|145|33
+Kaipanjala|494|34
+Kaipuzha|166|35
+Kaipa|748|36
+Kayapalem|118|37
+Kaipakkam|281|38
+Kayappakkam|718|39
+Kaipani|432|40
+Kaipanikuppam|432|40
+Kaipat|356|41
+Kayippatta|145|42
+Kayippancheri|356|43
+Kaipram|357|44
+Kaipirasseri|251|45
+Kaipattur|468|46
+Kipallikavu|166|47
+Kiapalurkonam|473|48
+Kaippankulam|469|49
+Kaiperambur|379|50
+Kayappakkam|433|51
+Kaipur|179|52
+Kaipur|179|53

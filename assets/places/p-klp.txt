@@ -1,0 +1,284 @@
+|Sendamangalam|Tiswadi|Salem South|Khalapur|Tirukalukundram|Kalpa|Chhipabarod|Sarangpur|Kalapipal|Marakanam|Begunia|Champhai|Fatehgarh Churian|Bundi|Kotdwara|Budaun|Kannauj|Etawah|Baldeogarh|Chhatarpur|Raipur|Nahan|Prabhatpattan|Tiosa|Bhagwanpur|Mulana ST|Antagarh|Wardha|Kelapur|Munipally|Damoh|Shahpura|Ghatanji|Lalitpur|Mandrayal|Sarmathura|Parseoni|Khandwa|Khalwa|Bidhuna|Martinganj|Khaknar|Chikhaldara|Rehatgaon|Shahpur|Betul|Chausa|Lingsugur|Basoda|Rajapur|Kishni|Pandhurna|Nagod|Shahganj|Gunnor|Gyanpur|Keolari|Najibabad|Biswan|Bahraich|Mahasi|Kaiserganj|Nawabganj|Colonelganj|Mugpal|Sohawal|Tarabganj|Balrampur|Mankapur|Lambhua|Harraiya|Akbarpur|Jalalpur|Phulpur|Lalganj|Ghanghata|Gorakhpur|Ghosi|Badwara|Chail|Kakira|Narayanganj|Akkalkot|Goregaon|Deola|Lanji|Poundi Uproda|Sakri|Lagru|Y Ramavaram|Bargarh|Khujner|Rae Bareli|Pedapadu|Kalidindi|Orkel|Boipariguda|Bishamakatak|Sunabeda|Makdi|Bade Bacheli|Cheepurupalle|Pusapatirega|Laveru|Burja|Srikakulam|Lakkavarapukota|Nizampatnam|Ponneri|Jawar|Virpur|Barwaha|Abapura|Rohat|Jhalod|Jhabua|Ranapur|Chapra|Naubatpur|Bareilly|Faridpur|Shirpur|Jehanabad|Patan|Kannod|Mangalore|Saundatti|Ramdurg|Badami|Nargund|Hanagal|Haveri|Pamidi|Tumakuru|Magadi|Kunigal|Doddaballapura|Sidlaghatta|Hosakote|Davanagere|Beltangady|Bhadravathi|Kudligi|Tarikere|Phulparas|Kadur|Puttur|Aspari|Kodumur|Bejjanki|Sakleshpur|Sandila|Koyilandi|Kozhikode|Virajpet|Dharwad|Maker|Sendhwa|Dameracherla|Karunagappally|Bagepalli|Channapatna|Nallacheruvu|Jandaha|Bangalore (East)|Pennagaram|Karimangalam|Natrampalli|Gudiyatham|Anaicut|Lakkireddipalle|Ramachandrapuram|Gangadhara Nellore|Sholinghur|Venkatagiri|Uthukkottai|Kilpennathur|Wallajah|Arani|Gingee|Vembakkam|Cheyyar|Vandavasi|Tindivanam|Cheyyur|Udhagamandalam|Attappadi|Chamrajnagar|Thalavadi|Coimbatore North|Talappilly|Palakkad|Varkala|Sulur|Kollam|Sankari|Tiruchengode|Udumalaipettai|Kumbakonam|Mannargudi|Papanasam|Senha|Rajapalayam|Sankarankoil|Tiruvengadam|Kayathar|Gujiliamparai|Manapparai|Krishnarayapuram|Singampunari|Manachanallur|Viralimalai|Marungapuri|Iluppur|Tiruchuli|Kalaiyarkoil|Devakottai|Dindiguleast|Viluppuram|Uthamapalayam|Attur|Chinnasalem|Perambalur|Saraikela|Palalahada|Rengali Damsite|Telkoi|Harichandanpur|Veppanthattai|Balimi|Narasinghpur|Fategarh|Parajang|Supaul|Sono|Jujomura|Sadar|Jamankira|Phiringia|Sarangagarh|Handapa|Thakurgarh
+Kalpi|206||4
+Kalpatta|356||4||कल्पेट्टा
+Kalappatti|279||4
+Calp|ES||4
+Calafell|ES||4
+Calpulalpan|MX||4
+Calapan|PH||4
+Kalappanayakkanpatti|355|1|3
+Calapor|577|2|3
+Kalparapatti|70|3|3
+Calafat|RO||3
+Kalpeni|628||2
+Khalapur|369|4
+Kalpakkam|718|5
+Kalpa|174|6
+Kalpa|442|7
+Kalapipal|86|8
+Kala Pipal|59|9
+Kalapettai|432|10
+Kalapathara|426|11
+Kalapani Thach|174|6
+Kalapahar|711|12
+Kala Afghanan|226|13
+Kalpuriya|292|14
+Khalpari|240|15
+Kalpia|295|16
+Khale Purwa|471|17
+Kalepur|249|18
+Khelpura|29|19
+Kalapani|286|20
+Kalapathar|327|21
+Kalapathar|51|22
+Kalapakhan|315|23
+Kala Patthar|479|24
+Khelpur Nasrullapur|531|25
+Kalpi|344|26
+Kaleparas|394|27
+Kelapur|9|28
+Kelapur|1|29
+Kallapalli|678|30
+Kalapani|274|31
+Kalapatha|210|32
+Kelapur Tanda|1|33
+Kelapur|1|33
+Kalapahar|157|34
+Kallapura|441|35
+Kallapura|440|36
+Kalapatha|481|37
+Kalpat|253|38
+Kalapatha|253|39
+Kale Purwa|462|40
+Kalepur|337|41
+Kalapat|533|42
+Kelpani|479|43
+Kalpi|535|44
+Kalapani|315|45
+Kalapandri|479|43
+Kelapur|315|46
+Khelafatpur|407|47
+Kalapani|479|43
+Kalapur Tanda|91|48
+Kalapur|91|48
+Kalapatha|12|49
+Kallepalli|150|50
+Kelepur|146|51
+Kalapatha|285|52
+Kalpa|65|53
+Kalapur|200|54
+Khalpura|107|55
+Kalapur|467|56
+Kalapatha|62|57
+Khalepar|301|58
+Kale Purwa|47|59
+Kale Purwa|336|60
+Khale Purwa|336|61
+Kalpipara|336|60
+Kalhapara|336|62
+Kalhapara Chamaran|336|62
+Khala Purwa|325|63
+Khal Purwa|336|62
+Kalap Purwa|233|64
+Kalpol|115|65
+Kalap Misr|233|64
+Kalafarpur|248|66
+Khale Purwa|233|67
+Kalap Dih|463|68
+Kalaf Ahir|233|69
+Kalpu Purwa|233|69
+Kalaphnath|233|69
+Kalaf Singh Purwa|233|69
+Kalpi|38|70
+Kalp Purwa|319|71
+Kalepur|461|72
+Kalepur Mahwal|461|73
+Kalafatpur|337|74
+Kalapur|97|75
+Khalepura|634|76
+Kalepur|231|77
+Kalafanpur|466|78
+Khale Pathra|543|79
+Kalapat ka Purwa|558|80
+Kala Phat|288|81
+Kalpi|142|82
+Kalpi Dhana|142|82
+Kallappawadi|44|83
+Kalpathri|365|84
+Khalap|482|85
+Kalpathri|335|86
+Khalpara|392|87
+Khalapara|299|88
+Kalhapur|47|59
+Kalapani|188|89
+Kallepugondi|734|90
+Kalapani|534|91
+Kalponi|86|92
+Khale Purwa|92|93
+Kalaparru|741|94
+Kallapalem|741|95
+Kallapalle|403|96
+Kalapada|168|97
+Kallapai|404|98
+Kalapodoro|168|99
+Kalapara|654|100
+Kalepal|591|101
+Kellapalem|377|102
+Kalapureddipeta|377|103
+Kelapeta|40|104
+Kalaparti|40|105
+Kallepalle|40|106
+Kallepalle Agraharam|377|107
+Kallapalem|738|108
+Kalpakkam|422|109
+Kala Pipal|63|110
+Kalapana|662|111
+Kalapatha|529|112
+Khalpur|326|113
+Kalapipal ki Dhani|109|114
+Kalapimpar Para|409|115
+Kalapiplia|199|116
+Kalapahar|199|117
+Kalapan|199|117
+Khalpura|66|118
+Kalapur|103|119
+Kalapur|322|120
+Khalpur|322|121
+Kalepani|262|122
+Kalpa|406|123
+Kalpa Khurd|406|123
+Kalapahar|110|124
+Kalapatha|268|125
+Kallapu|276|126
+Kallapur|317|127
+Kallapur|317|128
+Kallapur|492|129
+Kallapur|476|130
+Kallapur|475|131
+Kallapur|475|132
+Kalapuram|341|133
+Kalpalya|24|134
+Kallepalya|495|135
+Kalpalya|24|136
+Kallapalya|24|136
+Kalappanpalya|329|137
+Kallepura|491|138
+Kalappanhalli|329|139
+Kalapanahalli|438|140
+Kalputi Basti|276|126
+Kela Pitlu|276|141
+Kalpanahalli|58|142
+Kalapuram|761|143
+Kallapur|284|144
+Kalapatti|152|145
+Kallapur|284|146
+Kalapparu|276|147
+Kallapari|162|148
+Kallapari|162|149
+Kallepalli|677|150
+Kallapanhalli|219|151
+Kalhepur|220|152
+Kalpattur|165|153
+Kalpalli|165|154
+Kelapandra|172|155
+Kallapur|264|156
+Khalpura|66|157
+Kalapat|532|158
+Kalepalli|122|159
+Clappana|472|160
+Kalapalli|491|161
+Kalapura|495|162
+Kallapalle|758|163
+Kalapahar|15|164
+Kalepura|328|165
+Kalappambadi|265|166
+Kalappanahalli|265|167
+Kalpalli|722|168
+Kallapadi|429|169
+Kallaparai|429|170
+Kalpanayanicheruvu|736|171
+Kalepalle|759|172
+Kalepalli|281|173
+Kalpattu|720|174
+Kalapadu|759|175
+Kalpattu|422|176
+Kalpundi|430|177
+Kalpudur|720|178
+Kalapakkam|430|179
+Kalpundi|430|179
+Kallapuliyur|432|180
+Kalpakkam|430|181
+Kalpakkam|430|182
+Kalpattu|430|183
+Kalpakkam|432|184
+Kalpattunayinakuppam|430|183
+Kalpattu|718|185
+Kalpetimund|116|186
+Kalpatti|357|187
+Kalpur|493|188
+Kalpandipuram|489|189
+Kalappanayakkanpalaiyam|279|190
+Kallapara|485|191
+Kallepadam|485|191
+Kalpathi|357|192
+Kalleppulli|357|192
+Kalpakathukonam|473|193
+Kallapalaiyam|279|194
+Kalappana Tekku|472|160
+Kelapuram|472|195
+Kallapalaiyam|70|196
+Kallapalaiyam|355|197
+Kalpachchapalaiyam|355|197
+Kallapalaiyam|629|198
+Kallapuram|629|198
+Kallappuliyur|31|199
+Kalappal|437|200
+Kallappasupatikovil|31|201
+Kalhepat|399|202
+Kalpatti|436|203
+Kalappalangulam|721|204
+Kalappalangulam|721|205
+Kalappaippatti|378|206
+Kalappatti|488|207
+Kalpattichattram|27|208
+Kallappalli|490|209
+Kalpalaiyattanpatti|27|208
+Kalappur|434|210
+Kallappatti|434|210
+Kalpalaiyam|27|211
+Kallapatti|96|212
+Kalappanur|96|212
+Kallappatti|27|213
+Kallapatti|96|214
+Kallapparambu|436|215
+Kalappadankanmay|434|216
+Kalapam|434|217
+Kalappaikkonanpatti|488|218
+Kalpattu|432|219
+Kallappattu|432|219
+Kallappatti|435|220
+Kalappalaiyam|355|197
+Kalappanayakkanpattipudur|355|1
+Kalpaganur|70|221
+Kalpadi|719|222
+Kalpadi|379|223
+Kalapathar|455|224
+Kelaposi|553|225
+Khalpal|553|226
+Kalapokhari|179|227
+Kalapat|179|228
+Kallappatti|379|229
+Khalpal|263|230
+Kalapada|277|231
+Kalapangi|555|232
+Khalpal|263|233
+Kalapatti|371|234
+Khelpokhria|549|235
+Kalpa|68|236
+Kalpara|68|237
+Kalapat|68|238
+Kelapara|402|239
+Kalapadar|402|239
+Klapursahi|402|240
+Khalpal|553|241
+Kalapatanali|553|242

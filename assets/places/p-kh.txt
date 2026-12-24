@@ -1,0 +1,311 @@
+|Azara|Meerut|Sengaon|Vadnagar|Ambarnath|Gurdaspur|Kalanaur|Palasbari|Kibithoo Circle|Jambusar|Ghansaur|Loha|Qila Darhal|Kupwara|Nowshera|Mandal|Dehradun|Indri|Dhami|Chirawa|Shahbad|Bahal ST|Mansahi|Nagri|Shahade|Dispur|Barpeta|Bijni Pt|Sehore|Gohana|Rohtak|Kotkasim|Bhiwani|Bagshad|Karsog|Trehgam|Drugmulla|Ashla|Ani|Kasauli|Pachhad|Morni ST|Pajhota|Dadahu|Laksar|Gairatganj|Jaisinagar|Amla|Moga|Tapa|Hoshiarpur|Dhuri|Patran|Uchana|Dahina ST|Chhipabarod|Saja|Sunam|Samana|Chamkaur Sahib|Bulandshahr|Iglas|Aliganj|Baseri|Sarmathura|Joura|Vijaypur|Sawayajpur|Amritpur|Shahabad|Shahjahanpur|Maksoodangarh|Kurawali|Sasni|Ananthagiri|Orai|Kalpi|Khaga|Raniganj|Bah|Khandwa|Seoni Malwa|Maunath Bhanjan|Kudra|Mahoba|Bindki|Banda|Amarwara|Karwi|Kaimganj|Patti|Shahganj|Pindra|Handia|Jhajjar|Lalganj|Biswan|Mahmudabad|Nanpara|Bahraich|Mahasi|Kaiserganj|Jamunaha|Ikauna|Colonelganj|Gonda|Tarabganj|Nawabganj|Boniyar|Dhampur|Rae Bareli|Maharajganj|Tanda|Baldirai|Payagpur|Gunnaur|Mankapur|Tulsipur|Utraula|Bansi|Lambhua|Akbarpur|Bhiti|Kadipur|Mehnagar|Campierganj|Tral|Kulgam|Kunda|Bansgaon|Panchari|Bhamragad|Ghazipur|Drabshalla|Majalta|Ramkote|Jalalabad|Dinanagar|Phulpur|Pathankot|Kakira|Fatehpur|Amritsar II|Mandla|Charama|Majitha|Tarn Taran|Dharamkot|Batala|Kapurthala|Salekasa|Dasua|Bhim|Jaswan|Bagbahra|Pithora|Atholi Paddar|Pukhri|Chamba|Bhattiyat|Sihunta|Dareeni|Ambagarh|Harchakian|Dhanora|Manpur|Mungeli|Dera Gopipur|Nawanshahr|Lagru|Balh|Bilaspur Sadar|Darlaghat|Rajpura|Kalka|Basna|Shimla Rural|Bhatli|Moradabad|Salon|Gauriganj|Kashipur|Daringbadi|Jalalpur|Dungarpur|Dwarahat|Nainital|Naubatpur|Narkatiaganj|Gaunaha|Bhatpar Rani|Bhanoli|Meerganj|Barauli|Bikram|Ballia|Jagdishpur|Nawadiha Bazar Nawadiha|Imamganj|Warisnagar|Barachatti|Hisua|Nardiganj|Sirdala|Biraul|Alauli|Nanjangud|Surajgarha|Kahara|Kharagpur|Sangrampur|Patarghat|Bihpur|Khaira|Misrikh|Tikari|Sherghati|Goalpokhar II|Puraini|Goradih|Pranpur|Harischandrapur I|Samserganj|Bhusawal|Mohammdi|Hardoi|Ramnagar|Pollachi|Ichagarh|Thethaitangar|Bansjor|Jaldega|Tisri|Gora Bauram|Jhajha|Sono|Athmallik
+Kahramanmaras|TR||6
+Kahama|TZ||6
+Cahama|AO||4
+Kahin|CI||4
+Kehl|DE||4
+Cahors|FR||4
+Kahrizak|IR||4
+Qahderijan|IR||4
+Kahnuj|IR||4
+Kahrizak|IR||4
+Kahoku|JP||4
+Cahul|MD||4
+Kahuta|PK||4
+Kahror Pakka|PK||4
+Kahna Nau|PK||4
+Kahone|SN||4
+Kahta|TR||4
+Kahramankazan|TR||4
+Kahului|US||4
+Kahi Kuchi|608|1|3
+Kahalgaon|314||3|T
+Kahara|581||3|T
+Cehegin|ES||3
+Kahandhale|ET||3
+Kahol|136|2|2
+Kahakar Khurd|363|3
+Kahipur|147|4
+Kahoj Khuntivli|32|5
+Kahnuwan|226|6
+Kahnaur|77|7
+Kaharpara|189|8
+Kahao|590|9
+Kahanuwa|311|10
+Kahani|62|11
+Kahala Khurd|121|12
+Kahla|87|13
+Kahawut|641|14
+Kahu|87|15
+Kahlian|202|16
+Kehrigaon|569|17
+Kahroba|181|18
+Kahal ka Jubar|53|19
+Keharpura Khurd|196|20
+Keharpura Kalan|196|20
+Kahangarh|161|21
+Kehar ki Dhani|306|22
+Kahalgaon|411|23
+Kahwabahra|393|24
+Kahatul|370|25
+Kahilipara|608|26
+Kahikuchi|381|27
+Kahitama|546|28
+Kahari Jadeed|63|29
+Kahalpa|43|30
+Kahni|77|31
+Kahanarka ki Dhani|345|32
+Kahanarka|345|32
+Keharpura|306|33
+Kahnun|143|34
+Kahan|143|35
+Kahamarg|641|36
+Kahr|641|37
+Kehru|143|35
+Kehu|143|35
+Kahnda|143|38
+Kehndal|143|38
+Kahi|143|38
+Kahvi|163|39
+Kahno|45|40
+Kahlog|51|41
+Kahnan|516|42
+Kahan|51|41
+Kahli Loharari|51|41
+Kehnal|51|41
+Kahala|51|43
+Kehanla|51|44
+Kahera|531|45
+Kahula|88|46
+Khaharmau|73|47
+Keharpur|315|48
+Kahan Singhwala|518|49
+Kahneke|519|50
+Kahlwan|215|51
+Kaheru|67|52
+Kahngarh Gharachon|104|53
+Kahbarchha|195|54
+Kahri|571|55
+Keholi|442|56
+Kehka|655|57
+Kahngarh|67|58
+Kahngarh Bhutna|104|59
+Kahakar|363|3
+Kahanpur|75|60
+Kahera|294|61
+Kahala Buzurg|121|12
+Kahanga|349|62
+Kahlpuri|250|63
+Kaharpura|440|64
+Kaharpura|440|65
+Kaharpura|131|66
+Kahauli|421|67
+Kahrai|220|68
+Kaharan|246|69
+Kahar Kola|220|70
+Kahilia|60|71
+Kaharan Purwa|220|68
+Kahanpura|228|72
+Kehri|146|73
+Keharia Nagla|602|74
+Khahapuram|675|75
+Kahta|206|76
+Kahta Hamirpur|206|77
+Kahchari|779
+Kahi|245|78
+Kahla|97|79
+Kaheri|353|80
+Kahelari|253|81
+Kahariya|216|82
+Kahinaur|466|83
+Kahua|544|84
+Kahra|564|85
+Kahinjra|245|86
+Kahala|330|87
+Kahua|285|88
+Kaheta Muafi|565|89
+Kehri Nagla|246|90
+Kahanian|97|91
+Kahdrapur|200|92
+Kaharka|13|93
+Kahra|348|94
+Kahri ki Dhani|606|95
+Kahri|606|95
+Kahinjar|92|96
+Kehai|245|86
+Kaharan Purwa|47|97
+Kaharan|47|98
+Kaharia|47|98
+Kaharan Purwa|336|99
+Kahar Purwa|336|100
+Kaharan Purwa|336|101
+Kaharan Purwa|336|100
+Kahrai Telian|336|102
+Kahrai|336|102
+Kaharan Purwa|358|103
+Kahari|358|104
+Kaharan Purwa|358|104
+Kaharan Purwa|233|105
+Kahar Purwa|233|106
+Kaharan Purwa|233|106
+Kaharan Purwa|233|107
+Kahar Purwa|233|105
+Kahora|325|108
+Kahal|324|109
+Keharipur|301|110
+Kahwa|92|111
+Kaharan Purwa|92|112
+Kehra Gajraula|82|113
+Kahakpur Shikwa|38|114
+Kaharan Purwa|336|102
+Kahla Tindwa|233|106
+Kaharan Purwa|336|115
+Kahrola|702|116
+Kahobi|233|117
+Kahoba|233|117
+Kahes Bhari|463|118
+Kaharan Dih|463|118
+Kaharan Purwa|463|119
+Kahar Purwa|233|117
+Kahrari|233|117
+Kaharpurwa|359|120
+Kaharan Purwa|38|121
+Khehwar|461|122
+Kahi|461|123
+Kaharan Purwa|38|124
+Kahutara|337|125
+Kahra|461|122
+Kahrauli|231|126
+Kahlil|610|127
+Kahrot|596|128
+Kahwai|97|129
+Kaharan ka Purwa|97|96
+Kaharpurwa|231|126
+Kahla|231|130
+Kahnda Bag|22|131
+Kehakapri|366|132
+Kahotri|236|133
+Kahala|585|134
+Kehnwa|22|135
+Kahalda|180|136
+Kahnewala|520|137
+Kahna|226|138
+Kahli|348|139
+Kahanpur|523|140
+Kehlu|288|141
+Kahith|188|142
+Kahangarh|342|143
+Keharpur|142|144
+Kahargondi|394|145
+Kahangarh|342|146
+Kahlwan|524|147
+Kahnewala|518|148
+Kahlwan|226|149
+Kahlwan|185|150
+Kahali|365|151
+Kahlwan|215|152
+Kaharia|443|153
+Kahnpur|188|154
+Kahuakura|417|155
+Kahuakura|417|156
+Kahri|215|51
+Kahot Nagariun|585|157
+Kahlon|288|158
+Kehla|288|159
+Kehmali|288|160
+Kahar|288|161
+Kahi Dramman|288|161
+Khahri|188|162
+Kehra|288|161
+Kaharkasa|747|163
+Kahlian|188|164
+Kehkawahitola|366|165
+Kahgaon|747|166
+Kahdabri|747|166
+Kahdabritola|747|166
+Kaharia|325|142
+Keharpur|657|167
+Kaharan-di-Hatti|188|168
+Kahju|188|168
+Kahma|522|169
+Kahlon|522|169
+Kahi|188|170
+Khahra|783
+Kehr|143|171
+Kehnchri|143|171
+Kahaun|298|172
+Kahol|45|173
+Khahrgarh|104|174
+Kahnguwala|516|175
+Keharpur|417|176
+Kahna|53|177
+Kahenmunda|534|178
+Khaharia Ghat|132|179
+Kahilapurwa|336|99
+Kahatan Purwa|92|111
+Kahua|92|180
+Kahilganj|700|181
+Kahnpur|92|180
+Kahunguda|404|182
+Kahampudi|402|183
+Kahi|66|184
+Kaharikadim|63|29
+Kahari Pal|258|185
+Kahali|346|186
+Kahala|124|187
+Kahal Kuira|124|187
+Kahari Chak|103|188
+Kehunia|105|189
+Kehuniadih|105|190
+Kahunian|269|191
+Kahuna|346|192
+Kahtola Beni Ram|322|193
+Kahla|232|194
+Kahariya|103|195
+Keharpur|332|196
+Kahen|305|197
+Kahthu Masurhi|305|197
+Kahuwa Khar|110|198
+Kahto|238|199
+Kahsur|69|200
+Kahudag|238|201
+Keharia|119|202
+Kahuara|119|203
+Kehduia|119|204
+Kahuwa|273|205
+Kahiauna|413|206
+Kahalli|127|207
+Kahcharan|416|208
+Kahra|71|209
+Kaharpura|130|210
+Kahua|130|211
+Kahra|71|212
+Kaharpur|314|213
+Kahura|549|214
+Kahanipur|47|215
+Kehora|238|216
+Kahari Chak|238|217
+Kahanian|504|218
+Kahattoli|372|219
+Kahalgaiya|314|220
+Kahata|411|221
+Kahalgaon|504|218
+Kahatta|144|222
+Kahitpur|418|223
+Kahurkheda|205|224
+Kehwa|175|225
+Kahatra Purwa|220|226
+Kehuniya|105|227
+Kehunia|411|221
+Kahalpudur|279|228
+Kahukoritoli|455|229
+Kahupani|395|230
+Kahupani|395|231
+Kahutoli|395|232
+Kahubai|235|233
+Kahuwa|273|234
+Kahbar Kalan|549|235
+Kahbar Kurd|549|235
+Kahardih|549|214
+Kahardih|549|236
+Kahnupur|553|237

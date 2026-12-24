@@ -1,0 +1,250 @@
+|Visavadar|Jonai|Kalaigaon|Kubeer|Gandhinagar|Vaghodia|Olpad|Badhra|Lansdowne|Bangalore (North)|Tilhar|Kalan|Farrukhabad|Amritpur|Lunkaransar|Chakpikarong|Rohtak|Fatehabad|Bagshad|Abohar|Kalsi|Sapotra|Arvi|Barnala|Bhagwanpur|Hoshiarpur|Bilaspur|Jorethang|Rupbas|Samrala|Kharar|Mat|Dondi Luhara|Etmadpur|Firozabad|Iglas|Etah|Amarwara|Lakhnadon|Patiyali|Aliganj|Mainpuri|Kelapur|Karauli|Kamptee|Chhibramau|Powayan|Bilgram|Kasganj|Palera|Khategaon|Lalganj|Itarsi|Chand|Dharni|Bhainsdehi|Mohammadabad|Daryapur|Akola|Naugarh|Obra|Fatehpur|Inderavelly|Bhogaon|Huzur Nagar|Gopadbanas|Jamai|Savner|Kaimganj|Patti|Badlapur|Gotegaon|Birsinghpur|Gyanpur|Chunar|Bahari|Deosar|Dudhi|Purwa|Bahraich|Mohanlalganj|Nagina|Maharajganj|Hasanpur|Amroha|Manikpur|Gunnaur|Bilari|Chandausi|Chadoora|Harraiya|Lambhua|Sahjanwa|Sagri|Kundam|Majalta|Bara|Basohli|Pathankot|Palanpur|Satlasana|Narayanganj|Ganaur|Khatauli|Chhuriya|Ajgarbahar|Sadak Arjuni|Pukhri|Kurkheda|Dharwala|Pandariya|Bemetara|Nalagarh|Dehar|Baddi|Jalog|Chirgaon|Srinagar|Yamkeshwar|Anupshahr|Bheden|Ramsanehighat|Biswanathpur|Narasannapeta|Kadana|Desuri|Rama|Karpi|Nainital|Pach Deuri|Kanda|Jogapatti|Tamkuhi Raj|Salumbar|Harsidhi|Baikunthpur|Paroo|Kurtha|Ratni Faridpur|Kargahar|Manatu|Banke Bazar|Rajupalem|Pratappur|Itkhori|Pathalgora|Kundapura|Manjeswaram|Sorab|Meskaur|Koderma|Chauparan|Arsikere|Dharhara|Kharagpur|Virpur|Sherghati|Dobhi|Islampur|Noorsarai|Tajpur|Pusa|Hardoi|Gudiyatham|Yerpedu|Katamdag|Rahe|Torpa|Shaligram Ram Narayanpur Hunterganj|Nilambar Pitambarpur Lesliganj|Bishunpur|Raidih|Tandwa|Talasara|Kersai|Pakar Tanr|Simdega|Thethaitangar|Bano|Tamar I|Majhgaon|Pakribarawan|Dhanwar|Birni|Suriya|Giridih|Dumri|Jhajha|Charamal|Tikabali|Kubolong|Chatra
+Kobe|JP||7
+Quebec|CA||6
+Cubatao|BR||5
+Koblenz|DE||5
+Coban|GT||5
+Khobar|SA||5
+Kovilpatti|378||4||कोभिलपट्टी
+Cubal|AO||4
+Coburg|AU||4
+Quba|AZ||4
+Cobly|BJ||4
+Cobija|BO||4
+Kobryn|BY||4
+Kobylisy|CZ||4
+Coburg|DE||4
+Kobo|ET||4
+Kobanya|HU||4
+Kobayashi|JP||4
+Kubang Semang|MY||4
+Qubo Saeed Khan|PK||4
+Kubinka|RU||4
+Cubuk|TR||4
+Cubuklu|TR||4
+Koboko|UG||4
+Cobbs Creek|US||4
+Cao Bang|VN||4
+Kubeer|691||3|T
+Cubal do Lumbo|AO||3
+Cobourg|CA||3
+Cobham|GB||3
+Kobuleti|GE||3
+Kobylka|PL||3
+Kuba|192|1
+Kobo|383|2
+Kobirali|547|3
+Kobir|691|4
+Kobak|765
+Koba|243|5
+Koba|16|6
+Koba|36|7
+Khubi ki Dhani|668|8
+Khoba|240|9
+Cubbonpet|328|10
+Khubupur|60|11
+Kuberpur|60|12
+Kuberpur Dungersi|246|13
+Kuberpur Kundra|246|14
+Kubiya|300|15
+Khubung Khulen|592|16
+Qubulpur|77|17
+Khobar|572|18
+Kubjanagar|668|8
+Kubja ki Dhani|668|8
+Khublas|143|19
+Khubban|520|20
+Kubrana|569|21
+Khubar|569|21
+Khubpura|441|22
+Khubgaon|9|23
+Kubba|519|24
+Khubanpur|531|25
+Khobra|215|26
+Khubia Nagla|82|27
+Kubnegaon|42|28
+Khubi Ka Nagla|312|29
+Kuba|153|30
+Kubaheri|521|31
+Khuba ka Adda|139|32
+Koba|653|33
+Kuberpur|353|34
+Kuber Garhi|470|35
+Kubra|349|36
+Qubadganj|250|37
+Kubri|285|38
+Khubi|62|39
+Qobardhan|612|40
+Khubi|250|41
+Kuberpur|146|42
+Kobai|1|43
+Khubnagar|441|44
+Kuberpur Zinardar|246|13
+Khobna|481|45
+Kuberpur Ghat|246|13
+Khubariapur|471|46
+Kuberpur|60|47
+Kuberpur|220|48
+Kubernagri|612|49
+Kubri|29|50
+Khubipura|773
+Khubgaon|268|51
+Kuba Khas|337|52
+Kubrakheri|216|53
+Kubratola|544|54
+Kobdedhana|479|55
+Kobre Dhana|315|56
+Kubri|236|57
+Kuberi|479|58
+Khobarkhed|350|59
+Kubradi|566|60
+Kobariya|624|61
+Kubahti|245|62
+Kobaiguda|354|63
+Kuberpur|146|64
+Khobhar|78|65
+Kubari|55|66
+Khau Barra|285|67
+Khubal|481|68
+Kuberpur|246|69
+Khobor|97|70
+Kobi|200|71
+Khobi|120|72
+Kubari|65|73
+Kubi|467|74
+Kuba Kalan|135|75
+Kubra|135|52
+Kubari|55|76
+Kubra|55|76
+Khoba|622|77
+Kubri|624|78
+Kubra Khera|20|79
+Kuber Purwa|336|80
+Kubahra|154|81
+Khobra|301|82
+Khubani|240|9
+Koberi Khera|92|83
+Kubna|92|83
+Kubi|562|84
+Kubi|562|85
+Kubi ki Madaiyan|562|85
+Kubri|565|86
+Kaubra|565|86
+Kubri Bhur|702|87
+Kubri Manak|132|88
+Khobaria|702|89
+Kobug|584|90
+Kubwar Purwa|319|91
+Koban Jot|319|91
+Kubershah Patti|38|92
+Khubhia|319|91
+Kuabar|231|93
+Kobasath|337|94
+Kubarhat|210|95
+Khuban|22|96
+Kubri Bhandiwar|348|97
+Kuba Bar|180|98
+Kubri|348|97
+Khoba|523|99
+Kubhalmer|331|100
+Kubarda|147|101
+Kubri Kalan|142|102
+Kubri Khurd|142|102
+Kubri Tola|142|102
+Khubru|43|103
+Khubanpur|129|104
+Khobha|84|105
+Keobahar|392|106
+Khoba|365|107
+Khubbi|288|108
+Kobramendha|366|109
+Kubed|288|110
+Kuba|412|111
+Kobia|655|112
+Khobla|45|113
+Khobhla|143|114
+Khobh|45|115
+Khob|53|116
+Khobtuwari|53|117
+Khob|240|118
+Khobra|240|119
+Kubri|294|120
+Kubedega|534|121
+Khubaha Purwa|325|122
+Kuburigam|190|123
+Kobagam|40|124
+Kuberwala Muwara|662|125
+Khoban ka Gurha|109|126
+Kuberpara|199|127
+Kubri|639|128
+Khoba|124|129
+Kubrahi|232|130
+Kobhta|450|131
+Kaubar|105|132
+Kuberpatti|360|133
+Kuberpura|23|134
+Kubeya|95|135
+Khobharipur|232|136
+Kubauli|128|137
+Kubri|639|138
+Khubganj|406|139
+Kubertola|76|140
+Kubra|110|141
+Kobria|110|141
+Kubri|238|142
+Kubadupuram|752|143
+Kuba|589|144
+Kubaritoli|589|145
+Kuba|589|146
+Kubja Nadi|494|147
+Kubanuru|515|148
+Kubaturu|58|149
+Kaua Bara|119|150
+Koabar|594|151
+Kubri|218|152
+Kubarghatta|219|153
+Khubbapar|130|154
+Kobra|130|155
+Kubharwari|662|156
+Kubri|238|157
+Kauabar|238|158
+Kobil|123|159
+Kubra Bigha|123|160
+Kubauli Baso|69|161
+Kubauli Ram|69|162
+Kuber Purwa|220|163
+Kuberpur|220|163
+Kobampatti|429|164
+Kobaka|759|165
+Kuba|218|166
+Kubadih|81|167
+Kubatoli|618|168
+Kobna|589|169
+Kobni|589|169
+Kuba|589|169
+Kubua|110|170
+Kubatoli|447|171
+Kubitoli|447|172
+Kobra|589|173
+Khobatoli|37|174
+Kubatoli|395|175
+Kobja|447|172
+Kobang|395|176
+Kobitoli|395|177
+Kubatoli|395|178
+Kuabera|395|179
+Kubasa|81|180
+Kubasal|81|180
+Kubasai|52|181
+Khublal Bigha|119|182
+Kubri|235|183
+Kubri|235|184
+Kubadih|235|185
+Kubri|235|186
+Kubri|235|187
+Kubri|549|188
+Khubeli|68|189
+Kubusai|402|190
+Kubolong|134|191
+Kuberpur|246|14
+Kuba|589|192

@@ -1,0 +1,538 @@
+|Dulhin Bazar|Panipat|Navsari|Jenapur|Haochong|Jaisalmer|Kebang Circle|Fazilka|Dhorimanna|Tezu HQ|Puranpur|Jajpur Sadar|Lormi|Chikodi|Holenarsipur|Bhaniyana|Kalakote|Kargil|Hindoli|Bangalore (North)|Badgaon Dhasan|Chhibramau|Sawayajpur|Bilgram|Etawah|Mairwa|Haveri|Gundlupet|Margherita|Poo|Bagachnogi|Aut|Bhattukalan ST|Adampur|Assandh|Thana Mandi|Kumarsain|Ani|Malout|Firozpur|Chaupal|Nirmand|Rampur|Solan|Saraswati Nagar ST|Dadahu|Thanagazi|Tijara|Mandawa|Laksar|Bijnor|Khandar|Saharanpur|Shamli|Bankhedi|Chhindwara Nagar|Katol|Sausar|Badgaon|Hameergarh|Roorkee|Sonipat|Delhi Cantonment|Vivek Vihar|Tigaon ST|Hoshiarpur|Beawar|Atholi Paddar|Dehradun|Chhabra|Kekri|Meerut|Rup Nagar|Rajpura|Chakur|Pahari|Khurja|Loha|Mukhed|Deglur|Agra|Majholi|Sirsaganj|Karhal|Etah|Bhogaon|Nagpur Urban|Farrukhabad|Tilhar|Shivpuri|Kumbhraj|Mainpuri|Firozabad|Rasulabad|Jasrana|Orai|Khaga|Machhlishahr|Batiyagarh|Jaunpur|Morena|Jakhania|Saidpur|Mugalsarai|Kasimabad|Ramgarh|Durgawati|Bhimpur|Bhainsdehi|Bhabua|Mohammadabad|Achalpur|Robertsganj|Ramna|Naraini|Fatehpur|Bishrampur|Basoda|Baberu|Madawara|Sirmour|Naigarhi|Kalan|Nagod|Patti|Badlapur|Handia|Mariahu|Pindra|Sadar|Gunnor|Lalganj|Obra|Jhajjar|Najibabad|Dhaurahara|Laharpur|Biswan|Mahmudabad|Bahraich|Jamunaha|Colonelganj|Mohanlalganj|Nawabganj|Haidergarh|Tanda|Sakri|Rajapur|Dhanaura|Sidhauli|Kaiserganj|Powayan|Sambhal|Bilari|Rudauli|Gonda|Manjhanpur|Mankapur|Balrampur|Utraula|Domariyaganj|Bansi|Sultanpur|Jaisinghpur|Bikapur|Harraiya|Akbarpur|Jalalpur|Basti|Khalilabad|Burhanpur|Nautanwa|Nichlaul|Sahjanwa|Allapur|Nizamabad|Sagri|Khajni|Bansgaon|Kunda|Hata|Ramban|Sihora|Doda|Samba|Dinga Amb|Ramkote|Kathua|Bara|Lohai Malhar|Bani|Basohli|Mahanpur|Karchhana|Sihunta|Indore|Vadgam|Tarn Taran|Faridkot|Birsa|Muzaffarnagar|Sultanpur Lodhi|Baba Bakala|Badnagar|Beltara|Bhagwanpura|Phulambri|Sitapur|Saluni|Saho|Pukhri|Chamba|Bhattiyat|Jawali|Shahpur|Nagrota Surian|Bodla|Lalpur Thana|Tikken|Dera Gopipur|Garhshankar|Yellapura|Padhar|Sirsi|Siddhapura|Masuda|Paikamal|Shimla Rural|Jahazpur|Boden|Nerwa|Behat|Chainpur|Nalkheda|Dewas|Moman Badodiya|Rudraprayag|Satpuli|Hasanpur|Moradabad|Ukhimath|Barapali|Badmal|Hasanpura|Ambadala|Kashipur|Lakshmipur|Boriguma|Tarari|Manjhi|Bichiwara|Machhor|Sult|Chaukhutiya|Amet|Kathiwara|Baniapur|Gandhwani|Okhalkanda|Bageshwar|Bhorey|Bhatpar Rani|Hathua|Kafligair|Kanda|Bhanoli|Pati|Budaun|Baheri|Sidhwalia|Turkaulia|Bisalpur|Konch|Dumaria|Sarmera|Atarra|Ladania|Hosanagara|Bantwal|Dharwad|Shiggaon|Badami|Gadag|Kushtagi|Sagar|Shirhatti|Koratagere|Kunigal|Gauribidanur|Tirthalli|Kundapura|Karkal|Narasimharajapura|Chikmagalur|Tarikere|Belur|Puttur|Shekhopur Sarai|Davanagere|Tan Kuppa|Chitradurga|Sulya|Hosdurga|Babubarhi|Kadur|Arsikere|Hassan|Madikeri|Shankarpur|Singhia|Bhagwanpur|Alur|Arkalgud|Channarayapattana|Nagamangala|Krishnarajpet|Salkhua|Mandya|Tirumakudalu Narasipura|Nanjangud|Saur Bazar|Sakleshpur|Beri Pattan|Bidhuna|Auraiya|Khanapur|Belagavi|Kumta|Belaganj|Bodh Gaya|Raniganj|Sikti|Forbesganj|Dhamdaha|Barari|Maker|Kadwa|Harischandrapur II|Ghoshi|Rampurhat I|Rampurhat II|Belchhi|Barbigha|Ramsar|Kochadhamin|Baisa|Hardoi|Magadi|Maddur|Ramanagaram|Kanakapura|Nellore Rural|Chamrajnagar|Udhagamandalam|Manihari|Pranpur|Tandwa|Keredari|Simaria|Bano|Goilkera|Parbatta|Barwadih|Garu|Bishunpur|Thethaitangar|Palkot|Bhasma|Thirumayam|Khuntpani|Kendujhar Town|Daru|Pakribarawan|Satgawan|Pipra|Kiratpur|Pirtanr|Giridih|Mahulpalli|Khajuripada|Tikabali
+Kabul|AF||7
+Cabinda|AO||6
+Cebu City|PH||6
+Cabuyao|PH||6
+Cabanatuan City|PH||6
+Khabarovsk|RU||6
+Cabimas|VE||6
+Cabo de Santo Agostinho|BR||5
+Cabo Frio|BR||5
+Kabinda|CD||5
+Cabo San Lucas|MX||5
+Kabankalan|PH||5
+Kabal|PK||5
+Cabudwaaq|SO||5
+Kabin Buri|TH||5
+Cabudare|VE||5
+Kabwe|ZM||5
+Kabrai|564||4
+Kabnur|169||4
+Kabeerdham|412||4|D|कबीरधाम
+Kabeerdham|412||4|D|कबीरधाम
+Caboolture|AU||4
+Cabramatta|AU||4
+Cabrobo|BR||4
+Cabedelo|BR||4
+Cabreuva|BR||4
+Kabeya-Kamwanga|CD||4
+Kabare|CD||4
+Kabalo|CD||4
+Cabrero|CL||4
+Qabqa|CN||4
+Cabaiguan|CU||4
+Cabra|ES||4
+Kebri Dahar|ET||4
+Cabrican|GT||4
+Kabanjahe|ID||4
+Kebonarun|ID||4
+Kebomas|ID||4
+Kabarnet|KE||4
+Kabala|ML||4
+Kabba|NG||4
+Kabacan|PH||4
+Cabiao|PH||4
+Cabagan|PH||4
+Cabadbaran|PH||4
+Qabula|PK||4
+Kabirwala|PK||4
+Kabaty|PL||4
+Kabanovo|RU||4
+Kabkabiyah|SD||4
+Kabbasin|SY||4
+Kebili|TN||4
+Kabale|UG||4
+Cabot|US||4
+Kab|103|1|3
+Kabri|616|2|3
+Kabilpor|568|3|3
+Kebai Khelma|500||3|T
+Kabi|113||3|T
+Kabisuryanagar|241||3|T
+C Belagal|162||3|T
+Kebang Circle|645||3|T
+Cabaceiras do Paraguacu|BR||3
+Kabo|CF||3
+Cabildo|CL||3
+Kabudarahang|IR||3
+Khabarabad|IR||3
+Cabayangan|PH||3
+Qabatiyah|PS||3
+Cabeceiras de Basto|PT||3
+Kabala|SL||3
+Kebemer|SN||3
+Kbombole|SN||3
+Kabanga|TZ||3
+Kebisoni|UG||3
+Kabompo|ZM||3
+Kabatabandha|579|4|2
+Khebuching|712|5
+Khabha|207|6
+Kebang|645|7
+Kabul Shah|520|8
+Kabuli|321|9
+Kablongpu|156|10
+Kabirpur Kasganja|101|11
+Kabirpur|579|12
+Kabirganj|101|11
+Kabirchabutra|657|13
+Kabbur|317|14
+Kabbur|219|15
+Kabalkheri|782
+Khebha Ki Dhani|207|16
+Kabo Kot|87|17
+Kha Barora|617|18
+Kabul ki Jhonpariyan|292|19
+Kabri|292|19
+Kabilbagh|616|2
+CBI|328|20
+Kabrata|29|21
+Kabirpur|471|22
+Kabirakhera|220|23
+Kabiran Purwa|220|24
+Kabuli|249|25
+Khabramau|471|22
+Kabirpur|46|26
+Kabur|475|27
+Kabhalli|493|28
+Kabula|391|29
+Khab|174|30
+Khabloch|143|31
+Kabriana|143|32
+Khabra Kalan|572|33
+Khabra Khurd|572|33
+Kabrer|217|34
+Kabulpur|181|35
+Khabal|87|36
+Kabar|53|37
+Khabar|53|37
+Khabach|163|38
+Kabarwala|478|39
+Qabar Bachha|244|40
+Khabraut|53|41
+Khabra|163|42
+Khabreo|53|43
+Kaba|45|44
+Kabilpur|638|45
+Kaba|51|46
+Kabligarh|345|47
+Kabirpur|345|48
+Kabirsar|196|49
+Kabulpuri|531|50
+Kabulpur|301|51
+Kabirpura|64|52
+Kabirpur Mazra|72|53
+Kabraut|699|54
+Khabara|216|55
+Kabariya|285|56
+Kabir ki Samadhi|481|57
+Kabarpipla|285|58
+Kabitha|23|59
+Kabra|308|60
+Kabadpur|531|61
+Kabirpur|43|62
+Kabul Lines|514|63
+Kabulnagar|660|64
+Kabulpur Khadar|570|65
+Kabulpur Kalan|570|65
+Kabirpur|215|66
+Khabal|215|66
+Kabra|351|67
+Kaban|585|68
+Khabarwala|569|69
+Kabarkhoh|442|70
+Kabria|351|71
+Kabulpur Nagla|136|72
+Khabra|75|73
+Kabulpur|104|74
+Kabansangvi|367|75
+Kabiriyabas|312|76
+Khabra|294|77
+Kabegaon|121|78
+Kabnur|121|79
+Kabirwadi|121|80
+Qabulpur|353|81
+Khabra|210|82
+Kabirpur|470|83
+Kabrai|146|84
+Kabirpur|250|85
+Kabishar|146|86
+Kabri ki Choli|481|87
+Kabirpur|246|88
+Kabilpur|60|89
+Kabirapur|471|22
+Kabirkheri|57|90
+Kabirapura|228|91
+Kabirpur|146|92
+Kabirpur|470|93
+Kabra Bhoj|464|94
+Kabar|250|85
+Kabalpur|470|95
+Qabilpura|206|96
+Kabra|245|97
+Kabirpur|200|98
+Kabirpur|274|99
+Kabiruddinpur|200|100
+Khabrauli|131|101
+Kabirpur|236|102
+Kabulha|236|103
+Kabirpur|566|104
+Kabirpur|236|105
+Kablapur|544|106
+Kabilaspur|544|107
+Kabra|315|108
+Kabra|315|109
+Kabar|544|110
+Kabirpur|236|111
+Kabitha Khurd|479|112
+Kabri|624|113
+Kabisa|458|114
+Kabrai ka Purwa|330|115
+Kabrighat|245|116
+Kabilasiya|110|117
+Kabulpur|12|118
+Kabirpur|330|119
+Kabrata|157|120
+Kabara|78|121
+Kabra|78|122
+Kabirpur|245|116
+Kabra Khurd|60|123
+Kabar|65|124
+Kabirpur|97|125
+Kabeli|200|126
+Kaberaha|348|127
+Kabiruddinpur|200|128
+Kabirampur|13|129
+Kabiranpur|13|130
+Kabiruddinpur|348|127
+Khabara|107|131
+Khabhwa|135|132
+Kabraul|624|133
+Kablana|606|134
+Kabia Chak|200|98
+Qabulpur|200|100
+Kabariwala|301|135
+Kabirpur|175|136
+Kabiha|175|136
+Kabarian Purwa|47|137
+Kabria Purwa|47|138
+Kabriapur|47|139
+Qabulnagar|47|139
+Kabla|336|140
+Kabirpur Khargi|236|105
+Kabraj Purwa|358|141
+Khaban|233|142
+Kabirpur|154|143
+Kabirpur|325|144
+Kabulpur|325|145
+Khabaria|82|146
+Kabar Khadak Pada|262|147
+Kabri ka Purwa|565|148
+Kabswa|562|149
+Kabran|47|150
+Kabrian Purwa|336|151
+Kabir Chak|60|89
+Kabirpur|60|152
+Kabir ki Sarai|702|153
+Khabri Bhola|702|153
+Khabri Gandu|132|154
+Kabirapur Gujar|248|155
+Kabsa|233|156
+Kabraha|558|157
+Khabha|233|158
+Kabsaura|463|159
+Kabaki|463|159
+Khabbu Jot|463|160
+Khabha|359|161
+Kabra|359|162
+Kabri|38|163
+Kabri|38|164
+Kabirpur|248|165
+Kabilaha|337|132
+Kablisia|319|166
+Kabirpur|461|167
+Kabulpur|461|168
+Kabra|319|169
+Kabita|634|170
+Kabirha|461|168
+Kabirpur|337|171
+Kabiruddinpur|337|171
+Kabilaspur|465|172
+Kabir Tola|465|173
+Kabra|634|170
+Kabsa|231|174
+Kabulpur|461|175
+Kabirpur|337|176
+Kabirpur|337|177
+Kablaspur|231|178
+Khabra|231|179
+Kabirpur|97|180
+Kableswa|360|181
+Kabariyaganj|97|180
+Kabi|613|182
+Khabra|210|183
+Khabrel|581|184
+Kabal|597|185
+Khabal|180|186
+Khabal|180|187
+Khabal|180|188
+Kabra|348|189
+Khabbi|180|190
+Khabbal|180|191
+Kebla|180|192
+Khabbal|180|193
+Kabra|348|194
+Khabbar|288|195
+Kabirkheri|211|196
+Kabirpur|331|197
+Khabba Rajputan|524|198
+Kabulwala|247|199
+Kabratola|335|200
+Kabirpur|129|201
+Kabirpur|185|202
+Khabba|342|203
+Kabrakapa|299|147
+C. Baloda|21|204
+Kabaridih|299|205
+Kabori Chauki|529|206
+Kabdyavadi|480|207
+Kabirpur|47|208
+Kabilabad|47|138
+Kabri|47|150
+Kabra|47|150
+Kabog|288|209
+Khabra|288|210
+Khabbar|288|211
+Khab|288|211
+Khabbar|288|212
+Khabbar|288|213
+Kabbar|288|195
+Khabta|288|195
+Khabbal|188|214
+Khabbal|188|215
+Khabbal|188|216
+Kabripathra|412|217
+Kabratola|412|217
+Kabratola|657|218
+Khaban|143|219
+Khabli|188|220
+Khabire|215|221
+Kabbingadde|18|222
+Khabal|143|223
+Kabbe|18|224
+Kabgar|18|225
+Kabrichat|351|226
+Kabibarpur|534|227
+Kabar Ki Hatti|53|228
+Kabri|308|229
+Keaburla|525|230
+Khabail|53|231
+Kabadpur|72|232
+Kabirpur|72|232
+Kabrabathan|110|233
+Kabuli|669|234
+Kabari|268|235
+Kabulpur|59|236
+Kabalkhel|527|237
+Kabra|240|238
+Khabri|562|149
+Kabirpur|562|239
+Khabaria Bhur|132|240
+Kabilta|527|241
+Kebar|534|242
+Kabrapara|401|243
+Khabrajpur|233|142
+Kabilpura|46|244
+Kabanggiju|190|130
+Kebadatula|404|245
+Kebadi|404|246
+Kebidi|168|247
+Kebidi|168|248
+Kab Dehra|305|249
+Kabirpar|66|250
+Kabrapara|258|251
+Kabsoli|346|252
+Khabli|346|253
+Kabdola|346|254
+Kabdoli|346|254
+Kabramagra|443|255
+Kabrisel|580|256
+Khabsa|66|257
+Khabsi|66|257
+Kabrua|266|258
+Kabara|124|259
+Khabdoli|450|260
+Kabri|443|255
+Kabe|232|261
+Kabarua|269|262
+Kabliswa|232|263
+Kabita|46|26
+Khabdoli Chak|450|260
+Kabirkhet|450|260
+Kabhra|450|264
+Kabra|450|265
+Kabhri|346|266
+Kabartok|451|267
+Qabulpura|295|268
+Kabra Kishanpur|322|269
+Kabirpur|232|270
+Kabalpur|95|271
+Kabulpur|101|272
+Khabhra|238|273
+Kabisa|238|274
+Kabar|238|273
+Kabir Chak|123|275
+Kabra Purwa|330|276
+Kabilasa|152|277
+Kabinmakki|58|278
+Kabinhitlu|58|278
+Kabela|276|279
+Kabbenur|264|280
+Kabnur|475|281
+Kabbalgeri|492|282
+Kabulayatkatti|476|283
+Kabbarigi|415|284
+Kabbinadukoppa|58|285
+Kaberhalli|476|286
+Kabbegere|24|287
+Kabbinpalya|24|288
+Cbikhoshalli|491|289
+Kabbimakki|58|278
+Kabale|58|278
+Kabagal|58|290
+Kabbinale|494|291
+Kabbinale|494|292
+Kabase|58|290
+Kabbinamane|284|293
+Kabbinahalli|284|294
+Kabbaladahatti|284|295
+Kabbinamane|219|296
+Kabbinamule|276|279
+Kabaka|276|297
+Kabirpur|459|298
+Kabbur|438|299
+Khabhra|238|300
+Kabilpur|238|116
+Kabadigarahatti|283|301
+Kabjladka|276|302
+Kabbinakere|283|303
+Kabbala|283|303
+Kabiahi|152|304
+Kabbali|284|305
+Kablurahalli|219|306
+Kaburanahalli|219|296
+Kabbali|219|307
+Kabala|283|303
+Kabbeligarahatti|219|306
+Kabbina Hetlu|172|308
+Kabiahi|372|309
+Kabilashi|69|310
+Kabia|318|311
+Kabbati|219|307
+Kabbinahalli|219|307
+Kabbinahalli|219|15
+Kabbinahalli|219|312
+Kabbaligere|219|313
+Kabbinakere|219|314
+Kabbinakere|140|315
+Kabalagerepura|140|316
+Kabla|219|314
+Kabira|71|317
+Kebbahalli|140|318
+Kabbinahalli|140|318
+Kebbehundi|127|319
+Kabbigerehundi|127|320
+Kabilashi|71|321
+Kabela|71|321
+Kabirpur|71|317
+Kabbingadde|219|322
+Kabirpur|47|150
+Khabba Dogran|524|198
+Khabri|206|273
+Kabotar Dhanda|87|323
+Kaba|462|324
+Kabirpur|462|325
+Kabnali|317|326
+Kabalapur|317|327
+Kabinhol|18|222
+Kabarga|18|328
+Kabbinmane|18|225
+Kabse|494|291
+Kab Bigha|238|329
+Kabirpur|238|329
+Kabar Bigha|238|330
+Keblachha|373|331
+Kabaiya|373|332
+Kablasi|373|333
+Kablasia|94|334
+Kabar Kishandev|411|335
+Kabarsahar|66|336
+Kabirpur|411|159
+Kabaiya|411|337
+Kabiya|144|338
+Kabalpur Lakhawar|406|339
+Kabilpur|784
+Kabilpur|296|340
+Kabichandrapur|296|340
+Kabirajpur|296|341
+Kabulpur|15|311
+Kabir Chak|103|342
+Kabirpur|459|343
+Kabulani|321|344
+Kabaiya|414|345
+Kabaiya|94|346
+Kabirpur|220|347
+Kebbepalya|495|348
+Kebhalli|24|288
+Kabbare|140|349
+Kebbadoddi|495|350
+Kabbal|495|351
+Kebbehalli|495|351
+Kabadipalem|118|352
+Kebbepur|493|353
+Kebbepur|493|28
+Kabbalkodmund|116|354
+Kabbainur|116|354
+Kebala|411|355
+Kebala|411|356
+Qabilpur|411|356
+Kabra|589|357
+Kabed|218|358
+Kabratoli|589|359
+Kabrisiling|395|360
+Kebra|52|361
+Kabaila|413|362
+Kabari|398|363
+Kabri|398|364
+Kabrapattoli|447|365
+Kabiratoli|395|366
+Kabdeltoli|447|367
+Kabratoli|447|367
+Kebetang|395|360
+Kabang|37|368
+Kabuttampatti|96|369
+Kebetkura|52|361
+Kabragutu|52|370
+Kabariposi|179|371
+Kabilasi|218|372
+Kabla|119|373
+Khab|594|374
+Kabilasa|371|375
+Kabaul|273|376
+Kabribera|235|377
+Kablitola|549|247
+Kabribad|235|378
+Kabrapali|68|130
+Kabaribahal|68|379
+Kabari|402|380
+Kabalagam|402|381

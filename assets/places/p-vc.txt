@@ -1,0 +1,22 @@
+|Okhamandal|Chitapur|Ajaigarh|Gonda|Ajnala|Devarapalle|Chintapalle|Kapkot|Lunawada|Cheyyar|Attappadi|Palakkad|Vaikom|Mudukulathur|Pappireddipatti
+Wacheng Neighborhood|CN||4
+Wachtberg|DE||4
+Vechta|DE||4
+Wacha|ET||4
+Vechelde|DE||3
+Vachhu|661|1
+Wachha|229|2
+Wachhu Purwa|107|3
+Wachwa|233|4
+Wachran|780
+Vachhoa|342|5
+Vechalam|735|6
+Vachapalle|734|7
+Wachham|450|8
+Vechata Mota|662|9
+Vachchanur|430|10
+Vachapatti|357|11
+Vachapuram|357|12
+Vechur|166|13
+Vachchiyanendal|83|14
+Vachchatti|265|15

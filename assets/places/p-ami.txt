@@ -1,0 +1,339 @@
+|Hungund|North Guwahati Pt|Nilakkottai|Dehradun|Raghogarh|Mada|Dharwad|Kronli Arzoo Circle|Mehgaon|Srinagar North|Maheshwaram|Tiruvottiyur|Surajgarh|Amritpur|Jalalabad|Kannauj|Bhowraguri|Bijnor|Laldhang|Muzaffarnagar|Gadarwara|Jhadol|Dharamkot|Dadri|Baghpat|Modinagar|Tigaon ST|Hapur|Sikandrabad|Gautam Budh Nagar|Bhindar|Chhabra|Nabha|Ambala|Etah|Budaun|Sahawar|Utkoor|Kosgi|Narayanpet|Patiyali|Barghat|Kaimganj|Tilhar|Farrukhabad|Shahabad|Punahana|Weepangandla|Pohri|Sawayajpur|Lateri|Aron|Koil|Nekkonda|Ananthagiri|Konch|Rehti|Sihawal|Saidpur|Porsa|Sadar|Tansen|Chakia|Kudra|Mohammadabad|Khairlanji|Manvi|Moinabad|Ameerpet|Atarra|Malthon|Raipur Karchuliyan|Naigarhi|Teonthar|Sirmour|Mangawan|Gurh|Koraon|Churhat|Ramnagar|Huzur|Amarpatan|Rampur Naikin|Dataganj|Kadipur|Patti|Lakhnadon|Kunda|Bhadohi|Pindra|Rajatalab|Marihan|Ghorawal|Loharu|Singrauli|Obra|Dudhi|Karchhana|Meja|Machhlishahr|Purwa|Dhampur|Biswan|Mahmudabad|Mahasi|Bahraich|Colonelganj|Gonda|Nawabganj|Mohanlalganj|Kothi|Birsinghpur|Majhgawan|Maihar|Tiloi|Sultanpur|Mau|Bakshi Ka Talab|Bisalpur|Dalmau|Rudauli|Sohawal|Amethi|Manjhanpur|Utraula|Mankapur|Bansi|Harraiya|Bikapur|Bhiti|Bhanpur|Tanda|Khalilabad|Basti|Ghanghata|Maharajganj|Gola|Majholi|Pathankot|Chail|Gurdaspur|Lohai Malhar|Lalganj|Pratapgarh|Soraon|Bhikhiwind|Kanker|Kalanaur|Zira|Marwar Junction|Sitapur|Laharpur|Gadchiroli|Garhbor|Bajag|Pathariya|Fatehpur|Salon|Gauriganj|Tiruporur|Tirukalukundram|Rajavommangi|Sankhavaram|Narasaraopet|Pamidimukkala|Gunupur|Chhindgarh|Gummalakshmipuram|Therlam|Regidi Amadalavalasa|Kurupam|Gummidipoondi|Uthukkottai|Nasriganj|Ashta|Bayad|Bagidora|Ranikhet|Kavant|Bihta|Dighwara|Nainital|Jogapatti|Dhari|Baheri|Vadali|Faridpur|Pilibhit|Sanjhauli|Piro|Madanpur|Hamirpur|Gidhaur|Baberu|Kasaragod|Chennekothapalle|Bagepalli|Rebbena|Bantwal|Nawada|Sulya|Darbhanga|Benipur|Guntakal|Tuggali|Asarganj|Sonbarsa|Jamui|Kutumba|Gurua|Terhagachh|Barari|Baisi|Ekangarsarai|Nalhati I|Rajgir|Ben|Harnaut|Gadraroad|Mohammdi|Hardoi|Gola Gokaran Nath|Punganur|Palakkodu|Ramakuppam|Uthangarai|Vemula|Kaligiri|Puthalapattu|Palasamudram|Polur|Arani|Uthiramerur|Vandavasi|Maduranthakam|Ernad|Pattambi|Perinthalmanna|Kuttanad|Pollachi|Anaimalai|Udayarpalayam|Thiruvidaimarudur|Valangaiman|Koothanallur|Nuagaon|Shaligram Ram Narayanpur Hunterganj|Lawalaung|Chandwa|Raidih|Rajapalayam|Kalkulam|Karur|Manapparai|Thirumayam|Budalur|Karaikkudi|Vedasandur|Ariyalur|Mayiladuthurai|Veerakeralamputhur|Peravurani|Karambakudi|Chinnasalem|Uravakonda|Chaibasa|Amirgadh
+Amiens|FR||5
+Amaigbo|NG||5
+Aminpur|678||4
+Amirdzhan|AZ||4
+Ammi Moussa|DZ||4
+Amizour|DZ||4
+Amir Kola|IR||4
+Ami|JP||4
+Amin'yevo|RU||4
+Amingarh|492|1|3
+Amingaon|189|2|3||आमिनगाँव
+Amingaon|189|2|3||आमिनगाँव
+Amini|628||3
+Ammainaickanur|488|3|3
+Amizmiz|MA||3
+Amitabh Sharma|569|4|2
+Amiia|228|5
+Amilia|622|6
+Aminbhavi|264|7
+Amili|261|8
+Amayan|307|9
+Amira Kadal|39|10
+Amirpet|376|11
+Aminjikarai|428|12
+Amir Mahal|428|12
+Aminpura|196|13
+Amaiyapur|246|14
+Amilia|60|15
+Amita Purwa|471|16
+Amihora|389|17
+Amirpur Dharmnagri Bari|301|18
+Amichandwala|531|19
+Aminpur|301|18
+Amirgarh|129|20
+Amai|120|21
+Amiwara|23|22
+Aminwala|518|23
+Aminabad|563|24
+Aminnagar Sarai|561|25
+Amirpur Garhi|237|26
+Aminpur|570|27
+Aminpur Nagola|701|28
+Amirpur Badhayala|237|26
+Aminpur Bangar|294|29
+Aminabad|563|30
+Amirpura|23|31
+Aminpur|442|32
+Amitpura|104|33
+Aminpur|344|34
+Aminnagar|294|29
+Amirpur|250|35
+Amirganj|295|36
+Amirsa|612|37
+Amidipur|726|38
+Amilkunta|726|39
+Ammireddipalli|726|40
+Amirganj|612|41
+Aminganj|62|42
+Amilia Asanand|246|43
+Amaipur|60|44
+Amilpur|246|45
+Amiliahar|246|45
+Amirabad Bamiari|246|14
+Amirta|220|46
+Aminabad|626|47
+Ammaipalli|692|48
+Amai|57|49
+Amirta|220|50
+Amirganj|12|51
+Aminpur|12|51
+Amirganj|228|52
+Aminabad|349|53
+Aminabad|10|54
+Aminabad|675|55
+Amita|206|56
+Amirganj|63|57
+Amirti|55|58
+Amiliya|55|58
+Amirha|236|59
+Amilipura|131|60
+Amilia|13|61
+Amai|224|62
+Amilia|566|63
+Amilia|236|59
+Amirtha|544|64
+Amirha|236|65
+Amikot|236|65
+Amiaura|544|64
+Amai|335|66
+Amingad|91|67
+Amirguda|376|68
+Amirpet|213|69
+Amin Purwa|330|70
+Amai|73|71
+Amiliya|78|72
+Amilia|78|73
+Amilia|78|74
+Amilia|78|75
+Amirti|78|76
+Amiliha|78|77
+Amiliya|78|74
+Amilhawa|78|74
+Amiliya|348|78
+Amirati|78|73
+Amiliha|55|79
+Amiliya|65|80
+Amirati|78|81
+Amilaki|78|81
+Amin|65|82
+Amilai|55|83
+Amirti|78|77
+Amilaha|55|83
+Amin Nagla|295|84
+Amilia|38|85
+Ami|97|86
+Amai|62|87
+Amilaha|97|88
+Amilahra|467|89
+Amilo|13|90
+Amaina|13|90
+Amini|13|91
+Amilia|348|78
+Amilahwa|135|92
+Amilaudha|624|93
+Amirwas|306|94
+Amilwan|622|95
+Amila|624|96
+Ami|624|97
+Amilia Khurd|348|98
+Amilia Kalan|348|99
+Amai|200|100
+Amirganj|20|101
+Aminabad|301|102
+Amirti|47|103
+Amirpur|47|104
+Amir Khan|336|105
+Amin Purwa|336|105
+Amin Khan|336|106
+Aminpur Nagraur|336|106
+Aminpur|233|107
+Amirti Bisen|233|108
+Amirpur|233|108
+Amirpur|325|109
+Amirpur|154|110
+Amiliya|65|111
+Amilpur|65|112
+Amirti|65|113
+Amilia|65|114
+Amianwala|132
+Amira|700|115
+Amirpur|38|116
+Amirti|565|117
+Amirpur|154|118
+Amirta Khas|101|119
+Amilia Marauri|101|119
+Amiranpur Pakra|92|120
+Amirnagar|248|121
+Amir Singh|248|122
+Amai Mafi|700|123
+Amina|558|124
+Amina ka Purwa|558|124
+Aminpur Samro|558|124
+Amia Dewaria|463|125
+Amirnagar|233|126
+Amilia|359|127
+Amildiha|359|127
+Amir Dih|319|128
+Amir Bandi|248|129
+Ami|461|130
+Amildiha|319|128
+Amiauli Hata Janubi|319|131
+Aminpur Amdih|461|132
+Amia Babhanpur|461|132
+Amia|634|133
+Amilahwa|634|133
+Amaipar|319|134
+Amilha|319|134
+Amipur|97|88
+Amiha|634|135
+Amaiya|465|136
+Amik Rauza|231|137
+Ami|210|138
+Amir Chak|523|139
+Amirsa|558|140
+Amilkoni|78|74
+Aminpur|226|141
+Amia da Drabbar|180|142
+Amilha|97|143
+Amyamau|97|144
+Aminganj Bazar|348|145
+Amipura|348|145
+Amin Shah|524|146
+Amaihola|394|147
+Amirgarh|226|148
+Amirnagai|129|20
+Aminwala|244|149
+Amir Shahwala|244|149
+Amir|109|150
+Aminabad|47|151
+Amitia|47|152
+Amilia|47|152
+Amirjha|366|153
+Amiyar|443|154
+Aminpur|400|155
+Amildih|657|156
+Amira|325|157
+Amir Purwa|47|103
+Amin Purwa|92|158
+Amirpur|248|121
+Ami Kapurpur|97|143
+Amia|700|159
+Amirdampallam|718|160
+Aminjikarai|718|161
+Amaippakkam|718|161
+Amayampattu|718|160
+Aminbada|734|162
+Amirekula|734|162
+Amirekhala|756|163
+Aminsahibpalem|752|164
+Aminpuram|164|165
+Amiti|404|166
+Amirgarh|658|167
+Amiti|753|168
+Amiti|377|169
+Amidalavalasa|377|170
+Amitijhola|753|171
+Amirdamangalam|422|172
+Amidanallur|422|173
+Amiawar|76|174
+Aminpur|63|175
+Amiapura|663|176
+Amirpura|326|177
+Amiari Chamrari|346|178
+Amirpur|667|179
+Aminabad|103|180
+Ami|66|181
+Amiyan|124|182
+Amaithia|105|183
+Amiar|124|184
+Amirti|322|185
+Amirta|322|185
+Amirtapur|295|84
+Amiadra|74|186
+Amirti|322|187
+Amirta Ilaka Shiupuri|322|187
+Amirnagar|101|188
+Amirnagar|322|109
+Amilia|101|119
+Amilia Gangi|101|119
+Amaithi|76|189
+Amai|305|190
+Amilauna|338|96
+Amiyaur Bigha|338|191
+Amirta|223|192
+Amin|589|193
+Amiliha Purwa|330|194
+Ameya|515|195
+Amidala|758|196
+Ammitapalli|491|197
+Amingudem|707|198
+Ameyi|276|199
+Amin|238|157
+Amika Bigha|119|200
+Amipur|119|200
+Ami|276|201
+Ami|273|202
+Amaithi|273|203
+Aminpalle|341|204
+Aminbadu|162|205
+Amaiya|130|206
+Amirta|71|207
+Amin|549|208
+Amay Panjibaia|276|201
+Amirpur|338|209
+Amirganj|238|210
+Amirpur|414|211
+Aminabad|411|212
+Amirganj|94|213
+Amirganj Bazar|123|214
+Amaipur|296|215
+Amirganj|123|216
+Amia Bigha|123|217
+Amitra|123|218
+Amin ka Par|321|219
+Amirta|175|220
+Aminnagar|220|46
+Amirta|220|221
+Amirnagar|175|222
+Amilahar|175|222
+Amidalapadu|775
+Ammiganipalle|281|223
+Amidalahalli|265|224
+Amiganuru|281|225
+Ammiyampatti|487|226
+Ammayagaripalle|278|227
+Amittavandlapalem|118|228
+Ammayyepalli|281|229
+Amidala|281|230
+Amirdi|430|231
+Ammiyampattu|430|232
+Ammayappanallur|431|233
+Ammayampattu|430|234
+Amayampattu|718|235
+Amayur|145|236
+Amayur|357|237
+Amminikkad|145|238
+Amicheri Vadakkumbhagam|347|239
+Amicheri Tekkepadipurakkal|347|239
+Ammaiyakavundanur|279|240
+Ammichchikavundanur|279|241
+Amirtarayankottai|486|242
+Ammaiyappan|31|243
+Amirtavalli|437|244
+Ammaiyappan|437|245
+Ameinmunhi|555|246
+Amin|589|247
+Aminia|589|248
+Amiatanrtoli|398|249
+Amirchuan|447|250
+Ammayappapuram|436|251
+Ammayandivila|187|252
+Ammaiyappakavundanpudur|490|253
+Amaiyapuram|27|254
+Amminippatti|96|255
+Ammaiyagaram|31|256
+Ammayapatti|96|255
+Amminippatti|434|257
+Ammaiyappakavundanur|488|258
+Aminabad|486|259
+Ammaiyappan|723|260
+Ammaiyapuram|721|261
+Ammaiyandi|31|262
+Ammayapatti|96|263
+Ammaiyagaram|719|264
+Amidyala|341|265
+Amita|52|266
+Amirgadh|331|267
+Amirta|322|187

@@ -1,0 +1,31 @@
+|Muzaffarnagar|Ramganj Mandi|Mat|Etah|Rath|Atarra|Pratapgarh|Mirzapur|Mariahu|Bhadohi|Aurai|Karchhana|Haidergarh|Khansahib|Jalalpur|Maharajganj|Meja|Nurpur|Bharmour|Rae Bareli|Harpanahalli|Tirthalli|Barbigha|Chitradurga|Mohanpur|Holalkere|Hardoi|Mahulpalli
+Cole Harbour|CA||3
+Kaulaheri|129|1
+Kola Ahiran|167|2
+Kaulahar|139|3
+Kulla Habibpur|250|4
+Kulahnda|223|5
+Kolaha Purwa|330|6
+Kolahal|97|7
+Kulahi|135|8
+Kolahalpur|200|9
+Kolahar|467|10
+Kolahalpur|467|11
+Kulahi|348|12
+Kulahda|325|13
+Kulahom|584|14
+Kulahia Patti|461|15
+Kolahoi-in-Kot|780
+Kolah Jot|465|16
+Kolahi|348|17
+Kulahr|188|18
+Khulehr|288|19
+Kola Haibatpur|92|20
+Kulahalli|761|21
+Kolahalli|58|22
+Kolahra Bigha|459|23
+Kolahalu|283|24
+Kulahi Arazi|238|25
+Kolahalu|283|26
+Kulahi|220|27
+Kulahipali|68|28

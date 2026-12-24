@@ -1,0 +1,363 @@
+|Gunnaur|Eluru|Kapkot|Dindori|Dewal|Ranjhi|Railmagra|Tinwari|Kurkheda|Ghansali|Gawan|Srinivaspur|Rajkot|Shrigonda|Pargwal|Satpuli|Sidhmukh|Balsamand ST|Bada Malhera|Chhatarpur|Khanapur|Chiplun|Konni|Sawer|Shyampur|Gohana|Bagshad|Nither|Nirmand|Solan|Kandaghat|Morni ST|Junga|Nohra|Rajgarh|Dadahu|Kamrau|Haripurdhar|Shalai|Talawara|Sapotra|Gadarwara|Pandhurna|Karanja|Narkhed|Mohkhed|Dhamangaon Railway|Babulgaon|Hameergarh|Ludhiana East|Dhanaulti|Dehradun|Jintur|Mantha|Gangakhed|Khurja|Manvi|Jalkot|Jalesar|Arvi|Samudrapur|Maregaon|Danyantinagar|Patan|Shahpura|Karhal|Kareli|Mainpuri|Zari Jamani|Mandrayal|Parseoni|Kurai|Pohri|Bamori|Sangem|Jasrana|Nowgong|Buxwaha|Burhanpur Nagar|Seoni Malwa|Chakia|Itarsi|Narwar|Jhansi|Chicholi|Ghoda Dongri|Bhainsdehi|Manora|Anjangaon Surji|Nandgaon Khandeshwar|Robertsganj|Obra|Lakhandur|Sawali|Gandipet|Niwari|Rahatgarh|Hanumana|Warud|Lakhnadon|Dhanora|Jhajjar|Biswan|Colonelganj|Nawabganj|Rikhanikhal|Bhadravati|Mul|Kaiserganj|Bilari|Thailisain|Bironkhal|Syalde|Utraula|Kadipur|Ramban|Mutharam Mahadevpur|Mughalmaidan|Kishtwar|Niwas|Dachhan|Bhalessa|Dinanagar|Pathankot|Akrani|Indore|Khudel|Mhow|Nainpur|Jafrabad|Narayanganj|Mandla|Israna|Dera Baba Nanak|Khatauli|Baihar|Goregaon|Mukerian|Segaon|Kasrawad|Gogaon|Khargone|Kannad|Bhatgaon|Arjuni Morgaon|Deori|Atholi Paddar|Pangi|Churah|Pukhri|Saho|Chamba|Bhattiyat|Sihunta|Dharwala|Bharmour|Holi|Bajag|Kangra|Palampur|Yellapura|Padhar|Sanganer|Shimla Rural|Jangla|Siddhapura|Pauri|Srinagar|Rudraprayag|Yamkeshwar|Chaubatta Khal|Gabhana|Saraipali|Ukhimath|Pinapaka|Mahmudabad|Ramnagar|Salon|Addateegala|Sankhavaram|Tuni|Dummugudem|Madugula|Chodavaram|Edlapadu|Tikiri|Munchingi Puttu|Rayagada|Bishamakatak|Seskhal|Gudari|Boipariguda|Nandapur|Pachipenta|Gurla|Kothavalasa|Pendurthi|K Kotapadu|Kotha Patnam|Kavali|Bogole|Chirala|Indukurpet|Thotapalligudur|Nellore Rural|Chillakur|Ashta|Fatepura|Dwarahat|Chaukhutiya|Garud|Ranikhet|Kosya Kutauli|Amnour|Nainital|Lauriya|Talode|Bageshwar|Dhaulchhina|Ganai Gangoli|Kesaria|Sindkhede|Jawar|Rafiganj|Kundapura|Gadag|Sagar|Tumakuru|Bangalore (North)|Gudibanda|Chik Ballapur|Obuladevaracheruvu|Hosanagara|Gaunaha|Shivamogga|Mudigere|Roh|Chandwara|Tarikere|Hosdurga|Arkalgud|Holenarsipur|Pedda Kadubur|Bommanahal|Misrikh|Belagavi|Yelbarga|Honavar|Sherghati|Punpun|Rajpur|Niwali|Tharthari|Harnaut|Bhikangaon|Sillod|Phulambri|Kunigal|Malavalli|Bangalore (South)|Anekal|Bagepalli|Ramasamudram|Peddapanjani|Denkanikottai|Tirupathur|Porumamilla|Hanumanthuni Padu|Kaligiri|Thottambedu|Burmu|Chatra|Khelari|Bharno|Chidambaram|Kadayanallur|Bagodar
+Gwalior|224||7||ग्वालियर
+Gwalior|224||7||ग्वालियर
+Gwangju|KR||7
+Gwangmyeong|KR||6
+Gwagwalada|NG||6
+Gwangyang|KR||5
+Gweru|ZW||5
+Gevrai|297||4
+Gawler|AU||4
+Gevelsberg|DE||4
+Gava|ES||4
+Gwangju|KR||4
+Gevgelija|MK||4
+Gwa|MM||4
+Gwadar|PK||4
+Gaevle|SE||4
+Gwynn Oak|US||4
+Gwanda|ZW||4
+Gawan|702|1|3
+Gavaravaram|741|2|3
+Gwalpara|372||3|T
+Gavar|AM||3
+Gwoza|NG||3
+Gwarzo|NG||3
+Gwaram|NG||3
+Gwadabawa|NG||3
+Gavrilov-Yam|RU||3
+Gwara|450|3
+Gwara|400|4
+Gwalior|782
+Gwaldam|287|5
+Gwarighat|210|6
+Gawardi|443|7
+Ghevra|194|8
+Gewardha|366|9
+Gawana|33|10
+Gawan|235|11
+Gavunipalli|170|12
+Gavridad|85|13
+Gavanchivadi|364|14
+Gwar|202|15
+Gawalgaon|240|16
+Gawalisar|280|17
+Gawar|217|18
+Gwaiganj|286|19
+Gwaltall|286|20
+Gawali|317|21
+Ghavla Wari|79|22
+Gavi|468|23
+Gawala|211|24
+Gawa|63|25
+Gewana|43|26
+Ghavra|143|27
+Gwal|163|28
+Gwah|163|29
+Gawalsar|45|30
+Gawahi|783
+Ghewa|45|31
+Gwahi|516|32
+Gawai|53|33
+Gawahi|51|34
+Gawara|345|35
+Gawara|51|36
+Gawahon Richhor|51|37
+Gawanal|51|38
+Gawali|51|39
+Gwari|64|40
+Gwarl|441|41
+Gwari|120|42
+Gavargohdi|285|43
+Gavandi|9|44
+Gawargondi|481|45
+Gwara|285|46
+Gavha|479|47
+Gavha Nipani|479|47
+Gavandi|1|48
+Gwarari|308|49
+Ghawaddi|153|50
+Gawalidanda|33|51
+Gwar|569|52
+Gawana|33|51
+Ghevanda|106|53
+Gevrai|362|54
+Gawalwadi|106|55
+Gawan|294|56
+Gwarauli|294|56
+Gavigat|91|57
+Gawhan|367|58
+Gwaliora|250|59
+Gawhankadi|9|60
+Gavli ki Heti|9|60
+Gavha|9|61
+Gawrala|1|62
+Gwari|274|63
+Gwari|210|64
+Gwari|210|65
+Gwari|146|66
+Gwari|120|67
+Gwari Khurd|120|67
+Gwari Kalan|120|67
+Gwaltoli|146|68
+Gawara|1|69
+Gwari Danda|441|70
+Gawana|481|71
+Gwari|62|72
+Gwaron Ka Bas|782
+Gwalipura|57|73
+Gawarkhera|228|74
+Gavicherla|10|75
+Gawe|470|76
+Gwaltoli|286|77
+Gevlari|286|78
+Gavhana|533|79
+Gwari Umariya|216|80
+Gwalipur|566|81
+Gwari Kalan|216|82
+Gwalia|57|83
+Gewara|197|84
+Gawajharap|315|85
+Gawaridhana|315|86
+Gwaltoli|197|84
+Gawali Dhana|315|87
+Gavha|361|88
+Gavandgaon Buzurg|479|89
+Gavandgaon Khurd|479|89
+Gavner Talegaon|479|90
+Ghewal|624|91
+Gwalari|624|92
+Gawarla|313|93
+Gevra Buzurg|587|94
+Gawaldoddi|376|95
+Gwawali|728|96
+Gawari|73|97
+Gawgawan|78|98
+Gawhankund|479|99
+Gwari|62|100
+Gwari|62|101
+Gwalesan|606|102
+Gawari|47|103
+Gewar|233|104
+Gwari|325|105
+Gawana|240|106
+Gavral|587|107
+Gwalaheti|587|108
+Gwalan Purwa|336|109
+Gwarau|132|110
+Gwalkjera|132|110
+Gwarkhera|132|110
+Gwartok|240|111
+Gwalkuri|240|112
+Gwalthi|240|111
+Gwalkhil|240|111
+Gwaligaon|346|113
+Gwali|346|113
+Gwaithaya|346|113
+Gwalio Grant|463|114
+Gawa Patti|38|115
+Gawar|613|116
+Gwaliyan|613|116
+Gavudpalli|687|117
+Gwaren|585|118
+Gwan|585|119
+Gwarin|585|118
+Gwari|585|119
+Gwara|142|120
+Gwar|585|121
+Gawar|585|121
+Gwari|581|122
+Gawalia|226|123
+Gawetar|523|124
+Gavgauria|370|125
+Gwaltoli|211|126
+Gavalikheri|211|127
+Gawalu|211|128
+Gwaria|142|129
+Gavhan|362|130
+Gwara|142|131
+Gwari|142|132
+Gwara|142|132
+Gwalera|616|133
+Gawara|226|134
+Gawri|129|135
+Gawaritola|335|136
+Gawritola|365|137
+Gawaritoli|365|137
+Gwal Chak|215|138
+Gavadi|529|139
+Gaval|529|140
+Gavari|529|141
+Gavsan|529|142
+Gavar Pimpri|480|143
+Gwali|755|144
+Gawarra|365|145
+Gawarra|365|146
+Gwardhar|585|147
+Gwari|288|148
+Gwar|288|149
+Gewa|288|149
+Gwar|288|150
+Gwar|288|151
+Gwar|288|152
+Gawarheti|366|101
+Gwalnu|288|153
+Gwar|288|154
+Gwal Khora|288|154
+Gwar|288|155
+Gwali|288|155
+Gwar|288|156
+Gwar|288|157
+Gwara|400|158
+Gwali|288|148
+Gawalnu|188|159
+Gawal Thana|188|160
+Gavadtikop|18|161
+Gwalan|143|162
+Gwahan|143|162
+Gwali|143|162
+Gawar|208|163
+Gawahi|53|164
+Gawabi|53|164
+Gewas|53|165
+Gawahu|51|38
+Gavingadde|18|166
+Gwar|240|167
+Gwar|240|168
+Gawana|240|168
+Gwar|527|169
+Gwari|240|170
+Gwar Sangela|240|16
+Gawani|240|171
+Gawana|240|16
+Gawana Talla|240|16
+Gawana Malla|240|16
+Gawainpani|240|171
+Gwarigaon|240|112
+Gwilani|240|16
+Gwalra|349|172
+Gawardihi|417|173
+Gwalabagar|527|174
+Gavaradevipeta|689|175
+Gawah Dih|47|176
+Gawan Purwa|325|177
+Gawa|92|178
+Gavarayyapeta|734|179
+Gavarampeta|756|180
+Gavarapeta|756|181
+Gavaravaram|689|182
+Gavaravaram|735|183
+Gavaravaram|735|184
+Gavinivaripalem|752|185
+Gavudugam|404|186
+Gavalgaon|734|187
+Gavuduguda|404|188
+Gavuduguda|404|189
+Gavudu Boddaguda|404|188
+Gavudukhilumu|404|190
+Gavuda Refulapadu|404|188
+Gavudunellibadi|404|188
+Gavudupadar|404|191
+Gavuduguda|168|192
+Gavuduputtu|168|193
+Gavirammapeta|753|194
+Gavudupeta|377|195
+Gaviridevipeta|178
+Gavaravapalem|377|196
+Gavarapalem|11|197
+Gavarapalem|735|198
+Gavandlapalem|98|199
+Gavandlapalem|118|200
+Gavandlapalem|118|201
+Gavinivaripalem|738|202
+Gavandlapalem|118|203
+Gavandlapalem|118|204
+Gavandlapalem|118|205
+Gavundlapalem|759|206
+Gavalkota|178
+Gawakhera|63|207
+Gawardungra|409|208
+Gwal Bina|346|113
+Gawar|346|209
+Gwali|346|210
+Gwar Khata|450|211
+Gwaldeh|346|212
+Gwar Chak|124|213
+Gawandri|66|214
+Gwarjala|124|215
+Gwar|450|211
+Gwardhar|450|211
+Gwaldeh|450|211
+Gwariwan|450|211
+Gawnaha|105|216
+Gavandi|370|217
+Gwar|450|218
+Gwar Bhelkot|450|218
+Gwaljangal|450|3
+Gawain|346|219
+Gwar|346|219
+Gwari|100|220
+Gawondri|95|221
+Gavhana|262|222
+Gwali|63|223
+Gwala|63|223
+Gewal Bigha|338|224
+Gavli|494|225
+Gavarvad|476|226
+Gavaja|58|227
+Gavadihalli|24|228
+Gavidivargudipalya|24|228
+Gavipalya|328|229
+Gavikutahalli|491|230
+Gaviganhalli|491|231
+Gavunipalle|758|232
+Gavurapuram|758|232
+Gavatur|58|233
+Gawnaha|105|234
+Gavada Nayakanhalli|58|235
+Gavutavalli|284|236
+Gawali Bigha|119|237
+Gawanpur|594|238
+Gavarapura|284|239
+Gavi Rangapura|283|240
+Gavinahalli|219|241
+Gavisomanahalli|219|242
+Gavigattu|162|243
+Gavunuru|341|244
+Gwali Sitarampur|47|245
+Gwali|47|245
+Gavalvada|317|246
+Gavarhalu|415|247
+Gaveri|18|248
+Gawan Khap|238|249
+Gawaspur|103|250
+Gava|532|251
+Gavadi|532|252
+Gawaspur|123|253
+Gwaratola|123|254
+Gaval|529|255
+Gevraisami|480|256
+Gevraidedri|480|257
+Gavhali|480|256
+Gavimatta|24|258
+Gavadgere|140|259
+Gavenpalya|328|260
+Gavarenhalli|328|261
+Gavinaripalli|491|262
+Gavunivaripalle|736|263
+Gavudasamudram|736|263
+Gavunivaripalle|281|264
+Gavihane|487|265
+Gavantpaltadai|722|266
+Gavuravandlapalle|278|267
+Gavandlapalem|98|268
+Gavandlapalem|118|269
+Gavandalakuppam|775
+Gavudamala|759|270
+Ghawaiyatoli|81|271
+Gawartola|589|272
+Gawalatoli|81|273
+Gawartoli|447|274
+Gavarappattu|433|275
+Gavundanpatti|721|276
+Ghawaiyatoli|235|277

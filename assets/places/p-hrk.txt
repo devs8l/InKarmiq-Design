@@ -1,0 +1,192 @@
+|Mangalore|Mihinpurwa Motipur|Kumta|Rampura|Bina|Khurai|Chhibramau|Bhind|Jalaun|Padampur|Rahatgarh|Saharanpur|Rampur Maniharan|Tamia|Maur|Bhawanigarh|Majalgaon|Basavakalyan|Bilha|Nagri|Kalburgi|Firozabad|Iglas|Bahoriband|Harrai|Jaswantnagar|Patiyali|Farrukhabad|Jalalabad|Derapur|Kalpi|Lidhora|Ambah|Fatehabad|Ghazipur|Saidpur|Kasimabad|Mohania|Sevrai|Meral Pipra Kalan|Bindki|Bazarhatnoor|Semaria|Kaimganj|Kothi|Badlapur|Jaunpur|Bhadohi|Lalganj|Mohanlalganj|Kerakat|Laharpur|Tarabganj|Nawabganj|Chandpur|Dhampur|Musafirkhana|Gauriganj|Sultanpur|Khaga|Sidhauli|Gonda|Powayan|Rudauli|Papannapet|Amethi|Lambhua|Harraiya|Mankapur|Nizamabad|Jalalpur|Burhanpur|Maharajganj|Nichlaul|Campierganj|Sagri|Azamgarh|Bansgaon|Gorakhpur|Deoria|Kunda|Rudrapur|Banihal|Padrauna|Salempur|Vijayraghavgarh|Bara|Pratapgarh|Soraon|Karchhana|Hoshiarpur|Sihunta|Ambagarh|Mohla|Fatehpur|Jogindarnagar|Siddhapura|Srinagar|Chaubatta Khal|Kundapura|Ramnagar|Salon|Manjhi|Baniapur|Kapkot|Dhanpur|Kafligair|Madhubani|Tamkuhi Raj|Bhatpar Rani|Begun|Motihari|Taraiya|Panapur|Pilibhit|Buxar|Dumraon|Dawath|Panki|Harpanahalli|Hosanagara|Koppa|Narasimharajapura|Shivamogga|Bantwal|Kudligi|Garhpura|Begusarai|Mandya|Sonbarsa|Sakleshpur|Kharagpur|Khaira|Karwara|Kochadhamin|Boarijor|Dagarua|Hasanganj|Pathargama|Mohammdi|Maddur|Mulbagal|Venkatagirikota|Mandu|Chainpur|Latehar|Peshrar|Balumath|Jashpur|Jaldega|Itamati|Suriya|Deori|Giridih|Bengabad
+Harker Heights|US||4
+Hercules|US||4
+Harekala|276|1|3
+Herceg Novi|ME||3
+Harkhapur|336|2
+Harkantarkeri|18|3
+Harakheri|528|4
+Harkal|73|5
+Harkari|73|6
+Harkaranpur|471|7
+Harki Jameh|307|8
+Harakka|206|9
+Harkauti|206|9
+Harkhewala|242|10
+Harakutgawan|73|11
+Harkai|72|12
+Harreki|72|13
+Harakpura|285|14
+Harkishanpura|310|15
+Harkishanpura|67|16
+Harkinimagon Tanda|297|17
+Harkinimgaon|297|17
+Harkur Tanda|303|18
+Harkur|303|18
+Harkorwa|299|19
+Harrakothi|393|20
+Harkanchi|229|21
+Harkishandaspur|470|22
+Harkanna Nagla|349|23
+Harrakhera|543|24
+Harrakol|285|25
+Harkupura|249|26
+Harkishan|612|27
+Harkhampur|246|28
+Harkatehta|60|29
+Harkishan Ka Purwa|464|30
+Harkhupur|206|31
+Harkanpura|29|32
+Har ka Pura|131|33
+Har ka Pura|353|34
+Harkauli|236|35
+Harakhupur|236|36
+Harkaranpur|236|37
+Harakhpura|544|38
+Harkaranpur|236|39
+Harkeshpur|236|39
+Harkumtola|458|40
+Harkishanpur|245|41
+Harkai|354|42
+Harkhu|78|43
+Harrakaohhar|285|14
+Harkaranpur|246|44
+Harkar|65|45
+Harakpur|200|46
+Harakhmalpur|200|47
+Harakhpur|200|47
+Harkaranpur|467|48
+Harki Kalan|135|49
+Harkans Garhi|154|50
+Harkaranpatti|200|51
+Harki Behar|47|52
+Harkhapur|233|53
+Harak|325|54
+Harku Khera|154|50
+Harkishanpur|301|55
+Harkishanpur|301|56
+Harkhanpur|700|57
+Harkaranpur|700|58
+Harkhipur|38|59
+Harakhpur|38|59
+Harkhipur Daulatpur|38|59
+Harkaranpur|245|60
+Harkarnpur|47|61
+Harkhapur|233|62
+Harkishanpur|60|63
+Harakhpur|248|64
+Harkhumau|700|57
+Harkalla|137|65
+Harkha|700|66
+Harkhu|38|67
+Harkupur|319|68
+Harku Purwa|319|68
+Harkhupur|233|69
+Harkishunpur|337|70
+Harakhpur|461|71
+Harakpur|337|72
+Harakhpur|465|73
+Harkhora|465|74
+Harkaranpatti|97|49
+Harakhpur|97|49
+Harakpur|97|49
+Harkhori|231|75
+Harakh Pura Khas|337|76
+Harkhupur|337|77
+Harakhpur|337|76
+Harakhpura|465|73
+Harkholi|465|73
+Harkhora|231|78
+Harkhapur|231|79
+Harkha|465|73
+Harkhi|465|73
+Harkhauli|269|80
+Harkhipur|97|81
+Harakhsahu|269|82
+Harkot|613|83
+Harkeswa|360|84
+Harkauli|269|85
+Harkhuahri|543|86
+Harkhuria Kalan|348|87
+Harkhuria Khurd|773
+Harakhpur|97|88
+Harakhpur|348|89
+Harkatorwa|348|90
+Harkowal|215|91
+Har Khilla|288|92
+Harekhapaili|747|93
+Herkutumb|747|94
+Harkhara|325|95
+Har Kalan|143|96
+Harekop|18|97
+Harkandi|240|98
+Harkot|240|99
+Harkuru|494|100
+Harka|325|101
+Harkishanpur Tikra|92|102
+Harakhpura|66|103
+Harakhpura|66|104
+Harkot|450|105
+Harakhpur|409|106
+Harkhola|450|107
+Harakh|105|108
+Harka Baijnathmal|360|84
+Harka Ghurmal|360|84
+Harka Hanwant Giri|360|84
+Harkhauli|360|109
+Harku|269|110
+Harakh Rai|360|109
+Hara ka Khera|282|111
+Harkeshpur|46|73
+Harkaina|95|112
+Harakhpura|66|113
+Harakhpakri|66|114
+Harkishnapur|101|115
+Harkishunpur|407|116
+Harkhahui|407|117
+Harakhmal Dehri|76|118
+Harkhuwa|110|119
+Harkadi|494|100
+Harakanahalu|761|120
+Harekoppa|58|121
+Harkodu|284|122
+Harakurmakki|284|123
+Harkodagi|284|123
+Harakere|58|124
+Harekallu|276|125
+Harakanahalu|761|126
+Harakabhavi|761|126
+Harakuraha|238|95
+Harakpura|318|127
+Harrakh|318|128
+Harakadahalli|140|129
+Harkhar|71|130
+Harkanhalli|219|131
+Harkunda|130|132
+Harkhar|549|133
+Harkantagiri|18|134
+Harkali|18|3
+Harkhuguria|414|135
+Harrakha|396|136
+Harkata|396|136
+Harkheli|94|137
+Harkhali|411|138
+Harkata|396|139
+Harkhapur|175|140
+Harkanhalli|140|141
+Harakadhalli|140|141
+Harakanaikanahalli|170|142
+Harakachinnepalli|281|143
+Harkapathaltoli|632|144
+Harakharchatoli|447|145
+Harkha|398|146
+Harkatatoli|399|147
+Harakutoli|398|148
+Harakona|454|149
+Herkutoli|395|150
+Harekrishnapur|555|151
+Harkatwatoli|235|152
+Harkund|235|153
+Harkhutatoli|235|154
+Harkato|235|154
+Harkhudih|235|155

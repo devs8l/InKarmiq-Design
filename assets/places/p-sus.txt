@@ -1,0 +1,176 @@
+|Susner|Barwani|Poo|Gird|Dharni|Tokapal|Ravong|Tirumakudalu Narasipura|Olpad|Dharchula|Ashla|Ani|Theog|Kotkhai|Nirjharna|Bamanwas|Karanja|Poshina|Moga|Narsan|Joura|Pichhore Or Dabra|Zari Jamani|Hathras|Etah|Sasni|Chhindwara|Sikandra Rao|Derapur|Kargahar|Amravati|Mangrulpir|Tumsar|Warora|Sarangpur|Kelapur|Fatehpur|Kalameshwar|Raniganj|Kothi|Sadar|Purwa|Mahmudabad|Bahraich|Colonelganj|Tarabganj|Amethi|Tulsipur|Bansi|Basti|Gool|Ghazipur|Kukshi|Kirnapur|Hoshiarpur|Atholi Paddar|Padhar|Namhol|Komna|Salon|Belaghar|Khujner|Pilibhit|Sanjhauli|Barun|Aurangabad|Goh|Simaria|Chik Ballapur|Narasimharajapura|Mul|Baheri|Bejjur|Sultanganj|Madhogarh|Belagavi|Kutumba|Krityanand Nagar|Karandighi|Bashant Rai|Rahui|Bhusawal|Burmu|Mandar|Kanke|Murhu|Khunti|Dulmi|Angara|Rahe|Tamar I|Erki Tamar II|Gola|Bagmundi|Sonahatu|Torpa|Goilkera|Sonua|Jagannathpur|Champua|Chandwa|Gumla|Sisai|Jharsuguda|Dindiguleast|Kulathur|Tiruchuli|Paramakudi|Kalaiyarkoil|Mudukulathur|Athoor|Tonto|Chaibasa|Gobindpur Rajnagar|Manjhari|Lahunipara|Mahulapada|Palalahada|Rengali Damsite|Kishorenagar|Phulabani
+Soshanguve|ZA||6
+Shaoshan|CN||5
+Shushtar|IR||5
+Sosnowiec|PL||5
+Sousse|TN||5
+Sausar|285||4
+Sousa|BR||4
+Sao Sebastiao da Boa Vista|BR||4
+Sao Sebastiao|BR||4
+Sao Simao|BR||4
+Sao Sebastiao do Passe|BR||4
+Sao Sebastiao do Paraiso|BR||4
+Sao Sebastiao do Cai|BR||4
+Sao Sebastiao|BR||4
+Sao Sebastiao|BR||4
+Soest|DE||4
+Shush|IR||4
+Susangerd|IR||4
+Susaki|JP||4
+Sosa|JP||4
+Susono|JP||4
+Seosan|KR||4
+Soest|NL||4
+Sosnovka|RU||4
+Sosnovyy Bor|RU||4
+Sosnovaya Polyana|RU||4
+Sosnogorsk|RU||4
+Sosnovoborsk|RU||4
+Susurluk|TR||4
+Susehri|TR||4
+Shostka|UA||4
+Susner|669|1|3||सुसनेर
+Sheosagar|76||3|T
+Soso|179||3|T
+Shusha|AZ||3
+Sao Sepe|BR||3
+Shushary|RU||3
+Shushenskoye|RU||3
+Susanville|US||3
+Sustikheda|532|2
+Susing Thach|174|3
+Susera|224|4
+Susarda|479|5
+Sosonpal|320|6
+Sosing|42|7
+Sosale|127|8
+Shushot|160
+Sosak|36|9
+Sosa|100|10
+Shushan|143|11
+Shush|163|12
+Shoshna|53|13
+Shoshan|53|14
+Shosinghpura|439|15
+Sheosinghpura|64|16
+Susundra|9|17
+Suser|74|18
+Sosan|518|19
+Susari Kalan|531|20
+Susari Khurd|531|20
+Susara|531|20
+Shusani|131|21
+Sosa|224|22
+Susund|9|17
+Susri|1|23
+Susawali|602|24
+Sauspur|250|25
+Susahat Kalan|602|26
+Susahat Khurd|602|26
+Susrai|285|27
+Sosamai|602|28
+Susru|464|29
+Susina|76|30
+Sushilnagan|479|31
+Suasani|361|32
+Susurdohtola|313|33
+Susurdoh|313|33
+Susa|587|34
+Susyaheri|86|35
+Susri|1|36
+Suswan Buzurg|245|37
+Susandri|481|38
+Sheosat|97|39
+Suswar|65|40
+Suswahi|13|41
+Sau Singh Khera|20|42
+Sosa Khurd|47|43
+Sosa|47|43
+Susrauli|336|44
+Susra|233|45
+Susela|233|46
+Sheoshankar|700|47
+Susta|463|48
+Susauli|359|49
+Susipar|319|50
+Sosirwan|780
+Sosni|613|51
+Susuri|236|52
+Sustipura|266|53
+Susari|266|53
+Susua|335|54
+Sus|215|55
+Susana|215|55
+Shuas|585|56
+Shushang|143|57
+Susan|298|58
+Soseng|525|59
+Sosiwak Purwa|92|60
+Suspadar|190|41
+Susabeta|402|61
+Sustani|86|62
+Suswar|101|63
+Susari|76|64
+Susnar Bigha|338|65
+Susnar|338|66
+Susna|338|67
+Sos|589|68
+Susepalya|491|69
+Susalavani|284|70
+Susi|587|71
+Sosari|273|72
+Susmir|707|73
+Sosoya|314|74
+Suskara|206|75
+Susgondhatti|317|76
+Susibigha|338|77
+Sosa|94|78
+Soshilapur|504|79
+Susti|396|80
+Susandi|123|81
+Susri|205|82
+Sosai|81|83
+Sosai|81|84
+Sosotoli|81|85
+Soso|81|85
+Sosotoli|618|86
+Sosotoli|618|87
+Soso|632|88
+Soso|81|89
+Soso|81|90
+Sosodih|81|91
+Sosokuti|618|92
+Sosokutitoli|618|92
+Soso Kalan|632|93
+Soso Khurd|632|93
+Sosokhas|93|94
+Sosodih|81|95
+Sosotoli|618|96
+Sausel|52|97
+Suskera|52|98
+Sosopi|52|99
+Sosang|179|100
+Sos|398|101
+Soso|447|102
+Sosobiratoli|447|103
+Sausamrapara|401|104
+Susaippatti|488|105
+Susaiudaiyanpatti|96|106
+Susaneripatti|436|107
+Susiyappanpatti|83|108
+Susaiyapparpatnam|434|109
+Susaiyapparpatti|83|110
+Susaippatti|488|111
+Sosopi|52|112
+Sosohatu|52|113
+Soso|455|114
+Sosopi|52|115
+Suskula|37|116
+Soso|37|117
+Susulai|553|118
+Susabo|553|118
+Shushuba|553|119
+Susabnali|553|118
+Susub|553|120
+Susanpanga|402|121

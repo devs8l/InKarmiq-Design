@@ -1,0 +1,347 @@
+|Medininagar Daltonganj|Phulabani|Chenani|Ron|Satlasana|Sayla|Barrackpur II|Rania|Gairatganj|Talala|Rehatgaon|Jaisalmer|Chaksu|Polba Dadpur|Mathurapur I|Kangan|Ganderbal|Srinagar North|Handwara|Jourian|Sundarbani|Thanesar|Jammu|Kargil|Karnah|Vikas Nagar|Bangalore (North)|Sawayajpur|Badgaon Dhasan|Bahal ST|Hajin|Malsisar|Churu|Thunag|Kotgarh|Zira|Nirmand|Pachhad|Jagadhri|Pavta|Alwar|Ramgarh Shekawati|Sohagpur|Gadarwara|Tibi|Kherwara|Jagraon|Gangrar|Uchana|Nahar ST|Pegadapalli|Chennur|Aheri|Hapur|Ludhiana East|Nabha|Patran|Mat|Gabhana|Baradwar|Kotagiri|Fatehabad|Hathras|Regode|Yadgir|Damargidda|Tilhar|Kothur|Bilgram|Velair|Neredugommu|Khaga|Charkhari|Raisen|Budni|Malegaon|Chandauli|Durgawati|Bhabua|Robertsganj|Kuravi|Mandawar|Kalwakurthy|Madgul|Jangoan|Gundala|Valigonda|Majhauli|Fatehpur|Kalan|Mariahu|Kotar|Gyanpur|Bhadohi|Sadar|Phulpur|Sarojani Nagar|Purwa|Bighapur|Kerakat|Kanjhawala|Lalganj|Ghorawal|Mahmudabad|Thakurdwara|Maharajganj|Tiloi|Baldirai|Unchahar|Amroha|Hingoli|Colonelganj|Kalamnuri|Dichpally|Bilsi|Dharpally|Bhanpur|Bansi|Tarabganj|Sultanpur|Konaraopet|Faizabad|Harraiya|Pharenda|Anantnag|Kunda|Nizamabad|Gorakhpur|Bansgaon|Sagri|Kaptanganj|Hata|Soraon|Rudrapur|Ghazipur|Venkatapuram|Badwara|Bari Brahamana|Ramnagar|Lohai Malhar|Dinanagar|Nurpur|Narayanganj|Ghansaur|Deesa|Ghughari|Shahpura|Firozpur|Desuri|Baihar|Birsa|Dasua|Adampur|Korba|Chamba|Churah|Pushparajgarh|Bharwain|Mungeli|Nawanshahr|Majheen|Khundian|Padhar|Fatehgarh Sahib|Jaipur|Nerwa|Gokavaram|Sarangarh|Saraipali|Attabira|Ramsanehighat|Hukumpeta|Chintapalle|Golugonda|Ambadala|Belaghar|Boipariguda|Tikiri|Bandhugaon|Padua|Makdi|Narayanpatana|Kotiya|Parvathipuram|Chhindgarh|Kalimela|Dummugudem|K Kotapadu|Chitrangi|Buttayagudem|Pali|Dhanpur|Bhitaha|Bijaipur|Bhanoli|Haldwani|Bareilly|Jehanabad|Guraru|Karwi|Kundapura|Karkal|Sagar|Byadgi|Penukonda|Ramagiri|Singanamala|Madhugiri|Somandepalle|Chik Ballapur|Tan Kuppa|Mohanpur|Nawada|Ghoghardiha|Hassan|Hosdurga|Veldurthi|Lunawada|Ajitmal|Sulthanabad|Bheemadevarpalli|Puttur|Meherma|Dhanarua|Harnaut|Bhusawal|Sodam|Anekal|Koilkuntla|Uyyalawada|Peddamudium|Talupula|Bagepalli|Peddapanjani|Hosur|Gudupalle|Ramapuram|Rayachoti|Podili|Veligandla|Thottambedu|Chetpet|Vembakkam|Karra|Patratu|Khunti|Sonahatu|Anandpur|Bishunpur|Bolba|Vedasandur|Karambakudi|Aruppukkottai|Paramakudi|Kamuthi|Tisayanvilai|Sirkali|Kolli Hills|Manoharpur|Chandil|Saraikela|Nayakote|Chalkusa|Jujomura|Laikera|Jamankira|Rairakhol|Khajuripada|Chakapada|Raikia|Banigochha|Sudhagad
+Sodo|ET||5
+Soedermalm|SE||5
+Sao Domingos do Maranhao|BR||4
+Sao Domingos do Capim|BR||4
+Sao Desiderio|BR||4
+Sao Domingos do Araguaia|BR||4
+Sao Domingos|BR||4
+Sudoeste/Octagonal|BR||4
+Shaodian|CN||4
+Suedstadt|DE||4
+Sudbury|GB||4
+Sodegaura|JP||4
+Seodong|KR||4
+Sao Domingos de Rana|PT||4
+Soedertaelje|SE||4
+Sudna|110|1|3
+Sao Domingos do Prata|BR||3
+Sodhri|PK||3
+Sudak|UA||3
+Sudley|US||3
+Sudbury|US||3
+Sudrukumpa|402|2
+Sud Mahadev|22|3
+Sudi|476|4
+Sudasna|147|5
+Sudamda|35|6
+Sodpur|505|7
+Sode|618|8
+Sodarpur|88|9
+Sodaori|665|10
+Sodalpur|535|11
+Sodakor|207|12
+Sheodaspura|208|13
+Sudarsan|214|14
+Sudirhat|501|15
+Shodgund|640|16
+Sudarbagh|640|17
+Sudarbal|39|18
+Sudurgund|641|19
+Sudal|641|19
+Sudan di Dhok|202|20
+Sodira|87|21
+Sodhi|161|22
+Sodhera|202|23
+Shudi|617|24
+Sudpura|641|25
+Sudhonwala Uparla|569|26
+Sudhonwala Tarla|569|26
+Sodinagar Tongia|792
+Sudhama Nagar|328|27
+Sudhpur|161|22
+Sudnipur|220|28
+Suda|29|29
+Sudhiwas|306|30
+Sodanor Naistikhan|583|31
+Shodawan|640|16
+Saudalpura|196|32
+Saudanpura|280|33
+Shoda|143|34
+Sudmu|53|35
+Sodhiwala|244|36
+Sudwar|163|37
+Shoda|51|38
+Sudhel|638|39
+Sudhal|638|39
+Sudarpura|208|40
+Sodanpura|345|41
+Sudon ki Dhani|54|42
+Sodhra|216|43
+Sudras|120|44
+Sheodanpura|460|45
+Suadara|23|46
+Sodhiwala|153|47
+Sudri|282|48
+Shudkain Khurd|195|49
+Shudkain Kalan|195|49
+Sudhrana|571|50
+Suddapalli|690|51
+Sudal|683|52
+Sudagundam|366|53
+Sodhawali|701|54
+Sudhonwala|153|55
+Sudhewal|104|56
+Sodiwala|104|57
+Sudamagarhi|139|58
+Sudeshpur|349|59
+Suedera|754|60
+Sudlam|115|61
+Sudrai|353|62
+Sudhiya|602|63
+Sodarpalli|137|64
+Sudapur|496|65
+Sudhdhsbsnda|726|66
+Sheodaspur|60|67
+Sudhapal Tanda|376|68
+Sudnipur|220|69
+Sodshapalli|693|70
+Suddabai Tanda|122|71
+Sudesra|245|72
+Sudanpur|245|72
+Sudamapuri|564|73
+Sudhamapuri|564|73
+Sudra|88|74
+Sudon|63|75
+Sudi|361|76
+Sudaon|566|77
+Shudhia|544|78
+Sudarshanpur|544|79
+Sudamapur|624|80
+Sudhaon|624|80
+Sudanpalli|684|81
+Sodawas|345|82
+Suddakallu|681|83
+Suddapalli|376|84
+Saudaram|688|85
+Suddala|694|86
+Suddabaigudem|694|87
+Sodhiya|55|88
+Sudhwan|245|89
+Seodi|60|90
+Shudnipur|200|91
+Sudamapur|65|92
+Sudhwa|467|93
+Sheodaspur|467|94
+Suddipur|13|95
+Sudnipur Kalan|348|96
+Sheodan Pura|200|91
+Sheodin Khera|154|97
+Sheodin Khera|20|98
+Sheodhari Khera|20|98
+Sheodin Khera|20|99
+Shaudin Khera|20|98
+Sheodial Khera|20|98
+Sheodat Singh Khera|20|98
+Sudi Sukal Chak|200|100
+Sauda|512|101
+Sudan Khera|92|102
+Sheoduwar|624|103
+Sudhwapur|47|104
+Seodaspur|132|105
+Saudin Malik Purwa|92|106
+Seodarsanpur|700|107
+Sheodat Purwa|38|108
+Sudamapur|245|89
+Sudamanpur|92|109
+Sudanpur|562|110
+Saod|363|111
+Sudhi Singh|233|112
+Seodari|363|113
+Sudepalli|115|114
+Sudhian Purwa|233|112
+Sudeshpur|295|115
+Sudlam|115|116
+Sudeidiha|319|117
+Sudamanpur|359|118
+Sudhan Singh Purwa|233|119
+Sudhamapur|233|119
+Sudanpur|38|120
+Sudapur|38|120
+Suddal|679|121
+Sudawanpur|248|122
+Sudipur|319|123
+Saudman|337|96
+Shudnipur|337|96
+Sudihal Jot|465|124
+Sodur|340|125
+Sudhi ka Purwa|97|126
+Shudnipur|337|127
+Sudanpur|231|128
+Sudda|231|129
+Sudnipur|337|130
+Sudhiani|360|131
+Sudhiani Tola|360|131
+Sudhara|360|131
+Sudama Chak|360|132
+Sudayal ka Purwa|348|133
+Sudin ka Purwa|97|126
+Sheodama|269|134
+Sodaya|236|135
+Sudibaka|727|136
+Suddi|543|137
+Sudar|780
+Sudarhal|597|138
+Sodda|597|138
+Sudriyara|22|139
+Sudrota|180|140
+Sudhar ka Pura|348|133
+Shudnipur Khurd|348|96
+Sudhana|226|141
+Sudhial|188|142
+Sodhanpiparia|142|143
+Sudamapur|62|144
+Sodapur|331|145
+Sudgaon|142|146
+Sudgaontola|142|146
+Sudgaon|400|147
+Sudhia|244|36
+Sudhwala|244|148
+Sudhiwala|244|148
+Sodhiwala|244|148
+Sudan|244|36
+Soda|109|149
+Sudhedol|335|150
+Sodhindongri|335|151
+Sud|215|152
+Sudana|193|153
+Sudora|392|154
+Suddal|288|155
+Sudoru Chiptar|288|156
+Sudrichandas|582|157
+Sudonki Basi|444|158
+Sodhar|657|159
+Sodhian|522|160
+Sudar Lahr|188|161
+Sudar Lahr|188|162
+Sodgan|143|163
+Sudhar|143|163
+Sudhuwal|477|164
+Sudhupur|477|164
+Sodaula|208|165
+Sudana|53|166
+Sudikonda|255|167
+Sodhardih|755|168
+Sudarshandipa|417|169
+Sodhapali|534|170
+Sudwapur|325|171
+Soda|734|172
+Sudimetta|734|172
+Saudupalle|734|173
+Suddalapalem|735|174
+Sudepadar|404|175
+Sodrangi|404|175
+Sodangi|402|176
+Sodaguda|168|177
+Sodingaguda|404|178
+Sodabadi|168|179
+Sudup|168|180
+Sodsiwani|654|181
+Sudisi|168|182
+Sudimarri|168|183
+Sudigam|753|184
+Sodipara|658|185
+Suddakuntaguda|403|186
+Suddakunta|403|186
+Suddagudem|689|187
+Sudivalasa|735|188
+Suddagudem|178
+Sudda|622|189
+Suddi|622|189
+Sudikondapakal|741|190
+Sudelao|109|191
+Sodawas|109|191
+Sudol Muwara|409|192
+Sudagir|105|193
+Sudama Chak|232|194
+Sudhar|346|195
+Sudlimat|124|196
+Sudhanpur|322|197
+Sudasi Chak|406|198
+Sudarsan Bigha|238|199
+Sudinpur|565|200
+Souda|494|201
+Suda|494|202
+Suddikoppa|58|203
+Sudambi|475|204
+Suddabhatlapalle|758|205
+Sueddakuntapalle|758|206
+Sodanapalle|341|207
+Sodenahalli|24|208
+Suddekunte|24|208
+Suddakuntapalle|758|209
+Sudhalli|491|210
+Sudi|494|202
+Sodabi|238|211
+Sudai Gorail|238|212
+Sheodayal Bigha|119|213
+Sudai|152|214
+Saudaravalli|219|215
+Sodaranalu|283|216
+Sudagadnapalya|283|216
+Sudepalle|162|217
+Saodas Mota|662|218
+Sodla Mota|662|218
+Shudnipur|462|219
+Sodala|680|220
+Sudanapalli|693|221
+Sodle|276|222
+Sudin|396|223
+Sheodaha|103|224
+Saudah|123|225
+Sudgaon|205|226
+Sodam|281|227
+Sudhalli|328|228
+Saudaradinne|748|229
+Suddamalla|748|230
+Suddapalle|278|231
+Sudasattakapalle|758|232
+Sodasanipalli|491|233
+Suddagundlapalle|281|234
+Sudagondapalli|487|235
+Sudapuram|487|235
+Sudugondapalli|487|235
+Sodiganipalli|281|236
+Suddamalla|736|237
+Suddamallavandlapalle|736|238
+Sudanagunta|98|239
+Sudulaguntla|98|240
+Sodavaram|759|241
+Sudrakatteri|430|242
+Sodiyambakkam|430|243
+Sauda|618|244
+Sodagtoli|618|244
+Sudi|632|245
+Sodag|618|246
+Sodagtoli|618|246
+Saudih|81|247
+Soda|52|248
+Sudikonatoli|447|249
+Suadongar|395|250
+Sudamanippatti|488|251
+Sudalaikkottai|96|252
+Suddhamatam|436|253
+Sudiyur|83|254
+Sodendal|83|255
+Sudiyaruttanvilai|469|256
+Sodinagaram|469|256
+Sodiyakkudi|723|257
+Sodankuli|355|258
+Soda|52|259
+Saudih|455|260
+Soada|455|261
+Sodung|179|262
+Sudan|218|263
+Sudunga|68|95
+Sodapali|68|264
+Sudung|401|265
+Sud Balanda|68|266
+Sudasai|402|2
+Sudmunda|68|267
+Sudreju|402|2
+Sudli|402|268
+Sodapodoro|402|269
+Sudipara|402|270
+Sudhumankadpaju|555|271
+Sudingi|402|269
+Sudhagad|369|272

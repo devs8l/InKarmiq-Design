@@ -1,0 +1,456 @@
+|Radaur|Tirwa|Bidhuna|Maitha|Rasulabad|Derapur|Bilhaur|Auraiya|Kulpahar|Mugalsarai|Raniganj|Lalganj|Rae Bareli|Dhaurahara|Biswan|Mahmudabad|Bahraich|Kaiserganj|Ikauna|Colonelganj|Nawabganj|Bakshi Ka Talab|Sadar|Mohanlalganj|Ramsanehighat|Haidergarh|Maharajganj|Tiloi|Musafirkhana|Baldirai|Sultanpur|Fatehpur|Payagpur|Tarabganj|Amethi|Pratapgarh|Patti|Bhinga|Balrampur|Gonda|Mankapur|Manjhanpur|Utraula|Bikapur|Sohawal|Milkipur|Faizabad|Jaisinghpur|Bhiti|Lambhua|Tanda|Akbarpur|Kadipur|Harraiya|Basti|Jalalpur|Shahganj|Bhanpur|Rudhauli|Ghanghata|Burhanpur|Allapur|Phulpur|Nizamabad|Bansi|Mehdawal|Naugarh|Campierganj|Sahjanwa|Khajni|Sagri|Azamgarh|Gorakhpur|Gola|Bansgaon|Laharpur|Sidhauli|Saraipali|Mahasi|Nanpara|Ramnagar|Rudauli|Gauriganj|Misrikh|Chakarnagar|Hardoi|Bilgram
+Purvpatti Purwian|638|1
+Purwa Pakaria|471|2
+Purwa Patti|471|2
+Purwa Patti|462|3
+Purwa Piare|462|3
+Purwa Pani|471|2
+Purwa Faqiri|462|3
+Purwa Pitam|464|4
+Purwa Pattan|464|5
+Purwa Pancham|464|4
+Purwa Pariharan|464|6
+Purwa Pikha|186|7
+Purwa Fakire|462|3
+Purwa Fatehsingh|462|8
+Purwa Parshad|462|8
+Purwa Pacha|186|7
+Purwa Pardaman|471|2
+Purwa Prashad|186|7
+Purwa Paithana|471|2
+Purwa Puri|471|2
+Purwa Pahwari|564|9
+Purwa Pitambar|566|10
+Purwa Patihan|97|11
+Purwa Fateh|92|12
+Purwa Fateh Bahadur|92|13
+Purwa Panran|92|12
+Purwa Panchi|92|12
+Purwa Pandan|92|12
+Purwa Piurthipal Singh|92|12
+Purwa Pancham Singh|92|12
+Purwa Pan|175|14
+Purwa Pachghara|175|14
+Purwa Pasi|175|14
+Purwa Parsu|175|14
+Purwa Pathan|175|14
+Purwa Pandit|175|14
+Purwa Faqir|175|14
+Purwa Pipria|175|14
+Purwa Pasian|175|14
+Purwa Parag|175|14
+Purwa Pitam|175|14
+Purwa Paraun|175|14
+Purwa Pana|175|14
+Purwa Punai|175|14
+Purwa Patkan|175|14
+Purwa Piparia|175|14
+Purwa Pipri|47|15
+Purwa Pathanan|175|14
+Purwa Pachasa|47|16
+Purwa Pitana|47|16
+Purwa Pharenda|336|17
+Purwa Parshad Chamar|336|18
+Purwa Prag Padhan|336|18
+Purwa Parbhu Ahir|336|18
+Purwa Fakir Singh|358|19
+Purwa Piprigaon|233|20
+Purwa Paras Ram|325|21
+Purwa Panni|325|21
+Purwa Fakiran|154|22
+Purwa Phuslauna|154|23
+Purwa Pachham|154|24
+Purwa Faizali|154|24
+Purwa Fakire|325|21
+Purwa Fakir Shah|325|21
+Purwa Pahalwan|325|25
+Purwa Panaiwan|325|26
+Purwa Phachai|325|25
+Purwa Puran|325|25
+Purwa Pokai|325|25
+Purwa Pasi|325|26
+Purwa Pandit|325|26
+Purwa Panchu|325|26
+Purwa Fakiran|325|26
+Purwa Patkhan|325|26
+Purwa Patkhan|92|27
+Purwa Pandit|92|27
+Purwa Pandaria|325|26
+Purwa Parshad Singh|325|26
+Purwa Fursat|92|27
+Purwa Pandit|700|28
+Purwa Pasi|700|28
+Purwa Pancham|700|28
+Purwa Pancham Singh|700|28
+Purwa Parwant|325|26
+Purwa Piprahi|325|26
+Purwa Parma Dube|325|26
+Purwa Purai|325|25
+Purwa Pathkhan|325|25
+Purwa Pandit|325|25
+Purwa Phunda|325|25
+Purwa Pathan|325|26
+Purwa Pande|325|26
+Purwa Pancham Singh|325|26
+Purwa Pal Singh|325|26
+Purwa Fursat Singh|325|26
+Purwa Pahlad|325|26
+Purwa Parshad|325|26
+Purwa Pancham|92|27
+Purwa Puran Singh|92|13
+Purwa Parshad Ahir|92|13
+Purwa Pithan|92|27
+Purwa Pakhanpur|92|27
+Purwa Pargas|700|29
+Purwa Partab Singh|38|30
+Purwa Parshan|700|29
+Purwa Patak|38|30
+Purwa Pirbakhsh|38|30
+Purwa Fatehchand|38|30
+Purwa Pirai|38|30
+Purwa Parsan|38|30
+Purwa Pande|700|29
+Purwa Pasi|38|30
+Purwa Parauti|38|31
+Purwa Parotilal|38|30
+Purwa Faizuliah|38|31
+Purwa Pancham|38|30
+Purwa Parmeshar|38|30
+Purwa Pachu|38|30
+Purwa Partadi|38|30
+Purwa Paturja|38|30
+Purwa Pande|38|30
+Purwa Paltan|38|30
+Purwa Fakir|38|31
+Purwa Panan|154|22
+Purwa Peni|325|32
+Purwa Paragausethi|336|18
+Purwa Phar Khan|336|18
+Purwa Pargas Singh|336|18
+Purwa Potidar|233|20
+Purwa Pirthi Singh|336|33
+Purwa Parsani Shukal|92|13
+Purwa Partab Singh|92|13
+Purwa Panwar|233|34
+Purwa Patan Ahir|233|34
+Purwa Paltu Ahir|233|34
+Purwa Pande|233|34
+Purwa Patka|700|35
+Purwa Pathan|700|35
+Purwa Pande|700|35
+Purwa Pita|700|35
+Purwa Patak|700|35
+Purwa Phar Singh|700|35
+Purwa Pirthi|700|35
+Purwa Parain|700|35
+Purwa Parshad|97|36
+Purwa Pande|97|36
+Purwa Pandit|97|36
+Purwa Patau|700|35
+Purwa Paturia|97|36
+Purwa Farman|97|37
+Purwa Paltan|97|37
+Purwa Patak|97|36
+Purwa Patian|97|37
+Purwa Pancham|700|35
+Purwa Podai|700|35
+Purwa Patandin|700|35
+Purwa Pandit|700|35
+Purwa Parmeshardin|700|35
+Purwa Panai|700|35
+Purwa Parshad|700|35
+Purwa Pandit|38|31
+Purwa Faju|97|36
+Purwa Pata|700|35
+Purwa Pirthi Singh|358|38
+Purwa Pandit|463|39
+Purwa Pasian|463|39
+Purwa Phulwari|463|39
+Purwa Prabhu Khatak|463|39
+Purwa Faiz Khan|233|40
+Purwa Parag Dat Mafi|233|40
+Purwa Parmatmadin|233|40
+Purwa Pande|233|40
+Purwa Partab Singh|233|40
+Purwa Pahli|233|40
+Purwa Pandit|233|34
+Purwa Parmanpur|233|34
+Purwa Parmeshri Das|233|34
+Purwa Parshadi|233|40
+Purwa Faras|233|40
+Purwa Prem Das|233|40
+Purwa Patan|233|40
+Purwa Pandit|233|40
+Purwa Pandit|233|41
+Purwa Pachiso|233|41
+Purwa Paltu|233|41
+Purwa Panna|558|42
+Purwa Pasi|233|41
+Purwa Phali|233|34
+Purwa Pujari|233|41
+Purwa Pirthi Singh|233|40
+Purwa Parwati Lal|233|40
+Purwa Paltan Singh|233|40
+Purwa Piare|233|41
+Purwa Pahlade|233|41
+Purwa Parbhu|233|41
+Purwa Pargas|233|41
+Purwa Panchu Ram|463|43
+Purwa Pasi|233|34
+Purwa Fakiran|233|34
+Purwa Parma|233|34
+Purwa Parmal|233|34
+Purwa Purbai|233|34
+Purwa Phulanga Singh|233|34
+Purwa Pandit|248|44
+Purwa Piasi|248|45
+Purwa Prabhu|248|45
+Purwa Purain urf Yakubpur|248|46
+Purwa Paroti|248|46
+Purwa Patkauli|248|46
+Purwa Phula|248|46
+Purwa Phirai|248|45
+Purwa Pana|248|46
+Purwa Pande|248|46
+Purwa Pipri|248|46
+Purwa Pandri|248|44
+Purwa Pandit|248|46
+Purwa Phusa|248|46
+Purwa Pinda|248|44
+Purwa Puran|248|46
+Purwa Prag|248|46
+Purwa Pande|248|44
+Purwa Panai|248|44
+Purwa Parwez Khan|248|44
+Purwa Patak|248|46
+Purwa Panchu|248|46
+Purwa Pali|248|46
+Purwa Paltan|248|44
+Purwa Pasi|248|46
+Purwa Pande Tara|248|44
+Purwa Pahlad|248|44
+Purwa Parmohad|248|44
+Purwa Patak|248|44
+Purwa Parsanlal|248|44
+Purwa Parman|248|44
+Purwa Parmodh|248|44
+Purwa Phulwaria|248|44
+Purwa Patharkut|248|44
+Purwa Parsan|248|44
+Purwa Phali|248|44
+Purwa Parshadi|248|44
+Purwa Prag|248|44
+Purwa Parshad|248|44
+Purwa Parmu Singh|248|44
+Purwa Paltu|248|44
+Purwa Pandit|248|45
+Purwa Pasi|248|45
+Purwa Pahari|248|45
+Purwa Patan|248|45
+Purwa Pahli Singh|248|45
+Purwa Palia|248|47
+Purwa Parma|248|45
+Purwa Pandit|248|47
+Purwa Patak|248|45
+Purwa Pana|248|45
+Purwa Pasi|248|47
+Purwa Patak|248|47
+Purwa Fakir|248|47
+Purwa Pande|248|47
+Purwa Pahalwan|248|47
+Purwa Parauti|248|44
+Purwa Pal|248|44
+Purwa Paroti|248|44
+Purwa Paltugir|248|44
+Purwa Pakria|248|44
+Purwa Purdil|248|44
+Purwa Pancham|248|45
+Purwa Pahlad|38|30
+Purwa Fakir|38|30
+Purwa Pothai|38|30
+Purwa Pandit|38|30
+Purwa Palti|38|30
+Purwa Pahlwan|38|30
+Purwa Parshad|38|30
+Purwa Patai|38|30
+Purwa Paltu|38|31
+Purwa Puraipran|38|48
+Purwa Fateh Singh|38|31
+Purwa Pandatain|38|31
+Purwa Paltan|38|31
+Purwa Pande|38|31
+Purwa Parsad|38|48
+Purwa Pakrihara|248|44
+Purwa Fakir|248|44
+Purwa Patak|38|31
+Purwa Parmahand|248|44
+Purwa Paneka|248|44
+Purwa Pandoi|248|44
+Purwa Pancham|461|49
+Purwa Panshad|461|49
+Purwa Prag|38|31
+Purwa Purai|38|48
+Purwa Pherai|38|48
+Purwa Pakru|38|48
+Purwa Patak|38|50
+Purwa Pagirathi|38|50
+Purwa Pandit|38|50
+Purwa Pande|38|50
+Purwa Parain|38|50
+Purwa Fakir|38|50
+Purwa Pandit|38|48
+Purwa Paragdin|248|47
+Purwa Parsan|248|47
+Purwa Pathak|248|44
+Purwa Fakria|248|44
+Purwa Panjab|248|47
+Purwa Pahlad|461|49
+Purwa Fateh|248|47
+Purwa Parsan|461|51
+Purwa Pargas|461|52
+Purwa Pande|461|52
+Purwa Parag|248|44
+Purwa Pichera|461|49
+Purwa Parsadi|248|44
+Purwa Panchu|461|49
+Purwa Pande|461|49
+Purwa Pande|38|48
+Purwa Pakarki|38|48
+Purwa Potni|38|48
+Purwa Parag|38|48
+Purwa Fateh|38|48
+Purwa Posala|461|49
+Purwa Parotan|461|49
+Purwa Pachhim|461|49
+Purwa Pandit|461|49
+Purwa Pirthi|461|49
+Purwa Partapi|38|48
+Purwa Pal Singh|461|49
+Purwa Phirai|461|49
+Purwa Parwani|461|52
+Purwa Payag|461|49
+Purwa Pirshah|38|48
+Purwa Paltan Khan|97|37
+Purwa Pande|38|53
+Purwa Pandit|38|53
+Purwa Piparia|319|54
+Purwa Pandit|319|54
+Purwa Pipria|319|54
+Purwa Pharenda|319|54
+Purwa Pokharia|319|54
+Purwa Patak|319|54
+Purwa Pendrahia|319|55
+Purwa Panhi Jot|319|55
+Purwa Fakiran|319|54
+Purwa Perara|319|54
+Purwa Pemdhar|319|54
+Purwa Padarat|461|56
+Purwa Pachchhim|200|57
+Purwa Pathan|200|57
+Purwa Pahlu|200|57
+Purwa Pasi|38|53
+Purwa Puraina|319|58
+Purwa Padaria|319|58
+Purwa Pargaz|319|59
+Purwa Padaria|319|59
+Purwa Pakri Jai|319|59
+Purwa Pachchhim|319|55
+Purwa Pachchhim|634|60
+Purwa Pandit|461|56
+Purwa Pandit|337|61
+Purwa Pande|461|62
+Purwa Pandit|337|63
+Purwa Pachchhim|337|61
+Purwa Patkhauli|337|61
+Purwa Pathak|337|64
+Purwa Puna Pokhar|337|64
+Purwa Pheru|337|64
+Purwa Pasi|359|65
+Purwa Fakiri Rai|359|65
+Purwa Pandit|634|66
+Purwa Pasi|634|66
+Purwa Palhia|359|67
+Purwa Pandit|231|68
+Purwa Pasian|231|68
+Purwa Pater|231|69
+Purwa Pathak|231|68
+Purwa Parag|461|62
+Purwa Pandit|461|62
+Purwa Farid|461|62
+Purwa Pande|337|61
+Purwa Partab|634|60
+Purwa Pande|634|60
+Purwa Padarath|231|70
+Purwa Parshad|461|62
+Purwa Phanan|461|62
+Purwa Parmeshar Singh|337|71
+Purwa Parag|337|71
+Purwa Parmeshar|337|71
+Purwa Puwari|337|71
+Purwa Fakir|231|70
+Purwa Paltu|337|71
+Purwa Pahlu|337|64
+Purwa Phulwari|337|64
+Purwa Pande|337|64
+Purwa Pasi|337|64
+Purwa Purab|337|72
+Purwa Pachchhim|337|72
+Purwa Pande|337|72
+Purwa Patak|337|71
+Purwa Fakir|337|64
+Purwa Pandit|337|71
+Purwa Pande|337|71
+Purwa Pasi|337|71
+Purwa Pachchhim|337|71
+Purwa Fakir|337|72
+Purwa Pal|337|61
+Purwa Pathak|231|73
+Purwa Perara|231|73
+Purwa Pand|231|70
+Purwa Pande|231|73
+Purwa Pasi|231|70
+Purwa Pande|231|70
+Purwa Paraho|337|71
+Purwa Pahlu|337|71
+Purwa Parbhu|337|71
+Purwa Pandit|231|74
+Purwa Parhati|231|75
+Purwa Pande Kamora|97|36
+Purwa Pandit|97|12
+Purwa Pande|97|12
+Purwa Passian|175|14
+Purwa Pukhra|47|76
+Purwa Passian|47|76
+Purwa Panchpiran|47|77
+Purwa Punwa|47|16
+Purwa Pathanan|325|32
+Purwa Parshadi|325|32
+Purwa Pasian|325|21
+Purwa Parshad|325|32
+Purwa Paria|325|32
+Purwa Parwan|325|21
+Purwa Pakhia|325|21
+Purwapali|417|78
+Purwa Panadas|336|79
+Purwa Fakir|336|80
+Purwa Pathak|336|80
+Purwa Paragi Sao|47|15
+Purwa Parspur|325|81
+Purwa Pirthi|325|81
+Purwa Pura Janglidin|325|81
+Purwa Farzand Muhammad|92|13
+Purwa Fakir|92|13
+Purwa Paraura|92|13
+Purwa Pachchhim|325|25
+Purwa Purab|325|25
+Purwa Purdil Khan|248|82
+Purwa Parshadi|700|83
+Purwa Patai|700|83
+Purwa Pathak|700|83
+Purwa Pasion|47|84
+Purwa Prem|249|85
+Purwa Pitaram|462|3
+Purwa Faqir|462|3
+Purwa Pasion|220|86
+Purwa Pasi|220|86
+Purwa Purab|220|87

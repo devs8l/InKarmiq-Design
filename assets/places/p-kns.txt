@@ -1,0 +1,255 @@
+|Jagadhri|Rajagangapur|Khansahib|Ongpangkong|Maunath Bhanjan|Akola|Nohar|Reamal|Phooliya Kalan|Kalwan|Bap|Jobat|Satyabadi|Polba Dadpur|Vikas Nagar|Rampur Maniharan|Markook|Dataganj|Bhogaon|Tirwa|Bhadgaon|Simlapal|Poundi Uproda|Punpun|Similia|Rohtak|Churu|Pangna|Karsog|Ani|Theog|Rohru|Mulana ST|Pachhad|Nahan|Dadahu|Kotputli|Pratap Nagar ST|Nagina ST|Paonta Sahib|Rajgarh|Baghpat|Babai|Umreth|Sausar|Meerut|Bhim|Atholi Paddar|Asnawar|Bamori|Atru|Manthani|Khair|Kheragarh|Joura|Pathri|Nabha|Patiala|Iglas|Kharar|Beltara|Chitapur|Agra|Rehli|Etah|Patiyali|Bayana|Sarmathura|Kaimganj|Rupbas|Sepau|Sironj|Phulpur|Ambah|Goharganj|Kasimabad|Nandgaon Khandeshwar|Deori|Bikaner|Patti|Tendukheda|Gyanpur|Bhadohi|Aurai|Rajatalab|Biswan|Mahmudabad|Tarabganj|Colonelganj|Sasaram|Boniyar|Maihar|Maharajganj|Bhadravati|Unchahar|Amethi|Pratapgarh|Utraula|Mankapur|Bansi|Bikapur|Lambhua|Mahore|Tanda|Khajni|Soraon|Gola|Moungri|Panchari|Nagseni|Bhalessa|Kahara|Pathankot|Bara|Nurpur|Bichhiya|Lanji|Pasan|Pondi Bachra|Salhewara|Shivrinarayan|Bagbahra|Sandila|Lormi|Thural|Darlaghat|Siddhapura|Krishangarh|Mamlig|Chhura|Sagar|Tarana|Dabhra|Pusour|Padmapur|Gaisilet|Kalyanasingpur|Mathili|Tikiri|Peda Bayalu|Agiripalle|Biaora|Pachore|Santrampur|Sajjangarh|Paliganj|Arwal|Peesangan|Ajmer|Chapra|Okhalkanda|Garud|Nasirabad|Pansemal|Nawabganj|Karpi|Ratni Faridpur|Makhdumpur|Barun|Fatehpur|Hanagal|Shikaripura|Bhadravathi|Magadi|Doddaballapura|Tirthalli|Narasimharajapura|Halsi|Khanpur|Satari|Konch|Khanapur|Karwara|Masaurhi|Balrampur|Rajpur|Hajipur|Jalgaon|Mormugao|Watrap|Channapatna|Kurabalakota|Mulbagal|Marakanam|Karra|Rahe|Sonahatu|Jhalda I|Lawalaung|Bandgaon|Palojori|Palkot|Peraiyur|Sivakasi|Palayamkottai|Palalahada|Kaniha|Khamar|Pandapara|Hindol|Kanpur|Khandapada|Tisri|Chakai|Bengabad|Banei|Thakurgarh|Industrial|Kansabel|Barkot
+Kansas City|US||6
+Kansk|RU||5
+Kansas City|US||5
+Kansad|36||4
+Khan Neshin|AF||4
+Cansancao|BR||4
+Kensington-Cedar Cottage|CA||4
+Canas|CR||4
+Cannes|FR||4
+Kenscoff|HT||4
+Khansar|IR||4
+Kanasin|MX||4
+Kanash|RU||4
+Khan Shaykhun|SY||4
+Kennesaw|US||4
+Kensington|US||4
+Kansanshi|ZM||4
+Kansapur|638|1|3
+Kansbahal|37|2|3
+Kensington|AU||3
+Kensington-Chinatown|CA||3
+Kensington|GB||3
+Khan Sahib|584|3|2
+Khensa|134|4
+Kanso|466|5
+Kansivni|350|6
+Kansar|460|7
+Kansar|599|8
+Kanesan|308|9
+Kanasi|482|10
+Kanasar|194|11
+Kanas|580|12
+Kanas|427|13
+Kansaripara|214|14
+Kanswali|569|15
+Kansipur|72|16
+Qaneshgudam|677|17
+Khansa|104
+Kansu Nagla|295|18
+Kanspur|295|18
+Kansepur|146|19
+Kansua|471|20
+Kansua Drain|471|20
+Kanashi|205|21
+Kansachora|327|22
+Kansamar|392|23
+Kansari|103|24
+Kansa|333|25
+Kansala|77|26
+Khansoli|280|27
+Kansar|143|28
+Kansali|143|29
+Kenshai|163|30
+Kanshan|163|30
+Kanashi|53|31
+Kansakoti|53|32
+Kansapur|344|33
+Kans ka Khet|51|34
+Kanswala|51|35
+Kansawala|51|35
+Kansar|51|36
+Kansli|208|37
+Kansli|638|38
+Kansali|626|39
+Kanshipur|51|40
+Kanasi|280|41
+Kansa Puthi|561|42
+Kanskhera|216|43
+Khanswara|285|44
+Khan Sivni|285|45
+Kansi|136|46
+Kansia|443|47
+Kansar|585|48
+Kanskherli|198|49
+Kansal|228|50
+Kansal|442|51
+Khan Sahibpet|680|52
+Kansera|349|53
+Kanspura|353|54
+Kanshpura|131|55
+Kanspura|131|55
+Kansur|106|56
+Kansua Khurd|104|57
+Kansua Kalan|104|57
+Khansa|104|58
+Kanska|349|59
+Kansala|521|60
+Kansiaripara|299|61
+Kansur|229|62
+Kans|353|63
+Kansilpiparija|73|64
+Kansuri|250|65
+Kanesar Nagla Dallu|612|66
+Kanspur|146|19
+Kans ki Baari|312|67
+Kanspura|440|68
+Kanasi|246|69
+Khan Surjapur|312|70
+Kanasil|440|71
+Kansi|12|72
+Khansar|348|73
+Kansh ka Pura|131|74
+Kansiya|88|75
+Kansahri|236|76
+Kanas|479|77
+Kanskhera|73|78
+Kanasar|300|79
+Kansapatti|97|80
+Kansa|274|81
+Kansapur|467|82
+Kansapur|467|83
+Kansraipur|467|83
+Kansapur|467|84
+Kansraipur|13|85
+Khan Sarai|47|86
+Kansa|47|87
+Kansapur|233|88
+Kanshi Purwa|233|89
+Kanserwa|76|90
+Kanas Pato|324|91
+Kansa|65|92
+Kansmera|92|93
+Kansa|587|94
+Kanspur|92|93
+Kansrajpur|92|95
+Kansapur|700|96
+Kansapur|97|97
+Khan Sahib|463|98
+Kanshi Ram Purwa|233|99
+Kansdih|359|100
+Kansa|248|101
+Khansara|38|102
+Khansuli|614|103
+Kanaspur|461|104
+Khansa Chak|231|105
+Khansa ka Purwa|348|106
+Kansasur|231|107
+Kansar|22|108
+Kansal|22|109
+Kansar|585|110
+Kansar|581|111
+Kansu|581|112
+Kens|581|111
+Kanshi Barwan|523|113
+Khansemra|348|114
+Kanesta|97|97
+Kansnari|188|115
+Kanskhera|142|116
+Kansuli|335|117
+Kansdih|392|118
+Kansabahara|453|119
+Kansingha|743|120
+Kansa|408|121
+Kanasda|408|121
+Kansra|417|122
+Kanswa|220|123
+Kansari|657|124
+Kana Subhan|188|125
+Kanswala|45|126
+Kansur|18|127
+Kansal|45|128
+Kansal Ki Khol|787
+Kansal Ki Khol|521|60
+Kansil|796
+Kanesan Khurd|308|9
+Kanshi Pain|45|129
+Kanesar|656|130
+Kansinghi|656|130
+Kansi|58|131
+Kanasia|21|132
+Kansa|754|133
+Kensara|90|134
+Kansar|534|135
+Kansdol|534|136
+Kanasaluru|404|137
+Kanserput|403|138
+Kansariguda|404|139
+Kansugummi|734|140
+Kanasanapalle|741|141
+Kanasingi|767
+Kansuluru|178
+Kansor Kalan|86|142
+Kansor Khurd|86|142
+Kansrod|86|143
+Kansara Muvada|662|144
+Kansla|326|145
+Kansopur|103|146
+Kansupur|639|147
+Kansia|351|148
+Kanas|351|149
+Kans Diara|66|150
+Khansyun|124|151
+Kansari|450|152
+Kansia|351|153
+Kansi|295|18
+Kansul|532|154
+Kansipur|322|155
+Kansara|639|156
+Kansua|406|157
+Kansara|406|158
+Kans|338|159
+Kansapur|245|160
+Kanneshwar|475|161
+Kanasogi|58|162
+Kanasikatte|58|163
+Kansandra|495|164
+Kanasvadi|329|165
+Kansara|58|166
+Kanasalu|284|167
+Kanesi|416|168
+Kanesar|662|169
+Canasgal|577|170
+Kanasi|206|171
+Kansoli|317|172
+Kanasgeri|18|173
+Kansara|103|174
+Kansoi|411|175
+Kansadihi|784
+Kansel|532|176
+Kansara|15|177
+Kanasvada|205|178
+Cansaulim|578|179
+Kansapuram|436|180
+Kansandra|495|181
+Kanasanivandlapalle|736|182
+Kannasandra|170|183
+Kanasettikulam|432|184
+Kansili|618|185
+Kansidih|81|186
+Kansidih|81|187
+Kansra|93|188
+Kansi Mahua|589|189
+Kansora|52|190
+Kansraidih|557|191
+Kansikona|447|192
+Khansahibpuram|436|180
+Kansapuram|151|193
+Khansahibpuram|436|194
+Khansahibpuram|469|195
+Kansar|553|196
+Kansamunda|553|197
+Kansar|553|198
+Kansar|179|199
+Kansara|263|200
+Kansail|277|201
+Kanasingh|555|202
+Kansalwatoli|235|203
+Kansajharna|549|204
+Kansitanr|235|205
+Kansara|37|206
+Kansab|553|207
+Kanshidip|553|208
+Kansabel|454|209
+Kansar|599|210

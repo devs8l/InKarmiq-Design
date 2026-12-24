@@ -1,0 +1,279 @@
+|Vembakkam|Kadipur|Phillaur|Brahmanigaon|Sindkhed Raja|Sakri|Kora Circle|Pedaparupudi|Dasamantapur|Abhanpur|Jaynagar I|Dhanora|Bengtol|Kotadol|Falta|Singhpora|Moinabad|Mohangarh|Kalan|Rasulabad|Sipajhar|Bansada|Vijayraghavgarh|Kaithal|Fatehpur Pundri|Kotkasim|Thunag|Neemrana|Kupwara|Nither|Solan|Nahan|Lachhmangarh|Bamanwas|Lalsot|Tamia|Betul|Moga|Jhalrapatan|Laksar|Gautam Budh Nagar|Modinagar|Aonla|Sarwar|Gangakhed|Guhla|Kharar|Bulandshahr|Khurja|Palari|Pithora|Arjunda|Bhimbhauri|Deglur|Jukkal|Jalesar|Iglas|Koil|Karhal|Aliganj|Farrukhabad|Farooqnagar|Shabad|Tilhar|Amritpur|Nandigama|Keshampet|Sawayajpur|Guna|Mugalsarai|Saidpur|Zamania|Naugarh|Mohadi|Sagma|Ramchandrapur|Basoda|Bansur|Penpahad|Kaimganj|Koraon|Machhlishahr|Lalganj|Mahmudabad|Jamunaha|Kaiserganj|Rasra|Bhinga|Nawabganj|Mohanlalganj|Maharajganj|Haidergarh|Sirauli Gauspur|Rae Bareli|Baldirai|Narwal|Umarkhed|Dichpally|Sohawal|Koteranka|Balrampur|Gonda|Mankapur|Bhanpur|Bansi|Tarabganj|Pampore|Bikapur|Harraiya|Faizabad|Jalalpur|Rudhauli|Khalilabad|Mehdawal|Basti|Tanda|Azamgarh|Muhammadabad Gohna|Allapur|Phulpur|Nizamabad|Pharenda|Nautanwa|Ghanghata|Sahjanwa|Burhanpur|Gorakhpur|Khajni|Bansgaon|Sagri|Gola|Chauri Chaura|Madhuban|Kasya|Padrauna|Rithi|Doda|Pathankot|Soraon|Etapalli|Allahabad|Karchhana|Balaghat|Dongargarh|Bhatgaon|Sitapur|Laharpur|Churah|Kurkheda|Ambagarh|Mohla|Pandariya|Holi|Beawar|Banga|Chhura|Komna|Ramkanda|Chakrata|Palwal|Shikarpur|Baramkela|Sohela|Cherla|Ramnagar|Mahasi|Gauriganj|Salon|Rajavommangi|Denduluru|Nakkapalle|Narala|Mathili|Boipariguda|Peda Bayalu|Nandapur|Chandrapur|Bade Bacheli|Rajam|Dungarpur|Sahar|Rama|Maner|Tamkuhi Raj|Bhatpar Rani|Sahara|Mairwa|Manjha|Motihari|Baikunthpur|Kalyanpur|Sonbhadra Banshi Suryapur|Nawa Bazar|Patan|Piro|Aurangabad|Haspura|Rafiganj|Putlur|Beltangady|Bachhwara|Mayur Hand|Nawada|Warisaliganj|Madhubani|Pandaul|Kaluahi|Hasanpur|Barahiya|Guntakal|Sikandra|Deo|Baisa|Rupauli|Goradih|Jagdishpur|Jalalgarh|Katihar|Dandkhora|Fatwah|Rahui|Denkanikottai|Darsi|Rompicherla|Kanke|Tamar I|Duldula|Tonto|Sarankul|Pipra|Dhusuri
+Duesseldorf|DE||6
+Dushanbe|TJ||6
+Dosquebradas|CO||5
+Dos Hermanas|ES||5
+Dusit|TH||5
+Dausa|439||4||दौसा
+Dushi|CN||4
+Dushan|CN||4
+Duesseldorf-Pempelfort|DE||4
+Dosso|NE||4
+Dusi|430|1|3
+Dostpur|38|2|3||दोस्तपुर
+Deosar|622||3|T
+Do'stlik Shahri|UZ||3
+Dosanjh Kalan|193|3|2
+Dusragam|402|4
+Dusarbid|293|5
+Dusana|262|6
+Dosing|717|7
+Dosapadu|164|8
+Dosamantapur|168|9
+Dhusera|89|10
+Dhosha|501|11
+Deosur|366|12
+Deosri|546|13
+Deosil|746|14
+Dostpur|501|15
+Dusilpur|324|16
+Dusilporichrakh|324|16
+Dosi|787
+Dosuwada|376|17
+Dusyara|29|18
+Dostpur Nagar|60|19
+Dostpur Thok|60|19
+Dhusramau|464|20
+Dosatan|271|21
+Dosinga|423|22
+Deosari|543|23
+Dhos|607|24
+Dosain|607|25
+Deosika|345|26
+Doswad|143|27
+Dosod|345|28
+Doshat Nar|641|29
+Doshat|641|29
+Doshat Forest|641|29
+Doshal|163|30
+Dusadka|45|31
+Deosanj|51|32
+Dusrahera|345|33
+Dusrahera Ka Bas|345|33
+Dhosi|64|34
+Dosara|439|35
+Dhusawani|285|36
+Dhausra|315|37
+Dosanj|518|38
+Dosaghata|198|39
+Dausni|531|40
+Dostpur Mangrauli|563|41
+Deosa Banjarpur|237|42
+Deosara|322|43
+Dhos|351|44
+Dosalgaon|106|45
+Duserpur|607|46
+Dosarna|521|47
+Dostpur|294|48
+Dostpur Dadupur|294|49
+Deosundra|652|50
+Deosaral|417|51
+Deosara|653|52
+Deosara|655|53
+Dosni|121|54
+Dospalli|685|55
+Doshpur|250|56
+Duswar|349|57
+Deo Seni|349|58
+Dostpur|146|59
+Doshpur|250|60
+Deosani|246|61
+Duskal|376|62
+Dusarikunta Tanda|376|63
+Doshpur|60|64
+Deosipur|246|65
+Dusampu|376|66
+Dusomadlu Tanda|376|67
+Dhusar Nawadia|60|64
+Dospur|220|68
+Dospur|228|69
+Dush Khas|566|70
+Deosiha|236|71
+Dhuska|236|72
+Dhusaria|566|73
+Dhusala|313|74
+Dusaia|458|75
+Duswanitola|651|76
+Dusehari|12|77
+Deosan|345|78
+Dospad|675|79
+Doshpur|246|80
+Dhus Kalan|348|81
+Dhus Khurd|348|81
+Dosipur|200|82
+Dostpur|92|83
+Deo Sarai|47|84
+Dhuswa|358|85
+Dusrapara|336|86
+Deosalpur|332|87
+Dhussa Purwa|358|88
+Dusipur|325|89
+Dusan Khera|154|90
+Dostpur|92|91
+Dhusni|325|92
+Dusaria|325|93
+Dusauti|92|94
+Dusehri Purwa|38|95
+Deosar|186|96
+Dhuswa|325|93
+Deosari|1|97
+Dusgaon|115|98
+Dostpur Raghu|248|99
+Dosiii|87|100
+Dhusah|463|101
+Dhusah Dihwa|463|101
+Dhuswa|233|102
+Dhuswa|233|103
+Dhausand|319|104
+Dhusia|359|105
+Dhuswa|359|105
+Dhuswa|233|106
+Dus|610|107
+Deosiapara|248|108
+Dostpur|248|99
+Dhusainia|319|109
+Dhosand Misr|319|109
+Dostgampur|248|108
+Dhuswa|319|109
+Dostpur|248|110
+Deosara|461|111
+Dusala|319|112
+Dhusra|634|113
+Dosaon Dih|634|114
+Dhuswa|319|115
+Dhuswa|461|116
+Deosingha|319|115
+Dhusnakhor|319|115
+Duswa|319|115
+Deosipur|337|117
+Deosipur|466|118
+Dhuswa|461|119
+Dostpur|337|120
+Dostpur|337|121
+Dhuswa|359|73
+Dhusia|634|114
+Dhusia|465|122
+Dhuswa|465|123
+Dhuswa|465|91
+Dusadhipatti|465|91
+Dhuswa|634|124
+Dhusia|231|125
+Dusraj Patti|337|126
+Dhusar Jungle|231|127
+Dhusia|231|127
+Dusia|231|127
+Dusi|231|127
+Dhusi|231|128
+Dhusnan|231|129
+Dhuswa|337|130
+Dhuswa|231|131
+Dhausahar Urf Belwabhari|231|131
+Dushkatha|231|132
+Doshpura|466|133
+Dhusi|360|134
+Dhus|360|135
+Dhusarpur|543|136
+Dushnan|581|137
+Deosari Indor|543|23
+Dostpur|523|138
+Dhusurpur|348|139
+Dhusra|348|120
+Dhusguda|366|140
+Dhussa|348|141
+Doshibagh|348|142
+Deosarra|335|143
+Dhusera|84|144
+Deosagar|755|145
+Dostpur|47|146
+Dostpur|47|147
+Dosanjh Khurd|193|3
+Dusiot Adwar|288|148
+Dhosi|366|149
+Deosara|366|12
+Deosur|747|150
+Dhosartola|747|151
+Deosara|412|152
+Deosar|288|153
+Dosla|351|154
+Dosangh|522|155
+Deosara|656|156
+Deosil|525|157
+Dosianitanr|458|158
+Deosa Khera|569|159
+Dostpur|609|160
+Dhosri|294|161
+Dosarbahal|755|162
+Dhusarbahal|534|163
+Dosillapalle|689|164
+Dhusapur|325|165
+Dhusru|336|166
+Deosani|325|165
+Deosipur|700|167
+Dostpur Budhbar|92|168
+Dostpur|700|167
+Dusaripamu|734|169
+Dosapadu|741|170
+Dosalapadu Agraharam|735|171
+Dhusguda|190|172
+Dussanada|403|173
+Dosomantopuri|168|174
+Dosalbanda|734|175
+Dusara|168|176
+Dussapanga|404|177
+Dosalpara|591|178
+Dosari Agraharam|377|179
+Deosomnath|258|180
+Dusadhtola|305|181
+Dhuska|199|182
+Dhosda|199|182
+Doshnagar|103|183
+Dhuswa|360|184
+Dhosa|269|185
+Dhosar|308|186
+Dhusa|46|187
+Dhausi Tola|232|188
+Dostia|95|189
+Dusadhtoli|232|190
+Dosad|95|191
+Dosadtola|639|192
+Dosewanitola|110|193
+Dosewanitola|110|194
+Dusadhitola|305|195
+Dosma|338|196
+Dhusri|338|197
+Dhosila|338|198
+Dosaledu|341|199
+Dosehitlu|276|200
+Dosadhtola|318|201
+Deosar|589|202
+Dusadhtola|119|203
+Dosut|119|204
+Dusadhtola|152|205
+Dhaus|152|206
+Dospur|152|207
+Dusadhtoli|152|206
+Dosadhtola|69|208
+Dusadhtola|416|209
+Dosalidiki|341|210
+Dostni|549|211
+Dusambhatola|338|212
+Dhusmal|94|213
+Dhusar Tikapatti|94|214
+Dhusar|94|214
+Dostani|314|215
+Dostani Arazi|314|216
+Dhusmar|94|217
+Dhusar|411|218
+Doasi|411|219
+Dost Muhammadpur|103|220
+Dosut|123|221
+Dusiripalli|487|222
+Dosakayalapadu|98|223
+Dusravandlapalli|281|224
+Dusadhtoli|81|225
+Dusadih|81|226
+Deosaind|454|227
+Dausokoe|52|228
+Dhusma|555|229
+Dusadh|371|230
+Dhusuri|423|231

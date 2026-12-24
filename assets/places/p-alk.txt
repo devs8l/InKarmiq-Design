@@ -1,0 +1,143 @@
+|Parner|Bundi|Khurai|Gossaigaon Pt|Bagribari Pt|Babai|Tapa|Magarlod|Muddebihal|Gobra Navapara|Raichur|Sarila|Nagaruntari|Colonelganj|Kurud|Majitha|Shahade|Dongargaon|Dhanora|Mohla|Pakhanjur|Deoli|Cheepurupalle|Tangutur|Nainital|Gadarpur|Pansemal|Pilibhit|Kunigal|Koppa|Shivamogga|Bantwal|Hosdurg|Payyannur|Fatehpur|Maddur|Mandya|Kumta|Ankola|Rampurhat I|Vadodara Rural|Yelandur|Gangavaram|Chittoor|Marakanam|Kundah|Thanjavur|Bishungarh|Sarath|Katarbaga|Sankarankoil|Thiruppathur|Vilathikulam|Dindigulwest|Kattumannarkoil|Sirkali|Jhajha|Sono|Thakurgarh
+Alexandria|EG||7
+Al Khusus|EG||6
+Al Qahirah al Jadidah|EG||6
+Al-Kut|IQ||6
+Al Kharj|SA||6
+Al Qadarif|SD||6
+Alcorcon|ES||5
+Alcobendas|ES||5
+Alcala de Henares|ES||5
+Al Qurnah|IQ||5
+Al Khums|LY||5
+Al Qamishli|SY||5
+Alexandria|US||5
+Alexandra|ZA||5
+Al Karama|AE||4
+Al Qusais 1|AE||4
+Alcobaca|BR||4
+Alexania|BR||4
+Al Qusiyah|EG||4
+Al Qusayr|EG||4
+Al Qurayn|EG||4
+Al Qassasin|EG||4
+Al Qantarah|EG||4
+Al Qanayat|EG||4
+Al Qanatir al Khayriyah|EG||4
+Al Kharjah|EG||4
+Al Khankah|EG||4
+Al-Kharijah|EG||4
+Alcoy|ES||4
+Alcazar de San Juan|ES||4
+Alcantarilla|ES||4
+Alcala la Real|ES||4
+Alcala de Guadaira|ES||4
+Alaquas|ES||4
+Alexandroupoli|GR||4
+Al Qa'im|IQ||4
+Al-Qasim|IQ||4
+Alcamo|IT||4
+Aleksotas|LT||4
+Al Qubbah|LY||4
+Alkmaar|NL||4
+Al Khaburah|OM||4
+Alcalde Diaz|PA||4
+Aleksandrow Lodzki|PL||4
+Alcantara|PT||4
+Alcabideche|PT||4
+Alexandria|RO||4
+Aleksin|RU||4
+Alekseyevka|RU||4
+Alexeyevka|RU||4
+Aleksandrovskoye|RU||4
+Aleksandrov|RU||4
+Al Qatif|SA||4
+Al Khurmah|SA||4
+Al Khafji|SA||4
+Al-Qutaynah|SD||4
+Al Qusayr|SY||4
+Al Qunaytirah|SY||4
+Al Qaryatayn|SY||4
+Al Kiswah|SY||4
+Alaca|TR||4
+Alexandria|US||4
+Alexandra Hills|AU||3
+Alcantara|BR||3
+Alquizar|CU||3
+Alcudia|ES||3
+Alcaniz|ES||3
+Al Qawasim|LY||3
+Al Qararah|PS||3
+Alcobaca|PT||3
+Al Khawr|QA||3
+Aleksandrovsk|RU||3
+Al Khabra'|SA||3
+Al 'Aqiq|SA||3
+Al 'Aqiq|SA||3
+Al Qitena|SD||3
+Al Qutayfah|SY||3
+Alkuti|364|1
+Alkodiya|292|2
+Alkheri|73|3
+Alakjhar|389|4
+Alakjhari|389|5
+Alakheri|216|6
+Alkare|519|7
+Alekhuta|393|8
+Alakoppar|302|9
+Alekhuta|89|10
+Alkur|91|11
+Alkachhwa|223|12
+Alkar|458|13
+Alkha Purwa|233|14
+Alekhuta|393|15
+Alkara|342|16
+Alkhed|370|17
+Alekhuta|84|18
+Alkanhartola|366|19
+Alkanhar|747|20
+Alkanhar|394|21
+Alexanderpur|26|22
+Alakanarayanapuram|377|23
+Alakurpad|98|24
+Alekh|124|25
+Alakhdevi|452|26
+Alakhdeva|452|26
+Alakhdewa|452|26
+Alkhad|532|27
+Alakhtan|101|28
+Alkeri|24|29
+Alakki|284|30
+Alkola|58|31
+Alke|276|32
+Alakode|515|33
+Alkot|515|33
+Alakkad|289|34
+Alakdiha|238|35
+Alakere|140|36
+Alakere|140|37
+Alkod|18|38
+Alkonu|18|39
+Alaknagar|296|40
+Alkapuri|16|41
+Alkeriagrahar|493|42
+Alakuppam|281|43
+Alakurpalli|281|44
+Alakankuppam|432|45
+Alakorai|116|46
+Alakkudi|31|47
+Alkhari Khurd|218|48
+Alkhari Kalan|218|48
+Alkilwa|218|48
+Alakbera|557|49
+Alkitikra|68|50
+Alkondankulam|721|51
+Alakkulattanpatti|434|52
+Alakkudi|378|53
+Alakkuvarpatti|488|54
+Alkondanattam|433|55
+Alakkudi|723|56
+Alkopi|218|48
+Alakjhara|549|57
+Alkusa|549|58
+Alekhpur|553|59

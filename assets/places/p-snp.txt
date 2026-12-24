@@ -1,0 +1,396 @@
+|Phillaur|Palasbari|Bijoliya|Susner|Mandrayal|Beerpur|Shyampur|Nasrullaganj|Makdi|Kerakat|Tamenglong|Barari|Sarwar|Longmatra|Patan|Saraswati|Anjar|Sulya|Srinagar North|Dangarpora|Vikas Nagar|Un|Bangalore (North)|Mandawa|Dudhan Sadhan|Jalalabad|Sanganer|Tirwa|Khandapada|Itamati|Dharuhera ST|Farrukhnagar|Chhatri|Ani|Raipur Rani|Pachhad|Bilaspur|Rahatgarh|Kotkhawda|Nakur|Deoband|Gogunda|Nasirabad|Alipur|Semari|Ganaur|Meerut|Pedong|Gohad|Amargarh|Rup Nagar|Kaithal|Mat|Chitapur|Kosgi|Sawayajpur|Weepangandla|Bairad|Maksoodangarh|Sikandra Rao|Ambah|Morena|Bah|Nandura|Ghazipur|Bhimpur|Betul|Anjangaon Surji|Parli|Behror|Utnoor|Badlapur|Fatehpur|Nagina|Dhampur|Mahmudabad|Biswan|Nawabganj|Chandpur|Rae Bareli|Kanpur|Hasanpur|Unchahar|Mankapur|Yaripora|Jalalpur|Basti|Muhammadabad Gohna|Burhanpur|Pampore|Devsar|Lalganj|Sagri|Kunda|Soraon|Kasya|Gurdaspur|Sirohi|Dera Baba Nanak|Batala|Salhewara|Chhuikhadan|Chopda|Sidhauli|Pushparajgarh|Raipur|Yellapura|Saraipali|Fatehgarh Sahib|Bassi Pathana|Siddhapura|Sagar|Rishikesh|Laldhang|Gabhana|Shajapur|Burla|Padmapur|Kundapura|Salon|Gauriganj|Araku Valley|Dumbriguda|Siwan|Anakapalle|Junagarh|Mathili|Rayagada|Peda Bayalu|Machh Kund|Hukumpeta|Gunupur|Pottangi|Kurupam|Rajam|Kasinagar|Etcherla|Srikakulam|Pendurthi|T Narasapuram|Gummidipoondi|Pachore|Udainagar|Rishabhdeo|Ramnagar|Jalali|Kotra|Kichha|Tamkuhi Raj|Kuchaikote|Nautan|Majhaulia|Salumbar|Khatima|Bareilly|Aonla|Barharia|Sangrampur|Baikunthpur|Basantpur|Sugauli|Adapur|Ishupur|Paroo|Panapur|Bisalpur|Amariya|Ashta|Jawar|Hosanagara|Mangalore|Yelbarga|Sorab|Koratagere|Gauribidanur|Devanahalli|Bangalore (East)|Tirthalli|Karkal|Koppa|Narasimharajapura|Beltangady|Bantwal|Puttur|Belur|Nagamangala|Mandya|Tirumakudalu Narasipura|Somvarpet|Kharagpur|Atmakur|Khanpur|Ajitmal|Gangawati|Bailahongal|Sirsi|Boarijor|Pirpainti|Kahalgaon|Vaishali|Sampatchak|Hasanganj|Borio|Bashant Rai|Litipara|Maheshpur|Bhagwanpur|Bidupur|Sakra|Patepur|Muduchinthalapally|Bilgram|Ainavilli|Magadi|Kanakapura|Pedda Thippasamudram|Chintamani|Peddapanjani|Malur|Shoolagiri|Tindivanam|Vandavasi|Maduranthakam|Gundlupet|Erode|Perundurai|Kodumudi|Kangeyam|Edappadi|Modakkurichi|Dharapuram|Kumbakonam|Ariyalur|Thiruthuraipoondi|Gania|Narasinghpur|Nuagaon|Thethaitangar|Watrap|Srivaikuntam|Manapparai|Lalgudi|Avudayarkoil|Vilathikulam|Tisayanvilai|Aravakurichi|Manmangalam|Kalvarayan Hills|Thuraiyur|Tonto|Majhgaon|Jashipur|Islamnagar Aliganj|Madhupur|Reamal|Kisinda|Baudh Sadar|Kishorenagar|Harbhanga
+San-Pedro|CI||6
+San Pedro Sula|HN||6
+San Pedro|PH||6
+San Pablo|PH||6
+San Francisco|US||6
+San Pedro de la Paz|CL||5
+San Pedro de Macoris|DO||5
+San Francisco de Macoris|DO||5
+Sampit|ID||5
+San Pablo de las Salinas|MX||5
+San Francisco Coacalco|MX||5
+San Pedro Garza Garcia|MX||5
+San Francisco De Borja|PE||5
+San Fernando|PH||5
+San Felipe|VE||5
+San Fernando de Apure|VE||5
+Sampla|77||4
+Senapparetti|490||4
+Senapati|539||4|D
+San Pedro|AR||4
+San Pedro|AR||4
+San Pedro de Jujuy|AR||4
+San Francisco|AR||4
+San Felipe|CL||4
+San Pedro de Uraba|CO||4
+San Pablo|CO||4
+Sampues|CO||4
+San Pedro|CR||4
+San Pablo|CR||4
+San Francisco|CR||4
+San Felipe|CR||4
+Senftenberg|DE||4
+San Pedro del Pinatar|ES||4
+San Pedro Alcantara|ES||4
+San Fernando|ES||4
+San Fernando de Henares|ES||4
+San Fermin|ES||4
+San Pedro Sacatepequez|GT||4
+San Pedro Ayampuc|GT||4
+San Pablo Jocopilas|GT||4
+San Francisco Zapotitlan|GT||4
+San Francisco El Alto|GT||4
+San Felipe|GT||4
+San Pedro de Copan|HN||4
+San Francisco de Yojoa|HN||4
+Sampang|ID||4
+San Paolo|IT||4
+San Pawl il-Bahar|MT||4
+San Fernando|MX||4
+San Pablo Autopan|MX||4
+San Francisco Acuautla|MX||4
+San Pedro Totoltepec|MX||4
+San Francisco Coaxusco|MX||4
+San Francisco Tesistan|MX||4
+San Pedro|MX||4
+San Pedro|MX||4
+San Francisco del Rincon|MX||4
+San Felipe|MX||4
+Semporna|MY||4
+San Fernando|PE||4
+San Pascual|PH||4
+San Francisco|PH||4
+San Fernando|PH||4
+San Fernando|PH||4
+Sampaloc|PH||4
+Sampsonievskiy|RU||4
+Sam Phran|TH||4
+Samphanthawong|TH||4
+San Fernando|TT||4
+Sanford|US||4
+Sanford|US||4
+Sanford|US||4
+San Fernando|US||4
+San Pablo|US||4
+San Pedro|US||4
+Samfya|ZM||4
+Seema Puri|660||3|T
+San Pedro|BZ||3
+San Fernando de Monte Cristi|DO||3
+San Pascual|ES||3
+San Pedro Carcha|GT||3
+San Po Kong|HK||3
+San Felice A Cancello|IT||3
+San Ferdinando|IT||3
+San Pietro a Patierno|IT||3
+San Francisco Tlalcilalcalpan|MX||3
+San Pablo Oztotepec|MX||3
+San Francisco de los Romo|MX||3
+San Felipe|MX||3
+San Pedro de Lloc|PE||3
+San Francisco|PH||3
+Sanpetru|RO||3
+San Francisco|SV||3
+San Pa Tong|TH||3
+Shampur|193|1|2
+Sanpara|189|2|2
+Shampura|308|3
+Shampura|669|4
+Shampur|441|5
+Shampur|421|6
+Shampur|63|7
+Shampur|63|8
+Shampur|654|9
+Senapur|200|10
+Sempang|538|11
+Semapur|411|12
+Sanpla|351|13
+Sampurre|619|14
+Sampura|54|15
+Sampra|419|16
+Samparda|191|17
+Sampaji|276|18
+Sempura|39|19
+Sempur|324|20
+Shampur|569|21
+Sampla|699|22
+Sampige Road|328|23
+Shampura|196|24
+Sampurangarh|104|25
+Senpha|60|26
+Sampura|208|27
+Sampur|471|28
+Sanapandusar|555|29
+Sanapandusar|555|30
+Sanpli|571|31
+Sampka|225|32
+Sampal|143|33
+Sampal|163|34
+Shampal|163|34
+Shampur|516|35
+Shampur|51|36
+Shampur|638|37
+Senpa|73|38
+Sanpla|208|39
+Sampalpura|208|39
+Sanpla Begampur|72|40
+Sanpli|72|40
+Sanpla Khatri|72|41
+Sanpla Bakal|72|41
+Sempala|23|42
+Samproda|351|43
+Shamapur|507|44
+Shampura|23|45
+Sanpera|43|46
+Shamepur|136|47
+Samphung|703|48
+Sampuransingh ka Pura|307|49
+Sanpurangarh|745|50
+Shampur|75|51
+Sampan Kheri|607|52
+Sampat Jogi|139|53
+Sampat Nagla|139|53
+Shampurhalli|229|54
+Sampalli|726|55
+Shampur|220|56
+Sampatraopalli|692|57
+Sanparwara|57|58
+Sanpura|220|56
+Shampur|228|59
+Sampatpur|602|60
+Sempur|471|28
+Shampur Khurd|131|61
+Shamphu ka Pura|131|62
+Senpura|353|63
+Sanpura|353|63
+Sanpuri|293|64
+Senapur|236|65
+Senpur|315|66
+Sampna|315|67
+Shampur|479|68
+Sanapwadi|297|69
+Shampur|345|70
+Shampur|354|71
+Senpur Khurd|200|72
+Senpur Kalan|200|72
+Senpur|245|73
+Shampur Kalan|301|74
+Shanpur|301|75
+Shampur|47|76
+San Purwa|47|77
+Sen Purwa|325|78
+Shampur|301|79
+Senpur|92|80
+Sen Purabpara|186|81
+Sen Pachchhimpara|186|81
+Sanpa|562|82
+Samapur Newada|92|83
+Shampur|233|84
+Sampat Purwa|233|84
+Sampur Derapur|596|85
+Sanap Jot|233|84
+Sampat|233|84
+Shampur|461|86
+Sampur|319|87
+Senpur|466|88
+Senpur Khurd|337|89
+Senpur|337|89
+shnapad|610|90
+Shanapur|596|91
+Samepur|97|92
+Sanpur|337|93
+Samapur|97|94
+Shampur|348|95
+Shampur Hatwa|360|96
+Senpura|226|97
+Sanpura|50|98
+Shampura|226|99
+Shampur|226|100
+Sannapur|743|101
+Shampur|743|102
+Sanpula|205|103
+Shanpur|47|104
+Sanpuri|582|105
+Shampura|109|106
+Sampekop|18|107
+Sanpandhi|417|108
+Shampur|477|109
+Senpla|477|110
+Senpli|477|110
+Sampkhand|18|111
+Sampkeri|18|111
+Sampa|58|112
+Shampur|569|113
+Shampur|531|114
+Shampur|349|115
+Sanpkhera|59|116
+Senhapali|68|117
+Sanpia|534|118
+Senapura|494|119
+Senpur|47|76
+Sanpat Purwa|92|120
+Sampatpur|700|121
+Sampapatti|734|122
+Sampaguda|734|123
+Sampaguda|734|122
+Shampur|46|124
+Sampatipuram|735|125
+Sana Funda|190|126
+San Podoro|403|127
+Sana Padia|404|128
+Sampangiputtu|734|129
+Sampaput|168|130
+Sampangiput|734|131
+Samparaiguda|404|132
+Sampangivalasa|168|133
+Sampur Gotali|753|134
+Sampuram|377|135
+Samparayiguda|753|134
+Sampangiguda|526|136
+Sanapalavanipeta|40|137
+Samapalem|40|138
+Sanapativanipalem|11|139
+Sanpurallapalle|741|140
+Sanaputtur|422|141
+Shampara|86|142
+Shampura|268|143
+Sampura|23|144
+Shampur|124|145
+Sanapan|346|146
+Sanple ki Nal|23|147
+Sanpkathani Khatta|452|148
+Shampur|360|149
+Shampur|232|150
+Shampur|105|151
+Shampur|105|152
+Shampura|23|153
+Senapani|452|154
+Shampur|322|155
+Shampur|322|156
+Shampur|46|157
+Shampur|95|158
+Shampur|232|159
+Shampur|46|160
+Shampur Khap|46|160
+Shampur|95|161
+Shampur|95|162
+Shampur|66|163
+Shampur Israuli|66|163
+Shampur Aima|66|163
+Shampur Bealis|66|163
+Sanpatia|128|164
+Shampur|66|165
+Shampur|101|166
+Shampur|101|167
+Shampura|63|168
+Shampur Tappa|63|169
+Samperi|494|119
+Sampekai|58|170
+Sampekatte|58|170
+Sampayea|276|171
+Sampur|415|172
+Sampagodu|58|173
+Sampekeyi|58|112
+Sampaganhalli|24|174
+Shampur|491|175
+Shaanappanhalli|329|176
+Sannappanhalli|328|177
+Sampagihalli|328|23
+Shampura|328|23
+Sampemane|58|170
+Sampigesara|58|178
+Sampgod|58|178
+Sampagodu|58|170
+Sampige|494|179
+Sampugodu|284|180
+Sampugaru|284|181
+Sampige|276|182
+Sampila|276|183
+Sampyadi|276|184
+Sampenahalli|219|185
+Sampigemaradakoppal|219|185
+Shempiyadi|276|184
+Shennapura|140|186
+Sampanahalli|140|186
+Sampahalli|140|187
+Senapathihalli|127|188
+Sampigedalu|172|189
+Shampur Khurd|130|190
+Shampur Kalan|130|190
+Sanapa|341|191
+Sampdia|662|192
+Sanphar|462|193
+Sanapur|415|194
+Sampiadi|276|18
+Sampgaon|317|195
+Sampkatte|18|196
+Sampkhand|18|196
+Samapokhar|396|197
+Shampur|314|198
+Shampur|314|199
+Shampur|15|200
+Sampat Chak|103|201
+Sanpni|411|202
+Shampur|456|203
+Shampur|396|204
+Shampur|457|205
+Senpur|457|206
+Shampur|15|207
+Shampur Dayal|15|208
+Shampur|128|209
+Shampapur|15|210
+Sanpanbol|682|211
+Sanp Khera|220|212
+Sanapallilanka|744|213
+Sampagemaradpalya|495|214
+Sampangidoddi|495|215
+Sampatikota|736|216
+Sannappagutta|491|217
+Sampalle|281|218
+Sampangeri|170|219
+Sempatti|487|220
+Semparajupuram|422
+Sempakkam|432|221
+Sennapuram|430|222
+Sempundi|718|223
+Sampigepur|493|224
+Senapattipalaiyam|489|225
+Sanapalaiyam|489|226
+Senapatipalaiyam|489|227
+Samapuram|629|228
+Sanappatti|70|229
+Sanappalaiyam|489|227
+Sanappalaiyam|489|230
+Senapatikavundanpudur|629|231
+Sannapuram|31|232
+Senapati|486|233
+Sanpanaiyur|437|234
+Senperi|555|235
+Sampur|277|236
+Sanpara|555|237
+Sampiata|395|238
+Sempattunattam|436|239
+Sannapatti|378|240
+Sampatti|27|241
+Senapatipalaiyam|629|228
+Sempayanur|27|242
+Senapiriyan|96|243
+Sennappareddipatti|378|244
+Semponvilai|469|245
+Senapatipalaiyam|629|231
+Senapatipalaiyam|490|246
+Senappadi|490|247
+Shenapuram|719|248
+Senappanallur|27|249
+San Purnapani|52|250
+Sanparsa|52|251
+Sanpalsa|138|252
+Sanpo|549|253
+Shampur|557|254
+Shamapali|599|255
+San Puriamunda|68|256
+Sampoch|556|257
+Samapaju|556|257
+Sanpadar|553|258
+San Pankalsahi|556|259

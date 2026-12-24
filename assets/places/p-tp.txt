@@ -1,0 +1,394 @@
+|Tapukara|Mandu|Jobat|Siwana|Nancowry|Miao ADC|Patapur|Pachpadra|Khair|Hatpiplya|Dongargaon|Farsabahar|Palkot|Great Nicobar|Pattan|Nowshera|Indri|Dhami|Lansdowne|Komuravelli|Khaniyadhana|Talbehat|Lalitpur|Tikamgarh|Badgaon Dhasan|Sawayajpur|Kulpahar|Rasulabad|Palera|Ghuwara|Chhatarpur|Nowgong|Khargapur|Ettayapuram|Pauri|Swarupnagar|Moran|Madanpur Rampur|Katarbaga|Nuh|Chachyot|Bagachnogi|Bagshad|Kumarsain|Ani|Malout|Kotkhai|Nirmand|Nankhari|Solan|Kalka|Pachhad|Morni ST|Raipur Rani|Naraingarh|Mulana ST|Radaur|Pajhota|Nahan|Dadahu|Kotputli|Jagadhri|Pratap Nagar ST|Renuka|Kamrau|Shalai|Haripurdhar|Kalsi|Ramgarh Pachwara|Silwani|Khandar|Deori|Gadarwara|Karnal|Un|Tamia|Jamai|Katol|Kotra|Jagraon|Hameergarh|Dadri|Hoshiarpur|Tapri|Kalpa|Dehradun|Dhanaulti|Joshimath|Samrala|Majalgaon|Chamkaur Sahib|Parli|Rup Nagar|Rajpura|Saha ST|Pithora|Jasrana|Danyantinagar|Shahpura|Majholi|Kiraoli|Agra|Patiyali|Chand|Jalalabad|Karahal|Shahabad|Chhibramau|Kolaras|Raghogarh|Ashoknagar|Aron|Firozabad|Peddavoora|Mahoba|Buxwaha|Baldeogarh|Bada Malhera|Fatehabad|Khandwa|Chhatarpur Nagar|Bijawar|Tansen|Pichhore|Jhansi|Handiya|Rajnagar|Panna|Robertsganj|Amravati|Bhainsdehi|Malegaon|Karanja|Prithvipur|Bindki|Darwha|Aurad|Niwari|Sangod|Mohangarh|Rampur Baghelan|Raipur Karchuliyan|Amla|Tendukheda|Amanganj|Shahnagar|Obra|Chitrangi|Najibabad|Dhampur|Biswan|Mahmudabad|Kaiserganj|Haidergarh|Dhoomakot|Maihar|Baldirai|Sengaon|Colonelganj|Dalmau|Rae Bareli|Bhinga|Bironkhal|Utraula|Mankapur|Tarabganj|Jalalpur|Khajni|Banihal|Ghagwal|Lohai Malhar|Kannad|Gangath|Jafrabad|Bhokardan|Ajnala|Bhikhiwind|Dasua|Laharpur|Sitapur|Garhshankar|Churah|Chamba|Bhattiyat|Jawali|Dharwala|Dhira|Bharmour|Panchrukhi|Simariya|Jawalamukhi|Panjehra|Nalagarh|Anandpur Sahib|Dharmpur|Sarkaghat|Darlaghat|Shimla Rural|Sarawati Nagar|Mori|Raipura|Tyuni|Chaubatta Khal|Satpuli|Pusour|Ukhimath|Lephripara|Nanpara|Fatehpur|Ramnagar|Ramsanehighat|Tirukalukundram|Ziradei|Kalyanasingpur|Malkangiri|Pusapatirega|Ranastalam|Jeelugu Milli|Venkatachalam|Rishabhdeo|Kadana|Anandpuri|Bilara|Machhor|Betalghat|Ranikhet|Kaladhungi|Nainital|Goh|Someshwar|Almora|Garud|Sahara|Bhanoli|Harsidhi|Lohaghat|Pati|Barwani|Amariya|Nanakmatta|Pilibhit|Ballia|Tikari|Simaria|Badami|Doddaballapura|Tirthalli|Beltangady|Manigachhi|Kunigal|Murliganj|Kumarkhand|Jannaram|Sirsi|Bhargama|Sikti|Palasi|Dighalbank|Pirpainti|Katihar|Dandkhora|Rampurhat II|Bethamcherla|Chapad|Mudigubba|Vontimitta|Kodavalur|Sholinghur|Polur|Kalasapakkam|Melmalaiyanur|Gudalur|Pollachi|Thiruvidaimarudur|Thiruvarur|Karra|Ormanjhi|Khunti|Torpa|Bano|Murhu|Chatra|Lapung|Kamdara|Nilakkottai|Lalgudi|Dindigulwest|Theni|Andipatti|Yercaud|Kuchai|Pakribarawan|Markacho|Baunsuni|Sarangagarh|Kishorenagar|Thakurgarh|Tapan|Srinagar|Banmankhi
+Tapachula de Cordova y Ordonez|MX||6
+Tepic|MX||6
+Tepexpan|MX||5
+Tapa|519||4
+Tapi|567||4|D
+The Palm Jumeirah|AE||4
+Tafi Viejo|AR||4
+Taperoa|BR||4
+Tapejara|BR||4
+Tefe|BR||4
+Tafire|CI||4
+Teplice|CZ||4
+Tepi|ET||4
+Tafo|GH||4
+Tepotzotlan|MX||4
+Tepeji del Rio de Ocampo|MX||4
+Tepeaca|MX||4
+Teapa|MX||4
+Tepatitlan de Morelos|MX||4
+Tapah Road|MY||4
+Tafas|SY||4
+Taphan Hin|TH||4
+Tepecik|TR||4
+Tapukrah|345|1|3
+Taping|632|2|3
+Tapiramuta|BR||3
+Tapejara|BR||3
+Tapaua|BR||3
+Tapurah|BR||3
+Tepa|GH||3
+The Peak|HK||3
+Tapolca|HU||3
+Taft|IR||3
+Tafresh|IR||3
+Tepeapulco|MX||3
+Tepatlaxco de Hidalgo|MX||3
+Tepalcatepec|MX||3
+Taftan|PK||3
+Thap Than|TH||3
+Thap Khlo|TH||3
+Thapli|580|3
+Thapan|321|4
+Tapuye|117|5
+Tapun|588|6
+Taptapani|241|7
+Tapra|321|8
+Tappal|349|9
+Tappa Sukalia|268|10
+Tappa|84|11
+Tapkora|454|12
+Tapkara|447|13
+Tapiyang|117|5
+Taparia|774
+Tafwap|117|14
+Tapar Pain|324|15
+Tapar Bala|324|15
+Tapiala|87|16
+Thapal|792
+Taprian|181|17
+Tapakari|53|18
+Thapla|240|19
+Tapaspalli|677|20
+Tapariyan|57|21
+Tapra Tindra|157|22
+Taprian Rajju|157|22
+Tapariyan|157|23
+Tapariyan|29|24
+Tapariyan|29|25
+Tapua|220|26
+Tapra|564|27
+Tepatia|464|28
+Tapriyanchauhan|29|29
+Tapriyar|286|30
+Tapriyan|286|31
+Tapariya|286|32
+Tapariyan|29|33
+Tappatti|378|34
+Thapla|240|35
+Tepul|505|36
+Teporchali|260|37
+Taprang|190|38
+Thapapali|68|39
+Tapkan|626|40
+Thaprar|143|41
+Taprar|143|41
+Thaprar|143|42
+Tapais|143|43
+Tepri|53|44
+Taprahnda|163|45
+Tappa Khera|478|46
+Tapri|53|47
+Tapadhar|163|48
+Taprog|53|49
+Thapo|45|50
+Thapli Balku|516|51
+Thapli Sikh|516|51
+Thaploti|51|52
+Tapar|516|53
+Taprian|516|54
+Taprapar|516|53
+Thappal|516|53
+Taprian|344|55
+Taprian|344|56
+Tepra Khurd|638|57
+Taproli|51|58
+Thapal|51|59
+Thapla Tikri|51|60
+Tapri|208|61
+Tapu Kamalpur|638|62
+Tapu Majra|638|63
+Taphal|51|64
+Tepri|51|65
+Tapra|51|66
+Thapoli|51|67
+Thaparpur|792
+Tepau|569|68
+Tapriya|439|69
+Taparian|88|70
+Tapra|64|71
+Taparia|88|72
+Tapariya|120|73
+Taprana|181|74
+Tapri|699|75
+Taprana|699|75
+Taparwani|285|76
+Tappadhana|285|77
+Tapni|481|78
+Tepur|23|79
+Tappar Harnian|153|80
+Tapriyakhera|308|81
+Thapkhera|563|82
+Thappal|215|83
+Tapri|174|84
+Tepha|174|85
+Tapkeshwar|569|86
+Tapoban|569|86
+Thapla|33|87
+Tapoban|287|88
+Taprian|153|89
+Thape Limbgaon|297|90
+Taprian Amarsingh|75|91
+Taprian|75|91
+Tapowan|297|92
+Tapal Majra|75|93
+Taprian|75|93
+Tepla|104|94
+Tepla|344|95
+Tappa Sewaiya|417|96
+Tapassia|470|97
+Tapariya|274|98
+Tapariyantola|274|98
+Tapariyan|210|99
+Tapa|210|100
+Thapi|353|101
+Tapra|353|102
+Tapri|612|103
+Tap|285|104
+Tapar|60|105
+Tapriyan|421|106
+Tapua|220|107
+Tapkapur|471|108
+Tapriyan|57|109
+Thapna|228|110
+Tapra|542|111
+Tepra|228|112
+Tapa Kalan|470|113
+Tapa Khurd|470|113
+Teppalamadaka|122|114
+Taprian|29|29
+Taparia Kaimaha|564|115
+Tapariya|286|116
+Tapariyan|286|30
+Taptiyangujratan|29|117
+Tapriyan|286|118
+Tapriyanmajra|286|118
+Thap Kharga|353|119
+Thap Mahdwari|353|119
+Tapar|253|120
+Taprian|286|31
+Tapariyan|286|121
+Tapariyan|286|122
+Thapkan ka Pura|224|123
+Tapariyan|57|124
+Tapariyan Bajna|197|125
+Tapariyan|197|125
+Tapariyan Deogarh|57|124
+Tappar|535|126
+Tapariyan Garora|157|22
+Tapariyan Dudhi|157|22
+Tapariyan|286|127
+Tapuwa|197|125
+Tapariya|107|128
+Thapnahian|624|129
+Tapovan|479|130
+Thapora|315|131
+Tapovan|361|132
+Tapovan|361|133
+Taparyan Hararan|728|134
+Tapni|245|135
+Tapona|1|136
+Tapsal|303|137
+Tapariyan|728|138
+Tapriya|167|139
+Taparyan|29|140
+Taparia|157|22
+Tapa|65|141
+Tepro|78|142
+Tapripani|285|77
+Taparwani|315|143
+Taparian|274|144
+Taparian|107|145
+Thepa|107|146
+Tapu|624|147
+Thapna|622|148
+Thepur|301|149
+Tapraula|301|150
+Taparpar Purwa|47|151
+Tapsi Purwa|47|152
+Tapra|336|153
+Tapapur|325|154
+Thepgaon|240|155
+Taphoriya|65|156
+Tappa Punwa|38|157
+Tapowan|363|158
+Tappa Sipah|336|153
+Tapra Purwa|233|159
+Tapri|233|159
+Tappa Haveli|92|160
+Tapapur|92|161
+Tafazzul Purwa|358|162
+Thapla|240|163
+Tapraha|463|164
+Tappa Hathni|233|165
+Tepra Purwa|233|166
+Taprajpur|461|167
+Taflakpur|231|168
+Taparban|613|169
+Tapial|597|170
+Tappanwalian|520|105
+Tap|180|171
+Tapargaon|480|172
+Tapa|188|173
+Tapovan|362|174
+Tapon|362|175
+Tapiala|342|176
+Tappa|524|177
+Thapar|215|178
+Tappa Lakaha|47|179
+Tappa Khajuria|47|180
+Thapal|215|181
+Tappa|288|182
+Tapuna|288|183
+Tappa|288|184
+Thappal|188|185
+Tappar|288|186
+Tapehr|188|187
+Tapri Adhwar|288|188
+Tappa|188|189
+Tapara|286|122
+Tapariya|107|190
+Tapehr|188|191
+Taprian|45|192
+Taprian|45|193
+Taprian|75|194
+Thapra|143|195
+Tapan|143|196
+Tepra|45|197
+Thapal|516|51
+Taprog|53|18
+Thaprala|53|198
+Thapal Dogri|53|199
+Tapu Dhar|792
+Thapli|17|200
+Tapariya|107|201
+Tapra Khera|569|202
+Thaplialgaon|240|35
+Thapil|240|35
+Thapala|240|203
+Thapli|240|35
+Thapli|240|204
+Thaplu|240|204
+Thapla|240|203
+Thapla Talla|240|163
+Thapla Malla|240|163
+Thapal|240|163
+Taparda|90|205
+Taponi|527|206
+Taparba|37|207
+Tapri|336|208
+Tapra|325|209
+Taprapur|325|210
+Tapraha|325|211
+Teppanambattu|718|212
+Thepaha Raja Ram|46|213
+Teppapadar|404|214
+Tapaguda|403|215
+Tapaguda|403
+Teppavalasa|377|216
+Teppalavalasa|40|217
+Tapsivarigudem|741|218
+Thappatamitta|118|219
+Tapana|23|220
+Teparwa Muwara|662|221
+Thapra|326|222
+Thapni ki Dhani|194|223
+Thapla|346|224
+Thapal|124|225
+Thapla|346|226
+Thapla Gaja|124|227
+Thapla|124|228
+Teap|338|229
+Thapaniya|346|230
+Tapodiar|346|231
+Tapuwa|124|228
+Thapli|450|232
+Tapariakheri|308|233
+Tapni|346|234
+Tapsi|95|235
+Tapnipal|451|236
+Tapar|532|237
+Tapakla|532|238
+Tapa|101|239
+Tapera|452|240
+Tapa|101|241
+Tapni|332|242
+Tapesiri Bigha|238|243
+Tapsa|589|244
+Tapaskatti|492|245
+Tapshipur|329|246
+Tapshihalli|329|246
+Tapihalli|58|247
+Teppadagundi|276|248
+Tapsa|238|209
+Tapsi|273|249
+Teppasandra|24|250
+Tepra|372|251
+Tapra|372|252
+Tapra|372|251
+Tapalapur|683|253
+Teppar|18|254
+Tepa|238|243
+Tapputola|373|255
+Taputola|373|256
+Tapu|373|257
+Taputola|414|258
+Tapu|414|258
+Tapra|373|255
+Tapua|314|259
+Tapka|411|260
+Thap Kaul|411|261
+Tapan|296|262
+Tapani|117|5
+Tapasikonda|748|263
+Tappati Obayapalle|278|264
+Tappetavaripalle|758|265
+Tapetivarpalli|278|266
+Tapatope|118|267
+Tappur|720|268
+Teppanandal|430|269
+Teppanandal|430|270
+Teppirampattu|432|271
+Theppakadu|116|272
+Thappattakilavanur|279|273
+Tepperumalnallur|31|274
+Tappalampuliyur|437|275
+Tapingsara|618|276
+Tapingsaratoli|618|276
+Tape|81|277
+Teprutoli|618|278
+Tapkara|618|279
+Thepaitoli|395|280
+Tapinsara|618|281
+Tapej|589|282
+Tapkara|81|283
+Tepsatoli|447|13
+Thepatoli|447|284
+Teppattuppatti|488|285
+Tappay|27|286
+Teppakulattuppatti|488|287
+Tappukundu|435|288
+Teppampatti|435|289
+Teppakkadu|70|290
+Tapesa|455|291
+Tepasai|52
+Tapshipur|119|292
+Tepra|594|293
+Thapapali|556|294
+Taperika|402|295
+Tapurusingha|553|296
+Tapdhol|553|297
+Tapan|499|298
+Thapla|240|299
+Tapra|94|300

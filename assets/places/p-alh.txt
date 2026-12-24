@@ -1,0 +1,152 @@
+|Jalalabad|Alladurg|Choutuppal|Amloh|Budaun|Dataganj|Chhibramau|Amritpur|Kannauj|Pokaran|Malout|Kotkhai|Tijara|Bijnor|Gautam Budh Nagar|Dadri|Dhampur|Bisauli|Kataram|Joura|Kharar|Saha ST|Mathura|Jevargi|Surapur|Deglur|Chincholi|Etah|Munipally|Sahawar|Koil|Patiyali|Aliganj|Kaimganj|Farrukhabad|Shahjahanpur|Shahabad|Punahana|Hathras|Atrauli|Sikandra Rao|Jalesar|Firozabad|Tirwa|Bhognipur|Ajaigarh|Khaga|Sakaldiha|Chandauli|Aland|Sindhagi|Mariahu|Nagina|Fatehpur|Bahraich|Kaiserganj|Ikauna|Chandpur|Haidergarh|Maharajganj|Rae Bareli|Thakurdwara|Tanda|Bakshi Ka Talab|Bilari|Tilhar|Bisalpur|Ramsanehighat|Sahaswan|Chandausi|Utraula|Domariyaganj|Jaisinghpur|Sultanpur|Lambhua|Akbarpur|Phulpur|Allapur|Burhanpur|Gola|Allahabad|Tarn Taran|Dharamkot|Kapurthala|Sultanpur Lodhi|Laharpur|Sitapur|Sidhauli|Padhar|Behat|Sagar|Garhmukteshwar|Hasanpur|Nanpara|Biswan|Ramnagar|Tiloi|Lahladpur|Kundgol|Sorab|Narasimharajapura|Kollegal|Bidhuna|Amas|Vaishali|Makhdumpur|Toopran|Medipally|Gola Gokaran Nath|Peapally|Kolar|Denkanikottai
+Prayagraj|348||7||प्रयागराज|Allahabad
+Al Ahmadi|KW||6
+Alahabad|PK||4
+Allahganj|60|1|3
+Allahabad|348||3|T
+Allahdurg|137|2
+Allahpur|694|3
+Allahdadpura|477|4
+Allahpur|295|5
+Allahpur|295|6
+Allahdadpur|471|7
+Allahpur|246|8
+Allahpur|471|9
+Allahyarwala Khu|207|10
+Allahabad|478|11
+Alahi|53|12
+Allahpur|345|13
+Alehdadpur|301|14
+Allahwardipur|563|15
+Allahbas|563|16
+Allahyarpur|301|17
+Allahpur|301|17
+Alahua|295|18
+Allahsagar|687|19
+Allahpur|131|20
+Allahpur|521|21
+Allahpur|344|22
+Allahpur|139|23
+Allahpur Tanda|229|24
+Alahal|496|25
+Allahpur|121|26
+Allahpur|229|27
+Allahpur|250|28
+Allahpur|678|29
+Allahpur Chamari|295|5
+Allahdinpur|612|30
+Allahdadpur Nimri|349|31
+Allahdadpur|349|31
+Allahpur|612|32
+Allahdadpur|612|32
+Allahpur Khurd|250|28
+Allahpur Kalan|250|28
+Allahpur|250|33
+Allahdadpur|246|34
+Allahdadpur|246|35
+Allahnagar Barhpur|246|35
+Allahpur|60|36
+Allahpur|220|37
+Allahabad|626|38
+Allahpur|602|39
+Allahdadpur|349|40
+Allahdinpur|602|41
+Allahpur|250|42
+Allahdadpur|470|43
+Allahpur|471|44
+Allahpur|464|45
+Allahdadpur Newada|107|46
+Allahdadpur|245|47
+Alahia|566|48
+Allahdadpur|566|49
+Allahpur|229|50
+Alahalli|302|51
+Allahpur|246|34
+Allahbakhshpur|200|52
+Allahauddinpur|301|53
+Allahdadpur|301|53
+Allahdinpur Manjupura|301|17
+Allahdinpur|301|17
+Allahpur|325|54
+Allah Bakhsh|336|55
+Allah Purwa|336|55
+Allahyar Chak|336|55
+Allahdadpur|336|56
+Alahiapur|336|56
+Allahpurwa|336|56
+Allah Bakhsh Purwa|358|57
+Allahabad|301|17
+Allahdinpur|301|58
+Allahdadpur|325|59
+Allahpur Mohkam|301|17
+Allahalpur|92|60
+Alahdadpur|92|61
+Allahyarganj|92|61
+Allahpur|132|62
+Allahpur|82|63
+Allahdadpur|154|64
+Allahdadpur|325|54
+Alahdadpur|132|65
+Allahdadpur|60|66
+Allahabad Simra|101|67
+Allahdadpur|325|68
+Alahdadpur Dewa|132|65
+Allahpur Bhikan|132|65
+Allahpur Shamspur|295|18
+Allahnagar|325|68
+Allahdadpur Dhobai|295|69
+Allahdadpur Chammun|702|70
+Allahpur Khurd|295|18
+Allahdadpur Bhur|295|69
+Allahnagar|463|71
+Allahpur|359|72
+Allahpur Karmaya|359|72
+Allahdadpur|38|73
+Allahdadpur|38|74
+Alahdadpur|38|73
+Allahwardipur|38|75
+Allahpur|461|76
+Alahde|461|76
+Allahuddinpur|337|77
+Allahuddinpur|461|78
+Allahabad|465|60
+Alahni|337|79
+Allahyarpur|231|80
+Allahpur|348|81
+Allahdinpur|524|82
+Allahabad|518|83
+Allah-ud-dinpur|185|84
+Allahditta|185|85
+Alahdapur|47|86
+Allahanpur|47|86
+Allahdadpur|47|87
+Allahdadpur|47|88
+Alahan|143|89
+Allahyarpur|72|90
+Alahalli|58|91
+Alehdadpur|701|92
+Allah Bakhshpur|701|92
+Allahganj|562|93
+Allah Purwa|336|94
+Alahdi Gohri|47|95
+Allahpur|325|96
+Allahuddinpur|92|61
+Allah Ghani|325|68
+Allahnagar|700|97
+Allahpur Bhogi|295|5
+Alahdadpur|66|98
+Allahabad Dewal|101|67
+Allahpur|264|99
+Alahalli|58|100
+Alehalli|284|101
+Alahalli|493|102
+Alahi Nagar|462|103
+Alahua Chak|238|104
+Allahdadpur|15|105
+Allahganj|406|106
+Allahpuram|137|107
+Allahpur|682|108
+Allahabad|175|109
+Allahabad|748|110
+Alahalli|170|111
+Alahalli|487|112

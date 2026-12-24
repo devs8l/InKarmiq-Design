@@ -1,0 +1,83 @@
+|Ron|Seepat|Umbergaon|Jhajha|Nawabpet|Bhalwal|Tikamgarh|Chaupal|Narag|Shimla Rural|Renuka|Gadarwara|Dhamangaon Railway|Dondi Luhara|Tendukheda|Kattangur|Firozabad|Bhikangaon|Bodvad|Hatta|Datia|Karanja|Ameenpur|Majhauli|Pawai|Dhampur|Dhaurahara|Sirauli Gauspur|Manjhanpur|Shopian|Sahjanwa|Khajni|Sallar|Panagar|Vijaypur|Majalta|Sihunta|Gurur|Dharmsala|Dera Gopipur|Khundian|Chakrata|Tyuni|Sarangarh|Barhara|Garud|Dugnakuri|Karpi|Shahpur|Mangalore|Sagar|Hanagal|Tumakuru|Doddaballapura|Devanahalli|Tirthalli|Chikmagalur|Davanagere|Krishnarajpet|Nagamangala|Mandya|Alur|Koppal|Karwara|Dinapur Cum Khagaul|Kadwa|Borio|Hiranpur|Vinukonda|Sarairanjan|Bangarapet|Chittoor|Tantnagar|Nauhatta|Chakai
+Nargund|476||4||नरगुंद
+Naregal|476|1|3
+Narragansett|US||3
+Nargora|299|2
+Nargol|14|3
+Narganjo|549|4
+Nareguda|676|5
+Nargara|202|6
+Nargora Ka Khera|29|7
+Nargora|29|7
+Narag|53|8
+Narag|51|9
+Narga|53|10
+Nargiyan|51|11
+Nargi|120|12
+Nargayandi|479|13
+Nargi|653|14
+Nargawan|274|15
+Naregudem|122|16
+Nargapur|470|17
+Nargaon|529|18
+Nargaon|205|19
+Nargi|274|20
+Nargarh|270|21
+Naregaon|361|22
+Narregudem|678|23
+Nargi|55|24
+Nargi|107|25
+Nargadi|301|26
+Nargara|175|27
+Nargaura|325|28
+Nargipar|558|29
+Narga Chak|621|30
+Narag Patti|231|31
+Nargara Sheodat Singh|231|32
+Nargpur|340|33
+Nargawan|210|34
+Nargal|597|35
+Nargari|22|36
+Nargher|288|37
+Naragaon|653|38
+Nargal|288|37
+Nargota|188|39
+Narghota|188|40
+Narghota|188|41
+Nargarh Khera|569|42
+Nargari Khera|569|43
+Nargikhol|755|44
+Nargada|305|45
+Nargol|450|46
+Nargwari|450|46
+Nargana|450|47
+Narga|639|48
+Nargada|305|49
+Naregotti|276|50
+Nargod|58|51
+Naregal|475|52
+Narganhalli|24|53
+Naraganhalli|329|54
+Naraganhalli|329|55
+Naragalale|58|56
+Naraganahalli|284|57
+Naraganahalli|438|58
+Naragonahalli|140|59
+Naraganahalli|140|60
+Naragalu|140|60
+Naragalu|140|61
+Neragalale|219|62
+Neregallu|415|63
+Nargeri|18|64
+Nargadatola|103|65
+Nargada|411|66
+Narganj|456|67
+Narganj|457|68
+Naragayapalem|752|69
+Narghoghi|69|70
+Nargomanhalli|170|71
+Naragallu|281|72
+Naraguntipalem|281
+Nargadsai|52|73
+Narga|71|74
+Nargi|549|75

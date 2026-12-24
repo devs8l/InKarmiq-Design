@@ -1,0 +1,9 @@
+|Chunar|Ghazipur|Cheedikada|Devarapalle|Rahui|Orathanadu
+Medchal|682||4
+Medchal Malkajgiri|682||4|D
+Mada Chak|135|1
+Mada Chak|236|2
+Medacherla|735|3
+Medacharla|735|4
+Mada Chak|123|5
+Madachchivayal|31|6

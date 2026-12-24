@@ -1,0 +1,103 @@
+|Arani|Tiruchendur|Vijayapura|B Pochampally|Ambala|Derapur|Fatehabad|Firozpur Jhirka|Karanja|Namchi|Aland|Jevargi|Garhakota|Marikal|Chowdapur|Nagina ST|Bidhuna|Serilingampally|Sirathu|Purwa|Lalganj|Laharpur|Haidergarh|Syalde|Shahganj|Sagri|Gorakhpur|Kurud|Chandvad|Gurdaspur|Sidhauli|Chamba|Fatehpur|Siddhapura|Kharsia|Poo|Dattirajeru|Lakshminarsupeta|Kapadvanj|Baheri|Hussainabad|Savalyapuram H O Kanamarlapudi|Sagar|Roddam|Doddaballapura|Devanahalli|Bangalore (East)|Bantwal|Kudligi|Thalassery|Tirur|Sirsi|Bhatkal|Bollapalle|Changanassery|Bagepalli|Sidlaghatta|Channapatna|Bangalore (South)|Kanakapura|Orvakal|Sidhout|Obuladevaracheruvu|Mulakalacheruvu|Thamballapalle|B Kothakota|Bangarapet|Gudupalle|Venkatagirikota|Bargur|Buchinaidu Kandriga|Polur|Gudalur|Peerumade|Kothamangalam|Madukkari|Mavelikkara|Mettur|Udumalaipettai|Odagaon|Jashpur|Melur|Singampunari|Kulathur|Karaikkudi|Kalaiyarkoil|Devakottai|Tiruvadanai|Rajasingamangalam|Pavagada
+Kenema|SL||5
+Kannamangalam|145||4
+Kanmaki|JP||4
+Kenmore|US||4
+Kannamangalam|430|1|3
+Kanamachi|JP||3
+Kenmore|US||3
+Kanam|378|2|2
+Kanamadi|302|3
+Kanmukal|694|4
+Khana Majra|344|5
+Khanmtoiya|464|6
+Kanhmun|763
+Khan Muhammad|572|7
+Kanmaida|626|8
+Kannamwargram|9|9
+Kanam|42|10
+Kanmus|229|11
+Kanameshwar|229|12
+Kanmar|73|13
+Kanamanur Tanda|726|14
+Kanmankalva|676|15
+Khan Muhammadpur|626|16
+Kanmau|462|17
+Khanamet|376|18
+Kane Mai|558|19
+Khan Muhammad Khera|20|20
+Kanhamau|92|21
+Khana Maror|47|22
+Kanmau|325|23
+Kanmunga|346|24
+Kanamau|200|25
+Khanmalpur|337|26
+Khan Muhammad Chak|231|27
+Kanamuka|393|28
+Kanmandal|482|29
+Khan Malak|226|30
+Kanhmau|47|31
+Khanmoga|288|32
+Khan Muhammadpur|325|33
+Kanmane|18|34
+Kenmura|90|35
+Kanam|174|36
+Kannam|377|37
+Kanamrajupalle|178
+Kannamarajupeta|40|38
+Khana Muwara|176|39
+Kanman|322|40
+Kanmandih|110|41
+Kanamarlapudi|752|42
+Kanamane|58|43
+Kanamara|758|44
+Kanmangal|329|45
+Kannamangala|329|46
+Kanamangala|328|47
+Kanamule|276|48
+Kanamadugu|761|49
+Kannamvelli|289|50
+Kanmanam|145|51
+Kanman|18|52
+Kanmuski|18|52
+Kanmadlu|18|53
+Kanamalacheruvu|752|54
+Kanam|166|55
+Kanamkondapalli|491|56
+Kanamehalli|491|57
+Kannamangal|491|57
+Kanamangala|495|58
+Kanamanaki|328|59
+Kanme|495|60
+Kannamadakala|162|61
+Kanamalopalle|278|62
+Kanamavandlapalle|758|63
+Kannemaduguvandlapalle|736|64
+Kannemadugu|736|65
+Kannemadugu|736|66
+Kanamanhalli|170|67
+Kanamanapalli|281|68
+Kanamanayanipalli|281|69
+Kanamur|487|70
+Kanamanambedu|759|71
+Kanamalai|430|72
+Kannamvayal|116|73
+Kanam|212|74
+Kannamangalam|251|75
+Kannamanaikanur|279|76
+Kannamangalam Vadakku|347|77
+Kannamangalam Tekku|347|77
+Kannamuchchi|70|78
+Kannamanayakkanur|629|79
+Kanmareisahi|555|80
+Kanmora|454|81
+Kanamaippatti|151|82
+Kannamangalappatti|434|83
+Kannamundanpatti|96|84
+Kannamkarivayal|434|85
+Kannamuttangarai|434|86
+Kanmaykarai|434|87
+Kannaminji|83|88
+Kanmay Karaikudi|434|87
+Kanmaykaraikudi|83|89
+Kanameri|24|90

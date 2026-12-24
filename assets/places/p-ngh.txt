@@ -1,0 +1,12 @@
+|Rasra|Bhiti|Shahganj|Basti|Rudhauli|Bikram|Dumaria|Mohanpur|Hardoi
+Nagahama|JP||5
+Nagahar|332|1
+Nagahra|461|2
+Nagahra|200|3
+Nagahra|319|4
+Nagahra|319|5
+Nagahri|319|5
+Nagahra|103|6
+Nagahari|238|7
+Nagahra|238|8
+Nagahta|220|9

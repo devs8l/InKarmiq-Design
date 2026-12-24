@@ -1,0 +1,8 @@
+|Zanskar|Jesar|Mahroni|Fatehpur|Takha
+Faaa|PF||4
+Pa|BF||3
+Phe|617|1
+Pah|309|2
+Pah|157|3
+Peha|188|4
+Pah|249|5

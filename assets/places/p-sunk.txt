@@ -1,0 +1,216 @@
+|Ranapur|Sonkatch|Ankola|Pottangi|Araku Valley|Balugaon|Loha|Narsinghgarh|Bari|Patharkandi|Govardhan|Habra I|Basanti|Lansdowne|Kalan|Jalalabad|Garautha|Nalbari|Nuh|Nilokheri|Malout|Nakur|Shalai|Chhindwara|Chhindwara Nagar|Multai|Khandar|Suar|Sonpeth|Bhanupratappur|Lingsugur|Manvi|Purna|Kotagiri|Aurad|Kalamb|Ghatanji|Jabera|Mahavan|Etmadpur|Bhainsa|Sarmathura|Bichhua|Mania|Bamori|Lateri|Tirumalagiri Sagar|Phulpur|Jhiranya|Khandwa|Raisen|Khategaon|Chunar|Harda|Malegaon|Daryapur|Washim|Akola|Mangrulpir|Lakhani|Pailani|Ner|Mungaoli|Nampally|Valigonda|Talamadugu|Sirikonda|Bela|Gopadbanas|Gyanpur|Biswan|Tirora|Rae Bareli|Gauriganj|Bilari|Sahaswan|Vailpoor|Medak|Domariyaganj|Bansi|Basti|Naugarh|Khajni|Gola|Sironcha|Dinga Amb|Akrani|Khuldabad|Keolari|Balaghat|Mandla|Sakoli|Amgaon|Pendra|Amalner|Varla|Kasrawad|Sonakhan|Lakhimpur|Bharmour|Dera Gopipur|Nandghat|Mamlig|Siddhapura|Rengali|Khilchipur|Sirauli Gauspur|Dumbriguda|Ananthagiri|Sakhinetipalle|Kotauratla|Ambadala|Mudulipada|Kalyanasingpur|Bishamakatak|Ramabhadrapuram|Garugubilli|Kasinagar|Gara|Kothavalasa|Dhari|Ramnagar|Andar|Nanakmatta|Shahpur|Kannod|Hamirpur|Hirekerur|Pavagada|Peddapappur|Ranibennur|Honnali|Madakasira|Koratagere|Gauribidanur|Tirthalli|Sringeri|Mudigere|Kudligi|Darbhanga|Kadur|Arsikere|Pandavpura|Mandya|Mantralayam|Kurnool Rural|Piriyapatna|Jamui|Puttur|Karwara|Bhatkal|Sherghati|Masaurhi|Harischandrapur II|Dhuraiya|Barharwa|Palasi|Hardoi|Magadi|Owk|Proddatur|Midthur|Tadpatri|Simhadripuram|S Mydukur|Khajipet|B Kothakota|Srinivaspur|Madanapalle|Bangarapet|Pappireddipatti|Peda Araveedu|Porumamilla|Ponnaluru|Mundlamuru|Tallur|Penagalur|Obulavaripalle|Kanke|Duldula|Dindiguleast|Nayakote|Talcher Sadar|Ghatgaon|Islamnagar Aliganj|Supaul|Gora Bauram|Mahishi|Phiringia|Tikabali|Harbhanga|Daspur II
+Sonqor|IR||4
+Sun City|US||4
+Sun City West|US||4
+Sunakhala|555|1|3
+Sonkach|268|2|3
+Sonkatch|268||3|T
+Sun City Center|US||3
+Sun City|US||3
+Sunksal|18|3
+Sunki|168|4
+Sunkarimetta|734|5
+Sunakhala|426|6
+Sonkhed|121|7
+Sonkach|86|8
+Sone ka Gurja|440|9
+Sonakhira|388|10
+Saunk|139|11
+Sonakhali|505|12
+Sonakhal|501|13
+Sunkatal|240|14
+Sun City|772
+Sonek|60|15
+Sunkhra|60|16
+Sonakpura|197|17
+Shonkaria|390|18
+Sonkh|626|19
+Saunkra|181|20
+Saonka|478|21
+Suan Kheri|72|22
+Sunkair|51|23
+Sonkhawa|285|24
+Sonakhar|285|25
+Sonkheri|315|26
+Sonkachh|64|27
+Saunakpur|82|28
+Sonkhed|106|29
+Sonekanhar|394|30
+Sunkal|91|31
+Sunknur|91|32
+Sonkhed|106|33
+Sunkani|115|34
+Sunknal|303|35
+Sonkhas|1|36
+Sonkhas|1|37
+Sunkar|274|38
+Sunkeshwar|91|32
+Sonkh|139|39
+Sona Ka Bas|353|40
+Sunkali|691|41
+Sunakai|440|42
+Sonakhari|285|43
+Suan ka Bagh|440|44
+Sonkhera|228|45
+Sonkheri|12|46
+Shunkishala|122|47
+Sonkhori|348|48
+Sonkheri|529|49
+Saonkhera|253|50
+Sonkachh|88|51
+Son Kheri|268|52
+Sonkhara|135|53
+Sonkheri|535|54
+Sonkhas|361|55
+Sonkhed|479|56
+Sonkhas|361|57
+Sonkhas|350|58
+Sonkhas|361|59
+Sonkhas|479|56
+Sonekhari|313|60
+Saunkhar Purwa|330|61
+Son Khas|1|62
+Sonakheri|542|63
+Shunkishala|122|64
+Sunkishala|694|65
+Sunkeri|354|66
+Sunkudi|354|67
+Sonkhas|354|68
+Sonkhai|55|69
+Sunkhari|467|70
+Saun Khera|47|71
+Sonekhari|365|72
+Sunkamau|92|73
+Sheonkagaon|700|74
+Sonakpur|132|75
+Son Kalan|295|76
+Sunkita|115|77
+Shunketcheru|137|78
+Sonkhar|359|79
+Sonkhar|359|80
+Sonkhari|359|80
+Sonkhar|319|81
+Saunkhor|359|82
+Saonkhor Khurd|231|83
+Saonkhor Buzurg|231|83
+Saunkhor|231|84
+Sunkar Ali|366|85
+Sunkhal|180|86
+Son Khurd|370|87
+Sonkheda|480|88
+Sonkhar|62|89
+Sonkhar|335|90
+Sunkuhi|142|91
+Sonka|313|92
+Sonekhari|365|93
+Sonkund|742|94
+Sonkhedi|205|95
+Sonkhedi|532|96
+Sonkhedi|529|97
+Sonakhan|652|98
+Saunkaha|175|99
+Sunkar|288|100
+Sonkhal Lahr|188|101
+Sonkapara|655|102
+Sunki|45|103
+Sunkatte|18|104
+Sonakhan|401|105
+Son Khera Kalan|86|106
+Son Khera Khurd|86|106
+Sonkpur|325|107
+Sunkarayiput|734|108
+Sunkariput|734|109
+Sunkarevu|744|110
+Sunkapuru|735|111
+Sunnakunti|404|112
+Sonkriput|403|113
+Sunakondi|404|114
+Sunkupadi|404|115
+Sunkarmettavalasa|377|116
+Sunki|753|117
+Sunkanapeta|526|118
+Sunkarapalem|40|119
+Sunkarapalem|377|120
+Sunkia|124|121
+Sonkhar|105|122
+Sonkara Sani|46|123
+Sonkara Auwal|46|123
+Sunkot|124|121
+Sonkachi|268|2
+Sunkhari Kalan|452|124
+Sunkhara|452|124
+Sonki|305|125
+Sunkheri|268|126
+Saunkhar|223|127
+Sunkapur|475|128
+Sunkarlakunte|24|129
+Sunkesulapalle|341|130
+Sunkalbidri|475|131
+Sunkadakatte|438|132
+Sunkureddipalli|758|133
+Sunnakalpalya|24|134
+Sunnakalpalya|491|135
+Sunkadhalli|24|134
+Sunnekoppa|58|136
+Sunkadgoli|58|136
+Sunkadmane|284|137
+Sunkasale|284|138
+Sunkadakallu|761|139
+Sonki|273|140
+Sunakanakoppal|284|141
+Sunkadahalli|219|142
+Sunnakoppal|140|143
+Sunkathonur|140|143
+Sunnakanakoppal|140|144
+Sunkeswari|162|145
+Sunkesula|162|146
+Sunkadhalli|127|147
+Sonkurha|549|148
+Sunkadakatte|276|149
+Sunkeri|18|150
+Sunksalvada|18|3
+Sunkadagoli|18|151
+Son Khap|238|152
+Sonkukra|103|153
+Sonakol|144|154
+Sonkhapra|550|155
+Sonakar Bara|456|156
+Sonakar Chhota|456|156
+Sonakandar|373|157
+Sunkuwa Purwa|220|158
+Sunkatimmaiahnapalya|495|159
+Sunkesula|748|160
+Sunkarapuram|278|161
+Sunkesula|748|162
+Sunkalammapatnam|341|163
+Sunkesula|278|164
+Sunkulagaripalle|278|165
+Sunkesula|278|166
+Sunkulavandlapalle|736|167
+Sunnakallu|170|168
+Sunakamvaripalle|736|169
+Sonnakoppa|170|170
+Sonnakoppa|775
+Sunkarahalli|265|171
+Sunkesula|98|172
+Sunkesulapalle|278|173
+Sunkireddipalem|98|174
+Sunkarivaripalem|98|175
+Sunkireddipalem|98|176
+Sunkuvaripalli|736|177
+Sunkaravandlapalli|736|178
+Sonakhaptoli|81|179
+Sunkadanr|454|180
+Sonakulattupaatti|488|181
+Sonkardih|179|182
+Sunakhani|553|183
+Sonkraposi|179|182
+Sonkabari|179|184
+Sunkhartola|549|185
+Sonak Simar|371|186
+Son Kanhai|273|187
+Sonkurthua|71|188
+Sunakrau|402|189
+Sonkorokholo|402|190
+Sunkulai|556|191
+Sonakhali|502|192

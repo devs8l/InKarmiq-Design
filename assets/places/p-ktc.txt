@@ -1,0 +1,21 @@
+|Nihri|Karsog|Kotkhai|Chaupal|Kasauli|Pachhad|Tuljapur|Khawas|Ramnagar|Bakavand|Channarayapattana|Murliganj|Gopalpur|Mavelikkara|Mandar|Chainpur|Melur|Ilayangudi|Dindigulwest
+Catchiungo|AO||5
+Kathachi|143|1
+Katach|143|2
+Katach|53|3
+Katach|53|4
+Katech|45|5
+Katech|51|6
+Katachiwadi|111|7
+Kat Chalwal|87|8
+Katchnapur|325|9
+Katachepra|320|10
+Katte Cholenahalli|219|11
+Katchi|372|12
+Katchira|314|13
+Kattachira|347|14
+Katchancho|81|15
+Katchapat|447|16
+Kattacholappatti|151|17
+Katchattur|434|18
+Kattachchinnampatti|488|19

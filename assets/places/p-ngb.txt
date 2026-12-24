@@ -1,0 +1,33 @@
+|Nagbhid|Keller|Ganderbal|Beerwah|Marh|Muddebihal|Damoh|Charar E Shrief|Sultanpur|Harraiya|Tral|Anantnag|Maharajganj|Pahalgam|Anantnag East|Mughalmaidan|Birsinghpur|Nurpur|Gurur|Dharwala|Bindranavagarh Gariyaband|Chilakaluripet H O Purushotha Patnam|Sult|Sonbhadra Banshi Suryapur|Aurangabad|Madanpur|Tarikere|Hassan|Dumri|Shopian
+Nga Bay|VN||5
+Nagbhid|587||3|T
+Nagbhir|587|1
+Nagabal|621|2
+Nagabal|640|3
+Nagabal|584|4
+Nagbani|202|5
+Nagabenal|302|6
+Nagabihar|274|7
+Nagabal|584|8
+Naga Bharauli|38|9
+Nagbir|319|10
+Nagabal|610|11
+Nagabanj|340|12
+Nagabari|465|13
+Nagabal|340|14
+Nagabal|340|15
+Nag Baihl|585|16
+Nagbar|65|17
+Naga Bari|188|18
+Nagbel|653|19
+Nag Ban|288|20
+Nagabura|656|21
+Nagabairivaripalem|752|22
+Nagbari|346|23
+Nag Bigha|639|24
+Naga Bigha|338|25
+Nega Bigha|338|26
+Nagaboranahalli|284|27
+Nagbuvanahalli|219|28
+Nagabad|235|29
+Nagabal|621|30

@@ -1,0 +1,286 @@
+|Kotdwara|Ron|Tirwa|Bilhaur|Derapur|Akbarpur|Chhibramau|Bilgram|Bidhuna|Auraiya|Kannauj|Palera|Lalganj|Dhaurahara|Laharpur|Biswan|Mahmudabad|Colonelganj|Nawabganj|Mohanlalganj|Haidergarh|Maharajganj|Tiloi|Ramsanehighat|Baldirai|Musafirkhana|Sultanpur|Unnao|Kanpur|Rae Bareli|Sohawal|Amethi|Pratapgarh|Bhinga|Ikauna|Balrampur|Gonda|Tarabganj|Mankapur|Utraula|Faizabad|Milkipur|Bikapur|Jaisinghpur|Lambhua|Bhiti|Patti|Kadipur|Harraiya|Basti|Jalalpur|Shahganj|Rudhauli|Burhanpur|Bansi|Mehdawal|Pharenda|Campierganj|Khalilabad|Sahjanwa|Khajni|Ghanghata|Allapur|Sagri|Nizamabad|Azamgarh|Gorakhpur|Lakhimpur|Fatehpur|Bakshi Ka Talab|Mahasi|Ramnagar|Kaiserganj|Ballia|Chakarnagar|Puthalapattu
+Purwana|240|1
+Pura Wangarh|307|2
+Purwa Nainu|471|3
+Purwa Nande|471|3
+Purwa Nikari|471|3
+Purwa Nawal|471|3
+Purwa Nayan|186|4
+Purwa Nuniyan|464|5
+Purwa Nahli|464|5
+Purwa Narayan|464|5
+Purwa Nawabsingh|464|6
+Purwa Naul|471|7
+Purwa Narayan|220|8
+Purwa Natha|462|9
+Purwa Nilkanth|462|10
+Purwa Anandi|471|11
+Purwa Narayan|471|3
+Purwa Nadi|471|3
+Purwa Nauha|471|3
+Purwa Natbaba|464|6
+Purwa Nata|29|12
+Purwa Naurang Singh|92|13
+Purwa Nokhe Rai|92|13
+Purwa Nihal|92|13
+Purwa Nawa|92|13
+Purwa Anbarbir|92|13
+Purwa Narain Singh|92|13
+Purwa Nau|175|14
+Purwa Nohar|47|15
+Purwa Nazir|47|15
+Purwa Nawabpur|47|15
+Purwa Nadipar|47|16
+Purwa Andheri Bagh|47|16
+Purwa Nadipar|47|15
+Purwa Nazir Ali|47|17
+Purwa Nand Lal|47|17
+Purwa Nigha|47|16
+Purwa Nedai|233|18
+Purwa Nandhar Hasan|325|19
+Purwa Nawab Ali|154|20
+Purwa Nawati|154|20
+Purwa Nawaz|325|19
+Purwa Nahnu|325|19
+Purwa Nanda|325|19
+Purwa Nanku|325|19
+Purwa Nau|325|21
+Purwa Anand Singh|325|21
+Purwa Nain|92|22
+Purwa Nohri Tiwari|700|23
+Purwa Nanda Pande|700|23
+Purwa Nihal Singh|700|23
+Purwa Nohar Singh|325|21
+Purwa Nandwaran|325|21
+Purwa Nidhan|325|24
+Purwa Nur Ali|325|21
+Purwa Nazir Ali|325|21
+Purwa Nautang Singh|325|21
+Purwa Narsingh Narayan|700|23
+Purwa Anderi|325|21
+Purwa Nandu|38|25
+Purwa Nakchhed|700|26
+Purwa Nawahi|700|26
+Purwa Nagesarbakhsh|700|26
+Purwa Nokhe|38|25
+Purwa Nidhi|38|25
+Purwa Nazir Husain|38|25
+Purwa Nandi|38|25
+Purwa Nandlal|38|25
+Purwa Nuhri|38|27
+Purwa Nanda|38|27
+Purwa Nagesar|38|27
+Purwa Nidha|38|25
+Purwa Nepal|38|25
+Purwa Nagesarbakhsh|38|25
+Purwa Nainan|38|25
+Purwa Nidni|38|25
+Purwa Newal Singh|38|25
+Purwa Nanku|38|25
+Purwa Nohri|38|27
+Purwa Nargan|38|25
+Purwa Narayan|38|27
+Purwa Nauhar|38|27
+Purwa Anand|38|27
+Purwa Nandial|38|25
+Purwa Natthua|20|28
+Purwa Natthua|186|29
+Purwa Ambar|20|28
+Purwan Purwa|233|18
+Purwa Nidhan Singh|92|30
+Purwa Nidbi Dube|92|30
+Purwa Nanda|248|31
+Purwa Nanku|700|32
+Purwa Nankudas|700|32
+Purwa Anchal|700|32
+Purwa Ancha|700|32
+Purwa Nohri|700|32
+Purwa Nawazi|97|33
+Purwa Nadi|97|33
+Purwa Nimar|97|33
+Purwa Nandku|700|32
+Purwa Narayan|700|32
+Purwa Nakchhedwa|700|32
+Purwa Nidhan|358|34
+Purwa Anand Pasi|358|34
+Purwa Nankai Goria|358|35
+Purwa Nepal|463|36
+Purwa Naravan Kahar|233|37
+Purwa Nidh Lal|233|37
+Purwa Nohari|233|37
+Purwa Narayan Dih|233|37
+Purwa Nidha Bhar|233|37
+Purwa Nichu Ahir|233|37
+Purwa Nand Lal|233|37
+Purwa Nohar|233|37
+Purwa Anand|233|37
+Purwa Nur Khan|233|37
+Purwa Naga|233|37
+Purwa Nepal Singh|233|38
+Purwa Niranjan|233|38
+Purwa Nakchhed|233|39
+Purwa Nathu|233|39
+Purwa Narayan|233|39
+Purwa Anup|233|39
+Purwa Neur|233|38
+Purwa Narayan Dat|463|40
+Purwa Narhu|233|39
+Purwa Nohrl|248|41
+Purwa Nagnath|233|38
+Purwa Nagesar|233|38
+Purwa Mafi|233|38
+Purwa Nichal Pande|233|38
+Purwa Niwati|248|41
+Purwa Naiya|233|38
+Purwa Niwati|248|31
+Purwa Neoli|248|31
+Purwa Anand|248|31
+Purwa Anandi|248|42
+Purwa Anant|248|31
+Purwa Naipal Singh|248|31
+Purwa Naipal|248|31
+Purwa Angni|248|31
+Purwa Nihali|248|42
+Purwa Nandlal|248|43
+Purwa Neman|248|43
+Purwa Nagesar|248|42
+Purwa Angad Singh|248|43
+Purwa Narayandas|248|42
+Purwa Nihori|248|43
+Purwa Nemar Singh|248|43
+Purwa Naku|248|43
+Purwa Naugaji|248|43
+Purwa Nanda|248|43
+Purwa Neoli|248|43
+Purwa Nagesar|248|43
+Purwa Nakchhet|248|43
+Purwa Nohri|248|31
+Purwa Nisa|248|31
+Purwa Nihal|248|31
+Purwa Nakchhed|248|41
+Purwa Nandu|248|31
+Purwa Nagesar|248|41
+Purwa Nathan|248|41
+Purwa Naurupaia|248|43
+Purwa Nisria|248|43
+Purwa Nauhri|248|43
+Purwa Nihali|248|43
+Purwa Nohri|248|43
+Purwa Nari|248|43
+Purwa Nannan|248|43
+Purwa Nainanand|248|43
+Purwa Naipal|248|43
+Purwa Nawa|248|43
+Purwa Nandan|38|25
+Purwa Nakchhed|38|25
+Purwa Nidhu|38|25
+Purwa Angnu|38|25
+Purwa Narayan|38|25
+Purwa Nar Singh|38|27
+Purwa Nakchai|38|27
+Purwa Nawa|38|44
+Purwa Nawa|38|27
+Purwa Anant|38|27
+Purwa Nawaz|38|44
+Purwa Nihal Singh|38|27
+Purwa Nanu|38|44
+Purwa Anand|248|43
+Purwa Nidhan|248|43
+Purwa Nakchhed|248|43
+Purwa Nare|248|43
+Purwa Natha|248|43
+Purwa Naga|38|44
+Purwa Naya|38|44
+Purwa Nat|38|27
+Purwa Nakchhed|38|27
+Purwa Nauhri|38|45
+Purwa Nibar|248|41
+Purwa Nandram|248|41
+Purwa Nurwanti|248|41
+Purwa Nangu|248|43
+Purwa Nasib|248|43
+Purwa Naranjan|248|43
+Purwa Nath|248|43
+Purwa Naun|248|43
+Purwa Naipal|248|41
+Purwa Nirhu|248|41
+Purwa Ankaripur|248|41
+Purwa Anar|248|41
+Purwa Angnu|461|46
+Purwa Nahoil|248|43
+Purwa Nadhai|248|43
+Purwa Nonra|461|46
+Purwa Niwazi|461|46
+Purwa Nidhan Singh|461|46
+Purwa Nauabad|38|45
+Purwa Newal Singh|38|45
+Purwa Nao|97|47
+Purwa Nadhi|38|48
+Purwa Anda|38|48
+Purwa Nauhar|38|45
+Purwa Nanda|319|49
+Purwa Nai|319|49
+Purwa Andhia Jot|319|49
+Purwa Nohar|319|50
+Purwa Nand Parshad|319|50
+Purwa Nandapur Khurd|461|6
+Purwa Nohar|461|51
+Purwa Neor|200|52
+Purwa Nakthari|319|53
+Purwa Nisia|319|53
+Purwa Angra Ghat|461|51
+Purwa Naugan|337|54
+Purwa Nauka|359|55
+Purwa Naudihwa|634|56
+Purwa Nirbhay|465|57
+Purwa Nirghin|231|58
+Purwa Narayan|231|58
+Purwa Natwawala|634|56
+Purwa Mafi|634|59
+Purwa Nibohia|634|59
+Purwa Nat|231|60
+Purwa Nagu|231|58
+Purwa Nau|231|61
+Purwa Nat|231|61
+Purwa Nirhau|634|62
+Purwa Nat|461|63
+Purwa Nathu|231|61
+Purwa Nau|337|64
+Purwa Naoka|337|64
+Purwa Nau|337|54
+Purwa Narayan|337|64
+Purwa Nadir|337|64
+Purwa Anmol|337|64
+Purwa Nauka|337|64
+Purwa Angnu|337|64
+Purwa Nepal|337|65
+Purwa Mafi|337|66
+Purwa Nat|337|65
+Purwa Nokha|337|64
+Purwa Nagesar Lal|231|67
+Purwa Nawa|231|67
+Purwa Nibia|231|61
+Purwa Nakhai|231|61
+Purwa Naipal|231|67
+Purwa Nathai|231|67
+Purwa Nares|337|64
+Purwa Nanda|337|64
+Purwa Naya|175|68
+Purwa Nanuh|175|68
+Purwa Nanda|175|68
+Purwa Nanun|47|15
+Purwa Angar|325|69
+Purwa Nawan|325|69
+Purwa Nuri|154|70
+Purwa Nohai|325|69
+Purwa Nawan|325|19
+Purwa Anant Singh|336|71
+Purwa Nauhari|47|17
+Purwa Nanda|325|69
+Purwa Narhar|325|72
+Purwa Nanda|336|73
+Purwa Anganu|325|72
+Purwa Narayanpur|332|74
+Purwa Narayan Das|249|75
+Purwa Narayanmau|220|8
+Purravandlapalli|281|76

@@ -1,0 +1,145 @@
+|Amta I|Dhaurahara|Amethi|Amet|Virudhunagar|Bengtol|Palasbari|Nawda|Nasvadi|Virajpet|Aklera|Balemu Circle|Bishnupur II|Canning I|Talera|Mohanpur|Nirmand|Morni ST|Nahan|Deldar|Bhatapara|Dhamtari|Durg|Arang|Damoh|Bichhua|Kurai|Katangi|Karahal|Farrukhabad|Shahabad|Pohri|Hardoi|Kattangur|Lalganj|Mohania|Athner|Murtijapur|Obra|Dudhi|Sagar Nagar|Kareli|Chaurai|Rasra|Sheosagar|Mohanlalganj|Kuhi|Maihar|Rae Bareli|Tarabganj|Sultanpur|Harraiya|Azamgarh|Mehdawal|Nichlaul|Sahjanwa|Shahpura|Sillod|Balaghat|Nainpur|Mandla|Paraswada|Baihar|Bhim|Salekasa|Pasan|Birsa|Ratanpur|Bilaspur|Palari|Pangi|Ambagarh|Chhuriya|Manpur|Pushparajgarh|Nagrota Bagwan|Nadaun|Mundgod|Bagbahra|Bindranavagarh Gariyaband|Sarangarh|Lansdowne|Salon|Lanjigarh|Boipariguda|Koraput Town|Bikramganj|Kadana|Sult|Ramnagar|Nainital|Bageshwar|Dumraon|Jainagar|Sagar|Shikaripura|Sringeri|Tirthalli|Chikmagalur|Bantwal|Barachatti|Manigachhi|Baheri|Pandavpura|Khaira|Takha|Khanapur|Bailahongal|Karai Parsurai|Kako|Farakka|Patepur|Manch|Pusad|Chintamani|Pernambut|Pattambi|Latehar|Bishunpur|Balumath|Kamdara|Kolebira|Sathankulam|Andipatti|Gawan|Supaul|Chakai|Giridih|Sono|Kolabira|Baudh Sadar|Phulabani
+Amatitlan|GT||4
+Am Timan|TD||4
+Amta|221|1|3
+Amethi|175|2|3
+Amethi|700|3|3
+Amet|443|4|3||अमेट
+Amta II|221||3|T
+Amathur|436|5|2
+Amtika|546|6
+Amtala|189|7
+Amtala|418|8
+Amta|667|9
+Ammatti|172|10
+Ametha|198|11
+Amatulla|6|12
+Amtala|501|13
+Amtala|501|14
+Amtun|292|15
+Amtari|238|16
+Amtua|163|17
+Amta|516|18
+Amta|51|19
+Amtharo|50|20
+Amethi|652|21
+Amethi|393|22
+Amti|257|23
+Amethi|89|24
+Amata|274|25
+Amtara|274|25
+Amti|285|26
+Amathpani|62|27
+Amatola|335|28
+Amet|421|29
+Amethi Jadid|246|30
+Amtara|220|31
+Amtala|57|32
+Amta|220|33
+Ammatvagu|122|34
+Amethi|337|35
+Ameth|544|36
+Amathana|315|37
+Amatvad|350|38
+Ammatola|624|39
+Amtiyatola|624|40
+Amet|73|41
+Amthanu|120|42
+Amta|285|43
+Amtahapur|332|44
+Amtha|76|45
+Amethi|154|46
+Amethian Purwa|154|46
+Amti|481|47
+Amatola|65|48
+Amethian Purwa|92|49
+Amatara|65|48
+Amethian Purwa|233|50
+Amtahi|700|3
+Ametha|38|51
+Ama Tiwari|319|52
+Amtha Gopalpur|337|53
+Amthari|634|54
+Amtaha|465|55
+Amtaura|231|56
+Amthera|400|57
+Amatala|400|57
+Amthana|480|58
+Ama Tola|335|59
+Ama Tola|142|60
+Ama Tola|142|61
+Amatola|335|62
+Amatola|335|63
+Ameton ki Guar|443|64
+Amatola|365|65
+Amatikra|392|66
+Amatola|335|67
+Amatolao|299|68
+Amtara|299|69
+Amethi|652|70
+Amtia Adwar|288|71
+Amatola|747|72
+Amatola|84|73
+Amatola|747|74
+Amatola|582|75
+Amtrar|188|76
+Amtar|222|77
+Amatgar|18|78
+Amethi|417|79
+Amethi|656|80
+Amethi|755|81
+Amtola|240|82
+Amethian Purwa|92|83
+Amthapadar|190|84
+Amtiguda|168|85
+Ammatalliguda|168|86
+Amathu|76|87
+Amthani|662|88
+Amet|346|89
+Amtana|124|90
+Amtoli|124|91
+Amtana|124|91
+Amtora|450|92
+Amthua|407|93
+Amatola|152|94
+Amatikoppa|58|95
+Amatekoppa|58|96
+Ammata|284|97
+Amati|58|98
+Ammatagodu|284|99
+Amtadi|276|100
+Amturu|276|100
+Amtaratoli|238|101
+Amtahi|273|102
+Amta|273|103
+Ammatti|140|104
+Amatari|549|105
+Amthari|249|106
+Amte|317|107
+Amtur|317|108
+Amat|123|109
+Amthua|406|110
+Amtala|418|111
+Amthanwa|15|112
+Amthain|451|113
+Amtaura|220|31
+Amti|1|114
+Amatiganhalli|491|115
+Ammatahalli|491|115
+Ammattampattu|429|116
+Amettikkara|357|117
+Amatola|398|118
+Amtipani|447|119
+Amatanrtoli|398|120
+Amtoli|447|121
+Amtoli|395|122
+Amathavonnakudi|378|123
+Ammatchipuram|435|124
+Amtaro|235|125
+Amtho|371|126
+Amtaha|549|127
+Amatanr|235|128
+Amtiadih|549|129
+Amati|401|130
+Amthapara|556|131
+Amatpara|402|132

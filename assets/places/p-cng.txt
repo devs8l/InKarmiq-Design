@@ -1,0 +1,335 @@
+|North Guwahati Pt|Kasaragod|Changlang HQ|Kottayam|Uthukuli|Salem South|Talai|Gangtok|Etalin|Uluberia II|Mananthavady|Wakro Circle|Mekliganj|Pudur|Taranagar|Diskit|Mavli|Partur|Bhiwani|Beri Pattan|Medipally|Dataganj|Sawayajpur|Khargapur|Arnia|Dadenggiri|Nungba|Sibsagar|Teok|Nazira|Naharkatiya|Doom Dooma|Drugmulla|Chhatri|Kumarsain|Firozpur|Nirmand|Solan|Lachhmangarh|Pandhurna|Jhadol|Khanpur|Tapa|Ludhiana West|Bhagwanpur|Gautam Budh Nagar|Dhuri|Sangrur|Dehradun|Pedong|Nagri|Durg|Patan|Raipur|Purna|Homnabad|Rehli|Majholi|Patiyali|Muktainagar Edlabad|Ghatigaon|Nalgonda|Tirwa|Rajakhera|Bah|Akola|Raipura|Seoni Malwa|Seondha|Itarsi|Amravati|Sindkhed Raja|Machhlishahr|Badlapur|Mariahu|Aurai|Pindra|Laharpur|Mahmudabad|Mahasi|Payagpur|Gonda|Nawabganj|Mohanlalganj|Chandpur|Hingoli|Kaiserganj|Colonelganj|Kanth|Bilari|Balrampur|Chadoora|Mankapur|Bansi|Harraiya|Bhiti|Tanda|Basti|Khalilabad|Phulpur|Rudrapur|Pahalgam|Banihal|Sihora|Kathua|Marheen|Raniganj|Badnapur|Vadgam|Balaghat|Antagarh|Bichhiya|Fatehgarh Churian|Zira|Mamdot|Waraseoni|Gondiya|Kirnapur|Mukerian|Dasua|Malegaon|Akaltara|Khairagarh|Lawan|Pangi|Sihunta|Kotla|Multhan|Jogindarnagar|Kota|Tilda|Makridi|Dehar|Bilaspur Sadar|Darlaghat|Rajpura|Kalpa|Thailisain|Pusour|Gaisilet|Fatehpur|Biswan|Peda Bayalu|Machh Kund|Rayagada|Uthukkottai|Gummidipoondi|Narkatiaganj|Jainti|Baheri|Sagar|Hosakote|Tirthalli|Nennel|Chandwara|Challakere|Vellarikkundu|Biraul|Heggadadevanakote|Hassan|Manakondur|Sakleshpur|Vatakara|Iritty|Koyilandi|Udaipur|Bashant Rai|Patna Rural|Borio|Karandighi|Pakuria|Pakaur|Tarapur|Nancowry|Chintamani|Kunigal|Maddur|Yelandur|Ramanagaram|Kanakapura|Kollegal|Mulakalacheruvu|Punganur|Santhipuram|Kanigiri|Yerravaripalem|Gangadhara Nellore|Yadamarri|Karvetinagar|R K Pet|Sholinghur|Sulthanbathery|Ernad|Mettupalayam|Tirur|Chavakkad|Mannarkad|Mukundapuram|Aluva|Kunnathunad|Kuttanad|Kottarakkara|Cherthala|Karunagappally|Paramathi Velur|Bero|Karra|Rania|Chatra|Jashpur|Kamdara|Jaldega|Kilakarai|Mahulapada|Turumunga|Tati Jhariya|Dhanwar|Giridih|Pirtanr|Dumri|Khaira|Gande|Reamal|Changpang|Thakurdwara
+Changde|CN||7
+Chengtangcun|CN||7
+Changzhi|CN||7
+Chengdu|CN||7
+Changzhou|CN||7
+Changsha|CN||7
+Changchun|CN||7
+Changshu|CN||7
+Changwon|KR||7
+Changsha|CN||6
+Changzhi|CN||6
+Changyi|CN||6
+Changning|CN||6
+Chengde|CN||6
+Chengguan Qu|CN||6
+Changji|CN||5
+Chengzhong|CN||5
+Chengqiao|CN||5
+Chenggu|CN||5
+Chenghua|CN||5
+Changyuan|CN||5
+Changle|CN||5
+Changzheng|CN||5
+Changam-ch'on|KP||5
+Chang-hua|TW||5
+Changhua|TW||5
+Chengannur|347||4
+Chengam|430||4
+Chengalpattu|718||4||चेंगलपट्टु
+Channagiri|438||4||चन्नगिरि
+Changanacheri|166||4
+Chengamanad|251||4
+Chengyang|CN||4
+Chengxian Chengguanzhen|CN||4
+Chengxi|CN||4
+Chengjiang|CN||4
+Changxin|CN||4
+Changqing|CN||4
+Changning|CN||4
+Changli|CN||4
+Changleng|CN||4
+Changle|CN||4
+Changdian|CN||4
+Changcheng|CN||4
+Chengzihe|CN||4
+Changtu|CN||4
+Changping|CN||4
+Changling|CN||4
+Changbai|CN||4
+Chengjiao|CN||4
+Chengxiang|CN||4
+Changsha|CN||4
+Changshouhu|CN||4
+Chenghai|CN||4
+Changdao|CN||4
+Changling|CN||4
+Changyon|KP||4
+Changsu|KR||4
+Changnyeong|KR||4
+Changsari|189|1|3
+Chengala|515|2|3
+Changlang|588|3|3
+Chengalam|166|4|3
+Chengappalli|629|5|3
+Chennagiri|70|6|3
+Changanassery|166||3|T
+Chenga|381||3|T
+Changlang HQ|588||3|T
+Changtongya|134||3|T
+Changba|CN||3
+Changtan|CN||3
+Changlong|CN||3
+Changloon|MY||3
+Changuinola|PA||3
+Changar Talai|298|7|2
+Chhanggu|256|8
+Chengele|261|9
+Chengel|221|10
+Chengett|356|11
+Changro|156|12
+Changrabandha|173|13
+Changomal|676|14
+Changoi|280|15
+Changlung|160|16
+Changeri|23|17
+Changchang|763
+Changatpuri|362|18
+Chang|306|19
+Changi|87|20
+Chengi Cherla|682|21
+Changasi|295|22
+Chhanga Purwa|220|23
+Changuwan|29|24
+Changeh|202|25
+Chenggalgiri|554|26
+Changa|160
+Changmun|712|27
+Changmai Gaon|56|28
+Changmai Gaon|387|29
+Chnagmai|56|30
+Chengelijan Habi No. 1|260|31
+Chengelijan Gaon, Assam, India|391|32
+Changar|641|33
+Chanag|143|34
+Changli|53|35
+Changali Jadid|244|36
+Changali Qadim|244|36
+Changerh|163|37
+Changar|45|38
+Chhangalki|345|39
+Changoba|285|40
+Changla|23|41
+Changeri|198|42
+Chhanna Gulab Singh|519|43
+Changan|153|44
+Chhanga Mazra|531|45
+Changauli|563|46
+Changli|67|47
+Changal|67|48
+Chhanna Gurmukh Singh|67|48
+Changora|569|49
+Change|703|50
+Chhanna Agrian|789
+Chanagaon|393|51
+Changori|257|52
+Changori|257|53
+Changorabhata|89|54
+Changephal|106|55
+Changler|303|56
+Changler Tanda|303|56
+Changuwan|73|57
+Changawan|210|58
+Changi|612|59
+Changdev|205|60
+Changora|224|61
+Chennagudem|122|62
+Changharwapur|471|63
+Changharwa|471|63
+Changora|440|64
+Changauli|353|65
+Changephal|350|66
+Changeri|107|67
+Changrigharai|216|68
+Changpura|270|69
+Chanagarh|216|70
+Changapur|479|71
+Changephal|293|72
+Chhangapur|200|73
+Chhangapur|200|74
+Chhangapur|200|75
+Changaura|467|76
+Changwar|13|77
+Chhanga Purwa|47|78
+Chhangapur|47|79
+Chhanga Purwa|336|80
+Chhanga Purwa|336|81
+Chhanagar Bankatwa|233|82
+Changapur|325|83
+Changa Khera|154|84
+Changipur|301|85
+Changiphal|363|86
+Chhanga Purwa|336|87
+Changeria|233|88
+Chhangadas|336|81
+Changeri|132|89
+Changeri|233|88
+Changeri|132|90
+Chhangur Dih|463|91
+Chhanagund|584|92
+Changaria Khas|233|93
+Changera|359|94
+Changahwa|319|95
+Chanaga|461|96
+Chhangurpur|461|97
+Changaiya|319|98
+Changera|634|99
+Changera Mangera|634|99
+Chhanguria|634|99
+Changerwa|319|98
+Chhanganpur|337|100
+Changaha|269|101
+Chhangom|340|102
+Chanag|613|103
+Chhangawan|210|104
+Changar|180|105
+Changarra|180|105
+Changi|180|106
+Changran|180|105
+Changhaipur|97|107
+Chanegaon|362|108
+Changa|331|109
+Changwara|331|109
+Changutola|335|110
+Changori|394|111
+Changaria|142|112
+Chhangewali|226|113
+Changian|244|114
+Chhanga Makhna|244|115
+Changera|335|116
+Changera|365|117
+Changera|335|118
+Chhangla|215|119
+Chhangla|215|120
+Changarwan|215|119
+Changrial|215|119
+Chhangial|215|120
+Chang Basoa|215|120
+Changrah|215|119
+Chanegaon|482|121
+Changori|408|122
+Changoripara|408|122
+Changurdatola|743|123
+Changurda|743|123
+Changori|652|124
+Changii|288|125
+Changled|288|126
+Changleta|188|127
+Chang|109|54
+Changichalyar Simana|188|128
+Changrehr|143|129
+Changori|299|130
+Changori|89|131
+Chhang|143|129
+Changrehr|143|132
+Changar|143|133
+Changar|298|134
+Changar|45|135
+Changera|104|136
+Change Dogri|174|137
+Chanagarhi|240|138
+Changori|90|139
+Changhria|534|140
+Chhangar Purwa|325|141
+Chhanga Purwa|47|142
+Changia|336|80
+Changepur|325|141
+Changavalasa|734|143
+Changidipoda|168|144
+Changilimetta|404|145
+Chengalammakandigai|422|146
+Changachudu|422|147
+Chengauna|105|148
+Changaon|346|149
+Changasi|322|150
+Changeli|322|150
+Changvalli|58|151
+Changirayanpura|329|152
+Chengaru|58|153
+Changala|515|2
+Changalpet|683|154
+Chenganwatanr|594|155
+Chennaganahalli|283|156
+Chengadakam|515|157
+Changwara|273|158
+Channegaudanahundi|127|159
+Changravallikoppal|219|160
+Changravalli|219|160
+Chengerla|182|161
+Changadahalli|219|162
+Changaramkulam|165|163
+Changoth|289|164
+Changarott|165|165
+Changadam|356|11
+Changut|159|166
+Chengai|396|167
+Changar|103|168
+Chnagipur|456|169
+Chengatoli|504|170
+Chengagaria|457|171
+Changadanga|457|172
+Changada|405|173
+Changua|117|174
+Chengavarihalli|491|175
+Channegowdanpalya|24|176
+Channegowdanadoddi|140|177
+Chengali|493|178
+Channagandoddi|495|179
+Chennegaudandoddi|495|180
+Changavayi|493|181
+Chengaralli|493|181
+Chengapadi Kotai|493|181
+Chengadi|493|181
+Chennagaripalle|736|182
+Channagarahalli|775
+Chengalapuram|281|183
+Chenguballa|281|184
+Changamreddivaripalle|98|185
+Changadivaripalli|759|186
+Chengalreddikhandrika|281|187
+Chengappakhandrika|281|188
+Chengareddikhandriga|281|189
+Chengareddikhandriga|281
+Chengalpatikhandigai|422|190
+Chengalrayudikhandriga|422|190
+Chengalkuttai|720|191
+Chengodu Madham|356|11
+Chengavalam|356|192
+Chengara|145|193
+Changalkambe|279|194
+Chengottur|145|195
+Changalayi|485|196
+Changaliri|357|197
+Chengalur|485|198
+Chengal|251|199
+Chengara|251|200
+Changamkari|347|201
+Chengamanad|472|202
+Chenganda|347|203
+Chengandabhagam|347|203
+Changan Kulangara|472|204
+Chengalipalaiyam|629|5
+Chengappallipalaiyam|629|5
+Chengodanpalaiyam|355|205
+Changani|81|206
+Changatoli|618|207
+Chengre|618|208
+Changer|589|209
+Chengotoli|454|210
+Chengabaritoli|447|211
+Changotoli|447|211
+Changotoli|395|212
+Chengalanirodai|83|213
+Chengdongra|37|214
+Changua|179|215
+Chengra|218|216
+Chango Singha|235|217
+Changarbasa|235|218
+Changdhari|235|219
+Changiapahari|235|220
+Changodih|549|221
+Chengarbad|235|222
+Changuria|599|223
+Changpang|3|224
+Changeri|132|225

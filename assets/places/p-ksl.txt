@@ -1,0 +1,145 @@
+|Quepem|Itarsi|Kesli|Tarn Taran|Kudal|Haveli|Hathnoora|Jaipur|Dipka|Bhatapara|Subalaya|Chhatri|Nirmand|Renuka|Jaisinagar|Begamganj|Tendukheda|Muzaffarnagar|Gadarwara|Khairagarh|Baradwar|Bilha|Palari|Arang|Mahasamund|Antagarh|Nandghat|Pedda Kodapgal|Garhakota|Mominpet|Narsimhapur|Gotegaon|Barghat|Jilled Chowdergudem|Mauda|Aliganj|Bahadurpur|Munugode|Kerakat|Goharganj|Akola|Mohadi|Lakhani|Lahar|Pauni|Chimur|Gairatganj|Silwani|Thorrur|Inderavelly|Bankhedi|Sarojani Nagar|Bhandara|Tirora|Umred|Samudrapur|Pusad|Mirdoddi|Pogal Paristan|Paraswada|Sadak Arjuni|Balaghat|Sakola|Poundi Uproda|Dongargarh|Korba|Pamgarh|Sakoli|Shivrinarayan|Korchi|Chhuriya|Ambagarh|Mohla|Pandariya|Mungeli|Kawardha|Simga|Suhela|Kharora|Panjehra|Saraipali|Padhar|Mandi|Darlaghat|Tyuni|Pusour|Narayanpatana|Pachipenta|Dummugudem|Buttayagudem|Kapadvanj|Petlawad|Bhatpar Rani|Koppal|Tirthalli|Bheemini|Nagamangala|Mandya|Malpur|Virpur|Lunawada|Satari|Mogullapally|Benipatti|Jamner|Chejerla|Kotagiri|Murhu|Kersai|Pakar Tanr|Rajasingamangalam|Biramaharajpur|Baunsuni|Baudh Sadar
+Xalapa de Enriquez|MX||6
+Kassala|SD||6
+Kassel|DE||5
+Kessel-Lo|BE||4
+Casalnuovo di Napoli|IT||4
+Casale Monferrato|IT||4
+Casalecchio di Reno|IT||4
+Casal di Principe|IT||4
+Casal Palocco|IT||4
+Casal de' Pazzi|IT||4
+Xalisco|MX||4
+Kasaali|UG||4
+Casselberry|US||4
+Xa Long Hai|VN||4
+Xeldem|578|1|3
+Casal Bertone|IT||3
+Xalatlaco|MX||3
+Kasli|RU||3
+Xelvona|578|1
+Kesla|216|2
+Kesli|73|3
+Kasel|524|4
+Kasal|368|5
+Kasalran|611|6
+Kasal|678|7
+Keslahala|208|8
+Kesla|392|9
+Kesla|652|10
+Kasalpur|635|11
+Kashal|143|12
+Keshal|163|13
+Kashlog|51|14
+Keslon|73|15
+Keslon|88|16
+Keshalaun|88|16
+Kesla|120|17
+Kesli|120|17
+Kaslara|129|18
+Kesla|120|19
+Kasela|743|20
+Kesla|754|21
+Kesla|299|22
+Kesla|652|23
+Kesla|89|24
+Kesaldih|417|25
+Kesal|394|26
+Kesla|655|27
+Kaslabad|685|28
+Kesli|73|29
+Kaslabad|676|30
+Kesli|120|31
+Kesli|120|32
+Kesla|62|33
+Keslai|62|33
+Khaslabad|376|34
+Keslapur|481|35
+Kasela|250|36
+Keslon|542|37
+Kaslapur|122|38
+Kasli|200|39
+Kesalwara|88|40
+Kesla Khurd|216|2
+Kasli Khurd|350|41
+Kasli Buzurg|350|41
+Kesalwara|313|42
+Kesalwara|313|43
+Kasal|307|44
+Kesalapuri|313|45
+Kesalwara|313|45
+Keslapur|587|46
+Kesli|88|47
+Kesli|88|48
+Kesalabanda Tanda|684|49
+Keslapur Khurd|354|50
+Keslapur|354|50
+Kesla|216|51
+Kasli Khera|154|52
+Kesalwara|313|53
+Kesalwara Tola|365|54
+Kesalwara|365|54
+Keslapur|481|55
+Keslapar|9|56
+Keslabodi|587|46
+Kasala|1|57
+Kasalabad|677|58
+Kaslus|613|59
+Keslai|335|60
+Kesalwadatola|365|61
+Kesalwada|365|61
+Keslaiwara|335|62
+Kesla|742|63
+Kesalpur|392|64
+Kesli|84|65
+Kesla|392|66
+Kesla|408|67
+Kesalwara|313|68
+Kesla|408|69
+Kesaldabri|366|70
+Kesal|84|71
+Kesaldabri|747|72
+Kesla|747|72
+Kesla|747|73
+Kesli|412|74
+Kesalmara|412|74
+Kesli|657|75
+Kesli|412|76
+Kesli|652|77
+Kesli|652|78
+Kesla|89|79
+Kasla|45|80
+Keslawa|417|81
+Kasla|143|82
+Kasla|143|83
+Kashlog|45|84
+Kaslauta|569|85
+Kesla|90|86
+Kesala|168|87
+Kesali|753|88
+Kesaluru|689|89
+Kasalkunta|741|90
+Kasalji Muwara|176|91
+Kesalpura|199|92
+Kaselpur|269|93
+Kesalapura|415|94
+Kesalur|58|95
+Keslapur|683|96
+Kasalagere|140|97
+Kasalgere|140|98
+Kasalpur|663|99
+Kaslawati|662|100
+Kaslal|662|101
+Xelopa-buzruco|577|102
+Kaslapadu|687|103
+Kesli|152|104
+Kasli|205|105
+Kasalavativarikhandrika|118|106
+Kesalhada|116|107
+Kesal|618|108
+Kesaltoli|395|109
+Kesalpur|395|110
+Kasalai|83|111
+Kesloga|635|112
+Kasalpur|556|113
+Kasalpur|556|114

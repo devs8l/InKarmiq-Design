@@ -1,0 +1,637 @@
+|Banki|Jagatballavpur|Dera Bassi|Narela|Alipur|Malharganj|Belagavi|Jirania|Mandrayal|Mandangad|Aspur|Sumerpur|Patna Rural|Tonto|Chandiposh|Bankhedi|Dharamkot|Balrampur|Lormi|Kotri|Vishnupur|Deshopran|Bhangar I|Karnah|Handwara|Bundi|Narnaul|Lansdowne|Khurai|Shahgarh|Bhogaon|Jalalabad|Etawah|Sanganer|Tahrauli|Ghuwara|Turuvekere|Harrai|Beltara|Pauri|Nilagiri|Satyabadi|Kotkasim|Churu|Kupwara|Kotgarh|Nahan|Dadahu|Pavta|Thanagazi|Rajgarh|Bilaspur|Majra|Sikri|Bijnor|Kotkhawda|Udaipura|Begamganj|Kesli|Todabhim|Rampur Maniharan|Sohagpur|Saikheda|Digod|Kherwara|Badkhal|Ballabgarh|Amber|Joshimath|Jirapur|Aklera|Kumbhraj|Todaraisingh|Jewar|Gohad|Ludhiana East|Sengaon|Khair|Patiala|Chitapur|Sindhagi|Shahapur|Devadurga|Rengakharkala|Rajnandgaon|Sedam|Chincholi|Wardha|Mat|Iglas|Hathras|Majholi|Koil|Amarwara|Seoni|Jaswantnagar|Farrukhabad|Karahal|Amritpur|Sawayajpur|Basoda|Tundla|Kasganj|Tirwa|Raisen|Nasrullaganj|Bah|Babai|Bijawar|Seoni Malwa|Shahpur|Kasimabad|Mohania|Amravati|Dudhi|Kharaundhi|Obra|Nagaruntari|Ketar|Bhawnathpur|Meral Pipra Kalan|Ramna|Banda|Fatehpur|Surapur|Gairatganj|Khaniyadhana|Malthon|Afzalpur|Hungund|Huzur|Jamai|Tamia|Ajaigarh|Maihar|Badlapur|Jaunpur|Chand|Handia|Gyanpur|Aurai|Bhadohi|Lalganj|Mirzapur|Rajatalab|Sadar|Marihan|Machhlishahr|Mariahu|Nagina|Bahraich|Jamunaha|Mohammadabad|Rasra|Payagpur|Bhinga|Ikauna|Gonda|Robertsganj|Maharajganj|Haidergarh|Boniyar|Kanth|Majhgawan|Thakurdwara|Sultanpur|Baldirai|Bakshi Ka Talab|Colonelganj|Kunda|Tarabganj|Amethi|Pratapgarh|Tulsipur|Mankapur|Thailisain|Utraula|Domariyaganj|Bhanpur|Bansi|Rudhauli|Mehdawal|Bikapur|Sohawal|Lambhua|Harraiya|Faizabad|Bhiti|Akbarpur|Jaisinghpur|Jakhania|Kadipur|Basti|Jalalpur|Tanda|Burhanpur|Naugarh|Pharenda|Campierganj|Nautanwa|Khalilabad|Sahjanwa|Ghanghata|Khajni|Allapur|Gola|Nizamabad|Azamgarh|Sagri|Gorakhpur|Bansgaon|Rudrapur|Kaptanganj|Deoria|Barhaj|Ghosi|Madhuban|Banihal|Kasya|Belthara Road|Sihora|Chandia|Shahpura|Bara|Allahabad|Soraon|Phulpur|Firozpur|Birsa|Bhikhiwind|Dindori|Pasan|Poundi Uproda|Kota|Dongargarh|Udaypur|Korba|Laharpur|Sitapur|Mungeli|Jogindarnagar|Kangra|Yellapura|Sirsi|Jonk|Siddhapura|Behat|Sagar|Shajapur|Raigarh|Rampur|Binika|Nanpara|Mihinpurwa Motipur|Mahasi|Hukumpeta|Biswanathpur|Lanjigarh|Tikiri|Rayagada|Jeypore|Nandapur|Puttasing|Malkangiri|Kothuru|Baniapur|Polaykala|Shujalpur|Machhor|Jagdishpur|Bajpur|Agiaon|Parsa|Kafligair|Bagaha|Pach Deuri|Bhorey|Bhatpar Rani|Ganai Gangoli|Lauriya|Bhanoli|Gangolihat|Kuchaikote|Nautan|Chanpatia|Paharpur|Khatima|Jawar|Bisauli|Baheri|Barauli|Baikunthpur|Bhagwanpur Hat|Kotwa|Motihari|Banjaria|Kesaria|Sikanderpur|Bansdih|Dumraon|Dehri|Akorhi Gola|Barun|Nawa Bazar|Chainpur|Behea|Panki|Rafiganj|Banke Bazar|Amas|Hamirpur|Jainagar|Baberu|Saundatti|Nargund|Kundgol|Badami|Gadag|Sorab|Haveri|Ranibennur|Honnali|Madhugiri|Doddaballapura|Channagiri|Hosanagara|Mangalore|Tirthalli|Mudigere|Hagaribommanahalli|Kalyanpur|Kudligi|Mohanpur|Rajauli|Chitradurga|Hiriyur|Hunsur|Tarikere|Hosdurga|Madhepur|Singhia|Holenarsipur|Dandari|Mandya|Tirumakudalu Narasipura|Surajgarha|Salkhua|Bommanahal|Chakarnagar|Yelbarga|Puttur|Karwara|Kundapura|Udupi|Kutumba|Barachatti|Thakurganj|Rupauli|Amour|Dandkhora|Ratua I|Shikaripara|Pakuria|Nabagram|Paterhi Belsar|Fatwah|Daniawan|Bhusawal|Ramsar|Jokihat|Bodvad|Mohammdi|Shahabad|Chapad|Kolar|Peddapanjani|Ramnagar|Nanjangud|Heggadadevanakote|Kotagiri|Karra|Ramgarh|Bishungarh|Sonahatu|Ichagarh|Bano|Erki Tamar II|Shaligram Ram Narayanpur Hunterganj|Champua|Jagannathpur|Ghagarbeda|Jamalpur|Sarath|Palojori|Ghaghra|Herhanj|Gumla|Lapung|Jashpur|Kunkuri|Kurdeg|Kamdara|Laikera|Katamdag|Kamarposh Balang|Tamar I|Kuchai|Chakradharpur|Saraikela|Gobindpur Rajnagar|Kumardungi|Mahulapada|Palalahada|Khamar|Kendujhar Sadar|Baria|Hindol|Balimi|Ichak|Giridih|Gande|Mahulpalli|Rairakhol|Reamal|Phulabani|Baudh Sadar|Kishorenagar|Khajuripada|Thakurgarh|Gania|Athmallik|Puruna Katak|Chakapada|Bankatwa|Nawabganj
+Benxi|CN||6
+Banqiao|TW||6
+Ben Cat|VN||6
+Bankura|327||5
+Ban Khlong Prawet|TH||5
+Bankapur|475||4
+Banka|550||4
+Bankra|221||4
+Bankstown|AU||4
+Bank Colony|BD||4
+Banqiao|CN||4
+Banko|GN||4
+Ban Xeno|LA||4
+Ban Khoan|LA||4
+Bankass|ML||4
+Banco Filipino Homes|PH||4
+Ban Ko Sire|TH||4
+Ban Kamala|TH||4
+Ban Khlong Bang Bon|TH||4
+Ban Khlong Bang Sao Thong|TH||4
+Ban Khlong Bang Phran|TH||4
+Banki|277|1|3
+Bankul|221|2|3
+Bhankarpur|521|3|3
+Bankner|507|4|3
+Bankoli|507|5|3
+Bank|211|6|3
+Benkanhalli|317|7|3
+Bankimnagar|4|8|3
+Banke Bazar|238||3|T
+Bankura II|327||3|T
+Bankhedi|216||3|T
+Bana EAC|254||3|T
+Banekuchi|390||3|T
+Ban Kengkok|LA||3
+Bennekom|NL||3
+Ban Khlong Bang Ramat|TH||3
+Bhankri|441|9
+Bankot|79|10
+Bankora|258|11
+Bankli|109|12
+Bankipore|103|13
+Banki|52|14
+Banki|37|15
+Bankheri|216|16
+Bankhandi|518|17
+Bankatwa Kalan|463|18
+Bankatwa Bazar|463|18
+Bankal|657|19
+Bankakhera|308|20
+Bankadaha|327|21
+Bankipur|503|22
+Bankri|501|23
+Bankhoran|641|24
+Bankhor Baihk|641|25
+Banki|292|26
+Bhankhari Khurd|148|27
+Bhankhari Kalan|148|27
+Bhankot|240|28
+Bankhiriya|73|29
+Bankrai|73|30
+Bankia|146|31
+Bank|60|32
+Bane ka Nagla|249|33
+Bankati Khurd|249|33
+Bhankrota Khurd|208|34
+Banka Pahari|197|35
+Bankpura|286|36
+Benakanakere|24|37
+Banka|285|38
+Banka|299|39
+Banekh|240|40
+Bankipada|333|41
+Benakera|427|42
+Bhankar|345|43
+Bhanakhati ki Dhani|280|44
+Ban-ki-Baihk|641|45
+Bankoti|53|46
+Banka Bara|51|47
+Bankalah|51|47
+Bana Koti|51|48
+Bhankari|208|49
+Bankawala|345|50
+Bhankri|345|51
+Bankat|638|52
+Bankabara|51|53
+Bhanakpuri|312|54
+Bankpur|301|55
+Banklo|208|56
+Bankheri|88|57
+Bankori|88|58
+Bankori|73|59
+Bhanakpura|441|60
+Bhankala|72|61
+Bankheri|216|62
+Bankheri|120|63
+Bankayan|167|64
+Bhankra|23|65
+Bhankri|570|66
+Bhanakpur|570|67
+Ban ki Dhani|208|68
+Benakuli|287|69
+Ban Kosa|287|69
+Bankpura|86|70
+Bankar|198|71
+Bankakhera|228|72
+Bankakhera|26|73
+Bankapur|563|74
+Bankukara|773
+Bankepur|307|75
+Bankar|153|76
+Bhankheda|363|77
+Banknai|349|78
+Bhankhar|104|79
+Bankur|229|80
+Bhankalagi|302|81
+Benakanahalli|496|82
+Benakal|91|83
+Bankhaira|412|84
+Bankal|84|85
+Bankanhalli|229|86
+Benkalga|229|80
+Benakapalli|229|87
+Benkanhalli|229|87
+Bhankhera|9|88
+Bhankarpur|139|89
+Bhankarpur Bansela|139|89
+Bhankarpur|349|90
+Banka|602|91
+Bankheri|210|92
+Bhankri Khas|349|93
+Bhankri Aibashi|349|93
+Banki|285|94
+Bankidhana|62|95
+Bankati Buzurg|249|96
+Bankati|246|97
+Bankuri|421|98
+Bankharia|246|97
+Banka|246|99
+Banke|246|99
+Ban ki Dandi|220|100
+Bankagarh|12|101
+Bhankri|602|91
+Bankat|470|102
+Bankner|612|103
+Banki|471|104
+Bankheri|88|105
+Bankot|63|106
+Bankati|353|107
+Bankheri|216|108
+Banki|286|109
+Bankaberi|216|110
+Banka|315|111
+Banka|236|112
+Bhankhanpur|544|113
+Bhankhed Buzurg|479|114
+Bhankhed Khurd|479|114
+Bankuliatola|624|115
+Bankhetatola|458|116
+Bankheta|624|117
+Bankheta|458|118
+Bankheta|458|119
+Bankheta|458|120
+Banka|458|121
+Bankheta|458|122
+Bankheta|458|121
+Banka Mahabir|330|123
+Bankata|245|124
+Benakanahalli|496|125
+Bankaladoddi|91|83
+Bankheri|88|126
+Bankhera|57|127
+Bankheriya|73|128
+Bhan Kalga|229|129
+Bankotgi|302|81
+Benkandont|492|130
+Bankuian|78|131
+Bankatawa|285|132
+Banki|285|133
+Bankain|107|134
+Baneka|65|135
+Bankat Barthi|200|136
+Bankat Lodi|200|136
+Banki|200|137
+Banka|285|94
+Banka Naganpur|285|138
+Ban ka Pura|348|139
+Bankat|348|139
+Bankat|467|140
+Bankat|467|141
+Bankat|467|142
+Bankat|135|143
+Banka|135|144
+Banka|467|140
+Bankat|13|145
+Bankat|13|146
+Banki|135|147
+Bankat|200|148
+Bankat|200|149
+Bankheri|301|150
+Bankhala|301|150
+Bankati|336|151
+Bankatwa|336|151
+Bankati|358|152
+Banki Buzurg|236|112
+Banki Khurd|236|153
+Bankapur|332|154
+Bankata|336|155
+Bankatwa|358|156
+Bankata|358|157
+Bankatwa Tandwa|358|156
+Bankatwa|233|158
+Banki|624|159
+Bankagarh|92|160
+Ban Kot|325|161
+Ban Karamulla|324|162
+Bhankri|132|163
+Banka|65|164
+Bankawala|132|165
+Banki|92|160
+Bankatwa|38|166
+Bankatwa|38|167
+Bankat|154|168
+Bankati|233|169
+Bankati|233|158
+Bankasra|233|158
+Bankat Kaman|97|170
+Banak Purwa|233|171
+Bankat|700|172
+Banka|97|173
+Bankatwa|700|172
+Bankatwa Khurd|358|156
+Bankatwa Kalan|358|156
+Banki Kalan|463|18
+Banki Khurd|463|18
+Bankasia|463|18
+Banki|463|18
+Bankatwa|463|18
+Bankatwa Khurd|463|18
+Bankatwa|463|174
+Bankaura|233|158
+Bankata Gauria|463|18
+Bankata|463|18
+Bankat|233|158
+Bankasiha|233|171
+Bankasia|233|175
+Bankati|233|171
+Bankat|233|171
+Bankata Audan Singh|233|158
+Bankati Arjun Singh|233|158
+Bankati Surajbali Singh|233|158
+Bankata|233|158
+Bankati Mahabir|233|158
+Bankatwa|233|175
+Bankatwa|233|171
+Bankura|240|176
+Bankasia|463|174
+Bankatwa|463|177
+Bankatwa Ganeshpur|463|177
+Bankatwa Sir|463|177
+Bankasiha|463|177
+Bankatwa|359|178
+Bankat Rawat|233|175
+Bankat Purwa|233|175
+Bank Bhawanipur|463|177
+Bankati|359|178
+Bankatwa|319|179
+Bankankotwa|319|179
+Bankasiha Khat|359|178
+Banke Chawar|319|179
+Ban Kuian|359|178
+Bankata|359|180
+Bankat Baisakha|319|181
+Ban Kuian|359|180
+Bankegaon|359|180
+Bankatia|359|180
+Bankasia|359|180
+Bankhoria|634|182
+Bankat|248|183
+Bankhodwa|248|184
+Bankatwa|248|183
+Bankhodwa|248|183
+Bankepur|38|166
+Ban Khudwa|248|183
+Bankatwa|38|185
+Bankatwa|319|186
+Bankatwa Jot|319|186
+Bankatwa|248|187
+Bankatwa|461|188
+Bankatwa|461|189
+Bankhodwa|461|189
+Bankagaon|38|190
+Bankatua|38|185
+Bankata|236|191
+Bankata|38|190
+Bankegaon|38|192
+Bankata|319|186
+Bankata|319|179
+Bankata|319|193
+Bhankarpur|319|186
+Bankatia|319|186
+Bankatwa|461|194
+Bankata|461|194
+Bankasla|319|179
+Banka Sahi|319|193
+Bankatia|319|181
+Bankatwa|319|193
+Bankatwa|461|195
+Bankati|319|193
+Bankata|236|112
+Bana Khurd|337|196
+Bankat|337|196
+Banki|359|197
+Bankatwa|465|198
+Bankata|231|199
+Bankasia|634|182
+Bankata|465|198
+Bankati|465|198
+Bankatwa|465|200
+Banki Tola|465|160
+Ban ka Purwa|97|143
+Bankati|97|143
+Bankatia|97|143
+Bankatia|634|201
+Bankata|634|182
+Bankat|634|201
+Bankatia|231|202
+Bankatwa|634|203
+Bankata|634|201
+Bankata|231|202
+Bankatia|634|203
+Bankata|231|204
+Bankati Buzurg|231|204
+Bankati Khurd|231|204
+Bankatia|337|196
+Bankata Khurd|461|205
+Bankata Buzurg|461|205
+Bankat|231|204
+Bankat|231|206
+Bankat|337|207
+Bankatia|337|208
+Bankat|337|209
+Bankatwa|231|199
+Bankatwa|231|210
+Bankatia Urf Intia|231|210
+Bankata Khurd|231|210
+Banka|337|209
+Bankata|231|206
+Bankati|231|211
+Bankati|269|212
+Bankatia Buzurg|231|210
+Bankatia|465|160
+Bankatia|360|213
+Bankatia|269|214
+Banki|269|214
+Bankati|269|214
+Banki Singhi|269|212
+Bankatwa|269|215
+Bankatia|269|215
+Bankara Khurd|466|216
+Bankara Buzurg|466|216
+Bankata|466|217
+Ban Kot|613|218
+Bankata|360|219
+Bankra|332|220
+Banekar|210|221
+Banka|559|222
+Banki|400|223
+Bankipur|348|224
+Bankarabad|348|225
+Bankati Tilochan|97|143
+Banka Jalalpur|348|226
+Bankesar|348|226
+Bankat|348|226
+Bankatwa|348|226
+Bankat|348|227
+Bankaroli|188|124
+Banker|188|124
+Bhane ki Basti|244|228
+Bankigudar|335|229
+Benka|524|230
+Bankatola|400|231
+Bankheta|392|232
+Bankheta|392|233
+Bankighat|299|234
+Banakdih|299|52
+Bankloiri|84|235
+Bankheta|34|236
+Bankheta|392|237
+Bankat|47|238
+Banka Jalalpur|47|239
+Bankat Nawagaon|657|19
+Banki|657|240
+Bhankhehr|143|241
+Banki Hatti|188|242
+Bankasali|18|243
+Banknal|18|244
+Banka|525|245
+Bhankuli|18|246
+Bhankror|72|247
+Bankanabail|58|248
+Banakheri|59|249
+Bankheta|90|250
+Bankipali|635|251
+Bankigirdi|635|252
+Bankatwa|336|253
+Bankati|336|254
+Banke Bihari|336|255
+Bankbanjola|775
+Bankuru|734|256
+Bankatpur|190|257
+Benkuli|190|258
+Bankamb|404|259
+Bankili|404|260
+Bankobija|168|261
+Bankai|168|262
+Bankonda|404|263
+Bankiguda|403|264
+Bankigudem|40|265
+Banki|40|265
+Banket|66|194
+Banakar|66|266
+Bankakheri|59|267
+Banakheri|59|268
+Bankot|346|269
+Bankat|305|270
+Banna Khera|452|271
+Bankat|305|272
+Bankerwa Bhaw|66|273
+Bankhand|450|274
+Bankatwa Tewari|105|275
+Bankata Bazar|360|219
+Bankatia|232|276
+Bankata|232|276
+Bankatamal|232|277
+Bankata Jagirdari|232|277
+Bankata Khas|232|277
+Bankata Shimbhu|269|278
+Bankata Srikanth|269|278
+Bankata Amethia|269|278
+Bankata Dube|269|278
+Bankata Jagdish|269|278
+Bankata Dubauli|794
+Bankot|100|279
+Bankatwa|105|280
+Benekhet|346|281
+Bankot|100|282
+Bankata|232|283
+Bankat|232|283
+Bankatwa|105|284
+Bankat|105|285
+Bankatwa|95|286
+Bankat|95|286
+Bankatia|452|287
+Bhanakheri|63|288
+Bankota|295|289
+Bankoli|322|290
+Bankat|232|291
+Bankati|232|292
+Bankat|46|293
+Bankajua|46|293
+Bankatwa|95|294
+Bankat|95|295
+Bankatwa|95|295
+Bankat Gaughul|95|296
+Bankat|95|296
+Bankat Mafi|95|297
+Bankat|95|297
+Bankata|332|298
+Bhankarpur|332|299
+Bankatapura|332|298
+Bankat|332|299
+Bankat|407|300
+Bankora|76|301
+Bank|76|302
+Bankat Bigha|338|303
+Bankheta|110|304
+Bankheta|110|305
+Bankat|305|306
+Banki Kalan|110|307
+Banki Khurd|110|307
+Banka|338|308
+Bankiganj|238|309
+Bankepur|338|308
+Bankat|238|310
+Bankat|338|308
+Banki|223|311
+Bank|223|311
+Banaktol|152|312
+Bankat Purwa|330|313
+Benkatti|317|314
+Benakankop|476|315
+Benkanhalli|264|316
+Banknari|492|317
+Benkankop|476|318
+Benkanwari|492|130
+Bankavalli|58|319
+Bankasana|58|319
+Benakanhalli|475|320
+Benakankond|475|321
+Benakonahalli|438|322
+Benakanahalli|24|323
+Benakanhalli|329|324
+Benkanmadu|329|324
+Benakanahalli|438|325
+Benkikere|438|325
+Benakke|58|326
+Banakatta|276|327
+Bankeri|58|328
+Bankal Horahatti|284|329
+Bankal|284|329
+Bankal Holagere|284|329
+Bankenhalli|284|329
+Bennekallu|761|330
+Bankipur|69|331
+Benakanahalli|761|332
+Bankat|238|333
+Bankatti|238|124
+Bhane Khap|119|334
+Benakanahalli|283|335
+Benakanahalli|283|336
+Benkipura|127|337
+Bankankatte|284|338
+Benkanhunse|284|338
+Benakanahalli|283|339
+Banki|152|340
+Bankaul|69|341
+Banakuppe|219|342
+Bank|318|343
+Bankanahalli|140|344
+Benakanahalli|127|345
+Bankura|416|346
+Bankati|71|347
+Benakanahalli|341|348
+Banki|62|95
+Bankat Singh|249|349
+Benakal|415|350
+Banakadu|276|351
+Banki|18|352
+Bankoli|18|243
+Bankibhag|18|244
+Benkanaberu|494|353
+Benne Kudru|494|354
+Bhankra|338|355
+Bank|238|356
+Bhankardawari|414|357
+Banki|94|358
+Bankora|94|359
+Bankerwa|66|273
+Banka|411|360
+Bankipur|411|18
+Bankutola|144|361
+Bankijol|397|362
+Bankjori|397|362
+Benakuri|457|363
+Bankura|784
+Bankipur|418|364
+Bankhobi|15|365
+Bankipur|103|366
+Bankipore|103|367
+Bhankheda|205|368
+Banke ki Basti|321|369
+Bankora|373|370
+Bhankheda|205|371
+Bankagaon|175|372
+Bankipur|220|373
+Bankachinnayapalle|278|374
+Benakanahalli|170|375
+Banakamdoddi|281|376
+Bankatwa|105|377
+Bankhali|127|378
+Bankvadi|127|379
+Bankad|116|380
+Bankuli|618|381
+Bankheta|632|382
+Bankharo|218|383
+Banku|81|384
+Banksari|455|385
+Bankati|455|385
+Banki|395|386
+Bankama|618|387
+Bankathtoli|589|388
+Banka|589|388
+Banki|238|356
+Banko|179|389
+Bankati|52|390
+Bankati|138|391
+Bank|130|392
+Bankanali|557|393
+Bankati|557|394
+Bankata|557|394
+Bankhetatola|110|305
+Bankitalatoli|447|395
+Bankila|398|396
+Bankir|447|397
+Bankakera|81|398
+Bankitoli|454|399
+Bankheta|454|400
+Bankheta|395|401
+Bankotoli|447|402
+Banki|401|403
+Banka|218|404
+Banko|37|405
+Banki|81|406
+Bankadih|455|407
+Bankitapi|52|408
+Banksai|455|409
+Banksai|455|410
+Bankati|455|410
+Bankdar|52|411
+Banki|37|412
+Bankhol|553|413
+Bankhol|553|414
+Bankadih|179|415
+Bankati|179|416
+Bankual|263|417
+Bankdi|263|418
+Banka|218|419
+Bankinaritoli|235|420
+Banki Kalan|235|421
+Banke|68|422
+Banakuhi|68|423
+Bankabahal|68|423
+Bankdurh|599|424
+Benakara|402|425
+Banki|556|426
+Bankapalsa|553|427
+Bankual|553|427
+Bankapara|402|428
+Bankdor|553|429
+Bankajhari|555|430
+Bankual|553|431
+Bankpaju|556|432
+Bankati|402|433
+Bankatwa|95|434
+Banki|325|435

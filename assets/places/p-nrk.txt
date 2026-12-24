@@ -1,0 +1,112 @@
+|Kotgarh|Thakrakote|Khalsi|Firozabad|Mohol|Gomia|Budgam|Mendhar|Nagrota|Shamshabad|Thanesar|Kupwara|Nirmand|Ramgarh|Prabhatpattan|Suar|Lingsugur|Vijaypur|Chachaura|Maksoodangarh|Sironj|Narketpally|Rasulabad|Bhognipur|Kerakat|Naugarh|Robertsganj|Nagaruntari|Darwha|Bahadurpur|Sirathu|Kaiserganj|Ikauna|Nandipet|Vailpoor|Bhanpur|Bansi|Tanda|Maharajganj|Gola|Kaptanganj|Kasya|Baglan|Mhow|Kapurthala|Sidhauli|Korchi|Mohla|Pakhanjur|Moradabad|Kundapura|Mahasi|Dewas|Bajpur|Narkatiaganj|Mainatanr|Bhatpar Rani|Nautan|Sikta|Budaun|Meerganj|Baheri|Narkatia|Ballia|Madanpur|Dumaria|Basopatti|Karkal|Bodh Gaya|Rajnagar|Sulya|Vellarikkundu|Singhia|Tirumakudalu Narasipura|Kharik|Nadikuda|Raniganj|Thandrampet|Vandavasi|Tindivanam|Uthiramerur|Marakanam|Udhagamandalam|Kuttanad|Kollam|Bishungarh|Erki Tamar II|Bero|Basia|Nanguneri|Kalaiyarkoil|Tiruvadanai|Tirukkoyilur|Viluppuram|Veppanthattai|Kiratpur
+Narkher|481||4
+Narkatiaganj|105||4
+Narakal|251||4
+Nerkunram|428||4
+Nerekhta|RU||4
+Narkhed|481||3|T
+Narkanda|53|1|2
+Nar Kot|614|2
+Narkial|160|3
+Narki|470|4
+Narkhed|44|5
+Narkandi|446|6
+Narakur|584|7
+Nar Khas|611|8
+Narka|202|9
+Narkuda|376|10
+Narkatari|161|11
+Nar-ki-Baihk|641|12
+Narku|163|13
+Narka Barka|345|14
+Narkhed|315|15
+Nar Khera|82|16
+Narkheri|82|16
+Narkaldinni|91|17
+Nerkhera|421|18
+Narkhera|228|19
+Narkhera|228|20
+Narkhera|12|21
+Narkheratal|12|21
+Narkatpalli|122|22
+Nar Khurd|464|23
+Nar Khas|464|23
+Nera Kirpalpur|464|24
+Narkata|200|25
+Narkati|566|26
+Narkhuria|624|27
+Narkhoriya|458|28
+Narkund|1|29
+Narkheri|542|30
+Nara Khas|558|31
+Narkuli|336|32
+Narkula|336|32
+Narkutwa|358|33
+Narkuda|115|34
+Narkuda|115|35
+Narkatha|319|36
+Narkhuria|319|36
+Narkatha Nankar|359|37
+Narkata Bairagipur|461|38
+Narkataha|465|39
+Narre Khurd|231|40
+Narku Tola|360|41
+Narkatia|360|42
+Narkatia Khurd|360|42
+Narkol|482|43
+Narkhera|211|44
+Narkat|185|45
+Nara Khera|47|46
+Narekal|366|47
+Narekal|747|48
+Narkasa|366|47
+Nareki|394|49
+Narkhera|132|50
+Narkali|494|51
+Narkatwa|336|52
+Narakonda|178
+Narakhera|268|53
+Nar-ka-Topa|452|54
+Narkatia|105|55
+Narkatia|105|56
+Narkatia|269|57
+Narkatia|46|58
+Narkatia|105|59
+Narkhera|295|60
+Narkhera|322|61
+Narkunda|322|62
+Narkatia|95|63
+Narku Patak|332|64
+Narkapi|338|65
+Narkudih|238|66
+Narkatia|152|67
+Narkatta|494|68
+Narkatiya|238|69
+Narkatia|152|70
+Narkodu|276|71
+Narkalakadu|515|72
+Narkathi|69|73
+Narakyatanahalli|127|74
+Narkatia|314|75
+Narkura|693|76
+Narkitola|373|77
+Nerkunni|430|78
+Nerkunam|430|79
+Nerkunam|432|80
+Nerkunram|431|81
+Nerkunam|432|82
+Nerkodvalmund|116|83
+Narakatra|347|84
+Narakkalseri|472|85
+Narki Khurd|218|86
+Narkagara|618|87
+Narkopi|81|88
+Narekela|447|89
+Narakadu|469|90
+Narakkini|434|91
+Narkkini|83|92
+Nerkunam|719|93
+Nerkunam|432|94
+Nerkunam|771
+Nerkonam|379|95
+Narkatia|273|96

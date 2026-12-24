@@ -1,0 +1,865 @@
+|Sitamau|Revelganj|Reiek|Sojat|Sivakasi|Sitapur|Baramulla|Paramathi Velur|Abohar|Jawa|Seetharamapuram|Salanpur|Chapad|Karwi|Mandal|Tirodi|Katangi|Seethanagaram|Tadepalle|Patharia|Visakhapatnam Rural|Pratapgarh|Sitalkuchi|Bikaner|Manpur|Setrawa|Ghatanji|Saitu Gamphazol|Laskein|Maduranthakam|Shyampur I|Bhangar I|Jourian|Gharaunda|Talera|Duni|Matlauda|Shabad|Thiruvallur|Poonamallee|Bangalore (North)|Gudhagorji|Lidhora|Lalitpur|Derapur|Pokaran|Gossaigaon Pt|Gudur|Burwan|Sandeshkhali II|Dighwara|Pehowa|Tapukara|Nising ST|Sunni|Nither|Jubbal|Kandaghat|Pachhad|Kishangarh Bas|Kamrau|Lachhmangarh|Hardwar|Bamanwas|Un|Nakur|Ghoda Dongri|Saikheda|Tamia|Mohkhed|Pandhurna|Sausar|Kishanganj|Kareda|Narsan|Meerut|Dhanaulti|Todaraisingh|Gorubathan|Chhuikhadan|Joura|Samrala|Iglas|Mat|Palari|Bemetara|Mungeli|Nawagarh|Aurad|Bichkunda|Shankarampet A|Etmadpur|Tundla|Jasrana|Kelapur|Hinganghat|Hathras|Etah|Shahpura|Ranjhi|Sadabad|Etawah|Chinnachintakunta|Dataganj|Mandrayal|Nagpur Urban|Farrukhabad|Chaurai|Ramtek|Kheragarh|Chhibramau|Shahjahanpur|Bilgram|Rannod|Badarwas|Raghogarh|Maksoodangarh|Devaruppula|Sasni|Sikandra Rao|Jajireddygudem|Nekkonda|Nellikudur|Munagala|Kusumanchi|Sikandra|Bilhaur|Bhognipur|Garidepally|Chilkur|Khaga|Phulpur|Handia|Mauranipur|Batiyagarh|Mugalsarai|Chakia|Bhind|Datia Nagar|Sakaldiha|Chicholi|Shahpur|Bhatkuli|Orchha|Ghazipur|Bhainsdehi|Bhabua|Rajpur|Tumsar|Mohadi|Maripeda|Tirumalayapalem|Tahrauli|Bhadravati|Armori|Bindki|Narsapur|Tirumalgiri|Manchal|Gundala|Talbehat|Mauganj|Fatehpur|Kalan|Ajaigarh|Patti|Nagod|Badlapur|Jaunpur|Mariahu|Gyanpur|Lalganj|Gunnor|Marihan|Ghorawal|Singrauli|Purwa|Mohanlalganj|Bighapur|Najibabad|Laharpur|Mahmudabad|Mahasi|Bahraich|Jamunaha|Ikauna|Bhinga|Colonelganj|Nawabganj|Maharajganj|Haidergarh|Bhandara|Ramsanehighat|Kanth|Rae Bareli|Moradabad|Tiloi|Baldirai|Gauriganj|Sultanpur|Nandurbar|Manikpur|Bakshi Ka Talab|Sidhauli|Hasanpur|Payagpur|Sambhal|Gandhari|Bisauli|Unchahar|Tarabganj|Amethi|Bilari|Papannapet|Balrampur|Bilsi|Utraula|Mankapur|Bibipet|Itwa|Sohawal|Zainapora|Shahoora|Lambhua|Jaisinghpur|Siddipet Rural|Harraiya|Bhanpur|Basti|Rudhauli|Khalilabad|Azamgarh|Jalalpur|Naugarh|Srigufwara|Nichlaul|Anantnag|Kunda|Ghanghata|Sagri|Gorakhpur|Hata|Soraon|Rudrapur|Deoria|Madhuban|Zamania|Bhopalpattnam|Wajedu|Bilaspur|Kathua|Bara|Lohai Malhar|Karchhana|Malegaon|Dhule|Maheshwar|Segaon|Balaghat|Bichhiya|Paraswada|Baihar|Sonipat|Lalbarra|Sultanpur Lodhi|Gondiya|Goregaon|Sakoli|Sadak Arjuni|Kirnapur|Lalbahadur Nagar|Bhulath|Lanji|Poundi Uproda|Mhow|Arjuni Morgaon|Bhatgaon|Kurkheda|Lakhimpur|Dhanora|Pukhri|Sihunta|Chhuriya|Durgkondal|Rengakharkala|Pushparajgarh|Lormi|Baijnath|Simga|Pithora|Basna|Kotli|Masuda|Baddi|Parwanoo|Sanganer|Shimla Rural|Jhalod|Sinapali|Devipatnam|Rampachodavaram|Dhama|Pinapaka|Manuguru|Salon|Rudauli|Musafirkhana|Pottangi|Hukumpeta|Musunuru|Pedavegi|Denduluru|Jaggampeta|Unguturu|Tuni|Kalidindi|Kalla|Kruthivennu|Peravali|Narasapuram|G Madugula|Golugonda|Narsipatnam|Makavarapalem|Payakaraopeta|Nakkapalle|Butchayyapeta|Anakapalle|Rambilli|Ambadala|Rayagada|Peda Bayalu|G Konduru|Vijayawada Rural|Agiripalle|Tumudibandha|Kotagarh|Chandrapur|Gunupur|Pachipenta|Salur|Ananthagiri|Ramabhadrapuram|Vepada|Srungavarapukota|Garugubilli|Komarada|Parvathipuram|Bobbili|Gajapathinagaram|Merakamudidam|Nellimarla|Jiyyammavalasa|Therlam|Vangara|Seethampeta|Rajam|Ganguvarisigadam|Santhakaviti|Ranastalam|Kasinagar|Burja|Gara|Etcherla|Jeelugu Milli|Maddipadu|Gummidipoondi|Uthukkottai|Daudnagar|Buttayagudem|Koyyalagudem|Manjhi|Udainagar|Simalwara|Ramnagar|Kashipur|Tanda|Agiaon|Nainital|Almora|Parbatsar|Ramgarh|Haldwani|Garud|Lauriya|Narkatiaganj|Gaunaha|Mainatanr|Badnor|Katiya|Pach Deuri|Bijaipur|Mairwa|Kuchaikote|Pati|Baheri|Bareilly|Chakia Pipra|Baikunthpur|Kalyanpur|Taraiya|Ballia|Bisalpur|Tikari|Sasaram|Nabinagar|Kutumba|Nilambar Pitambarpur Lesliganj|Nokha|Raghunathpur|Barun|Obra|Dumaria|Gurua|Hamirpur|Gadag|Hirekerur|Dharmavaram|Tadpatri|Bathalapalle|Tumakuru|Malur|Narasimharajapura|Pombhurna|Samastipur|Roh|Hosdurga|Arsikere|Shivaji Nagar|Biraul|Garhpura|Halsi|Surajgarha|Hassan|Pandavpura|Halaharvi|Karimnagar|Salkhua|Kharagpur|Dhone|Saur Bazar|Khaira|Luxettipet|Misrikh|Madhogarh|Bidhuna|Ajitmal|V Saidapur|Bheemadevarpalli|Mutharam Manthani|Ellandakunta|Parkal|Hasanparthy|Athmakur|Konch|Dobhi|Basantpur|Korha|Mahagama|Pirpainti|Phulwari|Sampatchak|Dhanarua|Pranpur|Hasanganj|Azamnagar|Borio|Barsoi|Harischandrapur II|Chanchal I|Dhuraiya|Maheshpur|Shikaripara|Samserganj|Pakaur|Murarai I|Nalhati II|Rampurhat I|Bidupur|Tharthari|Parbalpur|Silao|Wargal|Balapur|Poornagiri|Hardoi|Mitauli|Sidlaghatta|Kollegal|Kanakapura|Kurnool Rural|Bethamcherla|Kondapuram|Amadagur|Bagepalli|Chintamani|Kolar|B Kothakota|Srinivaspur|Hosur|Denkanikottai|Palakkodu|Pennagaram|Dharmapuri|Bangarapet|Tirupathur|Gudiyatham|Ardhaveedu|Tarlupadu|Hanumanthuni Padu|Vontimitta|Rajampet|Kaluvoya|Nemili|Arakonam|Pichatur|Satyavedu|Polur|Kalasapakkam|Chetpet|Sholinghur|Kalavai|Melmalaiyanur|Vandavasi|Kandachipuram|Gingee|Vikravandi|Kancheepuram|Vembakkam|Cheyyar|Tindivanam|Uthiramerur|Walajabad|Cheyyur|Marakanam|Kangeyam|Tiruchengode|Thiruvidaimarudur|Koothanallur|Thirukkuvalai|Thiruthuraipoondi|Budalur|Kudavasal|Nagapattinam|Chanho|Namkum|Angara|Sonahatu|Ichagarh|Torpa|Murhu|Bandgaon|Munger|Masalia|Palojori|Karma Tanr Vidyasagar|Manika|Senha|Bhandra|Jashpur|Kersai|Thethaitangar|Basia|Karur|Gujiliamparai|Kadavur|Vedasandur|Krishnarayapuram|Manapparai|Gandarvakkottai|Oddanchatram|Melur|Iluppur|Viralimalai|Thirumayam|Kulathur|Avudayarkoil|Devakottai|Kalaiyarkoil|Ilayangudi|Kadaladi|Rajasingamangalam|Tirukkoyilur|Aravakurichi|Dharapuram|Sendurai|Alathur|Thiruvennainallur|Aranthangi|Salem West|Vazhapadi|Musiri|Harur|Sankarapuram|Thalaivasal|Tittakudi|Pavagada|Kamarposh Balang|Chakradharpur|Gobindpur Rajnagar|Chaibasa|Kendujhar Sadar|Ghatgaon|Nayagarh Sadar|Nauhatta|Deori|Jhajha|Jamua|Gande|Jujomura|Baunsuni|Baudh Sadar|Gochhapada|Phiringia|Nuagaon|Phulabani|Puruna Katak|Khajuripada|G. Udayagiri|Raikia|Harbhanga|Banigochha|Purunakot|Sitai|Sitimi|Sarairanjan
+Saitama|JP||7
+Situbondo|ID||6
+Sitapur|47||5||सीतापुर
+Sittwe|MM||5
+Sitiawan|MY||5
+Sitarganj|452||4
+Sitamarhi|48||4
+Saitual|731||4
+Sitrah|BH||4
+Sitten|CH||4
+Sitou|CN||4
+Shituo|CN||4
+Shitanjing|CN||4
+Sitionuevo|CO||4
+Sitges|ES||4
+Sittingbourne|GB||4
+Saito|JP||4
+Sitampiky|MG||4
+Sittard|NL||4
+Sita Road|PK||4
+Sitamau|141|1|3
+Shitab Diara|66|2|3
+Saitlaw|474|3|3
+Siat|109|4|3
+Sithurajapuram|436|5|3
+Sitapur|34|6|3
+Saitu Gamphazol|711||3|T
+Sitio Novo|BR||3
+Shitan|CN||3
+Sitangkai|PH||3
+Sayat|TM||3
+Shitlu|324|7|2
+Sittampundi|355|8
+Sito Ganno|520|9
+Sitlaha|78|10
+Sitarampuram|118|11
+Sitarampur|709|12
+Sitaramapuram|278|13
+Sitapur Muafi|565|14
+Sitapur|352|15
+Sitapatli|335|16
+Sitapar|335|17
+Sitanagaram|753|18
+Sitanagaram|178
+Sitanagaram|255|18
+Sitanagaram|227|19
+Sitanagar|274|20
+Sitammapeta|11|21
+Sitamata|497|22
+Sitalkuchi|173|23
+Sital|300|24
+Sitagaon|747|25
+Shaitrawa|194|26
+Sayatkharda|1|27
+Saitu|711|28
+Saitthad|209|29
+Sittamur|718|30
+Sitalpur|221|31
+Situri|501|32
+Sitriol|202|33
+Sitaundi|181|34
+Sitapura|292|35
+Sitapura|26|36
+Sithana|616|37
+Sitarampur|376|38
+Sittambakkam|422|39
+Sittukkadu|422|40
+Sita Circle|328|41
+Sithal|196|42
+Sitapur|29|43
+Sitpura|157|44
+Sitalpur|464|45
+Sithmara|464|45
+Sitapur|464|45
+Si Thal|207|46
+Sitangtola|389|47
+Sitanagar|684|48
+Sitalgram|418|49
+Sitalia|505|50
+Sitalpur|66|51
+Sitaura|161|52
+Sital|345|53
+Sitamad|181|54
+Siti ki Behar|53|55
+Sitabagh|163|56
+Sithi|53|57
+Sitandli|53|57
+Sitar|45|58
+Sitwar|51|59
+Sitawali Dhani|345|60
+Shaiti|51|61
+Sital|345|62
+Sital Ka Bas|345|62
+Sitapur|531|63
+Sitor|64|64
+Sitapura|64|64
+Sitalgarh|699|65
+Sitalpur|72|66
+Sitakamath|315|67
+Saithan|120|68
+Sitadongri|285|69
+Sitokeli|285|70
+Sitadhana|285|71
+Sitapar|285|72
+Sitabari|442|73
+Sitamba|308|74
+Sitalpur|531|75
+Sitabpuri Majra Majlispur|531
+Sitkuwa|136|76
+Sita Riwar|33|77
+Sitarampura|26|78
+Sita Dhunge|703|79
+Sitadabri|743|80
+Sitaram Navodi Dhani|196|42
+Shitalpur|131|81
+Sitaram ka Pura|131|81
+Sitabgarh|153|82
+Sitlapur|349|83
+Saitgarhi|139|84
+Sitapar|652|85
+Sitapar|655|86
+Sitapur|657|87
+Sitapar|655|88
+Sitalcha Tanda|303|89
+Sitarampalli|685|90
+Sitanagaram|137|91
+Sitehra|353|92
+Sitauli|470|93
+Sitalpur|470|94
+Sitapur|1|95
+Sita Bardi|9|96
+Sitla|602|97
+Sitapur|349|83
+Sitaram Ka Nagla|349|83
+Sitalpur|250|98
+Shitalpur|210|99
+Sitapahar|210|100
+Sithrapur|602|101
+Sitapur|249|102
+Sitarampeta|150|103
+Sithauli|295|104
+Sita ka Pura|441|105
+Situ ka Pura|441|105
+Sitabard|481|106
+Sitabajnagar|481|106
+Sithauli|246|107
+Sitwanpur Pithu|246|107
+Sitwanpur Pisu|246|107
+Sithaupur Kurmi|246|107
+Sitajhir|285|108
+Sitapur|481|109
+Sitauli|353|110
+Sithaupur|246|107
+Sitauli|246|107
+Sitapur|471|111
+Saitpur|60|112
+Saithiapur|220|113
+Sitanagar|57|114
+Shitalpura|57|115
+Sitakheri|228|116
+Sitalpur|228|117
+Sitarampuram|688|118
+Sitahri|602|119
+Sithrauli|602|97
+Sitalbara|602|120
+Sitapur|602|120
+Sitarampuram|675|121
+Sitarampur|10|122
+Sitarampuram|684|123
+Sitanagaram|675|124
+Sita Tanda|178|125
+Sitora|464|126
+Sithaura|186|127
+Sithra Khurd|464|128
+Sithra Buzurg|464|128
+Sitaram Tanda|675|129
+Sitaramapuram|675|129
+Sitaramapuram|675|130
+Sitala Tanda|675|130
+Sitlupur|245|131
+Sitapur|348|132
+Sithauli|348|133
+Sitaura|197|134
+Sitabari|274|135
+Sitapur|566|136
+Sitapur|566|137
+Sitabe|566|137
+Sitatal|566|137
+Sitaram ka Pura|307|138
+Sitapur|270|139
+Sitapokhari|566|140
+Sitalpura|566|140
+Sitadongari|315|141
+Sitadongari|315|142
+Sitaljhiri|315|142
+Sait|479|143
+Sitapur|728|144
+Saitapatti|236|145
+Sitadhana|315|146
+Saitha|544|147
+Sitabpur|407|148
+Saithu|407|148
+Sitapurtola|481|109
+Sitasawangi|313|149
+Sitepar|313|150
+Sitakhohtola|335|17
+Sitakhoh|335|17
+Sitarampuram|684|151
+Sitarampuram|178|152
+Sitampura|544|147
+Sitaura|197|153
+Sitarampet|587|154
+Sitabardi|366|155
+Sithgawan|245|156
+Sitarampur|137|157
+Sitarampur|213|158
+Sitarampet|376|159
+Sitarampuram|694|160
+Sitapur|157|161
+Sitaghat|315|67
+Sitapur|78|162
+Sitarampur|245|163
+Sitalpur Kunhas|565|14
+Sitapur|60|164
+Sitalpur|107|165
+Shitlaganj|97|166
+Sithpura|65|167
+Sitapur|97|166
+Sitapur|200|168
+Sithapur|200|169
+Shitalganj Bazar|200|170
+Sitapar|285|108
+Sitajhir Tola|285|108
+Sitamarhi|467|171
+Situhar|135|172
+Sithupur|200|170
+Sithauli|107|173
+Sitalgarh|135|174
+Sitabahar|624|175
+Situl|622|176
+Sital Khera|20|177
+Sital Khera|154|178
+Sital Khera|20|179
+Sita Khera|20|179
+Sital Bakhsh Khera|20|177
+Sitla Bakhsh Khera|92|172
+Sitawali|301|180
+Sitohi|47|181
+Sita Ram Purwa|47|181
+Sitalpur|47|182
+Saiti Kiratpur|325|163
+Sital Purwa|336|183
+Sitaram Purwa|336|184
+Sitkahna|358|185
+Sita Mandar|358|186
+Sitraram Purwa|358|187
+Sital Dube|233|188
+Sitaram Purwa|233|188
+Shitabi Purwa|233|188
+Sitaram Purwa|154|178
+Sitambar Khera|154|178
+Saithmau|325|189
+Sithauli|154|178
+Sitapur|92|190
+Sital Purwa|325|191
+Sital Shukul Purwa|325|189
+Sitepar|313|192
+Sitapur|325|191
+Sithumau|325|191
+Sitkahi|325|193
+Sitepar|313|149
+Sitapur|132|194
+Sital Khera|92|190
+Sitalbais Purwa|92|195
+Sital Purwa|92|195
+Sitarampur|92|190
+Sitapur|132|196
+Sita Ram|700|197
+Sital|38|198
+Sitalpur|700|199
+Sitalpur|38|200
+Sital Purwa|38|198
+Sitaipur|38|200
+Sithaura|245|131
+Sitlai Pada|370|201
+Shitalpur Tarhawan|565|202
+Sitalpur|154|203
+Sitalpur|47|204
+Sita Ram Misr|233|188
+Sitla Sarawa|562|205
+Sital Singh|233|188
+Sitaramnagar|336|206
+Sitapuri|702|207
+Sithaipalli|685|208
+Sithauli|295|209
+Sital Purwa|92|210
+Sital Purwa|233|211
+Sitapur|700|212
+Sitaran|132|213
+Sitanagaram|137|214
+Sitkahwa|463|215
+Sitkahwa|358|187
+Sitapur|295|216
+Sitapur|463|217
+Sitarampur Grant|233|218
+Sital Purwa|233|218
+Sital Singh Purwa|233|218
+Sital Chamar|233|218
+Sitarampallli|685|219
+Sital Bhitia|359|220
+Sita Purwa|233|211
+Sitalpur|233|211
+Sital Dube Purwa|248|221
+Sitragom|621|222
+Shit|610|223
+Sita Kund|38|200
+Sitapur|38|224
+Shitaba|38|225
+Sitarampalli|677|226
+Sitalganj Grant|233|218
+Sitkaha Pande|319|227
+Sita Ram|233|218
+Saitapur|38|224
+Sitkohar|319|227
+Sitalnagar|319|228
+Sital Purwa|319|229
+Sitarampur|319|229
+Saitholia|319|230
+Saithaulia|634|231
+Sitapur|337|232
+Sitaghat|461|233
+Shitkari|780
+Sitarampur|359|234
+Shitpur|340|235
+Sitalpur|465|190
+Sitlapur|465|190
+Sitlapur|465|236
+Shitsan|340|237
+Shitalpande ka Purwa|97|238
+Shitalmau|97|172
+Sitlaganj Bazar|97|172
+Sitikar|634|231
+Sitalia|634|239
+Sithwal|337|232
+Sithari|337|240
+Sitalpur|337|240
+Sitlapur|231|241
+Sitarampur|231|241
+Sitalpur|231|241
+Situhia|360|242
+Shitalpur|97|238
+Sitakund|348|243
+Sital Manjha|269|244
+Saithwar Tola|269|245
+Sitalpur|466|246
+Saith Bandh|236|247
+Sitanagaram|586|248
+Sitanagaram|727|249
+Sitapal|559|250
+Sait|180|251
+Sitaram ka Purwa|348|252
+Saiti|180|253
+Sitlapur|348|132
+Sitkahiya|348|254
+Sitane|482|255
+Sitane|262|256
+Sitoka|529|257
+Sitapuri|529|258
+Sitadongri|335|259
+Sita Raptan|142|260
+Sitadongri|335|261
+Sitapur|335|262
+Sitalpani|335|262
+Sito Nauabad|524|166
+Sito Ma Jhuggian|524|166
+Sitaoli|43|263
+Sital Tola|335|264
+Shitabgarh|185|265
+Saitola|365|266
+Saitola|365|267
+Sitepar|313|268
+Sitepar|365|269
+Shitaltola|335|262
+Sitapar|335|270
+Sitagota|84|271
+Saitpur|185|272
+Sitapala|335|273
+Sitipakhna|392|274
+Sitapat|211|275
+Saitola|365|276
+Sitalpur|755|277
+Saitola|366|278
+Sitlapur|175|279
+Sitalpur|47|6
+Sitalp|47|181
+Sitlapur|47|181
+Sitarampur|47|204
+Sita Rasoin|47|204
+Sitatola|366|280
+Sitbani|288|281
+Sithlu Ther|288|282
+Sitakasa|84|283
+Sitagaontola|747|25
+Shitalpur|394|284
+Sitalpani|412|285
+Sitaramtola|582|286
+Sitalpur|325|189
+Sitan Kheri|325|163
+Sitalkunda|657|87
+Sitaldah|657|87
+Sitapar|657|287
+Sitla Devi|188|288
+Sitapar|652|289
+Sitapur|417|290
+Sitalpur|417|291
+Sitahan|143|292
+Sithaoria|351|293
+Sitharia|351|293
+Sitalpur|45|294
+Shitu|45|295
+Sitapura|208|296
+Shitu|53|297
+Sitawatli|409|298
+Sitlikhalia|525|299
+Sitaram|734|300
+Sitlatoli|774
+Sitapalle|734|301
+Sitlanpali|68|302
+Sitampeta|689|303
+Sitarampuram|689|304
+Sitaram|336|183
+Sitipur|336|183
+Sitaram Singh|336|183
+Sital Purwa|700|197
+Sitapur|92|305
+Sita Ram Purwa|92|305
+Sitaram|325|193
+Sital Purwa|325|193
+Sithauli|248|306
+Sitapur|700|197
+Sithauli|700|307
+Sitarampur|700|212
+Sitalput|168|308
+Sitampad|734|309
+Sitaramapuram|741|310
+Sitapuram|741|311
+Sitaramapuram|741|311
+Sitampeta|741|312
+Sitaramapuram|741|312
+Sitaramapuram|756|313
+Sitaramapuram|741|314
+Sitayyapeta|756|315
+Sitanapalle|741|316
+Sitarampur|7|317
+Sitanapalle|164|318
+Sitarampuram|255|319
+Sitarampuram|7|320
+Sitampeta|178
+Sitammapeta|734|321
+Sitakhandi|735|322
+Sitarampuram|735|323
+Sitayyapeta|735|323
+Sitanna Agraharam|735|324
+Sitampeta|756|315
+Sitarampuram|735|325
+Sitanagaram|735|326
+Sitapalem|735|326
+Sitayyapeta|735|327
+Sitanagaram|735|328
+Sitapalem|735|329
+Sitarampur|404|330
+Sitalguda|404|331
+Sitakaputtu|734|332
+Sitarampuram|750|333
+Sitarampuram|750|334
+Sitraiguda|168|308
+Sitarampuram|741|335
+Sitiguda|402|336
+Sitiguda|402|337
+Sitagudi|404|338
+Sitapanga|404|338
+Sitapuram|404|339
+Sitampeta|753|340
+Sitandoravalasa|753|341
+Sitaramapuram|734|342
+Sitammapeta|377|343
+Sitammapeta|377|344
+Sitaramapuram|377|344
+Sitampeta|377|345
+Sitaramapuram|377|345
+Sitampeta|734|342
+Sitarampuram|753|346
+Sitamambapuram|753|347
+Sitammapeta|753|348
+Sitayyapeta|377|349
+Sitarampuram|377|349
+Sitarampeta|753|348
+Sitarampuram|753|18
+Sitarampuram Agraharam|377|350
+Sitammapeta|377|351
+Sitaramapeta|377|352
+Sitamvalasa|753|353
+Sitarampuram|377|354
+Sitarampuram Agraharam|377|354
+Sitadevipuram Agraharam|377|355
+Sitarampuram|377|355
+Sitampeta|753|356
+Sitampeta|377|357
+Sitampeta|40|358
+Sitarampuram|377|359
+Sitampeta|40|360
+Sitarampuram|40|360
+Sitapuram|526|361
+Sitadevipuram|40|362
+Sitarampeta|40|363
+Sitarampuram|40|364
+Sitammapeta|741|365
+Sitaramanujapalem|98|366
+Sitarampuram|178
+Sitturnattam|422|367
+Sittariyapakkam|422|368
+Sittengancheri|422|368
+Sittarasur|422|367
+Sital Bigha|338|369
+Sitagudem|741|370
+Sitaramannagudem|741|370
+Sithampeta|741|371
+Sitalpur|66|372
+Sitapuri|268|373
+Sithor|258|374
+Sitapur Tanda|124|375
+Sita Bani|124|375
+Sita Rampur|452|376
+Sitla|82|377
+Situhari|305|378
+Sitamati|124|379
+Sitoli|346|380
+Sitawat|125|381
+Sitla|124|382
+Sitapur|124|383
+Sitoli|450|384
+Sitapur|105|385
+Sitapur|105|386
+Sitwapur|105|386
+Saithaul|105|387
+Sitlapur|105|388
+Sitla ka Chaura|308|389
+Sital Math|232|390
+Sital Choraha|232|391
+Sitaram|232|392
+Sitalpur|46|393
+Sital Narahwa|232|394
+Sital Bardaha|232|394
+Saitana|370|201
+Sitoli|451|395
+Siatheri|322|396
+Sithaura|322|397
+Sitapur|322|397
+Sitabasti|268|373
+Sitakund|95|398
+Sitalpur|232|399
+Sitalpur|95|400
+Sitalpatti|66|401
+Sitalpur|66|401
+Sithra|322|189
+Sitaldauni|332|402
+Sithaura|322|189
+Sitarganj|101|403
+Sitalpur Marauri|101|403
+Sitalgarh|238|404
+Sita Bigha|76|405
+Sitarampur|338|406
+Sitabigha|338|407
+Sitadih|110|408
+Sitalpur|76|409
+Sitalpur|46|410
+Sitarampur|338|411
+Sital Bigha|338|412
+Saita|238|413
+Sitachuan|238|414
+Sital Purwa|223|415
+Sitalhari|476|416
+Sitikond|475|417
+Sitarampuram|758|418
+Sitarampuram|341|419
+Sitarampuram|758|420
+Shitkallu|24|421
+Sithakempanahalli|328|41
+Saitpalya|328|41
+Shitanaikanhalli|170|422
+Sitappanhalli|170|422
+Sithur|284|423
+Sitabai Tukum|587|424
+Sitalpatti|69|425
+Sitapur|119|426
+Sitappanahatti|283|427
+Sitapurakoppal|219|428
+Sitapura|219|428
+Sitwahi|69|429
+Situahi|273|430
+Sital Rampur|318|431
+Saitna Salaunja|416|432
+Sitarampur|416|433
+Sittigarehallikoppal|219|434
+Sittigarehalli|219|434
+Sitapura|140|435
+Situgapuram|162|436
+Sitarampur|182|437
+Situahi|71|438
+Situhar|130|439
+Sitabanda|748|440
+Sitalpatti|71|441
+Sitmadih|549|442
+Sitalpura|549|442
+Sitakata|549|442
+Sitarampalli|683|443
+Sitalia|47|444
+Sitapur|206|445
+Sitaura|462|446
+Sithaudi|462|447
+Sitarampalli|182|448
+Sitarampur|693|449
+Sitampet|680|450
+Sitampeta|182|451
+Sitarampur|693|452
+Sitampeta|693|453
+Sitarampur|693|454
+Sitanagaram|693|453
+Sita Bigha|238|455
+Sita Chak|238|456
+Sitapur|371|457
+Sitalpur|411|458
+Sital|396|459
+Sitalpur|314|460
+Sita Chak|103|461
+Sitjain Chak|103|462
+Sita Chak|103|463
+Sitarampur|411|464
+Sitalpur|411|465
+Sitalpur|411|466
+Sitalpur|456|467
+Sitalpur|411|468
+Sitalbari|411|466
+Sitalmani|411|466
+Sitalpur|144|469
+Sitalpur|144|470
+Sita Chak|550|471
+Sitanathpur|457|472
+Sitarampur|457|472
+Sitasal|397|473
+Sitarampur|418|474
+Sitapahar|457|475
+Sitagarh|457|475
+Sitachar|296|476
+Sitalgram|296|477
+Sitpur|296|478
+Sitalpur Kakrahta|15|479
+Sitalpur|15|479
+Shaitan Bigha|123|480
+Sita Bigha|123|481
+Sithaura|123|482
+Sitarampalli|677|483
+Sitaramguda|376|484
+Sitadh|451|485
+Sitalganj|220|486
+Sitatali|175|487
+Sitihalli|491|488
+Sittaiyanapuram|493|489
+Shitalvadi|495|490
+Sitarampuram|162|491
+Sitarampuram|748|492
+Sitaramapuram|278|493
+Sithireddipalle|758|494
+Sitarediipalli|491|495
+Sitammapalli|491|496
+Sitarampura|491|496
+Sithapalli|170|497
+Siti|170|497
+Sithivaripalle|736|498
+Sitivaripalle|736|498
+Sithareddipalli|170|499
+Sithi|105|387
+Sittinapalli|487|500
+Sitnaikanhalli|170|422
+Sitapuram|487|501
+Sittanur|265|502
+Sithalli|170|422
+Sittandahalli|265|502
+Sitiganahalli|265|502
+Sittiruhalli|265|502
+Sithampatti|265|503
+Sayattur|265|504
+Sithampalli|170|505
+Sittur|722|506
+Sitapuram|429|507
+Sitanagulavaram|98|508
+Sitanagulavaram|98|509
+Sitaramapuram|98|510
+Sitapuram|278|511
+Sitarampuram|736|512
+Sitaramapalli|118|513
+Sitteri|720|514
+Sittambadi|720|515
+Sitareddikhandigai|720|515
+Sitturajukandigai|759|516
+Sayattikhandrika|422|39
+Sitenjeri|422|368
+Sittarapakkam|422|368
+Sittarampet|759|517
+Sittattur|422|39
+Sitteri|430|518
+Sittampattu|430|519
+Sittankottai|430|519
+Sittatturai|430|520
+Sittathur|720|521
+Seyyattuvannan|720|522
+Sittanthangal|720|522
+Sitteri|432|523
+Sittattur|432|523
+Sittarugavur|430|524
+Sittattur|432|525
+Sittarasur|432|526
+Sitteri|432|527
+Sittampundi|432|526
+Sittur|720|515
+Siyatti|431|528
+Sitterimedu|431|528
+Sittalapakkam|430|529
+Sittanur|430|530
+Seyyattuvenran|430|530
+Sittattur|430|529
+Sitteripatti|432|531
+Sittani|432|531
+Sittamur|432|531
+Sittiyambakkam|431|528
+Sittattur|718|30
+Sittirakkudam|718|30
+Sittalapakkam|431|532
+Sittattur|431|533
+Sitapuram|431|532
+Sittananjori|431|532
+Sittanakkavur|431|532
+Sittalamangalam|718|30
+Sitapuram|718|30
+Sittalappakkam|718|534
+Sittur|718|534
+Sittaravadi|718|30
+Sittarkadu|718|534
+Sittanapakkam|432|535
+Sittambalam|629|536
+Sitarampalaiyam|355|537
+Sittidaiyanallur|31|538
+Sittinakkudi|437|539
+Sittaymur|380|540
+Sithalattur|437|541
+Sittayal|31|542
+Sittadi|437|543
+Siyattamangai|380|544
+Sititoli|81|545
+Sithio|81|546
+Sitadih|81|547
+Situmaritoli|81|548
+Situ|455|549
+Sitadiri|618|550
+Sitidih|618|551
+Sitiburu|52|552
+Sitalpur|130|553
+Sitla Chak|397|554
+Sitaldih|557|555
+Sitakabar|397|554
+Sitalpur|410|556
+Sitatanr|398|557
+Sithio|399|558
+Sithartoli|399|559
+Sitonga|454|560
+Saitoli|395|561
+Situtoli|395|562
+Saitoli|447|563
+Sitaipatti|490|564
+Sitapatti|488|565
+Sitapatti|490|566
+Sitapatti|488|567
+Sittur|488|567
+Sittalavai|490|568
+Sitampatti|27|569
+Sittuppatti|27|569
+Sitapatti|96|570
+Sittappatti|27|569
+Sitaiyampatti|488|571
+Sittaraichavadi|151|572
+Sittappatti|96|573
+Sitrampatti|96|574
+Sitappatti|96|574
+Sittambur|96|574
+Sittappatti|96|574
+Sittupatti|96|573
+Sitapatti|96|573
+Sittalanjapatti|96|575
+Sitapatti|96|576
+Sittarambur|96|577
+Sittattivayal|434|578
+Sittivayal|434|578
+Sittakkur|96|577
+Sittalangudi|434|579
+Sitturani|434|580
+Sittudaiyan|83|581
+Sittanendal|83|582
+Sitheri|719|583
+Sitaipatti|490|584
+Sitaipatti|629|585
+Sitalpatti|488|565
+Sittappatti|488|567
+Sitaipatti|488|571
+Sittidaiyur|486|586
+Sitarampuram|379|587
+Sittilingamatam|432|588
+Sittangadu|96|589
+Sittanur|70|590
+Sitlampatti|70|591
+Sittalarai|27|592
+Sittilingi|265|593
+Sittantangal|719|594
+Sitteri|70|595
+Sittur|433|596
+Sitarampura|24|597
+Sitayu|37|598
+Saitopa|52|599
+Sitani|455|600
+Sitasai|52|601
+Sitarampur|179|602
+Sitabinji|179|603
+Sitarampur|555|604
+Sitli|71|605
+Sita Kohbar|235|606
+Situ Chak|549|607
+Sitalpur|549|442
+Siatanr|235|608
+Sitlatanr|235|609
+Sitla|235|609
+Sitlanpali|68|610
+Sitapur|556|611
+Sitalkupa|556|612
+Sitapara|402|613
+Saitingia|402|614
+Sitkapati|402|614
+Sitanoi|402|615
+Sitkapanga|402|616
+Sitkapanga|556|617
+Sitagudri|402|618
+Sitalpani|402|618
+Sitanjada|402|616
+Sitakapanga|402|619
+Sitalpada|402|618
+Sitasuga|402|620
+Sitapanga|402|619
+Sitalpani|556|621
+Sitakhola|555|622
+Sitkoili|553|623
+Sitai|173|624
+Sitimi|619|625
+Sitapur|47|204
+Sitapur|47|181
+Sital|325|193
+Sitalpatti|69|626

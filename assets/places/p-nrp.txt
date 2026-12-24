@@ -1,0 +1,84 @@
+|Morshi|Narpala|Kunzar|Handwara|Dataganj|Purna|Joura|Ghatigaon|Gaurihar|Sadar|Sakaldiha|Fatehpur|Jiwati|Mariahu|Gyanpur|Bhadohi|Mahmudabad|Colonelganj|Haidergarh|Sidhauli|Dalmau|Tarabganj|Amethi|Keller|Phulpur|Allapur|Burhanpur|Campierganj|Maharajganj|Gurdaspur|Indora|Jalandhar II|Parola|Sandila|Laharpur|Nasirabad|Fatepura|Sarawati Nagar|Mahasi|Tirukalukundram|Rambilli|Sabbavaram|Kothavalasa|Manjhi|Anandpuri|Suar|Jamwa Ramgarh|Meerganj|Peddapappur|Kothacheruvu|Madhugiri|Chilamathur|Bagepalli|Rebbena|Bachhwara|Domchanch|Pandaul|Sulya|Karandighi|Ghatkesar|Hardoi|Narpatganj|Obuladevaracheruvu|Rayachoti|Ramasamudram|Denkanikottai|Vemula|Donakonda|Kanigiri|Uthukkottai|Kancheepuram|Marakanam|Bhavani|Aranthangi|Karaikkudi|Kalaiyarkoil
+Neerpelt|BE||3
+Ner Pinglai|479|1
+Narapala|341|2
+Narpur|324|3
+Nar Pathra|641|4
+Narpat Nagla|295|5
+Narhapur|106|6
+Narpaisingh ka Pura|131|7
+Narpatpura|224|8
+Narpura|224|8
+Narpat Khera|286|9
+Narpatpur|13|10
+Narepur|566|11
+Narpatpur|245|12
+Narpatar|587|13
+Narpur|200|14
+Narepar|467|15
+Narpatpur|467|16
+Narapur|47|17
+Narpat Purwa|233|18
+Narpat Khera|325|19
+Narpatpur|47|20
+Narpatganj|92|21
+Narpat Purwa|233|22
+Narpatpur|700|23
+Narapur|621|24
+Narpatpur|337|25
+Narpathri|780
+Narapar|461|26
+Narphora|337|27
+Narpurwa|231|28
+Narpur|465|29
+Narpur|226|30
+Nara Panialchan|188|31
+Narpur|193|32
+Nerpat|205|33
+Narapur|220|34
+Narha Purwa|47|35
+Narparpur|325|12
+Narpura|351|36
+Narpura|409|37
+Narpa Dogri|53|38
+Narpat|336|39
+Narappakkam|718|40
+Narappapalem|735|41
+Narapadu|735|42
+Narapam|377|43
+Narpalia|66|44
+Narapadar|326|45
+Narpura|326|45
+Narpatnagar|82|46
+Narpatiawas|208|47
+Nara Faridapur|322|48
+Narapuram|341|49
+Narepalle|758|50
+Narappanahalli|24|51
+Narapareddipalle|758|52
+Narepalli|491|53
+Nerpalli|707|54
+Narepur|318|55
+Nerpur|594|56
+Narpatnagar|152|57
+Nerapu|276|58
+Narpa|276|58
+Narapur|504|59
+Narapalli|682|60
+Narpat Purwa|220|61
+Narpatganj|373|62
+Narappagaripalle|758|63
+Narappapalle|736|64
+Narapalle|736|65
+Narpanatti|487|66
+Narepalle|278|67
+Narapareddipalle|98|68
+Narapareddipalle|98|69
+Narapareddikhandrika|422|70
+Narapparajakhandrika|772
+Narappakkam|431|71
+Narappakkam|432|72
+Narapalaiyam|489|73
+Narpavalakkudi|96|74
+Nerpugappatti|434|75
+Narpudam|434|76

@@ -1,0 +1,169 @@
+|Karthikappally|Kruthivennu|Chinaganjam|Pandavpura|Aboi|Nowshera|Kalakote|Bhalwal|Handwara|Paomata|Jessami|Chingmei|Theog|Dadahu|Silwani|Sapotra|Dhaulana|Khairagarh|Antagarh|Durg|Sarmathura|Shamshabad|Wanaparthy|Sasni|Mahabubabad|Madugulapally|Lingapur|Rampur Naikin|Ghorawal|Singrauli|Tiloi|Gunnaur|Siddipet Urban|Harraiya|Tanda|Faizabad|Dooru|Gorakhpur|Kutru|Mohammadabad|Venkatapuram|Manpur|Dharkalan|Maheshwar|Ghansaur|Gunderdehi|Sadak Arjuni|Mahasamund|Kurkheda|Dhanora|Kharora|Chhura|Bagbahra|Jonk|Sarawati Nagar|Rampachodavaram|Y Ramavaram|Gangavaram|Sarangarh|Baramkela|Siana|Dunguripali|Belpahar|Mangapet|Mahasi|Usur|Koyyuru|Nathavaram|S Rayavaram|Cheedikada|Devarapalle|Yelamanchili|Chitrakonda|Rayagada|Bhairabsingipur|Nandapur|Bandhugaon|Garugubilli|Katekalyan|Vizianagaram|Darbha|Seethampeta|Kasinagar|Serango|Vepada|Dammapeta|Nagaram|Kota|Ponneri|Chitrangi|Barhara|Karempudi|Piduguralla|Tumakuru|Hindupur|Gauribidanur|Gorantla|Bagepalli|Amadagur|Nagamangala|Adoni|Gooty|Koyilandi|Thakurganj|Shivampet|Yelandur|Racherla|Thamballapalle|Mulakalacheruvu|Hosur|Krishnagiri|Bangarapet|Gudupalle|Natrampalli|Tirupathur|Vemula|Donakonda|Hanumanthuni Padu|Gopavaram|Kaluvoya|Chinnagottigallu|Pulicherla|Pakala|Buchinaidu Kandriga|Gingee|Sulthanbathery|Heggadadevanakote|Sathyamangalam|Burmu|Patratu|Bishunpur|Duldula|Raidih|Tiruchengode|Vazhapadi|Bandgaon|Khuntpani|Khamar|Jhumpura|Kusheshwar Asthan|Pirtanr|Debagarh|Subalaya|Chinnagudur|Chingai|Chayangtajo ADC
+Chiang Mai|TH||5
+Chingola|ZM||5
+Chinguar|AO||4
+Chingford|GB||4
+Chiang Rai|TH||4
+Chieng Coi|VN||4
+Chingoli|347|1|3
+Chinnagottigallu|759||3|T
+Chayangtajo ADC|254||3|T
+Chiengi|ZM||3
+Chinna Gollapalem|164|2
+Chinna Ganjam|738|3
+Chingarali|140|4
+Chingtang|133|5
+Chingas|87|6
+Chingenh|777
+Chingeri Gala|87|7
+Chingiani|202|8
+Chingta Diar|641|9
+Chingmai Khullen|539|10
+Chingjui|541|11
+Chingmei|25|12
+Ching|53|13
+Chaingan|51|14
+Chingwara Kalan|88|15
+Chingwara Khurd|88|15
+Chingipura|441|16
+Chaingarhi|701|17
+Chingli|743|18
+Chingnar|394|19
+Chingri|257|20
+Chhingapura|440|21
+Chinnagoliapalli|376|22
+Chinnaguntapalli|692|23
+Chain Nagaria|602|24
+Chingapur|684|25
+Chhingwa Khirak|779
+Chinnagudem|122|26
+Chinna Gumnur|707|27
+Chingahai|55|28
+Chingauri|624|29
+Chingitola|622|30
+Chingahi|700|31
+Chingaria|702|32
+Chinna Gundavelli|677|33
+Chingiapur|319|34
+Chingi|461|35
+Chingiapur|248|36
+Chingund|340|37
+Chingahi|231|38
+Chinager|586|39
+Chingnipur|236|40
+Chinna Gangaram|727|41
+Chingraula|559|42
+Chinguwe da Bagh|523|43
+Chingun|529|44
+Chhinga|62|45
+Chainganj|653|46
+Chinglutola|779
+Chingi|365|47
+Chingraud|417|48
+Chinegaon|366|49
+Chingli|366|50
+Chinglitola|366|50
+Chingaria|89|51
+Chingarmal|656|52
+Chingaria|417|53
+Chingrasarar|525|54
+Chinga|53|55
+Chinna Geddada|734|56
+Chingankota|734|57
+Chinna Garlapadu|734|58
+Chingripali|755|59
+Chingridih|755|60
+Chingraoti|294|61
+Chingerkata|635|62
+Chingriurha|401|63
+Chinnagunta|727|64
+Chain Gadaria|336|65
+Chinna Gelur|586|66
+Chinna Gonbeli|734|67
+Chinna Golugonda|735|68
+Chinnagummuluru|735|69
+Chinna Gogada|735|70
+Chinna Gangavaram|735|71
+Chinna Gollalapalem|735|72
+Chinna Gangapada|403|73
+Chinna Gumada|404|74
+Chinguduguda|168|75
+Chingidichua|168|76
+Chinna Gadabavalasa|168|77
+Chinna Gudaba|753|78
+Chinguppa|591|79
+Chinna Gogapeta|377|80
+Chingapal Chhote|320|81
+Chingapal|320|81
+Chinna Gora|753|82
+Chinnaguda|526|83
+Chinnaguda|526|84
+Chinna Gudipala|377|85
+Chinna Gollagudem|689|86
+Chinna Gomalapalem|738|87
+Chinnagovindapalli|759|88
+Chingilimedu|422|89
+Chingo|622|90
+Chingi|622|90
+Chinnegaon|305|91
+Chinnagarlapadu|752|92
+Chinnaagraharam|752|93
+Chinaga|24|94
+Chinnaguddampalle|758|95
+Chinnagenhalli|491|96
+Chinnagireddipalle|758|97
+Chinnagepalli|491|98
+Chinnaganipalle|758|99
+Chinnegaudanakoppal|140|100
+Chinna Gonahalu|162|101
+Chinnagajulapalle|341|102
+Chingapuram|165|103
+Chainganj|414|104
+Chinnagutta|137|105
+Chingalli|493|106
+Chinnaganipalle|98|107
+Chinnaganapalli|491|98
+Chinnagollapalle|736|108
+Chinnaganipalle|736|108
+Chinnagutlapalle|736|109
+Chinna Agraharam|487|110
+Chinnagummanur|487|111
+Chinnaganahalli|170|112
+Chinnagollapalli|281|113
+Chinnagandlapalli|781
+Chinnagavundanur|722|114
+Chinnagirivalasai|722|115
+Chinnagondipalle|278|116
+Chinnagudipadu|98|117
+Chinnagollapalle|98|118
+Chinnagopavaram|278|119
+Chinnagopavaram|118|120
+Chinnagottikallu|759|121
+Chinnagiri|281|122
+Chinnagorpadu|759|123
+Chingarupalli|759|123
+Chinnagunta|759|124
+Chinnagaram|432|125
+Chingati|356|126
+Chingamala|356|126
+Chingeri|356|126
+Chingundi|127|127
+Chinna Gundari|489|128
+Chaingara|81|129
+Chaingara|632|130
+Chingri|447|131
+Chingrapani|454|132
+Chingotoli|447|133
+Chinna Gollappatti|355|134
+Chinna Agraharam|70|135
+Chingida|52|136
+Chingijari|52|137
+Chingudimunda|553|138
+Chingriposi|179|139
+Chingri|273|140
+Chingiatanr|235|141
+Chingudijharan|599|142
+Chingranali|635|143
+Chinna Gudur|684|144
+Chingai|541|145
+Chayangtajo|254|146

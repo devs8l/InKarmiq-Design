@@ -1,0 +1,170 @@
+|Niwas|Modinagar|Niwali|Reodar|Thiruvallur|Musiri|Orathanadu|Jourian|Deoli|Narnaul|Shimla Rural|Chhibramau|Kannauj|Saifai|Jaipur|Sanganer|Palera|Buxwaha|Banda|Chhatarpur|Ladwa|Bilaspur|Kamrau|Rahuwas|Bijnor|Udaipura|Kesli|Khandar|Wazeerpur|Sohagpur|Saikheda|Morshi|Bathinda|Barnala|Baghpat|Patel Nagar|Patran|Dehradun|Nagina|Gandai|Pathri|Kalburgi|Sahaspur Lohara|Bemetara|Mudkhed|Tundla|Rehli|Kareli|Sahawar|Porsa|Mungaoli|Bichhua|Kurai|Shahbad|Farrukhabad|Punahana|Maksoodangarh|Kalpi|Maudaha|Naraini|Khategaon|Shahgarh|Chhatarpur Nagar|Ater|Chakia|Hatta|Barghat|Pailani|Sultanpur|Khurai|Sindhagi|Jawa|Naigarhi|Sarai|Gunnor|Mirzapur|Purwa|Sadar|Mohanlalganj|Haidergarh|Jaspur|Maharajganj|Tarabganj|Faizabad|Lambhua|Basti|Nizamabad|Kunda|Sahjanwa|Campierganj|Ghosi|Sleemnbad|Dinanagar|Lalganj|Allahabad|Jafrabad|Mandla|Baihar|Kalwan|Kirnapur|Rengakharkala|Malihabad|Churah|Kawardha|Mungeli|Simariya|Rajpura|Debai|Moradabad|Musafirkhana|Kothuru|Uthukkottai|Polaykala|Biaora|Dewas|Sult|Haldwani|Jamwa Ramgarh|Faridpur|Amariya|Hosanagara|Misrikh|Chhapara|Bharthana|Wani|Karwara|Ekangarsarai|Kilpennathur|Sulthanbathery|Manika|Manachanallur|Ponnamaravathi|Thirumayam|Kulathur|Kariapatti|Tiruvadanai|Ulundurpettai|Sendurai|Tittakudi|Kattumannarkoil|Mayiladuthurai|Aranthangi|Pattukkottai|Gangavalli
+Neiva|CO||6
+Neyveli|433||5
+Naivasha|KE||5
+NIA Valencia|PH||5
+Niwai|26||4
+Nivari|728||4
+Nivelles|BE||4
+Nyvky|UA||4
+Niwas|142|1|3
+Niwari|237|2|3
+Nivali|532|3
+Nivaj|50|4
+Neyveli|422|5
+Neyveli|27|6
+Neyvasal|31|7
+Naiwali|202|8
+Niwaria|26|9
+Niwazpur|148|10
+Nayawag|53|11
+Niwari|157
+Niwari|471|12
+Niwada|471|12
+Niwazi Purwa|471|13
+Niwari|249|14
+Niwaru|208|15
+Naiwala|208|16
+Nayawas|208|16
+Niwawari|29|17
+Niwar|286|18
+Niwari|73|19
+Nivariya|286|20
+Niwarsi|161|21
+Naiwala|638|22
+Niwa|51|23
+Nayawas|439|24
+Naiwala|301|25
+Niwari|88|26
+Niwari Khurd|73|27
+Niwari Kalan|73|27
+Niwari|64|28
+Niwajpur|64|29
+Niwari|216|30
+Niwari|120|31
+Naya Vathoda|479|32
+Naiwala|310|33
+Naiwala|519|34
+Niwara|561|35
+Niwada|513|36
+Niwada Mazra|513|36
+Naiwala|104|37
+Niwas|569|38
+Naiwala|301|39
+Niwaspur|743|40
+Nivli|106|41
+Nayawadi|229|42
+Niwaspur|412|43
+Niwaspur|655|44
+Niwga|121|45
+Niwazpur|470|46
+Niwari|73|47
+Niwari|120|48
+Niwaspur|612|49
+Niwaji ka Pura|131|50
+Niwarkhera|542|51
+Nivari|285|52
+Niwari|62|53
+Niwari|442|54
+Niwa|246|55
+Niwana|626|56
+Niwari|228|57
+Niwari|206|58
+Niwada|223|59
+Niwazipur|330|60
+Niwara|268|61
+Niwahi|73|62
+Niwari|286|63
+Niwari|307|64
+Niwi Kalan|566|65
+Niwai|274|66
+Niwaritola|62|67
+Niwari|62|67
+Niwaich|330|68
+Niwari|88|69
+Niwari|73|70
+Nivalkhodi|302|71
+Niwa|78|72
+Niwi|78|73
+Niwas|622|74
+Niwari|107|75
+Naiwariya|135|76
+Naiwah|20|77
+Niwannagar|154|78
+Niwaz Khera|154|79
+Niwazganj|325|80
+Niwar Mandi|452|81
+Niwan|92|82
+Niawan Kalan|233|83
+Niawan Khurd|233|83
+Niawan|248|84
+Niwar Dandopur|38|85
+Niwarigara Kasraut|319|86
+Niawaj|337|87
+Niwani|97|88
+Niwas|231|89
+Niwas|231|90
+Niawipur|466|91
+Niwans|543|92
+Niwan Dhakala|226|93
+Niwari|97|94
+Niwan|348|95
+Nivadang|362|96
+Niwargaon|142|97
+Niwas|335|98
+Nivane|482|99
+Niwara|335|100
+Niwaratola|335|100
+Nayawara|412|101
+Niwaji Khera|154|102
+Niwa|288|103
+Niwarigura|412|104
+Niwaspur|657|105
+Niwas|274|66
+Niwari|107|106
+Naiwala|104|107
+Niwar|294|108
+Niwar|132|109
+Niawan|700|110
+Nivagam|40|111
+Neyveli|422|112
+Niwalia|59|113
+Niwania|86|114
+Niwania|268|115
+Niwara|346|116
+Niwar Salani|124|117
+Niwal Maula Harak Singh|124|117
+Nayawas|208|118
+Niwaria|322|119
+Niwar Ainthpur|101|120
+Niwar Aunthpur|101|120
+Nivardi|268|61
+Nivani|58|121
+Niwazipur|47|122
+Niwari|62|123
+Niwari Kalan|249|124
+Niwari Khurd|249|124
+Nivli|1|125
+Nivli|18|126
+Naiawan|123|127
+Neivanattam|430|128
+Nivalkolli|356|129
+Neyvasal Tenpadi Akkarai|31|7
+Niwar|398|130
+Neyveli|27|131
+Neyveli|96|132
+Neyvasal|96|133
+Neyveli|96|134
+Neyvasalpatti|96|133
+Neyvilakkunedungulam|436|135
+Neyvayal|83|136
+Neyvanai|719|137
+Neyvanam|486|138
+Neyvasal|433|139
+Neyvasai|433|140
+Neyvasal|723|141
+Neyvattali|96|142
+Neyveli Vadapadi|31|7
+Neyveli Tenpadi|31|7
+Neyvavidudi|31|143
+Neyvasal|70|144

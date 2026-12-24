@@ -1,0 +1,113 @@
+|Kiusam|Koderma|Bali Chowki|Kupwara|Fazilka|Rampur|Hauz Khas|Vivek Vihar|Dadri|Joshimath|Bakani|Darjeeling Pulbazar|Soreng|Gandai|Joura|Khurja|Kubeer|Loha|Barghat|Bamori|Maksoodangarh|Naugarh|Washim|Bhawnathpur|Nagaruntari|Meral Pipra Kalan|Fatehpur|Gunnor|Ghorawal|Bahari|Mahmudabad|Mahasi|Bahraich|Colonelganj|Kaiserganj|Tulsipur|Kadipur|Phulpur|Gola|Basohli|Bhokardan|Chhuikhadan|Bhatgaon|Pukhri|Pandariya|Rayagada|Gudari|Puttasing|Narayanpatana|Bandhugaon|Ramabhadrapuram|Bikramganj|Khujner|Narsinghgarh|Bagidora|Bairia|Gairsain|Rama|Maner|Mainatanr|Pach Deuri|Tamkuhi Raj|Gopalganj|Sikta|Bhiloda|Barun|Nabinagar|Tarhasi|Mangalore|Hindupur|Beltangady|Barhi|Kudligi|Kosigi|Ponnani|Belagavi|Baisa|Patratu|Gomia|Angara|Silli|Kasmar|Chatra|Bhandaria|Garu|Bariyatu|Bandgaon|Nayakote|Telkoi|Pandapara|Raruan|Patana|Daru|Dhanwar|Chakai|Jomlo Mobuk Circle
+Zhumadian|CN||6
+Jomvu|KE||5
+Jhumri Telaiya|594||4
+Jumayra|AE||4
+Jumet|BE||4
+Zouma|CN||4
+Jumilla|ES||4
+Jumunjin|KR||4
+Zomin Shaharchasi|UZ||4
+Juma Shahri|UZ||4
+Jomlo Mobuk Circle|645||3|T
+Zumarraga|PH||3
+Zhumkiri|619|1
+Jhumri|594|2
+Jum Thach|143|3
+Jumegand|641|4
+Jhumianwali|520|5
+Jumkari|53|6
+Zumredpur|508|7
+Jhumil Colony|660|8
+Jhumanpara|563|9
+Juma|287|10
+Jhumki|198|11
+Jhum|272|12
+Jhum|757|13
+Jom|743|14
+Jumla|131|15
+Jumka|294|16
+Jumda|691|17
+Jomegaon|121|18
+Jummatola|62|19
+Jhumka|228|20
+Jhumar|228|21
+Jhumaria|566|22
+Jumada|361|23
+Jhumaritola|458|24
+Jhumri|458|24
+Jhumri|458|25
+Jhumri|458|26
+Jhau Mednipur|245|27
+Jhumta|107|28
+Jhumrihwa|624|29
+Jhumariya|55|30
+Jumlaabad|47|31
+Juman Purwa|336|32
+Jumai Purwa|336|33
+Jhuman Purwa|233|34
+Zumerpur|336|35
+Juman Purwa|336|35
+Jumli Dih|463|36
+Jumli Gurichahi|463|36
+Jumaidpur|38|37
+Jumman|337|38
+Jhumila|231|39
+Jumla|180|40
+Jomal|362|41
+Jumarkona|743|42
+Jhumarpali|755|43
+Jhumka|755|43
+Jumari|288|44
+Jhumar|412|45
+Jumaka|404|46
+Jumarau|404|47
+Jumjum|404|48
+Jummadavalasa|168|49
+Jumaka|168|50
+Jummuvalasa|377|51
+Jhumak|76|52
+Jhumka|86|53
+Jhumka|86|54
+Jhumki|326|55
+Jhumaklaltola|332|56
+Jhumakhet|287|57
+Jhumka|199|58
+Jomgitola|103|59
+Jhumka|105|60
+Jomanah|232|61
+Jumman|360|62
+Jumilia|232|63
+Jhumka|105|64
+Jhumsar|663|65
+Jhumai|338|66
+Jhumanbigha|338|67
+Jhumri|110|68
+Jumadi|276|69
+Jumakulapalle|758|70
+Jumavathi|276|71
+Jhumridih|218|72
+Jummanobanahalli|761|73
+Zumaladinne|162|74
+Jumath Palli|145|75
+Juminhal|317|76
+Jhauamani|94|77
+Jumra|632|78
+Jhumra Pahar|446|79
+Jumartoli|81|80
+Jumla|81|81
+Jumra|446|82
+Jhumratola|589|83
+Jhumri|458|84
+Jhumritoli|398|85
+Jhumelatoli|398|86
+Jomro|52|87
+Jomarpasi|179|88
+Jhumkeiposi|179|89
+Jhumkaposi|179|90
+Jhumkapal|138|91
+Jumai|179|92
+Jhumra|218|93
+Jhumri|235|94
+Jhumarbad|549|95
+Jomlo Mobuk|645|96

@@ -1,0 +1,316 @@
+|Jewar|Pilibhit|Supaul|Kathumar|Parbhani|Raghopur|Allapur|Allahabad|Bariarpur|Dhuri|Bindki|Qalamabad|Budgam|Payal|Un|Toopran|Kannauj|Chakarnagar|Jalaun|Azamgarh|Alot|Dantan II|Dharmasala|Nilokheri|Nihri|Ashla|Ani|Nither|Pachhad|Mulana ST|Kotputli|Kotkasim|Alwar|Haripurdhar|Govindgarh|Bijnor|Najibabad|Bamanwas|Nakur|Tiosa|Kotra|Bhagwanpur|Deoband|Ludhiana East|Khekada|Modinagar|Gautam Budh Nagar|Sikandrabad|Hoshiarpur|Kosli|Dhampur|Khair|Gohad|Gird|Patiala|Mat|Bulandshahr|Khurja|Gabhana|Rupbas|Kiraoli|Kalburgi|Mukhed|Iglas|Etah|Shikohabad|Sirsaganj|Sahawar|Koil|Saifai|Aliganj|Kaimganj|Bhogaon|Kailaras|Mania|Sawayajpur|Farrukhabad|Chhibramau|Sasni|Hathras|Tundla|Kasganj|Bhognipur|Derapur|Jasrana|Khaga|Nizamabad|Porsa|Chakia|Budni|Saidpur|Jakhania|Maunath Bhanjan|Kasimabad|Itarhi|Chandur Railway|Daryapur|Majhiaon|Bandlaguda|Lalitpur|Jawa|Panna|Fatehpur|Kalan|Shahganj|Jaunpur|Sirathu|Aurai|Bhadohi|Lalganj|Kairana|Beri|Jhajjar|Sarojani Nagar|Nagina|Biswan|Bahraich|Mohanlalganj|Nawabganj|Maharajganj|Haidergarh|Tiloi|Kanth|Maihar|Thakurdwara|Musafirkhana|Kanpur|Kaiserganj|Colonelganj|Hasanpur|Kalamnuri|Gunnaur|Tilhar|Dalmau|Rudauli|Pratapgarh|Chandausi|Balrampur|Tulsipur|Sahaswan|Bilsi|Gonda|Utraula|Domariyaganj|Bansi|Bikapur|Patti|Tanda|Jalalpur|Kadipur|Pharenda|Shahoora|Khajni|Soraon|Kunda|Belthara Road|Dinanagar|Mukerian|Rajpur|Segaon|Nainpur|Khadur Sahib|Batala|Shahkot|Dasua|Sandila|Sidhauli|Bemetara|Rup Nagar|Baldwara|Fatehgarh Sahib|Sunni|Moradabad|Rae Bareli|Salon|Ramsanehighat|Therlam|Baniapur|Suar|Koilwar|Nagra|Sikanderpur|Budaun|Kichha|Baheri|Sahebganj|Chakia Pipra|Masaurhi|Karpi|Konch|Pathalgora|Kaluahi|Asthawan|Khanpur|Bachhwara|Nardiganj|Rajauli|Sirdala|Singhia|Ramgarh Chowk|Salkhua|Gwalpara|Misrikh|Amritsar II|Belaganj|Bodh Gaya|Palasi|Jalalgarh|Kahalgaon|Sonepur|Dhanarua|Baisi|Barsoi|Kako|Mahua|Desri|Chandi|Kalyanpur|Bind|Jokihat|Shahjahanpur|Mohammdi|Shahabad|Bilgram|Mitauli|Mandar|Gomia|Tamar I|Silli|Sonahatu|Ichagarh|Murhu|Dobhi|Barachatti|Noamundi|Hat Gamharia|Bishunpur|Bero|Kamdara|Bandgaon|Dhanwar|Dumri|Gande|Athmallik
+Zahedan|IR||6
+Jahanabad|406||5
+Jahrom|IR||5
+Zahirabad|678||4
+Jahazpur|308||4
+Jahangirabad|294||4
+Zehlendorf|DE||4
+Zahle|LB||4
+Zahir Pir|PK||4
+Jahanian Shah|PK||4
+Jahanian|PK||4
+Jahangira|PK||4
+Zahir Peer Mamay Wala|PK||4
+Jahangirpur|563|1|3
+Jahanabad|101|2|3
+Jhahura|371|3|2
+Jahru|345|4
+Jahri|106|5
+Jahangirpur Pirthi|15|6
+Jahangirganj|461|7
+Jahangirabad|348|8
+Jahangira|130|9
+Jahangir|67|10
+Jahanabad|245|11
+Jahom|641|12
+Jahama|584|13
+Jahla|153|14
+Jahangirpur|699|15
+Jahurabad|137|16
+Jahanpur|471|17
+Zahirpura|249|18
+Jahtauli|206|19
+Jahanaganj|337|20
+Jahanabad|80|21
+Jahalda|502|22
+Jahal|579|23
+Jaheri|181|24
+Jahru|143|25
+Jahut|143|26
+Jehlu Patarna|163|27
+Jahli|163|28
+Jahar|51|29
+Jahana|51|29
+Jahangirpur|344|30
+Jahadpura|208|31
+Jahanpuri|345|32
+Jaharkhera|345|33
+Jahrana|51|34
+Jahanpur|345|35
+Jahanabad|301|36
+Jahangirwala|301|37
+Jahangirpur|301|36
+Jahara|64|38
+Jehra|72|39
+Jahangirpur|479|40
+Jehat|23|41
+Jahajgarh|531|42
+Zahirpur|72|43
+Jahangirpur|153|44
+Jahangirpur Dundahera|561|45
+Jahangirpur|237|46
+Jahanabad|563|47
+Zahidpur|294|48
+Jahan Khelan|215|49
+Zahidpur Tapp Kosli|571|50
+Jaharwala|301|51
+Jahangarh|349|52
+Jahara ka Pura|307|53
+Jahangirpur|224|54
+Jahlan|104|55
+Jahangirpur|139|56
+Jehra|294|57
+Zahidpur Khurd|294|58
+Zahidpur Kalan|294|58
+Jahaura|349|59
+Jahanpur|294|58
+Jahannagar|312|60
+Jahanpur|353|61
+Jahpur|229|62
+Jahur|121|63
+Jehrauli|349|64
+Zahidpur|250|65
+Jahangirpur Gelrai|470|66
+Jahangirpur|470|67
+Jahangirpur|612|68
+Jahangirabad|349|69
+Zahirpur|250|65
+Jahanabad|249|70
+Jahannagar|250|71
+Jahangirpur|250|71
+Jahanpur|246|72
+Jahannagar|146|73
+Jahan ka Pura|131|74
+Jehara|440|75
+Jehara ka Pura|440|75
+Jahanpur|220|76
+Jahangirpur|246|77
+Jahanganj|246|77
+Jahangirpur|471|78
+Jahanapur|220|76
+Jahangirabad|250|65
+Jahangirabad|250|71
+Jahru Nagla|602|79
+Jahangirpur|602|80
+Jahangirpur|470|81
+Jahangirpur|612|82
+Jahangirpur|464|83
+Jahli|464|84
+Jahanpur|470|85
+Jahangir Nagar|245|86
+Jahangirpur|337|87
+Zahiruddinpur|337|87
+Jaharpur|131|88
+Jahanabad Birai|470|67
+Jahanpur|566|89
+Jahanpur|63|90
+Jahan Chak|236|91
+Jahanpur|236|91
+Jahin|236|92
+Jahangirabad|466|93
+Zahurabad|236|94
+Jahanpur Siktauna|407|95
+Jahangirpur|479|96
+Jahanpur|479|97
+Jahar Sarai|458|98
+Jahanpur|245|11
+Jahannuma|213|99
+Jahajpur|157|100
+Jahador|78|101
+Jahwar|107|102
+Jahanpur|245|103
+Jahanabad|60|104
+Zahuruddinpur|200|105
+Jahangirpur|200|106
+Jahan|558|107
+Jahangirabad|467|108
+Zahidpur|467|109
+Jahida|135|110
+Jahanpura|699|111
+Jahazgarh|606|112
+Jahangirpur|606|113
+Zahidpur|606|113
+Jahanabad|154|114
+Jahanabad|301|115
+Jahanabad|301|37
+Jahangirabad|301|51
+Jahangirabad|47|116
+Jahan Chak|336|117
+Jahangirpur|154|118
+Jahangirabad|325|119
+Jahangirabad|92|120
+Jahanpur|325|121
+Zahiruddinpur|325|119
+Jahanabad|325|121
+Jahmati Khera|325|121
+Jehta|700|122
+Jahangirpur Jakhpheri|132|123
+Jahala|65|124
+Zahidpur|301|51
+Jahangirpur|132|125
+Jahangirganj|700|122
+Jahdu Purwa|700|126
+Jahangirpur|245|86
+Jahanpur|186|127
+Jahad Purwa|336|128
+Jahangirwan|233|129
+Jehal ki Mandaiyan|562|130
+Jehal|562|130
+Jahra|363|131
+Jahanpur|702|132
+Jahanpur ki Madaiyan|702|132
+Zahur Nagra|60|133
+Jahanpur|60|133
+Jahangirabad|92|134
+Jahangirabad|248|135
+Jahutara|97|136
+Jahangirpur|702|137
+Jahandaria|463|138
+Jahangir Dih|463|138
+Jahandaria|463|139
+Jahangirabad|295|140
+Zahidpur|295|140
+Jahanabad|295|141
+Jahandaria|233|142
+Jahangir|463|143
+Jehda|359|144
+Jhahraon|359|145
+Zahiruddinpur|248|146
+Jahadar|78|101
+Jahanpur|337|87
+Jahaniapur|337|87
+Jehatmandpur|337|110
+Jahanabad|97|147
+Zahidpur|461|148
+Jahangirganj|461|148
+Jahangirpur|461|149
+Jahaniapur|461|149
+Zahuruddinpur|461|149
+Zahuruddinpur|38|150
+Jahangir Patti|200|105
+Jahanpur|236|92
+Zahirpur|337|87
+Jehlipur|465|151
+Zahidbagh|610|152
+Jahangirpur|465|151
+Zahurabad|231|153
+Jahanabad|348|154
+Jahanabad|97|155
+Jahanianpur|466|93
+Zahidpur|332|156
+Jahangirpur|226|157
+Jahnaipur|97|136
+Jahargon|97|136
+Jahangirwa|348|154
+Jahanpur|215|158
+Jahur|532|159
+Jahura|529|160
+Jaharmau|142|161
+Jahangir|524|162
+Zahidpur|226|163
+Jahanian Cheh|193|164
+Jahanian|193|164
+Jahanian Chehl|193|164
+Zahidpur|215|158
+Zahidpur|215|165
+Zahura|215|148
+Zahidpur|220|166
+Jahangirpur|47|167
+Jahirpur|325|119
+Jahazpur|655|168
+Jahangir|75|169
+Jahmat Uparla|143|170
+Jahmat Nichla|143|170
+Jahla|477|171
+Jahndar|53|172
+Jahtoli|562|130
+Zahidpur|132|173
+Jahanpur Kondar|92|174
+Jahanpur|92|175
+Jahanpur|248|135
+Jahangirabad|325|176
+Jahardhanavalasa|377|177
+Jahangirpur|66|178
+Jahangirpur|82|179
+Jahanpur|305|180
+Jahanpur|66|181
+Zahidpur|332|182
+Jahanabad|295|183
+Jahanabad|452|184
+Zahurganj|322|185
+Jahura|128|186
+Jahingara|95|187
+Zahidpur|103|188
+Jahangirpur|639|189
+Jahana|238|190
+Jehra|589|191
+Jahada|152|192
+Jahangirpur|123|193
+Jahangirpur|69|194
+Jahanpur|318|195
+Jahanpur|119|196
+Jehal Bigha|119|197
+Jehal Bigha|119|198
+Jahangirpur|69|199
+Jahana|416|200
+Jahangir Chakla|71|201
+Jahlari|372|202
+Jahanpur|47|203
+Jahangir|342|204
+Zahir Bigha|238|205
+Jahana|238|205
+Jahan Bigha|238|206
+Jahanpur|373|207
+Jahangirpur|94|208
+Jahanatikar|314|209
+Jahangirpur|66|210
+Jahanpur|103|211
+Jahanpur|94|212
+Zaharpur|411|213
+Jahri Bigha|406|214
+Jahangirpur Salkhani|15|215
+Jahangirpur Sham|15|216
+Jehli Chak|123|217
+Jhahuri|69|218
+Jahana|123|219
+Jahanpur|373|220
+Jahanpur|60|221
+Zahur Purwa|175|222
+Jahda|220|223
+Jahangirpur|220|224
+Jehdipur|220|224
+Jahannagar|175|225
+Jaher|81|226
+Jaharlong|446|227
+Jahirtikar|81|228
+Jahiratoli|81|229
+Jahirdih|81|230
+Jahadih|81|228
+Jahiridih|455|231
+Jaherbera|618|232
+Jehaldih|238|233
+Jahangira|238|234
+Jaharbera|52|235
+Jahirpi|52|236
+Jahirpara|410|103
+Jahup|447|237
+Jehangutwa|447|237
+Jehan|447|237
+Jahanbabaj|81|238
+Jahantoli|447|239
+Jahirdih|52|240
+Jahanadih|235|241
+Jahusbera|235|242
+Jahanabad|235|243
+Jahnimunda|553|244

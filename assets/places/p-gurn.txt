@@ -1,0 +1,189 @@
+|Sheopur|Rani|Gurandi|Gurrampode|Jhadol|Narpatganj|Payal|Larnoo|Nagrota|Behat|Un|Komuravelli|Dataganj|Kannauj|Chakarnagar|Jalaun|Chhatarpur|Jalpaiguri|Taoru|Thunag|Mansa|Hansi|Baraut|Pipariya|Tamia|Badgaon|Kareda|Dhanaulti|Gabhana|Devadurga|Chincholi|Majholi|Yadgir|Dharoor|Jilled Chowdergudem|Chhibramau|Nakrekal|Kasganj|Maddirala|Orai|Buxwaha|Athner|Bhabua|Kargahar|Obra|Bhalki|Tyonda|Indi|Narsimhapur|Patti|Purwa|Lalganj|Maharajganj|Kaiserganj|Colonelganj|Darhal|Sahaswan|Koteranka|Syalde|Gambhiraopet|Arnia|Harraiya|Jalalpur|Jakhania|Nichlaul|Ghanghata|Bhamragad|Anantnag East|Ramban|Chhatroo|Mughalmaidan|Niwas|Samba|Dharkalan|Nurpur|Baglan|Sawer|Ajnala|Churah|Bhattiyat|Sihunta|Masuda|Baijnath|Dadasiba|Khundian|Sundarnagar|Dehar|SAS Nagar Mohali|Chaupal|Mawana|Bargarh|Gaisilet|Salon|Pottangi|Golugonda|Sattenapalle|Narsipatnam|Rolugunta|Chilakaluripet H O Purushotha Patnam|Paderu|Vissannapet|Gunupur|Pachipenta|Jiyyammavalasa|Seethampeta|Bhamini|Kothuru|Anakapalle|Pendurthi|Yeddana Pudi|Inkollu|Buttayagudem|Motu|Paliganj|Pali|Almora|Marhaura|Bihta|Bijaipur|Bageshwar|Kuchaikote|Dhari|Ramgarhwa|Mashrakh|Sindkhede|Sikanderpur|Masaurhi|Nabinagar|Atarra|Kundgol|Bukkapatnam|Nelamangala|Kalyanpur|Hiriyur|Nawada|Sulya|Andhratharhi|Kodumur|Peddapalli|Athmakur|Deo|Kochadhamin|Boarijor|Haveli|Ratua I|Chanchal II|Pakuria|Kako|Daniawan|Chennur|Nallacheruvu|Tanakal|Chintamani|Chowdepalle|Chandra Sekhara Puram|Ichagarh|Chatra|Pakar Tanr|Adityapur Gamharia|Champua|Dhanwar|Supaul|Deori|Gidhaur|Chakai|Debagarh|Khajuripada
+Guarenas|VE||5
+Gorantla|758||4
+Gaurnadi|BD||4
+Gorna Oryahovitsa|BG||4
+Guaranta do Norte|BR||4
+Guaranda|EC||4
+Gornji Milanovac|RS||4
+Gorno-Altaysk|RU||4
+Gurnee|US||4
+Guaranesia|BR||3
+Guerande|FR||3
+Gornyak|RU||3
+Gurnavda|421|1
+Gura Andla|109|2
+Gurandi|526|3
+Gurampod|122|4
+Gorana|23|5
+Ghurna|373|6
+Ghurani|153|7
+Gaoran|340|8
+Gorni|202|9
+Ghurani Khurd|153|7
+Guramb|72|10
+Gurana|699|11
+Gurannapet|677|12
+Gurhana|295|13
+Gauran Purwa|471|14
+Goranpura|249|15
+Gurha Niamatpur|206|16
+Ghuran ka Purwa|286|17
+Gourangabazar|203|18
+Gurnawat|626|19
+Gurnal|143|20
+Ghurangna|517|21
+Gurana|217|22
+Gurana|561|23
+Ghurnar|216|24
+Gurniehhatri|285|25
+Gurnawda|421|1
+Goran|23|26
+Gorana|308|27
+Ghorna|780
+Goran|33|28
+Gorna|349|29
+Gorampet|91|30
+Gurampalli|229|31
+Gaura Nengai|210|32
+Goranur|496|33
+Gurrampalli|686|34
+Gurampalli|376|35
+Gore Nawada|471|36
+Gorankalpalli|122|37
+Ghuranpur Bara|612|38
+Ghuranpur Chhota|612|38
+Goranta|675|39
+Goran|206|40
+Goranand|286|41
+Ghoranga|315|42
+Gorhan|544|43
+Ghuranpur|76|44
+Guraniya|624|45
+Gurnal|303|46
+Gornrkheri Mar|12|47
+Gornal|302|48
+Gurna|120|49
+Gaura Mafi|97|50
+Gauran Khera|20|51
+Gauran Khera|92|52
+Gauran Purwa|92|53
+Ghuranpur|336|54
+Gurnia|336|54
+Ghauran Purwa|233|55
+Gurnu|87|56
+Ghuranpur|295|57
+Gornun|87|58
+Gurana|346|59
+Gorantial|679|60
+Gauren Chak|202|61
+Ghuranpur|319|62
+Guraen|461|63
+Gaura Namzad|236|64
+Ghornor|465|65
+Ghurang|634|66
+Gornur|366|67
+Gauran|340|68
+Goranda|613|69
+Goren|585|70
+Gurnihund|585|71
+Ghurner|142|72
+Gurantror|780
+Goran|597|73
+Gurnui|523|74
+Ghurnu|188|75
+Gorane|482|76
+Guran|211|77
+Gore Nangal|342|78
+Ghurni|288|79
+Gurnal|288|80
+Gorna|288|81
+Gorana|351|82
+Ghornala|188|83
+Gurnoar|188|84
+Gurnawara|188|85
+Goran|143|86
+Ghorna|143|87
+Gorana|521|88
+Gorna|53|89
+Guranb|136|90
+Goranmundatikra|534|91
+Gaurenmunda|534|92
+Ghuranpur|92|93
+Goranvalasa|168|94
+Gaurammapeta|735|95
+Gorantla|752|96
+Gurammapeta|735|97
+Gurandorapalem|735|97
+Gurampeta|735|98
+Gorantipalem|752|99
+Gurrampanaku|734|100
+Gauramapalem|750|101
+Goranda|404|102
+Gaurangavalasa|753|103
+Gaurammapeta|753|104
+Gurandi|753|105
+Gurandi|753|106
+Gurandi|40|107
+Gurannapalem|735|108
+Gurampalem|11|109
+Gorantlavaripalem|738|110
+Gorantlavaripalem|738|111
+Gurrampeta|178
+Gourampeta|741|112
+Gurnagudem|403|113
+Ghurna Bigha|103|114
+Gurha Narkha|109|115
+Gurna|346|116
+Ghurna|66|117
+Gorhna|103|118
+Ghuran Chhapra|232|119
+Gurana|450|120
+Ghurna Patti|232|121
+Gurna|124|122
+Gurhanwa|95|123
+Gorhna|66|124
+Gorana|262|125
+Gaurania|332|126
+Gorhna|103|127
+Ghuranand|338|128
+Gur Rampur|330|129
+Guranhalli|264|130
+Gorantlapalle|758|131
+Goranbeli|329|132
+Ghornagar|69|133
+Gaurangahatti|283|134
+Gurambhatola|119|135
+Gorangundi|276|136
+Gaur Andhra|152|137
+Gorantla|162|138
+Gurampalli|680|139
+Gurrampahad|693|140
+Ghorandi|338|141
+Ghurna|414|142
+Gorantia|396|143
+Gurndwara|611|144
+Gurantola|144|145
+Gaurhanda|144|146
+Ghurni|457|147
+Ghuran Bigha|406|148
+Ghoranpura|103|149
+Gurrampadu|278|150
+Gorantlavaripalle|758|151
+Gurrambayalu|758|152
+Gurrampalli|491|153
+Gornikunta|281|154
+Gorantlapalle|98|155
+Gaurang Kocha|455|156
+Ghurnadih|589|157
+Gurandabera|395|158
+Gaurangdih|455|159
+Gurnia|179|160
+Gorhan|235|161
+Ghuran|371|162
+Ghoranji|235|163
+Goranga|549|164
+Ghurnawa|549|165
+Gurandikhol|599|166
+Gouranali|599|166
+Gurandi|402|167

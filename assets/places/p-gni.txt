@@ -1,0 +1,148 @@
+|Bhagwah|Sakri|Gadivemula|Naugaon|Ganai Gangoli|Bk Pora|Akhnoor|Kalakote|Bangalore (North)|Banda|Bilgram|Sanganer|Badgaon Dhasan|Bailahongal|Pallu|Chachyot|Bagachnogi|Ateli|Theog|Kotkhai|Narag|Junga|Kotakpura|Gogunda|Jaitu|Joshimath|Khairagarh|Nabha|Barpali|Sonakhan|Durg|Patan|Nawagarh|Bemetara|Kaimganj|Isagarh|Atrauli|Gurrampode|Khaga|Rajakhera|Lalganj|Dhurki|Peddakothapally|Sindhagi|Raniganj|Sarai|Singrauli Nagar|Tarabganj|Colonelganj|Sidhauli|Syalde|Amethi|Harraiya|Bhiti|Tanda|Nizamabad|Anantnag|Sagri|Soraon|Rudrapur|Pahalgam|Padrauna|Ghazipur|Mohammadabad|Kishtwar|Rithi|Murwara Or Katni|Dachhan|Mahanpur|Kapurthala|Chamba|Simariya|Kharora|Baroh|Jogindarnagar|Shimla Rural|Rajim|Komna|Nerwa|Siddhapura|Agar|Saraipali|Gaisilet|Binika|Mahasi|Chintalapudi|Prathipadu|Nandapur|Kothavalasa|Lakkavarapukota|Sult|Chaukhutiya|Dhanpur|Pach Deuri|Karpi|Sagar|Sonduru|Hiriyur|Kanekal|Babubarhi|Hassan|Mysuru|Mandya|Tirumakudalu Narasipura|Tarapur|Chakarnagar|Ballari|Terhagachh|Gopalpur|Sakra|Sahdai Buzurg|Hilsa|Khusrupur|Patepur|Kunigal|Malavalli|Kollegal|Denkanikottai|Malur|Dharmapuri|Palakkodu|Nallampalli|Konakanamitla|Pakala|Chittamur|Chandwa|Kamdara|Turumunga|Gania|Chakai|Giridih
+Ganning|CN||4
+Gan Yavne|IL||4
+Ganei Tikva|IL||4
+Gniezno|PL||4
+Ganai Gangoli|100||3|T
+Ganye|NG||3
+Ganika|581|1
+Ganiari|299|2
+Gani|748|3
+Ganei|424|4
+Ganai|100|5
+Ganyipur|584|6
+Ghanial|202|7
+Ganira|87|8
+Ganigarpet|328|9
+Ganiari|73|10
+Ganni Purwa|220|11
+Ganiatpura|208|12
+Ganiyari|29|13
+Ganikoppa|317|14
+Ghaniyasar|460|15
+Ganiyari Kalan|779
+Ghanaishi|143|16
+Ghanias|143|17
+Ghaniyar|148|18
+Ganiyobi|53|19
+Gani|53|20
+Ganiyar|51|21
+Gania|53|22
+Ghanyewala|247|23
+Gani ka Gurha|23|24
+Ghania|247|25
+Ghanialing|287|26
+Ganai Spring|287|26
+Ghanikhuta|743|27
+Ghaniewal|104|28
+Ganiari|392|29
+Ganiari|652|30
+Ganiari|257|31
+Ganiari|257|32
+Gania|655|33
+Ghanidih Kalan|655|34
+Ghanidih Khurd|655|34
+Ganyari|210|32
+Ghanipur|246|35
+Ganiyari|542|36
+Ganiawali|349|37
+Ganipalli|122|38
+Ghenai|245|39
+Ganhaidi|440|40
+Ghanipur|337|41
+Ganiyari Khurd|458|42
+Ganiagul|681|43
+Ganihar|302|44
+Ganai Dih|97|45
+Gannai|622|46
+Ganiyari|622|47
+Ghanai Patti|233|48
+Gani Purwa|233|49
+Ghanipur|47|50
+Ghaniyal|346|51
+Ghanipur|700|52
+Ghanipur|319|53
+Ghanipur|461|54
+Ghanipur|461|55
+Ghani Khurd|337|56
+Ganaipur|340|57
+Ghani Chak|337|58
+Ganipur|348|59
+Ganiari|269|60
+Ganaigund|340|61
+Ghanaia|360|62
+Ganinath|360|62
+Ghani Chak|236|63
+Ghani Chak|236|64
+Ganyiwar|585|65
+Ghaniyan|543|66
+Ganyari|543|67
+Ganainund|585|68
+Ganyaru|180|69
+Ghanyeke|185|70
+Ghani Chil|288|71
+Ganyari|107|72
+Ganiari|89|73
+Ganiaru|188|74
+Ganain|143|75
+Ganiog|53|76
+Ganiyari|656|77
+Ganiari|525|78
+Gania|525|78
+Gani|53|79
+Ganikop|18|80
+Ghanikheri|669|81
+Ganiaripali|417|82
+Ganiapali|534|83
+Gania|635|84
+Ganiapur|336|85
+Ganijirla|741|86
+Ganikepudi|227|87
+Ganivalasa|168|88
+Ganisettipalem|377|89
+Ganivada|377|90
+Ghaniyal|346|91
+Ganai|346|92
+Ganiari Para|409|93
+Ghani|232|94
+Ganiari|639|95
+Genaishakuni|58|96
+Genitikatta|316|97
+Gannaikanahalli|283|98
+Ganigera|341|99
+Ganipatti|152|100
+Ganigarakoppal|219|101
+Ganigarahosahalli|219|101
+Ganigahundi|127|102
+Ganigarahundi|127|102
+Ganiga|140|103
+Ganigana Koppal|127|104
+Ganaili|130|105
+Ganiawar|249|106
+Ganikehalu|316|107
+Ghani Phulsara|414|108
+Ganidastola|314|109
+Ganiari|128|110
+Ganiari|15|111
+Ganipur|123|112
+Ghani Chak|103|113
+Ghanipur Bejha|128|110
+Ghanipur|15|114
+Ghanipur|220|11
+Ganigamastipalya|24|115
+Ganigapura|140|116
+Ganiyamangal|493|117
+Ganigarahalli|487|118
+Ganiganhalli|170|119
+Ganigarahalli|265|120
+Ganigarahalli|265|121
+Ganigarahalli|265|122
+Ganimenapadu|98|123
+Ganigapenta|759|124
+Ganigidibba|759|125
+Ganiari|398|126
+Ganiatoli|447|127
+Ganiabarai|179|128
+Gania|555|129
+Ganaiya|549|130
+Ganiandih|235|131

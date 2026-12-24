@@ -1,0 +1,76 @@
+|Danta|Lathi|Vallabhipur|Kangan|Haveli|Beerwah|Budgam|Langate|Kupwara|Bhalwal|Uri|Vikas Nagar|Kishni|Banjar|Pamgarh|Bandipora|Kralpora|Nirmand|Nankhari|Samudrapur|Palakurthy|Bhognipur|Buxwaha|Palera|Sadar|Chakia|Ambejogai|Kaiserganj|Aundha Nagnath|Kalamnuri|Balrampur|Charar E Shrief|Ghanghata|Campierganj|Banihal|Anantnag East|Doda|Ramkote|Lohai Malhar|Baba Bakala|Kasdol|Churah|Chamba|Haripur|Pathariya|Baroh|Majheen|Kapadvanj|Udainagar|Bagidora|Mandal|Pati|Pratappur|Mudigere|Kadur|Heggadadevanakote|Ormanjhi|Shaligram Ram Narayanpur Hunterganj|Manora|Barwadih|Bishunpur|Ghaghra|Ichagarh|Fategarh|Markacho|Bengabad|Pirtanr|Baudh Sadar
+Dardoq|UZ||4
+Dareda|TZ||3
+Dhareda|331|1
+Derdi Janbai|343|2
+Dared|309|3
+Dardawar|640|4
+Dardawudur|640|4
+Dara Dullian|611|5
+Dardawain|584|6
+Dardpur|584|7
+Dardpura|641|8
+Dardapur|641|9
+Dhar Dharochan|202|10
+Dardkot|324|11
+Dharda|569|12
+Dera Dungar|146|13
+Dhardi|163|14
+Dhardei|408|15
+Dardapur|583|16
+Dardapur|641|17
+Dard Hare|641|17
+Dardmuhri|641|9
+Dard Sun|641|17
+Dard Baihk|641|9
+Darad|163|18
+Dhar Doghri|53|19
+Derada|9|20
+Dardepalli|688|21
+Dardi|464|22
+Dardonia|286|23
+Dardora|29|24
+Dharadhar|13|25
+Dharde|566|26
+Daradwadi|297|27
+Dardarupur|336|28
+Dhardhawanda|363|29
+Dhardhawanda|363|30
+Dardahwa|463|31
+Dardapur|584|32
+Dardwar|634|33
+Darhadih|231|34
+Dardohi|613|35
+Dardapur|340|36
+Drad|581|37
+Dhardal|180|38
+Dredi|180|39
+Dhardeo|342|40
+Deradih|652|41
+Dar Adwar|288|42
+Dareda|288|43
+Dhar Dhangar|188|44
+Dhardehi|657|45
+Darad|188|46
+Darad|188|47
+Derdi Paori|176|48
+Dhardi|268|49
+Dardapara|326|50
+Dhera Devpura|308|51
+Dardaoli|451|52
+Dhardharitoli|589|53
+Daradvalli|284|54
+Daradahalli|284|55
+Dardahalli|127|56
+Dardag|81|57
+Dhardhara|589|58
+Dhardharia|454|59
+Dhardhariatoli|398|60
+Dardag|447|61
+Dardag|447|62
+Darda|455|63
+Darada|555|64
+Dardahi|594|65
+Daradmara|235|66
+Daradmara|235|67
+Dardiringa|556|68

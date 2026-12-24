@@ -1,0 +1,69 @@
+|Derapur|Basoda|Gyanpur|Lalganj|Dhaurahara|Mahmudabad|Bahraich|Sadar|Ramsanehighat|Haidergarh|Maharajganj|Tiloi|Musafirkhana|Baldirai|Kaiserganj|Colonelganj|Payagpur|Rae Bareli|Amethi|Balrampur|Ikauna|Gonda|Milkipur|Sohawal|Bikapur|Faizabad|Sultanpur|Bhiti|Akbarpur|Jaisinghpur|Patti|Khajni|Nizamabad|Kunda|Lakhimpur|Sidhauli|Fatehpur|Mahasi|Ramnagar|Bilgram|Pollachi|Kangeyam|Karur|Aravakurichi
+Purba Champaran|95||4|D|पूर्वी चंपारण
+Purbi Singhbhum|445||4|D|पूर्वी सिंघभूम
+Purwa Ikrampur|464|1
+Purwa Isrika|464|1
+Purwai|12|2
+Purwaichak|12|2
+Pura Vishwanath|467|3
+Purwa Ichhan|92|4
+Purwa Imrat|92|4
+Purwa Ichhan|175|5
+Purwa Imam Khan|175|5
+Purwa Isri|175|5
+Purwa Idgah|47|6
+Purwa Yar Muhammad|336|7
+Purwa Aima|154|8
+Purwa Itwan|325|9
+Purwa Indai|325|10
+Purwa Indar|92|11
+Purwa Aigar Singh|325|10
+Purwa Yadgar Husain|325|10
+Purwa Intia|325|9
+Purwa Aigar|325|10
+Pura Vindhia Parashad|700|12
+Pura Waiha|700|13
+Purwa Yarali|38|14
+Purwa Ihlad|700|13
+Purwa Indar|38|14
+Purwa Indar Pal Singh|336|15
+Purwa Isri Pande|233|16
+Pura Wiran|336|17
+Pura Waishan|92|18
+Purwa Aincha|700|19
+Purwa Imla|700|19
+Purwa Isharbali|463|20
+Purwa Indar Shukul|358|21
+Purwa Isri|233|22
+Purwa Ismail|233|22
+Purwa Inayat Khan|233|22
+Purwa Igli|248|23
+Purwa Inchha|248|24
+Purwa Ihata|248|23
+Purwa Ishri|248|25
+Purwa Isri Parshad|248|24
+Purwa Ikali|248|26
+Purwa Indar|248|24
+Purwa Isri|248|26
+Purwa Inchha|38|27
+Purwa Ishri|38|27
+Purwa Ishri|461|28
+Purwa Indar|461|29
+Purwa Ishri|38|30
+Purwa Inauna|461|28
+Purwa Indarpal|97|31
+Purwa Ishardin|231|32
+Purwa Ishar|231|32
+Purwa Yar Muhammad|337|33
+Pure Vishwanathsingh|97|34
+Purwa Imami|175|35
+Purwa Yasian|47|36
+Purwa Imlia|325|37
+Purwa Aindal|325|37
+Purwa Ishri Singh|336|38
+Purwa Indarman|325|39
+Purwa Indar Singh|220|40
+Poravipalaiyam|279|41
+Puraviyakkavundanvalasu|629|42
+Poravipalaiyam|490|43
+Puravipalaiyam|490|44

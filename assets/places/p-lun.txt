@@ -1,0 +1,642 @@
+|Khanapur|Khandala|Chhindwara|Longding HQ|Jayal|Wankaner|Lunkaransar|Belaghar|Luni|Mundra|Sangau|Santirbazar|Rongli|Lungsen|Wokha Sadar|Champhai|Serchhip|Ongpangkong|Bagasara|Diphu|Reiek|West Bunghmun|Lundra|Kanod|Bali|Jaisalmer|Pokaran|Bhuj|Zemithang Circle|Shrigonda|Rahta|Haveli|Baramati|Nandgaon Khandeshwar|Vaijapur|Ashti|Deglur|Indapur|Khalsi|Nungba|Haflong|Limeking Circle|Donka|Angjangyang|Chingai|Bhokardan|Bameng ADC|Sanku|Bani|Ratangarh|Bandipora|Kalakote|Mandi|Alibag|Malsisar|Malthon|Bhogaon|Saifai|Jalaun|Tahrauli|Pallu|Taranagar|Bhanipura|N Thingdawl|Tamenglong North|Ukhrul|Hunta|Korpana|Arni|Nazira|Koteranka|Kralpora|Kupwara|Handwara|Kumarsain|Ani|Gidderbaha|Chaupal|Solan|Pachhad|Pavta|Niwai|Khandar|Nakur|Karauli|Ghoda Dongri|Parasia|Warud|Pandhurna|Kalameshwar|Dharamkot|Zira|Badoda|Rashmi|Reodar|Joshimath|Meerut|Namchi|Gorubathan|Joura|Partur|Majalgaon|Pathri|Vasmath|Loha|Yavatmal|Wardha|Deoli|Babulgaon|Samudrapur|Warora|Munipally|Karhal|Patiyali|Lakhnadon|Seoni|Seoni Nagar|Chand|Kamptee|Nagpur Rural|Kurai|Kailaras|Ghatigaon|Hardoi|Kalpi|Tirwa|Naraini|Khirkiya|Machhlishahr|Burhanpur Nagar|Saidpur|Sadar|Mugalsarai|Malkapur|Nandura|Amravati|Karanja|Bhainsdehi|Chikhaldara|Ner|Murtijapur|Darwha|Digras|Obra|Bhiwapur|Pauni|Sindewahi|Parli|Kinwat|Risod|Churhat|Ralegaon|Patti|Chaurai|Kunda|Mirzapur|Koraon|Baraut|Sarojani Nagar|Bighapur|Purwa|Lalganj|Laharpur|Mahmudabad|Bahraich|Mahasi|Ikauna|Kaiserganj|Payagpur|Bhinga|Colonelganj|Gonda|Adhaura|Maharajganj|Haidergarh|Tirora|Rae Bareli|Bhadravati|Thakurdwara|Gauriganj|Sultanpur|Nandurbar|Fatehpur|Sirauli Gauspur|Pusad|Tarabganj|Amethi|Pratapgarh|Surankote|Khansahib|Balrampur|Utraula|Mankapur|Domariyaganj|Hermain|Lambhua|Harraiya|Kadipur|Shahganj|Jalalpur|Tanda|Phulpur|Rudhauli|Basti|Allapur|Ghanghata|Maunath Bhanjan|Burhanpur|Martinganj|Sahjanwa|Khajni|Azamgarh|Gorakhpur|Sagri|Gola|Deoria|Rudrapur|Gool|Banihal|Udhampur|Panchari|Kasya|Barhaj|Kishtwar|Bhaderwah|Dindori|Marwah|Drabshalla|Majalta|Bara|Kukshi|Barwani|Nurpur|Bhattiyat|Shirpur|Malegaon|Chalisgaon|Niphad|Hatod|Sanawad|Khargone|Bhadgaon|Khuldabad|Sillod|Palanpur|Balod|Ajnala|Shahade|Khairlanji|Batala|Sojat|Dhule|Nandgaon|Amalner|Chopda|Parola|Kannad|Banga|Churah|Pukhri|Saho|Chamba|Dharwala|Sihunta|Bharmour|Holi|Pushparajgarh|Dharmsala|Nawabganj|Palampur|Tira Sujanpur|Jogindarnagar|Dharmpur|Padhar|Bhadrota|Bilaspur Sadar|Fatehgarh Sahib|Jaipur|Sanganer|Sunni|Bagbahra|Kushalgarh|Susner|Tarana|Siana|Shajapur|Bargarh Sadar|Nanpara|Mihinpurwa Motipur|Ananthagiri|Ambadala|Andirakanch|Bandhugaon|Seskhal|Chintapalle|Nandapur|Koraput|Similiguda|Mentada|Ranastalam|Barwaha|Punasa|Tharali|Kaladhungi|Chhota Udaipur|Mavli|Beawar|Amber|Budaun|Sakri|Bisalpur|Dumaria|Pratappur|Sirpur T|Manjakote|Sirdala|Katkamsandi|Ichak|Roh|Sawali|Gogri|Tarapur|Konch|Maheshpur|Jalgaon|Jamner|Bodvad|Shahabad|Bilgram|Nuagaon|Odagaon|Karra|Tamar I|Rania|Gudri|Bandgaon|Erki Tamar II|Sonua|Dumri|Latehar|Peshrar|Bishunpur|Raidih|Balumath|Bharno|Chanho|Simdega|Basia|Kamdara|Kolebira|Kuchai|Kumardungi|Lahunipara|Mahulapada|Bamebari|Turumunga|Fategarh|Pirtanr|Mahulpalli|Kisinda|Phulabani|Athmallik|Puruna Katak|Khajuripada|Harbhanga|Lhungtin|Longmatra|Longkhim|Longshen|Longo Circle|Longchem
+Luanda|AO||7
+Lu'an|CN||7
+Longyan|CN||7
+London|GB||7
+Leon de los Aldama|MX||7
+Loni|237||6||लोनी
+Londrina|BR||6
+London|CA||6
+Luancheng|CN||6
+Longshan|CN||6
+Long Beach|US||6
+Long Bien|VN||6
+Luena|AO||5
+Longueuil|CA||5
+Longshui|CN||5
+Longgang|CN||5
+Longjing|CN||5
+Longjiang|CN||5
+Longfeng|CN||5
+Longling County|CN||5
+Leon|ES||5
+Leon|NI||5
+Long Xuyen|VN||5
+Long Khanh|VN||5
+Luanshya|ZM||5
+Lunglei|375||4||लुंग्लेइ
+Lunavada|662||4
+Lonavla|484||4
+Lonar|293||4||लोणार
+Laungowal|67||4
+Longowal|67||4
+Longleng|605||4
+Longonjo|AO||4
+La Union|AR||4
+Launceston|AU||4
+Loanda|BR||4
+Luninyets|BY||4
+Loandjili|CG||4
+Luenoufla|CI||4
+Longavi|CL||4
+Loncoche|CL||4
+La Union|CL||4
+Longshan|CN||4
+Luntai|CN||4
+Longxing|CN||4
+Longtan|CN||4
+Longtan|CN||4
+Longshi|CN||4
+Longshan|CN||4
+Longquan|CN||4
+Longhua|CN||4
+Longgang|CN||4
+Longju|CN||4
+Longgu|CN||4
+Longgang|CN||4
+Longfeng|CN||4
+Longchi|CN||4
+Longcheng|CN||4
+Longxing|CN||4
+Longsheng|CN||4
+Longsha|CN||4
+Longhe|CN||4
+Longqiao|CN||4
+Longhe|CN||4
+Longfeng|CN||4
+Longfeng|CN||4
+Longxing|CN||4
+Longnan|CN||4
+Longchi|CN||4
+Lhuenzhub|CN||4
+La Union|CO||4
+La Union|CO||4
+Luenen|DE||4
+Lueneburg|DE||4
+Leonberg|DE||4
+Luneville|FR||4
+Lunel|FR||4
+Lons-le-Saunier|FR||4
+Longjumeau|FR||4
+Laon|FR||4
+Longton|GB||4
+Long Eaton|GB||4
+Londonderry County Borough|GB||4
+Luanda|GW||4
+Luang Prabang|LA||4
+Loma Bonita|MX||4
+Lundu|MY||4
+Loon op Zand|NL||4
+La Union|PE||4
+Lumbang|PH||4
+Leonovo|RU||4
+Lund|SE||4
+Lunsar|SL||4
+La Union|SV||4
+Lumberton|US||4
+Longview|US||4
+Lombard|US||4
+Long Branch|US||4
+Long Beach|US||4
+Long Island City|US||4
+Lompoc|US||4
+Longmont|US||4
+Longview|US||4
+Longfellow Community|US||4
+Long Thanh|VN||4
+Long My|VN||4
+Luong Bang|VN||4
+Lundazi|ZM||4
+Londa|317|1|3
+Lonand|483|2|3
+Loniya|285|3|3
+Longtharai Valley|600||3|T
+Luni|194||3|T
+Laundi|286||3|T
+Longmai|712||3|T
+Longo Circle|28||3|T
+Longding HQ|706||3|T
+Lumbala|AO||3
+Londuimbali|AO||3
+Longmen|CN||3
+Longlin|CN||3
+Long'e|CN||3
+Longchang|CN||3
+Longjing|CN||3
+Longxi|CN||3
+Longkong|CN||3
+Longshe|CN||3
+La Union|CO||3
+Louny|CZ||3
+La Union|ES||3
+Longfield|GB||3
+Longsight|GB||3
+Lee On|HK||3
+Lumphat|KH||3
+Lunas|MY||3
+Laoang|PH||3
+Loma Plata|PY||3
+Long Beach|US||3
+Longmeadow|US||3
+Long Dien|VN||3
+Longding|706|4|2
+Lunsara|125|5
+Lunsar|664|6
+Lunkaransar|300|7
+Lunkagar|402|8
+Luni Junction|194|9
+Luni|191|10
+Lungtian|576|11
+Lungthung|41|12
+Lungthu|751|13
+Lungsen|375|14
+Lungsachung|3|15
+Lungphunlian|574|16
+Lungpho|536|17
+Lungkam|134|18
+Lungiya|343|19
+Lungding|183|20
+Lungdar|474|21
+Lungchem|375|22
+Lundra|34|23
+Lunda|23|24
+Lunawa|109|25
+Lunar|207|26
+Luna|207|27
+Luna|191|28
+Lumpo|636|29
+Loni Venkanath|364|30
+Loni Khurd|364|31
+Loni Kand|484|32
+Loni Kalbhor|484|32
+Loni Budrukh|364|31
+Loni Bapkar|484|33
+Loni|479|34
+Loni|480|35
+Loni|364|31
+Loni|297|36
+Loni|121|37
+Loni|484|38
+Longzaling|160|39
+Longsa|134|18
+Longpi|712|40
+Longku|114|41
+Longkamgaon|183|20
+Longju|19|42
+Long-e-tilun|648|43
+Longching|133|44
+Longbi Hirei|541|45
+Longaon|362|46
+Londa|254|47
+Lomba|617|48
+Loang|180|49
+Lunchh|280|50
+Lund Solban|583|51
+Lundial Gala|87|52
+Lunwali|611|53
+Longhar|369|54
+Luna|196|55
+Longar|73|56
+Laundpur|146|57
+Laungpur|249|58
+Launa|206|59
+Lonri|197|60
+Lundait|207|27
+Lunasar|460|61
+Lunas|280|62
+Lunasar|280|63
+Longpai|648|43
+Lung Chhuan|498|64
+Long|538|65
+Lungithang|3|15
+Lunghan|541|66
+Longting|133|67
+Loni|587|68
+Lunawas Khara|194|9
+Lonbehela|1|69
+Lonpuria|56|70
+Lunjhei|87|71
+Lun Hare|641|72
+Lundibal|641|73
+Lundibal Forest|641|74
+Luan|53|75
+Lunalot|163|76
+Lundewala|478|77
+Laona|53|78
+Lon|45|79
+Lunian|51|80
+Lunaji ki Dhani|208|81
+Luna ka Bas|196|55
+Lunera|26|82
+Lundhari|64|83
+Lundhi|72|84
+Lundha|72|84
+Laungatouta|441|85
+Loniya|315|86
+Loni Kalan|285|87
+Loni|479|88
+Lonadei|285|89
+Lonhara|481|90
+Laungewind|518|91
+Laungo Dewa|244|92
+Laund|421|93
+Lunkri|282|94
+Lunol|50|95
+Loani|287|96
+Londapur|136|97
+Lungchauk|42|98
+Lungsel|703|99
+Longat ka Pura|131|100
+Loni Khurd|362|101
+Longaon|297|102
+Loni Buzurg|106|103
+Lon Buzurg|363|104
+Londhe Sangwi|121|105
+Loni|1|106
+Lonsavli|9|107
+Loni|9|108
+Loni|1|109
+Lonar|9|110
+Longadga|587|111
+Loni Kala|678|112
+Laungpur|146|113
+Laungpur|612|114
+Londa|62|115
+Lungsa|62|116
+Loniya|62|117
+Lundaia|612|114
+Loni Kalan|285|118
+Loni Khurd|285|118
+Loni Barra|285|118
+Lonitola|285|118
+Lonkhari|481|119
+Lonara|481|120
+Londajhir|62|121
+Launru ka Pura|131|122
+Londupura|224|123
+Lonar|220|124
+Lona|206|125
+Lunjipur|471|126
+Lonhara|330|127
+Loni|535|128
+Lonh|200|129
+Loni|533|130
+Lundipur|236|131
+Lunewatpura|13|132
+Launda|566|133
+Lonwadi|293|134
+Lonepur|236|131
+Lonwari|293|135
+Lontek|479|136
+Loni Arab|361|137
+Londu|315|138
+Lonajhiri|479|139
+Loni|1|140
+Lonsana|350|141
+Loni|1|142
+Loni|1|143
+Longa|624|144
+Lonhara|481|145
+Lonhara|313|146
+Lonhara|587|111
+Lonwahi|587|147
+Loni|297|148
+Lonarwadi|297|148
+Lonadi|1|140
+Loni|121|149
+Loni Buzruk|361|150
+Loni Khurd|361|150
+Lonha|55|151
+Lonapathar|285|87
+Loni|1|152
+Luniyapur|97|153
+Lonia Maru|285|3
+Lungsi|285|154
+Launda|97|155
+Lonhdi Kalan|135|156
+Lonhdi Khurd|135|156
+Launmati|348|157
+Lumb|561|158
+Lonha|154|159
+Lonlan Khera|154|159
+Lunyan Khera|20|160
+Lunihar|20|160
+Lunja Khera|20|160
+Lonepur|20|161
+Lunian Khera|92|162
+Lonian Purwa|47|163
+Lonian Purva|47|163
+Londi Purwa|47|164
+Lonah|47|164
+Lon|47|164
+Lunian Purwa|336|165
+Lunia Purwa|336|166
+Lunian Purwa|336|166
+Lunran Purwa|336|165
+Lunian Purwa|358|167
+Lontanda|336|168
+Lunian Purwa|336|169
+Lon Purwa|358|167
+Lunian Purwa|358|170
+Lon Purwa|358|170
+Lunian Purwa|233|171
+Lunian Purwa|233|172
+Londa|544|173
+Lonapur|154|132
+Lunaripar|92|174
+Loni Katra|325|175
+Lonhara|365|176
+Lonhara Tola|365|176
+Lunia Purwa|92|177
+Lonar Kadim|92|174
+Lonhar|587|178
+Lunian Purwa|92|177
+Laungi Kalan|132|179
+Laungi Khurd|132|179
+Lunjapur|700|180
+Lunia Purwa|38|181
+Lonkheda|370|182
+Lonarpur|325|183
+Lunian Purwa|325|184
+Lunian Purwa|336|168
+Loni|233|171
+Lunanwan Dargah|233|172
+Lunian|233|172
+Lon Purwa|336|169
+Lunian Chak|336|169
+Loni|1|185
+Londari|1|185
+Lunian Purwa|233|186
+Lonra|700|180
+Lunianpur|700|187
+Lonhgi|97|188
+Luniamau|97|188
+Lun Buta|611|189
+Lonur|584|190
+Luni Draman|87|71
+Lunpurwa|463|191
+Lunia Jot|233|172
+Lon Purwa|233|172
+Lunia Purwa|233|172
+Lunia Jot|463|192
+Lunian Purwa|463|191
+Lunian Puwra|463|192
+Lunian Purwa|233|193
+Lonian Purwa|233|193
+Lonian Purwa|463|192
+Lonian Dih|463|192
+Loniwan Dih|463|192
+Lonian Dih|359|194
+Lunia Purwa|233|193
+Leondi|359|194
+Lunian Dih|359|194
+Lunia Purwa|233|186
+Lundur|621|195
+Lunian|38|196
+Lunianpur|38|196
+Luniapara|319|197
+Loniapar|319|197
+Lunia Purwa|319|197
+Lunian Purwa|38|198
+Longwa|200|199
+Launda|200|199
+Lonian Purwa|319|197
+Luniana|461|200
+Luniana|461|201
+Luniana|38|198
+Lunia Patti|200|199
+Luniana|200|199
+Lonra|38|198
+Luniana|337|202
+Lonra|200|199
+Lonha|319|203
+Lonhan|319|204
+Lunia|319|204
+Lunia Tola|461|205
+Luniana|634|206
+Lonianpur|466|207
+Lonidih|461|205
+Lunianpur|337|208
+Lunhar|461|200
+Luniana|337|209
+Lonia|465|174
+Lunia|231|210
+Lunian|634|206
+Lonawe|337|208
+Lonan Nagar|231|211
+Lunia Tola|231|211
+Lunia Korar|231|211
+Lunia Pura|337|212
+Lunia Tola|231|213
+Londra|231|211
+Lunia Pura|337|214
+Lunia Purwa|231|215
+Lonakharan ka Purwa|97|155
+Lonia|269|216
+Lonia|269|217
+Loni|613|218
+Lun Kot|613|219
+Launth|22|220
+Lont|22|221
+Longrapur|360|222
+Loniapura|269|223
+Luni|585|224
+Lungri|581|225
+Londajhir|400|226
+Lungiun|585|227
+Lundri|585|228
+Lon ka Pani|22|229
+Laund Khurd|348|230
+Lonipar|348|230
+Laund Kalan|348|230
+Luniyan|348|202
+Lundra|348|230
+Loni|266|231
+Lonsarai Khurd|532|232
+Lonsarai Buzurg|532|232
+Lundar|188|233
+Lundar Uparli|188|233
+Lunoh|288|234
+Londhra|262|235
+Londhare|482|236
+Londhe|205|237
+Lonvadi|482|238
+Londiya|211|239
+Laundi|529|240
+Lonara|529|241
+Lon|205|242
+Loni|480|243
+Lonodi|480|244
+Lunwa|331|245
+Londi|653|246
+Longo Mahl|342|247
+Lonkheda|370|248
+Laoni|335|249
+Laungowal|226|250
+Lundawas|109|251
+Lonkhedi|262|252
+Londhre|482|253
+Lona|205|254
+Loni|205|255
+Loni Budrukh|205|256
+Loni Sim|205|256
+Loni Khurd|205|256
+Lonja|205|237
+Lonja|480|257
+Longhna|47|163
+Longeri|522|258
+Lunsar|288|259
+Luni|288|260
+Lunet|288|261
+Lunhu|288|262
+Launi|288|263
+Launa|288|263
+Lun|288|264
+Laongni|288|264
+Lunhaik|288|259
+Lungwani|288|263
+Lunla|288|265
+Luni|288|266
+Lun|288|265
+Lundra|582|267
+Lunt|188|268
+Lonian Purwa|325|269
+Lonani|188|270
+Laungni|222|271
+Lundra|143|272
+Lun Graon|143|273
+Luni Uparli|143|274
+Lonhakhri|143|275
+Leongari|298|276
+Longo Majri|477|277
+Luniawas|208|278
+Luniawas|208|279
+Lunsu|53|280
+Londamura|417|281
+Lunawada|326|282
+Longri|669|283
+Luniakheri|21|284
+Longa|294|285
+Londiakhera|59|286
+Londia|59|286
+Launsara|534|287
+Lonia|336|288
+Lonian Khas|336|288
+Lonian|336|289
+Lonian Purwa|336|166
+Lunia Oripur|700|180
+Luniapur|700|180
+Longuparti|734|290
+Lundrubaru|404|291
+Lundurukona|404|292
+Lunga|168|293
+Lumbesu|404|294
+Lumburu|734|295
+Lunjangi|168|296
+Lunjaguda|168|297
+Lombotaputtu|168|297
+Lungiri|168|298
+Lunkampeta|377|299
+Lunkapeta|40|300
+Londi|529|301
+Londi|253|302
+Lonera|109|251
+Launsari|287|303
+Lunria Ganja Khatta|124|304
+Luni|109|25
+Luni|667|305
+Lunro|23|306
+Lumba ki Baria|351|307
+Lungsari|266|231
+Lunera|266|231
+Longiadih|360|222
+Luniawas|208|308
+Launda Baheri|295|309
+Londhra|370|248
+Lonkheda|262|310
+Lonkuta|262|252
+Lon Pancham|205|254
+Lon Sim|205|254
+Lon Budrukh|205|254
+Lon Khurd|205|254
+Londhva|205|254
+Lon Charam|205|254
+Laungha|101|311
+Lungraha|238|312
+Londa|238|312
+Laungtar|589|313
+Lonoli|707|314
+Lumbi Bari|87|315
+Laun|119|316
+Lunri|218|317
+Lonhri|218|318
+Lungi Jungi|119|319
+Londholi|587|320
+Longa|413|321
+Launa|130|322
+Lona|206|323
+Longbehra|457|324
+Lonvadi Budrukh|205|325
+Lonvadi Khurd|205|325
+Londhri Budrukh|205|326
+Londhri Khurd|205|326
+Lonvadi|205|327
+Loni|205|326
+Lona|220|328
+Loni|220|328
+Lonari Ranimpur|220|329
+Lunisara|555|330
+Luni|555|331
+Lundapalli|555|331
+Loengkel|618|332
+Lungtu|81|333
+Londra|81|333
+Launkatoli|618|334
+Longabera|52|335
+Lumbai|52|336
+Longkata|52|336
+Longa|618|337
+Longabera|52|336
+Lonjo|52|338
+Lonhara|447|339
+Lunri|398|340
+Lundutola|399|341
+Longa|447|342
+Lungatoli|447|343
+Lunribar|398|344
+Longa|447|345
+Lundri|81|346
+Londra|447|345
+Longapani|447|343
+Lunga|447|343
+Longapani|395|347
+Lonhri|447|348
+Lungtu|447|348
+Launga|447|348
+Loenga|447|349
+Longatoli|447|348
+Lumbatoli|395|350
+Lunkai|455|351
+Lunti|52|352
+Londamurda|37|353
+Lunga|37|354
+Loniposi|179|355
+Lunga|179|356
+Lunionti|555|357
+Lundru|218|318
+Laungi|235|358
+Lungposi|68|359
+Lunbhet|68|360
+Lundurudihi|68|359
+Londrumunda|402|361
+Lunhandi|553|362
+Lundrujore|556|363
+Londruvida|402|364
+Lundrujhari|556|365
+Lhungtin|711|366
+Longmatra|619|367
+Longkhim|25|368
+Longshen|133|369
+Longo|28|370
+Longchem|134|371
+Lonian Purwa|47|164

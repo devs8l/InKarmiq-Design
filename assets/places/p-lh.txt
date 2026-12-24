@@ -1,0 +1,514 @@
+|Nabha|Diphu|Shankargarh|Sawai Madhopur|Chamba|Lakhanpur|Laharighat|Shajapur|Kaij|Kalanaur|Darbhanga|Donka|Mauranipur|Aklera|Jatara|Lehra|Habra I|Handwara|Kharah Balli|Akhnoor|Jourian|Kalakote|Mandi|Narnaul|Dudhan Sadhan|Dera Bassi|Khurai|Jalalabad|Etawah|Jalaun|Orai|Chhatarpur|Bharmour|Lahunipara|Hajin|Aut|Bagshad|Karsog|Chhatri|Zira|Nirmand|Sadhaura ST|Rajgarh|Thanagazi|Kotkasim|Pratap Nagar ST|Haripurdhar|Sikri|Rahuwas|Nadoti|Tamia|Chhindwara|Mohkhed|Meerut|Sheopur|Girwa|Bathinda|Narsan|Sonipat|Ludhiana West|Vivek Vihar|Khekada|Dayalpur ST|Hoshiarpur|Talwandi Sabo|Kulan ST|Bayana|Gohad|Majalgaon|Patiala|Kharar|Ambala|Pahari|Khair|Baradwar|Pithora|Dhamdha|Vasmath|Purna|Etmadpur|Fatehabad|Arvi|Samudrapur|Etah|Karhal|Amarwara|Mahavan|Sahawar|Kheragarh|Aliganj|Kurawali|Mainpuri|Joura|Kailaras|Karahal|Farrukhabad|Punahana|Chachaura|Aron|Guna|Hathras|Kasganj|Bidhuna|Derapur|Auraiya|Akbarpur|Hamirpur|Harsud|Raniganj|Palera|Maharajpur|Buxwaha|Ambah|Kerakat|Porsa|Sakaldiha|Bijawar|Sirsaganj|Bhind|Mehgaon|Motala|Karera|Pichhore|Seoni Malwa|Chand|Chakia|Indergarh|Kasimabad|Ghazipur|Jhansi|Zamania|Bhainsdehi|Mohania|Sevrai|Kochas|Morshi|Daryapur|Murtijapur|Dudhi|Bhagwanpur|Bhander|Bhawnathpur|Chandrapur|Bindki|Untari Road|Tyonda|Basoda|Kinwat|Gyaraspur|Bina|Wardhannapet|Sagar Nagar|Mangawan|Koraon|Churhat|Pandhurna|Kaimganj|Ghansaur|Lalganj|Rajatalab|Mirzapur|Sadar|Phulpur|Marihan|Dhanaura|Najibabad|Ghorawal|Biswan|Bahraich|Belthara Road|Payagpur|Ikauna|Haidergarh|Birsinghpur|Baldirai|Bakshi Ka Talab|Sidhauli|Gonda|Gunnaur|Mahagaon|Sambhal|Sirathu|Chandausi|Sohawal|Atrauli|Balrampur|Tulsipur|Sahaswan|Manjhanpur|Mankapur|Bansi|Shopian|Amethi|Patti|Lambhua|Harraiya|Jaisinghpur|Nizamabad|Basti|Jalalpur|Burhanpur|Pharenda|Mehdawal|Ghanghata|Gorakhpur|Bansgaon|Sagri|Hata|Panchari|Bhamragad|Majholi|Niwas|Kundam|Nowrozabad|Majalta|Ramnagar|Hiranagar|Allahabad|Pathankot|Lohai Malhar|Pratapgarh|Dharkalan|Bara|Karchhana|Dinanagar|Nurpur|Kakira|Bhattiyat|Segaon|Fatehpur|Bhokardan|Amritsar II|Rengakharkala|Majitha|Gurdaspur|Baihar|Lanji|Dasua|Mukerian|Jaswan|Belgahana|Pali|Phulambri|Lawan|Lakhimpur|Laharpur|Phillaur|Saluni|Sihunta|Kotla|Shahpur|Jawali|Pushparajgarh|Dharmsala|Kangra|Nagrota Bagwan|Palampur|Sulah|Baroh|Dhira|Jaithari|Masuda|Panchrukhi|Dera Gopipur|Thural|Khundian|Alampur|Tira Sujanpur|Nadaun|Jawalamukhi|Anandpur Sahib|Jogindarnagar|Harlog|Bilaspur Sadar|Rajpura|Baddi|Boden|Nerwa|Jharbandha|Garhmukteshwar|Gabhana|Bargarh Sadar|Jharsuguda|Attabira|Hasanpura|Kotpad|Shujalpur|Machhor|Agiaon|Jogapatti|Bisauli|Budaun|Aonla|Basantpur|Bhagwanpur Hat|Amariya|Bareilly|Nawabganj|Simri|Bikram|Nabinagar|Dinara|Dumraon|Kargahar|Bansdih|Piro|Obra|Satwas|Imamganj|Ghatampur|Chewara|Mangalore|Mohanpur|Manigachhi|Alinagar|Laukaha|Madhepur|Tribeniganj|Cheria Bariarpur|Halsi|Dharhara|Sikandra|Madhogarh|Bharthana|Forbesganj|Araria|Goalpokhar II|Thakurgangti|Phulwari|Masaurhi|Punpun|Mandro|Karandighi|Barsoi|Harischandrapur I|Dhuraiya|Farakka|Rajgir|Patepur|Jamner|Shahabad|Hardoi|Ratu|Bishungarh|Nawadih|Dobhi|Barwadih|Albert Ekka Jari|Bero|Raidih|Dharuadihi|Narasinghpur|Gawan|Markacho|Deori|Jhajha|Tundi|Pirtanr|Dhama|Laikera|Phulabani|Athmallik|Lahladpur
+Lahore|PK||7
+Lahti|FI||5
+Le Havre|FR||5
+Lahijan|IR||5
+Lahad Datu|MY||5
+Lahan|NP||5
+Laharpur|47||4
+Lahar|307||4
+Lehragaga|67||4
+Lahul and Spiti|159||4|D
+Lahbab|AE||4
+La Haute-Saint-Charles|CA||4
+La Habana Vieja|CU||4
+Lehrte|DE||4
+Lahr|DE||4
+Lahewa|ID||4
+Lahat|ID||4
+Lahraouyine|MA||4
+Lahat|MY||4
+Lehigh Acres|US||4
+La Habra|US||4
+Lehi|US||4
+Lahij|YE||4
+Lahauran Bara|104|1|3
+Lehra|67||3|T
+Lahul|159||3|T
+Lahnstein|DE||3
+Le Hochet|MU||3
+Laharijan Natun Bosti|183|2|2
+Lahsunpat|651|3
+Lahsora|64|4
+Lahri|288|5
+Lahpatra|34|6
+Lahorighat Pam|545|7
+Lahori|59|8
+Lahori|297|9
+Lahli|77|10
+Laheria Sarai|273|11
+Laher|648|12
+Lahchuraghat|197|13
+Lahas|198|14
+Lahar Khurd|29|15
+Lahail|67|16
+Lahshmipul|505|17
+Lahikot|641|18
+Lehana|202|19
+Lehr|202|20
+Lehrian|202|20
+Lehr|202|21
+Lahei|87|22
+Lahil Bela|611|23
+Lahroda|148|24
+Lehlan|104|25
+Lahgarh|521|26
+Lahli|521|26
+Lahatwas|73|27
+Lahrapur|60|28
+Lehia Kalan|249|29
+Lahoripura|249|29
+Lahar Kanar|206|30
+Lahraua|206|30
+Lahchura|206|30
+Lahura|206|31
+Lahadra|773
+Lahera|286|32
+Leheri|774
+Lahal|288|33
+Lahunipara|37|34
+Laharwalpur|583|35
+Lahag|143|36
+Lahthro|143|37
+Lehog|143|38
+Lahri|143|39
+Lehra Rohi|244|40
+Lahot|163|41
+Laharpur|638|42
+Laharab|51|43
+Laha Ka Bas|345|44
+Laharod Ki Dhani|345|45
+Laharod|345|45
+Lahasabad|638|46
+Lahoriwala|638|46
+Lehlwa|51|47
+Laharwara|312|48
+Lahri ka Bas|439|49
+Lahwad|441|50
+Lahagdua|285|51
+Lahgaruwa|285|52
+Lehgadua|285|53
+Lahorgarh|136|54
+Lehchora|421|55
+Lahudra|23|56
+Lahra Saundha|310|57
+Lahra Dhulkot|310|57
+Lahra Khana|310|57
+Lahra Bega|310|57
+Lahra Muhabbat|310|57
+Lahboli|531|58
+Lehrara|43|59
+Lahara|153|60
+Lahri Colony|660|61
+Lehchora|561|62
+Lahandola|570|63
+Lahl|215|64
+Lahara|215|64
+Lahri|310|65
+Lahriyan|572|66
+Lahasi|198|14
+Lahchora|312|67
+Lehchure ka Pura|307|68
+Lehchura|307|68
+Lahamewadi|297|69
+Lahauran Khurd|104|1
+Lehal Colony|104|70
+Lahra|521|71
+Laharsa|344|72
+Laharwari|312|73
+Lahiari|349|74
+Lahanga|754|75
+Lahraud|417|76
+Lahnga|257|77
+Lahan|363|78
+Lehn Khurd|106|79
+Lahlar|353|80
+Lahra|353|81
+Lahadevi|9|82
+Lahori|9|83
+Lahra|250|84
+Lahtoi|146|85
+Lahtoi Shahjahanpur|146|85
+Lahagadua|285|86
+Lahrauli|139|87
+Lahra|612|88
+Lahori Detwar|773
+Lahchora|353|89
+Lahori|250|90
+Lahchaura|250|90
+Lahra|146|91
+Lahauripur|146|92
+Lahra Mahuan|146|92
+Lehi|60|28
+Lahsanri|60|28
+Lahsana|60|28
+Lahori ka Pura|131|93
+Lehchaura|131|94
+Lehra|131|94
+Lahroni|421|95
+Lahua Nagla Manpatti|246|96
+Laharwari|626|97
+Laharchha|228|98
+Lahpal|228|99
+Leharghat|228|100
+Lahra|602|101
+Lehra|250|84
+Laher|612|102
+Lahrapur|462|103
+Lahuasingh Ki Marhaiyan|464|104
+Lahokar|462|105
+Lahrapur|464|106
+Lahra|223|107
+Lahkupur|206|31
+Laharpur|253|108
+Lahakpura|97|109
+Lahar Buzurg|29|110
+Lahar|286|111
+Laharpura|286|112
+Lahar|353|81
+Lahar|131|113
+Lahar Chak|200|114
+Lahdaria|131|115
+Lehra|566|116
+Lahar|286|117
+Lahatai|470|118
+Laharpura|307|119
+Laharauli|307|119
+Lahra|307|120
+Leh Buzruk|293|121
+Lahi|57|122
+Laharra|57|123
+Lehi|216|124
+Lahuri Bairi|544|125
+Lehra|566|126
+Lahopakar|544|125
+Lahaira|270|127
+Lahurapur|236|128
+Lahpir|236|129
+Lahar Gird|197|130
+Lahuar|236|131
+Lahas|315|132
+Lahuribari|544|133
+Lahna|236|134
+Laheri|76|135
+Lehegaon|479|136
+Lehegaon|479|137
+Lahit|350|138
+Lahangatola|624|139
+Lahra|544|140
+Lahar Haveli|270|141
+Lahraha|458|142
+Lahan Wichoda|587|143
+Lahurajkhera|245|144
+Lahar Banjari|110|145
+Lahrawda|12|146
+Lahdara|12|147
+Lahan Chotti|121|148
+Laharpur|12|149
+Lahrado|73|150
+Lahatwans|73|150
+Lahparti|10|151
+Lahra|146|92
+Lahedra|73|152
+Lahuriya Parasi|78|153
+Lahwa|348|154
+Lahia|55|155
+Lahra|285|156
+Lahra Razakulipur|246|157
+Lahurikot|200|114
+Lehdikol|62|158
+Lahendia|135|159
+Lahangpur|135|159
+Lahia|13|160
+Lahauli Gautam|135|161
+Lahauli Misir|135|161
+Lahartara|13|162
+Lahaurpur Pater|348|163
+Lahaura|135|161
+Laharia Dar|135|159
+Lahas|135|164
+Lahangpur|200|114
+Lahudda|562|165
+Lahak|301|166
+Lahas|624|167
+Lahsanda|47|168
+Lahingia|336|169
+Lahsani|332|170
+Lahraura|336|171
+Laher Purwa|358|172
+Lahi|325|173
+Lahuri Pagar|65|174
+Lahauripur|38|175
+Lahsa|154|176
+Lahuriwan|47|177
+Lahadwa|233|178
+Laehhmanpur|336|171
+Lahra Ratu|702|179
+Lahanmoho|1|180
+Laharsis|702|181
+Lahra Kamangar|702|181
+Lehdri|558|182
+Lahaiya|97|159
+Lahraban|702|183
+Lahra Bhur|702|179
+Lahrapur|248|184
+Lahra Nagla Shyam|702|179
+Lehra Salempur|349|185
+Lahsora|463|186
+Laheri Purwa|358|172
+Laheri|463|186
+Laheri|463|187
+Lahra|295|188
+Lahna|558|189
+Lahrauli Daya Shankar|233|190
+Lahgaura|233|190
+Lahra|359|191
+Lahri|359|191
+Laehand|621|192
+Lahna|700|193
+Lahuri Bajheti|97|194
+Lahia Jalpapur|38|195
+Lahrauli|319|196
+Lahauta|38|197
+Lahbaria|337|198
+Lahuan Kalan|337|159
+Lahalwara|319|196
+Lahangpur|461|106
+Lehnri|461|106
+Lahna Purwa|319|199
+Lahri|319|199
+Lahia|461|200
+Lahang Patti|337|201
+Lahurampur|337|163
+Laharwa|337|163
+Lahi Dih|337|198
+Lehra|465|202
+Lahrauli Pande|634|203
+Lahuragaon|634|204
+Lahri Suwarha|634|204
+Lahrpar|337|201
+Lehnipur|231|205
+Lahura Dewar|231|205
+Lahingibari|231|205
+Lahidandi|231|206
+Lahsari|231|205
+Lahan Pura|337|207
+Lahidandi Buzurg|231|206
+Lahidandi Khurd|231|206
+Lehani|360|208
+Lahr|22|209
+Laheri|366|210
+Lahod|210|211
+Lahsar|142|212
+Lahsar|210|213
+Lahangi|559|214
+Lehad|22|215
+Lehr|22|216
+Laharawala Padar|180|217
+Lahur|348|218
+Lahri Gujran|523|219
+Lahri|180|220
+Lehra|97|221
+Lahti|348|163
+Lahri Samanchan|523|219
+Lahri Bawian|523|219
+Lahr|523|222
+Lahori Kanti|348|223
+Lahar Pater|348|224
+Lahabara|348|224
+Lahri Sharmon|523|219
+Lahri Wiran|226|225
+Lahri Brahmanan|523|219
+Lahr|188|226
+Lahru|288|227
+Lahag|188|226
+Lahri|288|228
+Lahru|288|228
+Lehaku|529|229
+Lehr|188|230
+Lehi|362|231
+Lahori Mal|342|232
+Lahbar|412|233
+Lahrka|342|234
+Lahra Bet|244|40
+Lehl|226|235
+Lahngakanhar|335|236
+Lahdaritola|335|237
+Lahr|215|238
+Lahr|188|230
+Lehra|215|239
+Lehr|188|240
+Lahngabhata|299|241
+Lahrapara|392|242
+Lahanavadi|480|243
+Lahud|652|244
+Lahaurinagar|175|245
+Lahorian|47|246
+Laharwari|47|246
+Lehli Kalan|215|64
+Lehal|193|247
+Lahra|288|248
+Lahi|288|248
+Lahli|288|5
+Lahar|288|228
+Lahr|288|228
+Lahri|288|249
+Lahrog|288|249
+Lahr|288|249
+Lahru|288|249
+Lahr|188|250
+Laher|188|251
+Lahlar|188|251
+Lahri|188|250
+Lahru|188|252
+Laharpur|582|253
+Lahsar|188|254
+Lehhi Khas|188|255
+Lahlesar|188|256
+Lahla Khas|188|257
+Lahartara|188|258
+Lahr Gangota|188|256
+Lahru|188|259
+Lahr Thakran|188|260
+Lahr Uparla|188|258
+Lahsi|325|230
+Lahal Got|288|33
+Lahasuna|582|261
+Lehri|351|262
+Lahnga|188|257
+Lahar|188|257
+Lahman|188|263
+Lahru|188|264
+Lahr Banahra|188|260
+Lahr Malancha|188|260
+Lahr Chalaina|188|260
+Lahr Buhla|188|260
+Lahru|188|260
+Lahru|188|265
+Lahru|188|266
+Lahan|188|265
+Lahr Duhk|188|265
+Lahri|188|266
+Lahru|188|267
+Lahr|188|267
+Lahul|222|268
+Lahr|222|269
+Lahru|188|270
+Lahi|188|270
+Lahasan|188|270
+Lahrian|75|271
+Lahla|143|272
+Lehurwan|143|23
+Lahra|298|273
+Lehsar|298|274
+Lahan|104|275
+Lahru|45|276
+Lehi|45|276
+Lahrondi|783
+Lahsunpali|525|277
+Lahan|53|278
+Lahandipur|534|279
+Lehsri Khurd|562|165
+Lahdara|701|280
+Lahtoi|349|281
+Lahaski|349|185
+Lahnipadar|534|282
+Lahandabur|401|283
+Lahanda|534|284
+Laharra|325|216
+Lahtia|97|159
+Laheji|46|285
+Lehada|190|162
+Lahanja|168|286
+Laharkhera|59|287
+Lahori|59|287
+Lahera|346|288
+Laharpa|305|289
+Laherwa|105|290
+Lahra Ladpur|295|291
+Lahi Faridpur|295|292
+Lahar|322|293
+Laheji|46|294
+Lahuri|46|295
+Lahaurganj|101|296
+Lahbari|322|297
+Lahia|322|298
+Lahna|407|299
+Lahladpur|103|300
+Lahiarpur|338|301
+Laheri|76|302
+Lahana|407|303
+Lahuara|76|304
+Lahura Handiha|332|305
+Lahthan|305|306
+Lahsa|338|307
+Lehki|268|308
+Lahar|238|309
+Lahuri Mau|186|310
+Lahna|459|311
+Lahri|276|312
+Lahanpur|238|313
+Lehara|273|314
+Lahata|273|315
+Lahri|152|316
+Lahban|152|317
+Laharnia|371|318
+Laharpur|318|319
+Lahuara|416|320
+Laheta|130|321
+Lahila|549|322
+Lahgaruwa|285|86
+Lahodi|206|323
+Lahroi|249|324
+Lahrai|462|103
+Lahariapur|249|324
+Lahsunganj|373|325
+Lahna|373|326
+Lahil|504|327
+Lahadih|396|328
+Lahiartola|103|329
+Lahsuna|103|330
+Lahladpur|103|331
+Lahurbera|456|332
+Lahsara|504|333
+Lahutara|504|333
+Lahgaria|411|334
+Lahad|144|335
+Lahoria|550|336
+Lahoria|418|337
+Lahuar|123|338
+Lahladpur|15|339
+Lahtora|373|326
+Lahasar|205|340
+Lahtara|220|341
+Lehna|220|342
+Lah Purwa|220|342
+Laharari|220|342
+Lahna|81|343
+Lahariadih|218|344
+Lahia|446|345
+Lahuari|238|346
+Lahiwar|398|347
+Lahtoli|447|348
+Lehratoli|81|349
+Lahangritoli|447|350
+Lehrimung|37|351
+Lehanga|277|352
+Laharpura|235|353
+Lahabar|594|354
+Laharia|235|355
+Lahariatanr|235|355
+Lahibari|235|355
+Lahardih|549|356
+Laheriatanr|549|356
+Laharbari|267|357
+Lahbari|235|358
+Lahobera|68|359
+Lahipara|401|360
+Lahangapada|37|34
+Lahavadi|402|361
+Leheri|553|362
+Lahladpur|66|363
+Laharighat|545|7
+Lahri|523|219
+Lahr|188|259

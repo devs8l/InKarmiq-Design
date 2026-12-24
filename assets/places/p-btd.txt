@@ -1,0 +1,60 @@
+|Piriyapatna|Banjar|Sorab|Rampur|Manvi|Mandrayal|Jalalabad|Chandauli|Hatta|Bhimpur|Chandrapur|Mendhar|Utraula|Jaisinghpur|Khajni|Sihora|Narayanganj|Padhar|Anupshahr|Muniguda|Belaghar|Salur|Kundgol|Pavagada|Madhugiri|Gauribidanur|Koppa|Chikmagalur|Mudigere|Tarikere|Belur|Chitradurga|Krishnarajpet|Hunsur|Arsikere|Heggadadevanakote|Alur|Holenarsipur|Arkalgud|Channarayapattana|Nagamangala|Somvarpet|Sakleshpur|Bausi|Godda|Kunigal|Maddur|Kollegal|Gundlupet|Chamrajnagar|Mettupalayam|Ramgarh|Bansjor
+Bettadpur|127|1
+Bathad|163|2
+Bettadakurli|58|3
+Batheda|53|4
+Bettaduru|91|5
+Batdai|441|6
+Bhata Dewar|60|7
+Beta Dih|566|8
+Bhatdewa|274|9
+Bhatadhana|315|10
+Bhatadi|587|11
+Bhata Dhurian|611|12
+Bhat Dih|463|13
+Bhat Dolicha|38|14
+Bhatadiha|231|15
+Bhatadon|210|16
+Bhatadongaria|142|17
+Batdhar|143|18
+Bhatadeo|294|19
+Battadu|404|20
+Bathadipadar|402|21
+Battaduvalasa|753|22
+Betdur|264|23
+Bettadakelaganahalli|24|24
+Bettadatimmanahalli|24|25
+Bhattadappanahalli|491|26
+Bettadakolale|284|27
+Bettadamalya|284|28
+Bettadmane|284|29
+Bettadahalli|284|30
+Bettada Tavarekere|284|30
+Bettadakesvi|219|31
+Bettada Nagenahalli|283|32
+Bettadahalli|140|33
+Bettaduru|127|34
+Bettadapura|219|35
+Bettadalur|219|31
+Bettadahundi|127|36
+Bettadahalli|219|37
+Bettad Satanhalli|219|38
+Bettadahalli|219|39
+Bettadahalli|219|40
+Bettadahalli|140|41
+Bettadamallenahalli|140|41
+Bettadabidu|127|36
+Bettadakote|140|41
+Bettadahalli|172|42
+Bettadmane|219|43
+Bhatdiha|550|44
+Bhatdiha|396|45
+Bettadinnepalya|24|46
+Bettadasandoddi|140|47
+Bettadanur|493|48
+Bettadamadhalli|493|49
+Bettadpur|493|50
+Bettadapuram|279|51
+Batdharwatoli|632|52
+Betad|81
+Bhatadang|395|53

@@ -1,0 +1,211 @@
+|Kapeshera|Trichur|Sarada|Venkatachalam|Chewara|Luni|Rajganj|Barmer|Iritty|Lathi|Tamia|Neem Ka Thana|Budgam|Hindoli|Chevella|Jaisalmer|Chawngte|Pataudi|Chachyot|Neemrana|Rajouri|Ani|Nankhari|Kotkhai|Rohru|Solan|Narag|Nohra|Deha|Pachhad|Tijara|Lalsot|Digod|Gadarwara|Amla|Katol|Jaipur|Kotri|Thimmajipet|Samrala|Deoni|Tuljapur|Bhanupratappur|Narharpur|Muddebihal|Rajnandgaon|Deglur|Etmadpur|Agra|Alladurg|Damoh|Sadabad|Ramtek|Piprai|Phulpur|Ghuwara|Lalganj|Gormi|Patera|Hatta|Durgawati|Kasimabad|Ramgarh|Lalbarra|Prithvipur|Banda|Bina|Hungund|Naigarhi|Gopadbanas|Nagod|Narsimhapur|Kosli|Thakurdwara|Tiloi|Sakri|Sandila|Sidhauli|Naugawan Sadat|Utraula|Metpalli|Pathankot|Dinanagar|Sindkhede|Ajnala|Majitha|Gurdaspur|Shahkot|Dasua|Dharangaon|Aurangabad|Armori|Phillaur|Dhanora|Bhattiyat|Manpur|Yellapura|Dehar|Kasauli|Amber|Siddhapura|Raipura|Y Ramavaram|Sariya|Ramnagar|Mandavalli|Veerullapadu|Mathili|G Konduru|Gudluru|Ahore|Talode|Amet|Sahara|Kareda|Bhilwara|Begun|Jamwa Ramgarh|Akorhi Gola|Imamganj|Hubli|Savanur|Sagar|Mundgod|Nallamada|Ranibennur|Gauribidanur|Gudibanda|Malur|Koppa|Bantwal|Mohanpur|Kadur|Tirumakudalu Narasipura|Misrikh|Kozhikode|Sulya|Belagavi|Bhatkal|Kanchikacherla|Sidlaghatta|Kondapuram|Simhadripuram|Srinivaspur|Thamballapalle|Mulakalacheruvu|Chowdepalle|Palakkodu|Krishnagiri|Nallampalli|Dharmapuri|Pochampalli|Tirupathur|Giddalur|Talupula|Konakanamitla|Atlur|Pullampeta|Puthalapattu|Gudipala|Gangadhara Nellore|Vedurukuppam|Pellakur|Varadaiahpalem|Attappadi|Kottarakkara|Varkala|Virudhachalam|Barachatti|Chatra|Palkot|Manapparai|Chidambaram|Kattumannarkoil|Theni|Longtharai Valley|Chavakkad
+Chavara|472||4
+Chaves|BR||4
+Chevilly-Larue|FR||4
+Chawinda|PK||4
+Chhawala|511|1|3
+Chevvoor|485|2|3
+Chawngte|576||3|T
+Chaville|FR||3
+Chaves|PT||3
+Chavuma|ZM||3
+Chawand|23|3|2
+Chavutapalem|118|4|2
+Chewara|459|5
+Chawan|194|6
+Chawalhati|203|7
+Chawa|321|8
+Chavassheri|289|9
+Chavad|343|10
+Chavalpani|285|11
+Chhawani|54|12
+Chawa|584|13
+Chawandiya|292|14
+Chevella|376|15
+Chhew Nadi|207|16
+Chawngte C|576|17
+Chhawan|225|18
+Chawari|143|19
+Chawar|143|19
+Chawadi|345|20
+Chhawa|87|21
+Chawali|143|19
+Chawai|163|22
+Chevri|53|23
+Chewar|53|24
+Chewari|53|25
+Chewa|45|26
+Chevla|51|27
+Chhewana|51|28
+Chhawana|51|28
+Chwala|53|29
+Chewla|51|30
+Chawandi|345|31
+Chhawa|439|32
+Chawarheri|167|33
+Chhawara|120|34
+Chhaval|315|35
+Chawre Pathar|481|36
+Chawand ka Mand|208|37
+Chawandkhera|308|38
+Chavatacheruvu Tanda|681|39
+Chawa|153|40
+Chawani Hiparga|367|41
+Chavhanwadi|111|42
+Chawela|394|43
+Chawar|394|44
+Chavanbhavi|302|45
+Chawardhal|84|46
+Chaweli|84|46
+Chavhanwadi|121|47
+Chawali|353|48
+Chawali|353|49
+Chevadla|137|50
+Chhevla|274|51
+Chawa|602|52
+Chhawa|602|52
+Chawari|481|53
+Chhevala|542|54
+Chhevlai|542|54
+Chavar|348|55
+Chewlakhera|286|56
+Chawar Purab|337|57
+Chhawari ka Pura|307|58
+Chhewladube|274|59
+Chhewlagangaram|274|60
+Chhawan|544|61
+Chawanpur Gahi|236|62
+Chawanpur Gani|236|62
+Chawanpur Kodar|236|62
+Chhewari|544|63
+Chawanpur Jalal|236|62
+Chawarpani|335|64
+Chhevlamata ka Khirk|728|65
+Chhavni|330|66
+Chhawan|73|67
+Chevad Kamaldini|492|68
+Chavgawan|78|69
+Chhawari|55|70
+Chawar|65|71
+Chawarpatha|120|72
+Chhawah|571|73
+Chewar Pachhim|337|57
+Chewar Purab|337|57
+Chawar|132|74
+Chawaiya|700|75
+Chhavdi|262|76
+Chhawan|220|77
+Chhawan|47|78
+Chhawi|562|79
+Chawai Khurd|463|80
+Chawai Buzurg|463|80
+Chawalamadda|690|81
+Chhawarian|523|82
+Chawa|226|83
+Chavalda|262|84
+Chawinda Khurd|342|85
+Chawinda Kalan|342|85
+Chawinda|342|86
+Chhawarian|226|87
+Chawinda|193|88
+Chhawla|226|87
+Chhawarian|215|89
+Chavalkheda|205|90
+Chavak|480|91
+Chavakvadi|480|91
+Chawhela|366|92
+Chhawala|193|93
+Chawhela|366|94
+Chawa|288|95
+Chawela|747|96
+Chavti|18|97
+Chawahri|143|98
+Chewa|45|99
+Chawan ka Mand|208|100
+Chavdi Kolgi|18|101
+Chhevla|107|102
+Chavadidibbal|734|103
+Chhewaripali|755|104
+Chawanpur|325|105
+Chavalipadu|741|106
+Chavatapalle|750|107
+Chavulamindi|403|108
+Chevuturu|750|109
+Chevuru|118|110
+Chawarda|204|111
+Chavgaon|370|112
+Chawankhera|443|113
+Chavandiya|308|114
+Chawandiya|308|115
+Chawandari|308|116
+Chawandiya|282|117
+Chawala|208|118
+Chhawni|76|119
+Chhawail|238|120
+Chavargud|264|121
+Chavdhal|475|122
+Chavali|58|123
+Chavdhalli|18|124
+Chevutakuntapalle|758|125
+Chavaddanpur|475|126
+Chavalasettihalli|491|127
+Chavuta|491|128
+Chavenhalli|170|129
+Chavalmane|284|130
+Chavaki|284|130
+Chavadi|276|131
+Chawa|238|132
+Chavadalapura|284|133
+Chavhalli|127|134
+Chhawan|47|135
+Chevayur|165|136
+Chevuja|276|137
+Chavani|317|138
+Chavdi|18|97
+Chavthani|18|139
+Chevitikallu|750|140
+Chavadsandra|491|141
+Chavvanagayapalle|278|142
+Chevvaripalle|278|143
+Chavadanahalli|170|144
+Chevitivandlapalle|736|145
+Chevulavaripalle|736|146
+Chavudaganipalle|281|147
+Chavadadenhalli|170|129
+Chavarmangala|170|129
+Chavudatimmanahalli|265|148
+Chavulur|487|149
+Chavalur|487|149
+Chavuttahalli|487|149
+Chavulur|265|150
+Chavulahalli|265|151
+Chavulur|487|152
+Chavudekuppam|722|153
+Chevulapalem|98|154
+Chavutivandlapalle|758|155
+Chavutapalle|98|156
+Chavutapalli|278|157
+Chavanavaripalli|736|158
+Chavadepalli|281|159
+Chavalamtangal|281|160
+Chavaturu|281|161
+Chavatagunta|281|162
+Chavanapalle|281|162
+Chavali|759|163
+Chavalivaddipalem|759|163
+Chavali|759|164
+Chavadiyur|357|165
+Chavanuravattam|472|166
+Chavarodu|473|167
+Chavadipara|279
+Chavadiyur|265|151
+Chavadikuppam|433|168
+Chawariya|238|169
+Chawabankatoli|589|170
+Chhawarikona|447|171
+Chevakkattuppatti|27|172
+Chavadi|433|173
+Chavadinattam|433|174
+Chavalappatti|435|175
+Chawmanu|600|176
+Chavakkad|485|177

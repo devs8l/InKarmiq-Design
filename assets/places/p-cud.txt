@@ -1,0 +1,214 @@
+|Khambhalia|Basudebpur|Chuda|Sagbara|Yazali Circle|Chowdepalle|Surapur|Budgam|Bhaniyana|Bahu|Yacharam|Wargal|Bommalaramaram|Bilgram|Kannauj|Baldeogarh|Ghuwara|Balsamand ST|Hisar|Rajouri|Kumarsain|Rampur|Narag|Yavatmal|Bhagwanpur|Tanda|Khetri|Nabha|Khamanon|Ambala|Saha ST|Afzalpur|Purna|Kandhar|Bomaraspeta|Amarwara|Gormi|Mohammadabad|Mahabubnagar Urban|Devarakadra|Mandrayal|Shamshabad|Keshampet|Sawayajpur|Narketpally|Devaruppula|Adda Guduru|Rajakhera|Hanumana|Adhaura|Chandla|Nawabpet|Moinabad|Bansur|Jangoan|Fatehpur|Nagod|Chunar|Lalganj|Purwa|Bahadurgarh|Kaiserganj|Bhinga|Sarojani Nagar|Mohanlalganj|Nawabganj|Colonelganj|Gonda|Amroha|Moradabad|Sambhal|Amethi|Bilari|Balrampur|Khansahib|Chadoora|Mankapur|Domariyaganj|Utraula|Milkipur|Shopian|Lambhua|Mahore|Harraiya|Jalalpur|Allapur|Aheri|Padrauna|Niwas|Sindkhede|Dantiwada|Sadak Arjuni|Gurdaspur|Batala|Baihar|Marwar Junction|Poundi Uproda|Birsa|Pamgarh|Laharpur|Bhalai|Pukhri|Bhattiyat|Masuda|Panchrukhi|Baroh|Kharar|Mahasi|Musafirkhana|Addateegala|Eluru|Nallajerla|Golugonda|Penuballi|Vemsoor|Makavarapalem|Chodavaram|Atchutapuram|Thuamul Rampur|Penamaluru|Gudari|Gadiras|Gurla|Pusapatirega|Narasannapeta|Sult|Bhatpar Rani|Kotri|Atarra|Shikaripura|Shirhatti|Koratagere|Devanahalli|Belur|Chitradurga|Holalkere|Krishnarajpet|Rajnagar|Hassan|Kadur|Tiptur|Heggadadevanakote|Matihani|Arkalgud|Piriyapatna|Nagamangala|Holenarsipur|Channarayapattana|Kowthalam|Saur Bazar|Somvarpet|Chhatapur|Pirpainti|Hajipur|Belchhi|Mitauli|Bangalore (South)|Kanakapura|Denkanikottai|Brahmamgarimattam|Kolar|Madanapalle|Venkatagirikota|Malur|Hosakote|Palakkodu|Veligandla|Ottappalam|Patratu|Erki Tamar II|Gogri|Kurdeg|Bano|Jharsuguda|Aravakurichi|Tonto|Lahunipara|Suriya|Bagodar|Lakshmipur|Kishorenagar|Tarasingi
+Chodavaram|735||4
+Choudwar|277||4
+Chaudfontaine|BE||4
+Chodov|CZ||4
+Chodziez|PL||3
+Chudovo|RU||3
+Chudeswar|661|1
+Chudamani|423|2
+Chuda|35|3
+Chodwan|573|4
+Chodo|155|5
+Chaudepalle|281|6
+Chaudeshwarahal|496|7
+Chaudharibagh|584|8
+Chodhari Ki Dhani|207|9
+Choaddi|202|10
+Chaudharpalli|376|11
+Chaudarpalli|677|12
+Chaudharpalli|694|13
+Chaudi Purwa|220|14
+Chaudhripur|471|15
+Chaudhrankhera|29|16
+Chaudhronkhera|29|16
+Chaudhrikhera|286|17
+Chaudhriwali|217|18
+Chaudhriwas|217|19
+Chaudharinar|87|20
+Chodli|53|21
+Chhuad Dogri|53|22
+Choda|51|23
+Chaudhara|1|24
+Chodiala|531|25
+Chaudharpur|82|26
+Chaudharian ki Dhani|196|27
+Chaudhri Mazra|104|28
+Chodiala|477|29
+Chaud Mastpur|344|30
+Chudiali|344|31
+Chudiala|344|31
+Chaudapur|229|32
+Chaudapur Tanda|229|32
+Chudawa|106|33
+Chudajichiwadi|121|34
+Chaudaripalle|676|35
+Chhuadehi|285|36
+Chaudhari ka Pura|307|37
+Chaudarpalli|150|38
+Chodarpaili|150|39
+Chaudarpalli|150|40
+Chaudhripura|441|41
+Chaudarguda|376|42
+Chaudarigudem|376|43
+Chaudhariapur|220|44
+Chaudhakpur|220|44
+Chaudharipur|220|14
+Chaudampalli|122|45
+Choudur|688|46
+Chaudla Ramavaram|694|47
+Chaudharipura|440|48
+Chaudhripura|440|48
+Chhodra|78|49
+Chaudharna|544|50
+Chaudhari ka Purwa|286|51
+Chaudur|150|52
+Chaudhariguda|376|53
+Chaodhani|345|54
+Choudarpalli|688|55
+Chaudhakiyapur|245|56
+Chudkoia|65|57
+Chaudhiran|135|58
+Chaudharipur|135|58
+Chaudhwa|135|59
+Chaudhari Khera|20|60
+Chhudani|606|61
+Chaudhri Bashia|336|62
+Chaudhri Purwa|358|63
+Chaudhri Khera|154|64
+Chaudhri Purwa|154|65
+Chaudhri Hira Lal|325|66
+Chaudhri Purwa|325|66
+Chudhripur|325|56
+Chaudhri Purwa|233|67
+Chaudaha|233|67
+Chaudekhapur|233|68
+Chaudharpur|562|69
+Chaudharpur|132|70
+Chaudhariyon ki Sarai|702|71
+Chodahwa|700|72
+Chaudharpur|132|73
+Chaudhri Dih|463|74
+Chodribagh|584|75
+Chodhirgund|584|76
+Chaudhri Jot|463|74
+Chaudhri Purwa|233|77
+Chaudhri Purwa|359|78
+Chaudhri|463|79
+Chaudhripur|248|80
+Chodhirgund|621|81
+Chodahwa|38|82
+Chodhaman|614|83
+Chaudharia|319|84
+Chaudhri Purwa|319|84
+Chodhraha|319|84
+Chauda Paras|461|85
+Chaudhripur|461|86
+Chaudampalli|366|87
+Chaudhri Tola|360|88
+Chaodas|142|89
+Chudana|262|90
+Chodongri|331|91
+Chudurtola|365|92
+Chaudharpur|226|93
+Chaudheda Kot|226|93
+Chaudhariwala|226|94
+Chudurtola|335|95
+Chaudhrion ki Dhani|109|96
+Chheodharra|392|97
+Chaudharitola|335|98
+Cheudih|408|99
+Chaudnapur|47|100
+Chhudra|288|101
+Chhodan|288|102
+Chudhana|288|103
+Chaodisia|351|104
+Chaudrehr|188|105
+Chudrehr|188|106
+Chudiala|521|107
+Chauderpur|82|26
+Chaudhari Purwa|336|108
+Chaudhipur|700|109
+Chodavaram|734|110
+Chodimella|741|111
+Chodavaram (West)|255|112
+Chodavaram (East)|255|112
+Chodyam|735|113
+Chaudavaram|178|114
+Chaudavaram|178|115
+Chodavaram|178
+Chauduvada|735|116
+Chauduvada|735|117
+Chodapalle|735|118
+Chaudguda|190|119
+Chodavaram|164|120
+Chudukona|404|121
+Chudil Murki|658|122
+Chodavaram|377|123
+Chodamma Agraharam|377|124
+Chodavaram|40|125
+Chaudhron|346|126
+Chaudhar|269|127
+Chaudhriyas|308|128
+Chaudhari ka Purwa|330|129
+Chaudanaikankoppa|58|130
+Chodhal|476|131
+Chaudappanpalya|24|132
+Chaudappanhalli|329|133
+Chaudanahalli|219|134
+Chaudipura|283|135
+Chaudagondanahalli|283|136
+Chaudasamudra|140|137
+Chaudenahalli|140|137
+Chaudhurana|152|138
+Chaudenahalli|219|139
+Chaudipalya|284|140
+Chaudenahalli|24|141
+Chaudahalli|127|142
+Chodda|318|143
+Chaudavalli|219|139
+Chaudanahalli|219|144
+Chaudenhalli|127|145
+Chaudighatta|140|137
+Chaudaganahalli|140|146
+Chaudenahalli|219|147
+Chaudenahalli|219|148
+Chaudinahalli|140|146
+Chudi|162|149
+Chaudanda|71|150
+Choudlu|172|151
+Choudenahalli|172|151
+Chaudhran|371|152
+Chaudhri Basantpur|314|153
+Chaudhr Bazar|15|154
+Chaudhrain Chak|103|155
+Chaudhakpur|175|156
+Chudipura|328|157
+Chudhalli|328|157
+Chudahalli|495|158
+Chudasandiram|487|159
+Chodarivaripalle|278|160
+Chaudadenahalli|170|161
+Chaudadenhalli|170|161
+Chaodapalle|736|162
+Choudepalle|281|163
+Chudgondanhalli|170|164
+Chaudanhoshalli|329|165
+Chudanur|265|166
+Chudenahalli|265|166
+Chodavaram|98|167
+Chuduvalattur|357|168
+Chudrutoli|632|169
+Chudiauli|618|170
+Chaudha|413|171
+Chaudipa|395|172
+Chodorda|395|173
+Chaudipali|401|174
+Chudamani|490|175
+Chuada|52|176
+Choda|37|177
+Chaudhridih|235|178
+Chaudhribandh|235|179
+Chaudia|549|180
+Chudakhai|553|181
+Chodiapalli|241|182

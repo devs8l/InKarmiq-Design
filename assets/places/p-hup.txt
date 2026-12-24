@@ -1,0 +1,31 @@
+|Anini|Ferrargunj|Chadoora|Tral|Khalilabad|Udaipur|Tenali|Gola|Tamar I|Ghaghra|Hazaribag
+Hofu|JP||5
+Hoofddorp|NL||5
+Hupari|169||4
+Hoppers Crossing|AU||4
+Hufeng|CN||4
+Hofheim am Taunus|DE||4
+Hof|DE||4
+Hopital Saint-Louis|FR||4
+Hopin|MM||4
+Hopkinsville|US||4
+Hopewell|US||4
+Hoffman Estates|US||4
+Hauppauge|US||4
+Hofgeismar|DE||3
+Hopa|TR||3
+Hope Mills|US||3
+Hopkins|US||3
+Hopatcong Hills|US||3
+Hoopstad|ZA||3
+Hupu|261|1
+Hope Town RV|339|2
+Hufru|584|3
+Hupli Huphkha|610|4
+Haupur Bharari|634|5
+Hau Paddar|159|6
+Hoffpet|227|7
+Hupu|632|8
+Hupudih|81|9
+Hopartoli|447|10
+Hupad|218|11

@@ -1,0 +1,554 @@
+|Galiyakot|Gandhidham|Tuting ADC|Nazira|Manjakote|Railmagra|Galsi II|Dinanagar|Dadra And Nagar Haveli|Malegaon|Tarasingi|Kannad|Galiveedu|Chikodi|Nagseni|Pachora|Devadurga|Taranagar|Srinagar South|Haveli|Mendhar|Marh|Nowshera|Mandi|Bhalwal|Vijaypur|Behat|Dhami|Arki|Shabad|Bangalore (North)|Bangalore (South)|Khanna|Barara|Kurwai|Dataganj|Amritpur|Madhogarh|Nowgong|Chhibramau|Badgaon Dhasan|Kalghatgi|Chopda|Kamrej|Jaypur|Pehowa|Tapukara|Chachyot|Sidhmukh|Nilokheri|Bhiwani|Pangna|Karsog|Kupwara|Jalog|Kumarsain|Ani|Firozpur|Sunni|Theog|Deha|Nirmand|Nither|Tikar|Kalbog|Kotkhai|Kandaghat|Solan|Pachhad|Narag|Morni ST|Sadhaura ST|Radaur|Jagadhri|Nohra|Dadahu|Silwani|Bonli|Ladpura|Baraut|Deoband|Sohagpur|Parasia|Multai|Babulgaon|Jhadol|Moga|Dharamkot|Girwa|Badoda|Jagraon|Dhaulana|Hoshiarpur|Bhopalsagar|Patran|Narwana|Dehradun|Soreng|Bayana|Majalgaon|Nabha|Ambala|Muddebihal|Biloli|Nizamsagar|Shikohabad|Pohri|Shahabad|Sawayajpur|Aron|Atrauli|Auraiya|Derapur|Akbarpur|Rath|Sirsaganj|Maunath Bhanjan|Manora|Dudhi|Maripeda|Bhawnathpur|Gaurihar|Pailani|Rajapur|Kishni|Sagar|Mauganj|Nagod|Kothi|Gyanpur|Lalganj|Najafgarh|Laharpur|Jamunaha|Payagpur|Nawabganj|Boniyar|Rikhanikhal|Birsinghpur|Purwa|Naugawan Sadat|Sambhal|Colonelganj|Hasanpur|Surankote|Chassana|Thuroo|Balrampur|Syalde|Utraula|Kakapora|Milkipur|Sultanpur|D H Pora|Lambhua|Jaisinghpur|Illanthakunta|Ramgarh|Tarabganj|Harraiya|Jalalpur|Phulpur|Teonthar|Muhammadabad Gohna|Naugarh|Kunda|Ghanghata|Sagri|Gool|Panchari|Kashtigarh|Bhamragad|Doda|Bhaderwah|Bhalla|Kishtwar|Phigsoo|Kahara|Bunjwah|Bari Brahamana|Majalta|Dinga Amb|Ramkote|Billawar|Pratapgarh|Dharkalan|Nurpur|Bhattiyat|Sanawad|Erandol|Fatehpur|Jawali|Amritsar II|Ajnala|Majitha|Akkalkot|Shahkot|Lanji|Gurdaspur|Batala|Mukerian|Dasua|Depalpur|Amalner|Bhagwanpura|Jaijaipur|Mahmudabad|Churah|Saluni|Pukhri|Chamba|Saho|Sihunta|Mohla|Bharmour|Dharwala|Dharmsala|Nagrota Bagwan|Baijnath|Tikken|Dhira|Khundian|Alampur|Majheen|Jawalamukhi|Panjehra|Dharmpur|Makridi|Jogindarnagar|Padhar|Balh|Dehar|Harlog|Nihri|Bassi Pathana|Kasauli|Jaipur|Shimla Rural|Fatepura|Kushalgarh|Nerwa|Y Ramavaram|Khatauli|Chaubatta Khal|Debai|Bheden|Mahasi|Usur|Salon|Ramsanehighat|Pottangi|Denduluru|Gudem Kotha Veedhi|G Madugula|Lanjigarh|Ambadala|Kundura|Peda Bayalu|Machh Kund|Hukumpeta|Nandapur|Makkuva|Araku Valley|Pachipenta|Therlam|Sabbavaram|Biaora|Khudel|Simalwara|Bichiwara|Santrampur|Sult|Barhara|Dhanpur|Kavant|Dohad|Khedbrahma|Jhabua|Kaladhungi|Almora|Garkha|Pushkar|Nainital|Garud|Akkalkuwa|Raipur|Amet|Sahara|Nautan|Dhyari|Kuchaikote|Okhalkanda|Budaun|Ekma|Mashrakh|Taraiya|Ratni Faridpur|Naraini|Hosanagara|Shiggaon|Byadgi|Haveri|Hirekerur|Madhugiri|Tumakuru|Doddaballapura|Lepakshi|Channagiri|Sringeri|Tarikere|Kadur|Puttur|Gummagatta|Krishnarajanagara|Hosdurga|Holenarsipur|Piriyapatna|Sawantwadi|Raichur|Adoni|Saur Bazar|Simri Bakhtiarpur|Kharagpur|Sangrampur|Malpur|Shehera|Karnah|Canacona|Siddhapura|Harlakhi|Araria|Masaurhi|Karai Parsurai|Goalpokhar II|Soegaon|Kanakapura|Mulakalacheruvu|Kurabalakota|Peddapanjani|Denkanikottai|Nambulipulikunta|Bestawaripeta|Pileru|Pulicherla|Panthalur|Attappadi|Chamrajnagar|Palladam|Karra|Sonahatu|Torpa|Chatra|Jashpur|Kersai|Thethaitangar|Barkagaon|Kuchai|Chakradharpur|Khuntpani|Kumardungi|Telkoi|Raruan|Patana|Parajang|Balimi|Satgawan|Dhanwar|Deori|Kisinda|Phiringia|Sarangagarh|Galteshwar|Galore
+Glasgow|GB||6
+Geelong|AU||5
+Gloucester|CA||5
+Gelsenkirchen|DE||5
+Gloucester|GB||5
+Gliwice|PL||5
+Galati|RO||5
+Glazov|RU||5
+Glendale|US||5
+Glendale|US||5
+Glen Waverley|AU||4
+Glenroy|AU||4
+Glen Iris|AU||4
+Glenferrie|AU||4
+Gladstone|AU||4
+Glenmore Park|AU||4
+Geel|BE||4
+Glazoue|BJ||4
+Gloria do Goita|BR||4
+Glenfield-Jane Heights|CA||4
+Galebre|CI||4
+Gligbeuadji|CI||4
+Gelan|CN||4
+Galeras|CO||4
+Glauchau|DE||4
+Gladbeck|DE||4
+Gelnhausen|DE||4
+Geldern|DE||4
+Gallus|DE||4
+Glostrup|DK||4
+Galdar|ES||4
+Galdakao|ES||4
+Galapagar|ES||4
+Gelemso|ET||4
+Glenrothes|GB||4
+Glyfada|GR||4
+Galatsi|GR||4
+Galesong|ID||4
+Galway|IE||4
+Galugah|IR||4
+Galikesh|IR||4
+Gela|IT||4
+Gallarate|IT||4
+Gallaratese|IT||4
+Galle|LK||4
+Gelang Patah|MY||4
+Geleen|NL||4
+Geldrop|NL||4
+Geldermalsen|NL||4
+Glan|PH||4
+Glogow|PL||4
+Gelendzhik|RU||4
+Gaalkacyo|SO||4
+Gelibolu|TR||4
+Glen Burnie|US||4
+Gladstone|US||4
+Gallatin|US||4
+Galveston|US||4
+Glendale Heights|US||4
+Glastonbury|US||4
+Galesburg|US||4
+Glen Ellyn|US||4
+Glenview|US||4
+Gloucester|US||4
+Glen Cove|US||4
+Glendale|US||4
+Glenville|US||4
+Glenville|US||4
+Galt|US||4
+Glen Avon|US||4
+Glendora|US||4
+Gallup|US||4
+G'allaorol Shahri|UZ||4
+Glogovac|XK||4
+Glencoe|ZA||4
+Galiakot|258|1|3
+Galpadar|191|2|3
+Gelling Circle|637||3|T
+Galvez|AR||3
+Glenwood|AU||3
+Gloria|BR||3
+Glace Bay|CA||3
+Galapa|CO||3
+Glinde|DE||3
+Glossop|GB||3
+Glen Parva|GB||3
+Gelligaer|GB||3
+Gallipoli|IT||3
+Galliate|IT||3
+Galatina|IT||3
+Glugor|MY||3
+Glanerbrug|NL||3
+Glucholazy|PL||3
+Glowno|PL||3
+Galich|RU||3
+Galanta|SK||3
+Galaat el Andeless|TN||3
+Galappo|TZ||3
+Glenvar Heights|US||3
+Glassmanor|US||3
+Glassboro|US||3
+Gloversville|US||3
+Geling|637|3
+Geleki|56|4
+Galuthi|87|5
+Galund|443|6
+Galsi|323|7
+Galri|226|8
+Galonda|595|9
+Galna|482|10
+Galleri|241|11
+Galleborgaon|480|12
+Galivedu|736|13
+Galatge|317|14
+Galar|585|15
+Galan|205|16
+Galaga|91|17
+Galgati|280|18
+Galwapura|39|19
+Galinag|611|20
+Galutha|611|21
+Galwade Chak|202|22
+Galra Mohra|87|23
+Gali|611|24
+Galali|202|25
+Galhwal|597|26
+Gelhewala|72|27
+Ghaloti|53|28
+Galog|45|29
+Galurguda|376|30
+GeleyaraBalaga|328|31
+Global Village|328|32
+Galwadhi|153|33
+Ghelri|344|34
+Galpharakheri|12|35
+Galtia|295|36
+Galarpur|246|37
+Galampura|206|38
+Galan|286|39
+Glaspur|471|40
+Galgaliya|29|41
+Galgali|764
+Galagi|264|42
+Galvada|205|43
+Ghalha|36|44
+Galangi|205|43
+Gelia|327|45
+Galedwa|161|46
+Gelpur|345|47
+Galu|143|48
+Galwad|143|48
+Galandi|143|48
+Galar|280|49
+Galib Kheri|181|50
+Galpura|306|51
+Galun|143|52
+Galiog|143|52
+Galoch|143|48
+Ghalor|143|48
+Galaich|143|53
+Gali Baihk|641|54
+Gallwali Baihk|641|54
+Galed|143|53
+Galthinu|53|55
+Ghaljar|143|53
+Galani|53|56
+Ghalach|163|57
+Galog|163|57
+Ghaluin|163|57
+Galu|143|53
+Ghal Khurd|244|58
+Galthani|53|59
+Galu|53|60
+Galah|53|55
+Galana|53|61
+Ghalenchunal|163|62
+Galed|163|62
+Galmot|163|63
+Galaun Dogri|53|64
+Galeha|53|65
+Ghalaira|53|66
+Galai|45|67
+Ghalhut|45|68
+Glang|45|68
+Galeyana|45|68
+Galola|51|69
+Galhut|51|70
+Galain|45|68
+Galog|516|71
+Galana|51|69
+Galanaghat|51|69
+Galauri|638|72
+Ghalaur Majri|638|73
+Ghalaur|638|73
+Galauli|638|74
+Galio|51|75
+Ghalja|51|76
+Galapur|638|72
+Ghaljara|51|76
+Gelwani|88|77
+Galad Khurd|64|78
+Galad Kalan|64|78
+Galana|167|79
+Galeta Purana|561|80
+Galeta Naya|561|80
+Ghalauli|72|81
+Galcha|216|82
+Ghaliwara|285|83
+Geldhana|315|84
+Galvhi|1|85
+Galva|1|85
+Galdar|23|86
+Ghal Kalan|518|87
+Galoti|518|88
+Galthara ka Was|23|89
+Galmanya|421|90
+Ghalib Kalan|153|91
+Ghalib Khurd|153|91
+Ghalib Ran Singh|518|88
+Galand Fazailmagar|701|92
+Galwa|215|93
+Galund|282|94
+Galauli|104|95
+Gala Sanga|195|96
+Galjwari|569|97
+Galduwala|569|97
+Geling|757|98
+Galla Ka Nagla|312|99
+Ghalatwadi|297|100
+Galwati|104|101
+Ghel|344|102
+Galpuji|302|103
+Galegaon|121|104
+Galipur|685|105
+Galamai|470|106
+Gelrai Khurd|470|106
+Galthuni ka Pura|57|107
+Galthuni|57|107
+Galra|246|37
+Gallria|220|108
+Galauli|220|109
+Gelon|228|110
+Ghalibpur|349|111
+Galuapur|462|112
+Galuapur|464|113
+Galokhar|464|114
+Galiha|223|115
+Galpura|470|116
+Galibpur|466|117
+Galamgaon|361|118
+Ghluhi|624|119
+Galivarigudem|684|120
+Gelhwa|458|121
+Galabhat|286|122
+Galaull|330|123
+Galigudem|150|124
+Galar|146|125
+Galgaltoria|73|126
+Galhoni|78|127
+Galagi|65|128
+Gallagi|65|129
+Gallaga|65|129
+Galhaiya|467|130
+Galra|135|131
+Galaria|135|131
+Ghalibpur|511|132
+Ghalgala|47|133
+Galgal Kutia|358|134
+Galhai Purwa|336|135
+Galhamau|325|136
+Gali|324|137
+Galaigaon|240|138
+Galbal|65|139
+Ghalibpur Chugawan|20|140
+Ghalib Bara|562|141
+Ghalibpur|702|142
+Galhi Purwa|233|143
+Galsua|562|144
+Gali Baihk|611|145
+Galni|82|108
+Gali|614|146
+Gali|614|147
+Galkata Dih|463|148
+Galgaon|346|149
+Ghalibpur|463|150
+Gali Jot|463|150
+Galabug|610|151
+Ghalasuddinpur|248|152
+Ghalib Sahid|38|153
+Galawanpur|596|154
+Galwara Saraiya|38|155
+Gallu|38|156
+Galipalli|679|157
+Gallowal|597|158
+Glyn Grant|233|159
+Galauri Buzurg|319|160
+Galauri Khurd|319|160
+Galrar|461|161
+Ghalibpur|337|162
+Ghalla|78|163
+Galibpur|466|164
+Gelha Danri|359|165
+Galgali|97|166
+Ghalimpur|634|167
+Galua Gauri|337|168
+Gali|613|169
+Galhot|22|170
+Galeran|581|171
+Galaguda|366|172
+Gliati|581|173
+Ghalti|581|174
+Galian|581|175
+Gal|581|173
+Gali|585|176
+Galigad Trigam|585|176
+Gali|581|177
+Gallu|581|178
+Galhaur|585|179
+Galana|597|180
+Gallar|22|181
+Gali|180|182
+Galk|180|183
+Galuga|180|184
+Galhanpur|97|185
+Gal|523|186
+Galor|188|187
+Ghaletar|188|187
+Ghaletar|288|188
+Galgaon|529|189
+Galapur|205|190
+Ghalor|188|191
+Galolan|188|192
+Galluwala|342|193
+Ghalib|342|194
+Galowali Kalan|342|195
+Galowali Khurd|342|195
+Galorgi|44|196
+Gloar Pindi|193|197
+Gallatola|335|198
+Galarian|226|199
+Galowal|226|200
+Ghalian|215|201
+Galowal|215|202
+Gallatola|779
+Galaunda|211|203
+Galvada Khurd|205|204
+Galvada Budrukh|205|204
+Galtar|529|205
+Galgala|754|206
+Ghalia|47|207
+Ghalihwal|215|93
+Galli Adwar|288|208
+Galias|288|208
+Galua|288|208
+Galain|288|208
+Gal|288|209
+Ghelu|288|210
+Galiund|288|210
+Galalon|288|211
+Galotha|288|211
+Gal|288|212
+Galeni|288|212
+Galiana|288|213
+Gheli|188|192
+Galletola|747|214
+Ghaleni|288|208
+Galli Jhikli|288|215
+Ghalthana|288|216
+Galu|188|217
+Galehr|188|218
+Galun|188|218
+Galua Tikkar|188|219
+Ghalot|188|219
+Galu|143|220
+Galohi|188|221
+Galoti|188|222
+Galun Santhal|188|223
+Galua|188|222
+Galehru|188|224
+Galkhari|188|225
+Ghalora|188|225
+Ghalaur|188|225
+Galot|45|226
+Galu|143|227
+Glaon|143|228
+Galmattha|143|229
+Galu|143|230
+Galma|143|231
+Galuhar|143|232
+Galu|298|233
+Ghalchara|143|232
+Galer|143|234
+Ghel|477|235
+Gel|45|236
+Galta|208|237
+Galot|53|238
+Gali|409|239
+Gallipara|326|240
+Ghala|53|241
+Gellavada|734|242
+Ghalibpur|129|243
+Galipur|58|126
+Ghalla|240|244
+Ghalibpur|294|245
+Galima|534|246
+Galkara|336|247
+Galagum|586|248
+Galkiapur|92|249
+Ghali|325|250
+Galipadu|168|251
+Galayagudem|741|252
+Galikonda|734|253
+Galaganda|734|254
+Galguda|190|255
+Gelikutta|404|256
+Galigunda|168|257
+Galelu|734|258
+Galeluputtu|734|258
+Gellaputti|168|259
+Galaganda|734|260
+Galiputtu|168|261
+Galigabadaru|168
+Galivalasa|753|262
+Galipadu|734|263
+Galapadu|753|264
+Galavilli|377|265
+Galibhimavaram|735|266
+Galonkheri|86|267
+Geli|211|268
+Galalpura|258|269
+Galandar|258|270
+Galatalaori|662|271
+Galalpura Muwara|662|271
+Galakheri|662|271
+Gelua|346|272
+Galchaur|305|273
+Galvel|409|274
+Ghaelwaga|409|274
+Galesar|667|275
+Galaliawad Para|409|276
+Galodia|74|277
+Galoda|74|277
+Gelar|199|278
+Gelar Bara|199|278
+Gala|124|279
+Galli|346|280
+Galimarpur|66|281
+Galti|351|282
+Galla|124|283
+Galai|450|284
+Galotha|370|285
+Galyavri|308|286
+Galwan|308|286
+Galwa|443|287
+Galodia|308|288
+Galimapur|46|289
+Galli|346|290
+Ghalimpur|232|291
+Galni|124|292
+Ghalibpur|295|293
+Galimanpur|66|294
+Galimapur|66|295
+Galimapur|66|296
+Gela Tanda|322|136
+Galimapur|406|297
+Galha Purwa|330|298
+Galikoppa|58|299
+Galginkatti|475|300
+Ghalpuji|475|301
+Galibail|58|299
+Galganath|475|302
+Galaginkatti|475|303
+Galihalli|24|304
+Galigenhalli|24|305
+Ghalipuji|329|306
+Galbilkote|329|306
+Galimipalle|758|307
+Galihalli|438|308
+Gelashi|284|309
+Galihalli|284|310
+Ghalihalli|284|311
+Galimuka|276|312
+Galagala|341|313
+Galavina Attikuppe|127|314
+Galigekere|127|314
+Galirangayyanahatti|283|315
+Galipura|219|316
+Galaginkere|127|317
+Galaginkere Koppal|127|317
+Gela|368|318
+Galle Sugur|91|319
+Galipenta|162|320
+Galgalia|71|321
+Galphoria|71|322
+Galimpur|130|323
+Gal Chak|130|324
+Galiadanti|663|325
+Galalia Mota|108|326
+Gali|641|327
+Galjibag|578|328
+Galiem|578|328
+Galmav|18|329
+Galariatol|152|330
+Gelhabari|373|331
+Gelha Bigha|103|332
+Galimpur|123|333
+Galia|504|334
+Galvada|480|335
+Galegowdandoddi|495|336
+Galivandlapalle|736|337
+Galivetivaripalle|736|337
+Galitivaripalle|736|338
+Gallaripalle|281|339
+Galligattam|487|340
+Galichavandlapalle|758|341
+Galijerugulla|98|342
+Gallavandlapalli|736|343
+Gelsamvaripalli|281|344
+Glenrook Valley|116|345
+Galisi|357|346
+Galachimala|357|346
+Galipur|493|347
+Galadanpettai|629|348
+Galalong|618|349
+Galiondar|618|349
+Galau|81|350
+Galetoli|618|351
+Galgalwa|589|352
+Galanda|454|353
+Galitoli|395|354
+Galesera|395|355
+Gali|218|356
+Gelua|455|357
+Galudih|455|357
+Galudih|52|358
+Gelealor|52|358
+Galubasa|52|359
+Galugutu|52|360
+Galada|179|361
+Galusai|138|362
+Galphula|179|363
+Gelei Katni|263|364
+Galapada|263|365
+Galwati|594|366
+Galwanti|235|367
+Galphulia|235|368
+Gaelamundi|68|369
+Galesuga|402|370
+Gelingia|402|371
+Galteshwar|36|44
+Galteshwar|176|372
+Galore|222|373
+Galag|91|17

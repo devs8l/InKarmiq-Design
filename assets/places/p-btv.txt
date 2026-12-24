@@ -1,0 +1,165 @@
+|Bhatwari|Shalai|Vallabhnagar|Jamner|Sindkhede|Sabarmati|Barwala ST|Khliehriat|Srinagar North|Wakoora|Bhalwal|Hindoli|Mohangarh|Sanganer|Bhanipura|Raipur|Rewari|Chachyot|Thunag|Bali Chowki|Aut|Kumarsain|Nirmand|Kalbog|Nerwa|Rajgarh|Pandhurna|Khanpur|Sangrur|Dhanaulti|Chhabra|Sengaon|Bulandshahr|Seoni Nagar|Tirumalagiri Sagar|Chilkur|Charkhari|Kulpahar|Mahoba|Shahgarh|Chakia|Mugalsarai|Babai|Kudra|Nuaon|Naugarh|Robertsganj|Pandu|Jirapur|Talbehat|Sirmour|Majhgawan|Mariahu|Mirzapur|Sadar|Rajatalab|Koraon|Lalganj|Mohanlalganj|Jaspur|Rae Bareli|Musafirkhana|Balrampur|Manjhanpur|Dhoomakot|Sultanpur|Mankapur|Mehdawal|Sahjanwa|Sagri|Gorakhpur|Gola|Ramban|Shahpura|Teonthar|Balaghat|Satlasana|Vadgam|Bichhiya|Gurdaspur|Mukerian|Pangi|Dharwala|Fatehpur|Jogindarnagar|Dadasiba|Khundian|Alampur|Padhar|Kotli|Mandi|Balh|Jamwa Ramgarh|Bassi|Jangla|Kupvi|Chainpur|Chaubatta Khal|Dhanaura|Shajapur|Moradabad|Ukhimath|Pedavegi|Gudivada|Makdi|Salur|Polaykala|Kapadvanj|Dungarpur|Sajjangarh|Baniapur|Dhari|Lamgada|Kasya|Katiya|Pach Deuri|Bhatpar Rani|Jogapatti|Thakrahan|Kuchaikote|Salumbar|Manjha|Vadali|Lahladpur|Ramgarhwa|Piprakothi|Nabinagar|Aurangabad|Tumakuru|Koppa|Bellampally|Kalyanpur|Chauparan|Phulparas|Hasanpur|Korha|Karandighi|Karempudi|Palasi|Mulbagal|Hosur|Dumri|Latehar|Kurdeg|Chaupal|Kusheshwar Asthan
+Batavia|US||4
+Batavia|US||3
+Bhatwari|17|1
+Bhatwar|51|2
+Bhatewar|23|3
+Betavad Khurd|205|4
+Betavad Budrukh|205|4
+Betavad|262|5
+Betavad|205|4
+Batwa|352|6
+Batawar|516|7
+Bataw|671|8
+Batawara|39|9
+Batavyen Bhagwanpur|640|10
+Batwana|202|11
+Batwari ki Dungariyan|292|12
+Batwai|516|7
+Batwaha|29|13
+Bhattawala|208|14
+Bhatwala|280|15
+Bhatewar|308|16
+Bathwana|571|17
+Bhatwara|143|18
+Batwal|143|19
+Bhatwara|143|20
+Bhatwari|143|21
+Batawara|53|22
+Bathwa|163|23
+Batawara|53|24
+Batewri|53|25
+Bhattawala|345|26
+Batewari|51|2
+Bhatewadi|285|27
+Bhatwara|198|28
+Batwahar Kalan|67|29
+Bhatwari|33|30
+Bhatwasi|198|28
+Batavda Uncha|442|31
+Batwadi|363|32
+Bhatwara|294|33
+Batwani|62|34
+Batta Venkannabhavi Tanda|122|35
+Betavolu|675|36
+Bhatewara Kalan|564|37
+Bhatewara|564|38
+Bhatewar|564|39
+Batwaha|73|40
+Bhatwara Khurd|566|41
+Bhatwara Kalan|566|41
+Bhatwara|566|42
+Bhatwari|216|43
+Bhatwalia|544|44
+Bhatwalia|544|45
+Bhatwadih|566|46
+Bhathwa|624|47
+Bhatwalia|110|48
+Batawadi|86|49
+Batawada|86|49
+Batwaho|157|50
+Bhathawa|78|51
+Bhatawa|65|52
+Bhatwar|200|53
+Bhatevra|135|54
+Bhatewara|135|54
+Batwapura|13|55
+Bhatawdei|13|56
+Bhatwari|348|57
+Bhatwari|135|58
+Bhatwara|154|59
+Betwala|452|60
+Batawa|92|61
+Bhatwa|700|62
+Bhatwa Jot|463|63
+Bhatwaria|558|64
+Bhatwara|240|65
+Batwara|38|66
+Betwa|233|67
+Bhatwa|634|68
+Bhatwal|231|69
+Betwa Bhawani Bakhsh Singh|337|70
+Bhatwa|231|71
+Bathwa Buzurg|231|72
+Batwang|613|73
+Bhatwara|400|74
+Bhatwa|78|75
+Batwa|335|76
+Bhatvas|147|77
+Bhatvas|331|78
+Batwar|142|79
+Bhatewadh|226|80
+Batwarah|215|81
+Betwas|288|82
+Bhatwara|288|83
+Bhatware|288|83
+Bhatwamau|325|84
+Bhatwara|143|85
+Batwar|188|86
+Bhatwal|188|87
+Bathwan|188|88
+Bhatwar|143|85
+Bhatwar|143|89
+Batwar|143|90
+Bhatwar|143|91
+Batwar|143|92
+Bhatwaro|208|93
+Bhatwari|208|94
+Batwari|292|12
+Betwa|53|95
+Bhatwari|53|95
+Batewri|53|96
+Bhatwajarhi|110|97
+Bhatwara|240|98
+Bhatwari|562|99
+Batwari|59|100
+Betwara|132|101
+Bhatwari|527|102
+Battevaram|741|103
+Betavolu|164|104
+Bhatwa|654|105
+Battavalasa|753|106
+Batwari|59|107
+Betawara|176|108
+Betawaria Muwara|176|108
+Bhatwara|258|109
+Bhatwardo|326|110
+Bhatwalia|66|111
+Bhatwar|124|112
+Batwaswar|346|113
+Bhatwa|360|114
+Betwanian|232|115
+Bhatwa|232|116
+Bhatwa Khurd|232|116
+Bhatwa|269|117
+Bhatwa Pande|269|117
+Bhatwalia|105|118
+Bhathawa|105|119
+Bhatwa Rup|232|120
+Bhatwa Parasram|232|120
+Bhatwara|23|121
+Bhatwalia|232|122
+Bhatva|74|123
+Bhatwalia|66|124
+Bhatwaliya|95|125
+Bhatwa|95|126
+Bhatwa Bhagli|338|127
+Batawan|338|128
+Batwadi|24|129
+Betvalli|284|130
+Batwanpalli|683|131
+Betwara|69|132
+Bhatwa Chak|218|133
+Bhatwari|152|134
+Bhatwan|69|135
+Bhatwara|411|136
+Bhatwar|504|137
+Bhatavaripalem|752|138
+Bhatwara|373|139
+Bhattavarahalli|170|140
+Battavarapalli|487|141
+Batawal|447|142
+Bhatwatoli|398|143
+Bhetwatoli|395|144
+Batewri|53|145
+Bhatwan|273|146

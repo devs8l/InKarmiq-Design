@@ -1,0 +1,167 @@
+|Katoria|Jaypur|Jayapatna|Chhabra|Jaipur|Sabla|Naharkatiya|Lakhipur|Sengaon|Barasat I|Bibinagar|Jhunjhunun|Jalaun|Orai|Bangalore (South)|Safidon|Radaur|Rajgarh|Hardwar|Silwani|Gangapur|Rampur Maniharan|Bhilwara|Payal|Kalamb|Ausa|Seloo|Narsimhulapet|Machhlishahr|Lalganj|Sadar|Chunar|Chakia|Motala|Mohania|Karanja|Koraon|Sirathu|Gyanpur|Aurai|Mirzapur|Pindra|Rajatalab|Kerakat|Mahmudabad|Colonelganj|Sultanpur|Amethi|Sidhauli|Hingoli|Bisalpur|Tarabganj|Bikapur|Jaisinghpur|Shopian|Lambhua|Harraiya|Tanda|Basti|Mehnagar|Naugarh|Khajni|Gola|Chauri Chaura|Charama|Sitapur|Fatehpur|Suhela|Yellapura|Masuda|Komna|Bhatli|Tiloi|Pedapadu|Bantumilli|Gudari|Malkangiri|Seethampeta|Sult|Kaladhungi|Haldwani|Kaler|Almora|Katiya|Bhatpar Rani|Sikanderpur|Dataganj|Panapur|Sasaram|Nabinagar|Itarhi|Barhampur|Patan|Madanpur|Gurua|Pratappur|Koderma|Rajnagar|Ghoghardiha|Singheshwar|Ghailarh|Kudair|Madhepura|Narayanpur|Belagavi|Kutumba|Sherghati|Thakurganj|Balrampur|Dhuraiya|Maheshpur|Shikaripara|Khargram|Manoharabad|Renigunta|Nuagaon|Odagaon|Karra|Kanke|Chatra|Hat Gamharia|Chainpur|Balumath|Chanho|Pakar Tanr|Kersai|Kuchai|Chakradharpur|Chaibasa|Bamebari|Telkoi|Narasinghpur|Hindol|Nayagarh Sadar|Kamakshyanagar|Mahulpalli|Biramaharajpur|Puruna Katak|Industrial
+Jaipur|208||7||जयपुर
+Jayapura|ID||6
+Ji Parana|BR||5
+Zipaquira|CO||5
+Jeypore|168||4
+Zhifeng|CN||4
+Zhiping|CN||4
+Jipijapa|EC||4
+Jaipur|683||3|T
+Jifeng|CN||3
+Jiaping|CN||3
+Jaypur|550|1
+Jaypur|327|2
+Jayapatna|190|3
+Jaipla|442|4
+Jaipuram|683|5
+Jaipura|258|6
+Jaipur|260|7
+Jaipur|291|8
+Jaipur|93|5
+Jaipur|363|9
+Jaypul|505|10
+Jayapalli|694|11
+Jaipahari|196|12
+Jipura|206|13
+Jaipura|206|14
+Jaipura|550|1
+Jaipatna|190|3
+Jayaprakash Narayan Nagar|328|15
+Jaipur|195|16
+Jaipur|638|17
+Jaipuriya Patta|280|18
+Jaipuriya Dhani|280|18
+Jaipuriya Khalsa|280|18
+Jiyapota|531|19
+Jaipura|88|20
+Jiyapur|64|21
+Jaipur|72|22
+Jipiya|308|23
+Jaipur|153|24
+Jayphal|111|25
+Jayphal|367|26
+Jaipur|9|27
+Jaipur|684|28
+Jaipalpur|200|29
+Jiapur|337|30
+Jaipura|13|31
+Jaipatti Kalan|135|32
+Jaipatti Khurd|135|32
+Jipanpura|566|33
+Jaipur|293|34
+Jaipur|544|35
+Jaipur|361|36
+Jiyapur|348|37
+Jiyapur Kaini|558|38
+Jiapur|467|39
+Jiapur|467|40
+Jiapur|135|41
+Jaipar|13|42
+Jayapur|13|43
+Jaipalpur|200|44
+Jiapur|47|45
+Jiyapur|233|46
+Jai Patai Purwa|233|46
+Jaipatar Purwa|233|46
+Jiapur|38|47
+Jiapur|700|48
+Jaiparpur|47|49
+Jaipurwari|363|50
+Jaipatar|233|46
+Jaipalpur|101|51
+Jaipatar Singh|233|46
+Jaipatti Singh|233|52
+Jiya Purwa|248|53
+Jiapur|38|54
+Zeipur|621|55
+Jaipalpur|38|56
+Jaipalpu|319|57
+Jaipalpur|461|58
+Jiapur|461|58
+Jaipurwa|319|59
+Jaipur|319|59
+Jiapur|337|60
+Jaipur|359|61
+Jaipalpar|231|62
+Jaipar|231|63
+Jaipur|231|64
+Jhipatola|394|65
+Jiapur|47|66
+Jaipalpur|325|67
+Jhipan|652|68
+Jipankere|18|69
+Jipia|351|70
+Jhipabahal|525|71
+Jaypur|534|72
+Jiapur|700|73
+Jayapuram|741|74
+Jayapuram|164|75
+Jayapanka|404|76
+Jeyporeguda|403|77
+Jeypuram|753|78
+Jhipa|346|79
+Jaipur|124|80
+Jaipur Padli|124|81
+Jaipur|639|82
+Jhipalta|346|83
+Jaipur|124|81
+Jaipur|232|84
+Jaipura|269|85
+Jaipur|332|86
+Jaipalpur|295|87
+Jipura|66|88
+Jaipur|76|89
+Jaipur Belai|338|90
+Jaipur|407|91
+Jaipur|407|92
+Jaipur|110|93
+Jaipal Bigha|338|94
+Jaipur|238|95
+Jaipur|589|96
+Jiapur|238|67
+Jaipur|594|97
+Jaipatti|152|98
+Jaipatti|152|99
+Jaipura|372|100
+Jaipur|372|101
+Jayapuram|341|102
+Jaipalpatti|372|103
+Jaipur Chuhar|314|104
+Jaipurvadi|317|105
+Jaipur|338|90
+Jaipalbigha|338|106
+Jaipur|238|107
+Jiapokhar|414|108
+Jaipura|411|109
+Jaipur|550|110
+Jaipani|457|111
+Jiapani|397|112
+Jaipur|784
+Jaypur|418|113
+Jaipur Siwaram|137|114
+Jipalaiyam|759|115
+Jaipur|555|116
+Jaypurnuagaon|555|117
+Jiputoli|618|118
+Jaipur|81|119
+Jaipur|589|120
+Jaipur|52|121
+Jaipur|447|122
+Jipua|398|123
+Jaipur|81|124
+Jaipattoli|395|125
+Jhipatoli|395|126
+Jaipbirabera|455|127
+Jaypur|52|128
+Jaipur|52|129
+Jaipur|179|130
+Jaipur|179|131
+Jaipur|277|132
+Jaipanga|263|133
+Jaipur|555|134
+Jaipura Katni|263|135
+Jaipurgarh|68|136
+Jaipur|635|137
+Jaipur|556|138
+Jaipur|553|139

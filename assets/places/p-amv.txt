@@ -1,0 +1,120 @@
+|R K Pet|Majhaulia|Podalakur|Chainpur|Vikas Nagar|Un|Dehradun|Jhalrapatan|Khazipet|Bidhuna|Saidpur|Sakaldiha|Ghazipur|Indergarh|Chunar|Itarhi|Dudhi|Meral Pipra Kalan|Majhiaon|Gulabganj|Atarra|Huzur|Mangawan|Gurh|Beohari|Tendukheda|Aurai|Bhadohi|Pindra|Kasimabad|Adhaura|Ketar|Rampur|Mohanlalganj|Rae Bareli|Rajapur|Balrampur|Gonda|Mankapur|Bikapur|Patti|Lalganj|Mehdawal|Campierganj|Gorakhpur|Bansgaon|Khajni|Deoria|Rudrapur|Kaptanganj|Belthara Road|Vijayraghavgarh|Badwara|Bandhogarh|Ramkote|Chail|Paraswada|Mahasamund|Biswan|Bichhiya|Mahasi|Pottangi|Raghunathpur|Pachipenta|Padrauna|Kasya|Tamkuhi Raj|Katiya|Bijaipur|Bhorey|Kuchaikote|Gopalganj|Paharpur|Narkatia|Turkaulia|Piprakothi|Kotwa|Bikram|Tikari|Patan|Chhatarpur|Nilambar Pitambarpur Lesliganj|Guraru|Penukonda|Rajauli|Teghra|Bodh Gaya|B Kodur|Gudluru|Vontimitta|Renigunta|Arakonam|Kumarapalayam|Dadi|Latehar|Chandwa|Kisko|Madurai East|Tiruvadanai|Chand
+Ammavarikuppam|422|1|3
+Amvrosiyivka|UA||3
+Amwa Majhar|105|2
+Ammavaripalem|118|3
+Amawan|544|4
+Amwala Tarla|569|5
+Amwali|699|6
+Amwala Uparla|569|5
+Amwala Uparla|569|7
+Amwala|198|8
+Ammawarpet|693|9
+Amwahar|462|10
+Amwara|236|11
+Amawal|566|12
+Amwa Dih|236|13
+Amawali|270|14
+Amwa|135|15
+Amawaspura|407|16
+Amwar|624|17
+Amwar|458|18
+Amwatola|458|19
+Amwar|12|20
+Amwan Purwa|330|21
+Amwan|330|21
+Amwa|78|22
+Amwa|78|23
+Amwakothar|78|24
+Amwa|78|24
+Amwar|61|25
+Amvahi|274|26
+Amwa Mafi|467|27
+Amwa Kalan|467|28
+Amwa Muafi|467|28
+Amwa Khurd|467|28
+Amawar|13|29
+Amwa Singh|236|30
+Amwa Askaran|236|30
+Amwatanr|544|31
+Amwadihtoli|458|32
+Amawan|544|33
+Amwa|154|34
+Amwan Purwa|92|35
+Amwan|92|35
+Amawan|92|35
+Amwan|565|36
+Amwa|463|37
+Amwa Khudaenagar|233|38
+Amwa|233|39
+Amwa Mafi|233|39
+Amawan|248|40
+Amwahi|97|41
+Amawan|97|42
+Amawa|634|43
+Amwa|231|44
+Amwa|231|45
+Amwa|231|46
+Amwa|231|47
+Amwa|269|48
+Amwa|269|49
+Amwa Bazar|360|50
+Amawe|332|51
+Amwari|543|52
+Amwadi|543|53
+Amwari|559|54
+Amwala|180|55
+Amwa|558|56
+Amwahi|335|57
+Amawas|417|58
+Amawan|47|59
+Amwar|142|60
+Amwa Tatarpur|336|61
+Ammavalasa|168|62
+Amwari|46|63
+Ammavalasa|753|64
+Amwa|360|65
+Amwa|360|66
+Amwa Dube|360|66
+Amwa Digar|360|67
+Amwa Khas|360|67
+Amwa|360|67
+Amwa|232|68
+Amwa Ghat|232|69
+Amwa|232|70
+Amwa|232|71
+Amwa Bijaypur|232|71
+Amwa|232|72
+Amwa|95|73
+Amwa Nizamat|95|73
+Amwa|95|74
+Amwa|95|75
+Amwa|95|76
+Amwa|95|77
+Amwa|103|78
+Amawan|238|79
+Amwa|110|80
+Amwadih|110|81
+Amwa Khurd|110|82
+Amwan|238|83
+Ammavarupalle|758|84
+Amawan|119|85
+Amwa|318|86
+Amwan|238|87
+Ammavaripeta|278|88
+Ammavaripalem|118|89
+Ammavaripalli|278|90
+Ammavaripalli|281
+Ammavarugunta|759|91
+Ammavartangal|720|92
+Ammavasaipalaiyam|355|93
+Amwatoli|218|94
+Amwatikar|398|95
+Amwajharan|398|95
+Amwatoli|398|96
+Amwatanrtoli|398|96
+Amwatanr|399|97
+Amavur|151|98
+Amavayal|83|99
+Amwala Tarla|569|7
+Amawan|544|100

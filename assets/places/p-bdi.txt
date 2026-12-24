@@ -1,0 +1,384 @@
+|Sidhauli|Badi|Tapa|Mandvi|Bhadra|Balachaur|Rikhanikhal|Nawabganj|Tapan|Sailana|Jharbandha|Machh Kund|Musabani|Katrisarai|Ghogha|Polba Dadpur|Bhangar I|Kawarhama|Bishnah|Vikas Nagar|Nakur|Amloh|Talbehat|Kishni|Saifai|Etawah|Khargapur|Tamkuhi Raj|Dabhra|Bhicholihapsi|Mandi|Chachyot|Tohana|Karsog|Gidderbaha|Sunni|Parwanoo|Morni ST|Malakhera|Shalai|Muzaffarnagar|Harrai|Hoshiarpur|Kishanganj|Khair|Meerut|Rupbas|Kaman|Sadabad|Iglas|Garhakota|Shikohabad|Mathura|Boath|Sarmathura|Sepau|Farrukhabad|Kodair|Harsud|Sangem|Tirwa|Gaurihar|Khaga|Pandhana|Khandwa|Burhanpur|Saidpur|Durgawati|Naugarh|Robertsganj|Surapur|Haidernagar|Mandawar|Bansur|Bina|Bela|Mangawan|Koraon|Hanumana|Jamai|Shahganj|Tendukheda|Unchahara|Seoni|Marihan|Pindra|Rajatalab|Bahari|Purwa|Bighapur|Dhampur|Mahmudabad|Ikauna|Colonelganj|Adhaura|Mohanlalganj|Haidergarh|Maharajganj|Sultanpur|Maihar|Malihabad|Payagpur|Sambhal|Unchahar|Atrauli|Gunnaur|Amethi|Pratapgarh|Darhal|Gonda|Utraula|Bironkhal|Mankapur|Itwa|Domariyaganj|Bhanpur|Bansi|Tarabganj|Chadoora|Chitragam|Milkipur|Bikapur|Jaisinghpur|Lambhua|Ranbir Singh Pura|Harraiya|Azamgarh|Mehnagar|Kadipur|Basti|Khalilabad|Muhammadabad Gohna|Allapur|Pharenda|Mehdawal|Nizamabad|Gorakhpur|Kunda|Gola|Barhaj|Salempur|Sleemnbad|Shahpura|Ghagwal|Soraon|Meja|Mukerian|Hatod|Mhow|Fatehpur|Sonipat|Kalanaur|Salekasa|Gurdaspur|Kapurthala|Poundi Uproda|Beltara|Depalpur|Khargone|Dongargarh|Sitapur|Biswan|Dharwala|Sihunta|Shahpur|Jogindarnagar|Nadaun|Panjehra|Makridi|Balh|Baldwara|Dehar|Bilaspur Sadar|Baddi|Shimla Urban|Mamlig|Jangla|Boden|Sinapali|Tyuni|Pauri|Kotdwara|Pusour|Debai|Sohela|Bijepur|Rengali|Hemgir|Barapali|Lakhanpur|Banaharapali|Bheden|Burdenp S|Nanpara|Ramnagar|Rae Bareli|Tiloi|Sirauli Gauspur|Ambadala|Bakavand|Seskhal|Gudari|Thotlavalluru|Kasinagar|Kothuru|Seethampeta|Etcherla|Dewas|Khudel|Artuna|Kapkot|Goh|Almora|Kosya Kutauli|Lamgada|Naubatpur|Kanda|Jamwa Ramgarh|Jainti|Dhyari|Hatpiplya|Rudrapur|Motihari|Bisalpur|Chaugain|Dinara|Ballia|Naraini|Madhugiri|Tumakuru|Koppa|Kasaragod|Giriak|Khanpur|Bhagwanpur|Tan Kuppa|Mohanpur|Chauparan|Neem Chak Bathani|Koderma|Jainagar|Bibhutpur|Birpur|Garhpura|Holenarsipur|Channarayapattana|Khagaria|Simri Bakhtiarpur|Patarghat|Khaira|Nangnoor|Madikeri|Sulya|Barachatti|Barhara|Sameli|Dandkhora|Karandighi|Kadwa|Barsoi|Murarai II|Sakra|Hardoi|Bagepalli|Devanahalli|B Kothakota|Srinivaspur|Vidyapati Nagar|Mohiuddinagar|Malur|Natrampalli|Komarolu|Rayachoti|Tindivanam|Sulthanbathery|Udhagamandalam|Gania|Nuagaon|Ormanjhi|Erki Tamar II|Gomia|Jhalda I|Murhu|Palojori|Manika|Latehar|Duldula|Jaldega|Kolabira|Samal Barrage|Palalahada|Telkoi|Narasinghpur|Sarankul|Gawan|Dhanwar|Bishungarh|Chakai|Giridih|Sadar|Charamal|Jamankira|Kisinda|Baunsuni|Kishorenagar|Baudh Sadar|Tikabali|Bhanjanagar|Chakapada|Handapa
+Budaun|295||5||बदायूं
+Badin|PK||5
+Ba Dinh|VN||5
+Bedi|201||4||बेडी
+Baddi|45||4
+Bady Bassitt|BR||4
+Bediala|CI||4
+Badi|47|1|3
+Badi|88|2|3
+Bad Aibling|DE||3
+Badiyah|OM||3
+Bediondo|TD||3
+Badian|519|3|2
+Bhadia|191|4
+Bhadi|460|5
+Bhaddi|522|6
+Badiyargaon|240|7
+Badipur|325|8
+Badimpur|499|9
+Badi Khurd|80|10
+Badikata|534|11
+Badiguda|168|12
+Badia|445|13
+Badi|123|14
+Badi|309|15
+Badinan|214|16
+Badi|501|17
+Badibug|324|18
+Badipur|202|19
+Badiwala|569|20
+Badhi|72|21
+Badinpur|477|22
+Badibar|157|23
+Bhadai|146|24
+Bhadai|249|25
+Bhadiapur|249|26
+Badhiyanpurwa|29|27
+Badiguda|775
+Badi Piparahi|360|28
+Bhedikona|754|29
+Badia Keema|211|30
+Badiran|143|31
+Badhyar|143|32
+Badhaikhera|572|33
+Bedidhar|143|34
+Badian|478|35
+Badiwan|53|36
+Badiyana|45|37
+Badial|516|38
+Badair|345|39
+Badiar|51|40
+Badhi Mazra|72|21
+Badhai Kalan|129|41
+Badhiwala|129|41
+Badhi|285|42
+Badhiwala|792
+Badial|215|43
+Badipura|442|44
+Bhadiar|349|45
+Badhia Kethoara|136|46
+Badhai Ka Nagla|312|47
+Bhedian|522|6
+Badipur|312|48
+Bedai|602|49
+Badhia Nagla|349|50
+Badipura|73|51
+Badhaipura|470|52
+Bhadaya|139|53
+Badi Pardi|354|54
+Badhaipura|440|55
+Bhadiana|440|56
+Badhail|246|57
+Badigeainni Tanda|681|58
+Badigedinni|681|58
+Bedia|253|59
+Badithu Tanda|10|60
+Badhai Purwa|471|61
+Bhadin|286|62
+Bhadiapur|245|63
+Badiya|253|64
+Badiyatola|253|65
+Badihiri|533|66
+Bhadaila|236|67
+Bhadaini|544|68
+Bhadai|566|69
+Bhadain Adar|624|70
+Badiyapur|496|71
+Bhadaipar|110|72
+Bhadaipur|110|72
+Badhin|345|73
+Bhediwas|345|74
+Bedhai|73|75
+Badi|354|76
+Bhadaiha|78|77
+Badhi|348|78
+Bhadaiyan|348|78
+Badhaiya|78|79
+Badhia Temru|285|80
+Bhadaini|200|81
+Bhadaila|200|81
+Badipura|274|82
+Badai|65|83
+Badhi|62|84
+Badhipur|348|78
+Bhadiyapura|135|85
+Bedi|13|86
+Badipur|13|87
+Badaila|55|88
+Badi Khera|20|89
+Bhadiha|20|90
+Badhiowala|301|91
+Badhia Dih|47|92
+Bhadain Purwa|358|93
+Bhadainpur|358|93
+Badi Purwa|233|94
+Bhadaiyan|233|94
+Bhadaidih|544|95
+Badinagar|325|8
+Bhadi Khera|154|96
+Bhedia|325|97
+Bhadiha Purwa|92|98
+Bhadiha|92|98
+Badi Purwa|38|99
+Bhadain|65|100
+Badaian|154|101
+Bhadin Purwa|233|94
+Badil Purwa|336|102
+Badhaiwalibasti|702|103
+Badiapur|245|63
+Badai|92|104
+Badhi ka Nagla|349|105
+Badhaiti Fazilpur|702|106
+Bhadipur|700|107
+Badi Patti|97|108
+Bedhikpur|700|107
+Badihar|87|109
+Bhediwala|87|109
+Badipur|233|110
+Bhadaiya Baghia|233|110
+Badheya Farid Khan|463|111
+Bedikhal|240|112
+Badhiapur|233|113
+Bedai Dih|463|111
+Badhaiya Dih|463|111
+Badhia|359|114
+Badhia|359|115
+Badhia Bholanath|359|115
+Badila Modi Nankar|359|115
+Badhia Lal Singh Dih|319|116
+Badhia Lal Singh|319|116
+Badhai Purwa|359|117
+Badi Purwa|233|118
+Badipur|584|119
+Badigom|621|120
+Bhedi Sarai|248|121
+Bhadaipur|248|122
+Bedi|38|123
+Bhadia|38|124
+Bhadaiyan|38|124
+Baddi Kul|202|125
+Bhadaipur|319|126
+Bedipur|319|126
+Bhadian|337|127
+Bhadia|337|128
+Bhadian|38|129
+Badhia Malmau|38|129
+Badhia|319|126
+Badhia|319|116
+Badhia Digar|319|116
+Badio Purwa|319|130
+Bhadi Buzurg|319|130
+Bhadi|200|81
+Bhadi Purwa|319|116
+Bhadi Khurd|319|116
+Badhia|319|130
+Badhia Mafi|634|131
+Bedi|319|130
+Bedia|337|128
+Badiha|466|132
+Bhadaiya|461|133
+Badhaiya|337|66
+Badhaita|465|134
+Badhia|634|135
+Bhadaiyan|461|133
+Badhia|337|136
+Badhikpura|231|137
+Badhaiyahar|97|138
+Badhia Tikur|231|139
+Bhadaila|269|140
+Bhadaila Arazi|269|140
+Badhia Hardo|269|140
+Badhia Phulwaria|269|140
+Badipur|269|140
+Badhia Hardo|269|141
+Badhi|543|142
+Badhaigarh|400|143
+Baddi Mutthi|597|144
+Badhaiya|348|145
+Badipur|348|145
+Baddiha|348|146
+Baddiha Mazra|348|146
+Badial|215|147
+Badia Kakriya|211|148
+Badyakhima|211|30
+Badiya|211|149
+Badiali|188|150
+Bhadi|43|151
+Badi-ul-Zaman|226|152
+Bhadipar|365|153
+Badichhian|226|154
+Badial|185|155
+Badaidi|392|156
+Bhadi|299|157
+Badipura|211|158
+Bediapura|529|159
+Badhiatola|84|160
+Bhadiasi|47|161
+Badhaipur|47|162
+Badai|288|163
+Badi|288|164
+Bhadiara|288|163
+Bedi|188|165
+Badhiara|143|166
+Badhyar|222|167
+Badyana|45|168
+Badhiara|143|169
+Baddidhar|143|31
+Badhial|143|170
+Badain|143|171
+Badi|143|172
+Badhiat|298|173
+Badhi|45|174
+Badhai|53|175
+Badiaola|45|176
+Badiara|53|177
+Badiamura|525|178
+Badibahal|525|179
+Badiar Khera|569|180
+Badiyargaon|240|181
+Badiyar|240|181
+Badion|240|182
+Badiana|240|112
+Badimal|90|183
+Badipur|294|184
+Badipali|534|185
+Badipali|534|186
+Badimal|401|187
+Badibahal|37|188
+Badipali|534|189
+Badimal|401|190
+Badimal|401|191
+Badi|534|192
+Badimal|534|193
+Bhadyanpurwa|336|194
+Badipur|325|195
+Bhadiha|92|196
+Bhadaiyan Mahmudpur|700|197
+Bhedi Purwa|325|198
+Badipanga|404|199
+Badiguda|320|200
+Beddilu|404|201
+Bedilipadra|404|202
+Bhaddirazupalem|164|203
+Baddiguda|404|202
+Badigamguda|526|204
+Badigam|526|204
+Baddidi|767
+Badigam|40|205
+Baddigaduguda|753|206
+Badivanipeta|40|207
+Bhadia Piplia|268|208
+Badhiyan|211|209
+Badikhen|326|210
+Badiyakot|450|211
+Bhadai Bigha|338|212
+Badi Fatehpur|346|213
+Bhadyun|124|214
+Badyura|346|215
+Badipur|103|216
+Bhadain|450|217
+Badiawala|208|218
+Bhadiora|346|219
+Badiar|346|220
+Badia Mandu|268|221
+Bhadaipura|452|222
+Bedia|95|223
+Bhadaiyan|101|224
+Bhadi|407|225
+Bhadi|76|226
+Badilpur|332|227
+Bhadaiyan|330|228
+Badigondanahalli|24|229
+Badihalli|24|230
+Badigi|284|231
+Badiadka|515|232
+Badiadke|515|232
+Bhadai|123|233
+Bheditola|123|14
+Badia|69|234
+Bhadiha|318|235
+Badil Bigha|238|236
+Badai Chak|238|237
+Bhadin|218|238
+Badi|238|239
+Baddiha|594|240
+Baddiha|594|241
+Badia|69|242
+Badaiya|318|243
+Badia|318|244
+Bediganahalli|219|245
+Baddikere|219|246
+Badil|413|247
+Badia|71|248
+Bhaddi|71|249
+Badidih|549|250
+Baddipadiga|677|251
+Bhedia Mota|662|234
+Badigeri|172|252
+Badikan Bhutastan|276|253
+Bhadeya|238|254
+Badiatola|94|255
+Bhadiyatola|411|256
+Badhia|411|257
+Badilabhitta|504|258
+Badiatola|411|259
+Badiatola|411|260
+Bhadishta|296|261
+Bedhipur|128|262
+Bhadaicha|220|263
+Bedikadarepalli|491|264
+Badiganhalli|329|265
+Baddipalle|736|266
+Badikayalapalle|736|266
+Baddipalli|170|267
+Badhia|69|268
+Bhadaia|69|269
+Bedisbettihalli|170|270
+Badipallam|722|271
+Badinenipalle|98|272
+Badireddigaripalle|736|273
+Badirapuliyur|432|274
+Badibath|356|275
+Beddikuttiochurhundi|116|276
+Badigaraimund|116|276
+Badiagaru|555|277
+Badibari|555|278
+Bediatoli|81|279
+Badidih|618|280
+Beddih|446|281
+Baddih|93|282
+Badidih|618|283
+Bedia|557|284
+Bhadaibathan|398|285
+Bhadaiabathan|398|286
+Bheditoli|454|287
+Badaitoli|395|288
+Baditoli|395|288
+Badimal|401|289
+Badibahal|553|290
+Badibahal|553|291
+Bhadimara|179|292
+Badhia|277|293
+Badhisahi|555|294
+Badidih|235|295
+Baddiha|235|296
+Badidih|235|296
+Badikharna|218|297
+Badiadih|549|298
+Badia|549|298
+Baddiha|235|299
+Badipali|68|300
+Bhadidar|68|301
+Badibahal|68|302
+Badibahal|68|303
+Badikata|556|304
+Badibahal|553|305
+Badhigan|556|306
+Bedisuga|402|307
+Badimunda|402|307
+Badiagam|241|308
+Badirinali|553|305
+Badimunda|402|309
+Badibahal|553|310

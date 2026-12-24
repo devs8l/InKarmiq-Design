@@ -1,0 +1,145 @@
+|Manvi|Perinthalmanna|Malthon|Balh|Shirur|Daund|Haroa|Vikas Nagar|Satpuli|Lansdowne|Bangalore (North)|Kalpi|Dhanaulti|Nither|Kalbog|Solan|Chakrata|Kalsi|Dhamangaon Railway|Bakani|Soreng|Mantha|Selu|Deoli|Derapur|Garautha|Majhiaon|Teonthar|Handia|Mariahu|Pindra|Chandausi|Nagireddypet|Gonda|Milkipur|Bikapur|Akbarpur|Ghazipur|Panchari|Bhalessa|Majalta|Dinga Amb|Billawar|Kasrawad|Niwas|Antagarh|Sidhauli|Pangi|Palampur|Haripur|Panjehra|Darlaghat|Siddhapura|Chaupal|Kupvi|Srinagar|Yamkeshwar|Thuamul Rampur|Parvathipuram|Udwant Nagar|Machhor|Lamgada|Someshwar|Darauli|Bageshwar|Kesaria|Pratappur|Doddaballapura|Chikmagalur|Asthawan|Ujiarpur|Muhra|Kaluahi|Puttur|Barauni|Arkalgud|Gonegandla|Chandgad|Bahadurganj|Dighalbank|Barsoi|Rajaun|Makhdumpur|Tiruvannamalai|Arcot|Chetpet|Uthiramerur|Gingee|Mananthavady|Gudalur|Sahibganj|Thiruvananthapuram|Kumbakonam|Koothanallur|Mandar|Itki|Namkum|Kisko|Lapung|Laikera|Srivilliputhur|Palayamkottai|Budalur|Ponnamaravathi|Thirumayam|Kariapatti|Kadaladi|Mudukulathur|Tiruvadanai|Tiruchendur|Sankarapuram|Tirukkoyilur|Ariyalur|Udayarpalayam|Mayiladuthurai|Peraiyur|Chidambaram|Alangudi|Musiri|Harur|Attur|Kalvarayan Hills|Badamba|Gania|Nayagarh Sadar|Chanchal II
+Malatya|TR||6
+Maltepe|TR||6
+Malatia-Sebastia|AM||5
+Melton Mowbray|GB||4
+Melati|ID||4
+Maltby|GB||3
+Mallat|91|1
+Melattur|145|2
+Malthone|73|3
+Maltehr|143|4
+Malthan|484|5
+Malthan|484|6
+Maltikiri|505|7
+Maleta|569|8
+Maleti|240|9
+Malethi|240|9
+Maletha|240|10
+Malathalli|328|11
+Malthua|206|12
+Malla Talla|33|13
+Maltha|163|14
+Melth|53|15
+Maltiwal|45|16
+Maleta|569|17
+Maleta|569|18
+Malatpur|479|19
+Malatonta|198|20
+Malthek|757|21
+Maltondi|362|22
+Male Takli|106|23
+Malatpur|9|24
+Maltipur|464|25
+Malhata|197|26
+Malhatola|458|27
+Maltara|78|28
+Malthua|348|29
+Malethu|200|30
+Malhath|13|31
+Maleta|702|32
+Maltumeda|685|33
+Maltnua Shah Jot|233|34
+Malethu Khurd|248|35
+Malethu Buzurg|248|35
+Malethu Kanak|248|36
+Malethu|461|37
+Malethi|236|38
+Malti|22|39
+Malat|581|40
+Malti|22|41
+Maltiyan|22|41
+Maltha|180|42
+Malti|180|43
+Maltar|529|44
+Malthar Tola|142|45
+Malthar|142|45
+Malta|394|46
+Malethu|47|47
+Malet|288|48
+Maletar|188|49
+Maleta|188|50
+Maleth|45|51
+Malethi|45|52
+Maltigar|18|53
+Malat|53|54
+Malat|53|55
+Maletha|240|56
+Maleth|240|57
+Maletha|240|9
+Maltipadar|190|58
+Maltipalem|753|59
+Malthar|305|60
+Malata|346|61
+Malta|346|62
+Melti|346|63
+Maltupirwa|46|64
+Malta|450|65
+Malati|346|62
+Maltoli|95|66
+Malhatoli|589|67
+Malathalli|329|68
+Malti|284|69
+Malti|123|70
+Malti|69|71
+Malti|238|72
+Maltola|152|73
+Malethadka|276|74
+Malti|318|75
+Malatimmanahalli|219|76
+Malataduginna|162|77
+Malatvadi|169|78
+Maltola|414|79
+Maltola|414|80
+Maltoli|414|80
+Maltipur|411|81
+Malti|550|82
+Malathi|406|83
+Meltikkan|430|84
+Melathangal|720|85
+Melatangal|430|86
+Meltuli|431|87
+Melattipakkam|432|88
+Melattur|432|88
+Melati|356|89
+Mel Attipali|116|90
+Maltahitola|456|91
+Meltonakkal|473|92
+Mel Attukkurichchi|31|93
+Mel Tirumadikkunnam|437|94
+Malti|81|95
+Maltoli|81|95
+Malti|81|96
+Malti|81|97
+Malhatoli|399|98
+Malhatoli|81|99
+Malti|401|100
+Mel Tattiyappatti|436|101
+Mel Tidiyur|469|102
+Mel Tiruvengadanathapuram|469|102
+Mel Tiruvilappatti|31|103
+Mel Taniyam|96|104
+Melatteruvu|31|103
+Mel Temittanpatti|96|105
+Mel Tulukkankulam|436|106
+Mel Taraikkudi|83|107
+Mel Tuval|83|108
+Mel Tuttakkudi|83|109
+Melattur|378|110
+Mela Tiruchendur|378|110
+Mel Tenur|719|111
+Mel Tayanur|719|112
+Mallattankulam|486|113
+Melteruvu|486|114
+Meltenur|723|115
+Mel Tirumanikkam|151|116
+Mel Tirukkalippalai|433|117
+Melattur|96|118
+Mel Tottiyapatti|27|119
+Malatangi|265|120
+Mel Tombe|70|121
+Mel Turuppatti|719|122
+Malati|277|123
+Malatiput|555|124
+Malatipur|555|125
+Malatipur|144|126

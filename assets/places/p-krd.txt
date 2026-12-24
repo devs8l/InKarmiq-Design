@@ -1,0 +1,380 @@
+|Shahapur|Ambala Cantonment|Madurai West|Chiplun|Dadra And Nagar Haveli|Bhiloda|Diskit|Kalapipal|Palghar|Pandharpur|Jamkhed|Dhandhuka|Kunkuri|Ulavapadu|Hungund|Bhandara|Shirur|Jaisalmer|Dahanu|Deglur|Tiptur|Raikia|Kargil|Bangalore (North)|Saifai|Ajitmal|Bada Malhera|Palladam|Marwar Junction|Dapoli|Babulgaon|Haveli|Barpeta|Tonk Khurd|Khudel|Baska|Mahulpalli|Thachi|Rajouri|Bagshad|Rajgarh|Jaisinagar|Khandar|Babai|Sausar|Dhamangaon Railway|Yavatmal|Gogunda|Shahbad|Shahdara|Salumbar|Beawar|Dhanaulti|Suar|Bakani|Jintur|Pichhore Or Dabra|Ghansawangi|Majalgaon|Selu|Pathri|Udgir|Basavakalyan|Mahasamund|Kundei|Devadurga|Dhamdha|Aurad|Chitapur|Deoli|Seloo|Nagpur Rural|Samudrapur|Manvi|Kaimganj|Patancheru|Parseoni|Mauda|Jalalabad|Firozabad|Handiya|Bhikangaon|Khategaon|Sadar|Bah|Chakia|Narwar|Nandura|Mangrulpir|Seoni Malwa|Kasimabad|Ghazipur|Karanja|Ner|Dharni|Chikhaldara|Mohammadabad|Digras|Akot|Robertsganj|Bhagwanpur|Bardiha|Ramna|Kuhi|Surapur|Lingsugur|Haidernagar|Ranka|Talbehat|Savner|Rajatalab|Sarai|Meja|Kerakat|Najafgarh|Ghorawal|Sheosagar|Mohadi|Purwa|Sakri|Hingoli|Bisauli|Utraula|Itwa|Mehdawal|Tarabganj|Akbarpur|Mankapur|Rudhauli|Khajni|Kasya|Salempur|Bijapur|Kundam|Ramkote|Billawar|Kakira|Akrani|Sindkhede|Vaijapur|Buldana|Mandla|Israna|Talode|Dharamkot|Rani|Deola|Lanji|Khairagarh|Hoshiarpur|Sakola|Chalisgaon|Dharangaon|Chopda|Gogaon|Barpali|Armori|Saho|Chamba|Khadgaon|Bichhiya|Yellapura|Kushalgarh|Meerut|Sagar|Sarangarh|Satpuli|Sonkatch|Lephripara|Burla|Gauriganj|Thuamul Rampur|Ambadala|Muniguda|Gudari|Bade Rajpur|Puttasing|Pottangi|Ramabhadrapuram|Seskhal|Bobbili|Parvathipuram|Kasinagar|Hiramandalam|Dewas|Anandpuri|Dhanpur|Kathiwara|Jaitaran|Raipur|Ramgarh|Almora|Roopangarh|Andar|Chanpatia|Nandurbar|Lasadiya|Sangrampur|Panapur|Shirpur|Faridpur|Bisalpur|Hussainabad|Chhatarpur|Nawadiha Bazar Nawadiha|Dumaria|Dharwad|Hubli|Ramdurg|Savanur|Badami|Sorab|Tumakuru|Koratagere|Doddaballapura|Kolar|Tirthalli|Wankidi|Belur|Kasaragod|Harpanahalli|Mohanpur|Kudligi|Molakalmuru|Settur|Arsikere|Hosdurga|Chamorshi|Piriyapatna|Nagamangala|Mandya|Chamrajnagar|Alur|Satar Kataiya|Sakleshpur|Tetiha Bambor|Sikandra|Belagavi|Deo|Phulwari|Naubatpur|Dhanarua|Nabagram|Malavalli|Maddur|Ramanagaram|Kadiri|Chintamani|Malur|Mulbagal|Palamaner|Shoolagiri|Krishnagiri|Palakkodu|Bangarapet|Uthangarai|Anaicut|Anchetty|Gummidipoondi|Sholinghur|Melmalaiyanur|Alathur|Chittur|Perur|Anthiyur|Palani|Udayarpalayam|Tamar I|Bandgaon|Bano|Anandpur|Palojori|Peshrar|Duldula|Raidih|Bolba|Kayathar|Tirunelveli|Marungapuri|Singampunari|Kulathur|Paramakudi|Tirukkoyilur|Aravakurichi|Vedasandur|Dindiguleast|Thiruvennainallur|Kadayanallur|Yercaud|Omalur|Namakkal|Rasipuram|Pethanaickanpalayam|Chinnasalem|Lahunipara|Khamar|N T P C|Rengali Damsite|Palalahada|Telkoi|Parajang|Kankadahad|Karanjia|Gania|Gawan|Dumri|Charamal|Debagarh|Manamunda|Baudh Sadar|Rairakhol|Kishorenagar|Puruna Katak|Khajuripada|Tikabali|Thakurgarh|Handapa|Athmallik|Banigochha
+Cardiff|GB||6
+Khardah|505||5
+Karad|483||4
+Kra Daadi|644||4|D
+Kardzhali|BG||4
+Cardenas|CU||4
+Cerdanyola del Valles|ES||4
+Karditsa|GR||4
+Cardito|IT||4
+Cardenas|MX||4
+Cardona|PH||4
+Cradock|ZA||4
+Khardi|32|1|3
+Kardhan|344|2|3
+Karadipatti|151|3|3
+Kherdi|79|4|3
+Kareda|308||3|T
+Keredari|218||3|T
+Cardedeu|ES||3
+Cardenas|MX||3
+Kherdi|595|5
+Kheradi|663|6
+Khardung|160|7
+Khardon Kalan|59|8
+Khardipada|670|9
+Khardi|44|10
+Kharda|364|11
+Kharadpada|595|5
+Kharad|352|12
+Keradih|454|13
+Karedu|118|14
+Kardi|492|15
+Kardha|313|16
+Karde|484|17
+Karada|207|18
+Karadoho|670|19
+Karadkhel|121|20
+Karadi|24|21
+Karadge|764
+Karadagada|402|22
+Karad|595|5
+Khardang|617|23
+K H Rd|328|24
+Kharduli|249|25
+Khera Danda|462|26
+Kharduti|286|27
+Karadivavi|629|28
+Khardi|109|29
+Kherdi|79|30
+Kharda|1|31
+Karadibavi|629|28
+Kharadi|484|32
+Kharadhara|381|33
+Karadiya|268|34
+Kharadia|211|35
+Khara Dhara|552|36
+Kardakhaman|68|37
+Khardhan|143|38
+Kardhinu|87|39
+Kradal|143|40
+Kheradhar|51|41
+Karhad|73|42
+Kara Danda|64|43
+Kharda|216|44
+Kardhia|285|45
+Kharda|479|46
+Kharad|1|47
+Kardoha|1|47
+Karda|23|48
+Kharda|442|49
+Kardampur|660|50
+Kherad|23|51
+Kheradanti|351|52
+Kardar|33|53
+Khardia|82|54
+Kherdanta|198|55
+Khardadi|106|56
+Kardu|224|57
+Karadgaon|362|58
+Karadgaonwadi|362|58
+Kherda Khurd|297|59
+Kherda|106|60
+Kherda|106|61
+Karadgaon|106|60
+Karadkhel|367|62
+Khardawadi|303|63
+Kharda Khurd|303|63
+Karradih|417|64
+Keradihi|551|65
+Karadigudda|91|66
+Kherdha|257|67
+Karadkhelwadi|121|20
+Kherda Buzurg|303|68
+Kardal|229|69
+Kharda|9|70
+Kherda|9|71
+Kharda|481|72
+Karada|9|73
+Kardigudda|91|74
+Kardolia|246|75
+Karadnur|678|76
+Kerdi|481|77
+Kharda|481|78
+Kardauia|60|79
+Kharduspur|470|80
+Khardhana|535|81
+Kherda|529|82
+Kharda|268|83
+Khardaha|13|84
+Kherdanda|353|85
+Khera Devi Das|353|85
+Kera Dih|566|86
+Khardora|57|87
+Kherda|293|88
+Kherda Buzurg|361|89
+Kherda Khurd|361|89
+Kharda|216|90
+Khardah Kaithauli|236|91
+Kardauni|236|92
+Kherd|361|93
+Kharadgaon|1|94
+Karada|479|95
+Karada|479|96
+Khar Diha|236|97
+Kharda|1|98
+Kherda|350|99
+Kherda Buzurg|361|93
+Kherda Khurd|361|93
+Karad|624|100
+Khardiha|544|101
+Khardiha|458|102
+Khardaha|458|103
+Karada Motha|481|104
+Karada|481|104
+Karadahalli|496|105
+Karadakal|496|105
+Kardikal|91|106
+Khardiha|110|107
+Khardiha|458|108
+Khera Dang|157|109
+Kharduka|481|110
+Kardhana|13|111
+Karda|622|112
+Kardaha|348|113
+Kardaha|200|114
+Khera Dabar|511|115
+Khardeor|624|116
+Khardihatola|76|117
+Kardi|313|118
+Kardah|20|119
+Kharadibari Pada|262|120
+Kherda|363|121
+Kheradas|295|122
+Khardeori|463|123
+Kera Dih|463|123
+Khardauri|359|124
+Kardaha|634|125
+Karda|233|126
+Kardaspur|461|127
+Khardeora|233|128
+Khardeori|233|128
+Khardeora|319|129
+Kharadwa|231|130
+Khardewa|360|131
+Khardaha Nilkanth|269|132
+Khardaha Ghansiam|269|132
+Kardulnar|586|133
+Kardara|210|134
+Kharadh|180|135
+Kara Dabhar|180|136
+Khareda|288|137
+Kharda|370|138
+Khardapada|370|138
+Kharda|262|139
+Khardi|480|140
+Karadi|293|141
+Khardeori|142|142
+Karad|616|143
+Khardi Budrukh|370|138
+Karda|370|144
+Khardi Khurd|370|144
+Khera Daroli|518|145
+Kharda|109|146
+Kharde|482|147
+Karadi|335|148
+Keredih|743|149
+Khardehar|215|150
+Kherdi|742|151
+Kherde|205|152
+Kharda Budrukh|205|153
+Khardi|205|154
+Kharda|529|155
+Karradheka|392|156
+Kharda|205|152
+Khardi|366|157
+Karedh Kothi|288|158
+Khara Damla Kotha|288|159
+Khardi|747|160
+Khar Deori|142|161
+Kardimane|18|162
+Kherda|326|163
+Khardauni Shekhu|136|164
+Karadi|58|165
+Karradhorhi|755|166
+Khard|240|167
+Karadia Mahor|268|168
+Kharadega|37|169
+Kardola|68|170
+Khardipur|700|171
+Karadapadar|190|172
+Kardang|404|173
+Karadabandh|404|174
+Kerada|404|175
+Karadi|654|176
+Karedrap|404|177
+Karadi|168|178
+Karadavalasa|377|179
+Karada|404|180
+Karada|377|181
+Karadavalasa|753|182
+Kharada|526|183
+Kharadasingi|526|183
+Kharada|40|184
+Khardon Khurd|59|8
+Karadiya|268|185
+Karda|326|186
+Kharda|409|187
+Kharda|580|188
+Khera Deogarh|109|189
+Kheradhemra|109|190
+Kheradand|351|52
+Kherda|124|191
+Kherda|346|192
+Khardi|370|144
+Kerdara|351|193
+Khardara|46|194
+Khardeur|105|195
+Kharda Khurd|370|196
+Kherda|23|197
+Khardan|95|198
+Khardewa|66|199
+Kharda Khurd|262|200
+Kharda Budrukh|262|200
+Khardaha Ilaka Kuandanda|322|201
+Khardaha Ilaka Gajnera|322|201
+Khardahai|101|202
+Khardahal|101|202
+Khardiha Kalan|110|203
+Khardih|110|204
+Khardiha|110|205
+Khardag|238|206
+Kardigud|264|207
+Kardikop|264|208
+Kardigud|317|209
+Karadgi|475|210
+Kardigud|492|211
+Karadigere|58|212
+Karadimane|58|165
+Karadigere|24|213
+Karadugganhalli|24|214
+Karadipalya|329|215
+Karadabande|170|216
+Karadabande Hoshalli|170|216
+Karadiga|58|217
+Kherdi|707|218
+Karadgod|219|219
+Karadka|515|220
+Karadidurgam|761|221
+Khardi|238|222
+Kharduar|238|222
+Karadihalli|761|223
+Karadihalli|283|224
+Karadipalle|341|225
+Karadihalli|219|226
+Karadikatte|283|227
+Kardur|366|228
+Karadipura|127|229
+Karadahalli|140|230
+Karade|140|230
+Karadikoppal|140|231
+Karadi Mole|493|232
+Karadiguddam|162|233
+Kharadih|71|234
+Kardigal|219|235
+Kardiha|130|236
+Khardih|549|237
+Kardeguddi|317|238
+Khardiha Buzurg|338|239
+Khardiha|338|239
+Khardiha|103|240
+Kardaha|103|241
+Khardiha|103|242
+Khardighipara|418|243
+Karadhalli|140|244
+Karadgeri|140|245
+Karadigowdandoddi|495|246
+Karreddigaripalle|758|247
+Karadigutta|491|248
+Karadaguraki|170|249
+Karadiguru|170|250
+Karadiganahalli|170|250
+Karadimadugu|281|251
+Karadikuttai|487|252
+Karadiguriki|487|253
+Karadigundakottai|265|254
+Karadihalli|487|253
+Karadagura|170|255
+Karadanur|487|256
+Karadikudi|429|257
+Karadikkal|487|258
+Karadiputtur|422|259
+Karadikuppam|720|260
+Karadikuppam|432|261
+Karadipara|357|262
+Karadimalai Estate|357|263
+Karadimadai|279|264
+Karadippattiyur|489|265
+Karadinayakkanur|489|265
+Karadikuttam|488|266
+Karadikkulam|486|267
+Karradih|81|268
+Kerdke|52|269
+Karedatoli|395|270
+Kareda|52|271
+Kherdangal|557|272
+Khardangal|557|272
+Keradih|399|273
+Kardega|454|274
+Keradih|447|275
+Keradanr|447|275
+Karadamartoli|395|276
+Karadikulam|378|277
+Karadikkulam|469|278
+Karadippatti|27|279
+Karadipatti|434|280
+Karadivayal|96|281
+Karadandakudi|83|282
+Karadi|719|283
+Karadipatti|490|284
+Karadikavundanpatti|488|285
+Karadippatti|488|286
+Karadippakkam|432|287
+Karadikuppam|432
+Karadikkulam|721|288
+Karadiyur|70|289
+Karadukal|70|290
+Karadippatti|355|291
+Karadiyanur|355|292
+Karadippattti|70|293
+Karadippatti|70|293
+Karadichittur|719|294
+Kardakudar|37|295
+Karadapal|553|296
+Karadei|553|297
+Kardakhaman|553|298
+Karadapal|553|299
+Kardangi|179|300
+Karadakhaman|263|301
+Karadapal|263|302
+Karadia|138|303
+Karadapur|555|304
+Kherdatoli|235|305
+Kherdih|235|306
+Kardapal|68|307
+Karadakhaman|599|308
+Karadapara|556|309
+Kardipali|556|310
+Karadapara|556|310
+Karadapal|68|311
+Karadamaliha|553|312
+Kardi|556|310
+Karadakotha|556|313
+Kerdiguda|402|314
+Kradikutu|402|315
+Kardingbahal|553|312
+Karadabahali|553|316
+Karadabahali|553|317
+Karadasingh|553|318
+Karadigara|555|319

@@ -1,0 +1,240 @@
+|Khaga|Uran|Unguturu|Kutiyana|Kegaon|Bangalore (South)|Kasimabad|Rishabhdeo|Rajkot|Kheragarh|Pandua|Beerwah|Kotdwara|Manchal|Bangalore (North)|Pehowa|Kalan|Etawah|Tufanganj II|Lunkaransar|Miao ADC|Thunag|Nathusari Chopta|Bagshad|Shimla Rural|Theog|Deha|Narag|Jagadhri|Kotra|Delwara|Narsan|Sikandrabad|Joshimath|Milak|Pedong|Narnaund|Kalburgi|Arang|Surapur|Kandhar|Kelapur|Maregaon|Damoh|Chanderi|Patiyali|Kaimganj|Chhibramau|Auraiya|Vidisha|Sakaldiha|Chimur|Mauranipur|Banda|Machhlishahr|Rampur Baghelan|Sirathu|Ghorawal|Dhampur|Dhaurahara|Thakurdwara|Tiloi|Sultanpur|Gunnaur|Sambhal|Rae Bareli|Balrampur|Rudhauli|Dooru|Sihora|Mahanpur|Indora|Maheshwar|Erandol|Mandla|Mukerian|Lakhimpur|Churah|Saluni|Saho|Fatehpur|Amb|Yellapura|Sirsi|Chaupal|Srinagar|Garhmukteshwar|Bheden|Banaharapali|Pentapadu|Madugula|Nakkapalle|Siwan|Peda Bayalu|Salur|Pachipenta|Kalimela|Therlam|Allur|Bali|Dwarahat|Chaukhutiya|Ranikhet|Jhabua|Arwal|Sugauli|Bilaspur|Dataganj|Goriakothi|Baheri|Turkaulia|Pilibhit|Bisalpur|Ariari|Saundatti|Hoovina Hadagalli|Byadgi|Shikaripura|Tumakuru|Magadi|Hindupur|Devanahalli|Gorantla|Bagepalli|Channagiri|Hosanagara|Tirthalli|Koppa|Bhadravathi|Holalkere|Dalsinghsarai|Tan Kuppa|Krishnarajanagara|Jainagar|Hosdurga|Sakleshpur|Lakhisarai|Piriyapatna|Krishnarajpet|Nanjangud|Sawantwadi|Channarayapattana|Kunigal|Mandya|Tirumakudalu Narasipura|Malavalli|Mantralayam|Alur|Tetiha Bambor|Bejjanki|Chigurumamidi|Chandgad|Ballari|Kumta|Bhatkal|Baisa|Kishanganj|Goalpokhar II|Naugachhia|Dhuraiya|Dhamdaha|Kako|Dagarua|Maheshpur|Pakuria|Shivampet|Kanakapura|Chintamani|Mulbagal|Chowdepalle|Hosur|Tirupathur|Bestawaripeta|Veligandla|Vembakkam|Udhagamandalam|Chamrajnagar|Gundlupet|Kotagiri|Modakkurichi|Palojori|Kulithalai|Karaikkudi|Khaira
+Kagoshima|JP||6
+Cagayan de Oro|PH||6
+Cagliari|IT||5
+Cagua|VE||5
+Khagaul|103||4||खगौल
+Khagaria|413||4
+Kagal|169||4
+Kagaznagar|707||4
+Khagrachhari|BD||4
+Kaga-Bandoro|CF||4
+Kageleke|CN||4
+Cagnes-sur-Mer|FR||4
+Cegled|HU||4
+Kaga|JP||4
+Kagoro|NG||4
+Caguas|PR||4
+Caaguazu|PY||4
+Kagano|RW||4
+Kagizman|TR||4
+Kagadi|UG||4
+Khaga|245|1|3
+Kegaon|369|2|3
+Keegam|621||3|T
+K Gangavaram|744||3|T
+Cage Mazumbo|AO||3
+Ceglie Messapica|IT||3
+Kegalle|LK||3
+Caglayancerit|TR||3
+Kagupadu|741|3|2
+Khagasari|560|4
+Kegaon|190|5
+Kagvad|764
+Kaglipur|328|6
+Kaghzipur|236|7
+Kagdar ki Pal|23|8
+Kagdari|85|9
+Kagaraul|353|10
+Kagji|214|11
+Khag|584|12
+Khagoli|240|13
+Kagazgutta|376|14
+KG Road|328|15
+Kagawali|161|16
+Khagia|60|17
+Khagi ka Nagla|249|18
+Khagribari|173|19
+Kagasar|300|20
+Khagam|588|21
+Khagarla|143|22
+Kagdana|49|23
+Khagli|143|24
+Kag|53|25
+Khagna|53|26
+Khagna|53|27
+Kagar|51|28
+Kaganwala|638|29
+Kagwas|23|30
+Kag Madar|443|31
+Kagwali|531|32
+Khaguabas|294|33
+Kaga|287|34
+Kaga Nagla|82|35
+Kagye|703|36
+Kagsar|217|37
+Kagganmada|229|38
+Kaghdehi|89|39
+Keglin Tanda|496|40
+Kaganyachiwadi|121|41
+Kegaon|1|42
+Kegaon Tanda|1|42
+Kegaon|1|43
+Khagar|274|44
+Khagal|542|45
+Khaggu|612|46
+Khagau|246|47
+Khaggu Nagla|471|48
+Khagipur|462|49
+Kagpur|12|50
+Khagwal|566|51
+Kag|587|52
+Kagaral|496|40
+Kagar|197|53
+Khagaiyatal|330|54
+Khagalpur|200|55
+Khagaora|65|56
+Khagiapur|558|57
+Khagiya|624|58
+Kagpur|301|59
+Khagiapur|175|60
+Khaguwala|132|61
+Khagnapur|700|62
+Khagaipur|38|63
+Khagupura|702|64
+Khagupura|702|65
+Khagipur Sandwa|92|66
+Khagai Jot|463|67
+Khagra|319|68
+Khagri|319|68
+Khagund|340|69
+Khagman|210|70
+Khagrial|226
+Khagal|180|71
+Kagwan|188|72
+Khegaon|529|73
+Kagadipura|205|74
+Khagwa|142|75
+Khagwal|215|76
+Khagi Oel|175|77
+Khagura|288|78
+Khagia|288|79
+Kagga|288|80
+Khagipur|325|81
+Kaga|444|82
+Kagarkodla|18|83
+Kageri|18|84
+Kagerl|18|84
+Qagna|53|85
+Kagdi|240|86
+Khagoi|701|87
+Khagsipali|534|88
+Khagsi|401|89
+Kagulampadu|7|90
+Kagita|735|91
+Kagita|735|92
+Khagaura|46|93
+Kagavalasa|734|94
+Kagurudi|753|95
+Kagulagada|753|96
+Kagurukonda|403|97
+Kagam|377|98
+Kagollu|118|99
+Kagri|109|100
+Khagreti|346|101
+Kagnar|346|102
+Khagiar|346|103
+Kagjir|199|104
+Khagaini|639|105
+Kagje Mohalla|639|105
+Khaguria|95|106
+Khagu Nagli|82|107
+Khagai|295|108
+Khagni|46|109
+Khagai Nagar|322|110
+Khagni|95|111
+Khag|101|112
+Khagai|101|113
+Khagauri Bigha|459|114
+Kagdhal|317|115
+Kaganur|761|116
+Kaginelli|475|117
+Kagenahalli|58|118
+Kaggeri|24|119
+Kagimadu|495|120
+Kagnepalya|328|15
+Kaggallu|758|121
+Kaggalhalli|329|122
+Kaganapalle|758|123
+Kaganapalli|491|124
+Kagatur|438|125
+Kagli|58|126
+Kaginkodgi|58|127
+Kagligrama|58|126
+Kagachi|58|126
+Kaginagali|284|128
+Kaglabail|284|128
+Kagikodamagge|58|129
+Kaggi|438|125
+Kagalagere|283|130
+Kagpur|69|131
+Khageyatola|238|132
+Kaggere|127|133
+Khagradih|594|134
+Kaggalakatte|283|135
+Khagrahata|273|110
+Kagneri|219|136
+Khagaur|416|137
+Kaggala|127|133
+Kaggundi|127|138
+Kagli Koppal|127|138
+Kagapura|140|139
+Kaggaluru|127|140
+Kegdichivadi|368|141
+Kaggere|219|142
+Kaggere|24|143
+Kaggalahalli|24|143
+Kagaladoddi|140|144
+Kaglipura|127|145
+Kagepura|140|146
+Kagallu|162|147
+Kagnur|219|148
+Kaggarvalli|219|148
+Kaghalli|219|136
+Khagraun|130|149
+Kagilapuram|677|150
+Khagireddipalli|182|151
+Kagani|169|152
+Kaggallu|316|153
+Kagal|18|154
+Kagundi|18|155
+Khagjana|94|156
+Khagra|414|157
+Khagsabari|504|158
+Khagra|314|159
+Khagra|550|160
+Khagha Mirganj|94|161
+Khagha Pakaria|94|161
+Khagrhi|406|162
+Khagauta|94|163
+Kagra|457|164
+Khagachua|457|165
+Kagajpur|457|164
+Kagajiguda|137|166
+Kagipura|140|146
+Kaggala|140|146
+Kaglipura|140|146
+Kaggalhalli|495|167
+Kagalhallidoddi|495|167
+Kaggalidoddi|495|167
+Kagathi|491|168
+Kagganahalli|170|169
+Kagati|281|170
+Kaganur|487|171
+Kagapatti|722|172
+Kagitalagudem|98|173
+Kagnayanipenta|98|174
+Kaganam|430|175
+Kaggodumund|116|176
+Kaglipur|493|177
+Kagla|493|178
+Kaguchi|116|176
+Kagula|116|179
+Kagalvadi|493|177
+Kagalvadimole|493|177
+Kagam|489|180
+Khaga|557|181
+Kagampatti|490|182
+Kagarankudiyiruppu|434|183
+Kagesar|549|184
+Khagna|53|85

@@ -1,0 +1,187 @@
+|Nannilam|Palasbari|Dohad|Trichur|Kannur|Dhand ST|Bari Sadri|Sarangpur|Podalakur|Mumbai|Durgkondal|Wada|Galteshwar|Mandi|Bhalwal|Dansal|Suchetgarh|Narayanpur|Kunnam|Chachyot|Nohar|Manethi ST|Nihri|Bagshad|Karsog|Ashla|Kumarsain|Theog|Nirmand|Nankhari|Nahan|Shalai|Lalsot|Sikrai|Todabhim|Ladpura|Kotra|Kherwara|Ramganj Mandi|Muzaffarnagar|Bakani|Aklera|Jirapur|Atru|Manohar Thana|Parbhani|Antagarh|Shahabad|Gurrampode|Nasrullaganj|Bhatkuli|Sandila|Bari Brahamana|Bikapur|Ramban|Bhamragad|Mutharam Mahadevpur|Samba|Ghagwal|Kathua|Hiranagar|Basohli|Dharkalan|Depalpur|Indora|Fatehpur|Bhokardan|Dharamkot|Poundi Uproda|Vaijapur|Banga|Kotla|Manpur|Dharwala|Bharmour|Khundian|Bhinay|Susner|Tonk Khurd|Anupshahr|Gulana|Khujner|Sadar|Jagdalpur|Kalyanasingpur|Bishamakatak|Boipariguda|Konta|Rayagada|Gunupur|Parvathipuram|Bastanar|Vizianagaram|Cheepurupalle|Jalumuru|Chirala|Karlapalem|Vidavalur|Ponneri|Danta|Pachore|Awantipur Badodiya|Narsinghgarh|Simalwara|Pindwara|Bali|Dhariawad|Karkal|Beltangady|Puttur|Kasaragod|Hosdurg|Manjakote|Payyannur|Settur|Chandgad|Yemmiganur|Ganneruvaram|Thimmapur Lmd|Kallur|Mogullapally|Sulya|Tikari|Kochadhamin|Azamnagar|Hiranpur|Pakaur|Veldurthi|Toopran|Rajupalem|Veeraballe|Penagalur|Kondapuram|Manubolu|Chillakur|Buchinaidu Kandriga|Thottambedu|Mananthavady|Nilambur|Udhagamandalam|Talappilly|Perinthalmanna|Palakkad|Ambalappuzha|Kunnathunad|Virudhachalam|Basia|Natham|Kulithalai|Kangeyam|Thirumayam|Sankarapuram|Mohanur|Kuchai|Saraikela
+Parelheiros|BR||5
+Parla|ES||5
+Perling|MY||5
+Pearland|US||5
+Paarl|ZA||5
+Parli Vaijnath|297||4||परली वैजनाथ
+Paralakhemundi|526||4||पारलाखेमूंदी
+Parelhas|BR||4
+Parral|CL||4
+Parella|IT||4
+Pearl|US||4
+Pearl City|US||4
+Peralam|437|1|3
+Parlli Part|189|2|3
+Freelandgunj|409|3|3
+Paralam|485|4|3
+Peralassery|289|5|3
+Parli|297||3|T
+Paralowie|AU||3
+Pearl River|US||3
+Parlier|US||3
+Pharal|607|6
+Parlia Rajpura|282|7
+Parliya|86|8
+Parlapalli|118|9
+Parel|615|10
+Parali|394|11
+Parali|670|12
+Paral|176|13
+Paralkot|611|14
+Parel|202|15
+Phralkhad|202|16
+Parla|202|17
+Paralagadda Tanda|694|18
+Perali|379|19
+Parali|143|20
+Parlika|460|21
+Parla|571|22
+Parali|143|23
+Parali|143|24
+Parali Chalaoni|143|25
+Parlog|143|25
+Parali Seri|143|26
+Pharal|53|27
+Parala|53|28
+Pharelwi|163|29
+Phareli|53|30
+Parli Amrayion|51|31
+Parli|51|32
+Praladpura|439|33
+Parli|439|34
+Parla Khalsa|441|35
+Parli|441|35
+Parliya ki Jhonpariyan|167|36
+Perlai|23|37
+Parla|23|38
+Parli|167|39
+Paral|129|40
+Parliu|198|41
+Parliya|198|42
+Parli|86|43
+Parliya|86|43
+Parlya|442|44
+Parliya|198|45
+Paralgavhan|106|46
+Parali|394|47
+Pareli|220|48
+Parlapalli|122|49
+Parliya|63|50
+Parlam|479|51
+Parlad Khera|220|52
+Pareal|597|53
+Parelwa|248|54
+Parlanka|613|55
+Parli|366|56
+Parlapalli|687|57
+Prel|597|58
+Parali|597|59
+Pharal|180|60
+Parla Padar|180|61
+Parala|180|62
+Parla Dudor|180|60
+Prala|180|60
+Pharal|523|63
+Parliya|211|64
+Paral|188|65
+Parla Chhatar|188|66
+Pralhadpur|362|67
+Parliwala|518|68
+Parla|392|69
+Paral|480|70
+Pharala|522|71
+Pharal|188|72
+Paraljhari|747|73
+Paraljharitola|747|73
+Parela|288|74
+Paral|288|75
+Peral|188|76
+Parlia|351|77
+Parla|669|78
+Paralya Tonk|268|79
+Parli|294|80
+Parla|59|81
+Parli|59|81
+Parlya Kheri|86|82
+Parlong|190|83
+Parali|320|84
+Parlapai|404|85
+Paralpanka|404|86
+Parli|168|87
+Paralgatta|658|88
+Parlodi|404|89
+Parla|404|90
+Parlavalasa|753|91
+Parlametta|320|92
+Paralapeta|377|93
+Parla Agraharam|377|94
+Parlam|40|95
+Perala|738|96
+Peralipadu|738|97
+Perali|738|97
+Parlapalli|118|98
+Pralayambakkam|422|99
+Parlio|331|100
+Parliya|86|101
+Parli|86|101
+Parlia|86|101
+Parlia|59|102
+Parliyakheri|86|103
+Parlia|258|104
+Parlai|50|105
+Parla|109|106
+Parel|497|107
+Perla|494|108
+Parlani|276|109
+Peral|276|110
+Perladka|515|111
+Perlath|515|112
+Parhali|87|113
+Peralam|289|114
+Parlachedu|341|115
+Perlampadi|276|110
+Parle|169|116
+Parlapalle|162|117
+Peralla|182|118
+Parlapalli|182|119
+Parla|162|120
+Parlapalli|687|121
+Perlabail|276|122
+Parlipur|238|123
+Parhalpur|414|124
+Parla|411|125
+Paralkola|457|126
+Paralbona|457|127
+Parlapaya|752|128
+Paralpalli|137|129
+Parlapadu|278|130
+Parlapalle|736|131
+Perlakunta|736|132
+Parlapalli|118|133
+Parlapadu|118|134
+Parlapalli|759|135
+Parlapalli|759|136
+Parlapalli|759|137
+Parali|356|138
+Paral|145|139
+Paralatti|116|140
+Parlikad|485|141
+Paral|145|142
+Parali|357|143
+Paraligramam|357|143
+Peralappulli|357|143
+Parali|347|144
+Paralayakad|251|145
+Peralaiyur|433|146
+Paraltoli|447|147
+Parali|488|148
+Parali|490|149
+Peralaikkattuvalasu|629|150
+Peralakavundanpatti|490|149
+Paralipattanam|96|151
+Parali|96|151
+Peral|719|152
+Parali|355|153
+Paralbadi|455|154
+Paralposi|455|155

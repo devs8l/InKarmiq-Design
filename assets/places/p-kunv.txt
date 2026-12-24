@@ -1,0 +1,171 @@
+|Gird|Narsinghgarh|Radhanagari|Mohla|Bundi|Todaraisingh|Prithvipur|Jatara|Tikamgarh|Banda|Chhibramau|Jalalabad|Bilgram|Bharthana|Mihona|Chakarnagar|Madhogarh|Ajitmal|Jalaun|Tirwa|Bada Malhera|Hatta|Nigdu ST|Nohra|Ramgarh Pachwara|Bijnor|Bassi|Silwani|Tendukheda|Todabhim|Banera|Suar|Aonla|Etapalli|Joura|Iglas|Etmadpur|Etah|Garhakota|Patan|Sahawar|Chanderi|Kurawali|Bhogaon|Amritpur|Shahabad|Hardoi|Shivpuri|Hathras|Kasganj|Bidhuna|Bhognipur|Kalpi|Mauranipur|Chhatarpur|Bah|Seondha|Saidpur|Chandurbazar|Mohangarh|Lahar|Gaurihar|Malthon|Kishni|Ajaigarh|Huzur|Kaimganj|Kalan|Jaunpur|Handia|Meja|Maihar|Mohanlalganj|Purwa|Mahmudabad|Colonelganj|Sidhauli|Chandausi|Ramsanehighat|Sahaswan|Surankote|Bhinga|Bisauli|Manjhanpur|Bikapur|Lambhua|Harraiya|Mankapur|Mehdawal|Campierganj|Allapur|Sagri|Gola|Drabshalla|Samba|Lakhimpur|Laharpur|Biswan|Garhbor|Bakshi Ka Talab|Sahaspur Lohara|Kawardha|Shikarpur|Salon|Chengalpattu|Tirukalukundram|Manuguru|Butchayyapeta|Komarada|Badangi|Kapkot|Kaladhungi|Haldwani|Baheri|Sitarganj|Kotwa|Nawabganj|Pilibhit|Panki|Rajnagar|Chandgad|Konch|Dariapur|Mohammdi|Mitauli|Maholi|Kondapuram|Chinnagottigallu|Thiruvallur|Cheyyar|Walajabad|Uthiramerur|Maduranthakam|Mananthavady|Madukkari|Dharapuram|Torpa|Murhu|Gumla|Devakottai|Kattumannarkoil|Rasipuram
+Conversano|IT||4
+Kunwi|KR||4
+Conway|US||4
+Conway|US||4
+Converse|US||4
+Kunavaram|734||3|T
+Kunwarpur|224|1
+Kunwarkotri|86|2
+Kunavaram|178
+Konvali|169|3
+Kunwar Dalli|747|4
+Kunwarti|292|5
+Kunwarawas|26|6
+Kunwarpura|728|7
+Kunwarpura|29|8
+Kunwarpura|29|9
+Kunwala|73|10
+Kunwarpur Kheria|471|11
+Kunwarpur Banwari|471|11
+Kunwarpur|60|12
+Kunwariapur|220|13
+Kunwarpur Bhatpur|249|14
+Kunwarpura|307|15
+Kunwan Puran|249|16
+Kunwarpura Sihari|206|17
+Kunwardepur|462|18
+Kunwarpura Jalaun|206|19
+Kunwarpur|471|20
+Kunwarpura|286|21
+Kunwarpur Hatta|274|22
+Kunwar Kheri|181|23
+Khunwari|51|24
+Kunwarpura|439|25
+Kunwarpur Chatarbhoj|301|26
+Kunwarpura|208|27
+Kunwar Pipla|88|28
+Kunwarkheri|88|28
+Kunwar Khairi|120|29
+Kunwarpura|441|30
+Kunwar|308|31
+Kunwarpur Nankar|82|32
+Kunwarpur|322|33
+Konwasi|366|34
+Kunwakho|131|35
+Kunwarpur|131|35
+Kunwarpur|349|36
+Kunwarpur|353|37
+Kunwarpur|250|38
+Kunawali|250|38
+Kunwarpur|73|39
+Kunwarpur|210|40
+Kunwarpur|612|41
+Kunwarpur|542|42
+Kunwarpur|146|43
+Kunwarpur|146|44
+Kunwarpura|246|45
+Kunwarpur|220|46
+Kunwarpur|220|47
+Kunwarpur Jonun|471|11
+Kunwarpur Bara|471|11
+Kunwarpur Chhota|471|11
+Kunwarpur|57|48
+Kunwarpur|602|49
+Kunwarpur|612|50
+Kunwarpur|462|51
+Kunwarpur|464|52
+Kunwankhera|206|53
+Kunwarpura|197|54
+Kunwaepura|286|21
+Kunwarpura|286|55
+Kunwarkhera|353|56
+Kunwarpura|270|57
+Kunwarpur|236|58
+Konwarda|479|59
+Kunwarpura|29|60
+Kunwarpura|307|61
+Kunwarpur|286|62
+Kunwarpura|773
+Kunwarpura|73|63
+Kunwarpur|146|64
+Kunwarpur|107|65
+Kunvitola|78|66
+Kunwarpur Khas|246|67
+Kunwankhera Khas|246|67
+Kunwarpur|60|68
+Kunwarda|200|69
+Kunwarpur|348|70
+Kunwarpatti|348|71
+Kunhwara|65|72
+Kunwar Khera|154|73
+Kunwar Khera|20|74
+Kunwar Kher|47|75
+Kunwar Purwa|233|76
+Kunwar Bahadur Khera|154|73
+Kunwarpur|47|77
+Kunwarpur|702|78
+Kunwarpur|325|79
+Kunwarpur Chandan|295|80
+Khunwali|611|81
+Kunwanar|358|82
+Kunwarpur|295|83
+Kunwari|295|83
+Kunwan Dih|558|84
+Kunwarpur|248|85
+Kunwarpur|38|86
+Kunwarpur Babu|319|87
+Kunwar Purwa|319|87
+Kunwar Purwa|233|88
+Kunwar Budhaipur|319|87
+Kunwar Kunwari|634|89
+Kunwar|231|90
+Kunwarpur|461|91
+Kunwan Deochand Patti|337|92
+Kunwar Nisfi Babu|231|93
+Kaunwar|585|94
+Khunwal|597|95
+Kunwarpur|175|96
+Kunwagaon|47|97
+Kunwar Sar|47|98
+Kunwariya|443|99
+Kunwarpur|154|100
+Kunwa|412|101
+Kunwa|412|102
+Kunwarpur|294|103
+Kunwarapur Gaura|92|104
+Kunwarmau|92|104
+Kunnavakkam|718|105
+Kunnavakkam|718|106
+Kunavaram|689|107
+Konnavaripalem|735|108
+Konavalasa|753|109
+Konavalasa|377|110
+Kunwari|450|111
+Kunwarpur|124|112
+Kunwarpur|124|113
+Kunwarpur|322|114
+Konwarpur|452|115
+Konhawa|95|116
+Kunwarpur Karimjan|322|117
+Kunwarpur|101|118
+Kunwai|110|119
+Kunwar|152|120
+Konevadi|169|121
+Konevadi|764
+Kunwarpura|206|122
+Kunwarpura Than Singh|206|17
+Konhwa|66|123
+Kunwarpur Baghela|220|46
+Kunwarpur|175|124
+Kunwarpur Basith|220|46
+Kunwarpur|175|125
+Kunwarpur Gaddi|47|126
+Konavaripalle|278|127
+Kunavareddivandlapalli|759|128
+Kunnavalam|422|129
+Kunnavakkam|430|130
+Kunnavakkam|431|131
+Kunnavakkam|431|132
+Kunnavakkam|718|133
+Kona Vayal|356|134
+Konavaykkalpalaiyam|279|135
+Konavarampudur|629|136
+Kunwantoli|618|137
+Konwa|618|138
+Kunwar Bagaicha|447|139
+Kunvayal|434|140
+Kunavasal|433|141
+Kunavelampatti|355|142
+Kunwarpur|274|22
+Kunwarpur|82|32

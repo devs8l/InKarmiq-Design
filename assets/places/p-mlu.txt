@@ -1,0 +1,396 @@
+|Salem|Payal|Pandavpura|Ratangarh|Meluri|Tirthalli|Rahuri|Shrirampur|Kaprada|Jorhat West|Krushna Prasad|Nohar|Multhan|Sepau|Hingoli|Bansgaon|Sardarshahar|Taranagar|Srinagar South|Kalakote|Jammu|Ranbir Singh Pura|Vikas Nagar|Dehradun|Darlaghat|Yeldurthy|Chirawa|Amloh|Dataganj|Bhogaon|Jalalabad|Orai|Bidhuna|Jaisalmer|Jhalrapatan|Tuljapur|Sangamner|Darhal|Bagshad|Ashla|Abohar|Zira|Theog|Rampur|Narag|Morni ST|Nahan|Thanagazi|Kamrau|Kalsi|Multai|Rampura Phul|Badkhal|Hoshiarpur|Bhilwara|Dhuri|Khairagarh|Ambala|Ausa|Govardhan|Bharatpur|Surapur|Durg|Nizamsagar|Pitlam|Etmadpur|Iglas|Sirsaganj|Narsimhapur|Jaswantnagar|Lalitpur|Rupbas|Hathin|Sawayajpur|Chachaura|Bahadurpur|Koil|Sikandra Rao|Sikandra|Rath|Khaga|Machhlishahr|Palera|Saidpur|Mugalsarai|Bah|Indergarh|Sohagpur|Dharni|Bhimpur|Robertsganj|Obra|Kalan|Badlapur|Jaunpur|Aurai|Marihan|Deosar|Dudhi|Meja|Bighapur|Fatehpur|Najibabad|Mahmudabad|Kaiserganj|Colonelganj|Mohanlalganj|Nawabganj|Haidergarh|Kuhi|Ramsanehighat|Rae Bareli|Maharajganj|Dhanaura|Bakshi Ka Talab|Payagpur|Sadashivanagar|Nagireddypet|Ikauna|Syalde|Utraula|Bhiknoor|Bansi|Gambhiraopet|Mirdoddi|Sultanpur|Jaisinghpur|Harraiya|Akbarpur|Shahganj|Muhammadabad Gohna|Anantnag East|Mehdawal|Ghanghata|Allapur|Khajni|Sagri|Gola|Kaptanganj|Hata|Bhalla|Bhella|Dinanagar|Raniganj|Soraon|Indora|Kakira|Vadgam|Amritsar II|Ajnala|Tarn Taran|Mamdot|Fatehgarh Churian|Baba Bakala|Shahade|Sakoli|Shahkot|Badnagar|Phulambri|Bilaigarh|Lakhimpur|Banga|Nawanshahr|Churah|Chamba|Bhattiyat|Sihunta|Kotla|Dharwala|Bichhiya|Bharmour|Jogindarnagar|Haripur|Dadasiba|Bharwain|Dharsiwa|Alampur|Mandap|Padhar|Sundarnagar|Bilaspur Sadar|Dhami|Shimla Rural|Sarawati Nagar|Siddhapura|Tarana|Pauri|Srinagar|Chakisain|Moradabad|Mangapet|Ramnagar|Sirauli Gauspur|Vandalur|Chengalpattu|Nathavaram|Pachrukhi|Kasimkota|Gangaloor|Dungarpur|Ranikhet|Dhanpur|Okhalkanda|Someshwar|Garud|Sahara|Tamkuhi Raj|Majhaulia|Meerganj|Barwani|Faridpur|Ratni Faridpur|Barun|Nabinagar|Rafiganj|Sagar|Mangalore|Shikaripura|Byadgi|Doddaballapura|Nelamangala|Magadi|Hindupur|Hosanagara|Koppa|Harsud|Beltangady|Shivamogga|Belur|Vellarikkundu|Puttur|Sonduru|Challakere|Krishnarajanagara|Benipur|Piriyapatna|Mysuru|Nanjangud|Sonbarsa|Kannur|Thalassery|Koyilandi|Bharthana|Satari|Saundatti|Sameli|Baisi|Barsoi|Shikaripara|Yawal|Shankarampet R|Baisa|Sidlaghatta|Channapatna|Kanakapura|Kollegal|Kalasapadu|Sambepalle|Amadagur|Srinivaspur|Chowdepalle|Punganur|Gangavaram|Pennagaram|Shoolagiri|Palakkodu|Karimangalam|Gudiyatham|Tirupathur|Ambur|K V Kuppam|Harur|Uthangarai|Rajampet|Thandrampet|Gingee|Kancheepuram|Uthiramerur|Cheyyur|Udhagamandalam|Coonoor|Attappadi|Chamrajnagar|Ottappalam|Chalakkudy|Aluva|Pathanapuram|Nedumangad|Anthiyur|Andimadam|Udayarpalayam|Papanasam|Kilvelur|Torpa|Erki Tamar II|Jagannathpur|Laikera|Nanguneri|Agastheeswaram|Marungapuri|Srirangam|Manachanallur|Thirumayam|Singampunari|Thiruppathur|Kulathur|Kalligudi|Tittakudi|Alathur|Ariyalur|Omalur|Rasipuram|Sendamangalam|Thottiyam|Yercaud|Vazhapadi|Kolli Hills|Musiri|Thuraiyur|Kallakkurichi|Perambalur|Birni|Reamal|Phiringia
+Mlolongo|KE||5
+Malolos|PH||5
+Melur|151||4
+Malur|170||4
+Malout|478||4
+Melong|CM||4
+Melouza|DZ||4
+Mellunkylae|FI||4
+Melun|FR||4
+Mlonggo|ID||4
+maalot Tarshiha|IL||4
+Malumfashi|NG||4
+Maluso|PH||4
+Malungun|PH||4
+Meleuz|RU||4
+Maloyaroslavets|RU||4
+Mlowo|TZ||4
+Melo|UY||4
+Mallur|70|1|3
+Malaudh|153|2|3||मलौद
+Melukote|140|3|2
+Melusar|280|4
+Meluri|102|5
+Malur|58|6
+Malunje Khurd|364|7
+Malunje Budrukh|364|8
+Malunje|364|8
+Malungi|14|9
+Malu Khat|387|10
+Malud|427|11
+Mallu Ani|460|12
+Malotha|188|13
+Maloni|440|14
+Malhura|363|15
+Malaon|231|16
+Melusar|280|17
+Malo|280|18
+Malur|39|19
+Malhurian|87|20
+Malhor|202|21
+Meloala|202|22
+Malukawala|569|23
+Malukawala|569|24
+Malaun|45|25
+Melur|137|26
+Malumpura|196|27
+Malowal|477|28
+Malukpur|295|29
+Malhauwa|146|30
+Malhupur|60|31
+Mallupura|206|32
+Malhausi|462|33
+Maluk Tibba|207|34
+Maluni|198|35
+Malumra|111|36
+Malungi Nadi|364|37
+Malut|87|38
+Malao|143|39
+Malog|143|40
+Malukpur|520|41
+Malhuwala|244|42
+Malog ki Ser|53|43
+Maloa|53|44
+Malhoti|51|45
+Malhog|51|45
+Malothi|516|46
+Malonwala|51|47
+Maluthana|345|48
+Malon|51|49
+Malog|569|50
+Malau|569|50
+Malolkhapa|315|51
+Maluka|310|52
+Malu ki Dhani|570|53
+Malot|215|54
+Malot|783
+Malola|308|55
+Mallu Mazra|67|56
+Malud|743|57
+Malaur|344|58
+Malumbra|367|59
+Malu|139|60
+Maloni|312|61
+Malur|496|62
+Malood|257|63
+Malur|685|64
+Malur Tanda|685|65
+Malhupur|353|66
+Mallu Nagla|349|67
+Malupura|470|68
+Malhaua|120|69
+Malhupura|249|70
+Malaoni|157|71
+Maloni Khurd|312|72
+Maloni Kalan|773
+Maloni Panwar|440|14
+Malukpur|60|31
+Maluka|609|73
+Malothu|220|74
+Maloni|228|75
+Malaukheri|542|76
+Maloi|349|77
+Malora|602|78
+Malukchandpur|464|79
+Malohan Muaf|223|80
+Malukbari|245|81
+Mallupur|200|82
+Malupur|29|83
+Malaura|236|84
+Malokhar|566|85
+Malauni|353|86
+Malaua|270|87
+Malupura|216|88
+Malur|479|89
+Malor|315|90
+Maloltola|779
+Maluwa|624|91
+Maloghat|624|92
+Malupur|146|30
+Malon|60|93
+Mallupur|200|94
+Malhupur|200|94
+Malhauli|200|95
+Mallupur|467|96
+Malua|135|97
+Melauhi|622|98
+Maloghat|624|99
+Malaunda|348|100
+Malauna|20|101
+Maloni|245|102
+Malukwali|301|103
+Maloni|47|104
+Malukpur|47|104
+Malukpur|336|105
+Malaun|233|106
+Malukpur|154|107
+Malauli|154|107
+Malauli|325|108
+Malukpur|325|108
+Malhauli|325|109
+Maloda|481|110
+Mallupur|325|111
+Malullapur|92|112
+Malukpur|92|113
+Malaon|245|102
+Malukpur|245|81
+Mallupura|562|114
+Malukpur|154|115
+Malauna|233|106
+Malauna Bazar|233|106
+Malauli|233|106
+Malo|336|116
+Mallupet|685|117
+Malur|685|118
+Malauna Khasiari|358|119
+Malota|346|120
+Malauli Bagha Jot|463|121
+Mallupalli|685|122
+Malauli|359|123
+Mallupalli|679|124
+Mallupalli|677|125
+Malhautia|38|126
+Malhautia|38|127
+Malauli Dube|319|128
+Malauli Goshain|319|128
+Mallupur|319|128
+Maloepur|319|128
+Malukpur|319|128
+Malukpur|461|129
+Malukpur|200|130
+Malo|466|131
+Malau|340|132
+Malauli|634|133
+Malauli|634|134
+Mallupur|461|135
+Malaon|231|136
+Malupur|337|137
+Malauli|231|16
+Malauli|231|138
+Malun|231|16
+Malukahi|360|139
+Malaon Dumri|360|140
+Maloti|581|141
+Malotha|581|142
+Maluk Chak|226|143
+Maluk Mattu|226|143
+Malhupur|97|144
+Maluha|348|145
+Malhowal|226|143
+Malot|188|146
+Malot|288|147
+Maloth|188|146
+Malosan|331|148
+Malowal|342|149
+Mallu Nangal|342|150
+Maluwal|524|151
+Malhuwala|244|152
+Malukwali|226|153
+Mallowal|342|149
+Malowal|342|154
+Maloni|370|155
+Malloke|244|42
+Malutola|313|156
+Malopur|193|157
+Mallowala|215|54
+Malora|21|158
+Malodavadi|480|159
+Maluha|755|160
+Malauria|175|161
+Maloputa|522|162
+Malu Mazara|522|163
+Malung|288|164
+Malol|288|165
+Malunda|288|166
+Maluan|288|167
+Malhun|188|168
+Malolmeta|774
+Malund|288|169
+Malumjhola|142|170
+Malubpur|325|102
+Malukpur|325|102
+Maloti|288|171
+Malu|143|172
+Malo|188|173
+Malot|188|174
+Malun|444|175
+Malaud|89|176
+Malodhan|188|177
+Malaun|143|178
+Malog|143|179
+Maloh|143|180
+Malokhar|298|181
+Malothi|298|181
+Malog|53|182
+Maluthi|53|183
+Malog|53|184
+Malubalgar|18|185
+Mallupura|21|186
+Malaun|240|187
+Malaund|240|188
+Malunda|240|189
+Malhupura Hardodandi|132|190
+Malluru|727|191
+Malaon Purwa|325|102
+Malauli|325|192
+Malupur|325|193
+Malu Lalpur|325|193
+Melur|718|194
+Melur|718|195
+Mallubhupalapatnam|735|196
+Malupur|46|197
+Melupaka|735|198
+Malur|586|199
+Malukhera|258|200
+Malota|346|201
+Meloti|346|201
+Malu Nanai|409|202
+Malu Moti|409|202
+Malla Okhalkanda|124|203
+Maloj Pantgaon|346|204
+Malujhal|450|205
+Melonikhera|308|206
+Malho|360|207
+Maluka Tola|105|208
+Malukpur|322|209
+Malurana|532|210
+Malukpur|322|211
+Malu Chak|406|212
+Mallu Khaira|338|213
+Malukabigha|338|214
+Maluk Bigha|338|215
+Malur|58|216
+Malluru|276|217
+Maluru|58|218
+Mallur|475|219
+Malluhalli|329|220
+Malonagathalli|329|221
+Malluru|495|222
+Maluguru|758|223
+Malur|58|224
+Malugaru|284|225
+Malud|253|226
+Malur|276|227
+Malogoppa|58|228
+Malur|219|229
+Malugere|219|229
+Malothu|515|230
+Malo|276|231
+Meluru|276|231
+Mallurahalli|316|232
+Mallurahalli|283|233
+Melur|127|234
+Malul|273|235
+Melur|127|236
+Melukotekoppal|140|3
+Malluru|127|237
+Malluru|127|238
+Malaudh|71|239
+Malaudh Musahri|71|239
+Malott|289|240
+Malur|289|241
+Melur|165|242
+Malhupur|249|243
+Maloli|577|244
+Malhausi|249|243
+Mallur|317|245
+Malhoria|411|246
+Malopara|94|247
+Malaur|411|248
+Maluti|397|249
+Malod|205|250
+Mallupalli|137|251
+Malopara|94|252
+Mallur|491|253
+Malur|491|253
+Mellur|491|253
+Malurpalya|495|222
+Mallur|495|254
+Mallurpatna|495|254
+Mallukarjunayanadoddi|495|255
+Malur|493|256
+Malluvaripalle|278|257
+Mallugaripalle|736|258
+Malukavaripalle|758|259
+Malluganapalli|170|260
+Malluvaripalle|281|261
+Mallupalle|281|262
+Melupatla|281|262
+Melumayi|281|263
+Malluchinnanahalli|265|264
+Melumalai|487|265
+Mallupalli|265|266
+Melur|265|267
+Melur|429|268
+Melur|722|269
+Melur|722|270
+Melur|429|271
+Mallutu|265|272
+Malluppatti|487|273
+Malluvaripalli|736|274
+Maluvampattu|430|275
+Melolakkur|432|276
+Melottivakkam|431|277
+Melolukarai|431|278
+Maluvankaranai|718|279
+Melur|116|280
+Melodayaratti|116|281
+Melur|116|281
+Mele Ummathumpadika|357|282
+Melhundi|493|283
+Melur|357|284
+Melur|485|285
+Mallusseri|251|286
+Malur|472|287
+Maluvadi|473|288
+Mallur|489|289
+Melur|486|290
+Melurtattanur|486|291
+Melur|31|292
+Mel Odiyattur|380|293
+Malor|618|294
+Maluti|618|295
+Maluka|52|296
+Maluapara|401|297
+Melur|469|298
+Melaottayalvilakudiyiruppu|187|299
+Melur|27|300
+Melur|27|301
+Melur Nattam|27|302
+Malluppatti|27|301
+Melur|96|303
+Melur Ayyapatti|434|304
+Mel Olaikkudi|434|305
+Melur|96|306
+Malluppatti|96|303
+Mel Uppilikkundu|151|307
+Melur|433|308
+Mel Husain Nagaram|379|309
+Mallur|486|310
+Malur|70|311
+Melur|355|312
+Melur|70|1
+Melur|355|313
+Melur|27|314
+Melur|70|315
+Melur|70|316
+Melur|355|317
+Melur|27|318
+Melur|27|319
+Melur|719|320
+Melur|379|321
+Malhotoli|235|322
+Malohipada|599|323
+Melupara|402|324
+Melumaha|402|324

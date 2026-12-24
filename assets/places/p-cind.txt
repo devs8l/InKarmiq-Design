@@ -1,0 +1,156 @@
+|Aravakurichi|Gotegaon|Tamia|Nowshera|Bagbahra|Harrai|Karsog|Fatehabad|Baraily|Silwani|Udaipura|Amla|Jamai|Gadarwara|Parasia|Chhindwara|Multai|Mohkhed|Pandhurna|Sausar|Meerut|Mat|Hardibazar|Sakti|Dondi|Nagri|Narharpur|Rengakharkala|Jukkal|Jasrana|Regode|Lakhnadon|Seoni Nagar|Hanwada|Bichhua|Chand|Joura|Weepangandla|Jadcherla|Kondamallepally|Khandwa|Chicholi|Itarsi|Athner|Nagbhid|Prabhatpattan|Deori|Nagod|Seoni|Jabalpur|Keolari|Colonelganj|Ghanghata|Niwas|Barhi|Dindori|Lohai Malhar|Billawar|Ghansaur|Nainpur|Lalbarra|Paraswada|Bichhiya|Kirnapur|Baihar|Dongargarh|Seepat|Poundi Uproda|Mahasamund|Pithora|Chhuriya|Durgkondal|Pakhanjur|Pandariya|Pushparajgarh|Jaithari|Darlaghat|Bindranavagarh Gariyaband|Chhura|Mainpur|Jonk|Nuapada|Khariar|Kupvi|Gangavaram|Sarangarh|Saraipali|Baramkela|Pauri|Dunguripali|Gaisilet|Mahasi|Addateegala|Rangampeta|Nakkapalle|Darbha|Mathili|Gudari|Koraput Town|Kurupam|Bhamini|Seethampeta|Amadalavalasa|Madhugiri|Nanjangud|Sahebpur Kamal|Rajoli|Amarwara|Sirpur U|Litipara|Sidlaghatta|Devanahalli|Channapatna|Kanakapura|Gadivemula|Tanakal|Gudupalle|Dornala|Pendlimarri|Hanumanthuni Padu|Chittoor|Karvetinagar|Yerpedu|Attappadi|Sathyamangalam|Madathukulam|Sisai|Musiri|Chhindgarh
+Chhindwara|285||5||छिंदवाड़ा
+Chindumbo|AO||4
+Chhindwara Nagar|285||3|T
+Chinde|MZ||3
+Chinna Dharapuram|490|1
+Chhindwara|120|2
+Chhindi|285|3
+Chindheka Chahi|87|4
+Chhindekelai|774
+Chhindola|417|5
+Chhinda|285|6
+Chindhi|143|7
+Chindhar|572|8
+Chhind|88|9
+Chhind|88|10
+Chhind|88|11
+Chhindidhana|315|12
+Chhind Khera|285|3
+Chhindidhana|285|13
+Chhindi Kamat|285|13
+Chhindkhera|120|14
+Chhinda|285|15
+Chhinda|285|16
+Chhindi|315|17
+Chhindboh|285|18
+Chhindvi|285|19
+Chhindewani|285|20
+Chindaori|136|21
+Chindoli|139|22
+Chhindpani|392|23
+Chhindmura|754|24
+Chhindgaon|653|25
+Chhindbhari|393|26
+Chhindkharak|394|27
+Chinditola|393|26
+Chhinda|412|28
+Chinna Edgi|685|29
+Chindrai Pirthi Singh|470|30
+Chindol|137|31
+Chhindadhana|285|6
+Chhindwaha|62|32
+Chhindbarri|62|33
+Chinna Dharpalli|150|34
+Chhindiwani|285|35
+Chhindiya|285|36
+Chhaindiyan|131|37
+Chinna Dagada|692|38
+Chinna Adirala|150|39
+Chinna Adsarlapalli|122|40
+Chhindal|253|41
+Chhindikhapa|315|42
+Chhindapani|216|43
+Chhindwar Savasan|315|44
+Chhindwar|315|44
+Chindhi Chak|587|45
+Chhinddhana|285|13
+Chhindkhera|315|46
+Chhindeli|73|47
+Chhind|73|47
+Chinda|65|48
+Chhindamani|120|2
+Chhindguar|62|49
+Chhindwaha|210|50
+Chhinda|62|51
+Chindhi|587|45
+Chain Dih|233|52
+Chindal Purwa|634|53
+Chhindgaon|142|54
+Chhindhai Piparia|543|55
+Chindgaon|400|56
+Chindgaon Khamer|400|56
+Chindrad|180|57
+Chindran|180|58
+Chhindwaha|62|59
+Chhinda|142|60
+Chhindlai|335|61
+Chhindi Tola|335|62
+Chhindgaontola|400|56
+Chhindgaon|400|56
+Chhinditola|142|63
+Chindgaon|335|64
+Chhinditola|335|62
+Chhinditola|335|65
+Chhindijob|84|66
+Chhindar|299|67
+Chhindia|392|68
+Chhindmer|392|68
+Chindpan|417|69
+Chindoli|417|69
+Chhindoli|417|70
+Chhindibirhi|84|71
+Chhindgaontola|394|72
+Chhindgaon|394|72
+Chhindpal|394|73
+Chhindtola|394|72
+Chhindidih|412|74
+Chhindpani|582|75
+Chhindpani|582|76
+Chhinditola|412|74
+Chinda|45|77
+Chhindola|656|78
+Chindabhata|656|78
+Chhindoli|656|79
+Chhindola|656|80
+Chhindpani|525|81
+Chhindpani|525|82
+Chindagura|525|83
+Chind|53|84
+Chinna Addapalle|734|85
+Chhind|755|86
+Chhindpali|417|87
+Chhindpatera|755|88
+Chindalu|240|89
+Chindajuri|635|90
+Chhindrapali|534|91
+Chindauli|336|92
+Chinna Addatigala|734|93
+Chinna Doddigunta|255|94
+Chinnadoddigollu|735|95
+Chindvada|320|96
+Chindgur|320|96
+Chindiguda|403|97
+Chindaguda|404|98
+Chindiri|168|99
+Chinna Dodija|753|100
+Chinna Dimila|753|101
+Chinna Dongra|753|102
+Chinna Dusi|40|103
+Chindagerepalya|24|104
+Chinnadagudihundi|127|105
+Chaindiri|318|106
+Chinna Dhanavadu|686|107
+Chhinditola|285|108
+Chinna Dube|707|109
+Chindpara|457|110
+Chinna Dibburahalli|491|111
+Chindenhalli|329|112
+Chinedoddi|495|113
+Chinnadoddi|495|114
+Chindukuru|748|115
+Chinnaeddulapalle|758|116
+Chindarapalam|281|117
+Chinnadoranala|98|118
+Chinnadasaripalle|278|119
+Chinnadasullapalle|98|120
+Chinnadoddipalli|281|121
+Chinndoravarikhandriga|281|122
+Chindepalli|759|123
+Chindaki|357|124
+Chinnadurgam|489|125
+Chinna Dasaripatti|629|126
+Chindatoli|447|127
+Chindappatti|27|128
+Chindampatti|27|128
+Chhindhgarh|658|129

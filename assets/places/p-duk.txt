@@ -1,0 +1,472 @@
+|Devkar|Phuloni|Sadar|Kudal|Charama|Alibag|Powayan|Dharbandora|Mathurapur II|Kangan|Haveli|Akhnoor|Marh|Beri Pattan|Khour|Tulail|Nagrota|Vikas Nagar|Shamli|Tiruvottiyur|Jatara|Budaun|Dataganj|Patiyali|Sawayajpur|Kannauj|Betul|Jalog|Theog|Kotgarh|Nahan|Alwar|Kamrau|Paonta Sahib|Mandawa|Rajgarh|Beerpur|Pipariya|Saikheda|Tamia|Harrai|Sausar|Nathusari Chopta|Beawar|Aonla|Chhipabarod|Partur|Wadwani|Mantha|Patiala|Saha ST|Pali|Kartala|Bilha|Dondi|Kanker|Gunderdehi|Bemetara|Nanded|Fatehabad|Tundla|Kelapur|Ralegaon|Hingna|Mat|Iglas|Narsimhapur|Seoni|Devarakadra|Sarmathura|Bichhua|Shahjahanpur|Shivpuri|Chachaura|Kurawali|Sikandra Rao|Jalesar|Kasganj|Bidhuna|Kalpi|Bilhaur|Rasulabad|Akbarpur|Maudaha|Phulpur|Handia|Rajnagar|Rajakhera|Saidpur|Chandauli|Pichhore|Maunath Bhanjan|Bhainsdehi|Mohania|Kudra|Chandurbazar|Naugarh|Robertsganj|Dudhi|Lakhandur|Bindki|Sindkhed Raja|Atarra|Karhal|Kishni|Jawa|Majhauli|Ghoda Dongri|Pandhurna|Kalameshwar|Kalan|Patti|Machhlishahr|Jaunpur|Tendukheda|Unchahara|Sirathu|Pindra|Aurai|Mirzapur|Koraon|Mariahu|Lalganj|Rewari|Kerakat|Biswan|Rasra|Gonda|Keolari|Nawabganj|Haidergarh|Ramsanehighat|Tiloi|Khaga|Manikpur|Sandila|Payagpur|Gauriganj|Thana Mandi|Tulsipur|Utraula|Mankapur|Itwa|Domariyaganj|Rudhauli|Faizabad|Bikapur|Jaisinghpur|Sultanpur|Harraiya|Mehnagar|Kadipur|Khalilabad|Basti|Muhammadabad Gohna|Burhanpur|Nizamabad|Mehdawal|Campierganj|Ghanghata|Khajni|Azamgarh|Sagri|Bansgaon|Gola|Chauri Chaura|Kunda|Hata|Deoria|Rudrapur|Pahalgam|Kutru|Padrauna|Salempur|Sikanderpur|Ghazipur|Zamania|Chhatroo|Chiralla|Vijayraghavgarh|Shahpura|Marheen|Bara|Soraon|Bhavra|Nandgaon|Pachora|Ghansaur|Amritsar II|Bhikhiwind|Gurur|Niwas|Lalbarra|Waraseoni|Batala|Birsa|Dongargarh|Ajgarbahar|Bhatgaon|Bagbahra|Laharpur|Chamba|Dharwala|Sihunta|Khadgaon|Mohla|Bharmour|Nagrota Bagwan|Fatehpur|Mungeli|Lormi|Dadasiba|Kawardha|Padhar|Katoula|Rewalsar|Nihri|Deoli|Sawar|Sanjeli|Thandla|Wadrafnagar|Chaupal|Nerwa|Kupvi|Moman Badodiya|Sarangarh|Chaubatta Khal|Rikhanikhal|Mahasi|Rae Bareli|Musafirkhana|Nandapur|Dumbriguda|Gudem Kotha Veedhi|Addateegala|Gangavaram|Machh Kund|Boipariguda|Rayagada|Bishamakatak|Gudari|Boriguma|Hukumpeta|Pottangi|Gunupur|Lakshmipur|Narayanpatana|Salur|Parvathipuram|Chhindgarh|Kalimela|Serango|Tarari|Ashta|Punasa|Dungarpur|Santrampur|Anandpuri|Kapkot|Machhor|Bairia|Kathiwara|Rama|Karpi|Kosya Kutauli|Nainital|Sitarganj|Garud|Ramnagar|Mainatanr|Tamkuhi Raj|Ganai Gangoli|Chanpatia|Majhaulia|Hatpiplya|Ballia|Bisalpur|Jehanabad|Paliganj|Jagdishpur|Piro|Aurangabad|Daudnagar|Kannod|Rafiganj|Madanpur|Agali|Bihar|Kanha Chatti|Katkamsandi|Nawada|Kaluahi|Bahadurpur|Tardih|Biraul|Andhratharhi|Nauhatta|Dharhara|Jamui|Simalwara|Lunawada|Chandgad|Khanapur|Kutumba|Deo|Gurua|Bahadurganj|Banmankhi|Dhamdaha|Sonhaula|Thakurgangti|Mandro|Jalalgarh|Dhanarua|Dandkhora|Kadwa|Azamnagar|Barahat|Pakuria|Rampurhat I|Araria|Palasi|Shahabad|Mitauli|Mulakalacheruvu|Karimangalam|Khandapada|Tandwa|Nagri|Patratu|Khunti|Angara|Rahe|Peterwar|Manoharpur|Chainpur|Manika|Balumath|Senha|Ghaghra|Bariyatu|Bharno|Basia|Manora|Kurdeg|Simdega|Pakar Tanr|Palkot|Kamdara|Vedasandur|Chakradharpur|Tonto|Kuchai|Manjhari|Bantala|Chakai|Suriya|Sono|Jhajha|Deori|Gande|Gochhapada|Phulabani|Phiringia|Tikabali|Nuagaon|Daringbadi|Khajuripada|G. Udayagiri
+Duque de Caxias|BR||6
+Duekoue|CI||5
+Daoukro|CI||5
+Dokri|PK||5
+Dukuria|BD||4
+Daokou|CN||4
+Dukinfield|GB||4
+Douako|GN||4
+Dukuhturi|ID||4
+Doctor Juan Eulogio Estigarribia|PY||4
+Dok Kham Tai|TH||4
+Dokuchayevsk|UA||4
+Dokolo|UG||4
+Duaca|VE||4
+Deokar|655|1|3
+Dokmoka|183|2|3
+Dukli|4|3|3
+Docklands|AU||3
+Deux-Montagnes|CA||3
+Doukouya|CI||3
+Ducos|MQ||3
+Dukku|NG||3
+Doka|SD||3
+Duxbury|US||3
+Dukanvadi|368|4
+Dokla|394|5
+Dhokaude|369|6
+Deokonadi|774
+Deokali|60|7
+Dauconda|578|8
+Dukherpol|501|9
+Dhokri|640|10
+Dhokri|611|11
+Dhok Khalsa|202|12
+Dhokrian|202|13
+Dhok Baniyar|87|14
+Dhok|202|15
+Dukar|583|16
+Dhokrian Kazi|202|13
+Dhok Waziran|202|17
+Doctorganj|569|18
+Dukheri Jamalpur|699|19
+Doctor Radhakrishna Nagar|428|20
+Doctor Radhakrishna Nagar South|428|20
+Doctor Vijayaraghavulu Nagar|428|20
+Deokha|29|21
+Dhokal Nagla|295|22
+Deokali Kham|295|23
+Dhokar Nagla|612|24
+Deokali|295|23
+Deokali|220|25
+Deokali|471|26
+Dokya|315|27
+Deo ki Manad|53|28
+Deo ki Kelo|53|29
+Dokri|53|30
+Duki|51|31
+Dhokri|345|32
+Dokwa|51|33
+Dhoka|51|34
+Dukiyan ka Bas|196|35
+Dokuwa|280|36
+Dhaukari|421|37
+Dokrikhera|216|38
+Dhaukhera|120|39
+Dhaukhera|285|40
+Dhokhera|285|41
+Dokarjhila|285|42
+Dhukra|49|43
+Deokhera|351|44
+Deokola|322|45
+Dokarikhoh|442|46
+Dokmal Tanda|362|47
+Dukadegaon|297|48
+Doksal|362|49
+Dukhniwaran|104|50
+Dukheri|344|51
+Dhukupathra|392|52
+Duklu|392|53
+Deokirari|299|54
+Dokladih|299|54
+Dukhatola|653|55
+Deokongera|394|56
+Daukidih|653|57
+Dokarbela|655|58
+Dhoki|121|59
+Dauki|353|60
+Deokhera|470|61
+Dhoki|1|62
+Dukarpod|1|63
+Dhokarda|481|64
+Dhoklabas|139|65
+Dhukoni|349|66
+Deokali|612|24
+Dhaukhera|285|41
+Dokarghat|120|67
+Dokaranji|62|68
+Dokur|150|69
+Dhau ka Pura|440|70
+Dokli Kalan|285|71
+Dokli Khurd|285|71
+Dukri Khurd|60|72
+Dukri Kalan|60|72
+Dhokal Basai|57|73
+Deokali|60|72
+Dokriakheri|228|74
+Deokali|146|75
+Daukeli|602|76
+Deokaranpur|250|77
+Daukeli|612|78
+Deokan Purwa|462|79
+Deokali Mustaqil|206|80
+Deokali|186|81
+Dhaukal Purwa|464|82
+Dhaukal Purwa|464|83
+Deokali|223|84
+Dhukri|348|85
+Dhukri|348|86
+Deokalia|286|87
+Deokhera|440|88
+Deokali|236|89
+Deokali|566|90
+Deokhera|57|91
+Daukachhi ka Purwa|286|87
+Deokali Bishunpur|466|92
+Dhokna|315|93
+Dokiya|315|93
+Deokharia|544|94
+Deokali|544|95
+Dhokurth|479|96
+Deokhat|566|97
+Dhukahiya|624|98
+Deokund|624|99
+Dokesarandi|313|100
+Dhaukalpur|245|101
+Deokhed|293|102
+Deokhera|330|103
+Deokali|146|104
+Dhokpura|146|105
+Deokhar|78|106
+Dokarbandh|55|107
+Dokli|315|108
+Deokhapa|285|109
+Dokdoh|285|42
+Dukarbardi|481|110
+Dhukurihal|60|111
+Dukhiyapur|97|112
+Dukra|97|112
+Deokali|200|113
+Deokali|200|114
+Dukarsata|274|115
+Deokali Khurd|200|114
+Deokali Kalan|200|114
+Dhoukan|65|116
+Deokharpur|558|117
+Deokipur|13|118
+Dukhranpur|467|119
+Deokhara|135|120
+Deokali|348|85
+Dhokri|348|85
+Dhaukar|348|121
+Deokipur|200|113
+Deokali|200|122
+Dokanha|92|123
+Dhaukia|571|124
+Deokali|200|125
+Deokalia|47|126
+Deokali|332|127
+Dukharan Purwa|233|128
+Dokarranji|62|129
+Deokaran Tola|62|129
+Daokalian|325|130
+Deokali|325|131
+Deokali|325|132
+Deokali|700|133
+Deokali|245|134
+Deokali|565|135
+Deokali|220|136
+Dokanahi|336|137
+Deokali|700|138
+Dhok|87|139
+Deokali|233|128
+Dhokra|463|140
+Dukannath Dih|463|141
+Dhokarha|463|140
+Dhukhi Purwa|233|142
+Dokam Amia|359|143
+Dokam Dih|359|143
+Dokara|359|144
+Dokharwa|319|145
+Deokali|248|146
+Deokali|248|147
+Deokali|38|148
+Deokali|38|149
+Deokali|97|112
+Deokhar|319|150
+Deokhar Arazi|319|150
+Deokali Rani|319|150
+Dukhi|233|142
+Deokhal|319|150
+Deokali Babu|319|150
+Deokali|337|151
+Deokali|38|152
+Deokali|634|153
+Dhukul Pura|319|154
+Deokali|319|154
+Deokunda|319|154
+Deokhari|466|155
+Deokali|337|156
+Deokali|337|157
+Deokali|634|158
+Dhukrahua|231|159
+Dukahwa|231|159
+Dukhchhor|231|159
+Deokali Kalan|634|160
+Deokali Khurd|634|160
+Deokali|231|161
+Deokhari|337|162
+Deokura|337|163
+Deokali Khurd|231|164
+Deokali Buzurg|231|164
+Deokali|231|165
+Deokali|231|164
+Deokahi|231|166
+Dukhiyapur|97|167
+Deokali|360|168
+Deokuan Beokuah|269|169
+Deokali Hemraj|269|170
+Deokali Dhaniram|269|170
+Deokali Jairam|269|170
+Deokali|269|170
+Dokir|340|171
+Doke|586|172
+Dukbharan Patti|360|173
+Deokali|269|174
+Deokali|332|175
+Deokathia|236|176
+Deokathia Khurd|236|176
+Deokali|236|176
+Deokathia|236|177
+Dokrj|585|178
+Dhokki|581|179
+Dukaria|543|180
+Dukri|400|181
+Dhok Dinpurjan|180|182
+Dhok Gujran|180|182
+Deokharia|348|183
+Dukhiyapur|348|184
+Dokalkua|580|185
+Dukharakhedevadi|482|186
+Dokaikheda|205|187
+Dokarkuhi|62|188
+Daoke|342|189
+Dhok Mari Dur Singh|524|190
+Dhok Bhagwanpura|524|190
+Deokot|653|191
+Dokla|653|191
+Dokarghat|142|192
+Dokarbandi|335|193
+Doke|335|194
+Dokoha|226|195
+Dukaltola|335|196
+Deokatta|84|197
+Dokarmana|392|198
+Dokridih|755|199
+Dokarpali|417|200
+Deokali|47|201
+Deokar|288|202
+Dukachi|288|203
+Dukkar|288|204
+Dokla|747|205
+Dokal Konde|747|206
+Deoki|288|207
+Dhokar|188|208
+Dokalia|325|209
+Deokalia|325|209
+Deokharia|325|209
+Deokalia|325|130
+Dokidih|657|210
+Daukapa|657|211
+Dhoki|188|212
+Daukapa|657|210
+Daokabandha|412|213
+Dokla|655|58
+Duka|143|214
+Dhok|143|215
+Duk|143|216
+Doka|143|217
+Dokla Maori|143|217
+Dhoka|143|217
+Deokhera|26|218
+Deokheri|351|219
+Doki|409|220
+Deoka|199|221
+Deokiduba|651|222
+Dokauna|53|223
+Dokhar|53|224
+Dhokla Thach|53|225
+Dokargaon|59|226
+Daukijor|755|227
+Dhokandi|240|228
+Deokandai|240|228
+Deokhar|240|229
+Dokri Rakha|336|230
+Dokri|336|230
+Dhokripur|92|231
+Deokali|700|232
+Dokaripodoro|168|233
+Dokripad|734|234
+Dokkuluru|734|235
+Dokkapalem|734|236
+Dokulamanda Krishnavaram|734|237
+Dokripada|168|238
+Dokiripada|168|239
+Dokulaguda|404|240
+Dukhunayakaguda|404|240
+Dukuhalam|404|241
+Dokurupadu|404|242
+Dukkumu|404|241
+Dokanaguda|168|243
+Dokavalasa|734|244
+Dokriputtu|168|233
+Dukrajpetta|168|245
+Dokrighat|168|245
+Dokriguda|168|245
+Dokarada|404|246
+Dokana|168|247
+Dokirighatu|168|248
+Dukkanivalasa|753|249
+Dokisila|753|250
+Dokaras|658|251
+Dukkilanka|403|252
+Dokaijongo|526|253
+Dhukraha|305|254
+Duka|63|255
+Dukhiya|253|256
+Deoki ka Ver|258|257
+Deokanwala Muwara|662|258
+Dokar|326|259
+Dhokatigaon|450|260
+Deokhand|346|261
+Dokti|332|262
+Dokarbalia|580|263
+Dokarwan|199|264
+Deokuli|639|265
+Deo ki Baria|351|44
+Deokhera Sang Nautan|351|44
+Dhokane|124|266
+Dokhanda|124|267
+Deoka Dhura|124|267
+Dhokia Got|452|268
+Dukura|450|269
+Dhokraha|105|270
+Dhokraha|105|271
+Dhokarha|360|272
+Dhukna|100|273
+Dukhanpur|105|274
+Dukia|105|274
+Dhokraha|105|275
+Dokarkhera|268|276
+Deokhera|351|219
+Deokali|332|277
+Dhuksi|101|278
+Deokalia|101|278
+Dhukh Chak|406|279
+Dhokahra|103|280
+Deokidera|332|277
+Deoki Singhtola|305|281
+Dhukrahitola|305|282
+Dhaukal Bigha|338|283
+Deokali|338|284
+Dokakui|268|285
+Deokali|338|286
+Dokri|338|287
+Dokwa|589|167
+Dokkalahalli|758|288
+Deokali|123|289
+Doka|589|290
+Dukra|218|291
+Deuki Bigha|119|292
+Dokahar|152|293
+Deokali|273|294
+Dauka|273|295
+Deoka|273|296
+Dhokra|152|297
+Deoka|71|298
+Deokali|273|296
+Dukhar Chak|130|299
+Dukhnadih|549|300
+Duka|258|301
+Dokela|662|302
+Dokwa Nana|662|302
+Dokalia Mota|662|302
+Dokwa Mota|662|302
+Dukli|62|68
+Dukkarvadi|169|303
+Dukrundavadi|317|304
+Dhokegali|317|304
+Dukhibigha|338|305
+Dukhibigha|338|306
+Dhokra|238|307
+Dhokarpat|414|308
+Dhokardhara|94|309
+Dhukwatola|94|310
+Deokunda|314|311
+Duakol|396|312
+Dhaukuti|456|313
+Dukrail|94|314
+Deokali|103|315
+Deokhand|411|316
+Dukhara|411|317
+Dhokaria|411|318
+Dauki|550|319
+Dukhu Baramasia|457|320
+Dokhalmati|296|321
+Dhokaria|373|322
+Dhokaria|373|323
+Dhukia|220|324
+Dokarpur|175|325
+Dukusanipalle|736|326
+Dokkampatti|265|327
+Dukhapalli|555|328
+Dokwatanr|589|329
+Dokatoli|81|330
+Dokatoli|632|331
+Dokar|618|332
+Dokad|81|333
+Dokad|81|334
+Dokwabera|446|335
+Dukurdih|52|336
+Dokra|110|337
+Doki|398|338
+Dokapat|447|337
+Dokar|398|339
+Doka|399|340
+Duko|447|341
+Doktalitoli|398|339
+Dokiatoli|398|342
+Dhukutoli|447|343
+Dokatoli|447|344
+Deokona|454|345
+Dhukutola|395|346
+Dukatoli|395|346
+Dukhnatoli|395|347
+Dukhnatoli|395|348
+Dukhiatoli|395|348
+Dokatoli|447|349
+Dhukatoli|395
+Dukutoli|447|350
+Dokku Virampatti|488|351
+Dukri|52|352
+Dokata|52|353
+Dukhiadih|455|354
+Dokata|52|355
+Dukaisai|52|355
+Dhokta|553|356
+Dokotanr|549|357
+Dokaiatanr|235|358
+Dokli|549|359
+Dukhumahar|549|360
+Dukhiatoli|235|361
+Dokidih|235|362
+Dokeni|402|363
+Dukimunda|402|364
+Dokapara|402|365
+Dokopadar|402|366
+Dokorogam|402|367
+Dokorobadi|402|368
+Dokeni|402|369
+Dokodi|402|370
+Dokrangia|402|370

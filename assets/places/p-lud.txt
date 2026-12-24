@@ -1,0 +1,511 @@
+|Sausar|Lodhika|Kupwara|Nathusari Chopta|Rapar|Jharia Cum Jorapokhar Cum Sindri|Sutrapada|Jamtara|Karra|Burhanpur Nagar|Jhargram|Bhuj|Mohammadabad|Baramulla|Hindoli|Chirawa|Bhogaon|Sawayajpur|Etawah|Auraiya|Madhogarh|Kulpahar|Rasulabad|Chhatarpur|Ramanujganj|Darjeeling Pulbazar|Chanderi|Jawad|Kolabira|Pillukhera ST|Rewari|Sridungargarh|Ratia|Hisar|Taranagar|Nohra|Renuka|Govindgarh|Nagar|Kalsi|Rajgarh|Hardwar|Nadoti|Gadarwara|Mohkhed|Jagraon|Kanwas|Roorkee|Defence Colony|Chanakya Puri|Hoshiarpur|Chhipabarod|Manohar Thana|Hapur|Gohad|Koil|Kumher|Uchana|Bulandshahr|Magarlod|Sadabad|Agra|Kosgi|Jalesar|Iglas|Etah|Sirsaganj|Kaimganj|Mainpuri|Ramtek|Sepau|Kailaras|Shahjahanpur|Shivpuri Nagar|Bamori|Lateri|Sasni|Atrauli|Sikandra Rao|Fatehabad|Sahawar|Bilhaur|Kalpi|Maudaha|Sarila|Khaga|Gaurihar|Khirkiya|Shahgarh|Nasrullaganj|Porsa|Chunar|Seoni Malwa|Batiyagarh|Chainpur|Indergarh|Chandauli|Rajpur|Kochas|Murtijapur|Daryapur|Robertsganj|Moth|Chandla|Banda|Naraini|Fatehpur|Khanpur|Atarra|Kishni|Sirmour|Pandhurna|Baberu|Karwi|Unchahara|Jabalpur|Mirzapur|Phulpur|Marihan|Lalganj|Purwa|Dhaurahara|Biswan|Mahmudabad|Bahraich|Mahasi|Jamunaha|Ikauna|Colonelganj|Chenari|Sasaram|Mohanlalganj|Haidergarh|Sirauli Gauspur|Chandpur|Tirora|Rae Bareli|Thakurdwara|Tiloi|Tanda|Manikpur|Rajapur|Manjhanpur|Naugawan Sadat|Mau|Malihabad|Bakshi Ka Talab|Kanpur|Kaiserganj|Sambhal|Payagpur|Amroha|Moradabad|Bisalpur|Rudauli|Amethi|Shahabad|Bhinga|Sahaswan|Mankapur|Bhanpur|Bansi|Tarabganj|Pampore|Sultanpur|Lambhua|Mahore|Bhiti|Mehnagar|Harraiya|Akbarpur|Shahganj|Rudhauli|Maunath Bhanjan|Pharenda|Shahoora|Qazigund|Kunda|Ghosi|Panchari|Mughalmaidan|Bhopalpattnam|Shahnagar|Gundna|Dinanagar|Billawar|Gangath|Bara|Mhow|Jawali|Ajnala|Ghughari|Fatehgarh Churian|Sultanpur Lodhi|Gondiya|Sadak Arjuni|Baihar|Kirnapur|Gurdaspur|Lanji|Dasua|Salekasa|Poundi Uproda|Korba|Sandila|Lakhimpur|Laharpur|Sidhauli|Churah|Chamba|Sihunta|Haripur|Dera Gopipur|Mohla|Pushparajgarh|Sulah|Pathariya|Banga|Nawanshahr|Rup Nagar|Jharbandha|Nuapada|Sinapali|Raghunathnagar|Simariya|Behat|Bhandaria|Makdon|Rampachodavaram|Gokavaram|Bironkhal|Sariya|Garhmukteshwar|Shikarpur|Sonkatch|Dhama|Mihinpurwa Motipur|Nanpara|Ramnagar|Salon|Ramsanehighat|Gauriganj|Pottangi|Rajavommangi|Prathipadu|Ambadala|Muniguda|Gudari|Salur|Komarada|Chhindgarh|Seethampeta|Biaora|Bichiwara|Sajjangarh|Koilwar|Suar|Bajpur|Bali|Sondawa|Sahar|Kaler|Karpi|Goh|Almora|Chapra|Ramgarh|Maner|Naubatpur|Someshwar|Amet|Sawar|Narkatia|Sahebganj|Faridpur|Pilibhit|Jehanabad|Kurtha|Tikari|Ratni Faridpur|Itarhi|Hariharganj|Rafiganj|Sheikhpura|Majhgawan|Wankidi|Pakribarawan|Dalsinghsarai|Bachhwara|Mohanpur|Nardiganj|Meskaur|Tardih|Begusarai|Lakhisarai|Misrikh|Bharthana|Bidhuna|Paraiya|Belaganj|Guraru|Araria|Terhagachh|Kochadhamin|Sonepur|Patna Rural|Hajipur|Punpun|Dhanarua|Kako|Ekangarsarai|Hulasganj|Ghoshi|Murarai II|Goraul|Sahdai Buzurg|Nagar Nausa|Khusrupur|Chandi|Parbalpur|Rajgir|Silao|Bind|Malkajgiri|Badnapur|Poornagiri|Mohammdi|Hardoi|Orvakal|Mahnar|Morwa|Patori|Patratu|Namkum|Gomia|Kasmar|Silli|Sonahatu|Torpa|Murhu|Chandwa|Ghaghra|Bariyatu|Lapung|Kunkuri|Duldula|Raidih|Palkot|Katarbaga|Kuchai|Chakradharpur|Tamar I|Gobindpur Rajnagar|Lahunipara|N T P C|Parajang|Tati Jhariya|Dhanwar|Kusheshwar Asthan|Bengabad|Giridih|Laikera|Kochinda|Debagarh|Biramaharajpur|Daringbadi|Phulabani|Tikabali|Rafiabad|Konch|Dinapur Cum Khagaul
+Ludhiana|153||7||लुधियाना
+Loudi|CN||6
+Lodz|PL||6
+Luodian|CN||5
+Ludwigshafen am Rhein|DE||5
+Lodhran|PK||5
+Lodja|CD||4
+Loudima|CG||4
+Ludwigsfelde|DE||4
+Ludwigsburg|DE||4
+Luedinghausen|DE||4
+Luedenscheid|DE||4
+Lod|IL||4
+Lodi|IT||4
+Lodi - Corvetto|IT||4
+Lodwar|KE||4
+Lodeynoye Pole|RU||4
+Lauderdale Lakes|US||4
+Lauderhill|US||4
+Ludlow|US||4
+Lodi|US||4
+Lodi|US||4
+Lodhikheda|285|1|3
+Ludhiana East|153||3|T
+Ludhiana West|153||3|T
+Lauda-Konigshofen|DE||3
+Llodio|ES||3
+Luderitz|NA||3
+Ludus|RO||3
+Ludvika|SE||3
+Leeudoringstad|ZA||3
+Lodhika|85|2|2
+Ludarwan|641|3
+Ludesar|49|4
+Lodrani|191|5
+Lodna|267|6
+Lodhwa|665|7
+Lodhna|410|8
+Lodhma|618|9
+Lodhipura|533|10
+Lodhasuli|704|11
+Lodai|191|12
+Laua Dih|236|13
+Ludur|324|14
+Lodha ka Jhonpara|292|15
+Lodipura|196|16
+Lodhipur|146|17
+Ludiapur|220|18
+Lodhpura Muhabbatpur|249|19
+Ludhpura|462|20
+Lodhipura|206|21
+Lodhipura|564|22
+Lodakhar|464|23
+Lodhan Purwa|464|23
+Ludhwans|286|24
+Lodha|651|25
+Lodhoma|272|26
+Ludhaya|542|27
+Lodh|528|28
+Ludung|401|29
+Ludhana|195|30
+Lodhana|571|31
+Lodera|300|32
+Lodhuwas|572|33
+Lodas|217|34
+Ludniya|280|35
+Lodia|51|36
+Ludhiyana|51|37
+Lodpuri|345|38
+Lodhaheri|312|39
+Ludhera|569|40
+Luddijhabar|280|41
+Lodhamandi|531|42
+Lodha|441|43
+Lodhipura|120|44
+Luadamma|285|45
+Lodiwala|153|46
+Lodahera|167|47
+Lodiwala|531|48
+Lodi Colony|659|49
+Lodi Estate|514|50
+Lud|215|51
+Lodpuriya|442|52
+Lodhipura|198|53
+Lodhipur|701|54
+Lodhe ki Pali|307|55
+Lodha|349|56
+Ludhwara|312|57
+Lodhar|195|58
+Ludhiana|294|59
+Lauder|393|60
+Lodhai|602|61
+Lodhai|353|62
+Lodipur|726|63
+Lodhepur|250|64
+Lodhipur|250|64
+Lodha|349|65
+Lodhamai|250|66
+Ludhauli|470|67
+Lodhupura|249|19
+Lodhipur|246|68
+Lodhipur|146|69
+Lodhatola|481|70
+Ludhpura|440|71
+Ludhaya|131|72
+Lodipur|60|73
+Ludhawali|57|74
+Lodera|228|75
+Lodhanpura|228|75
+Lodhakheri|12|76
+Lodhi Nagla|602|77
+Lodhai|349|78
+Lodhipur|602|79
+Lodhe Ki Mandaiyan|353|80
+Lodhipur|612|81
+Lodhian Ka Purwa|462|20
+Leoda|186|82
+Lodhipur|206|83
+Lodhipur Jalalpur|223|84
+Lodhipura|223|85
+Lodhaura|245|86
+Lodhi|286|87
+Lodhiyakheri|535|88
+Ludyara|73|89
+Lodabar|63|90
+Lodri|63|90
+Ludhaoli|131|91
+Lodhwa|135|92
+Lodhri Kalan|216|93
+Ludhora|274|94
+Ludhni|274|94
+Lodipur|544|95
+Lodhipura|270|96
+Lodipur|566|97
+Lodipur|407|98
+Lodipur|76|99
+Lodhipur|350|100
+Lodhipur|479|101
+Lodha|779
+Lodhi|624|102
+Lodha|624|102
+Ludhiai|197|103
+Lodhan Purwa|286|104
+Ludgain|286|104
+Lodhan Purwa|330|105
+Lodhan ka Purwa|330|105
+Lodhan ka Purwa|330|106
+Lodhan ka Dera|245|107
+Lodha|198|108
+Lodhan ka Purwa|330|109
+Lodhan Purwa|330|109
+Lodhipur|146|110
+Lodhantola|78|111
+Lodhikheda|285|112
+Lodhan Purwa|330|113
+Lodhwara|565|114
+Ludhaura Buzurg|330|113
+Ludhaiya|246|68
+Lodhipur Tarai|246|68
+Ludhao|65|115
+Lodhi|210|116
+Lodhpur|135|117
+Lodhwa|348|118
+Ludki|135|119
+Lodipur|92|120
+Lodhan Khera|20|121
+Lodhauni|175|122
+Lodhan Purwa|175|122
+Lodh Purwa|47|123
+Lodhan Purwa|47|123
+Lodhaura|47|123
+Lodhi Purwa|47|124
+Lodnaura|47|124
+Lodhauri|47|124
+Lodhansa|47|124
+Lodhaura|47|124
+Lodhauni|47|124
+Lodhanpur|47|124
+Lodhan Purwa|336|125
+Lodhan Purwa|336|126
+Lodh Purwa|336|125
+Lodh Purwa|336|126
+Lodha Purwa|336|125
+Lodi|358|127
+Lodh Purwa|358|128
+Lodhan Purwa|233|129
+Lodhi|76|130
+Lodhi|76|131
+Lud Purwa|154|132
+Lodi Khera|154|132
+Lodhan Purwa|154|132
+Lodh Purwa|325|133
+Lodh Purwa|325|134
+Lodipur Milak|301|135
+Lodipur|301|135
+Lodhipur|325|133
+Lodhpurwa|325|133
+Lodhitola|365|136
+Lodhan Purwa|92|137
+Lodipur|92|137
+Lodhwamau|92|137
+Lodhpura|132|138
+Lodhipur Patti|132|138
+Lodipur|700|139
+Lodhipur Naik|82|140
+Lodhipuri|82|140
+Lodhauria Khurd|700|139
+Lodhauria|700|139
+Laudara|245|86
+Lodhan ka Purwa|245|86
+Lodhan|565|141
+Ludhaura Khurd|565|142
+Laudhana|558|143
+Lodhipur|562|144
+Ludhwan|565|141
+Ludhaura|565|145
+Lodh Purwa|154|146
+Lodh Purwa|154|147
+Ludhauli|154|147
+Ludhauli|186|148
+Lodhan Purwa|336|149
+Lodh Purwa|233|129
+Lodha Dih|233|129
+Ludhanpur|702|150
+Lodnan Purwa|336|151
+Lodhan Purwa|336|151
+Lodhijot|336|151
+Lodhipur Banjara|562|152
+Lodhipur Rajput|132|153
+Lodhighur Jawaharnagar|132|153
+Lodhapur|101|154
+Lodhaura|248|155
+Lodipur|700|156
+Lodhipur|82|157
+Loduhwa|358|158
+Lodhpura|295|159
+Lodhan ka Purwa|558|143
+Lodhaura|558|143
+Ludhewa|233|160
+Lodhwa|319|161
+Ludhan Purwa|359|162
+Lodh Purwa|359|162
+Lodhpurwa|359|162
+Lodhradiha|233|163
+Lodu|610|164
+Lodhipur|38|165
+Lodipur|38|166
+Ludhar Mar|614|167
+Lodhwa|461|168
+Loda Imadpur|337|169
+Loda|337|169
+Lodhapur|337|120
+Lodhwa|319|170
+Lodipur|461|171
+Lodhia|200|172
+Lodh Purwa|319|173
+Ludohi|466|174
+Lodhpur|465|175
+Ludramar|610|176
+Leodur|340|177
+Lodipur|97|178
+Ludohi|466|179
+Lodra|22|180
+Lodu|585|181
+Loded|586|182
+Ludhagma|107|183
+Ludna|581|184
+Lodha|226|185
+Ludotu|180|186
+Ludriari|180|186
+Lodhwan|188|187
+Leuda|348|188
+Leudi|348|188
+Lodhipur|348|118
+Lodhya|211|189
+Ludhiar|188|190
+Lodhi Gujar|342|191
+Lodha|142|192
+Lodi Nangal|226|193
+Lodhiwala|185|194
+Lodhi Tola|764
+Lodhitola|365|195
+Loditola|365|196
+Lud|335|197
+Lodhangi|335|198
+Lodipur|226|199
+Lodhama|335|200
+Lodhitola|335|198
+Ludhiani|215|201
+Lodhitola|365|202
+Lodhiwada|365|202
+Lode Chak|215|140
+Lodibahara|392|203
+Ludukhet|392|204
+Lodh Kherwa|220|205
+Lodhaura|220|205
+Lodhi Khera|154|146
+Lodhan|175|206
+Ludaipur|47|207
+Lodhe Purwa|47|207
+Lodhasa|47|123
+Lodhwap|47|123
+Lodhaura|47|208
+Lodhauri|47|208
+Ludroa|288|209
+Loedar|288|210
+Ludu|288|210
+Lodhar|288|211
+Ludret|188|212
+Ludhiara|188|213
+Lodhitola|747|214
+Lodrantola|582|215
+Lodhtola|582|215
+Ludhran|188|216
+Lauda|657|217
+Ludhana Jhikka|522|218
+Ludhana Uncha|522|218
+Lodipur|522|219
+Laodi Mazra|75|220
+Laudidarha|534|221
+Lodra|525|222
+Lodwapara|525|223
+Lodhi|651|224
+Ludhni|107|225
+Lodipur Shahpur|72|226
+Lodaru Dogri|792
+Lodidih|458|227
+Lodh|21|228
+Loddipalem|734|229
+Loddipalem|255|230
+Lodali|240|231
+Lodhia|755|232
+Lodhipur|701|233
+Ludhpura|294|234
+Lodhipur Basu|132|153
+Lodia|268|235
+Ludhagura|68|236
+Lodhi Purwa|336|237
+Lodhpurwa|336|238
+Lodhpura|336|238
+Lodhan|336|126
+Ludhauni|336|126
+Lodh Singh|336|126
+Lodhan Purwa|47|124
+Lodhan Purwa|325|107
+Lodhaura|325|239
+Lodhi Purwa|92|137
+Lodan Purwa|92|137
+Lodhwari|92|137
+Lodipur|92|240
+Lodh Purwa|325|241
+Lodhan Purwa|248|155
+Lodh Purwa|248|155
+Lodhapurwa|700|242
+Lodhipur|700|156
+Lodipodoro|168|243
+Lododdi|734|244
+Loddipalem|756|245
+Lodakachanchada|404|246
+Loddingi|404|247
+Loddiri|404|248
+Loddiguda|404|248
+Loddho|753|249
+Lodda|753|250
+Loddalupadu|753|250
+Ludkiras|658|251
+Lodasingi|753|252
+Lodhipura|86|253
+Lodwara|258|254
+Lodelapara|326|255
+Lodipur|305|256
+Lodhon Ka Mazra|82|257
+Ludhpura|452|258
+Ludara|109|259
+Lodni|580|260
+Lodipur|305|261
+Lodipur|639|262
+Lodipur|639|263
+Lodipur|338|264
+Lodar|346|265
+Lodipur|66|266
+Lodh|124|267
+Lodipur|103|268
+Lodipur|103|269
+Lod|346|270
+Lodhiana|443|271
+Lodi Mehrun|351|272
+Laudiha|95|273
+Lodia|128|274
+Lodhipur|322|275
+Lodhpura|101|276
+Lodhpuri|101|276
+Ludhpura|101|154
+Lodipur|406|277
+Lodipur|639|278
+Lodipur|238|279
+Lodhan Chak|406|280
+Lodhas|407|281
+Lodia|110|282
+Lodipur|338|283
+Lodhea|794
+Lodipur|459|284
+Lodhaura|330|109
+Lodhaura ka Purwa|330|109
+Lodhan Purwa|65|285
+Luddigura|707|286
+Lodipur|119|287
+Lodipur|69|288
+Lodiahi|318|289
+Lodia|238|290
+Lodipurjafra|119|291
+Lodipur Chak|119|292
+Lodhi Chak|238|107
+Lodhwe|238|107
+Lodipur|119|171
+Lodiami|273|293
+Lodipur|318|294
+Lodia Bhagalpur|416|295
+Lodhaura|47|296
+Lodh Purwa|47|296
+Ludhaura|47|296
+Lodh Kherwa|47|296
+Lode|342|191
+Ludhiani|249|297
+Lodhpura|462|298
+Lodipur|238|299
+Lodipur|238|300
+Lodipur|238|301
+Lodipur|373|302
+Lodhabari|414|303
+Lodhna Kharji|414|304
+Lodha|414|304
+Lodipur|66|305
+Lodi Katra|103|306
+Lodipur|15|307
+Lodipur|103|308
+Lodipur|103|309
+Lodipur Lanjo|406|310
+Lodipur|123|311
+Lodipur|406|310
+Lodipur|406|312
+Lodipur|406|313
+Laudah|296|314
+Lodipur|15|315
+Lodipur|15|316
+Lodipur|123|317
+Lodipur Usmanpur|123|317
+Lodipur|103|318
+Lodipur Purajit|123|319
+Lodipur Bigha|123|319
+Lodipur|123|320
+Lodipur|123|321
+Lodipur|123|322
+Lodipur|123|323
+Lodhkunta|682|324
+Lodhawadi|362|325
+Loda|451|326
+Ludianpur|175|327
+Lodianpur|175|327
+Ludiapur|220|157
+Lodhaura|220|328
+Ludhna|220|157
+Loddipalle|162|329
+Lodipur Phatikwara|15|330
+Lodipur|69|331
+Lodipur|69|332
+Ludru|618|9
+Loadih|632|333
+Lodhma|81|334
+Lodhma|632|267
+Lodhi|446|335
+Lodkiari|446|336
+Ludmu|81|337
+Loadih|81|338
+Ludumkel|618|339
+Ludamkel|618|340
+Lodhpa|398|341
+Lodgo|447|342
+Lodamdagtoli|398|343
+Lodhma|81|344
+Lodma|454|345
+Lodanrtoli|454|346
+Ludamkothatoli|447|347
+Lodhma|447|348
+Ludhapali|68|349
+Ludubera|455|350
+Lododih|52|351
+Lodhma|81|352
+Lodha|455|353
+Lodapani|37|354
+Ludhabandh|553|355
+Ludhuni|263|356
+Lodhi|218|357
+Lodhipur|235|358
+Lodhipur|273|359
+Lodhratari|235|360
+Lodhitoli|235|361
+Lodhapara|401|362
+Lodhaposi|68|363
+Ludar|599|364
+Ludar Sinkuli|599|364
+Lodani|37|354
+Ludumunda|635|365
+Ludhubondha|402|366
+Ludludi|402|367
+Luda|402|368
+Lodur|324|369
+Lodipur|238|370
+Lodipur|103|371
+Lodipur|15|330

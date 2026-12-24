@@ -1,0 +1,661 @@
+|Panvel|Kayathar|Peraiyur|Karvir|Chalakkudy|Anuppur|Kalkulam|Bahu|Kalol Gandhinagar|Savner|Kaluvoya|Piploda|Ramanujnagar|Lunkaransar|Jaitaran|Surajgarh|Badgaon|Maro Circle|Patan|Pulicherla|Kalluru|Manvi|Sardarshahar|Beri Pattan|Dehradun|Behat|Ladwa|Dhami|Kotdwara|Siwani|Bina|Pali|Budaun|Kishni|Jaipur|Pachpadra|Mananthavady|Rewari|Bali Chowki|Thunag|Ratia|Hisar|Narwana|Badhra|Bhiwani|Nihri|Bagshad|Karsog|Lolab|Ani|Ashla|Theog|Nirmand|Nither|Kalbog|Kotkhai|Jubbal|Kandaghat|Solan|Narag|Junga|Pachhad|Mulana ST|Pajhota|Dadahu|Renuka|Pavta|Saharanpur|Shalai|Ronhat|Naugaon|Rajgarh|Silwani|Pipariya|Sheopur|Shahbad|Sonipat|Mehrauli|Ghaziabad|Dadri|Suar|Jewar|Mangalbarey|Buhana|Patiala|Iglas|Bulandshahr|Rupbas|Dondi|Madnoor|Kotagiri|Chincholi|Mahavan|Hathras|Jabera|Ghiror|Sadabad|Agra|Kuntala|Farrukhabad|Joura|Mania|Kaimganj|Pahari|Shivpuri|Sawayajpur|Bamori|Shadhora|Neredugommu|Ragunathpally|Sikandra Rao|Shikohabad|Munagala|Tirwa|Bhognipur|Gaurihar|Khaga|Baberu|Phulpur|Bada Malhera|Ambah|Bah|Badoni|Chand|Ghazipur|Rajnagar|Achalpur|Amravati|Tahrauli|Fatehpur|Jevargi|Aurad|Niwari|Amrabad|Afzalpur|Karwi|Panna|Badlapur|Shahganj|Mariahu|Jaunpur|Sirathu|Mirzapur|Aurai|Purwa|Mohanlalganj|Lalganj|Nagina|Mahmudabad|Payagpur|Kudra|Nawabganj|Dhampur|Ramnagar|Maharajganj|Musafirkhana|Manpur|Rajapur|Nizamabad Rural|Gauriganj|Bisauli|Sadashivanagar|Utraula|Tulsipur|Korutla|Domariyaganj|Tarabganj|Mau|Azamgarh|Akbarpur|Burhanpur|Allapur|Bansgaon|Ghosi|Chenani|Pahalgam|Zamania|Bhaderwah|Nowrozabad|Majalta|Guruharsahai|Ramkote|Basohli|Soraon|Bara|Karchhana|Mukerian|Jobat|Dharkalan|Nurpur|Indore|Bhicholihapsi|Paraswada|Bichhiya|Ajnala|Firozpur|Fatehgarh Churian|Sultanpur Lodhi|Gurdaspur|Kapurthala|Dasua|Bhulath|Tanda|Chhuriya|Pondi Bachra|Mhow|Salhewara|Malihabad|Biswan|Garhshankar|Pangi|Saluni|Dareeni|Sihunta|Churah|Dharwala|Dharmsala|Palampur|Amanganj|Tikken|Dera Gopipur|Rakkar|Dhira|Padhar|Mandap|Namhol|Bassi Pathana|Rajpura|Sirsi|Jangla|Nerwa|Nohra|Siddhapura|Sagar|Doiwala|Srinagar|Pauri|Anupshahr|Tonk Khurd|Sonkatch|Nanpara|Salon|Vemsoor|Machh Kund|Nandapur|Sunabeda|Narayanpatana|Darbha|Sarangpur|Dewas Nagar|Dewas|Aspur|Kadana|Tharali|Ranikhet|Pindwara|Sondawa|Khedbrahma|Vijaynagar|Nainital|Dhari|Haldwani|Phulwaria|Bageshwar|Dugnakuri|Hameergarh|Dhaulchhina|Bhanoli|Gangolihat|Salumbar|Champawat|Bareilly|Dataganj|Baheri|Paliganj|Jehanabad|Makhdumpur|Kannod|Ashta|Imamganj|Hamirpur|Hosanagara|Ramdurg|Gadag|Hungund|Mundargi|Sorab|Bukkaraya Samudram|Singanamala|Garladinne|Shikaripura|Honnali|Rolla|Koratagere|Magadi|Madakasira|Doddaballapura|Lepakshi|Gauribidanur|Chilamathur|Bagepalli|Davanagere|Tirthalli|Karkal|Koppa|Mudigere|Shivamogga|Alur|Hosdurg|Harpanahalli|Sirdala|Hiriyur|Gummagatta|Kadur|Hassan|Hosdurga|Arsikere|Puttur|Arkalgud|Nagamangala|Piriyapatna|Mysuru|Malavalli|Nanjangud|Siruguppa|Ballari|Adoni|Manopad|Undavelly|Bommanahal|Gwalpara|Somvarpet|Lunawada|Misrikh|Iritty|Koyilandi|Ponnani|Tirur|Bailahongal|Dharwad|Bihariganj|Rangra Chowk|Kharik|Hiranpur|Maheshpur|Nalhati I|Rampurhat I|Mohammdi|Hardoi|Bilgram|Muvattupuzha|Kollam|Kunigal|Channapatna|Denkanikottai|Kallur|Veldurthi|Mylavaram|Koilkuntla|Chagalamarri|Yellanur|Srinivaspur|Kolar|Bangarapet|Mulbagal|Punganur|Gangavaram|Krishnagiri|Palakkodu|Harur|Vaniyambadi|Gudiyatham|Anaicut|Bestawaripeta|Ponnaluru|Pedacherlo Palle|Atlur|Nellore Rural|Srirangarajapuram|Renigunta|Polur|Kalasapakkam|Tiruvannamalai|Walajabad|Tindivanam|Vanur|Marakanam|Sulthanbathery|Vythiri|Gudalur|Udhagamandalam|Chavakkad|Ottappalam|Mukundapuram|Palakkad|Thiruvananthapuram|Kollegal|Nambiyur|Uthukuli|Bhavani|Modakkurichi|Sankari|Tiruchengode|Madukkari|Valparai|Palladam|Madathukulam|Andimadam|Sendurai|Kumbakonam|Udayarpalayam|Valangaiman|Pattukkottai|Mannargudi|Budalur|Ariyalur|Karambakudi|Thiruthuraipoondi|Bishungarh|Rania|Sarath|Gumla|Kurdeg|Thethaitangar|Jaldega|Agastheeswaram|Ottapidaram|Manmangalam|Kadavur|Dindiguleast|Krishnarayapuram|Kulithalai|Thottiyam|Marungapuri|Oddanchatram|Periyakulam|Musiri|Viralimalai|Iluppur|Thiruppathur|Gandarvakkottai|Pudukkottai|Alangudi|Thirumayam|Thiruppuvanam|Kalligudi|Aruppukkottai|Vilathikulam|Ettayapuram|Kamuthi|Kalaiyarkoil|Ilayangudi|Kadaladi|Devakottai|Tiruvadanai|Tiruchendur|Tirukkoyilur|Tittakudi|Andipatti|Peravurani|Omalur|Pethanaickanpalayam|Attur|Gudibanda|Motunga|Kawakol|Jamui|Chakai|Jamankira|Kochinda|Kisinda|Naktideul|Banei|Kaloor Thimmandoddi|Kupwara
+Callao|PE||7
+Caloocan|PH||7
+Calumbo|AO||6
+Kluang|MY||6
+Kaluga|RU||6
+Keelung|TW||6
+Kalol|243||5
+Kelowna|CA||5
+Klungkung|ID||5
+Calumpit|PH||5
+Cluj-Napoca|RO||5
+Khlong Luang|TH||5
+Khlong Toei|TH||5
+Khlong Sam Wa|TH||5
+Clovis|US||5
+Kalulushi|ZM||5
+Closepet|495||4
+Kalol|108||4
+Kallur Vadakummuri|485||4
+Caluquembe|AO||4
+Calulo|AO||4
+Caloundra|AU||4
+Klouekanme|BJ||4
+Claudio|BR||4
+Cloverdale|CA||4
+Klotzsche|DE||4
+Cloppenburg|DE||4
+Klaukkala|FI||4
+Caluire-et-Cuire|FR||4
+Kalutara|LK||4
+Calauan|PH||4
+Calauag|PH||4
+Kalur Kot|PK||4
+Kluczbork|PL||4
+Klodzko|PL||4
+Kelo|TD||4
+Khlong Yai|TH||4
+Khlong San|TH||4
+Khlong Chan|TH||4
+Khlong Kum|TH||4
+Kalush|UA||4
+Cloverleaf|US||4
+Calumet City|US||4
+Clovis|US||4
+Kalomo|ZM||4
+Kalundri|369|1|3
+Kalugumalai|378|2|3
+Kallupatti|151|3|3
+Kalombe|169|4|3
+Kallur Tekkumuri|485|5|3
+Kelhauri|582|6|3
+Kallukuttam|187|7|3
+Kalluru|178||3|T
+Kalol Gandhinagar|243||3|T
+Kallur|162||3|T
+Kalol|298||3|T
+Kaluahi|152||3|T
+Kaluvoya|118||3|T
+Calucinga|AO||3
+Calonamba|AO||3
+Clorinda|AR||3
+Klosterneuburg|AT||3
+Kalodzishchy|BY||3
+Kloten|CH||3
+Clausthal-Zellerfeld|DE||3
+Kalundborg|DK||3
+Callosa de Segura|ES||3
+Cluses|FR||3
+Kalocsa|HU||3
+Cluain Meala|IE||3
+Calumpang|PH||3
+Klov|UA||3
+Calhoun|US||3
+Cloverly|US||3
+Kalu Chak|202|8|2
+Kalol INA|243|9|2
+Kelod|481|10
+Kaluvaya|118|11
+Kalukheri|80|12
+Kalua|650|13
+Kalu|300|14
+Kalu|109|15
+Kalot Khurd|196|16
+Kalot Kalan|196|16
+Kalot|196|16
+Kalora|23|17
+Kalom|19|18
+Kaloli|483|19
+Kalluru|281|20
+Kallur|178|21
+Kallur|91|22
+Kalubas|300|14
+Kalusar|280|23
+Kalaora|87|24
+Kalhupani|569|25
+Kaluwali Tongia|72|26
+Kaluwala Paharipur|72|26
+Kalauni|161|27
+Kaloh|53|28
+Kalauri|240|29
+Kalaud|306|30
+Kalukheri|73|31
+Kalauthra|157|32
+Kallu Nagla|295|33
+Kaluapur|146|34
+Kaluramwali Dhani|208|35
+Kaluri|321|36
+Kellur|356|37
+Kaluwas|571|38
+Kaloha|143|39
+Kalu|143|40
+Kalu Kutla|143|39
+Kalotha|572|41
+Kaluwas|217|42
+Kalaudha Kalan|195|43
+Kalaudha Khurd|195|43
+Kaluwala|668|44
+Kaluwas|306|45
+Kalaun|143|46
+Khalot|143|46
+Kelu|143|47
+Kelo|143|47
+Kalota|143|48
+Kalaun|143|48
+Keludhar|143|48
+Kalu|641|49
+Khalo|163|50
+Khalut|163|50
+Khaloa|143|51
+Khalohn|163|50
+Keludal|163|50
+Kalo|163|50
+Kalauntha|53|52
+Khaloth|53|52
+Kaloti|163|53
+Kalog|163|54
+Kalota|53|55
+Kalot|53|56
+Kalontha|53|57
+Keloi|53|57
+Kalog|45|58
+Kalor|45|59
+Khalogara|45|59
+Kalog|51|60
+Kalhog|45|58
+Kalhot|53|61
+Kalo|51|62
+Kaloni|344|63
+Kalowa|51|64
+Kaludia|51|62
+Khelu|51|65
+Khalor|51|66
+Kaloda ki Dhani|208|67
+Kalu Majra|72|68
+Kalor ka Dera|51|69
+Kalauna|51|70
+Kalaulana|51|70
+Kaloghato|345|71
+Kalori|280|72
+Kaloni|88|73
+Kallukhapa|216|74
+Kalorachh|421|75
+Kaloniya|442|76
+Kalupur|43|77
+Kalu Sarai|508|78
+Kalugarhi|237|79
+Kalaunda|563|80
+Kalluwala|82|81
+Kalupura|563|82
+Kaluk|757|83
+Kalua|196|84
+Kalhauri|104|85
+Kalua Beloth|349|86
+Kalauli|294|87
+Kallua ka Nagla|312|88
+Kalor|653|89
+Kelur|685|90
+Kallur|115|91
+Kallur|229|92
+Khalaua|139|93
+Kaluwa Nagla|349|86
+Kalupura|349|86
+Kaloa Ki Nagariya|602|94
+Kalumar|274|95
+Kalhor Puban|146|96
+Kalhor Panchhan|146|96
+Kalu|602|97
+Khalaua|353|98
+Kallur|691|99
+Kalauli Muhibullahpur|246|100
+Kaluapura|131|101
+Kalua ka Pura|440|102
+Kaloni|442|76
+Kallu|246|103
+Khalluka|312|104
+Kalothara|57|105
+Kalote Purwa|220|106
+Kalori|228|107
+Kalora|228|107
+Kaloni|228|107
+Kaluwakheri|542|108
+Kallukunda Tanda|122|109
+Kaluyalapalli|688|110
+Kelora|602|94
+Kalupura|602|111
+Kalupura|470|112
+Kallukova|675|113
+Kaluapur Kalan|471|114
+Kaluapur Khurd|471|114
+Kaluatala|464|115
+Kalauli|286|116
+Kalupur|245|117
+Kallupur|330|118
+Kalupur|348|119
+Kalothar|286|120
+Kallu Ka Pura|131|121
+Clokpura|353|122
+Kalothara|270|123
+Kalaura|544|124
+Kalaura|236|125
+Kallupura|286|126
+Kalut|479|127
+Kalautinagar|479|128
+Kalothara|197|129
+Kallu ka Dera|245|130
+Kalukhera|245|130
+Kellur|229|131
+Kallur|303|132
+Kalothara|728|133
+Kallulampalli|681|134
+Kallur|229|135
+Kalupur|245|130
+Kalupur|565|136
+Kaloura|107|137
+Kalupur|200|138
+Khalotipur|200|139
+Kalupur|200|140
+Qalondarpur|200|141
+Kaluapur|558|142
+Kalhua|135|143
+Kalutpur|467|144
+Kaluram ki Dhani|196|16
+Kalu Khera|20|145
+Kalu Khera|154|146
+Kalu Khera|92|147
+Kalupur|92|147
+Kalluwala|301|148
+Kaluwala|301|148
+Kallupur|47|149
+Kaluapur|336|150
+Khalopur|544|151
+Kaloriah|325|152
+Kalluwala|301|153
+Kalluwala Colony|301|153
+Kalu Saiyid|124|154
+Kalui Patti|92|155
+Kalui Khera|92|155
+Kalupur|700|156
+Khalaundh|559|157
+Kalupur|565|158
+Kalhuapur|336|150
+Kallu Purwa|336|150
+Kalur|115|159
+Kalupur|700|160
+Kalupur|295|161
+Kalojwada|685|162
+Kalu Bankat|463|163
+Kalu Jot|463|163
+Kallu Dih|463|164
+Kalur|690|165
+Kalu Dih|359|166
+Kalut Purwa|233|167
+Kaluram Purwa|565|168
+Khallopur|337|169
+Kallupur|461|170
+Kalauria|337|119
+Kalhora|337|171
+Kalupur|461|172
+Kalaura|231|173
+Kalupar|466|174
+Kalor|22|175
+Khalhoi|340|176
+Kalupur|236|177
+Khalu|581|178
+Kalauni|559|179
+Kaloi|22|180
+Kalu Mahtam|244|181
+Kalont|180|182
+Khalo|180|183
+Kaluapur|348|184
+Kalu ka Pura|348|185
+Kalupura|348|186
+Kaluwal|215|187
+Kaluwat|580|188
+Kalauna|523|189
+Khalun|188|190
+Kelod|211|191
+Kelodkartal|211|192
+Khalondi|335|193
+Khalondi|142|194
+Kallo Mahl|342|195
+Kaluwala|244|196
+Kaluwal|226|197
+Kalu Bhatia|185|198
+Kallu Sohal|226|199
+Khalu|185|200
+Kalu Chahng|215|187
+Kaluwal|215|201
+Kalowal|215|201
+Kaluwal Kotla|215|201
+Kaluwal|185|202
+Kaloa|215|203
+Kalutola|84|204
+Kalua|453|205
+Kelod|211|206
+Kallubhatti|743|207
+Kalu Khera|154|208
+Kalupur|47|209
+Kalupur|215|210
+Kalor|288|211
+Khalur|288|212
+Khalu|288|212
+Kalong|188|213
+Kalog|288|214
+Kallu Banjari|84|204
+Kallutola|84|204
+Kalo-ka-Bhandar|288|215
+Kalore|288|215
+Kalhola|288|216
+Kalor|288|216
+Khalot|288|216
+Khaloi Barag|188|217
+Kalhorkar|188|218
+Kalond|188|218
+Khalaun|107|219
+Khalog|143|220
+Kaloti|188|221
+Kalot|188|221
+Kaloha|188|222
+Kalun|188|223
+Kalon|143|224
+Kaloga|143|225
+Khalota|298|226
+Kalaundi|477|227
+Kalaur|477|227
+Kalauli|104|228
+Kalugar|18|229
+Kalujhanda|787
+Khalocha Dogri|53|230
+Kaloti|53|230
+Kalonthal|53|231
+Kelonti|53|231
+Kalau|51|232
+Kelon|51|70
+Kallur|18|233
+Kalur|58|234
+Kaluwala|569|235
+Khalu|240|236
+Kalon|240|236
+Kaloli|240|237
+Khalaur|294|238
+Kallukheri|268|239
+Kalukheri|268|240
+Kalutpura|336|241
+Kalu Singh Purwa|92|242
+Kalu Jalalpur|92|242
+Kallurgudem|178|243
+Kallupoda|168|244
+Kelluputtu|168|245
+Kallupoda|168|246
+Kelubadi|168|247
+Kelaur|320|248
+Kallur|118
+Kalukhera|86|249
+Kalukheri|268|250
+Kelod|268|251
+Kaluoamra|258|252
+Kaluvagadia Muvada|662|253
+Kallu-ki-Mandajyan|82|81
+Kalu Kharak|287|254
+Kalaura|346|255
+Kalumbri|50|256
+Kelora|580|257
+Kalol|74|258
+Kelowa|74|259
+Kelo|74|259
+Kalona|124|260
+Kalauri|124|261
+Kalupur|124|262
+Kelauni|232|263
+Kalauta|450|264
+Kalori|450|265
+Kalundiya|308|266
+Kalaun|346|267
+Kalauta|346|268
+Kalota|100|269
+Kalutra|23|270
+Kalukhand|451|271
+Clutterbuckganj|322|272
+Kalora|295|273
+Kaluaganda Jagir|322|274
+Kalupur|103|275
+Kalua Chak|406|276
+Kalua Chak|406|277
+Kalupur|406|276
+Keloda|268|278
+Kelod|63|279
+Kaloi|238|280
+Kalauli Tir|223|281
+Kalauli Jar|223|281
+Kallurmane|58|282
+Kallur|317|283
+Kallur|476|284
+Kelur|492|285
+Kelur|476|286
+Kallukoppa|58|287
+Kallukere|58|234
+Kallumane|58|234
+Kalluru|341|288
+Kallumadi|341|289
+Kalluru|341|290
+Kallukoppa|58|291
+Kallukatte|438|292
+Kalluroppamu|758|293
+Kalluguttahalli|24|294
+Kallupalya|495|295
+Kallumari|758|296
+Kallodu|329|297
+Kalluru|758|298
+Kallurhalli|491|299
+Kalludi|491|299
+Kallukunta|758|300
+Kallupalli|491|301
+Kallurnakunta|491|301
+Kallukere|438|302
+Kallukoppa|58|282
+Kalukoppa|58|282
+Kallugod|58|282
+Kallugadde|58|282
+Kallugadde Mallapur|58|303
+Kalloni|58|303
+Kallusuli|58|282
+Kalottu|494|304
+Kallur|58|282
+Kalluhaklu|58|303
+Kallumane|58|303
+Kaluvadi|284|305
+Kallugudde|284|305
+Kallumane|284|306
+Kallur|58|307
+Kallugudde Holagan|284|306
+Kallukere|219|308
+Keloth|515|309
+Kallugudi|761|310
+Kalaunda|119|170
+Kalaunda|119|311
+Kalluhatti|283|312
+Kalugodu|341|313
+Kallukere|284|314
+Kalludevarahalli|219|315
+Kellodu|283|316
+Kallu Sadarahalli|219|317
+Kallur|276|318
+Kallur|219|319
+Kallukamari|140|320
+Kellur|127|321
+Kallukere|127|321
+Kallur|127|322
+Kalludevanahalli|140|320
+Kallukannu|140|323
+Kallukunda|127|324
+Kallukutikinahalu|316|325
+Kallukutikinahalu|316|326
+Kallubhavi|162|327
+Kallur|219|308
+Kalukuntla|686|328
+Kalugotla|686|329
+Kalluhola|341|330
+Kalludevanahalli|341|330
+Kalotaha|372|331
+Kallur|172|332
+Kaluji Mota|662|333
+Kalupur|47|334
+Keloth|289|335
+Kallur|165|336
+Kallod|165|336
+Kallur|145|337
+Kalur|145|338
+Kallukambham|316|326
+Kallur|317|339
+Kallur|264|340
+Kaloli|18|233
+Kalhautia|372|341
+Kalua Chak|314|342
+Kalu Chak|314|343
+Kalubathan|457|344
+Kalupara|457|345
+Kalupokhar|296|346
+Kalopur|296|347
+Kaluapur|175|348
+Kallu Purwa|220|349
+Khalu Purwa|220|350
+Kalloorkkad|251|351
+Kalluvathukkal|472|352
+Kallupalya|24|353
+Kalluvaderpalya|495|295
+Kalokere|495|354
+Kallur|495|295
+Kallupalli|487|355
+Kalluru|162|356
+Kalugotla|162|357
+Kallutla|278|358
+Kalugotla|748|359
+Kalugotlapalle|748|360
+Kalluru|341|361
+Kallur|170|362
+Kalluru|170|363
+Kallukere|170|364
+Kallukunte|170|362
+Kallukere|170|365
+Kallupalle|281|366
+Kallupalle|281|367
+Kalugondapalli|487|355
+Kallur|487|355
+Kalluguriki|487|368
+Kalluguttappatti|487|368
+Kalluguttahalli|265|369
+Kallur|265|370
+Kallupalli|722|371
+Kallur|429|372
+Kalluttai|429|373
+Kallubala|487|355
+Kalugotla|98|374
+Kallurivaripalem|98|375
+Kallurivandlapalle|98|376
+Kaluvayivandlapalli|278|377
+Kallurupalle|118|378
+Kalluru|281|379
+Kalluru|759|380
+Kelur|430|381
+Kalur|430|382
+Kallottu|430|383
+Kalur|431|384
+Kalur|432|385
+Kaluperumpakkam|432|386
+Kalupriyanseri|432|387
+Kallurat|356|37
+Kelottor|356|37
+Kallur|356|388
+Kalluvayal|356|388
+Kalluvati|356|389
+Kalloninelam|356|389
+Kallur|116|390
+Kellupur|127|324
+Kallundi|116|391
+Kallurma|145|337
+Kallur|485|392
+Kalluvazhi|357|393
+Kallur|485|394
+Kallur Vadakkumuri|485|5
+Kallur|357|395
+Kallur|473|396
+Kallukeredoddi|493|397
+Kallumadaipalaiyam|489|398
+Kalluvalavu|629|399
+Kalluramani|489|400
+Kallukavundanpalaiyam|489|401
+Kallukattiyur|70|402
+Kallupalaiyam|355|403
+Kallumadai|279|404
+Kallupatti|279|405
+Kaluveripalaiyam|629|406
+Kalukarai|629|407
+Kalluvettu|486|408
+Kalumangalam|486|409
+Kallur|31|410
+Kaluvantondi|486|411
+Kallukudi|437|412
+Kalugappulikkadu|31|413
+Kaluvattur|437|414
+Kalumangalam|31|415
+Kallur|486|416
+Kallumadai|96|417
+Kaluvangadu|437|418
+Kelujangtoli|218|419
+Kelo|618|420
+Kalujol|557|421
+Keluga|447|422
+Kalomunda|395|423
+Kaloamba|395|423
+Kalotoli|395|424
+Keluga|395|425
+Kalugachalapuram|378|2
+Kalluvilakudiyiruppu|187|426
+Kalugachalapuram|378|427
+Kalluppalaiyam|490|428
+Kalunguppatti|490|429
+Kalluppatti|488|430
+Kalluppatti|490|431
+Kalugur|490|432
+Kalluppatti|490|432
+Kalluppatti|27|433
+Kaluttarigaippatti|490|429
+Kalluppatti|27|434
+Kaluttarukkipalaiyam|488|435
+Kaluttarukkipalaiyam Pudur|488|435
+Kalluppatti|435|436
+Kallukattipatti|27|437
+Kallur|27|437
+Kallukattuppatti|96|438
+Kallukuttampatti|96|438
+Kalluppatti|96|439
+Kalluppatti|96|438
+Kalluppatti|434|440
+Kalluppatti|96|441
+Kallukkaranpatti|96|442
+Kalluppallam|96|443
+Kallur|96|444
+Kalukerkadai|434|445
+Kaluvankulam|434|445
+Kallupatti|151|446
+Kallurani|436|447
+Kallumadai|436|447
+Kallupatti|436|447
+Kalluppatti|436|447
+Kalugachalaporam|378|448
+Kallukkumi|378|448
+Kalugachaiapuram|378|449
+Kallurani|434|445
+Kalluppatti|83|450
+Kaluvampottal|83|450
+Kaluttarugan|83|450
+Kalluvi|434|451
+Kallurani|434|452
+Kalunirmangalam|83|453
+Kallurani|434|454
+Kallur|83|455
+Kalluvilai Edakkudi|378|456
+Kalluvilai Sanarkudi|378|456
+Kalumalam|719|457
+Kaludur|433|458
+Kallupatti|488|435
+Kallur|433|458
+Kallupatti|435|459
+Kalluranikkadu|31|460
+Kallurpatti|70|461
+Kallur|70|462
+Kallukattu|70|463
+Kalluroppam|758|464
+Kalusahu Katni|263|465
+Kalaudh|119|466
+Kalaundi|549|467
+Keluadih|549|468
+Kalopara|68|469
+Kalopara|68|470
+Kelo|68|471
+Keloberni|68|472
+Kelo|37|473
+Kaloor Timmanadoddi|686|474
+Kalu|641|475

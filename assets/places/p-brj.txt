@@ -1,0 +1,178 @@
+|Barjora|Bishalgarh|Daskroi|Noamundi|Mundra|Jamnagar Rural|Lalpur|Bilhaur|Ichhawar|Barama Pt|Bhavra|Barhaj|Indpur|Srinagar South|Kawarhama|Jammu South|Bari Brahamana|Orai|Kulpahar|Gossaigaon Pt|Bilasipara Pt|Bagribari Pt|Pindwara|Bhanipura|Ratangarh|Khowai|Bandipora|Chachyot|Nahan|Pavta|Bilaspur|Malarna Doongar|Bawani Khera|Bakani|Murar|Gohad|Ambejogai|Dera Bassi|Antagarh|Kurai|Sironj|Shahgarh|Bada Malhera|Nepanagar|Sadar|Timarni|Rehatgaon|Chicholi|Mohania|Kasimabad|Mohammadabad|Pali|Kaimganj|Nagod|Badlapur|Jaunpur|Shahganj|Mariahu|Kothi|Raghurajnagar Nagareey|Aurai|Pindra|Mirzapur|Lalganj|Machhlishahr|Purwa|Maharajganj|Rae Bareli|Kunda|Ikauna|Gonda|Mankapur|Baldirai|Burhanpur|Pharenda|Kulgam|Pahloo|D H Pora|Campierganj|Allapur|Sagri|Gola|Soraon|Panchari|Rithi|Phulpur|Shahkot|Lanji|Nawabganj|Pandariya|Pendra Road Gorella|Bironkhal|Rengali|Jalalpur|Manjhi|Barwaha|Anandpuri|Gairsain|Bhim|Nainital|Amet|Mandalgarh|Chanpatia|Bagli|Ashta|Majhgawan|Beltangady|Madhepur|Goradih|Sonepur|Pranpur|Barsoi|Rampurhat I|Mayureswar I|Nuagaon|Peterwar|Jhalda I|Rania|Bandgaon|Erki Tamar II|Palojori|Chainpur|Tonto|Kumardungi|Talcher Sadar|Pandapara|Khandapada|Nayagarh|Parajang|Tati Jhariya|Kawakol|Dhanwar|Deori|Jhajha|Mahulpalli|Kisinda|Tikaetpali|Barkot|Biramaharajpur|Baudh Sadar|Phulabani|Harbhanga
+Brazzaville|CG||7
+Berazategui|AR||5
+Berezniki|RU||5
+Brajarajnagar|401||4||ब्रजराजनगर
+Brejo Santo|BR||4
+Brejo da Madre de Deus|BR||4
+Brejo|BR||4
+Brazlandia|BR||4
+Barajas de Madrid|ES||4
+Brzeg|PL||4
+Berezovskiy|RU||4
+Berezovka|RU||4
+Berezniaky|UA||4
+Barjora|327|1|3
+Barjala|697|2|3
+Bareja|352|3|3
+Barajamda|52|4|3
+Brezina|DZ||3
+Berja|ES||3
+Brzesko|PL||3
+Breaza|RO||3
+Brezno|SK||3
+Berezhany|UA||3
+Berezan|UA||3
+Beraja|191|5
+Beraja|201|6
+Beraja|201|7
+Barrajpur|186|8
+Barjisnagar|63|9
+Barjhar|552|10
+Barjhar|580|11
+Barjan|779
+Barhaj|269|12
+Bara Jorda|327|13
+Barzul|39|14
+Barzal|324|15
+Bharjala|202|16
+Barjani|597|17
+Barha Jalaun|206|18
+Berjo|564|19
+Barjabil|389|20
+Barajangaon|384|21
+Barjhora|389|22
+Bharja|50|23
+Barjangsar|280|24
+Barjangsar|280|25
+Brajamahanbari|698|26
+Barzul|583|27
+Barjohru|143|28
+Berjwala|51|29
+Bharaj|208|30
+Bar Jamnuwala|638|31
+Bharja|64|32
+Bara James Sahib|306|33
+Brajpura|198|34
+Berja|224|35
+Berja ka Pura|307|36
+Bharaj|297|37
+Bara Jaula|521|38
+Bare Jaitpuri|394|39
+Barjhar|62|40
+Barej|12|41
+Baraj|73|42
+Baraj|286|43
+Bara Zainabad|533|44
+Barjipur|13|45
+Barja|535|46
+Barjhiri|535|47
+Barjorpur|315|48
+Barej|544|49
+Bareji|236|50
+Barejpur|236|51
+Bareji|794
+Bareja|157|52
+Barjhala|246|53
+Baraj|65|54
+Barji|200|55
+Barji|200|56
+Barji|200|57
+Barji|200|58
+Barjuna|65|59
+Barjunatolah|65|59
+Baraj|65|60
+Barji Kalan|467|61
+Barji Khurd|467|61
+Barji|13|62
+Barji Mukundpur|135|63
+Barej|135|64
+Barji|200|65
+Barjor Khera|20|66
+Barji|13|45
+Barjor Khera|92|64
+Barjawar Khera|92|67
+Barjorganj|92|67
+Barzor Purwa|92|67
+Barjor Singh Purwa|92|68
+Barej|97|69
+Barjornagar|358|70
+Bharjutia|233|71
+Bara Jot|233|72
+Barji|38|73
+Barajpur|337|74
+Barji|465|75
+Brazul Jagir|596|76
+Brazul|596|77
+Barjhalan|596|78
+Bara Jalare|231|79
+Barji|461|80
+Barji|337|81
+Barhajpar Mafi|231|82
+Barhaj|231|82
+Barej|348|83
+Barjal|22|84
+Barji|543|85
+Berajair|597|17
+Barji|348|86
+Bara Jodha Singh|193|87
+Berajudehi|335|88
+Barjarpur|325|89
+Barejha|412|90
+Barjhorka|742|91
+Barjaria|240|92
+Barjha|401|93
+Barjolla|190|45
+Bareja|66|94
+Bareja|66|95
+Barjartanda|529|96
+Barjar|529|96
+Barjoria|326|97
+Barjia Ka Simar|287|98
+Barjal|443|99
+Barajala|124|100
+Barjal|443|101
+Bharji ka Khera|308|102
+Barhaj|105|103
+Barjhai|268|104
+Barjhiri|63|105
+Barjahan|65|106
+Barje|276|107
+Barajit|152|108
+Bara Zamin|314|109
+Barjalpur|66|110
+Barjhala|411|111
+Berajai|411|112
+Barjola|296|113
+Barajol|296|113
+Barhazipur|296|114
+Barjiri|555|115
+Bharjwa|446|116
+Brajapur|93|117
+Barjo|618|118
+Barjo|52|119
+Barjdih|618|120
+Barjori|557|121
+Barajharia|110|122
+Bara Jhinkpani|52|123
+Bara Jamboni|52|124
+Brajanathpur|553|125
+Barjuli|179|126
+Barhjher|555|127
+Brajaballabhpur|555|128
+Barjhara|263|129
+Bharajo|218|130
+Barraji|119|131
+Barjo|235|132
+Barajori|235|132
+Barjodih|235|133
+Barajor|549|134
+Bar Jatiapali|68|135
+Bherjakhol|68|136
+Barjharan|37|137
+Barjhupra|599|138
+Barajhula|635|139
+Barajhuli|556|140
+Barjhiri|402|141
+Barajhuli|556|142
+Bareji|236|51

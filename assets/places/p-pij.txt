@@ -1,0 +1,109 @@
+|Narnaul|Chilpched|Amloh|Khanna|Meenachil|Assandh|Deha|Theog|Dadahu|Kishangarh Bas|Behat|Tigaon ST|Dayalpur ST|Meerut|Dhuri|Sunam|Baghpat|Rampur|Milak|Bulandshahr|Nabha|Ghiror|Kurai|Shahabad|Bhognipur|Lalganj|Sevrai|Kasimabad|Warora|Parasia|Fatehpur|Sirathu|Chandpur|Nagina|Dhampur|Mahasi|Bahraich|Nawabganj|Thakurdwara|Hasanpur|Anupshahr|Gunnaur|Chandausi|Bisauli|Manjhanpur|Tulsipur|Nizamabad|Azamgarh|Kadipur|Khalilabad|Maunath Bhanjan|Ghazipur|Phulpur|Mandla|Gurdaspur|Lawan|Lalpur Thana|Chirgaon|Shikarpur|Tanda|Biswanathpur|Kalyanasingpur|Rudrapur|Bilaspur|Baheri|Baikunthpur|Faridpur|Paliganj|Ghoswari|Puttur|Barbigha|Kishanganj|Bidhuna|Rajaun|Mahagama|Fatwah|Nagar Nausa|Islampur|Kanayannur|Jhajha
+Pizhou|CN||6
+Fyzabad|248||5
+Faizpur|205||4
+Ayodhya|248||4||अयोध्या|Faizabad
+Fayzabad|AF||4
+Feijo|BR||4
+Pijijiapan|MX||4
+Paijan|PE||4
+Pizirang Veo Circle|725||3|T
+Pizarro|CO||3
+Piazza Armerina|IT||3
+Pijnacker|NL||3
+Faizabad|148|1
+Fyzabad|137|2
+Faizullahpur|477|3
+Faizgarh|153|4
+Pizhakukara|166|5
+Faizpur|181|6
+Pijorna|53|7
+Pijaut|53|8
+Phijla|51|9
+Faizpur|345|10
+Faizpur|773
+Fayazgarh|72|11
+Faizabad|72|11
+Faizupur|570|12
+Faizpur Khadar|570|13
+Faizabad Pachgaon|136|14
+Faizgarh|67|15
+Faizgarh Hakimwala|67|16
+Faizullahpur|561|17
+Faizpur Ninanah|561|17
+Faizullahnagar|82|18
+Faiznagar|82|19
+Faizabad Rirhawali|294|20
+Faizgarh|104|21
+Faizpur|146|22
+Faizpur|62|23
+Faizullahpur|220|24
+Faiz Alipur|464|25
+Faizabad|464|25
+Faizullahpur|464|25
+Faizullahpur|337|26
+Piajua|236|27
+Faizullahpur|236|28
+Pijdura|587|29
+Paijanwari|285|30
+Faizullapur|245|31
+Faizpur|245|31
+Faizipur|558|32
+Faizupur Salempur|301|33
+Faizullahpur Ramun|301|34
+Faizpur Ramanand|301|35
+Faiz Khan|336|36
+Faizu Purwa|336|37
+Faizullahganj|325|38
+Faizipur Kasba|301|33
+Faizpur|301|33
+Faizullahganj|132|39
+Faizullahnagar|132|39
+Fiaznagar|325|31
+Faiyaznagar|562|40
+Faizpura|294|41
+Faizpur|702|42
+Faiz ka Purwa|558|32
+Faizullahpur|702|43
+Faizganj|295|44
+Faizullahpur|558|45
+Faizupur|558|45
+Faizpur|463|46
+Faizullahpur|337|47
+Faijpur|337|48
+Faizullahpur|38|49
+Faizudih|634|50
+Faizullahpur|466|51
+Faizullah Chak|236|52
+Faiz Chak|236|52
+Faizullahpur|348|53
+Paijwara|142|54
+Faizullah Chak|226|55
+Paijni|652|56
+Paijania|657|57
+Pija Dogri|53|58
+Faizullapur Ajnara|294|59
+Faizullahnagar|82|60
+Faizganj|82|60
+Pijadbai|190|61
+Paijolla|404|62
+Faiznagar|82|60
+Faiza|452|63
+Faizganj|82|64
+Faizabad|322|65
+Faizullahpur|232|66
+Faizullahpur|322|38
+Faiznagar|322|67
+Pijrawan|103|68
+Paijuna|103|69
+Pijakkala|276|70
+Faizullahpur|459|71
+Faizullah Chak|372|72
+Faizullahpur|462|73
+Faizpur|550|74
+Pijarpur|396|75
+Faizali Chak|103|76
+Faizullahpur|123|77
+Faizullahpur|123|78
+Pizhala|251|79
+Paijharna|549|80

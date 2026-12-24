@@ -1,0 +1,154 @@
+|Mangalore|Ujiarpur|Dhaniakhali|Karkal|Keskal|Parihar|Shirur Kasar|Shevgaon|Sandila|Debagarh|Srinagar North|Dataganj|Etawah|Sanganer|Tirwa|Sakri|Muktsar|Naraingarh|Pachhad|Thanagazi|Un|Amla|Dhuri|Joura|Samana|Patiala|Iglas|Rup Nagar|Maksoodangarh|Macherla|Gaurihar|Kudra|Bhatkuli|Chandurbazar|Karanja|Sakoli|Lahar|Moth|Balmoor|Fatehpur|Machhlishahr|Purwa|Jaunpur|Dhoomakot|Dalmau|Tarabganj|Syalde|Lambhua|Mahore|Shahganj|Ghanghata|Sironcha|Bara|Firozpur|Balod|Gondiya|Bilaigarh|Pandariya|Jaithari|Bharmour|Fatehgarh Sahib|Rajpura|Siddhapura|Sagar|Saraipali|Raigarh|Melchhamunda|Nanpara|Krosuru|Bellamkonda|Sadar|Kashipur|Kalyanasingpur|Seskhal|Chandrapur|Denkada|Kurupam|Amadalavalasa|Daudnagar|Almora|Lamgada|Chanpatia|Kalyanpur|Nilambar Pitambarpur Lesliganj|Panki|Honnali|Kolar|Hosakote|Hosanagara|Tirthalli|Bhadravathi|Madhubani|Puttur|Ghoghardiha|Devanakonda|Madhepura|Alur|Sulya|Sirsi|Litipara|Islampur|Mohammdi|Baireddipalle|Palakkodu|Bangarapet|Kuppam|Rayachoti|Tallur|Katpadi|R K Pet|Narayanavanam|Nindra|Pollachi|Burmu|Erki Tamar II|Sarath|Mahuadanr|Jashpur|Palkot|Kolabira|Thovala|Natham|Pavagada|Hazaribag|Birni|Mahulpalli|Kisinda|Balemu Circle
+Belem|BR||7
+Belmonte|BR||4
+Belem|BR||4
+Belmont Cragin|US||4
+Belmont|US||4
+Belmont|US||4
+Belma|276|1|3
+Bela Megh|69|2|3
+Balemu Circle|6||3|T
+Belem de Sao Francisco|BR||3
+Belem|BR||3
+Balma|FR||3
+Belem|GW||3
+Balmazujvaros|HU||3
+Belem|PT||3
+Bellmore|US||3
+Belmuri|214|3
+Belmanna|494|4|||बेलमन
+Belma|654|5
+Bela Muchhpakauni|48|6
+Balam Yelim|297|7
+Balam Takli|364|8
+Balamau|220|9
+Balam|599|10
+Balhama|39|11
+Belamai|295|12
+Ballam ka Nagla|249|13
+Balmukanpura|208|14
+Belamau|471|15
+Belmundi|299|16
+Ballamgarh|478|17
+Balh Majra|344|18
+Balmu|51|19
+Balmudiyowas|345|20
+Balla Mazra|699|21
+Belmandai|315|22
+Balamgarh|67|23
+Balmukand ka Pura|131|24
+Balla Manpur|131|24
+Balmari|131|24
+Balamgarh|104|25
+Balamgarh|104|26
+Ballamgarh|349|27
+Balamgarh Mandwara|75|28
+Ballamgarh|228|29
+Bellamkondavaripalem|752|30
+Balamau|286|31
+Bhelma|544|32
+Belmarkhera|479|33
+Belmandli|479|34
+Belmandal|361|35
+Balmajhari|313|36
+Belma|307|37
+Belma Khurd|197|38
+Belma|197|38
+Balmur|681|39
+Belhemau|245|40
+Balhamau|200|41
+Balmukand Khera|20|42
+Balemau|200|43
+Belam|240|44
+Balamau|92|45
+Bale Misr Purwa|233|46
+Balmara|346|47
+Bela Mohan|38|48
+Balmat Kot|614|49
+Balmitpur Purwa|200|50
+Belman|634|51
+Balamuthiampalli|366|52
+Bela Mundi|348|53
+Bala Megha|244|54
+Belmar|653|55
+Balma Tola|365|56
+Belmundi|755|57
+Belmunda|412|58
+Bhelma|582|59
+Balmui|288|60
+Bhal Mazra|477|61
+Bal Mazra|104|62
+Bellemadki|18|63
+Belamakki|58|64
+Belmundi|417|65
+Balamgoda|90|66
+Belmunda|534|67
+Belamakkan|336|68
+Belamau|325|40
+Balemarru|752|69
+Bellamkonda|752|70
+Belamal|190|71
+Balmaska|404|72
+Balamaska|404|73
+Balamurti|404|74
+Ballamguda|404|75
+Bellam|377|76
+Bellam Levudi|753|77
+Belamam|40|78
+Balmha|338|79
+Balam|346|80
+Balman|346|81
+Ballamhato|105|82
+Balmi Sirsiya|95|83
+Bhalmanda|110|84
+Balmuan|110|85
+Belman|494|4
+Balamuri|438|86
+Bela Mallur|438|86
+Belamaranhalli|170|87
+Belmangal|329|88
+Balamane|58|89
+Belmane|58|90
+Ballmane|494|4
+Balemarnahalli|58|91
+Belam|152|92
+Balamajlu|276|93
+Belmohan|152|94
+Balamdoddi|162|95
+Balam|372|96
+Belame|219|97
+Balemale|276|98
+Bellemane|18|99
+Balamrampur|457|100
+Balmat Bigha|123|101
+Balmian|175|102
+Balmiar Barkhar|175|102
+Bellamadugu|281|103
+Belamaranahalli|265|104
+Balamande|170|105
+Balamandakottam|281|106
+Balemvandlapalle|736|107
+Bellamkondavaripalem|98|108
+Balamuddur|429|109
+Bellamarpalli|429|109
+Ballamvaripalli|422|110
+Balamangalam|759|111
+Balamangalamdakshinapukhandriga|281|112
+Balamanallur|279|113
+Bhalmara|81|114
+Balamda|618|115
+Balamgara|618|115
+Balmoi|557|116
+Balamahua|398|117
+Balmer|454|118
+Bhalmaratoli|447|119
+Belmunda|401|120
+Bala Martandapuram|187|121
+Balamalakkavundanpatti|488|122
+Balammanahalli|24|123
+Belamurwar|218|124
+Balmertoli|235|125
+Belmunda|68|126
+Balam|68|127
+Belmara|599|10
+Balemu|6|128

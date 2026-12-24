@@ -1,0 +1,310 @@
+|Hingna|Hindoli|Mulakalacheruvu|Diphu|Dhule|Maliya|Nagpur Rural|Kharagpur I|Patratu|Pehowa|Talbehat|Tikamgarh|Kishni|Jaipur|Badgaon Dhasan|Beed|Hasnabad|Tihu Pt|Bilasipara Pt|Kamalpur|Mankachar|Taoru|Balsamand ST|Shimla Rural|Radaur|Shalai|Tijara|Mitrapura|Amla|Jamai|Ashti|Narkhed|Badgaon|Kareda|Ludhiana East|Dhanaulti|Khanpur|Bakani|Aklera|Chhipabarod|Kumbhraj|Deolgaon Raja|Selu|Parli|Mat|Iglas|Hodal|Kaman|Saragaon|Dondi|Antagarh|Bhanupratappur|Bemetara|Nawagarh|Dharsiwa|Abhanpur|Gobra Navapara|Seloo|Hinganghat|Wani|Sadabad|Gohad|Seoni Nagar|Pembi|Masalpur|Mania|Firozpur Jhirka|Raver|Khandwa|Pohri|Shivpuri|Bamori|Chachaura|Aron|Lateri|Ashoknagar|Mothey|Mattampally|Naraini|Kulpahar|Shahgarh|Sultanpur|Nasrullaganj|Kerakat|Bijawar|Chakia|Hatta|Buldana|Seoni Malwa|Itarsi|Bhatkuli|Ghoda Dongri|Khalwa|Bhimpur|Bhainsdehi|Dudhi|Bhagwanpur|Bindki|Pandu|Sindkhed Raja|Risod|Nalkheda|Bazarhatnoor|Banda|Amarwara|Bikaner|Shahganj|Lakhnadon|Gyanpur|Rajatalab|Mirzapur|Chunar|Ghorawal|Obra|Lalganj|Najibabad|Mahmudabad|Tarabganj|Keolari|Chenari|Mohanlalganj|Dhoomakot|Gauriganj|Sandila|Washim|Gonda|Tilhar|Bilari|Bisauli|Sahaswan|Bironkhal|Syalde|Utraula|Jakhania|Burhanpur|Khajni|Kunda|Ramban|Belthara Road|Alirajpur|Pati|Akkalkuwa|Mhow|Chalisgaon|Dharangaon|Ghansaur|Bhokardan|Jafrabad|Bhikhiwind|Balod|Mandla|Shahpura|Ghughari|Mamdot|Sadak Arjuni|Baihar|Amgaon|Chopda|Masturi|Mahasamund|Pithora|Malihabad|Laharpur|Sitapur|Biswan|Armori|Mohla|Manpur|Durgkondal|Pushparajgarh|Lormi|Kawardha|Gangadtalai|Sajjangarh|Nuapada|Chaupal|Susner|Agar|Makdon|Hathin|Dewas|Pauri|Khilchipur|Barapali|Banaharapali|Hirakud|Padmapur|Fatehpur|Konta|Araku Valley|Chhindgarh|Gadiras|Sarangpur|Narsinghgarh|Ashta|Banswara|Abapura|Sult|Dohad|Jobat|Ranapur|Mavli|Gadarpur|Goh|Kukshi|Nainital|Kichha|Akrani|Lasadiya|Hatpiplya|Udainagar|Shirpur|Faridpur|Khatima|Sasaram|Nabinagar|Satwas|Nilambar Pitambarpur Lesliganj|Gidhaur|Karkal|Rajura|Itkhori|Hunsur|Simri Bakhtiarpur|Barhat|Bhawanipur|Mandro|Pakaur|Hilsa|Yawal|Poornagiri|Shahjahanpur|Bagepalli|Srinivaspur|Pellakur|Bantala|Mandar|Karra|Dadi|Mandu|Ramgarh|Bundu|Bermo|Torpa|Jagannathpur|Parbatta|Bhandra|Sisai|Badmal|Kuchai|Khuntpani|Gobindpur Rajnagar|Saraikela|Barkot|Ghagarbeda|Pandapara|Banei|Baudh Sadar|Manamunda|Barkagaon
+Burqin|CN||4
+Borken|DE||4
+Buurhakaba|SO||4
+Burke|US||4
+Borkheri|481|1|3
+Buraca|PT||3
+Borkhera|292|2|2
+Burrakayalakota|736|3
+Burakek|183|4
+Borkund|262|5
+Borki|664|6
+Borkhedi|481|7
+Bhurkundi|502|8
+Bhurkunda|632|9
+Borkheri|292|2
+Bhaurak|161|10
+Bhaurkali|157|11
+Burkikhera|29|12
+Burhakhera|146|13
+Bor ki Dhani|208|14
+Burkikhera|29|15
+Borkhed|297|16
+Bhurkundatha|505|17
+Bhurkuchi|390|18
+Borkanda Sapatgram|384|19
+Borka|189|20
+Bhurakata|649|21
+Buraka|626|22
+Burak|217|23
+Bhurkali|53|24
+Bhure ka Majra|638|25
+Burek|51|26
+Bhurke|345|27
+Borkhera|64|28
+Bhurkal|315|29
+Bhorkhar|285|30
+Borkhi|315|29
+Borkhedi|9|31
+Borkheri|481|32
+Bora ka Gurha|23|33
+Bor ka Baria|308|34
+Bhurki Khurd|153|35
+Bhurki Kalan|153|35
+Bhorkhandi|33|36
+Borkheri|198|37
+Borkheri|198|38
+Borkheri|198|39
+Borkheri Guiran|198|39
+Borkheri|442|40
+Borkheri|228|41
+Borkhedi Vavra|293|42
+Borkinhi|106|43
+Borkhed|297|44
+Bhureka|139|45
+Bhure Ki Nagariya|349|46
+Buraka|609|47
+Bhuraka|312|48
+Bhurkadih|408|49
+Burkabhat|653|50
+Bhurkapara|394|51
+Bhurka|394|52
+Bhurki|655|53
+Boerkachhar|655|54
+Bhurkoni|89|55
+Bhurkoni|89|56
+Bhurka|89|57
+Borkhedi|9|58
+Borkhedi Kalan|9|58
+Burkoni|9|59
+Bhurki|1|60
+Bhurrka|602|61
+Bhure ka Pura|307|62
+Bhurkalkhapa|62|63
+Burkulegi|691|64
+Bhurkhera|441|65
+Bhure ka Pura|440|66
+Burha Ka Bas|626|67
+Borkheda|205|68
+Borkhera|253|69
+Burakhera|57|70
+Bhura Khoh|57|71
+Bhurakheri|228|72
+Bhurakheri|228|73
+Burhakhera|228|74
+Burakhera|12|75
+Bhurakheri|542|76
+Burkacherla|675|77
+Burkala Tanda|675|78
+Bhur Khera|330|79
+Burkhera|564|80
+Burhakhera|73|81
+Borkhari|88|82
+Bhorakhera|63|83
+Bor Khera Kalan|63|83
+Bhurkura|200|84
+Bhorkhuwa|286|85
+Bhurkura|566|86
+Bhurkhera|274|87
+Borkhed|293|88
+Bor Kalan|274|87
+Bhurkura|794
+Borkunda|216|89
+Borkhera|216|90
+Borkhedi Buzurg|479|91
+Borkhedi|479|91
+Bhurki|315|92
+Borkhera|253|93
+Borkund|315|94
+Borkheri|315|95
+Bhurakhar|624|96
+Bhurkura|544|97
+Bhurkusiyapur|245|98
+Burhkhaira|110|99
+Borkhedi|293|100
+Borkheri|361|101
+Borkheri|669|102
+Burkundam|354|103
+Burhakhera|73|104
+Bhurkamdhana|285|105
+Bhura ki Gol|300|106
+Bhurkurha|200|107
+Bhurkundi|62|108
+Bhurki|467|109
+Bhor Kalan|13|110
+Bhor Khurd|13|110
+Bhaurakh|135|111
+Bhurkura|135|112
+Bhurkhura|624|113
+Bhaurakund|624|114
+Bhurki|337|115
+Baureki|301|116
+Bhurkanda|47|117
+Bhur Kunda Jinsi|47|117
+Bhur Kunda|47|117
+Bhurkihan Purwa|233|118
+Bhurkundi|62|119
+Bhurkura|76|120
+Bhora Kalan|154|121
+Bhora Khurd|154|121
+Burakot|240|122
+Bhorkha|700|123
+Bhur Khera|220|124
+Borkheri|361|125
+Bhurkuri|233|126
+Bhur Kura|233|126
+Bhurkhanda|60|127
+Bhura ki Mandaiyan|132|128
+Beor Qasimabad|295|129
+Bhur Khitaura|295|130
+Burakot|240|131
+Burhakedar|346|132
+Bhurkunda|463|133
+Bhurkura|236|134
+Bhurkunda|337|135
+Bheora Khargram|231|136
+Bhora ka Purwa|97|137
+Borka|613|138
+Bhuar Khunt|332|139
+Borkher|580|140
+Borkhedi|532|141
+Bhorkund|370|142
+Borkheri|211|143
+Borkheda Budrukh|205|144
+Borkheda Budrukh|205|145
+Bhurkalkhapa|62|146
+Borkhed|362|147
+Bhorkhed|362|148
+Borkhedi|362|148
+Bhura Karimpur|524|149
+Bhura Kuhna|524|149
+Borki|653|150
+Bhurka Tola|142|151
+Bhurka|400|152
+Bhurkur|142|153
+Bhura Kalan|244|154
+Bhurkitola|365|155
+Burki|335|156
+Borkanhar|365|157
+Bhurrak|335|156
+Borkheda|205|158
+Borkheda|205|145
+Borkheda Khurd|205|144
+Bhurkunda|299|159
+Bhurka|417|160
+Bhurkuni|417|161
+Bhur Khera|154|162
+Bhurkuria|47|163
+Bhurkuri|47|164
+Bhurkundi|47|165
+Bhurkundl|366|166
+Bhurkunditola|366|166
+Bhurkundi|747|167
+Borkanhar|747|168
+Bhurke|394|169
+Bhurkatola|582|170
+Burka|657|171
+Bhurkunda|412|172
+Borkunda|326|173
+Borkheri|326|174
+Bhurakuan|326|174
+Borkunda|326|174
+Bhurka Dhora|525|175
+Bhurak|53|176
+Bor Kheri Kabal|669|177
+Bor Kheri|669|102
+Bor Kheri Saloki|669|102
+Borkheri|669|178
+Borkheri|21|179
+Burha Khera|609|180
+Borkheri|268|181
+Borkheri Dhakar|268|181
+Burhakot|240|182
+Bor Kher|86|183
+Burkel|534|184
+Bhurkuni|401|185
+Burakata|68|186
+Burkel|534|187
+Bhur Kunda|325|188
+Bhurkuswapur|97|115
+Bora Kondasanvali|658|189
+Burkapalli|658|189
+Borakalu|734|190
+Borkaipara|658|191
+Burkatpara|658|191
+Borkogudiam|658|192
+Burakanakota|178
+Bhurakheri|86|193
+Borkhera|86|194
+Borkhera|63|195
+Borkhera|268|181
+Bhorkheri|326|174
+Borkheri|326|196
+Borkhabar|326|197
+Burakholi|346|198
+Borkhera|409|199
+Borkua|580|140
+Bhurkua|580|200
+Bhurkundia|199|201
+Borkui|580|200
+Borakura|23|202
+Baur Khatta|452|203
+Bhura Khatta|452|203
+Bhur Kunda|338|204
+Bhurkia|266|205
+Borhakot|124|206
+Baur Khatta|452|207
+Borkisapda|370|208
+Borkapani|23|209
+Borkhera Purbia|268|210
+Borkhalya|268|211
+Borkund|532|141
+Bhorkheda|262|212
+Baora Kasimpur|322|213
+Bhura Kishni|452|214
+Bhurkunriya|76|215
+Bhurkunriya|338|216
+Borkundya|268|217
+Baura Khar|110|218
+Bhurkundwa|589|219
+Baur ka Purwa|330|79
+Borakatte|494|220
+Burkonda Buzurg|587|221
+Burkonda Khurd|587|221
+Borka|587|221
+Bhurkunda|589|222
+Bore Koppal|127|223
+Bhurka|71|224
+Bhurkunda|549|225
+Bhurkunda|94|226
+Bhurkunda|456|227
+Burkunda|456|227
+Bhurkunda|457|228
+Bhurkur|123|229
+Borkheda Khurd|205|230
+Borkheda Bedrukh|205|230
+Borkheda Sim|205|68
+Borakhand|451|231
+Bhurkura|60|232
+Burakayalkote|491|233
+Burrakayalakote|170|234
+Burakhandrika|759|235
+Bhurkundi|553|236
+Burhakhukhra|81|237
+Burka|618|238
+Burkatoli|618|238
+Bhurkunda|218|239
+Bhurkunda|632|240
+Burha Khap|632|240
+Burha Khukhra|632|241
+Bhurkunda|81|242
+Bhurkundwatanr|446|243
+Burka|618|244
+Burha Kaman|52|245
+Bhorkath|413|246
+Burka|399|247
+Burka|447|248
+Bhurkamunda|401|249
+Bhurkunda|455|250
+Borkela|52|251
+Bhurkuli|455|252
+Bhurkuli|455|253
+Burhakhaman|599|254
+Borkesri|138|255
+Burhakhaman|179|256
+Baurkela|37|257
+Burakata|556|258
+Bhurkipara|556|259
+Burakot|346|198
+Bhurkunda|218|260

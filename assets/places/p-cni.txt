@@ -1,0 +1,155 @@
+|Perundurai|Mavelikkara|Bhadra|Kherwara|Patur|Pargwal|Marh|Bhalwal|Nowshera|Siot|Khour|Akhnoor|Vijaypur|Bari Brahamana|Bahu|Mandal|Kargil|Jalaun|Ramgarh|Hamirpur|Vilathikulam|Jorhat East|Bagshad|Thunag|Ani|Kumarsain|Junga|Nirmand|Morni ST|Pachhad|Pavta|Pahari|Kelapur|Gandeed|Itikyala|Maudaha|Mattampally|Khaga|Charkhari|Mahoba|Darwha|Korpana|Ajaigarh|Bhadohi|Biswan|Rikhanikhal|Tiloi|Bilsi|Syalde|Bansi|Maharajganj|Khalilabad|Kunda|Bhaderwah|Samba|Majalta|Ghagwal|Hiranagar|Marheen|Pathankot|Mahanpur|Dinanagar|Mukerian|Indora|Nurpur|Vadgam|Firozpur|Faridkot|Jind|Batala|Tanda|Jalandhar II|Nakodar|Chamba|Bharmour|Krishangarh|Pauri|Ukhimath|Nasriganj|Dhaulchhina|Someshwar|Garud|Kafligair|Majhaulia|Lawalaung|Sagar|Bangalore (North)|Malur|Challakere|Kasaragod|Piriyapatna|Krishnarajpet|Mandya|Arkalgud|Khanpur|Mananthavady|Konch|Virajpet|Mahagama|Maker|Dhuraiya|Piduguralla|Machavaram|Baisa|Bilgram|Kunigal|Tirupathur|Natrampalli|Pullampeta|Avanashi|Kozhenchery|Uthukuli|Tiruppursouth|Palladam|Anthiyur|Erode|Modakkurichi|Kangeyam|Vadodara Rural|Anaimalai|Dharapuram|Udumalaipettai|Barachatti|Chatra|Kulathur|Ettayapuram|Vedasandur|Chaukhutiya
+Chennai|428||7||चेन्नई|Madras
+Chania|GR||4
+Chanika|TZ||4
+Chennimalai|489|1|3
+Chennithala|347|2|3
+Chenini Nahal|TN||3
+Chhani Bari|460|3
+Chani|23|4
+Chani|350|5
+Chhanni Tana|202|6
+Chhanni Mamwalian|202|7
+Chhanni|202|8
+Chaniarian|87|9
+Channi|87|10
+Chhanni Diwanun|202|11
+Channi|202|12
+Chhanni|597|13
+Channi|597|14
+Chhanni Himmat|202|15
+Channi Nanak|202|16
+Chhanigund|617|17
+Chhani Ahir|206|18
+Chhani Khas|206|18
+Chhani Fatwal|597|19
+Chhani Buzurg|223|20
+Chennayyapuram|378|21
+Chenijan|387|22
+Chanyana|143|23
+Chaniog|143|23
+Chhanain|143|24
+Chhani|163|25
+Chhani|53|26
+Chanai|53|27
+Chanai|163|28
+Chhani Agi|163|28
+Chaniana|516|29
+Chanyana|51|30
+Chhani ki Dhani|208|31
+Chaniyan Kalan|312|32
+Chaniyan Khurd|312|32
+Chanai|1|33
+Chennayapalli|150|34
+Chanigapalli|686|35
+Chhani Khurd|223|20
+Chhani|223|36
+Chennayapalem|675|37
+Chhanaini|245|38
+Chhani Khurd|564|39
+Chhani Kalan|564|40
+Chani|1|41
+Chanai|587|42
+Chhani|107|43
+Chani|107|43
+Chanaipur|467|44
+Cheni|47|45
+Chhaniyani|240|46
+Chanai Purwa|700|47
+Chani|295|48
+Chhani|346|49
+Chani Purwa|359|50
+Channi|465|51
+Chanidih|634|52
+Chani ka Purwa|97|53
+Channi|581|54
+Chhanni Gujran|597|55
+Chhanni|22|56
+Chhanni Maltauni|597|57
+Chhani Laldin|180|58
+Chhani|180|59
+Chhani|523|60
+Chhani Gujran|523|60
+Chhani|180|61
+Chhani Tola|523|60
+Chhanian Gujran|226|62
+Chhani Nand Singh|215|63
+Chhani|188|64
+Chaniali|188|65
+Chaniana|331|66
+Channian|244|67
+Channian|247|68
+Chhani|195|69
+Chhani Viran|226|70
+Chhani Rara|215|71
+Chaniara|193|72
+Chhanian Kalan|215|63
+Chanian|193|73
+Cheni|288|74
+Channi|288|75
+Chhani Ka Khet|45|76
+Chhanion|240|77
+Chhanikhal|240|46
+Chhanyi|527|78
+Chani|76|79
+Chhani|346|80
+Chhani|346|81
+Chhani Sera|450|82
+Chhani|450|83
+Chanainbandh|105|84
+Chani|589|85
+Chhaniha Purwa|107|43
+Channiganatota|58|86
+Chennayakanpalya|328|87
+Channigarayapura|170|88
+Chennihatti|283|89
+Channikodlu|515|90
+Chennaikan Koppal|127|91
+Cheniapura|140|92
+Chennayakagaudanadoddi|140|93
+Cheningarayan|219|94
+Chhani|662|95
+Chennilara|356|96
+Chhani|206|97
+Chenivada|172|98
+Chennayyanakote|172|98
+Chanai Chak|396|99
+Chanila|66|100
+Chanai Chak|550|101
+Chennayapalem|752|102
+Chennayapalem|752|103
+Channia|94|104
+Chaniar Purwa|220|105
+Chenniahnapalya|24|106
+Channigarayanpura|170|88
+Chenniyur|722|107
+Chenibyagoundanur|722|108
+Chennayagaripalli|736|109
+Chennilaga|356|96
+Chennilayi|356|96
+Chennimalaipalaiyam|629|110
+Chennirkara|468|111
+Chennimalaipudur|629|112
+Chennimalaipalaiyam|629|113
+Chennimalaipalaiyam|629|114
+Chennimalaikavundanpudur|489|115
+Chennimalaikavundanpudur|489|116
+Chennivalasu|489|1
+Chennimalaipalaiyam|489|1
+Chennimalaipalaiyam|489|117
+Chennisagirivalasu|489|1
+Chennimalaippalaiyam|629|118
+Chennimalaippalaiyam|489|1
+Chennimalaikavundanvalasu|629|118
+Chennimalaipalaiyam|629|118
+Chhani|16|119
+Chennimalaikavundanur|279|120
+Chennimalaip|629|121
+Chennimalaipalaiyam|629|122
+Chhanaili|238|123
+Chhanhitola|589|124
+Channayyapatti|96|125
+Chennayyanpatti|378|21
+Chennayyapuram|378|126
+Chennimalaikavundanur|488|127
+Chhani|346|128

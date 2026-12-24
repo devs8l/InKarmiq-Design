@@ -1,0 +1,142 @@
+|Bajju|Alibag|Ghansawangi|Veppanthattai|Shirur|Shrigonda|Vyara|Laroka|Kharah Balli|Bhalwal|Arnia|Vijaypur|Jammu|Hisar|Nabha|Kalan|Etawah|Chalisgaon|Sardulgarh|Bilaspur|Jansath|Chirawa|Sagar|Sohagpur|Hoshiarpur|Dehradun|Khair|Kalamb|Jevargi|Renjal|Firozabad|Damoh|Patiyali|Sepau|Khandwa|Kolaras|Guna|Badarwas|Shadhora|Rasulabad|Bidhuna|Buxwaha|Shahgarh|Gormi|Mau|Jakhania|Batiyagarh|Itarsi|Fatehpur|Gairatganj|Jaunpur|Purwa|Lalganj|Dhaurahara|Biswan|Mahmudabad|Bahraich|Bhinga|Colonelganj|Mohanlalganj|Haidergarh|Maharajganj|Musafirkhana|Payagpur|Dalmau|Sahaswan|Amethi|Surankote|Mupkal|Gonda|Balrampur|Bhanpur|Harraiya|Khajni|Ranjhi|Kahara|Majalta|Pratapgarh|Sindkhede|Depalpur|Amalner|Arjuni Morgaon|Sidhauli|Lormi|Phooliya Kalan|Shikarpur|Polaykala|Gauriganj|Hukumpeta|Peda Bayalu|Bandhugaon|Narsinghgarh|Kapadvanj|Barwaha|Talode|Nandurbar|Harsidhi|Budaun|Kekri|Tilouthu|Karkal|Puttur|Khanpur|Chhorahi|Misrikh|Dhuraiya|Mohammad Bazar|Phulambri|Jamner|Kisko|Sonua|Khamar|Palalahada|Kaniha|Motunga|Kisinda|Barkot|Kundheigola|Athmallik|Tikabali|Khajuripada
+Ranjangaon S|480||4
+Renzhao|CN||4
+Ranzan|JP||3
+Ranjitpura|300|1
+Ranjankhar|369|2
+Ranjani|362|3
+Ranjangudi|379|4
+Ranjangaon Ganpati|484|5
+Ranjangaon|364|6
+Ranjamba|567|7
+Ranjal|87|8
+Ranjhan|202|9
+Ranjan|202|10
+Ranjipura|202|11
+Ranjri|597|12
+Ranjitpur|202|13
+Ranjitkakar ki Dhani|217|14
+Ranjitgarh|104|15
+Ranjit Nagla|60|16
+Ranjitpur|249|17
+Ranjangaon|205|18
+Ranjitgarh|517|19
+Ranjitpur|638|20
+Ranjitpur|129|21
+Ranjitpura|196|22
+Renjaha|73|23
+Renjakhera|216|24
+Ranjari|215|25
+Ranjhawala|569|26
+Ranjitgarhi|349|27
+Ranjaniwadi|362|3
+Ranjani|111|28
+Ranjanagi|229|29
+Ranjanagi Tanda|229|29
+Ranjal|115|30
+Ranja|470|31
+Ranjra|274|32
+Ranjitpur|612|33
+Ranjit Ka Pura|440|34
+Ranjitpura|782
+Ranjitpura|440|34
+Ranjni|253|35
+Renjha|57|36
+Renjhai|228|37
+Renjaghat|57|38
+Renja Muafi|542|39
+Ranjitpur|464|40
+Ranjit Purwa|462|41
+Ranjan|286|42
+Reanjhakhera|73|43
+Ranjitsingh ka Pura|307|44
+Ranajit ka Pura|307|45
+Ranjitpur|236|46
+Ranjhi|274|47
+Ranjhi|216|48
+Ranjitpur|245|49
+Ranjhari|88|50
+Ranjitpur|200|51
+Ranjit Khera|20|52
+Ranjitpur|92|53
+Ranjitganj|175|54
+Ranjit Gosain|47|55
+Ranjitpur|47|56
+Ranjit Purwa|336|57
+Ranjitpur|336|57
+Ranjitpur|358|58
+Ranjitpur|233|59
+Ranjit Khera|154|60
+Ranjit Purwa|325|61
+Ranjit Khera|92|62
+Ranjitpur|700|63
+Ranjitnagar|336|64
+Ranjitpur Lunari|92|65
+Ranjitpur|92|65
+Ranjitpur|295|66
+Ranjit Katra|700|67
+Ranjati|611|68
+Ranjttpur|358|58
+Ranjerla|115|69
+Ranjitnagar|233|70
+Ranjitpur Khurd|463|71
+Ranjitpur Kalan|463|71
+Rana Jot|319|72
+Ranjit Purwa|319|73
+Ranjnagar|465|62
+Ranjitgarh|97|53
+Ranjitgarh|231|74
+Ranjhi|210|75
+Ranjana|581|76
+Ranjua|22|77
+Ranjitpur|97|78
+Ranjana|262|79
+Ranji|211|80
+Ranjana|205|81
+Ranjhitola|365|82
+Ranjitpur|47|83
+Ranjki|657|84
+Ranjit Purwa|325|49
+Ranjitpura|308|85
+Ranjit|294|86
+Ranjitpura|59|87
+Ranjitpur|325|49
+Ranjitpur|97|53
+Ranjitpur|700|88
+Ranjepalle|734|89
+Ranjalmamidi|734|90
+Ranjuputti|168|91
+Ranjitpura|86|92
+Ranjaji M.|176|93
+Ranjna|529|94
+Ranjni|370|95
+Ranjala|370|96
+Ranjita|95|97
+Ranjhaura|295|98
+Ranjitpura|351|99
+Ranjitganj|76|100
+Renjal|494|101
+Renjaladi|276|102
+Ranjitpur|69|103
+Ranjit|318|104
+Renjala|276|102
+Ranjitpur|662|103
+Ranjitpur|47|105
+Ranjodha|550|106
+Ranjannagar|296|107
+Ranjangaon|480|108
+Ranjani|205|109
+Ranjangaon Sandas|484|5
+Ranjitpur|399|110
+Ranjrakocha|52|111
+Ranja|553|112
+Ranja|553|113
+Ranjana|553|114
+Ranjasingha|263|115
+Ranja|68|116
+Ranjanakhol|68|116
+Ranju|599|117
+Ranjana|599|118
+Ranjana|553|119
+Ranjabradi|402|120
+Ranjakumpa|402|121

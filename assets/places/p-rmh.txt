@@ -1,0 +1,24 @@
+|Watergam|Madhogarh|Karsog|Sahaspur Lohara|Purwa|Bighapur|Colonelganj|Khansahib|Mankapur|D H Pora|Harraiya|Faizabad|Srigufwara|Maharajganj|Kasya|Salempur|Bhawarna|Sunni|Kamavarapukota|Bikramganj
+Ramhormoz|IR||4
+Ramhal|641||3|T
+Ramhom|324|1
+Ramhetpura|206|2
+Ramhai|143|3
+Ramhepur|412|4
+Ram Himmat|20|5
+Rammah Khera|20|6
+Ramharakpur|233|7
+Ramhom|584|8
+Ramahipur|233|9
+Ram Harak Purwa|233|9
+Ramahom|596|10
+Ramhatia|319|11
+Ram Mahar|248|12
+Ramahal|340|13
+Ramhauli|465|14
+Ramhaulia|360|15
+Ramhauli|269|16
+Ramehr|188|17
+Ramahan|53|18
+Ramahnapalem|741|19
+Ramahi|76|20

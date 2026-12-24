@@ -1,0 +1,30 @@
+|Bobbili|Waraseoni|Lansdowne|Kalyanasingpur|Cheepurupalle|Doddaballapura|Sulya|Punganur
+Al Ajaylat|LY||5
+Al Jumayl|LY||5
+Al Jadid|LY||5
+Al Jubayl|SA||5
+Al-Junaynah|SD||5
+Alajuela|CR||4
+Al Jammaliyah|EG||4
+Alzira|ES||4
+Al 'Aziziyah|IQ||4
+Al Jubayhah|JO||4
+Al Jahra'|KW||4
+Al Jawf|LY||4
+Al 'Aziziyah|LY||4
+Al Jumum|SA||4
+Al Jazeera Aba|SD||4
+Al Jurf|AE||3
+Alzey|DE||3
+Alzenau in Unterfranken|DE||3
+Aljaraque|ES||3
+AlZwya|IQ||3
+Al Hazm|YE||3
+Alajangi|377|1
+Alejhari|335|2
+Aljuni|240|3
+Alajangiguda|404|4
+Alajangi|377|5
+Aljanhalli|329|6
+Aljavarmula|276|7
+Alajaneru|281|8

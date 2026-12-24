@@ -1,0 +1,197 @@
+|Kargil|Kambhamvaripalle|Jaitaran|Garhani|Bakavand|Silonijan|Mathurapur II|Nowshera|Kalakote|Mandi|Bhalwal|Bundi|Bahal ST|Mehrauli|Jogindarnagar|Nakhatrana|Chakur|Kalanaur|Karsog|Jubbal|Kandaghat|Chaupal|Nahan|Dadahu|Pratap Nagar ST|Mumbai|Kanwas|Hoshiarpur|Shahabad|Ambala Cantonment|Shirur Anantpal|Chincholi|Utkoor|Jaswantnagar|Parseoni|Kailaras|Farrukhabad|Khandwa|Sikandra Rao|Inavole|Peddavoora|Ajaigarh|Maharajpur|Vidisha|Garhwa|Pandhurna|Handia|Koraon|Meja|Narwal|Akbarpur|Pharenda|Ghanghata|Nizamabad|Bhomag|Moungri|Phigsoo|Kathua|Dinga Amb|Ramkote|Marheen|Teonthar|Karchhana|Nurpur|Kakira|Fatehpur|Amritsar II|Batala|Dasua|Sandila|Kurkheda|Churah|Chamba|Bhattiyat|Sihunta|Bharmour|Nagrota Bagwan|Dhira|Haripur|Dera Gopipur|Baroh|Khundian|Jawalamukhi|Nadaun|Nihri|Bilaspur Sadar|Kharar|Salon|Atchampet|Parchur|Ambadala|Adava|Santhakaviti|Kadana|Fatepura|Banswara|Rawti|Almora|Faridpur|Buxar|Jehanabad|Madhugiri|Yerragondapalem|Gadivemula|Najibabad|Gangadhara Nellore|Vedurukuppam|Namkum|Torpa|Balumath|Raruan|Patana|Deori|Phulabani
+Garanhuns|BR||5
+Granada|ES||5
+Grenoble|FR||5
+Greensboro|US||5
+Grand Prairie|US||5
+Grand Rapids|US||5
+Green Bay|US||5
+Granadero Baigorria|AR||4
+Greenvale|AU||4
+Greensborough|AU||4
+Greenacre|AU||4
+Garango|BF||4
+Granja|BR||4
+Granby|CA||4
+Grande Prairie|CA||4
+Grandview-Woodlands|CA||4
+Grand-Lahou|CI||4
+Grand-Bassam|CI||4
+Grand-Zattry|CI||4
+Graneros|CL||4
+Granada|CO||4
+Granadilla de Abona|ES||4
+Granollers|ES||4
+Grande-Synthe|FR||4
+Greenwich|GB||4
+Greenock|GB||4
+Greenford|GB||4
+Grantham|GB||4
+Grangwav|HT||4
+Greenville|LR||4
+Granada|NI||4
+Greenacres City|US||4
+Granite City|US||4
+Greenfield|US||4
+Greenwood|US||4
+Greenbelt|US||4
+Grandview|US||4
+Greenville|US||4
+Garner|US||4
+Greenville|US||4
+Greenville|US||4
+Greenwood|US||4
+Greenville|US||4
+Grand Boulevard|US||4
+Granger|US||4
+Grand Forks|US||4
+Grand Island|US||4
+Grand Island|US||4
+Greenburgh|US||4
+Greenpoint|US||4
+Green|US||4
+Greenfield|US||4
+Green Valley|US||4
+Granite Bay|US||4
+Grand Junction|US||4
+Grants Pass|US||4
+Ga-Rankuwa|ZA||4
+Granville|AU||3
+Greenfield Park|CA||3
+Grenchen|CH||3
+Gernika-Lumo|ES||3
+Grangemouth|GB||3
+Grand Gosier|HT||3
+Green Haven|US||3
+Greenwood|US||3
+Greeneville|US||3
+Greenfield|US||3
+Grandville|US||3
+Graniteville|US||3
+Greenfield|US||3
+Greenwood Village|US||3
+Grantung|617|1
+Garnimitta|736|2
+Garnia|109|3
+Garnawad|779
+Garhani|305|4
+Garenga|320|5
+Garampani|183|6
+Garankati|501|7
+Gran|87|8
+Garan Pain|87|9
+Garan Bala|87|9
+Garang|611|10
+Ghranghel|202|11
+Garnara|292|12
+Garanpura|306|13
+Green Park Extension|508|14
+Gharanun|143|15
+Garani|191|16
+Gharni|367|17
+Gharnaoti|77|18
+Garanklu|143|19
+Garnun|53|20
+Grani|45|21
+Gran|53|22
+Garhan|51|23
+Gharania|51|24
+Garni|638|25
+Grant Road Area|615|26
+Garrana|167|27
+Green Park|508|14
+Garnewali|215|28
+Gharampur|82|29
+Garnala|344|30
+Gharni Project Colony|367|31
+Garampalli|229|32
+Garanhalli|726|33
+Garampur|249|34
+Garanda|481|35
+Garen|131|36
+Gharampur|246|37
+Garangaon|253|38
+Garhanpur|602|39
+Garnapalli|693|40
+Garnapalli Guntur|693|40
+Garnikunta|122|41
+Garranar|107|42
+Gheran Ka Purwa|286|43
+Grant Chak|12|44
+Garnaha|458|45
+Garnmau|285|46
+Gharanganpur|348|47
+Garan|348|48
+Garentha|348|49
+Gharampur|186|50
+Garaen|461|51
+Gharnampur|465|52
+Garangarbir|634|53
+Garhan Khurd|337|54
+Garhan Buzurg|337|54
+Garan|614|55
+Gran|22|56
+Garanda|581|57
+Garanbal|180|58
+Garan|180|59
+Garenda Pani|180|60
+Grandi Khurd|180|61
+Garan|78|62
+Garnitara|348|63
+Garniaru|188|64
+Garana|288|65
+Garan|188|66
+Gharenda|342|67
+Gharendi|342|67
+Garanthgarh|226|68
+Granthpur|215|69
+Garand Khera|220|70
+Garnoli|366|71
+Garnolitola|366|71
+Garnal Adwar|288|72
+Garnu|288|73
+Gherna|288|74
+Gherna Pukhar|288|74
+Gharanu|288|75
+Garnta|288|75
+Gharnat|188|64
+Garniara|288|75
+Gharani|288|76
+Garnual|188|77
+Gharanu|188|78
+Garniaru|188|79
+Garn|188|80
+Garni|188|81
+Gharn|188|82
+Garni|188|83
+Garni|222|84
+Gharnudhar|143|85
+Garnal|298|86
+Garangan|521|87
+Garana Purwa|92|88
+Grandasari|752|89
+Garnepudi|738|90
+Gerangelli|404|91
+Geranga|526|92
+Garnayudupeta|377|93
+Gharenia|662|94
+Garan|409|95
+Garnawat|326|96
+Garania|80|97
+Garanath|346|98
+Gharampur|322|99
+Garani|407|100
+Garhanpura|406|101
+Garani|24|102
+Garnipenta|98|103
+Grandivemula|748|104
+Green Light Sr. Sec. Public School Abhipura|301|105
+Garampalli|281|106
+Garampalle|281|107
+Garanditoli|81|108
+Gerenda|618|109
+Gerenja|398|110
+Gharamabera|138|111
+Garanjori|179|112
+Garang|235|113
+Gerengeli|402|114

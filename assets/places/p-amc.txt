@@ -1,0 +1,25 @@
+|Vidisha Nagar|Sakaldiha|Goharganj|Pailani|Rudhauli|Bemetara|Siddhapura|Dhari|Sorab|Puttur|Krishnarajpet|Shikaripara|Srinivaspur|Srikalahasti|Chamrajnagar|Thiruvidaimarudur|Srivilliputhur|Agastheeswaram|Madurai East|Sivaganga|Kulathur
+Amachhar|12|1
+Amachhar Chak|12|1
+Ama Chak|566|2
+Amchha Khurd|88|3
+Amchha Kalan|88|3
+Amchauli|330|4
+Amchandi|319|5
+Amchudih|655|6
+Amachi|18|7
+Am Chogunian|124|8
+Amachi|58|9
+Amchanadka|276|10
+Amchur|276|10
+Amachahalli|140|11
+Amchua|397|12
+Ammacheruvupalli|170|13
+Ammacheruvu|759|14
+Amchavadi|493|15
+Ammachattram|31|16
+Ammachipatti|436|17
+Ammachiyarkovilvila|187|18
+Ammachipuram|151|19
+Ammachchipatti|434|20
+Ammachattram|96|21

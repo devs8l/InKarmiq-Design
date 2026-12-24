@@ -1,0 +1,404 @@
+|Tiruporur|Beltangady|Gobichettipalayam|Kinathukadavu|Ratnagiri|Shankheshvar|Cheyyur|Rajkot|Kollegal|Giridih|Bogole|Gujiliamparai|Karaikkudi|Agastheeswaram|Balganga|Moran|Narbal|Qaziabad|Bhagwanpur|Tambaram|Neyyattinkara|Bangalore (North)|Satoi|Sathyamangalam|Aurad|Maddur|Kupwara|Kumarsain|Fazilka|Malout|Nirmand|Rohru|Shalai|Kalsi|Mitrapura|Kalanwali|Gangrar|Nathusari Chopta|Asnawar|Patera|Jabera|Dhanwada|Chand|Mahoba|Nowgong|Shahpur|Kargahar|Ner|Bardiha|Niwari|Fatehpur|Malthon|Jirapur|Huzur|Gurh|Mangawan|Raipur Karchuliyan|Hanumana|Ramnagar|Amanganj|Bhadohi|Sadar|Mariahu|Najibabad|Ikauna|Dhanora|Haidergarh|Kalamnuri|Arni|Basar|Patti|Tulsipur|Kakapora|Jaisinghpur|Mau|Harraiya|Khalilabad|Sahjanwa|Sagri|Bansgaon|Gola|Hata|Doda|Bhella|Pratapgarh|Karchhana|Pathankot|Mhow|Baihar|Lalbahadur Nagar|Poundi Uproda|Pithampur|Jalgaon|Sidhauli|Pangi|Dehradun|Denduluru|Mandavalli|Addateegala|Rolugunta|Vatticherukuru|Jeypore|Kuakonda|Bandhugaon|Dantewada|Kalimela|Bondapalle|Darbha|Pusapatirega|Ranastalam|Seethampeta|Lakshminarsupeta|Chillakur|Ponneri|Buttayagudem|Balasinor|Chikhali|Anandpuri|Danta|Gogunda|Dahi|Ranikhet|Tamkuhi Raj|Areraj|Idar|Raxaul|Shirpur|Sikanderpur|Dinara|Barhampur|Charpokhari|Nawadiha Bazar Nawadiha|Rafiganj|Imamganj|Ron|Mangalore|Mudigere|Kasaragod|Ballari|Payyannur|Hiriyur|Taliparamba|Krishnarajpet|Thalassery|Vatakara|Mananthavady|Kozhikode|Chandgad|Karwara|Katihar|Balrampur|Karandighi|Azamnagar|Ben|Champawat|Madukkari|Andimadam|Denkanikottai|Krishnagiri|Palakkodu|Natrampalli|Chengam|Jamunamarathoor|Polur|Anchetty|Chandra Sekhara Puram|Obulavaripalle|Rompicherla|Vedurukuppam|Katpadi|Varadaiahpalem|Thiruvallur|Tiruvannamalai|Cheyyar|Melmalaiyanur|Vandavasi|Tindivanam|Walajabad|Udhagamandalam|Kotagiri|Kunnathunad|Kanjirappally|Kottarakkara|Varkala|Annur|Vaikom|Kunnathur|Uthukuli|Tiruppursouth|Perundurai|Kangeyam|Edappadi|Mettur|Modakkurichi|Palani|Virudhachalam|Kurinjipadi|Kumbakonam|Udayarpalayam|Thiruvidaimarudur|Papanasam|Needamangalam|Orathanadu|Pattukkottai|Thiruthuraipoondi|Mannargudi|Kilvelur|Ariyalur|Gandarvakkottai|Thanjavur|Vedaranyam|Nannilam|Karaikal|Bandgaon|Barwadih|Bishunpur|Peshrar|Kuru|Thethaitangar|Palkot|Bano|Jaldega|Sankarankoil|Kalkulam|Thovala|Manur|Nanguneri|Tisayanvilai|Kadavur|Vedasandur|Dindiguleast|Natham|Vadipatti|Krishnarayapuram|Manapparai|Marungapuri|Dharapuram|Melur|Singampunari|Periyakulam|Andipatti|Manachanallur|Viralimalai|Iluppur|Ponnamaravathi|Thirumayam|Thiruppathur|Sivaganga|Lalgudi|Budalur|Kulathur|Pudukkottai|Alangudi|Aranthangi|Avudayarkoil|Devakottai|Madurai North|Kariapatti|Aruppukkottai|Kadaladi|Kamuthi|Manamadurai|Mudukulathur|Tiruvadanai|Eral|Tirukkoyilur|Aravakurichi|Ulundurpettai|Kunnam|Tittakudi|Dindigulwest|Chidambaram|Kuthalam|Mayiladuthurai|Sirkali|Rajapalayam|Kadayanallur|Yercaud|Manmangalam|Mohanur|Kolli Hills|Kalvarayan Hills|Pethanaickanpalayam|Perambalur|Churchu|Marauna|Lalpora
+Kowloon|HK||7
+Coventry|GB||6
+Kowloon City|HK||6
+Quevedo|EC||5
+Kowloon City Centre|HK||5
+Kuwana|JP||5
+Kovrov|RU||5
+Kovpakivskyi|UA||5
+Kovvur|255||4
+Kovur|118||4
+Kovilpatti|378||4||कोभिलपट्टी
+Khowai|698||4
+Koovappady|251||4
+Cove|BJ||4
+Quwaysina|EG||4
+Kouvola|FI||4
+Cowes|GB||4
+Kowloon West End|HK||4
+Khowrzuq|IR||4
+Kowon-up|KP||4
+Kuwait City|KW||4
+Khovd|MN||4
+Kuvandyk|RU||4
+Kovylkino|RU||4
+Kovancilar|TR||4
+Kovel|UA||4
+Covington|US||4
+Coventry|US||4
+Covina|US||4
+Quvasoy|UZ||4
+Quva|UZ||4
+Kovalam|768||3
+Covelong|718|1|3
+Kuvettu|276|2|3
+Kovilpalaiyampudur|489|3|3
+Kovilpalaiyam|279|4|3
+Kuwarbav|79|5|3
+Kuwaria|443||3|T
+Kowthalam|162||3|T
+Kowdipally|137||3|T
+Coventry Hills|CA||3
+Cowley|GB||3
+Kowloon Tong|HK||3
+Covilha|PT||3
+Kovdor|RU||3
+Khao Wong|TH||3
+Covington|US||3
+Khowa|ZA||3
+Kuwar|419|6
+Kuvattur|718|7
+Kuvadra|85|8
+Kowdalli|493|9
+Kowar|235|10
+Kovurupalli|118|11
+Kovilur|488|12
+Kovilur|434|13
+Kovillur|772
+Kovakulam|187|14
+Khowara|33|15
+Khowang|260|16
+Kowus|584|17
+Khowurwor|641|18
+Kuewala|531|19
+Kovilancheri|718|20
+Kovalam|473|21
+Kuvempu Nagar|328|22
+Kuvukhu|0|23
+Kovilur|489|24
+Kowtha Buzurg|303|25
+Kowdlay|140|26
+Kaowar|641|27
+Kauwaer|641|27
+Kowara|53|28
+Kowahra|53|28
+Kheowali|520|29
+Kheowall|478|30
+Kowri|163|31
+Kovri|53|32
+Kuwali|51|33
+Kuwasa|569|34
+Kuwangaon|64|35
+Kuwara|779
+Kheuwali|49|36
+Kuwaliya|282|37
+Kuwawala|49|38
+Kuvabhav|198|39
+Kauwakhoh|274|40
+Kuwamangarh|274|41
+Kowsanpalli|726|42
+Kowatha|764
+Kauwakhera|285|43
+Kowhari|564|44
+Khowa Chauki|286|45
+Kuwadda|544|43
+Kauwathor|544|43
+Kouvadya|315|46
+Kauwa Dih|76|47
+Kovhara|1|48
+Kauvakhoh|458|49
+Kowtha Khurd|303|25
+Khuwa|728|50
+Kuwanpar|245|51
+Kuwakhera|73|52
+Khuwanpura|86|53
+Kowaila|73|52
+Kauwadhan|78|54
+Kauwadhan|78|55
+Kauwathan|78|56
+Kuwan|78|57
+Kauwadhan|78|58
+Kuwar|65|59
+Kuwarpura|107|60
+Kauwapur|467|61
+Kauwapur|13|62
+Khuawan|200|63
+Kuawali Motla|301|64
+Kauwapur|358|65
+Kauwakhera|62|66
+Kuwari|325|67
+Kowad|363|68
+Kowtha|1|69
+Kowtha|691|70
+Khowande Purwa|97|71
+Kauwa Kondar|463|72
+Kowisbagh|610|73
+Kuwelha|38|74
+Kauwakhoh|565|75
+Kauwadand|319|76
+Kauwa Tar|634|77
+Kuawal Khurd|231|78
+Kuawal Kalan|231|78
+Kauwapur|337|79
+Kauwaram Buzurg|231|80
+Kauwaram Khurd|231|80
+Kauwadil|231|81
+Kauwadil|231|80
+Kowatar|360|82
+Kuwar|581|83
+Kowani|581|84
+Kuwan|97|85
+Kauwa|348|86
+Kowar|523|87
+Kuvali|211|88
+Kauwajhar|335|89
+Kauwa Dongri|335|89
+Khuwatola|84|90
+Kauwatal|392|91
+Kuwarsi|266|92
+Kuvarkheda|205|93
+Kauwakol|47|94
+Kowas|288|95
+Kuwan Kausar|325|51
+Kuawala|569|96
+Kovvali|741|97
+Kovvadalanka|741|98
+Kovvilapalem|734|99
+Kovvuru|735|100
+Kovelamudi|227|101
+Kovdigam|168|102
+Kovashapara|591|103
+Cowribudi|168|104
+Kuvabankadi|168|104
+Kovachipara|591|105
+Kovvasiguda|403|106
+Kovvadapeta|377|107
+Kauvaras|320|108
+Kovvada|377|109
+Kovvada|40|110
+Kuvargaduguda|753|111
+Kovilam|40|112
+Kovurivaripalem|759|113
+Kovantangal|422|114
+Koviladi|422|114
+Kovvada|741|115
+Kuvechiu Muwara|662|116
+Kuva|258|117
+Kowari|326|118
+Kuvarsi|331|119
+Kovia|23|120
+Kowra|266|121
+Kuwali|346|122
+Kauwapatti|360|123
+Kauwaha|95|124
+Kuvava|74|125
+Kauwadhongar|95|126
+Kuva|262|127
+Kowa Karsanr|332|128
+Kuwa Khonch|76|129
+Kuawan|407|130
+Kauwakot|305|131
+Kauwal|110|132
+Kauwa Khap|338|133
+Kauwal|238|134
+Kowjageri|476|135
+Kowe|276|136
+Kuve|284|137
+Kauvalli|284|137
+Kuvare|515|138
+Cowl Bazar|316|139
+Kovummal|289|140
+Kovirahatti|283|141
+Kovvantala|289|142
+Kovalukoppal|140|143
+Kovumbhagam|289|144
+Kovur|289|144
+Kovilodu|289|144
+Kovukunnu|165|145
+Kuvel|356|146
+Kovur|165|147
+Kovad|169|148
+Kove|18|149
+Kauvabari|411|150
+Kauvatoli|411|151
+Kauvatoli|504|152
+Kowamari|411|153
+Kauwakhol|123|154
+Kuwar Singh|451|155
+Kovaipudur|279|156
+Kuvagam|486|157
+Kovindanapalli|487|158
+Kovilur|487|159
+Kovilpatti|265|160
+Coveraitheruvu|722|161
+Kovilkollur|430|162
+Kovilur|430|163
+Kovilur|430|164
+Kovilandur|430|164
+Kovehalli|487|165
+Kovelampadu|98|166
+Kovivarapalli|736|167
+Kovuruvandlapalli|281|168
+Cuvvalatirumalayakhandriga|281|169
+Koviyavur|775
+Kovur|429|170
+Kuvakollai|759|171
+Kovurpadu|759|171
+Kovilampundi|422|172
+Kovilkuppam|422|172
+Kovur|430|173
+Kovilampundi|430|174
+Kovilpuraiyur|432|175
+Kovilkuppam|430|176
+Kovalai|430|176
+Kovilur|430|174
+Kovadi|432|177
+Kovalavedu|431|178
+Kovappakkam|718|7
+Kuvamula|356|146
+Kovalli|781
+Kovilorai|116|179
+Kuvekeru|116|180
+Kuvapadi|251|181
+Kuvatalavadaku|166|182
+Kuvatalavadakamuriyil Tokkukaru|166|182
+Kuvatalayadabhagam Padinjattu|166|182
+Kuvatala Kilakkumbhagam|166|182
+Kovur|472|183
+Kovur|473|184
+Kovilpalaiyam|279|185
+Kuvam|166|186
+Kovur|472|187
+Kovilpalaiyam|629|188
+Kovilvali|629|189
+Kovilpalaiyam|489|190
+Kovilpalaiyam|629|191
+Kovilpalaiyam|70|192
+Kovil Vellar|70|193
+Kovilpalaiyam|489|194
+Kovilpalaiyam|629|189
+Kovilpalaiyam Pudur|629|189
+Kovilammapatti|488|195
+Kovilanur|433|196
+Kovilanguppam|433|196
+Kovilkuppam|433|197
+Kuvattur|486|157
+Kovilvalakkai|486|157
+Kovilachcheri|31|198
+Koviltadambettai|486|199
+Kovilramapuram|31|200
+Kovilampundi|31|201
+Kovilpattu|31|201
+Kovilvenni|437|202
+Kovilvenni Agraharam|437|202
+Kovilpattu|31|200
+Kovanur|31|198
+Kovilur|31|203
+Kovilkadu|31|204
+Kovilankadu|437|205
+Kovilkadu|437|205
+Kovilkalappal|437|206
+Kovil Kannappur|380|207
+Kovilesanai|486|208
+Kovilur|486|208
+Kovattakudi|31|201
+Kovilur|31|201
+Kovilpatti|96|209
+Kovilur|31|210
+Kovilpattu|380|211
+Kovilur|437|205
+Kovilpattu|437|212
+Kuvalaikkal|437|212
+Koviltirumalam|437|212
+Kovilkandangudi|437|212
+Kovilpattu|184|213
+Kowadih|52|214
+Khauwatola|398|215
+Kowatoli|447|216
+Kauwadanr|399|217
+Kuwa Khastoli|399|218
+Kauwatoli|395|219
+Kauwatoli|447|220
+Kowajor|395|221
+Kowadarha|395|222
+Kuvalaikkanni|721|223
+Kovilamvila|187|224
+Kovilvilakudiyiruppu|187|225
+Kuvachipatti|469|226
+Kovaikulam|469|227
+Kovankulam|469|228
+Kovilpatti|490|229
+Kovilpatti|488|230
+Kovilur|488|231
+Kovilpatti|488|231
+Kovilpatti|488|232
+Kovilpatti|151|233
+Kovilpatti|490|234
+Kovakkulam|490|234
+Kovilpatti|27|235
+Kovilpatti|27|236
+Kovilnattam|27|236
+Kovilpalaiyam|629|237
+Kovil Maravapalaiyam|629|237
+Kovilpatti|151|238
+Kovilapatti|434|239
+Kovilpatti|434|239
+Kovilpatti|435|240
+Kovilpatti|435|241
+Kovattagudi|27|242
+Kovilpatti|27|242
+Kuvarangapatti|27|242
+Kovilkadupatti|96|243
+Kovil Nanguppatti|96|244
+Kuvattuppatti|96|244
+Kovanur|96|245
+Kovilpatti|96|246
+Kovilpatti|434|247
+Kovilpatti|434|248
+Kovandakurichchi|27|249
+Koviladi|31|250
+Kovilpattu|31|250
+Kovattakudi|31|250
+Kovilpatti|96|251
+Kovil Virakkudi|96|251
+Kovilpatti|96|252
+Kovilur|96|253
+Kovilpatti|96|253
+Kovilpatti|96|254
+Kovilkottai|96|254
+Kovilanavayal|96|255
+Kovilanvayal|434|256
+Kovilpappakudi|151|257
+Kovilpatti|436|258
+Kovilankulam|436|259
+Kuvanippatti|434|248
+Kovilur|434|248
+Kovanur|434|248
+Kuvarkuttam|83|260
+Kovilankulam|83|261
+Kovilpatti|434|13
+Kovinippatti|434|13
+Kovilpatti|434|256
+Kovanur|434|262
+Kovadan|83|263
+Kovilmariyur|83|260
+Kovini|83|264
+Kovandadu|378|265
+Kuvanur|719|266
+Kovilpalaiyam|490|267
+Kuvadu|719|268
+Kuvakkapatti|488|230
+Kovilpalaiyam|379|269
+Kovilur|433|270
+Kovilpatti|488|271
+Kovilankudikkadu|486|208
+Kuvakkam|719|268
+Kovilampundi|433|272
+Kovangudi|723|273
+Kovalamodu|723|274
+Kovilpattu|723|275
+Kovilur|436|276
+Kovilandanur|721|277
+Kovilankulam|435|241
+Kovilmodu|70|278
+Kovilpalaiyam|490|279
+Kovilpatti|355|280
+Kovilur|355|281
+Kovil Mulipatti|719|282
+Kovilpudur|70|283
+Kovilpalaiyam|379|284
+Kowartoli|218|285
+Kauwa Khan|371|286
+Kowatol|371|286
+Kauwar|641|287

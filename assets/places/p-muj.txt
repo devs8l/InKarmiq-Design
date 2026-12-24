@@ -1,0 +1,346 @@
+|Vilavancode|Behat|Aau|Ramnagar|Bhanjanagar|Khansahib|Najibabad|Mauzamabad|Tiosa|Lachhmangarh|Jalna|Kargil|Abohar|Sundarbani|Kharkhoda|Bishnah|Bhagwanpur|Okhamandal|Dataganj|Kalan|Amritpur|Kannauj|Jaipur|Shahdara|Mansa|Bhadra|Kupwara|Barara|Viratnagar|Ramgarh|Alwar|Bilaspur|Pratap Nagar ST|Bijnor|Mandawa|Baraut|Mohkhed|Umreth|Dabwali|Ellenabad|Dharamkot|Jansath|Defence Colony|Ballabgarh|Faridabad|Dayalpur ST|Meerut|Sunam|Dhampur|Hapur|Gormi|Chamkaur Sahib|Ambala|Mat|Marri Bangla Dewri|Dhamtari|Narharpur|Abhanpur|Nanded|Deglur|Fatehabad|Jalesar|Iglas|Sirsaganj|Kasganj|Sahawar|Mahavan|Patiyali|Piprai|Kaimganj|Bhogaon|Shahjahanpur|Pahari|Etah|Badarwas|Sironj|Atrauli|Rasulabad|Auraiya|Sikandra|Bhognipur|Tirwa|Bilhaur|Derapur|Harsud|Chunar|Chakia|Barshitakli|Kasimabad|Prithvipur|Mohania|Sheosagar|Chikhaldara|Ner|Murtijapur|Mangrulpir|Tirumalayapalem|Darwha|Aurad|Naigarhi|Hinganghat|Patti|Shahganj|Kerakat|Mirzapur|Deosar|Pataudi|Fatehpur|Chandpur|Nagina|Lalganj|Mahmudabad|Jamunaha|Nawabganj|Sarojani Nagar|Mohanlalganj|Sirauli Gauspur|Haidergarh|Birsinghpur|Rae Bareli|Tiloi|Sultanpur|Sidhauli|Kanpur|Kaiserganj|Sambhal|Amroha|Powayan|Bilsi|Rudauli|Tarabganj|Bisauli|Gonda|Manjhanpur|Utraula|Mankapur|Baldirai|Jaisinghpur|Keller|Faizabad|Mehnagar|Harraiya|Tanda|Nizamabad|Naugarh|Zainapora|Pharenda|Maharajganj|Allapur|Azamgarh|Kaptanganj|Hata|Chail|Soraon|Kunda|Gola|Maunath Bhanjan|Usur|Mau|Jalalabad|Bara|Koraon|Meja|Mukerian|Akrani|Indora|Balod|Gurur|Kanker|Bichhiya|Zira|Kapurthala|Gurdaspur|Biswan|Nakodar|Garhbor|Pangi|Dharmsala|Dera Gopipur|Garhshankar|Nawanshahr|SAS Nagar Mohali|Kupvi|Mawana|Anupshahr|Koil|Debai|Salon|Kosagumuda|Jeypore|Narayanpatana|Barhara|Agiaon|Girwa|Haspura|Kukshi|Gandhwani|Garkha|Narkatiaganj|Bairia|Sikta|Budaun|Manjha|Bikram|Masaurhi|Kutumba|Goh|Gurua|Udupi|Shivamogga|Madikeri|Benipur|Birpur|Hasanpur|Garhpura|Alauli|Sangrampur|Kharagpur|Alamnagar|Narayanpur|Lunawada|Iritty|Koyilandi|Ajitmal|Puttur|Bhargama|Kochadhamin|Parsa|Dariapur|Paterhi Belsar|Hajipur|Dhanarua|Ekangarsarai|Islampur|Fatwah|Noorsarai|Rajgir|Ben|Silao|Mohammdi|Shahabad|Hardoi|Hansi|Pattambi|Perinthalmanna|Aluva|Palakkad|Sonua|Parbatta|Basia|Kishanpur|Pirtanr|Sono|Baudh Sadar|Phulabani
+Muzaffarpur|128||6||मुजफ्फरपुर
+Muzaffarnagar|129||6||मुज़फ़्फ़रनगर
+Muzaffarabad|PK||6
+Mojokerto|ID||5
+Muzaffargarh|PK||5
+Moju|BR||4
+Muzambinho|BR||4
+Mojui dos Campos|BR||4
+Mujiayingzi|CN||4
+Maozhou|CN||4
+Mouzaia|DZ||4
+Mojo|ET||4
+Mojoagung|ID||4
+Mojtame'-e Maskuni-ye Namju|IR||4
+Mozambique|MZ||4
+Mozhga|RU||4
+Mozhaysk|RU||4
+Mozdok|RU||4
+Muzhucode|187|1|3
+Mozarlandia|BR||3
+Mujia|CN||3
+Muzaffarabad|72|2
+Mujasar|194|3
+Mujra|105|4
+Mujjagodo|241|5
+Mujhpathar|584|6
+Muazzampur Narayan|301|7
+Mozamabad|208|8
+Mojhri|479|9
+Maujpur|345|10
+Maujpuri|362|11
+Mujbar|617|12
+Maujgarh|520|13
+Mujhur|87|14
+Muazzamnagar|43|15
+Mujua|202|16
+Muzaffarpur|72|2
+Mujahedpur|531|17
+Mojap|661|18
+Mauzampur|295|19
+Mujhai|60|20
+Mauzampur|60|20
+Mujha|246|21
+Muazzampur|471|22
+Maujeramwali Dhani|208|23
+Maujpur|660|24
+Maujia|517|25
+Mojana|460|26
+Mujdaji|641|27
+Mujadati|641|27
+Maujgarh|344|28
+Mojpur ki Dhani|208|29
+Maujdi Ka Bas|345|30
+Maujdika|345|31
+Muzafat Bhagsingh|638|32
+Mujafat Khurd|638|33
+Mujafat Kalan|638|33
+Mujahidwala|638|33
+Maujipura Dharma|301|7
+Muazzampur Sujan|301|34
+Mojipur|301|34
+Mojas|196|35
+Muzaffarpur Pois|561|36
+Mozizabad Nanqa|561|36
+Muzaffarpur Kanwar|561|36
+Muzaffarpur Kamala|561|36
+Mujawar|285|37
+Mujawardhana|285|38
+Maujgarh|49|39
+Mauja Khera|49|40
+Maujgarh|518|41
+Maujo Khurd|517|25
+Maujo Kalan|517|25
+Mujhera|129|42
+Mujahidpur|659|43
+Mujeri|570|44
+Mozmabad|570|45
+Maujpur|570|46
+Mauzamabad|570|46
+Muzakkipur|136|47
+Maujowal|67|48
+Muazzampur Jaitra|301|49
+Muzaffara Bagarpur|701|50
+Mauji ka Pura|307|51
+Muzafat|75|52
+Muazuddinpur|75|52
+Muzaffara|344|53
+Mauja ka Adda|139|54
+Mauji Ka Nagla|139|54
+Mujgahan|653|55
+Mujgahan|393|56
+Mujalgondi|394|57
+Mujgahan|89|58
+Mujamper|121|59
+Mujalga|121|60
+Muzaffarpur|353|61
+Muazzampur|250|62
+Maujipur|349|63
+Muzaffarpur|470|64
+Muazzampur|612|65
+Muzaffarnagar|612|66
+Muzaffarpur|139|67
+Mujkhuri|612|68
+Mojdi|542|69
+Muzaffarnagar|246|70
+Mujahidpur|146|71
+Muzaffar Patti|246|70
+Muzaffarpur|60|72
+Mujhari|60|72
+Moju Ka Bas|312|73
+Muazzampur|60|72
+Muzaffarpur Hiraudi|250|74
+Mojra Dadukheri|57|75
+Muzaffargarh|12|76
+Muzaffara|349|77
+Muazzampur Rasulabad|464|78
+Mauzampur|462|79
+Muzaffarpur|464|80
+Muzammilpur|464|81
+Muazzampur|471|82
+Moazzampur|186|83
+Maujpur|464|84
+Maujwari|253|85
+Muzaffarpur|135|86
+Muzaffarpur|566|87
+Mojhari Buzurg|350|88
+Maujpur|236|89
+Mozan|728|90
+Mujan|544|91
+Mojri|76|92
+Mojhri|479|93
+Mojhar|1|94
+Mojhar|350|95
+Mojhari Khurd|350|88
+Mojhari|361|96
+Mujahidpuram|178|97
+Maujipura Khas|728|90
+Mojhar|1|98
+Muzapur|303|99
+Maujepur|146|71
+Mujara|78|100
+Muazzampur|295|19
+Mojhari|9|101
+Mujahi Bazar|97|102
+Maujipur|200|103
+Muzakkarpur|200|103
+Mojra|200|104
+Mujahra Kalan|135|105
+Mujahidpur|135|86
+Mojhgawan|622|106
+Muzaffra|225|107
+Mauzamabad|225|107
+Mauzamabad|245|108
+Muzaffarpur|301|109
+Muazzampur|301|7
+Muzaffarnagar|301|110
+Muzaffarpur Devidas|301|49
+Mujhgawan|135|111
+Muzaffarpur|47|112
+Mauzampur|47|112
+Mujhainan|358|113
+Muzaffarmau|325|114
+Muzaffarnagar Ghuswal|154|115
+Muazzamnagar|154|116
+Muzaffarpur|325|114
+Mauzaabad|325|114
+Mauzuddinnagar|154|116
+Mauja|325|117
+Mujahadpur|301|109
+Mauzzampur Suraj|301|49
+Muzaffarpur|325|118
+Mujadpur Khirka|301|49
+Mojhgawan|65|119
+Muzaffarpur|92|120
+Mauzamganj|700|121
+Mujhua|38|122
+Muzaffarpur|47|123
+Muzaffarpur|186|124
+Muzaffar Husain|336|125
+Muazzampur|702|126
+Mujahidpur|702|126
+Mujahidpur|562|127
+Muzaffarpur Patti|562|127
+Muzaffarpur|60|128
+Muzaffarpur|702|126
+Mauzuddinnagar|295|129
+Muzaffarnagar|700|121
+Muzaffarpur|248|130
+Mujher|233|131
+Muazzampur|295|132
+Mujaria|295|129
+Mujehna|233|133
+Mujahni|233|133
+Muazzampur|558|134
+Mujheni|463|135
+Mujhnan|463|135
+Mujahri Sain|233|136
+Mujhwa|38|137
+Mujis|38|122
+Mujali|38|138
+Mujipathar|621|139
+Mujbharia|248|140
+Muzaffarpur|337|141
+Mojpur|319|142
+Mujahidpur|461|143
+Mojanpur|461|143
+Mujawarpur|461|143
+Muzaffarpur|200|103
+Mujtababad|337|144
+Mujahna|359|145
+Mujmarg|621|146
+Mujahna|465|147
+Mujahna Khurd|465|148
+Mujahna|465|148
+Mujahidpur|461|149
+Muja Makhdumpur|337|144
+Muzaffarpur Chakia|337|150
+Muzaffarpur|360|151
+Mujahna Rahin|360|152
+Mujahidpur|558|153
+Muzaffarpur|348|154
+Mujheri|97|155
+Mujauna|231|156
+Mujtaba|466|157
+Mujal Kaker|586|158
+Mujra|565|159
+Maujewala|520|160
+Mujra Mawaiya|348|161
+Mojra|348|162
+Mojra|348|163
+Maujowal|215|164
+Mojra|370|165
+Maujpur|188|166
+Mujgahan|653|167
+Mujalgondi|653|168
+Mujalgondi|394|169
+Mujabta|142|170
+Maujgarh|244|171
+Maujpura|244|171
+Muzaffarpur|185|172
+Mujahidpur|185|172
+Maujpur|226|173
+Muazzam Purwa|47|174
+Mojipur|47|174
+Muzaffarpur|193|175
+Mojavaton ka Gura|443|176
+Moji|288|177
+Mauza Maned|188|178
+Maujanipur|325|114
+Muazzampur|325|108
+Mujkund|188|179
+Maujupur|215|180
+Muzaffarpur|522|181
+Maujpur|521|182
+Muzala Dogri|53|183
+Muzaffari|72|2
+Mojipura|136|184
+Muzaffarnagar Saini|136|47
+Muzaffarpur Khunti|136|184
+Maujpur|294|185
+Muzaffara|349|186
+Muzaffarnagar|294|187
+Mauzam Khan Purwa|92|188
+Mojibabad|700|121
+Mojibganj Bazar|700|121
+Mujhiguda|551|189
+Mojurumunda|168|190
+Mojjamba|168|191
+Moazampur|305|192
+Muzaffarpur|305|193
+Mujaura|23|194
+Muzaffarpur|338|195
+Moaza|266|196
+Mujhalda|266|197
+Moazampur|66|198
+Mujauna|105|199
+Mojha|105|200
+Mujauna|105|201
+Mauzampur Chhajju|295|202
+Mujahidpur|295|202
+Mujauna|232|203
+Moazzam Nagla Jagir|322|114
+Moazzam Nagka Khalsa|322|114
+Mujhaina Santokh|322|114
+Muazzam Nagla Thakur Das|322|114
+Muzaffarpur|322|114
+Mojka|103|204
+Muzaffarpur|103|205
+Mujahida|338|206
+Mujahar|338|195
+Mujrahra|338|207
+Mozim Chak|238|208
+Mujendru|494|209
+Mojappan Hosur|58|210
+Mujemajlu|172|211
+Moazampur|273|212
+Muzaffara|318|213
+Mauji|69|214
+Mauji Hari Singh|318|215
+Muji Than Singh|318|215
+Mujauna|413|216
+Mojma|130|217
+Muzaffarganj|130|218
+Muzaffarpur Ismail|372|219
+Mauzma|314|220
+Mojita Mota|662|221
+Muzhakkunnu|289|222
+Muzhikkara|768
+Muzhikkamittal|165|223
+Muazzampur|462|224
+Mujurbail|276|225
+Maujaha|373|226
+Mujabari|414|227
+Moazampatti|94|192
+Mujauna|66|228
+Mujauna|66|229
+Mujia|15|230
+Moazampur|15|231
+Muzaffarpur|103|232
+Mojahidpur|123|233
+Mozafra|123|234
+Muzaffarpur Malahi|15|17
+Maujipur|103|235
+Muzaffarpur|123|236
+Muzaffarpur|123|237
+Muzaffarpur|123|238
+Muzaffarpur|123|239
+Muzaffarpur|175|240
+Muzaffarnagar|220|241
+Mujahidpur|220|242
+Muzadpur|217|243
+Mujaga|775
+Mozhuvantara|357|244
+Muzhannamanna|145|245
+Muzhikulam|251|246
+Mozhikunnu|357|247
+Mujunia|52|248
+Mojahida|413|249
+Mojkera|447|250
+Maujaha|371|251
+Mojpur|235|252
+Mujlade|549|253
+Mojakud|556|254
+Mujjagodo|402|255
+Mujgahan|653|168

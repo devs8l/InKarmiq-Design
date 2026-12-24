@@ -1,0 +1,71 @@
+|Hnahthial|Lahunipara|Ratangarh|Sardarshahar|Bhaniyana|Sridungargarh|Nowshera|Rajouri|Nankhari|Solan|Saraswati Nagar ST|Niwai|Tapa|Rishabhdeo|Suar|Rup Nagar|Rajnagar|Bishunpura|Bhogaon|Sirathu|Mahasi|Ikauna|Kaiserganj|Colonelganj|Purwa|Rae Bareli|Unchahar|Bhinga|Koteranka|Gonda|Tarabganj|Tulsipur|Jaisinghpur|Azamgarh|Tanda|Chail|Sawer|Bhikhiwind|Baihar|Udaipur|Rowthulapudi|Kathiwara|Kasya|Guthani|Barharia|Imamganj|Tan Kuppa|Chauparan|Sulya|Madhepur|Chhorahi|Rajaun|Litipara|Maheshpur|Vontimitta|Mandar|Namkum|Chatra|Khajuripada
+Darjiling|272||5
+Darjeeling|272||4|D|दार्जिलिंग
+Darjeeling|272||4|D|दार्जिलिंग
+Drzetowo-Grabowo|PL||4
+Darjeeling Pulbazar|272||3|T
+Darzciems|LV||3
+Darazo|NG||3
+Darzo|733|1
+Darjin|37|2
+Derajsar|280|3
+Derajsar|280|4
+Darjian Ki Dhani|207|5
+Derajsar|300|6
+Darjot|87|7
+Darjot|87|8
+Dharja|53|9
+Darja|45|10
+Darazpur Kalan|638|11
+Dharajpura|26|12
+Dhraj|519|13
+Darjanpura|23|14
+Darzipura|82|15
+Dera Jogian|75|16
+Darjipurwa|286|17
+Darjiya|458|18
+Dharrajpur|146|19
+Darzipur|558|20
+Darzi Purwa|336|21
+Darzi Purwa|358|22
+Darzian Purwa|336|23
+Darzian Purwa|358|22
+Darzi Purwa|233|24
+Dharajit Khera|20|25
+Darzi Purwa|92|26
+Darjian Goshain Purwa|233|24
+Darjin Purwa|92|27
+Darzi Purwa|358|28
+Draj|87|29
+Darzi Jot|233|30
+Darzi Kunan|233|30
+Darzi Pura|233|31
+Darzipurwa|233|30
+Darjania|463|32
+Darjipur|38|33
+Darzi Chak|337|34
+Darzipur|461|35
+Darji ka Purwa|558|36
+Darjikararya|211|37
+Darazke|524|38
+Darzitola|335|39
+Dhar Jagha|159|40
+Dhara Jagannadhapuram|756|41
+Darja|580|42
+Darjia|360|43
+Darzi Chak|46|44
+Dharajpur|46|45
+Darzi Bigha|238|46
+Darjiya Chak|238|47
+Darji Chak|218|48
+Daraje|276|49
+Darjia|152|50
+Darzitola|318|51
+Darzikita|550|52
+Darajmath|457|53
+Darajpur|457|54
+Darjepalle|278|55
+Darjijari|81|56
+Darji Torar|81|57
+Darzibigha|589|58
+Dareju|402|59

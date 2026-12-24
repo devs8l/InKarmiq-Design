@@ -1,0 +1,182 @@
+|Motala|Mehkar|Sindhnur|Miraj|Udaipur|Golmuri Cum Jugsalai|Khunti|Majalgaon|Dimow|Hassan|Magrahat II|Todaraisingh|Sonpeth|Badnapur|Khaira|Thunag|Thachi|Kumarsain|Kotgarh|Nankhari|Dadahu|Kamrau|Chakrata|Karanja|Abu Road|Jorethang|Jalna|Sindkhed Raja|Partur|Selu|Kaij|Tuljapur|Lohara|Shikarpur|Akkalkot|Aland|Bhanupratappur|Muddebihal|Surapur|Nawagarh|Ardhapur|Loha|Naigaon Khairgaon|Dharmabad|Deglur|Manoor|Chitapur|Etmadpur|Chincholi|Bazarhatnoor|Parseoni|Ambah|Burhanpur|Nandura|Barshitakli|Betul|Anjangaon Surji|Malegaon|Washim|Mangrulpir|Bardiha|Garhwa|Gunnor|Kalamnuri|Dharpally|Kadipur|Srigufwara|Banihal|Kannad|Paraswada|Ghughari|Deori|Birsa|Ratanpur|Khairagarh|Phulambri|Chamba|Dongargaon|Dindori|Bodla|Lormi|Pendra Road Gorella|Thural|Tira Sujanpur|Bhadrota|Krishangarh|Shimla Rural|Poo|Padmapur|Anupshahr|Paderu|Y Ramavaram|Chintapalle|Gampalagudem|Kotagarh|Bakavand|Tumudibandha|Kapadvanj|Amet|Dhari|Bikram|Panki|Gidhaur|Kundapura|Sagar|Mundgod|Harihara|Hosanagara|Tirthalli|Asifabad|Sirdala|Bejjur|Arkalgud|Chhapara|Chityal|Sikti|Thakurganj|Amrapara|Pakuria|Rampurhat I|Jalgaon|Jamner|Poornagiri|Gobichettipalayam|Keredari|Patratu|Namkum|Murhu|Gola|Bundu|Tamar I|Kasmar|Sonahatu|Ichagarh|Manika|Ghaghra|Balumath|Chandwa|Kuru|Simaria|Thethaitangar|Kamdara|Katamdag|Tisri|Jhajha|Chakai|Gande|Giridih|Gochhapada|Kishorenagar
+Salgueiro|BR||4
+Salgado|BR||4
+Slagelse|DK||4
+Salaga|GH||4
+Salgotarjan|HU||4
+Salgar|CO||3
+Shelgaon|293|1
+Selgaon|293|2
+Salgundi|91|3
+Salgare|598|4
+Salgaraon|159|5
+Salgajhri|445|6
+Salgadih|618|7
+Salegaon|297|8
+Salaguri|56|9
+Salagame|219|10
+Salgari|501|11
+Salgiawas|26|12
+Selgaon|106|13
+Selgaod|362|14
+Salagadia|333|15
+Shalagi|143|16
+Shalgad|143|17
+Shelag|53|18
+Shalgi|53|19
+Shalag|53|20
+Selag|51|21
+Salag|51|22
+Salga|569|23
+Selgaon|9|24
+Salgaon|50|25
+Salgari|42|26
+Shelgaon|362|27
+Salegaon|362|27
+Salegaon Tanda|362|27
+Shelgaon Raut|293|28
+Shelgaonthadi|297|8
+Salgaon|362|29
+Salegaon|106|30
+Selgaon|362|29
+Salegaon Tanda|297|8
+Salegaon|297|31
+Salagara Divati|111|32
+Salegaon|111|33
+Salagpur|294|34
+Salgar|44|35
+Salagara Maddi|111|32
+Salegaon|229|36
+Salgar|229|36
+Salgar Tanda|229|36
+Selegondi|394|37
+Shellagi|302|38
+Shellagi|496|39
+Saleghori|655|40
+Shelgaon Khurd|121|41
+Shelgaon|121|42
+Salgara Buzurg|121|43
+Salgara Khurd|121|43
+Salegaon|121|44
+Selgaon|121|43
+Selgaon Gori|121|43
+Selgaon|121|45
+Shelgira|678|46
+Selgaon|121|44
+Shelgi|229|47
+Salla Garhi|353|48
+Salgar|229|49
+Saleguda|354|50
+Saleghat|481|51
+Shala Gangaram|131|52
+Selgaon|533|53
+Selgaon|293|54
+Shelgaon|350|55
+Selgaon|315|56
+Selgaon|479|57
+Shelgaon Bondade|361|58
+Shelgaon|361|59
+Selgaon|361|60
+Salga|458|61
+Salgara|458|62
+Salgarha|107|63
+Salegaon|363|64
+Shalagarga|115|65
+Salgapur|38|66
+Shalagul|340|67
+Salgari|613|68
+Salegaon|480|69
+Shelgaon|480|69
+Selegaon|394|37
+Salghat|335|70
+Saleghori|142|71
+Salegaon|365|72
+Salghat|335|73
+Saleghori|299|74
+Salgapat|743|75
+Shelgaon|480|76
+Salga|288|77
+Salhe Ghughua|84|78
+Saleghori|400|79
+Salgi|412|80
+Salgi|657|81
+Saleghori|657|81
+Salheghori|657|81
+Saleghori|742|82
+Salghuni|188|83
+Salghun Lachho|222|84
+Salghun Hirra|222|84
+Salghun Ghantha|222|84
+Shalg|143|85
+Salga|45|86
+Shalgaon|53|87
+Salgyo Dogri|174|88
+Saleguri|534|89
+Salgawan|294|90
+Salagu|734|91
+Selgonuri|734|92
+Sallagalitota|734|93
+Salagundurupalem|750|94
+Salaguda|402|95
+Saleguda|320|96
+Salaguda|402|97
+Selgarh Muwara|176|98
+Sela Gudha|443|99
+Selgara|124|100
+Selgarh|103|101
+Salgas|110|102
+Salga|589|103
+Salgeri|494|104
+Salgodu|494|104
+Salagodu|494|104
+Salgalale|58|105
+Salgaon|18|106
+Salaganahalli|438|107
+Salagere|58|108
+Salagadi|58|109
+Salegura|707|110
+Salgir|119|111
+Salagpalli|707|112
+Salageri|219|113
+Salegarh|62|114
+Salagiri|687|115
+Salgorhi|373|116
+Salgori|414|117
+Salghati|457|118
+Salgadih|457|119
+Salgapara|457|119
+Salgaria|296|120
+Shelgaon|205|121
+Selgaon|480|76
+Shelgaon|205|122
+Selagad|451|123
+Selagaikkalpalaiyam|489|124
+Salga|218|125
+Salgo|632|126
+Salgatoli|81|127
+Salga|618|128
+Salgadih|632|129
+Salgadih|81|130
+Salgatoli|81|131
+Salgadih|81|131
+Salgatanrtoli|446|132
+Salgadih|81|133
+Salgadih|455|134
+Salgatikra|618|128
+Salgi|398|135
+Salgi|447|136
+Salgibar|398|137
+Salgaria|398|138
+Salgi|399|139
+Salgi|589|140
+Salgapos|395|141
+Salegutu|447|142
+Salga|218|143
+Salgaon|218|143
+Salgadih|235|144
+Salga|549|145
+Salgadih|549|146
+Salgatanr|235|147
+Salgandi|235|148
+Salagora|402|149
+Salegoth|553|150

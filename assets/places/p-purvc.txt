@@ -1,0 +1,276 @@
+|Nagapattinam|Chhibramau|Tirwa|Bidhuna|Rasulabad|Derapur|Etawah|Sawayajpur|Sikandra|Bhognipur|Karwi|Lalganj|Dhaurahara|Lakhimpur|Laharpur|Biswan|Mahmudabad|Fatehpur|Gonda|Sadar|Sarojani Nagar|Mohanlalganj|Nawabganj|Haidergarh|Ramsanehighat|Maharajganj|Tiloi|Baldirai|Sultanpur|Bakshi Ka Talab|Kanpur|Kaiserganj|Colonelganj|Dalmau|Rae Bareli|Tarabganj|Sohawal|Amethi|Pratapgarh|Patti|Bhinga|Balrampur|Ikauna|Mankapur|Manjhanpur|Utraula|Milkipur|Bikapur|Faizabad|Jaisinghpur|Lambhua|Harraiya|Bhiti|Akbarpur|Kadipur|Basti|Jalalpur|Rudhauli|Tanda|Kunda|Khalilabad|Sahjanwa|Mehdawal|Khajni|Burhanpur|Allapur|Ghanghata|Sagri|Nizamabad|Azamgarh|Gorakhpur|Bansgaon|Sidhauli|Mahasi|Ramnagar|Rudauli|Musafirkhana|Chakarnagar|Bilgram
+Puravachcheri|380|1|2
+Purwa Chhitam|471|2
+Purwa Chhangi|471|3
+Purwa Chauhanan|462|4
+Purwa Chhabba|462|4
+Purwa Chandika|464|5
+Purwa Chamaran|464|5
+Purwa Chiuri|464|6
+Purwa Chhota|464|5
+Purwa Chaniaran|249|7
+Purwa Chamaran|220|8
+Purwa Achhru|464|5
+Purwa Chhidi|464|6
+Purwa Chitta|464|6
+Purwa Chamaran|464|9
+Purwa Chamaran|464|10
+Purwa Chak|565|11
+Purwa Chandika Bakhsh|92|12
+Purwa Chandrawal|92|12
+Purwa Chhituk|92|12
+Purwa Chita Kachhoha|92|12
+Purwa Chandu|92|12
+Purwa Chamaran|92|12
+Purwa Chain Singh|92|12
+Purwa Chandi|92|12
+Purwa Chuhan|92|12
+Purwa Chain|92|12
+Purwa Chamaran|175|13
+Purwa Chamaran|175|14
+Purwa Chamkat|175|13
+Purwa Chhabile|175|13
+Purwa Chaunra|175|13
+Purwa Chamaran|47|15
+Purwa Chandi|47|15
+Purwa Churha|175|13
+Purwa Chirimar|175|13
+Purwa Chamrauti|175|13
+Purwa Chinta|175|13
+Purwa Acharia|47|15
+Purwa Chhutwan|47|16
+Purwa Chamar|47|16
+Purwa Chamaria|47|17
+Purwa Chandi|325|18
+Purwa Chandpur|47|17
+Purwa Acharaj|47|17
+Purwa Chamaran|47|17
+Purwa Changa|47|16
+Purwa Chait Singh|47|16
+Purwa Chandauli|47|17
+Purwa Chandarbhan|233|19
+Purwa Chaurila|233|19
+Purwa Chamar|154|20
+Purwa Chita|154|21
+Purwa Chheda|154|20
+Purwa Chamaran|154|22
+Purwa Chamar|154|22
+Purwa Chamaran|325|23
+Purwa Chaudhri|325|23
+Purwa Chamaran|325|24
+Purwa Chamaran|325|25
+Purwa Chamaran|92|26
+Purwa Chandka Singh|700|27
+Purwa Chamaran|700|27
+Purwa Chaube|700|27
+Purwa Chamarwa|325|24
+Purwa Chunu Bachhal|325|24
+Purwa Chaube|325|24
+Purwa Achraj Singh|325|24
+Purwa Chhuliha|325|25
+Purwa Churai|325|25
+Purwa Chaudhri|325|25
+Purwa Chirag Ali|325|25
+Purwa Chaudheri|325|24
+Purwa Acharji Singh|325|24
+Purwa Chaudhari|700|27
+Purwa Chamar|700|27
+Purwa Chitta Singh|325|24
+Purwa Chaudhri Sahib|92|26
+Purwa Chandemau|92|12
+Purwa Chhatta|92|26
+Purwa Chaudhari|92|26
+Purwa Chhed|38|28
+Purwa Chandarpal|38|28
+Purwa Chanan|38|28
+Purwa Chandja|38|28
+Purwa Chopai|38|28
+Purwa Chhitu|38|28
+Purwa Chetu|38|28
+Purwa Chhetu|38|28
+Purwa Chanan|38|29
+Purwa Chhedu|38|28
+Purwa Chamaran|154|30
+Purwa Chamar|325|18
+Purwa Chhabila|186|31
+Purwa Champat Singh|336|32
+Purwa Chohan|233|33
+Purwa Chamaran|92|34
+Purwa Chandidas|92|35
+Purwa Chhedi|92|35
+Purwa Chitai|233|36
+Purwa Chhanga Ahir|248|37
+Purwa Chandarman|700|38
+Purwa Churama|700|38
+Purwa Chandka|700|38
+Purwa Chaube|97|12
+Purwa Chaube|97|39
+Purwa Chetrai|700|38
+Purwa Chatia|700|38
+Purwa Chalia|700|38
+Purwa Chohan|97|39
+Purwa Chain|97|40
+Purwa Chirai|97|39
+Purwa Chamrakor|97|40
+Purwa Chohan|700|38
+Purwa Chain|700|38
+Purwa Chamar|700|38
+Purwa Chandgarhi|358|41
+Purwa Chhotai|463|42
+Purwa Chhitai|358|41
+Purwa Chandarbali|358|43
+Purwa Chijun Khatik|233|19
+Purwa Acharji|233|19
+Purwa Chhab Lal|233|19
+Purwa Chandrika|233|36
+Purwa Chhedi|233|36
+Purwa Chhatta Singh|233|36
+Purwa Chandrika Singh|233|36
+Purwa Charamdat|233|36
+Purwa Chamar|233|19
+Purwa Chohan|233|19
+Purwa Chauhan|233|19
+Purwa Chamaran|233|44
+Purwa Chunni|558|45
+Purwa Chama|233|44
+Purwa Chamar|233|44
+Purwa Achalpur|233|36
+Purwa Changa|233|36
+Purwa Chhagriha|233|19
+Purwa Chhatar|463|46
+Purwa Chhatarpal Singh|233|19
+Purwa Chhatarpal Singh|233|44
+Purwa Chahangu|463|46
+Purwa Chhedi|233|44
+Purwa Chiraiya|233|44
+Purwa Chaitwan|233|36
+Purwa Chauhan|233|36
+Purwa Chaube|233|36
+Purwa Chitai Tiwari|233|36
+Purwa Chahi|233|36
+Purwa Chhatar Singh|233|36
+Purwa Chandi Tara|248|47
+Purwa Changa Khan|248|47
+Purwa Chaumunwa|248|47
+Purwa Chauraha|248|48
+Purwa Chhatai|248|48
+Purwa Chitai|248|48
+Purwa Chandka|248|48
+Purwa Chaube|248|48
+Purwa Chhemdhar|248|48
+Purwa Chhiblal|248|48
+Purwa Acharju|248|48
+Purwa Chopai|248|37
+Purwa Chaudhri|248|49
+Purwa Chhatta Singh|248|37
+Purwa Achari|248|49
+Purwa Chaube|248|49
+Purwa Chauhan|248|48
+Purwa Chauras|248|48
+Purwa Chauharja|248|48
+Purwa Chamaru|248|48
+Purwa Achari|38|28
+Purwa Chandka|38|28
+Purwa Chatri|38|28
+Purwa Chhatai|38|28
+Purwa Chaube|38|29
+Purwa Chopairai|38|29
+Purwa Chhanga|38|50
+Purwa Chauharja Singh|38|29
+Purwa Chain|38|29
+Purwa Chatal|38|29
+Purwa Chhangur|248|48
+Purwa Churaman|248|48
+Purwa Chamar|248|48
+Purwa Chopairam|248|48
+Purwa Achhaibar|248|48
+Purwa Chhote|38|50
+Purwa Chopai|38|50
+Purwa Chawan|248|48
+Purwa Chanka Singh|38|29
+Purwa Chosia|97|40
+Purwa Chera|97|40
+Purwa Chaman|38|51
+Purwa Chaube|38|51
+Purwa Chhotia|248|49
+Purwa Chhutku|248|48
+Purwa Charu|248|49
+Purwa Chandka|248|49
+Purwa Chamar|248|49
+Purwa Chauhan|319|52
+Purwa Chhatan|248|48
+Purwa Chhagan|461|53
+Purwa Chamar|461|53
+Purwa Chauhan|38|50
+Purwa Chhitauni|461|53
+Purwa Chaube|461|53
+Purwa Chhetri|38|50
+Purwa Chaube|38|50
+Purwa Chamaran|461|53
+Purwa Chopai|461|54
+Purwa Chhatarpal|461|54
+Purwa Chhauni|38|55
+Purwa Chamar|38|51
+Purwa Achhobar|38|55
+Purwa Chhagarahia|319|52
+Purwa Chamrauti|319|52
+Purwa Chithar Misr|319|52
+Purwa Char|319|52
+Purwa Churkuwa|319|52
+Purwa Chai|319|52
+Purwa Chhannu|319|52
+Purwa Chai Jot|319|56
+Purwa Achakwa|319|52
+Purwa Chain|319|52
+Purwa Achkawa|319|52
+Purwa Chamrauti|319|56
+Purwa Chhapia|319|56
+Purwa Chikur|319|56
+Purwa Chamaran|319|56
+Purwa Chithar|461|54
+Purwa Chhote|461|57
+Purwa Chungra|319|58
+Purwa Chaman|319|56
+Purwa Chandarbali|461|59
+Purwa Chandan|97|60
+Purwa Chaudhri|634|61
+Purwa Chhatri|231|62
+Purwa Chainhua|634|63
+Purwa Chaube|231|64
+Purwa Chaube|337|65
+Purwa Chaube|461|66
+Purwa Chothi|634|67
+Purwa Charkot|634|67
+Purwa Chaube|337|68
+Purwa Chikhori|461|66
+Purwa Chamra|337|68
+Purwa Chahi|337|68
+Purwa Chandi|337|68
+Purwa Chikhur|337|68
+Purwa Chharu|337|68
+Purwa Achanak|337|69
+Purwa Charanju|337|70
+Purwa Chamar|337|68
+Purwa Chhote|231|71
+Purwa Chapwan|231|71
+Purwa Achhaibar|231|71
+Purwa Chaube|231|72
+Purwa Chorai Mishra|97|12
+Purwa Acharjan|175|14
+Purwa Chamar|47|15
+Purwa Chak|47|15
+Purwa Chhichia|47|16
+Purwa Chamar|47|73
+Purwa Chamaran|325|18
+Purwa Changa|325|23
+Purwa Chhedi|325|23
+Purwa Chandi|325|23
+Purwa Chhapapur|325|23
+Purwa Achecha|325|18
+Purwa Charonji Lal|336|74
+Purwa Chaudhri|325|75
+Purwa Chita|336|74
+Purwa Chamla|248|76
+Purwa Cheedi Miftha|700|77
+Purwa Chandrahans|249|78
+Purwa Chamar|220|79

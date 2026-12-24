@@ -1,0 +1,122 @@
+|Saluni|Hansot|Bhiloda|Sonua|Narbal|Chegunta|Tikamgarh|Kishni|Sono|Kandaghat|Nahan|Kamrau|Shalai|Ronhat|Multai|Katol|Manwath|Iglas|Kaman|Govardhan|Kalburgi|Dhamangaon Railway|Deoli|Ralegaon|Kelapur|Koil|Karhal|Jasrana|Khandwa|Nepanagar|Chakia|Saidpur|Sakaldiha|Chand|Murtijapur|Athner|Chandur Railway|Chandurbazar|Nagbhid|Sindkhed Raja|Lonar|Pali|Madawara|Huzur|Huzur Nagar|Teonthar|Phulpur|Ghorawal|Bhandara|Sirauli Gauspur|Ramsanehighat|Nagpur Rural|Kothi|Rampur Baghelan|Balrampur|Manjhanpur|Syalde|Utraula|Rudhauli|Bansi|Jaisinghpur|Basti|Khalilabad|Campierganj|Pharenda|Mehdawal|Sagri|Kashtigarh|Ghazipur|Bara|Lohai Malhar|Zira|Ambagarh|Dewal|Tharali|Dwarahat|Almora|Mashrakh|Tilouthu|Nabinagar|Bansdih|Obra|Baberu|Rajura|Madhubani|Rosera|Khagaria|Sangrampur|Satari|Belagavi|Korpana|Bhawanipur|Jagdishpur|Goradih|Sonhaula|Pirpainti|Baisi|Raver|Hardoi|Pedda Thippasamudram|Malur|Goilkera|Kuchai|Khuntpani|Koida|Deori|Chaukhutiya
+Sonhaula|314||3|T
+Sonobe|JP||3
+Sunukothi|288|1
+Sunao-Kala|311|2
+Sunokh|663|3
+Sonua|52|4
+Sunur Kalipur|584|5
+Sheonur|137|6
+Sunoni|29|7
+Sunorakhiria|29|7
+Sonua ka Nagla|146|8
+Sono|549|9
+Sunnu|45|10
+Sunon|51|11
+Sunaur|51|12
+Sunol|51|13
+Sunot|51|14
+Sonora|315|15
+Sonoli|481|16
+Sonula|106|17
+Sonoth|349|18
+Sonokhar|312|19
+Sonoth Janubi|139|20
+Sunnur|229|21
+Sonura|479|22
+Sonora|9|23
+Sonurli|1|24
+Sonurli|1|25
+Saunauth Gokalpur|349|26
+Sunupur|146|27
+Sunau|470|28
+Sunud|253|29
+Sonud|533|30
+Sonhul|566|31
+Sonhauli|236|32
+Sunauli|566|33
+Sonao|544|34
+Sonori|350|35
+Sonora|315|36
+Sonor Buzurg|479|37
+Sonori|479|38
+Sonoli|587|39
+Sonoli Buzurg|587|39
+Sonosi|293|40
+Sonon|293|41
+Sunoni|157|42
+Sunauni|157|43
+Saunauri|78|44
+Sonaura|78|45
+Sonauri|78|46
+Sonoli|315|15
+Sonauti Umri|348|47
+Sonauti|624|48
+Sonoli|313|49
+Sunumanpur|325|50
+Sunauli|325|51
+Sonoli|481|52
+Sonaur|65|53
+Sonaura|65|54
+Sonaurha|463|55
+Sonauli|558|56
+Sunoli|346|57
+Sunauli|463|58
+Sonupar|319|59
+Sonaura|359|60
+Sonaulia|359|60
+Sunupara|38|61
+Sunaura|38|61
+Sonaura|319|59
+Sonupar|319|62
+Sunaura Gausi|634|63
+Sonaura Khurd|231|64
+Sonaura Buzurg|231|64
+Sunauli|465|65
+Sonaura|634|66
+Sunaura|634|66
+Sonaura|337|67
+Shunuth|581|68
+Sunhaulia|236|69
+Sonaur|348|70
+Sonauri|348|70
+Sunota|180|71
+Sonauti|348|47
+Sunnu|244|72
+Sonoli|747|73
+Sunaon|287|74
+Sunaon|287|75
+Sunoli|346|76
+Sunoli|346|77
+Sonauli|66|78
+Sonaura|76|79
+Sonaura|338|80
+Sonauli|332|81
+Sonhauli|338|82
+Sunhuli|330|83
+Sunhaula|330|83
+Sonorli|587|84
+Sonaur|152|85
+Sonupur|69|86
+Sonhauli|413|87
+Sonhauli|130|88
+Sonus|577|89
+Sonoli|317|90
+Sonorli|587|91
+Sonua|94|92
+Sonhauli|314|93
+Sonudih|314|94
+Sonudih|314|95
+Sonutola|314|96
+Sonaur|94|97
+Sunoda|205|98
+Saunhaun|220|99
+Sonnurpalle|736|100
+Sonuru|170|101
+Sonua|52|102
+Sonopeth|455|103
+Sonorokuti|52|104
+Sonoro|52|104
+Sonua|37|105
+Sonopahari|235|106
+Sunoli|346|107

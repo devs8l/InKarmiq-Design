@@ -1,0 +1,176 @@
+|Nayakote|Kolayat|Gudha Malani|Nokha|Pokaran|Sangaria|Goreswar Pt|Kurwai|Khurai|Banda|Nokhu|Fazilka|Nirmand|Sagar|Lava|Devkar|Ghatanji|Patan|Shikohabad|Kosgi|Shahbad|Farrukhabad|Lateri|Sironj|Thipparthy|Chand|Obra|Robertsganj|Meral Pipra Kalan|Untari Road|Jiwati|Kothi|Mariahu|Mirzapur|Ketar|Tiloi|Maharajganj|Thakurdwara|Sandila|Aundha Nagnath|Kalamnuri|Rudauli|Utraula|Domariyaganj|Jaisinghpur|Vemulawada Rural|Mallial|Bhiti|Faizabad|Nizamabad|Azamgarh|Shahganj|Naugarh|Pharenda|Ghanghata|Khajni|Sagri|Rudrapur|Barhaj|Banihal|Gurdaspur|Laharpur|Bhandaria|Chaubatta Khal|Rudraprayag|Hirakud|Bijapur|Usur|Ramsanehighat|Addateegala|Jeypore|Koraput|Balijipeta|Karakat|Bairia|Maredumilli|Barhara|Maker|Nainital|Ramnagar|Narkatiaganj|Mainatanr|Padrauna|Kasya|Tamkuhi Raj|Bhatpar Rani|Mairwa|Kapkot|Jogapatti|Sikta|Salumbar|Nautan|Raxaul|Turkaulia|Kotwa|Motihari|Pilibhit|Chaugain|Nawanagar|Padwa|Jagdishpur|Hariharganj|Banke Bazar|Imamganj|Basopatti|Ranibennur|Ichak|Nawada|Naokothi|Surajgarha|Jamui|Khaira|Rajura|Virajpet|Kumta|Kundapura|Gurua|Baisi|Sonepur|Ghoshi|Kolar|Voletivaripalem|Nandalur|Obulavaripalle|Sullurpeta|Tiruvannamalai|Walajabad|Turumunga|Bantala|Hindol|Narasinghpur|Sikandra|Dhanwar|Tisri|Lakshmipur|Jhajha|Chakai|Bengabad|Sasan|Sadar|Tarasingi|Noklak|Noksen
+Nouakchott|MR||7
+Naucalpan de Juarez|MX||6
+Nukus|UZ||6
+Neuquen|AR||5
+Neukoelln|DE||5
+Nokha|300||4
+Nokha|76||4
+Nucleo Bandeirante|BR||4
+Neukirchen-Vluyn|DE||4
+Nokia|FI||4
+Nocera Superiore|IT||4
+Nocera Inferiore|IT||4
+Nok Kundi|PK||4
+Naukot|PK||4
+Nuku'alofa|TO||4
+Noci|IT||3
+Nukui|JP||3
+Nookat|KG||3
+Nuakot|179|1
+Nokhra|300|2
+Nokhra|321|3
+Nokhamandi|300|4
+Nokha|300|2
+Nokh|207|5
+Nokera|460|6
+Naokata|552|7
+Naukund|12|8
+Naukhera|73|9
+Naukhera|73|10
+Nokhu|749|11
+Nokerian|520|12
+Neokundar|163|13
+Naukhera|73|14
+Nokdanda|703|15
+Naukesa|655|16
+Nokti|1|17
+Naukhera|210|18
+Naukata|470|19
+Nuktipad|726|20
+Nukarra|442|21
+Naukhanda|246|22
+Naukhera|12|23
+Naukhera|12|24
+Nokulvarigudem|122|25
+Naukata|544|26
+Naukadih|624|27
+Naukatola|624|28
+Nauka Bhaunriya|458|29
+Naukhelwa|110|30
+Nokewara|587|31
+Noukar|65|32
+Nokra|200|33
+Nau ka Pura|135|34
+Naukadih|458|35
+Naukhera|700|36
+Naukhi Khera|92|37
+Naukunka|132|38
+Nukra|220|39
+Nokha|363|40
+Nokha|363|41
+Naukhan|248|42
+Nauka Dih|463|43
+Nauka Dih|359|44
+Nokhepur|38|45
+Nukalumari|679|46
+Nukanpalli|690|47
+Nukrapur|461|48
+Nauka Purwa|248|49
+Naukapura|337|50
+Naukapura|337|51
+Nauka Pura|200|52
+Naukhanian Tal|359|53
+Nokhaipur|465|54
+Nukta|634|55
+Nauka Purwa|231|56
+Nauka Purwa|337|57
+Naukapur|337|50
+Nauka Tola|465|37
+Nauka|465|37
+Nauka|269|58
+Nauka|269|59
+Nau Kot|613|60
+Nuktipur|226|61
+Nukri|47|62
+Nauka|458|63
+Naokunde|240|64
+Naokhu|527|65
+Naukholi|240|64
+Nuakata|68|66
+Nukanpalli|586|67
+Nukanpalli|586|68
+Nukhtapur|325|69
+Nukarayi|734|70
+Noktiguda|168|71
+Nua Kondaguda|168|72
+Nukalavada|753|73
+Nok Parasi|76|74
+Naukatola|332|75
+Naokatola|794
+Nukaletivada|734|76
+Naokatola|305|77
+Naukarha Chhatar|66|78
+Naukuchhiya Tal|124|79
+Nauka|105|80
+Nauka|105|81
+Nauka|105|82
+Nauka|360|83
+Naukipatti|360|84
+Nauka|360|85
+Nauka|269|86
+Naukatola|46|87
+Naukori|450|88
+Nauka|105|89
+Nauka|105|75
+Nauka|105|90
+Nokli|23|91
+Nauka|105|92
+Nauka|95|93
+Nauka|95|94
+Nauka|95|95
+Nauka|95|96
+Naokund|101|97
+Nokhpur|407|98
+Nokhpur|407|99
+Naukadih|110|100
+Naukadih|110|18
+Naukatola|76|4
+Naukagaon|332|75
+Naukatola|305|101
+Naukurwatoli|110|102
+Naua Khap|238|103
+Naua Khap|238|104
+Naukatol|152|105
+Nukapur|475|106
+Naua Khap|218|107
+Nauka Bigha|119|108
+Nao Kothi|318|109
+Naukadih|416|110
+Naukadih|549|111
+Naukadih|549|112
+Naokari Buzurg|587|113
+Naokari|587|113
+Nukakandi|172|114
+Nokya|172|114
+Nukeri|18|115
+Nukiadi|494|116
+Naua Khap|238|117
+Nukanitola|94|118
+Naukatola|66|119
+Nauka Bigha|406|120
+Nukkanahalli|170|121
+Nukavaram|118|122
+Nukinenipalli|736|123
+Nukanapalli|736|124
+Nukalapalem|759|125
+Nukkambadi|430|126
+Neukuppam|431|127
+Nuakhaman|179|128
+Noakhaman|179|128
+Nukhuripada|553|129
+Nuakheta|553|129
+Nuakot|263|130
+Nukhapada|277|131
+Naukadih|549|132
+Naukadih|235|133
+Nokadiha|235|134
+Naukadih|549|135
+Nauakura|549|136
+Naukadih|549|137
+Nokadi|235|138
+Nuakata|68|139
+Nuakata|68|140
+Nuakolingopodoro|241|141
+Noklak|749|142
+Noksen|25|143

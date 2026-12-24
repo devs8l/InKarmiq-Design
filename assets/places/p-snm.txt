@@ -1,0 +1,110 @@
+|Kishni|Balimi|Kothi|Dalmau|Colonelganj|Kahara|Jaithari|Yellapura|Khariar|Sirsi|Sagar|Banaharapali|Sadar|Ambadala|Kashipur|Tikiri|Bishamakatak|Gunupur|Kotagarh|Makhdumpur|Tirthalli|Madhubani|Nanjangud|Karwara|Siddhapura|Hosur|Shoolagiri|Denkanikottai|Marripudi|Coimbatore North|Kangeyam|Srivilliputhur|Tiruvengadam|Vembakottai|Veerakeralamputhur|Sankarankoil|Radhapuram|Ottapidaram|Palani|Andipatti|Thirumayam|Thiruppathur|Alangudi|Virudhunagar|Vilathikulam|Devakottai|Kadaladi|Tiruchendur|Sivagiri|Manachanallur|Barkot|Kendujhar Sadar|Nayagarh Sadar|Mahulpalli
+San Miguel de Tucuman|AR||6
+Sanming|CN||6
+Sanmenxia|CN||6
+San Miguelito|PA||6
+San Miguel|AR||5
+San Miguel del Padron|CU||5
+San Martin Texmelucan de Labastida|MX||5
+San Miguel de Allende|MX||5
+San Martin|PE||5
+San Mateo|PH||5
+San Miguel|SV||5
+San Mateo|US||5
+San Miguel del Monte|AR||4
+San Martin de los Andes|AR||4
+San Martin|AR||4
+Sena Madureira|BR||4
+Sanmiao|CN||4
+San Martin|CO||4
+San Marcos|CO||4
+San Martin|CO||4
+San Miguel|CR||4
+San Marcos|GT||4
+San Miniato Basso|IT||4
+Sanmu|JP||4
+San Miguel Topilejo|MX||4
+San Miguel Zinacantepec|MX||4
+San Miguel Coatlinchan|MX||4
+San Miguel Ajusco|MX||4
+San Mateo Atenco|MX||4
+San Martin Cuautlalpan|MX||4
+San Mateo Otzacatipan|MX||4
+San Miguel el Alto|MX||4
+San Martin Azcatepec|MX||4
+San Marcos|NI||4
+San Miguel|PE||4
+San Miguel|PH||4
+San Martin|SV||4
+San Marcos|SV||4
+San Marcos|US||4
+San Marcos|US||4
+San Mateo|VE||4
+San Miguel De Abona|ES||3
+San Martin de la Vega|ES||3
+San Miniato|IT||3
+San Mauro Torinese|IT||3
+San Mateo Huitzilzingo|MX||3
+San Martin de Pangoa|PE||3
+San Miguel|PH||3
+San Mateo|PH||3
+San Mariano|PH||3
+San Marcelino|PH||3
+Sanmanpur|146|1
+Sanamunda|263|2
+Sanama|65|3
+Sanhemau|92|4
+Sannam Singh|233|5
+Snamdalein|581|6
+Sanmaraha|582|7
+Sannamane|18|8
+San Mahesar|525|9
+Sannamane|18|10
+Sannamane|58|11
+Senhamal|401|12
+Sana Murju|190|13
+Sana Majurkuppa|404|14
+Sana Maturu|404|15
+Sana Matikana|404|16
+Sana Mudi|404|16
+Sana Mundapai|404|17
+Sana Mulaga|404|18
+Sana Maramang|402|19
+Sanmha|406|20
+Sannmane|58|21
+Sanamane|58|21
+Sanmani|152|22
+Sannamalapura|127|23
+San Mudgeri|18|24
+Sanmane|18|25
+Sanamavu|487|26
+Sanamavu|487|27
+Sanamalla|487|28
+Sannamuru|98|29
+Sennamanayakkanpalaiyam|279|30
+Shanmugampalaiyam|629|31
+Shanmukhasundarapuram|436|32
+Shanmusapuram|721|33
+Shanmukhasundrapuram|436|34
+Shanmukhapuram|721|35
+Shanmukhanallur|721|36
+Sennamelukarakudi|469|37
+Shanmukhapuram|378|38
+Shanmukhavalasu|488|39
+Shanmukhasundarapuram|435|40
+Shanmukhanadapuri|96|41
+Shanmukhanadapuram|434|42
+Shanmukhanadapuram|96|43
+Shanmukhapuram|436|44
+Shanmukhapuram|378|45
+Shanmukhanathapatnam|434|46
+Shanmukhapuram|83|47
+Shanmukhanathapuram|434|46
+Shanmukhapuram|378|48
+Shanmukhapuram|772
+Shanmuganadapuram|721|49
+Shanamangalam|27|50
+San Manpur|599|51
+Sana Amni|179|52
+Sanhamra|555|53
+San Mundaloi|68|54

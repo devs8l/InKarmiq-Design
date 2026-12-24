@@ -1,0 +1,172 @@
+|Tiruchengode|Namakkal|Chinnamandem|Moinabad|Tiruvottiyur|Afzalpur|Jevargi|Panagar|Addakal|Peddamandadi|Devaruppula|Kesamudram|Neredugommu|Telkapally|Kamareddy|Korutla|Gangadhara|Bhopalpattnam|Saharanpur|Gangavaram|Sonkatch|Cherla|Kamavarapukota|Nathavaram|Akividu|Bhimavaram|Kalluru|Butchayyapeta|Rayagada|Munchingi Puttu|Pamidimukkala|Movva|Kotiya|Gantyada|Bandhugaon|Merakamudidam|Jiyyammavalasa|Palakonda|Kasinagar|Seethampeta|Laveru|Pendurthi|Kothavalasa|Nagaram|Ponneri|Hirekerur|Roddam|Singanamala|Chennekothapalle|Putlur|Shivamogga|Chik Ballapur|Kundurpi|Gonegandla|Kallur|Dhone|Denkanikottai|Kanakapura|Peddamudium|Chennur|Khajipet|Kadapa|Rayachoti|Srinivaspur|Punganur|Dornala|Shoolagiri|Krishnagiri|Karimangalam|Bargur|Tirupathur|Natrampalli|Gudiyatham|K V Kuppam|Chakrayapet|Galiveedu|Konakanamitla|Tripuranthakam|Maddipadu|Hanumanthuni Padu|Kandukur|Obulavaripalle|Penumuru|Chittoor|Gangadhara Nellore|Palasamudram|R K Pet|Pallipattu|Arakonam|Tada|Tiruttani|Walajabad|Chengalpattu|Chittur|Sulur|Gobichettipalayam|Avanashi|Anthiyur|Bhavani|Perundurai|Kangeyam|Edappadi|Paramathi Velur|Tiruppursouth|Dharapuram|Palani|Ulundurpettai|Pattukkottai|Nagapattinam|Nanguneri|Eral|Karur|Natham|Madurai East|Kadavur|Manapparai|Marungapuri|Oddanchatram|Melur|Budalur|Kulathur|Iluppur|Karaikkudi|Madurai North|Kariapatti|Vilathikulam|Kamuthi|Devakottai|Kalaiyarkoil|Tiruvadanai|Sankarapuram|Aravakurichi|Kallakkurichi|Vedasandur|Sendurai|Tharangambadi|Yercaud|Pappireddipatti|Vazhapadi|Pethanaickanpalayam|Pavagada|Uravakonda|Gangavalli|Veppanthattai|Lakshmipur
+Chinnamanur|435||4
+Chinnamanali|355|1|3
+Chinnamudalippatti|355|2|3
+Chinnamandem|736|3
+Chinna Manglaram|376|4
+Chinmaya Nagar|428|5
+Chinamgeri|229|6
+Chinmalli|229|7
+Chhinamani|210|8
+Chinna Mungalched|150|9
+Chinna Mandandi|692|10
+Chinna Madur|688|11
+Chinna Mupparam|684|12
+Chinna Mungal|122|13
+Chinna Mudnur|681|14
+Chinna Mallareddi|685|15
+Chinna Medpalli|690|16
+Chinna Malkapuram|182|17
+Chinna Mathur|586|18
+Chain Mazra|72|19
+Chinna Munakanagadda|734|20
+Chhain Mena|268|21
+Chinnamidisileru|689|22
+Chinnammaraopalem|741|23
+Chinna Mallavaram|735|24
+Chinna Mallipadu|7|25
+Chinna Amiram|7|26
+Chinna Mallela|178|27
+Chinna Madina|735|28
+Chinna Mallam|735|28
+Chinna Mandhara|404|29
+Chinna Mukkiputtu|734|30
+Chinna Meraka|734|30
+Chinna Mutrasipalem|164|31
+Chinna Muttevi|164|32
+Chinna Manjeri|168|33
+Chinna Madhupada|377|34
+Chinna Matturu|168|35
+Chinna Mantripeta|377|36
+Chinna Merangi|753|37
+Chinna Mangalapuram|753|38
+Chinna Madi|526|39
+Chinna Malle|753|40
+Chinna Murapaka|40|41
+Chinna Mushidivada|11|42
+Chinna Mannepalem|377|43
+Chinna Matlapudi|738|44
+Chinnamangadu|118
+Chinnamanopuram|422|45
+Chinna Mattapalle|178
+Chin Mulgund|475|46
+Chinnamanuturu|758|47
+Chinnamatlagondi|341|48
+Chinnamogalayyapalle|758|49
+Chinnamallepalle|341|50
+Chinnamane|58|51
+Chinna Marappanahalli|491|52
+Chinnama Nagenhalli|341|53
+Chinna Maravadi|162|54
+Chinnammakottala|162|55
+Chinna Malkapuram|748|56
+Chinamen Agraharam|487|57
+Chinna Matagondapalli|487|57
+Chinnamaldoddi|495|58
+Chinnamudiyam|278|59
+Chinnamachupalle|278|60
+Chinnamukkapalle|278|61
+Chinnamusalipalle|278|62
+Chinnamakkapalle|736|63
+Chinnamandyalapalli|170|64
+Chinnamittapalle|281|65
+Chinnamanayanipalle|281|20
+Chinnamantralamma|98|66
+Chinnamadagalupalli|487|67
+Chinnamanavarnapalli|487|68
+Chinnamelupalli|487|68
+Chinnamodalipatti|265|69
+Chinnamottupatti|265|69
+Chinnamattarapalli|487|70
+Chinnamankuppam|722|71
+Chinnamurukkampatti|265|69
+Chinnamukanur|722|71
+Chinnamandalavadi|722|71
+Chinnamottur|722|72
+Chinnamukkunram|429|73
+Chinnamettur|429|74
+Chinnamarayyagaripalle|278|75
+Chinnamulapalle|736|76
+Chinnamanagundam|98|77
+Chinnamarrivemula|98|78
+Chinnamallavaram|98|79
+Chinnamuppallapadu|98|80
+Chinnamopadu|118|81
+Chinnamukkapalli|736|82
+Chinnamareddikhandrika|281|83
+Chinnamagudipalli|281|84
+Chinnamudduluru|281|85
+Chinnaamidala|281|86
+Chinnamadderi|422|87
+Chinnamudipalli|422|88
+Chinnamottur|720|89
+Chinnamambatti|759|90
+Chinnamandali|422|91
+Chinnamadarpakkam|431|92
+Chinnamelamayyur|718|93
+Chinnamulattara|357|94
+Chinnamoparipalaiyam|279|95
+Chinna Modachchur|489|96
+Chinnamungilpalaiyam|629|97
+Chinna Mattur|489|98
+Chinna Muliyanur|489|98
+Chinnamulapalaiyam|489|99
+Chinnamallampalaiyam|489|100
+Chinnamadattuppalaiyam|489|100
+Chinna Muttur|629|101
+Chinnamanali|70|102
+Chinnamalaippalaiyam|355|1
+Chinna Marudur|355|103
+Chinnamanayakkanpalaiyam|279|95
+Chinna Mudiyanerichchal|629|104
+Chinna Molarappatti|629|105
+Chinnamottanuttu|488|106
+Chinnamarudur|719|107
+Chinna Manavarai|31|108
+Chinnamangalam|380|109
+Chinna Mulaikkaraippatti|469|110
+Chinnamadankudiyiruppu|378|111
+Chinna Mukkanankurichchi|490|112
+Chinnamalnayakkanpatti|488|113
+Chinna Malaiyur|488|113
+Chinna Mulaiyur|488|113
+Chinna Mangulam|151|114
+Chinnamanayakkanpatti|490|115
+Chinna Manappatti|27|116
+Chinna Maniyankurichchi|27|117
+Chinnamanayakkanpatti|629|101
+Chinna Mulaiyampundi|629|105
+Chinnammankovilpalaiyam|629|101
+Chinna Mandavadi|488|118
+Chinnamadaiyanippatti|151|119
+Chinna Muttandippatti|31|120
+Chinna Mulippatti|96|121
+Chinnamanayakkanpatti|96|122
+Chinnamattur|434|123
+Chinna Mangalakkudi|151|124
+Chinna Manaikkanur|436|125
+Chinnamanayakkanpatti|378|126
+Chinna Manalkulam|83|127
+Chinnamangalam|434|128
+Chinnamarudankudi|434|129
+Chinna Mugiltagam|83|130
+Chinnamaniyandal|719|131
+Chinna Muttampalaiyam|490|132
+Chinna Madiyagudalur|490|132
+Chinnamanayakkanur|490|132
+Chinna Marudur|629|105
+Chinnamambattu|719|133
+Chinnamanayakkanpatti|488|134
+Chinnamelkudikkadu|486|135
+Chinna Muttampatti|488|134
+Chinnamedupattanateru|723|136
+Chinnamanayakkanpatti|355|103
+Chinna Madur|70|137
+Chinna Manjavadi|265|138
+Chinna Manayakkanpalaiyam|70|139
+Chinnamankod|70|140
+Chinnammanahalli|24|141
+Chinnamushturu|341|142
+Chinna Mangalam|70|143
+Chinnamuttulu|379|144
+Chinmaria|549|145

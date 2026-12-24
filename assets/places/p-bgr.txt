@@ -1,0 +1,414 @@
+|Baghmara Cum Katras|Jhunjhunun|Sanganer|Sonhat|Tyonda|Bagribari Pt|Amargarh|Peeplu|Sojat|Pithampur|Lalbahadur Nagar|Baharagora|Jalor|Ramanujganj|Muzaffarnagar|Kekri|Tahrauli|Khajni|Ramgarh|Dewal|Bhim|Sonipat|Sunni|Dhami|Pauri|Babain ST|Kalan|Kulpahar|Baldeogarh|Buxwaha|Donka|Dharampuri|Manteswar|Kalimpong I|Safidon|Chachyot|Taranagar|Nihri|Bagshad|Chhatri|Ani|Kotgarh|Karsog|Jalog|Shimla Rural|Theog|Deha|Chaupal|Kotkhai|Pachhad|Rajgarh|Nohra|Pajhota|Nahan|Renuka|Dadahu|Kishangarh Bas|Kamrau|Haripurdhar|Chaksu|Lalsot|Khandar|Gogunda|Delhi Cantonment|Loni|Raipur|Bhindar|Dehradun|Chamoli|Rampur|Bisauli|Khanpur|Bakani|Hapur|Dirba|Fatehgarh Sahib|Khair|Mat|Khurja|Nagri|Rajnandgaon|Durg|Rehli|Bahoriband|Shahpura|Karhal|Nagpur Urban|Seoni Nagar|Kurai|Kailaras|Pohri|Shahabad|Sawayajpur|Bamori|Maksoodangarh|Sironj|Hathras|Fatehabad|Akbarpur|Mauranipur|Charkhari|Shahgarh|Vidisha Nagar|Raisen|Kerakat|Bah|Bhind|Chakia|Sohagpur|Karera|Pichhore|Sakaldiha|Handiya|Rajnagar|Nuaon|Khalwa|Dudhi|Lakhandur|Mohammad Ganj|Kandukur|Bina|Semaria|Bankhedi|Rampur Naikin|Churhat|Bikaner|Nagod|Badlapur|Gotegaon|Pawai|Raipura|Raghurajnagar Nagareey|Unchahara|Mariahu|Mirzapur|Rajatalab|Chunar|Dhanora|Handia|Lalganj|Jaunpur|Nagina|Bijnor|Dhampur|Mahmudabad|Nanpara|Bahraich|Kaiserganj|Colonelganj|Bhinga|Gonda|Chandpur|Dhanaura|Amroha|Bakshi Ka Talab|Narwal|Hasanpur|Sambhal|Naugawan Sadat|Moradabad|Bilari|Bilsi|Thailisain|Utraula|Domariyaganj|Basti|Shahganj|Mehnagar|Maharajganj|Kunda|Khalilabad|Sagri|Gorakhpur|Bansgaon|Hata|Chauri Chaura|Panchari|Ramban|Moungri|Kundam|Doda|Dindori|Nagseni|Samba|Teonthar|Kathua|Allahabad|Karchhana|Jobat|Pathankot|Fatehpur|Vadgam|Amritsar II|Charama|Bichhiya|Tarn Taran|Khatauli|Kirnapur|Goregaon|Mukerian|Gurdaspur|Bhulath|Marwahi|Pendra Road Gorella|Kasdol|Pithora|Churah|Chamba|Bhattiyat|Kuwaria|Jawali|Nagrota Surian|Pushparajgarh|Bajag|Bodla|Pandariya|Lormi|Baijnath|Jogindarnagar|Khundian|Panjehra|Naina Devi|Makridi|Bilaspur Sadar|Bhinay|Bindranavagarh Gariyaband|Agar|Tarana|Dabhra|Chaubatta Khal|Rikhanikhal|Garhmukteshwar|Siana|Thakurdwara|Bheden|Brajarajnagar|Ulunda|Mahasi|Ramsanehighat|Siwan|Doraguda|Chitrangi|Ashta|Biaora|Dewas|Kapkot|Ramnagar|Pali|Tarari|Chaukhutiya|Amet|Deogarh|Nainital|Karpi|Alirajpur|Kafligair|Lamgada|Garud|Sahara|Dhaulchhina|Bhanoli|Tamkuhi Raj|Ganai Gangoli|Lasadiya|Pati|Aonla|Meerganj|Sugauli|Turkaulia|Siswan|Imamganj|Ghatampur|Madakasira|Sringeri|Holalkere|Bhagwanpur|Chauparan|Warisaliganj|Domchanch|Kiratpur|Baheri|Naokothi|Bakhri|Satar Kataiya|Simri Bakhtiarpur|Somvarpet|Alamnagar|Kharik|Khaira|Misrikh|Siddhapura|Puraini|Katihar|Kadwa|Balrampur|Barsoi|Pakuria|Noorsarai|Champawat|Bilgram|Mohanpur|Karimangalam|Vaniyambadi|Ardhaveedu|Manihari|Khunti|Dulmi|Gola|Erki Tamar II|Simaria|Kisko|Sisai|Bolba|Bano|Kharsawan|Itamati|Suriya|Deori|Chakai|Devipur|Bengabad|Biramaharajpur|Rairakhol|Baudh Sadar|Bagra Circle
+Bagram|AF||5
+Bagerhat|BD||5
+Bagru|208||4
+Bagre|BR||4
+Bagheria|IT||4
+Bagra|267|1|3
+Bagar|196|2|3
+Bagrana|208|3|3
+Bagribari Pt|389||3|T
+Bagra Circle|5||3|T
+Bagroudih|453|4
+Bagrod|12|5
+Bagribari|389|6
+Bagrian|745|7
+Bagri|26|8
+Bagrinagar|109|9
+Bagri|266|10
+Bagrakasa|84|11
+Bagrachura|445|12
+Bagra|204|13
+Bagra|651|14
+Baghra|129|15|||बघरा
+Baghera|351|16
+Baghera|197|17
+Baghar|231|18
+Bagar Meo|345|19
+Bagargad|287|20
+Bagar|443|21
+Bagru|43|22
+Bagr|53|23
+Baghar|53|24
+Bhagru|240|25
+Bagrat|161|26
+Bagran|161|26
+Baghar|60|27
+Bagarkhet|60|27
+Bagrauni|564|28
+Bagar|29|29
+Bagaraudha|286|30
+Bagarigaon|648|31
+Bagripura|266|32
+Bhagra|323|33
+Bagrakote|703|34
+Bagru Khurd|195|35
+Bagru Kalan|195|35
+Baghar|143|36
+Begaram ki Dhani|280|37
+Bagri|143|38
+Bagra|143|39
+Bagrahn|143|40
+Bhager|163|41
+Bagra|53|42
+Bagra|143|43
+Bagri|53|44
+Bagra|53|45
+Bagher|53|46
+Bagri|53|47
+Bagru|53|48
+Bagra|53|49
+Bagrada|51|50
+Baghar|51|50
+Baghera|51|51
+Bagar|51|51
+Bagar|51|50
+Begra|51|52
+Bagar|51|53
+Bhagrat|51|54
+Baghara|51|54
+Bagar|51|52
+Bagrath|51|55
+Bagar|51|56
+Bagrat|51|56
+Bagheri Kalan|345|57
+Bagheri Khurd|345|57
+Bagri|51|58
+Bagri|51|59
+Bagar Rajput|345|19
+Bagariyan|208|60
+Bagri|439|61
+Bagarda Khurd|64|62
+Bagarda Kalan|64|62
+Bagrunda|23|63
+Bagrola|514|64
+Bagranpur|237|65
+Bagri|109|66
+Bagar|23|67
+Bagralgaon|569|68
+Bagra Dhoran|569|68
+Bagarghat|287|69
+Bagarkha|82|70
+Bagraua|82|70
+Bagren|295|71
+Bagher|198|72
+Bagera|198|73
+Bagarpur|701|74
+Baghrol|67|75
+Bagarian|477|76
+Baghragarhi|349|77
+Bagharra|139|78
+Bagrai|294|79
+Bagrumnala|393|80
+Baghera|84|81
+Baghera|257|82
+Bagron|73|83
+Baghraj|543|84
+Bagrai|210|85
+Baghera Sahibrampur|146|86
+Bagarganj|481|87
+Baghraj|62|88
+Bagrampat|62|89
+Bagrampattola|62|89
+Baghrauli|131|90
+Bagher|57|91
+Begrajpur|220|92
+Bhaghar|220|93
+Bagheri|228|94
+Bagraj|228|95
+Bagroda|12|96
+Baghrala|602|97
+Bageria|353|98
+Begarmpur|353|98
+Bhagra Purwa|464|99
+Bagroni|197|17
+Bagroni|197|100
+Bagara|197|100
+Bhagari|564|28
+Bagraun|564|101
+Bagrohi|73|102
+Bagri|12|103
+Bagroda|88|104
+Bagheri|88|104
+Bagerwa|200|105
+Baghraina|353|106
+Bhagrajpura|353|106
+Bagheri ka Pura|307|107
+Bhagra|566|108
+Bagra Tawa|216|109
+Bagroda|57|110
+Baghera|57|110
+Baghrbara|57|111
+Baghri|566|112
+Bagrul|535|113
+Bagrauniyapurwa|286|114
+Bagarhi|544|115
+Bagra|253|116
+Bagharwa|624|117
+Bagharu|624|117
+Bhagri|313|118
+Bhagra|110|119
+Bagroda|12|5
+Begarkancha|376|120
+Bagharupa|73|121
+Bagrodha|73|102
+Bhagara|78|122
+Bagheri|216|123
+Baghar|55|124
+Baghera|55|125
+Bagarwali Po|300|126
+Bagri|65|127
+Baghari Kalan|200|128
+Baghari Khurd|200|128
+Bagherkhera|120|129
+Bagarantola|107|130
+Bagror|107|131
+Bagharketotoh Kurianke|65|132
+Baghar|65|132
+Bagharketolah|65|132
+Bagari|65|133
+Bagheri|200|134
+Baghera Kalan|135|135
+Baghra Tiwari|135|135
+Baghera Khurd|135|135
+Bagher|13|136
+Bagheri|135|137
+Baghera|135|137
+Begarwani Buzurg|62|138
+Begarwani Khurd|62|138
+Bagheri|348|139
+Bagherwa|337|140
+Bhagri|200|141
+Baghera|200|105
+Bagriwala|301|142
+Baghri|301|143
+Begrajpur Gadol|301|144
+Bagra Bihari|47|145
+Bhagarwa|336|146
+Bhagarwa|336|147
+Bhagharia|336|147
+Bhagarwa|336|148
+Bhagharia Bhagwanpur|233|149
+Bhagra|358|150
+Bagraiyan|358|150
+Bhaghar Baland|233|151
+Bagraha|233|151
+Bagarpur|301|152
+Bagarpur Muafi|562|153
+Bagarpur Aima|562|154
+Baghargaon|154|155
+Baghara|186|156
+Bhagaria|233|149
+Bagarpur|562|157
+Bagarpur Chhoiya|562|157
+Bagarpur|702|158
+Bagarpur Kalan|562|159
+Bagarpur|132|160
+Bagrua|132|161
+Bhagar Kaili|358|150
+Bhagarput|295|71
+Bagarpur|295|162
+Bhagarwa|233|151
+Bagaria|233|151
+Bagrupakha|240|163
+Bhagar Purwa|463|164
+Bhagrawa|463|164
+Bagarhu|463|164
+Baghari|359|165
+Bhagre Chaukia|779
+Bagharia|773
+Bhagrawan|337|140
+Baghraunda|319|166
+Bagharwara|200|167
+Baghari|319|166
+Baghra Doyam|337|168
+Baghra Auwal|337|168
+Bhagra|465|169
+Baghrai|97|170
+Bhagrtan|634|171
+Bhagra|337|172
+Bhagra|231|173
+Baghrain|231|174
+Bhagra Jot|231|173
+Bhagra Gajpur|231|174
+Bagra Dewar|360|175
+Baghar|231|176
+Bagra|22|177
+Baghar|613|178
+Bhagarwar|22|179
+Bagar|613|178
+Baghhraji|210|180
+Bhagrela|581|181
+Bagharra Tola|400|182
+Bagharra|400|182
+Bagara|585|183
+Bagar|597|184
+Bagheri|78|185
+Bagar|180|186
+Baghara|348|187
+Baghera|348|188
+Bhagartali|348|188
+Begra|580|189
+Bagar|523|190
+Bagroli|188|191
+Bhagrodia|331|192
+Bagrian|342|193
+Bagrumpara|394|194
+Bagrauri|142|195
+Bagrian|524|196
+Begharazpur|129|197
+Bagarmara|335|198
+Bagarbandh|365|199
+Bagroi|215|200
+Bhagran|215|200
+Bagarian|226|201
+Bagrian|185|202
+Bagharra|742|203
+Bagra|742|204
+Bagar|652|205
+Bagarpali|417|206
+Bagardarha|417|206
+Bagratu|288|207
+Bagro|288|208
+Bhagrotra|288|209
+Bagrola|443|210
+Bagrur|188|211
+Bagriala|188|212
+Bagharhi|582|213
+Bhagreli|400|214
+Bagharra|412|215
+Bagharra|412|216
+Bagharratola|412|216
+Bagharra|657|217
+Bagrin|188|218
+Bagra Bunhla|143|219
+Bagra Uparla|143|219
+Bagerh|143|219
+Bagrela|188|220
+Bagheri|45|221
+Bagheri|298|222
+Bagriana|143|223
+Bagru|143|219
+Bagra|143|38
+Baggar|298|224
+Bhagrana|477|76
+Bagrai|351|225
+Bagharni|45
+Bagrota|208|3
+Begarpala|656|226
+Baghar|53|48
+Bagrikhera|669|227
+Bagera|21|228
+Bagrel|754|229
+Bagar Malla|240|25
+Bagrigad|240|230
+Bagara|240|230
+Bagara|240|231
+Bagarpur|701|232
+Bagrasi|294|233
+Bagarpur Atian|132|234
+Bagartipali|534|235
+Bagharachaka|401|236
+Bagharmunda|635|237
+Bagar|336|238
+Bhagar Purwa|47|145
+Bhagera|325|239
+Baghra|46|240
+Bagarijolla|404|241
+Baghari|622|242
+Bagrakasatola|84|11
+Bagrawada|63|243
+Bagriakheri|86|244
+Bhagarh|268|245
+Baghar|450|246
+Bhageratpur|124|247
+Bagria|109|248
+Bagar|305|249
+Bagri|346|250
+Bagar|443|251
+Bagri|443|252
+Bagargaon|124|253
+Bagar|124|253
+Baghra|639|254
+Begri|580|255
+Begar|450|256
+Bagar|346|257
+Bagriyan|450|258
+Bhagartola|450|258
+Bagri|450|258
+Bagar Chhota|308|66
+Bagar|308|66
+Baghera|308|259
+Bagariyakhera|308|66
+Bagar|346|260
+Baghar|346|257
+Bagar|346|261
+Baghra|360|262
+Bhagartola|346|261
+Bagar|100|263
+Bageri|23|264
+Bagera|451|265
+Bagarpur|322|266
+Bagarpur|295|71
+Bagrau|322|267
+Bagra|95|268
+Baghar|95|269
+Bhagar|46|270
+Bager|63|243
+Baghar|238|271
+Begari Mahuwa|589|170
+Bagariya|186|272
+Begarlapalle|758|273
+Begar|284|274
+Begarahatti|283|275
+Baghras|318|276
+Bhaghar|218|277
+Begrajpur|119|278
+Bagro|594|279
+Bagridih|594|279
+Baghras|273|280
+Baghra|273|281
+Bagar|318|282
+Baghras|318|283
+Baghrauli|71|284
+Bagrauli|71|285
+Bageri|172|286
+Baghra|372|287
+Bagri|314|288
+Bhagrar|549|289
+Bhagra Khalsa|47|290
+Begar|18|291
+Baghra|372|292
+Baghar|411|293
+Bagar|411|294
+Baghar|411|295
+Baghar|411|296
+Bagariapara|457|297
+Baghar|123|298
+Bageri|451|299
+Baghrai|220|300
+Baghra|69|301
+Begarahalli|265|302
+Begaripeta|722|303
+Bagereddipalle|98|304
+Baghar|411|305
+Bagru|618|306
+Bagrai|632|307
+Baghrajratoli|632|308
+Bagre|618|309
+Bagra|589|310
+Bagru|399|311
+Baghraitoli|447|312
+Baghraitoli|395|313
+Bagharpata|395|314
+Baghraidih|455|315
+Baghra|555|316
+Bagro|235|317
+Baghraidih|235|318
+Baghraiya|549|319
+Baghradih|557|320
+Baghra|235|321
+Baghartaila|635|322
+Bagharpali|68|323
+Bagharpali|556|324
+Bagra|5|325

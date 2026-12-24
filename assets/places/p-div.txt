@@ -1,0 +1,220 @@
+|Alwar|Umling|Jharbandha|Rohat|Raisen|Pandhana|Zamania|Thane|Gogaon|Karai Parsurai|Ladnu|Ichhawar|Shrivardhan|Handwara|Singhpora|Lolab|Panipat|Amloh|Kalka|Chhibramau|Sanganer|Haveli|Goharganj|Anklesvar|Beri|Malout|Lachhmangarh|Deoband|Jamai|Multai|Mohkhed|Katol|Narkhed|Digod|Kherwara|Tapa|Kulan ST|Atru|Samrala|Nabha|Balachaur|Pehowa|Mat|Kanker|Fatehabad|Hinganghat|Shikohabad|Patiyali|Seoni|Ramtek|Wardhannapet|Sikandra|Sakaldiha|Chand|Ghazipur|Athner|Betul|Kudra|Tiosa|Moth|Lakhani|Chandla|Fatehpur|Moinabad|Bhogaon|Raniganj|Patti|Ghansaur|Dhanora|Lalganj|Ghorawal|Mariahu|Purwa|Nagina|Laharpur|Bahraich|Nawabganj|Sirauli Gauspur|Haidergarh|Rae Bareli|Tiloi|Sultanpur|Khaga|Payagpur|Chandausi|Rudauli|Manjhanpur|Mankapur|Gairsain|Tral|Kunda|Rudrapur|Barhaj|Bhagwah|Kishtwar|Murwara Or Katni|Sihora|Kundam|Bhaderwah|Mohalla|Pargwal|Karchhana|Bichhiya|Sultanpur Lodhi|Lalbahadur Nagar|Batala|Badnawar|Dongargaon|Jalandhar I|Chamba|Chhuriya|Pandariya|Nagrota Bagwan|Nuapada|Saraipali|Chaubatta Khal|Raigarh|Baramkela|Mahasi|Peddapuram|Narayanpatana|Amadalavalasa|Korisapadu|Kadana|Dhari|Pansemal|Sindkhede|Dumraon|Basopatti|Kalghatgi|Sorab|Hirekerur|Shivamogga|Tumakuru|Gauribidanur|Doddaballapura|Devanahalli|Bangalore (East)|Hosakote|Mohanpur|Akbarpur|Amarapuram|Hunsur|Hassan|Shivaji Nagar|Heggadadevanakote|Nagamangala|Pandavpura|Mysuru|Mandya|Koppal|Kumta|Honavar|Deo|Sherghati|Sursand|Korha|Raghopur|Karandighi|Niwali|Ben|Champawat|Bilgram|Sidlaghatta|Kunigal|Channapatna|Malavalli|Tirumakudalu Narasipura|Kanakapura|Malur|Gudur|Kollam|Erode|Thiruthuraipoondi|Kersai|Pakar Tanr|Nanguneri|Srivaikuntam|Kadayampatti|Erki Tamar II|Tisri|Ramsanehighat
+Divinopolis|BR||5
+Divo|CI||5
+Divichibazar|AZ||4
+Divino|BR||4
+Diawala|CI||4
+Diwek|ID||4
+Divandarreh|IR||4
+Divnogorsk|RU||4
+Diwakari|345|1|3
+Divnoye|RU||3
+Diwon|448|2
+Diwanpali|534|3
+Diwandi|109|4
+Diwanganj|88|5
+Diwal|253|6
+Diwaitha|236|7
+Dive|32|8
+Dival|529|9
+Diva|32|8
+Diawan|123|10
+Dhyawa|125|11
+Diwariya|63|12
+Diveagar|369|13
+Divispur|641|14
+Diwar|324|15
+Diwar|641|16
+Diwana|616|17
+Diwa Gandhwan|477|18
+Diwanwala|516|19
+Diwali|471|20
+Dhaiwas|208|21
+Divada|484|22
+Diwattiya|88|23
+Diva|311|24
+Diwanmuda|767
+Diwana|606|25
+Diwan Khera|478|26
+Diwali|345|27
+Diwalheri|72|28
+Diwadhana|285|29
+Diwatiya|315|30
+Diwarighondidhana|285|31
+Dhiwarwari|481|32
+Dhiwarwari|481|33
+Diwania|167|34
+Daiawara|23|35
+Diwaha|519|36
+Diwana|572|37
+Diwali|442|38
+Diwala|153|39
+Diwangarh|104|40
+Diwali|522|41
+Diwana|161|42
+Diwana Khurd|139|43
+Diwana Kalan|139|43
+Diwanpara|394|44
+Dhiwarpur|353|45
+Dhivari Pipri|9|46
+Diwaichi|470|47
+Diwannagar|612|48
+Diwaratola|62|49
+Divathi|62|49
+Diwara|481|50
+Divitipalli|10|51
+Diwanpur|464|52
+Diwan Khera|779
+Diwaitpur|566|53
+Diwakarpur|566|53
+Diwane|544|54
+Diwanpatti|236|55
+Dhayawani|315|56
+Divancharsi|315|57
+Diwas Dihra|544|58
+Divankhed|479|59
+Diviapura|197|60
+Dhiwarkhera|313|61
+Diwali Purwa|286|62
+Diwanipur|245|63
+Diwanguda|376|64
+Diwalpur|146|65
+Diwan Khora|286|62
+Diwanmau|97|66
+Diwanganj|97|67
+Diyawan|97|67
+Diwara|62|68
+Diwari|62|68
+Diwara|62|69
+Diwanpura|135|70
+Diwan|624|71
+Diawan|200|72
+Diwan Khera|92|70
+Diwan Khera|20|73
+Diwan Bakhsh Khera|20|73
+Dhiwaheri|301|74
+Diwan Purwa|47|75
+Diwan Purwa|336|76
+Diwanpur|325|77
+Diwan Purwa|325|78
+Diwan Khera|325|79
+Diwangnaj|325|79
+Dhiwa Purwa|92|80
+Diwapur|700|81
+Diwan Tara|38|82
+Diwwapur|245|83
+Diwara|245|83
+Diwan Purwa|336|84
+Dhiwarwali ki Mandaiyan|702|85
+Diwait|248|86
+Diwana|558|87
+Diwan Takia|233|88
+Divataunk|287|89
+Diwar|610|90
+Diwan ka Purwa|97|91
+Diwanpokhra|269|92
+Diwasia|269|93
+Diwalkund|581|94
+Daiwutur|585|95
+Divri Hatai|543|96
+Divri|210|97
+Divri|210|98
+Divason|581|99
+Diwal|581|100
+Diwara|202|101
+Diwan ka Pura|348|102
+Diwara|142|103
+Daiwala|185|104
+Diwantola|84|105
+Diwaniwal|226|106
+Diwasia|266|107
+Diwan Jhitia|84|108
+Diwan Bhedi|84|108
+Diwali|193|109
+Diwan Khaha|288|110
+Diwantola|84|111
+Diwantola|412|112
+Diwanpatpar|412|112
+Diwan Bagh|188|113
+Diwannagar|325|63
+Diwari|783
+Diwanmura|525|114
+Diwanpali|417|115
+Diwanguri|417|115
+Diwanpunga|240|116
+Diwanmunda|90|117
+Diwanpali|755|118
+Diwan|336|119
+Diwan Purwa|336|119
+Diwali|248|86
+Divila|756|120
+Divada|168|121
+Divanjipeta|40|122
+Daivalaravuru|738|123
+Divda|662|124
+Diwari|124|125
+Divdiya|532|126
+Divi|262|127
+Diwanganj|407|128
+Diwatola|152|129
+Dyavankond|264|130
+Dyavanahalli|58|131
+Divigihalli|475|132
+Dyavankere|58|133
+Dyavanpalya|24|134
+Dyavasandra|491|135
+Dyavasandra|329|136
+Dyavarahalli|491|135
+Dyavarhalli|329|137
+Dyavasandra|328|138
+Dyavasandra|329|139
+Diwan|238|140
+Daiwa|119|141
+Dyavagondanahalli|758|142
+Dyavarahalli|127|143
+Dyavalapura|219|144
+Diwanpur|69|145
+Dyavalapura|127|146
+Dyavasandra|140|147
+Dyavegaudana Koppal|140|148
+Dyavayyanahundi|127|149
+Dyavalapura|127|149
+Dyavarayapatna|140|150
+Dyavalapura|415|151
+Divgi|18|152
+Divalli|18|152
+Divarkeri|18|153
+Diwanbigha|338|154
+Diwanpur|238|155
+Diwari|48|156
+Diwanganj|373|66
+Diwandih|411|157
+Diwantok|15|158
+Diwan Jagir|504|159
+Divani|532|160
+Diwai Bigha|123|161
+Diwali|451|162
+Diwali|220|163
+Dayavarahalli|491|164
+Dyavasandra|24|165
+Dyavapatna|24|165
+Dyavarahalli|495|166
+Dyavarhoshalli|495|166
+Dyavapatna|140|167
+Divarguddanhundi|127|168
+Dyavapatna|495|166
+Dyavegowdandoddi|495|169
+Dyavasandra|495|169
+Dyavasandra|170|170
+Divipalem|759|171
+Division Kacheri|472|172
+Daivapuram|489|173
+Divammapuram|437|174
+Diwatoli|395|175
+Diwantoli|395|176
+Deyvanayagapperi|469|177
+Deyvachchilaipuram|378|178
+Divattipatti|70|179
+Divbera|618|180
+Diwanjot|235|181
+Diwan|325|182

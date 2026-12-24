@@ -1,0 +1,363 @@
+|Begusarai|Phokhungri|Qila Darhal|Nasrullaganj|Boden|Sainj|Tral|Dhama|Patnagarh|Spiti|Kangan|Bandipora|Zachaldara|Magam|Rafiabad|Qaziabad|Jammu|Kargil|Mauranipur|Mahroni|Chhibramau|Amritpur|Saifai|Ron|Madhogarh|Jalaun|Baldeogarh|Badgaon Dhasan|Ghuwara|Banda|Jaisalmer|Palasbari|Sitamau|Bodla|Karsog|Ani|Theog|Nankhari|Rampur|Nirmand|Pachhad|Nahan|Viratnagar|Shalai|Barnala|Delwara|Ganaur|Suar|Kishanganj|Manohar Thana|Darjeeling Pulbazar|Joura|Palari|Narharpur|Nagri|Mahavan|Jabera|Gotegaon|Agra|Jaswantnagar|Aliganj|Kailaras|Vijaypur|Shahjahanpur|Bilgram|Maksoodangarh|Sasni|Sikandra|Derapur|Kulpahar|Palera|Batiyagarh|Chhatarpur|Saidpur|Bah|Sirsaganj|Jakhania|Datia Nagar|Durgawati|Orchha|Mohania|Buxar|Kargahar|Morshi|Naugarh|Maudaha|Prithvipur|Moth|Bishrampur|Nalkheda|Talbehat|Naigarhi|Gurh|Kusmi|Badlapur|Gunnor|Lakhnadon|Mirzapur|Chunar|Chitrangi|Keolari|Boniyar|Rajapur|Pratapgarh|Beerwah|Thuroo|Utraula|Kakapora|Barbugh|D H Pora|Shopian|Mahore|Kadipur|Harraiya|Tanda|Akbarpur|Jalalpur|Mehnagar|Muhammadabad Gohna|Allapur|Nizamabad|Awantipora|Anantnag|Kunda|Sagri|Gorakhpur|Chauri Chaura|Bansgaon|Rudrapur|Maunath Bhanjan|Ramban|Bhaderwah|Kishtwar|Majalta|Ramkote|Billawar|Kathua|Lohai Malhar|Dharkalan|Kakira|Bhattiyat|Indora|Fatehpur|Jawali|Baihar|Waraseoni|Adampur|Sakola|Dasua|Ratanpur|Sakri|Pithora|Nawanshahr|Saluni|Churah|Pukhri|Sihunta|Bharmour|Dharwala|Khadgaon|Rengakharkala|Pandariya|Marwahi|Nalagarh|Tikken|Katoula|Nihri|Kasauli|Jharbandha|Mainpur|Komna|Chirgaon|Ranka|Agar|Morang|Pusour|Shikarpur|Shajapur|Dunguripali|Hirakud|Attabira|Biswan|Rae Bareli|Gauriganj|Hasanpura|Lanjigarh|Biswanathpur|Rajgarh|Biaora|Kapadvanj|Karpi|Marhaura|Garkha|Garud|Raipur|Phulwaria|Bhanoli|Lohaghat|Barauli|Maharajganj|Kurtha|Jehanabad|Makhdumpur|Sasaram|Nabinagar|Bikramganj|Patan|Lawalaung|Kashi Chak|Warisnagar|Bibhutpur|Mayur Hand|Kanha Chatti|Koderma|Hasanpur|Baheri|Kusheshwar Asthan|Bithan|Alauli|Dharhara|Simri Bakhtiarpur|Kharagpur|Gamharia|Sonbarsa|Bharthana|Konch|Mohanpur|Kumarkhand|Sameli|Amour|Sonepur|Dhanarua|Amrapara|Hilsa|Islampur|Patepur|Jokihat|Champawat|Morwa|Tandwa|Karra|Mandu|Gomia|Chitarpur|Peterwar|Bandgaon|Shaligram Ram Narayanpur Hunterganj|Chatra|Latehar|Herhanj|Chandwa|Sisai|Khelari|Rengali|Churchu|Nayakote|Nayagarh|Daru|Kawakol|Gawan|Kusheshwar Asthan Purbi|Tisri|Dumri|Chakai|Gande|Jujomura|Kolabira|Kochinda|Reamal|Lahunipara
+Larkana|PK||6
+La Rioja|AR||5
+La Romana|DO||5
+Larisa|GR||5
+Larache|MA||5
+Laredo|US||5
+Lar|269||4
+Lerik|AZ||4
+Laranjeiras do Sul|BR||4
+Laranjeiras|BR||4
+Laranjal Paulista|BR||4
+Laranjal do Jari|BR||4
+Larnaca|CY||4
+Leer|DE||4
+Lardjem|DZ||4
+L'Arbaa Nait Irathen|DZ||4
+Larbaa|DZ||4
+La Rinconada|ES||4
+La Roche-sur-Yon|FR||4
+La Rochelle|FR||4
+Lar|IR||4
+Le Robert|MQ||4
+Lerma de Villada|MX||4
+Lerdo|MX||4
+Lere|NG||4
+Leerdam|NL||4
+Larvik|NO||4
+Laredo|PE||4
+La Rinconada|PE||4
+Laranjeiro|PT||4
+Laranjeiro|PT||4
+Lermontov|RU||4
+Lerum|SE||4
+Lere|TD||4
+Largo|US||4
+Laramie|US||4
+Laruara|318|1|3
+Larnoo|340||3|T
+Lara|AU||3
+Lerida|CO||3
+La Roda|ES||3
+Larne|GB||3
+Larkhall|GB||3
+Lerdo de Tejada|MX||3
+La Ermita|MX||3
+Leer|SS||3
+Le Roux|ZA||3
+Laruri|102|2
+Laroka|87|3
+Larkui|63|4
+Larka|525|5
+Larji|163|6
+Larikpur|610|7
+Larasara|68|8
+Larambha|334|9
+Lara|159|10
+Lar|640|11
+Larmarg|583|12
+Laribal|641|13
+Larikpur|584|14
+Lariangan|324|15
+Larganapur|641|16
+Largan|202|17
+Larchi Masjid|617|18
+Laron|197|19
+Lar|157|20
+Lareta|471|21
+Larhapur|246|22
+Larampur|249|23
+Larol|307|24
+Laraupur|206|25
+Larpur Mustaqil|206|26
+Larwaripara|29|27
+Larwari|29|27
+Lar Banjariya|29|28
+Laraiyakhera|286|29
+Lareti|73|30
+Lara ka Toba|207|31
+Larmare|189|32
+Larni|141|33
+Larbakki|412|34
+Larian|324|15
+Larag|143|35
+Larho|143|35
+Larhali|163|36
+Larhot|53|37
+Laru|53|38
+Larsa|53|39
+Laral|163|40
+Larab|51|41
+Larli|51|42
+Laron ka Bas|208|43
+Larao|51|44
+Larpur|64|45
+Larmi|443|46
+Larsauli|43|47
+Larpur|82|48
+Larkhera|442|49
+Larpuriya|198|50
+Laringgaon|272|51
+Larwai ka Pura|131|52
+Laria|652|53
+Largaon|394|54
+Laripara|393|55
+Larhpur|139|56
+Larguwan|274|57
+Laraiyatola|120|58
+Laram|353|59
+Laraonda|353|59
+Larkhaur|249|60
+Larampur Katara|250|61
+Leripura|131|62
+Larda|421|63
+Larpur|246|22
+Larpur|60|64
+Laraita Purwa|220|65
+Laraiakhera|228|66
+Larhota|602|67
+Larpur Chheona|464|68
+Larwapur|464|69
+Laroni|197|19
+Larpura|564|70
+Laraun|29|71
+Larpur|564|70
+Larbar Kalan|274|72
+Larnaura|564|70
+Larwa|286|73
+Larha|236|74
+Laruapura|353|75
+Laru|470|76
+Larpur|236|77
+Laraita|270|78
+Larma|544|79
+Larpura Uttari|728|80
+Larpura|728|80
+Laria|544|81
+Larai|407|82
+Lerha|76|83
+Larui|76|83
+Larki|479|84
+Lerha|566|85
+Larauna|223|86
+Larwari Khas|728|87
+Laraura|197|88
+Larganwa|110|89
+Laron|669|90
+Larwari|157|91
+Largan|157|20
+Larari|779
+Lerua|78|92
+Larh|78|93
+Larkeri|55|94
+Larpur|200|95
+Lara|107|96
+Laraiakhera|62|97
+Larwak|135|98
+Larchhut|135|99
+Laruakhar|622|100
+Laraia Tola|62|101
+Larl|324|102
+Larha Guthaupur|565|103
+Larhwat|97|104
+Larabal|584|105
+Lar|614|106
+Laram|463|107
+Laru|610|108
+Laribal|610|108
+Lar|621|109
+Largu|596|110
+Laragom|621|111
+Lar|614|112
+Lardipur|38|113
+Lara|319|114
+Laranpur|461|115
+Larpur|461|116
+Larpur|461|117
+Larpur Dakkhin|461|117
+Laruadih|461|115
+Larhwa|337|118
+Larewan|466|119
+Larilapur|461|120
+Larhia|461|117
+Larpur|337|121
+Laripur|780
+Larmu|610|122
+Laribal|610|7
+Lariyar|610|7
+Laramgaingpur|340|123
+Laru|97|124
+Laro|337|125
+Lerahiya|231|126
+Leruapar|231|127
+Lerwabari Buzurg|231|128
+Lerwabari Khurd|231|128
+Larha|269|129
+Laranpur|466|130
+Laro-Lari|613|131
+Leroth|581|132
+Lartse|585|133
+Leri|22|134
+Lari|180|135
+Lari|180|136
+Lari|180|137
+Laru|180|138
+Lari|523|139
+Ler|226
+Lari|288|140
+Larhetta|288|140
+Lari Nal|288|141
+Larth|188|142
+Larkhu|188|143
+Larhun|188|143
+Larath|188|143
+Larhun|188|144
+Larwa|335|145
+Larsara|335|146
+Laroi|193|147
+Laroa|193|147
+Larthipara|742|148
+Lhara|215|149
+Laripara|299|150
+Laripara|299|151
+Laripur|417|152
+Laroya|522|153
+Larah|288|154
+Larhor|288|154
+Leron|288|155
+Laruin|288|156
+Larog|288|156
+Larohi|288|157
+Larhog|288|158
+Laronth|288|159
+Lardupara|747|160
+Laria|412|161
+Larangpur|412|162
+Larkeni|742|163
+Larkot|45|164
+Larehan|143|165
+Larki|143|166
+Larmun|143|167
+Lara|45|168
+Lergaon|534|169
+Lerhibahar|656|170
+Larki|525|171
+Larot CG|53|172
+Larkhuri|458|173
+Larwan|669|174
+Larien|174|175
+Lara|90|176
+Larler|294|177
+Larawad|59|178
+Lariabahal|635|179
+Larbanga|68|180
+Larpank|68|180
+Larasara|534|181
+Larambha|534|181
+Larlapur|47|182
+Larapur|92|183
+Lariapur|700|184
+Laran Chak|46|185
+Lermuhi|190|186
+Laramba|190|187
+Larwa|622|100
+Laranpur Ghata|86|188
+Laranpur|86|189
+Laruji Muwara|176|190
+Laraua|639|191
+Lerua|66|192
+Larhpur|66|193
+Larkhet|450|194
+Larki|308|195
+Larhpur|232|196
+Lartola|346|197
+Lari|451|198
+Larauli|232|199
+Lerua|46|200
+Lart|639|201
+Larsa|406|202
+Laraua|406|203
+Leruan|76|204|||लेरुआँ
+Lerua|338|205
+Larui|76|206
+Larbandhwa|110|207
+Lare|589|208
+Lar Bigha|119|209
+Larbara|69|210
+Lariban|69|211
+Larahi|589|212
+Laratoli|589|213
+Lariyadih|594|214
+Larbara|69|215
+Larsai|273|216
+Larsar|273|216
+Larhe|273|217
+Larjha|69|218
+Laraina|413|219
+Laraiyatanr|130|220
+Larhia|71|221
+Larui|130|222
+Larha|372|223
+Larhaiya|71|224
+Larayapur|249|225
+Lariapura|206|226
+Laru|238|227
+Larkania|372|228
+Larhia|411|229
+Larhia|94|230
+Laranpur|66|231
+Larha|103|232
+Larganjutola|457|233
+Larhuari|123|234
+Laranpur|123|235
+Larho|15|236
+Laruabari|373|237
+Lara|451|238
+Larpur|220|65
+Larua|69|239
+Laranga|589|240
+Larta|618|241
+Lerwatoli|632|242
+Lartongritoli|632|242
+Leruatoli|446|243
+Lerhitongri|632|244
+Lari Kalan|632|244
+Lerwadih|446|245
+Larauli|52|246
+Lerhho|589|247
+Larsar|589|247
+Larkua|589|248
+Lare|589|248
+Largari|398|249
+Larhiatoli|398|250
+Largaritoli|398|251
+Larango|447|252
+Leranga|447|252
+Larwatoli|447|252
+Larbadhwa|81|253
+Laratoli|618|241
+Laripali|68|254
+Lara|218|255
+Laro|179|256
+Larukeswarpur Sasan|555|257
+Lartango|218|258
+Larhla|119|259
+Lerwatanr|235|260
+Larnsaha|273|217
+Laranch Bhadaul|273|217
+Larni|273|217
+Larkaunia|273|261
+Lariamo|235|262
+Leruatanr|235|263
+Leruwa|549|264
+Lerwatoli|235|265
+Leruatoli|235|265
+Lerwatanr|235|265
+Larabira|68|266
+Lariapali|401|267
+Larampali|68|268
+Larh|68|268
+Larammal|68|268
+Larangkhol|599|269
+Laram Nadam|37|270

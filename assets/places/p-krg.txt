@@ -1,0 +1,445 @@
+|Gonda|Khargapur|Sagar|Bettiah|Dasada|Khergam|Khargram|Chalkusa|Udaipur Dharamjaigarh|Jamua|Ani|Sanku|Kargahar|Bamor|Jaisinghnagar|Atpadi|Hosanagara|Nevasa|Shrirampur|Palakkodu|Handwara|Kupwara|Bari Brahamana|Kargil|Un|Hindoli|Lalitpur|Budaun|Kishni|Takha|Etawah|Chakarnagar|Madhogarh|Tahrauli|Garautha|Chhibramau|Tirwa|Bidhuna|Rasulabad|Chhatarpur|Shirur|Rewari|Mandi|Chhatri|Kumarsain|Deha|Nirmand|Rajgarh|Morni ST|Baraily|Sikrai|Narkhed|Kalameshwar|Alipur|Hoshiarpur|Uchana|Dehradun|Aonla|Chhabra|Pichhore Or Dabra|Partur|Sengaon|Kharsia|Antagarh|Nagri|Bade Rajpur|Muddebihal|Devadurga|Manvi|Loha|Umri|Naigaon Khairgaon|Madnoor|Deglur|Kotagiri|Chandur|Pitlam|Etmadpur|Fatehabad|Arni|Yavatmal|Kelapur|Hathras|Rehli|Etah|Damoh|Patiyali|Porsa|Ambah|Zari Jamani|Baseri|Tilhar|Sepau|Amritpur|Sawayajpur|Shahabad|Pandhana|Maksoodangarh|Jalesar|Atrauli|Shikohabad|Firozabad|Kalpi|Akbarpur|Maudaha|Charkhari|Rath|Palera|Shahgarh|Bijawar|Lalganj|Jaunpur|Raisen|Sultanpur|Bah|Sadar|Mugalsarai|Nasrullaganj|Budni|Karera|Pichhore|Datia|Ghoda Dongri|Jhansi|Chainpur|Chausa|Rampur|Prithvipur|Bhiwapur|Chimur|Moth|Bhadravati|Sindewahi|Sawali|Haidernagar|Niwari|Atarra|Mahroni|Gopadbanas|Harrai|Fatehpur|Panna|Ralegaon|Raniganj|Shahganj|Mariahu|Chhindwara|Handia|Bhadohi|Gyanpur|Aurai|Pindra|Rajatalab|Obra|Kerakat|Bahraich|Payagpur|Bhinga|Colonelganj|Mohanlalganj|Haidergarh|Maharajganj|Tiloi|Musafirkhana|Khaga|Kanpur|Kaiserganj|Bisalpur|Unchahar|Dalmau|Amethi|Ikauna|Bisauli|Balrampur|Khansahib|Utraula|Mankapur|Domariyaganj|Tarabganj|Barbugh|Sohawal|Jaisinghpur|Bikapur|Patti|Harraiya|Bhiti|Mehnagar|Lambhua|Kadipur|Basti|Maunath Bhanjan|Jalalpur|Allapur|Ghanghata|Sagri|Gola|Soraon|Kunda|Madhuban|Ghazipur|Kasimabad|Bahoriband|Kundam|Chalisgaon|Nainpur|Ghughari|Shahpura|Lanji|Marwahi|Pendra Road Gorella|Pasan|Ratanpur|Kota|Sakri|Chopda|Pamgarh|Kurkheda|Sidhauli|Dhanora|Durgkondal|Chhuriya|Saho|Dindori|Dondi Luhara|Khadgaon|Bajag|Rajpura|Siddhapura|Bagbahra|Bindranavagarh Gariyaband|Sorab|Sarangarh|Garhmukteshwar|Moradabad|Mahasi|Ramnagar|Rae Bareli|Ramsanehighat|Gauriganj|Koyyuru|Kosagumuda|Rayagada|Peda Bayalu|Salur|Araku Valley|Parvathipuram|Bastanar|Malkangiri|Burja|Etcherla|Sult|Bhikiasain|Girwa|Kukshi|Kafligair|Bihta|Bhorey|Ziradei|Kuchaikote|Salumbar|Meerganj|Bareilly|Sitarganj|Shahade|Amariya|Faridpur|Bikram|Nabinagar|Nawanagar|Kesath|Bikramganj|Tarari|Manatu|Goh|Mundgod|Hanagal|Hirekerur|Karkal|Tirthalli|Koppa|Chikmagalur|Belur|Mohanpur|Molakalmuru|Hunsur|Barhi|Babubarhi|Phulparas|Arsikere|Lakhisarai|Alur|Holenarsipur|Arkalgud|Mysuru|Nagamangala|Bakhri|Matihani|Mandya|Kahara|Somvarpet|Sakleshpur|Jamui|Misrikh|Bharthana|Korpana|Canacona|Karwara|Yellapura|Sirsi|Deo|Tikari|Mayureswar I|Rajpur|Mohammdi|Bilgram|Magadi|Kanakapura|Malur|Anchetty|Karimangalam|Krishnagiri|Udayarpalayam|Valangaiman|Pattukkottai|Thirukkuvalai|Mandar|Khunti|Chatra|Jagannathpur|Parbatta|Bero|Kurdeg|Kunnam|Musiri|Kankadahad|Khandapada|Nayagarh Sadar|Motunga|Islamnagar Aliganj|Domchanch|Dhanwar|Bishungarh|Tisri|Bengabad|Khajuripada
+Karagandy|KZ||6
+Khargone|529||5||खरगोन
+Kharagpur|502||5||खरगपुर
+Caraguatatuba|BR||5
+Cergy-Pontoise|FR||5
+Kragujevac|RS||5
+Kharagpur|130||4||खरगपुर
+Kargil|617||4||करगिल
+Kharghar|369||4||खारघर
+Cergy|FR||4
+Khargupur|233|1|3||खरगूपुर
+Khargapur|29|2|3
+Kargal|58|3|3
+Kargahia Purab|105|4|3
+Kharaghoda|35|5|3
+Kharagpur I|502||3|T
+Kheragarh|353||3|T
+Kargahar|76||3|T
+Khargone Nagar|529||3|T
+Khergam|568|6
+Khargram|418|7
+Khargo|218|8
+Khargaon|90|9
+Kharagdiha|235|10
+Kharag|163|11
+Keragan|774
+Kargi|617|12
+Karghar|76|13
+Kargawan|131|14
+Kargari|61|15
+Kargani|598|16
+Kargal|58|17
+Karegaon|364|18
+Karegaon|364|19
+Karagur|265|20
+Kargom|641|21
+Kharagund|641|22
+Kargal|597|23
+Khargok|617|24
+Khera Gadai|699|25
+Kargajpur|292|26
+Kargan|157|27
+Khargi Nagla|295|28
+Kharagpur|146|29
+Khargua|249|30
+Kharagpura|249|31
+Kharagpura|249|32
+Khargupura Jamalpur|206|33
+Kargawan|197|34
+Kargawan|197|35
+Khargai|471|36
+Kharagpur|471|37
+Kharagpur|462|38
+Kharagapur|462|38
+Kharagpur|464|39
+Khargaon|286|40
+Karegaon|484|41
+Kharguwas|571|42
+Karg|143|43
+Karganu|143|44
+Khargoti|53|45
+Kargoli|53|46
+Kargar|163|47
+Karganun|51|48
+Kharag|516|49
+Karag|516|49
+Khargaon|88|50
+Karguli|439|51
+Khargad|481|52
+Khargaon|481|53
+Khera Garhi|507|54
+Khera Gujran|215|55
+Khera Gaindewala|195|56
+Kargi|569|57
+Kharagpur|322|58
+Khergarha|442|59
+Khargoli Chak|224|60
+Karegaon|362|61
+Karegaon|363|62
+Khargaon|90|63
+Karegaon|394|64
+Keregaon|393|65
+Khargaon|654|66
+Karraghati|393|65
+Karaganur|302|67
+Karegudda|91|68
+Karegudda|91|69
+Karegaon|121|70
+Karegaon|121|71
+Khergaon|121|72
+Kharag|685|73
+Karegaon|121|74
+Karegaon|115|75
+Karegaon|115|76
+Karegaon|685|77
+Kharagpur|353|78
+Kharga|353|78
+Kharagpura|353|79
+Karegaon|1|80
+Karegaon|1|81
+Karegaon|1|82
+Khargu|602|83
+Khargapur|73|84
+Kharagpur|250|85
+Kharraghat|274|86
+Khargautipur|612|87
+Kharagpur|612|87
+Khargole ka Pura|131|88
+Kharagpura|131|89
+Karegaon|1|90
+Kharagpura|440|91
+Khera Ghasa|60|92
+Kharagpur|440|93
+Kharagpur|246|94
+Kharagpur|220|95
+Khargapur|220|96
+Khergaon|253|97
+Kerganj|471|36
+Kharagpura|228|98
+Kergarh|228|98
+Khera Gwaru|250|99
+Khargupura|349|100
+Kharagpur|470|101
+Khera Ganeshpur|470|102
+Khargoi Diwara|206|103
+Khargoi Mustaqil|206|103
+Khargapur|471|37
+Kharagpur|464|104
+Kargaon|223|105
+Khera Gopi|564|106
+Kargawan|223|107
+Khargupura|29|108
+Khargorani|73|109
+Khargatora|73|109
+Khargapur|286|110
+Khargipur|337|111
+Khargasipur|200|112
+Khargawali|88|113
+Karaghati|88|114
+Kharagpura|353|115
+Khargipur|13|116
+Khargipur|566|117
+Khargaon|63|118
+Khargauli|63|119
+Kheraghat|57|120
+Kharguwaha|57|121
+Kharag|270|122
+Kharagondi|315|123
+Kargowan|197|124
+Khargipur|544|125
+Kharagpura|407|126
+Kharagpura|76|13
+Kargain|544|127
+Kargawan|728|128
+Kargaon|481|129
+Kargata|587|130
+Kargawan|197|131
+Karegaon|587|132
+Kargata|587|133
+Kargaon|587|134
+Khargara|110|135
+Karguwan|728|136
+Kargehna|330|137
+Khera Gona|157|138
+Kargil|55|139
+Karaghat|285|140
+Kharagpur|245|141
+Khargoa|107|142
+Karegaon|1|143
+Kharagpur|97|144
+Khargipur|200|145
+Khargupur|200|146
+Khargasipur|200|146
+Karaghat|285|147
+Kharagpur|348|148
+Kharagsenpatti|467|149
+Khargapur|467|150
+Kharagpur|467|151
+Kharagpur|200|146
+Kharagpur|13|152
+Kharganpur|13|152
+Khargupur|13|153
+Kharagrampur|13|153
+Kharagpur|13|116
+Kargara|624|154
+Kharga Pura|200|146
+Khargasipur|200|155
+Kharagpur|200|155
+Kharagsenpur|200|155
+Khargapur|92|111
+Khargipur|336|156
+Karghaiya|336|156
+Khargauli|336|156
+Khargapur|336|157
+Khargaura|358|158
+Khargupur|233|159
+Kharagpur|154|116
+Khargapur|154|116
+Khargapur|154|160
+Kharagpur|325|161
+Khargi Khera|92|162
+Kharagpur|700|163
+Khargipur Dube|700|164
+Khargipur Madho|700|164
+Kharganpur|38|114
+Kharagsenpur|245|165
+Kharagpur|245|165
+Kharagpur|186|166
+Khargi Purwa|336|167
+Khargi Ahir Purwa|233|159
+Khargaura|336|157
+Kharagpur Kalan|101|168
+Khargapur|60|92
+Kharagsenpur|92|169
+Kharagpur Shutar|92|170
+Kharagpur Kurmiana|92|170
+Khargpur|700|171
+Karegi|700|171
+Khargaura Ganesh|358|172
+Khargaura Basti|358|172
+Kharagpur|295|173
+Kargaulia|463|174
+Kargom|584|175
+Khargupur|358|172
+Khargaura|463|174
+Khargia|463|176
+Khargupur|233|177
+Khargaula|359|178
+Khargupur|233|179
+Kharagpur|233|179
+Kargom|621|180
+Khargpur|248|181
+Khargpur|38|182
+Khargapur|248|183
+Khargipur|38|182
+Khargipur|700|171
+Khargi Purwa|97|184
+Kargahna|319|185
+Kharagpur|461|186
+Kharagpur|38|182
+Khargpur|461|186
+Kharagpur|337|187
+Khargipur|38|188
+Khargupur|38|189
+Kharg Bahadur Sahai|319|185
+Kharga Jot|319|190
+Kharagjalpur|466|191
+Khargupur|461|192
+Khargupur|461|193
+Kharagpur|634|194
+Kharagpur|337|195
+Kharag Patti|231|196
+Khargapur|348|197
+Khargipur|97|198
+Khargapur|97|198
+Khargipur|466|199
+Kharagpur|236|200
+Kharagpura|236|201
+Khargawan|543|202
+Karaghat|210|203
+Kharagpur|97|111
+Kargaon|205|204
+Karegaon|142|205
+Karegaon|142|206
+Khargwara|400|207
+Kharregaon|335|208
+Keregaon|335|208
+Kargi Kalan|742|209
+Kargi Khurd|742|210
+Kargamar|392|211
+Khargahni|299|212
+Kargi Road|299|213
+Khargahna|299|214
+Kharag|205|215
+Khargahni|408|216
+Kheregaon|366|217
+Kharagpur|47|218
+Kheregaon|366|219
+Khargi|366|219
+Kheregaon|394|220
+Keregaon|84|221
+Kharga|288|222
+Khargahna|400|223
+Karregaon|653|224
+Khargaon|747|225
+Kheregaon Subhani|394|220
+Khargahna|400|226
+Kargi Khurd|299|213
+Kargi Kalan|299|213
+Kharga|299|213
+Khera Gajju|104|227
+Karegadde|18|228
+Karagula|417|229
+Kergaon|656|230
+Kargundi|18|228
+Karagodu|58|231
+Kargipali|755|232
+Kharagpur|701|233
+Kharagpur Jagatpur|132|234
+Kharagpur Baze|132|234
+Khargapur|336|235
+Karagapur|325|236
+Khargawar Purwa|92|237
+Khargwapur|325|238
+Khargapur|700|239
+Kergamangondi|734|240
+Keragam|551|241
+Karagudi|404|242
+Kargonda|734|243
+Karagadavalasa|753|244
+Kareguda|734|245
+Karagotavalasa|753|246
+Karagundipara|320|247
+Kerguda|403|248
+Karagam|40|249
+Karganipeta|40|250
+Karget|346|251
+Kargina|346|252
+Karget|23|253
+Karegda|266|254
+Kargad|450|255
+Khargun|266|254
+Kharagpur|103|256
+Khargawa|232|257
+Kharag Ram Chhapra|232|257
+Khargi Rampur|46|258
+Kargahia Pachchhim|105|4
+Khargauli|232|259
+Kargahia Pachhim|105|4
+Karghara|23|260
+Kargaon|295|173
+Kharagpur|322|261
+Kargainan|322|262
+Karghatia|452|263
+Karghata|452|263
+Khargon|370|264
+Kargainan|101|265
+Kargainan Kargaini|101|265
+Kargainan Pira|101|265
+Kharagpur Taluka Khateli|322|266
+Kharagpur Khurd|101|168
+Kharagpur|103|267
+Kharag Parsa|338|268
+Kharagpur|407|269
+Kharagpur|407|270
+Kharagpura|76|271
+Kharagtola|305|272
+Kharagdag|110|273
+Kharagpura|338|274
+Kargodi|58|17
+Kargankop|18|275
+Kargudri|475|276
+Kargi|475|277
+Keregod|58|17
+Karagadi|58|17
+Keregadde|494|278
+Karagod|58|17
+Keregadde|58|279
+Kargese|284|280
+Kergodu|284|280
+Karagane|284|281
+Karaguru|284|281
+Kergodu|219|282
+Karagada|219|282
+Khargpur|238|283
+Keregondapura|283|284
+Kargal|127|285
+Kargaio|218|286
+Kharagbani|152|287
+Khargopatti|152|287
+Khargawan|152|288
+Karegunda|219|289
+Kharagbara|416|290
+Karagondanahalli|219|291
+Karganahalli|219|292
+Keragodu|219|293
+Keragodu|219|292
+Keragalli|127|294
+Karagere|140|295
+Kharag Chak|318|296
+Kharagpur|318|297
+Keregodu|140|298
+Kharagpur|71|299
+Keraganahalli|172|300
+Kargod|219|291
+Kargodu|172|300
+Kargal|219|293
+Kargur|219|301
+Khargaur|549|302
+Kharagpur|47|303
+Khargipur|47|218
+Khargupur|249|304
+Kharagpur Saraia|249|30
+Kharagpur|249|304
+Kergaon|587|305
+Kargal|578|306
+Karge Jug|18|307
+Kharge|18|307
+Kargai|18|308
+Keregadde|18|309
+Kargadde|18|228
+Kargod|18|228
+Kharagbigha|338|310
+Kharagpura|238|311
+Kargaon|296|312
+Khargun Khurd|532|313
+Khargapur|175|314
+Kharagpur|220|96
+Khargi Purwa|220|315
+Karagadhalli|495|316
+Karegowdandoddi|495|317
+Karagatennapalli|170|318
+Kargur|487|319
+Karagahalli|265|20
+Karagadahalli|265|20
+Karagadahalli|265|320
+Karagur|265|320
+Karagur|487|321
+Karagarahalli|265|20
+Kargudi|486|322
+Kargudi|437|323
+Kargavayal|31|324
+Kargudi|380|325
+Karge|81|326
+Karge|618|327
+Kargu|589|328
+Karagaria|52|329
+Kharagpura|413|330
+Karge|81|331
+Karagincha|395|332
+Kargudi|379|333
+Kargudi|27|334
+Karagala|263|335
+Kharagprasad|555|336
+Kharagprasad|555|337
+Kharagprasad|263|338
+Kharagpur|549|339
+Kargatoli|594|340
+Kargali Khurd|235|341
+Kargalo|218|342
+Kargo|235|343
+Kargalo|235|344
+Keragara|402|345
+Kharagpur|471|36

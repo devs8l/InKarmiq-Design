@@ -1,0 +1,77 @@
+|Jafrabad|Chennekothapalle|Bangalore (North)|Nemalo|Kupwara|Tikar|Kotkhai|Kotepally|Jadcherla|Chakur|Yelal|Kosgi|Doulathabad|Sadasivpet|Pebbair|Ashoknagar|Bhognipur|Obra|Kinwat|Bikaner|Mariahu|Colonelganj|Gonda|Musafirkhana|Nandurbar|Payagpur|Umarkhed|Papannapet|Balrampur|Mankapur|Tarabganj|Harraiya|Pharenda|Nautanwa|Sevrai|Bhaderwah|Samba|Mainpur|Chinia|Bantumilli|Simri|Patan|Hubli|Gadag|Bhadravathi|Magadi|Gauribidanur|Doddaballapura|Molakalmuru|Arsikere|Channarayapattana|Guntakal|Koheda|Majitha|Khanapur|Masaipet|Denkanikottai|Khajipet|Mulbagal|Karimangalam|Kaligiri|Parajang
+Nagasaki|JP||6
+Nageswari|BD||4
+Nga Son|VN||4
+Nagseni|585||3|T
+Nagasu|JP||3
+Nagasaki|JP||3
+Nagasari|343|1
+Nagasamudram|758|2
+Nagasandra Circle|328|3
+Nagashettyhalli|328|3
+Nagaspur|277|4
+Nagasari|641|5
+Nagsetli|53|6
+Nagseti|53|7
+Nagasanpalli|676|8
+Nagasanpalli Tanda|676|8
+Nagsal|150|9
+Nageshwadi|367|10
+Nagasaram|676|11
+Nagsanpalli|726|12
+Nagasaram|676|13
+Nagsanpalli|678|14
+Nagasanipalli|692|15
+Nageshri Chak|542|16
+Nageshri|542|16
+Nagasia|464|17
+Nagsoti|624|18
+Nageshwari|121|19
+Nagasar ki Pyou|300|20
+Nagesara|200|21
+Nagesar Purwa|233|22
+Nagesar Purwa|233|23
+Nagesarganj|700|24
+Nagsar|370|25
+Nageshar Purwa|336|26
+Nageshwadi|1|27
+Nagasampalli|137|28
+Nageshar Jot|463|29
+Nagesar Kurmi|233|30
+Nagesar Umrao|233|31
+Nagesar Misr|319|32
+Nagesharpur|465|33
+Nagesarpur|465|34
+Nagsarpatti Mir Rai|236|35
+Nagsarpatti Nawazu Rai|236|35
+Nagshiri|581|36
+Nag Saruta|597|37
+Nages|656|38
+Nagsili|458|39
+Nageswararaopeta|164|40
+Nag Sighanpura|407|41
+Nagesar|110|42
+Nagshettikop|264|43
+Nagsamudra|476|44
+Nagasamudra|58|45
+Nagashettihalli|495|46
+Nagasandra|491|47
+Nagshettihalli|329|48
+Nagasandra|328|3
+Nagasandra|329|48
+Nagshettiahlli|328|3
+Nagasamudra|283|49
+Nagasamudra|219|50
+Nagasamudra|219|51
+Nagasamudram|341|52
+Nagasamudram|677|53
+Nag Seman|342|54
+Nagesavadi|317|55
+Nagsanpalli|137|56
+Nagasandiram|487|57
+Nagasanipalle|278|58
+Nagasandram|775
+Nagasandra|170|59
+Nagasamudram|265|60
+Nagasamudram|118|61
+Nageswar|263|62

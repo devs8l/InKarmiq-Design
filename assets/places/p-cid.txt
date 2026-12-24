@@ -1,0 +1,98 @@
+|Kakinada Rural|Jorethang|Manchal|Khargapur|Palera|Saharanpur|Bagha Purana|Chinour|Badoni|Kaimganj|Chhibramau|Penpahad|Ater|Nasrullaganj|Rehatgaon|Timarni|Bhimpur|Atarra|Adilabad Rural|Gopadbanas|Dataganj|Kalan|Purwa|Kaiserganj|Mohanlalganj|Gunnaur|Utraula|Keegam|Kathua|Allahabad|Ajnala|Samalkha|Pandariya|Polavaram|Gangavaram|Yamkeshwar|Satpuli|Pottangi|Koyyuru|Rajavommangi|Chintapalle|Nathavaram|Golugonda|Nakkapalle|Cheedikada|Devarapalle|Gummalakshmipuram|Ananthagiri|Srungavarapukota|Bandhugaon|Chhindgarh|Komarada|Kurupam|Veeraghattam|Burja|Kothavalasa|Buttayagudem|Suar|Rompicherla|Anantapur|Sringeri|Tirumakudalu Narasipura|Bharthana|Puttur|Harnaut|Veldurthi|Chik Ballapur|Podili|Sulthanbathery|Thiruvidaimarudur|Karra|Gomia|Thethaitangar|Tiruvengadam|Nanguneri|Radhapuram|Budalur|Aranthangi|Madurai East|Aruppukkottai|Sathankulam|Kattumannarkoil|Chidambaram|Sirkali|Kadayanallur|Namakkal|Tamar I
+Chidawa|196||4
+Chidambaram|433||4||चिदंबरम
+Chaidari|GR||4
+Chidiga|756|1|3
+Chidam|42|2
+Chided|376|3
+Chhidari|29|4
+Chhidara|29|5
+Chhidbana|72|6
+Chida|518|7
+Chhida|224|8
+Chhidori|270|9
+Chhidain|246|10
+Chhidnagra|471|11
+Chidella|675|12
+Chhidiyapura|307|13
+Chhidgaon|63|14
+Chhidgaon|535|15
+Chhidgaon|535|16
+Chhidikhapa|315|17
+Chhida|330|18
+Chidhari|354|19
+Chhidanawa|55|20
+Chhidua Nagra|295|21
+Chhidkuri|60|22
+Chhidai Khera|20|23
+Chhidkhuri|336|24
+Chhidkuri|336|24
+Chhida Khera|154|25
+Chhidusingh ki Mandaiyan|702|26
+Chai Dih|463|27
+Chidaran|621|28
+Chidiarn|180|29
+Chhidpur|348|30
+Chhiddan|342|31
+Chhidia Yusufpur|616|32
+Chiyadand|412|33
+Chiduru|741|34
+Chidipalem|734|35
+Chai Damrara|240|36
+Chaidhar|240|37
+Chidipadu|168|38
+Chidipalem|734|39
+Chidipalem|734|40
+Chidipeta|734|41
+Chidipalem|735|42
+Chidikudda|735|43
+Chidigummala|735|43
+Chidika|735|44
+Chidikada|735|45
+Chidipalle|735|46
+Chidaguda|753|47
+Chidiguda|734|48
+Chidipalem|377|49
+Chidivalasa|168|50
+Chidpal|658|51
+Chidipalle|753|52
+Chidimanguda|753|53
+Chidimi|753|54
+Chidimidarisitaram Rajupeta|753|54
+Chidivalasa|40|55
+Chidivalasa|377|56
+Chidumuru|178
+Chidamamidi|741|57
+Chhidda Baghban-ka-Mazra|82|58
+Chhidda Chamar-ka-Mazra|82|58
+Chidupotuvaripalem|752|59
+Chiyyedu|341|60
+Chidaravalli|284|61
+Chiduravalli|127|62
+Chidrawa|249|63
+Chidgal|276|64
+Chhiddi|123|65
+Chidarametta|752|66
+Chidchikkanhalli|491|67
+Chidambarapalle|98|68
+Chhidai|356|69
+Chidambaranathapuram|31|70
+Chidi|618|71
+Chidri Khurd|446|72
+Chidratoli|395|73
+Chidambarapuram|721|74
+Chidambarapuram|469|75
+Chidambarapuram|469|76
+Chidambarappatti|31|77
+Chidambarapuram|96|78
+Chidambarappatti|151|79
+Chidambarapuram|436|80
+Chidambarapuram|378|81
+Chidambara Arasur|433|82
+Chidambaranathapuram|433|83
+Chidambaranathanpettai|433|83
+Chidambaranathapuram|723|84
+Chidambarapperi|721|85
+Chidambarapakkam|723|84
+Chidambarappatti|355|86
+Chayadih|81|87

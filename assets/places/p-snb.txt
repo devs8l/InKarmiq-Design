@@ -1,0 +1,404 @@
+|Tenkasi|Belagavi|Arakonam|Avanashi|Asind|Mudkhed|Tiruvottiyur|Nilakkottai|Chikhaldara|Haliyal|Bodla|Shambhuganj|Nandghat|Bhanupratappur|Handwara|Beri Pattan|Marh|Gharaunda|Rampur Maniharan|Ladpura|Hindoli|Thiruvallur|Maitha|Lava|Mandi|Nising ST|Nigdu ST|Jalog|Theog|Nahan|Chakrata|Nakur|Delwara|Girwa|Gangrar|Jansath|Choppadandi|Gandai|Kharar|Saha ST|Udgir|Bilha|Marri Bangla Dewri|Dhamtari|Nagri|Dongargaon|Saja|Loha|Warora|Yadgir|Farrukhabad|Munugode|Saidpur|Chandauli|Nandura|Chandurbazar|Bindki|Lingsugur|Aurad|Kinwat|Gandimaisamma Dundigal|Sindhagi|Jaunpur|Mariahu|Rajatalab|Pindra|Meja|Purwa|Bhinga|Colonelganj|Haidergarh|Ramsanehighat|Kotdwara|Maharajganj|Narwal|Kaiserganj|Payagpur|Gonda|Tarabganj|Harraiya|Azamgarh|Muhammadabad Gohna|Burhanpur|Kunda|Nizamabad|Akkalkuwa|Danta|Sakri|Segaon|Bagbahra|Sandila|Malihabad|Deori|Sihunta|Manpur|Chhuriya|Khadgaon|Dindori|Pandariya|Mungeli|Basna|SAS Nagar Mohali|Bindranavagarh Gariyaband|Jonk|Sorab|Saharanpur|Jharbandha|Raigarh|Ambabhona|Bijepur|Gauriganj|Pottangi|Hukumpeta|Tiruporur|Kalluru|Vemsoor|Devarapalle|Narala|Bishamakatak|Gudari|Dasamantapur|Gunupur|Kotagarh|Makkuva|Garugubilli|Jagdalpur|Kurupam|Kothuru|Seethampeta|Hiramandalam|Lakkavarapukota|Bogole|Karlapalem|Awantipur Badodiya|Ashta|Bagli|Santrampur|Desuri|Deogarh|Bali|Amet|Bhilwara|Darauli|Chanpatia|Lahladpur|Turkaulia|Motihari|Kesaria|Kalyanpur|Masaurhi|Dehri|Dinara|Nawanagar|Konch|Udupi|Gadag|Tumakuru|Koratagere|Madhugiri|Bangalore (North)|Tarikere|Belur|Warisaliganj|Holalkere|Dalsinghsarai|Krishnarajanagara|Kadur|Arkalgud|Nagamangala|Pandavpura|Kunigal|Mandya|Tirumakudalu Narasipura|Adoni|Piriyapatna|Misrikh|Kamalapur|Yellapura|Ratua I|Rampurhat I|Bhagwanpur|Samastipur|Rahui|Hardoi|Magadi|Ramanagaram|Channapatna|Denkanikottai|Bethamcherla|Gospadu|Sidhout|Krishnagiri|Palakkodu|Seetharamapuram|Polur|Arani|Katpadi|Wallajah|Arcot|Kalavai|Kancheepuram|Vandavasi|Uthiramerur|Maduranthakam|Cheyyur|Marakanam|Kotagiri|Sathyamangalam|Uthukuli|Bhavani|Anthiyur|Perundurai|Kangeyam|Tiruchengode|Mettur|Paramathi Velur|Dharapuram|Virudhachalam|Valangaiman|Kumbakonam|Orathanadu|Thirukkuvalai|Ariyalur|Nagapattinam|Vedaranyam|Thiruvarur|Kudavasal|Nannilam|Karra|Torpa|Gola|Dumri|Peshrar|Bhandra|Bero|Lapung|Gumla|Kamdara|Sankarankoil|Srivilliputhur|Tiruvengadam|Manur|Nanguneri|Sathankulam|Aravakurichi|Vadipatti|Krishnarayapuram|Natham|Melur|Kodaikanal|Tiruchirappalli West|Ponnamaravathi|Thiruppathur|Lalgudi|Budalur|Kulathur|Pudukkottai|Karaikkudi|Madurai North|Madurai West|Thirupparankundram|Aruppukkottai|Thiruppuvanam|Manamadurai|Paramakudi|Tiruchuli|Kamuthi|Kalaiyarkoil|Mudukulathur|Devakottai|Tiruvadanai|Ramanathapuram|Tiruchendur|Ulundurpettai|Tittakudi|Vikravandi|Bahour|Bhuvanagiri|Tharangambadi|Sirkali|Omalur|Namakkal|Thottiyam|Pappireddipatti|Sendamangalam|Pethanaickanpalayam|Kalvarayan Hills|Sankarapuram|Chinnasalem|Palalahada|Thuraiyur|Gangavalli|Khandapada|Baudh Sadar|Harbhanga|Tikabali|Sambepalle
+Aurangabad|480||7||औरंगाबाद|Sambhajinagar
+Samba|AO||6
+Sambhal|702||5||संभल
+Sambalpur|68||5||संबलपुर
+Aurangabad|338||5|||Sambhajinagar
+Sambizanga|AO||5
+San Bernardo|CL||5
+San Blas-Canillejas|ES||5
+Sambrial|PK||5
+Sembawang Estate|SG||5
+San Bernardino|US||5
+Sambhar|208||4
+Samba|597||4
+San Borja|BO||4
+Samborondon|EC||4
+San Bartolome de Tirajana|ES||4
+Shambu|ET||4
+San Benito|GT||4
+Sambiase|IT||4
+San Benedetto del Tronto|IT||4
+Semboku|JP||4
+Sambava|MG||4
+San Bernardino Tlaxcalancingo|MX||4
+San Buenaventura|MX||4
+San Buenaventura|MX||4
+Sambir|UA||4
+San Benito|US||4
+San Bruno|US||4
+Samburvadakara|721|1|3
+Sambre|317|2|3
+Sembedu|720|3|3
+Sembianallur|629|4|3
+Sambalpur M|68||3|T
+San Benito Abad|CO||3
+San Bartolome|ES||3
+San Bonifacio|IT||3
+Shambhugarh|308|5
+Semboli|121|6
+Sembiyam|428|7
+Sembatti|488|8
+Sembadoh|479|9
+Sambrani|18|10
+Sambhupipar|412|11
+Sambhuganj|550|12
+Sambalpur|655|13
+Sambalpur|394|14
+Senban|641|15
+Sambah|87|16
+Sembliwala|202|17
+Sambhalka|181|18
+Sambhalheri|72|19
+Shambhupuriya|167|20
+Sambharwari|292|21
+Sembedu|422|22
+Shambharpur Sheoli|464|23
+Samabiyong|703|24
+Sambal|143|25
+Sanbhli|181|26
+Sanbhi|181|27
+Sanbaog|53|28
+Sanbar|53|29
+Sambhalwa|51
+Shambhuwala|51|30
+Sambhalka|51|30
+Sambar Khera|569|31
+Shambugarh|72|32
+Sembal Bhagal|443|33
+Sembal|443|33
+Samborah|23|34
+Shambhupura|282|35
+Sambalhera|129|36
+Sambayyapalli|182|37
+Sambalpur|743|38
+Sambal Majra|521|39
+Sambholkha|344|40
+Shambhu Umbarga|367|41
+Sambalpuri|299|42
+Sambalpur|653|43
+Sambalpur|393|44
+Sambalpur|393|45
+Sambalpur|84|46
+Sambalpur|655|47
+Shambhargaon|121|48
+Shembal|587|49
+Sambar|496|50
+Sambher|246|51
+Sanbanda|122|52
+Shambhupur|236|53
+Shambhupur|566|54
+Shemb Buzruk|293|55
+Shemb Khurd|293|55
+Sambora|479|56
+Shanbazpur|245|57
+Sanbal|91|58
+Shambelli|303|59
+Sambar Lori|121|60
+Shambupuram|682|61
+Shambewad|302|62
+Shambhuganj|200|63
+Shambhupur|200|64
+Shambhupur|13|65
+Shambhupur|13|66
+Shambhu Chak|348|67
+Shambhu Khera|20|68
+Shambhu Purwa|358|69
+Shamblu Purwa|233|70
+Sambar Khera|325|71
+Sanbarsa|325|72
+Sambha Mau|325|71
+Sambal Chaur|240|73
+Shambhu Khera|92|74
+Shambu Khera|92|74
+Sambar Singh Purwa|92|74
+Sambharpur|186|75
+Sambhar Purwa|336|76
+Sanbarsa|336|76
+Shambhu Tara|336|77
+Shambhu Tikri|336|77
+Sambharpurwa|358|69
+Shambhuganj|233|78
+Shambhu Brahman|233|79
+Sambhupur Dube|319|80
+Sambhupur Aima|337|81
+Sambhupur Khalsa|337|81
+Shambhupur|466|82
+Shambhupur|337|83
+Sanbharpur|97|84
+Shambhupur|337|85
+Shanbhupur|337|81
+Sambar|370|86
+Sembalia|331|87
+Sambalpuri|299|88
+Sambarbarda Pada|529|89
+Senbhata|417|90
+Shambhd Khera|220|91
+Sambhar Khera|154|92
+Sambhar Khera|220|91
+Sambhutola|365|93
+Sambal Khola|288|94
+Sambalpur|747|95
+Sambalpur|84|96
+Sambalpur|747|97
+Sambhar|400|98
+Senabhata|412|99
+Sambalpur|657|100
+Sanbahali|417|101
+Sambalkhi|521|102
+Sambalpur|656|103
+Senbhata|525|104
+Sambapura|58|105
+Sanbalheri|72|106
+Sambalpuri|534|107
+Sambalpuri|90|108
+Sambalpuri|534|109
+Sanbaunsen|534|110
+Sambai|700|111
+Sembai|168|112
+Sembi|734|113
+Sembakkam|718|114
+Sambaya Banjar|178|115
+Sembalgudem|178|116
+Sambhunipalem|735|117
+Semburipadar|190|118
+Sana Brundabadi|404|119
+Sanbaralandi|404|120
+Sana Bondagudi|404|120
+Sembi|168|121
+Sembiriguda|168|121
+Sanabara|168|121
+Sana Bhangi|404|122
+Sambiri|402|123
+Sambara|753|124
+Sambannavalasa|753|125
+Sambardongri|320|126
+Sambirguda|753|127
+Sambruguda|40|128
+Sambham|753|129
+Sembaluguda|40|130
+Sambayyapalem|377|131
+Sambasivapuram|118|132
+Shambetivaripalem|738|133
+Sembasipallikuppam|775
+Shambhupura|59|134
+Shambhukheri|63|135
+Sambhajinagar|268|136
+Sanbar|662|137
+Sambaria|109|138
+Sambharnako|443|139
+Sambharwara|109|140
+Shambhupura|443|141
+Shambhupura|308|142
+Sham Bodi|46|143
+Sembhuapur|105|144
+Sembhu Chhapra|66|145
+Sambhu|95|146
+Sanbar|95|147
+Sembhuapur|95|148
+Sambhu Chak Nankar|95|149
+Sambhu Chak|95|149
+Shambhu Chak|103|150
+Shembhu Bigha|76|151
+Sambhu Dehri|76|152
+Sanbarisa|407|153
+Sam Bigha|238|154
+Shembra|494|155
+Sambhapur|476|156
+Sambhonahalli|24|157
+Sambhonahalli|24|158
+Sambhonahalli|24|159
+Shanbhoganhalli|328|160
+Shanbhoganhalli|284|161
+Sambuganahalli|219|162
+Sanbe|119|163
+Shanbhoganahalli|283|164
+Sembhua|69|165
+Sanabinakuppe|127|166
+Sambravalli|127|166
+Sambhainur|284|161
+Shanbhoganahalli|284|167
+Sanabinagondi|284|167
+Sambhunathapura|219|168
+Shanbhoganahalli|219|168
+Sanabinakuppe|219|168
+Shanbhoganahalli|127|166
+Shanbhoganhalli|140|169
+Sanaba|140|169
+Sanaba|140|170
+Shanbhoganahalli|140|169
+Sambunahalli|140|170
+Shanbhoganahalli|24|171
+Sanaba|24|171
+Sanabagatta|24|171
+Shanbhoganahalli|140|172
+Sambuvanahalli|140|172
+Sambhudevanapura|127|173
+Sambigallu|162|174
+Shanbhoganhalli|127|175
+Shambhupur|47|176
+Sambhunapalli|693|177
+Shambhumane|18|178
+Sambalpur|144|179
+Senbandha|296|180
+Shambhupur Kuari|15|181
+Shambhupur|15|181
+Shambhupatti|15|181
+Sambhupatti|69|182
+Shamabad|123|183
+Shambhu Purwa|220|184
+Samba|24|171
+Shambudevanhalli|495|185
+Shanbhoganhalli|495|186
+Shanabanahalli|495|187
+Shanbhoganhalli|495|187
+Shanboganhalli|495|185
+Shanbhoguedoddi|495|186
+Sanabhoganpalli|487|188
+Sembiyandoddi|487|188
+Sembalapuram|748|189
+Sambavaram|748|190
+Sembhunipalle|278|191
+Sembadamuttur|487|192
+Sem Buganattam|265|193
+Sambarapalle|118|194
+Shenbagatope|430|195
+Sembarayanallur|430|196
+Sembarayanallur|429|197
+Sambasivapuram|720|198
+Sembedu|720|199
+Sembakkam|720|200
+Sembarambakkam|431|201
+Sembur|430|202
+Sembulam|431|203
+Sambadinallur|718|204
+Sembilivaram|718|205
+Sembadanotchikuppam|432|206
+Sembanare|116|207
+Sembadapalaiyam|489|208
+Sembuitampalaiyam|629|209
+Sembakavundanpalaiyam|629|4
+Sembadapalaiyam|489|210
+Sembulichampalaiyam|489|211
+Sembuttampalaiyam|489|210
+Sambamedu|489|212
+Sembuvavi|629|213
+Sambampalaiyam|629|213
+Sembaga Mahadevi|355|214
+Sembanur|70|215
+Sembampalaiyam|355|214
+Sembadapalaiyam|355|216
+Sembampalaiyam|629|217
+Sembekavundanpalaiyam|629|217
+Sembalakkurichchi|433|218
+Sembiyanallur|437|219
+Sembangudi|31|220
+Sembalur|31|221
+Sembiyavilagam|380|222
+Sembiakkudi|486|223
+Sembiyamahadevi|380|224
+Sembadavanattam|380|225
+Sembiamanakkudi|380|225
+Sembagrayanallur|380|225
+Sembodai|380|225
+Sembangudi|437|226
+Sembangudi|437|227
+Sembiyanallur|437|228
+Sembiyamalalai|437|228
+Sambattampettai|380|224
+Sembo|81|45
+Sembatoli|618|229
+Sembartoli|618|230
+Sambalpur|632|231
+Sembartoli|447|232
+Sembhua|399|233
+Sembhartoli|399|234
+Sembhartoli|81|235
+Sembartoli|81|236
+Sembartoli|447|237
+Sembartoli|447|238
+Senbagapuram|721|239
+Sembattankal|436|240
+Sembakulam|721|241
+Sambuttu|469|242
+Senbagaramaperi|469|243
+Shenbagaramanallur|469|243
+Sambanakudiyiruppu|378|244
+Sembakkinattuppatti|490|245
+Sembukudipatti|151|246
+Sambakkulam|151|246
+Sembarappatti|490|247
+Sambavalasu|629|213
+Sambappatti|488|248
+Sambranipatti|151|249
+Sembaganathapuram|151|249
+Sembrankulam|488|250
+Senbaganur|488|250
+Sembattu|27|251
+Sembudi|96|252
+Sembagampettai|434|253
+Sembarai|27|254
+Sembayammankudi|31|255
+Sembiyankilar|31|255
+Sembatti|96|256
+Sembattur|96|257
+Sembalavayal|434|258
+Sembiyanendal|151|259
+Sambandaralangulam|151|259
+Sambakulam|151|259
+Sambakkudi|151|260
+Sambattipuram|151|261
+Sembatti|436|262
+Sembur|151|249
+Sembar|434|263
+Sembarayanendal|434|264
+Sembattimadainattam|434|263
+Sambilangudi|83|265
+Sembanerinji|436|266
+Sambakkulam|83|267
+Sembanur|434|258
+Sembanur|434|264
+Sembar|434|268
+Sambakkulam|83|269
+Sembangudi|83|269
+Sembonman|434|270
+Sambanotti|83|271
+Samburani|83|271
+Sambai|83|271
+Sambai|83|272
+Sembulingapuram|378|273
+Sembattamalaiyanur|719|274
+Sambangarai|629|217
+Sembarappatti|490|245
+Sembimadevi|719|274
+Semberi|433|275
+Sambasivareddipalaiyam|432|276
+Sembadapettai|772
+Sembipalaiyam|99|277
+Sambodaikkuppam|433|278
+Sembanarkovil|723|279
+Sembadaniruppu|723|280
+Sembadateruvu|723|280
+Sambanayakkanpatti|70|281
+Sembarappudur|355|282
+Sembakavundanur|27|283
+Sembiyanur|265|284
+Sembuttupatti|355|285
+Sembaraki|70|286
+Shembattu|719|287
+Sembur|70|286
+Sembakurichchi|719|288
+Sembarambattu|719|288
+Sembakurichchi|719|289
+San Baghdari|553|290
+Sembur|27|291
+Semberi|70|292
+Sembulichchanpatti|27|291
+Sambarbindha|555|293
+San Bankapara|556|294
+Sambarkata|556|295
+Sana Bidingia|402|296
+Sambalpur|556|295
+San Bhurta|556|295
+Sembigora|556|295
+Sambepalle|736|297

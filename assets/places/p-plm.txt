@@ -1,0 +1,152 @@
+|Vadipatti|Coimbatore North|Palimela|Bhaiyathan|Palayamkottai|Dwarka|Palam|Villgam|Shamshabad|Hurda|Kothamangalam|Rajouri|Mohkhed|Darjeeling Pulbazar|Samrala|Narsimhapur|Chinnachintakunta|Nakrekal|Chilkur|Chhatarpur Nagar|Jaunpur|Chegunta|Nangnoor|Shahbad Bala|Venkatapuram|Pasan|Pakhanjur|Chhura|Chinia|Devipatnam|Salon|Kirlampudi|Gudem Kotha Veedhi|Tumudibandha|Paparmetla|Usur|Pottangi|Salur|Konta|Vizianagaram|Komarada|Veeraghattam|Laveru|Kasinagar|Chillakur|Kota|Madakasira|Madhugiri|Chalkusa|Virajpet|Mandro|Amrapara|T Sundupalle|Tanakal|Palamaner|Bangarapet|Kuppam|Jamunamarathoor|Chimakurthi|Voletivaripalem|Chinnagottigallu|Venkatagiri|Yerpedu|Buchinaidu Kandriga|Polur|Marakanam|Maduranthakam|Sulthanbathery|Vythiri|Nilambur|Paravur|Mavelikkara|Perundurai|Mettur|Modakkurichi|Pattukkottai|Itki|Tati Jhariya|Nawadih|Jhalda I|Sarath|Ghaghra|Bhandra|Bolba|Agastheeswaram|Manur|Tirunelveli|Vedasandur|Dindiguleast|Kodaikanal|Budalur|Manamadurai|Pugalur|Sendurai|Kadayampatti|Tiruchengode|Pamidi|Gawan|Deori|Tisri|Giridih
+Palmas|BR||6
+Palmira|CO||6
+Palma|ES||6
+Palma Soriano|CU||5
+Palmdale|US||5
+Palmaner|281||4
+Palamu|110||4|D|पलामू
+Palmerston|AU||4
+Flemalle-Haute|BE||4
+Palmares|BR||4
+Palmeiras de Goias|BR||4
+Palmeira das Missoes|BR||4
+Palmeira|BR||4
+Palmas de Monte Alto|BR||4
+Palmas|BR||4
+Flemingdon Park|CA||4
+Palmar de Varela|CO||4
+Palmira|CU||4
+Palma del Rio|ES||4
+Falmouth|GB||4
+Palma di Montechiaro|IT||4
+Palmerston North|NZ||4
+Pelham|US||4
+Fleming Island|US||4
+Palm City|US||4
+Palm Coast|US||4
+Palm Harbor|US||4
+Palm Springs|US||4
+Palm Valley|US||4
+Palmetto Bay|US||4
+Palm Desert|US||4
+Palm Springs|US||4
+Palm River-Clair Mel|US||4
+Palmira|VE||4
+Palamedu|151|1|3
+Palmitos|BR||3
+Palmital|BR||3
+Palmeirandia|BR||3
+Palamos|ES||3
+Palmers Green|GB||3
+Palmi|IT||3
+Palmarito Tochapan|MX||3
+Palmela|PT||3
+Palmer|US||3
+Peelamedu|279|2
+Palmala|687|3
+Palma|650|4
+Palamcottah|469|5
+Palam|511|6
+Palam|106|7
+Phalmarg|641|8
+Palmakul|376|9
+Palamada|308|10
+Palamattam|251|11
+Palam|87|12
+Palamau|285|13
+Palam Enclave|511|6
+Palmajhua|272|14
+Pal Majra|153|15
+Palamundrai|120|16
+Pallamarri|150|17
+Palem|122|18
+Palem Annaram|675|19
+Palmarapurwa|286|20
+Palhamau Khurd|200|21
+Palhamau Kalan|200|21
+Palmamaddi|137|22
+Palamokala|677|23
+Palamandu|340|24
+Palem|727|25
+Palamu|392|26
+Palamureli|394|27
+Palema|656|28
+Palamati|458|29
+Palem|734|30
+Palmerganj|92|31
+Palem|756|32
+Palem|734|33
+Palama|402|34
+Palem|403|35
+Palemgudem|586|36
+Pallamamidivalasa|168|37
+Palamavudivalasa|753|38
+Palamadugu|658|39
+Palem|377|40
+Palem|753|41
+Palametta|753|42
+Palem|40|43
+Palamanguda|526|44
+Pallamala|759|45
+Pallamalakhandrika|759|46
+Palem|758|47
+Palem|24|48
+Palma|218|49
+Palamani|172|50
+Palma|456|51
+Palmando|457|52
+Palemvandlapalle|736|53
+Pallamvandlapalle|758|54
+Palamakulapalle|281|55
+Palamadagu|170|56
+Palem|281|57
+Palamarathur|430|58
+Pallamalli|98|59
+Palem|118|60
+Palemagadda|736|53
+Palamakalapalli|759|61
+Palamakulapalli|759|61
+Palemkota|759|62
+Pallam|759|63
+Pallamala|759|64
+Palamathi|430|65
+Palamukkal|432|66
+Palamuttur|718|67
+Palamula|356|68
+Palamangalam|356|69
+Palamadukotarai|145|70
+Palamturutu|251|71
+Palamel|347|72
+Pallamattur|489|73
+Palamkottai|70|74
+Palamangalam|489|75
+Palamutti|31|76
+Palma|81|77
+Palmo|218|78
+Palamu|446|79
+Palmutoli|446|79
+Palma|93|80
+Palma|557|81
+Palma|447|82
+Palmi|399|83
+Palemura|395|84
+Pallam|187|85
+Palamadai|469|86
+Palamadai|469|87
+Palamadaippatti|488|88
+Palamarattuppatti|488|89
+Palamalai|488|90
+Palamarneri|31|91
+Pallamittan|434|92
+Pallamarudapatti|490|93
+Palamalainathapuram|486|94
+Palamedu|70|95
+Palamedu|355|96
+Palem|341|97
+Palmo|235|98
+Palma|235|98
+Palmarua|235|99
+Palmo|235|100
+Palmaruwa|235|99
+Palmo|235|101

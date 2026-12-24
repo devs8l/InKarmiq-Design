@@ -1,0 +1,190 @@
+|Jafrabad|Haflong|Diskit|Sirsa|Dharbandora|Nathusari Chopta|Kurud|Darbha|Katra|Srinagar North|Wakoora|Nagrota|Bharthana|Tirwa|Derabish|Theog|Shimla Rural|Narag|Pajhota|Mandawar|Ronhat|Kairana|Digod|Parasia|Rashmi|Aonla|Mat|Etah|Ghiror|Aliganj|Kaimganj|Neradigonda|Bhogaon|Sikandra|Derapur|Jasrana|Maudaha|Fatehabad|Bhander|Hamirpur|Naraini|Tahrauli|Mangawan|Jaunpur|Chhapara|Gyanpur|Mirzapur|Aurai|Chitrangi|Machhlishahr|Chandpur|Dhampur|Nawabganj|Sultanpur|Ikauna|Dalmau|Patti|Surankote|Rajpora|Bikapur|Bhiti|Lambhua|Tanda|Jalalpur|Burhanpur|Bansgaon|Hata|Banihal|Shahbad Bala|Bhamragad|Ghazipur|Kishtwar|Bhella|Bhalessa|Majalta|Bara|Billawar|Basohli|Allahabad|Dharkalan|Bhattiyat|Kalwan|Dera Gopipur|Keolari|Bichhiya|Salekasa|Baihar|Dongargaon|Jaswan|Seepat|Poundi Uproda|Gandai|Janjgir|Barpali|Jaijaipur|Adbhar|Churah|Pukhri|Saho|Chamba|Dalhousie|Dharwala|Arang|Tira Sujanpur|Naina Devi|Bhadrota|Rewalsar|Balh|Jalog|Bagbahra|Nerwa|Bhandaria|Sarangarh|Dabhra|Saraipali|Padmapur|Narasapuram|Kashipur|Bade Bacheli|Seethampeta|Jeelugu Milli|Indukurpet|Pachore|Bajpur|Bhitaha|Ballia|Baberu|Khaga|Mangalore|Bantwal|Kasaragod|Fatehpur|Kusheshwar Asthan|Ajitmal|Sirsi|Madanpur|Deo|Dhamdaha|Dariapur|Litipara|Maheshpur|Khajipet|Mahnar|Gomia|Barachatti|Goilkera|Chandwa|Duldula|Thelkoloi|Badmal|Hat Gamharia|Gawan|Chakai
+Darbhanga|273||5||दरभंगा
+Derby|GB||5
+Dar Bouazza|MA||5
+Derbent|RU||5
+Draa Ben Khedda|DZ||4
+Derbendixan|IQ||4
+Darab|IR||4
+Derby|US||4
+Dearborn|US||4
+Dearborn Heights|US||4
+Dera Bassi|521||3|T
+Dera Baba Nanak|226||3|T
+Drabshalla|585||3|T
+Dera Bugti|PK||3
+Dharabandar|343|1
+Derebara|114|2
+Darbuk|160|3
+Darbi|49|4
+Darbandora|578|5
+Darba|49|6
+Darba|393|7
+Darba|320|8|||दरभा
+Darabi|614|9
+Darabagh|39|10
+Darbagh|640|11
+Drabi|202|12
+Dera Banjarin|249|13
+Dera Buapur|249|13
+Dera Banjaran|471|14
+Derabis|425|15
+Darabla|53|16
+Darbhog|53|17
+Darabali|51|18
+Drabala|51|19
+Darbarpur|345|20
+Darab|51|21
+Darabal|51|21
+Dera Bhagirath|699|22
+Darbiji|167|23
+Darbai|285|24
+Darba|282|25
+Darabnagar|322|26
+Darbai|139|27
+Drabpur|250|28
+Darbah|146|29
+Dera Banjaran|250|30
+Darabpur|246|31
+Darba|354|32
+Dera Banjaran|146|33
+Dera Bisalpur|464|34
+Dera Banjara|464|35
+Dera Banjaran|250|28
+Dera Banjaran|470|36
+Darbarpur|470|36
+Dara Basu Pande|223|37
+Dharbai|353|38
+Dera Bagpura|270|39
+Darbari ka Dera|223|40
+Darbarilal ka Purwa|330|41
+Darbatiyau|197|42
+Dharabibha|78|43
+Darbanipur|200|44
+Darbai|62|45
+Dhara Bishambharpatti|467|46
+Darab Chaukia|135|47
+Darabpur|467|48
+Darbari|622|49
+Darabpur|200|50
+Darbar|301|51
+Darbarpur|301|52
+Darabpur|325|53
+Darbar Purwa|38|54
+Darbari Purwa|358|55
+Darbanihar|92|56
+Darbhawandin|97|57
+Darbhawanipur|97|57
+Daraba|611|58
+Drabagom|610|59
+Darabganj|248|60
+Darbpur|461|61
+Darbarpur|38|62
+Darbeshpur|461|63
+Darabpur|461|64
+Darbara|337|65
+Darha Buzurg|231|66
+Dharha Buzurg|360|67
+Drabar|613|68
+Drabihal|340|69
+Darba|366|70
+Darab Chak|236|71
+Drab|585|72
+Derab|581|73
+Darber|581|74
+Darbarh|22|75
+Derabari|348|76
+Drabbar|180|77
+Drabir|180|78
+Darbhanga Colony|348|79
+Draban|523|80
+Drabrhu|288|81
+Darebhangi|482|82
+Dharbela|188|83
+Darbaritola|62|84
+Darbara|142|85
+Darbara|365|86
+Darbaritola|335|87
+Darrabandha|84|88
+Darb|188|89
+Darrabhata|299|90
+Darrabhata|392|91
+Darbantola|743|92
+Darrabhata|408|93
+Darrabhata|392|94
+Darrabhata|754|95
+Darrabhata|754|96
+Drabla|288|97
+Drabbaru|288|97
+Drabbar|288|97
+Drabhiata|288|97
+Drabrotu|288|98
+Drabla|288|99
+Darbar|288|100
+Darbala|288|99
+Drabren|288|100
+Drabbar|288|101
+Drabla|288|100
+Drabli|288|100
+Drabbar|288|99
+Dharbeta|288|102
+Drabbar|288|81
+Drabbar Kotha|288|100
+Drabhuni|288|99
+Drebla|288|102
+Drabber|288|102
+Darba|89|103
+Dhar Ban|222|104
+Dhar Bharth|298|105
+Darbiahni|143|106
+Darbias|143|107
+Darbehr|143|108
+Darabla|53|109
+Darbekera|417|110
+Darbhar|53|111
+Darbaritola|458|112
+Darrabhata|755|113
+Darrabhata|754|114
+Darrabhata|417|115
+Darbekela|534|116
+Darbharevu|7|117
+Darba|404|118
+Darbha|591|119
+Darbanda|753|120
+Daraba|753|120
+Darbhagudem|741|121
+Darbhalamittakhandrika|118|122
+Derabanjara|86|123
+Darabnagar|452|124
+Darbari|105|125
+Darabpur|332|126
+Darbari ka Purwa|330|127
+Dera Bhasraul|245|128
+Derebail|276|129
+Darbe|276|130
+Darbeguni|515|131
+Drab Chak|238|132
+Darbepur|273|133
+Darbaitola|62|45
+Darbatpur|462|134
+Darbaspur|462|134
+Darbegadde|18|135
+Darbhanga|338|136
+Darbibigha|338|137
+Darbia|94|138
+Darbesha|66|139
+Darbarpur|457|140
+Darbaribathan|457|141
+Darbhavari Agraharam|278|142
+Darabpur|15|143
+Darhabera|446|144
+Darbar|238|145
+Darbo|52|146
+Deraban|398|147
+Dharbagicha|454|148
+Derba|68|149
+Derba|401|150
+Darbila|52|151
+Dharbe|235|152
+Darbedih|235|152
+Darbedih|549|153

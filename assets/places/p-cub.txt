@@ -1,0 +1,159 @@
+|Chungthang|Bhachau|Chotila|Etawah|Chalkusa|Ranikhet|Bongaon|Sidhmukh|Rasulabad|Khargapur|Gairsain|Bhadra|Neemrana|Kandaghat|Bhuna ST|Meerut|Sirsa|Baraut|Kalimpong I|Bharatpur|Sadabad|Saifai|Farrukhabad|Chhibramau|Nowgong|Kerakat|Sadar|Lalganj|Mugalsarai|Chunar|Rajnagar|Ghoda Dongri|Kasimabad|Ghazipur|Chikhaldara|Chausa|Rajpur|Nuaon|Talbehat|Nagaruntari|Chandla|Fatehpur|Ajaigarh|Tamia|Machhlishahr|Badlapur|Aurai|Marihan|Dhaurahara|Kaiserganj|Rasra|Jamunaha|Ikauna|Colonelganj|Tarabganj|Haidergarh|Musafirkhana|Gauriganj|Khaga|Hasanpur|Amroha|Sidhauli|Gonda|Dalmau|Milkipur|Amethi|Pratapgarh|Mankapur|Tulsipur|Bansi|Bikapur|Patti|Lambhua|Jaisinghpur|Jawa|Harraiya|Bhiti|Tanda|Basti|Shahganj|Rudhauli|Azamgarh|Jalalpur|Burhanpur|Kunda|Gola|Mohammadabad|Raniganj|Soraon|Ghughari|Shahpura|Salhewara|Masturi|Biswan|Sitapur|Bharmour|Pendra|Behat|Chainpur|Tonk Khurd|Hemgir|Bhasma|Mahasi|Unchahar|Dewas|Suar|Kasya|Tamkuhi Raj|Phulwaria|Bageshwar|Jogapatti|Paharpur|Majhaulia|Sonkatch|Baheri|Bareilly|Amalner|Ballia|Bansdih|Sasaram|Dawath|Dinara|Bairia|Barhampur|Piro|Rafiganj|Konch|Mohanpur|Sirdala|Barahat|Mohammdi|Rania|Barkagaon|Subalaya|Rairakhol|Chaubatta Khal
+Chubek|TJ||3
+Chhuba|113|1
+Chobari|191|2
+Chobari|35|3
+Chhubakha|113|1
+Chaubia|249|4
+Chaube|218|5
+Chaubattia|346|6
+Chaubaria|505|7
+Chubkiyagarh|280|8
+Chaubepur|464|9
+Chobara|29|10
+Chaubutiyakhal|287|11
+Chaubariyo|460|12
+Chubkiyatal|280|8
+Chaubara|345|13
+Chhob|45|14
+Chaubara|572|15
+Chobla|136|16
+Chauburja|49|17
+Chobli|561|18
+Chhobo|703|19
+Chaube Ka Nagla|312|20
+Chaubara|602|21
+Chaubepur|249|22
+Choubepur|246|23
+Chaubian Nagla|471|24
+Chaubara|286|25
+Chobepur|200|26
+Chaubepur|13|27
+Chaubah|337|28
+Chubilwa|13|27
+Chaubepatti|566|29
+Chaubepur|135|30
+Chaubar|286|31
+Chobra|315|32
+Chaubauli|236|33
+Chaubepur|236|34
+Chobita|479|35
+Chaube Dera|407|36
+Chaubepur|407|37
+Chaubepur|544|38
+Chobara|157|39
+Chaubedih|458|40
+Chaubintal Purwa|286|41
+Chaubhaiya|245|42
+Chaubepurwa|107|43
+Chobna|285|44
+Chaubepur|200|45
+Chauban|200|46
+Chaubepura|200|46
+Chaubepur|467|47
+Chaubepur|135|48
+Chaubepur|175|49
+Chaubhaiya|336|50
+Chaubepur|332|51
+Chaubepur|358|52
+Chaubejot|358|53
+Chaube Purwa|233|54
+Chaubepur|233|55
+Chaubis|325|56
+Chaubepur Kashipur|700|57
+Chaubepur|700|58
+Chaube Sarain|245|59
+Chaubara|562|60
+Chaubaria Kamalpur|562|61
+Chaubepur|47|62
+Chaube|233|54
+Chaubejot|233|63
+Chobdar Purwa|92|64
+Chaubepur|248|65
+Chaube Purwa|233|55
+Chaubepur|700|66
+Chaube Purwa|700|66
+Chaubepur|97|67
+Chobauli|97|67
+Chaubepur|233|68
+Chaube|233|68
+Chaubepur|463|69
+Chaubah Bhuplapur|359|70
+Chaubepur Takia|248|71
+Chaubepur|248|71
+Chaube Purwa|97|72
+Chauba P|38|73
+Chaubepur|97|72
+Chaube Purwa|38|73
+Chaube Purwa|38|74
+Chaube Purwa|78|75
+Chaubepur|319|76
+Chaubepur|461|77
+Chaubepur|461|78
+Chaubepur|319|79
+Chaubah|319|79
+Chaubaha|200|80
+Chaubepur|319|81
+Chaube Purwa|319|81
+Chaubepur|337|82
+Chaube Patti|461|83
+Chaube Patti|337|84
+Chubhki|97|85
+Chaubauli|231|86
+Chaubepur|236|87
+Chaubepatti|97|88
+Chaubara|348|89
+Chubhawal|142|90
+Chobatola|142|90
+Choba|142|90
+Chobisa|400|91
+Chobha|743|92
+Chauba|299|93
+Chaubagha|47|94
+Chaubeour|47|95
+Chobia|288|96
+Chobepara|742|97
+Chaubara|72|98
+Chaubantanr|110|99
+Chobara Dhira|268|100
+Chuabahal|37|101
+Chuaberna|37|102
+Chaubain Purwa|336|103
+Choban Purwa|336|103
+Chaubepur|92|104
+Choba Pipliya|268|105
+Chobeji-ka-Mazra|82|106
+Chauban|360|107
+Chaubia Patkhauli|360|108
+Chaube Parsa|232|109
+Chaubata|450|110
+Chaube Tola|105|111
+Chaube|95|112
+Chaube|105|113
+Chobara Jagir|268|114
+Chubakia|322|115
+Chaubari|322|116
+Chaubari|205|117
+Chobepur|332|118
+Chaubepur|332|119
+Chaubea|76|120
+Chaubepur|76|121
+Chaubepur|76|122
+Chaube Chhapra|332|123
+Chaubebel|332|118
+Chaube Chak|407|124
+Chaubetola|305|125
+Chaubepur|305|125
+Chaubara|338|126
+Chobra|238|127
+Chaubar|238|128
+Choabar|238|42
+Chaube|119|129
+Chaubedi|550|130
+Chaubiapur|175|131
+Chuba|618|132
+Chobdar Balia|218|133
+Chaub|218|5
+Chubkadadar|635|134
+Chubkadadar|68|135
+Chaubattakhal|240|136

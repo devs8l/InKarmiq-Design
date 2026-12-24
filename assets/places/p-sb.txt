@@ -1,0 +1,437 @@
+|Sabroom|Sabour|Solan|Patna Rural|Budar|Wazeerpur|Civil Lines|Reiek|Bhadrak Rural|Kumher|Bichiwara|Sabla|Mandvi|Gonda Twisa|Sabbavaram|Sabarmati|Rangat|Sabang|Zamania|Habra II|Budgam|Vikas Nagar|Behat|Cherial|Shivampet|Morni ST|Barara|Bina|Chhibramau|Bhogaon|Kishni|Shahabad|Etawah|Jaipur|Bidhuna|Lunkaransar|Pizirang Veo Circle|Mankapur|Chincholi|Idar|Bawal|Taoru|Bagshad|Kupwara|Padampur|Kumarsain|Sunni|Theog|Nirmand|Shahzadpur ST|Mulana ST|Bilaspur|Saraswati Nagar ST|Radaur|Dadahu|Mandawar|Jagadhri|Hisar|Najibabad|Sapotra|Saharanpur|Rampur Maniharan|Multai|Katol|Dabwali|Badgaon|Girwa|Seema Puri|Khekada|Meerut|Bhilwara|Amber|Baraut|Jewar|Hapur|Bamor|Sengaon|Khair|Parli|Kaman|Bulandshahr|Gabhana|Sahaspur Lohara|Garhakota|Jasrana|Koil|Itikyala|Kaimganj|Jalalabad|Amritpur|Farrukhabad|Hardoi|Ghatigaon|Raghogarh|Aron|Etah|Sironj|Sikandra Rao|Narketpally|Derapur|Charkhari|Sihawal|Bah|Sakaldiha|Narwar|Saidpur|Chandauli|Chicholi|Datia|Kasimabad|Mohammadabad|Kudra|Pailani|Mohammad Ganj|Kandi|Behror|Gairatganj|Khurai|Ajaigarh|Fatehpur|Karwi|Dataganj|Machhlishahr|Jaunpur|Kothi|Aurai|Mirzapur|Sadar|Pindra|Jhajjar|Sarojani Nagar|Purwa|Lalganj|Chandpur|Nagina|Biswan|Mahasi|Gonda|Colonelganj|Chenari|Mohanlalganj|Haidergarh|Dhampur|Thakurdwara|Birsinghpur|Maharajganj|Tiloi|Hasanpur|Sidhauli|Kaiserganj|Payagpur|Amroha|Bilari|Unchahar|Bisauli|Pratapgarh|Yellareddy|Bilsi|Balrampur|Bironkhal|Utraula|Milkipur|Chassana|Tanda|Jaisinghpur|Bhiti|Lambhua|Harraiya|Shahganj|Basti|Phulpur|Allapur|Sagri|Gorakhpur|Kaptanganj|Chauri Chaura|Belthara Road|Panchari|Ramkote|Kathua|Allahabad|Kunda|Parola|Sirohi|Vadgam|Firozpur|Shahkot|Sultanpur Lodhi|Lanji|Raipur|Mukerian|Kasdol|Sandila|Bakshi Ka Talab|Nalagarh|Jahazpur|Jhalod|Sarawati Nagar|Samri Kusmi|Siana|Debai|Kundapura|Ramsanehighat|G Madugula|Koraput|Rayagada|Araku Valley|Nasriganj|Manjhi|Pachore|Kanadiya|Dehgam|Udainagar|Kushalgarh|Kapkot|Bhikiasain|Dohad|Ranapur|Nainital|Barhara|Ramnagar|Mainatanr|Amet|Asind|Pach Deuri|Bhorey|Bhatpar Rani|Sikanderpur|Chanpatia|Majhaulia|Sikta|Aonla|Bareilly|Faridpur|Baheri|Kotwa|Amalner|Nawabganj|Khatima|Bisalpur|Dulhin Bazar|Masaurhi|Hussainabad|Rajpur|Rafiganj|Pandarak|Hamirpur|Barbigha|Udupi|Sorab|Shiggaon|Gauribidanur|Chik Ballapur|Hosanagara|Puttur|Bodh Gaya|Tan Kuppa|Barachatti|Nardiganj|Roh|Chiknayakanhalli|Tiptur|Shivaji Nagar|Barauni|Lakhisarai|Holenarsipur|Channarayapattana|Srirangapatna|Sahebpur Kamal|Maddur|Tuggali|Dharhara|Satar Kataiya|Simri Bakhtiarpur|Khagaria|Singheshwar|Patarghat|Sikandra|Sono|Lunawada|Chakarnagar|Ajitmal|Peddapalli|Ankola|Yellapura|Banmankhi|Falka|Boarijor|Kasba|Pirpainti|Dinapur Cum Khagaul|Naubatpur|Sonepur|Punpun|Karai Parsurai|Borio|Kadwa|Barahat|Rampurhat II|Mayureswar I|Khargram|Chandi|Rajgir|Noorsarai|Silao|Tajpur|Athmalgola|Harnaut|Ramanagaram|Anekal|Chittoor|Kalavai|Simaria|Latehar|Ranni|Pandapara|Sarankul|Suriya|Lakshmipur|Jhajha|Khaira|Bengabad|Gande|Mahulpalli|Reamal|Banei|Tikabali|Puruna Katak
+Seeb|OM||6
+Saaba|BF||5
+Sabara|BR||5
+Sabanalarga|CO||5
+Sabadell|ES||5
+Sebeta|ET||5
+Sabzevar|IR||5
+Sabah as Salim|KW||5
+Sabha|LY||5
+Shabqadar|PK||5
+Sabya|SA||5
+Sabt Alalayah|SA||5
+Sabalgarh|131||4||सबलगढ़
+Sabarkantha|74||4|D
+Sabuncu|AZ||4
+Sabirabad|AZ||4
+Seabra|BR||4
+Sabaneta|CO||4
+Sabanagrande|CO||4
+Sabana de Torres|CO||4
+Sebdou|DZ||4
+Saba|HN||4
+Sabanagrande|HN||4
+Sabang|ID||4
+Shabestar|IR||4
+Sabbashahr|IR||4
+Sabae|JP||4
+Sabratah|LY||4
+Sebt Gzoula|MA||4
+Sabaa Aiyoun|MA||4
+Sabinas|MX||4
+Sebauh|MY||4
+Sablayan|PH||4
+Sebes|RO||4
+Sabac|RS||4
+Shebekino|RU||4
+Sebikhotane|SN||4
+Sbeitla|TN||4
+Sebin Karahisar|TR||4
+Sebastian|US||4
+Sheboygan|US||4
+Sabaneta|VE||4
+Sabana de Parra|VE||4
+Sabana de Mendoza|VE||4
+Sabroom|41|1|3||सबरूम
+Sabaur|314|2|3
+Sabathu|45|3|3
+Sabalpur|103|4|3
+S Bungtlang|576||3|T
+Shabad|376||3|T
+Sabou|BF||3
+Sabana Grande de Boya|DO||3
+Sabaudia|IT||3
+Sabanitas|PA||3
+Sabat|TM||3
+Seabrook|US||3
+Sabie|ZA||3
+Sabathu Cantonment|45|3|2
+Sabo|61|5|2
+Seba|64|6
+Sabzi Mandi|506|7
+Sabual|474|8
+Sabarang|423|9
+Sabora|312|10
+Sabli|258|11
+Sabla|258|12
+Sabhrai|191|13
+Sabedabari|600|14
+Sabbavaram|735|15
+Sabarmati|352|16
+Sabari|627|17
+Sabang|502|18
+Sabalpur Khurd|236|19
+Sabdalpur|505|20
+Sabdan|584|21
+Sabhawala|569|22
+Sabripur|72|23
+Sabasgudam|677|24
+Sabaspalli|137|25
+Sabilpur|516|26
+Sabga|344|27
+Sabdha|73|28
+Sabalpur|471|29
+Sabhapur|146|30
+Sabsinghpur|146|31
+Sabhapur|146|31
+Sabzapur|220|32
+Sabi ka Nagla|249|33
+Sabrampura|208|34
+Sabhad|462|35
+Sabuniya|300|36
+Sebba|725|37
+Saban Jot|233|38
+Sbadipur|229|39
+Sabli|74|40
+Saban|571|41
+Sabras|626|42
+Sabot|143|43
+Sab Bar|641|44
+Sabu Ki Mor|242|45
+Sablog|53|46
+Sabhyal|53|47
+Shabeg|53|48
+Sabar|163|49
+Sabapur|344|50
+Sabila|344|51
+Sabhri|638|52
+Sabhapur|638|52
+Sabalpur Toprian|638|53
+Sabalpur|638|53
+Sabilpur Jattan|638|53
+Sabhapur|638|54
+Sabatu|51|55
+Sabalgarh|345|56
+Sabipur|638|57
+Sabarwas|217|58
+Sabalgarh|531
+Sabalgarh ki Mariyan|301|59
+Sabbalpur Bitra|301|59
+Sebiyanpura|441|60
+Sabdalpur|72|61
+Sabirpur|72|62
+Sabri|315|63
+Sabkund|481|64
+Sabu Khera|49|65
+Sabalpura|23|66
+Sabina|23|67
+Saboli|660|68
+Shabanpur|561|69
+Sabungodam|136|70
+Sabalpura|308|71
+Sabalpura|208|72
+Sabrampur|208|72
+Shabga|561|73
+Sabuta|563|74
+Sabri|701|75
+Sabdalpur|131|76
+Sabarkheda|363|77
+Sabhapur|349|78
+Sabdarabad|297|79
+Sabalgarh|312|80
+Sablana|312|80
+Sabdalpur|294|81
+Sabalpur|349|82
+Sabratola|412|83
+Sebas|73|84
+Sabalpur|470|85
+Sabbatgarhi|349|86
+Sabada|686|87
+Sabitapur|246|88
+Sabalpur|60|89
+Sabalpur|246|90
+Sabalpur|246|91
+Sabhapur|471|29
+Sabarpur|220|92
+Sabrai|224|93
+Sabatkheri|228|94
+Shebajpur|228|95
+Sabalpur|250|96
+Sabdalpur|12|97
+Sabdalpur|602|98
+Sabbidigudem|122|99
+Sabalpur|462|35
+Sabalpur|464|100
+Sabdalpur|464|100
+Sabla|470|85
+Sabua|564|101
+Sabaicha|55|102
+Sabora|353|103
+Sabopur|566|104
+Sabra Sani|57|105
+Sabua|236|106
+Sabal Jalalpur|566|107
+Sabadhana|315|108
+Sabdalpur|270|109
+Sabunian|236|110
+Sabilapur|236|111
+Sabdalpur|544|112
+Sabada|330|113
+Sabanwa|110|114
+Sabua|458|115
+Sabalpura|345|116
+Sabdalpur|88|117
+Sabdha|73|118
+Sabdua|107|119
+Sabhapur|245|120
+Sabhapur|565|121
+Shabishpur|295|122
+Sabsuki Purwa|779
+Sabeli|200|123
+Shabbepur|200|124
+Saba|65|125
+Sabalpur|467|126
+Sabri|135|127
+Sabesar|135|127
+Sabhaipur|13|128
+Sabhaipur|13|129
+Sabili|606|130
+Sabha Khera|154|131
+Sabhaga|20|132
+Sabha Khera|20|132
+Sabzi Babura|92|133
+Sabsukhwa Khera|92|133
+Sabdalpur|301|134
+Sabdalpur Khurd|301|134
+Sabhachandpur Bhareka|301|59
+Sabdalpur|301|135
+Sablapur|47|136
+Sabratipur|47|136
+Sablapur|336|137
+Sabalpur|233|138
+Sabsukh Tiwari|233|139
+Sabrabad|76|140
+Sbankar Bakhsh Khera|154|141
+Sabli Singh|325|142
+Sabdalpur|301|143
+Sabalpur|132|144
+Sabhapur|65|145
+Sabzi|92|146
+Sabtapur|700|147
+Sabalpur Shumali|562|148
+Sabhapur|47|149
+Sabsa|336|150
+Sabdalpur Sharki|562|148
+Sabdalpur|562|148
+Saburam Purwa|336|151
+Sabora|562|152
+Sabzipur|132|153
+Sabaiya Dhani|92|154
+Sabaiya Raje|92|154
+Sabaiya Miran|92|154
+Sabaiya Hasan|92|154
+Sabaiya Purbar|92|154
+Sabaiya Bhainsasur|92|154
+Sabidpur|92|154
+Sabhanagar|295|155
+Shabjahanpur|97|156
+Sabdapur|685|157
+Sabdalpur|295|158
+Sabalpur|463|159
+Sabguri|240|160
+Sabha Bhari|463|161
+Sabdalbhari|248|162
+Sabas|614|163
+Sabikpur|461|164
+Sabarpur|233|38
+Sabai|38|165
+Sabar Singhpur|461|166
+Sabnan|461|166
+Sabsukhpur|38|167
+Sabai Ghisa|319|168
+Sabai Parsan|319|168
+Sabrahad|200|169
+Sabdeia Kalan|319|170
+Sabdeia Khurd|319|170
+Sabalpur Kalan|236|19
+Shabanipur|337|171
+Sabitpur|461|172
+Sabilkha|337|173
+Sabahia|231|174
+Sabahua Tola|360|175
+Sabni|231|176
+Sabdalpur|332|177
+Sabad|22|178
+Sabli|180|179
+Shebnath|180|180
+Sabdarganj|348|181
+Sabalgarh|97|182
+Sabgavhan|205|183
+Sabrata|50|184
+Sabalpura|331|185
+Sabuwala|244|186
+Sabowal|193|187
+Sabuwal|185|188
+Sabhaontola|335|189
+Sabapura|109|190
+Sabar|215|191
+Sabar|652|192
+Sabal Khera|220|193
+Sabdalpur|47|136
+Sabansipur|154|194
+Sabbowal|45|195
+Sabalpura|308|196
+Sabli|409|197
+Sabhar|53|198
+Sabag|651|199
+Sabdaipur|294|200
+Sabalpur|294|201
+Sabladi|494|202
+Sabal Purwa|336|137
+Sabtapur|325|120
+Sabai|325|203
+Sabsubla|734|204
+Sabtaputtu|168|205
+Sabili|404|206
+Sabga|734|207
+Sabari|76|208
+Sabdala|76|208
+Sabdara|66|209
+Sabajpura|86|210
+Sabukheri|211|211
+Sabolo|243|212
+Sabalgarh|268|213
+Sabalpura|326|214
+Shabili|450|215
+Saboli|346|216
+Sabrala Para|409|217
+Shabuswa|199|218
+Sabjiya|124|219
+Sabalpura|109|190
+Sabalpur|305|220
+Sabuni|105|221
+Sabea|105|221
+Sebia|105|222
+Sabalpura|308|190
+Sabla ka Khera|443|223
+Sabalpura|308|224
+Sabea|232|225
+Sabea|232|226
+Sabalpura|269|227
+Sabutj Chak|332|228
+Sabiya Kalan|105|229
+Sabiya Khurd|105|229
+Sebhuapur|105|230
+Sabaithwa|105|231
+Sabolia|322|232
+Sabzipur Khata|322|233
+Sabalpur|322|234
+Sabitganj|295|122
+Sab Nagar|322|235
+Sabepur|773
+Sabaiya|95|236
+Sabgavhan Budrukh|205|237
+Sabhapur|322|238
+Sabdalpur Ilaka Jerh|322|234
+Sabaura|452|239
+Sabepur|101|240
+Sabazpura|103|241
+Sabur Chak|103|242
+Sabano|110|243
+Saburbigha|110|243
+Sabea|76|244
+Sabdal|338|245
+Sabhathika|103|246
+Shabakkar Shah|223|247
+Sabra|459|248
+Sabrikatta|494|249
+Sabara|58|250
+Shabal|475|251
+Sabbanahalli|491|252
+Sabbenhalli|491|253
+Sabariga|58|254
+Sablur|276|255
+Sabalpur|238|256
+Sabal Chak|238|257
+Sabalpur|238|257
+Sabdo|238|120
+Sabalpur|238|258
+Sabhri|119|259
+Sabda|119|260
+Sabenahalli|24|261
+Sabarupalya|24|262
+Sabha|69|263
+Sabaura|318|264
+Sabipur|416|265
+Sabbanahalli|219|266
+Sabbanahalli|219|267
+Sabbanakuppe|140|268
+Sabdalpur|318|269
+Sabbanahalli|140|270
+Sabasupuram|162|271
+Sebeya|130|272
+Sabthihai|71|273
+Sabaitha|71|274
+Sabalpur|413|275
+Sabela|372|276
+Sabaila|71|277
+Sabal Bigha|549|278
+Sabaijor|549|279
+Sabalpur|662|280
+Sabdalpur Daudpur|249|281
+Sabdalpur|249|281
+Sabhapur|462|35
+Sabalpur|462|282
+Sabitam|680|283
+Sabguli|18|284
+Sabgeri|18|285
+Sabal Bigha|238|256
+Sabdar Miantola|94|286
+Shabu Musahartola|94|220
+Sabda|411|287
+Sabejora|396|288
+Sabha|396|288
+Sabdalpur|94|289
+Sabalpur|314|290
+Sabazpura|103|291
+Sabar Chak|103|292
+Sabbalpur Diara|66|293
+Sabbalpur|66|293
+Sabal Chak|103|294
+Sab Chak|123|295
+Sabaiya|456|296
+Sabanpur|411|297
+Sabalpur|550|298
+Sabatisaspur|296|299
+Sabakpur|296|300
+Sabaldaha|418|301
+Sabalpur|123|302
+Sabalpur|123|303
+Sabalpur|123|304
+Sabait|123|305
+Sabaha|69|306
+Sabnima|103|307
+Sabnahua|123|308
+Sabkeri|495|309
+Sabkere|495|309
+Sabmangala|328|310
+Sabayyakandigai|281|311
+Sabtharpet|720|312
+Sabano|589|313
+Sabanu|398|314
+Sabarimala|468|315
+Sabartangri|179|316
+Sabideipur|555|317
+Sabalpur|235|318
+Sabalpur|549|319
+Sabaijor|549|320
+Saba Khan|549|321
+Sabrajpur|235|322
+Sabichawatanr|235|323
+Sabadihi|68|324
+Sabarpali|599|325
+Sabaraghat|37|326
+Sebanaju|402|327
+Saberi|556|328
+Shaberkala|402|327

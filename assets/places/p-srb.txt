@@ -1,0 +1,138 @@
+|Barnagar Pt|Jamai|Bardoli|Nuapada|Sopore|Garautha|Kupwara|Drugmulla|Pachhad|Nahan|Ellenabad|Pedong|Gorubathan|Samrala|Agra|Jasrana|Nepanagar|Bah|Sakaldiha|Nuaon|Nampally|Atmakur M|Mauganj|Machhlishahr|Patti|Pindra|Ghorawal|Deosar|Bahraich|Colonelganj|Maharajganj|Payagpur|Tarabganj|Bhinga|Keegam|Harraiya|Jaisinghpur|Mehdawal|Allapur|Khajni|Banihal|Panchari|Moungri|Salempur|Kishtwar|Lalganj|Gurur|Kurud|Fatehpur|Birsa|Amalner|Poundi Uproda|Biswan|Pendra Road Gorella|Haripur|Majheen|Gangavaram|Jansath|Devipatnam|Kalpa|Shikarpur|Gabhana|Raigarh|Hemgir|Rajavommangi|Dwarakatirumala|Koyyuru|Prathipadu|Nathavaram|Rolugunta|Ambadala|Kalyanasingpur|G Madugula|Rayagada|Karakat|Jalalpur|Barhara|Haspura|Sonbhadra Banshi Suryapur|Maner|Beawar|Motihari|Taraiya|Ballia|Bikram|Masaurhi|Konch|Banke Bazar|Bihar|Wazirganj|Gobindpur|Khajauli|Jhanjharpur|Barahiya|Alauli|Banma Itahri|Parbatta|Sono|Deo|Paraiya|Kasba|Mahagama|Amour|Dhuraiya|Pakuria|Khizirsarai|Nalhati II|Khargram|Fatwah|Mohammdi|Papanasam|Torpa|Rania|Jagannathpur|Noamundi|Kurdeg|Duldula|Jharsuguda|Kochinda|Thiruvidaimarudur|Churchu|Goilkera|Kumardungi|Palalahada|Parajang|Satgawan|Handapa
+Sherbrooke|CA||5
+Saarbruecken|DE||5
+Sarab|IR||4
+Saraburi|TH||4
+Sarbhog|381|1|3
+Sher Bhatoria|285|2
+Sarbhon|36|3
+Sarabong|525|4
+Sharabbagh|324|5
+Sarban|197|6
+Sarbal|641|7
+Sar Baihk|641|8
+Ser Bharal|51|9
+Ser Baron|51|10
+Sarbadh|49|11
+Serbing|703|12
+Sherbator|703|13
+Sar Baihk|641|7
+Sharbatgarh|153|14
+Sharbatpur|353|15
+Sarabpur|470|16
+Sarbaur|533|17
+Serab|353|18
+Sarabanandpur|566|19
+Sarbasipur|544|20
+Sharbapuram|122|21
+Sherbhavi|694|22
+Sarbara|78|23
+Sarbemau|200|24
+Sarabjitpur|97|25
+Sarbipur|13|26
+Sarbat|624|27
+Sarbo|622|28
+Sarbahda|336|29
+Sarbangpur|233|30
+Sarabjit Singh|233|30
+Sarabjit Khera|92|31
+Sarbadi|336|32
+Sarab Jit Purwa|233|33
+Sarrabojhi|358|34
+Sarab|621|35
+Sarbhanga|319|36
+Sera Bhari|38|37
+Sarbasdandi|634|38
+Sarbepur|461|39
+Sarbasi|231|40
+Sarbagni|613|41
+Sharbathi|22|42
+Sarbhal|22|43
+Sarbauli|269|44
+Sharber|585|45
+Sarbajpur|97|46
+Sarbada|653|47
+Sarbada|393|48
+Ser Badhalian|188|49
+Sarboritola|335|50
+Sarbeta Khurd|205|51
+Sarbeta Budrukh|205|51
+Sarbhonka|392|52
+Sarbahanpur|47|53
+Sarbahara|742|54
+Ser Brahman|188|55
+Sara Banati|188|56
+Sarabhavaram|734|57
+Sarbarapur Taurheri|129|58
+Serabhavaram|734|59
+Sharbo|174|60
+Sarbhanna|294|61
+Sarab|349|62
+Sarbahal|90|63
+Sarbahal|37|64
+Sarabhavaram|734|65
+Sarabhapuram|741|66
+Sarabhannapalem|734|67
+Sarabhavaram|756|68
+Sar Bhupalapatnam|735|69
+Sarabhavaram|735|70
+Saraballi|404|71
+Serabai|404|72
+Serbaram|734|73
+Sharabaguda|404|74
+Sarbanand Dehri|76|75
+Sarbisara|66|76
+Sarbu Roytola|305|77
+Sarban Bigha|338|78
+Sarbali|639|79
+Sherbhuka|103|80
+Sarbina|351|81
+Sarban Rai|95|82
+Sarea Basant|66|83
+Sarbhari|332|84
+Sarbadipur|103|85
+Sarbadahi|103|86
+Sarbahada|238|87
+Sarbohanpur|332|84
+Sarbahanatola|238|88
+Sarbahadi|123|89
+Sarbahla|238|90
+Sarbahanpur|119|91
+Sarabe|152|92
+Sarabsima|152|93
+Saer Bigha|416|94
+Sarabjita Ghat|413|95
+Sarbela|71|96
+Sarbana|413|97
+Sarebad|549|98
+Sarabbigha|338|99
+Sarabdipur|238|100
+Sara Bathna|94|101
+Sarbhanga|396|102
+Sarbaili|94|103
+Sarba|550|104
+Sarabandh|457|105
+Sarbahdadih|238|106
+Sarbahda Bazar|238|106
+Sarbasi|296|107
+Sarbamangalpur|418|108
+Sarbahanpur|103|109
+Sarbangpur|175|110
+Sarabhojirajapuram|31|111
+Saraburu|618|112
+Sarbo|618|113
+Sarbil|52|114
+Sarbil|52|115
+Sarabmunda|395|116
+Sarbhala|454|117
+Sarbahal|401|118
+Sarbe|68|119
+Sarabhojirajapuram|31|120
+Sarbaha|218|121
+Sarbil|52|122
+Sarbai|52|115
+Serbinja|52|123
+Sarabeda|553|124
+Sarberhni|263|125
+Sarbahana|594|126
+Sarbhanguni|553|127

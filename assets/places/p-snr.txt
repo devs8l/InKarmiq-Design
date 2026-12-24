@@ -1,0 +1,166 @@
+|Chapra|Mandu|Dindiguleast|Maira Mandrian|Sriperumbudur|Thunag|Karsog|Rampur|Nirmand|Nither|Nankhari|Rohru|Pachhad|Pangi|Bodri|Tilhar|Joura|Chakia|Badoni|Narwar|Machhlishahr|Najibabad|Adhaura|Rudauli|Manjhanpur|Mehdawal|Bansgaon|Kaptanganj|Chiralla|Vijaypur|Basohli|Nurpur|Abu Road|Pithora|Saho|Jawali|Darlaghat|Kasauli|Chinia|Nerwa|Balrampur|Attabira|Tiruporur|Kalidindi|Aswapuram|Bakavand|Gudari|Ponneri|Bhikiasain|Ishupur|Tikari|Madanpur|Itkhori|Sirdala|Akbarpur|Halsi|Kutumba|Ambur|K V Kuppam|Harur|R K Pet|Nemili|Varadaiahpalem|Satyavedu|Thiruvallur|Polur|Arani|Chetpet|Melmalaiyanur|Kancheepuram|Arakonam|Cheyyar|Vembakkam|Vandavasi|Walajabad|Annur|Gobichettipalayam|Nambiyur|Perundurai|Uthukuli|Tiruppursouth|Bhavani|Erode|Modakkurichi|Kangeyam|Kodumudi|Mettur|Omalur|Pennagaram|Tiruchengode|Paramathi Velur|Nagapattinam|Barkagaon|Churchu|Chitarpur|Ormanjhi|Murhu|Agastheeswaram|Nanguneri|Radhapuram|Sathankulam|Musiri|Dharapuram|Ilayangudi|Paramakudi|Devakottai|Rajasingamangalam|Tisayanvilai|Tiruchendur|Pugalur|Vedasandur|Peraiyur|Salem|Attur|Patana|Kishorenagar
+San Rafael|AR||5
+Sennar|SD||5
+San Ramon de la Nueva Oran|AR||4
+San Rafael Abajo|CR||4
+San Rafael|CR||4
+San Roque|ES||4
+Sanremo|IT||4
+San Rafael|MX||4
+San Rafael del Sur|NI||4
+San Narciso|PH||4
+San Rafael|US||4
+San Ramon|US||4
+San Rafael|VE||4
+Sanare|VE||4
+Sanrha|66|1|3
+Sanri|632|2|3
+Sanharo|BR||3
+San Rafael Arriba|CR||3
+Sanary-sur-Mer|FR||3
+Sanarate|GT||3
+San Rafael Tlanalapan|MX||3
+San Rafael Oriente|SV||3
+San Rafael de Onoto|VE||3
+Sanarpatti|488|3
+Sanar|202|4
+Sanarapalaiyam|431|5
+Sanrut|143|6
+Sanarli|143|7
+Sanarsa|53|8
+Saner|163|9
+Sanara|163|10
+Shanar|53|11
+Shaneri|53|8
+Senarka|53|12
+Senri|51|13
+Sanari|288|14
+Senar|299|15
+Sanra|60|16
+Senrhai|131|17
+Sanra Dih|566|18
+Senhra Khurd|270|19
+Senhra Buzurg|57|20
+Sanri Kalan|200|21
+Sanri Khurd|200|21
+Sanarwali|301|22
+Sanraki|544|23
+Sanrari|248|24
+Sanrwa|558|25
+Sanre|634|26
+Sanra|231|27
+Sanera Malchhapra|360|28
+Sanner|581|29
+Saneri|597|30
+Sanari|180|31
+Sanhera|188|32
+Sanar|50|33
+Sanrkara|417|34
+Sanrotna|288|35
+Saner|188|36
+Saner|45|37
+Sanarri|45|38
+Sanriatanr|458|39
+Sanarli|53|40
+Sanri|53|40
+Sanrsa|651|41
+Sanharatikra|534|42
+Senneri|718|43
+Sanarudravaram|741|44
+Sanrallabodu|689|45
+Sanra|320|46
+Sana Raijolla|404|47
+Sanarpalaiyam|422|48
+Sanarapalaiyam|422|48
+Sanran|346|49
+Sanrhwara|66|50
+Sanra|238|51
+Sanrhail|338|52
+Sanraha|589|53
+Sanrh Majhgawan|119|54
+Sanrhauli|119|55
+Sanr|416|56
+Sanri|338|57
+Sanra|338|57
+Sanarpalaiyam|722|58
+Senrayanpalle|429|59
+Senrayampatti|265|60
+Sanaramallapuram|422|61
+Sanarpendai|720|62
+Sannaripalaiyam|759|63
+Senneri|759|64
+Senrayanpalaiyam|422|65
+Sanarapettai|422|65
+Sanarkuppam|430|66
+Sanarpalaiyam|430|67
+Shanarapalaiyam|430|66
+Sanarapalaiyam|430|67
+Sanarapalaiyam|430|68
+Sanarkalapanandal|430|68
+Sanaratope|432|69
+Sanarapandi|720|62
+Sanarapandel|431|70
+Sanarpettai|431|70
+Sanarpalaiyam|431|70
+Sanarapandai|720|71
+Sanarpettai|430|72
+Sanarpalaiyam|430|72
+Sanarnattam|430|72
+Sanarpundi|430|73
+Sanarpatti|430|72
+Sanarpalaiyam|430|73
+Sanarapalaiyam|430|74
+Sanarmandai|431|75
+Sanarpettai|431|5
+Sanarpalaiyam|279|76
+Sanarpadi|489|77
+Sanarpalaiyam|489|78
+Sanarpudur|489|78
+Sanarpalaiyam|489|77
+Sanarpalaiyam|489|79
+Sanarpatti|489|79
+Sanarpalaiyam|629|80
+Sanarpalaiyam|629|81
+Sanarpalaiyam|489|82
+Sanarpalaiyam|489|83
+Sanarapalaiyam|489|79
+Sanaravalasu|489|84
+Sanarapalaiyam|629|85
+Sanarpatti|489|86
+Sanaranattam|629|85
+Sanarpatti|629|85
+Sanarpatti|70|87
+Sanarteruvu|70|88
+Sanarpatti|265|89
+Sanarpalaiyam|355|90
+Sanarpalaiyam|489|84
+Sanarpalaiyam|489|86
+Sanarpalaiyam|355|91
+Sanarpalaiyam|629|85
+Sanarteru|380|92
+Sanrh|218|93
+Sanri|218|94
+Sanri|632|95
+Sanri|81|96
+Sanrigaon|618|97
+Sanarkudi|187|98
+Sanarkudi|469|99
+Sanarkudi|469|100
+Sanarkudi|378|101
+Sanarappalaiyam|27|102
+Sanar Velampalaiyam|629|85
+Sanarpalaiyam|629|103
+Sanarendal|434|104
+Sanarkudi|83|105
+Sanarikudi|434|106
+Sanarkudi|83|107
+Sanarkudi|469|108
+Sanarkudichattram|469|108
+Sanarkudi|378|109
+Sanarnattam|490|110
+Sanarpatti|488|111
+Sanarpatti|151|112
+Shanarpudur|70|113
+Sanarteruvu|70|114
+Sannari|179|115
+San Rohila|553|116

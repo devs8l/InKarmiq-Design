@@ -1,0 +1,980 @@
+|Harsaru ST|Un|Garhi|Maharajpur|Mangaldoi Pt|Chunchupalli|Phillaur|Sydapuram|Bhikhiwind|Mankapur|Rapur|Barrackpur I|Amarpur|Jorhat West|Shivpuri|Reni|Todabhim|Vijaypur|Gairatganj|Baihar|Budgam|Khour|Nowshera|Bhalwal|Gharaunda|Sampla|Sonipat|Jammu South|Indri|Bagshad|Surajgarh|Pehowa|Budaun|Patiyali|Dataganj|Kalan|Kishni|Chhibramau|Jalalabad|Kaimganj|Amritpur|Kannauj|Takha|Ajitmal|Auraiya|Madhogarh|Tahrauli|Tirwa|Rasulabad|Derapur|Palera|Sonarpur|Jaisalmer|Kolayat|Gazole|Chenga|Gaighata|Hajin|Gohana|Rohtak|Rewari|Kharkhoda|Farrukhnagar|Dharuhera ST|Karsog|Kupwara|Kumarsain|Theog|Kotkhai|Chaupal|Solan|Kandaghat|Morni ST|Raipur Rani|Pachhad|Radaur|Saraswati Nagar ST|Jagadhri|Thanagazi|Bawal|Mandawar|Naugaon|Bijnor|Kotkhawda|Nadoti|Barnala|Sapotra|Khandar|Hindaun|Budhana|Baraut|Ner|Meerut|Hardwar|Jansath|Alipur|Ludhiana West|Punjabi Bagh|Seelam Pur|Gautam Budh Nagar|Ghaziabad|Loni|Dadri|Modinagar|Sikandrabad|Bhindar|Bhopalsagar|Kanod|Kotri|Narwana|Bawani Khera|Samalkha|Ganaur|Dehradun|Nagina|Dhampur|Ghaat|Khair|Jewar|Bulandshahr|Kheragarh|Chinour|Ludhiana East|Samrala|Iglas|Kharar|Chhata|Hodal|Kaman|Deeg|Mat|Mathura|Hansi|Narnaund|Kaithal|Rupbas|Kiraoli|Marri Bangla Dewri|Nagri|Sadabad|Etmadpur|Tundla|Agra|Fatehabad|Jalesar|Firozabad|Mahavan|Jabera|Jasrana|Kasganj|Sahawar|Koil|Ghiror|Karhal|Aliganj|Etah|Porsa|Ambah|Gormi|Etawah|Bhogaon|Mandrayal|Baseri|Bichhua|Farrukhabad|Sepau|Tilhar|Joura|Kailaras|Mania|Pohri|Sawayajpur|Shahjahanpur|Shahabad|Hardoi|Sasni|Sikandra Rao|Hathras|Shikohabad|Sikandra|Bilhaur|Naraini|Machhlishahr|Buxwaha|Bijawar|Rajakhera|Morena|Bah|Sirsaganj|Mehgaon|Bhind|Datia|Hatta|Shahpur|Kasimabad|Jhansi|Zamania|Rajpur|Kudra|Kargahar|Robertsganj|Obra|Ramna|Bindki|Haidernagar|Bishrampur|Basoda|Fatehpur|Nalkheda|Naigarhi|Ramnagar|Devendranagar|Pawai|Nagod|Jaunpur|Mariahu|Unchahara|Lakhnadon|Sirathu|Kunda|Mirzapur|Koraon|Bapoli|Kairana|Sarai|Sarojani Nagar|Purwa|Kanjhawala|Bighapur|Najibabad|Dudhi|Nawabganj|Mohanlalganj|Maharajganj|Haidergarh|Sirauli Gauspur|Ramsanehighat|Chandpur|Tiloi|Boniyar|Kanth|Jaspur|Kashipur|Rae Bareli|Moradabad|Khaga|Unchahar|Rajapur|Manikpur|Sidhauli|Kanpur|Narwal|Kaiserganj|Hasanpur|Gunnaur|Bilsi|Dalmau|Tarabganj|Bhinga|Ikauna|Manjhanpur|Gonda|Balrampur|Utraula|Sultanpur|Shopian|D H Pora|Lambhua|Basti|Muhammadabad Gohna|Awantipora|Bijbehara|Lalganj|Khajni|Bansgaon|Soraon|Pahalgam|Bhopalpattnam|Kundam|Shahpura|Ramkote|Teonthar|Bara|Maheshwar|Sawer|Charama|Ghughari|Amritsar I|Muzaffarnagar|Balaghat|Khadur Sahib|Adampur|Beltara|Poundi Uproda|Sandila|Malihabad|Lakhimpur|Biswan|Sitapur|Misrikh|Atholi Paddar|Churah|Saluni|Chamba|Pushparajgarh|Bharmour|Baroh|Jaithari|Lad Bharol|Amanganj|Dadasiba|Garhshankar|Nawanshahr|Nadaun|Panjehra|Anandpur Sahib|Nihri|Kalka|Shimla Rural|Mainpur|Chirgaon|Haripurdhar|Bhandaria|Tyuni|Chando|Rishikesh|Siana|Sonkatch|Barapali|Badmal|Lakhanpur|Burla|Nanpara|Salon|Gauriganj|Gudem Kotha Veedhi|Bhimavaram|Kruthivennu|Krosuru|Paderu|Ravikamatham|Devarapalle|Pachrukhi|Kakumanu|Mudulipada|Munchingi Puttu|Bandhugaon|Hukumpeta|Thotlavalluru|Pottangi|Ananthagiri|Chhindgarh|Gurla|Nellimarla|Seethampeta|Garividi|Kasinagar|Jalumuru|Santhakaviti|Amadalavalasa|Nasriganj|Motu|Manjhi|Revelganj|Kapadvanj|Kanadiya|Khudel|Galiyakot|Santrampur|Gangadtalai|Arrah|Bajpur|Gairsain|Ranikhet|Pindwara|Kosya Kutauli|Mavli|Bageshwar|Garud|Ajmer|Vijaynagar|Kasya|Kuchaikote|Bhatpar Rani|Bhorey|Kafligair|Dhari|Baheri|Kalyanpur|Masaurhi|Dumraon|Nawanagar|Padwa|Dinara|Ballia|Behea|Panki|Chewara|Majhgawan|Ladania|Ramagiri|Bathalapalle|Doddaballapura|Chik Ballapur|Hosakote|Bachhwara|Mohanpur|Kanha Chatti|Koderma|Khajauli|Jhanjharpur|Hassan|Pipra|Tribeniganj|Kumarkhand|Naokothi|Lakhisarai|Alur|Arkalgud|Surajgarha|Kahara|Madhepura|Saur Bazar|Singheshwar|Shankarpur|Khaira|Lunawada|Chakarnagar|Bidhuna|Sherghati|Narpatganj|Araria|Kishanganj|Naugachhia|Gopalpur|Mahagama|Srinagar|Amour|Mansahi|Kadwa|Godda|Ghoshi|Rampurhat I|Suti II|Nagar Nausa|Bihar|Rahui|Bind|Bollapalle|Bilgram|Kunigal|Peddamudium|Mulbagal|Punganur|Shoolagiri|Uthangarai|Konakanamitla|Kondapuram|Vedurukuppam|Tandwa|Keredari|Ratu|Kanke|Peterwar|Kasmar|Jhalda I|Silli|Rania|Murhu|Gudri|Shaligram Ram Narayanpur Hunterganj|Dobhi|Jagannathpur|Jamalpur|Chautham|Barwadih|Ghaghra|Bariyatu|Sisai|Bero|Bharno|Lapung|Karra|Kurdeg|Thethaitangar|Pakar Tanr|Kamdara|Kendujhar Sadar|Ghatgaon|Khandapada|Itamati|Motunga|Daru|Gawan|Birni|Chakai|Deori|Lakshmipur|Jhajha|Jamankira|Kisinda|Tikabali|Khajuripada|G. Udayagiri|Tarasingi|Garidepally
+Garissa|KE||5
+Garhi Khairo|PK||5
+Gereida|SD||5
+Gariadhar|309||4
+Gariaband|656||4
+Gries|AT||4
+Griffith|AU||4
+Greystanes|AU||4
+Grivegnee|BE||4
+Grimbergen|BE||4
+Garibaldi|BR||4
+Grimsby|CA||4
+Grimma|DE||4
+Griesheim|DE||4
+Greiz|DE||4
+Grigny|FR||4
+Grimsby|GB||4
+Grays|GB||4
+Greystones|IE||4
+Gharyan|LY||4
+Gerisek|MY||4
+Gerik|MY||4
+Grimstad|NO||4
+Gryfino|PL||4
+Gryazi|RU||4
+Griffin|US||4
+Grayslake|US||4
+Gary|US||4
+Greytown|ZA||4
+Garhi Harsaru|225|1|3
+Garhi Pukhta|699|2|3
+Garhi|326|3|3
+Garhi|286|4|3
+Gerimari Chapori|271|5|3
+Garimellapadu|689|6|3
+Gryfice|PL||3
+Gryazovets|RU||3
+Gribanovskiy|RU||3
+Griffith|US||3
+Garhi Mahan Singh|193|7|2
+Griddaluru|118|8
+Gharyala|524|9
+Ghari Ghat|233|10
+Garimenapenta|118|11
+Garifa|505|12
+Garibpur|550|13
+Gariagaon|387|14
+Garhi Barod|57|15
+Garhi|345|16
+Garhi|441|17
+Garhi|421|18
+Garhi|88|19
+Garhi|335|20
+Garind Kalan|584|21
+Garind Khurd|584|21
+Garhi Bishna|202|22
+Gari|87|23
+Garhi|202|24
+Ghari Multan|181|25
+Garhi Sampla|77|26
+Garhi Brahmanan|43|27
+Garigarh|202|28
+Garhi Jatan|181|29
+Garhi Sadan|181|29
+Garhi Gujrah|181|29
+Garhi Abdulla Khan|699|2
+Ghariana|143|30
+Garinda|196|31
+Garhi|161|32
+Garhia|295|33
+Garhia|612|34
+Garhia Hardopatti|295|35
+Garhia Lachha|295|35
+Garhia Shahpur|295|35
+Garhi|295|35
+Garhi|60|36
+Garhia|146|37
+Garhia|471|38
+Garhi|471|38
+Garhi Madaiyan|60|39
+Garhia Mangola|60|39
+Garhi Aurangabad|60|39
+Garhi|246|40
+Garhia|246|41
+Garhia|471|42
+Garhia Kachhpura|471|42
+Gharia|249|43
+Garia|462|44
+Garhiya Bakhsiram|462|45
+Garhia|206|46
+Garhi Kargawan|197|47
+Garhia|471|48
+Garhiwa|464|49
+Garhia|464|50
+Garhiwa|464|50
+Garhiya Laljit|464|50
+Garhipura|29|51
+Garia|501|52
+Gharia|207|53
+Garaimari|794
+Gharial|300|54
+Garail|144|55
+Garai Mari|381|56
+Garibpur|505|57
+Garikhan|583|58
+Garhi Singhawali|161|32
+Garhi Roran|161|32
+Garhi|43|59
+Garhi Ujale Khan|43|59
+Garhi Bohar|77|60
+Garhi ki Dhani|571|61
+Garhi|571|61
+Garhi Sisana|43|62
+Garhi Nathe Khun|225|63
+Garhi Alawalpur|571|64
+Graila|143|65
+Gris Mainguh|641|66
+Graihna|53|67
+Garin|53|68
+Garai|53|69
+Garhin|53|70
+Ghariana|45|71
+Garinja|45|72
+Ghariana|516|73
+Garhi Kotaha|516|74
+Gariyon|51|75
+Garhi|638|76
+Garhi Gosaian|638|77
+Gharia Majra|638|78
+Garhi|345|79
+Garhi Chamar|571|80
+Garhi|345|81
+Garhi Mundo|638|78
+Garhi|638|78
+Garhi|345|82
+Garhi|301|83
+Garhi|208|84
+Garhi Khaimpur|441|85
+Garhi Gopalpur|64|86
+Garhi ka Gaon|441|87
+Garhi|64|88
+Garhi Mausamabad|441|89
+Garhi Khajur|181|25
+Garhi Hasanpur|699|2
+Garhigaon|441|87
+Garhi|129|90
+Garhi Nauabad|129|90
+Garhi Sakhawatpur|129|90
+Garhi Dulla|561|91
+Garhi Banjar|561|91
+Gharira|1|92
+Garhi|136|93
+Garhi Sanghipur|531|94
+Garhi|129|95
+Garhi Bakhtawarpur|507|96
+Gharib Nagri|153|97
+Garhi Pira|513|98
+Garhi Mendhu|510|99
+Garhi|563|100
+Garhi|237|101
+Garhi Katiya|237|102
+Garhi Jassi|237|102
+Garhi Sablu|237|102
+Garhi|563|103
+Garhi Sarmastpur|563|100
+Garhi|237|104
+Garhi Mazra|294|105
+Gariawas|23|106
+Gariawas|282|107
+Gariawas|23|108
+Gariankhera|308|109
+Garhi|195|110
+Garhi|306|111
+Garhi|616|112
+Garhi Gulamj|43|113
+Garhi Jehjara|43|113
+Garhi Bahadur|43|113
+Garhi Kala|43|113
+Garhi Kesri|43|113
+Garhi Lala|43|113
+Garhi Jharunwali|43|113
+Garhi Mehndiur|43|27
+Garhi Mimarpur|43|113
+Garhi Banjara|43|113
+Garhi Jat|43|113
+Garhi|561|91
+Garhi|569|114
+Garhi Chamaran|301|115
+Garhi|301|116
+Geri|287|117
+Garhi Surajmal|349|118
+Garhi|563|119
+Garhi|294|120
+Garhi|353|121
+Garhi Salampur|224|122
+Garhi|153|123
+Garhi Tikhan|153|124
+Garhi Nazir|787
+Garhi Sainian|153|124
+Garhi Tarapur|349|125
+Garhi Langri|161|32
+Garhi|521|126
+Garhi Barwari|139|127
+Garhi Patti|609|128
+Garhi|139|127
+Garhi|312|129
+Garhi|312|130
+Garhi Kaulahar|139|131
+Garhi|139|131
+Garhidaddi|139|127
+Garhi Irauli Guzar|139|131
+Garhi Mansukh|139|131
+Garhi Balkishan|139|131
+Garhi Rambal|139|132
+Garhi|217|133
+Garhi Azmu|217|134
+Garhi Padla|607|135
+Gari|312|136
+Garhi|139|132
+Garhiman|353|137
+Garhi Chandraman|353|137
+Garaindih|653|138
+Gariabhata|393|139
+Garhi Ahbaran|602|140
+Garhi Chinta|602|140
+Garhi Sherpur|602|140
+Garhi Asaram|602|140
+Garhi Nokas|602|140
+Garhi Bhuri|353|141
+Garhi Thalu|602|140
+Garhi Lal|602|140
+Garhi Moti|602|140
+Garhi Jaimal|602|140
+Garhi Bhupal|353|141
+Garhi|353|141
+Garhi Kunja|353|141
+Garhi Bhandari|353|141
+Garhi Made|353|141
+Garhi Foji|353|141
+Garhi Maharaj|353|141
+Garhi Sadasukh|353|141
+Garhi Desa|353|141
+Garhi Rai Singh|353|141
+Garhi Nainsukh|353|141
+Garhi Rathor|353|141
+Garhi Bajra|353|141
+Garhi Seja|353|141
+Garhi Harrai|470|142
+Garhi Devakarn|470|142
+Garhi Maharam|353|141
+Garhi Usra|470|142
+Garhi Dayaram|470|142
+Garhi Maha Singh|353|141
+Garhi Pirthi|353|141
+Garhi Bachhi|353|141
+Garhi Jassa|353|141
+Garhi Gusain|353|141
+Garhi Gowardhan|353|143
+Garhi Kirori|353|141
+Garhi Rani|353|141
+Garhi Bakhti|470|142
+Garhi Jagarnath|353|141
+Garhi Husainpur|353|143
+Garhi Chandni|353|143
+Garhi Bangash|353|143
+Garhi Nawalia|353|143
+Garhi Sampat|353|141
+Garhi Mahawan|353|143
+Garhi Chandan|353|143
+Garhi Narain|353|143
+Garhi Bhagwant|470|142
+Garhi Hathi|470|142
+Garhi Gangaram|470|142
+Garhi Thani|470|142
+Garhi Ramphal|353|143
+Garhi Lahauri|353|143
+Garhi Gayaparshad|353|143
+Garhi Akbarpur|353|143
+Garhi Bindraban|353|143
+Garhi Sahib|470|142
+Garhi Chaina|470|142
+Garhi Shishpal|353|144
+Garhi Isa|353|143
+Garhi Tundla|353|143
+Garhi Ramsukh|353|144
+Garhi Mohanlal|353|144
+Garhi Raddu|353|143
+Garhi Gaiind|353|144
+Garhi Sripat|353|144
+Garhi Jahan Singh|353|144
+Garhi Harichand|353|144
+Garhi Lal|353|144
+Garhi Baldev Singh|353|144
+Garhi Sadasukh|353|144
+Garhi Rajai|353|144
+Garhi Ganeshpur|353|144
+Garhi Sada|353|144
+Garhi Parsram|353|144
+Garhi Tulsi|353|144
+Garhi Rampal|353|144
+Garhi Agdas|353|144
+Garhi Tejpal|353|144
+Garhi Nawal|353|144
+Garhi Sisram|353|144
+Garhi Sawai|353|144
+Garhi Sakan|353|144
+Garhi Parsa|353|144
+Garhi Bhupal|353|144
+Garhi Rari|353|144
+Garhi Gusain|353|144
+Garhi Kharagjit|353|144
+Garhi Thakurdas|353|144
+Garhi|250|145
+Garhi Saluka|250|145
+Garhia|250|145
+Garhi Kalyan|470|146
+Garhi Baldeo|250|145
+Garhi Godi|470|146
+Garhi Hatti|470|142
+Garhi Rudar|470|142
+Garhi Pande|470|142
+Garhi Uttam|470|142
+Garhi Nucer|470|142
+Garhi Rati|470|142
+Garhi Sumer|353|141
+Garhi Baran|470|146
+Garhi Noria|470|146
+Garhi Janu|470|146
+Garhi Sriram|470|146
+Garhi Ahbaran|470|146
+Garhi Hansraj|470|146
+Garhi Purani|470|142
+Garhi Ranchor|470|142
+Garhi Madari|470|142
+Garhi Thakur|470|142
+Garhi Jori|470|142
+Garhia|470|142
+Garhi Moti|470|142
+Garhi Jadi|470|142
+Garhi Bhopal|470|142
+Garhi Ummed|470|142
+Garhi Bihari|139|131
+Garhi Hulashi|139|131
+Garhi Pitambar|139|131
+Garhi Bindraban|139|131
+Garhi Kehari|139|131
+Garhi Rupo|139|147
+Garhi Khushal|139|147
+Garhi Nanda|139|147
+Garhi Kesri|139|147
+Garhi Majli|139|147
+Garhi Haria|139|131
+Garhi Parsa|139|131
+Garhi Dhanu|349|125
+Garhi Bucha|349|125
+Garhi Mallu|349|125
+Garhi Anian|349|125
+Garhi Banshidas|139|131
+Gariya|274|148
+Garhi|470|149
+Garhia|612|150
+Garhi Reta|612|150
+Garhia Hamauli|612|151
+Garhi Rampur|612|34
+Garhia|349|152
+Garhia|146|153
+Garhi|146|153
+Garhia Bhadaul|146|154
+Garhia Dina Nath|146|154
+Garhi Hayatpur|139|147
+Garhi Karab|139|147
+Garhi Pachawar|139|147
+Garhi|139|147
+Garhi Akbar|139|147
+Garhi Talfi|139|147
+Garhi Rausu|139|132
+Garhi Churmura|139|132
+Garhi Hira|139|132
+Garhi Lakhu|139|132
+Garhi Nechala|139|147
+Garhi Khuni|139|147
+Garhi Badamsingh|139|147
+Garhi Sukhna|139|147
+Garhi Sahiram|139|147
+Garhi Maharam|139|147
+Garhi Asa|139|147
+Garhi Pakki|139|147
+Garhi Naharsingh|139|147
+Garhi Thandi|602|140
+Garhi Mangli|139|147
+Garhi Ranjita|602|140
+Garhi Khiali|602|140
+Garhi Khamani|602|140
+Garhi Hari|139|147
+Garhi Lalsingh|139|147
+Garhi Haru|602|140
+Garhi Gumani|602|140
+Garhi Dhanu|602|140
+Garhi Bhagta|602|140
+Garhi Gazi|602|140
+Garhi Radhe|602|140
+Garhi Harbal|602|140
+Garhi Chhoti|602|140
+Garhi Nanau|602|140
+Garhi Hirasingh|602|140
+Garhi Nibari|602|140
+Garhi Bairu|602|140
+Garhi Haria|602|140
+Garhi Khande|139|147
+Garhi Gujji|353|141
+Garhi Daulat|353|141
+Garhi Bainpur|353|143
+Garhi Chhittarsingh|353|143
+Garhi|612|34
+Garhi Madasua|250|155
+Garhi|250|156
+Garhia Har|250|156
+Garhiya Vrindawan|131|157
+Garhiya|131|157
+Garhiya|131|158
+Garhiyaporsa|131|157
+Garhi|307|159
+Garhi|353|137
+Garhi Naharia|353|121
+Garhi Jat|353|121
+Garhi Guljar|353|143
+Garhi Gujra|353|143
+Garhi Daulata|353|143
+Garhi|353|144
+Garhiya|146|154
+Garhi Zainpur|146|154
+Garhia|146|154
+Garhaita|249|160
+Garhi Dhonkal|612|34
+Garhi Madusa|250|155
+Garhia|250|155
+Garhi Kharai|612|34
+Garhi|250|155
+Garhia Jagannath|250|155
+Garhi|146|161
+Garhia Gobindpur|146|161
+Garhi ka Gaon|441|162
+Garhi|440|163
+Garhiya|285|164
+Garhi|246|165
+Garhia|246|165
+Garhia|246|40
+Garhi Bhajna|353|121
+Garhi Jamdar|353|121
+Garhi Khairra|353|121
+Garhi Lajja|440|166
+Garhia Rangi|60|167
+Garhi ka Pura|131|168
+Garhipura|131|169
+Garhrinara|131|169
+Garhital|353|121
+Garhi Mora|353|121
+Garhi Inami|353|121
+Garhi Panchhipal|353|121
+Garhi Khanpur|353|121
+Garhi|440|166
+Garhi Dobati|440|170
+Garhi Chatola|440|166
+Garhia|57|171
+Garhia Haibatpur|246|40
+Garhi|220|172
+Garhipur|220|172
+Garhai Balhora|60|173
+Garhipur|220|174
+Garhi Kalan|220|174
+Garhi Khurd|220|174
+Garhia|220|172
+Garhia Jhabu|220|175
+Garhia Dilla|220|175
+Garhia Silam|250|156
+Garhia Konchi|250|156
+Garhi Duli|146|153
+Garhi Mohkam|146|153
+Garhi Bakhti|146|153
+Garhi Nandram|602|176
+Garhi Birbal|602|177
+Garhi Singha|602|178
+Garhi Girdhara|602|178
+Garhi Jaini|602|178
+Garhi Dharu|602|178
+Garhi Balna|602|178
+Garhi Khurti|602|178
+Garhi Rustam|602|140
+Garhi Porti Banarsi|602|178
+Garhi Kachchwai|602|178
+Garhi Hirasingh|602|177
+Garhia|602|177
+Garia|602|177
+Garhi Dudhadhari|602|178
+Garhi Nirbhau|470|142
+Garhi Bhopal|470|146
+Garhi Sidhari|470|142
+Garhia|470|179
+Garhi Chhatarpur|470|146
+Garhi Jafar|470|142
+Garhi Misri|470|142
+Garhi Daragpur|470|146
+Garhi Tiwari|470|146
+Garhia|470|146
+Garhi|470|179
+Garhi Budhwa|353|144
+Garhi Palsingh|353|144
+Garhi Bade|353|144
+Garhi Sawarai|353|144
+Garhi Deohans|470|146
+Garhi Chhattar|353|144
+Garhi Godhana|353|144
+Garhi Darya|353|144
+Garhi Udairaj|353|144
+Garhia Munawwarpur|612|150
+Garhi Harnather Pachgain Khas|612|150
+Garhi Mahera|464|50
+Garhi|464|50
+Garhia|462|45
+Garhia Sikandra|464|180
+Garhi|186|181
+Garhi|471|48
+Garhia Yadgarpur|250|156
+Garhia Khas|470|149
+Garhi Deori|470|149
+Garhi Durjan|146|153
+Garhi|330|182
+Gariya|200|183
+Garhisemra|286|184
+Garyara|286|185
+Garhi Khanderao|353|144
+Garhi Dharmpal|353|144
+Garhi Ganesh|353|144
+Garhi Sukhe|353|144
+Garhi Jahan|353|144
+Garhi Dharmjit|353|144
+Garhi Arhu|353|144
+Garhi Kesari|353|144
+Garhi Ahir|782
+Garhi Shripal|440|186
+Garhi Shripal|440
+Garhi Achhelal|440|186
+Garhi|440|186
+Garaich|440|186
+Garhi Jawahar|440|170
+Garhi Jafar|440|186
+Garhi|131|158
+Garhi Chatur|131|158
+Garhi Parasar|131|158
+Garhi Ramsingh|131|187
+Garhi Ishwari|353|188
+Garhi|353|188
+Garhi Chhadamsingh|353|188
+Garhi|131|157
+Garhia|353|188
+Garhia|131|157
+Garhia|470|189
+Garhi Asa Ram|353|188
+Garhi Gorelal|353|188
+Garhi Jhare|353|188
+Garhi Barauli|353|188
+Garhiya|307|159
+Garhi|307|190
+Garhisita|307|191
+Garhisultan|307|191
+Garhi|270|192
+Garhiya|274|193
+Geridhana|315|194
+Ghariha|236|195
+Garhia|197|196
+Garhia Phatak|197|196
+Garhi Chak|236|197
+Garib ka Dera|407|198
+Ghari|544|199
+Gareyan|76|200
+Garhaigarh|624|201
+Garai Dih|624|202
+Garaitola|458|203
+Garhi Chandpur|330|182
+Garhi|245|204
+Gareyadih|110|205
+Garriadih|110|206
+Garhayla|12|207
+Garhi|245|208
+Garia|669|209
+Garhi|146|154
+Garhi Kenchi|146|37
+Garhihapar|78|210
+Garhihatola|65|211
+Garhiwa|245|208
+Garhia Chhabi|60|36
+Garhia Gangaram|295|35
+Garhi|107|212
+Garhia|107|212
+Geri|107|213
+Garhitolah|65|214
+Garaila|200|215
+Garaia|200|216
+Gharai|65|217
+Garhia Tola|62|218
+Gharyalipur|558|219
+Garai|558|219
+Garhi|97|220
+Garibwa|135|221
+Garhi|135|221
+Garia|348|222
+Gharhai|348|222
+Garhi Bhalal|181|25
+Garhi Baisak|616|223
+Garhi Nawab|616|223
+Garhi Bhalaur|616|223
+Garhi Ramkaur|699|224
+Garhi Daulat|699|224
+Garhi Shyam|699|224
+Garhi Miyan|699|224
+Garhi Rakha|699|224
+Garhi Chhaju|616|112
+Garai|622|225
+Gariaon|200|183
+Garhi|154|226
+Garhi Karam Ali|20|227
+Garhi Rindhala|512|228
+Garhiwa|20|229
+Garhi|301|230
+Garikpur|301|230
+Garhi Khajurwali|301|230
+Garhi Majra Tanda|301|115
+Garhi|301|115
+Garhi Bishonpur|301|116
+Garia|624|231
+Garhi|325|232
+Garhi Sankhi|325|232
+Garhi|154|233
+Garib Khera|154|233
+Gariapar|92|234
+Garhi|92|234
+Garhi|325|235
+Garhi Arazi|325|235
+Garhi Rakmau|325|232
+Garhi|325|236
+Garhi|325|237
+Garhi Purwa|325|235
+Garhi|301|238
+Garhi Jaskaran Singh|325|235
+Garhi Sarabjit Singh|325|237
+Garhi Mohkam Khan|700|239
+Garhi Niamat Khan|700|239
+Garhi|700|239
+Gridnawa|324|240
+Garhi|132|241
+Garhi Husain|452|242
+Garhi Negi|452|242
+Garhi Indarjit|452|243
+Garhi Ganj|452|243
+Gharib Khera|92|244
+Garhi Dularai|92|244
+Garhi|92|244
+Gharib Purwa|92|234
+Garhi|132|245
+Garhi|245|246
+Garhi|92|247
+Garibsingh ka Purwa|565|248
+Garhi Khurd|565|249
+Garhi|47|250
+Garia|325|208
+Gariana|186|251
+Garhi|186|252
+Garhi|336|253
+Garhi|562|254
+Garibpur|562|254
+Garhi Bichaula|702|255
+Garhi Khanpur|295|256
+Garhi Deogaon|92|257
+Garhi Mutwali|92|244
+Garhi|233|258
+Gharia Dih|233|258
+Garhi|358|259
+Ghari Marai Brahman|358|260
+Ghari Gaya Brahman|358|260
+Garhi|558|261
+Gariba Jot|233|262
+Garhi|233|10
+Ghari|463|263
+Garhai Dih|463|264
+Gharibnagar|463|264
+Gharipur|463|264
+Garhi Sheikhur|233|258
+Gariawan|38|265
+Garipur|621|266
+Garihom|596|267
+Gharibpur|38|268
+Ghari Ghata|319|269
+Gharibpatti|466|270
+Gharikal|610|271
+Garisir|340|272
+Garibpur|97|220
+Gari|97|273
+Garaina|231|274
+Garhi|231|275
+Gariyawan|348|276
+Gareya|231|275
+Grind Osh|340|277
+Grind Nar|340|277
+Geriguda|586|278
+Geraiya|210|279
+Gariari|210|279
+Garhi|400|280
+Gheri|180|281
+Garhi|78|282
+Garhi Tara|78|282
+Ghariamau|97|273
+Garaiya Kalan|348|283
+Garaiya Khurd|348|283
+Garil|783
+Garhi|529|284
+Gari Piplya|211|285
+Garhiapara|394|286
+Garhitola|142|287
+Garhi Haqiqat|43|27
+Ghari|342|288
+Garhi Desraj|129|289
+Garhi Sarwat|129|289
+Garhiatola|335|290
+Gharibwal|524|291
+Garhi Bakhsh|193|292
+Garaindhodhi|299|293
+Gharipakhna|392|294
+Garhi|220|295
+Garhi|154|296
+Garhi|175|297
+Garhi|47|298
+Garhi|47|299
+Garhi Patti|47|250
+Garhi|47|300
+Garhia Husainpur|47|250
+Garhi Kherwa|47|250
+Gharim|585|301
+Ghari|288|302
+Ghari|288|303
+Garhain|288|304
+Gharinarain|288|304
+Geriama|582|305
+Grim|288|306
+Garhi|188|307
+Garhi|325|208
+Garhi Dhank|325|208
+Gheri|325|208
+Garhitatola|582|308
+Garinpat|143|309
+Garhikarahiya|107|310
+Garial|188|311
+Garhi Jatan|215|312
+Garhi Bharti|522|313
+Garhi|522|313
+Gariatar|188|307
+Gariali|222|314
+Gharyach|45|315
+Garhispur|75|316
+Gharain|143|317
+Gariran|516|318
+Ghari|53|319
+Grihan|53|319
+Gariba|656|320
+Garai|53|321
+Gharirian|51|322
+Garia|458|323
+Gari Satang|569|324
+Garhia|651|325
+Garhi|569|326
+Garhi|294|327
+Garhia|294|120
+Garhi Khajuria|268|328
+Grindola|534|329
+Gariadihi|401|330
+Grindola|401|331
+Grindolapali|68|332
+Garhi|336|333
+Gari|325|211
+Garib Purwa|92|334
+Garhi Lalshah|700|335
+Garhi Islamnagar|92|334
+Garhi|97|273
+Garimanda|734|336
+Garimilladibba|7|337
+Garisepudi|164|338
+Garikepadu|752|339
+Garikibanda|734|340
+Garinikam|735|341
+Garisigi|735|342
+Garibganj|46|343
+Garikepadu|227|344
+Gariaguda|403|345
+Garivada|734|346
+Garikibedda|168|347
+Garivalasa|734|348
+Garikaparru|164|349
+Garikiguddavalasa|168|350
+Garigudde|734|351
+Gariapal|658|352
+Garikivalasa|377|353
+Garikipeta|377|354
+Garidipayi|753|355
+Garida Agranaram|377|353
+Garividi|377|356
+Gariyaguda|526|357
+Garinavalasa|40|358
+Garikipadu|377|359
+Garimella Kottavalasa|40|360
+Ghari|76|361
+Garisapalle|403|362
+Garia|66|363
+Garibatola|66|364
+Gharia|176|365
+Gariya|211|366
+Gari Piplyan|211|367
+Garhi|211|367
+Gariata|258|368
+Garia|662|369
+Garia|258|368
+Garaia|326|370
+Gareyan|305|371
+Garhi Mazra|452|372
+Gari|287|373
+Gari|346|374
+Garia|50|375
+Garainpani Talla|124|376
+Gariawas|23|377
+Gari|450|378
+Garingaon|450|379
+Garhi|351|380
+Garian ki Nadi|351|381
+Garhia|360|382
+Garya Khal|232|383
+Gharib Chak|269|384
+Garib|232|385
+Garikhet|450|386
+Ghariura|124|387
+Garhi|295|256
+Gharibpur|322|388
+Gariba|95|389
+Garhi|60|167
+Garihara|103|390
+Garhi|407|391
+Garhiya|407|392
+Gari Khas|110|393
+Gariganwan|76|394
+Garia|332|395
+Garaya|305|396
+Gari|110|397
+Ghari|459|398
+Garhi|65|399
+Garhiwa Majhgawan|245|246
+Garhiwa|245|246
+Garhia|152|400
+Garimakulapalle|758|401
+Garisalapalle|758|402
+Garikenhalli|329|403
+Garikenahalli|491|404
+Griganhalli|329|405
+Garaingaon|318|406
+Garib Bigha|238|407
+Garia|589|408
+Garhai|594|409
+Garaindih|594|409
+Garhi|152|410
+Garhiatol|152|411
+Gerimardi|219|412
+Garia|371|413
+Gariar Rajpur|371|413
+Garhia|371|414
+Garhia|372|415
+Garhi|318|416
+Garhi Bishanpur|416|417
+Garighatta|219|418
+Garigatta|219|419
+Gharibnagar|416|420
+Garhi Bishunpur|416|420
+Garhiapatti|71|421
+Garhia|372|422
+Garhia|71|423
+Garhi|372|424
+Garhi|372|425
+Garhi|549|426
+Garia|662|427
+Garhi Bhup Singh|47|300
+Garhia|249|428
+Garhia lshri|307|191
+Garhiapah|471|38
+Garhia Gosain|462|429
+Garibtola|238|430
+Garhia|373|431
+Garia|373|432
+Ghari|414|433
+Garia|314|434
+Garhiari|314|435
+Garhi|396|436
+Garhia|94|437
+Geria|94|438
+Garighat|411|439
+Gariya|411|440
+Garhi|411|263
+Garhi|396|441
+Garibana|396|441
+Garai Bigha|406|442
+Garia|296|443
+Garibtola|418|444
+Garhiapar|123|445
+Gharibpur|123|446
+Garain Bigha|123|447
+Ghariaritola|123|448
+Garikapadu|752|449
+Gari Purwa|220|174
+Gari Purwa|220|175
+Garhi|220|175
+Garhi Rasulpur|220|450
+Garia Gardens|501|52
+Gerigowdanpalya|24|451
+Garisaluru|278|452
+Garigepalli|170|453
+Garigipalle|281|454
+Garhi|69|407
+Gerigapalli|487|455
+Garigaippalli|487|456
+Garimenapenta|98|457
+Garimenapenta|118|458
+Garigadona|281|459
+Garilaung|589|460
+Garri Khurd|218|461
+Garri Kalan|218|461
+Gariatoli|81|462
+Garhi|81|463
+Gari|81|463
+Garri|446|464
+Garri|446|465
+Garia|93|466
+Gari Halmad|81|467
+Garai|618|468
+Garai|618|469
+Gerai|52|470
+Ghari Patsugia|589|471
+Garhi Jan|238|472
+Gariaduba|52|473
+Garhi Rampur|130|474
+Garhia|413|475
+Gari|398|476
+Garihara|110|397
+Gariatoli|447|477
+Gari|398|478
+Garyatoli|447|479
+Garri|81|480
+Garhritoli|447|481
+Gari|81|482
+Garai|81|482
+Gari|618|483
+Gariajor|395|484
+Gariabahar|395|485
+Gariatoli|395|486
+Garai|447|487
+Gariabera|179|488
+Gariabera|179|489
+Gariasahi|555|490
+Geripatna|555|491
+Gariasahi|263|492
+Garisaram|218|493
+Garhi Sankh|235|494
+Garaidih|235|495
+Garai|549|496
+Garhi|235|497
+Ghariha|549|498
+Garhi|549|499
+Garhi|549|496
+Gariabahal|68|500
+Gariabahal|68|501
+Gariakhaman|68|501
+Garidingia|402|502
+Gariapara|402|503
+Gariakola|402|504
+Gariapoda|241|505
+Garide Palli|675|506

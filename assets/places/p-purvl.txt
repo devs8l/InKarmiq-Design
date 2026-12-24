@@ -1,0 +1,279 @@
+|Vikas Nagar|Chakarnagar|Chhibramau|Tirwa|Bidhuna|Rasulabad|Derapur|Laksar|Sirsa|Hansi|Sawayajpur|Bilgram|Bilhaur|Akbarpur|Lalganj|Dalmau|Dhaurahara|Lakhimpur|Laharpur|Biswan|Mahmudabad|Bahraich|Ikauna|Nawabganj|Sadar|Mohanlalganj|Haidergarh|Ramsanehighat|Maharajganj|Tiloi|Rae Bareli|Baldirai|Sultanpur|Kaiserganj|Colonelganj|Tarabganj|Amethi|Pratapgarh|Patti|Bhinga|Balrampur|Gonda|Mankapur|Utraula|Bikapur|Sohawal|Milkipur|Faizabad|Jaisinghpur|Lambhua|Bhiti|Harraiya|Azamgarh|Kadipur|Jalalpur|Shahganj|Phulpur|Allapur|Nizamabad|Bansi|Pharenda|Khalilabad|Sahjanwa|Khajni|Sagri|Gorakhpur|Bansgaon|Gola|Billawar|Sidhauli|Fatehpur|Nanpara|Mahasi|Ramnagar|Musafirkhana|Salon|Peda Bayalu|Misrikh
+Porwala|569|1
+Purwa Lalghaton|249|2
+Purwa Lalsahal|471|3
+Purwa Lalman|471|4
+Purwa Lodhi|462|5
+Purwa Lachhi|462|5
+Purwa Lakka|464|6
+Purwa Lodhan|464|7
+Purwa Lachhman|464|7
+Purwa Lalchand|464|7
+Purwala Birsinghpur|531|8
+Purawali|49|9
+Purewali|217|10
+Purwa Lachchhan|220|11
+Purwa Lahauri|220|12
+Purwa Lalju|464|7
+Purwa Lalsahai|471|4
+Purwa Lehri|186|13
+Purwa Lala|471|4
+Purwa Lahrapur|464|14
+Purwa Lalpur|92|15
+Purwa Laupatak|92|15
+Purwa Lalsahib|92|15
+Purwa Lal Sahib|92|15
+Purwa Lala Ahir|92|15
+Purwa Lalwa|92|15
+Purwa Lalsah|92|15
+Purwa Lalchand|92|15
+Purwa Lallu Sahib|92|15
+Purwa Laiq Singh|92|15
+Purwa Lalman|92|15
+Purwa Alpi|92|15
+Purwa Lalta Parshad|92|15
+Purwa Alpa|92|15
+Purwa Lalbeg|92|15
+Purwa Lalsahib|92|16
+Purwa Lalu|92|15
+Purwa Lonian|175|17
+Purwa Lukai|175|17
+Purwa Lalta|175|17
+Purwa Lodh|175|17
+Purwa Lonian|175|18
+Purwa Lodhan|175|17
+Purwa Lalmannu|175|17
+Purwa Lodh Bhikhari|175|17
+Purwa Lonian|47|19
+Purwa Lila|47|19
+Purwa Lachhman|175|17
+Purwa Lala|175|17
+Purwa Lalji|175|17
+Purwa Loki Das|175|17
+Purwa Lalta Bakhsh|47|19
+Purwa Lalta Pasi|47|20
+Purwa Lonian|47|21
+Purwa Alia Bulbul|336|22
+Purwa Lalpur|358|23
+Purwa Lodha Singh|325|24
+Purwa Laulai|154|25
+Purwa Lukharia|154|25
+Purwa Alinagar|154|26
+Purwa Lal Shah|154|26
+Purwa Lalu|325|24
+Purwa Ladai|325|27
+Purwa Lachhan|325|28
+Purwa Lokhai|325|28
+Purwa Lodha Singh|325|28
+Purwa Lokharia|325|27
+Purwa Lal Sahib|325|27
+Purwa Alam|325|27
+Purwa Laik|325|27
+Purwa Lal Bahadur Singh|92|29
+Purwa Lal Singh|92|29
+Purwa Lodh|700|30
+Purwa Lonar|700|30
+Purwa Lalpur|325|27
+Purwa Lodhe Singh|325|27
+Purwa Lala|325|27
+Purwa Lunian|325|27
+Purwa Lachhmi|325|28
+Purwa Lodh|325|28
+Purwa Lalak|325|27
+Purwa Lachhman Singh|325|27
+Purwa Lautan Singh|325|27
+Purwa Lila|700|30
+Purwa Alawal Pasi|325|27
+Purwa Losha|325|27
+Purwa Lalmal|92|31
+Purwa Lonia|92|31
+Purwa Lachhman Parshad|700|30
+Purwa Lala|700|30
+Purwa Lal Misr|700|30
+Purwa Lal|38|32
+Purwa Ladi|38|32
+Purwa Lingar|38|32
+Purwa Lokai|38|32
+Purwa Lotan|38|32
+Purwa Lakhpat|38|33
+Purwa Lala|38|33
+Purwa Lal Bahadur|336|34
+Purwa Lila Das|233|35
+Purwa Lodhan|336|34
+Purwa Lunian|233|35
+Purwa Allahyar Khan|233|35
+Purwa Lodhan|92|31
+Purwa Lachhman Ahir|233|36
+Purwa Laik Singh|233|36
+Purwa Lalak|233|36
+Purwa Lokai|700|37
+Purwa Lalai|700|37
+Purwa Alpi|97|15
+Purwa Lallu|700|37
+Purwa Loharan|700|37
+Purwa Loharan|97|38
+Purwa Lingra|97|39
+Purwa Lukai|97|38
+Purwa Lila|97|38
+Purwa Lachha|97|38
+Purwa Alam|97|39
+Purwa Lunia|97|39
+Purwa Lohar|97|39
+Purwa Allahbakhsh|700|37
+Purwa Lal|700|37
+Purwa Lotan Singh|700|37
+Purwa Alpi|700|37
+Purwa Lohar|97|38
+Purwa Lambu|358|40
+Purwa Lunia|463|41
+Purwa Lahurmen|358|23
+Purwa Lachhman Pande|233|42
+Purwa Lotan Kori|233|42
+Purwa Lachhman Lunia|233|42
+Purwa Lunian|233|42
+Purwa Lamti|233|36
+Purwa Lala|233|36
+Purwa Lunia|233|42
+Purwa Lakhai|233|43
+Purwa Lohar|233|42
+Purwa Lakhpat Singh|233|36
+Purwa Lachhman Singh|233|36
+Purwa Lauti|233|43
+Purwa Lashkari|233|36
+Purwa Lautan|233|36
+Purwa Lakhuat|233|36
+Purwa Lallu|233|43
+Purwa Lunia|233|43
+Purwa Lalki|233|42
+Pura Wali Muhammad Khan|463|44
+Purwa Lal|233|36
+Puraw Lunian|233|36
+Purwa Lunian|233|36
+Purwa Lachhman|233|36
+Purwa Lal|248|45
+Purwa Lalki|248|46
+Purwa Lila|248|46
+Purwa Lalak|248|47
+Purwa Lachhman|248|46
+Purwa Lunian|248|47
+Purwa Lautan|248|47
+Purwa Lunian|248|45
+Purwa Lotan|248|47
+Purwa Alesar|248|47
+Purwa Ladi|248|45
+Purwa Lalai|248|47
+Purwa Lotan|248|45
+Purwa Lala|248|45
+Purwa Lachhman|248|45
+Purwa Lokai|248|45
+Purwa Lunian|248|46
+Purwa Lallu|248|46
+Purwa Lal Bihari|248|48
+Purwa Lala|248|48
+Purwa Lachhman|248|48
+Purwa Laldas|248|48
+Purwa Lachhmanda|248|48
+Purwa Lachhmandas|248|45
+Purwa Lalman|248|45
+Purwa Lala|38|32
+Purwa Lunian|38|32
+Purwa Lathiahi|38|32
+Purwa Lalak|38|33
+Purwa Lautan|38|33
+Purwa Lali|38|33
+Purwa Lalu|38|33
+Purwa Lala|38|49
+Purwa Lal|38|33
+Purwa Lil Goshain|38|33
+Purwa Lunian|38|33
+Purwa Lazam|38|33
+Purwa Lalbahadur|248|45
+Purwa Lali|700|37
+Purwa Alia|700|37
+Purwa Lambardar|38|33
+Purwa Lala|38|50
+Purwa Lunian|38|50
+Purwa Lal|38|50
+Purwa Laik|248|48
+Purwa Lachhmar|248|48
+Purwa Ludar|248|48
+Purwa Lachhmi Narayan|248|48
+Purwa Lohar|248|48
+Purwa Lunian|248|48
+Purwa Lunjar|248|48
+Purwa Ladi|461|51
+Purwa Lachhmi Narayan|461|51
+Purwa Lunian|319|52
+Purwa Alpi|248|48
+Purwa Lochan|248|48
+Purwa Lunian|461|14
+Purwa Lachhman|461|14
+Purwa Lekhi|248|45
+Purwa Lunian|38|49
+Purwa Lalsaha|38|49
+Purwa Luhar|38|49
+Purwa Lunian|461|51
+Purwa Lachhman Singh|38|49
+Purwa Lalu|461|14
+Purwa Lachhmansingh|337|53
+Purwa Lohar|38|54
+Purwa Lunian|38|54
+Purwa Lonian|319|52
+Purwa Langri|319|52
+Purwa Lakhanpur|319|52
+Purwa Lala|319|52
+Purwa Lachhmanpur|319|52
+Purwa Lachhman|461|55
+Purwa Lohar|200|56
+Purwa Lunia|200|56
+Purwa Lunia|337|57
+Purwa Lunia|461|58
+Purwa Loharan|337|59
+Purwa Lohar|359|60
+Purwa Lodh|465|61
+Purwa Lala|634|62
+Purwa Lachhmi Parshad|231|63
+Purwa Lunia|231|64
+Purwa Lala|231|64
+Purwa Lala|461|58
+Purwa Lunla|337|65
+Purwa Lala|337|65
+Purwa Lunia|337|65
+Purwa Lachhman|337|65
+Purwa Lapan|337|65
+Purwa Lunia|337|59
+Purwa Lunia|337|53
+Purwa Lorahl|337|53
+Purwa Lautu|231|66
+Purwa Laldhar|231|66
+Purwa Lalain|231|66
+Purwa Lunia|231|67
+Purwa Lawan|231|68
+Purwal|180|69
+Purwa Lunian Hajaria|175|18
+Purwa Lunian|175|18
+Purwa Loharan|175|18
+Purwa Lun|175|18
+Purwa Lughania|47|19
+Purwa Lunia|47|20
+Purwa Lodh|47|70
+Purwa Lamba|325|71
+Purwa Lonian|325|71
+Purwa Loharan|325|24
+Purwa Lalu|336|72
+Purwa Lonian|47|20
+Purwa Lodhian|47|20
+Pura Wali|336|73
+Purwa Lal Singh|336|72
+Purwa Lalman|47|21
+Purwa Lodh|47|21
+Purwa Loharan|325|74
+Purwa Lonian|325|74
+Purwa Lal|325|74
+Purwa Lala|700|75
+Pura Wali Muhammad|92|76
+Pura Wali Mian|92|76
+Purvelbanda|734|77
+Purwa Lalta|47|78
+Purwa Lachhiram|462|5
+Purwa Lodh|359|60

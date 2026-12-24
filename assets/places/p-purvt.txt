@@ -1,0 +1,240 @@
+|Jalaun|Kalpi|Tirwa|Bidhuna|Rasulabad|Sawayajpur|Kannauj|Bilhaur|Lalganj|Dhaurahara|Biswan|Mahmudabad|Colonelganj|Gonda|Tarabganj|Nawabganj|Sadar|Ramsanehighat|Haidergarh|Sirauli Gauspur|Maharajganj|Tiloi|Musafirkhana|Baldirai|Sultanpur|Rae Bareli|Amethi|Pratapgarh|Bhinga|Mankapur|Manjhanpur|Sohawal|Milkipur|Bikapur|Faizabad|Jaisinghpur|Lambhua|Bhiti|Harraiya|Akbarpur|Azamgarh|Kadipur|Patti|Basti|Tanda|Shahganj|Rudhauli|Jalalpur|Burhanpur|Allapur|Bansi|Pharenda|Campierganj|Kunda|Ghanghata|Sagri|Gorakhpur|Bansgaon|Narayanganj|Soraon|Lanji|Sidhauli|Lakhimpur|Laharpur|Fatehpur|Nanpara|Mahasi|Unchahar|Salon|Rudauli|Hosanagara|Misrikh|Dumri
+Purwa Tarsaur|206|1
+Purwa Atra Khurd|206|2
+Purwa Tijja|471|3
+Purwa Tula|471|3
+Purwa Tara|462|4
+Purwa Tal|462|4
+Purwa Thana|464|5
+Purwa Atta|220|6
+Purwa Tikaurian|471|3
+Purwa Teja|471|7
+Purwa Thaman|471|3
+Purwa Tihai|186|8
+Purwa Tikulia|471|7
+Purwa Tewari|92|9
+Purwa Tunian|92|9
+Purwa Tawizan|92|9
+Purwa Tori|92|9
+Purwa Thakur|175|10
+Purwa Tiwari|175|10
+Purwa Tirbedi|175|10
+Purwa Teji|175|10
+Purwa Tula|175|10
+Purwa Tambolin|175|10
+Purwa Etaha|175|10
+Purwa Tamboli|175|10
+Purwa Taria|175|10
+Purwa Tapri|175|10
+Purwa Tapar|47|11
+Purwa Thakuri|47|12
+Purwa Tikra|47|12
+Purwa Thakur|47|11
+Purwa Thanadar|233|13
+Purwa Thanadar|233|14
+Purwa Thakur Das|233|15
+Purwa Tiki|325|16
+Purwa Tera|154|17
+Purwa Thakur|325|16
+Purwa Tare|325|16
+Purwa Tola|325|18
+Purwa Tirmohan|325|19
+Purwa Thakur Baktish|325|18
+Purwa Tiwari|325|20
+Purwa Thakur|325|20
+Purwa Tike Misr|325|18
+Purwa Tiwari|325|19
+Purwa Thakur Kurmi|325|19
+Purwa Thakurain|325|19
+Purwa Takha Singh|325|19
+Purwa Thar|92|21
+Purwa Thakurain|700|22
+Purwa Tulshi|325|19
+Purwa Tirbedin|325|18
+Purwa Thakur Pande|325|18
+Purwa Turanti|325|18
+Purwa Atwant Singh|325|19
+Purwa Tumandar|700|22
+Purwa Tila Pathak|325|19
+Purwa Than Singh|92|21
+Purwa Thakur Singh|92|21
+Purwa Than Singh|700|22
+Purwa Thakur Ram|700|22
+Purwa Tikra|700|22
+Purwa Thakurain|700|23
+Purwa Teri|38|24
+Purwa Thakur|38|24
+Purwa Tulsiram|38|24
+Purwa Taj|700|23
+Purwa Thakur|38|25
+Purwa Thonun|38|24
+Purwa Thakurdin|38|24
+Purwa Tikau|38|24
+Purwa Tiwari|38|25
+Purwa Talak|38|25
+Purwa Tiwar|38|25
+Purwa Tiwari|700|23
+Purwa Talpur|325|20
+Purwa Tiwari|233|13
+Purwa Tiwari|92|26
+Purwa Tonde Singh|92|26
+Purwa Thakur Ahir|700|23
+Purwa Thakurdin|700|27
+Purwa Tularam|700|27
+Purwa Thok|700|27
+Purwa Tiwari|700|27
+Purwa Talukdar|700|27
+Purwa Takha|700|27
+Purwa Thakurajn|97|28
+Purwa Tarapat|97|28
+Purwa Thitan|700|27
+Purwa Takia|97|28
+Purwa Thakur|97|28
+Purwa Thakurdin|97|28
+Purwa Takia|700|27
+Purwa Teonait|700|27
+Purwa Thakur|358|29
+Purwa Thakurain|233|14
+Purwa Thakur Lunia|233|14
+Purwa Tilak|233|14
+Purwa Tulsi Ram|233|14
+Purwa Tell|233|14
+Purwa Tiwari|233|15
+Purwa Tapraha|233|30
+Purwa Tara|558|31
+Purwa Tika|233|30
+Purwa Thakurain|233|15
+Purwa Tilai|233|15
+Purwa Tara|233|15
+Purwa Tapra|233|15
+Purwa Takhat Singh|233|15
+Purwa Thakur Parshad|248|32
+Purwa Thakur|248|32
+Purwa Tirhun|248|32
+Purwa Tilak|248|32
+Purwa Ata|248|33
+Purwa Todar|248|33
+Purwa Thakurdin|248|33
+Purwa Tiwari|248|33
+Purwa Takrahia|248|34
+Purwa Tulsiram|248|33
+Purwa Tapa|248|34
+Purwa Tiwari|248|34
+Purwa Todar|248|32
+Purwa Tulsi|248|34
+Purwa Tiwari|248|32
+Purwa Tularam|248|35
+Purwa Tikait|248|35
+Purwa Tahdil|248|35
+Purwa Tikai|248|34
+Purwa Tunbedar|248|34
+Purwa Todhakia|248|34
+Purwa Ataria|248|34
+Purwa Tilak|38|24
+Purwa Tika|38|24
+Purwa Tignait|38|24
+Purwa Tahdil|38|24
+Purwa Tonrhi|38|25
+Purwa Tiwari Baluwa|38|25
+Purwa Tiwari|38|36
+Purwa Thanedar|38|25
+Purwa Tor|38|36
+Purwa Tuaif|38|36
+Purwa Takja|38|25
+Purwa Tibhua|38|25
+Purwa Thokamal|38|25
+Purwa Todi|248|34
+Purwa Thakurdin|248|34
+Purwa Thakur|248|34
+Purwa Tigunait|248|34
+Purwa Tulsiram|248|34
+Purwa Topairam|248|34
+Purwa Tikai|38|36
+Purwa Turkahia|38|36
+Purwa Tarau|38|36
+Purwa Tikau|38|25
+Purwa Thakurdin|38|37
+Purwa Tularam|38|25
+Purwa Tulsi Bam|248|35
+Purwa Tikai|248|35
+Purwa Tilak Ram|248|34
+Purwa Tiloki|248|34
+Purwa Atma Ram|461|38
+Purwa Thakur|461|38
+Purwa Tika|319|39
+Purwa Tiwari|248|35
+Purwa Tula|461|40
+Purwa Tiwari|461|40
+Purwa Tisu|248|35
+Purwa Tewar|248|34
+Purwa Tewari|461|38
+Purwa Tewari|38|36
+Purwa Tehtan|38|36
+Purwa Tahdil|461|40
+Purwa Tande|337|41
+Purwa Tiwari|38|42
+Purwa Thakur|38|37
+Purwa Thakur|97|43
+Purwa Thanwan|319|39
+Purwa Tulshi|319|39
+Purwa Telia Jot|319|44
+Purwa Tawakkul Raj|461|45
+Purwa Tikai|200|46
+Purwa Tihaitin|200|46
+Purwa Telaura|319|47
+Purwa Teliadiha|319|47
+Purwa Tiwari|319|44
+Purwa Thakur|461|48
+Purwa Thakur|337|49
+Purwa Tiwari|461|50
+Purwa Tiwari|337|49
+Purwa Terhi|359|51
+Purwa Thana|359|51
+Purwa Teli|465|52
+Purwa Tiwari|231|53
+Purwa Tiwari|97|54
+Purwa Tegar|231|53
+Purwa Tilok|634|55
+Purwa Tulsi|634|55
+Purwa Tilha|634|55
+Purwa Takia|634|55
+Purwa Tutahwa|337|56
+Purwa Thakur|337|56
+Purwa Turanta|337|56
+Purwa Thegu|337|56
+Purwa Tiwari|337|56
+Purwa Teli|337|56
+Purwa Tilwari|337|41
+Purwa Thakurai|337|41
+Purwa Tiwari|337|41
+Purwa Thakur|231|53
+Purwa Tiwari|231|57
+Purwa Tahil|337|56
+Purwa Tamboli|231|58
+Purwa Teli|231|58
+Purwa Tola|142|59
+Purwa Tondar|348|60
+Purwatola|335|61
+Purwa Taddia Ghat|47|62
+Purwa Teji Das|175|63
+Purwa Thakur|175|63
+Purwa Thakur|47|64
+Purwa Thakuran|47|64
+Purwa Teli|47|64
+Purwa Teola|47|11
+Purwa Theka|325|65
+Purwa Tamboli|325|65
+Purwa Tondi|325|16
+Purwa Tamolian|336|66
+Purwa Thakurdin|336|67
+Purwa Tulshipur|47|12
+Pura Watt Sahib|92|68
+Purwa Thakrain|92|69
+Purwa Thakrain|325|20
+Purwa Tarbiat Khan|248|70
+Purwa Taru|325|20
+Purwa Talai|700|23
+Puravata|58|71
+Purwa Tara|47|72
+Purwatanr|235|73
+Purwa Tiwari|325|18

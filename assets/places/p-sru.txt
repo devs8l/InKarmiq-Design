@@ -1,0 +1,526 @@
+|Bardez|Sidhauli|Sarupathar|Tengakhat|Nawadih|Godda|Srungavarapukota|Sridungargarh|Bano|Girwa|Aron|Mahendragarh|Mulug|Baghpat|Suratgarh|Nokha|Devakottai|Gudri|Amirgadh|Narharpur|Uniara|Khanpur|Nagar|Jambusar|Madawara|Aliganj|Mendhar|Balakote|Manjakote|Kunzar|Kalakote|Katra|Bishnah|Jammu South|Sunni|Shimla Rural|Pauri|Patiala|Pehowa|Kannauj|Madhogarh|Khargapur|Pallu|Bikaner|Sujangarh|Nepanagar|Dispur|Nandprayag|Salhewara|Bagachnogi|Rajouri|Darhal|Bagshad|Chhatri|Karsog|Ani|Malout|Theog|Junga|Kotgarh|Nankhari|Taklech|Nirmand|Kotkhai|Tikar|Rohru|Parwanoo|Narag|Solan|Pachhad|Morni ST|Nahan|Pajhota|Deha|Kotputli|Mandawar|Shalai|Rajpur|Ramgarh Pachwara|Nakur|Digod|Mohkhed|Babulgaon|Sardhana|Baraut|Sheopur|Kherwara|Sangod|Hameergarh|Sunam|Mehrauli|Loni|Gaunchi ST|Bhim|Sangrur|Dadri|Dehradun|Meerganj|Bisauli|Hapur|Dhaulana|Pathri|Guhla|Nilanga|Tuljapur|Mathura|Muddebihal|Rengakharkala|Raipur|Deoli|Mahavan|Mat|Shahpura|Patan|Panagar|Majholi|Sirsaganj|Shikohabad|Budaun|Mainpuri|Sadabad|Patiyali|Sahawar|Agra|Shahjahanpur|Shahabad|Punahana|Pandhana|Lateri|Shadhora|Bhognipur|Kalpi|Tirwa|Akbarpur|Khaga|Raniganj|Machhlishahr|Sakaldiha|Bhind|Mugalsarai|Muktainagar Edlabad|Saidpur|Jakhania|Chandauli|Zamania|Kasimabad|Itarhi|Kochas|Kargahar|Robertsganj|Bishunpura|Hamirpur|Hussainabad|Majhiaon|Asif Nagar|Tahrauli|Alair|Badlapur|Mariahu|Mirzapur|Bhadohi|Aurai|Ghansaur|Marihan|Gopadbanas|Deosar|Meja|Hasanganj|Jhajjar|Kerakat|Mawana|Kaiserganj|Sikanderpur|Adhaura|Maharajganj|Mohanlalganj|Rikhanikhal|Gonda|Payagpur|Anupshahr|Gunnaur|Moradabad|Mudhole|Rudauli|Tarabganj|Pratapgarh|Bilsi|Surankote|Balrampur|Mau|Utraula|Domariyaganj|Bansi|Patti|Jaisinghpur|Harraiya|Faizabad|Bhanpur|Basti|Mehdawal|Muhammadabad Gohna|Naugarh|Pharenda|Kunda|Khalilabad|Campierganj|Sahjanwa|Ghanghata|Gola|Rudrapur|Deoria|Pahalgam|Banihal|Pogal Paristan|Ghazipur|Sihora|Jabalpur|Kundam|Shahnagar|Doda|Bhaderwah|Bhalessa|Pathankot|Teonthar|Lohai Malhar|Bani|Mukerian|Kakira|Malegaon|Kannad|Fatehpur|Sillod|Tarn Taran|Fatehgarh Churian|Batala|Sultanpur Lodhi|Beas|Kapurthala|Tatgarh|Bhulath|Sandila|Churah|Saluni|Pukhri|Telka|Chamba|Dharwala|Sihunta|Saho|Khadgaon|Manpur|Bodla|Baroh|Bharmour|Beawar|Jogindarnagar|Multhan|Tilda|Balachaur|Tira Sujanpur|Majheen|Nadaun|Nalagarh|Lad Bharol|Padhar|Sarkaghat|Chachyot|Dehar|Baddi|Hindoli|Jangla|Sarawati Nagar|Kupvi|Behat|Chainpur|Chakrata|Adbhar|Tarana|Dewas|Garhmukteshwar|Tonk Khurd|Ukhimath|Ramnagar|Gauriganj|Araku Valley|Hukumpeta|Kirlampudi|Nathavaram|Sankhavaram|Rowthulapudi|Kaikalur|Pachrukhi|Biswanathpur|Malkangiri|Kundura|Machh Kund|Kotagarh|Darbha|Serango|Buttayagudem|Lunawada|Sanjeli|Sult|Suar|Gadarpur|Ranikhet|Nathdwara|Arwal|Bagwalipokhar|Almora|Garud|Lauriya|Gaunaha|Bhatpar Rani|Nanakmatta|Aonla|Mashrakh|Chiraia|Kesaria|Panapur|Pilibhit|Nawabganj|Dumraon|Nawa Bazar|Siswan|Ekma|Behea|Charpokhari|Panki|Lawalaung|Barahiya|Mohanpur|Katkamsandi|Madhepur|Ghoghardiha|Raghopur|Singheshwar|Birpur|Dharhara|Simri Bakhtiarpur|Sangrampur|Asarganj|Madhepura|Gwalpara|Sonbarsa|Misrikh|Goradih|Mahagama|Kasba|Karandighi|Barahat|Bausi|Dhanaau|Bilgram|Polur|Talappilly|Pugalur|Kumbakonam|Thiruvidaimarudur|Papanasam|Mannargudi|Kilvelur|Koothanallur|Kudavasal|Nannilam|Thiruvarur|Namkum|Mandu|Angara|Tamar I|Chatra|Goilkera|Bero|Jashpur|Pakar Tanr|Simdega|Palkot|Basia|Jaldega|Singampunari|Melur|Periyakulam|Ilayangudi|Mayiladuthurai|Tiruchengode|Paramathi Velur|Attur|Thuraiyur|Hazaribag|Erki Tamar II|Bandgaon|Telkoi|Ghatgaon|Raruan|Karanjia|Kawakol|Gawan|Bishungarh|Marauna|Gora Bauram|Mahishi|Belhar|Lahunipara|Phiringia|Banigochha|Puruna Katak|Sarupeta Pt
+Sarauli|322||4
+Serro|BR||4
+Seropedica|BR||4
+Serowe|BW||4
+Srono|ID||4
+Saronno|IT||4
+Sarubetsu|JP||4
+Srodmiescie|PL||4
+Sroda Wielkopolska|PL||4
+Srodmiescie|PL||4
+Srodmiescie|PL||4
+Sarov|RU||4
+Serov|RU||4
+Serula|577|1|3
+Sarupathar|183||3
+Saraura Kalan|47|2|3
+Sarupathar|385|3|3
+Sarupathar Bengali|260|4|3
+Sarojani Nagar|154||3|T
+Sarupeta Pt|737||3|T
+Saroornagar|376||3|T
+Sarubujjili|40||3|T
+Sarubera|446|5|2
+Sarauni|396|6|2
+Srungavarapukota|377|7
+Seruna|300|8
+Serubatoli|395|9
+Serro ki Pal|23|10
+Serok|228|11
+Serohi Nangal|148|12
+Saruvapuram|727|13
+Sarurpur|561|14
+Sarupsar|242|15
+Sarunda|300|16
+Sarugani|434|17
+Saruda|52|18
+Sarotra|331|19
+Sarona|394|20
+Saroli|26|21
+Sarola Khurd|198|22
+Sarola Kalan|198|22
+Sarola|198|22
+Sarola|364|23
+Sarod|311|24
+Sarhumar|157|25
+Sarauth Pawayan|250|26
+Sarhoti|611|27
+Sarula|611|28
+Sarula|87|29
+Saru Dangarpura|324|30
+Saroh|87|31
+Sarodab|780
+Sarun|614|32
+Saror|202|33
+Seru Chak|202|34
+Sharog|53|35
+Sarhog|53|36
+Sarora|240|37
+Sarustigarh|104|38
+Sarusti Khera|161|39
+Sarontop|471|40
+Sarauli Madhogarh|206|41
+Saroi|29|42
+Sarupdesar|460|43
+Sarupdesar|300|44
+Sarotia|280|45
+Sarola|533|46
+Sarusajai|608|47
+Saroli|287|48
+Sarodhi|743|49
+Saraug|143|50
+Sarol|87|51
+Sarotha|87|52
+Sarota|87|31
+Saror|143|53
+Sareog|143|53
+Saroe|143|54
+Saroe|143|55
+Sharog|163|56
+Sarowala|478|57
+Sheroh|53|35
+Sarog|53|58
+Saroga|53|58
+Sarui|53|58
+Sharog|53|58
+Sharog|53|59
+Saroga|53|60
+Sharog|53|61
+Sarot|53|62
+Sharon|163|63
+Saroli|53|64
+Sharauntha|53|65
+Sherog|53|66
+Saro|45|67
+Sarol|51|68
+Saroj|51|68
+Sharaun|45|69
+Saron|51|70
+Saron|516|71
+Saroga|51|72
+Sarog|51|73
+Sarog|53|74
+Sarund|208|75
+Saror Kalan|345|76
+Saror Khurd|345|76
+Sarog Nali|792
+Sarog|51|77
+Saro|51|77
+Sherao|51|78
+Saruppura|439|79
+Sarurpur Taga|72|80
+Sarurpur Gara|72|80
+Sarola|167|81
+Saroth|285|82
+Sarora|285|82
+Sarul|1|83
+Sarurpur|136|84
+Saraura|561|85
+Saroda|421|86
+Saroli|23|87
+Sarola|167|88
+Sarupganj|308|89
+Sheron|67|90
+Sarojininagar|508|91
+Sarora Salempur|237|92
+Sarurpur|570|93
+Saroth|443|94
+Saron|67|95
+Sarupgarh|668|96
+Sarona|569|97
+Sarodi Angadpur|322|98
+Saraori|295|99
+Saraoni|701|100
+Saraundhan|701|101
+Sarola|106|102
+Sarola Buzurg|106|102
+Saraula|607|103
+Sarodi|367|104
+Sarola|111|105
+Sarurpur|139|106
+Sarur|302|107
+Sarur Tanda|302|107
+Sarodhi|412|108
+Sarora|89|109
+Sarona|89|109
+Sarur|9|110
+Sarupa|139|111
+Saruwa Ka Nagla|139|112
+Sarupa|139|112
+Sarrauwa|210|113
+Sarond|210|114
+Sarupa|210|115
+Sarauda|210|116
+Sarolia|470|117
+Sarhupur|470|118
+Sarauta|295|119
+Saraulia|146|120
+Sarauth|602|121
+Sarori|612|122
+Sarothi|612|123
+Sarao|250|26
+Sarauli|353|124
+Sarotla|250|26
+Saromanpur|60|125
+Saromannagar|220|126
+Sarauli|626|127
+Sarola|253|128
+Sarauri|60|125
+Saraura|60|125
+Sarauta|12|129
+Sarumra|542|130
+Saruppur|464|131
+Saruppur|206|132
+Sarauli|471|133
+Saruppur|464|134
+Sarauta|464|131
+Sarauli|245|135
+Saruppur|97|136
+Sarokhanpur|200|137
+Sarauli|566|138
+Saruppur|470|117
+Sarupura|307|139
+Sarauli|566|140
+Sarola|205|141
+Sarauli|236|142
+Sarauli|236|143
+Seruka|566|144
+Saruiha|236|145
+Sarauli|236|146
+Saraundha|407|147
+Saraon|407|78
+Saroser|76|148
+Saroth|76|148
+Saro Dih|76|149
+Sarauli|624|150
+Saro|458|151
+Sarauli Buzurg|223|152
+Sarhu|110|153
+Sarhostal|458|154
+Sarojinidevi|213|155
+Sarol|197|156
+Sarol Khirak|29
+Sarubhanapuram|694|157
+Saruppur|200|158
+Sarauli|200|158
+Sarokhanpur|200|158
+Sarauna|200|159
+Saroi Tiwari|135|160
+Saroi Babu|135|160
+Sarauli|467|161
+Sarroi Khas|467|162
+Sarauli|467|162
+Sarauli|135|160
+Sarora|62|163
+Serua|135|164
+Saro|55|165
+Saraundha|622|166
+Sarokhar|348|167
+Sarauti|20|168
+Saraula|606|169
+Sarauni Purab Patti|200|170
+Sarauni Pachhim Patti|200|170
+Sarauni Arazi|200|170
+Saraunj Barwal|200|170
+Sarurpur|136|171
+Saraula|336|172
+Saraui Bazar|336|172
+Saroj|332|173
+Sarodag|544|174
+Saraura|92|175
+Sarauna|154|176
+Sherongad|240|177
+Saraura|47|2
+Sarauna|233|178
+Sarukahi|336|179
+Sarora|294|180
+Sarora Qazi|702|181
+Serua Dharampur|132|182
+Saroli|691|183
+Sarotarmau|248|184
+Sarupa Purwa|233|185
+Saroawan|97|186
+Saruppur|295|187
+Sarota|611|188
+Sherupur|463|189
+Saraundha|565|190
+Sarauti Dube|233|178
+Sarup Singh|463|191
+Sarothar Kathautia|359|192
+Saraon|359|193
+Sarauli|97|194
+Sarauli|38|195
+Sarauna|319|196
+Sarubganj|248|197
+Saroha|319|198
+Sarauti|319|199
+Sarauwan|634|200
+Sarauta|319|199
+Saraunda|466|201
+Sarauli|359|202
+Saruppur|465|203
+Saruppur|97|204
+Sarauli|634|205
+Sarauli Khurd|634|205
+Sarupganj|231|206
+Seruapar|231|207
+Saraunan|634|208
+Sarosati|231|209
+Sarua Dih|97|204
+Sarua|97|204
+Saraon|269|210
+Saraon Khurd|269|210
+Sarauh|269|211
+Saraura|269|211
+Sruchhin|340|212
+Srunga|613|213
+Sharu|613|214
+Sarhua|236|215
+Saroli|210|216
+Sarora|210|217
+Sarora|210|218
+Saraur|107|219
+Sarunda|581|220
+Sarora|581|221
+Saraoli|210|218
+Saruntha|581|222
+Sarotah|523|223
+Sarui|78|224
+Sarontha|180|225
+Sarota|180|226
+Saruni|180|226
+Saruppur|97|186
+Shero Chak|215|227
+Saraula|215|227
+Saroge da Nal|288|228
+Sherul|482|229
+Sarola|480|230
+Saroli|188|231
+Sarola|480|232
+Sheron|524|233
+Sarohur|226|234
+Sarupwali|226|235
+Sarupwal|185|236
+Sheron Langah|342|237
+Sheron Bagah|342|237
+Sherowal|185|238
+Sarupa|351|239
+Saroa|215|227
+Sarupwal|185|240
+Sarhuru|220|241
+Saraura Khurd|47|2
+Saronda Adwar|288|242
+Seru|288|242
+Saroga|288|242
+Saru|288|242
+Seru|288|243
+Sharola|288|242
+Sarua|288|242
+Saraota|288|242
+Saron|288|242
+Sheru|288|244
+Sarot|288|245
+Saron|288|246
+Sarol|288|246
+Saru|288|246
+Seru|288|246
+Saror|288|246
+Sarota|288|247
+Saroh Phati|288|248
+Saroh|288|248
+Sarog|288|248
+Sarola|288|248
+Sharauta|288|242
+Sarot|288|249
+Saroli|747|250
+Saroli|747|251
+Sarodhaghat|412|252
+Sarog|288|247
+Sarotri Khas|188|253
+Sarauli|325|231
+Saru|288|254
+Sarora|351|255
+Sarohli|143|256
+Sarotha|188|257
+Sarora|89|258
+Saroah|522|259
+Saroht|188|253
+Sarohaj|222|260
+Sarohi|188|261
+Sarhun|222|262
+Saror|45|263
+Sarhon Bhargaian|143|264
+Saraun|143|265
+Sarohli|143|266
+Sarogi|143|267
+Saroni|143|268
+Saroshi|143|268
+Saraoli|45|269
+Sarheon|53|36
+Saroi|26|110
+Sarupgarh|292|270
+Sheroli|53|271
+Sharoli|53|272
+Sarotli|53|273
+Sherullahpur|72|274
+Sarhauwa|110|275
+Sherota Khera|569|276
+Sero|754|277
+Sarola|21|278
+Sarola|268|279
+Sarurpur|701|280
+Seru|268|281
+Saruna|527|282
+Sarauli|336|172
+Sarauli Kalan|325|283
+Sarauli|700|284
+Serubeda|734|285
+Serusinta|734|286
+Srungarayanipalem|756|287
+Sarugudu|735|288
+Srungadhara Agraharam|756|289
+Srungavaram|756|290
+Srungadhara Agraharam|756|290
+Srungarapadu|741|291
+Srungavaram|735|288
+Sarauti|46|292
+Saruguda|190|293
+Serupalle|403|294
+Sarujaga|168|295
+Srungeipoda|168|296
+Saruguda|402|297
+Sarukinga|402|297
+Srungvada|320|298
+Saro Sango|526|299
+Sarupakal|741|300
+Sarol|268|279
+Saroli|662|301
+Sarori|409|302
+Sharur|346|303
+Seruwala Mazra|82|304
+Saromannagar|452|305
+Saroli|346|306
+Sarol|443|307
+Sarupura|443|307
+Sarauti|639|308
+Sarod|346|309
+Saronya|346|310
+Serun|450|311
+Serukahiya|105|312
+Serhua|105|313
+Sarauli|269|314
+Sarauria|295|99
+Saraunja|452|315
+Sarao|322|316
+Serukaha|66|317
+Sharaungarh|95|318
+Sarotar|95|319
+Sarup Rai|66|320
+Sarauri|101|321
+Saraura|101|321
+Saraura|322|322
+Sarora|407|323
+Sarauna|110|324
+Saraut|46|325
+Saraon|66|326
+Sharaur|305|327
+Saropur|305|328
+Sarauna|110|329
+Sarona|589|330
+Sarora|416|331
+Sarup Bigha|238|332
+Sarugaru Khurd|218|333
+Sarugaru Kalan|218|333
+Sarauni|152|334
+Sarauti|152|335
+Sarhochia|371|336
+Saropatti|372|337
+Saraunja|318|338
+Sarobagh|130|339
+Saraunja Thana|71|340
+Saraunja|71|340
+Sarauna|130|341
+Saraun|130|342
+Sarodha|372|343
+Sarauni Kalan|372|344
+Sarauni|71|345
+Sarauni|372|344
+Sarosa|47|346
+Sarup Chak|314|347
+Sarautia|396|348
+Saraunchia|94|349
+Saraunja|504|350
+Saruka|550|351
+Sarochotola|550|352
+Sarotia|396|6
+Sarup jo Taia|321|353
+Saraura|220|126
+Sarauna|220|354
+Shrotriam|430|355
+Saruditarisu|485|356
+Seruvakaranpalaiyam|490|357
+Serugudi|31|358
+Serukadambur|31|359
+Serumanallur|31|360
+Serumangalam|437|361
+Serukalattur|437|361
+Serunallur|380|362
+Seruvamani|437|363
+Sarukkai|31|360
+Serumakkanallur|31|360
+Serukalattur|437|364
+Serugudi|437|364
+Shrotriamnattam|437|365
+Seruvalur|437|365
+Serugudi|437|366
+Saruatoli|81|367
+Sarubera|632|368
+Saruberatoli|81|369
+Sarugori|81|369
+Saruberatoli|81|370
+Sarhul|589|371
+Sarugara|52|372
+Sero|81|373
+Sarodihtoli|454|374
+Sarodih|454|374
+Sarubera|395|375
+Sarutoli|395|376
+Sarubera|447|377
+Saruda|447|378
+Sarubera|447|378
+Sarubahar|395|379
+Seruvarampatti|434|380
+Saruvupatti|151|381
+Sarudipatti|435|382
+Seruvalla|434|383
+Serugudi|31|359
+Serudiyur|723|384
+Seruvampatti|355|385
+Serukkalai|355|386
+Saruttarajapalaiyam|70|387
+Serukkampatti|27|388
+Serukarampatti|27|388
+Sarauni Khurd|218|389
+Sarauni Kalan|218|389
+Saru Amda|618|390
+Sarugara|52|391
+Saruali|179|392
+Sarupat|179|393
+Sarupat|179|392
+Sarubali|138|394
+Sarubil|138|394
+Sarubali|138|395
+Sarauni|119|396
+Sarua|235|397
+Sarukudar|218|398
+Saraunjabela|371|399
+Sarauni|273|400
+Sarauni|71|401
+Serua|550|402
+Sarupara|37|403
+Sarupatla|37|403
+Sarumaha|402|404
+Sarupada|555|405
+Sarupadar|556|406
+Sarupeta|737|407

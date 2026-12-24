@@ -1,0 +1,411 @@
+|Erode|Nasvadi|Barshitakli|Bajju|Deoli|Bhor|Salon|Jalgaon|Govindgarh|Shyampur II|Srinagar North|Sonawari|Beerwah|Budgam|Nowshera|Khanna|Nakur|Rawatbhata|Narnaul|Rohtak|Uppal|Tiruvottiyur|Budaun|Dataganj|Sawayajpur|Kannauj|Kishni|Biswanath|Barpeta|Tingkhong|Kharkhoda|Kotkasim|Thunag|Kupwara|Ani|Abohar|Nirmand|Rohru|Solan|Firozpur Jhirka|Ramgarh|Bijnor|Jansath|Rajgarh|Hardwar|Laksar|Karnal|Beerpur|Deoband|Morshi|Dharamkot|Sheopur|Narsan|Muzaffarnagar|Sonipat|Dwarka|Loni|Ghaziabad|Badkhal|Shahpura|Dhampur|Suar|Sironcha|Kataram|Bulandshahr|Jadcherla|Thimmajipet|Kheragarh|Sindkhed Raja|Jalna|Patiala|Samana|Rajpura|Ambala|Shahzadpur ST|Kalayat|Devadurga|Nanded|Nasurullabad|Sadabad|Mat|Sikandra Rao|Etah|Shikohabad|Yadgir|Karhal|Keolari|Jaswantnagar|Narsapur G|Hathnoora|Bhogaon|Nandigama|Karahal|Farrukhabad|Shahabad|Punahana|Bilgram|Ghiror|Guna|Chilpur|Koil|Firozabad|Atrauli|Kasganj|Derapur|Sikandra|Kalpi|Khaga|Lalganj|Rajakhera|Raisen|Nepanagar|Saidpur|Mugalsarai|Chakia|Goharganj|Babai|Jakhania|Sakaldiha|Maunath Bhanjan|Kasimabad|Ghazipur|Chicholi|Mohammadabad|Ballia|Kudra|Hussainabad|Chinthapally|Atmakur S|Fatehpur|Kaimganj|Raniganj|Sirathu|Sadar|Handia|Machhlishahr|Mariahu|Jaunpur|Chandpur|Biswan|Mahmudabad|Rasra|Bahraich|Jamunaha|Colonelganj|Nawabganj|Haidergarh|Sirauli Gauspur|Kanth|Rae Bareli|Tiloi|Unchahar|Hasanpur|Naugawan Sadat|Amroha|Kaiserganj|Gunnaur|Sambhal|Bilari|Sahaswan|Chandausi|Bisauli|Manjhanpur|Utraula|Keller|Bikapur|D H Pora|Jawa|Jaisinghpur|Bhiti|Kadipur|Tanda|Akbarpur|Jalalpur|Phulpur|Azamgarh|Muhammadabad Gohna|Allapur|Nizamabad|Sagri|Gorakhpur|Bansgaon|Gola|Kunda|Chail|Madhuban|Bhagwah|Ramkote|Teonthar|Soraon|Allahabad|Indora|Amritsar II|Ajnala|Firozpur|Fatehgarh Churian|Budhana|Sultanpur Lodhi|Shahkot|Batala|Sandila|Sidhauli|Hoshiarpur|Phagwara|Churah|Padhar|Amloh|Masuda|Mawana|Dhanaura|Ramnagar|Barharia|Narayanpatana|Manjhi|Khujner|Morwa Hadaf|Fatepura|Kashipur|Garhani|Sandesh|Arwal|Nandurbar|Bilaspur|Amariya|Tilhar|Bisalpur|Bikram|Naubatpur|Kurtha|Makhdumpur|Barun|Chhatarpur|Pratappur|Barbigha|Badami|Ramagiri|Hirekerur|Chik Ballapur|Chilamathur|Mohanpur|Neem Chak Bathani|Gora Bauram|Munger|Simri Bakhtiarpur|Meghraj|Khanpur|Virpur|Santrampur|Misrikh|Bharthana|Auraiya|Bailahongal|Kumta|Konch|Tikari|Gaya Town|Gurua|Dinapur Cum Khagaul|Phulwari|Dhanarua|Harischandrapur I|Maheshpur|Samserganj|Pakaur|Nalhati I|Jandaha|Fatwah|Patepur|Tripuranthakam|Kondapak|Raybag|Sidlaghatta|Magadi|Tarlupadu|Pamur|Gangadhara Nellore|R K Pet|Puttur|Tiruttani|Arani|Cheyyur|Vanur|Palladam|Devakottai|Khuntpani|Thuraiyur|Satgawan|Nsong
+Nashik|482||7||नाशिक
+Nasiriyah|IQ||6
+Nashville|US||6
+Nassau|BS||5
+Nasim Shahr|IR||5
+Nasimshahr|IR||5
+Nasushiobara|JP||5
+Nsukka|NG||5
+Nasrullahganj|63||4
+Nasriganj|76||4
+Naspur|683||4
+Nasirabad|351||4
+Nashik Division|482||4|D
+Naestved|DK||4
+Nasinu|FJ||4
+Nsoatre|GH||4
+Nsawam|GH||4
+Nea Smyrni|GR||4
+Naas|IE||4
+Ness Ziona|IL||4
+Nesher|IL||4
+Nasirshahr|IR||4
+Nasir Abaad|IR||4
+Nasukarasuyama|JP||4
+Nasu|JP||4
+Naeso|KR||4
+Nsanje|MW||4
+Nasarawa|NG||4
+Nesttun|NO||4
+Nasugbu|PH||4
+Nasirabad|PK||4
+Nsunga|TZ||4
+Nashua|US||4
+Nasiyanur|489|1|3
+Nasvadi|667|2|3
+Nasrullaganj|63||3|T
+Nasurullabad|685||3|T
+Nesvizh|BY||3
+Neston|GB||3
+Neston|GB||3
+Nesterovskaya|RU||3
+Naessjoe|SE||3
+Nshamba|TZ||3
+Nashirabad|350|3|2
+Nasuma|300|4
+Nasrida|26|5
+Nasrapur|484|6
+Nasirabad|92|7
+Nasirabad|205|8
+Naswari|345|9
+Naskarpur|221|10
+Nasim Bagh|39|11
+Nesbal|583|12
+Nasarpur|584|13
+Nasarullahpur|584|14
+Nashur|87|15
+Nasrali|153|16
+Nasrullagarh|72|17
+Nasera|282|18
+Nasibpur|148|19
+Nasharpur|77|20
+Nasaram|682|21
+Nesapakkam|428|22
+Nasrullapur|295|23
+Nasirnagar|295|24
+Nasirpur|220|25
+Nasrapur|471|26
+Nasirpur|146|27
+Nasbor|642|28
+Nasatra|381|29
+Na Sripuria|260|30
+Nasirpur Cholka|43|31
+Nasopur|345|32
+Nasrar|143|33
+Nasirin Baihk|641|34
+Neshani|163|35
+Nasirpur|520|36
+Neshani|163|37
+Nasari|53|38
+Nasai|45|39
+Nasirbas|626|40
+Nashopur|345|41
+Nashopur Ka Bas|345|41
+Nasiri|301|42
+Nasirpur|129|43
+Nesal Chhoti|280|44
+Nesal Bari|280|44
+Nashtarpur|531|45
+Nasirabad|531|46
+Nasirpur|181|47
+Nasirpura|72|17
+Nasirpura|421|48
+Nasrullapur|72|49
+Nasirpur|479|50
+Nasirpur Janian|518|51
+Nasirpura|421|52
+Nasirpur|531|53
+Nasrullahpur|129|54
+Nasirpur Bangar|43|55
+Nasirpur|511|56
+Nastauli|237|57
+Nasirpur|237|58
+Nasarpur|570|59
+Nasarda|308|60
+Nasirpur Khadar|43|55
+Nasirwala|301|61
+Nasratnagar|82|62
+Nasirkhanpalli|366|63
+Nashatarpalli|687|64
+Nasirabad Puti|294|65
+Nasurullabad|150|66
+Nasurullabad Tanda|681|67
+Nasaua|353|68
+Nasirabad|293|69
+Nasadgaon|362|70
+Nasirpur|104|71
+Nasupur|104|72
+Nasirpur|104|73
+Nasirpur|344|74
+Nasdoli|344|75
+Nasan|607|76
+Nasigeri|91|77
+Nasratpur|121|78
+Nasrullabad|685|79
+Nasirpur|602|80
+Nasithi|139|81
+Nasirpur|602|82
+Nasirpur|250|83
+Nasupur Sanjeti|470|84
+Nasalwayi|496|85
+Nasirpur|146|86
+Nasipur|62|87
+Nasirpur|249|88
+Nasirabad|691|89
+Nastepur|678|90
+Nasirpur|146|91
+Nasirabad|376|92
+Nasiyar|421|93
+Nasratpur|246|94
+Nasa|220|95
+Nasirpur|220|95
+Nasirpuri|626|96
+Nasauli Damar|220|95
+Nasauli Gopal|220|95
+Nasirpur|220|97
+Nasirpur|146|98
+Nasira|228|99
+Naskal|688|100
+Naserabad|349|101
+Nasirpur|470|102
+Nasirpur|349|103
+Nasratpur|612|104
+Nasirpur|464|105
+Nasir Sanda|464|105
+Nasirpur|464|106
+Nasirpur|206|107
+Nasirpur|245|108
+Nasratpur|337|109
+Nasilpur|440|110
+Nasiruddinkhera|88|111
+Nasirabad|533|112
+Nasirpur|236|113
+Nasiruddinpur|236|113
+Nasirabad|337|109
+Nasirpu Pattan|566|114
+Nasirpur|566|114
+Nasirpur|470|84
+Nasartha|566|115
+Nasipur|88|116
+Nasirabad|216|117
+Nasirabad|236|113
+Nasirpur|236|118
+Nasratpur Bijai|236|118
+Nesilpur|566|119
+Nashopur|566|115
+Nasopur|466|120
+Nasirpur|466|120
+Nasirpur|236|121
+Nasopur|236|121
+Nasiruddinpur|236|121
+Nasirabad|236|121
+Nasratpur|236|122
+Nasirabad|315|123
+Nasirpur|236|124
+Nasirabad|236|124
+Nasirpur|332|125
+Nasratpur|236|124
+Nasirpur Math|332|125
+Nasej|544|126
+Nasojamalpur|110|127
+Nasarlapalli|122|128
+Nasimpet|675|129
+Nasirpur|245|130
+Nasulapur|246|131
+Nasirpur|97|132
+Nasirpur|558|133
+Nasirpur|13|134
+Nasirpatti|348|135
+Nasiruddinpur|200|136
+Nasib Singh Pura|200|137
+Nasirabad|200|138
+Nasirpur|301|139
+Nasirpur Buzurg|301|61
+Nasibpur|301|61
+Nasirpur Nainsingh|301|42
+Nasirpur|47|140
+Nasirpur|47|141
+Nasirabad|466|120
+Nasirabad Khurd|466|120
+Nasirpur|332|142
+Nasirpur Kalan|332|125
+Nasirapur|336|143
+Nasirganj|358|144
+Nasirabad|358|144
+Naschal Purwa|233|145
+Nasirpur|325|146
+Nasirnagar|325|146
+Nasirwapur|325|147
+Nasimpur|325|148
+Nasirpur Mansukh|301|139
+Nasirpur|325|147
+Nastpur|325|147
+Nasirpur Banwari|301|61
+Nasirpur|132|149
+Nasir Khan Purwa|92|150
+Nasratpur|700|151
+Nasiranpur|92|152
+Nasirpur|562|153
+Nasir Nagla|562|154
+Nasirpur|562|155
+Nasirganj|336|156
+Nasir Patai|702|157
+Nasirpur|702|158
+Nasarpur|702|158
+Nasirpur Kundarkhi|132|159
+Nasirpur|702|157
+Nasirpur Tappa Malsai|295|160
+Nasirpur|702|161
+Nasirpur|132|159
+Nasrala|132|159
+Nasraul|295|162
+Nasratnagar|82|95
+Nasupur|295|160
+Nasirpur Ghausu|295|160
+Nsdirpur|295|160
+Nasullapur|558|163
+Nasrullahpur|558|163
+Nasir Dih|463|164
+Nasapurwa|463|164
+Nasarpur|621|165
+Nasirpur Musi|248|166
+Nasnur|596|167
+Nastgawan|78|168
+Nasratpur|248|166
+Nasirpur|38|169
+Nasinri|461|170
+Nasirpur|461|170
+Nasirpur Saidan|38|171
+Nasir Jot|461|172
+Nasirullahpur|461|172
+Nasarpur|461|173
+Nasirpur Kaithi|461|173
+Nasirpur|461|173
+Nasirpur|461|174
+Nasadpur|38|171
+Nashopur|337|175
+Nasirabad|461|172
+Nasratpur|337|176
+Nasrullahpur|236|118
+Nasirpur Jiwan|236|118
+Nasirpur|466|177
+Nasiruddinpur|466|177
+Nassopur|461|174
+Nasirpur|461|178
+Nasirabad|461|174
+Nasirpur Zamin Asnara|461|178
+Nasirpur Chhitauna|461|178
+Nasiruddinpur|337|176
+Nasirpur|337|179
+Nasirpur|337|180
+Nasirabad|231|181
+Nasirpur|231|182
+Nasirpur|231|183
+Nasirullahpur|97|184
+Nasirpur|558|185
+Nasirpur Saraiyan|97|184
+Nasirapur|466|186
+Nasiruddinpur|236|122
+Nasirpur Kondar|236|122
+Nasirpur Kusum|236|124
+Nashla|581|187
+Nasion|180|188
+Nashtagawan|78|189
+Nasirabad|348|190
+Nasirpur|348|190
+Nasratpur|348|175
+Nasibpur Salna|348|191
+Nasirapur|348|175
+Naswal|188|192
+Neshta|342|193
+Nasir|342|194
+Nasira Khilchi|244|195
+Nasarke|226|196
+Nasirpur|129|54
+Nasirpur|129|197
+Nasirpur|185|198
+Nasirpur|193|199
+Nasirpur|226|200
+Nasirwal|185|198
+Nasir Khera|220|201
+Nasirpur|47|202
+Nasirabad|47|202
+Nasrala|215|203
+Nasran|215|203
+Nasirabad|185|204
+Nashniund|288|205
+Nashdarah|143|206
+Nasrali|477|207
+Nasun|351|208
+Nasarpur|136|209
+Nasirpur|562|210
+Nasimganj|82|172
+Nesri|86|44
+Nasirpur|325|211
+Nastari Purwa|92|150
+Nasopur Saraia|46|212
+Nasiki Barangi|168|213
+Nasira|66|214
+Neshborda|86|215
+Nasirpur|108|216
+Nes Damorwali|409|217
+Nashtarnegar|452|218
+Nasi|305|219
+Nasratpur|305|220
+Nasirpur Sarwar|639|221
+Nashinda|370|222
+Nasirganj|82|223
+Nasra|101|224
+Nasi Nawada|60|225
+Nasirabad|332|125
+Nasrullahpur|101|226
+Nasirpur|103|227
+Nasopur|103|228
+Nasir|639|229
+Nasratpur|406|230
+Nasib Bigha|338|231
+Naso|110|232
+Nasrutoli|589|233
+Nasratpur|459|234
+Nasgunni|492|235
+Nasanakota|758|236
+Nesvi|475|237
+Nastimmanahalli|491|238
+Nesevandlapalle|758|239
+Nasir Chak|238|240
+Nasir Bigha|238|241
+Nasahara|273|242
+Nasib Chaudhari|130|243
+Nasrat Chakla|71|244
+Nesda|663|245
+Nesda|662|246
+Nasroli|662|247
+Nasikpur|662|248
+Nasirpur|47|249
+Nasirpur Bojha|249|250
+Nashidipur|249|250
+Nasirabad|462|251
+Nesarg|317|252
+Nashli|18|253
+Nasirpur|238|254
+Nasirpur|238|255
+Nasirpur|238|256
+Naser|238|257
+Nasirganj|103|258
+Nasir Chak|103|258
+Nasirganj|103|259
+Nasirpur|103|259
+Nasirna Chak|103|260
+Nasratpur|103|260
+Nasirpur|144|261
+Nasipur|457|262
+Naskarpur|418|263
+Nasipur|457|264
+Nasipur|296|265
+Nasratpur|15|266
+Nasib Chak|103|267
+Nasirpur Balwa|103|267
+Nasir Chak|15|268
+Nasugundam|98|269
+Nasaram|677|270
+Nasratnagar|220|97
+Nasalapur|317|271
+Nasganahalli|491|272
+Nasepalya|495|273
+Nasirsahibpalle|98|274
+Nasikatriyambakam|98|275
+Nasampalli|281|276
+Nesanur|422|277
+Nesanuru|759|278
+Nasikuppam|422|279
+Nesal|430|280
+Nesappakkam|718|281
+Nesal|432|282
+Nasuvampalaiyam|629|283
+Nasani|434|284
+Nashrai|52|285
+Nesakkulam|27|286
+Nasirganj|594|287
+Nsong|500|288
+Nasirpur|236|122

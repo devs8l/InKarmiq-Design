@@ -1,0 +1,80 @@
+|Uluberia I|Bagshad|Chhatri|Ani|Kumarsain|Pajhota|Jagadhri|Adampur|Harrai|Manvi|Kesamudram|Rasulabad|Porsa|Dharni|Chicholi|Bhimpur|Sadar|Dhampur|Biswan|Khaga|Kaiserganj|Gonda|Jaisinghpur|Azamgarh|Maharajganj|Paraswada|Champa|Sidhauli|Bodla|Nagrota Bagwan|Panjehra|Dhalwan|Baldwara|Kandaghat|Ramkanda|Sohela|Bareilly|Charpokhari|Tarhasi|Rafiganj|Pratappur|Khajauli|Khaira|Tikari|Gaya Town|Dhamdaha|Sonepur|Boarijor|Fatwah|Noorsarai|Amadagur|Kaluvoya|Puttur|Kasmar|Torpa|Erki Tamar II|Panki|Satbarwa|Herhanj|Roh|Markacho|Dumri|Giridih
+Kashmar|IR||5
+Kasama|ZM||5
+Qeshm|IR||4
+Kasamatsucho|JP||4
+Kasama|JP||4
+Xam Nua|LA||4
+Kashmor|PK||4
+Khashm al Qirbah|SD||4
+Cesme|TR||4
+Kasamwa|TZ||4
+Casamassima|IT||3
+Khasmahal|221|1
+Kashmir|143|2
+Kashmoli|143|3
+Kashmal|163|4
+Kashmeri|53|5
+Kasmer|163|4
+Kashmali|51|6
+Kashmirgarh|638|7
+Khasa Mahajanan|217|8
+Kasamdahar|285|9
+Kasamdoddi|91|10
+Kesamudram|684|11
+Kasmara|464|12
+Kasmada|131|13
+Kasmar|479|14
+Kasmar|315|15
+Kasmarkhandi|315|16
+Kashmiriganj|13|17
+Kashmiri|301|18
+Kasmaura|47|19
+Khas Mau|245|20
+Kasmand Gauria|336|21
+Kashmirwa|233|22
+Kasmau|38|23
+Kashmirartola|337|24
+Kasmaria|465|25
+Kasmeri|335|26
+Kasmanda|408|27
+Kasmahaura|47|28
+Kasmanda|47|28
+Kesmarda|412|29
+Khas Masal|188|30
+Khas Mundla|188|30
+Kashmirpur|45|31
+Kasmali|143|32
+Kasmala|143|33
+Kashmar|45|34
+Kasmar|458|35
+Kesamura|534|36
+Kashmia Koti|322|37
+Kasmariya|305|38
+Kasmar|110|39
+Kasman|338|40
+Kasmar|589|41
+Kasma|152|42
+Kashmir|549|43
+Kasma|238|44
+Kasma|238|45
+Kasmagidrahi|94|46
+Kasmarah|94|46
+Kasmar|66|47
+Kasamu|396|48
+Kashmiriatola|103|49
+Kashmiria|103|49
+Kashmiri Chak|123|50
+Kassamudram|758|51
+Kesamanenipalli|118|52
+Kasamkuppam|759|53
+Kasmar|446|54
+Kasmar|618|55
+Kasmar|618|56
+Kasmar|110|57
+Kasmar|110|58
+Kasmar|398|59
+Kasmara|119|60
+Khesmi|594|61
+Kasmakurha|235|62
+Khesmi|235|63

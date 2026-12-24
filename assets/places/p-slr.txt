@@ -1,0 +1,160 @@
+|Bhiwandi|Sleemnbad|Rapar|Sarada|Bharatpur II|Wakoora|Beri Pattan|Karnal|Bundi|Narnaul|Kulpahar|Sailana|Tapukara|Thanesar|Neemrana|Rajouri|Ani|Theog|Taklech|Paonta Sahib|Kamrau|Tijara|Gangapur|Nakur|Rampur Maniharan|Poshina|Jhalrapatan|Gangrar|Jansath|Dadri|Badkhal|Tigaon ST|Gautam Budh Nagar|Sirsa|Hoshiarpur|Bhilwara|Dhampur|Jirapur|Hapur|Gandeed|Farrukhabad|Lateri|Sironj|Bhognipur|Mahoba|Raisen|Nasrullaganj|Sadar|Ghazipur|Mohammadabad|Pipariya|Machhlishahr|Jaunpur|Shahganj|Mariahu|Hasanganj|Bahraich|Kaiserganj|Bhinga|Gonda|Nawabganj|Tiloi|Boniyar|Rae Bareli|Dhanaura|Amroha|Sambhal|Hasanpur|Unchahar|Dalmau|Rudauli|Mankapur|Sohawal|Jaisinghpur|Kadipur|Tanda|Phulpur|Basti|Sallar|Azamgarh|Bansgaon|Mahanpur|Mukerian|Dharkalan|Sonipat|Budhana|Rani|Beltara|Laharpur|Saluni|Churah|Pushparajgarh|Mahmudabad|Bhawarna|Jawalamukhi|Kekri|Agar|Meerut|Sarangarh|Garhmukteshwar|Atrauli|Moradabad|Mihinpurwa Motipur|Ramsanehighat|Fatepura|Suar|Deogarh|Rama|Mavli|Almora|Nainital|Dhari|Sahara|Vijaynagar|Ziradei|Budaun|Baheri|Jehanabad|Karpi|Ratni Faridpur|Tarhasi|Tan Kuppa|Surajgarha|Parbatta|Paraiya|Barachatti|Naubatpur|Ghoshi|Daniawan|Parbalpur|Barh|Kanakapura|Vembakkam|Barwadih|Manmangalam|Kendujhar Sadar|Satgawan
+Salerno|IT||5
+Selargius|IT||4
+Shelar|32|1|3
+Selarpur|543|2
+Selari|191|3
+Salara|23|4
+Salar|418|5
+Shalhar|640|6
+Saleri|87|7
+Salarpura|181|8
+Salarya|292|9
+Salarpur|148|10
+Salarpura|564|11
+Salrapara|80|12
+Salaru|181|8
+Salarpur|345|13
+Salarpur|161|14
+Salarpur|345|15
+Salheri|87|16
+Shalar|163|17
+Shaleru|53|18
+Shalaru|53|18
+Shalari|53|19
+Salri|51|20
+Shalri|51|21
+Salarpur|345|22
+Salarpur|64|23
+Salarpura|72|24
+Salarpura|72|25
+Salera|74|26
+Salariya|198|27
+Salriya|282|28
+Salarpur|129|29
+Salarpur Khadar|563|30
+Salarpur|570|31
+Salharawak|570|32
+Salarpur Kalan|563|30
+Salarpur|563|33
+Salarpur Panjgirain|49|34
+Saleran|215|35
+Salriya|308|36
+Salra|308|36
+Salarpur|301|37
+Salri|86|38
+Salarpur|701|39
+Salarnagar|150|40
+Salar Chaura|246|41
+Salra|12|42
+Salri|12|43
+Salarpur|464|44
+Salarpur|564|45
+Salera|88|46
+Salarond|63|47
+Salarpur|13|48
+Salarpur|236|49
+Salari|236|50
+Salarpur|236|50
+Selari|216|51
+Salarpur|200|52
+Salarpur|200|53
+Salarpur|200|54
+Salarpur|200|55
+Salarpur|20|56
+Salarpur Safkatpur|301|37
+Salarpur|336|57
+Salarpur|336|58
+Salarpur|358|59
+Salara Purwa|358|59
+Salar Purwa|233|60
+Salarganj|154|48
+Salarpur|325|61
+Salarabad|301|37
+Salarpur|700|62
+Sallar|324|63
+Salarpur|92|64
+Salarpur|562|65
+Salarpur Khalsa|562|66
+Salar Purwa|336|58
+Salarpur|702|67
+Salara|562|68
+Salarpur|562|66
+Salarpur|92|69
+Salarha|92|70
+Salarpur|248|71
+Salar Bakhsh|233|72
+Salarpur|248|73
+Salarpur|38|74
+Salarpur|38|75
+Salarpur|461|76
+Salarpur|337|77
+Selhra Khurd|319|78
+Selhra|319|78
+Salar|340|79
+Salarpur|337|80
+Salarpur|231|81
+Sallar|180|82
+Salari|180|82
+Salar|180|82
+Salarian Kalan|215|83
+Salari|523|84
+Salarpur Majra|43|85
+Salaro|129|86
+Salri|109|87
+Selar|299|88
+Salarpur Kalan|47|89
+Salarpur Khurd|47|89
+Salarpur|47|89
+Shalru|288|90
+Salera Adwar|288|91
+Salro|582|92
+Salarpur|47|93
+Salri|188|94
+Saler|188|95
+Salari|351|96
+Salri|669|97
+Salarpur Jalalpur|136|98
+Salar|755|99
+Salarpur|701|100
+Salarpur|349|101
+Selarthan|132|102
+Salarpur|336|103
+Salarpur|325|104
+Salar Purwa|248|71
+Salera|409|105
+Salra|409|105
+Salarnagar|82|106
+Salarmala|443|107
+Salrapara|199|108
+Salara|23|109
+Salera|23|109
+Salla Rautela|346|110
+Salarhi Palli|124|111
+Salarhi|124|111
+Selra|124|112
+Salera|308|113
+Salarmalar|351|114
+Salrapur|46|115
+Salarpur|295|116
+Salar Nagla|322|117
+Salarpur|406|118
+Salarpur|639|119
+Salarpur|406|120
+Selari|110|121
+Salarpur|238|122
+Salarpur|416|123
+Salarpur|413|124
+Salara|238|125
+Selari|238|126
+Salarpur|103|127
+Salarpur|406|128
+Salarpur|103|129
+Salarpur|123|130
+Salarpur|103|131
+Shallrudoddi|495|132
+Selari|430|133
+Selaritanr|398|134
+Sellaraipalaiyam|490|135
+Salrapent|179|136
+Selari|594|137

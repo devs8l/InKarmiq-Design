@@ -1,0 +1,312 @@
+|Fazilka|Thoothukkudi|Nakodar|Udupi|Kurhani|Dumraon|Akola|Supa|Bali|Bhuj|Pachpadra|Kodangal|Vasmath|Chenari|Thikri|Rajkot|Tekmal|Okhamandal|Dera Bassi|Mauranipur|Lidhora|Kannauj|Bhind|Chakarnagar|Jalaun|Khargapur|Atarra|Paithan|Israna|Bawal|Kharkhoda|Farrukhnagar|Thunag|Karsog|Jalalabad|Tamia|Gangrar|Narela|Rai ST|Vivek Vihar|Modinagar|Kalanwali|Sangrur|Aheri|Choppadandi|Gangadhara|Julapalli|Khair|Dhaulana|Bulandshahr|Garhmukteshwar|Khetri|Pichhore Or Dabra|Badoni|Ambejogai|Kaithal|Akkalkot|Narharpur|Surapur|Yedapally|Pitlam|Wani|Hathras|Koil|Kaimganj|Sasni|Kasganj|Chandur|Rasulabad|Chandla|Buxwaha|Ghazipur|Karera|Rajnagar|Chand|Jhansi|Bhabua|Mohammadabad|Ballia|Nuaon|Daryapur|Chandurbazar|Robertsganj|Pauni|Bindki|Jevargi|Jadcherla|Chinthapally|Lonar|Atmakur M|Sagar|Nagod|Unchahara|Dhanora|Meja|Machhlishahr|Mohanlalganj|Nagina|Colonelganj|Gonda|Sheosagar|Nawabganj|Bhandara|Nagbhid|Kaiserganj|Unchahar|Budaun|Bisauli|Mankapur|Shankarampet R|Metpalli|Tarabganj|Shopian|Amethi|Harraiya|Kadipur|Shahganj|Phulpur|Pharenda|Khalilabad|Bansgaon|Ghosi|Drabshalla|Bhalessa|Majalta|Sawer|Erandol|Paraswada|Ajnala|Gondiya|Bhulath|Dasua|Sendhwa|Udaypur|Arjuni Morgaon|Kurkheda|Armori|Hoshiarpur|Churah|Saho|Chamba|Dhira|Mungeli|Naina Devi|Baddi|Kalka|Behat|Raigarh|Debai|Gulana|Karakagudem|Cherla|Dumbriguda|Thuamul Rampur|Kalyanasingpur|Muniguda|Vatticherukuru|Boipariguda|Bishamakatak|Machh Kund|Paderu|Pedaparupudi|Gudari|Parvathipuram|Bastanar|Vangara|Gara|Uthukkottai|Marhaura|Chaukhutiya|Meerganj|Bareilly|Baikunthpur|Shahade|Sheikhpura|Pathalgora|Karwi|Harlakhi|Bantwal|Kalghatgi|Hosanagara|Karkal|Beltangady|Hosdurg|Kasaragod|Gondpipri|Asthawan|Kannepally|Puttur|Arsikere|Mul|Matihani|Chandgad|Malavalli|Gonegandla|Kumarkhand|Alamnagar|Lunawada|Dhanarua|Islampur|Chehra Kalan|Desri|Hilsa|Chandi|Bilgram|Chik Ballapur|Channapatna|Kanakapura|Kolar|Srinivaspur|Gangavaram|Malur|Nallampalli|Lakkireddipalle|Vellore|Wallajah|Vembakkam|Vandavasi|Heggadadevanakote|Sulthanbathery|Gudalur|Attappadi|Chavakkad|Kanayannur|Punalur|Mettur|Edappadi|Kumbakonam|Gandarvakkottai|Mandar|Khunti|Churchu|Gola|Bagmundi|Gudri|Anandpur|Erki Tamar II|Kunda|Gumla|Latehar|Senha|Duldula|Thethaitangar|Srivilliputhur|Agastheeswaram|Eral|Kariapatti|Kamuthi|Mudukulathur|Kadaladi|Thiruvennainallur|Mayiladuthurai|Veerakeralamputhur|Sirkali|Kolli Hills|Bandgaon|Kendujhar Sadar|Kanpur|Chakai|Khajuripada
+Kurnool|162||6||कुरनूल
+Khorramabad|IR||6
+Cuernavaca|MX||6
+Kurandvad|169||4
+Correntina|BR||4
+Corrente|BR||4
+Cornelio Procopio|BR||4
+Cornwall|CA||4
+Core Neighbourhoods|CA||4
+Curanilahue|CL||4
+Querenburg|DE||4
+Kornwestheim|DE||4
+Cornella de Llobregat|ES||4
+Cornaredo|IT||4
+Kaura Namoda|NG||4
+Korenovsk|RU||4
+Kurenivka|UA||4
+Cornelius|US||4
+Kauranwali|520|1|3
+Kurnool Rural|162||3|T
+Kurnool Urban|162||3|T
+Correntes|BR||3
+Querencia|BR||3
+Corner Brook|CA||3
+Korntal|DE||3
+Cournon-d'Auvergne|FR||3
+Korampallam|378|2|2
+Khurampur|193|3|2
+Korangarapadi|494|4|2
+Kurhani|128|5
+Kuran Sarai|407|6
+Kurankhed|350|7
+Kurandi|18|8
+Kuran|109|9
+Kuran|191|10
+Korna|321|11
+Korangal|676|12
+Korandh|363|13
+Khurna Kur|160
+Khurna|160
+Khurmabad|76|14
+Khurampura|532|15
+Khorana|85|16
+Korampalli|137|17
+Kuranga|661|18
+Khurhanwala|521|19
+Khauran ka Khirk|197|20
+Khurrampur|29|21
+Khuram Purwa|471|22
+Khoran|307|23
+Khoran Norga|249|24
+Khoran|249|24
+Khoran|206|25
+Khuran|29|26
+Khurhand|330|27
+Kuranpiori|480|28
+Kurana|616|29
+Khurrampur|571|30
+Khurrampur|43|31
+Khurrampur|225|32
+Kurani|143|33
+Kurna|143|34
+Khuranj|520|35
+Korangla|285|36
+Kurantiya|282|37
+Kureni|507|38
+Khurrampur|43|39
+Khuranja|660|40
+Khurrampur|237|41
+Kurangawali|49|42
+Khurana|67|43
+Khurani|67|43
+Korneli|366|44
+Kurmapalli|182|45
+Kurmapalli|182|46
+Kurmapalli|680|47
+Kurana|349|48
+Kurana|701|49
+Khurrampur Saidpur|294|50
+Khorana|701|51
+Kurand|196|52
+Khoran|224|53
+Khoran|270|54
+Kuranwadi|297|55
+Khurana|607|56
+Kurnur|44|57
+Korrampara|394|58
+Kurnal|496|59
+Kurnapalli|115|60
+Kurnapalli|685|61
+Korambi|1|62
+Korana|602|63
+Khurrampur|349|64
+Khurna Bed|246|65
+Khorna|602|66
+Khurrampur|612|67
+Kurampalli|122|68
+Khurrampur|471|22
+Kurangana|464|69
+Khurrampur|286|70
+Kuranjani|286|71
+Kurhaniyapur|236|72
+Kuren|57|73
+Khuran|286|74
+Kurhnu|544|75
+Khoran|197|76
+Khurmabad|544|77
+Khurrampur|236|78
+Koranta Dih|332|79
+Kurhani|544|80
+Khurmabad|479|81
+Kurankher|479|82
+Kuran|624|83
+Korambi|313|84
+Khurnamabad|245|85
+Kuranhalli|229|86
+Kaurampet|150|87
+Kurmapalli|122|88
+Khuranpur|293|89
+Korandalabhavi|694|90
+Korni|73|91
+Kornia|65|92
+Kurena|65|93
+Kuranbhata|62|94
+Korhanian|348|95
+Korni|200|96
+Kurana|154|97
+Khurampur Kharak|301|98
+Koran Purwa|233|99
+Koran Purwa|233|100
+Khurnai|76|14
+Khurnu Kalan|76|14
+Khurhnu|76|101
+Khurmabad|325|102
+Korambi|313|103
+Korambi|587|104
+Khurrampur|336|105
+Khurrampur|92|106
+Kurha Narsinghpur|295|107
+Khurrampur|295|108
+Kurni Purwa|233|109
+Kurmapalli|137|110
+Kurnikalla|690|111
+Kurnipeta|690|111
+Kurnath Kurmi|233|109
+Koran Purwa|233|112
+Khurrampur|621|113
+Kurang|700|114
+Kuranjah|319|115
+Koerana|38|116
+Koerana|200|117
+Koerana|337|118
+Kurrampur|465|119
+Kurnawan|634|120
+Koeran|231|121
+Koranga|466|122
+Kurnag|585|123
+Khorna|581|124
+Koaran|22|125
+Kurana|211|126
+Kurangi|205|127
+Kurna|394|58
+Kurenda|335|128
+Kuranwali|342|129
+Korni|365|130
+Korni Tola|365|130
+Kurnelganj|185|131
+Kuran|215|132
+Khurmabad|532|133
+Koranja Sani|34|134
+Korambi|365|135
+Korambitola|365|135
+Kuranditola|366|136
+Kurandi|366|136
+Kuranja|366|137
+Kurandi|366|137
+Kurandichak|366|137
+Kurangna|215|138
+Khurnali|581|124
+Kurandi Adwar|288|139
+Kurena|288|140
+Kornghar|288|141
+Kuran|288|141
+Korna|188|142
+Kurankapa|657|143
+Koranwala|298|144
+Khorani|298|144
+Kurhanwala|45|145
+Kuranwala|516|146
+Khurrampur|72|147
+Kurmapali|90|148
+Kureni|294|149
+Kuranakhera|59|150
+Kurana|59|150
+Kurnuballi|689|151
+Kurnapalle|689|152
+Koranjuguda|734|153
+Korangudes|190|154
+Koranja|404|155
+Kornagam|404|156
+Kornepadu|227|157
+Kurnutala|227|157
+Koranguda|168|158
+Korankulu|404|155
+Korankulu|404|159
+Koranjiguda|168|160
+Kurandemettu|734|161
+Kornipadu|164|162
+Kornupadu|404|163
+Kurampeta|753|164
+Korangali|320|165
+Kurangipadu Agraharam|377|166
+Kornivanipeta|40|167
+Kurambakkam|422|168
+Khurampur|66|169
+Korni|346|170
+Khurrampur|322|171
+Kurampur|322|172
+Khurampur Birt|232|173
+Khurampur|232|173
+Kurangi|370|174
+Khurrampur|459|175
+Korambe|589|176
+Korhan|565|177
+Kaurna|152|178
+Kurnad|276|179
+Kurankop|264|180
+Koranakote|58|181
+Korantbailu|494|182
+Koranda|276|183
+Kurangara|515|184
+Kuramb|515|185
+Korambi|587|186
+Khurampur|123|187
+Kurampalli|683|188
+Kurmbarka|276|189
+Korenahalli|219|190
+Korambi|587|191
+Khurampur Chakor|318|192
+Kurni Bujavade|169|193
+Kurampura|140|194
+Kurnuru|162|195
+Kurnma|372|196
+Khuran Milik|372|197
+Khora amba|662|198
+Khurrampur|103|199
+Khurrampur|123|200
+Kurhanitola|128|5
+Khurrampur|15|201
+Khurrampur|15|202
+Khorampur|123|203
+Kornawan|123|204
+Kurnian|220|205
+Korenahalli|491|206
+Kurnagere|495|207
+Kornal|495|208
+Kurandahalli|170|209
+Koranelli|170|210
+Kurnipalle|281|211
+Kurandahalli|170|212
+Kuranhoshalli|170|212
+Kuranahalli|265|213
+Kurnutala|736|214
+Kuranur|429|215
+Kurampadi|720|216
+Koranganimuttam|430|217
+Koranandal|430|218
+Kurnagal|127|219
+Kurrammab|356|220
+Kurannikandi|116|221
+Koramballi|357|222
+Kuranniyur|485|223
+Korampadam|251|224
+Korangad Vail|472|225
+Kurandipudur|70|226
+Koranampatti|70|227
+Koranattu Karuppur|31|228
+Koranpatti|96|229
+Korambe|81|230
+Kurambadih|618|231
+Khurandih|218|232
+Korambe|632|233
+Koreng|93|234
+Korangkel|52|235
+Kurna|52|236
+Koranga|618|237
+Korhans|589|238
+Kurambih|447|239
+Kurhans|398|240
+Korambe|399|241
+Korna|454|242
+Koranjo|395|243
+Korankulam|436|244
+Kurandiyur|187|245
+Kurangani|378|246
+Kurandikulam|436|247
+Korandiyur|436|247
+Korangulam|83|248
+Korendal|83|249
+Kurangottai|83|250
+Kuranur|432|251
+Kornad|723|252
+Kurandamoli|721|253
+Kuranguchavadi|723|254
+Kurangunadu|355|255
+Kuranga|618|237
+Koranjo|52|256
+Koranda|179|257
+Kuranja|277|258
+Korane|549|259
+Korna|402|260

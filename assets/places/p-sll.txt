@@ -1,0 +1,16 @@
+|Reasi|Junga|Baraily|Chitapur|Bhalessa|Marheen|Churah|Mysuru|Lunawada|Satari|Punpun|Harischandrapur I
+Sale Al Jadida|MA||5
+Salalah|OM||5
+Salal|614|1
+Shalel|53|2
+Salalya|88|3
+Salhalli|229|4
+Shalale|581|5
+Salalpur|180|6
+Shalela|288|7
+Salal|288|7
+Salhalli|127|8
+Salela|662|9
+Saleli|577|10
+Salalpur|103|11
+Salalpur|144|12

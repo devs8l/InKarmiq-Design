@@ -1,0 +1,229 @@
+|Sahawar|Amanganj|Arakonam|Tati Jhariya|Sirsi|Peravurani|Naguluppala Padu|Milkipur|Amangal|Nellore Rural|Thiruvallur|Kannauj|Baldeogarh|Amnour|Adbhar|Bagbahra|Tohana|Silwani|Budhana|Amla|Warud|Meerut|Vivek Vihar|Bhim|Dhampur|Khilchipur|Jewar|Abhanpur|Etmadpur|Majholi|Ranjhi|Narsimhapur|Lakhnadon|Karhal|Mungaoli|Karauli|Jalalabad|Tilhar|Joura|Farrukhabad|Suthaliya|Narketpally|Bidhuna|Jasrana|Macherla|Khaga|Mauranipur|Kulpahar|Martinganj|Sakaldiha|Goharganj|Handiya|Malegaon|Arni|Pailani|Bindki|Motakonduru|Vemulapally|Sirmour|Sagar|Raniganj|Laharpur|Biswan|Dhanora|Maharajganj|Thakurdwara|Rae Bareli|Maihar|Rajapur|Bakshi Ka Talab|Mahagaon|Amroha|Ramsanehighat|Bilsi|Mankapur|Itwa|Bansi|Harraiya|Kadipur|Shahganj|Basti|Khajni|Chail|Kunda|Sihora|Panagar|Dhimarkheda|Dindori|Soraon|Karchhana|Teonthar|Mandla|Sultanpur Lodhi|Baihar|Kota|Seepat|Kotla|Bodla|Pandariya|Dharwala|Fatehpur|Takhatpur|Nuapada|Anupshahr|Sirauli Gauspur|Tirukalukundram|Baniapur|Rajgarh|Andar|Dataganj|Jehanabad|Nilambar Pitambarpur Lesliganj|Sheikhpura|Koratagere|Beltangady|Asthawan|Kudligi|Hazaribag|Arsikere|Biraul|Hassan|Mansi|Sakleshpur|V Saidapur|Ankola|Aurangabad|Charaut|Goradih|Dagarua|Islampur|Bhikangaon|Tirumalgiri|Shahabad|Kolar|Ramanagaram|Krishnagiri|Pochampalli|Uthangarai|Natrampalli|Gudiyatham|Yerragondapalem|R K Pet|Yerpedu|Uthukkottai|Wallajah|Melmalaiyanur|Chetpet|Tindivanam|Vandavasi|Maduranthakam|Chengalpattu|Cheyyur|Mananthavady|Panthalur|Chamrajnagar|Adoor|Kollam|Gobichettipalayam|Uthukuli|Bhavani|Omalur|Edappadi|Udumalaipettai|Anaimalai|Udayarpalayam|Thiruvidaimarudur|Kumbakonam|Thiruthuraipoondi|Budalur|Orathanadu|Kolabira|Marungapuri|Manapparai|Melur|Ponnamaravathi|Srirangam|Thirumayam|Kulathur|Aranthangi|Aruppukkottai|Tiruchuli|Sivaganga|Kalaiyarkoil|Tiruchendur|Dharapuram|Aravakurichi|Bhuvanagiri|Sankarankoil|Pethanaickanpalayam|Thottiyam|Sankarapuram|Ichagarh|Bamebari|Suriya|Lahunipara|Jarapada
+Amman|JO||7
+Amanfrom|GH||5
+Amambai|BR||4
+Amancio|CU||4
+Ammanford|GB||4
+Amangarh|PK||4
+Amnat Charoen|TH||4
+Amandelbult|ZA||4
+Amanpur|612|1|3
+Amanganj|107|2|3
+Ammanur|720|3|3
+Ameenpur|678||3|T
+Amnari|218|4
+Ammenalli|18|5
+Ammani Chattram|31|6
+Ammanabrolu|98|7
+Amaniganj|248|8
+Amangal|376|9
+Amancharla|118|10
+Amanambakkam|422|11
+Amanatgarh|773
+Aman Purwa|471|12
+Amankhera|29|13
+Amnaur Harnarayan|66|14
+Amandula|754|15
+Amanara|417|16
+Amani|572|17
+Amanpani Kalan|88|18
+Amanpura|129|19
+Amni|315|20
+Amnidhana|315|20
+Amner|479|21
+Amanullapur|136|22
+Amandgram|660|23
+Amner|443|24
+Amannagar|301|25
+Amanpura|86|26
+Amanullahpur|563|27
+Amner|89|28
+Amanabad|353|29
+Amna|210|30
+Amanpur|210|31
+Amanala|120|32
+Amantola|62|33
+Amanmai|146|34
+Amanchar|542|35
+Amanpura|441|36
+Amanullahpur|60|37
+Amanpur Amela|60|37
+Amanpur|60|38
+Amanatkhan ka Pura|131|39
+Aman|246|40
+Amanabad|246|40
+Amanpura|86|41
+Ammanbole|122|42
+Amanpur|462|43
+Aman|470|44
+Amanizammalamadaka|752|45
+Amni|245|46
+Amanpura|197|47
+Amanpura|564|48
+Amnawe|337|49
+Amani|566|50
+Amanpur|88|51
+Amaner|535|52
+Aman|361|53
+Amani|361|53
+Amni|1|54
+Amana Dera|330|55
+Amena|245|56
+Ammanbol|694|57
+Amangal|122|58
+Amantola|78|59
+Amani|73|60
+Amanpur|97|61
+Amanpur Barra|97|61
+Amani|47|62
+Amanabad|47|63
+Amanala|62|64
+Aman Khera|92|65
+Amanatpur|301|25
+Amanatabad|132|66
+Amangarh|124
+Aman Singh Purwa|92|67
+Amandari|65|68
+Aman|565|69
+Amaniganj|154|70
+Amani Khurd|1|71
+Amani Buzruk|1|71
+Amnipur|562|72
+Amani Tanda|325|73
+Amanabad|295|74
+Amanat Purwa|233|75
+Ama Nankar|359|76
+Ama Mafi|359|77
+Amaniganj|319|78
+Amnaikpur|38|79
+Amanwan Khurd|200|80
+Amanwan Kalan|200|80
+Amanabad|319|81
+Amanabad|231|82
+Amni Laukipur|558|83
+Amani ka Purwa|97|84
+Amandongri|210|85
+Amanala|210|86
+Amangaon|543|87
+Amni Piparia|400|88
+Amna|400|88
+Amanganj|348|89
+Aman ka Pura|348|90
+Amanw|78|91
+Amanala|142|92
+Amanipur|185|93
+Amanala|335|94
+Amne|299|95
+Amanara|299|96
+Amni|188|97
+Amanara|412|98
+Amania|412|99
+Amentha|288|100
+Amanwan|325|101
+Amne|299|102
+Amanala|525|103
+Amanpuri|417|16
+Amentha|294|104
+Amanianpur|325|105
+Ammanambakkam|718|106
+Amanw|66|107
+Amanpura|86|108
+Amnaur Kalyan|66|14
+Amnaur Aguwah|66|14
+Amnaura|46|109
+Amanabad|295|110
+Amnaur Sultan|66|14
+Amani|406|111
+Amanattoli|110|112
+Amanatpur|459|113
+Ammanahalli|24|114
+Amanai|276|115
+Amanwan|123|116
+Ammanakeri|761|117
+Amnari|218|118
+Ammanahalli|219|119
+Aman|273|120
+Ammanagudikoppal|219|121
+Amni|413|122
+Ammanhalli|219|123
+Amanagurti|182|124
+Amnagi|18|125
+Amnatola|338|126
+Amanpur|48|127
+Amanat Bhutah|314|128
+Amna|94|129
+Amnawan|123|130
+Amankhedi|529|131
+Amnruguda|213|132
+Amanat Purwa|220|133
+Ammanallur|170|134
+Ammanpurdoddi|495|135
+Ammaneri|487|136
+Amanakkampatti|487|137
+Ammankovilpatti|487|138
+Ammanankovil|722|139
+Ammananguppam|429|140
+Amanigudipadu|98|141
+Ammaneri|422|142
+Amanduru|759|143
+Ammambakkamkhandrika|422|144
+Ammambakkam|422|144
+Ammananthanga|720|145
+Ammankuppam|432|146
+Amanakkantangal|430|147
+Ammanampakkam|432|148
+Ammanampakkam|430|149
+Ammanur|718|150
+Ammanambakkam|718|151
+Amandankaranai|718|152
+Ammani|356|153
+Ammankavu|116|154
+Ammankappu|772
+Ammanapura|493|155
+Amantakara|468|156
+Amnudkulangaraseri|472|157
+Ammankovilpati|489|158
+Ammankovilpati|629|159
+Ammanampalaiyam|489|160
+Ammankovilpatti|70|161
+Ammanguttur|70|162
+Ammanguttaiyur|70|162
+Amandakkadavu|629|163
+Amanasamudram|629|163
+Amanalingapuram|279|164
+Amanakkantondi|486|165
+Ammampet|31|166
+Ammangudi|31|167
+Ammanur|437|168
+Ammangudi|31|169
+Ammangudi|31|170
+Amnapali|401|171
+Amanakkampatti|27|172
+Ammankovilpatti|27|173
+Ammankovilpatti|151|174
+Ammankovilpudur|96|175
+Ammangudi|27|176
+Ammankurichchi|96|175
+Ammanpatti|96|177
+Ammanpettai|96|178
+Amangudi|96|179
+Amanakkanattam|436|180
+Ammanampatti|436|181
+Ammanpatti|434|182
+Amancheri|434|183
+Ammanpuram|378|184
+Ammankovilpalaiyam|629|185
+Ammankovilpalaiyam|490|186
+Ammanankuppam|771
+Ammankuppam|433|187
+Ammanakuram|721|188
+Ammanchavadi|31|170
+Ammampalaiyam|70|189
+Ammangudi|27|190
+Ammanpalaiyam|719|191
+Amandiritola|455|192
+Amnipur|179|193
+Amnari|235|194
+Amantpali|37|195
+Amantpur|553|196
+Amnour|66|14

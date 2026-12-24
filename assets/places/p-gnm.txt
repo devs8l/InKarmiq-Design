@@ -1,0 +1,20 @@
+|Kalamb|Kelapur|Raichur|Washim|Mahagaon|Anantnag East|Pangi|Dindori|Melchhamunda|Lakhanpur|Veenavanka|Nallampalli|Pakala|Odagaon|Bano|Manoharpur|Chakai|Mahulpalli
+Ganamgaon|1|1
+Ghanmod|1|2
+Ganmur|91|3
+Ghanmori|361|4
+Ghanmukh|1|5
+Ganamandu|340|6
+Ganmas|288|7
+Ghanamar|400|8
+Ghanamal|534|9
+Ghanamal|401|10
+Gannamamidivalasa|775
+Ganmukkala|182|11
+Ganamarathupatti|265|12
+Ganemagattupalli|759|13
+Gnamati|555|14
+Genmer|395|15
+Ganmor|52|16
+Ganmadih|549|17
+Ganmunda|68|18

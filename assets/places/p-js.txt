@@ -1,0 +1,390 @@
+|Jaswantpura|Nokha|Jasrana|Deoghar|Uran|Jaisalmer|Jessami|Garbada|Khandwa|Ladnu|Lunkaransar|Ludhiana East|Bhim|Khetri|Pailani|Sarangarh|Pachpadra|Nagod|Hiranagar|Bhopalsagar|Nohar|Churu|Baduria|Pokaran|Marh|Kharkhoda|Bahadurgarh|Ranbir Singh Pura|Dehradun|Vikas Nagar|Shamli|Chirawa|Nabha|Panchkula|Tikamgarh|Dataganj|Bhogaon|Kishni|Sawayajpur|Bilgram|Kannauj|Madhogarh|Garautha|Tirwa|Maitha|Rasulabad|Sridungargarh|Rohtak|Nathusari Chopta|Bagshad|Muktsar|Kotkhai|Kishangarh Bas|Taranagar|Rajgarh|Laksar|Hardwar|Sagar|Bonli|Begamganj|Muzaffarnagar|Bankhedi|Karanja|Sardhana|Bathinda|Dharamkot|Kishanganj|Kareda|Jagraon|Sangrur|Mansa|Ludhiana West|Kalkaji|Faridabad|Nasirabad|Jahazpur|Moonak|Sangla|Meerut|Khanna|Samrala|Chamkaur Sahib|Patiala|Iglas|Dera Bassi|Barwala ST|Pahari|Kaithal|Bulandshahr|Nagpur Rural|Mat|Mahavan|Shikohabad|Koil|Sahawar|Patiyali|Gormi|Gohad|Jaswantnagar|Kaimganj|Aliganj|Kurawali|Mainpuri|Farrukhabad|Sepau|Shahjahanpur|Mania|Shahabad|Chhibramau|Shivpuri|Kumbhraj|Raghogarh|Aron|Etah|Sironj|Bahadurpur|Sasni|Derapur|Auraiya|Sikandra|Akbarpur|Gaurihar|Bijawar|Ambah|Chunar|Ron|Hoshangabad|Chandauli|Indergarh|Bhatkuli|Nandgaon Khandeshwar|Orchha|Betul|Buxar|Mohammadabad|Chandurbazar|Daryapur|Nagaruntari|Tahrauli|Basoda|Mandawar|Banda|Shahgarh|Amanganj|Jaunpur|Kunda|Handia|Mirzapur|Purwa|Lalganj|Pataudi|Bighapur|Najibabad|Dhampur|Dhaurahara|Biswan|Mahmudabad|Mahasi|Nawabganj|Maharajganj|Haidergarh|Rikhanikhal|Kashipur|Khaga|Sidhauli|Kanth|Powayan|Bilsi|Tarabganj|Colonelganj|Bilari|Surankote|Bisauli|Bironkhal|Syalde|Mankapur|Pulwama|Bikapur|Baldirai|Jaisinghpur|Harraiya|Bhanpur|Basti|Muhammadabad Gohna|Jakhania|Mehdawal|Pharenda|Khalilabad|Ghanghata|Campierganj|Khajni|Gorakhpur|Ghazipur|Bhella|Drabshalla|Ghagwal|Ramkote|Kathua|Pathankot|Bara|Nurpur|Shirpur|Palanpur|Danta|Satlasana|Ajnala|Baba Bakala|Birsa|Badnagar|Gogaon|Sandila|Sitapur|Haripur|Sulah|Khundian|Padhar|Amloh|Baddi|Sawar|Ronhat|Behat|Ranka|Agar|Khatauli|Tonk Khurd|Moman Badodiya|Pauri|Laldhang|Kotdwara|Anupshahr|Atrauli|Khujner|Binika|Nanpara|Rudauli|Chintapalle|Pachrukhi|Nadendla|Narsinghgarh|Bayad|Galiyakot|Sanjeli|Sult|Pali|Chaukhutiya|Gairsain|Kosya Kutauli|Riyan Badi|Peesangan|Ranikhet|Ramgarh|Haldwani|Katiya|Bhatpar Rani|Kapkot|Dhari|Pati|Baheri|Kotwa|Faridpur|Khatima|Ballia|Bisalpur|Nabinagar|Aurangabad|Ashta|Satwas|Manatu|Panki|Basopatti|Kanha Chatti|Fatehpur|Virpur|Lunawada|Misrikh|Bidhuna|Dagarua|Taljhari|Barahat|Dhuraiya|Nalhati II|Rampurhat II|Mahnar|Chandi|Mohammdi|Hardoi|Angara|Pakribarawan|Kawakol|Giridih|Jesar
+Jessore|BD||5
+Jaswantnagar|249||4||जसवंतनगर
+Jaspur|452||4||जसपुर
+Jashpur Nagar|454||4
+Jasdan|85||4
+Jesus Maria|AR||4
+Zheshan|CN||4
+Jesus Menendez|CU||4
+Zestaponi|GE||4
+Jaszbereny|HU||4
+Jesi|IT||4
+Jesus Maria|MX||4
+Jesus del Monte|MX||4
+Jesus Maria|PE||4
+Jaslo|PL||4
+Jastrzebie Zdroj|PL||4
+Jasim|SY||4
+Jaswantpura|204|1|3
+Jasrasar|300|2|3
+Jasrana|470|3|3
+Jasidih|557|4|3||जसिदिह
+Jasai|369|5|3
+Jashpur|454||3|T
+Jashipur|138||3|T
+Jaswan|188||3|T
+Jessore Cantonment|BD||3
+Zaslawye|BY||3
+Jask|IR||3
+Jasaan|PH||3
+Jasmine Estates|US||3
+Jasper|US||3
+Zastron|ZA||3
+Jesurana|207|6
+Jessami|541|7
+Jesawara|409|8
+Jaswari|253|9
+Jaswantgarh|125|10
+Jasuntsar|300|11
+Jassowal|153|12
+Jassakhera|443|13
+Jasrapura|196|14
+Jaspura|330|15
+Jaspur|755|16
+Jasol|321|17
+Jaso|65|18
+Jasmergarh|180|19
+Jashma|282|20
+Jasana|460|21
+Jasasar|280|22
+Jasrasar|280|22
+Jasaikati|505|23
+Jaswant Singh Ki Dhani|207|24
+Jaswal|202|25
+Jasrana|43|26
+Jasaur|606|27
+Jasaur|202|28
+Jaskhet|569|29
+Jassuwala|569|30
+Jasana|699|31
+Jesu ki Dhani|196|32
+Jassu Mazra|104|33
+Jaswantgarh|516|34
+Jaswantnagar|29|35
+Jasmai|295|36
+Jaswantpur|146|37
+Jasmai|146|38
+Jaswantpur|146|38
+Jaswantnagar|146|38
+Jasa Purwa|220|39
+Jasmai|220|39
+Jasenamau|220|40
+Jasoda|471|41
+Jasni Purwa|471|41
+Jaspurapur|471|41
+Jaspurapur Saraiyan|471|41
+Jasauli|471|41
+Jasuapur|206|42
+Jaswantpur|197|43
+Jaspura|471|44
+Jaswantpur|464|45
+Jasapur|464|46
+Jesalsar|300|47
+Jesingdesar|300|2
+Jashaikati|505|23
+Jasia|77|48
+Jasania|49|49
+Jaswantpura Bas|280|22
+Jashal|143|50
+Jassiana|478|51
+Jashlon|53|52
+Jashla|53|52
+Jestika|345|53
+Jesa Ki Dhani|280|54
+Jaswantpura|280|55
+Jaspur Ranjitpur|531|56
+Jasodharpur|531|57
+Jasraj|73|58
+Jastana|64|59
+Jasarathi|88|60
+Jasala|699|31
+Jasoi|129|61
+Jasarwani|216|62
+Jasapur|9|63
+Jasratpur|136|64
+Jassi Baghwali|310|65
+Jassipauwali|310|65
+Jaspur|518|66
+Jeswan|442|67
+Jaswantpura|308|68
+Jassowal|153|69
+Jassarwal|67|70
+Jassarwala|517|71
+Jaswawala|531|57
+Jassian|153|72
+Jaspal Bangal|153|72
+Jassar|153|12
+Jasaula|659|73
+Jasana|570|74
+Jaswantpura|351|75
+Jaswantpura|308|76
+Jaswantpura|67|77
+Jaspuring Dogri|174|78
+Jaspur|569|29
+Jasaura|136|79
+Jasauri|136|79
+Jaspalon|153|80
+Jasowal|153|81
+Jasran|75|82
+Jaswal|104|83
+Jasua|349|84
+Jasdhana Kalan|521|85
+Jaspur|516|86
+Jasauti|312|87
+Jaswanti|607|88
+Jasnaoli Khurd|294|89
+Jasnaoli Kalan|294|89
+Jasapur|481|90
+Jeswan|139|91
+Jasauli|139|91
+Jason|139|92
+Jasram Nagla|349|84
+Jaslai|470|93
+Jasratpur|349|94
+Jassupura|612|95
+Jasmai|612|96
+Jaswantsingh ka Pura|307|97
+Jasrathpura|307|98
+Jasauhan|249|99
+Jaswantnagar Kest|249|99
+Jasratpur|246|100
+Jasal|612|96
+Jasratpur|250|101
+Jaswantpur|146|102
+Jasrau|146|103
+Jasrajpur|146|37
+Jasnapur|246|104
+Jasmantpur|440|105
+Jashanpur|60|106
+Jasupura|440|107
+Jasmai|246|104
+Jhasi|246|104
+Jaspalpur Dharanagar|246|104
+Jasmai|220|108
+Jasrathpur|220|108
+Jasuamai|471|109
+Jasrajpur|57|110
+Jastkheri|228|111
+Jesalmer|228|112
+Jasantpur|228|113
+Jaswantpur|250|114
+Jasi|228|113
+Jashratkheri|12|115
+Jasankheri|542|116
+Jaslya|542|116
+Jasrana|602|117
+Jashtamau|464|118
+Jasa Ka Purwa|462|119
+Jasapur|464|120
+Jassu Purwa|464|45
+Jasaura|464|121
+Jasu|286|122
+Jaswantpur|286|122
+Jasguwan Khurd|286|123
+Jasguwan ka Purwa|286|123
+Jasram Ka Pura|131|124
+Jaswa|135|125
+Jaswanpura|307|126
+Jasalpur|216|127
+Jasuri|566|128
+Jasauli|566|128
+Jaswantpur|270|129
+Jaswantpura|270|129
+Jasapur|479|130
+Jasapur|479|131
+Jaswantpura|728|132
+Jesing|479|131
+Jasondi|315|133
+Jase|407|134
+Jasdeopur|236|135
+Jasapur|479|136
+Jasapur|479|137
+Jassa|458|138
+Jasora|197|139
+Jasiya|12|140
+Jasai|345|141
+Jasaipur|330|142
+Jasonda|73|143
+Jaswantpur|107|144
+Jasopur|200|145
+Jasauli|97|146
+Jaswan|348|147
+Jasowar|135|148
+Jaswant Khera|20|149
+Jasaumau|92|150
+Jasat|225|151
+Jaswant Khera|20|152
+Jaspur|301|153
+Jasmaura|301|154
+Jaswantnagar|175|155
+Jaskaran Purwa|47|156
+Jasmara|47|157
+Jasmalpur|336|158
+Jasmada|325|159
+Jaswantpur|92|160
+Jaskapur|325|161
+Jasaipur|325|161
+Jasmaur|301|154
+Jaskot|240|162
+Jasu Jot|301|154
+Jaspur Khurd|452|163
+Jasrajpur|245|164
+Jasupur|47|165
+Jassu Nagia|132|166
+Jaswantpur|60|167
+Jasupur|295|168
+Jaskaran Shukul|233|169
+Jaskaran Singh|233|169
+Jaskaran Singh|233|170
+Jasrathpur|132|171
+Jasot|611|172
+Jasratpur|295|173
+Jaspur|240|174
+Jaskot|346|175
+Jaspur|346|175
+Jasanpur|233|176
+Zasau|610|177
+Jasarpur|248|178
+Jasarpur|38|179
+Jasapara|38|180
+Jasaipur|319|181
+Jasor|319|182
+Jasaipur|319|183
+Jasra|466|184
+Jasauli|236|185
+Jaswal|634|186
+Jaswantnagar|465|187
+Jasmeda|97|150
+Jaswal Bharaulia|634|188
+Jasowar|634|188
+Jaswar|634|189
+Jasrauli Bhainsahi|634|189
+Jaswal|231|190
+Jaswantpur|231|191
+Jasopur|231|192
+Jasauli|236|193
+Jasola|581|194
+Jsaundre|585|195
+Jasat|597|196
+Jasiyal|180|197
+Jasdhar|180|197
+Jasrota|180|198
+Jaswan|523|199
+Jassar|180|198
+Jasra|348|200
+Jaswal Lahri|523|199
+Jasalta|188|201
+Jasur|188|201
+Jasana|262|202
+Jaspuria|331|203
+Jaslori|331|203
+Jaswantgad|331|204
+Jaspur|147|205
+Jassar|342|206
+Jassu Nangal|342|207
+Jaspal|342|207
+Jasaltola|335|208
+Jasakheri|21|209
+Jasavantpura|529|210
+Jaswantpur|220|211
+Jaswantnagar|47|156
+Jasrathpur|47|212
+Jaswantpur|47|165
+Jasrathpur|47|165
+Jasmanda|47|165
+Jaslahr|188|213
+Jasun Samula|188|214
+Jashanwara|325|159
+Jasehr|188|215
+Jasnohl|143|216
+Jasran|477|217
+Jasauna|45|218
+Jaswantpur|351|219
+Jasui|51|220
+Jasmaur|72|221
+Jasobar|458|222
+Jassakheri|669|223
+Jasaula|129|224
+Jasmia|268|225
+Jasra|755|16
+Jaswara|59|226
+Jaspur|240|227
+Jaspur|531|228
+Jasotpuri|240|229
+Jashar|294|230
+Jasupur|349|231
+Jasapura|86|232
+Jaspur|635|233
+Jasia|336|234
+Jast Purwa|47|156
+Jasaura|336|158
+Jasmar|248|235
+Jasulapalem|734|236
+Jasauli Kharag|46|237
+Jasauli Pakauli|46|237
+Jastvaripalem|752|238
+Jasapura|86|239
+Jasuji Muwara|663|240
+Jasera|258|241
+Jasuni Muwara|409|242
+Jaswapur|331|204
+Jaspur|346|243
+Jaswantabad|109|244
+Jasia Ijar|346|245
+Jaskhola|287|246
+Jasia Ghunna|124|247
+Jaswantabad|125|248
+Jaswantpura|351|249
+Jhasani|346|250
+Jaspur|124|251
+Jaspur|124|252
+Jasauli|232|253
+Jasauli|269|254
+Jasui|269|254
+Jasrauli|450|255
+Jasyura|124|256
+Jeshura|451|257
+Jashanpur|322|258
+Jasai Nagar|322|258
+Jasauli|95|259
+Jasauli Patti|95|259
+Jaspur|322|159
+Jasi Nagla|322|260
+Jasari|452|261
+Jasaon|332|262
+Jaskarnapur|101|263
+Jasauli|101|263
+Jasai Nagar|101|263
+Jasoiya|338|264
+Jasoiya|338|265
+Jasmat|63|266
+Jasmatpura|268|267
+Jassupura|63|266
+Jaspur|110|268
+Jaspur|110|269
+Jaso Kishanpatti|152|270
+Jaspur|589|271
+Jaspur|238|272
+Jasauli|119|121
+Jeswa Mota|662|273
+Jesola|662|274
+Jasrathpur|47|275
+Jaswantpur|47|275
+Jaswantpur|462|276
+Jaswa|94|277
+Jaskuti|456|278
+Jasopathra|550|279
+Jasmatpur|550|280
+Jeshta|296|281
+Jasori|296|282
+Jasrajpur|15|283
+Jasmat Bigha|123|284
+Jasmadhi|175|285
+Jhassu|220|286
+Jasa Purwa|220|286
+Jaspur|81|287
+Jasat|119|288
+Jaswa|119|289
+Jaspur|235|290
+Jesar|309|291

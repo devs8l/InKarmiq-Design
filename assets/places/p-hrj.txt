@@ -1,0 +1,59 @@
+|Ahore|Ashta|Marwah|Kalan|Bhogaon|Bagribari Pt|Manethi ST|Muktsar|Firozpur|Roorkee|Narsan|Mandal|Milak|Fatehabad|Iglas|Sahawar|Aliganj|Baseri|Bidhuna|Auraiya|Gulabganj|Saidpur|Bhind|Tansen|Bhagwanpur|Bindki|Kaimganj|Patti|Jaunpur|Biswan|Bahraich|Kaiserganj|Mohanlalganj|Khaga|Lambhua|Harraiya|Bansi|Pharenda|Khajni|Rudauli|Kalapipal|Dighwara|Kolar|Chikmagalur|Supaul|Alamnagar|Bharthana|Kishni|Manihari|Angara|Chakradharpur
+Herzliya|IL||5
+Hrazdan|AM||4
+Herzogenrath|DE||4
+Herzogenaurach|DE||4
+Harji|204|1|3
+Herzele|BE||3
+Harajkheri|63|2
+Haraz|585|3
+Harju Nagla|60|4
+Harjapur Kalan|146|5
+Harjapur Khurd|146|5
+Harjhora|389|6
+Harjipur|571|7
+Haraj|478|8
+Haraj|244|9
+Harajauli Jhojha|531|10
+Harjauli Jat|531|11
+Harji ka Khera|308|12
+Harjipur|82|13
+Harjupura|353|14
+Harjibas|349|15
+Harrajpur|612|16
+Harju|250|17
+Harjupura|440|18
+Harzu Purwa|462|19
+Harrajpur|462|20
+Harjakheri|12|21
+Harju Chak|236|22
+Harrajpura|307|23
+Harjanpura|224|24
+Harjipur|544|25
+Harjanpur|245|26
+Harjo Nagla|246|27
+Harjamau|97|28
+Harjapur|200|29
+Harazipur|47|30
+Harrajpur|336|31
+Harrajpur|336|32
+Harjatnagar|154|33
+Harj ka Purwa|245|34
+Harju Patti|38|35
+Harjanpur|319|36
+Harjanpur Misr|319|36
+Harjanpur|359|37
+Harjanpur|465|38
+Harjanpur|231|39
+Harjanipur|248|40
+Harrajkhera|59|41
+Haraji|66|42
+Harjenhalli|170|43
+Harjihalli|284|44
+Harjora|371|45
+Harjora Ghat|372|46
+Harrajpur|249|47
+Harrajpur Kalan|146|48
+Harajori|411|49
+Harjalum|81|50
+Harjora|52|51

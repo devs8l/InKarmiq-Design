@@ -1,0 +1,26 @@
+|Chhatargarh|Kankrej|Badkhal|Chhata|Kochas|Pauni|Khilchipur|Rajatalab|Chitrangi|Chenari|Nawabganj|Tumsar|Dharmpur|Garkha|Someshwar|Bhorey|Tilouthu|Aurangabad|Malpur|Hilsa|Vaniyambadi|Kanke|Kamdara
+Raner|300|1
+Raner|331|2
+Ranhera|570|3
+Ranhera|139|4
+Renria|76|5
+Ranera|313|6
+Ranara|86|7
+Ranrathaunan|13|8
+Renri|622|9
+Renria Khurd|76|10
+Renria Kalan|76|10
+Ranarpur|325|11
+Ranera|313|12
+Ranera|143|13
+Renria|66|14
+Ranarmar|346|15
+Renrwaria Shukul|232|16
+Renrwaria Tiwari|232|16
+Renriya|76|17
+Renriya|338|18
+Ranaria Mota|663|19
+Renri|123|20
+Ranranagudipeta|722|21
+Renro|81|22
+Renrwa|447|23

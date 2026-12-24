@@ -1,0 +1,22 @@
+|Nagaur|Karsog|Dadahu|Harrai|Majhgawan|Ramban|Majalta|Nurpur|Chamba|Kotla|Pangi|Majheen|Panjehra|Jogindarnagar|Sarawati Nagar|Arwal|Garud|Senha
+Chuo|JP||5
+Chu|VN||5
+Chuo|JP||4
+Chau|125|1
+Choa|143|2
+Chhau|51|3
+Chhuha|285|4
+Chua|65|5
+Chau|613|6
+Choha|22|7
+Chho|188|8
+Chho|288|9
+Chho|188|10
+Chhao|288|11
+Choa|188|12
+Chou|45|13
+Chho|143|14
+Chaua|53|15
+Choa|639|16
+Chhou|450|17
+Chau|399|18

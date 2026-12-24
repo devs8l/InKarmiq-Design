@@ -1,0 +1,222 @@
+|Denkanikottai|Kalameshwar|Rama|Amla|Jannaram|Koida|Malpura|Baran|Raichur|Khunti|Kalamb|Ganderbal|Handwara|Villgam|Haflong|Kumarsain|Nankhari|Kotkhai|Renuka|Un|Sohagpur|Jamai|Pandhurna|Katol|Jhalrapatan|Vemanpally|Chhipabarod|Kumbhraj|Nabha|Kaij|Khamanon|Shirur Anantpal|Nilanga|Kalburgi|Sonakhan|Keskal|Nagri|Manvi|Purna|Samudrapur|Wani|Warora|Nagpur Urban|Nagpur Rural|Kailaras|Bairad|Khalwa|Kattangur|Chandur Railway|Bhatkuli|Daryapur|Umred|Chimur|Lingalaghanpur|Panna|Ralegaon|Deori|Kareli|Mirzapur|Panipat|Rikhanikhal|Hingoli|Payagpur|Kalamnuri|Devsar|Udhampur|Panchari|Chhatroo|Shahpura|Kishtwar|Chilly Pingal|Kathua|Dahi|Kukshi|Chalisgaon|Nandgaon|Hatod|Parola|Kanker|Talode|Shahade|Sakri|Ratanpur|Baloda|Kasdol|Jaijaipur|Malkharoda|Sarangarh|Bagbahra|Sandila|Sihunta|Dharwala|Lalpur Thana|Bhatapara|Basna|Bassi Pathana|Sirsi|Hindoli|Mori|Agar|Kharsia|Tonk Khurd|Moman Badodiya|Raigarh|Dabhra|Ambabhona|Pusour|Hemgir|Burla|Sadar|Gunupur|Gajapathinagaram|Merakamudidam|Dewas|Bayad|Kathiwara|Amet|Nandurbar|Khandwa|Shirpur|Sindkhede|Amalner|Nawadiha Bazar Nawadiha|Kasaragod|Ramdurg|Savanur|Shikaripura|Harpanahalli|Tumakuru|Koppa|Ballarpur|Beltangady|Challakere|Sulya|Arsikere|Chamorshi|Nanjangud|Vatakara|Chandgad|Gadhinglaj|Khanapur|Ankola|Kundapura|Azamnagar|Raver|Jamner|Pachora|Champawat|Bilgram|Madanapalle|Nallampalli|Thandrampet|Rayachoti|Nilambur|Attappadi|Kanayannur|Kuttanad|Thiruvananthapuram|Kollegal|Sankari|Ulundurpettai|Dasapalla|Nuagaon|Jhalda I|Vembakottai|Krishnarayapuram|Manapparai|Kangeyam|Thiruverumbur|Kulathur|Tiruchuli|Sivaganga|Kamuthi|Ariyalur|Tharangambadi|Giridih|Debagarh|Phulabani|Puruna Katak|Athmallik|Kebai Khelma
+Kalemyo|MM||6
+Kalemie|CD||5
+Calama|CL||5
+Kalmunai|LK||5
+Kalamnuri|363||4
+Kallam|111||4
+Clement Town|569||4||क्लेमेंट टाऊन
+Clement Town|569||4||क्लेमेंट टाऊन
+Kallamchavadi|718||4
+Kalamassery|251||4
+Clamart|FR||4
+Kalamata|GR||4
+Kalamaria|GR||4
+Kalamansig|PH||4
+Kalmar|SE||4
+Clementi Housing Estate|SG||4
+Kalamazoo|US||4
+Klamath Falls|US||4
+Kelamangalam|487|1|3||केलमंगलम
+Kalmeshwar|481|2|3
+Calamvale|AU||3
+Kalmthout|BE||3
+Clemmons|US||3
+Clemson|US||3
+Kalmora|199|3
+Kalmesura|315|4
+Kalmargu|683|5
+Kalmang|37|6
+Kalmanda|26|7
+Kalmanda|442|8
+Kalmali|91|9
+Kalamati|618|10
+Kalam|1|11
+Khalamul|640|12
+Kalam Chakla|641|13
+Kalmona|641|14
+Khelma|114|15
+Kalmu|53|16
+Kalmog|53|17
+Kalemu|53|18
+Kalmu|51|19
+Kala Mazra|699|20
+Kalmesara|216|21
+Kalmundi|285|22
+Kalamgaon|285|23
+Kalmunda|481|24
+Kalmandi Khurd|198|25
+Kalmandi Kalan|198|25
+Kalmalpet|683|26
+Kalmalpet|764
+Kalmadiya|442|27
+Kalmodiya|228|28
+Kala Mazra|104|29
+Kalamamba|297|30
+Kale Majra|477|31
+Kalamgaon|367|32
+Kalmugli|367|33
+Kalmandargi|229|34
+Kalmidadar|652|35
+Khale Murwend|654|36
+Kallemeta|393|37
+Kalamgeri|91|38
+Kalmula|106|39
+Kalmon|9|40
+Kalman|1|41
+Kalamgavhan|587|42
+Kalmand|481|43
+Kalamna|481|44
+Kalmra|131|45
+Kalamarh|57|46
+Kala Am kalan|253|47
+Kala Am khurd|253|47
+Kalmera|122|48
+Kalamjapur|479|49
+Kalamgaon|479|49
+Kalamgaon|479|50
+Kalamgavhan|479|51
+Kalamna|481|52
+Kalamgaon|587|53
+Kallem|688|54
+Kalmasan|107|55
+Kalamner|1|56
+Kalmeta|73|57
+Kalmaita|120|58
+Kalama ka Inara|135|59
+Kala Am|616|60
+Khal Malla|240|61
+Kalamkunda|363|62
+Kalam Satrahi|336|63
+Kalam Kunda|363|64
+Kelam|596|65
+Kalamhera|22|66
+Kalmiot|22|67
+Kalamsoi|585|68
+Khale Maheshpuri|400|69
+Kalamsatar|585|70
+Kalamal|581|71
+Kalmari|180|72
+Kalmi|266|73
+Kalmani|266|73
+Kalmad|266|74
+Kalmadu|205|75
+Kalamdari|482|76
+Kalmer|211|77
+Kalmad Budrukh|205|78
+Kalmuchche|394|79
+Kalamsara|370|80
+Kalmad|370|81
+Kalmitar|299|82
+Kalhamar|299|83
+Kalmitar|299|83
+Kalmad Khurd|205|78
+Kalmitar|408|84
+Kalmibhata|652|85
+Kalmidih|754|86
+Kalmi|754|87
+Kalmi|755|88
+Kalmidadar|417|89
+Kalman Khera|220|90
+Khalmet|288|91
+Kalmala|288|92
+Kalmidih|657|93
+Kalmidih|652|94
+Kalmidadar|417|95
+Kale Mazra|477|96
+Kalemane|18|97
+Kalamal|292|98
+Kala Mund|17|99
+Kalmoi|669|100
+Kalmipat|90|101
+Kalmi|90|101
+Kalma|268|102
+Kalmodiya|59|103
+Kalmi|90|104
+Kalma|754|105
+Kalmi|534|106
+Kalmi|90|107
+Kalamegha|37|108
+Kalamat|68|109
+Kalamgam|190|110
+Kalama|404|111
+Kalamarayi|377
+Kalamrajupeta|377|112
+Kalamrajupeta|377|113
+Kalmankheri|268|114
+Kala Muwara|663|115
+Kalmaja|580|116
+Kalamton ka Khera|443|117
+Kalmadi|370|118
+Kalmukhi|253|119
+Kalamsara|262|120
+Kalmadi|262|121
+Kalamsar|205|122
+Kalamitola|110|123
+Kalami|790
+Kalmadi|515|124
+Kalmad|317|125
+Kalmadav|475|126
+Kalmane|58|127
+Kallamajigeri|761|128
+Kalmata|24|129
+Kalmakki|284|130
+Kalmana|587|131
+Kalmanja|276|132
+Kalmarahalli|283|133
+Kalamadka|276|134
+Kelamgere Woddarahatti|219|135
+Kelamgere|219|135
+Kalamgaon|366|136
+Kalmahalli|127|137
+Kallamala|165|138
+Kalamvadi|169|139
+Kalamvadi|169|140
+Kallemata|276|134
+Kalmale|276|134
+Kalmani|317|141
+Kalmane|18|142
+Kallmakki|494|143
+Kalmegha|411|144
+Kalmoda|205|145
+Kalmad|205|146
+Kalamsar|205|147
+Kel Amori|451|148
+Kalhamau|220|149
+Kalamvandlapalle|736|150
+Kalamkattur|265|151
+Kalmayur|430|152
+Kallemvandlapalle|736|153
+Kalamula|145|154
+Kallamalai|357|155
+Kalamasseri|251|156
+Kelamangalam|347|157
+Kelamangalam|473|158
+Kalmatturdoddi|493|159
+Kalmettur|70|160
+Kallamedu|719|161
+Khalamada|555|162
+Khalmara|555|163
+Kalma|93|164
+Kallamanaikkanpatti|436|165
+Kallamuttampatti|490|166
+Kalam|27|167
+Kallamettuppudur|629|168
+Kallamadai|629|168
+Kalamalai|27|169
+Kalamavur|96|170
+Kalmalai|436|171
+Kalameykki|434|172
+Kallamavilangai|83|173
+Kallamavilangaipatti|83|173
+Kallamedu|486|174
+Kalamarudur|719|161
+Kalmantapam|772
+Kalamanallur|723|175
+Kalmanga|37|6
+Kalhamanjo|235|176
+Kalamati|599|177
+Kalamuri|402|178
+Kalamati|556|179
+Kalamali|553|180
+Khelma|500|181

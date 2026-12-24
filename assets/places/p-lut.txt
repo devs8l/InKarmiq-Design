@@ -1,0 +1,224 @@
+|Malsisar|Salcete|Mahwa|Chintapalle|Kargil|Jafrabad|Tamia|Pharenda|Jaitaran|Jhunjhunun|Pehowa|Madhogarh|Gossaigaon Pt|Chachyot|Thunag|Ashla|Ani|Rampur|Nankhari|Naraingarh|Rajgarh|Beawar|Mawana|Morinda|Nabha|Ambala|Hardibazar|Muddebihal|Shahpura|Aliganj|Pembi|Kondurg|Shahabad|Etah|Sasni|Handiya|Ichhawar|Sadar|Karera|Orchha|Zamania|Akot|Daryapur|Pandu|Garhwa|Valigonda|Sagar|Jamai|Fatehpur|Sirathu|Nainpur|Dhanora|Surajgarh|Deosar|Chitrangi|Meja|Purwa|Kerakat|Najibabad|Ikauna|Colonelganj|Sheosagar|Majhgawan|Dalmau|Tarabganj|Bilsi|Mankapur|Rudhauli|Bikapur|Lambhua|Basti|Ghanghata|Phulpur|Mehdawal|Rudrapur|Pahalgam|Marwah|Chhatroo|Phigsoo|Samba|Bara|Kakira|Paraswada|Bichhiya|Dindori|Firozpur|Baihar|Jalandhar I|Churah|Pukhri|Chamba|Dalhousie|Dharwala|Bharmour|Baijnath|Jawalamukhi|Padhar|Katoula|Mandi|Balrampur|Chakrata|Devipatnam|Shikarpur|Rudauli|Addateegala|Vemsoor|Thuamul Rampur|Ambadala|Kalyanasingpur|Bishamakatak|Araku Valley|Mentada|Jami|Sarubujjili|Ponduru|Sarangpur|Kapadvanj|Danta|Ramnagar|Ranikhet|Haldwani|Tamkuhi Raj|Sikta|Motihari|Masaurhi|Hussainabad|Nilambar Pitambarpur Lesliganj|Bairia|Imamganj|Banke Bazar|Pratappur|Kunda|Chewara|Basopatti|Kudligi|Kanha Chatti|Katamdag|Benipur|Gollapalli|Kishanganj|Raniganj|Baisi|Pathargama|Poreyahat|Shikaripara|Rajpur|Dholi Moraul|Morwa|Shoolagiri|Burmu|Karra|Khunti|Churchu|Ormanjhi|Bundu|Nawadih|Kasmar|Silli|Rania|Bandgaon|Chatra|Shaligram Ram Narayanpur Hunterganj|Lawalaung|Garu|Peshrar|Chainpur|Gumla|Latehar|Palkot|Bansjor|Basia|Yercaud|Erki Tamar II|Kuchai|Sonua|Tantnagar|Ghatgaon|Suriya|Pirtanr|Jamui|Gande|Lahunipara|Subalaya|Lotsu
+Luton|GB||5
+Lutsk|UA||5
+Loutete|CG||4
+Lota|CL||4
+Lautaro|CL||4
+Luotang|CN||4
+Luotian|CN||4
+Luetgendortmund|DE||4
+Leutkirch|DE||4
+Lauttasaari|FI||4
+Lautoka|FJ||4
+Lutes Mountain|CA||3
+Louth|GB||3
+Lutuhyne|UA||3
+Lutz|US||3
+Lutherville-Timonium|US||3
+Lutu|196|1
+Loutolim|578|2
+Lotwara|439|3
+Lotugadda|734|4
+Lotsun|617|5
+Lotpur|343|6
+Lotia|285|7
+Lotan|465|8
+Lototi|109|9
+Lotason ki Dhani|196|10
+Lotni|161|11
+Lutawali|206|12
+Lotamari|389|13
+Lot|143|14
+Lot|143|15
+Lotal|143|16
+Luthubil|163|17
+Lot|53|18
+Loti|53|19
+Laotan|344|20
+Lutana Raju|280|21
+Lutana Magni|280|21
+Lutana Kumharwala|280|21
+Lutana Amichand|280|21
+Lutana Maliyawala|280|21
+Lutana Puranwala|280|21
+Lotiana|351|22
+Lutfullapur Baksar|136|23
+Lutheri|75|24
+Laot|104|25
+Lautan|344|26
+Lotnapara|392|27
+Lotgeri|302|28
+Luti|210|29
+Lutf Ullahpur|250|30
+Lothar Tanda|691|31
+Luthnagar|376|32
+Lothu|220|33
+Lothra|250|34
+Lutsan|602|35
+Lotiya|535|36
+Lotia|63|37
+Lutha Kalan|13|38
+Lutha Khurd|13|38
+Lotanpur|57|39
+Lotna|728|40
+Lotawa|236|41
+Lotkhed|350|42
+Lotvada|479|43
+Lotra|110|44
+Loto|458|45
+Lotukunta|694|46
+Lotna|73|47
+Lotni|73|47
+Lotan|285|48
+Lotaha|245|49
+Lotia|558|50
+Lutmara|142|51
+Lutmara|62|52
+Lotiya|196|53
+Luti|622|54
+Lotan|622|55
+Lotar|348|56
+Lotna|20|57
+Lutipur|200|58
+Luthipura|301|59
+Lotawan Purwa|358|60
+Lutawan Purwa|233|61
+Lutru|76|62
+Lutani|65|63
+Lotanaha|92|64
+Lotan Tiwari|233|65
+Lotawan Purwa|233|65
+Lauthar|295|66
+Lautahi Kurmi Purwa|233|67
+Lotharpur|233|67
+Lout Purwa|319|68
+Lutai Purwa|233|65
+Luta Bazar|233|65
+Lutfabad|248|69
+Lotia|38|70
+Lautanpur|319|71
+Lutuhi|634|72
+Lottarana|337|73
+Lutpurwa|634|74
+Lautan Jot|465|8
+Lauthi|269|75
+Lotur|340|76
+Lutharwan|585|77
+Luthangot|585|78
+Lotira|581|79
+Lutath|597|80
+Lotarh|348|81
+Lot Drammas|288|82
+Lotmara|335|83
+Lutia|142|84
+Lotna|142|84
+Lutgaon|400|85
+Luthar|244|86
+Lutna|335|87
+Lutera Kalan|193|88
+Lutera Khurd|193|88
+Lutias|288|89
+Loton|288|90
+Lutna|288|91
+Lutnu|288|92
+Lotra|142|84
+Lothal|288|93
+Lotan|288|94
+Lot|188|95
+Lothan|188|96
+Lotkhar|143|97
+Lot|143|98
+Lot|143|99
+Lutti|651|100
+Lauthe Khera|569|101
+Lotupalem|734|102
+Lutfalipur|294|103
+Lotanbagh|248|104
+Lotavaripakalu|734|105
+Luthanagudem|178|106
+Lotiaguda|190|107
+Lottaguda|404|108
+Lottaguda|404|109
+Lottaguda|404|110
+Loteru|734|111
+Lotugadda|377|112
+Lotlapalle|377|113
+Lotalapeta|40|114
+Lotapeta|40|115
+Lotia|86|116
+Lotia|176|117
+Lotal|331|118
+Lutabar|124|119
+Lotna|346|120
+Lot|346|120
+Lota|124|121
+Loataha|360|122
+Lutan Rai|360|122
+Luathaha|105|123
+Luathaha|95|124
+Lutfullah Chak|103|125
+Lotanian|110|126
+Lotwa|110|127
+Lutaipur|332|128
+Lutitanr|238|129
+Lutua|238|130
+Lautar|238|129
+Lutua|589|131
+Lotwa|589|132
+Lutaut|459|133
+Lauthwa|152|134
+Luttanakere|761|135
+Lutudag|589|136
+Luta|218|137
+Lutfullahpur|273|138
+Lutnur|690|139
+Lautol|372|140
+Lutraha Bari|373|141
+Lautiabari|94|142
+Lutipur|411|100
+Lotbana|396|143
+Lutipathar|396|144
+Lutiapahari|397|145
+Lotandev|532|146
+Lautan|128|147
+Lutfullahpur|69|148
+Lutchmipuram|487|149
+Lothmana|81|150
+Lota|618|151
+Lotor|618|152
+Lothe|218|153
+Lotwa|81|154
+Lotehatu|81|155
+Lotangidih|81|155
+Lotoberatoli|446|156
+Lutahitanrtoli|446|157
+Lota|81|158
+Lotahumbatoli|618|159
+Lota|52|160
+Lutua|589|161
+Luta Phatta|589|162
+Luta|589|162
+Lutatoli|589|136
+Lutu|589|161
+Lutu|589|163
+Lutida|398|164
+Lotachuma|399|165
+Lotakonatoli|447|166
+Luto|447|167
+Luti|398|168
+Lotowa|447|169
+Lototoli|395|170
+Lotwa|447|171
+Lutheroet|70|172
+Lotahorang|618|173
+Lotaburu|455|174
+Lota|52|175
+Loatandir|52|176
+Lutaposi|179|177
+Lutiyano|235|178
+Lutuatanr|235|179
+Lotan|549|180
+Lothratoli|235|181
+Lotaimundi|37|182
+Luturponk|635|183
+Lotsu|3|184

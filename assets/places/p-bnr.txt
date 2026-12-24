@@ -1,0 +1,235 @@
+|Thalavadi|Railmagra|Jayapatna|Bishunpur|Jodhpur|Panchla|Budge Budge I|Rampur Maniharan|Un|Deoli|Bangalore (South)|Pehowa|Amritpur|Baldeogarh|Banera|Mulshi|Banarpal|Banarhat|Chachyot|Thunag|Karsog|Theog|Deha|Narag|Solan|Pachhad|Nohra|Dadahu|Kamrau|Kairana|Shamli|Bhagwanpur|Narsan|Loni|Jaipur|Moonak|Chhabra|Pichhore Or Dabra|Nabha|Patiala|Khair|Bharatpur|Arang|Marri Bangla Dewri|Dondi Luhara|Nagri|Rajnandgaon|Raipur|Gotegaon|Shahpura|Kareli|Mahavan|Dhanora|Seoni Nagar|Parseoni|Kaimganj|Nagina ST|Bairad|Ghatigaon|Lateri|Akbarpur|Sarila|Lalganj|Seoni Malwa|Kudra|Chausa|Katangi|Adhaura|Fatehpur|Ajaigarh|Ramnagar|Majhauli|Majhgawan|Tendukheda|Pindra|Lakhnadon|Kerakat|Bighapur|Najibabad|Mahmudabad|Bahraich|Bhinga|Sasaram|Sheosagar|Manikpur|Musafirkhana|Gonda|Syalde|Bansi|Faizabad|Harraiya|Basti|Shahganj|Ghanghata|Phulpur|Burhanpur|Nizamabad|Qaimoh|Khajni|Gorakhpur|Gola|Rudrapur|Ramban|Murwara Or Katni|Bandhogarh|Ramkote|Hiranagar|Kathua|Alirajpur|Depalpur|Jawali|Niwas|Charama|Ghughari|Birsa|Bhagwanpura|Dongargaon|Janjgir|Chamba|Bhattiyat|Dharwala|Jogindarnagar|Pragpur|Thanakhamria|Mandap|Padhar|Bhinay|Shimla Rural|Bhandaria|Tonk Khurd|Sarangarh|Saraipali|Raigarh|Baramkela|Lakhanpur|Attabira|Hasanpura|Tumudibandha|Bakavand|Seethampeta|Baniapur|Nagra|Dungarpur|Mavli|Goh|Almora|Garud|Someshwar|Padrauna|Kanda|Bairia|Bhanoli|Gangolihat|Majhaulia|Harsidhi|Dhari|Aonla|Bareilly|Nabinagar|Panki|Kunda|Karwi|Asthawan|Barachatti|Itkhori|Rajauli|Rajnagar|Benipur|Kiratpur|Raghopur|Teghra|Lakhisarai|Dharhara|Tetiha Bambor|Sangrampur|Sherghati|Bodh Gaya|Masaurhi|Harischandrapur I|Murarai I|Mahua|Ben|Sarairanjan|Barh|Hosakote|Kanke|Chainpur|Albert Ekka Jari|Peshrar|Chandwa|Balumath|Ghaghra|Bero|Jashpur|Harichandanpur|Bishungarh|Ghoghardiha|Deori|Bengabad|Phulabani|Kishorenagar
+Varanasi|13||7||वाराणसी|Banaras
+Ban Ratsada|TH||4
+Ban Aranyik|TH||4
+Ben Arous|TN||4
+Bennari|489|1
+Baneriya|443|2
+Baner|190|3
+Banari|447|4
+Banar|194|5
+Ban Harispur|221|6
+Banraypur|501|7
+Banhera Khemchand|72|8
+Bhanera Uda|699|9
+Baneria|26|10
+Bannerghatta Rd|328|11
+Banarsidas ka Plot|161|12
+Banarsipur|246|13
+Banera|29|14
+Banera|308|15
+Baner|484|16
+Banarpal|553|17
+Banarhat|203|18
+Banerdi|143|19
+Banerli|143|20
+Bhanera|143|21
+Banara|53|22
+Banari|53|23
+Banar|53|22
+Banar|51|24
+Banar|45|25
+Banar|51|26
+Bhanra|51|27
+Baneri|51|28
+Banar|51|29
+Bhanera|699|30
+Bhanera|699|31
+Bhanera Jat|699|31
+Banarsi|531|32
+Banhera|531|33
+Banhera|237|34
+Benar|208|35
+Banarsi|67|36
+Banri|442|37
+Bhanriapura|224|38
+Banera Kalan|104|39
+Banera Khurd|104|39
+Bhanra|104|40
+Bhanera|349|41
+Bhanri|104|40
+Bhanera|312|42
+Banrasi|89|43
+Bhenri|653|44
+Bhenri|653|45
+Banraud|393|46
+Bhenri Kalan|84|47
+Banrasi|89|48
+Bhanri|120|49
+Banriwara|210|50
+Bener|120|51
+Banarsipur|139|52
+Bhanri|62|53
+Bhenronganj|62|54
+Banera|481|55
+Bhanrolia|246|56
+Banarsi|626|57
+Banera Buzurg|57|58
+Banera Khurd|57|58
+Banheri|224|59
+Banarsi|12|60
+Banar Alipur|464|61
+Bhenri|223|62
+Banarpur|337|63
+Banara|216|64
+Banrasia|794
+Banrughat|544|65
+Banarpur|407|66
+Baneratola|335|67
+Banera|335|67
+Bhanrehra|544|68
+Banarsi|245|69
+Banhari|107|70
+Bhenrara|65|71
+Banri|55|72
+Banari|65|73
+Banriya|120|74
+Banri|120|51
+Banarsipur|13|75
+Bhaneri|62|76
+Benhra|200|77
+Bhanrpur|20|78
+Bhanera|301|79
+Banhera|47|80
+Banarsi|336|81
+Bhanr Purwa|358|82
+Banrasia|76|83
+Banrua|76|84
+Banrehi|565|85
+Banarpur|700|86
+Bhanr Jot|233|87
+Benharwa|233|87
+Bhanariya Hansa|346|88
+Bhanariya Kharku|346|88
+Bhanriya|346|88
+Bhanriyakali|346|88
+Banrahwa|359|89
+Banrahi|248|90
+Banhara|319|91
+Bhenriha|319|92
+Banhara|319|92
+Banhara|200|93
+Banrahia|634|94
+Banrahia|337|95
+Banhar|337|95
+Banar Pura|337|96
+Banhara|337|97
+Bana Redawun|596|98
+Banarha|231|99
+Banrahi|231|100
+Banrahwa|231|100
+Banrepar|231|101
+Banri Taraiya|231|101
+Banraha|269|102
+Bhanera|613|103
+Bhanrpura|543|104
+Banreri|559|105
+Banhar|180|106
+Baner|180|107
+Banari|180|108
+Bhanaraot|580|109
+Baneria|211|110
+Banera|188|111
+Banar|142|112
+Banratola|394|113
+Banheri|142|114
+Banara|188|69
+Bhanra|335|115
+Banher|529|116
+Banhardi|84|117
+Banari|408|118
+Benaru|288|119
+Banaru|288|120
+Banaru Khad|288|120
+Baneru|188|111
+Banar|288|121
+Banar|325|69
+Banar|143|122
+Banren|188|123
+Banranka|655|124
+Banerdhi|143|125
+Banerad|143|126
+Bhanera|351|127
+Baner|53|128
+Banreru|53|128
+Banrasia|458|129
+Banri Khajuri|458|129
+Banarsi|268|130
+Banhar|755|131
+Banhardih|417|132
+Banhar|90|133
+Banhar|755|134
+Banharpali|401|135
+Banhar|534|136
+Banarki|325|71
+Banri Sarai|46|137
+Benarabali|402|138
+Banarasi|320|139
+Bennarayi|753|140
+Banropur|66|141
+Banri Dhobwal|66|142
+Banra|258|143
+Bhanraul|23|144
+Banra|338|145
+Banar|346|146
+Bhanar|450|147
+Banar Khata|450|147
+Bhanar|346|148
+Bhanrhari|360|149
+Bhanarigaon|450|150
+Banarhi|105|151
+Bhanar|346|152
+Banrakhet|100|153
+Banarsi Rai|105|154
+Banra Harpur|95|155
+Bhannara|124|156
+Banara|322|157
+Bhanrsar|322|158
+Banhara|338|159
+Banri Pakaria|110|160
+Bhanrudih|589|161
+Bhanriai|565|162
+Benar|123|163
+Banra|238|69
+Bhanrari|238|164
+Banruwahi|589|165
+Bhenrwa|238|69
+Bhanrra|119|166
+Banarjhula|152|167
+Banarbana|273|168
+Banri|273|169
+Banarjhula|371|170
+Banhara|318|171
+Bhenraura|416|172
+Banarkola|130|173
+Banhara|130|174
+Benrai|130|175
+Banradih|238|176
+Bhanarbar|238|177
+Banra Chak|103|178
+Banrua|144|179
+Ban Rampur|296|180
+Banarsipur|15|181
+Banarsi Bigha|123|182
+Banarbanan|69|183
+Banarsi|103|184
+Bannargatta|328|11
+Banarhalli|329|185
+Bhanrotoli|81|46
+Banhara|81|186
+Banrtoli|447|187
+Banrotoli|447|188
+Banri|399|189
+Ban Hardi|398|190
+Banarchuan|398|191
+Banrobar|399|189
+Banretoli|447|192
+Banri|81|193
+Banrotoli|454|194
+Bhanrpur|179|195
+Bhanreri|218|196
+Banarjhula|152|197
+Banria|235|198
+Banriabad|235|199
+Banardai|402|200
+Banarnali|553|201

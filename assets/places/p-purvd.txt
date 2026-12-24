@@ -1,0 +1,449 @@
+|Chakarnagar|Tirwa|Bidhuna|Rasulabad|Derapur|Parbhani|Shahabad|Auraiya|Bilhaur|Bhognipur|Naraini|Sirathu|Lalganj|Bindki|Dhaurahara|Lakhimpur|Laharpur|Biswan|Mahmudabad|Colonelganj|Nawabganj|Sadar|Mohanlalganj|Haidergarh|Ramsanehighat|Maharajganj|Tiloi|Rae Bareli|Baldirai|Musafirkhana|Sultanpur|Bakshi Ka Talab|Kanpur|Payagpur|Sohawal|Tarabganj|Amethi|Pratapgarh|Patti|Balrampur|Bhinga|Gonda|Utraula|Ikauna|Manjhanpur|Mankapur|Milkipur|Bikapur|Faizabad|Jaisinghpur|Lambhua|Bhiti|Harraiya|Tanda|Akbarpur|Shahganj|Rudhauli|Phulpur|Campierganj|Khalilabad|Allapur|Burhanpur|Khajni|Ghanghata|Sagri|Azamgarh|Gorakhpur|Gola|Fatehpur|Nanpara|Mahasi|Kaiserganj|Ramnagar|Salon|Gauriganj|Misrikh|Chandgad|Ajitmal|Bilgram|Kilpennathur|Kandachipuram
+Purwa Duar|773
+Purwa Danda|249|1
+Purwa Dani|471|2
+Purwa Daulat|471|2
+Purwa Deh|471|2
+Purwa Dhanna|462|3
+Purwa Dhani|462|3
+Purwa Dichhat|462|3
+Purwa Dalla|462|3
+Purwa Duje|462|3
+Purwa Dalahar|462|3
+Purwa Devidas|462|3
+Purwa Duju|462|3
+Purwa Dayam|462|3
+Purwa Danti|464|4
+Purwa Dharamsingh|464|4
+Purwa Dhanpat|464|5
+Purwa Deoki|464|4
+Purwa Dhana|464|5
+Porwad|106|6
+Purwa Dal|220|7
+Purwa Dhaunkal|464|5
+Purwa Dulharai|462|8
+Purwa Daya|464|5
+Purwa Danna|471|2
+Purwa Dhanna|471|2
+Purwa Deli|471|2
+Purwa Dibba|464|4
+Purwa Daya|464|4
+Purwa Dhak|464|4
+Purwa Dalelpur|186|9
+Purwa Durjan|464|10
+Purwa Dikshtan|464|10
+Purwa Dugai|330|11
+Purwa Dhu Mai|558|12
+Purwa Debi|92|13
+Purwa Datia|245|14
+Purwa Dhumar Singh|92|13
+Purwa Durga Singh|92|13
+Purwa Dalganjan Singh|92|13
+Purwa Dasadin|92|13
+Purwa Dayal Singh|92|13
+Purwa Dhaunkat|92|13
+Purwa Durga Bakhsh|92|13
+Purwa Diwan|92|13
+Purwa Dat|92|13
+Purwa Dhewapar|92|13
+Purwa Dirgaj Singh|92|13
+Purwa Dina|92|13
+Purwa Daulat Singh|92|13
+Purwa Debipur|175|15
+Purwa Duba|175|16
+Purwa Dih|175|16
+Purwa Dwarka|175|15
+Purwa Debi Lodh|175|16
+Purwa Adwari|47|17
+Purwa Dalla|47|17
+Purwa Dingu|47|17
+Purwa Dulhi|175|15
+Purwa Dina|175|15
+Purwa Daljit Singh|175|15
+Purwa Durjanpur|175|15
+Purwa Dale Singh|47|17
+Purwa Deo|47|17
+Purwa Daljit Singh|47|18
+Purwa Dargajignj|47|19
+Purwa Debidin|47|19
+Purwa Dhani|47|19
+Purwa Dakh In|47|19
+Purwa Dakhin|47|19
+Purwa Dol Singh|233|20
+Purwa Durjan|325|21
+Purwa Dina|325|21
+Purwa Dalhan|325|21
+Purwa Doghara|154|22
+Purwa Deoria|154|22
+Purwa Dularmau|154|23
+Purwa Dhati|325|21
+Purwa Dheri|325|21
+Purwa Deokali|325|24
+Purwa Deokali|325|25
+Purwa Dulhum|325|25
+Purwa Deo Kaha|325|25
+Purwa Dube|325|24
+Purwa Dhaunkal|325|24
+Purwa Daya Ram|325|24
+Purwa Diwan|325|24
+Purwa Dub Singh|325|24
+Purwa Durga Pathak|92|26
+Purwa Debi Ahir|92|26
+Purwa Doman|92|26
+Purwa Daria|92|26
+Purwa Dala Singh|325|24
+Purwa Debi Langar|700|27
+Purwa Dula|700|27
+Purwa Durga Awasthi|700|27
+Purwa Darya Singh|325|24
+Purwa Dargahi|700|27
+Purwa Dariaon|325|24
+Purwa Datta Singh|325|24
+Purwa Durga|325|24
+Purwa Dhanu|325|24
+Purwa Dund Singh|325|24
+Purwa Dunia Singh|325|25
+Purwa Durjan|325|25
+Purwa Dube|325|25
+Purwa Dilai|325|24
+Purwa Dhanai|325|24
+Purwa Dhanauti|325|24
+Purwa Dilawar Khan|700|27
+Purwa Dunia Singh|700|27
+Purwa Dalla|700|27
+Purwa Deoman Upadhia|325|24
+Purwa Duli|700|27
+Purwa Dhana Singh|700|27
+Purwa Drigpal|700|27
+Purwa Diha|325|24
+Purwa Debi Bangi|92|28
+Purwa Debidin|92|26
+Purwa Diwan Singh|700|27
+Purwa Daljit Singh|700|27
+Purwa Dabka|700|27
+Purwa Dhopal|38|29
+Purwa Dhup Singh|38|29
+Purwa Daswant|700|30
+Purwa Dhanai|700|30
+Purwa Delan|700|30
+Purwa Dubri|38|29
+Purwa Dinband|38|29
+Purwa Din|38|29
+Purwa Durgalal|38|29
+Purwa Debi|38|29
+Purwa Datta|38|29
+Purwa Dhoka|38|29
+Purwa Dina|38|29
+Purwa Darsan|38|29
+Purwa Durga|38|29
+Purwa Deo|38|29
+Purwa Dwarka|38|29
+Purwa Dharushah|38|29
+Purwa Dharaidhar|38|29
+Purwa Dharam|38|31
+Purwa Dhobi|38|31
+Purwa Dube|38|31
+Purwa Ditta|38|29
+Purwa Dubeh|154|32
+Purwa Dharamdas|154|32
+Purwa Dhonre|154|32
+Purwa Darsan|186|33
+Purwa Danre|186|33
+Purwa Devidin Thakur|233|20
+Purwa Drigpal Singh|336|34
+Purwa Daun Singh|336|34
+Purwa Diha|92|28
+Purwa Dulip Singh|248|35
+Purwa Dubhar Ahir|233|36
+Purwa Daulat Ahir|233|36
+Purwa Dasrat|700|37
+Pura Awadh|700|37
+Purwa Dina|700|37
+Purwa Durga|700|37
+Purwa Dubanan|700|37
+Purwa Dhana|700|37
+Purwa Debidas|700|37
+Purwa Debi|700|37
+Purwa Dube|700|37
+Purwa Dingor|700|37
+Purwa Durbali|700|37
+Purwa Damar Singh|700|37
+Purwa Daulat Singh|700|37
+Purwa Deorahan|97|38
+Purwa Durga|97|38
+Purwa Debidas|97|38
+Purwa Dube|97|38
+Purwa Dakhan|97|38
+Purwa Daschaman|97|39
+Purwa Debidin|97|38
+Purwa Datadin|97|38
+Purwa Dhanidhar|97|39
+Purwa Durbali|97|39
+Purwa Durgadin|700|37
+Purwa Dulai|700|37
+Purwa Dalsingh|700|37
+Purwa Dayal Singh|38|31
+Purwa Debidin|700|37
+Purwa Dariaon|463|40
+Purwa Darab|358|41
+Purwa Derwa|463|40
+Purwa Dhunian|463|40
+Purwa Dhaunkal|233|42
+Purwa Dhana Pande|463|43
+Purwa Debi Pasi|358|44
+Purwa Damara|358|44
+Purwa Debi Khatak|358|44
+Purwa Dayal Lunia|233|42
+Purwa Dasaundhi|233|42
+Purwa Daya Ram|463|40
+Purwa Dhunia|233|42
+Purwa Dihwa|233|42
+Purwa Dafait|233|42
+Purwa Debi|233|42
+Purwa Dwarka|233|36
+Purwa Darbari Singh|233|36
+Purwa Dular Das|233|42
+Purwa Daljit|233|36
+Purwa Dhaurahra|233|42
+Purwa Dwarka|233|42
+Purwa Dhakwa|233|42
+Purwa Dandi|558|45
+Purwa Dariaon|233|42
+Purwa Dhonre|233|46
+Purwa Darhu|233|36
+Purwa Dhunaiyan|233|36
+Purwa Debi|233|46
+Purwa Dahpel|463|43
+Purwa Durga Lal|463|43
+Purwa Dinband|233|42
+Purwa Dhunia|233|46
+Purwa Doman|233|42
+Purwa Dalip|233|46
+Purwa Dharam Das|233|46
+Purwa Dhur Das|233|46
+Purwa Deodat|233|42
+Purwa Dube|233|36
+Purwa Dichhit|233|36
+Purwa Dubar|233|36
+Purwa Dalai|233|36
+Purwa Dayal|233|36
+Purwa Deoman|233|36
+Purwa Dhani|233|36
+Purwa Durjan|233|36
+Purwa Dhauba|233|36
+Purwa Dube Ahir|233|36
+Purwa Dwarka Ahir|233|36
+Purwa Dhori Barha|233|36
+Purwa Durga|248|35
+Purwa Dindayal|248|35
+Purwa Durbali|248|35
+Purwa Daulat|248|47
+Purwa Dwarka|248|35
+Purwa Dani Singh|248|35
+Purwa Dihwa|248|35
+Purwa Dhem Khan|248|35
+Purwa Daroga|248|47
+Purwa Debiparshad|248|48
+Purwa Durga|248|47
+Purwa Daryaon|248|47
+Purwa Dandwa|248|47
+Purwa Daharia|248|48
+Purwa Dhani|248|48
+Purwa Dulhmi|248|48
+Purwa Devadat|248|48
+Purwa Dalla|248|48
+Purwa Devi|248|47
+Purwa Adadin|248|47
+Purwa Dalthamman|248|47
+Purwa Darshan|248|48
+Purwa Devidin|248|48
+Purwa Durga|248|48
+Purwa Dayal|248|48
+Purwa Dinau|248|48
+Purwa Adhin|248|48
+Purwa Dahla|248|48
+Purwa Deokali|248|48
+Purwa Dayaram|248|48
+Purwa Dwarka|248|48
+Purwa Dina|248|48
+Purwa Dhade|248|48
+Purwa Dhasra|248|48
+Purwa Dayaldas|248|48
+Purwa Adaru|248|48
+Purwa Dube|248|48
+Purwa Dhanna|248|48
+Purwa Deviparshad|248|48
+Purwa Dohri|248|48
+Purwa Dan|248|48
+Purwa Dube|248|35
+Purwa Dhaku|248|35
+Purwa Devdat|248|49
+Purwa Dhani|248|35
+Purwa Dina|248|35
+Purwa Dhonde|248|49
+Purwa Dayal|248|49
+Purwa Debi|248|49
+Purwa Durga|248|49
+Purwa Dikshit|248|48
+Purwa Dunia Singh|248|48
+Purwa Damtali|248|48
+Purwa Dataram|248|48
+Purwa Debi|248|48
+Purwa Dulam|248|49
+Purwa Darya Singh|248|48
+Purwa Dingri|248|48
+Purwa Dadra|248|48
+Purwa Dhiru|248|48
+Purwa Deoki Nandan|38|29
+Purwa Dingar|38|29
+Purwa Durga|38|31
+Purwa Debidin|38|29
+Purwa Dinnu|38|29
+Purwa Dhagu Singh|38|29
+Purwa Dingurlal|38|31
+Purwa Dharinangat|38|31
+Purwa Adhar|38|31
+Purwa Dalai|38|31
+Purwa Dikchhor|38|31
+Purwa Durga Singh|38|50
+Purwa Dube|38|50
+Purwa Darsan|38|31
+Purwa Dhanao|38|31
+Purwa Dhatari|38|31
+Purwa Datadin|38|50
+Purwa Dasaundi|248|48
+Purwa Dalthamman|38|50
+Purwa Dirgpal|248|48
+Purwa Dichhit|248|48
+Purwa Dindayal|38|50
+Purwa Dalai|38|50
+Purwa Dhobi|38|51
+Purwa Devidin|461|52
+Purwa Debi Parshad|700|37
+Purwa Dasaundhi|38|51
+Purwa Dichhor|38|51
+Purwa Debidas|97|39
+Purwa Dube|38|51
+Purwa Darganj Singh|38|50
+Purwa Dwarka|248|49
+Purwa Dikshit|248|49
+Purwa Drikpal|248|49
+Purwa Daryao|248|48
+Purwa Durbal|248|48
+Purwa Dukhai|248|48
+Purwa Deokinandan|248|48
+Purwa Dubare|461|52
+Purwa Dikshit|461|52
+Purwa Dharai|461|52
+Purwa Dube|319|53
+Purwa Durga|461|54
+Purwa Duptia|248|49
+Purwa Din Dayal|461|55
+Purwa Din|461|55
+Purwa Dalel|248|49
+Purwa Adhin Chamar|233|46
+Purwa Dube|461|52
+Purwa Daulat Saha|38|50
+Purwa Dandia|38|50
+Purwa Dhanu Singh|38|50
+Purwa Dhani|461|52
+Purwa Dasondhi|461|52
+Purwa Dilawar|461|52
+Purwa Darzi|461|52
+Purwa Dibwa|461|52
+Purwa Darianka|461|52
+Purwa Dalpat Singh|461|55
+Purwa Dalip|461|55
+Purwa Danrhwa|461|52
+Purwa Dube|461|55
+Purwa Darshan|461|55
+Purwa Dina|461|55
+Purwa Dande Daint|461|55
+Purwa Dineo|38|50
+Purwa Daljit|38|51
+Purwa Dasaundi|97|39
+Purwa Dailapur|319|53
+Purwa Dandwa|319|53
+Purwa Dehal|461|54
+Purwa Durbasa|200|56
+Purwa Dayal|200|56
+Purwa Dakkhin|200|56
+Purwa Dudras|319|57
+Purwa Dumri|319|57
+Purwa Debi Dayal|337|58
+Purwa Dube|231|59
+Purwa Dihwapar|634|60
+Purwa Dhoti|634|60
+Purwa Dakhin|461|61
+Purwa Durraj|337|62
+Purwa Doda|337|62
+Purwa Dukhi|337|62
+Purwa Deolar|461|61
+Purwa Darshan|231|63
+Purwa Dhundia|634|64
+Purwa Dube|231|63
+Purwa Dihwa|231|63
+Purwa Debidayal|461|61
+Purwa Dhobi|231|63
+Purwa Dudai|337|65
+Purwa Dillai|337|65
+Purwa Dande|337|65
+Purwa Dhunia|337|65
+Purwa Dasaundi|337|65
+Purwa Dube|337|65
+Purwa Dakhin|337|66
+Purwa Dakkhin|337|66
+Purwa Dharmu|337|66
+Purwa Dakhin|337|65
+Purwa Dhandi|337|65
+Purwa Dhani|337|66
+Purwa Daroga|231|67
+Purwa Darzi|231|63
+Purwa Dosi|231|67
+Purwa Dhobi|231|68
+Purwa Dhik|231|68
+Purwa Dobrilai|337|65
+Purwa Dhonar|97|13
+Purwa Dinapur|97|38
+Purwa Dauni|175|16
+Purwa Dunwa|175|16
+Purwa Debi|175|16
+Purwa Dhani|175|16
+Purwa Debi Das|175|16
+Purwa Dunne|47|17
+Purwa Dunue|47|17
+Purwa Dunwa|47|17
+Purwa Dasapur|47|18
+Purwa Daraya Singh|47|18
+Purwa Dafra|47|18
+Purwa Dih|325|69
+Purwa Dheki|325|69
+Purwa Dalai|325|21
+Purwa Dat|325|21
+Purwa Deokharia|325|69
+Purwa Dhaunsar|325|69
+Purwa Dhani|325|21
+Purwa Dogur|336|70
+Purwa Daswant Singh|336|71
+Purwa Durjan Singh|336|71
+Purwa Dhanaulia|325|69
+Purwa Darshan Singh|47|19
+Purwa Dih|47|19
+Purwa Darhantia|336|72
+Purwa Dabi Dasi|336|72
+Purwa Durga|325|73
+Purwa Daibau|92|28
+Purwa Daya Shankar|92|74
+Purwa Darihara|700|27
+Purwa Dal Bais|700|75
+Purwa Daulatganj|47|76
+Porevadi|169|77
+Purwa Dori|462|78
+Purwa Dharajit|462|3
+Purwa Dharam Singh|220|79
+Purwa Durjan Singh|220|79
+Purwa Debidin|220|79
+Purwa Daulatyarpur|220|79
+Purwa Dula Rai|220|79
+Puravadai|430|80
+Puravadai|432|81

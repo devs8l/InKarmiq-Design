@@ -1,0 +1,11 @@
+|Ponda|Simdega
+Cuautitlan Izcalli|MX||6
+Cuauhtemoc|MX||6
+Cuautla|MX||5
+Cuautitlan|MX||5
+Cuauhtemoc|MX||5
+Cuautlancingo|MX||4
+Coeur d'Alene|US||4
+Queula|577|1|3
+Cuautepec|MX||3
+Kuaumtoli|395|2

@@ -1,0 +1,542 @@
+|Chiknayakanhalli|Holalkere|Coonoor|Hukeri|Tumakuru|Nanjangud|Arsikere|Gadag|Jabalpur|Kunigal|Sira|Mangalvedhe|Gangawati|Dhemaji|Shiggaon|Sirsi|Hulasganj|Muddebihal|Serchhip|West Bunghmun|Bhadravathi|Koratagere|Shivamogga|Hoovina Hadagalli|Holagunda|Shirpur|Barkhetri|Basavakalyan|Nakur|Bundi|Hindoli|Lansdowne|Khanna|Jalalabad|Sawayajpur|Kadur|Dharwad|Tati Jhariya|Kalghatgi|Lunglei|Aibawk|Ramhal|Koteranka|Ashla|Zira|Theog|Kotkhai|Barara|Haripurdhar|Ronhat|Narela|Dehradun|Kumbhraj|Kheragarh|Kaij|Chhata|Pahari|Akkalkot|Surapur|Devadurga|Loha|Aurad|Sedam|Agra|Firozabad|Mahavan|Patiyali|Etah|Sironj|Bidhuna|Tirwa|Naraini|Machhlishahr|Porsa|Sadar|Bah|Ater|Saidpur|Nagaruntari|Shahapur|Chitapur|Bishrampur|Jevargi|Hungund|Kinwat|Kaimganj|Deori|Patti|Handia|Gyanpur|Mariahu|Bighapur|Purwa|Lalganj|Dhaurahara|Laharpur|Biswan|Mahasi|Kaiserganj|Colonelganj|Gonda|Nawabganj|Mohanlalganj|Haidergarh|Rae Bareli|Tiloi|Khaga|Basavana Bagevadi|Payagpur|Kunda|Gunnaur|Chandausi|Tarabganj|Utraula|Domariyaganj|Sultanpur|Harraiya|Akbarpur|Jaisinghpur|Lambhua|Mehnagar|Sagri|Kaptanganj|Rudrapur|Ghosi|Belthara Road|Kishtwar|Chiralla|Soraon|Kathua|Allahabad|Birsinghpur|Akkalkuwa|Maheshwar|Pachora|Keolari|Shahade|Chopda|Parola|Malihabad|Durgkondal|Fatehpur|Pangi|Holi|Panchrukhi|Yellapura|Rajpura|Sarawati Nagar|Chaupal|Siddhapura|Poo|Morang|Sagar|Sarangarh|Ambabhona|Ramsanehighat|Rudauli|Kosagumuda|Boipariguda|Rayagada|Machh Kund|Koraput|Kakiriguma|Pottangi|Similiguda|Narsinghgarh|Bilara|Deogarh|Bhikiasain|Dhanpur|Dohad|Nainital|Sardarpur|Gandhwani|Kosya Kutauli|Maner|Bhatpar Rani|Nandurbar|Pati|Bilaspur|Bhagwanpur Hat|Barwani|Sindkhede|Tilhar|Behea|Obra|Nawadiha Bazar Nawadiha|Dumaria|Hosanagara|Kundapura|Saundatti|Ramdurg|Badami|Ron|Shirhatti|Hanagal|Sorab|Kothacheruvu|Shikaripura|Hirekerur|Haveri|Ranibennur|Honnali|Harihara|Harpanahalli|Agali|Magadi|Nelamangala|Doddaballapura|Bangalore (North)|Hindupur|Gauribidanur|Hosakote|Malur|Tirthalli|Koppa|Sringeri|Narasimharajapura|Mudigere|Chikmagalur|Belur|Alur|Puttur|Davanagere|Kudligi|Sirdala|Chitradurga|Hiriyur|Challakere|D Hirehal|Kanekal|Hunsur|Ghoghardiha|Hassan|Hosdurga|Tiptur|Heggadadevanakote|Chhorahi|Arkalgud|Channarayapattana|Nagamangala|Pandavpura|Srirangapatna|Holenarsipur|Mandya|Maddur|Malavalli|Tirumakudalu Narasipura|Chamrajnagar|Pedda Kadubur|Sakleshpur|Somvarpet|Kalyandurg|Madhepura|Chigurumamidi|Khanapur|Koppal|Belagavi|Bailahongal|Karwara|Kumta|Bhatkal|Meherma|Amour|Dinapur Cum Khagaul|Phulwari|Dhanarua|Harischandrapur II|Maheshpur|Jamner|Mohammdi|Shahabad|Bilgram|Gola Gokaran Nath|Chintamani|Devanahalli|Channapatna|Bangalore (South)|Ramanagaram|Kanakapura|Kollegal|Kolar|Bangarapet|Sulthanbathery|Gudalur|Panthalur|Gundlupet|Udhagamandalam|Kotagiri|Bero|Namkum|Angara|Gola|Bano|Kanha Chatti|Chatra|Bishunpur|Balumath|Lapung|Manoharpur|Supaul|Mahishi|Handapa|Tarasingi
+Huludao|CN||6
+Hulunbuir|CN||6
+Holguin|CU||6
+Hoa Lu|VN||6
+Hulan Ergi|CN||5
+Hulan|CN||5
+Huelva|ES||5
+Holon|IL||5
+Hollywood|US||5
+Hollywood|US||5
+Holenarasipura|219||4
+Hull|CA||4
+Hualpen|CL||4
+Hualqui|CL||4
+Huolu|CN||4
+Hualong|CN||4
+Holesovice|CZ||4
+Holzminden|DE||4
+Holstebro|DK||4
+Holbaek|DK||4
+Hollola|FI||4
+Holloway|GB||4
+Hola|KE||4
+Hulu Yam Lama|MY||4
+Hulu Langat|MY||4
+Hualmay|PE||4
+Hulbuk|TJ||4
+Hualien City|TW||4
+Holubivka|UA||4
+Holosiyiv|UA||4
+Holiday|US||4
+Holly Springs|US||4
+Holyoke|US||4
+Holland|US||4
+Holt|US||4
+Holbrook|US||4
+Hollis|US||4
+Holmesburg|US||4
+Hollister|US||4
+Holladay|US||4
+Huliyar|24|1|3
+Holalkere|283|2|3||होललकेरे
+Hulikal|116|3|3
+Holagunda|162||3|T
+Holambra|BR||3
+Hualin|CN||3
+Holzwickede|DE||3
+Holzkirchen|DE||3
+Holden|US||3
+Holtsville|US||3
+Hulloli|317|4
+Hullenhalli|24|5
+Hullahalli|127|6
+Hulkur|219|7
+Hulkoti|476|8
+Hulki|210|9
+Huliyurdurga|24|10
+Hulikunte|24|11
+Hulijanli|44|12
+Hulihaidar|415|13
+Huliagaon|383|14
+Hulgur|475|15
+Hulekal|18|16
+Hulasganj|406|17
+Hulagbal|302|18
+Hualtu|536|19
+Holongchari|375|20
+Holehonnur|58|21
+Holavanhalli|24|22
+Holalur|58|23
+Holalu|761|24
+Holalagondi|162|25
+Hol|262|26
+Haulighat|390|27
+Hulsoor|303|28
+Hulas|72|29
+Holaspura|292|30
+Hulaspura|292|31
+Holi|240|32
+Hulimavu|772
+Haul|153|33
+Hullapur|60|34
+Hulla Purwa|220|35
+Hulikere|284|36
+Hoolikeri|264|37
+Holang|218|38
+Holagondi|761|24
+Hullambi|264|39
+Haulawng|375|40
+Hualngohmun|374|41
+Hulyur|641|42
+Hauli|87|43
+Hola|143|44
+Holanwali|244|45
+Holai|53|46
+Huli|53|47
+Holi|344|48
+Holwat|51|49
+Holdar|51|50
+Holambi Khurd|507|51
+Holambi Kalan|507|51
+Hullu|569|52
+Holiyakheri|228|53
+Holipura|353|54
+Hol|297|55
+Hulwana|139|56
+Hultana|312|57
+Holgeri|44|58
+Hullur Tanda|302|18
+Hulkeri|496|59
+Huligudda|91|60
+Hulayawadi|121|61
+Hulyal Tanda|303|62
+Hulyal|303|62
+Hulgol|229|63
+Hulaspura|353|64
+Hulaspur|470|65
+Holla|139|66
+Hullpur|612|67
+Hulaspura|353|54
+Hulasi|250|68
+Hullakheri|12|69
+Hulaspur|462|70
+Holepur|471|71
+Hulaspur|330|72
+Holpur|200|73
+Holapura|131|74
+Hulasipur|13|75
+Holipura|353|76
+Hulapura|307|77
+Holipur|236|78
+Hulhula Khurd|458|79
+Hulhula Kalan|458|79
+Hulkal|496|80
+Holandgira|229|81
+Holanga|110|82
+Hullur|229|83
+Hulalli|492|84
+Huli|121|85
+Holi Nagla|246|86
+Hola|73|87
+Hullapur|97|88
+Holapur|348|89
+Holpur|467|90
+Holapur|13|75
+Hulas|200|91
+Hulasi Khera|20|92
+Hulasi Khera|20|93
+Hullapur|92|94
+Hulas|175|95
+Hulaspur|47|96
+Hulaspur|47|97
+Holi Purwa|336|98
+Hulaspur|336|98
+Holpara|336|99
+Hulas Purwa|233|100
+Holi Purwa|233|101
+Huliamau|325|102
+Hulas Khera|154|103
+Holpur|325|104
+Hulas Khera|92|105
+Hulasganj|700|106
+Hullanagar|700|106
+Hulasipur|245|107
+Holiyapur|245|107
+Hulbenchi|302|108
+Holi Purwa|336|109
+Holiagara|336|109
+Hulas Rai ka Purwa|97|110
+Hulas|233|100
+Hulkabad|702|111
+Hulasnagar|702|112
+Hullapur|233|113
+Huliapara|233|101
+Huliarpur|233|101
+Hulas Dih|463|114
+Holiapur|359|115
+Holapur Kazi|233|113
+Holapur Talib|233|113
+Holi Purwa|38|116
+Hulia Jot|319|117
+Hulaiya|461|118
+Hulepur|38|119
+Holapur|38|120
+Holpur|38|120
+Holpurganga|337|121
+Holpur Rasti|337|121
+Hulasgarh|97|110
+Hulasgarh|97|94
+Holpur|337|122
+Haulia|360|123
+Hauli Balia|269|124
+Holipur|466|125
+Holpur|332|126
+Hullar|585|127
+Hulni|581|128
+Hulasganj|348|129
+Holagarh|348|129
+Hulad|180|130
+Haulipar Purwa|348|131
+Holawan|65|132
+Hol|370|133
+Holpani|370|133
+Holimal|529|134
+Hol|205|135
+Holitola|62|136
+Hol|370|137
+Hol Vadi|205|138
+Holpimpri|205|139
+Hulas Khera|154|140
+Hulghat|394|141
+Holka|325|142
+Hul|288|143
+Holi|288|144
+Holsu|188|145
+Hulimane|18|146
+Holigadde|18|146
+Hullarjaddi|18|146
+Hulgod|18|146
+Hulka|104|147
+Hulgol|18|16
+Huldevansar|18|16
+Hulemalagi|18|16
+Holash Dogri|53|148
+Hulta|53|149
+Hulemane|18|150
+Hulyad|18|150
+Hulkutri|18|150
+Hulding Dogri|174|151
+Hauldo Dogri|174|152
+Holebagal|18|150
+Hulegaru|58|153
+Hulegodu|58|153
+Hulkodu|58|153
+Huliballi|58|153
+Hulugale|58|153
+Holdharpali|755|154
+Holsari|534|155
+Holi Purwa|47|97
+Holipur|325|142
+Hulasi Purwa|92|105
+Hulsipur|325|156
+Hulupur|248|157
+Hulas Ahir|325|156
+Holdiguda|551|158
+Holidikundo|168|159
+Hulakatunda|404|160
+Holuva|404|160
+Hollangupadu|168|161
+Holidipuru|168|162
+Holsiguda|168|163
+Holediguda|168|164
+Holidiputtu|168|165
+Hulkheri|86|166
+Holpur Kalan|194|167
+Holia|443|168
+Hauli Malli|346|169
+Holkadhar|409|170
+Holi Para|409|171
+Holi Khet|124|172
+Holatalai|266|173
+Holi|266|174
+Holi|124|175
+Hulasitola|103|176
+Holipur|269|177
+Hol Budrukh|370|178
+Hol Khurd|370|178
+Hauli Piplati|451|179
+Hulduwa|451|179
+Hulaspura|82|180
+Hulsara|46|181
+Holgujri|370|137
+Holgaon|532|182
+Hol|262|183
+Hulas Nagra|60|184
+Hulastola|305|185
+Holi Chak|338|186
+Hulsi Khurd|110|187
+Huliatanr|238|188
+Holegaru|58|189
+Hulibayi|494|190
+Huli|317|191
+Hulikatti|317|191
+Hulsogi|475|15
+Huligop|317|192
+Hullikeri|492|193
+Holi Hadagali|476|194
+Hullur|476|194
+Hulikeri|492|193
+Holalapur|476|195
+Hullur|476|195
+Hulginhalli|475|196
+Hulgaddi|475|196
+Hulemaradi|58|197
+Hultikoppa|58|197
+Holekatte|58|197
+Hulatti|58|153
+Hulimane|58|153
+Holalur|58|153
+Hullatti|475|196
+Hulikatti|475|15
+Hulumapalle|758|198
+Hulaginakoppa|58|199
+Holabikond|475|200
+Hullatti|475|200
+Hulial|475|201
+Hullatti|475|202
+Hole Arlehalli|438|203
+Holianveri|475|202
+Huliganhole|438|204
+Holehatti|58|23
+Hole Madapura|438|203
+Holehatti|58|21
+Hulikatte|761|205
+Hullikeradevarahalli|758|206
+Holatalu|24|22
+Holkallu|24|5
+Hulikal|495|207
+Holeyarpur|24|5
+Hulikunte|24|22
+Hullugonahalli|24|22
+Hulisoppanhalli|24|22
+Huliharvi|329|208
+Hulikunti|329|209
+Holeyarhalli|329|209
+Huligandanhalli|328|210
+Hulikunta|758|211
+Hulikunte|491|212
+Hulavanhalli|329|213
+Holerhalli|170|214
+Hullur|329|213
+Hullikatti|475|202
+Holekoppa|58|189
+Holegadde|58|189
+Hulisara|58|215
+Holenakoppa|58|189
+Huligadde|58|189
+Hulkod|58|215
+Hulkod|284|216
+Holegadde|58|215
+Holalurbetgere|58|215
+Hulikal|58|189
+Hulgod|284|217
+Hullatti|58|215
+Hulimane|58|215
+Holekoppa|58|215
+Holekoppa|284|218
+Holagar|284|216
+Hulugula|284|218
+Hulagaru|284|216
+Hulgaru|284|217
+Hulkodu|284|217
+Hulvalli|284|217
+Holalu|284|219
+Hulasi|284|216
+Hole Benavalli|58|23
+Hole Hanasavadi|58|23
+Hole Bairanahalli|58|21
+Huliyur Ramenkoppa|58|21
+Hulavale|284|220
+Holigeri|284|219
+Holagere|219|221
+Hulhalli|219|222
+Holalu|219|221
+Hullugundi|219|221
+Hullenahalli|219|221
+Holaradi|276|223
+Hulikatte|438|224
+Holavankatte|438|224
+Hulemalali|283|2
+Hulayyanahalli|761|225
+Hulikeri|761|225
+Hulasganj|119|226
+Hullehal|283|227
+Hulluru|283|227
+Hulikunta|761|225
+Hulitotlu|283|228
+Hulikunte|283|229
+Hulikallu|341|230
+Hulikalludoddi|341|230
+Hulikere|341|231
+Hulle Halu|127|232
+Hullukanahalli|127|232
+Hulenhalli|127|232
+Hullehalli|284|36
+Hulaspatti|152|233
+Hullegundi|284|36
+Huligere|284|36
+Holalakere|284|36
+Hulikere|283|2
+Hulikere|219|221
+Holabagere|219|221
+Holagere|219|234
+Hulikalluhalli|219|221
+Hullenahalli|219|234
+Hullukatte|283|235
+Hullinagondi|283|235
+Hulekere|24|1
+Hullenhalli|283|235
+Holalkere|219|7
+Hulihallipalya|24|236
+Hulihalli|24|236
+Hulagalakunte|283|228
+Hulipura|127|237
+Hulasi|318|238
+Holemaragondanahalli|219|222
+Hulangala|219|239
+Hulihalli|219|234
+Holalu|219|234
+Huluvere|219|234
+Hulikallu|219|239
+Huligere|219|240
+Hullenahalli|140|241
+Hulikere|140|241
+Hulukere|140|242
+Hulegere|140|242
+Hullakere|140|243
+Hulimavu|127|6
+Holalavadi|127|6
+Hullahalli|219|244
+Hullekere|140|241
+Hullahalli|140|245
+Hullenahallikoppal|140|245
+Hulikere|140|245
+Hullenahalli|140|245
+Holalu|140|245
+Hulivana|140|245
+Hullenahalli|140|246
+Hullenahallidoddi|140|245
+Hullukere|140|245
+Hullamballi|140|247
+Hulakanahundi|127|248
+Hullepura|493|249
+Hulikanave|162|250
+Hulhalli|219|251
+Huligalale|219|251
+Hulukodu|172|252
+Hollvalli|219|222
+Hulkund|219|222
+Huluse|172|252
+Hulse|172|252
+Holalgod|219|239
+Hulgattur|219|251
+Holgeri|219|251
+Hulikallu|341|253
+Hulas|372|254
+Hulapuram|182|255
+Huland|317|256
+Hulgi|415|257
+Holda|317|256
+Hulevanur|317|258
+Hulikatti|317|258
+Hulikatti|317|259
+Hulchimakki|18|260
+Holge|18|260
+Holegadde|18|261
+Hulikeri|18|146
+Holemane|18|16
+Hulgan|18|146
+Holemane|18|146
+Hulikund|18|146
+Hulsigadde|18|261
+Hulunda|18|150
+Holigadde|18|262
+Hullukodage|494|190
+Hulukpur|396|263
+Haula|94|264
+Hulumanganj|103|265
+Hulakpur|103|266
+Hular Chak|103|266
+Hulas Chak|103|267
+Hulaspur|144|268
+Huliapathar|457|269
+Hol|205|270
+Hulaspur|175|271
+Hulasi Purwa|220|272
+Hulipur|220|273
+Hulas Purwa|220|273
+Hulasipur|175|274
+Hulgummanhalli|491|275
+Holerhalli|329|276
+Hulavenahalli|495|207
+Hulikatte|495|207
+Hulikatti|24|10
+Hulikere|140|246
+Hulaganhalli|140|246
+Huluvadi|495|277
+Holegardoddi|495|277
+Holeyardoddi|140|246
+Holeyandoddi|495|277
+Hulagala|140|247
+Hulhalli|140|247
+Holisal|127|248
+Hullalu|328|210
+Hulvenhalli|328|278
+Hulikere|495|279
+Hulagowdanhalli|495|280
+Hulisiddegowdandoddi|495|280
+Holeyerdoddi|495|280
+Hulibele|495|280
+Hulya|495|280
+Holayardoddi|495|280
+Hullepuram|493|281
+Huliyappanhalli|495|280
+Holur|170|282
+Hollamballi|170|282
+Holerahalli|170|282
+Holerahalli|170|283
+Hullinakallu|170|282
+Holali|170|282
+Hulukur|170|283
+Hulakur|170|283
+Hulimangal Hoskote|170|214
+Hulkur|170|214
+Huladenhalli|170|214
+Hulabele|170|283
+Holli Konni|356|284
+Hullemal|127|237
+Hulikalu|116|285
+Hullumadam|116|286
+Hulasgundi|493|287
+Hullepur|493|287
+Hullatti|116|288
+Hullana|493|287
+Huliatatti|116|289
+Hulsi|81|290
+Hulhundu|81|291
+Holong|81|292
+Hulu|632|293
+Hulsetoli|395|294
+Holamgara|589|295
+Holamgara Kalan|589|296
+Holang|447|297
+Holang|398|298
+Hulsu|81|299
+Holongdatoli|395|294
+Holonguli|52|300
+Hulaspatti|371|301
+Holas|71|302
+Hula|553|303
+Holondokhola|241|304

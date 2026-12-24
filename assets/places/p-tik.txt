@@ -1,0 +1,981 @@
+|Baraut|Sirauli Gauspur|Muniguda|Kalkulam|Narela|Parseoni|Punjabi Bagh|Chavakkad|Trichur|Malur|Murwara Or Katni|Chanpatia|Tikrikilla|Churah|Sihunta|Pindra|Udhampur|Bamor|Tikiri|Saintala|Vijayapura|Jat|Taklech|Visakhapatnam Rural|Tikabali|Purunakot|Narayanganj|Lalbarra|Jahazpur|Halvad|Thikri|Hindoli|Aibawk|Ganderbal|Laroka|Marh|Ranbir Singh Pura|Vikas Nagar|Rampur Maniharan|Bundi|Talera|Duni|Shimla Rural|Kupwara|Jhunjhunun|Pehowa|Lalitpur|Patiyali|Dataganj|Kishni|Jalalabad|Kannauj|Etawah|Sanganer|Auraiya|Jalaun|Orai|Kulpahar|Chhibramau|Udarbond|Nungba|Kundam|Tengakhat|Vijayraghavgarh|Madanpur Rampur|Kaithal|Bawal|Chachyot|Thunag|Rajouri|Nihri|Pangna|Bagshad|Karsog|Ashla|Kumarsain|Kotgarh|Theog|Kotkhai|Rampur|Nirmand|Nankhari|Rohru|Tikar|Jubbal|Kandaghat|Solan|Pachhad|Narag|Morni ST|Nahan|Rajgarh|Pajhota|Renuka|Dadahu|Pavta|Kishangarh Bas|Shalai|Kamrau|Najibabad|Laksar|Hardwar|Kotkhawda|Udaipura|Begamganj|Barnala|Bamanwas|Tendukheda|Karnal|Karauli|Sohagpur|Gadarwara|Mohkhed|Antah|Badoda|Kishangarh|Moga|Kareda|Narsan|Jansath|Kalkaji|Faridabad|Meerut|Hoshiarpur|Dadri|Sonipat|Dehradun|Khanpur|Manohar Thana|Soreng|Chhuikhadan|Gandai|Bayana|Joura|Khamanon|Hassanpur ST|Gabhana|Pali|Barpali|Charama|Narharpur|Raipur|Fatehabad|Jalesar|Iglas|Rehli|Damoh|Shahpura|Panagar|Majholi|Jabalpur|Jasrana|Sadabad|Sahawar|Aliganj|Gormi|Kiraoli|Barghat|Seoni|Farrukhabad|Bhogaon|Kurai|Kondurg|Kailaras|Karahal|Amritpur|Sawayajpur|Shahjahanpur|Powayan|Ghatigaon|Guna|Raghogarh|Sasni|Atrauli|Sikandra Rao|Tundla|Kasganj|Derapur|Kalpi|Etah|Maudaha|Charkhari|Rath|Gaurihar|Naraini|Test|Bijawar|Khategaon|Khaga|Ghuwara|Raniganj|Mauranipur|Batiyagarh|Maharajpur|Chhatarpur Nagar|Mahoba|Bada Malhera|Martinganj|Lalganj|Rajakhera|Raisen|Nasrullaganj|Sihawal|Bah|Bhind|Tansen|Budni|Nandura|Sakaldiha|Chand|Rajnagar|Chandauli|Betul Nagar|Mohania|Mohammadabad|Sevrai|Kudra|Katangi|Khairlanji|Robertsganj|Lakhandur|Banda|Bindki|Meral Pipra Kalan|Basoda|Bishrampur|Atarra|Nalkheda|Madawara|Gudihatnoor|Karhal|Chandla|Kotar|Huzur|Teonthar|Naigarhi|Mangawan|Mauganj|Amarpatan|Beohari|Churhat|Gopadbanas|Amla|Prabhatpattan|Fatehpur|Ajaigarh|Deori|Pawai|Majhgawan|Pratapgarh|Kothi|Jaunpur|Shahganj|Machhlishahr|Mariahu|Gotegaon|Gunnor|Bahoriband|Unchahara|Rampur Baghelan|Sirathu|Gyanpur|Mirzapur|Bhadohi|Rajatalab|Handia|Karchhana|Chunar|Sadar|Shahnagar|Koraon|Ghorawal|Deosar|Chitrangi|Meja|Sarojani Nagar|Mohanlalganj|Purwa|Biswan|Mahmudabad|Mahasi|Ikauna|Rasra|Bahraich|Colonelganj|Sasaram|Nawabganj|Bakshi Ka Talab|Haidergarh|Tiloi|Boniyar|Umred|Manikpur|Rae Bareli|Maharajganj|Thakurdwara|Gauriganj|Musafirkhana|Sultanpur|Maihar|Rajapur|Manjhanpur|Malihabad|Sidhauli|Kanpur|Narwal|Unnao|Kaiserganj|Payagpur|Chandausi|Amroha|Tilhar|Kunda|Salon|Dalmau|Unchahar|Ramsanehighat|Tarabganj|Amethi|Bisauli|Balrampur|Mau|Gonda|Utraula|Tulsipur|Domariyaganj|Rudhauli|Bansi|Pulwama|Milkipur|Baldirai|Lambhua|Bishnah|Jawa|Harraiya|Mankapur|Bikapur|Faizabad|Akbarpur|Bhiti|Jaisinghpur|Kadipur|Jalalpur|Khalilabad|Basti|Ghanghata|Phulpur|Nizamabad|Pharenda|Mehdawal|Sahjanwa|Khajni|Allapur|Sagri|Gorakhpur|Bansgaon|Gola|Hata|Soraon|Rudrapur|Ghosi|Kasya|Belthara Road|Ghazipur|Sleemnbad|Sihora|Katni Nagar|Chandia|Manpur|Karkeli|Dindori|Chail|Bara|Allahabad|Mahanpur|Dharkalan|Birsinghpur|Kakira|Dhule|Soegaon|Ghansaur|Nainpur|Gangath|Nurpur|Jawali|Keolari|Balaghat|Paraswada|Mandla|Ghughari|Bichhiya|Tarn Taran|Shahade|Gondiya|Gurdaspur|Birsa|Kapurthala|Mukerian|Deogarh|Bhim|Pendra Road Gorella|Seepat|Rajnandgaon|Premnagar|Masturi|Bhatgaon|Pithora|Sandila|Laharpur|Saho|Chamba|Dalhousie|Amet|Kotla|Korchi|Pushparajgarh|Bodla|Kawardha|Bajag|Baroh|Bharmour|Beawar|Jogindarnagar|Baijnath|Panchrukhi|Takhatpur|Kota|Bhatapara|Lagru|Khundian|Tira Sujanpur|Panjehra|Nalagarh|Padhar|Katoula|Bhadrota|Balh|Baldwara|Dehar|Bilaspur Sadar|Phooliya Kalan|Dhami|Mamlig|Junga|Fatepura|Komna|Chirgaon|Jangla|Khariar|Turekela|Ranka|Chaupal|Nerwa|Kupvi|Haripurdhar|Simariya|Palwal|Moradabad|Attabira|Burla|Nanpara|Ramnagar|Rudauli|Dumbriguda|Hussainganj|Junagarh|Thuamul Rampur|Narala|Kalyanasingpur|Lanjigarh|Ambadala|Parchur|Prathipadu|Kosagumuda|Jagdalpur|Kashipur|Doraguda|Chitrakonda|Bandhugaon|Rayagada|Seskhal|Bishamakatak|Jeypore|Machh Kund|Nandapur|Dasamantapur|Gummalakshmipuram|Kotagarh|Gunupur|Puttasing|Kuakonda|Lakshmipur|Narayanpatana|Kurupam|Pachore|Kapkot|Sondawa|Ranapur|Bagwalipokhar|Sardarpur|Kukshi|Bihta|Garud|Bhatpar Rani|Jainti|Tamkuhi Raj|Areraj|Paharpur|Nanakmatta|Aonla|Punasa|Adapur|Turkaulia|Piprakothi|Chakia Pipra|Taraiya|Ballia|Sikanderpur|Bisalpur|Paliganj|Tilouthu|Barhampur|Bairia|Nawanagar|Jagdishpur|Barun|Kannod|Tarhasi|Rafiganj|Goh|Madanpur|Pratappur|Hamirpur|Tirthalli|Hosdurg|Giriak|Muhra|Wazirganj|Kudligi|Nawada|Bahadurpur|Alinagar|Kumarkhand|Bejjur|Srirangapatna|Ghailarh|Patarghat|Gwalpara|Hajipur|Misrikh|Koyilandi|Bharthana|Belaganj|Dobhi|Bodh Gaya|Barachatti|Bhargama|Sonhaula|Kasba|Kahalgaon|Punpun|Dandkhora|Harischandrapur II|Kako|Makhdumpur|Ekangarsarai|Tharthari|Jokihat|Shahabad|Hardoi|Nighasan|Bagepalli|Venkatachalam|Chillakur|Balayapalle|Thottambedu|Sulthanbathery|Panthalur|Ponnani|Meenachil|Sathyamangalam|Khelari|Mandar|Bero|Nagri|Itki|Karra|Gomia|Ichagarh|Anandpur|Chatra|Simaria|Sarath|Karon|Jamtara|Latehar|Chanho|Kuru|Bharno|Jashpur|Pakar Tanr|Palkot|Jaldega|Bano|Radhapuram|Chidambaram|Chakradharpur|Kendujhar Sadar|Raruan|Fategarh|Kawakol|Gawan|Biraul|Tisri|Birni|Bengabad|Giridih|Dhanupali|Jamankira|Banei|Tikaetpali|Baudh Sadar|Baunsuni|Subalaya|Puruna Katak|Phulabani|Khajuripada|Tikhak Rima Putok Circle|Deha|Saluni
+Taicang|CN||6
+Teixeira de Freitas|BR||5
+Thika|KE||5
+Tikkotti|768||4
+Tikamgarh|29||4
+Thaikkattussery|347||4
+Tiquipaya|BO||4
+Tiko|CM||4
+Tieqiao|CN||4
+Taixing|CN||4
+Tikil Dingay|ET||4
+Tai Kok Tsui|HK||4
+Tai Koo|HK||4
+Taikoo Shing|HK||4
+Tikrit|IQ||4
+Ticinese|IT||4
+Taikkyi|MM||4
+Tixtla de Guerrero|MX||4
+Ticul|MX||4
+Tikapur|NP||4
+Tikhvin|RU||4
+Tikhoretsk|RU||4
+Teykovo|RU||4
+thi xa Quang Tri|VN||4
+Tikri|561|1|3
+Tikaitnagar|325|2|3
+Tikarapara|404|3|3
+Tikkanbankad|187|4|3
+Tikri Khurd|507|5|3
+Tikadi|481|6|3
+Tikri Kalan|513|7|3
+Tayikkad|485|8|3
+Thaikattussery|485|9|3
+Tikaetpali|37||3|T
+Tikken|143||3|T
+Tikari|238||3|T
+Tikiri|404||3|T
+Tikhak Rima Putok Circle|588||3|T
+Tiquisio|CO||3
+Tiquisate|GT||3
+Tyakal|170|10
+Tikuri|543|11
+Tikuliya|105|12
+Tikse|160
+Tikrikila|554|13
+Tikri Khas|288|14
+Tikri Khas|288|15
+Tikri Kalan|13|16
+Tikri|22|17
+Tikri|131|18
+Tikri|404|19
+Tikraparha|334|20
+Tikota|302|21
+Tikondi|598|22
+Tiklik|53|23
+Tikkavadipalem|11|24
+Tikkaballi|402|25
+Tikarpara|553|26
+Tikaria|142|27
+Tikari|335|28
+Tikar|308|29
+Tikar|664|30
+Thikri|532|31
+Thikarda|292|32
+Thiak|374|33
+Tikebagh|640|34
+Thikrian|87|35
+Tikri|202|36
+Thikrian|202|37
+Tikri|569|38
+Tikraul|72|39
+Tikhawara|292|40
+Thikrid|292|41
+Thikaria Kalan|26|42
+Tikri|53|43
+Tikat|641|44
+Tika ki Dhani|196|45
+Thikri|161|46
+Tikra Tiwari|157|47
+Tikkamsingh ka Nagla|612|48
+Tikai Kham|295|49
+Tikri|295|49
+Tikai Pukhta|295|49
+Tikra|295|49
+Tika Nagla|295|49
+Tikanna|295|49
+Tikoria|146|50
+Tikhola|60|51
+Tikura|60|51
+Tika Purwa|471|52
+Tikra|471|52
+Tikampur|249|53
+Tikur ka Nagla|249|53
+Tikupur|249|53
+Tikri|208|54
+Tikauli|462|55
+Tikri Mustaqil|206|56
+Tiktauli|206|57
+Tikaria|564|58
+Tikri Kalan|471|59
+Tikalpur|291|60
+Teikhang|712|61
+Tikariya|210|62
+Tikirabali|260|63
+Tikarpada|553|26
+Tikariya|543|64
+Tikarpada|190|65
+Tik|607|66
+Tikoran|161|46
+Tikla|571|67
+Tikri|143|68
+Tikar|143|68
+Tikar|143|69
+Thikrian|87|70
+Tikkargarh|143|71
+Tikkar|143|72
+Tikri|143|73
+Tikkar|143|74
+Tikri|143|74
+Tikar|143|74
+Tikri|143|75
+Tikra|53|76
+Tikkar|53|77
+Tikar|53|78
+Tikur|53|78
+Tikri|53|78
+Tikri|53|79
+Tikat|53|80
+Tikri|163|81
+Tikri|53|82
+Tikri|53|83
+Tikar|53|84
+Tikri|53|84
+Tikri|53|85
+Tikari|53|83
+Tikri|45|86
+Tikkar|45|86
+Tikar|45|87
+Tikri|45|87
+Tikar|51|88
+Tikri|51|88
+Tikri|51|89
+Tikar|45|86
+Tikar|516|90
+Tikri|516|90
+Tikkar|51|91
+Tikkar|51|88
+Tikri|51|92
+Tikkar|51|92
+Tikri|51|93
+Tikar|51|92
+Tikari|51|94
+Tikro|51|95
+Thikaraya|208|96
+Thikrah|345|97
+Tikar|51|94
+Tikar|51|98
+Tiklata|51|95
+Tikra|51|99
+Tikraon|51|95
+Tikkar|51|99
+Tikri|51|99
+Tikapuri|301|100
+Tikkampur|531|101
+Tikola Kalan|531|102
+Thikriya Gujran|208|103
+Thikriya Mina|208|103
+Tikhawan|88|104
+Tikori|88|105
+Thikri|64|106
+Thikri ka Jhonpara|64|106
+Thikaria|64|107
+Thikria|64|106
+Tikapar|120|108
+Tikri|181|109
+Tikatpura|441|110
+Thikri|216|111
+Tiktoli|120|112
+Tikari|285|113
+Tikhod|442|114
+Thikaria|421|115
+Tikaura|351|116
+Tikhanwad|518|117
+Thikariakhera|308|118
+Thikriwala|519|106
+Tikaula Kalan|531|119
+Tikaula|129|120
+Tikhand|659|121
+Tikaoli|570|122
+Tikri|136|123
+Tikhni|215|124
+Tikan Kilan|668|125
+Tikola|43|126
+Thikkar|569|127
+Tiketganj|82|80
+Thikriya|198|128
+Tikriya|198|129
+Tikpur|757|130
+Tikripara|743|131
+Tikripara|743|132
+Thikriya|312|133
+Tiktaili Dumdar|131|134
+Tiktauli Gujar|131|134
+Tikaitpura|131|134
+Thikriwal|477|135
+Tikri|609|136
+Tikri|349|137
+Tikripara|392|138
+Tikripara|392|139
+Tikarapara|394|140
+Tikarapara|394|141
+Tikrapara|89|142
+Tikatpura|353|143
+Tikathar|250|144
+Tikapur|349|145
+Tikuwa|73|146
+Tikhi|73|146
+Tikri|274|147
+Tikri|210|148
+Tikari|210|149
+Tikuri|210|150
+Tikhari|210|151
+Tikaria|210|151
+Tikamai|470|152
+Tikait|602|153
+Tiketa|602|153
+Tikoria|612|154
+Tikathari|250|155
+Tikri|307|156
+Tikri|353|157
+Tikaritola|62|158
+Tikari|62|158
+Tikari|62|159
+Tiketpur|250|155
+Tiktola|246|160
+Tikuri|146|161
+Tikurian|246|160
+Tikari|62|162
+Tikalpalli|376|163
+Tikaritola|62|162
+Tiketgarhi|131|164
+Tiktauli|421|165
+Tikona|246|166
+Tikra Rampur|220|167
+Tikri|782
+Tikaria|246|160
+Tikuria Purwa|471|59
+Tikurian Purwa|471|59
+Tikri|60|168
+Tikra|60|169
+Tikra|60|168
+Tikaiya|220|167
+Tikar|220|167
+Tikiapur|471|52
+Tikula|224|170
+Tikria Gopalpur|228|171
+Thikriakhera|228|172
+Tikari|602|173
+Tikari|349|174
+Tikta|349|174
+Tikri Buzurg|602|175
+Tikri Khurd|602|175
+Tikri|470|176
+Thikura|353|143
+Tikri|349|174
+Tikampur|612|177
+Tikangaon|464|178
+Tikawali|206|179
+Tikhwa|471|52
+Tikampur|250|180
+Tikri|470|152
+Tikaria|206|57
+Tikapur|223|181
+Tikri|564|182
+Tikar|206|57
+Tikur|223|183
+Tikaria|223|183
+Tikkur|286|184
+Tikari|286|184
+Tikar|330|185
+Tikwamau|330|186
+Tikri|286|187
+Tikwara|268|188
+Tikariya|245|189
+Tikura|245|189
+Tikariyakhera|286|190
+Tikariya|286|190
+Tikaita|97|191
+Tikri|197|192
+Tikaria Jaitpur|564|58
+Tikari Nimkhera|274|193
+Tikra Purwa|286|194
+Tikar|286|195
+Tikamau|564|196
+Tiktikiya Ghat|286|197
+Tikuri|286|187
+Tikaria|337|198
+Tikri|337|199
+Tikargada|337|199
+Tikapura|440|200
+Tikaitpura|440|200
+Tikoda|88|201
+Thikri Khera|63|202
+Tikamor|63|202
+Tikar|55|203
+Tiketpura|353|204
+Tikamsingh ki Marhaiyan|353|204
+Tikri|307|205
+Tiktauli|224|206
+Thikri|63|207
+Tikori|293|208
+Tikapur|566|209
+Tikariya|274|193
+Tikara|544|210
+Tikri|286|211
+Tikari|566|212
+Tikari|315|213
+Tikari|544|214
+Tikaitpur|544|214
+Tikapur|236|215
+Tikuria Khurd|236|216
+Tikra|544|217
+Tikari|335|218
+Tikaritola|335|218
+Tikaritola|335|28
+Tikarighat|335|219
+Tikari|335|219
+Tikar|624|220
+Tikri Buzurg|223|181
+Tai Khurd|313|221
+Tikri|286|184
+Tikri|330|222
+Tikri|245|223
+Tikuldiha|458|224
+Tikod|12|225
+Tikli|110|226
+Tikauli Chak|330|227
+Thikriya|669|228
+Tikra|157|229
+Tiakalguda|354|230
+Tiksuri|146|161
+Tikrahar|146|231
+Tikrai|146|231
+Tikona|146|231
+Tikri|286|232
+Tikuri|65|233
+Tikia|78|234
+Tikuri|78|235
+Tikari|78|235
+Tikat|78|236
+Tikurdasi|78|236
+Tikuri|78|237
+Tikura|78|237
+Tikuri|78|238
+Tikuritola|65|239
+Tikuratola|61|240
+Tikhwa|61|240
+Tikar|78|234
+Tikuri|55|241
+Tikari|55|242
+Tikabardi|315|243
+Taikhera|315|244
+Tikar|245|245
+Tikarampur|107|246
+Tikaria|73|247
+Tikeria|107|248
+Tikuri|65|249
+Tikar|97|250
+Tikar|65|251
+Tikri|200|252
+Tikri Kalan|200|253
+Tikari|200|254
+Tikar Dih|200|255
+Tikri|120|256
+Tikaria|107|257
+Tikuri|107|248
+Tikaria|543|258
+Tikuritola|65|259
+Tikar|65|259
+Tikori|65|251
+Tikuria|65|260
+Tikar Dih|558|261
+Tikari|467|262
+Tikari|135|263
+Tikri|135|263
+Tikhor|135|199
+Tikari|467|264
+Tikaitpur|467|264
+Tikra|135|263
+Tikri Khurd|13|16
+Tikra|13|265
+Tikri|348|266
+Tikaria|348|267
+Tikor|135|268
+Tikri|13|269
+Tikulpori|107|270
+Tikar|543|64
+Tikhuri|348|271
+Tikuri|135|199
+Tikuriya|624|272
+Tikhat|622|273
+Tikuritola|622|274
+Tikori|348|275
+Tikri|348|275
+Tikapur|348|275
+Tikar Dih|200|254
+Tikai Pura|200|255
+Tikara|200|254
+Tika Pura|200|255
+Tikra Khera|154|276
+Tikra|154|277
+Tikar Khurd|20|278
+Tikar Kalan|20|278
+Tikwamau|92|199
+Thikriha Purwa|47|279
+Tika Purwa|47|279
+Tika Purwa|47|280
+Tikri|47|280
+Tikra|47|280
+Tikaura|336|281
+Tikar Allahdad|358|282
+Tika Lodh|336|281
+Tika Deori|332|283
+Tikmakpur|332|283
+Tiksara|336|284
+Tikait Purwa|233|285
+Tiklahan Purwa|233|285
+Tikra|76|286
+Tikaria|325|287
+Tikwania|154|288
+Tikaria|154|277
+Tikra Ghat|325|287
+Tikra|325|287
+Tikaran|154|277
+Tika Purwa|325|287
+Tikra Usman|325|287
+Tikaria|325|289
+Tikra|325|289
+Tikri|700|290
+Tika Ahir|700|290
+Tikaria Chand|325|289
+Tickanjon|324|291
+Tikhadi|481|292
+Tikaria|565|293
+Tikara|65|249
+Tikait Purwa|92|294
+Tikra|92|295
+Tikhunti|132|296
+Tikraul|92|294
+Tikipur|700|297
+Tikra|700|298
+Tikrya|38|299
+Tikai Misr|38|299
+Tikar Kalan|65|300
+Tikar Khurd|65|300
+Tikri|245|189
+Thika|565|301
+Tikra|558|302
+Tikari|565|293
+Tikri|154|303
+Tikari|154|288
+Tikauli|47|304
+Tikra|325|245
+Tikarhar|325|245
+Tikar Madhai|186|305
+Tikra Chauhan|186|306
+Tikaria|186|305
+Tikra|186|305
+Tikri Ganesh|20|307
+Tikaria|186|306
+Tika Ram Purwa|336|308
+Tiktha Purwa|336|308
+Tikauli|233|285
+Tika Misr|233|285
+Tikaria|233|285
+Tikuiya|336|309
+Tikri|336|309
+Tikta|702|310
+Tikya|562|311
+Tikmanpur|60|312
+Tikaria|97|313
+Tikaria Bhatt|92|314
+Tikran|92|315
+Tikaria|92|315
+Tikara|92|294
+Tiktha|92|316
+Tikaragachipur|92|315
+Tikra|325|317
+Tikrahwan|325|289
+Tikra|233|285
+Tika Purwa|233|318
+Tikni|700|319
+Tikar Mafi|700|319
+Tikria|38|299
+Tikawar|700|319
+Tikri|700|319
+Tikhaura|295|320
+Tikuiya|463|321
+Tikri Nagi|558|302
+Tikra|565|322
+Tikri Muzaffarpur|558|302
+Tikaria|233|323
+Tikuia|463|324
+Tikuia|463|325
+Tikaria|359|326
+Tikri|319|327
+Thikha|359|328
+Tikuia Sarainian|359|328
+Tikri Pakaria|359|328
+Tikapar|359|328
+Tiktauna|233|318
+Tikia|233|318
+Tikharia|233|318
+Tikri Khurd|233|318
+Tikri|233|318
+Tikyun|610|329
+Tikapur|248|330
+Tikar|38|331
+Tikapur|38|299
+Tikri Barna|38|332
+Thikreala|202|333
+Tikuri|78|334
+Tikaria Purwa|319|335
+Tika Jot|319|335
+Tikaria|319|335
+Tikuia|319|335
+Tikar|233|336
+Tikri|248|337
+Tikra|248|338
+Tikri Balrampur|248|338
+Tikampara|461|339
+Tikri|461|340
+Tikregaon|38|341
+Tikri|38|342
+Tikaria|461|339
+Tikmalpur|461|343
+Tikri|461|343
+Tikuri|200|253
+Tikansi Tikansa|634|344
+Tikansi|634|344
+Tikaria|319|345
+Tikar Kanchani|319|345
+Tika Jot|319|345
+Tikaria Mahuapar|319|345
+Tikuikho Babu|634|346
+Tikri|634|346
+Tikuria|337|347
+Tikaria Madhu Khan|337|348
+Tikuiya|359|328
+Tikur|359|328
+Tikrinagar|465|349
+Tikur|465|349
+Tikauli|465|349
+Tiklahia|465|295
+Tikulahia|465|295
+Tiktanpur|97|313
+Tikaria Khurd|97|313
+Tikri|634|350
+Tikra|634|350
+Tikwapar|231|351
+Tikri|231|351
+Tikaria Khor|231|351
+Tikaria|231|351
+Tikui Kol Babu|634|346
+Tikaria|231|352
+Tikoria Khurd|461|353
+Tikoria Buzurg|461|353
+Tikapur|231|352
+Tikulia Dand|231|352
+Tikapur|337|348
+Tikar Pathar|337|354
+Tikaria|231|355
+Tikwar|231|352
+Tikri Buzurg|231|352
+Tikri Khurd|231|352
+Tikar|231|356
+Tikri|231|357
+Tikaiya|337|354
+Tikwa Madho|231|356
+Tikwa Chatur|231|356
+Tikwa Birsahi|231|356
+Tikuli Banaras|231|356
+Tikwa Darzi|231|356
+Tikri|231|356
+Tikaria|360|358
+Tikaria Buzurg|97|313
+Tikuri Dashrathpur|97|313
+Tikra Sapatua|348|359
+Tikulwa|360|358
+Tikra|348|359
+Tikar|269|360
+Tikri Khurd|466|361
+Tikuliha|360|358
+Tikri|360|358
+Tikwa Tar|360|362
+Tikulia|332|363
+Tikari|236|364
+Tikaria|543|365
+Tikaria|210|366
+Tikaria|543|11
+Tikarwara|543|367
+Tikaria|210|62
+Tikaria Tola|210|62
+Tikaria|543|64
+Tikura Kathai|559|368
+Tikra Bandha|400|148
+Tikra Sarai|400|148
+Tikra Khamaria|400|148
+Tikaria|400|148
+Tikra Maheshpuri|400|148
+Tikuri|559|369
+Tiko Jangaila|400|148
+Tikaria|559|370
+Tikaria|400|371
+Tikaitara|558|372
+Tikri Khurd|348|373
+Tikri Kalan|348|373
+Tikri|348|374
+Tikrohin Hari|348|373
+Tikra|78|235
+Tikrohin Kalan|348|373
+Tikri|97|250
+Tikai ka Pura|97|250
+Tikri|348|359
+Tikri|348|347
+Tikari|348|359
+Tikkur|180|375
+Tikkur|523|376
+Tikri|348|373
+Tikuri|348|267
+Tikar|348|271
+Tikri|348|267
+Tikar|65|377
+Tikri|288|378
+Tikhi|262|379
+Tikhi|480|380
+Tikra|62|381
+Tikaria|142|382
+Tikrakhapa|62|381
+Tikkar|188|383
+Tikkar|188|384
+Tikri|188|385
+Tikra|142|382
+Tikri Bamhni|62|386
+Tikakhari|335|387
+Tikaria|335|388
+Tikra Mohgaon|142|389
+Tikra Tola|142|389
+Tikaria|142|389
+Tikarwari|142|389
+Tikratola|142|382
+Tikra Githori|400|148
+Tikaria|142|390
+Tikaria|142|391
+Tikhu Chak|524|392
+Tikrachaini|142|390
+Tikhora|370|393
+Tikaitpur|365|394
+Tikari|335|387
+Thikriwala|226|395
+Tikratola|335|396
+Thikriwala|185|397
+Thikhowal|215|398
+Thikarwas Kalan|443|399
+Thikarwas Khurd|443|400
+Tikar Khurd|742|401
+Tika Re Khas|188|245
+Tika Kural|188|245
+Tika Bali Anutran|188|245
+Tikripara|299|402
+Tikrapar|84|403
+Tikhuri|650|404
+Tikrapara|650|404
+Tikari|299|405
+Tikripara|755|406
+Tikrapara|417|407
+Tikra Kalan|220|408
+Tikra Khurd|220|408
+Tikra Khera|154|303
+Tikra Barar|220|408
+Tikra Daudpur|220|408
+Tikwa|47|409
+Tikra|47|279
+Tikru|288|14
+Tikri|288|410
+Tikkar|288|411
+Tikaru|288|412
+Tikkar|288|412
+Tikru|288|411
+Tikra|288|411
+Tikrethi|288|411
+Tikrari|443|413
+Teikra Chuhi|188|414
+Tikameta|366|415
+Tikaria Dudia|582|416
+Tikra Kandikapa|582|416
+Tikri|412|417
+Tikripara|412|418
+Tikratola|582|416
+Tikritola|582|416
+Tikyaitola|582|416
+Tikratola|400|419
+Tikri|188|420
+Tikaitganj|325|245
+Tikri|154|288
+Tikapur|325|245
+Tikri|288|421
+Thikrana|351|422
+Tikri|143|423
+Tikri|188|424
+Tikkar Khas|188|425
+Tikari|299|426
+Tikrikapa|299|427
+Tikulia|652|428
+Tikkar|188|429
+Tikkar Jhikla|188|430
+Tikkar Uparla|188|430
+Tikkar|222|431
+Tikri|45|432
+Tikar|45|433
+Tikran|143|434
+Tikru|143|423
+Tikkar|143|423
+Tikkar|143|434
+Tikkar|143|435
+Tikkar|143|436
+Tikri|143|436
+Tikar|143|437
+Tikri|143|438
+Tikri|143|439
+Tikar|143|71
+Tikri|298|440
+Tikriakhera|308|441
+Tikri|53|442
+Tikar|45|443
+Tikri|53|444
+Tikhi|409|445
+Tikrapara|525|446
+Tikri|53|447
+Tikar|53|448
+Tikhali|525|449
+Tikrapara|334|450
+Tikarchuiyan|458|451
+Tikri|53|452
+Tikri|53|453
+Tikar|53|454
+Tikri|51|455
+Tikariya|107|456
+Tikri|107|456
+Tikri Brahman|609|457
+Tikri Gujar|609|457
+Tikon|669|228
+Thikri|132|458
+Tikariya Kheri|86|92
+Tikrapara|534|459
+Thikipali|68|460
+Tikanpur|336|461
+Tikauri|336|281
+Tikwapara|336|281
+Tikwa|325|245
+Tiktha|47|280
+Tikra|325|462
+Tikaria|325|462
+Tikuri|325|2
+Tikari Sahan|92|314
+Tikari Dandu|92|314
+Tikaria|92|314
+Tikar|248|463
+Tikwamau|325|317
+Tikra|700|297
+Tikaria|700|297
+Tiklabida|734|464
+Tikri|46|465
+Tikrapara|190|269
+Tikrapara|190|466
+Tikraguda|190|467
+Tikrapada|190|467
+Tikrapoda|190|467
+Tikarapadar|190|468
+Tikarapadu|404|469
+Tikripadar|190|470
+Tikarapadu|404|471
+Tikarajaguntapalem|738|472
+Tikkireddipalem|227|473
+Tikarakosimi|551|474
+Tikarachura|551|474
+Tikkaraguda|320|475
+Tikrapadar|404|476
+Tikraguda|404|469
+Tikrapada|404|477
+Tikriguda|404|19
+Tikorapada|403|478
+Tikrapadar|168|479
+Tikarapadu|404|480
+Tikarakontuva|404|481
+Tikaraguda|404|482
+Tikaraguda|168|483
+Tikasomili|168|484
+Tiyakonta|168|485
+Tikarapada|168|485
+Tikaraguda|168|486
+Tikarapadu|404|481
+Tikkabai|753|487
+Tikaragam|402|488
+Tikarapadu|404|489
+Tikarasingi|404|490
+Thayikuru|404|490
+Tikanpal|591|491
+Tikiri|168|492
+Tikaloma|767
+Tikkarsa|168|493
+Tikarapadu|168|479
+Tikkabayi|753|494
+Tikariya|622|274
+Tikriya|86|495
+Tikod|86|495
+Tikh|450|496
+Tika Rampur|124|462
+Tikar|443|399
+Tikola|580|497
+Tikri|199|498
+Tikhunkot|346|499
+Tikmajhiri|266|500
+Tikabairi|266|501
+Tikaitpur|103|502
+Tikatya|450|503
+Thikarya|308|142
+Tikampur|794
+Tikampar|269|504
+Tikar|346|505
+Tikaria|360|506
+Tika Chhapra|105|12
+Tikuliya|95|507
+Tikuliya|95|508
+Tikuri|452|509
+Tikori|322|510
+Tikori|295|320
+Tikari|253|511
+Tikura Palaura|295|49
+Tikulia|95|512
+Tikulia|95|513
+Tikaita|95|514
+Tikuliya|95|515
+Tikampur|66|516
+Tikha|332|517
+Tika Chak|332|518
+Tikhampur|332|517
+Tikri Muafi|101|519
+Tikul|103|520
+Tikarpar|76|521
+Tikhti|407|522
+Tika Semariya|332|523
+Tikpokhar|407|524
+Tikthi|305|525
+Tikadhar Bigha|338|526
+Thikariya|268|527
+Tikulia|110|528
+Tikri|338|529
+Tikarpur|338|529
+Tikaura|338|530
+Tikwathan|338|531
+Tikadhar|589|532
+Tikuliatanr|589|313
+Tikaitbandh|589|313
+Tikrauli|223|533
+Tikura Purwa|330|185
+Tikuri Purwa|330|227
+Tikri|245|245
+Tikkal|58|534
+Tayakolam|515|535
+Tayakat|515|535
+Tika Bigha|123|536
+Tikra Chak|238|537
+Tikartola|238|538
+Tayakanahalli|761|539
+Tikoi Bigha|119|540
+Thikaha|152|211
+Tikatola|273|541
+Tikapatti|273|542
+Tikulia|372|543
+Tikkepalli|707|544
+Tikegondana Koppal|140|545
+Tikthi|372|546
+Tikenwa|71|547
+Tikar|372|548
+Tikanapalli|683|549
+Tikra|47|550
+Tikaria|47|550
+Tikkuttissheri|165|551
+Tikampur|462|55
+Tikampur|249|552
+Tikhuli|238|553
+Tika Bigha|238|554
+Tikuna|238|555
+Tika Bigha|238|555
+Tikaiti|238|556
+Tikulia|373|557
+Tika Chak|314|558
+Tikapur|94|559
+Tikia|94|559
+Tikluganj|314|560
+Tikai Chak|103|561
+Tikaili|411|562
+Tikaori|411|321
+Tikashar|144|563
+Tikulia Bigha|406|564
+Thikraur|406|565
+Tika Bigha|123|566
+Thikaha|123|567
+Tikani|373|568
+Tikan Purwa|220|569
+Tikra|220|570
+Tikri|220|570
+Tikunia|175|571
+Tikkapalli|491|572
+Tikkavandlapalli|491|572
+Thikavarapad|118|573
+Tikkavarampidatalapudi|759|574
+Tikkavaram|759|575
+Tikkalatturu|759|576
+Thayacthere|356|577
+Tayakunni|116|578
+Taikkad|145|579
+Ti Kovil|166|580
+Tikkarai|489|581
+Tikatori|81|582
+Tikotola|81|583
+Tikratoli|81|584
+Tikratoli|81|585
+Tikratoli|81|586
+Tiki|618|587
+Tikahara|446|588
+Tikar|455|589
+Tikimilan|52|590
+Tikaulia|589|591
+Tikar|589|591
+Tikuliatola|589|592
+Tikotanr|557|593
+Tikaitbandh|557|594
+Tikadih|410|595
+Tikuliatanr|398|596
+Tikratoli|81|597
+Tiko|399|598
+Tikratoli|447|599
+Tikaitganj|454|600
+Tikul|454|600
+Tikra|395|601
+Tikuntoli|447|602
+Tikra|395|603
+Tikuntoli|395|604
+Taikamalpurameluvakudi|469|605
+Tiyyakuppam|433|606
+Tikarchapi|52|607
+Tikerpara|179|608
+Tikarpara|138|609
+Tikiripara|555|610
+Tiko Bigha|119|611
+Tikuli|235|612
+Thika|273|613
+Tiklia|235|614
+Tiko|235|615
+Tikloto|235|616
+Tikodih|235|617
+Tikrapara|68|618
+Tikiba|68|619
+Tiklipara|68|619
+Tikraposh|37|620
+Tikaitpali|37|621
+Tikrasahi|556|622
+Tikrapara|556|623
+Tikrapara|635|624
+Tikarpara|556|622
+Tikrasahi|556|625
+Tikripara|402|626
+Tikrasai|402|627
+Tikhak Rima Putok|588|628
+Tikar|53|629
+Tikaria|62|381
+Tikri|288|630
+Tikri|45|443

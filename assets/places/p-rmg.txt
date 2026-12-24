@@ -1,0 +1,390 @@
+|Ramgarh|Pichhore Or Dabra|Rajouri|Panchkula|R Udayagiri|Tangi|Dindori|Holalkere|Debai|Dodamarg|Ramgarhwa|Tapa|Nainital|Jaisalmer|Sandila|Ramgarh Pachwara|Vijaynagar|Kishanganj|Jatara|Aspur|Binpur I|Malwan|Darwha|Islampur|Ramagiri|Falta|Bhalwal|Vikas Nagar|Indri|Nakur|Kotdwara|Gajwel|Amloh|Nabha|Dera Bassi|Thanesar|Maitha|Bhagwanpur|Nagalapuram|Ichhawar|Gohana|Rewari|Nohar|Bhadra|Muktsar|Abohar|Naraingarh|Mulana ST|Bilaspur|Radaur|Jagadhri|Ramgarh Shekawati|Silwani|Kesli|Baraut|Dhamangaon Railway|Ellenabad|Sheopur|Maur|Jagraon|Jhalrapatan|Ludhiana East|Model Town|Meerut|Dadri|Jaitu|Jahazpur|Dhuri|Sardulgarh|Sunam|Jirapur|Sarwar|Bulandshahr|Indergarh|Samrala|Bhawanigarh|Khamanon|Morinda|Patiala|Rup Nagar|Ausa|Hassanpur ST|Khair|Chhata|Mat|Pehowa|Kalayat|Khurja|Sadabad|Tundla|Yavatmal|Hathras|Damoh|Patera|Koil|Porsa|Kheragarh|Sepau|Pohri|Guna|Aron|Rannod|Isagarh|Shaligouraram|Nalgonda|Firozabad|Bidhuna|Rasulabad|Sikandra|Etah|Naraini|Machhlishahr|Phulpur|Vidisha|Chhatarpur Nagar|Lalganj|Saidpur|Fatehabad|Sadar|Sakaldiha|Seoni Malwa|Rehti|Narwar|Jakhania|Jhansi|Barshitakli|Chandauli|Chainpur|Bhander|Kasimabad|Ner|Bhainsdehi|Ballia|Digras|Amravati|Daryapur|Akola|Robertsganj|Obra|Banda|Pathari|Gulabganj|Badi|Uppununthala|Atarra|Madawara|Jawa|Amarpatan|Gopadbanas|Karwi|Kalameshwar|Nagod|Deori|Shahnagar|Raniganj|Patti|Chaurai|Mariahu|Mirzapur|Karchhana|Chunar|Koraon|Chitrangi|Sarojani Nagar|Bighapur|Kerakat|Mahasi|Jamunaha|Ikauna|Colonelganj|Tarabganj|Chenari|Haidergarh|Rae Bareli|Maharajganj|Malihabad|Gonda|Chandausi|Ramsanehighat|Amethi|Bhinga|Balrampur|Tulsipur|Utraula|Mankapur|Bansi|Bikapur|Lambhua|Harraiya|Akbarpur|Mehnagar|Kadipur|Jalalpur|Pharenda|Kulgam|Kunda|Ghanghata|Nizamabad|Gorakhpur|Gola|Barhaj|Ghazipur|Marheen|Bara|Pratapgarh|Mhow|Khudel|Nainpur|Jind|Dharamkot|Jaitaran|Kirnapur|Bhulath|Birsa|Phillaur|Kurkheda|Mohla|Nawabganj|Mungeli|Raipur|Beawar|Garhshankar|Nawanshahr|Khanna|Fatehgarh Sahib|SAS Nagar Mohali|Rajpura|Kushalgarh|Gabhana|Unchahar|Gauriganj|Munagapaka|Mathili|Tikiri|Rajgarh|Barwaha|Thandla|Petlawad|Kosya Kutauli|Sonbhadra Banshi Suryapur|Peesangan|Garkha|Mandal|Nautan|Kuchaikote|Daraundha|Harsidhi|Chakia Pipra|Piprakothi|Motihari|Baikunthpur|Sasaram|Nokha|Dinara|Siswan|Barhampur|Barun|Goh|Rafiganj|Ariari|Shirhatti|Sorab|Byadgi|Madakasira|Tumakuru|Bangalore (North)|Hosakote|Davanagere|Channagiri|Harpanahalli|Mohanpur|Fatehpur|Kaluahi|Chiknayakanhalli|Arsikere|Kumarkhand|Ramgarh Chowk|Hassan|Hunsur|Tirumakudalu Narasipura|Khagaria|Gwalpara|Meghraj|Misrikh|Seoni|Chhapara|Khanapur|Tikari|Bodh Gaya|Narpatganj|Forbesganj|Bahadurganj|Masaurhi|Punpun|Gopikandar|Pakuria|Shikaripara|Rampurhat I|Hilsa|Ben|Noorsarai|Jokihat|Gudibanda|Chik Ballapur|Kanakapura|Patori|Mohiuddinagar|Bangarapet|Nallampalli|Santhipuram|Natrampalli|Pedacherlo Palle|Veligandla|Latehar|Gujiliamparai|Pamidi|Kharsawan|Baudh Sadar|Lakhisarai
+Ramgundam|680||6
+Ramagundam|680||5||रामगुंडं
+Ramagundam|680||5||रामगुंडं
+Ramgarh|54||4
+Ramgarh|54||4
+Ramgarh|632||4
+Ramganj Mandi|167||4
+Ramganj|BD||4
+Ramgarh|597|1|3
+Ramgarh|544|1|3
+Ramgarh|224|2|3
+Ramgarh Pachwara|439||3|T
+Ramgarh Shekawati|54||3|T
+Remagen|DE||3
+Ramgarh|87|3|2
+Ramgarh|516|4|2
+Ramagiri Udayagiri|526|5|2
+Ramgarh|277|6|2
+Ramgura|400|7
+Ramgiri|283|8
+Ramghat|294|9
+Ramghat|368|10
+Ramgarhwa|95|11
+Ramgarh|519|12
+Ramgarh|124|13
+Ramgarh|345|1
+Ramgarh|207|14
+Ramgarh|220|15
+Ramgarh|439|16
+Ramgarh|351|17
+Ramgarh|442|18
+Ramgarh|29|19
+Ramgarh|397|1
+Ramghar|258|20
+Ramgarh|400|7
+Ramgarh|704|21
+Ramgarh|368|22
+Ramgaon|1|23
+Ramganj|504|24
+Ramagiri|526|25
+Ramagiri|774
+Ramagiri|758|25
+Ramgarh|501|26
+Ramgarh|202|27
+Ramgarh|569|28
+Ramgarh|792
+Ramgarh|181|29
+Ramgarh|72|30
+Ramgaon|240|31
+Ramaguda|677|32
+Ramgarh|477|33
+Ramgarh|104|34
+Ramgarh|521|35
+Ramgarh|161|36
+Ramgarh|464|37
+Ramgarh|544|38
+Ramagiri|759|39
+Ramgarh|63|40
+Ramgarh|43|41
+Ramgarh|571|42
+Ramgarh|460|43
+Ramgadhia|460|44
+Ramgarh|478|45
+Ramgar|520|46
+Ramgarh|344|47
+Ramgarh|344|48
+Ramgarh Majra|638|49
+Ramgarh|638|50
+Ramgarh|638|49
+Ramgarh|638|51
+Ramgopal ki Dhani|54|52
+Ramgarh|88|53
+Ramgarha|73|54
+Ramgarh|561|55
+Ramgaon|479|56
+Ramgarh|49|57
+Ramgaonri|421|58
+Ramgarh Bhundar|310|59
+Ramgarh|310|59
+Ramgarh|153|60
+Ramgarh|198|61
+Ramgarh|153|62
+Ramgarn|507|63
+Ramgarhi|136|64
+Ramgarh|563|65
+Ramgarh|247|66
+Ramgarh|308|67
+Ramgarh|67|68
+Ramgarh Jaurkian|517|69
+Ramgarh Jawindah|67|70
+Ramganj|86|71
+Ramgarh|86|71
+Ramgarh|351|72
+Ramgrh|294|73
+Ramgarha|270|74
+Ramgarh|153|75
+Ramgarh Chhanna|104|34
+Ramgarh|67|76
+Ramgarh|477|77
+Ramgarh|75|78
+Ramgarh|104|79
+Ramgarh|75|80
+Ramgarh Dekwala|75|80
+Ramegaon|367|81
+Ramgarh|609|82
+Ramgarhi|349|83
+Ramgarh|139|84
+Ramgarhi|139|85
+Ramgarh Colony|161|86
+Ramgarh|161|86
+Ramgarh|607|87
+Ramgarhi|294|73
+Ramgarhi|294|88
+Ramgarhi|602|89
+Ramgarh|470|90
+Ramgaon|1|91
+Ramgarh|602|92
+Ramgarh|274|93
+Ramgarha|274|94
+Ramgarh|349|95
+Ramgarh|131|96
+Ramgalole ka Pura|131|96
+Ramgarha|353|97
+Ramgarha|440|98
+Ramgarh|57|99
+Ramgarha|228|100
+Ramgir Khurd|228|101
+Ramgir Kalan|228|101
+Ramgarh|57|102
+Ramgarh Chak|542|103
+Ramgiri|122|104
+Ramagiri|122|105
+Ramgarh|470|106
+Ramgarh|462|107
+Ramgarh|464|108
+Ramgarhi|464|109
+Ramgarh|250|110
+Ramgarh|330|111
+Ramgarha|200|112
+Ramgarh|348|113
+Ramgarh|12|114
+Ramgarh|286|115
+Ramgarh|337|116
+Ramgarhwa|236|117
+Ramgarh|353|118
+Ramgarhwa|13|119
+Ramgarh|566|120
+Ramgarh|216|121
+Ramgara|63|122
+Ramgarha|57|123
+Ramgarh|236|124
+Ramgarh|197|125
+Ramgaon|350|126
+Ramgarh|566|127
+Ramgarh|544|128
+Ramgarh|270|129
+Ramgarh|236|130
+Ramgaon|1|131
+Ramghati|315|132
+Ramagaon|332|133
+Ramgarh|332|133
+Ramgaon|1|134
+Ramgaon|479|135
+Ramagad|479|136
+Ramgaon|350|137
+Ramgaon|479|136
+Ramgarh|624|138
+Ramagarh|544|128
+Ramgarh|624|139
+Ramgulam ka Purwa|330|140
+Ramgarh|12|141
+Ramgarh|12|142
+Ramgarha|88|143
+Ramagiri|681|144
+Ramganj|330|145
+Ramgarha|157|146
+Ramgarhawa|78|147
+Ramgarh|65|148
+Ramgarh|55|149
+Ramganj|565|150
+Ramgiri|481|151
+Ramgua|65|152
+Ramgarha|73|153
+Ramgara|107|154
+Ramgarh|97|155
+Ramgarha|97|156
+Ramgarh|285|157
+Ramgarh|200|158
+Ramgarh|135|159
+Ramgaon|13|119
+Ramgarh|348|160
+Ramgarh|135|161
+Ramgarh|348|162
+Ramgarh|622|163
+Ramgarh|200|112
+Ramgarh|154|164
+Ramgarh|20|165
+Ramgarh|200|166
+Ramgaon|92|116
+Ramgaon|336|167
+Ramgarhi|358|168
+Ramgarhi|358|169
+Ram Ghulam Purwa|233|170
+Ram Ghulam|233|170
+Ramghata|233|171
+Ramgarh|76|172
+Ramganj|325|173
+Ramganj Purwa|92|174
+Ramgaon|92|175
+Ramgarh|154|176
+Ramgarh|233|170
+Ramgarhia|233|177
+Ramgarh|702|178
+Ramgarh|325|179
+Ramgarh|233|171
+Ramgarh|700|180
+Ramgarhi|358|181
+Ramgarhia|463|182
+Ramganj|463|182
+Ramgarhi|463|183
+Ramgarh Maitahwa|463|183
+Ramgarhwa|233|177
+Ramgadhwa|233|177
+Ramgarhwa Sridat Singh|233|177
+Ramghulam Purwa|463|184
+Ramgadhwa|463|184
+Ramgarh|463|184
+Ram Ghulam|233|185
+Ramgarh|359|186
+Ramgarh|248|187
+Ramganj Bazar|97|156
+Ramgarh|38|188
+Ramgarh|319|189
+Ramgobind|233|185
+Ram Ghulam|319|189
+Ramgarha|461|190
+Ramgarh|337|191
+Ramganj|97|156
+Ramganj|38|192
+Ramgarti|461|193
+Ramgarhwa|465|194
+Ramgarh|465|194
+Ramgarh|596|195
+Ramganj|97|196
+Ramgarh Raila|97|116
+Ramgarh|97|116
+Ramghulam|634|197
+Ramghat|337|198
+Ramgarh|231|199
+Ramgarh|97|196
+Ramgarh|231|200
+Rama Ghulam|269|201
+Ramgadh|236|202
+Ramgarh|180|203
+Ramgarh|348|204
+Ramgarhi|97|205
+Ramgarhwa|348|160
+Ramgarh|211|206
+Ramgad|211|207
+Ramgarhi|142|208
+Ramgarh|195|209
+Ramgarh|518|210
+Ramgarhkhera|109|211
+Ramgarhi|335|212
+Ramgarh|185|213
+Ramgarh Hatti|783
+Ramgarhi|335|214
+Ramgarh|365|153
+Ramgarh|193|215
+Ramgarh|366|216
+Ramgarh|747|217
+Ramgarh|325|218
+Ram Garha|325|218
+Ramgarh|657|219
+Ramgarh|109|220
+Ramgarh|351|221
+Ramgarh|215|222
+Ramgarh|522|223
+Ramgarh|153|224
+Ramgarh Sainian|477|225
+Ramgarh|521|226
+Ramgarh Buta Singh|104|227
+Ramgarh|326|228
+Ramgarh|110|128
+Ramgadh|349|229
+Ram Ghat|336|167
+Ramgarhi|336|167
+Ramgarh|92|230
+Ramgarhi|700|231
+Ramganj|700|231
+Ramgnaj|97|116
+Ramganj|97|116
+Ramagirl|735|232
+Ramaguda|403|233
+Ramaguda|404|234
+Ramagopalapuram|178
+Ramgarh|86|235
+Ramgarh|529|236
+Ramgarh|199|237
+Ramgarh|199|238
+Ramgarh Talla|124|239
+Ramgarh|639|240
+Ramgarh|109|211
+Ramgarh|351|241
+Ramgarha|66|242
+Ramgarh|308|243
+Ramgarh|46|244
+Ramgarhwa|232|245
+Ramgarha|46|246
+Ram Golam Rai|95|247
+Ramgarh|95|248
+Ramgarh Mahuawa|95|248
+Ram Golam Singh|95|249
+Ramgarhwa|95|250
+Ramgarh|232|251
+Ramgarh|76|252
+Ramganj|76|253
+Ramgarh|76|254
+Ramgarh|46|255
+Ramgarh|407|256
+Ramgarh|338|257
+Ramgarh|338|258
+Ramgarh|338|259
+Ramgarh|459|260
+Ramganj|330|111
+Ramgei|476|261
+Ramagondanakoppa|58|262
+Ramgondanhalli|475|263
+Ramagiri|758|264
+Ramagondanhalli|24|265
+Ramegowdanpalya|24|265
+Ramgondanhalli|328|266
+Ramgovindapura|329|267
+Ramagondanahalli|438|268
+Ramagondanahalli|438|269
+Ramaghatta|761|270
+Ramagatta|283|8
+Ramgiriya|238|271
+Ramgarh|238|272
+Ramgarha|152|273
+Ramagatte|24|274
+Ramagaudanakoppal|219|275
+Ramagattipalya|24|274
+Ramganj|372|276
+Ramgarh|416|277
+Ramagatta|219|278
+Ramegaudan Kuppe|127|279
+Ramegaudanapura|127|280
+Ramganj|413|281
+Ramganj|372|282
+Ramgadi|663|283
+Ramgarh|47|284
+Ramgarhtola|62|285
+Ramgarh|62|286
+Ramgir|680|25
+Ramgurvadi|317|287
+Ramgarh|238|288
+Ramgarh|238|289
+Ramghat|373|290
+Ramganj|373|291
+Ramganj|414|292
+Ramgarh|103|293
+Ramganj|103|294
+Ramgarh|397|295
+Ramghati|457|296
+Ramgarh|397|297
+Ramagaon|296|298
+Ramgarh|123|299
+Ramganj|123|300
+Ramgarh|123|301
+Ramganj|373|302
+Ramaganahalli|491|303
+Ramaganaparti|491|304
+Ramegowdandoddi|495|305
+Ramgaon|69|306
+Ramgawan|69|307
+Ramgula|170|308
+Ramagudal|265|309
+Ramagaunipalli|281|310
+Ramagavundanur|722|311
+Ramagovindapuram|98|312
+Ramagopalapuram|98|313
+Ramgarh|398|314
+Ramagiri|488|315
+Ramagiri|341|316
+Ramgarh|455|317
+Ramgarh|556|318
+Ramagiri|680|25
+Ramgarh Chowk|416|319

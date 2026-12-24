@@ -1,0 +1,358 @@
+|Thuraiyur|Nakodar|Patratu|Gotegaon|Shahpura|Panagar|Karpi|Roha|Ankola|Rajganj|Balkonda|Pasighat HQ|Antah|Bhagwanpur|Alibag|Lidhora|Jalalabad|Pokaran|Kadur|Kumargram|Tufanganj II|Sangameshwar|Korba|Patera|Baliguda|Sehore|Barwala|Jubbal|Nahan|Alwar|Mandawa|Jaisinagar|Nadoti|Tamia|Jamai|Mohkhed|Dhampur|Aklera|Joura|Sengaon|Iglas|Ausa|Palam|Bulandshahr|Aland|Basavakalyan|Kalburgi|Nanded|Aurad|Biloli|Damoh|Patan|Shahapur|Kareli|Parasia|Narsimhapur|Ambah|Lakhnadon|Seoni|Muktainagar Edlabad|Pandhana|Pohri|Raghogarh|Maksoodangarh|Sahawar|Bidhuna|Auraiya|Sirathu|Phulpur|Batiyagarh|Khategaon|Porsa|Sadar|Chunar|Sirali|Bhander|Datia|Karanja|Ner|Chikhaldara|Achalpur|Athner|Chandurbazar|Mangrulpir|Robertsganj|Obra|Dandai|Chandla|Naraini|Bahadurpur|Fatehpur|Rampur Naikin|Churhat|Harrai|Prabhatpattan|Chaurai|Manjhanpur|Mirzapur|Pindra|Ghorawal|Jaunpur|Chitrangi|Biswan|Jamunaha|Payagpur|Ikauna|Colonelganj|Tarabganj|Haidergarh|Uri|Khaga|Rajapur|Umarkhed|Lalganj|Rae Bareli|Chandausi|Bilsi|Utraula|Mankapur|Bhanpur|Milkipur|Shahganj|Basti|Mehdawal|Azamgarh|Jakhania|Muhammadabad Gohna|Kunda|Khajni|Bansgaon|Chauri Chaura|Chail|Kasya|Soraon|Indora|Nurpur|Narayanganj|Kannad|Gangath|Akrani|Khadganva|Sendhwa|Kasrawad|Bhagwanpura|Jaijaipur|Sandila|Churah|Chamba|Pandariya|Pathariya|Rup Nagar|Pithora|Jogindarnagar|Bilaspur Sadar|Sirsi|Mundgod|Komna|Siddhapura|Sorab|Behat|Dewas|Tonk Khurd|Srinagar|Moradabad|Lakhanpur|Salon|Ramsanehighat|Lanjigarh|Seethanagaram|Malkangiri|Regidi Amadalavalasa|Jalalpur|Kapadvanj|Dhoomakot|Pali|Suar|Gadarpur|Ranikhet|Dhari|Ajmer|Bhanoli|Jamwa Ramgarh|Bilaspur|Bareilly|Barauli|Barwani|Sahebganj|Shirpur|Nanakmatta|Barun|Ashta|Amas|Chewara|Basopatti|Kundapura|Hosanagara|Mangalore|Kushtagi|Shikaripura|Shivamogga|Byadgi|Chik Ballapur|Bagepalli|Tirthalli|Narasimharajapura|Koppa|Chikmagalur|Kasaragod|Hosdurg|Puttur|Kudligi|Mayur Hand|Chitradurga|Krishnarajpet|Chandwara|Jainagar|Sulya|Hosdurga|Hassan|Kunigal|Maddur|Srirangapatna|Chautham|Sakleshpur|Sonbarsa|Amritsar II|Siruguppa|Belagavi|Yellapura|Bhatkal|Udupi|Mohanpur|Thakurganj|Baisa|Rajaun|Karai Parsurai|Taljhari|Bashant Rai|Gopikandar|Kathikund|Pakuria|Maheshpur|Khargram|Raja Pakar|Bhikangaon|Jhiranya|Amour|Bodvad|Shahabad|Channapatna|Malavalli|Ramanagaram|Denkanikottai|Veeraballe|Hosakote|Gangadhara Nellore|R K Pet|Yerpedu|Nemili|Arakonam|Kundah|Mannargudi|Namkum|Bishungarh|Rania|Jagannathpur|Ghaghra|Bolba|Basia|Gujiliamparai|Vedasandur|Dindiguleast|Theni|Koida|Barkatha|Pakribarawan|Dhanwar|Bagodar|Sono|Chakai|Bengabad|Lahunipara|Baunsuni|Phiringia|Tikabali
+Balkh|AF||5
+Balcon de la Lisa|CU||5
+Blackpool|GB||5
+Blackburn|GB||5
+Balakovo|RU||5
+Bhalki|303||4
+Balakrishnapuram|488||4
+Balcarce|AR||4
+Blacktown|AU||4
+Bela Cruz|BR||4
+Black Creek|CA||4
+Balakouya|CI||4
+Blackheath|GB||4
+Balqash|KZ||4
+Balaka|MW||4
+Balkanabat|TM||4
+Belek|TR||4
+Balakliya|UA||4
+Blacksburg|US||4
+Balakrishnanpatti|27|1|3
+Balakote|611||3|T
+Blackwall|GB||3
+Blackwood|GB||3
+Balaklava|UA||3
+Bakloh|789||2||बल्को
+Bal Kohna|193|2|2
+Balkudra|632|3|2
+Belkheri|120|4
+Belkhera Kalan|210|5
+Belkharu|210|6
+Belkhara|210|6
+Belkhara Khas|639|7
+Belkhar|369|8
+Belekeri|18|9
+Belakoba|203|10
+Balkonda|115|11
+Balek|252|12
+Balakhera|442|13
+Belki Mashahi|531|14
+Belkade|369|15
+Bala Khirk|29|16
+Belakhera|60|17
+Bala ka Talab|207|18
+Ballekere|284|19
+Bhalka|705|20
+Bhalka|173|21
+Balakuti|173|21
+Balkunria|794
+Belkar|79|22
+Balco|392|23
+Belkhedi Patera|274|24
+Balakia|402|25
+Beel Kheda Khurd|63|26
+Balak|217|27
+Blakhari|53|28
+Balka|51|29
+Belaka|345|30
+Bala ka Bas|196|31
+Belkheri|73|32
+Bala Khera|441|33
+Belkheri|285|34
+Belkheri|285|35
+Belkheri|285|36
+Baleki Yusufpur|531|14
+Bela Khurd|773
+Balkishanpur|301|37
+Belkhera|198|38
+Bhale ka Pura|131|39
+Belkheda|363|40
+Balkal Nagliya|349|41
+Belkund|367|42
+Bhalkudki|106|43
+Balka|294|44
+Balkhed|229|45
+Balkunda|303|46
+Belkota|229|47
+Bhalki|121|48
+Belkoni|303|49
+Belkoni Khurd|121|50
+Belkoni Buzurg|121|50
+Balakot|274|51
+Belkhera|210|52
+Belkheri|210|52
+Balkal|496|53
+Belkheri|120|54
+Balkachhar|285|55
+Belkhera|120|56
+Bal ka Pura|131|57
+Belkheri|62|58
+Belkheri|62|59
+Belkheda|205|60
+Balkhad|253|61
+Belkuchi|57|62
+Belka|228|63
+Balakheri|228|63
+Balakhera|228|64
+Bale Ka Nagla|612|65
+Balak Purwa|462|66
+Bale Ka Purwa|462|67
+Bale ka Purwa|558|68
+Balkaranpur|348|69
+Belkheri|274|70
+Belkhan|268|71
+Balki Ka Pura|131|72
+Balkishanpur|13|73
+Belkhara|135|74
+Balakhera|535|75
+Bhalka|270|76
+Balkhandi|270|77
+Belkhed|361|78
+Bhalki|1|79
+Belkund|479|80
+Belkher|479|81
+Belkund Dhana|315|82
+Balkhera|315|82
+Belkund|315|82
+Belkhera|479|83
+Belkhed|361|84
+Belkhuri|624|85
+Belkap|624|86
+Balekhar|458|87
+Balkaura|286|88
+Balkhera|330|89
+Balak|542|90
+Belkhera|245|91
+Belkasari|55|92
+Bhelki|55|93
+Belkheri|285|94
+Bhalkhera|315|95
+Belkhedi|120|4
+Belkheri|210|5
+Belkhera|285|96
+Bhelkha|558|97
+Balak Mau|558|68
+Balakpura|135|98
+Bhelkha|13|99
+Belkhuri Khurd|624|100
+Belkhuri Kalan|624|100
+Belkhara|200|101
+Balekhar|622|102
+Balakpur|47|103
+Balakram Purwa|358|104
+Belkhara|336|105
+Belkar|358|106
+Belkri|358|106
+Balak Purwa|233|107
+Balak Purwa|233|108
+Balle Khera|325|109
+Balkot|324|110
+Balak Purwa|245|111
+Balkesar Devi|565|112
+Bale ka Purwa|558|97
+Belkheda|1|113
+Balkaranpatti|97|114
+Bela Khara|92|115
+Bal Kishan Purwa|233|107
+Balkaranpur|702|116
+Balakishanpur|295|117
+Balha Khurd|463|118
+Balkaran Singh|233|119
+Balak Pura|319|120
+Balaksar|248|121
+Bhalkha|233|119
+Bhela Khurd|200|122
+Bhelkha|319|123
+Bhela Kharag Khurd|634|124
+Bhela Kharag Kalan|634|124
+Belakot|337|125
+Bhala Khurd|236|126
+Belkhari|466|127
+Bela Kalan|634|124
+Bala ka Purwa|97|128
+Bhela Kharg|231|129
+Bela Khurd|231|129
+Belkur|231|130
+Bal Khurd|231|131
+Bhale ka Pura|97|128
+Balkaranpur|558|132
+Balakpatti|360|133
+Belkhariya ka Purwa|348|134
+Balkaranpur|348|134
+Balakaranpur|348|69
+Bhale ka Ban|348|134
+Balkhor|188|135
+Balkhor Kulara|188|135
+Balkhord|188|136
+Balkheri|142|137
+Balkheda|480|138
+Bela Kaudu|188|91
+Bhalakh|188|139
+Balkhan|370|140
+Belkamar|746|141
+Balkhad|532|142
+Balakvada|529|143
+Balkhad|529|144
+Balkheda|529|144
+Belkarri|754|145
+Balla Khear|220|146
+Balkara Adwar|288|147
+Bhalka|288|148
+Bhelki|412|149
+Belkhuri|657|150
+Balako|75|151
+Belkhand|417|152
+Balakrupi|143|153
+Balh Karita|298|154
+Belkhand|18|155
+Balekop|18|156
+Bal Khamar|525|157
+Balekop|18|158
+Balekuli|18|158
+Balekoppa|58|159
+Belka|72|160
+Balakheri|268|161
+Balakhera|268|162
+Balkhanda|240|163
+Balakudan|132|164
+Balkudli|401|165
+Balkharia Purwa|92|166
+Bal Kurmi|325|167
+Belkuma|190|168
+Ballakrishnapuram|753|169
+Ballakattiguda|403|170
+Balakavivalasa|377|171
+Belkunda|66|172
+Bhaelakui|176|173
+Bhala Khutak|240|174
+Bala ki Dhani|109|175
+Balkishan-ka-Mazra|82|176
+Balkhera|452|177
+Bellekh|346|178
+Belkhari|639|7
+Balkandiya|124|179
+Balakpur|351|180
+Belakh|346|181
+Bala ki Dhani|208|182
+Balkhera|82|183
+Bel Khera|82|183
+Balla Kotha|322|184
+Balkora|232|185
+Balkuva|532|186
+Belkanti|128|187
+Balkuva|262|188
+Balkhera|452|189
+Balkarna|338|190
+Balakheri|63|191
+Balkhora|238|192
+Belkhundi|459|193
+Balkatwa|152|194
+Belakallu|494|195
+Belhaklu|58|196
+Balekoppa|494|195
+Balkunje|276|197
+Balekal|415|198
+Balekoppa|58|199
+Balekoppa|58|200
+Belkeri|475|201
+Balkuntehalli|491|202
+Balakollapalli|491|203
+Balekoppa|58|196
+Balekodlu|58|204
+Balekoppa|58|204
+Balekoppa|284|205
+Balakoppa|284|206
+Bellekere|284|206
+Balekoppa|284|207
+Balka|515|208
+Bellakota|515|209
+Balaka|276|210
+Bellekatte|761|211
+Belkhori|589|212
+Balekatte|283|213
+Bellekere|140|214
+Belkhara|594|215
+Belkatri|594|216
+Ballakar|515|208
+Balkadi|276|217
+Ballekere|283|218
+Ballekere|219|219
+Balakere|140|214
+Ballekere|140|214
+Balekatte|24|220
+Ballakere|140|221
+Ballekere|140|222
+Balkunda|413|223
+Balekere|219|224
+Balla Ekduari|71|225
+Bal Khurd|342|226
+Bal Kalan|342|226
+Balkhandpur|462|66
+Balakundi|316|227
+Balaka|276|217
+Balekundri-khurd|317|228
+Balekayi Agrahar|18|155
+Balekone|18|229
+Belki Matha|18|155
+Balekop|18|155
+Belke|18|230
+Bala Kurdu|494|231
+Balakudru|494|231
+Balkoa|238|232
+Balkadobha|414|233
+Bhelakhoa|94|234
+Bhalkorama|550|235
+Balak Chak|123|236
+Balko|456|237
+Bela Kita|396|238
+Bhalki|397|239
+Bhalki Bara|397|240
+Bhalko|457|241
+Balaktala|457|242
+Bhalkundi|418|243
+Belkunda|15|244
+Balkhadia|529|245
+Balkhed|529|246
+Belka|94|247
+Belkheda|205|248
+Bela Kapurpur|220|249
+Belakere|495|250
+Belakvadi|140|251
+Balkaldoddi|495|252
+Balakulidoddi|495|252
+Belakerai|487|253
+Balakkagaripalle|736|254
+Belkere|329|255
+Bellakogila|781
+Balakrishnapuram|281|256
+Balakrishnapuram|422|257
+Balakrishnapuram|759|258
+Balakrishnapuram|720|259
+Balakrishnapuram|720|260
+Balakrishnapuram|772
+Balakola|116|261
+Balakrishnapuram|437|262
+Balkattoli|81|263
+Balkamkatoli|218|264
+Belkidura|618|265
+Balka|52|266
+Balakhatanga|447|267
+Belkuba|395|268
+Balkutoli|447|269
+Balakrishnapuram|488|270
+Balakrishnareddiyur|488|271
+Balakkavundanpatti|488|272
+Balakrishnapuram|435|273
+Belkudar|37|274
+Belkapi|218|275
+Belkunda|119|276
+Balkidih|235|277
+Balak|235|278
+Belakurha|549|279
+Belkhari|549|280
+Bhalkudar|235|281
+Belkudar|37|282
+Balakira|556|283
+Balkidadi|402|284
+Blekodi|402|285

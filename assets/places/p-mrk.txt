@@ -1,0 +1,335 @@
+|Uthamapalayam|Tiswadi|Narayanpur|Markook|Similia|Allapalli|Dondi|Chamorshi|Golanthara|Korchi|Markacho|Baberu|Naugaon|Ramanathapuram|Rafiabad|Hajin|Kalakote|Mandi|Ismailabad ST|Mohangarh|Garautha|Gossaigaon Pt|Homnabad|Zira|Jalog|Jubbal|Solan|Najibabad|Begamganj|Jaisinagar|Deori|Kesli|Sohagpur|Ghoda Dongri|Bankhedi|Tamia|Jamai|Gadarwara|Pandhurna|Khatauli|Badgaon|Muzaffarnagar|Joshimath|Aonla|Khairagarh|Thimmajipet|Gabhana|Sakti|Dondi Luhara|Narharpur|Nanded|Deglur|Sadabad|Bidar|Kalamb|Iglas|Devadurga|Raichur|Harrai|Piprai|Mandrayal|Mania|Pohri|Sawayajpur|Hardoi|Raghogarh|Thipparthy|Mauranipur|Patera|Sakaldiha|Bah|Ghazipur|Narwar|Chikhaldara|Bhatkuli|Daryapur|Robertsganj|Kinwat|Banda|Malthon|Zari Jamani|Mangawan|Pipariya|Ramnagar|Majhauli|Nagod|Majhgawan|Badlapur|Chaurai|Dudhi|Biswan|Mahmudabad|Keolari|Sheosagar|Mohanlalganj|Nawabganj|Basavana Bagevadi|Dhanaura|Tilhar|Jaisinghpur|Kadipur|Burhanpur|Gorakhpur|Soraon|Gola|Rudrapur|Barhi|Samba|Lohai Malhar|Etapalli|Pakhanjur|Karchhana|Dahi|Hatod|Gurur|Charama|Kanker|Kirnapur|Salekasa|Janjgir|Chhuikhadan|Kasdol|Bilaigarh|Lakhimpur|Sidhauli|Chhuriya|Dhanora|Aundhi|Mohla|Manpur|Khadgaon|Pushparajgarh|Kawardha|Bajag|Bemetara|Simga|Pathariya|Padhar|Rampachodavaram|Tarana|Makdon|Dewas|Srinagar|Tonk Khurd|Jharsuguda|Sirauli Gauspur|Ramsanehighat|Pottangi|Hukumpeta|Tirukalukundram|Rowthulapudi|Chagallu|Narasapuram|Golugonda|Phirangipuram|Hussainganj|Thuamul Rampur|Muniguda|Jagdalpur|Malkangiri|Peda Bayalu|Konta|Makkuva|Garugubilli|Gadiras|Merakamudidam|Nizampatnam|Buttayagudem|Anandpuri|Ashta|Pratappur|Hosanagara|Kundapura|Mangalore|Kothacheruvu|Magadi|Somandepalle|Sringeri|Mudigere|Giriak|Meskaur|Daru|Sulya|Hassan|Kunigal|Malavalli|Alur|Kallur|Khaira|Amarwara|Jiwati|Odela|Saundatti|Rupauli|Niwali|Bilgram|Porumamilla|Mulakalacheruvu|Pennagaram|Bangarapet|Tirupathur|Jamunamarathoor|Pamur|Kodavalur|Gudipala|Gangadhara Nellore|Chetpet|Melmalaiyanur|Heggadadevanakote|Gudalur|Udhagamandalam|Tirur|Trichur|Ambalappuzha|Avanashi|Perundurai|Mettur|Palladam|Dharapuram|Virudhachalam|Thelkoloi|Manur|Radhapuram|Nanguneri|Dindiguleast|Natham|Melur|Viralimalai|Marungapuri|Oddanchatram|Palani|Thiruppathur|Karaikkudi|Kalaiyarkoil|Paramakudi|Devakottai|Tisayanvilai|Sathankulam|Tiruchendur|Pugalur|Sendurai|Kadayampatti|Paramathi Velur|Pappireddipatti|Gobindpur Rajnagar|Islamnagar Aliganj|Birni|Dumri|Gande|Baudh Sadar|Phulabani|Tulail
+Maracaibo|VE||7
+Markham|CA||6
+Marrakesh|MA||6
+Maracay|VE||6
+Maracanau|BR||5
+Mercier-Hochelaga-Maisonneuve|CA||5
+Marcory|CI||5
+Marka|SO||5
+Merkezefendi|TR||5
+Markapur|98||4
+Marakkanam|432||4
+Mercedes|AR||4
+Mercedes|AR||4
+Marcos Juarez|AR||4
+Merksem|BE||4
+Marcinelle|BE||4
+Marco|BR||4
+Maracana|BR||4
+Maracacume|BR||4
+Maracas|BR||4
+Maracaju|BR||4
+Mercedes Norte|CR||4
+Markkleeberg|DE||4
+Maerkisches Viertel|DE||4
+Maracena|ES||4
+Marcq-en-Baroeul|FR||4
+Market Harborough|GB||4
+Marcovia|HN||4
+Marcianise|IT||4
+Markala|ML||4
+Marcavelica|PE||4
+Mercedes|PH||4
+Marki|PL||4
+Marks|RU||4
+Marquette|US||4
+Merced|US||4
+Mercer Island|US||4
+Mercerville-Hamilton Square|US||4
+Mercedes|UY||4
+Markkayankottai|435|1|3
+Markaz-e Woluswali-ye Achin|AF||3
+Marktredwitz|DE||3
+Marktoberdorf|DE||3
+Merke|KZ||3
+Markova|RU||3
+Marco Island|US||3
+Mercedes|US||3
+Marquard|ZA||3
+Mercurim|577|2|2
+Markabeda|630|3|2
+Merces|577|2
+Merak|160
+Markuk|677|4
+Markona|333|5
+Markodu|689|6
+Markha|160
+Markatola|653|7
+Markandi|366|8
+Markandi|241|9
+Markakasa|366|10
+Markacho|594|11
+Marka|330|12
+Marakpur|345|13
+Marakayarpatnam|83|14
+Markut|324|15
+Markundal|583|16
+Marka|87|17
+Markot|611|18
+Markanda Majra|161|19
+Markhera|29|20
+Markua|197|21
+Markhan|389|22
+Merkunda|303|23
+Markhai|244|24
+Markalu|53|25
+Markandli|53|26
+Mar ka Nal|45|27
+Merko|345|13
+Marakpur|301|28
+Markhandi|88|29
+Markhera Tappa|88|29
+Merki|73|30
+Markhera Gulab|88|29
+Markhera|73|30
+Markhera|73|31
+Merki|73|32
+Markarhana|216|33
+Markadhana|216|33
+Markadhana|315|34
+Markadhana|216|35
+Markadhana|285|36
+Markadhana|285|37
+Marko|120|38
+Markawara|285|39
+Marh Karimpur|129|40
+Mera ka Gurha|23|41
+Marakpur|129|42
+Markura|287|43
+Markara|322|44
+Markamtola|743|45
+Markal Tanda|681|46
+Markal|681|46
+Marki|349|47
+Markamgorhi|754|48
+Markamtola|653|49
+Markatola|394|50
+Markand|121|51
+Markhel|121|52
+Marhaka|602|53
+Markunda|303|54
+Markanda|1|55
+Marrakpur|349|56
+Markamdinne|91|57
+Markidoddi|91|58
+Markapathar|285|59
+Markhera|542|60
+Markapura|441|61
+Merhe ka Pura|440|62
+Marhkera|57|63
+Markara|220|64
+Markhapur|220|65
+Merakheri|228|66
+Markondayyagudem|122|67
+Merki|197|68
+Marhakoleshwar|274|69
+Markania|566|70
+Markauli|353|71
+Markatni|236|72
+Markhera|57|73
+Markheria|773
+Marki|479|74
+Marki|479|75
+Markanda|479|76
+Markari|624|77
+Markundi|624|77
+Markuri|624|77
+Markaguda|121|78
+Marka|330|79
+Markhera|73|80
+Marki Khurd|1|81
+Marki Buzurg|1|81
+Marka|78|82
+Markadhana|216|83
+Markara|65|84
+Merki|55|85
+Markani|65|86
+Markoha|65|87
+Markhapur|200|88
+Markahandi|285|89
+Marrak|624|90
+Markhapur|47|91
+Markhapur|47|92
+Markawara|62|93
+Markan|76|94
+Markhapur|154|95
+Mar Khapur|325|96
+Markabinahalli|302|97
+Marakpur|562|98
+Marakka|60|99
+Markhapur|38|100
+Markpur|38|101
+Markhapur|337|102
+Markaria|231|103
+Markhapur|348|104
+Markari|231|105
+Markari Ahladpur|269|106
+Merhki|543|107
+Markoli|597|108
+Markha|180|109
+Markhamau Khas|348|104
+Markaguda|366|110
+Markanar|394|111
+Markoni|348|112
+Markhera|266|113
+Merkheri|211|114
+Markatola|653|115
+Markatola|394|116
+Markatola|394|117
+Markamandi|335|118
+Markapar|335|118
+Markakhanda|365|119
+Markudoh|365|119
+Markadih|408|120
+Markatola|743|121
+Markara|652|122
+Markari|755|123
+Markhapur|175|124
+Markatia|47|91
+Markapur|47|125
+Markakasa|84|126
+Markegaon|366|127
+Marka Kalan|366|127
+Marka Khurd|366|127
+Markatola|747|128
+Markatola|747|129
+Markagaon|366|127
+Markamtola|747|129
+Markeli|747|130
+Markelitola|747|130
+Markamtola|747|131
+Merhakhar|582|132
+Marka|412|133
+Markantola|400|134
+Marka Sanr|325|96
+Marki|655|135
+Marrakona|652|136
+Marrakona|657|137
+Markhan|143|138
+Markiloddi|734|139
+Merkheri|21|140
+Merkheri|21|141
+Merkheri|268|142
+Merki Dhakar|268|142
+Markhora|240|143
+Merkheri|268|144
+Marakuta|401|145
+Markamau|325|146
+Markhapur|325|147
+Marakaravalasa|168|148
+Merkasinta|734|149
+Merkandai|718|150
+Mera Kachamavaram|756|151
+Markondapadu|255|152
+Merkapalem|7|153
+Marakanagadorapalem|735|154
+Merakapudi|227|155
+Markan|46|156
+Merkatra|190|157
+Merkabondili|404|158
+Merkadondili|404|158
+Markel|320|159
+Marakapalle|403|160
+Merkasinta|734|161
+Markaguda|658|162
+Markondaputti|753|163
+Markondaputti|753|164
+Markagudiam|658|165
+Merakamudidam|377|166
+Markavandlapalem|738|167
+Markondapuram|741|168
+Merakagudem|741|168
+Markhola|326|169
+Marakheri|63|170
+Marka|589|171
+Markatka|58|172
+Markur|494|173
+Marakada|276|174
+Marakuntapalle|758|175
+Marrkipalya|495|176
+Marakuntapalle|758|177
+Markal|284|178
+Markallu|284|179
+Markata|123|180
+Merhkuri|119|181
+Merkuri Kalan|218|182
+Markanja|276|183
+Markhanda|366|8
+Markulikoppal|219|184
+Markuli|219|184
+Marakonahalli|24|185
+Marakallu|140|186
+Marakattu|162|187
+Markapuram|162|188
+Markata|549|189
+Markawara|285|190
+Markanja Metta|587|191
+Marka|680|192
+Markatabail|276|183
+Markanje|276|183
+Markumbi|317|193
+Markanda|94|194
+Merkhedi|532|195
+Markhapur|220|196
+Markapuram|278|197
+Markapuramvandlapalle|736|198
+Markarampatti|265|199
+Marakoppa|170|200
+Merkathiyanur|722|201
+Markkanur|430|202
+Markondapuram|98|203
+Merkinpeta|118|204
+Marakalakuppam|281|205
+Marakalakhandigai|281|206
+Marakunam|430|207
+Marakkonam|432|208
+Markala|127|209
+Marakkarai|116|210
+Marakallu|116|211
+Marakottu|116|211
+Marakkara|145|212
+Marakal|485|213
+Marakkatturpadam|347|214
+Merkuppadi|629|215
+Merkupalaiyam|489|216
+Marakanahalli|265|199
+Marakkottaimuniakavundakottayi|70|217
+Merku Kullampalaiyam|629|218
+Merku Sadaiyapalaiyam|629|219
+Merkiruppu|433|220
+Merhakai|68|221
+Marakkudi Rasta|469|222
+Marakkudi|469|223
+Marakkudi|469|224
+Markkampatti|488|225
+Merkuppatti|488|226
+Markiarpatti|151|227
+Merku Sevalpatti|96|228
+Merku Ullaikkattuppatti|27|229
+Markandapuram|488|230
+Markandapuram|488|231
+Markandanpatti|434|232
+Marakkudipatti|434|233
+Marakkulam|434|234
+Marakkarpattanam|83|235
+Markanampatti|434|236
+Marakkudi|469|237
+Marakkudi|378|238
+Marakkudi|378|239
+Merkuppalaiyam|490|240
+Merkupalaiyam|629|219
+Marakkurichchi|486|241
+Marakkavundanur|70|242
+Marakkottai|70|242
+Merkkupudur|355|243
+Markalampatti|265|244
+Merki|455|245
+Merkuri Khurd|218|182
+Markawan|549|246
+Markodih|235|247
+Markungundo|235|248
+Merkhogundi|235|249
+Markhapali|556|250
+Markali|402|251
+Markoot|583|252

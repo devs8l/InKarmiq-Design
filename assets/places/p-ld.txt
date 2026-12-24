@@ -1,0 +1,491 @@
+|Lidhora|Bahadurgarh|Kanjhawala|Poundi Uproda|Phillaur|Mangalvedhe|Hisar|Rajpur|Aurangabad|Mandalgarh|Vijapur|Darwha|Jalalabad|Hura|Fazilka|Perambalur|Ladania|Ratangarh|Rafiabad|Lar|Marh|Suchetgarh|Shamli|Kotdwara|Malsisar|Amloh|Amargarh|Shahgarh|Bahal ST|Pallu|Sridungargarh|Chitapur|Ramagiri|Kathlal|Rohtak|Rewari|Dharuhera ST|Kotkasim|Tapukara|Adampur|Churu|Bhiwani|Rajouri|Kupwara|Lalpora|Ani|Kotkhai|Nahan|Chhachhrauli|Paonta Sahib|Tijara|Ramgarh|Nagar|Lalsot|Fatehpur|Mandawa|Laksar|Sagar Nagar|Malarna Doongar|Nadoti|Todabhim|Nakur|Muzaffarnagar|Ghoda Dongri|Arvi|Katol|Kalameshwar|Bagha Purana|Kanwas|Hardwar|Khatauli|Sonipat|Ludhiana West|Mehrauli|Ballabgarh|Gautam Budh Nagar|Dhuri|Sangrur|Dirba|Salhawas ST|Baghpat|Doiwala|Dhampur|Bisauli|Khanpur|Meerut|Sikandrabad|Pedong|Chinour|Samrala|Nabha|Selu|Kaij|Rup Nagar|Ausa|Ambala|Kaman|Pahari|Chhata|Mathura|Guhla|Aland|Basavakalyan|Kandhar|Jukkal|Firozabad|Karanja|Hinganghat|Iglas|Patiyali|Sarmathura|Kheragarh|Mania|Chhibramau|Kolaras|Shahjahanpur|Raghogarh|Hathras|Koil|Rasulabad|Derapur|Rath|Martinganj|Khandwa|Sihawal|Sadar|Mugalsarai|Mehgaon|Narwar|Chand|Itarsi|Prithvipur|Akot|Achalpur|Robertsganj|Maudaha|Kandi|Brahmapuri|Sindewahi|Chandla|Aurad|Bansur|Niwari|Maddur|Inderavelly|Teonthar|Raipur Karchuliyan|Koraon|Ralegaon|Badlapur|Jaunpur|Shahganj|Mirzapur|Rajatalab|Tosham|Badhra|Surajgarh|Badli|Lalganj|Chandpur|Dhanaura|Nagina|Bijnor|Rasra|Kaiserganj|Bahraich|Colonelganj|Tirora|Kanth|Rikhanikhal|Majhgawan|Rampur Baghelan|Thakurdwara|Tanda|Khaga|Malihabad|Bisalpur|Powayan|Sambhal|Musafirkhana|Charar E Shrief|Koteranka|Rudhauli|Mahore|Tarabganj|Bhanpur|Phulpur|Jakhania|Burhanpur|Mehdawal|Pharenda|Maharajganj|Khalilabad|Khajni|Nizamabad|Sagri|Azamgarh|Rudrapur|Ghosi|Madhuban|Moungri|Udhampur|Banihal|Belthara Road|Majholi|Kundam|Badwara|Manpur|Kathua|Ramkote|Hiranagar|Marheen|Bara|Mau|Billawar|Pathankot|Mukerian|Dharkalan|Nurpur|Kakira|Amritsar II|Bhikhiwind|Batala|Sultanpur Lodhi|Lanji|Gurdaspur|Kapurthala|Nakodar|Sojat|Amalner|Dharangaon|Sandila|Laharpur|Banga|Atholi Paddar|Churah|Saluni|Pukhri|Telka|Chamba|Bhattiyat|Sihunta|Shahpur|Dindori|Pandariya|Dharwala|Nagrota Bagwan|Panchrukhi|Jogindarnagar|Takhatpur|Rakkar|Mandap|Rewalsar|Bassi Pathana|Kasauli|Mamlig|Shimla Rural|Chhura|Thandla|Saharanpur|Ranka|Ramkanda|Bhandaria|Palwal|Garhmukteshwar|Siana|Attabira|Salon|Biswanathpur|Kashipur|Doraguda|Bandhugaon|Seskhal|Rayagada|Kotagarh|Puttasing|Chhindgarh|Seethampeta|Amadalavalasa|Jothari|Kadana|Ramnagar|Betalghat|Dhanpur|Dohad|Badgaon|Riyan Badi|Ajmer|Dhari|Garud|Someshwar|Vijaynagar|Kareda|Bhanoli|Poornagiri|Haldwani|Meerganj|Sugauli|Nawabganj|Bareilly|Faridpur|Tilhar|Sikanderpur|Ballia|Makhdumpur|Hariharganj|Chainpur|Patan|Kalyanpur|Mohanpur|Akbarpur|Singhia|Biraul|Barauni|Bithan|Bakhri|Alauli|Simri Bakhtiarpur|Bejjanki|Kodumur|Singheshwar|Alamnagar|Lunawada|Dodamarg|Bidhuna|Damera|Goalpokhar II|Banmankhi|Dagarua|Borio|Pakuria|Kurhani|Ramsar|Phulambri|Hardoi|Chowdepalle|Kalasapakkam|Arcot|Arani|Maduranthakam|Nuagaon|Nagri|Patratu|Angara|Rahe|Anandpur|Bandgaon|Jagannathpur|Sarath|Barwadih|Satbarwa|Latehar|Sisai|Simaria|Chandwa|Lapung|Jashpur|Simdega|Thethaitangar|Palkot|Sasan|Thiruppuvanam|Rajasingamangalam|Mohanur|Thalaivasal|Chakradharpur|Hat Gamharia|Saraikela|Chaibasa|Tonto|Nayakote|Kusheshwar Asthan|Giridih|Pirtanr|Chakai|Jamua|Gande|Jujomura|Charamal|Jamankira|Rairakhol|Phulabani|Phiringia|Tikabali|Lad Bharol|Lada Circle
+Leeds|GB||6
+Ladysmith|ZA||5
+Ladwa|161||4
+Ladnun|125||4
+Ladario|BR||4
+Ladner|CA||4
+La Dorada|CO||4
+La Defense|FR||4
+Ladispoli|IT||4
+Ladang Seri Kundang|MY||4
+Ladhewala Waraich|PK||4
+Ladyzhyn|UA||4
+Ladera Ranch|US||4
+La Dolorita|VE||4
+Lady Frere|ZA||4
+Ladybrand|ZA||4
+Ladhaura|29|1|3
+Ladrawan|606|2|3
+Ladpur|512|3|3
+Ladnu|125||3|T
+Lada Circle|254||3|T
+Lede|BE||3
+Leduc|CA||3
+Ledziny|PL||3
+Ledyard|US||3
+Lad|392|4|2
+Ladhar Khurd|193|5|2
+Ledva Chinchola|44|6
+Ledo|770
+Ladwa|217|7
+Ladua|651|8
+Ladsawangi|480|9
+Ladpura|308|10
+Ladol|147|11
+Ladkhed|1|12
+Ladhuwala|520|13
+Ladhurka|93|14
+Ladhuka|520|15
+Ladapuram|379|16
+Ladania|152|17
+Ladhasar|280|18
+Ladu|324|19
+Ladwana|640|20
+Lador|202|21
+Ladwal|202|22
+Ladu Mazra|699|23
+Ladeshu|240|24
+Ladokhi|240|24
+Ladusar|196|25
+Ladpur|477|26
+Ladewal|745|27
+Ladora|73|28
+Ladawas|306|29
+Ladam|460|30
+Ladhriya|300|31
+Ladalapur|229|32
+Ladnapur|680|33
+Ladvel|176|34
+Ladhaud|77|35
+Ladhuwas Ahir|571|36
+Ladhuwas Gujar|571|37
+Ladpur|345|38
+Ladamka|345|39
+Ladial|345|39
+Ladwi|217|40
+Ladriya ka Bas|280|41
+Ladriya|280|41
+Ladanpur Dhana|306|42
+Ladot|87|43
+Lada-ki-Baihk|641|44
+Lada|641|45
+Ladhog|163|46
+Ladrot|53|47
+Ladhu|51|48
+Leda Khas|638|49
+Leda Khadir|638|49
+Ledi|638|49
+Ladevi Bur|51|50
+Ladhawara|345|51
+Ladpur|345|52
+Ladiaka|312|53
+Ladpura|439|54
+Ladkhani Dinwa|54|55
+Ladsar|196|56
+Ladauli|531|57
+Ladaiyapura|73|58
+Ladota|64|59
+Ladaya|441|60
+Ladpur|441|61
+Ladhebas|72|62
+Ladh Kheri|72|62
+Ladwa|129|63
+Ladi|315|64
+Ladegaon|9|65
+Ladgaon|481|66
+Ladai|481|67
+Ladhaike|518|68
+Ladpura|167|69
+Ladpur Khurd|531|57
+Ladpur Kalan|531|70
+Ladpur|129|71
+Ladpur|43|72
+Ladian Khurd|153|73
+Ladian Kalan|153|73
+Lado Sarai|508|74
+Ladhauli|570|75
+Ladpura|563|76
+Ladda|67|77
+Laddi|67|78
+Ladbanjara Khurd|67|79
+Ladain|606|80
+Ladhwari|561|81
+Ladwakot|569|82
+Ledarpur|301|83
+Laduawala Khatta|301|83
+Ladpur|295|84
+Ladanya|198|85
+Ladera|198|85
+Ladpura|136|86
+Ladlabas|294|87
+Ladam|703|88
+Ladwaya|224|89
+Ladhran|153|90
+Ladhaheri|104|91
+Ladnandra|106|92
+Ladegaon|297|93
+Lada Wadgaon|297|93
+Lada|641|44
+Ladhal|75|94
+Ladwadi|367|95
+Ladana|344|96
+Ladlaka|312|97
+Ladduka|312|97
+Ladamka|312|98
+Ladpur|139|99
+Ladpur|139|100
+Ladana Chakku|607|101
+Lad Chincholi|229|102
+Ladwantiwadi|303|103
+Ladwanti|303|103
+Ladmogli|229|102
+Ladka|121|104
+Ladegaon|685|105
+Ladpura|470|106
+Ladgad|9|107
+Ladki|9|108
+Ladhauli|349|109
+Ladhauli|612|110
+Lediyapura|440|111
+Ladukhera|353|112
+Ladimpur|440|113
+Ladlaka|312|98
+Ladpur|471|114
+Ladkaran|57|115
+Ladhauli|60|116
+Ladhia|228|117
+Ladpur|602|118
+Ladhaua|349|119
+Ladupur|470|106
+Lad Purwa|464|120
+Ladpur Penth|464|121
+Ledora|223|122
+Ledwawar|337|123
+Ledpur Jokhu|337|123
+Ladpur Bakhshu|337|123
+Ladpur Sahib Ali|337|123
+Ladanpur|253|124
+Ladbad|55|125
+Ledhupur|13|126
+Ledua|566|127
+Ladampura|307|128
+Leda|57|129
+Ledari|544|130
+Ladima|216|131
+Ladhaura|728|132
+Ladegaon|361|107
+Ladegaon|350|133
+Ladnapur|479|134
+Ledwa|624|135
+Ladar|223|136
+Ledaruatola|458|137
+Ladaj|587|138
+Ladbori|587|139
+Ladhin Purwa|286|140
+Ladgawan|245|55
+Ladha|303|141
+Ladpur|345|142
+Ladwari|728|143
+Ladnuru|677|144
+Ladaiyakhera|73|28
+Lediguda|354|145
+Lad|78|146
+Ledua|78|147
+Lediyari|348|148
+Ladhauli|245|55
+Ladki|1|149
+Leduka|200|150
+Ledhua|200|151
+Ledhua Arazi|200|151
+Ladlepur|200|151
+Ledrahi|200|152
+Ladanpur|200|151
+Ledu|135|153
+Leduai|13|154
+Ladiyanwali|306|155
+Ladawas|668|156
+Lad|668|156
+Ladunda|196|157
+Ladpur|606|158
+Lada Khera|92|159
+Ladhupura|301|160
+Ladanpur|562|161
+Ladpur Chandlo|301|162
+Ladawala|301|83
+Ladanpur|301|163
+Ladpur|332|164
+Lador|336|165
+Ladhaura|336|166
+Ladhai Patti|233|167
+Ledra|365|168
+Ladlabad|132|169
+Ladwasain|240|170
+Ledri|65|171
+Ledra|65|172
+Leda|132|173
+Ladpur Bibi|82|174
+Ladlepur|245|175
+Ladhaura|154|176
+Lada|233|167
+Ladpur|101|177
+Ladawali|132|169
+Ladhaula|60|178
+Ladam Sarai|702|179
+Ladai Dube|700|180
+Ladhauli|295|84
+Ladhera|295|84
+Ledan|584|181
+Ladawali|87|182
+Leduwa|319|183
+Lhad|614|184
+Ledahnan Grant|233|185
+Ledahnan|233|185
+Leduwa|319|186
+Ladpur|337|187
+Ledhia|236|188
+Ledaura|337|189
+Ledwa Sripal|634|190
+Ledwa|465|191
+Ledwa|465|192
+Ledwa|634|193
+Ladhia|634|193
+Leduwa Mahuwa|634|193
+Ladraon|231|194
+Ladpur|337|195
+Ladupar|337|196
+Ledwa|337|197
+Ledaha|269|198
+Ladpur|466|199
+Ladanpur|466|200
+Ladhuai|466|200
+Ladal|22|201
+Ladhar|22|201
+Ladha|22|202
+Ladnihal|613|203
+Ledarhi|332|204
+Laduapur|210|205
+Laduar|210|206
+Ladhar|543|207
+Ladera|559|208
+Ladol|180|209
+Ladhera|180|210
+Ladiyal|180|211
+Ladwal Kalan|180|212
+Ladwal|180|212
+Ladiya|180|212
+Ledar|348|213
+Ladhauta Khurd|565|214
+Ladhauta Kalan|779
+Leda|78|146
+Ladhowala|520|13
+Lad|180|215
+Ladan|180|215
+Ladriah|180|215
+Lado Chak|523|216
+Ladiari Bazar|348|148
+Ladpalwan|523|216
+Ladpur|215|217
+Ladwal|523|218
+Ladeti|523|218
+Ladori|188|219
+Ladhuni|288|220
+Ladera|288|220
+Ladhewala|342|221
+Lado Bhai|524|222
+Ladu Bhana|226|223
+Ladwala|185|224
+Ladsa|335|225
+Ladhupur|226|226
+Ladda Manda|226|223
+Ladhewal|185|227
+Ladharan|193|228
+Ladewali|193|228
+Ladpura|109|229
+Ladhra|193|40
+Ladhari|215|217
+Ladda|444
+Ladgaon|205|230
+Ladli|205|231
+Ladhaura|220|232
+Ladhaura|47|233
+Ladian|522|234
+Ladian|193|5
+Ladhar Kalan|522|234
+Ladar|585|235
+Ledru|288|236
+Ladroga|288|236
+Ladan|288|236
+Ladehr|288|237
+Ladund|288|236
+Laddi|288|238
+Ladus|288|239
+Ladela|288|240
+Ladhena|288|241
+Lader|288|242
+Ladwara|188|243
+Ladwani|400|244
+Ladrapara|412|245
+Ladda|288|246
+Ladua|412|245
+Ladret|188|247
+Ladoh|188|248
+Led|188|248
+Ladrun|143|249
+Ledri|299|250
+Ladewal|522|234
+Ladoa|188|251
+Ladiana|143|252
+Leda|143|253
+Ladpuri|477|254
+Ladian|45|255
+Ladli|45|256
+Ladahan|53|257
+Ladabahra|656|258
+Ladpura|199|259
+Ladwa|72|260
+Ledikanda|458|261
+Ledrikahuwatanr|458|262
+Ledkitoli|458|263
+Ladiaka|609|264
+Ladpura|701|265
+Ladpur Drain|294|266
+Ladana|294|266
+Ladarpali|534|267
+Ladi Purwa|92|268
+Ladanggi|190|269
+Ladakhaman|404|270
+Ladiguda|404|271
+Ledingi|168|272
+Ladda|404|273
+Ledari|404|274
+Ledimaha|402|275
+Ladde|404|276
+Leda|658|277
+Lada|753|278
+Ladlavayi|178
+Laddalpeta|40|279
+Ladsor|258|280
+Ladpur|662|281
+Ladia Chaur|124|282
+Ledhara|124|283
+Ladiawad|409|284
+Ladji Para|409|285
+Ledra|124|282
+Ladia ka Khera|23|286
+Ladwa|125|287
+Ladpura|351|288
+Ladphora|124|289
+Led Bunga|124|289
+Ladiura|450|290
+Ladhyura|346|291
+Ladpura|351|292
+Laduwas|308|293
+Ladhauri|346|294
+Ladholi|451|295
+Ladiura Got|124|296
+Ladharpur|322|297
+Ledihar|95|298
+Ladpur Usmarpur|322|299
+Ladpur|322|300
+Ladpur|322|301
+Ladhauli Kalan|322|301
+Ladhaua|60|302
+Ledui|332|303
+Ladpur|332|304
+Ladana|406|305
+Ladibadi|110|306
+Ladi|110|307
+Ledgai|110|308
+Ladaura|69|309
+Ledahi|238|310
+Ledaha|119|311
+Lada|69|312
+Ladha|273|313
+Ladaura|318|314
+Lad Kapasia|69|315
+Ladail Mani|318|316
+Ladauradih|413|317
+Ladaura Labani|413|317
+Ladaura|413|317
+Ledra|71|318
+Ladora|413|317
+Ladabanda|677|319
+Laddagiri|162|320
+Ladhe|372|321
+Ladama|372|322
+Ladin Muwara|662|85
+Ladvel|662|323
+Ladchetemb|368|324
+Ladhaura|462|325
+Ladnapuram|680|33
+Ledhalla|693|326
+Ladhi|504|327
+Ladugarh|94|328
+Ladua|94|329
+Ladonri|456|330
+Ledhapara|457|331
+Ladaura|128|332
+Ladgaon|532|8
+Lade ka Par|321|333
+Ledhora|480|334
+Ladhaura|220|335
+Laddigam|281|336
+Ladavaram|430|337
+Ladavaram|720|338
+Ladapuram|430|339
+Ladapadi|430|339
+Ladakaranai|718|340
+Ladukeswarpur|555|341
+Ledisahi|555|341
+Lada|81|342
+Ladi|632|343
+Ladhuptola|81|344
+Ladhup|81|345
+Ladibhosratola|52|346
+Ladhuradih|52|347
+Ladusai|52|348
+Ladhara|557|349
+Ledgain|398|350
+Ledwakhar|110|351
+Ladi|398|350
+Ladhpa|398|352
+Lada|447|353
+Ledhatoli|589|354
+Ladhup|398|355
+Ladwatoli|447|353
+Laduwatoli|81|356
+Ladamgarh|454|357
+Ledantoli|395|358
+Ledatoli|395|359
+Ledritoli|395|359
+Ladhudera|447|360
+Leduatoli|395|359
+Ladjhar|68|361
+Ladanendal|434|362
+Ladanendal|83|363
+Laddivadi|355|364
+Laddivadi|70|365
+Ladurasia|52|366
+Ladusai|52|367
+Ladradih|455|368
+Ladubasa|52|369
+Ladubasa|52|370
+Ladapani|179|371
+Ladiami|273|372
+Ledodih|235|373
+Leda|235|373
+Ledwa|235|374
+Ledwara|549|375
+Ledwaradih|235|376
+Ledo|235|377
+Ladladi|68|378
+Ladalada|68|379
+Ledimahul|68|380
+Ladropal|68|380
+Ladubahal|68|381
+Ladamunda|402|382
+Ladumaska|402|383
+Ladasai|402|384
+Lad Bharol|143|385
+Lada|254|386

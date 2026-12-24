@@ -1,0 +1,234 @@
+|Saket|Mebo ADC|Sankrail|Falta|Swarupnagar|Baruipur|Mankote|Handwara|Dera Bassi|Dataganj|Bhogaon|Kishni|Jalaun|Lakri Nabiganj|Bankura II|Mandi|Shimla Rural|Parwanoo|Pachhad|Naraingarh|Jagadhri|Dadahu|Tijara|Fatehpur|Begamganj|Karnal|Ashti|Nasirabad|Modinagar|Kalpa|Dhampur|Suar|Tanda|Rampur|Mangalbarey|Chhata|Pahari|Mat|Mathura|Jalesar|Hathras|Etah|Sahawar|Mahavan|Shahjahanpur|Shahabad|Aron|Sikandra Rao|Atrauli|Bidhuna|Bhognipur|Akbarpur|Moth|Ajaigarh|Ghuwara|Bada Malhera|Mohammadabad|Ner|Sirmour|Churhat|Badlapur|Rajatalab|Lalganj|Laharpur|Mahmudabad|Bahraich|Sikanderpur|Gonda|Mohanlalganj|Haidergarh|Rae Bareli|Tilhar|Balrampur|Mankapur|Utraula|Domariyaganj|Bikapur|Sultanpur|Khalilabad|Pharenda|Maharajganj|Gorakhpur|Sagri|Hata|Chail|Moungri|Marwah|Ramkote|Gurdaspur|Raniganj|Patti|Sultanpur Lodhi|Kapurthala|Bhim|Udaipur|Fatehgarh Sahib|Mawana|Anupshahr|Debai|Ramnagar|Musafirkhana|Hukumpeta|Nallajerla|Dewas|Amet|Bareilly|Turkaulia|Nanakmatta|Bisalpur|Bikram|Dulhin Bazar|Dumaria|Ariari|Saundatti|Gadag|Bangalore (North)|Bihar|Rajnagar|Andhratharhi|Babubarhi|Rosera|Chhorahi|Jamui|Khaira|Amritsar II|Ankola|Hariharganj|Dhanarua|Goalpokhar II|Barsoi|Harischandrapur I|Chanchal I|Mohammad Bazar|Pakaur|Nalhati II|Rampurhat II|Daniawan|Jagdevpur|Ramsar|Chohtan|Bilgram|Tanakal|Tiruttani|Odagaon|Nayagarh|Islamnagar Aliganj|Tisri|Kishorenagar|Khajuripada|Thakurgarh|Nabagram
+Mbuji-Mayi|CD||7
+Mbandaka|CD||6
+Maebashi|JP||6
+Naberezhnyye Chelny|RU||6
+Mbeya|TZ||6
+Mbanza Kongo|AO||5
+Mbanza-Ngungu|CD||5
+Maba|CN||5
+Nabatiye et Tahta|LB||5
+Mabalacat City|PH||5
+Nablus|PS||5
+Mbour|SN||5
+Mbake|SN||5
+Mbarara|UG||5
+Mbale|UG||5
+Mbombela|ZA||5
+Mabopane|ZA||5
+Nabinagar|338||4
+Nabha|104||4
+Nabarangpur|551||4|D
+Nabinagar|BD||4
+Mbaiki|CF||4
+M'Bengue|CI||4
+M'Batto|CI||4
+Mabehiri|CI||4
+Mbouda|CM||4
+Mbanga|CM||4
+Mbandjok|CM||4
+Mbalmayo|CM||4
+Mabai|CN||4
+Nabaruh|EG||4
+Nebaj|GT||4
+Nabire|ID||4
+Nabari|JP||4
+Maebaru-chuo|JP||4
+Mbale|KE||4
+Mabote|LS||4
+Mbera|MR||4
+Nabua|PH||4
+Mboro|SN||4
+Mbabane|SZ||4
+Nabeul|TN||4
+Mbulu|TZ||4
+Mbuguni|TZ||4
+Mbinga|TZ||4
+Nebbi|UG||4
+Mabare|UG||4
+Mableton|US||4
+Nha Bich|VN||4
+Mmabatho|ZA||4
+Mbala|ZM||4
+Neb Sarai|508|1|3
+Nabarangapur P S|551||3|T
+Mebo ADC|252||3|T
+Nabadwip|126||3|T
+Mabubas|AO||3
+M'Bahiakro|CI||3
+Nabunturan|PH||3
+Mboursou Lere|TD||3
+Mabama|TZ||3
+Nha Be|VN||3
+Mebu|252|2
+Nabaghara|221|3
+Nabasan|501|4
+Nabatkati|505|5
+Nabagram|501|6
+Nabina|611|7
+Nabadzab|641|8
+Nabha|521|9
+Nabiganj|295|10
+Nabiganj|146|11
+Nabalpur|146|12
+Nabipur|206|13
+Nabiganj|46|14
+Nabanda|327|15
+Mab|143|16
+Nabreli|53|17
+Nabo|45|18
+Nabgar|51|19
+Nabipur|344|20
+Nabh|638|21
+Nab|51|22
+Nabinagar|345|23
+Nabipura|54|24
+Mabai|88|25
+Nabipur|181|26
+Nababpur|9|27
+Nabab|351|28
+Nabipur|237|29
+Mebakcho|174|30
+Nabka|301|31
+Nabiganj|82|32
+Nabiganj|82|33
+Nabiganj|82|34
+Mabong|757|35
+Nabipur|139|36
+Nabbubas|312|37
+Nabipur|139|38
+Nabtauli|139|38
+Nabipur|139|39
+Nabipur|250|40
+Nabipur|602|41
+Nabinagar|250|42
+Nabinagar|612|43
+Nabipur|139|44
+Nabiganj|60|45
+Nabipur|220|46
+Nabipur|60|45
+Neb|228|47
+Nabipur|602|48
+Nabipur|349|49
+Nabi Mohan|462|50
+Nabipur|464|51
+Nabauli|250|42
+Nabipur|464|52
+Mabusa|197|53
+Nabipur|107|54
+Mabai|286|55
+Mabal|286|56
+Mabeshpur|236|57
+Nababpur|1|58
+Nebuha|78|59
+Mabai|55|60
+Nabipur|245|24
+Nabatha|107|54
+Nabhipur|200|61
+Nabi Chak|13|62
+Nebawal|135|63
+Nabinagar|47|64
+Nabiganj|47|65
+Nabi Sheikh Purwa|336|66
+Mabhnauli|332|67
+Nabhia|233|68
+Nabi Khera|154|69
+Nabinagar|154|69
+Nabipur|325|70
+Nabiganj|92|71
+Nabiapur|60|72
+Nabiganj Qadim|82|46
+Nabinagar|463|73
+Nabi Jot|233|68
+Nabihwa|233|74
+Nabinagar|463|75
+Nabi Purwa|463|75
+Nabi Purwa|233|74
+Nabinagar|233|74
+Nebuwa|359|76
+Nabhapur|248|77
+Nabipur|38|78
+Nabi Bakhsh|233|74
+Nabipur|634|79
+Nabipur|465|80
+Nabiganj|465|81
+Nabiganj|231|82
+Mabwa|231|82
+Nabipur Bibi|231|82
+Nabihwa|337|83
+Nabiapar|465|81
+Nabhaiya|360|84
+Nabipur|558|85
+Nabi|22|86
+Nhab|22|86
+Nabar|585|87
+Nabri|180|88
+Nabipur|226|89
+Nabhapur|97|90
+Nabipur|524|91
+Nabipur|185|92
+Nabi Bakhshwala|185|93
+Nabri|443|94
+Nabinagar|47|65
+Nabipur|325|24
+Nebur|159|95
+Nabipur|477|96
+Nabipur Amanatnagar|136|97
+Nabinagar|294|98
+Nabipur Kheria|294|99
+Nabiganj|325|100
+Nabipur|700|101
+Meba|734|102
+Nabipata|255|103
+Nabipur|268|104
+Nabriya|443|105
+Nabinagar|322|106
+Nabu|95|107
+Nabinagar|452|108
+Nabinagar|101|109
+Nababganj|103|110
+Nabiganj|103|111
+Nabigarh|238|112
+Nebhi|794
+Nabinagar Kakrar|459|113
+Mabnur|317|114
+Nabhapur|476|115
+Mablipur|328|116
+Nabinagar|123|117
+Nabtoli|152|118
+Nabtoli|152|119
+Nabnagar Garhi|152|120
+Nabnagar Kachahri|152|120
+Mabbi|69|121
+Nabibakhsh|318|122
+Nabinagar|549|123
+Nabakadih|549|124
+Nabipur|342|125
+Mabgi|18|126
+Mabarkha|110|127
+Nabba|103|128
+Nabipur|504|129
+Nabagram|411|130
+Nabagram|144|131
+Mabarakpur|144|132
+Nabalakshmi|296|133
+Nabagram|296|133
+Nabinagar|457|134
+Nabagram|296|135
+Nabagram|296|136
+Nabi Chak|103|137
+Nabinagar|677|138
+Mebe ki Dhani|321|139
+Nabaniva ki Dhani|321|140
+Nabipur|220|141
+Mabbuvaripalle|758|142
+Nabulur|422|143
+Nabratnapur|555|144
+Nabaghanpur|555|145
+Nabinagar|549|146
+Mabaldih|235|147
+Nabaghanapara|553|148
+Nabaguba|402|149
+Nabadwippur|553|150
+Nabing|553|150
+Nabagram|418|151

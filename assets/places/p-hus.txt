@@ -1,0 +1,830 @@
+|Hosanagara|Pavagada|Kapurthala|Kundapura|Kodangal|Bhorey|Budhana|Beri|Fatehpur|Ariari|Sikandra Rao|Pattikonda|Gauribidanur|Hanagal|Doddaballapura|Hosdurg|Pandavpura|Kudligi|Bishnah|Nakur|Rampur Maniharan|Rajendranagar|Bangalore (South)|Bangalore (North)|Anekal|Mudigere|Amargarh|Mahroni|Farrukhabad|Bhogaon|Kishni|Chhibramau|Kaimganj|Amritpur|Etawah|Madhogarh|Tirwa|Koratagere|Tirthalli|Peapally|Balurghat|Chikmagalur|Pillukhera ST|Rewari|Tapukara|Gidderbaha|Naraingarh|Mandawar|Saharanpur|Kishangarh Bas|Behat|Najibabad|Bijnor|Jansath|Un|Muzaffarnagar|Tiosa|Nakodar|Laksar|Ludhiana West|Dadri|Modinagar|Hoshiarpur|Sonipat|Mutharam Mahadevpur|Khair|Bulandshahr|Hapur|Rup Nagar|Kharar|Pahari|Sikri|Chhata|Muddebihal|Devadurga|Lingsugur|Manvi|Umri|Bodhan|Chincholi|Sedam|Chitapur|Fatehabad|Arvi|Deoli|Vatpally|Etah|Shikohabad|Budaun|Sahawar|Raichur|Chevella|Shahjahanpur|Joura|Bairad|Tilhar|Aron|Atrauli|Tundla|Mothey|Orai|Maudaha|Jakhania|Saidpur|Bah|Chunar|Daryapur|Kharaundhi|Tirumalayapalem|Pailani|Naraini|Shahapur|Surapur|Bikaner|Raniganj|Patti|Mariahu|Jaunpur|Mirzapur|Sarojani Nagar|Lalganj|Pataudi|Dhaurahara|Mahmudabad|Biswan|Bahraich|Mahasi|Nanpara|Jamunaha|Sadar|Ramsanehighat|Chandpur|Naugawan Sadat|Haidergarh|Samudrapur|Dhampur|Thakurdwara|Rae Bareli|Maharajganj|Dhanaura|Amroha|Kaiserganj|Hasanpur|Gonda|Bisalpur|Bilari|Kunda|Musafirkhana|Gunnaur|Sahaswan|Bisauli|Ikauna|Sirikonda|Utraula|Mankapur|Kammarpally|Chadoora|Chitragam|Faizabad|Sultanpur|Harraiya|Bikapur|Akbarpur|Bhiti|Tanda|Jalalpur|Shahganj|Basti|Muhammadabad Gohna|Allapur|Campierganj|Gola|Nizamabad|Azamgarh|Gorakhpur|Chail|Soraon|Sikanderpur|Ghazipur|Mohammadabad|Kasimabad|Allahabad|Pratapgarh|Dewas|Amritsar II|Mamdot|Khatauli|Sultanpur Lodhi|Mukerian|Sidhauli|Malihabad|Laharpur|Sitapur|Pangi|Nawabganj|Nawanshahr|Mundgod|Bassi Pathana|Fatehgarh Sahib|Sirsi|Siddhapura|Sorab|Hatta|Sagar|Anupshahr|Debai|Sirauli Gauspur|Rudauli|Tiloi|Pedakurapadu|Siswan|Veeraghattam|Ekma|Narsinghgarh|Gadarpur|Nagra|Kishangarh|Bilaspur|Baheri|Basantpur|Kesaria|Sahebganj|Naubatpur|Hussainabad|Nabinagar|Rajpur|Bansdih|Panki|Konch|Banke Bazar|Lawalaung|Sarmera|Mangalore|Saundatti|Dharwad|Shiggaon|Kundgol|Ramdurg|Gadag|Badami|Shirhatti|Ron|Haveri|Savanur|Byadgi|Hirekerur|Mudigubba|Shikaripura|Shivamogga|Honnali|Harihara|Hoovina Hadagalli|Madhugiri|Rolla|Sira|Tumakuru|Magadi|Nelamangala|Kunigal|Chilamathur|Chik Ballapur|Devanahalli|Bangalore (East)|Bagepalli|Hosakote|Kolar|Harpanahalli|Ranibennur|Channagiri|Koppa|Sringeri|Beltangady|Karkal|Narasimharajapura|Bhadravathi|Tarikere|Belur|Kadur|Sakleshpur|Alur|Bantwal|Kasaragod|Chitradurga|Holalkere|Hagaribommanahalli|Jagalur|Mayur Hand|Meskaur|Hiriyur|Molakalmuru|Challakere|D Hirehal|Gummagatta|Holenarsipur|Krishnarajanagara|Krishnarajpet|Hunsur|Arsikere|Hassan|Hosdurga|Tiptur|Chiknayakanhalli|Heggadadevanakote|Arkalgud|Channarayapattana|Nagamangala|Piriyapatna|Srirangapatna|Mysuru|Nanjangud|Balia|Mandya|Maddur|Tirumakudalu Narasipura|Chamrajnagar|Holagunda|Bommanahal|Devanakonda|Simri Bakhtiarpur|Somvarpet|Kanekal|Chandgad|Ajitmal|Koppal|Hospet|Gangawati|Sonduru|Virajpet|Sindhnur|Sulya|Siruguppa|Belagavi|Bailahongal|Karwara|Kumta|Honavar|Yellapura|Ankola|Udupi|Kasba|Barari|Vaishali|Goalpokhar II|Harischandrapur I|Mayureswar I|Suti I|Samserganj|Farakka|Bhagwanpur|Sakra|Mahua|Patepur|Harnaut|Rahui|Muduchinthalapally|Mohammdi|Shahabad|Hardoi|Bilgram|Mitauli|Sidlaghatta|Chintamani|Ramanagaram|Channapatna|Malavalli|Kollegal|Yelandur|Kanakapura|Denkanikottai|Bethamcherla|Orvakal|Banaganapalle|Tadpatri|Srinivaspur|Malur|Mulbagal|Bangarapet|Morwa|Anchetty|Shoolagiri|Santhipuram|Cumbum|Veligandla|R K Pet|Thiruvallur|Kancheepuram|Gundlupet|Udhagamandalam|Thalavadi|Sathyamangalam|Tandwa|Dadi|Kanke|Bundu|Silli|Gomia|Torpa|Shaligram Ram Narayanpur Hunterganj|Satbarwa|Barwadih|Ghaghra|Latehar|Peshrar|Hussainganj
+Houston|US||7
+Hosur|487||5
+Hosapete|761||5||होसपेटे
+Hoshiarpur|215||5||होशियारपुर
+Hosa'ina|ET||5
+Husainabad|110||4
+Hoskote|329||4||होसकोटे
+Hosadurga|283||4||होसदुर्ग
+Heusden|BE||4
+Huashan|CN||4
+Hushitai|CN||4
+Husum|DE||4
+Heusweiler|DE||4
+Huesca|ES||4
+Hoshakuji|JP||4
+Husi|RO||4
+Huskvarna|SE||4
+Hosanagara|58|1|3||होसनगर
+Hosakote|24|2|3
+Husainpur|185|3|3
+Hosdurg|515||3|T
+Husnabad|677||3|T
+Hoshangabad|216||3|T
+Heusy|BE||3
+Houshan|CN||3
+Huoshilafu|CN||3
+Hostivar|CZ||3
+Heusenstamm|DE||3
+Hausbruch|DE||3
+Hostafrancs|ES||3
+Hostomel|UA||3
+Hosangadi|494|4|2
+Husnabad|676|5
+Husepur|232|6
+Husainpur|129|7
+Husainganj|606|8
+Husainganj|245|9
+Husainabad|459|10
+Husain|602|11
+Hosuru|162|12
+Hosuru|491|13
+Hosur|475|14
+Hoshalli|329|15
+Hosdrug|515|16
+Hosa Kannambadi|140|17
+Hosahalli|761|18
+Hoshiaru de Kothe|202|19
+Husainpur|72|20
+Husainpur|72|21
+Husain Sawali Dargah|376|22
+Hosakerahalli|328|23
+Hosa Road|328|23
+Housing Board|328|24
+Hoshalli|328|24
+Huskur Gate|328|25
+Hosakere|284|26
+Husainpura|745|27
+Hoshanga|157|28
+Husainpur Mashmula Daryapur|246|29
+Husainpur|146|30
+Husainpur|146|31
+Husepur|471|32
+Husainpur Tarai|246|33
+Husainpur|246|34
+Hussainpur Puthia|249|35
+Husepura|206|36
+Husaihnagar|471|37
+Hosapalya|24|38
+Hoshalli|58|39
+Hussainpuram|748|40
+Hossenpur|499|41
+Hoskote|284|42
+Hoshiarpura|195|43
+Husainpur|571|44
+Husepur|345|45
+Husnar|478|46
+Husaini|344|47
+Husainpur|345|48
+Hoshi Majra|72|49
+Husepur|345|50
+Husainpur|72|51
+Husainpur Sultan|301|52
+Husainpur Sakatsingh|301|53
+Husainpur Khadar|129|54
+Husainpur|301|53
+Hoshangpur|699|55
+Hoshiarpur|129|56
+Husenpur|479|57
+Husainwala|193|58
+Husainpur|531|59
+Husainpur|129|56
+Husainpur|129|54
+Husainpura|153|60
+Hoshiarpur|563|61
+Husainpur|237|62
+Husainpur|215|63
+Husainpur|43|64
+Hosurnagar|687|65
+Husainpur|349|66
+Husainpur|294|67
+Hoshdarpurgarhi|701|68
+Husalnpur|75|69
+Hoshiarpur|521|70
+Husseka|312|71
+Husepur|312|72
+Husaini|139|73
+Hosahalli|302|74
+Hosura Siddapur|91|75
+Hosur|91|76
+Hussainpur|91|77
+Husa|121|78
+Husa|115|79
+Hoshalli|229|80
+Hoshalli|229|81
+Hosur|229|82
+Husainpura|353|83
+Husainpur|676|5
+Husenpur|9|84
+Husanapur|9|85
+Husarkapalli|678|86
+Husain Chak|250|87
+Husainpur|250|87
+Husainpur Jage|470|88
+Husainpur Garhia|470|88
+Husainpur|295|89
+Husainpur|612|90
+Hospet|91|91
+Hosur|91|91
+Husainpur|376|92
+Husainpur Bangar|246|33
+Husainpur Daulatpur|60|93
+Husainpur|131|94
+Husainpur|246|29
+Husainpur Balhora|60|93
+Husainpur|60|93
+Husainpur|57|95
+Husainpur|60|96
+Husainpur Raskupa|60|93
+Husainpur|228|97
+Husainpur|349|98
+Husainpur|602|11
+Husainpur|470|99
+Husainabad|675|100
+Husaipura|206|101
+Husaina|223|102
+Husainpur|236|103
+Husainpur|236|104
+Husainpura ka Bagh|353|105
+Husainpur|135|106
+Husainpur Umarbakhsh|236|103
+Husainpur|479|107
+Husru|458|108
+Husainabad|178|109
+Husi Purwa|330|110
+Husainpur Kalan|330|111
+Husainpur Khurd|330|111
+Husainpur Chak|330|111
+Hosakeri|496|112
+Hosur|496|113
+Hosur|496|112
+Hosanka Shah Alampur|246|33
+Husangsar|300|114
+Husangsar Basti|300|114
+Husainpur|97|115
+Hoshiarpur|97|116
+Husainpur|200|117
+Husainabad|200|118
+Husainipur|135|119
+Hausli Khera|154|120
+Husainabad|92|121
+Husainka|225|122
+Hosipur|200|118
+Husainpur|301|52
+Husainpur|175|123
+Husainpur|47|124
+Husain Khanpur|47|125
+Husain Purwa|336|126
+Husainganj|336|126
+Husainpur|336|127
+Husainpur|336|126
+Husainpur Mirdangi|336|128
+Husainpur Kharuhri|358|129
+Husaria|154|130
+Hausepur|325|131
+Husainpur Kalan|301|132
+Husainpur|562|133
+Husainabad|325|134
+Husainpur|325|134
+Husainpur|9|135
+Husainpur Kalan|301|136
+Hauspura|132|137
+Husainganj|92|138
+Husainganj|92|139
+Hoshangpur|562|140
+Husainpur|562|141
+Husainpura|562|141
+Huseinpur|336|142
+Husainpur|562|143
+Husainnagar|233|144
+Hushipur|101|145
+Husainpur Pachtaur|132|146
+Husainpur|97|147
+Husainpur|700|148
+Husainpur Bhur|702|149
+Husainpur Jiretha|295|150
+Husainpur|132|146
+Husainpur|295|151
+Husain Jot|358|152
+Husainnagar|115|153
+Husainabad Grant|463|154
+Husainpur|463|154
+Husain Dih|233|155
+Husain Bakhsh|233|155
+Hussa Kottur|115|156
+Hushur|584|157
+Husipur|584|157
+Hushanpur|621|158
+Husenpur|248|159
+Husainganj|38|160
+Husain|319|161
+Husainpur|248|162
+Husainpur|248|159
+Husain Chak|461|163
+Husainpur|461|164
+Husenpur|461|163
+Husenpur Sakarwari|461|163
+Husainpur Murthan|236|103
+Husainpur Sudhana|461|165
+Husainpur Sunthar|461|165
+Husainpur Grant|461|165
+Husainpur Bipahan|461|166
+Husaina|461|166
+Husainpur|461|166
+Husainabad|200|167
+Hosimau|319|168
+Husainabad|466|169
+Husainpur Bibipur|461|166
+Husainpur Musalman|461|170
+Husainpur|461|170
+Husainabad|231|171
+Husainpur|97|121
+Husainpur|231|172
+Husainpur|337|173
+Husainganj|337|174
+Husainganj Urf Rotoiya|231|175
+Husainmau|558|176
+Husainpur|348|177
+Husainpur|332|178
+Husain Chak|236|179
+Husainpur|236|179
+Husaini Chak|236|180
+Husepur|236|181
+Husainabad|236|181
+Husepur Kothia|236|180
+Husainpur|236|180
+Hosi|558|176
+Husainpur|348|182
+Hausa|97|183
+Husiyarakheri|268|184
+Hoshiar Nagar|342|185
+Hosur|764
+Husain Shahwala|244|186
+Husainpur Bupara|129|187
+Husenpur|185|188
+Husainpur|185|188
+Husewal|185|3
+Husainabad|185|3
+Husainpur|193|58
+Hoshiarpur Kalota|215|189
+Husainpur|47|190
+Husainpur|154|191
+Husainpur|47|125
+Husainpur|47|192
+Husainpur|47|193
+Husainganj|47|190
+Husainabad|193|58
+Hause|288|194
+Husainmau|325|195
+Husainnagar|325|9
+Hussain Chak|522|196
+Hussainpur|522|196
+Hostot|18|197
+Husainpur|477|198
+Husainpura|477|199
+Hostot|18|200
+Hoskop|18|201
+Hoshalli|18|200
+Hosbale|18|200
+Husri|18|200
+Hoskop|18|197
+Hosgatte|18|201
+Hostot|18|201
+Hosmane|18|201
+Hosgadde|18|201
+Hosmanju|18|201
+Hoshalli|18|201
+Hosarli|18|201
+Hosur|18|201
+Hosabale|58|202
+Husaina|274|203
+Husain Malakpur|72|51
+Husain Begpur|72|51
+Hosagaru|58|204
+Hosakoppa|58|204
+Hosahalli|58|204
+Hoshdarpur|294|205
+Husainpur|294|206
+Husainpur|702|149
+Husainganj|82|165
+Husainpur Hamir|132|146
+Husainabad|336|127
+Husainpur|325|207
+Hausinghpur|325|207
+Husainganj|248|208
+Husainpur|700|209
+Husainganj Bazar|700|148
+Husainnagaram|752|210
+Husena|46|211
+Husainpuram|753|212
+Husepur|66|213
+Hushiyarkheri|86|214
+Husainpur|452|215
+Husainpur|66|216
+Hoshiara|351|217
+Husainpur Nagla|295|151
+Husainganj|82|218
+Husainganj|322|219
+Hussepur|46|220
+Husain Nagla|322|219
+Huseni|95|221
+Hussepur|128|222
+Husainpur Kadra|60|96
+Husain Chak|103|223
+Husainnagar|110|224
+Husepur|338|225
+Husainabad|76|226
+Husainabad|332|227
+Husenigurha|110|228
+Huse Chak|238|229
+Husainganj|238|230
+Hosir|589|231
+Husena|123|232
+Hosmane|58|204
+Hosur|58|204
+Hoskop|58|204
+Hosur|58|1
+Hosagadde|494|4
+Hosabettu|276|233
+Hosval|317|234
+Hosur|264|235
+Hoshalli|18|197
+Hosur|475|236
+Hoskatti|264|237
+Hosakeri|317|238
+Hoshalli|264|237
+Hosur|476|239
+Hoshalli|476|239
+Hosur|492|240
+Hosur|476|241
+Hoshalli|476|241
+Hosahalli|476|242
+Hosa Ramapur|476|242
+Hoskop|18|200
+Hosakoppa|58|202
+Hosahalli|58|202
+Hosur Agrahar|58|202
+Hosur|58|202
+Hosagugodu|58|1
+Hosagunda|58|204
+Hosa Sante|58|204
+Hosoni|18|197
+Hoskop|475|14
+Hoshalli|475|14
+Hospet|475|14
+HosAladkatti|475|14
+Hosur|475|243
+Hoshalli|475|244
+Hoshalli|475|243
+Hosa Sidenur|475|245
+Husainpura|24|2
+Hosahalli|24|2
+Hoshalli|475|246
+Hosur|475|246
+Husainpuram|758|247
+Hosur|58|248
+Hosur|58|249
+Hosurmatti|58|249
+Hosakoppa|438|250
+Hosritti|475|243
+Hoskatti|475|246
+Hosur|438|250
+Hosahalli|438|251
+Hosahatti|438|250
+Hosahalli|438|250
+Hosa Lingapur|438|250
+Hosahalli|761|252
+Hosahalli|24|253
+Hosapalem|758|254
+Hosahalli|758|254
+Hosakere|24|253
+Hosapalya|24|253
+Hosahlli|24|253
+Hosamallanahalli|24|255
+Hosahalli|24|38
+Hosakote|24|38
+Hoshalli|24|256
+Hosurpalya|24|256
+Hosur|24|256
+Hosahalli|495|257
+Hospalya|329|258
+Hospalya|495|257
+Hosanhalli|24|259
+Hoshalli|24|259
+Hoslaya|495|257
+Hoshallipalya|495|257
+Hosa Itakaloti|24|253
+Hosgoliarahatti|24|253
+Hoskote|24|253
+Hospalya|24|38
+Hosuru|24|253
+Hosakote|491|13
+Hosa Dimmagattanahalli|491|13
+Hoskote|329|15
+Hospalya|329|15
+Hoshalli|24|38
+Huskur|329|15
+Hospete|24|38
+Hoshalli|329|258
+Huskur|328|24
+Hoshalli|495|257
+Husainpuram|758|260
+Hosahalli|491|261
+Husainpur|491|13
+Hosahalli|491|13
+Hoshalli|491|261
+Hosur|491|261
+Hosur|329|262
+Hosahadya|329|262
+Hosahalli|329|15
+Hoshalli|329|262
+Hosahudya|329|15
+Hosur|328|24
+Hosur|328|263
+Hosahudya|491|264
+Hosakote|491|264
+Hoshalli|329|265
+Hosahalli|329|265
+Hosur|170|266
+Huskur|328|263
+Hosadimbahalli|329|265
+Hosahalli|761|267
+Hospet|475|268
+Hosur|438|269
+Hosabannihatti|438|269
+Hosagiriyapur|438|269
+Hosakoppa|58|1
+Hosagadde|58|39
+Hosahalli|58|1
+Hossur|284|270
+Hosur|58|39
+Hosgadde|58|39
+Hosangadi|58|39
+Hosmane|58|39
+Hospete|58|39
+Hosakodagi|58|39
+Hosuru|58|39
+Hoskoppa|58|39
+Hoskoppa|284|271
+Hoskere|284|271
+Hosur|284|271
+Hostota|284|271
+Hosangadi|276|272
+Hosabettu|494|273
+Hosahitlu|494|273
+Hosakoppa|58|39
+Hosabid|58|39
+Hosahatti|58|249
+Hosagere|58|39
+Hosatota|58|39
+Hosur|284|270
+Hosakere|284|270
+Hosamane|284|270
+Hosakoppa|284|274
+Hosagere|284|274
+Hosahalli|58|39
+Hosakoppa|284|271
+Hosakoppa|284|270
+Hosateta|284|271
+Hosuru|284|271
+Hosatota|284|270
+Hosuru|284|270
+Hosabetty|276|272
+Hosamatta|276|272
+Hosahalli|58|249
+Hosakoppa|58|249
+Hosamane|58|249
+Hosahalli|58|275
+Hosamane|58|275
+Hosanpura|284|26
+Hosahalli|284|274
+Hosur|284|276
+Hosahatti|284|274
+Hosakoppa|284|42
+Hosambala|284|42
+Hosuru|284|274
+Hosahalli|284|42
+Hosapura|284|42
+Hosahallipet|284|42
+Hosahalli|284|26
+Hosahalli Holageri|284|26
+Hosabyle|284|26
+Hosakere|219|277
+Hosahalli|284|276
+Hosahalli|438|269
+Hosuru|284|276
+Hosatimmapura|284|278
+Hosanhalli|284|276
+Hosahalli|219|277
+Hosamane|219|277
+Hosamanehalli|219|277
+Husgur|219|277
+Hosahalli|219|279
+Hosahalli|219|280
+Hosagudde|276|281
+Hosagame|515|282
+Hosakota|761|267
+Hosarangapura|283|283
+Hosahalli|283|284
+Hosahatti|283|284
+Hosakeri|761|285
+Hosa Devalapuram|761|18
+Hosakere|438|286
+Husainpur|238|9
+Husia|589|287
+Husain Chak|119|288
+Husenganj|119|288
+Hosahatti|283|283
+Hosa Dyamavvanahalli|283|283
+Hosahalli|283|283
+Hosanaikarahatti|283|289
+Hosahalli|283|290
+Hosahatti|761|18
+Hosahalli|283|291
+Hosa Dadaguru|283|290
+Hoskote|283|290
+Hosuru|775
+Hosagudda|341|292
+Hosahalli|341|293
+Hosahalli|283|289
+Hosakere|283|289
+Hosakote|775
+Hosahalli|219|294
+Hosa Agrahara|127|295
+Hosagode|140|296
+Hosur|127|295
+Hosaholalu|140|296
+Hosur|140|296
+Hoskote|127|297
+Hospura|127|297
+Hosur|127|297
+Hosahalli|127|295
+Hosangadi|276
+Hosur|283|284
+Hosahalli|284|278
+Hosahalli|219|298
+Hosa Rajagere|219|277
+Hosur|219|299
+Hosapura|219|280
+Hosahalli|219|299
+Hosakoppal|219|299
+Hosahatti|283|300
+Hosakere|283|300
+Hosahalli|283|300
+Hosapatna|24|301
+Hosur|24|301
+Hosahalli|24|301
+Hosur|24|302
+Hosahalli|24|302
+Hosahalli|127|303
+Hosur|127|303
+Hoskere|284|26
+Hoshalli|219|279
+Hosur|219|280
+Hosahalli|219|304
+Hosur|219|304
+Hosuahalli|127|295
+Hosur|219|305
+Hosahalli|219|305
+Hosahalli|140|296
+Hosur|140|306
+Hoshalli|127|307
+Hos Koppal|127|307
+Hoskote|127|295
+Hoskoppal|127|297
+Hosur|140|17
+Hosahalli|140|17
+Hosakote|140|17
+Hosa Kirangur|140|308
+Hosur|140|308
+Hoshalli|140|308
+Hosahundi|127|309
+Husakuru|127|310
+Hospura|127|310
+Hoskote|127|310
+Hosahalli|127|310
+Hosur|127|310
+Hosur|219|294
+Hosakipalya|140|306
+Hosahalli|140|306
+Hosakoppal|140|306
+Husaina|318|311
+Hosur|24|259
+Hosahalli|24|259
+Hosapura|24|259
+Hosakere|24|259
+Husaina Diara|318|311
+Hosahalli|140|312
+Hosakoppal|140|312
+Hosur|140|312
+Hosur Muddanadoddi|140|312
+Husenakhanakoppal|140|313
+Hosahallidoddi|140|313
+Hosahalli|140|308
+Hosahalli|127|309
+Hosa Tirumakudal|127|314
+Hosapura|127|314
+Hosur|127|314
+Hosur|493|315
+Hosahalli|127|314
+Hosapetadevaragudda|162|316
+Hosahalli|341|317
+Husainpur|162|318
+Husain Chak|71|319
+Hoskere|219|279
+Hosahalli|172|320
+Hoshalli|219|280
+Hosgadde|219|279
+Hospur|219|279
+Hosmattah|219|280
+Husgur|219|280
+Hospur|219|280
+Hoshalli|219|304
+Hosur|219|279
+Hoskote|219|279
+Hosabido|172|320
+Hosagutti|172|320
+Hosahalli|341|321
+Hosadurga|24|2
+Husainpur Kaimhra|47|193
+Hosur|169|322
+Hushepur|471|32
+Husainpur|471|32
+Husainpur|462|323
+Hosahalli|415|324
+Hosuru|761|325
+Hosuru|415|326
+Hosakeri|415|326
+Hosa Hulikunta|316|327
+Hosahalli|415|326
+Hosahalli|316|327
+Hoskote|172|328
+Hosuru|172|328
+Hoshalli|91|329
+Hosolike|276|330
+Hosavaklu|276|330
+Hosamalike|276|330
+Hosoli|276|330
+Hosamajalu|276|330
+Hosahalli|316|331
+Hosur|317|332
+Hoshatti|317|332
+Hoskoti|317|333
+Hosur|317|234
+Hoskatti|264|235
+Hosval|264|235
+Hosali|18|334
+Hosmane|18|335
+Hosakuli|18|336
+Hosad|18|335
+Hosad|18|336
+Hosgadde|18|337
+Hosmane|18|337
+Hosalli|18|335
+Hosmane|18|338
+Hosgeri|18|338
+Hosalli|18|338
+Hosgaddemane|18|200
+Hosgadde|18|200
+Hoskeri|18|200
+Hosalli|18|200
+Hosgod|18|336
+Hosamane|494|4
+Hosur|494|4
+Hoseri|494|4
+Hosala|494|339
+Husainabagh|94|340
+Husena|411|341
+Husainpur|15|342
+Husaina Ragho|15|342
+Husain|504|343
+Husainpur|144|344
+Hussainganj|296|345
+Husseinpur|418|346
+Hausnagar|418|347
+Hausnagar|418|348
+Husaina Khurd|15|349
+Husaipur|128|350
+Husainipur|15|351
+Husepur|15|352
+Husain Chak|123|353
+Husianpur|123|354
+Hushiarpalli|682|355
+Husainpur|175|356
+Husainapur Purwa|220|357
+Husainapur Dewani|220|357
+Husainapur Dhaunkal|220|357
+Husainpur|220|357
+Husainpur Sehora|220|358
+Husain Purwa|220|359
+Husainpur|175|360
+Hosur|491|361
+Hosakadarenhalli|491|261
+Hoshalli|491|361
+Hushenpar|491|362
+Hoshudya|491|261
+Hoshalli|491|362
+Hospyati|491|361
+Hosapet|491|361
+Hoskere|24|259
+Hospalya|24|259
+Hosapete|495|257
+Hosuru|24|259
+Hosdoddi|24|259
+Hosur|495|363
+Hosahalli|495|364
+Hosurdoddi|495|364
+Hosakere|140|313
+Hosahalli|140|313
+Hosur|140|313
+Hoshalli|495|364
+Hoskondapura|495|364
+Hosadoddi|495|364
+Husgur|140|365
+Hospura|140|365
+Hosputebasvapura|140|365
+Hoshalli|140|365
+Hospur|140|313
+Hosagur|140|365
+Hoshalli|140|313
+Hosamalingi|493|366
+Hosur|493|367
+Hosgabbadi|495|368
+Hosdoddi|495|363
+Hoskote|495|368
+Hoshalli|495|363
+Hosadoddi|495|363
+Hosahallidoddi|495|368
+Hoshalli|495|368
+Hosdoddi|495|368
+Hosakeredoddi|495|368
+Hosadoddi|493|366
+Hosuru|328|25
+Hoshalli|328|25
+Hosdoddi|487|369
+Hosapuram|487|369
+Hospet|487|369
+Hosur|493|366
+Hosahola|493|366
+Husainpuram|748|370
+Husainpuram|162|371
+Husainpuram|748|372
+Husainpuram|341|373
+Hosahudya|491|362
+Hossahalli|170|374
+Hosakote|170|374
+Hosahalli|170|375
+Hosahalli|170|376
+Hosakere|170|376
+Hosur|170|377
+Husainipur|69|378
+Hoshalli|170|375
+Hosahalli|487|369
+Hosur|487|369
+Hosahalli|487|379
+Hosahalla|487|369
+Hosballahalli|170|375
+Hosharomakanhalli|170|375
+Hoshalli|170|377
+Hoskote|170|377
+Hosahalli|487|380
+Hosapete|281|381
+Hoskoti|495|368
+Hosdurga|495|368
+Hosadoddi|487|379
+Hosadoddi|487|369
+Husainpuram|98|382
+Husainpuram|98|383
+Hosuru|422|384
+Hussainnagaram|422|385
+Hosambi|431|386
+Husgur|127|303
+Hoshalli|127|303
+Hoskote|127|303
+Hosholalu|127|303
+Hospur|493|387
+Hosvidu|127|310
+Hosguli|493|387
+Hosur|493|387
+Hossur|116|388
+Hoshalli|493|315
+Hosur|489|389
+Hosmole|493|315
+Hosapalya|493|366
+Hosappalaiyam|489|390
+Hosir|589|391
+Husir|218|392
+Husir|81|393
+Husirhatu|81|394
+Huserberatoli|81|395
+Hosir|446|396
+Husir|618|397
+Hosil|589|398
+Hosir|110|399
+Husair|398|400
+Husir|447|401
+Hosir|398|402
+Husru|399|403
+Husainganj|46|404
+Hoshalli|491|13

@@ -1,0 +1,359 @@
+|Bihpuria|Baihar|Tezpur|Bihpur|Ajaigarh|Manoharpur|Kamalpur|Ganderbal|Villgam|Beri Pattan|Vikas Nagar|Dudhan Sadhan|Mohangarh|Dataganj|Etawah|Chakarnagar|Kulpahar|Tirwa|Chhatarpur|Diphu|Tamkuhi Raj|Hubli|Mungeli|Doom Dooma|Pillukhera ST|Bhadra|Kupwara|Chhatri|Ashla|Kumarsain|Thanagazi|Mandawar|Bilaspur|Kalsi|Lalsot|Bassi|Sagar|Katol|Jaitu|Hameergarh|Muzaffarnagar|Khatauli|Jansath|Seelam Pur|Ghaziabad|Modinagar|Amber|Jahazpur|Baghpat|Dhampur|Suar|Aonla|Bulandshahr|Khair|Saha ST|Govardhan|Dondi Luhara|Rajnandgaon|Arang|Etmadpur|Iglas|Panagar|Narsimhapur|Chhapara|Kheragarh|Seoni Nagar|Saifai|Farrukhabad|Tilhar|Joura|Sawayajpur|Amritpur|Firozpur Jhirka|Khandwa|Bairad|Shahabad|Atrauli|Firozabad|Fatehabad|Auraiya|Sikandra|Bilhaur|Bhognipur|Maudaha|Rath|Harsud|Mauranipur|Charkhari|Saidpur|Sadar|Bhind Nagar|Itarhi|Robertsganj|Ramchandrapur|Talbehat|Chandla|Niwari|Kotar|Huzur|Ramnagar|Rampur Naikin|Prabhatpattan|Kaimganj|Badlapur|Jaunpur|Shahpura|Gunnor|Seoni|Sirathu|Gyanpur|Bhadohi|Rajatalab|Mirzapur|Chunar|Maihar|Koraon|Samalkha|Dudhi|Bighapur|Rewari|Kerakat|Mahmudabad|Mahasi|Colonelganj|Birsinghpur|Unchahara|Rampur Baghelan|Baldirai|Rajapur|Kanpur|Sirauli Gauspur|Bisalpur|Powayan|Sambhal|Dalmau|Rudauli|Sahaswan|Gonda|Utraula|Mankapur|Bansi|Tarabganj|Faizabad|Sultanpur|Lambhua|Tanda|Jalalpur|Pharenda|Qazigund|Lalganj|Khajni|Sagri|Gorakhpur|Kunda|Soraon|Chenani|Belthara Road|Ghazipur|Shahnagar|Dhimarkheda|Kundam|Badwara|Bara|Allahabad|Pratapgarh|Nurpur|Bhicholihapsi|Narayanganj|Nainpur|Zira|Firozpur|Lalbarra|Khadur Sahib|Kapurthala|Daulatpur Chowk|Khairagarh|Jaijaipur|Laharpur|Sitapur|Hoshiarpur|Churah|Saluni|Bhalai|Korchi|Ambagarh|Manpur|Bodla|Jaithari|Bajag|Fatehpur|Dera Gopipur|Amb|Berla|Bemetara|Panjehra|Nalagarh|Jogindarnagar|Bilaspur Sadar|Thandla|Raipura|Chainpur|Dhanaura|Garhmukteshwar|Siana|Hasanpur|Debai|Shajapur|Barapali|Biswan|Gauriganj|Khujner|Haspura|Guthani|Chittaurgarh|Nanakmatta|Budaun|Bilsi|Meerganj|Baheri|Bareilly|Punasa|Nawabganj|Faridpur|Pilibhit|Kalinagar|Masaurhi|Hussainabad|Behea|Piro|Manatu|Rafiganj|Banke Bazar|Pandarak|Sheikhpura|Shekhopur Sarai|Mohanpur|Nardiganj|Padma|Pakribarawan|Jainagar|Pandaul|Manigachhi|Madhepur|Hiriyur|Lakhisarai|Tarapur|Khaira|Misrikh|Bharthana|Bodh Gaya|Thakurgangti|Karandighi|Ratua I|Poreyahat|Hulasganj|Bakhtiarpur|Hardoi|Bilgram|Gola Gokaran Nath|Shaligram Ram Narayanpur Hunterganj|Noamundi|Panki|Bero|Kersai|Goilkera|Chakradharpur|Chaibasa|Tonto|Khuntpani|Tantnagar|Kumardungi|Bagodar|Campierganj|Jamui|Madhwapur|Bhagwanpur
+Beihai|CN||6
+Bihar Sharif|123||5
+Bihta|103||4
+Bihariganj|372||4
+Bihat|318||4
+Bihac|BA||4
+Baihua|CN||4
+Baihecun|CN||4
+Beihai|CN||4
+Biharamulo|TZ||4
+Bihpuriagaon|158|1|3
+Baihar|335|2|3||बैहर
+Bihpuria|158|1|3
+Biharpur|650||3|T
+Bihar|123||3|T
+Bihuguri|530|3
+Bihpur|314|4
+Biharigarh|792
+Bihar|107|5
+Baihatu|52|6
+Baihata|189|7
+Baihama|640|8
+Bihinpur|641|9
+Bihanigala|87|10
+Baihal|569|11
+Baihru|104|12
+Bihar|29|13
+Biharipura|29|13
+Biharipur|295|14
+Biharipur|249|15
+Bihari ka Adda|249|15
+Bihar|249|16
+Bihat|564|17
+Biharipur|471|18
+Bihata|286|19
+Bihar Khun|183|20
+Bihar|360|21
+Byahatti|264|22
+Baiha-tola|774
+Baihakapa|657|23
+Bihiating Gaon|391|24
+Bihag Khera|195|25
+Biharipur|460|26
+Baihaknar|641|27
+Bihni|143|28
+Biahlu|143|29
+Baihog|53|30
+Biharisar|345|31
+Baihroj|345|32
+Bihta|638|33
+Bihar|569|34
+Biharipura|439|35
+Biharipura|208|36
+Biharikhera|73|37
+Bihalgondi|481|38
+Baihbal Khurd|247|39
+Baihbal Kalan|247|39
+Biharipura|308|40
+Bihari|129|41
+Biharipur|129|42
+Bihargarh|129|43
+Biharipur|510|44
+Biharipura|237|45
+Bihang|237|46
+Biharipura|208|47
+Bihara|308|48
+Biharipur|561|49
+Biharipur|301|50
+Biharinagar|82|51
+Biharipur|322|52
+Bihra|294|53
+Biharipur|349|54
+Bihta|344|55
+Baihera|139|56
+Baihakunwa|653|57
+Bihaobor|84|58
+Baihar|89|59
+Biharipur|353|60
+Biharipur|349|61
+Baihar|210|62
+Biharia|210|62
+Baiharponri|120|63
+Bihiriya|62|64
+Biharipura|353|65
+Bihiriya|62|66
+Bihari|249|67
+Bihar|246|68
+Biharipur Kota|60|69
+Baihrai|131|70
+Bihari|220|71
+Biharpur|246|72
+Biharipur|626|73
+Bihar|253|74
+Baihbalpur|57|75
+Bihgawan|220|76
+Biharipur|349|77
+Biharipur|470|78
+Biharipura|353|79
+Biharipur|462|80
+Biharipur|464|81
+Biharipur|186|82
+Bihari|464|83
+Bihuni Khurd|223|84
+Bihuni Kalan|223|84
+Bihar|223|85
+Biharipur|107|5
+Baihgaon|107|5
+Baihari|253|86
+Bihta|197|87
+Bihar|564|17
+Baihari|564|88
+Bihariganj|286|19
+Bihariganj|236|89
+Bihari|353|79
+Biharipur|13|90
+Bihi Chak|13|90
+Bihari ka Pura|307|91
+Bihariji ka Dera|407|92
+Bihta|624|93
+Biahimahuwa|651|94
+Biharka|223|84
+Biharipur|157|95
+Baiha ka Khora|286|96
+Biharpur|286|96
+Biharipura|728|97
+Biharipur|29|13
+Bihara|65|98
+Bihara|78|99
+Biharipura|73|37
+Biharganj|65|100
+Biharia|55|101
+Biharia|78|99
+Bihargaon|315|102
+Biharipur|246|103
+Bihat|295|14
+Baihari|200|104
+Bihrozpur|200|105
+Biharipura|210|106
+Biharasar|107|107
+Biharia Tola|62|108
+Biharia|62|108
+Bihamudpur|558|109
+Bihrozpur|467|110
+Bihiapur|467|111
+Bihra|13|112
+Bihari|135|113
+Biharia|135|113
+Biyahur|135|114
+Baihar|65|115
+Bihar|348|116
+Biholi|616|117
+Bihwa|624|118
+Bihar|20|119
+Biharipur|571|120
+Bihardai|200|121
+Bihai|47|122
+Bihari Das|336|123
+Bihuri|233|124
+Bihariya|65|125
+Bihata|65|126
+Bihara|65|127
+Bihi|38|128
+Bihara Kalan|65|115
+Bihara Khurd|65|115
+Bihrawan|565|129
+Bihipur|186|130
+Bihar|325|131
+Biharipur Kumharka|101|132
+Biharipur|60|69
+Biharipur|60|133
+Biharipur Khurd|101|132
+Baihtala|702|134
+Bihi Khor|92|135
+Bihara|248|136
+Bihari Ke Gher|295|137
+Bihuri|233|138
+Bihari Kurmi|463|139
+Bihari Purwa|233|140
+Bihari Kurmi|233|140
+Bihra|359|141
+Biharipur|233|142
+Biharipur|248|143
+Bihiganj|38|144
+Bihari|38|145
+Baihari|248|143
+Bihra|461|146
+Bihrai|461|146
+Bihamadpur|461|147
+Biharipur|465|148
+Baihom|340|149
+Bihariganj|97|150
+Bihari Khurd|231|151
+Bihari Buzurg|231|151
+Bihari Khas|337|152
+Bihoria|231|153
+Bihar|97|154
+Bihare|348|155
+Biharia|97|154
+Bihin|22|156
+Bihraharpur|332|157
+Bihra|236|158
+Biharia|107|159
+Biharia|543|160
+Bihnapani|210|161
+Bihri|543|162
+Biharia|348|163
+Bihka|348|164
+Biharganj|97|165
+Bihari|188|166
+Bihadya|211|167
+Baihar|142|168
+Bihar Tola|142|169
+Baihar|142|169
+Baihk Bhurian|244|170
+Baihk Hukam Bingh|244|170
+Baihk Uttam Singh|244|170
+Baihk Udham Singh|244|171
+Baihk Surani|244|170
+Baihk Kalaski|244|170
+Baihk Kubbian|244|171
+Baihk Chobhailian|244|171
+Baihk Fattu|244|170
+Baihk Walait Shah|244|170
+Baihk Gujran|244|170
+Baihatikur|335|172
+Baihl|524|173
+Biharipur|524|173
+Biharipur|185|174
+Baihal|444|175
+Baihar|444|175
+Baihatola|743|176
+Baihagundru|754|177
+Biharipur|47|178
+Biharipur|47|179
+Bihala|215|180
+Bihali|288|181
+Bihun|288|181
+Bihali|288|182
+Bihal Adwar|288|182
+Bihal|288|183
+Bihite Khurd|366|184
+Bihite Kalan|366|184
+Bihri Khurd|747|185
+Bihri Kalan|747|185
+Biharitola|747|186
+Baiharsari|412|187
+Baihar|582|188
+Baihatola|400|189
+Bihandpur|325|190
+Bihuri|325|190
+Bihura|325|190
+Baiharsari|657|23
+Bihari|188|191
+Bihan|188|191
+Bihri|444|192
+Bihanga|655|193
+Bihanga|655|194
+Baihli|45|195
+Baihli|45|196
+Bihun Badtri|143|197
+Bihun Tungle Di|143|197
+Baihl|298|198
+Bihar|199|199
+Biharwara|107|200
+Biahitanr|110|201
+Bihapuri|562|202
+Bihuni|701|203
+Bihta|294|204
+Biharipur|562|205
+Biharghat|294|206
+Baihera|59|207
+Baihapadar|534|208
+Bihari Purwa|47|209
+Bihar|336|123
+Bihariganj|700|210
+Baihera|86|211
+Bihta|338|212
+Bihar Khurd|232
+Bihari Khurd|46|213
+Bihari Buzurg|46|213
+Biharipura|282|214
+Bihi|452|215
+Bihari|295|216
+Bihtajawai|295|217
+Bihar Harchand|295|216
+Biharipur|322|218
+Biharipur|322|219
+Biharipur Patti|322|220
+Bihar Khurd|322|220
+Bihar Kalan|322|220
+Biharipur Hansraj|295|14
+Biharipura|253|221
+Biharipur Pachhtaur|322|222
+Biharipur|322|223
+Biharipur Pitam Rai|322|222
+Biharipur|322|222
+Biharipur Nagaria|60|69
+Biharipur Taluka Sarjupur|60|69
+Biharipur|101|224
+Biharipur|792
+Bihari Hira|101|132
+Biharipur|101|225
+Bihta|103|226
+Biharibigha|110|227
+Bihiya|305|228
+Biharitola|305|229
+Bihra|110|230
+Bihta|338|231
+Bihargain|238|232
+Bihari Bigha|103|233
+Bihta|459|234
+Baihkatta|459|235
+Biharipur|238|236
+Bihia|238|236
+Bihari Bigha|119|237
+Bihari|218|238
+Bihta|119|239
+Biharo|594|240
+Bihnagar|152|241
+Bihata|273|242
+Biharpur|152|243
+Byaharmadu|283|244
+Bihraura|416|245
+Bihta|416|245
+Bihma|130|246
+Biahidah|549|247
+Biharipur|47|248
+Biharipur|249|249
+Baihra|238|250
+Bihari|396|251
+Bihnagar|504|252
+Bihari|144|253
+Biharjori|396|254
+Bihta|406|255
+Bihta|103|256
+Bihat|220|76
+Bihari Purwa|220|257
+Bihar|220|258
+Biharipur|175|259
+Bihiya|589|260
+Bihari|589|260
+Baihatu|52|261
+Bihra|110|262
+Bihindutoli|81|263
+Bihabail|395|264
+Baihatu|52|265
+Baihatu|52|266
+Baihatu|52|267
+Baihatu|52|268
+Baihatu|52|269
+Baihatu|52|270
+Baihatu|52|271
+Biharo|235|272
+Bihari|231|273
+Bihari|360|21
+Bihari|549|274
+Bihari|152|275
+Bihari|15|276

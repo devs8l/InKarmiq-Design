@@ -1,0 +1,27 @@
+|Devadurga|Barpeta|Solan|Begamganj|Jamai|Majholi|Shahbad|Bamori|Bodvad|Lalbarra|Badi|Jafrabad|Goregaon|Baijnath|Basna|Saharanpur|Agar|Chakisain|Hukumpeta|Adoni|Bodh Gaya|Bangalore (South)|Ramanagaram
+Genk|BE||4
+Genc|TR||4
+Ganekal|91|1
+Ganak Kuchi Gaon|381|2
+Gan ki Ser|45|3
+Ghana Khurd|88|4
+Ghana Kalan|88|4
+Ganqadhana|285|5
+Ghana Kalan|210|6
+Gannakheri|442|7
+Gankarkheri|228|8
+Ghankhed|205|9
+Gankhera|335|10
+Ghana Kalan|88|11
+Ghankhed|362|12
+Gankhera|365|13
+Gankhetar|188|14
+Ganekera|417|15
+Ghana Khandi|72|16
+Ghanakheritalab|669|17
+Ganakot|240|18
+Ganake|734|19
+Ganekallu|162|20
+Gean Khap|238|21
+Gankallu|328|22
+Ganakallu|495|23

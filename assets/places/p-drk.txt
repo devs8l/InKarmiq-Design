@@ -1,0 +1,140 @@
+|Colliery|Dharwala|Ramachandrapuram|Dharkalan|Dharakote|Gudem Kotha Veedhi|Kotkhai|Islamnagar Aliganj|Salekasa|Berhampur|Nowshera|Jammu North|Amloh|Panchkula|Amritpur|Rajouri|Karsog|Ashla|Pachhad|Kandaghat|Morni ST|Un|Jagraon|Doiwala|Dhanaulti|Jalna|Kalburgi|Vatpally|Etah|Patiyali|Gohad|Kheragarh|Nai Sarai|Sasni|Hathras|Bidhuna|Bah|Dharni|Betul Nagar|Washim|Gangakhed|Gudihatnoor|Sagar|Rajatalab|Boniyar|Aundha Nagnath|Syalde|Thailisain|Nizamabad|Bansgaon|Murwara Or Katni|Majalta|Teonthar|Billawar|Nurpur|Telka|Sihunta|Harchakian|Bharmour|Bajag|Lalpur Thana|Palampur|Jawalamukhi|Naina Devi|Makridi|Baldwara|Kharar|Chakrata|Pauri|Srinagar|Yamkeshwar|Chaubatta Khal|Rikhanikhal|Thakurdwara|Debai|Shajapur|Amethi|Thuamul Rampur|Kashipur|Bandhugaon|Seskhal|Kotagarh|Etcherla|Nasriganj|Jawar|Sajjangarh|Chaukhutiya|Bhim|Sondawa|Khedbrahma|Mavli|Lamgada|Bageshwar|Sindkhede|Dinara|Dawath|Fatehpur|Sringeri|Karkal|Tandur|Tekumatla|Kasba|Chanchal I|Bashant Rai|Dharmapuri|Gudluru|Puttur|Arakonam|Buchinaidu Kandriga|Cheyyur|Bandgaon|Chainpur|Pakar Tanr|Sirkali|Chakradharpur|Satgawan|Gidhaur|Raikia|Darak Circle
+Dar Kulayb|BH||4
+Dracena|BR||4
+Drexel Hill|US||4
+Dracut|US||4
+Drexel Heights|US||4
+Dera Colliery Township|553|1|3
+Darak Circle|5||3|T
+Drakund|288|2
+Draksharama|744|3
+Dhar Khurd|523|4
+Dharakota|241|5
+Dharakonda|734|6
+Darkoti|53|7
+Darkha|549|8
+Darekasa|365|9
+Darkhuli|333|10
+Darkala|87|11
+Darkaliwali Dhak|202|12
+Darkhan Majra|477|13
+Darra Kharauni|516|14
+Dare ki Madaiyan|246|15
+Dhar Kalan|523|4
+Darkanu|87|16
+Darakhal|143|17
+Daraka|143|18
+Dhar ka Ghat|51|19
+Dhar ki Ser|45|20
+Dhar ka Khet|516|21
+Dera Khajurwala|699|22
+Dherka|153|23
+Dharkot|569|24
+Darak|33|25
+Dharkalyan|362|26
+Dareka Tanda|229|27
+Darkhaspalli|678|28
+Darakpur Loya|250|29
+Dharakpur Arthra|250|29
+Dharakpur|612|30
+Dhar ka Pura|307|31
+Darhki|353|32
+Derkha|542|33
+Darkola|602|34
+Darkoli|602|34
+Darkai|602|35
+Dharkan|462|36
+Dharhki|353|32
+Derak|353|37
+Dharkot|479|38
+Dharakhoh|315|39
+Dharkata|361|40
+Dharkhed|106|41
+Darkapalli|354|42
+Dharkheri|73|43
+Darekhu|13|44
+Darakujan|324|45
+Dharkher|363|46
+Dharkot|346|47
+Dharkot|240|48
+Darkha Shaikh|337|49
+Darha Khurd|231|50
+Dharka|543|51
+Darkala|22|52
+Darha Khurd|78|53
+Darha Kalan|78|53
+Drakkar|180|54
+Dharkoti|188|55
+Darkali|188|55
+Drekri|288|56
+Drekka Balli|288|57
+Dhar Khurd|188|58
+Dharka|288|2
+Dharkata|288|59
+Dharkantola|400|60
+Derhakapa|657|61
+Darklu|188|62
+Darek Lahr|188|63
+Dhar Kanshi|298|64
+Darkoti|143|65
+Darkahaul|143|66
+Darkhari|143|66
+Dharak Kalan|521|67
+Dharak Khurd|521|67
+Dhar Khera|569|68
+Dharkot|240|69
+Dharkhola|240|70
+Dharkot|240|71
+Darkhand|240|72
+Dhar Ka Bina|240|72
+Dhar Ki Bhagri|240|72
+Dharkot|240|73
+Dharak Nagla|132|74
+Dharakpur|294|75
+Dharakheri|59|76
+Darkha|700|77
+Derkadongar|190|78
+Darkaguda|190|78
+Derakana|404|79
+Deraka|168|80
+Derkapadu|404|81
+Dharakot|402|82
+Dharakodipeta|40|83
+Darekhap|76|84
+Darkhera|63|85
+Dharki|326|86
+Dhar Ki Bakhal|346|47
+Dhara Kharak|346|87
+Dera ka Gudha|443|88
+Derkunda|580|89
+Darkli|580|89
+Derkan|74|90
+Darka|23|91
+Dharkhola|346|92
+Derhkhola|450|93
+Darkheda|262|94
+Dharkandha|76|95
+Dharkanha|76|96
+Dera Kundha Ahir|245|97
+Darekoppa|284|98
+Darkhast Jeddu|494|99
+Darkapur|683|100
+Darkapeta|687|101
+Darkha|94|102
+Darakandi|144|103
+Darkusia|396|104
+Darakavundankottai|265|105
+Darakanipadu|118|106
+Derakhandriga|759|107
+Darkasmottur|720|108
+Darkhastu|759|109
+Darkastunattam|718|110
+Darkada|52|111
+Darkana|447|112
+Darkata|395|113
+Dharkastnattam|723|114
+Darkada|52|115
+Derkurwa|594|116
+Dharkhatia|549|117
+Dharakoto|402|118
+Darak|5|119

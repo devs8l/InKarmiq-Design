@@ -1,0 +1,127 @@
+|Iluppur|Gummadidala|Mohania|Duni|Chittaurgarh|Bhokardan|Sankhavaram|Mahuva|Sorab|Gohana|Vikas Nagar|Sehore|Rajgarh|Gairatganj|Udaipura|Deoband|Jamai|Amla|Hapur|Jewar|Chachaura|Mathura|Shahapur|Devadurga|Etmadpur|Chincholi|Tundla|Iglas|Raichur|Kareli|Shahabad|Raghogarh|Ashoknagar|Nalgonda|Thungaturthy|Kesamudram|Sikandra|Sadar|Rehti|Seoni Malwa|Akola|Zamania|Durgawati|Robertsganj|Bindki|Lingsugur|Tyonda|Baberu|Parvathagiri|Suryapet|Mangawan|Patti|Ghorawal|Kalanaur|Purwa|Dhampur|Mahasi|Rikhanikhal|Maharajganj|Sidhauli|Dalmau|Bansi|Mehnagar|Harraiya|Azamgarh|Kunda|Belthara Road|Chopda|Nawagarh|Bagbahra|Fatehpur|Jhalod|Behat|Yeleswaram|Chintapalle|Kotauratla|Chodavaram|Pedanandipadu|Boipariguda|Nuzvid|Badangi|Palakonda|Gummidipoondi|Jalalpur|Narsinghgarh|Dewas Nagar|Desuri|Goh|Bagli|Pilibhit|Dawath|Rompicherla|Bhadravathi|Tirthalli|Pandavpura|Dobhi|Sherghati|Lalganj|Hajipur|Owk|Chapad|Sri Avadhutha Kasinayana|B Kodur|Darsi|Podili|Nemili|Arakonam|Kalasapakkam|Kuttanad|Needamangalam|Nagapattinam|Srivaikuntam|Thirumayam|Manamadurai|Tharangambadi|Ranni|Alangudi
+Anwen|CN||4
+Anwen|CN||4
+AEnew|TM||4
+Annavasal|96|1|3
+Anwaram|678|2|3
+Anwari|544|3|3
+Anwa|26|4
+Anwalkhera|282|5
+Anva|362|6
+Annavaram|756|7
+Anawal|36|8
+Anavatti|58|9
+Anwali|43|10
+Anwaliwala|569|11
+Anwalikheda|63|12
+Anawara|345|13
+Anawara Ka Bas|345|13
+Anwaria|88|14
+Anwaria|88|15
+Anwarpur|72|16
+Anwariya|285|17
+Anwariya|315|18
+Anwarpur|701|19
+Anwargarh|563|20
+Anwarhera|228|21
+Anwala Sultanpur|139|22
+Anawar|496|23
+Anwar|91|24
+Anwal Khera|353|25
+Anwar|229|26
+Anwara|470|27
+Anwarpur|349|28
+Anwar|91|29
+Anwariya|120|30
+Anwarpur|220|31
+Anwaripura|228|32
+Anwari|542|33
+Annawaram|122|34
+Annawaram|675|35
+Annawaram|684|36
+Anwan|464|37
+Anewa|13|38
+Anwali|63|39
+Anwalighat|216|40
+Anvi|350|41
+Anwati|236|42
+Anwarhia|544|43
+Anwarhawan|624|44
+Anwarkhera|245|45
+Anwari|91|46
+Anwai|12|47
+Anwan|330|48
+Annawaram|10|49
+Annawaram|675|50
+Anwi|78|51
+Anhawa|97|52
+Anwrahi|624|53
+Anwal|77|54
+Anwarpur|20|55
+Anwarpur Adil|301|56
+Anwar Purwa|336|57
+Anwlabungi|240|58
+Anwarganj|92|59
+Anwarpur|47|60
+Anwarha|92|61
+Anwari|359|62
+Anwak|337|63
+Anwara Tonda|319|64
+Anwaon|337|65
+Annawan|97|66
+Anwayan|332|67
+Anvarda Budrukh|205|68
+Anvarda Khurd|205|68
+Anwarid|408|69
+Anwarpur|417|70
+Anwari|325|71
+Anwarpur|409|72
+Anwarpur Barauli|72|73
+Annavaram|756|74
+Annavaram|734|75
+Annavaram|735|76
+Annavaram|735|77
+Annavaram|227|78
+Anvalaguda|168|79
+Annavaram|741|80
+Anavaram|377|81
+Annavaram|753|82
+Annavaram|422|83
+Annavaram|178
+Anawal|66|84
+Anwali|86|85
+Anwatpura|268|86
+Anewa|109|87
+Anwari|338|88
+Anwaldi|268|89
+Anwalda|268|89
+Anwarganj|101|90
+Anwarhi|76|91
+Annavarappadu|752|92
+Annavaram|752|92
+Anveri|58|93
+Annavalli|58|94
+Anavalu|140|95
+Anwar Dohar|238|96
+Anwarwadohar|238|97
+Anwarpur|15|98
+Anwarpur|15|99
+Annavaram|748|100
+Annavaram|278|101
+Anavaripalle|278|102
+Anavalapalle|278|103
+Annavaram|98|104
+Annavaram|98|105
+Anavardikanpettai|720|106
+Anavardikanpettai|720|107
+Anavarapettai|430|108
+Anavarambil Vadakku|347|109
+Anavarambil Tekku|347|109
+Annavasal|437|110
+Annavasanallur|380|111
+Anavaradanallur|378|112
+Anavari|96|113
+Annavasal|434|114
+Annavasal|723|115
+Anavattom|468|116
+Anavayal|96|117

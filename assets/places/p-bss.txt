@@ -1,0 +1,7 @@
+|Amethi|Faizabad|Nurpur|Manjhari|Hat Gamharia|Pirtanr
+Bashesherganj|700|1
+Basesarpur|248|2
+Basa Samletian|188|3
+Basasai|52|4
+Basasai|52|5
+Basaso|235|6

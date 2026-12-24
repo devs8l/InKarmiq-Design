@@ -1,0 +1,14 @@
+|Kodungallur|Junnar|Arnia|Jalaun|Ghaat|Chhibramau|Kashtigarh|Ramkote|Kakira|Chamba|Sihunta|Makridi|Madhubani
+Ala|485|1|3
+Ale|484|2
+Ala|202|3
+Al|206|4
+Ala|287|5
+Alha|471|6
+Al|581|7
+Al|180|8
+Al|288|9
+Al|288|10
+Al|288|11
+Al|143|12
+Ale|152|13

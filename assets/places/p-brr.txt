@@ -1,0 +1,301 @@
+|Barharwa|Barharia|Vijaypur|Barari|Sabour|Bhim|Sardarshahar|Bandipora|Haveli|Handwara|Nowshera|Mandi|Khour|Ramgarh|Lalitpur|Dataganj|Takha|Bidhuna|Ghuwara|Moman Badodiya|Thunag|Churu|Rajouri|Sunni|Drugmulla|Kumarsain|Kotgarh|Jalog|Theog|Rohru|Pachhad|Radaur|Renuka|Nohra|Shalai|Tijara|Kalsi|Bijnor|Niwai|Lalsot|Barnala|Kesli|Parasia|Hameergarh|Dhuri|Khanpur|Asnawar|Aklera|Bulandshahr|Gohad|Nabha|Kaman|Mathura|Jind|Dhamtari|Mat|Gotegaon|Jabera|Narsimhapur|Agra|Kaimganj|Farrukhabad|Sabalgarh|Mainpuri|Etah|Kalpi|Moth|Orai|Garautha|Sarila|Satwas|Khaga|Ater|Mau|Chand|Jhansi|Panna|Ghazipur|Nuaon|Durgawati|Chainpur|Kochas|Sakoli|Mohangarh|Chimur|Basoda|Gairatganj|Kishni|Sagar Nagar|Jawa|Koraon|Amarpatan|Rampur Naikin|Fatehpur|Kalan|Nagod|Patti|Badlapur|Mariahu|Lakhnadon|Raghurajnagar Nagareey|Meja|Rajatalab|Sadar|Phulpur|Pawai|Vijayraghavgarh|Lalganj|Chitrangi|Obra|Dhaurahara|Mahmudabad|Boniyar|Birsinghpur|Rampur Baghelan|Maharajganj|Maihar|Gonda|Chandausi|Dalmau|Bironkhal|Utraula|Domariyaganj|Tulsipur|Pulwama|Shopian|Shahganj|Ghanghata|Muhammadabad Gohna|Nizamabad|Naugarh|Azamgarh|Sagri|Gorakhpur|Gola|Deoria|Banihal|Pahalgam|Pogal Paristan|Salempur|Kasimabad|Chhatroo|Sihora|Doda|Kathua|Semaria|Mandla|Ajnala|Patan|Dasua|Mukerian|Ratanpur|Sakri|Bilaspur|Badnagar|Masturi|Churah|Telka|Pukhri|Saho|Dharwala|Bhattiyat|Sihunta|Dera Gopipur|Lormi|Nawabganj|Holi|Panchrukhi|Majheen|Lagru|Jogindarnagar|Sarkaghat|Sundarnagar|Harlog|Nihri|Dehar|Bilaspur Sadar|SAS Nagar Mohali|Shimla Rural|Ronhat|Badod|Srinagar|Raigarh|Debai|Hussainganj|Pachore|Kapkot|Paliganj|Kosya Kutauli|Bali|Sitarganj|Garud|Someshwar|Bhitaha|Kuchaikote|Bhatpar Rani|Kafligair|Jogapatti|Chanpatia|Areraj|Goriakothi|Turkaulia|Kotwa|Motihari|Kesaria|Kalyanpur|Bikram|Sasaram|Akorhi Gola|Dinara|Nawanagar|Barhampur|Charpokhari|Chewara|Harsud|Rajnagar|Babubarhi|Madhepur|Nauhatta|Tribeniganj|Singhia|Birpur|Pipariya|Ramgarh Chowk|Chanan|Khagaria|Barhat|Sultanganj|Sandila|Amritsar I|Ajitmal|Sherghati|Narpatganj|Raniganj|Bhawanipur|Goradih|Boarijor|Meherma|Purnia East|Borio|Dhuraiya|Bashant Rai|Godda|Ekangarsarai|Noorsarai|Gaunaha|Nuagaon|Peterwar|Dobhi|Bano|Bisra|Noamundi|Kuchai|Manjhari|Bantala|Gairsain|Bharari
+Barara|344||4
+Barharwa|456|1|3
+Barhara|94||3|T
+Brera|IT||3
+Barharia|46|2
+Barer|421|3
+Barari|411|4
+Barari|314|5
+Barar|443|6
+Bararasar|280|7
+Brarbaz|583|8
+Barari Gala|611|9
+Braripur|641|10
+Bareri|87|11
+Barari|611|12
+Bararoh|202|13
+Bharari|597|14
+Bharara|157|15
+Barara|295|16
+Bhararpura|249|17
+Barerahar|462|18
+Barera|286|19
+Bhareri|59|20
+Brarpur|583|8
+Brar|583|8
+Bhararh|143|21
+Bararadas|280|22
+Barer|87|23
+Bharara|53|24
+Brariabar|641|25
+Barara|53|26
+Bhareri|53|27
+Bhararu|53|28
+Barharalu|53|29
+Barar|53|29
+Berara|53|30
+Barar|51|31
+Barheri|638|32
+Barara|51|33
+Bharari|51|34
+Barari|51|35
+Bharar|51|35
+Barhera|345|36
+Barar|569|37
+Bharera|301|38
+Barari|26|39
+Bareri|439|40
+Berara|64|41
+Berar Deori|73|42
+Berar Piparia|73|42
+Barariya|285|43
+Bararod ka Khera|308|44
+Bararod|308|44
+Bararwal|67|45
+Bararguwalia|198|46
+Bareri|198|46
+Bareri|198|47
+Bareri Khurd|198|48
+Barari|294|49
+Barera|307|50
+Bararwal|104|51
+Barar|312|52
+Barari|139|53
+Barari Khera|195|54
+Barari|393|55
+Barari|139|56
+Bharari|120|57
+Bhareri|274|58
+Barera|274|58
+Bharardon|120|59
+Barara|353|60
+Barar|246|61
+Barhar|246|61
+Bararikh|246|62
+Barere ka Pura|131|63
+Bareri|146|64
+Bharerha|250|65
+Barhar|206|66
+Barera|197|67
+Barera|206|68
+Bararu|197|69
+Barera Muafi|223|70
+Barera Khalsa|223|70
+Barari|268|71
+Barar|245|72
+Barera Khurd|779
+Barariya|307|73
+Barara|307|74
+Barharia|544|75
+Bararhi|544|75
+Bharari Kalan|544|75
+Bharari|197|76
+Bharar|107|77
+Barharia|236|78
+Brarhi|544|79
+Barhara|544|80
+Bherheria|544|14
+Bararhi|544|81
+Bararhi|76|82
+Bararkinhi|313|83
+Barera|29|84
+Bararghata|587|85
+Barer|12|86
+Barera|88|87
+Barhar|146|88
+Bararu|73|89
+Bharara|78|90
+Barhariya|348|91
+Bharari|65|92
+Bharara|65|92
+Barhartola|55|93
+Barari|245|94
+Barera|60|95
+Barera|65|96
+Barari|97|97
+Bareri|200|98
+Barari|200|98
+Bareri|200|99
+Bharardoh|62|100
+Barera|65|101
+Bareri|65|101
+Bharari|348|102
+Bharharia|13|103
+Bararpur|13|104
+Bharerhi|348|105
+Bharar|107|106
+Barari|543|107
+Barhar|135|108
+Bararum|622|109
+Bharhari|624|110
+Barari Nankar|175|111
+Bharharmau|47|112
+Braripura|324|113
+Barera|65|114
+Bharari|65|115
+Barera|92|116
+Barari|65|117
+Barerapar|245|72
+Bara Rai|233|118
+Bararia Dargahi|233|118
+Barheria|702|119
+Barara Buzurg|92|120
+Bararwan|92|120
+Bhararidhar|240|121
+Barhara Kot|463|122
+Barara|463|122
+Barhara|359|123
+Barhara|463|124
+Brarigund|610|125
+Braripur|621|126
+Bharari|200|127
+Barari|634|128
+Barar|466|129
+Barharia|337|130
+Brariyen|780
+Braripathri|780
+Barhara|359|131
+Barhari|337|132
+Barhardih|337|133
+Barharia|231|134
+Bararia|231|134
+Barhara|231|135
+Barari|269|136
+Barar Gad|613|137
+Brar|340|138
+Brarsul|613|139
+Barari|269|140
+Barar|236|141
+Berarghat|774
+Brarigot|585|142
+Bharara|210|143
+Bararhia|581|144
+Barara|180|145
+Bharariya|78|146
+Barhar|142|147
+Barar|342|148
+Bharar|257|149
+Bararowal|215|150
+Barar|215|151
+Barar|299|152
+Bharari|299|153
+Bharari|299|154
+Bararia|21|155
+Bharari|299|156
+Bhararon|288|157
+Bararu|288|157
+Bhararo|288|158
+Bharar|288|159
+Bararika|288|160
+Barhera|288|161
+Barar|288|162
+Barhar|288|163
+Barari|188|164
+Bhararu|288|157
+Bararpani|657|165
+Barerapur|325|94
+Barhara|325|166
+Barari|288|167
+Barrari|188|168
+Berar|188|169
+Bharari|188|170
+Bhararu|143|171
+Bararta|143|172
+Bharari|143|173
+Bhareri|298|174
+Barer|143|175
+Barar|143|176
+Bharari|298|177
+Bara Raipur|521|178
+Bharari Thana|53|179
+Barar|51|180
+Barara|669|181
+Bareri|240|182
+Bare Ranpur|90|183
+Barari|294|184
+Barharihar|97|108
+Bararam|46|185
+Bharer|86|186
+Bharer ka Pura|86|186
+Bareri|86|186
+Barharakani|450|187
+Bherhariya|103|188
+Bharari|124|189
+Bareri|109|190
+Bararana|452|191
+Bharargaon|450|192
+Bharargaon|346|193
+Barariha|105|194
+Barhara|105|194
+Barhara|232|195
+Barharia|269|196
+Bharartoli|450|197
+Barharwa|105|198
+Barharwa|105|199
+Barharwa|95|200
+Barari|46|201
+Barharwa|95|202
+Barharwa Kalan|95|203
+Barharwa|95|204
+Barharwa Khurd|95|205
+Barharwa Mahanand|95|206
+Bhararia|322|166
+Berar|103|207
+Bharar|76|208
+Bararhi|76|208
+Bararhi|76|209
+Bararhi Kalan|76|210
+Bararhi Khurd|76|210
+Bararhi|407|211
+Bararhi|407|212
+Barar Inglis|305|213
+Barar|305|213
+Barari|459|214
+Bharari|253|215
+Bara Rahi|152|216
+Barhara Dakhli|152|216
+Barhara|152|216
+Barhara|152|217
+Bararhi|152|218
+Barhara|71|219
+Bararwa|371|220
+Bhararia Nirmpur|69|221
+Bharar|69|221
+Barhara|318|222
+Barari Diara|416|223
+Barhara|416|224
+Barare|416|225
+Barhara|413|226
+Bharari|549|227
+Barhara|314|228
+Barera|220|229
+Barariwala|342|230
+Barera|462|231
+Bharari|238|232
+Barhara|373|233
+Barhara|373|234
+Barhari|94|235
+Barhari|314|236
+Barhara|396|237
+Barari|396|238
+Barhari|94|239
+Bara Rakso|456|240
+Bararo|504
+Bereri|550|241
+Barhara|396|242
+Barhara|396|243
+Barari|123|244
+Barara|123|245
+Barharwa|105|246
+Bararakhaman|555|247
+Bhararitoli|446|248
+Bharhar|238|249
+Bare-rapa|395|250
+Bara Ramloi|37|251
+Bera Raika|52|252
+Bara Aruwan|455|253
+Bara Runju|52|254
+Bararasahi|553|255
+Bhararisain|287|256
+Bharari|298|257

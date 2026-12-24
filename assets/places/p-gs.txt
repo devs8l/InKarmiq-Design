@@ -1,0 +1,195 @@
+|Vadodara Rural|Vijaypur|Joshimath|Medziphema|Kishangarh Bas|Nuh|Gasuapara|Sibe Circle|Payum Circle|Lunkaransar|Sonarpur|Maira Mandrian|Mandal|Malsisar|Dataganj|Shahabad|Kannauj|Takha|Chhibramau|Tirwa|Thunag|Taranagar|Nihri|Kotgarh|Theog|Nankhari|Rohru|Rampur|Kotkhai|Radaur|Shalai|Kalsi|Bijnor|Bassi|Rampur Maniharan|Sapotra|Meerut|Sardhana|Badgaon|Maur|Tapa|Jagraon|Sikandrabad|Hoshiarpur|Sunam|Ratia|Uchana|Dadri|Ganaur|Kumbhraj|Joura|Buhana|Ambala Cantonment|Saha ST|Hassanpur ST|Bharatpur|Baradwar|Dhamdha|Mat|Aliganj|Sarmathura|Tilhar|Kailaras|Shahbad|Shamshabad|Shivpuri Nagar|Bidhuna|Sikandra|Chunar|Karera|Kochas|Bindki|Chinthapally|Bhogaon|Fatehpur|Purwa|Mahasi|Bahraich|Kaiserganj|Gonda|Mohanlalganj|Haidergarh|Dhampur|Kanpur|Colonelganj|Chandausi|Tarabganj|Lalganj|Manjhanpur|Sultanpur|Basti|Pahloo|Anantnag|Khajni|Bhaderwah|Chail|Kathua|Dinanagar|Dera Baba Nanak|Batala|Khatauli|Khadur Sahib|Mukerian|Ratanpur|Malihabad|Lakhimpur|Deori|Saho|Mohla|Nagrota Bagwan|Palampur|Mungeli|Basna|Balh|Bilaspur Sadar|Jharbandha|Nerwa|Ramkanda|Dhanaura|Mawana|Siana|Bheden|Gauriganj|Hukumpeta|Bishamakatak|Gummalakshmipuram|Seethampeta|Kothuru|Bichiwara|Kadana|Tharali|Mavli|Phulwaria|Bukkapatnam|Rajauli|Barkatha|Balrampur|Azamnagar|Dhuraiya|Belaganj|Hardoi|Anandapur|Santhipuram|Mansahi|Burmu|Karra|Angara|Namkum|Torpa|Erki Tamar II|Garu|Chandwa|Gumla|Raidih|Pakar Tanr|Bolba|Thethaitangar|Tamar I|Odagaon|Tisri|Dumri|Phiringia
+Gasteiz / Vitoria|ES||5
+Gashua|NG||5
+Gaspar|BR||4
+Gesundbrunnen|DE||4
+Geseke|DE||4
+Geesthacht|DE||4
+Gasuba|ET||4
+Gastonia|US||4
+Geesugonda|10||3|T
+Gescher|DE||3
+Gaesti|RO||3
+GSFC Complex INA|16|1|2
+Gaswani|421|2
+Ghastoli|287|3
+Ghaspani|739|4
+Ghasoli|345|5
+Ghasera|626|6
+Gasuapara|625|7
+Gasigaon|717|8
+Gasheng|645|9
+Gesura|300|10
+Ghasiara|501|11
+Gasan|202|12
+Ghasitpur|202|13
+Ghasiram ka Bas|196|14
+Ghas Nagla|295|15
+Ghasa|220|16
+Ghasi Purwa|471|17
+Ghasipura|249|18
+Ghasi Nagla|471|19
+Ghasinghpur|471|20
+Ghasia|779
+Gasyad|143|21
+Gaslatibba|280|22
+Gaslatal|280|22
+Ghasnu|143|23
+Ghasan|53|24
+Gasion|53|25
+Ghasghari|53|26
+Ghasgari|53|27
+Ghaso|53|28
+Ghasi|53|29
+Ghespur|638|30
+Ghasan|51|31
+Gaski|569|32
+Ghasiwala|301|33
+Ghasiala Colony|301|33
+Ghasipura|208|34
+Ghasauti|72|35
+Ghaskhera|441|36
+Ghasauli|136|37
+Gesupur Bapawat|136|38
+Ghasar|23|39
+Ghaso Khana|310|40
+Ghaso|519|41
+Ghas Khana|153|42
+Gesupur|294|43
+Ghasipur|215|44
+Ghaslwala|67|45
+Ghaswa|572|46
+Ghaso Kalan|195|47
+Ghaso Khurd|195|47
+Ghasola|668|48
+Ghasauli|43|49
+Ghasoni|228|50
+Gesupur|136|37
+Ghaskata|782
+Gastua|131|51
+Gastua ka Pura|131|51
+Ghasaida|196|52
+Ghasitpur|344|53
+Ghasitpur|344|54
+Ghasaira|609|55
+Ghasola|312|56
+Gastidih|754|57
+Ghasra|257|58
+Ghasaura|139|59
+Gesinghpur|250|60
+Gastipura|440|61
+Ghasa Kalianpur|60|62
+Gastauli|131|63
+Ghesua|442|64
+Ghasmiyaguda|376|65
+Ghasari|57|66
+Ghasa Ka Purwa|462|67
+Ghasmau|464|68
+Ghasrauri|135|69
+Gasahri|57|70
+Ghasa|76|71
+Ghasila ka Purwa|245|72
+Ghasiram Tanda|122|73
+Gasalpur|146|74
+Ghasipurwa|245|75
+Ghasipur|135|69
+Ghasna Khera|20|76
+Ghasita|336|77
+Ghasiari Purwa|336|78
+Ghasiaran Purwa|336|78
+Ghasipur|336|79
+Ghasiari Mandi|233|80
+Ghesa Khera|154|81
+Ghasi Khera|154|81
+Ghaseta|325|82
+Ghasiwala|301|83
+Gastipur|245|75
+Gasenipur|186|84
+Ghasi Purwa|233|85
+Ghasipur|702|86
+Ghasi Purwa|233|87
+Ghasiawan|97|88
+Ghasipur|558|89
+Ghasi ka Purwa|558|89
+Ghasipur|38|90
+Ghasiganj|38|90
+Ghasi Purwa|319|91
+Gasarun|596|92
+Gaspur|340|93
+Ghasaria|231|94
+Ghasilu|581|95
+Ghasiram Purwa|558|96
+Ghasi ka Purwa|97|88
+Gasauni Chak|180|97
+Ghesal|226|98
+Ghasitpura|226|99
+Ghasitpur|226|100
+Ghasipura|129|101
+Ghasitpur|524|102
+Ghasitpur|215|103
+Ghasipur|299|104
+Gasu Har|154|105
+Ghasipur|175|106
+Ghasitola|365|107
+Ghaseti|288|108
+Ghasitola|747|109
+Gashtwar|188|110
+Ghasan Pat|188|111
+Gastikapa|657|112
+Gastidipa|417|113
+Ghasrarah|143|114
+Gasaur|298|115
+Ghesra|534|116
+Gastari|53|117
+Gasedag|458|118
+Gastidih|534|116
+Ghasipura|562|119
+Gesupur Janubi|136|120
+Gesupur Shimali|136|120
+Gesupur|294|121
+Ghasipara|534|122
+Ghaswa|336|77
+Ghasupur|700|123
+Gasba|767
+Gassarpalle|734|124
+Gasupadi|404|125
+Gessada|753|126
+Gasadiguda|753|127
+Gasadaguda|40|128
+Gesuwana Wanga|258|129
+Ghasuada|662|130
+Ghes|287|131
+Ghasia|23|132
+Ghasi Chak|232|133
+Gasigivaripalle|758|134
+Ghasiyadih|119|135
+Ghaskoritoli|218|136
+Ghasara|462|67
+Ghasipara|411|137
+Ghesra|411|138
+Ghasia|550|139
+Ghasti Bigha|238|140
+Ghasi Purwa|220|141
+Ghasipura|179|142
+Gesigapalli|281|143
+Ghasitola|411|144
+Geswe|81|145
+Ghasibari|618|146
+Ghasiramtoli|618|146
+Ghasihara|81|147
+Ghasitoli|81|148
+Ghasitoli|618|149
+Gasar|618|150
+Ghasitola|398|151
+Ghaskatoli|398|152
+Ghasitoli|447|153
+Ghasitoli|447|154
+Ghasitoli|395|155
+Ghasiatoli|395|156
+Ghasitoli|395|157
+Ghasitoli|81|158
+Ghasadeipur Sasan|555|159
+Ghasni Titaria|235|160
+Ghaskaridih|235|107
+Gashinadih|235|161
+Geskapadar|402|162

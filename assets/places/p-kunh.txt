@@ -1,0 +1,15 @@
+|Modinagar|Maudaha|Chand|Nuaon|Mawana|Colonelganj|Bamhnidih|Debai|Madhugiri|Sulya|Tiptur|Misrikh|Kolar|Karra
+Kunehra|237|1
+Kunehta|223|2
+Konahra|544|3
+Konahra|544|4
+Kunehra|136|5
+Kunehta|233|6
+Konahapat|408|7
+Kunehra|294|8
+Kunahalli|24|9
+Kunehadka|276|10
+Konehalli|24|11
+Kunehta Lachhirampur|47|12
+Konahalli|170|13
+Konahapa|618|14

@@ -1,0 +1,334 @@
+|Lalgudi|Champhai|Kalkaji|Sathyamangalam|Kalaktang ADC|Spiti|Phulera Hq Sambhar|Kunda|Kalakada|Kulpi|Laroka|Kharah Balli|Akhnoor|Khour|Katra|Nagrota|Bhalwal|Bari Brahamana|Manoharabad|Bangalore (East)|Nawalgarh|Dataganj|Amritpur|Maitha|Tiruvottiyur|Kalidindi|Mundargi|Kalaiyarkoil|Hatta|Chariduar|Rewari|Tapukara|Thanagazi|Malakhera|Khandar|Bankhedi|Mohkhed|Poshina|Kotra|Bagha Purana|Girwa|Barnala|Hoshiarpur|Raipur|Samalkha|Chhabra|Khurja|Rajnandgaon|Ghatigaon|Buhana|Pahari|Nilanga|Aland|Basavakalyan|Dondi Luhara|Sindhagi|Kandhar|Sedam|Sadasivpet|Porsa|Sapotra|Baseri|Nagpur Urban|Joura|Chhibramau|Suthaliya|Khaga|Baberu|Sirali|Itarsi|Bhatkuli|Pailani|Basoda|Jirapur|Baraily|Kaimganj|Patera|Chaurai|Ghansaur|Nagina|Laharpur|Bahraich|Colonelganj|Haidergarh|Rajapur|Amroha|Sandila|Hingoli|Kaiserganj|Hasanpur|Bhinga|Khansahib|Dhoomakot|Balrampur|Bansi|Baldirai|Kadipur|Lalganj|Pogal Paristan|Kishtwar|Mahanpur|Akrani|Chandvad|Patti|Matlauda|Baba Bakala|Kirnapur|Gurdaspur|Khairagarh|Dongargarh|Malihabad|Deori|Ambagarh|Kangra|Yellapura|Mundgod|Dhalwan|Rewalsar|Sirsi|Basna|Kushalgarh|Sajjangarh|Siddhapura|Moman Badodiya|Kotdwara|Rikhanikhal|Debai|Baramkela|Tiloi|Eluru|Kashipur|Lakshmipur|Rayagada|Kapadvanj|Khedbrahma|Machhor|Nainital|Bajpur|Dhanpur|Jhabua|Dohad|Meghnagar|Rajsamand|Garud|Lamgada|Barauli|Pati|Paliganj|Makhdumpur|Hosanagara|Kundapura|Nargund|Ron|Sagar|Shiggaon|Hanagal|Savanur|Magadi|Tumakuru|Koratagere|Gorantla|Doddaballapura|Kolar|Tirthalli|Sringeri|Karkal|Koppa|Mudigere|Narasimharajapura|Chikmagalur|Puttur|Holalkere|Sirdala|Chitradurga|Hunsur|Hosdurga|Tiptur|Nagamangala|Channarayapattana|Srirangapatna|Pedda Kadubur|Somvarpet|Kanekal|Chandgad|Koppal|Sulya|Belagavi|Bailahongal|Kumta|Kochadhamin|Borio|Amrapara|Ranishwar|Rampurhat II|Mayureswar I|Chohtan|Jokihat|Jamner|Manch|Hardoi|Chik Ballapur|Kollegal|Malur|Hosakote|Bangarapet|Krishnagiri|Uthukkottai|Polur|Arani|Tindivanam|Gudalur|Panthalur|Kundah|Palakkad|Meenachil|Karunagappally|Bhavani|Modakkurichi|Bodinayakanur|Ulundurpettai|Panruti|Valangaiman|Thiruvaiyaru|Karambakudi|Mannargudi|Balumath|Manur|Radhapuram|Tirunelveli|Karur|Gujiliamparai|Manapparai|Marungapuri|Viralimalai|Iluppur|Kulathur|Karaikkudi|Thiruppuvanam|Kariapatti|Sivaganga|Manamadurai|Kilakarai|Tiruvadanai|Rajasingamangalam|Aravakurichi|Ariyalur|Tharangambadi|Rasipuram|Pethanaickanpalayam|Sendamangalam|Kalvarayan Hills|Majhgaon|Champua|Khandapada|Rairakhol|Debagarh|Athmallik|Baudh Sadar|Banigochha|Kalakote|Kalla
+Kolkata|290||7||कोलकाता|Calcutta
+Kallakurichi|719||7
+Kallakkurichchi|719||4
+Kalka|783||4||कालका
+Kalakkadu|469||4
+Kelkheim|DE||4
+Kalk|DE||4
+Cleckheaton|GB||4
+Clacton-on-Sea|GB||4
+Khalkhal|IR||4
+Calaca|PH||4
+Qalqilyah|PS||4
+Kelaa Kebira|TN||4
+Kelkit|TR||4
+Calexico|US||4
+Calcutta|ZA||4
+Kallakkudi|27|1|3
+Kalkulam|187||3|T
+Kalka|516||3|T
+Kalkaji|659||3|T
+Kalaktang ADC|6||3|T
+Calceta|EC||3
+Kaleke Mandi|PK||3
+Kelkang|574|2
+Kalkaji Devi|659|3
+Kalkadambur|489|4
+Kalaktang|6|5
+Kalaksar|159|6
+Kalakh|208|7
+Kalakankar|97|8
+Kalakada|736|9
+Kalkhali|501|10
+Kalaker|87|11
+Khalka Barmana|202|12
+Khalka Bharda|202|13
+Khalka Bhardal|202|13
+Khalka Badgai|202|13
+Khalka Malal|202|14
+Khalki Kalah|202|14
+Kale Kas|202|14
+Kalakhor|614|15
+Khalkanala|202|16
+Kalakam|202|17
+Khalki Basi|597|18
+Kallakal|137|19
+Kalkere|328|20
+Kale ki Dhani|196|21
+Kalakand|295|22
+Kalaktar Nagla|295|22
+Kalaktarganj|295|22
+Kalaktarganj|246|23
+Khalaqpur|464|24
+Kalakshetra Colony|428|25
+Kallakuru|741|26
+Kalkeri|476|27
+Kalakkulam|434|28
+Kalkuwa|274|29
+Kalakuchi Gaon|530|30
+Kalaka|571|31
+Kalaka|345|32
+Kalakhora|345|33
+Kala Ka Bas|345|33
+Kelakri|345|34
+Kalakhera|64|35
+Kalkuhi|216|36
+Kalkot|285|37
+Kala Khetar|74|38
+Kala Khetar|23|39
+Kaleki|518|40
+Kalakot|23|41
+Kaleke|519|42
+Kalkat|215|43
+Kalakot|109|44
+Kalka|616|45
+Kelkheri|442|46
+Khalakpura|442|46
+Kalakhuri|294|47
+Kalkassa|84|48
+Kalakhet|224|49
+Khalakhari|196|50
+Kala ka Nagla|312|51
+Kalakutwadi|367|52
+Kalkatgi|229|53
+Kalkhora Tanda|303|54
+Kalkhora|303|54
+Kalkasa|653|55
+Kalakeri|302|56
+Kalka|121|57
+Kalkyachiwadi|121|57
+Kalkam|229|58
+Kalkur|678|59
+Khal ka Pura|131|60
+Kalakhet|441|61
+Kala ka Pura|440|62
+Kalkuhi|481|63
+Kalakhet|131|64
+Kalka|246|23
+Kalkatta|471|65
+Kalakot|86|66
+Kalka ka Purwa|245|67
+Kalaktarpur|330|68
+Khalakpura|131|60
+Kalkund|535|69
+Kalakahu|535|69
+Kala Akhar|216|70
+Khalkhuni|479|71
+Khale ka Dera|330|72
+Kalakaronda|12|73
+Kalakhera|86|74
+Kelkachh|88|75
+Kalakhel|246|76
+Kalakot|274|77
+Kalkoti|285|78
+Kalkuhi|62|79
+Kalakheri|301|80
+Kalka Purwa|47|81
+Kale Khan|336|82
+Kalka Purwa|233|83
+Kalka Purwa|325|84
+Kalaktarpur|565|85
+Kalakhera|562|86
+Kala Katka|220|87
+Kalkundi|363|88
+Kalka Purwa|336|89
+Kalka Tiwari|233|83
+Kalaktar Purwa|233|83
+Kalakhera|562|90
+Kalka Singh|233|83
+Khalkapur|97|8
+Kalkalwa|358|91
+Khalkat|584|92
+Kalkhobiya|240|93
+Kalka Jot|463|94
+Kalka Pasi|359|95
+Kalkhura|38|96
+Kalkapur|38|97
+Kalkapur|97|98
+Khala ka Purwa|97|8
+Khalki Chamhal|613|99
+Khal-ka-lala|585|100
+Kalka Rapar|180|101
+Khalki Band|180|101
+Kela Khurd|370|102
+Kalkhoda|482|103
+Kaleke Uttar|524|104
+Kalka|616|105
+Kaleke|342|106
+Kalkatta|335|107
+Kalkattatola|335|107
+Kele Khurd|226|108
+Kalkasa|743|109
+Kalkasa|84|110
+Kalka Khera|154|111
+Kalkasa|365|112
+Kalkasa Khurd|747|113
+Kalkasa Kalan|747|113
+Kalakar|188|114
+Kalkod|18|115
+Kalkeri|18|116
+Kalkhar|143|117
+Kalkhar|143|118
+Kalkuni|18|119
+Kalkai|18|119
+Kalkasa|417|120
+Kalakhetar|326|121
+Kalakhetar|326|122
+Kalkani|18|123
+Kalkop|18|123
+Khalkheri|59|124
+Khaleka|240|125
+Kalkhobia|240|126
+Kalkathi|294|127
+Kalakhunta|755|128
+Kalkatta Reti|336|89
+Kale Kishan Purwa|700|129
+Kalka Singh|97|98
+Kalakurru|741|130
+Kalakhani|404|131
+Khalkona|168|132
+Kalakamasaka|404|133
+Kalka Muwara|176|134
+Kalekhu|74|135
+Kalkon|346|136
+Kalkhadaria|124|137
+Kalkatta|773
+Kalla-ka-Tanda|452|138
+Kela Khera|452|138
+Kalakhunt|409|139
+Kalakhunt|199|140
+Kalakhetar Muwara|409|141
+Kelkua|199|142
+Kale Khan|124|137
+Kala Kheri|443|143
+Khalkhet|450|144
+Khalkhan|346|145
+Kala Kunda|295|22
+Kalkalho|232|146
+Kalakhet|532|147
+Kalhe Kurha|103|148
+Khalko Chak|406|149
+Kalkamadi|58|150
+Kalkur|494|151
+Kalkeri|476|152
+Kalakapur|476|153
+Kalkardi|18|119
+Kalkop|18|119
+Kalkoppa|58|154
+Kalkop|18|116
+Kalkatti|475|155
+Kalkeri|475|156
+Kalkoti|475|157
+Kalkere|495|158
+Kalkere|24|159
+Kalakere|24|160
+Kalekuntlapalle|758|161
+Kalkote|329|162
+Kalkere|170|163
+Kalkankoppa|58|150
+Kalkod|58|164
+Kalakatte|58|164
+Kalkuli|284|165
+Kalkadabettu|494|166
+Kelakur|284|167
+Kelakulli|284|167
+Kelkere|58|164
+Kalkere|284|167
+Kalakodagi|284|167
+Kalkod|284|168
+Kelakoppa|284|169
+Kelakunti|284|170
+Kalkar|276|171
+Kalkadi|276|171
+Kalakere|283|172
+Khalkhu|119|173
+Kalkunte|283|174
+Kalkunike|127|175
+Kallakere|283|176
+Kallakere|24|177
+Kallakeremallenahalli|140|178
+Kallakere|219|179
+Kalakere|140|180
+Kallakunta|162|181
+Kelakodli|172|182
+Kalakandur|172|182
+Kalekurti|341|183
+Kalkundri|169|184
+Kalakeri|415|185
+Kalkudibail|276|186
+Kalkhamb|317|187
+Kalkuppi|317|188
+Kalkeri|18|189
+Kalkankon|18|123
+Kelakambali|494|151
+Kalkali|414|190
+Kalkha|456|191
+Kalkipara|457|192
+Kalakata|397|193
+Kalkapur|296|194
+Kalkapur|296|195
+Kala ki Dhani|321|196
+Kalkali|373|197
+Kalkheda|205|198
+Kalkphar|451|199
+Kalka Singh|220|200
+Kalkunte|491|201
+Kalkeraidoddi|493|202
+Kalkere|170|203
+Kalkunte Agrahar|329|204
+Kelkoppa|170|205
+Kalkothur|487|206
+Kalakalavada|422|207
+Kalkuppam|430|208
+Kalkkalantangal|430|209
+Kallakulattur|432|210
+Kalakandi|116|211
+Kalkadavu|116|212
+Kallakorai|116|213
+Kalkandi|772
+Kallekkad|357|214
+Kallakkadu|166|215
+Kalkulangara|472|216
+Kalakkanur|489|217
+Kallakavundanpalaiyam|489|218
+Kelakad|435|219
+Kallakkurichchi|719|220
+Kallakuppam|433|221
+Kalakudi|437|222
+Kallakkudi|31|223
+Kallakkottai|96|224
+Kalakkaranveli|437|225
+Kalkalia|398|226
+Kalakkudi|469|227
+Kalkaraipuram|469|228
+Kalkurichchi|469|229
+Kalkarudiyur|490|230
+Kalakkavundanpatti|488|231
+Kalkottai|488|231
+Kalkottampatti|27|232
+Kallakkavundanpatti|27|232
+Kalkottanur|27|232
+Kalkatti|27|232
+Kallakkampatti|27|233
+Kalkudi|96|234
+Kalakkudippatti|96|235
+Kalakkudippatti|96|236
+Kalakkudi|434|237
+Kalkovilpudur|434|238
+Kalkurichchi|436|239
+Kalakulam|434|240
+Kalkurichchi|434|241
+Kalakanmay|434|237
+Kalkulam|434|28
+Kalakkudi|83|242
+Kalakkudi|83|243
+Kalakkudi|83|244
+Kalakkurichchi|490|245
+Kallakkudi|486|246
+Kalakattalai|723|247
+Kalkattanur|355|248
+Kalakampadi|70|249
+Kalkurichchi|355|250
+Kalakkad|719|251
+Kalkarai|27|1
+Kalkalgutu|52|252
+Kalkaparshad|179|253
+Khalakhela|555|254
+Kelakata|68|255
+Kalkath|599|256
+Kalakijhar|553|257
+Kelakata|556|258
+Kalakiari|555|259
+Kalakote|87|260
+Kallakuru|7|261

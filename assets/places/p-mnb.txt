@@ -1,0 +1,82 @@
+|Manbazar I|Qalamabad|Gummadidala|Tambaram|Jhunjhunun|Shahabad|Kannauj|Mansa|Pratap Nagar ST|Aonla|Joura|Karanja|Chikhaldara|Dudhi|Colonelganj|Musafirkhana|Lingampet|Sultanpur|Mankapur|Gorakhpur|Bagbahra|Mungeli|Raghunathnagar|Ramnagar|Tirukalukundram|Seskhal|Gummidipoondi|Uthukkottai|Bayad|Goh|Ranikhet|Mangalore|Chikmagalur|Krishnarajpet|Akbarpur|Khagaria|Kannur|Thalassery|Palasi|Aluva|Yelandur|Tirupathur|Harur|Vedurukuppam|Tiruttani|Naidupet|Tada|Polur|Kalavai|Arakonam|Sriperumbudur|Uthiramerur|Maduranthakam|Cheyyur|Nilambur|Attappadi|Paravur|Madukkari|Cherthala|Ulundurpettai|Thethaitangar|Kadavur|Kangeyam|Oddanchatram|Viluppuram|Pappireddipatti|Musiri|Thuraiyur|Jamda
+Mambuk|ET||4
+Mamburao|PH||4
+Manbij|SY||4
+Mambali|TZ||4
+Maamba|ZM||4
+Manbazar I|93||3|T
+Manbazar|93|1
+Manabal|641|2
+Mambapur|678|3
+Mambakkam|718|4
+Manabhara ki Dhani|196|5
+Manbhawanganj|220|6
+Mamabhole|471|7
+Man Bibrian|517|8
+Manbharwala|638|9
+Manbiram Gaontia|322|10
+Mena Basai|131|11
+Manbha|361|12
+Manbhang|479|13
+Manbasa|624|14
+Man Bahadur|233|15
+Manbaria|700|16
+Manabali|233|15
+Mambojipet|685|17
+Manbhauna|38|18
+Manbod Purwa|233|19
+Manbela|231|20
+Mamabhacha|417|21
+Mama Bhancha|657|22
+Manbaya|417|21
+Manbasa|651|23
+Manbhwawan Singh|325|24
+Mambakkam|718|25
+Manabhai|404|26
+Mambedu|422|27
+Mambattu|422|28
+Manabhai Muwara|663|29
+Man Bigha|338|30
+Manbajaun|346|31
+Mennabettu|276|32
+Manabur|284|33
+Mambahalli|140|34
+Mane Bigaha|119|35
+Manbodhtola|413|36
+Mamba|289|37
+Mambaram|289|38
+Manbodhtanda|373|39
+Mambra|251|40
+Mamballi|493|41
+Mambakkam|722|42
+Mambadi|265|43
+Mambedu|281|44
+Mambakkam|422|45
+Mambakkam|759|46
+Mambatti|759|47
+Mambakkam|422|28
+Mambattu|430|48
+Mambakkam|720|49
+Mambakkam|720|50
+Mambakkam|431|51
+Mambudur|431|52
+Mambakkam|431|52
+Mambattu|718|53
+Mambakkam|718|54
+Mambakkam|718|53
+Mambad|145|55
+Mambadmula|145|55
+Mambana|357|56
+Mambaraturuttu|251|57
+Mamballi|279|58
+Mambalappadam|347|59
+Mambakkam|719|60
+Manbodhtoli|395|61
+Mambattur|490|62
+Mambadi|629|63
+Mambarai|488|64
+Mambalappattu|432|65
+Mambarai|265|66
+Manbarai|27|67
+Membatti|27|68
+Manbir|138|69

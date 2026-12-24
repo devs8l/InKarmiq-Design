@@ -1,0 +1,431 @@
+|Jawhar|Jawalamukhi|Jawad|Zawlnuam|Vadodara Rural|Tuipang|Phullen|Girwa|Sirohi|Neemuch|Bhind|Kherwara|Manohar Thana|Khandwa|Jawali|Jevargi|Sindhnur|Hardwar|Arni|Beawar|Sheoganj|Civil Lines|Hiriyur|Arsikere|Lohara|Latur|Srinagar North|Pampore|Talera|Bundi|Kotdwara|Tiruvottiyur|Bangalore (East)|Mandawa|Chirawa|Dera Bassi|Banda|Chhibramau|Kishni|Kannauj|Etawah|Pathariya|Pauri|Bharatpur|Badnawar|Chachyot|Thunag|Mansa|Hisar|Taranagar|Manethi ST|Firozpur|Nirmand|Rampur|Narag|Chaupal|Pavta|Paonta Sahib|Lachhmangarh|Chakrata|Malsisar|Najibabad|Nakur|Saikheda|Betul|Tiosa|Chandur Railway|Sardhana|Sheopur|Abu Road|Sarada|Hameergarh|Gangrar|Baghpat|Ludhiana East|Punjabi Bagh|Loni|Nasirabad|Bhilwara|Chomu|Bhalessa|Dehradun|Khanpur|Bakani|Etapalli|Jewar|Khurja|Gohad|Pichhore Or Dabra|Pathri|Selu|Parbhani|Patiala|Dharur|Ambejogai|Ausa|Saha ST|Nilanga|Tuljapur|Chhata|Aland|Dondi|Dhamtari|Nagri|Gobra Navapara|Loha|Mudkhed|Yavatmal|Wardha|Iglas|Sahawar|Etah|Tendukheda|Shahpura|Koil|Makthal|Mainpuri|Amarwara|Mahavan|Aliganj|Gormi|Seoni|Barghat|Sarangapur|Joura|Vijaypur|Amritpur|Punahana|Sawayajpur|Sikandra Rao|Bidhuna|Kalpi|Macherla|Khaga|Sirathu|Lidhora|Palera|Bah|Budni|Babai|Akola|Rajnagar|Durgawati|Bhimpur|Athner|Darwha|Anjangaon Surji|Chikhaldara|Nandgaon Khandeshwar|Chandurbazar|Manora|Washim|Digras|Bhagwanpur|Prithvipur|Bhiwapur|Brahmapuri|Gangakhed|Ner|Bishrampur|Kinwat|Mauranipur|Sindkhed Raja|Korpana|Jawa|Koraon|Meja|Satnali ST|Jhajjar|Biswan|Rasra|Colonelganj|Gonda|Mohanlalganj|Bhandara|Haidergarh|Boniyar|Rikhanikhal|Maharajganj|Rae Bareli|Chimur|Baldirai|Moradabad|Amethi|Bilari|Sahaswan|Bironkhal|Tarabganj|Jaisinghpur|Kadipur|Phulpur|Pharenda|Mehdawal|Madhuban|Chhatroo|Bijapur|Bandhogarh|Kishtwar|Kathua|Chail|Gurdaspur|Bani|Nurpur|Shirpur|Malegaon|Dharangaon|Erandol|Jalgaon|Pachora|Kannad|Jafrabad|Charama|Tarn Taran|Khanpur ST|Shahade|Sultanpur Lodhi|Rani|Deori|Kapurthala|Nandgaon|Khairagarh|Baloda|Chalisgaon|Laharpur|Churah|Dhanora|Garhbor|Amet|Rajsamand|Dharwala|Nawabganj|Masuda|Bharwain|Thanakhamria|Arang|Panjehra|Bassi Pathana|Fatepura|Khatauli|Dabhra|Tarana|Siana|Mahasi|Tiloi|Kalla|Raghunathpur|Bastanar|Santhakaviti|Tarari|Bayad|Nainital|Mavli|Marhaura|Railmagra|Badnor|Tamkuhi Raj|Rashmi|Bhatpar Rani|Lauriya|Majhaulia|Bilaspur|Idar|Baheri|Amalner|Faridpur|Shahpur|Nawadiha Bazar Nawadiha|Amas|Pratappur|Navalgund|Shikaripura|Hirekerur|Bathalapalle|Gudibanda|Madhugiri|Tirthalli|Mudigere|Shivamogga|Tarikere|Kagaznagar|Ujiarpur|Chauparan|Krishnarajanagara|Hassan|Nagamangala|Piriyapatna|Mandya|Illanthakunta|Misrikh|Hospet|Honavar|Bhokardan|Soegaon|Mitauli|Magadi|Denkanikottai|Banaganapalle|Brahmamgarimattam|Amadagur|Mulakalacheruvu|Madanapalle|Mulbagal|Venkatagirikota|Hosur|Ramakuppam|Nambulipulikunta|Yadamarri|Ormanjhi|Kharagpur|Herhanj|Peshrar|Palkot|Oddanchatram|Sankarapuram|Kuchai|Barkatha|Kawakol|Gawan
+Zawiya|LY||5
+Zwolle|NL||5
+Jewar|563||4
+Jevargi|229||4||जेवर्गी
+Jaora|80||4||जावरा
+Jawaharnagar|682||4
+Zwevegem|BE||4
+Zaventem|BE||4
+Zhawa|CN||4
+Zwickau|DE||4
+Zweibruecken|DE||4
+Javea|ES||4
+Javanrud|IR||4
+Zwedru|LR||4
+Zawyat ech Cheikh|MA||4
+Zawyat an Nwacer|MA||4
+Jawi|MY||4
+Zwijndrecht|NL||4
+Zevenaar|NL||4
+Jhawarian|PK||4
+Zawiercie|PL||4
+Jaworzno|PL||4
+Jawor|PL||4
+Zverevo|RU||4
+Zavolzh'ye|RU||4
+Zavety Il'icha|RU||4
+Zavodoukovsk|RU||4
+Zvolen|SK||4
+Jawhar|SO||4
+Zvyahel|UA||4
+Zvishavane|ZW||4
+Jawhar|670|1|3
+Jawala Mukhi|188|2|3
+Jawad|528|3|3||जावद
+Jawar|63||3|T
+Zwijndrecht|BE||3
+Jwaneng|BW||3
+Zwaag|NL||3
+Zeewolde|NL||3
+Zvenigorod|RU||3
+Zvenyhorodka|UA||3
+Zvecan|XK||3
+Zawlnuam|474|4|2
+Jawaharnagar|16|5|2
+Zawngling|633|6
+Zawngin|731|7
+Zawar|23|8
+Zawal|50|9
+Jawi|528|10
+Jawasa|307|11
+Jawas|23|12
+Jawar|198|13
+Jawar|253|14|||जवार
+Jawali|188|15
+Javalgi|229|16
+Jawalgera|91|17
+Jwalapur|531|18
+Javal|1|19
+Jawaja|351|20
+Jawai Bandh|50|21
+Jawaharnagar|506|22
+Javanagondanahalli|283|23
+Javagallu|219|24
+Jevli|111|25
+Jawla Buzurg|367|26
+Jawaharnagar|39|27
+Zewan|39|27
+Zawara|39|27
+Jewan Sahib|610|28
+Jawaharsagar Colony|292|29
+Jawaharnagar|292|30
+Jawar|240|31
+Jhawanu Sari|240|31
+Jhawanu|240|31
+Jawaharnagar|428|32
+Jeeva Nagar North|428|32
+Jeeva Nagar South|428|32
+Jeevan Bhima Nagar|328|33
+Jawaharpura|196|34
+Jawarpura|196|35
+Jawaharpur|521|36
+Jawaro|73|37
+Jawanmardpur|471|38
+Jawapur|146|39
+Jewan|471|40
+Jawahar ki Marhaiyan|249|41
+Jewra|657|42
+Jwalpadevi|240|43
+Jawaritola|746|44
+Jawasiya|266|45
+Jawal|143|46
+Jhawar|143|46
+Jwal|143|47
+Jawaharke|517|48
+Jawaharnagar|217|49
+Jawanipura|280|50
+Jawarat ki Dhani|571|51
+Jawahir Singhwala|244|52
+Jawa|163|53
+Jewari|53|54
+Jwala Mukhi|51|55
+Jawag|53|56
+Jhawali Dhani|208|57
+Jawaharsingh ki Dhani|208|57
+Jwalapur|51|58
+Jawali|345|59
+Jawagi|569|60
+Jawanipura|196|61
+Jwali|301|62
+Jawasa Kheri|72|63
+Jawara|120|64
+Jawra|315|65
+Javra|479|66
+Javra|479|67
+Jwalagarh|136|68
+Jewri|136|68
+Jawasa|421|69
+Jawdeshwar|421|69
+Jwalapur|421|69
+Jawai|50|70
+Jawad|23|71
+Jwasiya|308|72
+Jwasiya ka Khera|308|72
+Jwasiya Ambonka|282|73
+Jawaharnagar|561|74
+Jawaddi|153|75
+Jawalaheri|513|76
+Jawaharnagar Colony|237|77
+Jawahirpur Mewla|561|74
+Zawlpui|474|4
+Jawarkia|351|78
+Jawaharnagar|308|79
+Jawarsingh ki Dhani|208|80
+Jawot|581|81
+Jawari|569|82
+Javra|198|83
+Jawariya|198|84
+Jawari|198|13
+Jevli|366|85
+Jewar Khadar|563|86
+Jawah|294|87
+Jhawalpura|307|88
+Jawal|224|89
+Javla Jhute|106|90
+Javla|106|91
+Javla Khurd|106|92
+Javla|106|92
+Jawala|104|93
+Jawalapur|104|93
+Jawla|297|94
+Jawalgaon|297|95
+Jawalgapomadevi|367|96
+Jevli Laman Tanda|111|25
+Jawli|367|96
+Javuwadi|367|96
+Javu|367|96
+Jawahargarh|344|97
+Jawalga|367|98
+Javalagamesai|111|99
+Jawali|139|100
+Jawalga|229|101
+Jawali|229|101
+Jawal|294|87
+Jawarwahi|653|102
+Jawargaon|393|103
+Jawarra|393|104
+Jawaibandha|89|105
+Javla|121|106
+Javla Patak|121|107
+Javla Murhar|121|107
+Javala|1|108
+Javalgaon|9|109
+Jawar|349|110
+Jawahirpur|612|111
+Jawahirpur|250|112
+Jawahirpur Arthra|250|112
+Jawahirpur Kamsan|250|112
+Jawaharnagar|274|113
+Jwab|210|114
+Jwalagarh|349|115
+Javulapur|726|116
+Jawapur|146|117
+Jawahargaon|285|118
+Jawahargarhi|139|119
+Jawaharnagar|250|120
+Jawansingh ka Pura|307|121
+Jevnara|62|122
+Jawarkathi|62|123
+Javona|62|122
+Jawn|691|124
+Jhawe ka Pura|131|125
+Jawari ka Pura|421|126
+Jawahir|246|127
+Jewant|626|128
+Jhawar|471|38
+Jwala Nagla|471|38
+Jawahar Purwa|220|129
+Jawahargarh|602|130
+Jawaharpur|462|131
+Jawaharnagar|206|132
+Javuk Tanda|752|133
+Jwalamukhi|245|134
+Jawai|558|135
+Jevar|29|136
+Jawarpura|29|137
+Jawaharpura|353|138
+Jawaharkhera|63|139
+Jawali|216|140
+Javala Buzurg|350|141
+Jwana|286|142
+Jawab|286|142
+Jevari|544|143
+Javra|315|144
+Javra|315|145
+Javala|1|146
+Jawardi|479|147
+Jawarkund|479|148
+Javra|479|149
+Jawala Buzurg|479|147
+Jawala Khurd|479|147
+Jawal|479|150
+Javramolvan|479|149
+Javal|479|67
+Javala|361|151
+Javal|361|152
+Javal|1|153
+Jawarh|544|154
+Jawarpura|728|155
+Jawalabori|481|156
+Javli|481|156
+Jawlabori Mendha|587|157
+Jawla|106|158
+Javalgaon|1|159
+Jawakhar|110|160
+Jawarla|121|161
+Jawan|197|162
+Jewar Ka Khirak|29|136
+Jawalka|293|163
+Javra|587|164
+Jawa|78|165
+Jawabandh|348|166
+Jawai Parri|558|135
+Jawanian|348|167
+Jawaharnagar|148|168
+Jawaharnagar|606|169
+Jawain|348|166
+Jwali Lala|301|62
+Jwali Kalan|301|62
+Jhawa Kalan|47|170
+Jawahar Behar|47|170
+Jawahar Purwa|47|170
+Javaina|332|171
+Jawahir Purwa|233|172
+Jwala Parshad|233|173
+Jawahir Khera|154|174
+Jawahir Singh Purwa|154|174
+Jhawara|313|175
+Jawahirganj|325|176
+Jawand|324|177
+Jawala ki Chaur|240|178
+Jawahir Khera|92|179
+Jawahir Purwa|92|180
+Jwala Singh Purwa|92|179
+Jawlabori|587|181
+Jawahir Purwa|38|182
+Jawaharnagar|132|183
+Jawahir Singh|325|176
+Jawahir Singh|700|184
+Jwalapuri|132|185
+Jwalapur|295|186
+Jawarigad|240|187
+Jawahar Purwa|233|188
+Jawahirganj Bazar|38|189
+Jawahir|38|190
+Jhewapur|337|191
+Jhawakot|465|192
+Jawar|634|193
+Jawahirpur|466|194
+Zawag|585|195
+Jawalgudem|586|196
+Jwalamukhi|559|197
+Zawar|585|198
+Jwalapur|180|104
+Jawalapur|180|199
+Jawaharganj|558|200
+Jawai|558|200
+Jhawar|226|201
+Jawali Patti|180|202
+Jeveli Khurd|366|85
+Jeveli Buzurg|366|85
+Jawar|188|203
+Javkheda|262|204
+Jwardi Budrukh|482|205
+Javkheda Budrukh|205|206
+Javkheda|205|207
+Javkheda|205|208
+Javkhedi|205|209
+Javli Khurd|480|210
+Javli Budrukh|480|210
+Javkheda Buzurg|480|210
+Javkheda Khurd|480|210
+Javkhed|362|211
+Jawartara|394|212
+Jawinda Khurd|524|213
+Jawinda Kalan|524|213
+Jawahra|43|214
+Javda|370|215
+Jawahir Singhwala|185|216
+Jawali|109|217
+Jawardano|365|218
+Jawalapur|185|219
+Javalki|482|220
+Jawartala|743|221
+Jawalpur|408|222
+Javla|205|223
+Jawahirpur|47|224
+Jawari|288|225
+Jewalwahi|366|226
+Jawariya|443|227
+Jawanji ka Khera|443|228
+Jawad|443|229
+Jawa|288|230
+Jawahirpur|325|231
+Jawaharpur|325|231
+Jewaja ka Baria|351|232
+Jawal|444|233
+Jewra|655|234
+Jawa|89|235
+Jaewal|45|236
+Jawinda|477|237
+Jawesi|409|238
+Jawan|129|239
+Jawali|754|240
+Jawasia|21|241
+Jawansa|294|242
+Jawan Sikandarpur|349|115
+Jawan Bazidpur|349|115
+Jawahir Bihar|336|243
+Jawahirganj|700|244
+Jvalapalem|7|245
+Jawanpura|46|246
+Jawepara|320|247
+Javam|377|248
+Jawantola|305|249
+Jewanpura|663|250
+Jawara|124|251
+Jawad|23|252
+Jawania|66|253
+Jawanpura|443|228
+Jeevakhera|443|254
+Jawanpura|308|255
+Jawar|360|256
+Jawasia|443|254
+Jawanpura|282|257
+Jawa Dih|269|258
+Jawahirpur|105|259
+Jawlyakhera|282|73
+Jawkatia|105|260
+Jwalapur|82|261
+Javangadh|74|262
+Jawaharpur|322|263
+Javkheda|370|215
+Javkheda|205|264
+Jawahirganj|322|265
+Jewainian|305|266
+Jawar|110|267
+Jawainiya|238|268
+Jawadohri|589|269
+Javur|264|270
+Javakatte|58|271
+Javalli|475|272
+Jwalapuram|758|273
+Javanaduku|758|274
+Jawarnaganahalli|24|275
+Javgal|58|276
+Javalli|58|276
+Javalli|284|277
+Javali|58|278
+Javuru|284|279
+Jawadigudem|707|280
+Jawahirpur|69|281
+Jawanpur|218|282
+Javregaudana Koppal|127|283
+Javanahalli|219|24
+Javanahalli|219|284
+Javanahallikoppal|219|284
+Javannahalli|140|285
+Javanikuppe|127|286
+Javanahalli|140|287
+Javanammanadoddi|140|287
+Javarpeta|679|288
+Jawalapur|47|289
+Javuku|761|290
+Javanurpalli|18|291
+Javkhed Buzurg|362|292
+Javkhed Khurd|362|292
+Javla|480|293
+Jawahirganj|175|294
+Jevipalya|495|295
+Javulagiri|487|296
+Jwalapuram|748|297
+Javukupalle|278|298
+Javukulakottapalle|758|299
+Javukulapalle|758|299
+Javukulakota|736|300
+Javukupalle|736|301
+Javagapalli|170|302
+Javunipalle|281|303
+Javakotturu|781
+Javunbanda|487|304
+Javanasandiram|487|296
+Javukupalli|281|305
+Javakula|758|306
+Javayipalli|281|307
+Jawabera|81|308
+Jawait|130|309
+Jawar|398|310
+Jawakhartoli|399|311
+Jawal|399|311
+Jawritoli|447|312
+Javvaduppatti|488|313
+Javvadupatti Pudur|488|313
+Javlikuppam|719|314
+Jawaibera|455|315
+Jawajanjir|455|315
+Jawar Paharpur|218|316
+Jawar|119|317
+Jhawatari|235|318
+Jewra|235|218
+Jawari|235|218

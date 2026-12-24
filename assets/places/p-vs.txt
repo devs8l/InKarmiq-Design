@@ -1,0 +1,402 @@
+|Vaso|Dindiguleast|West Bunghmun|Borsad|Bayad|Bodeli|Vyara|Washi|Viramgam|Thurkapally|Pindwara|Jalalpore|Mumbai Suburban|Kopargaon|Ahwa|Chikmagalur|Dadra And Nagar Haveli|Pen|Tirukalukundram|Gondal|Igatpuri|Vasai|Anand Rural|Tiruvottiyur|Wakoora|Handwara|Langate|Alibag|Jamnagar Rural|Bangalore (North)|Bangalore (South)|Thane|Vasant Vihar|Okhamandal|Rohru|Narag|Naraingarh|Katol|Dhamangaon Railway|Patel Nagar|Etapalli|Jalna|Kharar|Parli|Tuljapur|Lohara|Nanded|Mudkhed|Mukhed|Sirgapoor|Ghatanji|Mat|Kelapur|Pembi|Midjil|Lateri|Gundala|Khila Warangal|Chakia|Nandura|Akola|Barshitakli|Manora|Akot|Chikhaldara|Achalpur|Umred|Bhiwapur|Pauni|Sindewahi|Gadchiroli|Jevargi|Bijinapally|Sirmour|Nawabganj|Samudrapur|Rikhanikhal|Nagbhid|Khaga|Nandurbar|Sakri|Dhanaura|Amroha|Aundha Nagnath|Pusad|Lokeswaram|Domariyaganj|Keller|Pulwama|Mahore|Azamgarh|Phulpur|Khalilabad|Devsar|Mughalmaidan|Dharkalan|Dahi|Sindkhede|Deola|Kannad|Deesa|Palanpur|Vadgam|Abu Road|Satlasana|Firozpur|Pendra|Kurkheda|Armori|Deori|Mohla|Manpur|Fatepura|Kushalgarh|Kundapura|Rajavommangi|Pedapadu|Kotauratla|Rambilli|Narayanpatana|Srungavarapukota|Gantyada|Kothuru|Amadalavalasa|Ongole|Chitrangi|Balasinor|Dungarpur|Kadana|Artuna|Bagidora|Banswara|Danta|Arwal|Bhim|Petlawad|Khedbrahma|Alirajpur|Gandhwani|Barharia|Vadali|Idar|Baheri|Shirpur|Amalner|Nargund|Hanagal|Yellanur|Harihara|Hosanagara|Tirthalli|Arsikere|Tiptur|Krishnarajpet|Alur|Taliparamba|Meghraj|Sherghati|Niwali|Sillod|Hardoi|Sabarmati|Pilibhit|Bagepalli|Kanakapura|Sanjamala|Rajupalem|Ramapuram|Chintamani|Krishnagiri|Kuppam|Anaicut|Tirupathur|Talupula|Porumamilla|Mundlamuru|Gudipala|Chittoor|Wallajah|Polur|Kandachipuram|Gingee|Thiruvallur|Maduranthakam|Marakanam|Gundlupet|Chirayinkeezhu|Needamangalam|Papanasam|Thanjavur|Srivaikuntam|Karur|Gujiliamparai|Sivaganga|Devakottai|Tittakudi|Chidambaram|Tharangambadi|Peerumade|Namakkal|Pappireddipatti|Kolli Hills
+West Jerusalem|IL||6
+Washington|US||6
+West Raleigh|US||6
+Vasco da Gama|578||5
+Vespasiano|BR||5
+West Bromwich|GB||5
+Veshnyaki|RU||5
+Vasyl'evsky Ostrov|RU||5
+Vaesteras|SE||5
+West Palm Beach|US||5
+Washington Heights|US||5
+West Covina|US||5
+Westminster|US||5
+West Jordan|US||5
+West Valley City|US||5
+Westonaria|ZA||5
+Washim|361||4
+Vasudevanallur|721||4
+Vasind|32||4
+West Tripura|4||4|D
+West Siang|5||4|D
+West Kameng|6||4|D
+West Godavari|7||4|D
+West Jaintia Hills|209||4|D
+West Khasi Hills|449||4|D
+West Delhi|513||4|D
+West Garo Hills|554||4|D
+West Karbi Anglong|648||4|D
+Westerlo|BE||4
+Vassouras|BR||4
+Wasaga Beach|CA||4
+West End|CA||4
+West Hill|CA||4
+Westmount|CA||4
+West Kelowna|CA||4
+West Vancouver|CA||4
+West Humber-Clairville|CA||4
+Westminster-Branson|CA||4
+West End|CA||4
+Vsetin|CZ||4
+Westerstede|DE||4
+Westend|DE||4
+Wesseling|DE||4
+Wesel|DE||4
+Vaasa|FI||4
+Weston-super-Mare|GB||4
+Westhoughton|GB||4
+West Bridgford|GB||4
+Washington|GB||4
+Washwood Heath|GB||4
+Veszprem|HU||4
+Vasto|IT||4
+Washington|IT||4
+Washinomiya|JP||4
+Wassenaar|NL||4
+Washuk|PK||4
+Wesola|PL||4
+Vaslui|RO||4
+Vsevolozhsk|RU||4
+Vaestervik|SE||4
+Vasastaden|SE||4
+Vasylkiv|UA||4
+Vestavia Hills|US||4
+West Memphis|US||4
+Wesley Chapel|US||4
+Westchase|US||4
+West Hollywood|US||4
+West Little River|US||4
+West Melbourne|US||4
+West Pensacola|US||4
+West and East Lealman|US||4
+Westchester|US||4
+Weston|US||4
+West Elkridge|US||4
+West Gulfport|US||4
+Weslaco|US||4
+West Lynchburg|US||4
+West Springfield|US||4
+West Hartford|US||4
+West Haven|US||4
+West Torrington|US||4
+Westport|US||4
+West Des Moines|US||4
+Wasco|US||4
+West Chicago|US||4
+West Englewood|US||4
+West Lawn|US||4
+West Ridge|US||4
+West Town|US||4
+Westmont|US||4
+West Lafayette|US||4
+Westfield|US||4
+West Springfield|US||4
+West Roxbury|US||4
+Westfield|US||4
+Westford|US||4
+West Scarborough|US||4
+Westland|US||4
+West Coon Rapids|US||4
+West Fargo|US||4
+West Milford|US||4
+West New York|US||4
+West Orange|US||4
+Westfield|US||4
+Vestal|US||4
+West Albany|US||4
+West Babylon|US||4
+West Islip|US||4
+West Seneca|US||4
+Westerville|US||4
+Westlake|US||4
+West Mifflin|US||4
+West Oak Lane|US||4
+West Warwick|US||4
+West Allis|US||4
+West Bend|US||4
+West Carson|US||4
+West Hollywood|US||4
+West Puente Valley|US||4
+West Sacramento|US||4
+Westminster|US||4
+Westmont|US||4
+West Odessa|US||4
+Washington|US||4
+Wasco|US||4
+West Linn|US||4
+West Lake Sammamish|US||4
+West Lake Stevens|US||4
+West Village|US||4
+West Falls Church|US||4
+West Bloomfield Township|US||4
+West Whittier-Los Nietos|US||4
+West Hills|US||4
+Westpark|US||4
+Wesselsbron|ZA||4
+Vaso|176|1|3
+V.S.K.Valasai (Dindigul-Dist.)|488|2|3
+West Phaileng|474||3|T
+Vasmath|363||3|T
+Vasant Vihar|514||3|T
+V Saidapur|182||3|T
+Westmead|AU||3
+West Pennant Hills|AU||3
+Weston|CA||3
+Westwood Plateau|CA||3
+Wassenberg|DE||3
+Vaestaboland|FI||3
+Wasquehal|FR||3
+Vesoul|FR||3
+West Molesey|GB||3
+West Ham|GB||3
+Westbury|GB||3
+West Ealing|GB||3
+West Bay|KY||3
+Weesp|NL||3
+Vasil'yevo|RU||3
+Vaestra Froelunda|SE||3
+West Park|US||3
+Westminster|US||3
+West Chester|US||3
+West Columbia|US||3
+West University Place|US||3
+Washington|US||3
+West Elsdon|US||3
+West Garfield Park|US||3
+Westchester|US||3
+Westbrook|US||3
+West Saint Paul|US||3
+West Hempstead|US||3
+Westbury|US||3
+Westerly|US||3
+Weston|US||3
+Washougal|US||3
+West Bunghmun|375|3|2
+Vasna Borsad INA|405|4|2
+Wasna|663|5
+Wasna|667|6
+Waskui|567|7
+Wasi|111|8
+Wasan|352|9
+Wasalmari|694|10
+Wasa|50|11
+Vesma|568|12
+Vesava|230|13
+Ves|364|14
+Vasurna|30|15
+Vastara|284|16
+Vasona|595|17
+Vashi|369|18
+Vasavasamudram|718|19
+Vasavad|85|20
+Vasali|482|21
+Vasai|670|22
+Vasad|405|23
+West Mambalam|428|24
+V.S.K.Valasai de Dindigul|488|2
+Waskur|640|25
+Waskur|641|26
+Wasramun Chak|641|27
+Veshvi|369|28
+Washermanpet|428|24
+Vasai|201|29
+Vasanth Nagar|328|30
+VasanthaNagar|328|30
+Vasantpura|328|31
+Vashi|32|32|||वाशी
+Vasant Kunj|514|33
+Wasilpur|779
+Vasai|661|34
+Wasuni|53|35
+Wasni|51|36
+Wasilpur|344|37
+Wasbodi|481|38
+Vasad|479|39
+West Patelnagar|513|40
+Vasamundi|366|41
+Vasunaik Tanda|362|42
+Vasepur|521|43
+Vasantpur Tanda|297|44
+Vasantnagar|111|45
+Vasantwadi|111|46
+Wasarni|121|47
+Waswadi|121|48
+Wasri|121|48
+Wasur|121|49
+Wasur Tanda|121|49
+Wasar|678|50
+Vasri|1|51
+Vasri ka Pod|1|51
+Wasu|139|52
+Wasari|1|53
+Vasapalli|691|54
+Vaspula|150|55
+Vasilgarh|12|56
+Vasta Kondur|694|57
+Vasantapur|10|58
+Wasauli|566|59
+Wasari Khurd|293|60
+Wasari Buzurg|293|60
+Vasimb|350|61
+Vastapur|350|62
+Vasantnagar|361|63
+Vastapur|350|64
+Wastapur|479|65
+Wasni Khurd|479|66
+Wasni Buzurg|479|66
+Wesakhra|481|67
+Wasi|481|68
+Wasera|313|69
+Wasera|587|70
+Wasatola|366|71
+Wasa|366|71
+Vasantnagar|297|44
+Wastari|229|72
+Vasantapur|681|73
+Vasigawan|78|74
+Wespur|325|75
+Wasi|9|76
+Vasu Sera|240|77
+Wasala Makta|587|78
+Wasala Mendha|587|78
+Wasilabad|245|79
+Vaslai|370|80
+Vaskhedi|262|81
+Wasipur|562|82
+Wasipur|562|83
+Wasai|363|84
+Wasgawhan|1|85
+Wastapuram|691|86
+Wase Durga|359|87
+Weshur|621|88
+Washbug|610|89
+Wasnar|614|90
+Wasti|337|91
+Wasalatganj|337|92
+Wasin|634|93
+Wasak Nag|596|94
+Waster|585|95
+Was|523|96
+Waskalyapura|266|97
+Vasmana|262|98
+Vasol|482|99
+Vasri|480|100
+Vasda|331|101
+Vasda|331|102
+Wasna Jagana|331|102
+Vesa|331|103
+Vasra|50|104
+Vasni|331|102
+Vasda|147|105
+Vasai|147|105
+Wasakha Singhwali|244|106
+Vasudeotola|742|107
+Wasi|366|108
+Wasala|366|109
+Wasitola|366|108
+Wasni|365|110
+Wasri|747|111
+Wasri|747|112
+Wasai|409|113
+Wasuni|326|114
+Vasu Deven|494|115
+Vasalaparayi|734|116
+Vasantavada|741|117
+Vasadappapalem|735|118
+Vasettipalem|735|119
+Vasapaka|168|120
+Vasi|377|121
+Vasadi|377|122
+Vasanta|377|122
+Vasapa|40|123
+Vasavanipeta|40|124
+Vasepallepadu|98|125
+Vasnar|622|126
+Wasna Rel|663|5
+Wasna Mota|663|5
+Wasadra|662|127
+Wasi|258|128
+Wastawala Muwara|662|129
+Wasi Chhoti|326|130
+Wasla|326|131
+Waswiamba|326|131
+Wasi|326|132
+Wasi|326|114
+Vasi|331|133
+Vasvada|331|133
+Wasilpur|639|134
+Wasawari|443|135
+Wasikhera|199|136
+Vasno|74|137
+Waskal|580|138
+Wasli|266|139
+Vasdara|370|80
+Wasilpur|46|140
+Vasna Dharol|74|141
+Vasna Japiani|74|141
+Vasai|74|142
+Wasa Danoi|322|143
+Vasardi|262|144
+Vasra|205|145
+Wasan|476|146
+Vasan|475|147
+Vasapuram|341|148
+Vasana|438|149
+Vasave|58|150
+Vastani|58|151
+Vasahalli|219|152
+Vasudevarahalli|24|153
+Vasantapura|140|154
+Vasudevarhalli|219|155
+Vesala|289|156
+Vasna|663|157
+Vasai|663|157
+Wasir Khap|238|158
+Vasavi|532|159
+Vasai|480|160
+Vasinpur|220|161
+Vastral|352|162
+Vasundhra|101|163
+Vastapur|775
+Vasapirallapalli|491|164
+Vasantanhalli|328|31
+Vaspatna|495|165
+Vasantapuram|748|166
+Vasudevapuram|278|167
+Vasantavandlapalle|736|168
+Vasanthahalli|491|169
+Vasantanapalli|487|170
+Vasanadu|281|171
+Vasantanadai|429|172
+Vasantapuram|722|173
+Vasannagaripalle|758|174
+Vasudevapuram|278|175
+Vasepallivaripalem|98|176
+Vasantapuram|281|177
+Vasireddipalli|281|178
+Vasur|720|179
+Vasur|430|180
+Vasantakrishnapuram|432|181
+Vastirapuravadai|432|182
+Vasinambattu|422|183
+Vasantavadi|718|184
+Vasavankuppam|432|185
+Vastilinganpur|493|186
+Vasudvapuram|473|187
+Vasudevamangalam|437|188
+Vastatchavadi|31|189
+Vastachavadi|31|190
+Vasavappapuram|378|191
+Vasavappanerinattam|378|191
+Vasamarattuppatti|490|192
+Vasavanayakkanpatti|488|193
+Vastappatti|434|194
+Vasandani|434|195
+Vasishtapuram|433|196
+Vasaputtur|433|197
+Vasishtacheri|723|198
+Washpidingi|212|199
+Vasantapuram|355|200
+Vasikkavundanur|265|201
+Vasalur|355|202

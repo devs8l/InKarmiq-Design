@@ -1,0 +1,887 @@
+|Siana|Khanpur|Khanapur|Kaimganj|Kannur|Sathyamangalam|Great Nicobar|Vizianagaram|Kampur|Yamuna Vihar|Poonamallee|Kotra|Hingoli|Deglur|Bhalki|Shahapur|Bhatpar Rani|Nasirabad|Marheen|Kanpur|Jasdan|Nagbhid|Koyyalagudem|Kannepally|Wakro Circle|Lm|Khudel|Tengnoupal|Kalyani|Wakoora|Singhpora|Budgam|Handwara|Nagrota|Mandal|Indri|Shamli|Nakur|Chevella|Manchal|Bangalore (North)|Amloh|Dera Bassi|Barara|Thanesar|Chhibramau|Jalalabad|Kannauj|Bharthana|Tirwa|Derapur|Baldeogarh|Gossaigaon Pt|Hauz Khas|Jabera|Manamunda|Mahanga|Bijepur|Tihidi|Tumakuru|Gohana|Pataudi|Tapukara|Hansi|Kupwara|Naraingarh|Saraswati Nagar ST|Mandawar|Kotkasim|Alwar|Chhachhrauli|Kishangarh Bas|Nuh|Ramgarh|Naugaon|Nangal Rajawatan|Laksar|Najibabad|Lawan|Begamganj|Lalsot|Sapotra|Todabhim|Un|Kairana|Rampur Maniharan|Budhana|Muzaffarnagar|Amla|Warud|Kherwara|Badoda|Sheopur|Girwa|Jhalrapatan|Bhagwanpur|Roorkee|Narsan|Alipur|Ludhiana West|Patel Nagar|Loni|Faridabad|Meerut|Gautam Budh Nagar|Beawar|Dirba|Narwana|Matenhail|Dhanaulti|Dhampur|Suar|Milak|Atru|Aklera|Kumbhraj|Manohar Thana|Chennur|Jewar|Mawana|Rupbas|Buhana|Ludhiana East|Mantha|Wadwani|Samana|Parbhani|Samrala|Chamkaur Sahib|Chhata|Dharur|Rup Nagar|Kharar|Rajpura|Renapur|Ausa|Saha ST|Shahzadpur ST|Tuljapur|Pahari|Kaman|Mat|Siwan ST|Sikandrabad|Aland|Gabhana|Basavakalyan|Kiraoli|Sindhagi|Muddebihal|Lingsugur|Surapur|Aurad|Kalher|Jalesar|Dhamangaon Railway|Arvi|Seloo|Garhakota|Etah|Yadgir|Krishna|Raichur|Mahavan|Gotegaon|Makthal|Chanderi|Baseri|Masalpur|Parseoni|Farrukhabad|Kailaras|Kheragarh|Amritpur|Shahabad|Nagina ST|Thalakondapally|Shahjahanpur|Chachaura|Nai Sarai|Sironj|Gundlapally|Sasni|Khazipet|Sangem|Khaga|Khirkiya|Phulpur|Handia|Mauranipur|Rajakhera|Raver|Raisen|Saidpur|Lalganj|Sadar|Bah|Nasrullaganj|Rehti|Jakhania|Harda|Durgawati|Bhatkuli|Muhammadabad Gohna|Kasimabad|Ner|Bhimpur|Bhabua|Mohammadabad|Rajpur|Chikhaldara|Daryapur|Achalpur|Nandgaon Khandeshwar|Morshi|Amravati|Akot|Karanja|Obra|Naraini|Gandipet|Rajapur|Nawabpet|Kodair|Thorrur|Pali|Jainath|Sagar|Kaddam Peddur|Kalan|Deori|Patti|Pratapgarh|Machhlishahr|Jaunpur|Badlapur|Shahganj|Chaurai|Gyanpur|Bhadohi|Mariahu|Pindra|Chunar|Meja|Fatehpur|Chandpur|Nagina|Dhaurahara|Biswan|Jamunaha|Kaiserganj|Payagpur|Rasra|Bhinga|Ikauna|Colonelganj|Gonda|Nawabganj|Sirauli Gauspur|Naugawan Sadat|Haidergarh|Majhgawan|Purwa|Maharajganj|Tiloi|Tanda|Baldirai|Musafirkhana|Gauriganj|Sultanpur|Nawapur|Hasanpur|Sidhauli|Bakshi Ka Talab|Sambhal|Amroha|Kanth|Nizamabad Rural|Unchahar|Milkipur|Amethi|Bilari|Lingampet|Beerwah|Armoor|Ramareddy|Utraula|Bansi|Tarabganj|Charar E Shrief|Chadoora|Sohawal|Bikapur|Faizabad|Lambhua|Jagitial Rural|Bhiti|Jaisinghpur|Akbarpur|Jalalpur|Kadipur|Azamgarh|Burhanpur|Nizamabad|Martinganj|Pharenda|Campierganj|Kunda|Khalilabad|Sahjanwa|Sagri|Bansgaon|Ghosi|Belthara Road|Ghazipur|Kannaigudem|Chail|Teonthar|Raniganj|Soraon|Indora|Sindkhede|Sanawad|Amirgadh|Charama|Khanpur ST|Firozpur|Gurdaspur|Beas|Kapurthala|Batala|Shahkot|Mukerian|Hoshiarpur|Dasua|Lalbahadur Nagar|Jaswan|Depalpur|Lakhimpur|Laharpur|Banga|Phillaur|Durgkondal|Raipur|Masuda|Garhshankar|Yellapura|Padhar|Fatehgarh Sahib|Bassi Pathana|SAS Nagar Mohali|Bindranavagarh Gariyaband|Fatepura|Chhura|Boden|Khatauli|Hassanpur ST|Dabhra|Raigarh|Anupshahr|Atrauli|Moradabad|Khujner|Ramnagar|Rae Bareli|Salon|Ramsanehighat|Gudem Kotha Veedhi|Dwarakatirumala|Bhimadole|Koyyuru|Hussainganj|Lakshmipur|Gunupur|Chandrapur|Salur|Jiyyammavalasa|Seethampeta|Pendurthi|Chintalapudi|Singarayakonda|Manjhi|Narsinghgarh|Biaora|Kapadvanj|Lunawada|Bichiwara|Rishabhdeo|Aspur|Santrampur|Sumerpur|Bajpur|Gadarpur|Sahar|Amet|Alirajpur|Vallabhnagar|Rudrapur|Haldwani|Karpi|Dariapur|Nagra|Naubatpur|Dhari|Ajmer|Vijaynagar|Hameergarh|Andar|Kuchaikote|Salumbar|Baheri|Bilaspur|Meerganj|Bareilly|Dataganj|Faridpur|Niwali|Tilhar|Nanakmatta|Ballia|Bisalpur|Bikram|Paliganj|Masaurhi|Itarhi|Bansdih|Ashta|Goh|Santhamaguluru|Ramdurg|Hubli|Badami|Nargund|Shirhatti|Madhugiri|Nelamangala|Magadi|Kunigal|Hosakote|Channagiri|Beltangady|Karkal|Mudigere|Puttur|Warisaliganj|Koutala|Wazirganj|Hisua|Sirdala|Bommanahal|Brahmasamudram|Krishnarajanagara|Hunsur|Giriak|Arsikere|Belur|Hosdurga|Dharmapuri|Dandepally|Channarayapattana|Piriyapatna|Srirangapatna|Nanjangud|Mysuru|Tirumakudalu Narasipura|Chamrajnagar|Saur Bazar|Tarapur|Nangnoor|Auraiya|Veenavanka|Shankarapatnam|Manthani|Rupauli|Pirpainti|Phulwari|Karai Parsurai|Kadwa|Barsoi|Ekangarsarai|Murarai I|Rampurhat II|Bidupur|Fatwah|Piduguralla|Bellamkonda|Hardoi|Bilgram|Mitauli|Morvi|Bagepalli|Sidlaghatta|Chintamani|Maddur|Kollegal|Bangalore (South)|Ramanagaram|Kanakapura|Malavalli|Anekal|Denkanikottai|Koilkuntla|Veeraballe|Malur|Srinivaspur|Mulbagal|Hosur|Shoolagiri|Anchetty|Bangarapet|Ramakuppam|Bargur|Pulivendla|Ramapuram|Komarolu|Marripudi|Santhanuthala Padu|Veligandla|Marripadu|Rajampet|Pullampeta|Chitvel|Obulavaripalle|Vinjamur|Chejerla|Kaluvoya|Kodavalur|Ojili|Kambhamvaripalle|Yerravaripalem|Chinnagottigallu|Pulicherla|Pakala|Puthalapattu|Thavanampalle|Chittoor|Yadamarri|Vedurukuppam|Sholinghur|Palasamudram|Venkatagiri|Narayanavanam|Buchinaidu Kandriga|Uthukkottai|Katpadi|Thandrampet|Tiruvannamalai|Perur|Punalur|Annur|Anthiyur|Virudhachalam|Odagaon|Sivakasi|Peraiyur|Rajapalayam|Vembakottai|Srivilliputhur|Tiruvengadam|Kayathar|Krishnarayapuram|Vedasandur|Natham|Singampunari|Thirumayam|Sattur|Vilathikulam|Kamuthi|Nilakkottai|Omalur|Kadayampatti|Tharangambadi|Alathur|Palalahada|Kendujhar Sadar|Kankadahad|Ghatgaon|Biraul|Biramaharajpur|Baunsuni|Baudh Sadar|Gochhapada|Athmallik|Banigochha|Ramachandrapuram|Kamepalli|Kamporijo Circle|Sikandra
+Kanpur|186||7||कानपुर|Cawnpore
+Campinas|BR||7
+Kampala|UG||7
+Campina Grande|BR||6
+Campos dos Goytacazes|BR||6
+Campo Grande|BR||6
+Kampung Larkin Lama|MY||6
+Kampung Kangkar Teberau|MY||6
+Kampung Baru Subang|MY||6
+Kanpur Cantonment|186||5
+Campo Mourao|BR||5
+Campo Limpo|BR||5
+Campo Largo|BR||5
+Campo Grande|BR||5
+Campeche|MX||5
+Kampung Pasir Gudang Baru|MY||5
+Kampung Sungai Glugur|MY||5
+Kampung Sungai Ara|MY||5
+Kampong Baharu Cheras Batu Sebelas|MY||5
+Khanpur|PK||5
+Kampong Pasir Ris|SG||5
+Cam Pha Mines|VN||5
+Cam Pha|VN||5
+Kampli|761||4
+Khanpur|662||4
+Khanapuram Haveli|178||4
+Kanpur Dehat|464||4|D|कानपुर देहात
+Campana|AR||4
+Campsie|AU||4
+Campo Alegre de Lourdes|BR||4
+Campos Sales|BR||4
+Campo Maior|BR||4
+Campo Alegre|BR||4
+Campo Verde|BR||4
+Campos Novos|BR||4
+Campos Gerais|BR||4
+Campos do Jordao|BR||4
+Campo Magro|BR||4
+Campo Limpo Paulista|BR||4
+Campo Formoso|BR||4
+Campo Bom|BR||4
+Campo Belo|BR||4
+Campina Grande do Sul|BR||4
+Campestre|BR||4
+Campinas|BR||4
+Campo Novo do Parecis|BR||4
+Campo Verde|BR||4
+Campo Belo|BR||4
+Campbell River|CA||4
+Kampene|CD||4
+Campo de la Cruz|CO||4
+Campoalegre|CO||4
+Campechuela|CU||4
+Kempten (Allgaeu)|DE||4
+Kempen|DE||4
+Kamp-Lintfort|DE||4
+Campina|ES||4
+Kempston Hardwick|GB||4
+Campobasso|IT||4
+Campi Bisenzio|IT||4
+Campo di Marte|IT||4
+Kampot|KH||4
+Kampong Speu|KH||4
+Kampong Chhnang|KH||4
+Kampong Cham|KH||4
+Kampung Sedenak|MY||4
+Kempas|MY||4
+Kampung Ayer Keroh|MY||4
+Kampung Tanjung Minyak|MY||4
+Kampung Sungai Kajang|MY||4
+Kampong Sidam|MY||4
+Kampung Selang|MY||4
+Kampong Pangkal Kalong|MY||4
+Kampong Masjid Tanah|MY||4
+Kampung Kerubong|MY||4
+Kampong Dungun|MY||4
+Kampung Bukit Baharu|MY||4
+Kampung Baharu Nilai|MY||4
+Kampung Baru Balakong|MY||4
+Kampung Batu Empat|MY||4
+Kampung Teluk Kumbar|MY||4
+Kampung Alor Mengkudu|MY||4
+Kampung Hutan Arau|MY||4
+Kampung Manjoi|MY||4
+Kampung Perak|MY||4
+Kampung Jelutong Tengah|MY||4
+Kampung Setia|MY||4
+Kampen|NL||4
+Khanpur Mahar|PK||4
+Campanha|PT||4
+Campo De Ourique|PT||4
+Campina|RO||4
+Campia Turzii|RO||4
+Kamphaeng Phet|TH||4
+Kannapolis|US||4
+Campbell|US||4
+Khanpur|294|1|3
+Khanpur|198|2|3
+Khanapur|317|3|3
+Kampil|246|4|3||कंपिला
+Kannapuram|289|5|3
+Kempanayakkanpalaiyam|489|6|3
+Campbell Bay|117|7|3
+Kanapaka|377|8|3
+Kampur Town|548|9|3
+Khan Pur Dhani|510|10|3
+Kamptee|481||3|T
+Campierganj|231||3|T
+Khanpur ST|43||3|T
+Kamporijo Circle|729||3|T
+Canapi|BR||3
+Campos Belos|BR||3
+Campo do Brito|BR||3
+Campina Verde|BR||3
+Campanha|BR||3
+Campinapolis|BR||3
+Campo de Criptana|ES||3
+Campamento|ES||3
+Kempston|GB||3
+Kampong Thom|KH||3
+Kampung Kupang|MY||3
+Kampung Jeli|MY||3
+Kampung Teluk Kemang|MY||3
+Kampung Teluk Air Tawar|MY||3
+Kampar|MY||3
+Kampung Tanjung Karang|MY||3
+Kampung Simpang Renggam|MY||3
+Kampung Minyak Beku|MY||3
+Kampung Machap Baru|MY||3
+Kampong Kadok|MY||3
+Kampung Cheng|MY||3
+Kampung Ayer Molek|MY||3
+Kampung Bertam Ulu|MY||3
+Kampung Baru Ulu Melaka|MY||3
+Campo Grande|PT||3
+Campulung Moldovenesc|RO||3
+Kampong Loyang|SG||3
+Camp Springs|US||3
+Kannapalayam|422|11|2
+Khanpa|23|12
+Khanapur|363|13
+Khanapur|691|3
+Khanapur|121|14
+Khanapur|303|15
+Khanapur|598|3
+Khanapur|496|16
+Khanapara|763
+Khampar|269|17
+Kanpura|351|18
+Kanpur|180|19
+Kanpur|277|20
+Kanpar|85|21
+Kanpa|587|22
+Kannapuram|741|23
+Kanepalli|683|24
+Kampur|548|9
+Kamphu|156|25
+Kampha|541|26
+Kampel|211|27
+Kampang|716|28
+Kanpur|126|29
+Khanapur|640|30
+Khanpeth|324|31
+Khanapur|584|32
+Khanpur|641|33
+Khanpur|202|34
+Khanpur Tawi|202|35
+Khanpur|181|36
+Khanpur|699|37
+Khanpur|72|38
+Khanapur|376|39
+Khanapur|376|40
+Campbell Rd|328|41
+Kanpura|477|42
+Camp Mubarikpur|521|43
+Khanpura|344|44
+Khanpur|161|45
+Kanepla|161|45
+Kanepla Majri|161|45
+Khanpur Majri|161|45
+Khanpur Kurmi|471|46
+Khanpur|471|46
+Khanapur|60|47
+Kanpatiapur|471|48
+Khanpur|249|49
+Khanpur|471|50
+Khanpur Chain|464|51
+Kannpur|29|52
+Campbellpur|389|53
+Khanpur|508|54
+Kanepur|274|55
+Kanapada|556|56
+Kanapur|277|57
+Kanapali|534|58
+Kanpada|423|59
+Kanpadabindha|423|59
+Kanpuri|534|58
+Kempanadodderi|24|60
+Khanpur Khurd|43|61
+Khanpur|225|62
+Khanpur|345|63
+Khanpur|217|64
+Khanpur|641|65
+Kaenpur|641|65
+Khanpur Rajputan|344|66
+Khanpur|344|66
+Khanpura|638|67
+Khanpur|638|67
+Khanpur Ahir|345|68
+Khanpur|345|69
+Khanpur|345|70
+Khanpuri|638|71
+Khanpur|638|71
+Khanpur|345|72
+Khanpur Nuh|626|73
+Khanpur|345|74
+Khanpurkhera|345|75
+Khempuri|439|76
+Khanpur|531|77
+Khanpur|301|78
+Khanpura|439|79
+Khanpur|88|80
+Khanpur|439|81
+Khanpur|441|82
+Khanpur|441|83
+Khanpur|699|84
+Khanpur Brahmanan|699|85
+Khanpur Jatan|699|85
+Khanpur|72|86
+Khanpur|129|87
+Khampur|129|88
+Khanapur|315|89
+Khanapur|479|90
+Kanpur|23|91
+Khanpura|421|92
+Kanapur|421|93
+Kanpur|23|94
+Khanpuriya|198|95
+Kanpura|198|2
+Khanpur|531|96
+Kanhapur|531|97
+Khempur|531|98
+Khampur|507|99
+Khanpur|153|100
+Khanpur Raya|513|101
+Khanpur Zabti|237|102
+Khanpur|570|103
+Khanpur|136|104
+Khanpur|563|105
+Kanpura|351|106
+Khanpur Fakiran|67|107
+Khanpur|195|108
+Khanpur Khurd|606|109
+Khanpur Kalan|606|109
+Kempti|33|110
+Khanpur|301|111
+Khempur|82|112
+Khempur|82|113
+Khanpur Kadim|82|113
+Khanpur Jadid|82|113
+Khanpuriya|442|114
+Khanpura|198|115
+Khanpura|228|116
+Khanpura|198|117
+Kanepalli|683|118
+Kanepalli|764
+Kanpur|563|119
+Khanpur|136|120
+Kannapura|312|121
+Khanpur|196|122
+Khanpur|153|123
+Kanphodi|362|124
+Khanapur|297|125
+Khanpur|104|126
+Khanapur|106|127
+Khanpur|153|128
+Khanpur|75|129
+Khanpur|139|130
+Kanhapur|297|131
+Khanpur|75|132
+Khanpur|521|133
+Khanpur Khurd|104|134
+Khanpur Baring|104|134
+Kamp|104|134
+Khanpur Gandian|104|134
+Khanapur|367|135
+Khanapur|367|136
+Khanpur|344|137
+Khanpur|344|138
+Khanapur|111|139
+Khanpur|312|140
+Khanpur|312|141
+Khanpur|139|142
+Khanpur|607|143
+Khanpur|294|144
+Khanapur|229|145
+Khempur|349|146
+Khanapur|303|147
+Khanapurwadi|303|147
+Khanpur|353|148
+Khanapur|302|149
+Khanapur|302|150
+Kannapurhatti|91|151
+Khanapur|496|152
+Khanapur|303|153
+Khanapur|678|154
+Khanpur|250|155
+Khanapur|479|156
+Khanapur|9|157
+Kanhapur|9|158
+Khanpura|73|159
+Khanpur|250|160
+Khanapur Hosalli|496|161
+Khanapur|726|162
+Khanapur|91|163
+Khanpur|139|164
+Khanapur|120|165
+Khanapuram|726|166
+Khanpur|542|167
+Khempur|246|4
+Khanpura|440|168
+Khanpura|441|169
+Kanpur|481|170
+Kanhepur|246|171
+Khanpura|131|172
+Khanpur|353|173
+Khanpur|246|171
+Khanpur|246|174
+Khempur|220|175
+Khanpurhati|626|176
+Khanapuram|376|177
+Khanpur Chaubai|471|46
+Khanpur Kasawa|471|46
+Khanpur|60|178
+Khanpur Deha|60|178
+Khanpur|220|175
+Khanpura|228|179
+Khanpur|542|180
+Khanpur|12|181
+Kamepalli|122|182
+Khanapuram|122|182
+Khanpur|602|183
+Kanaparti|693|184
+Kanparti|10|185
+Khanapur|10|3
+Khanpur Rasulabad|464|51
+Kanpura|471|50
+Kanpurwa|245|186
+Kanpura|535|187
+Khanpur|348|188
+Khanpur Dandi|348|189
+Khanpura|197|190
+Khanpura Chamarpura|440|191
+Khanapur|205|192
+Kamapar|88|193
+Kanpohra|88|193
+Khanpura|88|193
+Khanpur|236|194
+Khanpur|337|195
+Khanpur|13|196
+Khamapura|353|197
+Khanpura|63|198
+Khanpura|63|199
+Khanpur|236|200
+Khanpur Sani|236|200
+Khamaparwan|535|201
+Kanhpur|544|202
+Kanphodi|479|203
+Khanpur|466|204
+Khanpur|236|205
+Khanapur|1|206
+Kanpura|544|74
+Khamapur|315|207
+Kanpara|544|208
+Khempur|236|209
+Khempur|407|210
+Khanpur Mafi|407|210
+Kamapur|479|211
+Khanpur|479|212
+Khanapur|479|213
+Khanapur|479|214
+Khanapur|479|215
+Khanapur|479|216
+Khanapur Khurd|350|217
+Khanapur|361|218
+Khempur|624|219
+Khanpur|330|220
+Khanapur|376|221
+Kanapur|150|222
+Khanapuram|150|223
+Khanapur|681|224
+Khanapuram|684|225
+Kanpura|157|226
+Kanpa|354|227
+Khanpur|73|228
+Kannapur|691|229
+Khanpur|246|4
+Khanpura|60|230
+Khanpura|73|231
+Kampa Madhupur|97|232
+Khempur|97|233
+Kampa|97|232
+Khemapatti|97|232
+Khempur|200|234
+Khanpur|200|235
+Khampur|200|236
+Khanpur|200|237
+Khampur|200|235
+Khanpatti|200|235
+Khanapatti|200|235
+Kampti|285|238
+Khanapur|467|239
+Khemapur|467|240
+Khemapur|200|241
+Kamapur|200|241
+Khanpatti|13|242
+Khanapur|348|189
+Khanpur|135|243
+Khanpur|348|244
+Khanpur Khusti|92|195
+Khanpur|92|195
+Khanpur|245|245
+Khanpur Khapra|92|195
+Khanpur|301|246
+Khanpur Khadar|301|246
+Khanpur|301|247
+Kanpuria|175|248
+Khanpur|47|249
+Khanpur|358|250
+Kanpurwa|336|251
+Khanpur|336|252
+Khempur|332|253
+Khan Purwa|358|254
+Khanpur|358|255
+Khanpur|233|256
+Kana Purwa|233|256
+Kana Purwa|233|257
+Khanpur|325|258
+Khanpur|325|259
+Khanpur Taga|562|260
+Khanpur Baloch|301|246
+Khanpur|325|261
+Kanpur|65|262
+Khanpur|20|263
+Khanapur|92|264
+Kanpurian Purwa|700|265
+Khanpur Gharbi|82|266
+Kamapur|700|265
+Kanpa|38|267
+Kanporia|700|268
+Khempur|700|269
+Khanpur|38|270
+Khanapur|370|271
+Khanpur|562|272
+Khempur|47|273
+Khanpur|47|273
+Khanpur|154|274
+Khempur|154|274
+Khempur|233|256
+Khanpur Malloh|336|252
+Kannapur|336|252
+Khanpur|702|275
+Khanpur|562|276
+Kanpura|562|276
+Khempur|562|276
+Khempur|702|275
+Khanpur Nazarpur|132|277
+Khanapuram|115|278
+Khanpur Band|702|275
+Khanpur Khamar|702|275
+Khanpur Sarai|702|275
+Khanpur|92|279
+Khemapur|248|280
+Kanpur|700|281
+Kanpa|97|233
+Khanpura|132|282
+Khanpur|132|282
+Khanapur|685|283
+Khanapur|584|284
+Khanapuram|115|285
+Kanapur|685|286
+Khanpur|463|287
+Kanpurwa|359|288
+Khanpur|233|289
+Khempur|233|289
+Khampur|233|289
+Khanapur|584|290
+Khampur|584|291
+Khanpur|248|292
+Khempur Chandi|248|293
+Khanpur|248|294
+Kamapur|38|270
+Khanapur|700|281
+Khanpur|38|295
+Khanapuram|690|296
+Kampur|248|293
+Khanpur|461|297
+Khemapur|461|297
+Kanpur|461|297
+Khampur|461|297
+Khempur|38|298
+Khempur|461|297
+Kanepur|461|297
+Khempur|461|299
+Kamapur|38|295
+Khanpur Umran|461|300
+Khanpur|461|299
+Kanpa|38|301
+Khanpur Pilai|38|301
+Khanpur Kalan|38|301
+Khanpur|337|188
+Khanpur|337|302
+Khanpur Mathia|466|204
+Khempatti|461|266
+Khanpur Husainabad|461|300
+Khan Patti|337|303
+Khanpur Fateh|337|303
+Khanpur Rana|337|303
+Khanpur Chandu|461|300
+Khanpur Belmaha|337|188
+Khanpur|337|304
+Khanpur|337|305
+Kanapar|465|306
+Campiernagar|231|307
+Khem Pipra|465|264
+Khanpur|465|264
+Kanhapur|97|308
+Kamapur Saraiyan|97|195
+Khanpatti|97|195
+Kanhapar|634|309
+Kanpurwa|231|310
+Khanpur|337|303
+Khanpur Kataiya|337|311
+Khanpur Shukul|337|311
+Khanpur Bhagat Patti|337|311
+Kanapar|231|307
+Kanapar|231|312
+Khanpur Khurd|466|313
+Khanpur Buzurg|466|313
+Khanpur|332|314
+Khanpur|236|315
+Kamapuram|727|316
+Khanpur|558|317
+Khanpur Satwan|558|317
+Kanpura|78|318
+Khampur Dubepatti|97|319
+Khempur|348|320
+Khanpur|348|320
+Khanpur|188|321
+Kampur|262|322
+Kanapur|529|323
+Kanpur|331|324
+Kanapond|394|325
+Khanpur Kalan|43|326
+Khanpur|244|327
+Khan Piyara|226|328
+Khanpur|342|329
+Khanpur|185|330
+Khanpur|226|331
+Khanpur Rajputan|193|332
+Khanpur|215|333
+Khanpur|215|334
+Khanpur|215|335
+Khampura|84|336
+Khanpur|188|337
+Khanpur|211|338
+Khanpur Gurela|175|339
+Khanpura Mohiuddinpur|47|340
+Khanpura Sadat|47|340
+Khanpur|47|340
+Khanpur|522|341
+Khanpur|193|342
+Kanapal|394|343
+Kanpura|109|344
+Khempura|351|345
+Khanpur|215|346
+Kampli|18|347
+Kanpan|143|348
+Khanpur|477|349
+Khanpur Bahlan|477|350
+Khanpur Khaddar|521|351
+Khanpur Bangar|104|134
+Kanpura|351|345
+Kamepur|656|352
+Kanpur|409|353
+Kanphar|656|354
+Kampur|525|355
+Khanpur|129|356
+Kanpur|609|357
+Kenapali|754|358
+Kenapali|90|359
+Khanpur Garhi|136|120
+Khanpur Mazra|294|1
+Khanpura|294|360
+Khanpur|349|361
+Khanpur Khatauli|349|361
+Khanpur|132|362
+Khanpur Lakkhi|132|362
+Khanpura|86|363
+Kanp|325|364
+Kanpari Manga Purwa|92|365
+Khanpur|92|365
+Kama Purwa|92|366
+Khanpur|325|367
+Khanapur|700|265
+Kampamanupakalu|734|368
+Kannapuram|741|369
+Kannapuram|741|370
+Kamparegulu|734|371
+Khanpur Khairanti|46|372
+Kanpanu|190|196
+Kannapai|168|373
+Kanpulisi|404|374
+Kampapadai|404|375
+Kanapalabanda|753|376
+Kannapudoiavalasa|753|377
+Kampaguda|753|378
+Kammapuvanipalem|11|379
+Kanapadu|741|380
+Kammapalem|98|381
+Kannapuram|178
+Khanpur|66|382
+Khanpura|86|383
+Khanpura|86|384
+Khanpur|176|385
+Khempur|662|386
+Kanpur|258|387
+Kanpur|23|388
+Khempur|258|389
+Kenpur|662|390
+Kenpura|109|391
+Khanpur Shimali|82|112
+Khempur|452|392
+Khanpur Pachchham|452|393
+Khempur|452|393
+Kanpahari|305|394
+Kenpura|109|226
+Kenpura|443|395
+Kanpur|580|396
+Kanpur|23|397
+Khanpur|452|398
+Khempur|124|399
+Khanpura|639|400
+Khanpur|66|401
+Khanpur|66|402
+Kanpura|103|403
+Khanpakha|124|404
+Khanpura|351|405
+Kanpura|351|406
+Kanpura|308|407
+Kanhpakar|46|408
+Khan Patti|232|409
+Kanpura|23|410
+Kanpur|23|410
+Khempur|322|411
+Khempur|82|412
+Khanpur Gul|452|393
+Khanpur|322|413
+Khanpur|322|414
+Khanpur Daya|295|415
+Khanpur|295|415
+Khanpura|322|416
+Khampani|532|417
+Kanpuri|532|417
+Khempur|60|418
+Khempur|452|419
+Kanpur|792
+Kampur|332|420
+Kanpara|101|421
+Kanpari|101|421
+Kanpa|103|422
+Khanpura|103|423
+Khanpura|103|424
+Kanpura|407|425
+Khanpur|332|426
+Khempur|63|427
+Khempur|338|428
+Kamepalle|738|429
+Khan Peth|317|430
+Kamplikop|264|431
+Khanapur|317|430
+Khanapur|492|432
+Khanapur|476|433
+Khanapur|476|434
+Kempandoderi|24|60
+Kempachannanahalli|24|435
+Kannappanayakanahalli|24|435
+Kempadahalli|24|60
+Kempohalli|24|60
+Kempuhalli|329|436
+Kempapur|495|437
+Kempohalli|495|437
+Kempapura|495|437
+Kempasagara|24|438
+Kempapura|24|435
+Kempapur|329|436
+Kempohalli|329|436
+Kempapur|328|41
+Kempalinganhalli|329|436
+Kempapur|329|439
+Kempanahalli|438|440
+Kemplottu|276|441
+Kamperbettu|494|442
+Kempunaje|276|441
+Kannapura|284|443
+Kamperi Kukku|276|444
+Khanapur|119|445
+Kanepalli|707|446
+Khanpur|69|2
+Khanpur|238|447
+Khanpur|119|448
+Khanpura|119|449
+Kanapuram|341|450
+Kannepalle|341|451
+Kempegaudana Koppal|127|452
+Kempanahalli|127|453
+Khanpur|123|454
+Kempasagara|219|455
+Kempegaudanahalli|219|456
+Kampanahalli|283|457
+Kampalli|690|458
+Kannepalli|683|459
+Kempinkote|219|460
+Kamplapur|127|461
+Kempegaudan Koppal|127|461
+Kempanahundi|140|462
+Kempasiddarahundi|127|463
+Kempapura|127|463
+Kempayyanahundi|127|464
+Kempegaudana Koppal|127|465
+Kempegaudan Koppal|127|465
+Kempanapura|127|465
+Kempegaudanahundi|127|465
+Kempanapura|493|466
+Kanp|71|467
+Khanpur|130|468
+Khanapur|677|469
+Khanpur Nana|662|2
+Khanpur Mota|662|2
+Khanpur|462|470
+Kanparti|182|471
+Khanapuram|182|472
+Khanapur|680|473
+Kanp|94|474
+Khanpur|314|475
+Khanpura|103|476
+Khanpura Bigha|123|477
+Khanpura|123|477
+Khempur|411|478
+Khempur|411|479
+Khanpur|123|480
+Khanapur|123|480
+Khanpur|296|481
+Khanpur|296|482
+Khanpur Pakri|15|483
+Khanpura|103|484
+Kamepalle|752|485
+Kamepalle|752|486
+Kana Purwa|220|487
+Khanna Purwa|220|175
+Khanpur|220|487
+Khempur|220|488
+Khanpur Grant|175|489
+Khanpar|664|490
+Kempalyankunta|491|491
+Kempanahalli|491|492
+Kannappanhalli|491|492
+Kempanhalli|491|492
+Kempadenhalli|491|493
+Kempanhalli|24|438
+Kempasagara|495|437
+Kemplapur|24|438
+Kamplapur|140|494
+Kempegowdandoddi|140|494
+Kempanpalaiyam|493|495
+Kempaguddanhalli|328|496
+Kempadevanhalli|495|497
+Kempavaderhalli|495|497
+Kempanhalli|495|497
+Kempainadoddi|495|497
+Kempegowdanpalya|495|497
+Kempegowdandoddi|495|497
+Kempandoddi|495|498
+Kempaigaudandoddi|495|498
+Kempaiyandoddi|140|499
+Kempienhatti|493|495
+Kempavaderhalli|328|500
+Kempathipalli|487|501
+Kampamalla|748|502
+Kammapalle|736|503
+Kempasandra|170|504
+Kempareddigarapalli|170|505
+Kempapura|170|506
+Kempasandiram|487|507
+Kemmapalli|487|501
+Kempiranapalli|487|508
+Kempakerai|487|509
+Kempanhalli|170|504
+Kemputimmanahalli|170|510
+Kempapura|170|510
+Kempapuram|281|511
+Kempasamudram|281|511
+Kempinayanipalli|487|512
+Kempalnatta|495|498
+Kempligamdoddi|487|509
+Kanapalle|278|513
+Kampalle|736|514
+Kanepalle|98|515
+Kammapalem|98|516
+Kamepallivaripalem|98|517
+Kammapad|98|518
+Kampasamudram|118|519
+Kammapalli|736|520
+Kammapalli|736|521
+Kampasamudram|736|522
+Kammapalli|736|523
+Kannapalem|118|524
+Kammapalem|118|525
+Kanpurupalli|118|526
+Kannapalem|118|527
+Kamapalaiyam|759|528
+Kammapalli|736|529
+Kammapalli|759|530
+Kammapalli|759|531
+Kammapalli|281|532
+Kammapalli|759|533
+Kammapalli|281|534
+Kampalagutapalli|281|535
+Kammapalli|281|536
+Kammapalli|281|537
+Kammapalle|281|538
+Kammapalaiyam|720|539
+Kamapalaiyam|281|540
+Kammapalem|759|541
+Kemparapalem|759|542
+Kammapalli|759|543
+Kammapalem|422|544
+Kemparajapuram|429|545
+Kampattu|430|546
+Kannappandal|430|547
+Kampupattu|430|547
+Kempanur|279|548
+Kampamkod|472|549
+Kempanayakkanpalaiyam|279|550
+Kempanayakkanur|489|6
+Kannappalli|489|551
+Kammapuram|433|552
+Kampla|555|553
+Kammappatti|436|554
+Kannapatti|151|555
+Kammappatti|436|556
+Kammapatti|436|556
+Kammapatti|436|557
+Kammapatti|436|558
+Kammapatti|721|559
+Kammapatti|378|560
+Kannappanayakkankolattuppati|490|561
+Kanappadi|488|562
+Kanappatti|488|563
+Kanappatti|434|564
+Kanappettai|96|565
+Kanappur|96|565
+Kammapatti|436|566
+Kammapatti|378|567
+Kammapatti|83|568
+Kamapillai Chattram|488|569
+Kamappatti|70|570
+Kannappadi|70|571
+Kannappamulai|723|572
+Kannappadi|379|573
+Kamparkala|553|574
+Kampadihi|179|575
+Kampulai|263|576
+Kampasbera|179|577
+Khanpur|273|578
+Kanpur|635|579
+Kampra|556|580
+Kanapa|556|56
+Kamapadar|556|581
+Kanapati|402|582
+Kampala|553|583
+Kanapaju|555|584
+Kammapalle|759|585
+Kamepally|178|586
+Kamporijo|729|587
+Khanpur|464|588

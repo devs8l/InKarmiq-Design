@@ -1,0 +1,158 @@
+|Zanskar|Mainpat|Danghiwacha|Farooqnagar|Rewari|Karsog|Kotakpura|Firozpur|Rampura Phul|Jagraon|Dhanaulti|Guhla|Varni|Kalamb|Damargidda|Maddur|Shahabad|Mahoba|Hanumana|Bah|Bhind|Harda|Obra|Lingsugur|Ghorawal|Sarai|Colonelganj|Tiloi|Domariyaganj|Bansi|Tarabganj|Jaisinghpur|Harraiya|Soraon|Karchhana|Tarn Taran|Kannad|Pamgarh|Khadgaon|Pendra Road Gorella|Polavaram|Y Ramavaram|Gangavaram|Pauri|Shajapur|Koyyuru|Prathipadu|Eluru|Tanuku|Dummugudem|Makavarapalem|Thondangi|Lanjigarh|Ambadala|Kosagumuda|Kalyanasingpur|Koraput|Vijayawada Rural|Kollipara|Pottangi|Pamidimukkala|Bade Rajpur|Gangaloor|Gudari|Tumudibandha|Kotagarh|Bade Bacheli|Ananthagiri|Gajapathinagaram|Laveru|Ranastalam|Ponduru|Chodavaram|Sabbavaram|Korisapadu|Muthukur|Meerganj|Barbigha|Parigi|Gauribidanur|Brahmasamudram|Manakondur|Ajitmal|Jannaram|Mogullapally|Parkal|Hanamkonda|Pakaur|Pullalacheruvu|Bollapalle|Shankarampet R|Hardoi|Rajahmundry Rural|Kattakkada|Rajupalem|Kalasapadu|Simhadripuram|Thamballapalle|Dharmapuri|Santhanuthala Padu|Atlur|Chillakur|Gangadhara Nellore|Pellakur|Vikravandi|Ponnani|Avanashi|Uthukuli|Sulur|Pattukkottai|Karambakudi|Rania|Barwadih|Sathankulam|Marungapuri|Oddanchatram|Viralimalai|Ponnamaravathi|Iluppur|Paramakudi|Kadaladi|Manamadurai|Devakottai|Tirukkoyilur|Namakkal|Thottiyam|Harbhanga|Pidi Circle
+Piedecuesta|CO||5
+Piedras Negras|MX||5
+Piduguralla|752||4
+Piedade|BR||4
+Feidh el Botma|DZ||4
+Fayid|EG||4
+Fidenza|IT||4
+Fiditi|NG||4
+Paidha|UG||4
+Pidi Circle|724||3|T
+Fiddlesticks|CA||3
+Piedade|PT||3
+Pidhorodnye|UA||3
+Pidmu|617|1
+Pidikalo|34|2
+Fidarpur|324|3
+Pidikiryal|376|4
+Phideri|571|5
+Paidhar|143|6
+Phidda Khurd|247|7
+Phidda Kalan|247|7
+Phidda|244|8
+Phidde|310|9
+Fidai Chak|153|10
+Phidogi|33|11
+Pidhal|607|12
+Paidimal|115|13
+Pidha|1|14
+Pidhapod|1|14
+Pidampalli|726|15
+Pidiripahad|726|16
+Pidhwan|220|17
+Pidari|564|18
+Pidariya|78|19
+Pidhaura|353|20
+Pidhaura ka Pura|353|20
+Pidora|307|21
+Pidgaon|535|22
+Pidrahwa|624|23
+Paidoddi|91|24
+Pidaria|624|25
+Pidara|622|26
+Pidarwah|622|26
+Paidami Purwa|233|27
+Pidhi|700|28
+Pidruhia|359|29
+Pidiha|359|30
+Fidaipur Patkhauli|233|31
+Pidoran|38|32
+Pidhi|38|32
+Pidar|319|33
+Pidoriya|348|34
+Pidi|348|35
+Piddi|524|36
+Paidalvadi|480|37
+Paidhar|408|38
+Paidhur|747|39
+Pidha|742|40
+Paidipaka|741|41
+Paidakulamamidi|741|41
+Paidiputta|734|42
+Pidatamamidi|734|43
+Paidul|240|44
+Pidonia|59|45
+Pidugurayi|734|46
+Paidavari Jagannadhapuram|756|47
+Pidatamamidi|734|46
+Paidichintapadu|741|48
+Paidiparru|7|49
+Paidagudem|689|50
+Paidakulamadugu|689|50
+Paidipala|735|51
+Paidikonda|756|52
+Pidisala|190|53
+Pidel|404|54
+Paidapalli|551|55
+Pidia|404|56
+Paidaputtu|168|57
+Paidurupadu|750|58
+Pidaparru|227|59
+Pidaparrupalem|227|59
+Paidaguda|168|60
+Paidikondalapalem|164|61
+Pidhapal|654|62
+Pidiya|586|63
+Pidugubhadra|404|64
+Pidamaha|402|65
+Pidurmila|402|66
+Pideka|591|67
+Paidiparti|734|68
+Pidisila Agraharam|377|69
+Paidayavalasa|40|70
+Paidibhimavaram|40|71
+Paidipeta|40|71
+Pidugupalem|40|71
+Paidagudem|178
+Paidijogipeta|40|72
+Paidammapeta|735|73
+Paidivada|735|74
+Paidipadu|738|75
+Pidtha Poluru|118|76
+Fidaipur|322|77
+Fida Ali Bigha|459|78
+Paideti|758|79
+Pidehilahalli|491|80
+Pydoddi|341|81
+Pidarpalli|182|82
+Pidha|462|83
+Paidpalli|683|84
+Pide Sherla|687|85
+Paidipalli|693|86
+Paidiipalli|693|87
+Piadapur|457|88
+Pidikityanipalle|98|89
+Paidipad|752|90
+Pyadaguda|137|91
+Paidhai|220|92
+Pidimgoyya|255|93
+Peyad|473|94
+Paidela|278|95
+Pidugupalle|278|96
+Paidipalem|278|97
+Paidivandlapalle|736|98
+Pidamaneri|265|99
+Pidatalagudipadu|98|100
+Pidatala Virayapally|278|101
+Pidatalapudi|759|102
+Pidatalabailu|281|103
+Pidikitimala|759|104
+Pidaripattu|432|105
+Pidavanur|145|106
+Pidarampalaiyam|629|107
+Pidarappampalaiyam|629|108
+Pidampalli|279|109
+Pidarivayal|31|110
+Peyadipatti|96|111
+Pidul|618|112
+Fidgunitoli|398|113
+Pidaneri|378|114
+Pidarippaatti|27|115
+Pidariyappakavundanvalasu|488|116
+Pidarampatti|96|117
+Pidarampatti|96|118
+Pidavur|96|118
+Pidarampatti|96|119
+Pidariseri|83|120
+Pidariyendal|83|121
+Pidarnendal|434|122
+Pidariyendal|83|120
+Pidaranendal|434|123
+Pidarampattu|719|124
+Pidarippattu|771
+Pidarikuppam|432|105
+Pidarippatti|355|125
+Pidaramangalam|27|126
+Paidabhuin|556|127
+Pidi|724|128

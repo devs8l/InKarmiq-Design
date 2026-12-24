@@ -1,0 +1,443 @@
+|Suthaliya|Mandu|Manachanallur|Khliehriat|Suti II|Abdasa|Kareli|Dhubri|Patoda|Aripal|Muktsar|Kota|Sutahata|Mandirbazar|Kangan|Bk Pora|Srinagar North|Villgam|Beerwah|Danghiwacha|Kharah Balli|Talera|Matlauda|Medchal|Uran|Bangalore (North)|Jhunjhunun|Garautha|Jaisalmer|Cheyyur|Nawda|Chanderi|Lunglei|Bawal|Nohar|Nihri|Pangna|Karsog|Kotgarh|Theog|Narag|Nohra|Chaupal|Alwar|Shalai|Begamganj|Jaisinagar|Bonli|Beerpur|Patel Nagar|Vasant Vihar|Mehrauli|Gautam Budh Nagar|Modinagar|Ballabgarh|Hoshiarpur|Ghaat|Kumbhraj|Khair|Dhamdha|Joura|Bhitarwar|Morinda|Barwala|Siwan ST|Bulandshahr|Bharatpur|Bilha|Mat|Yadgir|Sirsaganj|Karhal|Agra|Kaimganj|Guna|Chhibramau|Vijaypur|Sarila|Gaurihar|Khaga|Fatehabad|Bah|Bhind|Chunar|Chakia|Nasrullaganj|Seoni Malwa|Chicholi|Kasimabad|Nuaon|Rahatgarh|Raniganj|Shahganj|Badlapur|Lalganj|Ghorawal|Sarai|Chitrangi|Mariahu|Dhaurahara|Biswan|Ikauna|Mohanlalganj|Chandpur|Dhampur|Rae Bareli|Sultanpur|Nandurbar|Sakri|Rajapur|Hasanpur|Colonelganj|Gonda|Payagpur|Tilhar|Dalmau|Sahaswan|Chandausi|Mankapur|Ramayampet|Domariyaganj|Kulgam|Azamgarh|Khalilabad|Ghanghata|Allapur|Srigufwara|Maharajganj|Gola|Khajni|Kunda|Salempur|Marwah|Bhalla|Doda|Badwara|Samba|Teonthar|Dewas|Fatehpur|Bichhiya|Kirnapur|Baba Bakala|Dhule|Chopda|Khairagarh|Bilaigarh|Kurkheda|Banga|Saho|Churah|Dharwala|Nurpur|Rajsamand|Dongargaon|Sulah|Holi|Dera Gopipur|Nawanshahr|Rakkar|Kharar|Agar|Srinagar|Pusour|Gaisilet|Koyyuru|Ambadala|Muniguda|Kotagarh|Bakavand|Kotpad|Lakshmipur|Munchingi Puttu|Ananthagiri|Devarapalle|Etcherla|Amadalavalasa|Ponneri|Maredumilli|Balasinor|Anandpuri|Agiaon|Bali|Desuri|Garhbor|Bhikiasain|Meghnagar|Ranikhet|Dariapur|Someshwar|Kafligair|Kotri|Udainagar|Aonla|Goriakothi|Patan|Nilambar Pitambarpur Lesliganj|Nokha|Tarhasi|Hamirpur|Hubli|Kalghatgi|Navalgund|Sorab|Hirekerur|Shivamogga|Doddaballapura|Hosanagara|Narasimharajapura|Hosdurg|Nanjangud|Chamrajnagar|Salkhua|Arkalgud|Shambhuganj|Sonbarsa|Lunawada|Chhapara|Takha|Madikeri|Belagavi|Bailahongal|Siddhapura|Harlakhi|Araria|Dagarua|Baisi|Dhanarua|Chanchal II|Murarai I|Khargram|Fatwah|Powayan|Mohammdi|Mitauli|Rudravaram|Vidyapati Nagar|Hosur|Karimangalam|Pellakur|Polur|Sankarapuram|Mettupalayam|Uthukuli|Bhavani|Erode|Virudhachalam|Udayarpalayam|Valangaiman|Needamangalam|Kilvelur|Murhu|Karra|Patratu|Kanke|Bundu|Bano|Munger|Latehar|Lapung|Basia|Tirunelveli|Aravakurichi|Thottiyam|Gandarvakkottai|Alangudi|Karaikkudi|Thiruppuvanam|Tiruchuli|Kalaiyarkoil|Ilayangudi|Rajasingamangalam|Kangeyam|Ariyalur|Chidambaram|Kattumannarkoil|Mayiladuthurai|Mohanur|Kolli Hills|Erki Tamar II|Gidhaur|Phiringia|Khajuripada|Bhanjanagar|Sotokur
+South Tangerang|ID||7
+South Dublin|IE||6
+South Boston|US||6
+Sutton Coldfield|GB||5
+Sutton|GB||5
+Southend-on-Sea|GB||5
+Southampton|GB||5
+South Bend|US||5
+South Fulton|US||5
+Sutrapara|665||4
+South Tripura|41||4|D
+South Andaman|339||4|D
+South 24 Parganas|501||4|D
+South Delhi|508||4|D
+South West Delhi|511||4|D
+South Goa|578||4|D
+South Garo Hills|625||4|D
+South Salmara Mancachar|649||4|D
+South East|659||4|D
+South West Khasi Hills|673||4|D
+South West Garo Hills|674||4|D
+South Yarra|AU||4
+Southport|AU||4
+South Morang|AU||4
+Southbank|AU||4
+South Surrey|CA||4
+South Parkdale|CA||4
+South Riverdale|CA||4
+South Granville|CA||4
+Sotteville-les-Rouen|FR||4
+Sutton in Ashfield|GB||4
+South Shields|GB||4
+Southport|GB||4
+South Ockendon|GB||4
+South Benfleet|GB||4
+Southall|GB||4
+South Croydon|GB||4
+South Horizons|HK||4
+South Horizons (Estate)|HK||4
+Suto Orizare|MK||4
+Sao Tome|ST||4
+Sotouboua|TG||4
+Sotsmisto|UA||4
+South Bradenton|US||4
+South Miami Heights|US||4
+South Bel Air|US||4
+South Gate|US||4
+South Laurel|US||4
+Southaven|US||4
+South Vineland|US||4
+Southlake|US||4
+South Riding|US||4
+South Suffolk|US||4
+South Windsor|US||4
+Southington|US||4
+South Chicago|US||4
+South Elgin|US||4
+South Holland|US||4
+South Lawndale|US||4
+South Shore|US||4
+South Peabody|US||4
+South Portland|US||4
+South Portland Gardens|US||4
+Southfield|US||4
+Southgate|US||4
+South Saint Paul|US||4
+South Old Bridge|US||4
+South Plainfield|US||4
+South Ozone Park|US||4
+South Euclid|US||4
+South Milwaukee|US||4
+South El Monte|US||4
+South Gate|US||4
+South Lake Tahoe|US||4
+South Pasadena|US||4
+South San Francisco|US||4
+South San Jose Hills|US||4
+South Whittier|US||4
+Southglenn|US||4
+South Valley|US||4
+South Jordan Heights|US||4
+South Jordan|US||4
+South Salt Lake|US||4
+South Hill|US||4
+South Kingstown|US||4
+Suthalia|86|1|3
+Seota|632|2|3
+South Kannanur|27|3|3
+Sutrapada|665||3|T
+South Salmara|649||3|T
+Souto Soares|BR||3
+Suutarila|FI||3
+Southsea|GB||3
+South Norwood|GB||3
+South Hayling|GB||3
+South Elmsall|GB||3
+South Ruislip|GB||3
+Sao Tiago de Custoias|PT||3
+Southchase|US||3
+South Houston|US||3
+Southbury|US||3
+South Hadley|US||3
+Southbridge|US||3
+South Orange|US||3
+South River|US||3
+South Burlington|US||3
+South Yuba City|US||3
+South Ogden|US||3
+Southwest Waterfront|US||3
+Sutnga|671|4
+Sutkatte|764
+Suti|418|5
+Suthri|191|6
+Suatala|120|7
+South Salmara|384|8
+Southada|297|9
+Sotur|610|10
+Sotha|478|11
+Sheotarai|299|12
+Sutahata|503|13
+Sutabecha|501|14
+Sutrun|640|15
+Sutu Kuturbagh|584|16
+Sotiung|39|17
+Sutsalyor|641|18
+Sotipura|584|19
+Sutriun|324|20
+Sutula|202|21
+Sutara|292|22
+Sutana|616|23
+Sutaguda|682|24
+Shot Bandar|369|25
+South End Circle|328|26
+Soti|196|27
+Sutta|197|28
+Sutarwala Tibba|207|29
+Sottuppakkam|718|30
+Sutia|418|31
+Soter|542|32
+South Kanghmun|375|33
+Sothana|571|34
+Sothani|571|34
+Soti Bari|460|35
+Shaut|143|36
+Saut|143|37
+Shotara|143|38
+Shaot|143|38
+Shaot|53|39
+Sot|53|40
+Sauti|51|41
+Sotani|51|42
+Shotala|53|43
+Sotaka|345|44
+Seuthal|51|45
+Sothiya|88|46
+Sothia|73|47
+Sotoli|64|48
+Sutaro|421|49
+Saotgarn|513|50
+South Patelnagar|513|50
+South Moti Bagh|514|51
+South Vinaynagar|508|52
+Suthlana|563|53
+Suthari|237|54
+Sotai|570|55
+Suthiana|215|56
+Sotla|215|56
+Sutahri|215|56
+Sutol|287|57
+Sutanadi|228|58
+Sotipura|349|59
+Seoti|257|60
+Soti ka Pura|131|61
+Sota Khiria|224|62
+Sotal|75|63
+Sotha|217|64
+Sotha|607|65
+Sutari|294|66
+Suti|312|67
+Seoti|299|68
+Sutariya|139|69
+Sutar Hosalli|496|70
+Sothra|470|71
+Sothra|146|72
+Sutaindi|353|73
+Sotair|542|32
+Suthaidi|246|74
+Suator|228|75
+Sutah|471|76
+Sothkhera|421|77
+Suthar|223|78
+Suthena|286|79
+Suthiyaon|286|79
+Suthrapur|245|80
+Sutahra|353|81
+Sutahari|353|82
+Sotpura|307|83
+Sutihar|135|84
+Sota|566|85
+Sotiya|63|86
+Sotachikhli|216|87
+Sotkheradhana|315|88
+Sutihar|236|89
+Sotwa|544|90
+Sothiya|73|91
+Sothepur|246|74
+Sutiar|246|74
+Sutanganj|97|92
+Sutauli|200|93
+Sutauli|200|94
+Sothia|135|95
+Sotil|624|96
+Sutaiha|622|97
+Sutaiya|622|98
+Sotipur|200|99
+Sutai Khera|92|95
+Sotipur|175|100
+Sothia|47|101
+Seota|47|101
+Seotia Purwa|358|102
+Shutarganj|154|103
+Sotkheri|301|104
+Sauto Nagli|301|105
+Sothi|92|106
+Sotipur|38|107
+Sutar Pada|370|108
+Sutara|262|109
+Sutar Pada|262|109
+Soti Purwa|565|110
+Sutaoli|562|111
+Sutaoli ki Mandaiyan|562|111
+Sutari Kalan|562|111
+Sutari Khurd|562|111
+Sotia|233|112
+Sautihwa|233|113
+Sauthia Tal|336|114
+Sutha|60|115
+Sutha|92|116
+Sutnagla|295|117
+Sotipura|702|118
+Sotsalipathar|584|19
+Sutaharan|584|19
+Sotahwa|233|113
+Sothia|233|119
+Sutarpalli|137|120
+Sotia|233|119
+Sotwa|359|121
+Sutsu Kalan|584|16
+Soti|38|107
+Shuts|596|122
+Seota|337|123
+Soetha Kalan|200|93
+Sotahra|634|124
+Sotipar|634|125
+Sutharpara|461|126
+Sotukpor|340|127
+Sutlahia|465|128
+Suthrapar|634|124
+Shutarwan Jot|634|124
+Sothia|231|129
+Soti|231|130
+Soti ka Purwa|97|131
+Sutawar|269|132
+Sutarwagan|585|133
+Seuta|581|134
+Seuth|581|135
+Sutri|543|136
+Sutan|597|137
+Suti|78|138
+Sutarkhera|268|139
+Suthehra|188|140
+Sotia|142|141
+Seoti|335|142
+Suttowal|342|143
+Sutre|262|144
+Sutkar|205|145
+Sutia|743|146
+Sutiurkuli|755|147
+Seotola|366|148
+Sotran|522|149
+Saotola|366|148
+Saut|288|150
+Sauti|288|151
+Sutan|288|152
+Sutiara|188|153
+Sutharon ki Bhagal|443|154
+Sutela ki Ver|443|154
+Seotatola|84|155
+Seotu Buhla|188|156
+Seotu Uparla|188|156
+Sutkar|288|157
+Sothal|188|158
+Seota|188|158
+Seoti Kalan|188|158
+Seoti Khurd|188|158
+Soeta|522|159
+Seoti|188|160
+Sotal|521|161
+Sutra|669|162
+Soet|240|163
+Sutupali|90|164
+Sauthkhand|534|165
+Sothi Purwa|92|106
+Suttabanda|734|166
+Suturu|404|167
+Suttanguni|404|168
+Sutaghati|402|169
+Sauthpur|320|170
+Suttipadar|168|171
+Suttiguda|168|172
+Suttagundi|734|173
+Sutimeta|767
+Sottadivalasa|734|174
+Suttubarava|735|175
+Sutta Gurayyapeta|40|176
+Sottodipeta|40|177
+Sottuperumbedu|422|178
+Sutlagudem|178
+Sutlavada|734|179
+Suturu|734|179
+Sutaria|662|180
+Suthianal|662|180
+Sothmal|326|181
+Seothara|305|182
+Sheotalao|109|183
+Sutaran ka Gurha|109|184
+Sutaron ki Bagal|443|185
+Seotara|346|186
+Suthreti|199|187
+Shutargaon|346|188
+Sutihar|66|189
+Sutoli|346|190
+Sotha Chal|794
+Sutargaon|450|191
+Sutenpa|308|192
+Sutaripura|268|193
+Suthera|322|194
+Sheotahal|46|195
+Sutha|110|196
+Sotam Dabra|110|197
+Sotawan|76|198
+Seoti|110|199
+Suttanpur|223|200
+Sutgatti|264|201
+Sutgatti|264|202
+Sotakanhal|264|203
+Suttakote|58|204
+Sutkoti|475|205
+Suthakote|58|206
+Suthalli|329|207
+Sotenhalli|329|207
+Sutta|58|208
+Sutta|284|209
+Shutayil|515|210
+Suthur|127|211
+Sottayyanahundi|493|212
+Sauthi|71|213
+Sote Abbur|219|214
+Seoti Chak|550|215
+Suthania|71|216
+Sautaritola|71|216
+Sutaria Mota|662|217
+Sutari|662|217
+Sotawari|62|218
+Sutyani|249|219
+Sothna|249|219
+Sutatmale|172|220
+Sutgatti Halgimardi|317|221
+Sutgatti|317|222
+Sutlamane|18|223
+Sothgaon|152|224
+Sota|373|225
+Soti|94|226
+Sotibhag|94|227
+Seoti|103|228
+Suti|144|229
+Sutia|296|230
+Seota|418|231
+Soti Chak|103|232
+Sutnera|60|233
+Suatali|175|234
+Suatali|175|235
+Sutur|493|212
+Southkottala|748|236
+Sothiawan|69|237
+Sutalam|487|238
+Sottandapatti|265|239
+Suttuguntakhandrika|759|240
+Sottukinni|430|241
+Suttamalai|719|242
+Suthukeni|772
+Sottanpur|781
+Sottaiyur|279|243
+Sottakavundanpalaiyam|629|244
+Sottayanur|489|245
+Sottaiyampalaiyam|489|246
+Sottavanam|433|247
+Suttamalli|486|248
+Sottamangalam|437|249
+Sottutturai|437|250
+Shotriyanattam|437|250
+Sottalvannam|380|251
+Suti|618|252
+Sotea|618|253
+Sutharpur|632|254
+Sutiambe|81|255
+Sothai|632|129
+Sutilong|81|256
+Sutri|632|129
+Sutharpur|632|129
+Sutriuli|395|257
+Shuturkhana|130|258
+Sotam|398|259
+Sutiatoli|81|260
+Suturbula|447|261
+Sutri-uli|395|257
+Suttamalli|469|262
+Sottakuppanur|490|263
+Suttipalaiyam|27|264
+Sottuppalai|96|265
+Suttiyampatti|96|266
+Suttiyankudiyiruppu|96|266
+Suttinellipatti|434|267
+Sottattatti|434|268
+Sottamuri|436|269
+Sottavannan|434|270
+Sotukudi|434|271
+Suttani|83|272
+Suttarappalivalasu|629|273
+Suttamalli|486|274
+Sottivilagam|433|275
+Suttamalli|433|276
+Suttukkuli|433|275
+Sottamangalam|723|277
+Sottaiyanpudur|355|278
+Sottangudu|355|279
+Sutrikolam|618|280
+Sotali|549|281
+Sutoguda|402|282
+Sutrupria|402|283
+Sutangi|241|284
+Sotokur|25|285

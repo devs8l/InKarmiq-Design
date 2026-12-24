@@ -1,0 +1,24 @@
+|Noamundi|Pathankot|Goh|Haveli|Bhanpura|Bhadra|Pajhota|Ramgarh|Abu Road|Khanna|Aliganj|Dharkalan|Saho|Bharmour|Ishupur|Naubatpur|Hasanpur|Shaligram Ram Narayanpur Hunterganj|Barwadih
+Gao|ML||5
+Gaoua|BF||4
+Gao|BF||4
+Goa|PH||4
+Gua|52|1|3
+Ghoh|523|2|3
+Goh|338|3
+Goah|611|4
+Gao|141|5
+Gheu|460|6
+Gho|51|7
+Goha|345|8
+Goa|50|9
+Goh|153|10
+Ghau|250|11
+Goh|523|12
+Goha|288|13
+Goa|288|14
+Goha|66|15
+Guah|103|16
+Goha|69|17
+Gue|589|18
+Goa|398|19

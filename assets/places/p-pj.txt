@@ -1,0 +1,266 @@
+|Kunnamkulam|Krishnarayapuram|Sonipat|Talappilly|Garud|Sangareddy|Srinagar North|Ramhal|Danghiwacha|Villgam|Beerwah|Qaziabad|Watergam|Dangarpora|Mandi|Tangmarg|Indri|Hindoli|Alibag|Khetri|Ambala Cantonment|Banda|Dataganj|Kannauj|Jalaun|Bahal ST|Bandipora|Safidon|Farrukhnagar|Bali Chowki|Kumarsain|Karsog|Malout|Theog|Kotkhai|Nirmand|Nankhari|Kalbog|Solan|Pachhad|Kandaghat|Junga|Rajgarh|Pajhota|Bilaspur|Saharanpur|Bijnor|Talawara|Hindaun|Gharaunda|Nakur|Baraut|Roorkee|Modinagar|Gautam Budh Nagar|Dhampur|Milak|Khair|Patiala|Etmadpur|Jalesar|Mat|Shikohabad|Ghiror|Kiraoli|Kheragarh|Shahjahanpur|Tilhar|Farrukhabad|Shahbad|Lateri|Sironj|Atrauli|Thipparthy|Nakrekal|Kasganj|Phulpur|Jaunpur|Maunath Bhanjan|Nuaon|Chandurbazar|Amravati|Daryapur|Niwari|Mungaoli|Karhal|Kaimganj|Sirathu|Mariahu|Purwa|Mawana|Najibabad|Nagina|Ikauna|Haidergarh|Jaspur|Rae Bareli|Thakurdwara|Sultanpur|Baldirai|Mul|Amroha|Fatehpur|Moradabad|Chandausi|Musafirkhana|Milkipur|Sahaswan|Patti|Darhal|Khansahib|Tulsipur|Bansi|Jaisinghpur|D H Pora|Boinpalli|Mehdawal|Tanda|Bijbehara|Qazigund|Campierganj|Bansgaon|Anantnag East|Banihal|Kasimabad|Bunjwah|Dinga Amb|Chail|Allahabad|Soraon|Batala|Khadur Sahib|Kapurthala|Sultanpur Lodhi|Jalandhar II|Shahkot|Hoshiarpur|Sandila|Churah|Tikken|Sundarnagar|Saraipali|Behat|Palwal|Bironkhal|Dhanaura|Shikarpur|Ramnagar|Hussainganj|Thuamul Rampur|Narala|Biswanathpur|Lanjigarh|Muniguda|Bishamakatak|Ambadala|Kotagarh|Srikakulam|Tangutur|Chitrangi|Dhoomakot|Suar|Ranikhet|Dhari|Kasya|Andar|Ziradei|Chanpatia|Jainti|Rudrapur|Baheri|Sugauli|Nawabganj|Sasaram|Udupi|Bantwal|Beltangady|Puttur|Akbarpur|Nardiganj|Darbhanga|Birpur|Tarapur|Thalassery|Iritty|Ponnani|Konch|Sherghati|Goradih|Sonhaula|Sampatchak|Dhanarua|Tajpur|Aurangabad|Bilgram|Kanakapura|Gudluru|Sulthanbathery|Perinthalmanna|Trichur|Alathur|Chalakkudy|Kunnathunad|Muvattupuzha|Kangeyam|Perundurai|Gomia|Manika|Bhandra|Kalkulam|Dumri|Chakai|Charamal|Reamal|Phulabani|Nuagaon|Raikia|Banigochha|Chakapada
+Paju|KR||6
+Fazenda Rio Grande|BR||5
+Fazilka|520||4
+Pazardzhik|BG||4
+Paz de Ariporo|CO||4
+Pajara|ES||4
+Faji Kunda|GM||4
+Pazundaung|MM||4
+Fazilpur|PK||4
+Fajardo|PR||4
+Fajar|SG||4
+Pezinok|SK||4
+Pajok|SS||4
+Pazarcik|TR||4
+Peje|XK||4
+Pazhanji|485|1|3
+P. J. Cholapuram|490|2|3
+Pajhota|51||3|T
+Fazhanhe|CN||3
+Fazakerley|GB||3
+Fazelabad|IR||3
+Fazilpur|43|3|2
+Pazhayannur|485|4
+Pajena|450|5
+Fazlwadi|678|6
+Pazwalpura|39|7
+Pazipura|641|8
+Pazalpur|324|9
+Pazalpur|641|10
+Fajapur|584|11
+Pazipur|641|12
+Pazalpur|324|13
+Pazalpura|324|14
+Fazulwala|611|15
+Pejanpathri|324|16
+Fazilpur|181|17
+Fazalpura|292|18
+Pezarikhar|369|19
+Paji ki Dhani Bari|196|20
+Fazalpur|344|21
+Pajnari|73|22
+Pajawa|295|23
+Fazil Nagla|295|23
+Fajullapur|471|24
+Pajuna|206|25
+Paju|306|26
+Fazlpur|583|27
+Paju Khurd|195|28
+Paju Kalan|195|28
+Fazilpur|225|29
+Pajaut|143|30
+Pajeog|53|31
+Pajehrli|143|32
+Pajawa|478|33
+Pajaili|53|34
+Pajole|53|35
+Pajiot|53|35
+Pajinda|163|36
+Pajeli|53|37
+Pajeli|53|38
+Pajiana|45|39
+Pajo|45|39
+Pajhagari|51|40
+Pajail|51|40
+Pajhe|45|39
+Pajiali|45|41
+Pajal|53|42
+Pajerli|51|43
+Pajoga|51|44
+Pajairli|51|44
+Pajerli|51|44
+Fazilpur|638|45
+Paj Bangar|72|46
+Fazalpur|301|47
+Fazitpur|64|48
+Fazalabad|441|49
+Fazilpur Mazra|181|50
+Fazal Mazra|72|51
+Fazalpur|561|52
+Fazilpur|531|53
+Fazalgarh Marhaiya|237|54
+Fazalgarh|237|54
+Fazailpur|563|55
+Fazalpur Hari|301|56
+Fazilpur|301|56
+Pajaiya|82|45
+Pajawa|82|45
+Pajawar|82|57
+Fazilpur Kalan|349|58
+Pajola|104|59
+Fazilpur|353|60
+Fazilpur|250|61
+Faziyatpur|139|62
+Fazalnagar|470|63
+Fazilpur|146|64
+Fazihatpur|353|65
+Fazihatpura|353|66
+Fazilpur Darmanagarpur|60|67
+Fazilpur|60|67
+Fazilpur Bandha|60|68
+Pajawa|246|69
+Pajantori|442|70
+Fazalpur|12|71
+Fazalpur|12|72
+Fazalpur|349|73
+Pajur|122|74
+Pazraguda|122|75
+Fazilpur|612|76
+Fazlapur|348|77
+Fazulha|200|78
+Fazil Chak|466|79
+Pajrawan|544|80
+Fazlapur|479|81
+Fazlapur|479|82
+Fazalapur|479|83
+Pajanpura|728|84
+Fajalpur|542|85
+Fazalpur|146|86
+Fazleganj|246|87
+Fazailpur|200|78
+Fazilpur Gopalpur|558|88
+Fazulha|200|89
+Fazal Khera|20|90
+Fazilpur|136|91
+Fazalpur|301|92
+Fazalpur Ropa|301|93
+Fazal Alipur|301|56
+Pajawa|358|94
+Fazalganj|325|95
+Fazalpur|452|96
+Fazal Imam Khan Purwa|92|97
+Fazalpur Dharupur|132|98
+Fazilpur|38|99
+Fazilpur|38|100
+Pajgarh|587|101
+Fazilpur|562|102
+Fazalnagar|325|103
+Fazilpur|132|104
+Fazalpur|702|105
+Fazilpur|700|106
+Fazalpur|248|107
+Fazilpur Kukraiya|295|108
+Pajauna|97|109
+Pajja|87|110
+Fajapur|584|111
+Pajuha|463|112
+Fazihatpur|359|113
+Fazilpur|38|114
+Paezpur|596|115
+Fazalnagar|679|116
+Pajra Baheri|634|117
+Fazilpur Uska|461|118
+Pazalpur|340|119
+Pajan|340|120
+Fazilpur|231|121
+Pajupar|231|122
+Pajan|340|123
+Pazthal|613|124
+Fazlganj|236|125
+Pajje|585|126
+Pajotha|180|127
+Fazlabad|558|128
+Pajawa|348|129
+Pajawan|348|130
+Fazalabad|226|131
+Fazilpur|524|132
+Fazlabad|185|133
+Pejo Chak|226|131
+Pajian|185|134
+Fazlpur|193|135
+Fajewal|185|133
+Fazalwala|193|136
+Pajodeota|215|137
+Fazal Khera|220|138
+Pajon|288|139
+Pajaund|143|140
+Pajaogi|143|141
+Pajhrapali|417|142
+Pajrana|72|143
+Fazalpur|609|144
+Pajana|240|145
+Fazilpur|562|146
+Fazalpur|294|147
+Fazilatpur|325|103
+Fazilpur|325|148
+Fazilpur|46|149
+Pajjakallu|190|150
+Pajibahali|190|151
+Pajidahoni|190|151
+Pajikhaman|190|152
+Pajibahali|190|153
+Pajjuballi|404|154
+Pajjakuppili|404|155
+Pajani|404|156
+Pajigiri|402|157
+Fajulbegupeta|40|158
+Pajulapalem|98|159
+Pajreh|622|160
+Pajana|240|161
+Fazilpur|82|162
+Fazilpur|792
+Pajena|346|163
+Fejsinghgaja|124|164
+Fazilnagar|360|165
+Fazilpur|46|166
+Fazilpur Deuriya|46|166
+Fajulhi|46|167
+Phajihatwa|105|168
+Pajena|346|169
+Pajena|124|164
+Fazilpur Mahraula|452|170
+Fazilpur|322|171
+Pajia|82|45
+Fazilpur|82|45
+Pajiarwa|95|172
+Fazilpur|322|173
+Fazilpur|76|174
+Pejamungur|494|175
+Pajira|276|176
+Pajipalke|276|177
+Pajyapu|276|178
+Pajuna|119|179
+Fazilpur|119|180
+Fazla|273|181
+Fazilpur|318|182
+Fazliganj|130|183
+Pazhasshi|289|184
+Pazhanjeri|289|185
+Pazhanni|145|186
+Pajonian|206|187
+Fazalaha|238|188
+Fazilpur|314|189
+Fazilpur|314|190
+Fazlabad|103|191
+Fazal Chak|103|192
+Fazalpur|69|193
+Phajalwadi|480|194
+Fazal Purwa|220|195
+Pajjankere|495|196
+Pajerla|118|197
+Pazhuppathur|356|198
+Pazhamallur|145|199
+Pazhayari|356|198
+Pazhayamukku|485|200
+Pazhambalakkod|357|201
+Pazhukara|485|202
+Pazhanad|251|203
+Pazhamtottam|251|203
+Pezhayakapalli|251|204
+Pazhuttankuttai|629|205
+Pazhikkattuvalasu|489|206
+Pejuwa|446|207
+Pajhritoli|398|208
+Pajhri|399|209
+Pazhayakada|187|210
+Pajhatanr|235|211
+Pajradih|549|212
+Pejua|68|213
+Pejgata|599|214
+Pajigoda|402|215
+Pajibali|402|216
+Pajigalu|402|217
+Pajigadu|555|218
+Pajidonga|402|219
+Pajumiju|555|218

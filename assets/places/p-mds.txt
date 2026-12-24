@@ -1,0 +1,26 @@
+|Malegaon|Modasa|Rajgarhi|Kollegal|Dataganj|Jahazpur|Farrukhabad|Bikapur|Harraiya|Nizamabad|Kankipadu|Gidam|Imamganj|Sagar|Doddaballapura|Magadi|Tirthalli|Piriyapatna|Sindhnur|Sakra|Mohiuddinagar|Rompicherla|Kurdeg|Paramathi Velur
+Meads|US||5
+Medsi|361|1
+Medhasan|663|2
+Madheso|17|3
+Madesuvaramalai|493|4
+Madsena|295|5
+Madasir|308|6
+Meda Shiampur|246|7
+Madsudanpur|248|8
+Madsara|319|9
+Madhsia Jagdispur|337|10
+Madasvaripalem|164|11
+Madse|591|12
+Madsari|238|13
+Madasur|58|14
+Madeswara|329|15
+Madesidapalya|495|16
+Madasukoppa|58|17
+Madeswaran Koplu|127|18
+Madsirwar|91|19
+Madsudanpur|128|20
+Madsudanpur|69|21
+Medesanivandlapalli|281|22
+Madasitoli|395|23
+Madesampalaiyam|355|24

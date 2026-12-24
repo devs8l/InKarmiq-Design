@@ -1,0 +1,979 @@
+|Sanguem|Lamsang|Malegaon|Pakaur|Shangus|Khargone Nagar|Malshiras|Srinagar North|Bathinda|Nakodar|Phillaur|Sangau|Laskein|Budalur|Dirang ADC|Sengaon|Jiwati|Khuldabad|Baramati|Segaon|Shirpur|Mawshynrut|Baramulla|Sangrampur|Kunda|Dharbandora|Goiliang Circle|Akola|Sangla|Khamanon|Rohtak|Sangole|Dungla|Keller|Sakoli|Sanganer|Ballari|Chikmagalur|Sangameshwar|Hungund|Sangam|Babai|Mathili|Putlur|Nohar|Mankote|Sopore|Danghiwacha|Nowshera|Kalakote|Bhalwal|Jammu|Bishnah|Khalsi|Duni|Darlaghat|Shimla Rural|Keshampet|Valigonda|Kulcharam|Chegunta|Andole|Bangalore (South)|Taranagar|Barwala ST|Barara|Kalan|Kannauj|Palera|Fatehgarh|Thunag|Shamator|Bela|Kerameri|Badnor|Owk|Haveli|Chenga|Sehore|Kalghatgi|Dhand ST|Mandawar|Rewari|Chachyot|Bhiwani|Koteranka|Sundarnagar|Bagshad|Suratgarh|Faridkot|Muktsar|Theog|Taklech|Chaupal|Solan|Kasauli|Naraingarh|Radaur|Pachhad|Nohra|Nahan|Renuka|Haripurdhar|Shalai|Niwai|Nakur|Pipariya|Mohkhed|Saikheda|Sausar|Hingna|Chandur Railway|Pipalda|Pindwara|Badgaon|Bagha Purana|Jagraon|Barnala|Laksar|Ludhiana West|Sarwar|Malerkotla|Talwandi Sabo|Kaithal|Kalanaur|Nichar|Meerganj|Ramadugu|Kataram|Malpura|Dentam|Mangalbarey|Lava|Ludhiana East|Nabha|Samrala|Morinda|Khair|Rup Nagar|Kharar|Ambejogai|Nilanga|Dera Bassi|Ahmadpur|Shirur Anantpal|Jind|Bawani Khera|Akkalkot|Solapur South|Rajaund ST|Aland|Afzalpur|Nandghat|Manvi|Nanded|Mudkhed|Kubeer|Kandhar|Mukhed|Deglur|Aurad|Umri|Sirgapoor|Dharmabad|Bodhan|Nasurullabad|Banswada|Shankarampet A|Chitapur|Sedam|Tandur|Yelal|Kodangal|Doulathabad|Maregaon|Iglas|Raikode|Kasganj|Makthal|Yadgir|Raichur|Gabhana|Koilkonda|Ambah|Gadwal|Dilawarpur|Jainath|Nagpur Urban|Ramtek|Baseri|Shamshabad|Nandigama|Weepangandla|Raver|Thalakondapally|Farrukhabad|Kolaras|Hathras|Sangem|Thungaturthy|Khaga|Khirkiya|Phulpur|Pandhana|Raisen|Vidisha|Sakaldiha|Mugalsarai|Patera|Shahpur|Maunath Bhanjan|Ramgarh|Bhimpur|Rajpur|Darwha|Robertsganj|Daryapur|Achalpur|Murtijapur|Mangrulpir|Tirodi|Obra|Chainpur|Meral Pipra Kalan|Gangakhed|Parli|Ner|Bidar|Kinwat|Golconda|Khanpur|Indi|Ajaigarh|Naigarhi|Ramnagar|Jamai|Fatehpur|Ralegaon|Patti|Badlapur|Kerakat|Jaunpur|Gotegaon|Tendukheda|Seoni|Lakhnadon|Gyanpur|Rajatalab|Handia|Purwa|Jamunaha|Colonelganj|Mohanlalganj|Bhandara|Haidergarh|Uri|Tiloi|Gauriganj|Kanpur|Kaiserganj|Pusad|Mahagaon|Bisalpur|Rudauli|Tarabganj|Amethi|Mendhar|Surankote|Lingampet|Bhinga|Balrampur|Beerwah|Charar E Shrief|Balkonda|Chassana|Gonda|Utraula|Domakonda|Shankarampet R|Itwa|Korutla|Domariyaganj|Bansi|Chandurthi|Bikapur|Barbugh|Jagitial Rural|Thuroo|Vijaypur|Mankapur|Harraiya|Akbarpur|Jaisinghpur|Naugarh|Campierganj|Bijbehara|Tral|Kulgam|Qazigund|Lalganj|Khalilabad|Nizamabad|Gorakhpur|Khajni|Gola|Gool|Arnas|Panchari|Bhopalpattnam|Kundam|Bhalla|Niwas|Shahpura|Drabshalla|Kishtwar|Samba|Lohai Malhar|Dinanagar|Pratapgarh|Soraon|Kathua|Dharkalan|Pathankot|Kakira|Sanawad|Narayanganj|Pachora|Palanpur|Nainpur|Gurur|Mandla|Ajnala|Tarn Taran|Batala|Baba Bakala|Khadur Sahib|Sultanpur Lodhi|Dharamkot|Jaitaran|Gurdaspur|Kapurthala|Shahkot|Bhim|Dasua|Depalpur|Kasrawad|Parola|Dongargaon|Chalisgaon|Churah|Chamba|Saho|Bhattiyat|Dhanora|Dera Gopipur|Mohla|Ambagarh|Bajag|Lormi|Mungeli|Holi|Palampur|Multhan|Khundian|Tikken|Katoula|Padhar|Rewalsar|Bilaspur Sadar|Fatehgarh Sahib|Phooliya Kalan|Mamlig|Gangadtalai|Khaprakhol|Saharanpur|Chakrata|Bhandaria|Sagar|Doiwala|Pauri|Satpuli|Chaubatta Khal|Raigarh|Rajgarh|Mangapet|Mahasi|Araku Valley|Tiruporur|Gudem Kotha Veedhi|Kotananduru|Kruthivennu|Dummugudem|Palvoncha|Madugula|Penuganchiprolu|Sadar|Ambadala|Muniguda|Kotagarh|Munchingi Puttu|Bishamakatak|Gudari|Paderu|Nandapur|Pottangi|Gunupur|Salur|Parvathipuram|Kurupam|Regidi Amadalavalasa|Kothuru|Uthukkottai|Devarapalle|Kapadvanj|Bayad|Kadana|Santrampur|Bagidora|Luni|Dhoomakot|Ranikhet|Dohad|Rajsamand|Mavli|Gandhwani|Nainital|Someshwar|Sahara|Beawar|Bhilwara|Kuchaikote|Dugnakuri|Jogapatti|Tamkuhi Raj|Lamgada|Bhanoli|Begun|Amber|Jainti|Pati|Goriakothi|Taraiya|Bikram|Jehanabad|Patan|Nilambar Pitambarpur Lesliganj|Chhatarpur|Ashta|Pratappur|Atarra|Saundatti|Ramdurg|Yelbarga|Haveri|Bathalapalle|Nallamada|Hirekerur|Harpanahalli|Tumakuru|Doddaballapura|Chilamathur|Amadagur|Channagiri|Bantwal|Hosanagara|Mudigere|Hagaribommanahalli|Vidyapati Nagar|Nardiganj|Jagalur|Holalkere|Kudligi|Hiriyur|Krishnarajpet|Koderma|Jhanjharpur|Ghoghardiha|Begusarai|Chanan|Piriyapatna|Pandavpura|Channarayapattana|Chippagiri|Guntakal|C Belagal|Krishnagiri|Ghailarh|Bommanahal|Jamui|Amritsar II|Korpana|Chandrapur|Kamalapur|Koppal|Gangawati|Sindhnur|Khanapur|Kahalgaon|Barsoi|Sakra|Anjad|Bihar|Samastipur|Yawal|Bhikangaon|Jamner|Bollapalle|Gajwel|Shahabad|Bilgram|Amrabad|Bardez|Denkanikottai|Mulbagal|Mahnar|Patori|Palakkodu|Pennagaram|Bangarapet|Karimangalam|Gudupalle|Pochampalli|Uthangarai|Ambur|Polur|Vellore|Veerapunayunipalle|Talupula|Galiveedu|Racherla|Donakonda|Gopavaram|Obulavaripalle|Dakkili|Yerravaripalem|Irala|Katpadi|Pallipattu|Sholinghur|R K Pet|Balayapalle|Thottambedu|Puttur|Tiruttani|Sriperumbudur|Thiruvallur|Kalasapakkam|Arani|Cheyyar|Melmalaiyanur|Kandachipuram|Gingee|Mettupalayam|Coimbatore North|Anaimalai|Annur|Sulur|Avanashi|Sathyamangalam|Nambiyur|Uthukuli|Bhavani|Perundurai|Kumarapalayam|Erode|Modakkurichi|Kodumudi|Kangeyam|Sankari|Tiruchengode|Palladam|Udumalaipettai|Kinathukadavu|Pollachi|Tiruppursouth|Dharapuram|Palani|Madathukulam|Ulundurpettai|Srimushnam|Udayarpalayam|Thiruvidaimarudur|Kudavasal|Pattukkottai|Thiruvaiyaru|Ariyalur|Karambakudi|Thiruthuraipoondi|Kilvelur|Nagapattinam|Narasinghpur|Jagannath Prasad|Kanke|Karra|Dadi|Khunti|Gomia|Jhalda I|Murhu|Chatra|Noamundi|Sarath|Panki|Manika|Peshrar|Sasan|Tiruvengadam|Tirunelveli|Palayamkottai|Nanguneri|Radhapuram|Kayathar|Ottapidaram|Krishnarayapuram|Gujiliamparai|Vedasandur|Dindiguleast|Kulithalai|Kadavur|Manapparai|Marungapuri|Natham|Oddanchatram|Melur|Manachanallur|Srirangam|Viralimalai|Iluppur|Ponnamaravathi|Thirumayam|Karaikkudi|Lalgudi|Kulathur|Pudukkottai|Madurai East|Madurai South|Thiruppuvanam|Vilathikulam|Tiruchuli|Manamadurai|Kamuthi|Aruppukkottai|Kalaiyarkoil|Devakottai|Sivaganga|Ilayangudi|Paramakudi|Mudukulathur|Tiruvadanai|Rajasingamangalam|Kilakarai|Tisayanvilai|Sathankulam|Tiruchendur|Tirukkoyilur|Manmangalam|Aravakurichi|Tittakudi|Sendurai|Vikravandi|Viluppuram|Kattumannarkoil|Chidambaram|Kuthalam|Sivagiri|Kadayanallur|Theni|Peraiyur|Yercaud|Sirkali|Peravurani|Namakkal|Mohanur|Pugalur|Vazhapadi|Kolli Hills|Pethanaickanpalayam|Thuraiyur|Perambalur|Goilkera|Chakradharpur|Chandil|Khuntpani|Chaibasa|Gangavalli|Turumunga|Sarankul|Chakai|Charamal|Subalaya|Baunsuni|Gochhapada|Phulabani|Harbhanga|Tuensang Sadar|Shangnyu|Gumto Circle|Sangdupota Basar Nello Circle|Sangram SDO|Masaurhi
+Shangrao|CN||7
+Shangqiu|CN||7
+Shanghai|CN||7
+Sangli|598||6||सांगली
+Shangluo|CN||6
+Shangyu|CN||6
+Shengavit|AM||5
+Shangzhi|CN||5
+Shangri-La|CN||5
+Shenglilu|CN||5
+Sangju|KR||5
+Sangla Hill|PK||5
+Sengkang New Town|SG||5
+Sengerema|TZ||5
+Sangrur|67||4
+Sangola|44||4
+Sangod|167||4
+Sangaria|460||4
+Sangareddi|678||4
+Sangamner|364||4
+Sangaria|194||4
+Sengkurong|BN||4
+Sangmelima|CM||4
+Shangyun|CN||4
+Shangpa|CN||4
+Shangmei|CN||4
+Shanghe|CN||4
+Shangsi|CN||4
+Shangkou|CN||4
+Shanghuang|CN||4
+Sangzhe|CN||4
+Shangchong|CN||4
+San Gil|CO||4
+San German|CU||4
+Sangerhausen|DE||4
+Sangaredi|GN||4
+Sengkang|ID||4
+Sangkapura|ID||4
+San Giovanni la Punta|IT||4
+Senago|IT||4
+San Giuseppe Vesuviano|IT||4
+San Giuliano Milanese|IT||4
+San Giovanni Rotondo|IT||4
+San Giovanni Lupatoto|IT||4
+San Giovanni a Teduccio|IT||4
+San Giorgio a Cremano|IT||4
+Sangarebougou|ML||4
+Sangyoung|MM||4
+San Agustin|MX||4
+Sanghar|PK||4
+Shangi|RW||4
+San Gabriel|US||4
+Sanger|US||4
+Sanguem|578|1|3
+Sengmai|604|2|3
+Sangmeshwar|482|3|3
+Sangrampur|457|4|3
+Shangus|340|5|3
+Sangvi|529|6|3
+Sangramnagar|44|7|3
+Sangaikot|575||3|T
+Sangram SDO|620||3|T
+Sangdupota Basar Nello Circle|631||3|T
+Sang-e Charak|AF||3
+Senges|BR||3
+San Giovanni in Fiore|IT||3
+San Giovanni Valdarno|IT||3
+San Giovanni in Persiceto|IT||3
+Sangre Grande|TT||3
+Sangam|39|8|2
+Sangat Kalan|310|9|2
+Sangowal|193|10|2
+Sangha Khalsa|193|11|2
+Sangau ?E?|576|12|2
+Shangpung|209|13
+Sengippatti|31|14
+Senge Dzong|6|15
+Sengaon|363|16
+Sengaon|587|17
+Sangvi|480|18
+Sangwi|484|19
+Sangvi|529|20
+Sangvi|262|21
+Sangsik|449|22
+Sangrom|324|23
+Sangrampur|95|24
+Sangrampur|293|24
+Sangramgarh|97|25
+Sangod|578|26
+Sangma|590|27
+Sanglud Khurd|350|28
+Sanglud Buzurg|350|28
+Sanglud|350|28
+Sangla|174|29
+Sanghol|477|30
+Sanghi|77|31
+Sangevadi|44|32
+Sangesra|282|33
+Sangau|576|12
+Sangarwain|621|34
+Sangarhi|313|35
+Sanganer|208|36
+Sanganakallu|316|37
+Sangameswarpet|284|38
+Sangameshwar|79|39|||संगमेश्वर
+Sangam|492|40
+Sangam|118|41
+Sangakhera Khurd|216|42
+Sangakhera Kalan|216|42
+San Gumma|403|43
+Sanagalaguduru|341|44
+Sangthiya|460|45
+Sangar|39|8
+Sangar|611|46
+Shangargund|324|47
+Shangargund|324|48
+Sangrampur|324|48
+Sangiala Mohra|87|49
+Sangheri|87|50
+Sangahi|202|51
+Sangani|202|52
+Sanguli|202|53
+Shanglo|160|54
+Sangramganj|26|55
+Sangrampura|26|55
+Sangoi|45|56
+Sanghech|53|57
+Sangam|376|58
+Sangam|694|59
+Sangaipet|137|60
+Sangaipet|137|61
+Sangupet|678|62
+Sangam Circle|328|63
+Sangar|280|64
+Sangrana|516|65
+Sangatpura|344|66
+Sangeri|60|67
+Sengarmau|471|68
+Sangria|208|36
+Sangora|29|69
+Sangad|207|70
+Sangalwara|143|71
+Sangpurr|25|72
+Sangwi Buzurg|354|73
+Sangvi|707|74
+Sangramgarh|308|75
+Sangapatnam|748|76
+Sangwi Sanda|484|77
+Senga|381|78
+Sangrampur|63|79
+Sangameshwar|264|80
+Sangrauli|607|81
+Sangsun|345|82
+Sangwari|571|83
+Sangrarh|143|84
+Sanga|306|85
+Sangan Ashab|87|86
+Sangli|143|87
+Sangra|143|88
+Sangrohi|143|88
+Sangita|242|89
+Sangatpura|247|90
+Sango Ramana|247|90
+Sangrana|478|91
+Sango Dhaon|478|91
+Sanghujubbar|53|92
+Shangral|53|93
+Sangroli|53|94
+Shangri|45|95
+Shangri Khurd|45|96
+Sangrani|344|97
+Sangipur|638|98
+Sangala|51|99
+Shangoli|51|100
+Sangu|51|99
+Sangar|51|101
+Sangrah|51|102
+Sangna|51|102
+Sangna|51|103
+Sangtari|51|104
+Senga|792
+Sangrampura|26|105
+Sangathera|72|106
+Sangai|216|107
+Sangwa|285|108
+Sangam|285|108
+Sangai|120|109
+Sangam Navi|285|110
+Sangam|285|110
+Sangam|481|111
+Sangulvada|479|112
+Sangrampura|167|113
+Sangwaro|50|114
+Sangal|23|115
+Sangatpura|518|116
+Sangatpura|153|117
+Sanghera|519|118
+Sanghipur|531|119
+Sangowal|153|120
+Sanganer|351|121
+Sangali|745|122
+Sangala|745|122
+Sangat Khurd|310|123
+Sangatpura|607|124
+Sangan|607|124
+Sangahera|77|125
+Shango|174|126
+Sangu|174|126
+Sangra|322|127
+Shanagar|182|128
+Sengaripalli|687|129
+Sangrampura|26|130
+Sangkhu|8|131
+Sangdung|757|132
+Sangse|703|133
+Sangsar|703|133
+Sange|153|134
+Sangatpura|104|135
+Sangatpura|153|136
+Sangatpur|75|137
+Sangrampur|349|138
+Sangatpur|75|139
+Sangalan|521|140
+Sangatpur|521|140
+Sangaon|297|141
+Sangvi|367|142
+Sangota|521|143
+Sangvi|367|144
+Sangvi|367|145
+Sangatpura|195|146
+Sangatpura|306|147
+Sangvi Budrukh|44|148
+Sangvi Khurd|44|148
+Sangadari|44|149
+Sangri|607|150
+Sangal|607|124
+Sangunda|229|151
+Sangogi|229|151
+Sangam|229|152
+Sangolgi|229|151
+Sengaon|655|153
+Sangapur|91|154
+Sangwi Buzurg|121|155
+Sangtirth|121|156
+Sangvi|691|157
+Sangamwadi|121|158
+Sanguchiwadi|121|158
+Sangvi|121|159
+Sangvi Benak|121|159
+Sangvi|121|160
+Sangnal|303|161
+Sangvi|121|162
+Sangvi Umar|121|160
+Sangam|678|163
+Sangam|121|164
+Sangam|115|165
+Sangam|685|166
+Sangojipet|685|167
+Sangareddipet|137|168
+Sangai|229|169
+Sangai|229|170
+Sangam Buzurg|676|171
+Sangam|676|172
+Sangaipalle|676|173
+Sangaipalle|676|174
+Sangnapur|1|175
+Sangila|349|176
+Sangapur|678|177
+Sangtara|612|178
+Sangambanda|726|179
+Sangawar|496|180
+Sangamkunta|91|181
+Sangaur|349|182
+Sanganurpalli|150|183
+Sangoli ka Pura|131|184
+Sangoli|131|184
+Sangal|686|185
+Sangvi|691|186
+Sangwi Kalan|354|187
+Sangam|481|188
+Sangrampur|481|189
+Sangrampur ki Toli|481|189
+Sangori|440|190
+Sangiguda|376|191
+Sangiguda|376|192
+Sanganapalli|692|193
+Sangwe|205|194
+Sangaipalli|376|195
+Sangrapur|246|196
+Sangeshwar|57|197
+Sangila|602|198
+Sangam|10|199
+Sangam|675|200
+Sangaulipar|245|201
+Sangwa|535|202
+Sangal Dip|348|203
+Sangwara|253|204
+Sangrampur|88|205
+Sangai|12|206
+Sangakheri|12|206
+Sanghati|566|207
+Sengara|566|208
+Sanga|274|209
+Sangwani|315|210
+Sanegpur|466|211
+Sangapur|544|212
+Sangwani|315|213
+Sangraon|407|214
+Sangvi|1|215
+Sangalvadi|1|215
+Sango|624|216
+Sangawa Khurd|479|217
+Sangawa Buzurg|479|217
+Sangui|479|218
+Sangli|350|28
+Sanglud|479|217
+Sangvi|350|219
+Sangaon|361|220
+Sangrampur|335|221
+Sanaghdandi|624|222
+Sanghakhir|544|223
+Sangwariya|458|224
+Sangaon|313|35
+Sanglewadi|106|225
+Sangam|297|226
+Sangva Khurd|1|227
+Sangvi|303|228
+Sangamhalli|303|228
+Sengi|121|229
+Sangawi|121|229
+Sangam|213|230
+Sangahera|198|231
+Sangolgi Aland|44|148
+Sangogi|302|232
+Sangogi Basavan|44|148
+Sangwi|354|73
+Sanguraia|107|233
+Sengarwar|78|234
+Sangatola|65|235
+Sangakhera|285|236
+Sangaon|245|237
+Sangrampur|245|237
+Sangam|1|238
+Sangapatti|97|239
+Sango Dih|200|240
+Sangramganj|97|239
+Sangapur|200|241
+Sangahipur|200|242
+Sangapur|120|243
+Sanga|274|244
+Sangai|62|245
+Sangai|62|246
+Sangramganj|467|247
+Sanghat|13|248
+Sangrampatti|348|249
+Sangram Khera|20|250
+Sangam Purwa|358|251
+Sangam Purwa|233|252
+Sangta|154|253
+Sangam|313|254
+Sangaura Said Khan|325|255
+Sangaura Taib|325|255
+Sangrean|324|256
+Sangipur|700|257
+Sangrampur|700|257
+Sanghampur|700|258
+Sangrampur|245|201
+Sangrampur Sani|245|201
+Sangipura|186|259
+Sangharwa|336|260
+Sangam Misr|233|252
+Sangam Gharuk|233|252
+Sangam Singh|233|252
+Sangwi|1|261
+Sangam|1|262
+Sangipur|101|263
+Sangrampur|97|25
+Sangauli|248|264
+Sangam Chohan|233|265
+Sangipur|700|266
+Sangrampur|700|266
+Sangiot|611|267
+Sangla|611|268
+Sangliani|611|268
+Sangareddipet|685|269
+Sangramganj|358|270
+Sangitpur|463|271
+Sangrampur|584|272
+Sangam|584|273
+Sangam|115|274
+Sangli Kot|614|275
+Sangipur|233|276
+Sangam Dih|463|277
+Sanganathanpalli|685|278
+Sangayapalli|137|279
+Sangrampur|359|280
+Sangiam|690|281
+Sangwar|359|282
+Sangrampur|359|283
+Sangui|679|284
+Sangam Purwa|233|265
+Sangari|248|285
+Sangran|621|286
+Sangapur|700|266
+Sangampalli|690|287
+Sangar|614|288
+Sanguli|597|289
+Sangi Bhari|233|290
+Sangrampur|319|291
+Sangwa|233|290
+Sangrampur|461|292
+Sangia|461|292
+Sangi|461|292
+Sangrampur|38|293
+Sangapur|461|292
+Sangrampur|337|203
+Sangain|780
+Sangaldip|359|294
+Sangwan|359|294
+Sangad|231|295
+Sangam|340|296
+Sangarom|610|297
+Sangas|596|298
+Sangaran|340|299
+Sangipur|97|300
+Sangat|634|301
+Sanghaipur|337|302
+Sangaldip|231|303
+Sangrampur|231|304
+Sangram Patti|231|305
+Sangaldan|613|306
+Sangliala|614|307
+Sangal Kundi|613|306
+Sangaidan|613|306
+Sang|22|308
+Sangal Ban|22|308
+Sangampalli|586|309
+Sangrampur|210|310
+Sangra|581|311
+Sengai|581|311
+Sangrampur|142|312
+Sangwan|400|313
+Sangrampur|400|313
+Sangino|585|314
+Sangram Bhata|585|315
+Sangar|597|316
+Sangalsu|22|235
+Sangahan|180|317
+Sangaur|226|318
+Sangari|180|317
+Sangrampur Qila|97|319
+Sangapur|97|319
+Sangrampur|97|319
+Sangipur|348|320
+Sangan|180|321
+Sangrian di Ghar|523|322
+Sangher|523|323
+Sanagar|288|324
+Sangvi|529|325
+Sangwa|142|326
+Sangameshvar|205|327
+Sangvi|205|327
+Sangla|331|328
+Sangra|331|328
+Sangwan|142|329
+Sangli|653|330
+Sangwa|142|331
+Sangatpura|342|332
+Sange|524|333
+Sangam|524|239
+Sangheri|226|334
+Sangatpur|226|334
+Sangra|342|335
+Sangatpur|524|333
+Sangar|524|336
+Sangra|185|337
+Sanghera|518|338
+Sangawas|109|339
+Sangar|226|340
+Sangrai|226|334
+Sangra|185|341
+Sangowal|185|341
+Sangojla|185|341
+Sangla|518|338
+Sangatpur|193|342
+Sangawas|443|343
+San Ghak|215|344
+Sangvi|211|345
+Sangvi|529|346
+Sangvi|205|347
+Sanginkachhar|84|348
+Sangvi|205|349
+Sangha Jagir|193|11
+Sangatpur|193|11
+Sangewala|193|11
+Sangsi Adwar|288|350
+Sanghor|288|350
+Sanged|288|351
+Sangera|288|352
+Sangahar|288|353
+Sangwa|366|354
+Sangoli|188|355
+Sangli|747|356
+Sangli|747|357
+Sangamtola|400|358
+Senguda|400|358
+Sangtara|325|237
+Sanginpur|325|237
+Sengura|657|359
+Sangawan|657|360
+Sang Dodhar|288|361
+Sangal|188|362
+Sangrerh|188|363
+Sanghar|188|364
+Sangdhar|143|365
+Shangalwaha|143|366
+Sanglehr|143|367
+Sangar Nichli|143|367
+Sangar Uparli|143|367
+Sangahni|143|368
+Sangri|143|87
+Sangrana|298|369
+Sanagra|45|56
+Sangatpura|477|370
+Sangariwala|796
+Sangria|308|371
+Sangari|308|371
+Sangliana|45|372
+Shangin|53|57
+Sangaria|326|373
+San Gurujibhata|334|374
+Shanag|53|94
+Sangmur|72|375
+Sangtar|569|376
+Sangali|458|377
+Sannaguppe|58|378
+Sangtiawala|569|379
+Sangaon|569|379
+Sangra|240|380
+Sanglakoti|240|381
+Sangarkhal|240|382
+Sangitarai|90|383
+Sangi ka Pura|86|384
+Sangampalle|727|385
+Sangam Purwa|336|386
+Sangamguda|734|387
+Sangamgudem|734|387
+Sengadu|718|388
+Sangulu|734|389
+Sanguvaka|756|390
+Sangamudi|164|391
+Sangyam|689|392
+Sangyam|689|393
+Sangyam|735|394
+Sanagapadu|750|395
+Sana Gajkhola|190|396
+Sangamvalasa|404|397
+Sangani|404|398
+Sanaguda|402|399
+Sangda|734|400
+Sana Gottiguda|404|401
+Sana Gusiri|404|401
+Sangrapai|404|402
+Sangudi|734|403
+Sanganguda|168|404
+Sangamuguda|168|405
+Sangiri|404|406
+Sangadamaha|402|399
+Sangamvalasa|753|407
+Sangamagudda|168|405
+Sangamdoravalasa|767
+Sangamvalasa|753|408
+Sangadda|753|409
+Sangam|377|410
+Sangayyaguda|40|411
+Sengathakoiam|422|412
+Sangarpalle|178
+Sangayagudem|255|413
+Sangi|86|384
+Sangpur|176|414
+Sangal Muwara|663|415
+Sangal|663|415
+Sangari|662|416
+Sangawara|662|417
+Sangrampura|326|418
+Sangasni|194|419
+Sangliya|240|420
+Sangura|346|421
+Sangasutaria Para|409|422
+Sangankakhera|443|423
+Sangwa|23|424
+Sangeaon|266|425
+Sangal|124|212
+Sangurigaon|124|426
+Sangnani|346|427
+Sangas|308|428
+Sangarwas|351|429
+Sangrampura|308|75
+Sangwa|308|430
+Sangwa Dih|232|431
+Sangar|450|432
+Sangrampur|105|433
+Sangrampur|360|434
+Sangarh|346|435
+Sangroli|346|435
+Sangola|346|436
+Sangrampura|282|437
+Sanghala|208|438
+Sangrauli Naya|346|439
+Sangon|451|440
+Sangram|46|441
+Sangrampur|66|442
+Sangaon|101|263
+Sangrampur|103|443
+Sanghat|406|444
+Sangaldipa|110|445
+Sangaldipi|110|445
+Sangbar|110|446
+Sangarwatola|110|447
+Sangakheri|63|448
+Sangrampur Khurd|589|449
+Sangrampur Kalan|589|449
+Sangrampur|330|450
+Sangrashikop|317|451
+Sangedevarkop|264|80
+Sangal|317|452
+Sangamhal|415|453
+Sangali|58|378
+Sangur|475|454
+Sangala|758|455
+Sangutalapalle|758|456
+San Gubbi|475|457
+Sangenahalli|761|458
+Sangenahalli|24|459
+Sangapur|24|459
+Sangharshanhalli|329|460
+Sanaganapalle|758|461
+Sangitamvandlapalle|758|462
+Sangahalli|438|463
+Sangbetbakhiar|276|464
+Sangabettu|276|464
+Sangala|58|465
+Sangamapura|284|466
+Sangameswaram|761|467
+Sangrampur|69|468
+Sangobar|119|469
+Sangenahalli|438|470
+Sangenahalli|283|471
+Sangalapuram|761|472
+Sangenahalli|283|473
+Sangapura|140|474
+Sangramdih|594|475
+Sangram|152|476
+Sangi|152|477
+Sango Kothi|318|478
+Sangrampur|416|479
+Sangarasettihalli|127|480
+Sangapura|140|481
+Sangatavalli|219|482
+Sangala|162|483
+Sangala|341|484
+Sangala|162|485
+Sangala|162|486
+Sangitwa|372|487
+Sangameswaram|341|488
+Sangthu|549|489
+Sangna|342|490
+Sangoda|587|491
+Shengaon|587|492
+Shangaram|693|493
+Sangapura|415|494
+Sangapuram|415|495
+Sangapur|91|496
+Sangargali|317|497
+Sangrah|611|77
+Sangroon|611|77
+Sangalbahita|314|498
+Sangarpan|411|499
+Sangopatti|128|500
+Sangaon|532|214
+Sangoda|532|501
+Sangvi|532|214
+Sangatpar|123|502
+Sangrampur|69|503
+Sangvi Khurd|205|504
+Sangvi Budrukh|205|504
+Sangvi|529|505
+Sangvada|529|505
+Sangvi|205|506
+Sanginenipalem|752|507
+Sangapur|677|508
+Shengola|205|506
+Sangoha|220|509
+Sangaichamau|220|510
+Sangrigundal|681|511
+Sangolda|577|512
+Sangampet|775
+Sangiam|775
+Sangipalli|487|513
+Sangasandra|170|514
+Sangandahalli|170|514
+Sangondahalli|170|514
+Sangrampur|15|515
+Sangrampur|69|516
+Sengadu|265|517
+Sennaganahalli|265|518
+Senganur|265|518
+Sanganhalli|170|519
+Senguttahalli|265|517
+Senganampatti|265|520
+Sanganapalli|281|521
+Senganur|487|486
+Sengampatti|487|522
+Sengalanipatti|487|523
+Sengalpatti|487|523
+Sengilikuppam|722|524
+Sengadu|430|525
+Sengadu|429|526
+Sangayapalle|278|527
+Sangativaripalle|758|528
+Sangativanikuntapalle|736|529
+Sangamreddigaripalle|736|529
+Sangapeta|98|530
+Sangapuram|98|531
+Sangasamudram|278|532
+Sangivapuram|736|533
+Sanganapalle|759|534
+Sangamvaripalli|759|535
+Sanganapalli|281|536
+Sanginayakanpatteda|429|537
+Sangitakuppam|422|538
+Senginayakanpalaiyam|775
+Sengalnatham|720|539
+Sengadanur|422|540
+Sangavaram|759|541
+Senagalamitta|759|542
+Sengalarajukhandriga|759|543
+Senagalatturu|422|544
+Sengunram|422|412
+Sengarai|422|412
+Sengaraikuppam|422|412
+Sengadu|431|545
+Sangudal|422|546
+Sengunam|430|525
+Sengaputteri|430|547
+Sengadu|720|539
+Sangitapadi|430|548
+Sengampundi|430|549
+Sangilikuppam|432|550
+Sengamedu|432|551
+Sengadu|430|549
+Sengamedu|432|552
+Sengamedu|432
+Senguttai Velamhundi|279|553
+Sanganur|279|554
+Sengalipalaiyam|279|554
+Sangampalaiyam|279|555
+Sengalipalaiyam|279|556
+Sangamanayakkanpalaiyam|279|557
+Sangampalaiyam|629|558
+Sengalipalaiyam|629|558
+Sengodipalaiyam|279|557
+Sengatturai|279|557
+Sengodakavundanpudur|279|557
+Sannagummahatti|489|559
+Sengalipalaiyam|489|560
+Sangampalaiyam|489|560
+Sengalipalaiyam|629|561
+Sengodapalaiyam|489|562
+Sengodampalaiyam|489|563
+Sengkuttaipalaiyam|355|564
+Sengalipalaiyam|489|563
+Sengodampalaiyam|489|565
+Sengarapalaiyam|489|566
+Sengodanpalaiyam|489|566
+Sengulam|489|567
+Sengodapalaiyam|629|568
+Sengulam|489|563
+Sengodampalaiyam|489|566
+Sangattanur|70|569
+Sengodanpalaiyam|355|570
+Sengodanpalli|489|567
+Sengodampalaiyam|629|571
+Sangamanayakkanpalaiyam|629|572
+Senguttaipalaiyam|279|573
+Sengodakavundanur|629|572
+Sangampalaiyam|279|574
+Sengattupalaiyam|629|575
+Sengalipalaiyam|629|576
+Sengappalaiyam|629|576
+Sengattupalaiyam|629|576
+Sangampalaiyam|488|577
+Sengandipudur|629|578
+Sengurichchi|719|579
+Sengankadu|433|580
+Sengarayapuram|486|581
+Senguntapuram|486|581
+Sengamedu|486|581
+Senganur|31|582
+Sengamedu|437|583
+Sengapadathankadu|31|584
+Sengamedu|31|585
+Sengarayakattalai|486|586
+Sengamedu|96|587
+Sangandi|437|588
+Sengalipuram|437|583
+Sengamangalam|380|589
+Sengamangalam|380|590
+Sangaon|277|591
+Sangapalli|241|592
+Sanga|81|593
+Sangor|618|594
+Senegara|218|595
+Sangrampur|81|593
+Senegutu|618|596
+Sangramtoli|446|597
+Sangramdih|93|598
+Sangoe|618|599
+Sanghri|589|600
+Sangramsai|52|601
+Sangramdih|557|602
+Sangaldipa|110|603
+Sangarhwatola|398|604
+Sangodih|399|605
+Sangramal|68|606
+Sangupatti|721|607
+Sangantiradu|469|608
+Sengulam|469|609
+Sengalakkurichi|469|610
+Sengankudiyiruppu|469|611
+Sanganapuram|469|611
+Sanganeri|469|611
+Senganmudaiyarkulam|378|612
+Sangampatti|378|613
+Sengal|490|614
+Sengulattuppatti|488|615
+Sangappakkavundanur|488|616
+Sengalpatti|488|616
+Sengurichchi|488|617
+Sengolattuppatti|488|616
+Sangayampatti|490|618
+Sangakkavundanpatti|490|618
+Sangampusariyur|490|619
+Sangamkavundanur|490|619
+Sangamareddipatti|27|620
+Sengudi|27|620
+Sangipatti|27|620
+Sangikavundanpatti|27|620
+Sangakavundanpatti|27|621
+Sangilippatti|27|621
+Sangampatti|27|621
+Sengalipalaiyam|629|568
+Sengodampalaiyam|629|568
+Sengakattupati|629|568
+Sangarandampalaiyam|629|576
+Sengattuvalasu|629|576
+Sengulam|488|622
+Sengattupudur|488|623
+Sennagarampatti|151|624
+Sangilipatti|27|625
+Sengachulai|27|626
+Sengudi|27|625
+Sennagar|27|625
+Sangakavundanpatti|490|618
+Sengulattuppatti|27|626
+Sengampatti|96|627
+Sangirappatti|96|628
+Sanganpatti Pallakudi|27|621
+Sengalakkudi|96|627
+Sengurichchi|27|626
+Sengampatti|96|629
+Sangampatti|96|630
+Sangampatti|96|628
+Sangantidal|434|631
+Sangendi|27|632
+Sengaraiyur|27|632
+Sengavidudi|96|630
+Sengalur|96|633
+Sengatoppu|96|634
+Sengirai|96|630
+Sengamari|96|630
+Senganatti|96|630
+Sengirai|434|631
+Sengattankudi|434|631
+Sengulam|151|635
+Sengulam|151|636
+Sengulam|434|637
+Sengottai|378|638
+Sengalpadai|378|638
+Sengalpadi|378|638
+Sengottai|151|635
+Sengamadai|436|639
+Sangamangalam|434|640
+Sengottai|434|640
+Sangamadai|436|639
+Sengappadai|83|641
+Sengottaippatti|83|641
+Sengulam|436|642
+Sengulippatti|434|643
+Sengamadai|434|644
+Sengulam|434|645
+Sangani|434|646
+Sengankottai|83|647
+Sengappadai|83|648
+Sengakkovil|434|644
+Sengamadai|83|649
+Sengudi|83|650
+Sengamadai|83|650
+Sanagudi|83|651
+Sanganapuram Pallivasal|469|652
+Sangankudiyiruppu|378|653
+Sangivilai|378|654
+Sangiyam|719|655
+Sengalipalaiyam|490|656
+Sengalipuram|490|657
+Senganankollai|719|655
+Sengalipalaiyam|490|657
+Sengamedu|433|658
+Sengamedu|486|659
+Sengamedu|432|660
+Sengadu|432|661
+Sengalanirpallam|433|662
+Sengalmedu|433|663
+Sengudi|723|664
+Sangupuram|721|665
+Sengalappatti|721|666
+Sanganapperi|721|666
+Sanganapperi|721|665
+Sangukonampatti|435|667
+Sangakavundanpatti|151|668
+Sengalattuppadi|70|669
+Sengadu|70|669
+Sengalankuppam|433|663
+Sangiliruppu|723|670
+Sengamangalam|31|671
+Sengodampalaiyam|355|570
+Sengodapalaiyam|355|672
+Sengapalli|355|672
+Sengandipalaiyam|355|672
+Sengodampalaiyam|355|672
+Sengalikavundanur|355|672
+Sengapalli|355|673
+Sengattanur|490|674
+Sengattanur|490|656
+Sengalpalaiyam|490|656
+Sengattur|70|675
+Sengadu|355|676
+Sengarai|355|676
+Sengattupudur|70|677
+Sangampatti|27|678
+Sengonam|379|679
+Sangajata|52|680
+Sengeldipi|52|681
+Sengali|455|682
+Sangajata|52|683
+San Guira|52|684
+Sangi Basa|52|684
+Sengakattu|70|685
+Sengattuppatti|27|678
+San Gamaria|179|686
+San Gorda|555|687
+Sengwaria|549|688
+Sanghara|549|688
+Sangrampur|68|689
+Senaghati|68|689
+Sangrampur|635|690
+Sangrampur|556|691
+Sangujora|402|692
+Sanagadu|402|693
+San Gundrisahi|556|694
+Sangrampur|130|24
+Sangsangnyu|25|695
+Shangnyu|133|696
+Sangdupota|631|697
+Sangdupota|631|698
+Sangram|620|699
+Sanghat|103|700
+Sangau ?W?|576|12

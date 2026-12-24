@@ -1,0 +1,183 @@
+|Kurai|Abohar|Hatkanangle|Ramgarh Shekawati|Falta|Chegunta|Jhunjhunun|Mahroni|Dataganj|Basudebpur|Gohana|Karnal|Aut|Ashla|Gidderbaha|Firozpur|Morni ST|Barara|Nahan|Bilaspur|Kishangarh Bas|Tendukheda|Khatauli|Nihal Singhwala|Kalpa|Aonla|Choppadandi|Sironcha|Meerut|Namchi|Gangakhed|Chamkaur Sahib|Khurja|Tekmal|Jaswantnagar|Kaimganj|Atrauli|Konch|Jakhania|Chakia|Chunar|Chausa|Sonpeth|Nawabpet|Mariahu|Najibabad|Bijnor|Mahasi|Kaiserganj|Colonelganj|Gonda|Chandpur|Haidergarh|Rae Bareli|Tiloi|Mau|Bakshi Ka Talab|Payagpur|Sambhal|Sirathu|Kunda|Sahaswan|Utraula|Bikapur|Jaisinghpur|Bhiti|Jalalpur|Akbarpur|Azamgarh|Burhanpur|Allapur|Nizamabad|Gola|Madhuban|Ghazipur|Mohammadabad|Chiralla|Lohai Malhar|Karchhana|Bhadgaon|Ajnala|Muzaffarnagar|Zira|Chopda|Dongargarh|Chalisgaon|Lakhimpur|Laharpur|Biswan|Pandariya|Boden|Hasanpur|Gunnaur|Salon|Sirauli Gauspur|Nandapur|Yelamanchili|Kashipur|Chhindgarh|Nainital|Lamgada|Bareilly|Budaun|Daraundha|Bisalpur|Bansdih|Paliganj|Aurangabad|Rafiganj|Goh|Somandepalle|Roh|Beldaur|Guraru|Maker|Patna Rural|Fatwah|Modanganj|Mayureswar I|Chandi|Bakhtiarpur|Bilgram|Veeraballe|Kodumudi|Ormanjhi|Peterwar|Erki Tamar II|Ghaghra|Manora|Raidih|Palkot|Katarbaga|Veerakeralamputhur|Palani|Kendujhar Sadar|Gande|Ruksin ADC
+Roxas City|PH||5
+Ruqi|SO||5
+Rockford|US||5
+Rockhampton|AU||4
+Roxburgh Park|AU||4
+Rocinha|BR||4
+Rock Forest|CA||4
+Rockcliffe-Smythe|CA||4
+Roquetas de Mar|ES||4
+Roquette|FR||4
+Rukban|JO||4
+Rukungiri|UG||4
+Rockledge|US||4
+Rockville|US||4
+Rocky Mount|US||4
+Rock Hill|US||4
+Rockwall|US||4
+Rock Island|US||4
+Rockville Centre|US||4
+Rocky River|US||4
+Rocklin|US||4
+Rock Springs|US||4
+Ruksin ADC|252||3|T
+Rockingham|AU||3
+Rockdale|AU||3
+Rocca di Papa|IT||3
+Rokugo|JP||3
+Roxas|PH||3
+Roxas|PH||3
+Rockland|US||3
+Roxbury Crossing|US||3
+Rukhar|62|1
+Rukanpura|520|2
+Rukadi|169|3
+Rukansar|54|4
+Rukha|501|5
+Rukmapur|137|6
+Rokha ki Dhani|196|7
+Rukwaha|157|8
+Rukhara|295|9
+Rukunadeipur|423|10
+Rukhi|43|11
+Rukanpur|181|12
+Reukal|143|13
+Rokhlu|143|14
+Rukhala|478|15
+Rukan Shahwala|244|16
+Rauka|516|17
+Rukri|344|18
+Rukhari|51|19
+Rukali|638|20
+Raoke|345|21
+Rukwara|120|22
+Rukanpur|129|23
+Raoke Kalan|518|24
+Rockselwa|174|25
+Rukhara|322|26
+Rukmapuram|182|27
+Rukmapur|366|28
+Rukanpur|136|29
+Rokdanda|42|30
+Rokadwadi|106|31
+Rukali|75|32
+Rukunpur|294|33
+Rukmoshpalli|137|34
+Rukanpur|249|35
+Raukri|246|36
+Rukhia Khalikdadpur|246|36
+Rukhala|349|37
+Rukhna|206|38
+Rukanpur|236|39
+Rukumpur|566|40
+Ruknapur|135|41
+Rukna Dih|407|42
+Rokarwadi|106|43
+Rukkampalli|150|44
+Rukunpur|200|45
+Raokheri Godha|301|46
+Rukanpur|301|47
+Ruknapur|336|48
+Rukhnapur Kalan|336|49
+Ruknapur Khurd|336|49
+Rukhmangatpur|233|50
+Rukmangadpur|233|51
+Rukanpur|301|52
+Ruknapur|325|53
+Rukanuddinpur|325|53
+Ruknapur|92|54
+Rukanpur|92|54
+Rukanpur|700|55
+Raukhari|565|56
+Rukhara|154|57
+Ruknapur|336|58
+Ruknuddin Sarai|702|59
+Rukanpur|558|60
+Rukaiyapur|97|61
+Rukunuddinnagar|295|62
+Rukhi|463|63
+Rukhi Majhari|463|63
+Ruknpur|248|64
+Rukmanpur|38|65
+Rukmangadpur|461|66
+Rukanpur|461|67
+Ruknuddinpur|461|68
+Rukunpur Kasimpur|461|67
+Ruknuddinpur|461|67
+Rukhan Jalim|337|69
+Rukmalpur|337|70
+Rukhnipur|337|70
+Rukchandpur|461|71
+Ruknuddinpur|337|72
+Rukmalpur|461|71
+Rukunpur|231|73
+Rukunpur|466|74
+Ruqqapur|236|75
+Rukundipur|236|76
+Rokali|581|77
+Rukhila|180|78
+Rokri|348|79
+Rokda|205|80
+Rokhe|342|81
+Rukna Mungla|244|16
+Rukna Begu|244|16
+Rukanpur|129|82
+Ruknewala Khurd|244|83
+Ruknewala Kalan|244|83
+Rukhankheda|205|84
+Rauka|84|85
+Rokda|205|86
+Rukhia|175|87
+Rukhara|47|88
+Ruknapur|47|88
+Rukanpur|47|89
+Rukhmidadar|412|90
+Rokal|525|91
+Rukhalu|562|92
+Ruknabad|702|93
+Rokha|92|94
+Rokar|325|95
+Rukkuba|168|96
+Rukmanipuram|735|97
+Rukapadar|404|98
+Rokel|658|99
+Raukhar|124|100
+Raukot|346|101
+Rokampur|322|102
+Rukhra Khola|295|103
+Rukampur|295|9
+Rukundipur|46|104
+Rukampur|101|105
+Rukunpura|332|106
+Rukunpura|103|107
+Rukhua|338|108
+Rukun Chak|338|109
+Rukundi|338|110
+Rukalapalle|758|111
+Rukhi|119|112
+Rukmania|413|113
+Rukunpur|238|114
+Rukanbada|66|115
+Rukunpur|103|116
+Rukunpur|103|117
+Rukunpura|406|118
+Rukunpur|296|119
+Rukhae|123|120
+Rukunpura|103|121
+Ruknapur|220|122
+Rukuvandlapalle|736|123
+Rukkammavur|489|124
+Ruka|81|125
+Rukam|446|126
+Rokab|618|127
+Ruki|447|128
+Rukhidipatoli|454|129
+Rukrumtoli|447|130
+Rokedega|447|131
+Rukidihi|68|132
+Rukmaniyammalpuram|721|133
+Rukarampatti|488|134
+Rukunapur|179|135
+Rukotanr|235|136
+Ruksin|252|137

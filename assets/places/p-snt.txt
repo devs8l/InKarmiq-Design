@@ -1,0 +1,682 @@
+|Mehatpur|Abu Road|Santrampur|Santirbazar|Saifai|Bolpur Sriniketan|N Thingdawl|Gird|Nawabganj|Santuri|Bally Jagachha|Narala|Aurad|Thakurpukur Mahestola|Santipur|Khowai|Tiruvottiyur|Jotana|Chamrajnagar|Channagiri|Krishnarajpet|Tarikere|Santalpur|Shaker Chiktan|Bandi Atmakur|Tiswadi|Mumbai Suburban|Hindaun|Jaynagar II|Bk Pora|Behat|Indri|Duni|Deoli|Kotdwara|Bangalore (North)|Pehowa|Thanesar|Farrukhabad|Kishni|Takha|Etawah|Badgaon Dhasan|Gossaigaon Pt|Bagribari Pt|Sridungargarh|Lingsugur|Bagda|Chaubatta Khal|Baganpara Pt|Tapukara|Neemrana|Karsog|Ashla|Rampur|Junga|Pavta|Kishangarh Bas|Nagina ST|Ramgarh|Paonta Sahib|Mahwa|Nakur|Beerpur|Ghoda Dongri|Roorkee|Saraswati Vihar|Mehrauli|Defence Colony|Dadri|Sarwar|Mandal|Bhawanigarh|Dehradun|Khurja|Bulandshahr|Lava|Bayana|Joura|Pichhore Or Dabra|Buhana|Chamkaur Sahib|Iglas|Rup Nagar|Shahzadpur ST|Kumher|Rajaund ST|Kiraoli|Patan|Bichkunda|Jalesar|Etah|Sahawar|Porsa|Ambah|Bhogaon|Mandrayal|Nagpur Urban|Kaimganj|Amritpur|Keshampet|Chhibramau|Bilgram|Kurawali|Mainpuri|Sironj|Gundlapally|Shikohabad|Naraini|Charkhari|Kulpahar|Gulabganj|Mehgaon|Seoni Malwa|Indergarh|Tumsar|Jhansi|Bhander|Gaurihar|Pailani|Surapur|Chitapur|Asif Nagar|Secunderabad|Mauranipur|Sultanpur|Baberu|Gudihatnoor|Jawa|Kalan|Mariahu|Bhadohi|Mirzapur|Mohanlalganj|Purwa|Mawana|Ghorawal|Kaiserganj|Keolari|Hasanpur|Dalmau|Tarabganj|Tadwai|Bisauli|Gonda|Havelighanapur|Faizabad|Bikapur|Jaisinghpur|Harraiya|Tanda|Mehdawal|Khalilabad|Ghanghata|Allapur|Sagri|Gorakhpur|Kashtigarh|Bhaderwah|Teonthar|Jalalabad|Lohai Malhar|Raniganj|Karchhana|Nainpur|Firozpur|Dhamtari|Birsa|Patti|Zira|Sultanpur Lodhi|Sandila|Biswan|Churah|Bhattiyat|Dera Gopipur|Fatehpur|Pendra Road Gorella|Amanganj|Jawalamukhi|Basna|SAS Nagar Mohali|Sirsi|Phooliya Kalan|Chaupal|Kupvi|Siddhapura|Raipura|Baramkela|Ambabhona|Banaharapali|Bijapur|Mahasi|Salon|Araku Valley|Hukumpeta|Ananthagiri|Tiruporur|Rowthulapudi|Kalidindi|Bhimavaram|Tiruvuru|Devarapalle|Kosagumuda|Boipariguda|Munchingi Puttu|Lakkavarapukota|Srungavarapukota|Makkuva|Katekalyan|Garugubilli|Kurupam|Ganguvarisigadam|Pusapatirega|Ranastalam|Kasinagar|Etcherla|K Kotapadu|Anakapalle|Kothavalasa|Chinaganjam|Satlasana|Danta|Ramnagar|Bajpur|Garkha|Mainatanr|Mairwa|Sikanderpur|Raghunathpur|Dugnakuri|Kafligair|Baikunthpur|Tilhar|Pilibhit|Dehri|Itarhi|Barun|Rafiganj|Rompicherla|Santhamaguluru|Laukaha|Udupi|Ron|Sorab|Magadi|Hindupur|Tirthalli|Mudigere|Shivamogga|Chikmagalur|Mul|Puttur|Kudligi|Mansurchak|Molakalmuru|Roh|Jainagar|Khajauli|Holalkere|Jhanjharpur|Kadur|Virajpet|Alauli|Sahebpur Kamal|Mandya|Adoni|Sakleshpur|Somvarpet|Brahmasamudram|Murliganj|Bharthana|Belagavi|Athmakur|Honavar|Kumta|Kundapura|Banmankhi|Barari|Azamnagar|Harischandrapur I|Pathargama|Nalhati I|Murarai I|Murarai II|Rampurhat II|Bind|Poornagiri|Mohammdi|Shahabad|Channapatna|Brahmamgarimattam|Malur|Hosur|Denkanikottai|Shoolagiri|Bangarapet|Santhipuram|Uthangarai|Puthalapattu|Thavanampalle|Chittoor|Vedurukuppam|Gangadhara Nellore|R K Pet|Tiruttani|Varadaiahpalem|Polur|Sriperumbudur|Mansahi|Annur|Nambiyur|Edappadi|Anthiyur|Bhavani|Odagaon|Ormanjhi|Gomia|Mandu|Anandpur|Bariarpur|Balumath|Simdega|Kolebira|Jharsuguda|Sankarankoil|Vembakottai|Thirupparankundram|Chidambaram|Saraikela|Kaniha|Raruan|Itamati|Ranapur|Kawakol|Tisri|Sadar|Baunsuni|Kiakata|Jarapada|Santhabommali
+Santa Cruz de la Sierra|BO||7
+Santiago|CL||7
+Shantou|CN||7
+Santo Domingo|DO||7
+Santiago de los Caballeros|DO||7
+Santiago de Queretaro|MX||7
+Santa Fe|AR||6
+Santarem|BR||6
+Santos|BR||6
+Santo Andre|BR||6
+Santa Marta|CO||6
+Santiago de Cuba|CU||6
+Santo Domingo Oeste|DO||6
+Santo Domingo Este|DO||6
+Santo Domingo de los Colorados|EC||6
+Santa Catarina|MX||6
+Santa Ana|US||6
+Shantipur|126||5
+Santiago del Estero|AR||5
+Santa Rosa|AR||5
+Santa Rita|BR||5
+Santa Cruz do Capibaribe|BR||5
+Santana|BR||5
+Santo Antonio de Jesus|BR||5
+Santana de Parnaiba|BR||5
+Santa Maria|BR||5
+Santa Luzia|BR||5
+Santa Cruz do Sul|BR||5
+Santa Barbara d'Oeste|BR||5
+Santana|BR||5
+Santa Maria|BR||5
+Santo Antonio|CN||5
+Santa Clara|CU||5
+Santa Cruz de Tenerife|ES||5
+Santander|ES||5
+Santa Coloma de Gramenet|ES||5
+Sant Andreu|ES||5
+Sants-Montjuic|ES||5
+Sant Marti|ES||5
+Santa Lucia Cotzumalguapa|GT||5
+San Tung Chung Hang|HK||5
+Sentul|MY||5
+Santiago de Surco|PE||5
+Santa Anita - Los Ficus|PE||5
+Santol|PH||5
+Santiago|PH||5
+Santa Rosa|PH||5
+Santa Cruz|PH||5
+Santa Cruz|PH||5
+Santa Ana|SV||5
+Santa Tecla|SV||5
+Santa Clara|US||5
+Santa Clarita|US||5
+Santa Maria|US||5
+Santa Rosa|US||5
+Santa Teresa del Tuy|VE||5
+Sant Kabir Nagar|634||4|D|संत कबीर नगर
+Santa Clara|AO||4
+Santo Tome|AR||4
+Santos Lugares|AR||4
+Santo Tome|AR||4
+Santa Lucia|AR||4
+Santo Antonio do Taua|BR||4
+Santo Antonio|BR||4
+Santa Quiteria do Maranhao|BR||4
+Santa Quiteria|BR||4
+Santana do Ipanema|BR||4
+Santana do Acarau|BR||4
+Santa Rita|BR||4
+Santa Maria do Para|BR||4
+Santa Maria das Barreiras|BR||4
+Santa Maria da Boa Vista|BR||4
+Santa Luzia|BR||4
+Santa Isabel do Para|BR||4
+Santa Ines|BR||4
+Santa Helena|BR||4
+Santa Cruz|BR||4
+Santos Dumont|BR||4
+Santo Estevao|BR||4
+Santo Antonio do Sudoeste|BR||4
+Santo Antonio do Monte|BR||4
+Santo Antonio de Posse|BR||4
+Santo Antonio de Padua|BR||4
+Santo Antonio da Platina|BR||4
+Santo Antonio da Patrulha|BR||4
+Santo Angelo|BR||4
+Santo Amaro da Imperatriz|BR||4
+Santo Amaro|BR||4
+Santo Amaro|BR||4
+Santiago|BR||4
+Santa Vitoria do Palmar|BR||4
+Santa Vitoria|BR||4
+Santa Teresa|BR||4
+Santa Rosa de Viterbo|BR||4
+Santa Rosa|BR||4
+Santa Rita do Sapucai|BR||4
+Santa Rita do Passa Quatro|BR||4
+Santana do Paraiso|BR||4
+Sant'Ana do Livramento|BR||4
+Santana|BR||4
+Santa Maria da Vitoria|BR||4
+Santaluz|BR||4
+Santa Isabel|BR||4
+Santa Helena de Goias|BR||4
+Santa Helena|BR||4
+Santa Gertrudes|BR||4
+Santa Fe do Sul|BR||4
+Santa Cruz do Rio Pardo|BR||4
+Santa Cruz das Palmeiras|BR||4
+Santa Cruz Cabralia|BR||4
+Santa Barbara|BR||4
+Santa Barbara|BR||4
+Santa Rita de Cassia|BR||4
+Santo Antonio do Ica|BR||4
+Santa Isabel do Rio Negro|BR||4
+Santa Barbara do Para|BR||4
+Santa Luzia|BR||4
+Santa Maria de Jetiba|BR||4
+Santa Terezinha de Itaipu|BR||4
+Santana do Araguaia|BR||4
+Santo Antonio do Descoberto|BR||4
+Sento Se|BR||4
+Santa Teresa|BR||4
+Santa Cecilia|BR||4
+Santa Luzia do Parua|BR||4
+Santa Cruz|CL||4
+Shanting|CN||4
+Santangpu|CN||4
+Santiago de Tolu|CO||4
+Santo Tomas|CO||4
+Santa Rosa de Osos|CO||4
+Santa Rosa de Cabal|CO||4
+Santander de Quilichao|CO||4
+Santa Fe de Antioquia|CO||4
+Santo Domingo|CU||4
+Santiago de las Vegas|CU||4
+Santa Cruz del Sur|CU||4
+Santa Cruz de El Seibo|DO||4
+Santa Cruz de Barahona|DO||4
+Santa Rosa|EC||4
+Santa Elena|EC||4
+Santa Pola|ES||4
+Santa Lucia|ES||4
+Santa Eularia des Riu|ES||4
+Sant Joan d'Alacant|ES||4
+Sant Antoni de Portmany|ES||4
+Sant Vicenc dels Horts|ES||4
+Santurtzi|ES||4
+Sants|ES||4
+Santiago de Compostela|ES||4
+Santa Perpetua de Mogoda|ES||4
+Santa Uxia de Ribeira|ES||4
+Sant Pere de Ribes|ES||4
+Sant Joan Despi|ES||4
+Sant Feliu de Llobregat|ES||4
+Sant Feliu de Guixols|ES||4
+Sant Cugat del Valles|ES||4
+Sant Boi de Llobregat|ES||4
+Sant Andreu de la Barca|ES||4
+Sant Adria de Besos|ES||4
+Sant Pere, Santa Caterina i La Ribera|ES||4
+Santutxu|ES||4
+Sant Marti de Provencals|ES||4
+Sant Antoni|ES||4
+Sants - Badal|ES||4
+Sant Gervasi - Galvany|ES||4
+Santa Eugenia|ES||4
+Santiago Sacatepequez|GT||4
+Santiago Atitlan|GT||4
+Santa Maria de Jesus|GT||4
+Santa Cruz del Quiche|GT||4
+Santa Catarina Pinula|GT||4
+Santa Rosa de Copan|HN||4
+Santa Rita|HN||4
+Santa Cruz de Yojoa|HN||4
+Sentani|ID||4
+Santeramo in Colle|IT||4
+Sant'Antimo|IT||4
+Sant'Anastasia|IT||4
+Santa Maria Capua Vetere|IT||4
+Santa Rita|IT||4
+Santyoku|KR||4
+Santo Domingo Tehuantepec|MX||4
+Santa Maria Chimalhuacan|MX||4
+Santa Maria Atzompa|MX||4
+Santa Cruz Xoxocotlan|MX||4
+Santa Ana Chiautempan|MX||4
+Santiago Teyahualco|MX||4
+Santa Isabel|MX||4
+Santiago Papasquiaro|MX||4
+Santiago|MX||4
+Santa Anita|MX||4
+Santa Rosalia de Camargo|MX||4
+Santa Teresa|MX||4
+Santiago de Veraguas|PA||4
+Santiago de Cao|PE||4
+Santa Ana|PE||4
+Santiago|PE||4
+Santo Tomas|PH||4
+Santa Maria|PH||4
+Santa Cruz|PH||4
+Santa Catalina|PH||4
+Santa Ana|PH||4
+Santo Antonio|PT||4
+Santarem|PT||4
+Santo Ovidio|PT||4
+Santo Antonio dos Olivais|PT||4
+Senta|RS||4
+Santa Rosa Beach|US||4
+Santa Barbara|US||4
+Santa Cruz|US||4
+Santa Monica|US||4
+Santa Paula|US||4
+Santee|US||4
+Santa Fe|US||4
+San Tan Valley|US||4
+San Timoteo|VE||4
+Santa Rita|VE||4
+Santa Elena de Uairen|VE||4
+Santa Cruz de Mora|VE||4
+Santa Cruz de Mara|VE||4
+Santa Barbara|VE||4
+Santa Ana|VE||4
+Santa Cruz de los Taques|VE||4
+Santokhgarh|444|1|3
+Santpur|50|2|3
+Santrampur|662|3|3
+Santirbazar|41|4|3
+Santhanuthala Padu|98||3|T
+Santhakaviti|377||3|T
+Santa Teresita|AR||3
+Santa Elena|AR||3
+Santa Clara del Mar|AR||3
+Santa Rosa|AR||3
+Santa Maria|AR||3
+Santa Cruz|AW||3
+Santana do Cariri|BR||3
+Santa Luzia|BR||3
+Santo Cristo|BR||3
+Santo Antonio do Leverger|BR||3
+Santo Antonio do Amparo|BR||3
+Santa Margarida|BR||3
+Santa Juliana|BR||3
+Santa Cecilia|BR||3
+Santo Anastacio|BR||3
+Santa Luzia do Para|BR||3
+Santuario|CO||3
+Santa Rosa|CO||3
+Santa Lucia|CO||3
+Santa Cruz del Norte|CU||3
+Santomera|ES||3
+Santafe|ES||3
+Santa Cruz de la Palma|ES||3
+Santa Brigida|ES||3
+Sant Just Desvern|ES||3
+Sant Quirze del Valles|ES||3
+Sant Celoni|ES||3
+Sant Carles de la Rapita|ES||3
+Sant Agusti|ES||3
+Shanto|ET||3
+Santa Barbara|GT||3
+Santa-Luzia|GW||3
+San Tin|HK||3
+San Tin|HK||3
+Santa Barbara|HN||3
+Sant'Antonio Abate|IT||3
+Santa Ana Xalmimilulco|MX||3
+Santa Rosa Treinta|MX||3
+Santiago Tuxtla|MX||3
+Santiago Tulantepec|MX||3
+Santiago Momoxpan|MX||3
+Santiago Tlacotepec|MX||3
+Santa Maria Tulantongo|MX||3
+Santa Maria Ajoloapan|MX||3
+Santa Maria Totoltepec|MX||3
+Santiago Ixcuintla|MX||3
+Santa Rosa Jauregui|MX||3
+Santa Rosa|PE||3
+Santa Maria|PH||3
+Santa Cruz|PH||3
+Santa Barbara|PH||3
+Santa Iria da Azoia|PT||3
+Santiago de Maria|SV||3
+Santa Fe Springs|US||3
+Santa Lucia|UY||3
+Santa Ana|VE||3
+Santokhpur Unwan|249|5|2
+Shanti Niketan|296|6|||शांतिनिकेतन
+Sentlang|498|7
+Senthri|224|8
+Senthal|322|9
+Santuri|93|10
+Santragachi|221|11
+Santpur|190|12
+Santpur|303|13
+Santoshpur|501|14
+Santipur|126|15
+Santinagar|698|16
+San Thome|428|17
+Santhal|147|18
+Santemarahalli|493|19
+Sante Bennur|438|20
+Sante Bachahalli|140|21
+Santaveri|284|22
+Santalpur|419|23
+Santakhchan|617|24
+Santajuturu|748|25
+Santa Cruz|577|26
+Santa Cruz|230|27
+Sant|662|3
+Sanet|441|28
+Sanatikri|501|29
+Santnagar|584|30
+Santpura|72|31
+Santhri|181|32
+Santiawas|26|33
+Santhali|26|34
+Sanet|240|35
+Santhi Nagar|428|17
+ShantiNagar|328|36
+Shanti Nagar|328|36
+Santpura|161|37
+Santokhpura|161|38
+Santokhpur|246|39
+Santpur|146|40
+Santokhpur Pachar|249|41
+Santokhpur Ghat|249|42
+Santokhpur Itgawan|249|42
+Santera|29|43
+Santhalpara|389|44
+Santhalpara|389|45
+Santlera|300|46
+Santikallur|91|47
+Santosha|505|48
+Santudhar|240|49
+Santipur|552|50
+Santhalak|345|51
+Santu|345|52
+Shanthla|143|53
+Santhla|143|54
+Santali|53|55
+Shanthal|53|55
+Sanathli|53|55
+Shanet|53|56
+Santokhsingh ki Dhani|208|57
+Santhalka|345|58
+Santhawari|626|59
+Senthli ka Bas|345|60
+Senthli|345|60
+Santokhgarh|51|61
+Santoshpur|51|61
+Santha|439|62
+Santha Ka Nagla|439|62
+Santaur|72|63
+Shantivirnagar|441|28
+Santapura|421|64
+Shantipur|315|65
+Shantinagar|531|66
+Santarshah|531|66
+Shantnagar|512|67
+Shantinagar|508|68
+Santnagar|659|69
+Senthli|563|70
+Santola|351|71
+Santokpura|308|72
+Santokhpura|67|73
+Santokhpura|668|70
+Santor|668|70
+Santaurgarh|569|74
+Sanetha Shafipur|294|75
+Sentha|294|76
+Santuk|703|77
+Santokpura|312|78
+Senthri|131|79
+Santa|131|79
+Sentol|224|80
+Santariya|196|81
+Santpur|75|82
+Santi Ka Nagla|349|83
+Santhokgarh|75|84
+Santpur Chupki|75|84
+Santoki|344|85
+Santruk|312|86
+Santruk Ka Nagla|312|86
+Santokh Majra|607|87
+Santha|353|88
+Santra|257|89
+Shantapur|685|90
+Santha Nabipur|250|91
+Senthri|250|92
+Senti|612|93
+Senthra Badhai|131|94
+Senthra|131|95
+Santokhpur|146|96
+Santhalpur|441|97
+Shantinagar|481|98
+Santhokapur|246|99
+Santokhapur|246|100
+Santhepur|376|101
+Santoka|471|102
+Santokhar Purwa|220|103
+Santokhpur|146|104
+Santpur|146|105
+Santokpur|12|106
+Shantigudem|122|107
+Santipur|250|92
+Santi|470|108
+Santokha|330|109
+Santoshpura|564|110
+Santhar|564|111
+Santapur|12|112
+Senthri|307|113
+Santhai|216|114
+Senthri|270|115
+Shantitola|313|116
+Santpur|197|117
+Sentol|270|118
+Santosh Purwa|286|119
+Sannet Purwa|330|120
+Santapur|496|121
+Santi|229|122
+Shantinagar|213|123
+Sanatnagar|213|124
+Santpura|197|125
+Santra|88|126
+Santhar|330|127
+Santapuram|354|128
+Santi|78|129
+Sentha|60|130
+Santokhpur|200|131
+Sanathpatti|467|132
+Shantikuti|135|133
+Santa Khera|154|134
+Sant Bakhsh Khera|20|135
+Santpur|136|136
+Santduwari|624|137
+Santha|336|138
+Santha Bazar|336|138
+Santai|62|139
+Santhalpur|562|140
+Santhalpur Bichwali Mandaiyan|562|140
+Santhalpur Adhekwali Mandaiyan|562|140
+Santhalpur Chakwali Mandaiyan|562|140
+Santpur|92|141
+Sant Singh|233|142
+Santayipet|685|143
+Sentakhera|295|144
+Santokhpur|233|145
+Santlapalli|137|146
+Santhipur|248|147
+Sanethu|248|147
+Santgarh|248|148
+Santi|38|149
+Santhuwa|319|150
+Sentha|319|150
+Santnapur|461|151
+Santha|634|152
+Santokhpur|634|153
+Santi Narangapar|634|153
+Santhi|634|154
+Santi|461|155
+Santgarh|337|156
+Santi|337|156
+Santipur|337|156
+Santpur|231|157
+Sant Bakhsh|231|157
+Senthal|581|158
+Santi|581|159
+Santhi|78|160
+Santokh Singhwala|520|161
+Senthi|180|162
+Santakpura|97|163
+Sanat ka Pura|348|164
+Sanha Tola|142|165
+Sanathar|62|139
+Santpura|244|166
+Santipur|393|167
+Santapur|335|168
+Sant Beragi|524|169
+Santuwala|244|170
+Santpura|185|171
+Santi Khera|220|172
+Santarha|47|173
+Shantewa|288|174
+Santhal|288|175
+Santol|188|176
+Santapur|325|177
+Santokhpur|742|178
+Santo|107|179
+Santla|188|180
+Sanhetar|188|180
+Santhpali|417|181
+Saneta|521|182
+Santemane|18|183
+Santokpura|308|184
+Shantha|53|185
+Sanat|53|186
+Santali|53|186
+Santekeri|18|187
+Santa|107|188
+Santhar|755|189
+Santhra|534|190
+Santratikra|401|191
+Santaspur|586|192
+Santan Sukul Purwa|336|193
+Sant Das Purwa|92|194
+Santaput|734|195
+Santari|734|196
+Santaripadu|734|196
+Santapet|734|197
+Santhakuppam|718|198
+Santanampattu|718|198
+Santapaidipala|756|199
+Santoshapuram|741|200
+Santoshapuram|7|201
+Santapalle|750|202
+Santapalem|735|203
+Sana Atigam|551|204
+Santospur|551|204
+Santheput|168|205
+Santavidi|734|206
+Santapeta|377|207
+Santa Gaurammapeta|377|208
+Santeswaram|753|209
+Sentapara|591|210
+Santoshapuram|753|211
+Santoshpuram|753|212
+Santavuriti Agraharam|40|213
+Santavuriti|40|213
+Santapalle|377|214
+Santsam|40|215
+Santaguda|526|216
+Santa Sitarampuram|40|217
+Santapalem|735|218
+Santapalem|735|219
+Santapalem|377|220
+Santaravuru|738|221
+Santola|147|222
+Santpur|331|223
+Santokhpur|124|224
+Santokhpur|452|225
+Santha|66|226
+Santpur Parsauni|105|227
+Sanath|46|228
+Santhi Eksar|332|229
+Santhi Chatur|332|229
+Santhi|46|230
+Saneti|450|231
+Santri|450|232
+Santram|232|233
+Santokhpur|322|9
+Santokhpur|60|234
+Santokhpura|101|235
+Sanath Bigha|76|236
+Santh|407|237
+Santhua|338|238
+Santhua|338|239
+Santagudipadu|752|240
+Santamaguluru|738|241
+Santnagar|152|242
+Santekatta|494|243
+Santhiar|494|243
+Santur|494|243
+Santgira|476|244
+Santvalli|18|183
+Santagere|58|245
+Santapur|495|246
+Santebidanuru|758|247
+Santekoppa|58|248
+Santarige|58|248
+Santapura|58|248
+Santa Puradakoppa|58|248
+Santakoppa|58|248
+Santekumri|284|249
+Sante Kadur|58|250
+Santehulavati|284|251
+Santala|587|252
+Shantigodu|276|253
+Santanahalli|761|254
+Santha Rashidpur|318|255
+Santegudda|283|256
+Santhe|119|257
+Santh|594|258
+Santnagar|152|259
+Santenahalli|283|260
+Santnagar|152|261
+Santekerehalli|284|262
+Santapura Hadi|172|263
+Santokh Bishunpur|413|264
+Sanhatola|318|265
+Sante Kasalgere|140|266
+Santekulluru|162|267
+Santpur|219|268
+Santapura|172|269
+Santhalli|219|268
+Santhalli|172|269
+Santveri|172|269
+Santekondapuram|341|270
+Santnagar|372|271
+Santokhpura|249|272
+Santi Bastvad|317|273
+Santajpalli|693|274
+Santegulli|18|275
+Santur|18|276
+Santgal|18|276
+Santeguli|18|276
+Santeri|494|277
+Santaritola|94|278
+Santaltola|411|279
+Santola|411|280
+Santoshpur|144|281
+Sanatan|396|282
+Santoshpur|296|283
+Santoshpur|296|284
+Santalpara|296|285
+Santoshpur|296|286
+Santopur|123|287
+Shantok|451|288
+Santpur|175|289
+Santarha|220|290
+Santapur|220|103
+Santemagendoddi|495|291
+Santemagenhalli|495|291
+Santapalle|278|292
+Santehalli|170|293
+Santapuram Agraharam|487|294
+Santanapalli|487|295
+Santharasettipalli|487|296
+Santiganhalli|170|297
+Santampalli|281|298
+Santuru|781
+Santhimpalli|281|298
+Santur|487|299
+Sanatam|281|300
+Santapalli|281|301
+Santapeta|281|302
+Santabayalu|281|303
+Santhuru|281|304
+Santanagopalapuram|422|305
+Santanavenugopalapuram|422|306
+Santhavelur|759|307
+Santavasal|430|308
+Santavelur|431|309
+Santibari|411|310
+Santampalaiyam|279|311
+Santipalaiyam|489|312
+Sentrayakavundanur|70|313
+Santipalaiyam|489|314
+Santampalaiyampudur|489|315
+Santampalaiyam|489|315
+Santamnada|555|316
+Sentri|555|316
+Santi|81|317
+Santaltoli|446|318
+Santaltoli|632|319
+Shantipur|52|320
+Santaritola|130|321
+Santalpara|410|177
+Santi|398|322
+Senhatoli|395|323
+Saneatoli|395|324
+Santara|401|325
+Sentattivur|721|326
+Sentattipuram|436|327
+Santhaipettai|721|326
+Santhaipettai|151|328
+Sennattam|433|329
+Santipur|455|330
+Sana Tribida|553|331
+Santabandh|138|332
+San Terinti|138|332
+Santrapur|555|333
+Sana Tulubi|555|334
+Santhe|119|335
+Santaltoli|235|336
+Sanatanpali|68|337
+Sanatumba|556|338
+Santipur|553|339
+Santrapur|553|340
+Santhabommali|40|341
+Santhipuram|281|298

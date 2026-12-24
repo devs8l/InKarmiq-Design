@@ -1,0 +1,51 @@
+|Rentachintala|Kalakote|Jakhanikhal|Lidhora|Bhadravati|Shajapur|Kupwara|Kotkhai|Sapotra|Kherwara|Vallabhnagar|Hardibazar|Pohri|Sawayajpur|Ghatigaon|Isagarh|Ashoknagar|Khategaon|Malkapur|Dudhi|Dhanora|Keolari|Bisauli|Sahaswan|Manawar|Ghansaur|Nainpur|Dharwala|Mohla|Rohru|Sattenapalle|Gadiras|Laveru|Jothari|Sult|Shirhatti|Madhugiri|Rajnagar|Harischandrapur I|Namkum|Pakar Tanr|Jaldega|Parajang|Gande
+Rantauprapat|ID||5
+Renton|US||5
+Rantepao|ID||4
+Rentachintala|752|1
+Ranthal|87|2
+Raneth|240|3
+Ranteya|29|4
+Rantalodhi|587|5
+Ranthambhor|59|6
+Rantasai|641|7
+Rantu|53|8
+Raneta|441|9
+Rhenta|23|10
+Ranter|23|11
+Rantarai|392|12
+Ranthkhera|57|13
+Rantpura|220|14
+Renhati|224|15
+Renhat|224|15
+Ranth|542|16
+Rentai|542|17
+Rantha|268|18
+Rantham|293|19
+Rantola|624|20
+Ran Tola|62|21
+Ran Tola|62|22
+Ranhat Gobindpur|295|23
+Ranet Matkuli|295|24
+Rantalao|266|25
+Ran Tola|62|26
+Ran Tola|142|27
+Rantola|142|27
+Renat|288|28
+Ranatola|747|29
+Rentari|53|30
+Rentapalla|752|31
+Rantpara|658|32
+Rentupalem|40|33
+Renta|258|34
+Ranthamal|346|35
+Rantur|476|36
+Rantavalal|24|37
+Ranti|152|38
+Ranthal|144|39
+Rentala|752|1
+Ranatoli|81|40
+Ranatoli|395|41
+Ranatoli|395|42
+Renthapat|263|43
+Ranatanr|235|44

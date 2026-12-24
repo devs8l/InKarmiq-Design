@@ -1,0 +1,341 @@
+|Kasauli|Dhar|Kesinga|Venkatachalam|Ladnu|Golaghat|Bhuntar|Erandol|Kundei|Bishnah|Vikas Nagar|Hindoli|Kurwai|Talbehat|Dataganj|Kishni|Shahabad|Etawah|Takha|Saifai|Sanganer|Rasulabad|Bilasipara Pt|Shimla Urban|Ukhrul|Kasom Khullen|Sadar|Rewari|Bali Chowki|Chachyot|Sirsa|Sidhmukh|Bhiwani|Kupwara|Zira|Theog|Nirmand|Rampur|Kandaghat|Dadahu|Nagar|Nainbag|Najibabad|Kotkhawda|Muzaffarnagar|Sangod|Jansath|Ellenabad|Sarada|Guhla|Aonla|Kumbhraj|Namchi|Iglas|Dera Bassi|Ambala Cantonment|Khurja|Etmadpur|Tundla|Wani|Mat|Shikohabad|Koil|Ghiror|Karhal|Etah|Kiraoli|Gormi|Kamptee|Tilhar|Shahjahanpur|Sawayajpur|Piprai|Hathras|Sikandra|Tirwa|Hamirpur|Khaga|Sakaldiha|Chunar|Jakhania|Chandauli|Durgawati|Mohania|Sevrai|Mangrulpir|Robertsganj|Fatehpur|Amarpatan|Hinganghat|Badlapur|Jaunpur|Kunda|Handia|Gyanpur|Mirzapur|Mariahu|Meja|Bapoli|Marihan|Kerakat|Lalganj|Sihawal|Mahasi|Belthara Road|Gonda|Sheosagar|Rae Bareli|Musafirkhana|Gauriganj|Sandila|Kaiserganj|Sambhal|Amroha|Chandausi|Amethi|Bhinga|Tarabganj|Balrampur|Chitragam|Sohawal|Faizabad|Baldirai|Lambhua|Harraiya|Akbarpur|Tanda|Shahganj|Kadipur|Rudhauli|Jalalpur|Burhanpur|Allapur|Nizamabad|Sahjanwa|Khajni|Sagri|Bansgaon|Rudrapur|Chauri Chaura|Deoria|Madhuban|Mohammadabad|Allahabad|Bara|Gurdaspur|Dinanagar|Lohai Malhar|Kathua|Etapalli|Segaon|Sillod|Bhikhiwind|Gunderdehi|Antagarh|Ghughari|Firozpur|Uchana|Kirnapur|Kapurthala|Shahkot|Dasua|Masturi|Janjgir|Arjuni Morgaon|Lakhimpur|Deori|Chhuriya|Korchi|Saho|Baroh|Bilaspur Sadar|Darlaghat|Bassi Pathana|Kharar|Jahazpur|Shikarpur|Moradabad|Dhama|Salon|Pottangi|Konta|Karakat|Jawar|Virpur|Sajjangarh|Barhara|Udwant Nagar|Jagdishpur|Suar|Charpokhari|Desuri|Petlawad|Karpi|Someshwar|Chanpatia|Baheri|Bareilly|Sidhwalia|Khandwa|Bisalpur|Simri|Akorhi Gola|Nabinagar|Rafiganj|Lakhisarai|Silao|Kalyanpur|Hazaribag|Chitradurga|Madhubani|Jamalpur|Somvarpet|Tetiha Bambor|Patarghat|Alamnagar|Misrikh|Julapalli|Honavar|Kutumba|Deo|Tikari|Gaya Town|Gurua|Sonhaula|Kahalgaon|Vaishali|Masaurhi|Hilsa|Goalpokhar II|Ekangarsarai|Kurhani|Sakra|Sojitra|Chik Ballapur|Mulbagal|Morwa|Hosur|Palakkodu|Coonoor|Pranpur|Nedumangad|Perundurai|Omalur|Munger|Ghaghra|Saraikela|Tati Jhariya|Bishungarh|Pakribarawan|Khaira|Birni|Jhajha|Sono|Giridih|Bengabad|Charamal|Manamunda
+Xuhui|CN||7
+Xuchang|CN||7
+Xuzhou|CN||7
+Xuancheng|CN||6
+Xuanhua|CN||6
+Kasugai|JP||6
+Kaesong|KP||6
+Xochimilco|MX||6
+Kasur|PK||6
+Xuyong|CN||5
+Xunchang|CN||5
+Kasukabe|JP||5
+Kasuga|JP||5
+Kasulu|TZ||5
+Xuan Loc|VN||5
+Keshorai Patan|292||4
+Keshod|192||4
+Kasongo|CD||4
+Kasongo-Lunda|CD||4
+Xuzhuang|CN||4
+Xucheng|CN||4
+Xunyang|CN||4
+Xunsi|CN||4
+Xujiang|CN||4
+Xuantan|CN||4
+Khashuri|GE||4
+Kasoa|GH||4
+Casoria|IT||4
+Kasaoka|JP||4
+Kasumigaura|JP||4
+Kasungu|MW||4
+Xoxocotla|MX||4
+Xonacatlan|MX||4
+Ksour Essaf|TN||4
+Kasozi|UG||4
+Xo'jayli Shahri|UZ||4
+Xonobod|UZ||4
+Xo'jaobod|UZ||4
+Xuan Mai|VN||4
+Xom My Xuan|VN||4
+Kasauli|45|1|3||कसौली
+Casula|AU||3
+Cesson-Sevigne|FR||3
+Csongrad|HU||3
+Kasumi|JP||3
+Xochitepec|MX||3
+Kesur|266|2
+Kasurupara|190|3
+Kasumuru|118|4
+Kasumbi|125|5
+Kasukanga|774
+Kasomarigaon|385|6
+Kasol|163|7|||कसोल
+Kasoda|205|8
+Kasukanga|551|9
+Keso Chak|202|10
+Keshowala|569|11
+Keshopura|292|12
+Kesopur|12|13
+Khasua|157|14
+Keshopur|295|15
+Keshopur|146|16
+Keshopur|220|17
+Keshopur Jadaunpur|249|18
+Keshopur|249|19
+Keshopur Rahan|249|18
+Keshopur Beni|249|20
+Keshopur Kalan|249|18
+Kesupura|208|21
+Kasoro|464|22
+Khasua|384|23
+Kasumpti|53|24
+Kasom Khullen|541|25
+Kasom Khullen|714|26
+Khasupali|68|27
+Keshopur|782
+Kasauli|571|28
+Kasaula|571|28
+Kasaud|143|29
+Kashondri|143|30
+Kashaur|143|30
+Kasunbhi|49|31
+Kasumbi|280|32
+Kasumbhi|306|33
+Kaeshu Thalyan|641|34
+Kassoana|244|35
+Kasog|53|36
+Kasho|53|36
+Kasumba|163|37
+Kasholi|163|37
+Kashog|53|38
+Kasauli|45|39
+Kasonla|45|39
+Kashoga|51|40
+Kasauda|312|41
+Kasund|33|42
+Kasaura|301|43
+Keshupura|208|44
+Kasauli|129|45
+Kesoli|167|46
+Kasauli|129|47
+Keshopura|49|48
+Kasuta|23|49
+Kasaur|607|50
+Keshonagri|82|38
+Kasumra|322|51
+Keshopur|228|52
+Kasur|42|53
+Keshon Nagla|349|54
+Kasauli|607|50
+Kasauli|521|55
+Kesupur|344|56
+Kasuagarhi|294|57
+Kesho Bas|353|58
+Keshopur|470|59
+Kesurli|1|60
+Keshopur|139|61
+Keshonpura|470|62
+Keshonpur Jofri|349|63
+Kesorai|146|64
+Keshopur|146|65
+Kasauli|146|65
+Kasaun Nizampur|250|66
+Kasauti|353|67
+Kasauliyan ka Pura|307|68
+Kesori|481|69
+Keshopur|60|70
+Keshopur|60|71
+Khasaura|220|72
+Keshopur|542|73
+Keshopur Chak|542|73
+Keshonpur|602|74
+Kasolar|464|75
+Khasorai|471|76
+Kasauli|223|77
+Keshoraipur Khewatmai|245|78
+Keshopur|566|79
+Kasuasath|135|80
+Keshopur|135|80
+Keshopur|236|81
+Keshopur|566|82
+Keshopur|544|83
+Keshopur|544|84
+Keshopur|236|85
+Kasol|361|86
+Kasaundha|624|87
+Keshopur|245|88
+Kesaura|65|89
+Kasurla|9|90
+Kasurla Khurd|9|90
+Keshopur|200|91
+Keshopur|200|92
+Keshopur|97|93
+Keshoraipur|348|94
+Keshoraipur|467|95
+Keshopur|467|95
+Keshuapur|135|96
+Keshopur|200|97
+Kasaunjha|348|94
+Kasaundhan|348|94
+Keshopatti|348|98
+Keshopura|616|99
+Kashopur|135|100
+Kasaon|200|101
+Kesauli|92|102
+Kassowli|55|103
+Kesho Kunda|336|104
+Kasaundar|332|105
+Kesho Jot|233|106
+Keshupur Paharwa|233|106
+Keshopur|76|107
+Kasho|92|108
+Kesopur|700|109
+Keshopur|700|110
+Keshopur|245|78
+Keshoi|245|78
+Keshopur|220|111
+Kashu Purwa|336|112
+Khasua|336|112
+Keshopur Bhindi|702|113
+Keshopur|562|114
+Kasauli|702|113
+Keshopur|702|115
+Keshopur|700|116
+Keshopur|358|117
+Keshopur|233|118
+Kasondhan Purwa|463|119
+Kashu|621|120
+Keshopur|248|121
+Keshopur|248|122
+Keshopur|38|123
+Keshopur|38|124
+Keshopur|319|125
+Keshopur|461|126
+Keshopur|461|127
+Keshopur Pachpokhra|461|127
+Keshopur|200|128
+Kasaulia|38|129
+Keshopur|319|130
+Kasaura|461|131
+Keshopur|337|132
+Keshopur|461|133
+Keshopur|337|134
+Keshopur|97|102
+Kesho Kurha|231|135
+Keshopur|231|135
+Keshopur|231|136
+Keshopur|337|137
+Khesuha|231|138
+Keshokol|269|139
+Keshopatti|231|140
+Keshobari|269|141
+Keshopur Sultanpur|466|142
+Kasonrar|332|105
+Keshopur|236|143
+Keshopur|348|144
+Kasauta|348|145
+Keshopur|226|146
+Kesho Kalal|226|147
+Kashaut|180|148
+Kasaur|180|149
+Kasurwahi|366|150
+Keshaopura|529|151
+Kasod|480|152
+Keshopura|524|153
+Kasonda|653|154
+Kesurbera|394|155
+Kasota|142|156
+Kasu Begu|244|157
+Kasohan|195|158
+Kesotola|335|159
+Kaso Chahal|185|160
+Kasupur|193|161
+Keshupur|215|162
+Kasondi|299|163
+Kasondi|408|164
+Kesori|365|165
+Keshopur Gurela|175|166
+Kesori|365|167
+Keshotola|84|168
+Khasora|366|169
+Kashund|288|170
+Khas Sunhi|188|171
+Kasol|298|172
+Kasumla|45|173
+Kasumbri|477|174
+Kasauli|521|175
+Kesobilas|308|176
+Kasumi|294|177
+Keshu Nagli|82|127
+Kasua Nagla|132|178
+Khasupali|68|179
+Kasaunja|325|88
+Keshopur|92|180
+Keshupur|700|110
+Kasuguda|168|181
+Kasugudem|658|182
+Kasulpallikoneru|118|4
+Kesuari|76|183
+Keshopur|63|184
+Kasuri|662|185
+Kasumba|326|186
+Keshopur|305|187
+Keshopur|305|188
+Keshopur|305|189
+Kesho Nagalia|82|190
+Keshopur|305|191
+Kesuli|109|192
+Kasoriapara|199|193
+Kasauti|639|194
+Kasaun|346|195
+Khasuar|105|196
+Keshopur|322|197
+Keshopur|322|198
+Kesho Gaura|232|199
+Kesun|253|200
+Keshopur|101|201
+Keshopur|407|202
+Kesho Bigha|76|203
+Kasautiya|338|204
+Keshodih|76|183
+Keshopur|338|205
+Kesaura|416|206
+Kasu Chak|123|207
+Keshopatti|69|208
+Kesura|218|209
+Kasorhatti|283|210
+Keshopur|152|211
+Keshopur|130|212
+Kasuru|172|213
+Kesauli|130|214
+Kasupur|71|215
+Keshopur|372|216
+Kasauli|47|217
+Kasauwa|249|18
+Kesuladapalli|680|218
+Kesupal|18|219
+Kasauti|338|220
+Kesaur|338|221
+Kesho Bigha|238|222
+Kesho Bigha|238|223
+Keshopur|238|224
+Keshopur|314|225
+Keshopur|314|226
+Keshopur|15|227
+Keshopur|15|102
+Kesho Chak|103|228
+Kesho Chak|123|229
+Kasur|504|230
+Keshopur|123|231
+Keshopur|128|232
+Keshopur|123|229
+Keshopur|128|233
+Kasor|405|234
+Kasuvuguttapalli|491|235
+Kasur|491|235
+Kasuvaganahalli|170|236
+Keshonarayanpur|69|237
+Kasuvugatta|487|238
+Kasuvanhalli|265|239
+Kasolai|116|240
+Keshopur|411|241
+Kasur|473|242
+Kasukkarampalaiyam|489|243
+Kasuvireddippatti|70|244
+Keshopur|130|245
+Khesotoli|447|246
+Kesumdih|455|247
+Kesodih|218|248
+Kasuwatola|218|249
+Kesho Chak|119|250
+Kasoia|549|251
+Kesodih|235|252
+Keshopur|549|253
+Keshopharka|549|254
+Kasoiya|235|167
+Kesotanr|235|255
+Kesotanr|235|256
+Khasua|68|257
+Khasuapali|556|258

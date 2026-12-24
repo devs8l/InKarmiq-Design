@@ -1,0 +1,363 @@
+|Solan|Bani|Podalakur|Wardha|Deganga|Degana|Jambusar|Kabisuryanagar|Moga|Nirmali|Kharah Balli|Diu|Dug|Srinagar North|Haveli|Chowki Choura|Nowshera|Akhnoor|Ramgarh|Jammu|Vikas Nagar|Hindoli|Badhra|Dhami|Porbandar|Sawayajpur|Kannauj|Jalaun|Bidhuna|Derapur|Baldeogarh|Chhatarpur|Sardarshahar|Sipajhar|Sarila|Deosar|Bhuj|Resubelpara|Barkhetri|Tapukara|Bagachnogi|Ratia|Karsog|Ani|Kumarsain|Faridkot|Junga|Theog|Nirmand|Kasauli|Kandaghat|Morni ST|Nahan|Rajgarh|Pachhad|Dadahu|Shalai|Rajpur|Kalsi|Lalsot|Begamganj|Deori|Digod|Tamia|Gadarwara|Warud|Karanja|Mohkhed|Nagpur Rural|Hingna|Vijaynagar|Kanwas|Khekada|Hoshiarpur|Salumbar|Bhindar|Jahazpur|Joshimath|Atru|Chhabra|Joura|Badoni|Jintur|Purna|Patiala|Ambejogai|Ausa|Aland|Bilha|Masturi|Bodla|Rajnandgaon|Berla|Loha|Vasmath|Nanded|Bhainsa|Tanoor|Naigaon Khairgaon|Biloli|Deglur|Kangti|Chincholi|Hinganghat|Samudrapur|Iglas|Gotegaon|Mahavan|Sadabad|Kelapur|Chhindwara|Maksoodangarh|Aron|Orai|Rath|Harsud|Rajakhera|Ambah|Bah|Sadar|Datia Nagar|Akola|Hatta|Harda|Sirali|Indergarh|Akot|Bhatkuli|Ner|Washim|Daryapur|Kurai|Kandi|Gangakhed|Parli|Niwari|Badi|Khilchipur|Ajaigarh|Rampur Baghelan|Jawa|Rahatgarh|Sirmour|Mangawan|Mauganj|Majhgawan|Amanganj|Raghurajnagar Nagareey|Lakhnadon|Gyanpur|Mirzapur|Obra|Machhlishahr|Chitrangi|Laharpur|Sasaram|Khaga|Sakri|Hasanpur|Colonelganj|Kalamnuri|Pusad|Mahagaon|Kunda|Sadashivanagar|Bisauli|Khawas|Syalde|Jaisinghpur|Hermain|Thuroo|Bhanpur|Gorakhpur|Gool|Udhampur|Pogal Paristan|Nowrozabad|Samba|Bara|Pratapgarh|Dahi|Kasrawad|Narayanganj|Gangath|Fatehpur|Bhokardan|Patti|Akrani|Gondiya|Mukerian|Beltara|Chopda|Parola|Saluni|Telka|Pukhri|Saho|Sihunta|Kangra|Holi|Palampur|Thanakhamria|Thural|Khundian|Makridi|Padhar|Mandi|Baldwara|Namhol|Parwanoo|Shimla Rural|Chhura|Mori|Dudhi|Yamkeshwar|Chaubatta Khal|Brajarajnagar|Dhama|Koyyuru|G Madugula|Ravikamatham|Madugula|Paderu|Pamarru|Bhairamgarh|Gunupur|Padmapur|Dantewada|Salur|Ananthagiri|Karamchedu|Pittalavanipalem|Kadana|Gangadtalai|Charpokhari|Amet|Kaladhungi|Jaitaran|Nainital|Kuwaria|Dugnakuri|Dhariawad|Amber|Goriakothi|Khandwa|Sindkhede|Faridpur|Kesath|Nawadiha Bazar Nawadiha|Lawalaung|Chilamathur|Channagiri|Penchicalpet|Harpanahalli|Khanpur|Bachhwara|Roh|Bahadurpur|Andhratharhi|Biraul|Singhia|Heggadadevanakote|Srirangapatna|Chippagiri|Kahara|Tarapur|Asifabad|Lingapur|Khanapur|Bailahongal|Deo|Gaya Town|Palasi|Dagarua|Pranpur|Harischandrapur II|Barahat|Hiranpur|Sarairanjan|Pandarak|Yawal|Hayathnagar|Badnapur|Bilgram|Hardoi|Hingoli|Sidhout|Dakkili|Dagadarthi|Patratu|Tamar I|Nawadih|Bariyatu|Kersai|Chinnasalem|Harichandanpur|Markacho|Gochhapada
+Daegu|KR||7
+Dagenham|GB||5
+Dagupan|PH||5
+Deglur|121||4||देगलूर
+Dagbao I|CI||4
+Dagadji|CI||4
+Dagze|CN||4
+Degan|CN||4
+Daguan|CN||4
+Deggendorf|DE||4
+Degeh Bur|ET||4
+Dagestanskiye Ogni|RU||4
+Dagomys|RU||4
+Dagana|SN||4
+Deeg|312||3|T
+Degema Hulk|NG||3
+Degtyarsk|RU||3
+Daggakraal|ZA||3
+Dagshai|45|1|2
+Dhaggar|180|2
+Degapudi|118|3
+Degaon|9|4
+Deganga|505|5
+Degana|125|6
+Degam|311|7
+Degam|241|8
+Dagru|518|9
+Dagmara|371|10
+Dager|202|11
+Dagasi|259|12
+Dag|198|13
+Dagpur|39|14
+Degwar Maidialan|611|15
+Dagari|202|11
+Dager di Dhakki|202|16
+Dagan|87|17
+Dagah|202|18
+Dag Shajadpur|597|19
+Dagher|202|20
+Dagur|569|21
+Dagariya|292|22
+Dagroli|668|23
+Dagyana|53|24
+Dhago Thakurdwara|53|24
+Degam|560|25
+Dagroli|787
+Daghela|220|26
+Degan Purwa|471|27
+Dagru ka Purwa|206|28
+Dagaruapur|462|29
+Dagraha|464|30
+Dagruwa|29|31
+Dagar ka Purwa|286|32
+Degan|280|33
+Degan Dhani|280|33
+Dagiapara|271|34
+Dhagwan|223|35
+Daga|622|36
+Dagala|191|37
+Dagal Apal|672|38
+Dagapara|390|39
+Daganheri|345|40
+Dagail|143|41
+Dhagapur|572|42
+Daghani|87|17
+Daghri|143|43
+Dhager|163|44
+Dagrot|53|45
+Dagan|163|44
+Dhagut|163|44
+Daggo Ramana|247|46
+Dagaun|53|47
+Daghali|53|48
+Dagah|53|45
+Dagot|163|49
+Dagerh|163|49
+Dagro|45|50
+Daghota|45|1
+Daghil|45|51
+Dago|516|52
+Dhagana|51|53
+Dagrani|51|54
+Dhago|51|54
+Daghalga|51|55
+Dhagat|51|53
+Daghera|51|53
+Degewan|51|56
+Dagwal|51|57
+Dhagali|51|58
+Dagura|569|59
+Dago|439|60
+Degawan|88|61
+Deguwan|73|62
+Dhagariya|167|63
+Degaon|285|64
+Dhagriya|285|64
+Degawan|120|65
+Dhaga|479|66
+Dhaga|9|67
+Dhagariya|285|68
+Dhaga|481|69
+Degma|481|70
+Daglon|74|71
+Degniya|167|72
+Dagarpur|561|73
+Dagana Kalan|215|74
+Dagana Khurd|215|74
+Dagar|23|75
+Dagrauli|23|76
+Dhagaria|308|77
+Dagon|287|78
+Dagol|779
+Degni|442|79
+Dagpura|442|80
+Dagariya ka Pura|131|81
+Dagra|270|82
+Dagra ka Kuwan|270|82
+Dagadchop|106|83
+Dagadwadi|106|84
+Dhagraba|104|85
+Dagalwadi|297|86
+Dagadgaon|367|87
+Dagaon|229|88
+Dagori|299|89
+Dagania|299|90
+Dagania|412|91
+Dagania|84|92
+Dagania|655|93
+Degaon|106|84
+Dagadgaon|121|94
+Dagad Pipri|363|95
+Degaon|121|96
+Degaon|691|97
+Dhagaon|691|98
+Dagad Sangvi|121|94
+Degaon|121|99
+Dagdapur|121|100
+Degaon|121|101
+Degalwadi|678|102
+Degal Madi|229|103
+Degama Buzurg|481|70
+Dag|9|104
+Dhagadban|9|105
+Dagur Nagla|349|106
+Deguwan|120|107
+Degwan|120|65
+Dagheta|139|108
+Dagsa|602|109
+Dagdi|1|110
+Dhagariya|285|111
+Dhagariyadhana|285|111
+Dagra|228|112
+Dagrai|228|113
+Dhagwan Khurd|206|114
+Dhagwan Kalan|206|114
+Dhagwan|223|115
+Dagarkheri|253|116
+Dagra|440|117
+Dagnapura|131|118
+Dagrupura|353|119
+Dagdagwa|13|120
+Dagrai|270|121
+Dhaga|350|122
+Dagdinayakhera|274|123
+Dagawan|535|124
+Dagawan|535|125
+Degawan|535|124
+Deguwan Gujar|270|126
+Deguwan Chamar|270|126
+Dhaga|350|127
+Dagragarh|479|128
+Dagad Dhanora|1|129
+Dagad Umra|361|130
+Degulkhed|479|131
+Dagitola|62|132
+Dagar|458|133
+Dagadwadi|106|134
+Dagarwadi|297|135
+Dagina|728|136
+Dagdaga|88|137
+Dagalya|86|138
+Dhagri|107|139
+Degarhat|65|140
+Dagdaiya|78|141
+Dhagrania|73|142
+Dagdagpur|78|143
+Dagarduwa|78|144
+Dagdauwa|78|145
+Dagdaua|78|145
+Dagri|65|146
+Deghari|120|107
+Dagdha|107|147
+Dagdiha|65|148
+Dagangonditola|62|149
+Dagangondi|62|149
+Dagdagpur|467|150
+Dagarha Alamsingh|135|151
+Deghadand|622|36
+Dagdahara|624|152
+Dagariaon|200|153
+Deger|622|154
+Degia|47|155
+Degula|76|156
+Dagdagi|245|157
+Dagdi Pada|262|158
+Dagad Nishan Pada|262|158
+Dagarpuri|562|159
+Dagrauli|562|159
+Dagambar|233|160
+Degras|363|161
+Dagad Dhanora|1|162
+Dagadthara|1|163
+Dagra|97|164
+Daggi|685|165
+Dagri|295|166
+Dagal Gala|87|167
+Deghat|346|168
+Dhaggupur|38|169
+Dagapur|621|170
+Daghan|614|171
+Dag Rari|597|19
+Dag Raiyan|597|19
+Dag Diwan Baksh|597|19
+Dag Radwan|597|19
+Dagdaua|319|172
+Dagipar|231|173
+Dagsol|613|174
+Daga Banjala|22|175
+Daganbas|613|176
+Dagdawa|559|177
+Daghor|597|178
+Dagetar|597|178
+Dagdai|348|179
+Dagri|97|180
+Dagwan|348|179
+Dhegcha|266|181
+Dagarkhedi|529|182
+Dagla|142|183
+Dagru|188|184
+Dagla|188|184
+Dagholi|188|185
+Dagadwadi|362|186
+Dhagana|524|187
+Dagarghati|370|188
+Dagotola|365|189
+Daghan|215|190
+Dagania|299|191
+Dagdi Budrukh|205|192
+Dagdi|205|193
+Dhagangarh|215|74
+Dagai|288|194
+Dagah|288|195
+Dega|288|196
+Dagola|288|197
+Dagrana|288|198
+Dhagial|188|199
+Dhagatpur|325|185
+Dagror|288|200
+Dagehr|188|201
+Dagania|655|202
+Dagehra Khas|188|203
+Daglehr|188|203
+Daglehr|188|204
+Dhagon|143|205
+Dagsali|143|206
+Dhagohl|143|207
+Dagraun|143|208
+Dagsech|298|209
+Dhagar|45|210
+Dhagog|53|211
+Daganwahi|656|212
+Daguli|17|213
+Dagdaua|624|214
+Degoli|240|215
+Degla|240|216
+Degaon|401|217
+Degaon|68|218
+Degalapalem|734|219
+Degalarayi|734|220
+Degalapalem|735|221
+Degalapalem|735|222
+Degalvidi|734|223
+Daggumilli|164|224
+Degametta|586|225
+Dhagudi|404|226
+Dagudi|404|227
+Degalras|591|228
+Dagarivalasa|753|229
+Degalavalasa|734|230
+Daggupadu|738|231
+Deglavadapalem|738|232
+Dhegalvada|662|233
+Dagal|326|234
+Dego Dehri|305|235
+Degana|443|236
+Degaon|124|237
+Dagla|109|238
+Dagar|124|239
+Dagolion ka Khera|443|240
+Dag|450|241
+Dagra|497|242
+Degrawas|208|243
+Dagri|46|244
+Dagriya|253|245
+Degaon|262|246
+Dagrauli|322|247
+Degauli|407|248
+Dagra|110|249
+Dagdiria|589|250
+Deguvapalle|758|251
+Daginakatte|438|252
+Degaladahalli|438|252
+Dhagaon|707|253
+Dagge Basapuram|761|254
+Dagarua|69|255
+Dhagjari|318|256
+Degman|119|257
+Dagarsam|273|258
+Dhagjari|152|259
+Dhagjari|273|260
+Dhagajari|69|261
+Daggalhundi|127|262
+Daggammanapalya|140|263
+Degalahalu|162|264
+Dhagjari|71|265
+Degaon|130|266
+Degamra|662|255
+Dhagleshar|707|267
+Degangutta|707|268
+Degaon|317|269
+Degaon|317|270
+Dagratola|338|271
+Deguna|238|272
+Deghli|373|273
+Dagarua|94|274
+Dagra|411|275
+Degun|144|276
+Deghara|550|277
+Dagaria|457|278
+Dagarua|69|279
+Dhagwa Chak|103|280
+Dagdi|205|281
+Dagannagudem|376|282
+Dagadwadi|362|283
+Dagala Purwa|220|284
+Dagraha|220|285
+Dagraha Purwa|220|285
+Degras|363|286
+Deghi|363|161
+Degulavanipalle|278|287
+Degapudirachapalem|118|3
+Daggavolu|759|288
+Dagadarti|118|289
+Dagpaniatoli|632|290
+Degadare|81|291
+Degagarha|446|292
+Dagbanhitoli|398|293
+Dagatoli|395|294
+Dagam Tirttapuram|719|295
+Dhagoth|179|296
+Dagarnawa|594|297
+Dagarsuga|402|298

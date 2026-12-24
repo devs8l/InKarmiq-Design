@@ -1,0 +1,113 @@
+|Rajkot|Colliery|Mandvi Surat|Maliya|Pokaran|Bap|Bansada|Edlapadu|Madugula|Kantamal|Churu|Canning II|Kangan|Farooqnagar|Kowdipally|Bangalore (North)|Sanganer|Titlagarh|Junagarh|Bagshad|Chakrata|Sapotra|Choppadandi|Hardibazar|Sikandra Rao|Rajpur|Thorrur|Teonthar|Syalde|Bijbehara|Kirnapur|Makridi|Fatepura|Sarangarh|Pusour|Ambabhona|Bijepur|Jharsuguda|Bheden|Nallajerla|Sadar|Gantyada|Denkada|Buttayagudem|Virpur|Dungarpur|Simalwara|Chikhali|Kadana|Santrampur|Danta|Desuri|Idar|Bhiloda|Nilambar Pitambarpur Lesliganj|Goh|Savalyapuram H O Kanamarlapudi|Gidhaur|Sagar|Ramagiri|Bathalapalle|Honnali|Rolla|Magadi|Madakasira|Chik Ballapur|Doddaballapura|Bagepalli|Tirthalli|Mudigere|Chandrapur|Tarikere|Bodh Gaya|Chandwara|Akbarpur|Mandya|Lunawada|Kundapura|Shaligram Ram Narayanpur Hunterganj|Kunigal|Kanakapura|Ramapuram|Dornala|Racherla|Penumuru|Barwadih|Katarbaga|Narasinghpur|Itamati|Laikera|Jamankira|Barkot|Biramaharajpur|Puruna Katak|Harbhanga|Ghantasala
+Gent|BE||5
+Gnatroa|CI||4
+Gantang|CN||4
+Gantang|CN||4
+Genet|ET||4
+Genteng|ID||4
+Ganta|LR||4
+Ghanteshvar|85|1|3
+Ghantapada|553|2|3
+Gentbrugge|BE||3
+Gentilly|FR||3
+Ghantwar|785
+Ghantoli|36|3
+Ghantila|664|4
+Ghantiali|207|5
+Ghantiyali|194|6
+Ghanteshwar|423|7
+Ghantasala|752|8
+Gantikorlam|735|9
+Gantapara|556|10
+Ghantel Bas|280|11
+Ghantel|280|11
+Gantipara|501|12
+Gantabardarun Chak|640|13
+Gantlavelli|376|14
+Gantapur|137|15
+Gen Thimmaiah Rd|328|16
+Ganathpura|208|17
+Ghantabahali|334|18
+Ghantabahali|190|19
+Ganthal|143|20
+Ghanata|569|21
+Ghanteshwar|441|22
+Gantalapalle|182|23
+Ghantapara|392|24
+Gantari Shahpur|602|25
+Ghanta Dehri|407|26
+Gantonkol Tanda|684|27
+Gantha|78|28
+Ganetiyan Palanpa|346|29
+Gantilpur|340|30
+Ganatola|335|31
+Ganetar|143|32
+Ghantawaria|409|33
+Gantuli Bare|755|34
+Gantuli Chhote|755|34
+Ghanatarai|90|35
+Ganthiapali|534|36
+Ganthiapali|534|37
+Ganthiabor|401|38
+Ganthiapali|534|39
+Gantavarigudem|255|40
+Gantidaro|190|41
+Gantyada|377|42
+Gantlam|377|43
+Gantaparu|741|44
+Gantia|662|45
+Gantau|258|46
+Gantigala|258|47
+Gantha|258|48
+Ghantawara|662|49
+Ghantia Muwara|662|50
+Ghantodi|331|51
+Ganthi|109|52
+Gantniol|74|53
+Ghanti|663|54
+Gentha|110|55
+Ghanto|338|56
+Ghantavaripalem|752|57
+Ghanteritoli|589|58
+Gantinakoppa|58|59
+Gantimarri|758|60
+Ghantapuram|758|61
+Ghantapura|438|62
+Gantikallu|758|63
+Gantuganpalya|495|64
+Gantalapalle|758|65
+Gantigyanhalli|491|66
+Gantiganhalli|329|67
+Gantiganhalli|491|66
+Gantigenhalli|328|16
+Ghantamvaripalli|491|68
+Gantejanagallu|58|69
+Gantavalli|284|70
+Gantachauki|587|71
+Gantakanave|284|72
+Ghantitola|238|73
+Ghantodabar|594|74
+Ghanta|119|75
+Gantagonahalli|140|76
+Ghantao|662|77
+Ghantiara|662|77
+Gantihole|494|78
+Ganta|589|79
+Gantiganhalli|24|80
+Gantaganadoddi|495|81
+Ghantavandlapalle|736|82
+Ghantavanipalle|98|83
+Gantavaram|98|84
+Ghantavaripalli|281|85
+Genthatola|398|86
+Ghantmal|68|87
+Ghantapada|277|88
+Ghantasahi|555|89
+Ghantmal|401|90
+Gantap|68|91
+Ghantiposi|599|92
+Ghantopali|635|93
+Ghantodadar|635|93
+Ghantapali|556|94
+Ghantapali|556|95
+Ghantasala|164|96

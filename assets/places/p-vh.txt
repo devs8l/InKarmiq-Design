@@ -1,0 +1,115 @@
+|Adhartal|Bangalore (East)|Thadlaskein|Badnapur|Daskroi|Bondamunda|Lar|Handwara|Budgam|Langate|Tangmarg|Chhibramau|Kannauj|Nambol|Mandawa|Babulgaon|Hoshiarpur|Joshimath|Partur|Firozabad|Seloo|Nagpur Urban|Farrukhabad|Kasganj|Etah|Karanja|Murtijapur|Kurai|Pauni|Chimur|Fatehpur|Sirmour|Gyanpur|Tumsar|Sakri|Balrampur|Bhanpur|Chadoora|Pulwama|Shahoora|Bikapur|Kulgam|Tanda|Pampore|Sallar|Dinanagar|Chandvad|Niphad|Firozpur|Muzaffarnagar|Nandgaon|Amalner|Phulambri|Biswan|Phagwara|Mandi|Rewalsar|Garhmukteshwar|Ramnagar|Garud|Konch|Aurangabad|Punpun|Raghopur
+Wah Cantt|PK||6
+Whalley|CA||5
+Whitby|CA||5
+Waehring|AT||4
+Whyalla|AU||4
+Wheelers Hill|AU||4
+Whitchurch-Stouffville|CA||4
+Whitehorse|CA||4
+White Rock|CA||4
+Whitstable|GB||4
+Whitley Bay|GB||4
+Whitehaven|GB||4
+Whitefield|GB||4
+Wah Fu|HK||4
+Whampoa|HK||4
+Whampoa Garden|HK||4
+Vahidiyeh|IR||4
+Vahidiyeh|IR||4
+Whanganui|NZ||4
+Whangarei|NZ||4
+Vahdat|TJ||4
+Wheaton|US||4
+Wharton|US||4
+Whitman|US||4
+Wheaton|US||4
+Wheeling|US||4
+White Bear Lake|US||4
+White Plains|US||4
+Whitestone|US||4
+Whitehall Township|US||4
+Wheeling|US||4
+Whittier|US||4
+Wheat Ridge|US||4
+Whitney|US||4
+Wahiawa-Whitmore|US||4
+White River|ZA||4
+Whittlesea|ZA||4
+Vehicle Factory Area Jabalpur|210|1|3
+Wahroonga|AU||3
+Whickham|GB||3
+Whakatane|NZ||3
+White Oak|US||3
+White Oak|US||3
+Whitehall|US||3
+White Settlement|US||3
+Wahiawa|US||3
+Whitefield|328|2|||व्हाइटफील्ड
+Wahjajer|209|3
+Wahegaon|362|4
+Vehelal|352|5
+Vahai|37|6
+Wahidpur|640|7
+Vehama|641|8
+Wahapur|584|9
+Wahipur|641|10
+Wahoan Baihk|324|11
+White Field|328|2
+Wahidpur|471|12
+Wahidpur|471|13
+Waheng Khuman|537|14
+Wahidpura|196|15
+Vahidapur|1|16
+Wahid|215|17
+Vharmi|287|18
+Wahegaon Sopara|362|19
+Wahegaon Shreshti|362|19
+Wahidpur|470|20
+Vahitpur|9|21
+Wahjri|481|22
+Wahidpur|246|23
+Wahidpur Muafi|612|24
+Wahidpur Khalsa|612|24
+Wahid Bibipur|250|25
+Vahitkhed|361|26
+Vahitpur|350|27
+Wahadabad|62|28
+Wahi|313|29
+Wahangaon|587|30
+Wahangaon Tola|587|30
+Wahidpur|245|31
+Wahiwar|78|32
+Wahdanagar|467|33
+Wahni|313|34
+Vehergaon|262|35
+Wahidnagar|463|36
+Wahid Chak|319|37
+Wahathor|584|38
+Wahibug|610|39
+Wahipur|610|40
+Wahduddinpur|248|41
+Wehabagh|596|42
+Wahid Patti|461|43
+Wahaokharun|610|44
+Wahdan|340|45
+Wahle|226|46
+Wahegaon Sal|482|47
+Vahegaon|482|48
+Wahke|244|49
+Wahalna|129|50
+Vehelgaon|482|51
+Vahuta|205|52
+Vehardad|205|52
+Vahegaon|480|53
+Wahidapur|47|54
+Wahid|185|55
+Wahni|143|56
+Wahanun|143|57
+Wahabpur Thera|701|58
+Wahabpur|325|59
+Whainera|450|60
+Wahab Chak|238|61
+Wahidbigha|338|62
+Wahidpur|103|63
+Wahidpur|15|64

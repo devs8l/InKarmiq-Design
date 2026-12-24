@@ -1,0 +1,321 @@
+|Patkura|Jaisinghpur|Alipurduar I|Guntakal|Basanti|Kangan|Magam|Singhpora|Satpuli|Bina|Patiyali|Dataganj|Gossaigaon Pt|Ramkrishna Nagar|Bagda|Bandipora|Kumarsain|Solan|Ladwa|Rajgarh|Firozpur Jhirka|Lachhmangarh|Kesli|Todabhim|Ghoda Dongri|Gadarwara|Umreth|Multai|Malout|Gohad|Manvi|Kodangal|Rehli|Kasganj|Harrai|Jaswantnagar|Mandrayal|Nagina ST|Punahana|Hardoi|Sarila|Sirathu|Jaunpur|Rajakhera|Ambah|Bah|Barshitakli|Chicholi|Zamania|Ramgarh|Bhainsdehi|Sevrai|Kudra|Chikhaldara|Mohammad Ganj|Gairatganj|Sagar Nagar|Jamai|Savner|Pratapgarh|Patti|Badlapur|Mariahu|Mirzapur|Lalganj|Aurai|Pindra|Sadar|Meja|Hasanganj|Purwa|Kerakat|Mahmudabad|Bahraich|Dudhi|Ikauna|Bhinga|Colonelganj|Gonda|Sheosagar|Tiloi|Haidergarh|Baldirai|Gauriganj|Amroha|Unnao|Gunnaur|Chandausi|Musafirkhana|Sohawal|Amethi|Surankote|Bisauli|Beerwah|Balrampur|Mau|Mankapur|Utraula|Domariyaganj|Bhanpur|Bansi|Faizabad|Bikapur|Sultanpur|Bhiti|Kulgam|Lambhua|Harraiya|Kadipur|Shahganj|Basti|Burhanpur|Tral|Pharenda|Nichlaul|Maharajganj|Khalilabad|Sahjanwa|Ghanghata|Khajni|Allapur|Nizamabad|Azamgarh|Sagri|Gorakhpur|Gola|Bansgaon|Kaptanganj|Soraon|Rudrapur|Barhaj|Padrauna|Salempur|Kundam|Koraon|Fatehpur|Bhikhiwind|Sadak Arjuni|Chhuriya|Chalisgaon|Sandila|Malihabad|Sitapur|Kotla|Dehar|Shimla Rural|Y Ramavaram|Kalpa|Sarangpur|Barapali|Burla|Nanpara|Mahasi|Salon|Hukumpeta|Ananthagiri|Kotananduru|Kalidindi|Butchayyapeta|Kasimkota|Thuamul Rampur|Ambadala|Kakumanu|A Konduru|Tadikonda|Padmapur|Laveru|Kothuru|Karakat|Manjhi|Kapkot|Sandesh|Karpi|Ramnagar|Lamgada|Gaunaha|Bhim|Kasya|Tamkuhi Raj|Katiya|Bijaipur|Rashmi|Darauli|Mairwa|Kanda|Bairia|Jogapatti|Begun|Chanpatia|Majhaulia|Sikta|Udainagar|Banjaria|Ballia|Bansdih|Dulhin Bazar|Ratni Faridpur|Nabinagar|Rajpur|Dawath|Tarari|Barun|Aurangabad|Chhatarpur|Dumaria|Nilambar Pitambarpur Lesliganj|Tarhasi|Rafiganj|Imamganj|Kunda|Bagepalli|Harsud|Dalsinghsarai|Mohanpur|Chandgad|C Belagal|Sikandra|Misrikh|Hariharganj|Deo|Gurua|Kochadhamin|Sonhaula|Ghoshi|Hulasganj|Maheshpur|Jamner|Bilgram|Allagadda|Kadapa|Pedda Thippasamudram|Chintamani|Srinivaspur|Shoolagiri|Natrampalli|Pochampalli|K V Kuppam|Kurichedu|Atlur|Nellore Rural|Manubolu|Gangadhara Nellore|Vedurukuppam|Pallipattu|Mettupalayam|Kanayannur|Chirayinkeezhu|Anthiyur|Perundurai|Udayarpalayam|Burmu|Ichagarh|Torpa|Dobhi|Latehar|Ghaghra|Bariyatu|Manora|Srivilliputhur|Kadavur|Marungapuri|Tisayanvilai|Ariyalur|Tittakudi|Gobindpur Rajnagar|Kaniha|Telkoi|Kusheshwar Asthan|Phiringia|Athmallik|Tarasingi|Naugarh
+Patkura|425|1
+Patkhauli|38|2
+Patkapara|705|3
+Patakottacheruvu|341|4
+Patakata|765
+Petakhali|501|5
+Petha Khanan|640|6
+Petha Kanyihom|584|7
+Petha Kirpalpura|324|8
+Patkholi|240|9
+Patkui|73|10
+Pate ka Nagla|612|11
+Pathak Nagla|295|12
+Pathakata|389|13
+Pathakhuri|388|14
+Patkhera Istmurai|773
+Patkelpota|505|15
+Pethakut|583|16
+Patakhra|53|17
+Phatte ka Mor|45|18
+Patakhpur|161|19
+Patki|51|20
+Patkhori|626|21
+Patakpur|345|22
+Patha Khurd|73|23
+Patkataro|441|24
+Pathakhera|315|25
+Patkuhi|120|26
+Pathakher|285|27
+Pathakhera|315|28
+Fatta Khera|478|29
+Patkui ka Pura|307|30
+Patkandoddi|91|31
+Pathakodangal|676|32
+Patha Kalan|73|33
+Pathakpur|612|34
+Pathakara|285|35
+Pathakpur|249|36
+Pat ka Pura|441|37
+Patakpur|626|38
+Patakpur Punahana|626|39
+Pathka Purwa|220|40
+Patkia|612|34
+Pathkuri|223|41
+Patkan ka Purwa|558|42
+Pathak Purwa|200|43
+Path ki Garhi|440|44
+Patha ka Pura|131|45
+Pathakpura|353|46
+Patkhed|350|47
+Patakhera|315|48
+Patkhaulia|236|49
+Patkhaulia|544|50
+Patakhera|315|51
+Patkhaulia|236|52
+Patkhaulia|544|53
+Pathkahu|479|54
+Pathakhera|315|51
+Patkhaulia|110|55
+Pathakhera|88|56
+Patkui|73|57
+Pathakhera|285|58
+Patkakheri|481|59
+Patkhauli|97|60
+Patkhauli|97|61
+Patkhauli|200|62
+Patkhan|200|62
+Patkhauli Alamganj|200|63
+Patkhauli|200|63
+Patkhauli|135|64
+Patkhauli|135|65
+Pat Khas|135|64
+Patkhauli|467|66
+Patkhan|135|64
+Patkhan|13|67
+Patkhauli|13|68
+Patkhauli|348|69
+Patakan Pura|200|63
+Patkapur|20|70
+Patakpur|20|71
+Patkan Khera|20|71
+Patkhauli|200|72
+Patakpur|47|73
+Pata Kunwan|336|74
+Patkhirna|624|75
+Patkhauli Kalan|358|76
+Pathak Purwa|358|77
+Pathak Purwa|233|78
+Pathak Purwa|233|79
+Patkhaulia|76|80
+Pathkhauli|700|81
+Pathkhauli|325|82
+Patkauli|700|81
+Patkhauli|38|83
+Patkhauli|700|84
+Patkhoi|562|85
+Patte Khera|20|86
+Pathak Tal|233|78
+Pathakpur|702|87
+Pathakpur|702|88
+Pathakpur ki Mandaiyan|702|88
+Patkhauli|700|89
+Patakpur|248|90
+Patak Patti|97|61
+Patkhauli|700|91
+Patkhauli Mafi|700|91
+Patkanwali|611|92
+Patkhauli|358|77
+Pathakpur|295|93
+Pethkut|584|94
+Patkhauli Khurd|358|76
+Patkhauli|233|79
+Pathak Dih|463|95
+Pathak Jot|463|95
+Pathak Chak|233|79
+Patak ka Purwa|565|96
+Patkhauli|233|97
+Patkarpur|463|98
+Pathkhauli|233|97
+Patkhauli Mafi|359|99
+Patkhauli Nankar|359|99
+Patkhauli|319|100
+Patkhauli|359|99
+Pathkhauli|359|101
+Pathkhauli Dih|359|101
+Patkhauli Nankar|359|101
+Pathakpur|248|102
+Patkhauli|248|90
+Patkhauli|248|103
+Patakpur|248|103
+Patkhauli|38|104
+Patkhapur|38|104
+Patkauli|248|103
+Patkhauli|461|105
+Petha Khondapur|596|106
+Patkhanli|38|107
+Patkhapur|319|108
+Patak Purwa|319|108
+Patkhauli|319|108
+Pathkauli Raghunath|38|107
+Patkhauli Bhua|38|107
+Patkhapur|38|109
+Patkhauli|38|109
+Patkhauli Raja|319|108
+Patkhauli|200|110
+Patkhauli|319|111
+Patkhauli|337|112
+Petha Khargom|610|113
+Pathakpur|465|114
+Phatakdauna|465|115
+Patkhauli|465|116
+Patkhauli|634|117
+Patkhauli|231|118
+Patkhauli|634|119
+Patkhauli|231|120
+Patakhpur Shukul|461|121
+Patkhauli|461|121
+Patkhauli|337|122
+Patkhauli|337|123
+Patkhauli|337|124
+Patkhauli|231|125
+Patkhauli|231|126
+Patkhauli|231|127
+Patkhauli|360|128
+Pathak ka Purwa|348|129
+Patkhauli|269|130
+Patkhauli|269|131
+Patkhauli|360|132
+Patkhauli|269|133
+Patkanian|236|49
+Patkuhi Kalan|210|134
+Pathakpur|348|135
+Patheki|188|136
+Fatta Khoja|524|137
+Patekurra|365|138
+Pata Kohra|84|139
+Pat Khadki|205|140
+Patkapur|220|141
+Pathakpur|154|142
+Pathakpur|47|143
+Patkowar|188|144
+Patkhan|143|145
+Patkmar Banuni|53|146
+Pata Kota|734|147
+Patka Dogri|174|148
+Patkiya|86|149
+Patkulunda|534|150
+Patkhai|68|151
+Pathakpurwa|336|152
+Patkapur|336|153
+Pathak Purwa|92|154
+Patkkhuall|700|84
+Patakota|734|155
+Patakota|734|156
+Pata Kotham|756|157
+Pata Kalidindi|741|158
+Pata Kondempudi|735|159
+Pata Kannurupalem|735|160
+Phatkajore|190|161
+Patakuppa|404|162
+Pata Kollimarla|227|163
+Pata Konduru|750|164
+Patakakani|227|165
+Patkiari|404|166
+Pata Kunkam|40|167
+Pata Kuntibhadra|40|168
+Patkhauliya|76|169
+Patkhauli|66|170
+Patak|450|171
+Patkhauliya|305|172
+Patak Chak|639|173
+Pat Kot|124|174
+Phatkot|346|175
+Patkhaull|105|176
+Fattakhera|443|177
+Patkhauli|360|178
+Pathak|360|179
+Patkhauli|232|180
+Patkhauli|360|179
+Patkhauli|232|181
+Fatakhera|282|182
+Patkhauli|46|183
+Patkhauli|46|184
+Pathkiura|450|185
+Patkhauli|105|186
+Patkhaulia|105|187
+Pat Kalan|282|188
+Patkhaulia|105|189
+Patkhaulia|105|190
+Patkhaulia|105|191
+Patakhal|268|192
+Patkhaulia|95|193
+Patkhauli|332|194
+Patkhauli|332|195
+Pathak Milki|103|196
+Patak Bigha|406|197
+Patkhaulia|338|198
+Patkhauliya|407|199
+Patkhauli|76|200
+Patkhauliya|76|199
+Patkhauli|305|201
+Patkhaul|338|202
+Pathak Bigha|338|203
+Patkahi|110|204
+Patkhaulia|238|205
+Patkhaulia|110|206
+Pathak Pagar|110|207
+Pathak Bigha|338|208
+Patkhaul|338|208
+Patkhauliya|238|209
+Patak Chak|238|209
+Pathakdih|589|210
+Patakota|491|211
+Pathakhali|253|212
+Patak|69|213
+Patak Gorail|238|214
+Patkurua|276
+Phatakvadi|169|215
+Pata Kondapuram|162|216
+Patak Chak|549|217
+Patkapur|47|218
+Pathakbigha|110|219
+Pathakbigha|338|220
+Pathak Bigha|238|221
+Patkoi|414|222
+Pathakdih|314|223
+Pathak Bigha|406|224
+Pathak Bigha|406|225
+Fatkadanga|457|226
+Patkheda|205|227
+Pathakpur|220|40
+Pat Kunwan|220|40
+Pata Kola|220|228
+Patakandukuru|748|229
+Patacudapah|278|230
+Patakandukuru|736|231
+Patakote|491|232
+Patakotapalli|170|233
+Patakote|170|233
+Pattakotta|487|234
+Pathakavundanur|722|235
+Pattakarahalli|487|236
+Patakrishnapuram|429|237
+Patakalluru|98|238
+Patakottapalli|278|239
+Fattakhappetta|118|240
+Petakolaunkuduru|118|241
+Patakrishnampalli|281|242
+Petakhandriga|281|243
+Patakuppam|422|244
+Petakhandriga|422|244
+Pattakaranur|279|245
+Pettakottumula|251|246
+Pattakonam|473|247
+Pettakkapalaiyam|489|248
+Pattakkaranpalaiyam|489|249
+Pattakkurichchi|486|250
+Patkoi|81|251
+Patkum|455|252
+Phatka|618|253
+Patak Bigha|238|254
+Patki|398|255
+Pathakpur|447|256
+Pataktoli|398|257
+Patkona|454|258
+Pattakkulam|436|259
+Pattakkavundanur|490|260
+Pettakonappatti|27|261
+Pattakuttivilai|469|262
+Pattakkudisal|486|263
+Pattakurichchi|433|264
+Patka|455|265
+Patakhaman|553|266
+Patakhali|179|267
+Patkaura|273|268
+Patakatka|402|269
+Patakliu|402|269
+Patka|553|270
+Petakiari|241|271
+Patkhauli|359|272

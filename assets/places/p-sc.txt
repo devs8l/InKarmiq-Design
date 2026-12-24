@@ -1,0 +1,106 @@
+|Chorasi|Bajju|Pangi|Singchung ADC|Kanpur|Kargil|Bagribari Pt|Nirmand|Dadahu|Mandawar|Muzaffarnagar|Sikandra Rao|Raisen|Fatehpur|Raniganj|Payagpur|Tarabganj|Bhinga|Muhammadabad Gohna|Rudrapur|Sihora|Phigsoo|Manjhanpur|Sultanpur Lodhi|Marwahi|Bharmour|Tikken|Sarubujjili|Kanda|Kurtha|Hisua|Amritsar II|Viramgam|Sechu Zubza
+Schaerbeek|BE||5
+Shache|CN||5
+Schoeneberg|DE||5
+Shchukino|RU||5
+Shchyolkovo|RU||5
+Sachin|36||4
+Schoten|BE||4
+Schilde|BE||4
+Schroeder|BR||4
+Schaffhausen|CH||4
+Schwetzingen|DE||4
+Schwerte|DE||4
+Schwerin|DE||4
+Schwelm|DE||4
+Schweinfurt|DE||4
+Schwedt (Oder)|DE||4
+Schwanewede|DE||4
+Schwandorf in Bayern|DE||4
+Schwaebisch Hall|DE||4
+Schwaebisch Gmuend|DE||4
+Schwabach|DE||4
+Schortens|DE||4
+Schorndorf|DE||4
+Schoenebeck|DE||4
+Schnelsen|DE||4
+Schmargendorf|DE||4
+Schmallenberg|DE||4
+Schleswig|DE||4
+Scharnhorst|DE||4
+Schiltigheim|FR||4
+Schio|IT||4
+Shchuchinsk|KZ||4
+Schijndel|NL||4
+Schiedam|NL||4
+Scheveningen|NL||4
+Schagen|NL||4
+Sechura|PE||4
+Shcherbinka|RU||4
+Shchekino|RU||4
+Sachse|US||4
+Schertz|US||4
+Schaumburg|US||4
+Schererville|US||4
+Schenectady|US||4
+Schofield-Wheeler|US||4
+Schweizer-Reneke|ZA||4
+Schoemansdal|ZA||4
+Schwechat|AT||3
+Shchuchyn|BY||3
+Schwyz|CH||3
+Schwarzenberg|DE||3
+Schwalmtal|DE||3
+Schwalmstadt|DE||3
+Schwalbach|DE||3
+Schrobenhausen|DE||3
+Schramberg|DE||3
+Schopfheim|DE||3
+Schneverdingen|DE||3
+Schneeberg|DE||3
+Schmelz|DE||3
+Schmalkalden|DE||3
+Schluechtern|DE||3
+Schkeuditz|DE||3
+Schiffweiler|DE||3
+Schifferstadt|DE||3
+Sachsenheim|DE||3
+Schiebroek|NL||3
+Shchigry|RU||3
+Schofield Barracks|US||3
+Sachin INA|36|1|2
+Sachu|300|2
+Sach Khas|288|3
+Sachida|6|4
+Sachendi|186|5
+Sachik|617|6
+Sechapani|389|7
+Sach|163|8
+Shachi|51|9
+Sachond ki Dhani|345|10
+Sachond|345|10
+Scheli|129|11
+Sachawali Sahani|602|12
+Sacher|88|13
+Sachauli|245|14
+Sachauli|97|15
+Sachauli|336|16
+Sachhai Purwa|233|17
+Sachauli|358|18
+Sachui Balbhadar|466|19
+Sachui Harkesh|466|19
+Sachauli Pataunia|269|20
+Sachuli|210|21
+Sachal|581|22
+Sachwara|558|23
+Sech|185|24
+Sachratola|742|25
+Sachon|288|26
+Sachyan|143|27
+Schoolpalem|40|28
+Sachur|450|29
+Sachai|639|30
+Sachaul|119|31
+Sechandar|342|32
+Sachana|352|33
+Sechu Zubza|171|34

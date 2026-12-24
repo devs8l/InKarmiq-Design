@@ -1,0 +1,323 @@
+|Kharsia|Kharsawan|Atpadi|Badnagar|Rajgarhi|Jessami|Karsog|Pratappur|Bayana|Chandurbazar|Pattan|Laroka|Dehradun|Duni|Kotdwara|Kundrathur|Khurai|Orai|Buguda|Farsabahar|Banekuchi|Nigdu ST|Safidon|Rewari|Nohar|Koteranka|Pangna|Bagshad|Chhatri|Ashla|Taklech|Rohru|Lachhmangarh|Govindgarh|Chakrata|Nainbag|Nakur|Bankhedi|Multai|Narkhed|Karanja|Uchana|Sironcha|Selu|Khair|Koil|Latur|Lohara|Julana|Kiraoli|Sahaspur Lohara|Patan|Nagalgidda|Iglas|Sahawar|Sadabad|Porsa|Patiyali|Aliganj|Nagpur Urban|Nagpur Rural|Tirwa|Shivpuri|Nai Sarai|Atrauli|Sikandra Rao|Firozabad|Kasganj|Sarila|Khaga|Phulpur|Martinganj|Nasrullaganj|Lalganj|Jakhania|Pichhore|Sakaldiha|Talbehat|Durgawati|Mohania|Prithvipur|Lakhani|Fatehpur|Majhiaon|Chainpur|Devendranagar|Kothi|Jaunpur|Lakhnadon|Mirzapur|Rajatalab|Ghorawal|Kusmi|Mada|Biswan|Maunath Bhanjan|Rasra|Gonda|Sasaram|Mohanlalganj|Nawabganj|Haidergarh|Maihar|Rae Bareli|Sultanpur|Karwi|Bakshi Ka Talab|Colonelganj|Hasanpur|Sambhal|Pusad|Tilhar|Amethi|Bilari|Shahabad|Utraula|Bansi|Jaisinghpur|Harraiya|Bhanpur|Basti|Azamgarh|Burhanpur|Mehdawal|Khalilabad|Ghanghata|Khajni|Bansgaon|Gola|Pahalgam|Pogal Paristan|Sikanderpur|Belthara Road|Manpur|Chail|Dharkalan|Baglan|Niphad|Mandla|Vadgam|Marwahi|Udaypur|Laharpur|Chamba|Sihunta|Dindori|Bodla|Mungeli|Baijnath|Kawardha|Thanakhamria|Pathariya|Tira Sujanpur|Panjehra|Jogindarnagar|Mandi|Bilaspur Sadar|Sirsi|Jhalod|Sarawati Nagar|Sinapali|Ranka|Ronhat|Tyuni|Jansath|Malkharoda|Dabhra|Garhmukteshwar|Bhatli|Sarangpur|Ramnagar|Hussainganj|Daraundha|Puttasing|Salur|Jagdalpur|Gulana|Polaykala|Santrampur|Kadana|Gangadtalai|Banswara|Petlawad|Kaler|Sonbhadra Banshi Suryapur|Lamgada|Kafligair|Bhatpar Rani|Jawar|Sonkatch|Bilaspur|Meerganj|Sidhwalia|Bikram|Nawanagar|Obra|Rafiganj|Imamganj|Madakasira|Bodh Gaya|Barhi|Gobindpur|Kadur|Shivaji Nagar|Shambhuganj|Jamui|Hajipur|Misrikh|Kozhikode|Raniganj|Bahadurganj|Azamnagar|Nagar Nausa|Jamner|Powayan|Kharsang Circle|Mulbagal|Peddapanjani|Kanakapura|Rajampet|Vandavasi|Maduranthakam|Vanur|Palladam|Odagaon|Namkum|Manora|Kersai|Madurai East|Villianur|Manjhari|Hat Gamharia|Kawakol|Gawan|Sadar|Rairakhol|Harbhanga
+Krasnoyarsk|RU||7
+Krasnodar|RU||6
+Krasnogvargeisky|RU||6
+Karsiyaka|TR||6
+Kresek|ID||5
+Qarshi|UZ||5
+Ceres|BR||4
+Qarasu|CN||4
+Ka'ersai|CN||4
+Kaarst|DE||4
+Carshalton|GB||4
+Kara Suu|KG||4
+Krasnik|PL||4
+Krasnyy Sulin|RU||4
+Krasnoye Selo|RU||4
+Krasnoufimsk|RU||4
+Krasnokamsk|RU||4
+Krasnogorsk|RU||4
+Krasnoarmeyskaya|RU||4
+Krasnoarmeysk|RU||4
+Krasnoarmeysk|RU||4
+Krasnoural'sk|RU||4
+Krasnoturinsk|RU||4
+Karasuk|RU||4
+Krasnokamensk|RU||4
+Krasnoznamensk|RU||4
+Krasnaya Glinka|RU||4
+Krestovskiy ostrov|RU||4
+Kars|TR||4
+Karasu|TR||4
+Karasu Mahallesi|TR||4
+Carsamba|TR||4
+Khrestivka|UA||4
+Kherson|UA||4
+Crestview|US||4
+Crest Hill|US||4
+Carson|US||4
+Ceres|US||4
+Carson City|US||4
+Ceres|ZA||4
+Kharsia|90|1|3
+Kharsawan|455|2|3
+Kharsang Circle|588||3|T
+Crespo|AR||3
+Karasuyama|JP||3
+Krasnystaw|PL||3
+Krasnovishersk|RU||3
+Krasnogvardeyskoye|RU||3
+Krasnoobsk|RU||3
+Krasyliv|UA||3
+Kharsundi|598|3
+Kharsod B|21|4
+Kharsali|17|5
+Kharasom|541|6
+Karsog|143|7|||करसोग
+Karsi|650|8
+Karsado|312|9
+Karasgaon|479|10
+Karsiri|324|11
+Kharas|87|12
+Karasu|569|13
+Karesya ki Dhani|26|14
+Kharasu|240|15
+Karasangal|431|16
+Kharesara|73|17
+Karsan|206|18
+Karasingi|241|19
+Kharsod Khurd|21|4
+Kersai|454|20
+Kharsitha|390|21
+Karsa|181|22
+Karsindhu|195|23
+Kharsangi|571|24
+Kharsandi|460|25
+Kharsun|87|26
+Karsana|143|27
+Karas|143|28
+Karsun|143|7
+Karshai|143|29
+Karshut|143|29
+Karshai|143|30
+Karsholi|53|31
+Karasa|53|32
+Kharsanki|345|33
+Kharsanki|345|34
+Kharson|569|35
+Kharsun|33|36
+Khersal|72|37
+Kharsali|216|38
+Kharsali|315|39
+Kharsoli|481|40
+Kharaskhand|9|41
+Kharasi|481|40
+Karsindhu|195|42
+Kharsi|569|13
+Karsapalli|366|43
+Karaskhed|106|44
+Khera Sattu|349|45
+Karsua|349|46
+Karsa|367|47
+Karasgaon|111|48
+Karsola|195|49
+Khera Sandhan|353|50
+Karesara|412|51
+Karsa|257|52
+Karasgurti|678|53
+Karas|349|54
+Karsana|612|55
+Karsaura Khurd|602|56
+Karsaura|602|56
+Karsanda|131|57
+Karsandi|131|57
+Karsari|612|58
+Kharsela|250|59
+Kharsulia|250|59
+Kharsari|481|60
+Kharsoli|481|61
+Karsa|471|62
+Karsena|57|63
+Karesra|542|64
+Khersa|349|65
+Karasiya|602|66
+Khera Sultanpur|602|66
+Kharsuli|470|67
+Karsari|612|68
+Karsaha|471|62
+Khera Silajit|223|69
+Kharsendwa|245|70
+Kharsa|348|71
+Kharsahan Kalan|337|72
+Kharsehan|337|72
+Kharsaniyan|63|73
+Karsara|337|74
+Karsahi|236|75
+Karesara|57|76
+Kharsania|566|77
+Karesra Kalan|157|78
+Kharsara|544|79
+Karsaria|544|80
+Karasdev ka Khirk|728|81
+Kharasi|313|82
+Karsawan|245|83
+Kharsenpur|245|83
+Kharsota|458|84
+Karso|110|85
+Karesra Khurd|157|78
+Karsara|107|86
+Karsara|65|87
+Karsawan|200|88
+Karsarra|65|87
+Kharsi|62|89
+Karsara|135|90
+Karsara|13|91
+Karsota|624|92
+Kharsoti|55|93
+Karsua|622|94
+Karseora|47|95
+Karsa|47|95
+Kharsara|466|96
+Kharsara|332|97
+Kharsari|233|98
+Karserua|76|99
+Karsanda|154|100
+Karasand|325|101
+Kharsotia|325|102
+Karsara|65|103
+Kharsalwa|92|104
+Kharesarpur|38|105
+Kharsola|245|83
+Karsua|245|70
+Kharsenda|565|106
+Karsanda|154|107
+Kharsarian|233|108
+Kharsaoli|562|109
+Kharsipa|702|110
+Kharsi|1|111
+Khera Sanda|60|112
+Khar Sarapur|700|113
+Karsara|132|114
+Kharsaul|82|115
+Kharsara|233|98
+Karsar|463|116
+Karsara|359|117
+Karsari|359|117
+Kharsuman|38|118
+Karsara|319|119
+Karsa|38|118
+Karsiwa|319|119
+Kharsarpur|319|120
+Karsandi|319|121
+Karsandi Misran|319|121
+Karasar|337|122
+Karsanda|337|123
+Karsidiha|634|124
+Karsandi|634|125
+Karsara|634|126
+Kharsardewar|231|127
+Kharsdewar|231|128
+Kharesri|231|129
+Karshangom|340|130
+Karshun|613|131
+Karsi|332|132
+Karsand|332|133
+Karsara|559|134
+Kharsen ka Purwa|558|135
+Kharasa|523|136
+Kersane|482|137
+Karsul|482|138
+Kharsara|142|139
+Karshangadh|331|140
+Karsiwa|742|141
+Kharsod C.|21|4
+Karsipani|34|142
+Kharsura|34|142
+Karseora|47|143
+Karsun|288|144
+Karasan|288|145
+Khersari|400|146
+Karesara|412|147
+Kharsara|325|83
+Karsa Bhari|325|83
+Karesara|657|148
+Kharas|188|149
+Kharsara|412|150
+Karesara|655|151
+Kharsola|657|152
+Kharsat|222|153
+Karsoli|45|154
+Kharsa|143|155
+Karsora|143|156
+Kharsi|298|157
+Karsuli|18|158
+Khera Sitaran|45
+Kharsana|409|159
+Kharshali|53|160
+Kharsayal|525|161
+Karsoiyatola|458|162
+Kharsali|51|163
+Kharshar Khera|569|164
+Kharsi|569|35
+Khera Sarai|129|165
+Karasidihi|754|166
+Kharsia|754|167
+Khera Sharifabad|701|168
+Kharsal|534|169
+Kherasi|86|170
+Karsa Kalan|325|171
+Karsa Khurd|325|171
+Kharsara|46|172
+Karsaut|46|173
+Karasi|404|174
+Kharasavalasa|753|175
+Karasipara|320|176
+Kharsoda|59|177
+Kharsur|59|178
+Kharsoli Moti|662|179
+Kharsoli Nani|662|180
+Kharsana|326|181
+Kharsa|326|182
+Karsara|199|183
+Karsa|639|184
+Kharasin|639|185
+Kharsora|346|186
+Karasibunga|450|187
+Karas|450|187
+Karsanarwa|269|188
+Kharsora|63|189
+Kharsi|268|190
+Karsaula|82|191
+Karsauli|82|191
+Kharsaini|322|192
+Karasghat|232|193
+Karsara|46|173
+Kharsanda|332|132
+Karsa|103|194
+Karsar|407|195
+Karsawan|338|196
+Karsara|338|197
+Karasan|238|198
+Karesankanahalli|758|199
+Kharsautola|238|200
+Karso|218|201
+Kharsan|119|202
+Keresante|284|203
+Kharsam|69|204
+Karsop|550|205
+Karsandi|550|205
+Karsanda|550|205
+Kharsari|549|206
+Karsalakovi|683|207
+Karsanda|47|208
+Karassheri|165|209
+Kharsahi|373|210
+Kharsel|414|211
+Kharsota|411|212
+Kharsaraia|123|213
+Kharsana|205|214
+Kharsar|60|215
+Karsua|220|115
+Kharsar|220|115
+Kharsang|588|216
+Kerasamangala|170|217
+Karasanepalle|281|218
+Karsinhalli|495|219
+Karsipavarapalli|736|220
+Karasakulam|430|221
+Karasangal|718|222
+Karasanur|432|223
+Karasamadai|629|224
+Kersing|555|225
+Kharsidag|81|226
+Karsota|454|227
+Kersai|395|228
+Karseri|151|229
+Karasur|99|230
+Kareasai|52|231
+Karsakola|52|232
+Kharsari|119|233
+Kharsan|235|234
+Kharsanmal|68|235
+Kharsali|68|236
+Khar Sunkulai|556|237

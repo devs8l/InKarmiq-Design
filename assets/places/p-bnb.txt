@@ -1,0 +1,239 @@
+|Tiswadi|Pune City|Patan|Madha|Mul|Nighasan|Barwala|Dhamdha|Salumbar|Bamebari|Bhanpura|Bhachau|Shahuwadi|Mandi|Amloh|Ambala|Dudhan Sadhan|Dataganj|Bhanupratappur|Mahasamund|Ballah ST|Beri|Tapukara|Kupwara|Bathinda|Theog|Nahan|Pachhad|Saraswati Nagar ST|Jagadhri|Dadahu|Kishangarh Bas|Ramgarh|Sadhaura ST|Shalai|Kalsi|Un|Muzaffarnagar|Morshi|Tiosa|Jamai|Karanja|Sardhana|Bagha Purana|Jhalrapatan|Dadri|Beawar|Amargarh|Dhuri|Narwana|Khetri|Samrala|Saha ST|Nagri|Tanoor|Chitapur|Arni|Shahpura|Shikohabad|Porsa|Kailaras|Farrukhabad|Burhanpur|Chhibramau|Shahjahanpur|Aron|Akola|Shahpur|Nuaon|Daryapur|Akot|Robertsganj|Nagaruntari|Atarra|Pailani|Baberu|Mauganj|Sausar|Ralegaon|Badlapur|Patti|Raghurajnagar Nagareey|Sirathu|Meja|Laharpur|Biswan|Mahmudabad|Ikauna|Boniyar|Manikpur|Karwi|Amroha|Narwal|Kaiserganj|Mahagaon|Bilsi|Mau|Sohawal|Lambhua|Kadipur|Muhammadabad Gohna|Allapur|Nizamabad|Campierganj|Khalilabad|Bara|Jalalabad|Pratapgarh|Mhow|Dharangaon|Erandol|Pachora|Khuldabad|Fatehpur|Batala|Mukerian|Dasua|Belgahana|Khairagarh|Dongargaon|Sidhauli|Palampur|Bhawarna|Nawabganj|Bharwain|Fatehgarh Sahib|Baddi|Jharbandha|Jhalod|Moman Badodiya|Siana|Atrauli|Sohela|Bargarh Sadar|Baramkela|Salon|Musafirkhana|Rolugunta|Kalyanasingpur|Ashta|Sanawad|Pali|Dohad|Karpi|Padrauna|Pati|Barauli|Vijaynagar|Khatima|Makhdumpur|Tirthalli|Wankidi|Bantwal|Penchicalpet|Dodamarg|Kahara|Saur Bazar|Alur|Kharagpur|Tetiha Bambor|Bharthana|Belagavi|Auraiya|Supa|Krityanand Nagar|Amour|Barsoi|Jandaha|Islampur|Parbalpur|Poornagiri|Mohammdi|Mitauli|Morwa|Sulthanbathery|Kundah|Bundu|Torpa|Latehar|Simdega|Basia|Kharsawan|Khuntpani|Noamundi|Tantnagar|Harichandanpur|Birni|Bithan|Phulabani|Sarangagarh
+Bembereke|BJ||4
+Bambui|BR||4
+Banbury-Don Mills|CA||4
+Bambari|CF||4
+Bamberg|DE||4
+Bambesi|ET||4
+Banbury|GB||4
+Bambanglipuro|ID||4
+Bamba|ML||4
+Bambang|PH||4
+Bamban|PH||4
+Bambey|SN||4
+Ban Bueng|TH||4
+Ban Bang Kadi|TH||4
+Benbrook|US||4
+Bamboo Flat|777||3
+Bambolim|577|1|3
+Banbasa|773||3
+Banabuiu|BR||3
+Banbridge|GB||3
+Bambous|MU||3
+Ban Bang Bamru|TH||3
+Bembla et Mnara|TN||3
+Bhamburda|484|2
+Bhambiya|483|3
+Bembla|44|4
+Bembal|587|5
+Banbirpur|175|6
+Banbhauri|217|7
+Banbarad|257|8
+Bambora|23|9
+Bamebari|179|10
+Bambhori Kalan|141|11
+Bambhanka|191|12
+Bambavda|169|13
+Bambanar|611|14
+Bhanbrian|477|15
+Bamba|344|16
+Bhambal Khurd|104|17
+Banbasari|295|18
+Bhanbera|394|19
+Bamburdih|417|20
+Bhanbarheri|181|21
+Bhambewa|606|22
+Banbirpur|345|23
+Bana Babun|641|24
+Ban Baihk|641|24
+Bambiha|310|25
+Banbag|53|26
+Banabar|53|26
+Bambiwala|51|27
+Bamblar|51|28
+Bhamba|51|28
+Bhambauli|638|29
+Bhambauli Prithwi ka Mazra|638|29
+Bhambaul|638|29
+Bhambaul ka Majra|638|30
+Bhambauli Janak ka Majra|638|29
+Bambdog|51|28
+Bhambhi Banot|51|31
+Bambora|345|32
+Bamboli|345|33
+Bana Bahadurpur|638|34
+Bambil|51|35
+Bambar|569|36
+Bhambheri Shahpur|699|37
+Bhambela|129|38
+Bhambora|479|39
+Bhambora|479|40
+Bambni|285|41
+Bambliya|285|41
+Bambarda|9|42
+Bhanbori|136|43
+Bhambia Bhai|518|44
+Bambori|198|45
+Bambawar|563|46
+Bhambipura|351|47
+Banbhaura|745|48
+Banbhauri|67|49
+Bhana Brahmanan|195|50
+Banbas|196|51
+Banb|153|52
+Bambawala Pir|344|53
+Bambari|773
+Banbagaud|393|54
+Bember|691|55
+Banbi|229|56
+Bhambora|1|57
+Bambawari|210|58
+Banbirpur Kurhi|470|59
+Banbariya|131|60
+Banab Bajna|131|61
+Banbatan|246|62
+Bambhara|533|63
+Banbatapur|471|64
+Bambanwan|60|65
+Banbirkheri|228|66
+Bhambura|350|67
+Banabehra|315|68
+Bhamb|361|42
+Bambarda|361|42
+Ban Bahuara|544|69
+Bembla Buzurg|479|70
+Bembla Khurd|479|70
+Bambarda|350|71
+Bembla|361|42
+Bhambora|479|70
+Banbahuar|624|72
+Bamba|458|73
+Banbaba ka Purwa|330|74
+Bambiya|330|75
+Ban Barauli|330|76
+Banbarar|78|77
+Banabera|285|41
+Banabakora|285|78
+Bhamb|1|79
+Banbirpur|200|80
+Banbaha|200|80
+Banbirpur|97|81
+Bamburaba|65|82
+Bambupur|558|83
+Bhanbaur|348|84
+Banbirpur|47|85
+Bhanbhela|47|85
+Bhambhua|47|86
+Bambhia|47|86
+Banbirpur|47|87
+Bhanbepara|358|88
+Ban Baihi|324|89
+Bambyar|324|89
+Bambiha|565|90
+Bhambha Muafi|565|91
+Bambugarh|562|92
+Banbi Bhitri|186|93
+Bhambia|336|94
+Bhamb|1|95
+Banbehta|295|96
+Bambura|565|97
+Banbirpur|248|98
+Banbhukar|38|99
+Banbaha|38|100
+Bambanpura|466|101
+Bhanbhora|461|102
+Banbirpur|337|103
+Ban Bhagalpur|231|104
+Banbhar|634|105
+Bhambhaur|231|104
+Bhanbhaur|348|106
+Bhamba Wattu|520|107
+Banbir Kachh|97|108
+Banbiharia|348|106
+Bhanbardi|211|109
+Bambhori|205|110
+Bambhori|205|111
+Bambrud|205|112
+Bambapur|480|113
+Bambota|188|114
+Bhambari|226|115
+Bhamboi|226|115
+Bhambolara|215|116
+Bhambotara|215|116
+Bhambowal|215|117
+Banabel|299|118
+Banbod|743|119
+Banbheri|84|120
+Bambhaur|47|86
+Banbirpur|47|121
+Ban Barthari|188|122
+Ban Bhartlu|188|123
+Bambhori|47|87
+Banbhuka|325|124
+Ban Basehra|444|125
+Bambe Mazra|477|126
+Banbirpur|45|127
+Banbasudera|534|128
+Bambela|409|129
+Banbor|59|130
+Bhanbaura|294|131
+Bembirpur|349|132
+Banabira|534|133
+Banbaspali|534|134
+Banbaspali|755|135
+Banbahali|767
+Banbanah|92|136
+Banbharia|700|137
+Bennabhupalapatnam|735|138
+Bambair|404|139
+Banbirpura|63|140
+Bhanbarar|529|141
+Bambholai|109|142
+Bhambhori|409|143
+Bambhai|639|144
+Banbirpur|360|145
+Bhambari|451|146
+Banbhuram|232|147
+Bhambhudi|74|148
+Ban Bhuria|452|149
+Bhane Bigha|406|150
+Bennebisa|58|151
+Bambara|707|152
+Bambila|276|153
+Bambaigura|707|154
+Bambarde|368|155
+Banbadha|71|156
+Bambhni|71|157
+Bembalur|219|158
+Banbarsa|130|159
+Bambar|130|160
+Bambora Humayunpur|249|161
+Bambarge|317|162
+Bambori|462|163
+Bambarkivadi|18|164
+Banbhag|94|165
+Banbhag|94|166
+Banbhui|411|167
+Bhan Bhorha|15|168
+Bhanbhaura|123|169
+Bana Bigha|123|170
+Banbasa Canal Bungalow|451|171
+Banbojha|175|172
+Bhambia Lal|175|173
+Banbira|69|174
+Bembilath|356|175
+Bembatti|116|176
+Banaburu|81|177
+Banabira|618|178
+Banbirwatola|398|179
+Banabira|395|180
+Bambiari|447|181
+Bambo|455|182
+Bana Binj|52|183
+Bambaisai|52|184
+Banabir|52|185
+Banabir|179|186
+Bambri|235|187
+Banbhaura|69|188
+Banaberi|402|189
+Bambudi|402|190

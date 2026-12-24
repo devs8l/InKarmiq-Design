@@ -1,0 +1,59 @@
+|Badhra|Orchha|Nancowry|Bangalore (North)|Bhogaon|Udupi|Gadag|Shivamogga|Chikmagalur|Mudigere|Mysuru|Kundapura|Khelari|Gudri|Panki|Chakradharpur
+Huai'an|CN||7
+Huizhou|CN||7
+Huainan|CN||7
+Huaibei|CN||7
+Huaihua|CN||6
+Huinong|CN||5
+Huicheng|CN||5
+Huayin|CN||5
+Huixing|CN||5
+Huixquilucan|MX||5
+Hoima|UG||5
+Huyen Lam Ha|VN||5
+Huaiyang|CN||4
+Huayuan|CN||4
+Huixian Chengguanzhen|CN||4
+Huilong|CN||4
+Huicheng|CN||4
+Huaiyuan Chengguanzhen|CN||4
+Huaicheng|CN||4
+Huaidian|CN||4
+Huimin|CN||4
+Huinan|CN||4
+Huilong|CN||4
+Huiqu|CN||4
+Huyanghe|CN||4
+Hoyerswerda|DE||4
+Houilles|FR||4
+Huyton|GB||4
+Hoeyang|KP||4
+Huixtla|MX||4
+Huimanguillo|MX||4
+Huizen|NL||4
+Huai Khwang|TH||4
+Hoi An|VN||4
+Huy|BE||3
+Huimin|CN||3
+Hoyland Nether|GB||3
+Hoi Lai Estate|HK||3
+Huilango|MX||3
+Huissen|NL||3
+Huai Yot|TH||3
+Hueytown|US||3
+Hui|668|1|2
+Hoinar|630|2
+Haoin|117|3
+Hoysala Nagar|328|4
+Huinayunpur|146|5
+Huikadi|494|6
+Huilgol|476|7
+Hoyisanhalli|58|8
+Huyigere|284|9
+Huisolal|284|10
+Huyilalu|127|11
+Hoigundi|494|12
+Hoyar|81|13
+Hoinlor|52|14
+Hoiyo|110|15
+Hoyohatu|52|16

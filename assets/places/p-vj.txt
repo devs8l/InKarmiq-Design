@@ -1,0 +1,220 @@
+|Bisauli|Nanded|Kunnathunad|Vazhapadi|Wazeerpur|Wazirganj|Dameracherla|Surapur|Talappilly|Muvattupuzha|Vajrakarur|Songadh|Tilakwada|Purna|Niwali|Bhabhar|Panvel|Srinagar South|Langate|Arnia|Nakur|Israna|Dataganj|Jalalabad|Etawah|Thiruvananthapuram|Yellapura|Gohana|Harsaru ST|Jansath|Saraswati Vihar|Civil Lines|Badkhal|Hapur|Ghansawangi|Nabha|Manwath|Sikri|Kalayat|Naigaon Khairgaon|Deglur|Biloli|Jukkal|Bichkunda|Chincholi|Firozabad|Kinwat|Ashoknagar|Sironj|Sahawar|Ajaigarh|Khaga|Sadar|Malkapur|Khamgaon|Maunath Bhanjan|Kasimabad|Achalpur|Lonar|Gudihatnoor|Kalan|Mariahu|Jaunpur|Beri|Dhaurahara|Bahraich|Nawabganj|Dhampur|Rae Bareli|Musafirkhana|Sakri|Fatehpur|Kanpur|Mahur|Amroha|Tilhar|Sambhal|Sadashivanagar|Tarabganj|Sahaswan|Tulsipur|Utraula|Bansi|Lambhua|Faizabad|Mehnagar|Phulpur|Qaimoh|Devsar|Kunda|Nizamabad|Azamgarh|Ghosi|Banihal|Pahalgam|Drabshalla|Dinanagar|Soraon|Barwani|Malegaon|Sillod|Gondiya|Deola|Deori|Beas|Mukerian|Sandila|Laharpur|Biswan|Fatehgarh Sahib|Rajpura|Siddhapura|Gulana|Kaiserganj|Ramsanehighat|Rudauli|Musunuru|Rajavommangi|Sankhavaram|Makavarapalem|Seethampeta|Kapadvanj|Bayad|Balasinor|Bichiwara|Dungarpur|Santrampur|Danta|Satlasana|Garbada|Kavant|Maner|Garud|Bilaspur|Bhiloda|Bikram|Sasaram|Madhugiri|Magadi|Nelamangala|Chikmagalur|Gondpipri|Sakleshpur|Mysuru|Misrikh|Thamarassery|Dodamarg|Ankola|Sirsi|Rajpur|Bhokardan|Jamner|Bhusawal|Shahabad|Changanassery|Nilambur|Bhiwandi|Kunigal|Ramanagaram|Owk|Mulbagal|Kota|Ojili|Gangadhara Nellore|Nagalapuram|Kancheepuram|Ernad|Perinthalmanna|Chavakkad|Palakkad|Anaimalai|Kalkulam|Dindiguleast|Bodinayakanur|Vajrapukothuru|Wajedu|Phor
+Vejalpur|108||5
+Wazirabad|PK||5
+Vazhayur|145||4
+Vazhakkala|251||4
+Vejle|DK||4
+Wajima|JP||4
+Wajir|KE||4
+Wejherowo|PL||4
+Vezirkoeprue|TR||4
+Wazirganj|295|1|3
+Wajegaon|121|2|3
+Vazhakulam|251|3|3
+Vazhapadi|70|4|3
+Wazeerpur|64||3|T
+Wazirabad ST|225||3|T
+Vazante|BR||3
+Wazirpur|64|5
+Wazirganj|238|6
+Wazirabad|122|7
+Wajhal|496|8
+Vazhani|485|9
+Vazhakulam|251|10
+Wajrakarur|341|11
+Vajpur|567|12
+Vajiria|573|13
+Vajhur|106|14
+Vajhar|532|15
+Vajapur|331|16
+Vajapur|369|17
+Wazpur|39|18
+Wajahom|641|19
+Waziri Thal|780
+Wajira Chak|202|20
+Wazirpur|72|21
+Wazirpur Tittana|616|22
+Wazirpura|295|23
+Wazirpur|60|24
+Wazirpur|249|25
+Wazir ka Adda|249|25
+Vazhuthacaud|473|26
+Vajralli|18|27
+Wazirpura|43|28
+Wazirpur|225|29
+Wazirabad|129|30
+Wazirpur|512|31
+Wazirabad Mandirwala|506|32
+Wazirabad|506|32
+Wazirpur|570|33
+Wajhilpur|701|34
+Wajhar|362|35
+Wazidpur|104|36
+Vajhur Buzurg|106|37
+Vajhur Khurd|106|37
+Wazirkheri|312|38
+Wazir Khera|607|39
+Wazirabad|121|2
+Wajhirgaon|121|40
+Vazirgaon|121|40
+Vajhar|121|41
+Wazirgaon|121|42
+Wazarkhandi|685|43
+Wazidnagar|685|44
+Wazirgaon|229|45
+Wazirpur|470|46
+Wajhara|121|47
+Wajidpur|542|48
+Wazirpur|12|49
+Wazirpur Jehalpur|470|46
+Wazirpur Anandipur|470|46
+Wazirpur|612|50
+Wazirabad|107|51
+Wajahuddinpur|245|52
+Wajidpur|13|53
+Wazirabad|293|54
+Wajhar|293|55
+Wazirpatti|466|56
+Wazirpur|236|57
+Wajzar|479|58
+Wajhar|293|59
+Wajapur|354|60
+Wazirganj|60|61
+Wazirpur|200|62
+Wazidpur|200|63
+Wazahuddinpur|200|63
+Wazirpur|606|64
+Waja Purwa|175|65
+Wazirpur|336|66
+Wajidnagar|325|67
+Wajiuddinpur|325|67
+Wazirpur Mandaiyan|301|68
+Wazirganj|301|68
+Wazir Khan Purwa|92|69
+Wajhapur|700|70
+Wazirpur|700|70
+Vajdara|262|71
+Wajadnagar|325|72
+Wajidpur|186|73
+Wajhar|121|74
+Wajidpur|562|75
+Wazirpur|60|76
+Wazir ki Mandaiyan|702|77
+Wazirganj|702|77
+Wajepalli|685|78
+Wazir Singh|233|79
+Wazirpur|295|80
+Wazirganj|295|80
+Wajhawa|463|81
+Wazir Dih|463|82
+Wazirabad|359|83
+Wazirganj|233|79
+Wazirabad|233|79
+Wazupur|38|84
+Wazirpur|248|85
+Wazirmalpur|337|86
+Wazirabad|337|87
+Wazirpur|596|88
+Wazu|596|89
+Wazirpur|97|90
+Wazirmalpur|337|91
+Wajihuddinpur|337|92
+Wazirpur|466|93
+Wajnari|613|94
+Wajur|340|95
+Waji|585|96
+Wazirpur Jattan|226|97
+Wazirpur|226|97
+Wazirpur|348|87
+Wazirabad|348|98
+Vajatta Khurd|532|99
+Vazirkhede|482|100
+Vajhola|480|101
+Wajhatola|365|102
+Vajgaon|482|103
+Wajahattola|365|104
+Vazir Bhullar|342|105
+Waziran|215|106
+Wazirabad|220|107
+Wazirpur|47|108
+Wazirnagar|47|109
+Wajhiapur|325|72
+Wazirabad|325|72
+Wazirnagar|477|110
+Wazirabad|477|110
+Wazirabad|104|111
+Vajgar|18|112
+Vajgod|18|112
+Wajirpur|59|113
+Wazirganj|336|114
+Wajihuddinpur|325|115
+Wazirabad|248|116
+Wazirganj|248|116
+Vajarpadu|741|117
+Vajrakutam|734|118
+Vajrakutam|756|119
+Vajraghada|735|120
+Vajjayiguda|753|121
+Vejalpur|176|122
+Wajepura|663|123
+Wajabhagat Muwara|176|122
+Vejnath Muwara|662|124
+Vajera|258|125
+Wajarda Jakol|258|126
+Wajiakhunt|662|127
+Vajasan|331|128
+Wajapur|147|129
+Wajelao|409|130
+Wazirpur|667|131
+Wajidpur|103|132
+Wajula|450|133
+Wazirganj|82|134
+Vejpur|663|135
+Wazirpur|103|136
+Wazirganj|76|137
+Vajradahalli|24|138
+Vajarhalli|495|139
+Vajarhalli|329|140
+Vajavalli|284|141
+Wejgaon|587|142
+Vajige|219|143
+Vajamangala|127|144
+Wazirganj|47|145
+Vezhapur|165|146
+Vazare|368|147
+Vajralli|18|148
+Vajgadde|18|149
+Vajhar|532|150
+Vajirkhed|362|151
+Vajhar Budrukh|205|152
+Vajhar Khurd|205|152
+Vajharkheda|205|153
+Wazirnagar|220|154
+Vazhoor|166|155
+Vazhikkadavu|145|156
+Vajreshwari|32|157
+Wajarpalya|24|158
+Vajarhalli|495|159
+Vajragiri|748|160
+Vajranagenahalli|170|161
+Vazzavaripalem|759|162
+Vejayanelluru|759|163
+Vezzupalli|281|164
+Vajjavaramkhandrika|759|165
+Vazhai|431|166
+Vazhamangalam|145|167
+Vazhangod|145|168
+Vazhappulli|485|169
+Vazhankada|145|168
+Vazhanipadam|485|9
+Vazhadu|485|9
+Vazhapallam|357|170
+Vazhaikombu|279|171
+Vazhapalli|251|10
+Vazhikalampad|187|172
+Vajraservaikkarankottai|488|173
+Vazhaimarattu Tozhuvu|435|174
+Vazhaiyattuppatti|435|174
+Vajrapukothuru|40|175
+Wazedu|727|176
+Weziho|102|177

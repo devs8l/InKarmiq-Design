@@ -1,0 +1,365 @@
+|Bhogaon|Muzaffarnagar|Moinabad|Narsapur|Farrukhabad|Chhibramau|Kishni|Jalalabad|Amritpur|Bharthana|Takha|Etawah|Rasulabad|Vilathikulam|Pratap Nagar ST|Karnal|Chanakya Puri|Ghaziabad|Meerut|Jewar|Bayana|Iglas|Chhata|Mathura|Mat|Govardhan|Bharatpur|Rupbas|Jalesar|Sadabad|Etmadpur|Tundla|Agra|Fatehabad|Firozabad|Mahavan|Hathras|Vatpally|Etah|Sahawar|Sadasivpet|Jasrana|Shikohabad|Sirsaganj|Yadgir|Sahaswan|Budaun|Kasganj|Patiyali|Raichur|Koil|Mainpuri|Ghiror|Karhal|Aliganj|Kiraoli|Jaswantnagar|Kurawali|Kaimganj|Kheragarh|Tilhar|Sepau|Sawayajpur|Kodair|Atrauli|Sikandra Rao|Auraiya|Lingsugur|Dataganj|Najibabad|Mahmudabad|Debai|Chandausi|Devipatnam|Shikarpur|Rayagada|Byadgi|Pavagada|Peddavadugur|Doddaballapura|Harpanahalli|Tirthalli|Koppa|Narasimharajapura|Mudigere|Kudligi|D Hirehal|Holenarsipur|Nagamangala|Adoni|Yemmiganur|Bidhuna|Tirwa|Hagaribommanahalli|Hospet|Sonduru|Siruguppa|Bailahongal|Toopran|Kolar|Nallampalli|Bangarapet|Pochampalli|Tindivanam|Marakanam|Kayathar|Athoor|Bodinayakanur|Theni|Thuraiyur
+Nagalapuram|759||4
+Nagla Panchi|146|1|2
+Nagla Pithora|129|2
+Nagalpalli|376|3
+Nagalapalli|137|4
+Nagla Param|146|1
+Nagla Pancham|246|5
+Nagla Pasi|146|1
+Nagla Punni|471|6
+Nagla Pande|146|7
+Nagla Pumi|146|7
+Nagla Par|146|7
+Nagla Paitu|146|7
+Nagla Fateh|146|7
+Nagla Pancham|146|7
+Nagla Pite|471|6
+Nagla Pande|60|8
+Nagla Pancham|246|9
+Nagla Pipar|146|7
+Nagla Phulpur|249|10
+Nagla Premi|249|10
+Nagla Pachhain|249|11
+Nagla Pran|249|12
+Nagla Puth|249|12
+Nagla Panchi|249|11
+Nagla Pai|249|12
+Nagla Pran|249|10
+Nagla Panchi|249|10
+Nagla Panchamsingh|464|13
+Nagalapuram|378|14
+Nagal Patti Milak|638|15
+Nagla Farm|181|16
+Nagla Panchi|514|17
+Nagla Firoz Mohanpur|237|18
+Nagla Patu|136|19
+Nagla Padamsingh|563|20
+Nagla Phulkhan|563|20
+Nagla Purohit|312|21
+Nagla Pahari|349|22
+Nagla Fakira|349|22
+Nagla Patiram|139|23
+Nagla Poigaon|139|24
+Nagla Pisawa|139|24
+Nagla Parmodariya|139|24
+Nagla Pahalwariyan|139|24
+Nagla Farm|139|23
+Nagla Phonda|139|25
+Nagla Premnagar|139|25
+Nagla Prannath|139|26
+Nagla Pokhra|139|24
+Nagla Pauhupi|139|24
+Nagla Phusia|139|24
+Nagla Pichumariya|312|27
+Nagla Pipli|312|27
+Nagla Pathiar|312|27
+Nagla Puth|312|27
+Nagla Punthia|312|28
+Nagla Punthia|312|27
+Nagla Parasram|312|27
+Nagla Pacchandra|312|28
+Nagla Pirthi|250|29
+Nagla Pem Singh|602|30
+Nagla Piran|602|30
+Nagla Padhaira|250|29
+Nagla Parsu|602|30
+Nagla Pachori|602|30
+Nagla Padam Singh|602|30
+Nagla Aparwal|602|30
+Nagla Pilia|353|31
+Nagla Pachauri|353|31
+Nagla Pem|353|31
+Nagla Punnun|470|32
+Nagla Pipri|353|31
+Nagla Pakharpar|353|31
+Nagla Pemraj|353|33
+Nagla Parsoti|353|33
+Nagla Pal|353|34
+Nagla Patam|353|34
+Nagla Piladi|250|29
+Nagla Fateh|250|29
+Nagla Pilkhan|250|29
+Nagla Puni|250|29
+Nagla Patti|250|29
+Nagla Phuta|353|31
+Nagla Par|470|32
+Nagla Faujdar|470|35
+Nagla Pem|470|32
+Nagla Pita|139|36
+Nagla Patia|139|36
+Nagla Fatola|349|22
+Nagla Phalhar|349|22
+Nagla Phulpur|349|22
+Nagla Prahalad|602|37
+Nagalpalli|678|38
+Nagla Parsi|250|39
+Nagla Piran Sukh|612|40
+Nagla Parsoti|250|39
+Nagla Phalar|250|39
+Nagla Patti|250|39
+Nagla Paimi|250|39
+Nagla Pokhar|612|40
+Nagla Phakauta|612|40
+Nagla Pancham|250|39
+Nagla Patia|250|39
+Nagla Purial|250|39
+Nagla Farid|250|39
+Nagla Pawal|250|39
+Nagla Pemi|250|39
+Nagla Pokhpal|250|39
+Nagla Pokhar|250|39
+Nagalpalli|678|41
+Nagla Padman|470|42
+Nagla Pande|470|42
+Nagla Pipar|470|42
+Nagla Phaphi|470|42
+Nagla Puchhari|470|42
+Nagla Purbiya|470|43
+Nagla Fatehpur|470|43
+Nagla Puse|470|43
+Nagla Patti|470|42
+Nagla Pohpi|470|43
+Nagla Phulrai|470|43
+Nagla Paraim Singh|470|44
+Nagla Pancham|470|44
+Nagla Pati Ram|470|44
+Nagla Parman|470|43
+Nagla Fauji|470|44
+Nagalapur|496|45
+Nagla Pem Singh|295|46
+Nagla Pamaran|295|47
+Nagla Paltu|612|48
+Nagla Pattian|612|48
+Nagla Pande|295|47
+Nagla Pachauri|295|47
+Nagla Partab|295|47
+Nagla Fauji|612|49
+Nagla Pandit|612|49
+Nagla Patti|612|49
+Nagla Fatehpur|612|40
+Nagla Puran|612|40
+Nagalpur|91|50
+Naglapur|91|50
+Nagla Purna|349|51
+Nagla Pan Khani|349|51
+Nagla Puran Mal|349|51
+Nagla Fatehpur|146|52
+Nagla Pokhara|146|52
+Nagla Parshadi|146|52
+Nagla Paij Singh|146|52
+Nagla Patarhar|146|52
+Nagla Puni|146|52
+Nagla Panditan|146|53
+Nagla Pancham|146|53
+Nagla Paran Nath|146|53
+Nagla Fateh Khan|146|53
+Nagla Puth|470|44
+Nagla Phul Sahai|146|52
+Nagla Patia|146|54
+Nagla Phul Sahai|146|53
+Nagla Faqir|146|54
+Nagla Puth|146|54
+Nagla Patti|146|54
+Nagla Pura|470|44
+Nagla Punnun|146|54
+Nagla Parmai|146|54
+Nagla Pipaur|146|54
+Nagla Fazita|146|54
+Nagla Purna|139|36
+Nagla Pipli|139|36
+Nagla Patram|139|36
+Nagla Putha|602|37
+Nagla Pauda|602|30
+Nagla Fatta|602|30
+Nagla Pachauri|602|30
+Nagla Phulpur|139|36
+Nagla Painth|139|36
+Nagla Patwarian|612|49
+Nagla Pemi|612|49
+Nagla Parsi|612|49
+Nagla Phulu|612|49
+Nagla Pota|612|49
+Nagla Popi|612|40
+Nagla Paramsukh|250|39
+Nagla Pipehra|250|55
+Nagla Puni|250|39
+Nagla Parson|250|39
+Nagla Parmsukh|250|55
+Nagla Partap|250|39
+Nagla Punna|353|56
+Nagla Paramsukh|353|56
+Nagla Parmal|353|33
+Nagla Faqirehand|353|33
+Nagla Pithauli|353|33
+Nagla Fateh|470|44
+Nagla Partab|249|57
+Nagla Pitam|612|49
+Nagla Patti|250|55
+Nagla Pancham|250|55
+Nagla Pemsingh|146|58
+Nagla Pemi|146|1
+Nagla Phakaita|146|1
+Nagla Pohpi|146|52
+Nagla Panni Ahir|146|1
+Nagla Pipar|250|55
+Nagla Param|250|55
+Nagla Pitampur|250|55
+Nagla Pupi|250|55
+Nagla Pashu|250|55
+Nagla Farah|250|55
+Nagla Patti|246|59
+Nagla Painth|146|1
+Nagla Patti|246|5
+Nagla Phopi|246|5
+Nagla Pahilu Kachhi|246|5
+Nagla Puran|246|59
+Nagla Param Sukh|246|59
+Nagla Paltu|782
+Nagla Ponchhri|353|60
+Nagla Pithi|60|61
+Nagla Purohit|353|60
+Nagla Pat|440|62
+Nagla Pattu|220|63
+Nagalpalli Tanda|681|64
+Nagla Piran|471|6
+Nagla Pachhah|246|5
+Nagla Pachiya|250|39
+Nagla Parasram|250|55
+Nagla Fateh|250|55
+Nagla Pami|250|39
+Nagla Panchi|250|39
+Nagla Pholi|250|39
+Nagla Puth|250|39
+Nagla Punnupura|146|58
+Nagla Pai|146|58
+Nagla Pipar|146|53
+Nagla Pachen|146|53
+Nagla Punnun|146|53
+Nagla Paramkuti|146|52
+Nagla Parahar|146|52
+Nagla Pherti|146|53
+Nagla Pirthi|146|53
+Nagla Pemraj|602|37
+Nagla Farm|602|37
+Nagla Parasur|602|37
+Nagla Pirthi|349|51
+Nagla Pindol|349|65
+Nagla Parsi|349|65
+Nagla Papri|349|65
+Nagla Pipal|612|48
+Nagla Parsi|602|66
+Nagla Paiju|602|66
+Nagla Pachpaira|602|66
+Nagla Fauji|602|66
+Nagla Pipri|602|66
+Nagla Faqir|250|39
+Nagla Patri|602|66
+Nagla Popi|602|66
+Nagla Piran|250|39
+Nagla Fairti|250|39
+Nagla Pancham|470|35
+Nagla Padam|470|35
+Nagla Pansai|470|35
+Nagla Pransukh|470|35
+Nagla Piprani|470|43
+Nagla Pitambur|349|65
+Nagla Purbia|349|65
+Nagla Pita|612|48
+Nagla Patti|612|48
+Nagla Parshadi|612|48
+Nagla Popi|612|48
+Nagla Fatehsingh|462|67
+Nagla Phopi|470|42
+Nagla Putha|470|42
+Nagla Parshadpur|470|42
+Nagla Pat|470|42
+Nagla Pasi|470|42
+Nagla Farida|470|42
+Nagla Pukhe|250|39
+Nagla Panchhan|470|42
+Nagla Panchhi|470|42
+Nagla Pirthi|470|42
+Nagla Panna|470|42
+Nagla Fateh|470|42
+Nagla Patia|470|42
+Nagla Pit|146|53
+Nagla Padamsingh|470|42
+Nagla Purbia|470|42
+Nagla Faqir|470|42
+Nagla Piria|470|44
+Naglapur|91|68
+Nagalpalli|681|64
+Nagla Pipar|146|52
+Nagla Pazawa|146|52
+Nagla Pai|146|52
+Nagla Pinhar|146|52
+Nagla Pahiladpur|146|1
+Nagla Paye|146|54
+Nagla Palahar|146|7
+Nagla Pahpi|146|1
+Nagla Panchampur|146|7
+Nagla Parara|146|1
+Nagla Padlokhar|146|1
+Nagla Puranebasti|146|7
+Nagla Faqirisingh|146|1
+Nagla Parsadi|146|1
+Nagla Patti|146|1
+Nagla Parua|146|1
+Nagla Pankhian|295|69
+Nagla Pemi|295|69
+Nagla Punthar|246|59
+Nagla Phulu|246|59
+Nagla Panchhi|246|59
+Naglapatti|246|59
+Nagla Pammi|246|59
+Nagla Padam|246|59
+Nagla Pipar|246|59
+Nagal Pithaura|301|70
+Naglapur|47|71
+Nagla Pipriyan|294|72
+Nagla Purba|702|73
+Nagallapalle|734|74
+Nagla Pahasu|294|75
+Nagalapai|404|76
+Nagalapur|475|77
+Nagalapura|24|78
+Nagalapuram|341|79
+Nagalapura|775
+Nagalapur|329|80
+Nagalapuram|761|81
+Nagalpur|58|82
+Nagalapur|284|83
+Nagalapura|284|84
+Nagalapur|284|85
+Nagalapuram|761|86
+Nagalapuram|341|87
+Nagalapura|219|88
+Nagalapura|140|89
+Nagalapuram|162|90
+Nagalapuram|162|91
+Nagla Panni|462|92
+Nagla Patu|462|92
+Nagla Pachu|471|93
+Nagla Parshadia|462|92
+Nagla Pet|249|11
+Nagla Parmi|462|92
+Nagla Pathak|462|67
+Nagalapuram|761|94
+Nagalapuram|761|95
+Nagalapuram|316|96
+Nagalapuram|316|97
+Naglapur|317|98
+Nagalpalli|137|99
+Nagalapura|170|100
+Nagalapuram|265|101
+Nagalepalli|170|102
+Nagalpatti|487|103
+Nagalapuram|432|104
+Nagalpakkam|432|105
+Nagalapuram|378|106
+Nagalapuram|488|107
+Nagalapuram|435|108
+Nagalapuram|435|109
+Nagalapuram|27|110
+Nagla Pemi|295|47

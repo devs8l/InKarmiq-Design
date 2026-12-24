@@ -1,0 +1,492 @@
+|Sapotra|Dotoma|Lar|Seppa HQ|Ahwa|Vandavasi|Mahmora|Koregaon|Khetri|Morvi|Jamnagar Rural|Bajpur|Sepau|Peraiyur|Kalwan|Kushalgarh|Dabhra|Srinagar North|Mandi|Qaziabad|Tulail|Talera|SAS Nagar Mohali|Babain ST|Pathari|Badgaon Dhasan|Dataganj|Kannauj|Saifai|Tirwa|Mehrauli|Suruhuto|Vanthali|Amet|Barkhetri|Gopadbanas|Fatehpur Pundri|Pataudi|Chachyot|Kupwara|Kumarsain|Theog|Chaupal|Taklech|Kalbog|Solan|Narag|Bilaspur|Pratap Nagar ST|Behat|Najibabad|Rishikesh|Sagar|Bamanwas|Budhana|Sangla|Mumbai|Sangaria|Moga|Girwa|Jagraon|Roorkee|Rai ST|Punjabi Bagh|Gautam Budh Nagar|Dhaulana|Reodar|Beri|Suar|Bakani|Sarwar|Bhopalpattnam|Darjeeling Pulbazar|Meerut|Dirba|Sengaon|Rup Nagar|Ambejogai|Ambala Cantonment|Saha ST|Akkalkot|Pithora|Koil|Mahur|Lalitpur|Kurai|Punahana|Chhibramau|Shahjahanpur|Sawayajpur|Sironj|Palakurthy|Atrauli|Narketpally|Tirumalagiri Sagar|Buxwaha|Mauranipur|Gormi|Chakia|Jhansi|Khaniyadhana|Bhabua|Washim|Robertsganj|Ramna|Mungaoli|Sirmour|Beohari|Amarwara|Patti|Shahganj|Mariahu|Amanganj|Seoni|Rajatalab|Koraon|Ghorawal|Bahari|Purwa|Bijnor|Laharpur|Bahraich|Nawabganj|Haidergarh|Sidhauli|Kanpur|Kaiserganj|Kalamnuri|Bisalpur|Hadgaon|Kanth|Tilhar|Sambhal|Gauriganj|Bilari|Itwa|Rudhauli|Tarabganj|Bikapur|Azamgarh|Lalganj|Lambhua|Khalilabad|Basti|Bansi|D H Pora|Gorakhpur|Chail|Soraon|Kaptanganj|Kasya|Ghazipur|Bhagwah|Bhaderwah|Bhalessa|Dinga Amb|Marheen|Teonthar|Billawar|Bara|Semaria|Nurpur|Kakira|Firozpur|Sultanpur Lodhi|Batala|Dasua|Fatehpur|Pali|Vaijapur|Sakti|Sandila|Lakhimpur|Jalandhar I|Churah|Saluni|Bhattiyat|Sihunta|Rajsamand|Haripur|Kangra|Pendra Road Gorella|Takhatpur|Palampur|Simariya|Multhan|Baroh|Rakkar|Lad Bharol|Dharmpur|Kotli|Padhar|Rewalsar|Jharbandha|Jhalod|Tyuni|Devipatnam|Y Ramavaram|Gangavaram|Adbhar|Poo|Moman Badodiya|Pauri|Dhanaura|Siana|Raigarh|Lakhanpur|Sirauli Gauspur|Rudauli|Pottangi|Araku Valley|Gudem Kotha Veedhi|Yerrupalem|Thuamul Rampur|Narala|Lanjigarh|Belaghar|Vatticherukuru|Munchingi Puttu|Peda Bayalu|Rayagada|Gummalakshmipuram|Gunupur|Daringbadi|Narayanpatana|Lakshmipur|Pachipenta|Ananthagiri|Chinaganjam|Ponneri|Koyyalagudem|Ekma|Virpur|Barwaha|Abapura|Rani|Lalkuan|Ramnagar|Badnor|Tamkuhi Raj|Kuchaikote|Bareilly|Baikunthpur|Idar|Sugauli|Turkaulia|Mashrakh|Hatpiplya|Koppa|Warisaliganj|Madhubani|Kasaragod|Hassan|Arsikere|Hasanpur|Matihani|Channarayapattana|Jamalpur|Chamrajnagar|Puraini|Amritsar I|Etawah|Sherghati|Bodh Gaya|Bahadurganj|Rupauli|Araria|Jalalgarh|Jokihat|Sonepur|Punpun|Rajmahal|Balrampur|Pakuria|Kako|Murarai I|Hajipur|Khusrupur|Sakra|Keesara|Kochadhamin|Shoolagiri|Karimangalam|Krishnagiri|Dharmapuri|Bargur|Coonoor|Anthiyur|Mettur|Sankari|Palani|Udayarpalayam|Karambakudi|Dasapalla|Nagri|Namkum|Murhu|Kukru|Ichagarh|Gogri|Peshrar|Kisko|Lapung|Duldula|Simdega|Ambasamudram|Gujiliamparai|Kulithalai|Kulathur|Avudayarkoil|Rajasingamangalam|Veppur|Vikravandi|Kolli Hills|Pethanaickanpalayam|Majhgaon|Kaniha|Kendujhar Sadar|Khamar|Telkoi|Kanjipani|Khandapada|Dhanwar|Supaul|Chakai|Sadar|Sasan|Phulabani|Sarangagarh|Chakapada|Bhanjanagar|Thakurgarh|Saptiqa
+Sapporo|JP||7
+Sheffield|GB||6
+Safi|MA||6
+Sapele|NG||6
+Sapucaia do Sul|BR||5
+Sapopemba|BR||5
+Shaping|CN||5
+Split|HR||5
+Sepatan|ID||5
+Spanish Town|JM||5
+Sepang|MY||5
+Sfax|TN||5
+Springfield|US||5
+Springfield|US||5
+Springfield|US||5
+Sheepshead Bay|US||5
+Spring Valley|US||5
+Spokane|US||5
+Springs|ZA||5
+Safipur|20||4
+Safidon|195||4
+Shafi Pur Ranhola|513||4
+Sepahijala|697||4|D
+Springvale|AU||4
+Shepparton|AU||4
+Sapouy|BF||4
+Sape|BR||4
+Sepetiba|BR||4
+Sapiranga|BR||4
+Sapezal|BR||4
+Sept-Iles|CA||4
+Spruce Grove|CA||4
+Shaping|CN||4
+Sprockhoevel|DE||4
+Springe|DE||4
+Speyer|DE||4
+Spandau|DE||4
+Sfizef|DZ||4
+Safaga|EG||4
+Speke|GB||4
+Spalding|GB||4
+Shepherds Bush|GB||4
+Seaford|GB||4
+Shap Pat Heung|HK||4
+Safed|IL||4
+Shefar'am|IL||4
+Safwan|IQ||4
+Safashahr|IR||4
+Safadasht|IR||4
+Spinea-Orgnano|IT||4
+Spinaceto|IT||4
+Sefrou|MA||4
+Spijkenisse|NL||4
+Sfantu Gheorghe|RO||4
+Safonovo|RU||4
+Spassk-Dal'niy|RU||4
+Safwa|SA||4
+Spisska Nova Ves|SK||4
+Safita|SY||4
+Saphan Sung|TH||4
+Saparmyrat Tuerkmenbasy|TM||4
+Sapanca|TR||4
+Safranbolu|TR||4
+Sepuka|TZ||4
+Shepetivka|UA||4
+Sheptytskyi|UA||4
+Saperna Slobidka|UA||4
+Springdale|US||4
+Spring Hill|US||4
+Springfield|US||4
+Sapulpa|US||4
+Springfield|US||4
+Spartanburg|US||4
+Spring Hill|US||4
+Spring|US||4
+Springfield|US||4
+Springfield Gardens|US||4
+Spring Valley|US||4
+Spring Valley|US||4
+Sparks|US||4
+Springfield|US||4
+Spanish Fork|US||4
+Springville|US||4
+Spanaway|US||4
+Spokane Valley|US||4
+Springfield|US||4
+Sapotra|441|1|3
+Sapatgram|389|2|3
+Safapur|640|3|3
+Seppa|254|4|3
+Sapekhati|646||3|T
+Seepat|299||3|T
+Spiti|159||3|T
+Seppa HQ|254||3|T
+Seaford|AU||3
+Springfield Lakes|AU||3
+Sapucaia|BR||3
+Sapeacu|BR||3
+Seafair|CA||3
+Spenge|DE||3
+Spennymoor|GB||3
+Saffron Walden|GB||3
+Sparta|GR||3
+Spoleto|IT||3
+Safi|JO||3
+Seputeh|MY||3
+Seferihisar|TR||3
+Shpola|UA||3
+Safety Harbor|US||3
+Spanish Lake|US||3
+Springboro|US||3
+Springfield|US||3
+Sparta|US||3
+Seaford|US||3
+Shafter|US||3
+Spanish Springs|US||3
+Springfield|US||3
+Saputara|30|5|2
+Septankulam|430|6|2
+Sepon|646|7|2
+Sap|483|8|2
+Spangmik|160
+Sepharaguwar|196|9
+Shapur|664|10
+Shapur|201|11
+Shafakhana|452|12
+Sepau|440|13
+Saptur|151|14
+Saptashring|482|15
+Sapria|326|16
+Sapos|754|17
+Sapekhati|788
+Safa Kadal|39|18
+Safra|611|19
+Safalpur|641|20
+Safedah|583|21
+Saptija|292|22
+Shafipur|521|23
+Saprayon ka Majra|161|24
+Saphli|12|25
+Sapon|29|26
+Saprenda|295|27
+Shafipur Jabti|471|28
+Sepahri|249|29
+Sapaha|471|30
+Safdarjung Enclave|508|31
+Sapatimi|0|32
+Shapur|192|33
+Shapera|443|34
+Sapkata|390|35
+Sapniduari|55|36
+Saprah|607|37
+Sapedarnagar|225|38
+Saprei|143|19
+Sapler|143|39
+Sapanwali|641|40
+Sapela|53|41
+Shapar|53|42
+Shapra|53|43
+Shaphala|53|44
+Sapoyal|53|45
+Shaprun|45|46
+Shap|51|47
+Sapar|783
+Safilpur|638|48
+Sapoli|638|49
+Shafipur|72|50
+Shapur Sukha|301|51
+Sapta Rishi Ashram|569|52
+Sapat|73|53
+Shafipura|64|54
+Shafipur|129|55
+Sapni|174|56
+Sea Face|615|57
+Sapina|460|58
+Safuwala|518|59
+Sapetia|23|60
+Shafipura|153|61
+Safarpur|531|62
+Shafiabad|43|63
+Shafipur|513|64
+Shafipur|563|65
+Sapnawat|701|66
+Sapol|50|67
+Shafipur|606|68
+Shafaatnagar|82|69
+Sheepura|198|70
+Sapronda|351|71
+Sapmarka|586|72
+Shepi|272|73
+Shafiabad Loti|136|74
+Shafipur Khurd|67|75
+Shafipur Kalan|67|75
+Sapatgaon|363|76
+Safarheri|104
+Safilpur|75|77
+Sepwadi|297|78
+Shapura|344|79
+Sapera|344|80
+Saphale|44|81
+Sapos|417|82
+Shapur|775
+Safedpura|349|83
+Saephalkhera|121|84
+Saephal|121|84
+Sepura Manzabta|157|85
+Sapata|62|86
+Sapapar|62|86
+Safaidi|626|87
+Safakhera|471|88
+Saftiara|60|89
+Safdarpur|220|90
+Safdarpur Bhatadora|12|91
+Safdarpurtal|12|91
+Shapalli|688|92
+Shafipur|349|93
+Shapalli|122|94
+Sapawat Tanda|122|95
+Sepura|286|96
+Saptwara|197|97
+Sepura|307|98
+Sapahi|566|99
+Safa|197|100
+Sapari|57|101
+Sapnautia|544|102
+Sapli|361|103
+Safripur|624|104
+Saphi|458|105
+Sepura|542|106
+Sapaha|78|107
+Sapta|61|108
+Sapadhana|285|109
+Sapahachhat|97|110
+Shafipur|200|111
+Saphi|200|112
+Saphatia|107|113
+Sapapar|62|114
+Sapehta|13|115
+Sepauwa|348|116
+Sapahi|624|117
+Sapahi|55|118
+Safapur|20|119
+Shapkar Bakhsh Khera|20|119
+Safiyabad|301|51
+Shafipur Hira|301|120
+Sapanian|624|117
+Sapaha|47|121
+Sapha|336|122
+Safedabad|325|123
+Safipur|325|123
+Safdarganj|325|123
+Safipur|325|124
+Sapahi|47|125
+Shafipur|186|126
+Safipur|336|127
+Sapli|363|128
+Safaura|101|129
+Sapti|121|130
+Shapur|132|131
+Safaura|60|132
+Shafatnagar|702|133
+Sapha|700|134
+Safilpur|132|135
+Shafipur|359|136
+Sapahi|319|137
+Safaraz Purwa|233|138
+Shafihpur|248|139
+Sapai|337|140
+Sapnahar|337|140
+Safipur|337|141
+Shafipur|38|142
+Shafipur Khurd|38|142
+Shafiabad|634|143
+Sapaha|319|144
+Sapti Nankar|359|145
+Sapamarg|596|146
+Saptahi|231|147
+Sapaha|558|148
+Sapaha|348|149
+Sapaha|360|150
+Sapaha|360|151
+Safia Chak|236|152
+Shapurshal|581|153
+Sapa|581|154
+Saphire|581|155
+Sapeda Gun|180|156
+Saprhan|180|157
+Sapal|180|157
+Sapha|78|158
+Safian|180|159
+Sapaha|348|160
+Sapaha|78|161
+Saprola|188|162
+Sapri|288|163
+Safa Singhwala|524|110
+Sappanwali|244|164
+Safdarpur|185|165
+Sphiyan|226|166
+Safdarpur|215|167
+Saparyal|188|168
+Sapalwa|392|169
+Sapiasvadi|480|170
+Sapnaipali|754|171
+Safak Khera|220|172
+Safipur|175|173
+Safdarganj|47|125
+Saprae|193|174
+Shapriot|288|175
+Shapiara|288|176
+Sapra|288|176
+Saprot|288|175
+Sapehr|288|177
+Sappar Got|288|178
+Saprakar ka Gura|443|34
+Sapol|443|179
+Speli|188|180
+Sapru|188|181
+Shafipur|325|168
+Sapni|742|182
+Safribhata|299|183
+Saperu|188|184
+Saptai|107|185
+Sapotha|188|186
+Sapru|188|180
+Sapiara|188|187
+Sapret|188|188
+Saproh|143|189
+Sapri|143|190
+Saploh|143|191
+Sapreti|143|192
+Saphru|143|193
+Saplahar|534|194
+Sapoi|409|195
+Sepalpani|569|196
+Sappakonda|734|197
+Saparayi|734|198
+Saparatipalem|734|199
+Sapralupalle|734|197
+Sapia|754|200
+Spilo|174|201
+Sapti|59|202
+Saplori|240|203
+Safdarpur|562|204
+Shafinagar|294|205
+Sapnai|90|206
+Sapali|401|207
+Shafipur|325|208
+Safipur|248|209
+Sapadivalasa|168|210
+Saperaguda|734|211
+Saprathpalem|734|212
+Sappaguttapalem|178|213
+Sapeskund|190|214
+Sapdahoni|190|215
+Sapulkucha|190|216
+Sapchara|190|216
+Sapar|402|217
+Sapadu|227|218
+Sepguda|734|219
+Saparlamamidi|734|220
+Sappakona|404|221
+Saparai Bininni|753|222
+Sappaguda|753|222
+Sapparaiguda|753|222
+Sapparaiguda|404|223
+Sapanbadi|402|224
+Sapi|168|225
+Sapambavalasa|404|221
+Sapamba|168|226
+Saparayivalasa|753|227
+Sappanagedda|734|228
+Sapirela|738|229
+Sepakkam|422|230
+Sapraigudem|741|231
+Safari|66|232
+Sapli Muwara|662|233
+Sapdarpura Muwara|662|233
+Sapat|529|234
+Sapar|326|235
+Sapuni|109|169
+Sapuni|109|236
+Septawa|109|236
+Shapera ka Gudha|443|34
+Sapipur|124|237
+Sapahi|105|238
+Sephtiya|443|34
+Sapola|308|239
+Sapahi|360|240
+Sapahi Khurd|360|240
+Sapaha|360|240
+Sapha|232|241
+Sapahia Khas|232|241
+Sapli|351|71
+Safri|322|242
+Shafiabad|232|243
+Sapavada|74|244
+Sapaha|95|245
+Sapahi|95|246
+Sapahi|66|247
+Sapti|268|248
+Sapinmaki|284|249
+Shafiganj|119|250
+Sapta|152|251
+Sappekallu|515|252
+Sappinahalli|219|253
+Sappenahalli|219|254
+Sapri|69|255
+Safapur|318|256
+Sappenahalli|219|257
+Safiabad|130|258
+Sappinapura|493|259
+Saparda|372|260
+Shafipur|342|261
+Shafipur|471|88
+Safipur|249|262
+Shafi Chak|238|263
+Sapni|238|264
+Sepahibasti|414|265
+Sapahakoili|94|266
+Shafipura|373|267
+Sapa|94|268
+Sapa|373|269
+Safta Chak|66|270
+Safepur Maranchi|103|271
+Sapahua|103|271
+Sapdahara|456|272
+Saptara|411|273
+Sapadaha Chhota|457|274
+Sapadaha|457|274
+Saphipur|406|275
+Sapwa|296|276
+Sapha|15|277
+Shafipur|103|278
+Sapha Mahdaia|128|279
+Safilguda|682|280
+Saptia|414|281
+Seppadi|487|282
+Saparapalli|487|282
+Sappanipatti|265|283
+Sappanipatti|487|284
+Sappekottai|265|285
+Sapamuttu|487|286
+Sappaniyur|487|286
+Springfield|116|287
+Sappaniyur|489|288
+Sappanippatti|70|289
+Sappanippatti|70|290
+Sappalanayakkanpatti|488|291
+Seppirilikuppam|486|292
+Seppilavayal|96|293
+Sapua|555|294
+Saparum|81|295
+Saparom|81|296
+Saprum|618|297
+Sapada|455|298
+Saparam|784
+Saparam|455|299
+Sapaha|413|300
+Sapkatatoli|399|301
+Saparangtoli|399|302
+Sapukera|81|303
+Sapgarha|454|304
+Saepur|395|305
+Seppar Kani|469|306
+Seppureddipatti|488|307
+Seppilappatti|490|308
+Sappanipatti|96|309
+Seppavayal|96|310
+Sappaniyendal|83|311
+Seppakkam|433|312
+Sepperumanpalaiyam|432|313
+Seppankulam|355|314
+Sepankuli|70|315
+Saprumgutu|52|316
+Sapakata|553|317
+Sapkonta|179|318
+Sapajhara|553|319
+Sapnanji|179|320
+Sapananji|179|321
+Sapua|555|322
+Sapamaran|235|323
+Saphagara|371|324
+Sapaha|549|325
+Sapali|68|326
+Saplat|68|327
+Sapangi|402|328
+Sapaganda|402|329
+Separa|402|330
+Sapahana|241|331
+Sapaghara|553|332
+Saptiqa|0|333

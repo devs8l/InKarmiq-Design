@@ -1,0 +1,124 @@
+|Kokrajhar|Chakpikarong|Hangrang|Chapar Pt|Kolkata|Shivrinarayan|Rafiabad|Vikas Nagar|Chhendipada|Taoru|Bali Chowki|Kalbog|Kotkasim|Jhalrapatan|Dhamdha|Ludhiana East|Beltara|Mahavan|Barghat|Seoni|Gandeed|Bijinapally|Rehti|Obra|Untari Road|Maddur|Vemulapally|Chaurai|Dhampur|Budgam|Manpur|Kukshi|Nurpur|Yevla|Akrani|Salekasa|Marwahi|Kota|Premnagar|Udaypur|Basna|Banga|Phillaur|Churah|Raipur|Takhatpur|Boden|Tarana|Chaubatta Khal|Hukumpeta|Darbha|Kasinagar|Awantipur Badodiya|Chikhali|Dewal|Jobat|Amnour|Garud|Pati|Dhari|Bagli|Piro|Pratappur|Singanamala|Harihara|Ichak|Krishnarajanagara|Babubarhi|Bibhutpur|Piriyapatna|Mandya|Adoni|Salkhua|Kallur|Sirsi|Honavar|Kundapura|Kishanganj|Mohammad Bazar|Patepur|Rajpur|Krishnagiri|Pochampalli|Uthangarai|Ambur|Bestawaripeta|Podili|Kotagiri|Bhavani|Perundurai|Kangeyam|Sulur|Udayarpalayam|Gudri|Bharno|Jashpur|Raidih|Melur|Manachanallur|Thiruvennainallur|Vazhapadi|Kolli Hills|Rasipuram|Puruna Katak
+Salaqi|CN||5
+Salcedo|DO||4
+Shalqar|KZ||4
+Shalkar|KZ||4
+Shelek|KZ||4
+Salekhard|RU||4
+Shelekhov|RU||4
+Salqin|SY||4
+Selcuk|TR||4
+Salcete|578||3|T
+Salcaja|GT||3
+Salakati|389|1|2
+Shelkui Khunou|592|2
+Shalkar|174|3
+Salkocha|384|4
+Salkhia|290|5
+Salkhan|408|6
+Shalkut|324|7
+Sela Kua|569|8
+Shelkai|592|2
+Salakhaman|553|9
+Salaka|626|10
+Shala Kal|143|11
+Salkari|53|12
+Salkhar|345|13
+Sal ki Dungri|198|14
+Sale Khurd|257|15
+Salkhiana|153|16
+Salkha|299|17
+Sel Khera|139|18
+Salhe Khurd|62|19
+Salhe Khurd|62|20
+Salkarpet|150|21
+Salkarpet|681|22
+Salkanpur|63|23
+Salkhan|624|24
+Salkhani|110|25
+Salakpuram|677|26
+Salkanur|122|27
+Salkhani|285|28
+Selakheri|301|29
+Shalakut|584|30
+Salkhania|559|31
+Salkheda|266|32
+Salko|188|33
+Shelkiavadi|482|34
+Shelkui|370|35
+Salekasa|365|36
+Salekota|742|37
+Salka|299|38
+Salka Chirwan|650|39
+Salka|34|40
+Salkhand|417|41
+Sal Khurd|522|42
+Sal Kalan|522|42
+Selkiana|193|43
+Sal Kothi|288|44
+Salakot|109|45
+Salekapa|299|46
+Salekela|525|47
+Salakheri|21|48
+Salkot|240|49
+Salakalaput|734|50
+Salkiguda|320|51
+Salakaliguda|526|52
+Salkankheri|59|53
+Salakari|258|54
+Salkola|287|55
+Salkhera|580|56
+Salkhua|66|57
+Selknola|450|58
+Selakhola|450|58
+Selkharak|450|58
+Salkhaniyari|450|58
+Sallakan|451|59
+Salkwar|124|60
+Salkhetya|268|61
+Salakhna|305|62
+Salkhua|589|63
+Salakamcheruvu|341|64
+Salakatte|438|65
+Sael Kalan|218|66
+Sale Koppal|127|67
+Salkhania|152|68
+Salkhani|69|69
+Sal Koppal|127|70
+Salkoppal|127|70
+Salakoppal|140|71
+Salakalakonda|162|72
+Salkhua|71|73
+Salkapuram|162|74
+Salkani|18|75
+Salkod|18|76
+Sallekuli|494|77
+Salki|414|78
+Salak|296|79
+Salkhani|15|80
+Salkheda|532|81
+Sellakavundanur|487|82
+Sellakkuttaippatti|487|83
+Selakarampatti|487|84
+Selakollai|722|85
+Salakalavidu|98|86
+Salakanutula|98|87
+Selakkorai|116|88
+Sellakuttipalaiyam|489|89
+Selakuttampalaiyam|489|90
+Sellakumarakkavundanvalsu|629|91
+Selakkarichchal|279|92
+Selakal|486|93
+Salking|52|94
+Salkea|447|95
+Salekera|454|96
+Salkaiya|447|97
+Salkaia|447|97
+Salakkippatti|151|98
+Salakkadu|27|99
+Salakkarai|432|100
+Sellakovil Mettu|772
+Salakantapuram|70|101
+Salakkadu|355|102
+Salakkadu|355|103
+Salkata|556|104

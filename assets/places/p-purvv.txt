@@ -1,0 +1,10 @@
+|Karera|Dhaurahara|Mahmudabad|Bahraich|Tiloi|Ramsanehighat|Gonda|Bikapur|Mahasi
+Purwa Awas|57|1
+Purwa Wari Das|175|2
+Purwa Waris Ali|47|3
+Purwa Wazir|336|4
+Purwa Wasil Khan|700|5
+Purwa Awasthi|325|6
+Purwa Wazir|233|7
+Purwa Awarthi|248|8
+Purwa Wazir Singh|336|9

@@ -1,0 +1,164 @@
+|Kunnamkulam|Mumbai|Deesa|Dohad|Budgam|Hindoli|Gudhagorji|Shahbad|Sanganer|Rohtak|Thunag|Nihri|Kupwara|Abohar|Dadahu|Jagadhri|Kamrau|Rajpur|Lalsot|Poshina|Kherwara|Mehrauli|Seelam Pur|Modinagar|Dehradun|Atru|Kataram|Gohad|Kaithal|Alewa|Deglur|Kiraoli|Shahjahanpur|Chakia|Shahpur|Maunath Bhanjan|Chandur Railway|Robertsganj|Bhadravati|Fatehpur|Meral Pipra Kalan|Khanpur|Talbehat|Jawa|Majhgawan|Nagod|Raghurajnagar Nagareey|Mirzapur|Rajatalab|Sadar|Phulpur|Gunnor|Lalganj|Matenhail|Mariahu|Biswan|Rae Bareli|Baldirai|Mul|Nandurbar|Rajapur|Bakshi Ka Talab|Sidhauli|Kaiserganj|Colonelganj|Pratapgarh|Balrampur|Khansahib|Utraula|Domariyaganj|Bansi|Sultanpur|Jaisinghpur|Mankapur|Shahganj|Harraiya|Burhanpur|Nizamabad|Kunda|Khalilabad|Khajni|Indora|Gohana|Akrani|Churah|Nagrota Bagwan|Nawabganj|Jogindarnagar|Kotli|Katoula|Sundarnagar|Dehar|Mainpur|Sorab|Makdon|Chakrata|Sattenapalle|Chilakaluripet H O Purushotha Patnam|Tenali|T Narasapuram|Ponneri|Morwa Hadaf|Anandpuri|Pali|Sondawa|Tamkuhi Raj|Andar|Mandalgarh|Vijaynagar|Daraundha|Obra|Gurua|Challakere|Benipur|Andhratharhi|Phulparas|Nauhatta|Arkalgud|Nanjangud|Kadana|Achampet|Machavaram|Bellamkonda|Powayan|Shahabad|Ramanagaram|Orvakal|Srinivaspur|Harur|Penagalur|Walajabad|Heggadadevanakote|Gomia|Bandgaon|Bharno|Tiruvadanai|Sathankulam|Chakradharpur|Kharsawan|Pirtanr|Chakai
+Katwa|CD||4
+Katwijk aan Zee|NL||4
+Katavallur|485|1|3
+Khatav|483||3|T
+Katwa I|323||3|T
+Katav-Ivanovsk|RU||3
+Khetwadi|615|2
+Khetwa|331|3
+Katwara|409|4
+Kathwar|584|5
+Khatawada|292|6
+Katewan ka Bas|196|7
+Katwa|161|8
+Khatwara|208|9
+Katwara|77|10
+Kathwa|143|11
+Katwag|143|12
+Katwari|641|13
+Khatwan|520|14
+Katwari|51|15
+Kathwala|638|16
+Kathwar|51|17
+Kathwar|51|18
+Khatwa|439|19
+Kathwa|74|20
+Katvi|23|21
+Katwaria Sarai|508|22
+Kethwara|510|23
+Khetwari|237|24
+Khetwala|569|25
+Katawar|442|26
+Katavaram|687|27
+Kathwa Gujar|307|28
+Katwar|641|13
+Kathwahar|607|29
+Katwal|195|30
+Kathewadi|121|31
+Kathwari|353|32
+Katwali|60|33
+Katwan Mafi|566|34
+Katwari|315|35
+Katwans|466|36
+Kathevadi Heti|479|37
+Katwaria|624|38
+Katwal Bhagat|587|39
+Katwal Tukm|587|39
+Kathwara|245|40
+Katwari|458|41
+Khatavda|198|42
+Kathwar|157|43
+Katwar|157|43
+Kathwa|78|44
+Katwaria|65|45
+Katwari|65|46
+Katwaria|65|47
+Kathwaiya Dube|135|48
+Katwarupur|13|49
+Kathwatia|13|50
+Katwarupur|348|51
+Kathwaria|107|52
+Kathwar|135|53
+Khetawas|606|54
+Katwar|200|55
+Katwans Purwa|47|56
+Katwa Purwa|47|56
+Kathwara|92|57
+Katwapur|38|58
+Katwan|587|59
+Khatavad Pada|370|60
+Khatwara|565|61
+Kathwara|154|62
+Kathwa|47|63
+Kathwar|336|64
+Kathwar|233|65
+Kathwan|233|65
+Kethawan|97|66
+Kathawa|463|67
+Katwa|463|67
+Katawar|584|68
+Kathwa|463|67
+Katwaria|463|67
+Katwa Dargah|463|69
+Kathwatia Pande|359|70
+Kathwatia Gokul|359|70
+Katwandh|359|71
+Katwaria|359|71
+Katawanghat|38|72
+Katawan|38|72
+Kathwar|38|73
+Khatwa|233|74
+Katwa|200|75
+Kathawa|319|76
+Kathwai|200|75
+Katwa|337|77
+Katwa Hata|337|51
+Katwa|337|78
+Khatwara|97|79
+Katwandh|634|80
+Katawa Ta Kujiari|337|78
+Katwar|231|81
+Katwar|97|53
+Ketwan|188|82
+Katwal|43|83
+Khatavda|370|84
+Katwar|288|85
+Kathwari|188|86
+Katwa Kalan|325|87
+Katwali|143|88
+Katwahr|143|89
+Katwahr|143|90
+Kathwain|143|91
+Kathwaharn|143|92
+Kathwa|656|93
+Kattavayi|58|94
+Katwariya|21|95
+Khatwa|569|96
+Kattavaripalem|752|97
+Kattavaripalem|752|98
+Kathevaram|227|99
+Ketavaram|741|100
+Kattavur|422|101
+Khatwa|108|102
+Khatwa|326|103
+Khetawas|109|104
+Katwar|580|105
+Katwara|360|106
+Katwar|46|107
+Khatwara|308|108
+Kathvavdi|74|109
+Katwar|46|110
+Kathwara|338|111
+Kathwara|238|112
+Katavalli|58|94
+Katavvanahalli|283|113
+Katwasa|273|114
+Khatwa|152|115
+Khatwatola|152|116
+Katwansa|152|116
+Kathwar|71|117
+Kettavalu|219|118
+Kattavadipura|127|119
+Khatva|662|120
+Kethvanahatya|681|121
+Kattavuru|752|122
+Ketavaram|752|123
+Kathwa|60|124
+Kathwa|220|125
+Ketvalli|495|126
+Ketavaram|162|127
+Katavarlapalli|170|128
+Kattavirichchampatti|265|129
+Kattavaripalli|736|130
+Kattavakkam|431|131
+Katval|127|132
+Katwari|446|133
+Katwa|52|134
+Khatwatoli|447|135
+Kattavilagam|83|136
+Kettavilai|378|137
+Katwa|52|138
+Katwan|455|139
+Kathwara|235|140
+Kathwara|549|141

@@ -1,0 +1,486 @@
+|Mukundapuram|Kalikiri|Maham|Chhatargarh|Dasapalla|Bhavnagar|Okhamandal|Ardhaveedu|Chinthakommadinne|Visakhapatnam Rural|Maddikera East|Khejuri II|Keran|Nawabpet|Serilingampally|Bangalore (South)|Jalalabad|Kalan|Amritpur|Saifai|Buxwaha|Bajju|Bengtol|Gohana|Karsog|Gidderbaha|Pachhad|Shalai|Bassi|Sausar|Punjabi Bagh|Dhampur|Bheemaram|Sironcha|Kataram|Khairagarh|Aland|Muddebihal|Mahavan|Sadasivpet|Raichur|Etawah|Chowdapur|Bazarhatnoor|Chevella|Nagpur Urban|Farrukhabad|Joura|Thalakondapally|Chhibramau|Khazipet|Thipparthy|Fatehabad|Sahaswan|Maddirala|Duggondi|Nekkonda|Sikandra|Maitha|Jasrana|Huzurnagar|Mugalsarai|Sakaldiha|Mehgaon|Chandauli|Tirumalayapalem|Maudaha|Lingsugur|Garhwa|Balanagar|Tadoor|Motakonduru|Thorrur|Banda|Hungund|Sagar|Kaddam Peddur|Machhlishahr|Mariahu|Sirathu|Pindra|Chunar|Marihan|Ghorawal|Obra|Deosar|Karchhana|Hasanganj|Lalganj|Biswan|Kaiserganj|Colonelganj|Gonda|Sheosagar|Nawabganj|Uri|Maharajganj|Rae Bareli|Musafirkhana|Baldirai|Dhanaura|Hasanpur|Amroha|Naugawan Sadat|Gunnaur|Kanth|Kunda|Manjhanpur|Mankapur|Ramareddy|Mustabad|Harraiya|Bhiti|Lambhua|Shahganj|Burhanpur|Allapur|Nizamabad|Kaptanganj|Hata|Rudrapur|Ghosi|Rithi|Majholi|Kundam|Niwas|Katni Nagar|Marheen|Raniganj|Soraon|Indora|Abu Road|Marwahi|Sakola|Lalbahadur Nagar|Seepat|Dongargarh|Baloda|Bhatgaon|Lakhimpur|Saho|Dindori|Fatehpur|Haripur|Kharora|Sinapali|Devipatnam|Rampachodavaram|Nanpara|Tiruporur|Pedavegi|Denduluru|Chintapalle|Nathavaram|Kalidindi|Chintalapudi|Ravikamatham|Parchur|Sadar|Narala|Vatticherukuru|Prathipadu|Bakavand|Jagdalpur|Kalyanasingpur|G Madugula|Koraput Town|Nandapur|Duggirala|Nuzvid|Musunuru|Kankipadu|Movva|Pamidimukkala|Unguturu|Kotagarh|Baliguda|Chandrapur|Brahmanigaon|Gudari|Padmapur|Ananthagiri|Kurupam|Vangara|Veeraghattam|Regidi Amadalavalasa|Aswaraopeta|Maddipadu|Chinaganjam|Naguluppala Padu|Nagaram|Gummidipoondi|Ponneri|Dohad|Nainital|Nathdwara|Bhatpar Rani|Faridpur|Bisalpur|Sasaram|Nawa Bazar|Suryapura|Charpokhari|Manatu|Mangalore|Dharwad|Singanamala|Tadimarri|Mudigubba|Shivamogga|Gudibanda|Koratagere|Chilamathur|Lepakshi|Chik Ballapur|Bangalore (North)|Kolar|Malur|Karkal|Beltangady|Mudigere|Asifabad|Rebbena|Tarikere|Belur|Puttur|Harpanahalli|Bibhutpur|Dalsinghsarai|Challakere|Hiriyur|Kaluahi|Sulya|Hassan|Hosdurga|Tiptur|Arkalgud|Holenarsipur|Channarayapattana|Nagamangala|Krishnarajpet|Pandavpura|Mysuru|Virajpet|Kunigal|Tirumakudalu Narasipura|Kowthalam|Adoni|Holagunda|Ieeja|Rajoli|Saur Bazar|Owk|Beluguppa|Atmakur|Sulthanabad|Manakondur|Jammikunta|Koppal|Ballari|Canacona|Kumta|Baisa|Rupauli|Kursela|Godda|Nalhati I|Amrabad|Dachepalle|Bhongir|Palasi|Bilgram|Kanakapura|Mylavaram|Peddamudium|Duvvur|Yellanur|Kadiri|Gandlapenta|Nallacheruvu|Brahmamgarimattam|Veeraballe|T Sundupalle|Obuladevaracheruvu|Bagepalli|Pedda Thippasamudram|Chintamani|Bangarapet|Tanakal|Mulakalacheruvu|Madanapalle|Ramasamudram|Mulbagal|Punganur|Peddapanjani|Venkatagirikota|Shoolagiri|Hosur|Anekal|Denkanikottai|Krishnagiri|Dharmapuri|Anaicut|Talupula|Nambulipulikunta|Chakrayapet|Lakkireddipalle|Donakonda|Pedacherlo Palle|Chitvel|Chejerla|Podalakur|Rompicherla|Pileru|Yerravaripalem|Chinnagottigallu|Pulicherla|Pakala|Venkatagiri|Srikalahasti|Yerpedu|Thottambedu|Pellakur|Polur|Kalasapakkam|Cheyyar|Gundlupet|Udhagamandalam|Coimbatore North|Ponnani|Kothamangalam|Kollam|Anthiyur|Omalur|Ulundurpettai|Orathanadu|Papanasam|Thanjavur|Nagapattinam|Sarath|Chanho|Aravakurichi|Krishnarayapuram|Viralimalai|Ponnamaravathi|Iluppur|Tiruvadanai|Vikravandi|Sirkali|Kuthalam|Rasipuram|Pavagada|Telkoi|Kendujhar Sadar|Pandapara|Patana|Reamal|Phulabani|Phulabani Town|Phiringia|Sarangagarh|Nuagaon|Athmallik|Sagar Nagar|Damoh
+Madinah|SA||7
+Madinat an Nasr|EG||6
+Medinipur|502||5
+Madhyamgram|505||5||मध्यमग्राम
+Madinat Hamad|BH||5
+Medina Estates|GH||5
+Madiun|ID||5
+Madhyapur Thimi|NP||5
+Madison|US||5
+Madikeri|172||4
+Medininagar|110||4||मेदिनीनगर
+Madipakkam|718||4||मदिप्पक्कम
+Madhira|178||4
+Madayi|771||4
+Madinat `Isa|BH||4
+Medina|BR||4
+Medianeira|BR||4
+Medeiros Neto|BR||4
+Medicilandia|BR||4
+Medicine Hat|CA||4
+Madinat as Sadat|EG||4
+Madinat Wadi an Natrun|EG||4
+Medina del Campo|ES||4
+Mediouna|MA||4
+Mdiq|MA||4
+Madaya|MM||4
+Madinat Khalifah|QA||4
+Medias|RO||4
+Medina Gounas|SN||4
+Madison|US||4
+Madison|US||4
+Madison Heights|US||4
+Medina|US||4
+Madido|ZM||4
+Madayikonam|485|1|3
+Medipalli|690||3|T
+Medininagar Daltonganj|110||3|T
+Medikonduru|227||3|T
+Maddikera East|162||3|T
+Medipally|682||3|T
+Media Luna|CU||3
+Media Legua|ES||3
+Medina|MX||3
+Madizini|TZ||3
+Madisonville|US||3
+Madison|US||3
+Madison|US||3
+Medikurti|736|2
+Madina|77|3
+Madiali|300|4
+Madhyakandha|555|5
+Madhia|309|6
+Madhi|661|7
+Maddipenta|98|8
+Maddimadugu|278|9
+Maddilapalem|11|10
+Maddikera|162|11
+Medinagar|503|12
+Madai|641|13
+Madireddioal|676|14
+Madinagud|376|15
+Madivala|328|16
+Madivala Market|328|16
+Madaiyan Gujran|60|17
+Madaiyan|60|17
+Madaiyan|60|18
+Madaiyan|246|19
+Madaiyan Kunwapur|246|19
+Madaiyan Manjha Nagla|60|17
+Madhaiyapur|249|20
+Madiyaghati|286|21
+Madiath|300|22
+Madhyam Dakumgaon|546|23
+Madina|43|24
+Madihni|143|25
+Madhir|478|26
+Madhyana|51|27
+Madyar|51|28
+Madhyawala|208|29
+Madhi Pathar|285|30
+Medi|285|30
+Medi Berdi|285|30
+Madipur|513|31
+Madhaia|301|32
+Maddikallu|683|33
+Maddikunta|366|34
+Madipalli|687|35
+Madhila|743|36
+Madyal Tanda|229|37
+Madinal|302|38
+Madike Sirur|302|38
+Madaim|139|39
+Maddikunta|678|40
+Medigaldinni|91|41
+Madain|249|42
+Medipalli|676|43
+Mediguda|354|44
+Madikattu|376|45
+Medical College Colony|481|46
+Madain|246|47
+Maddipura|131|48
+Madaiyan Nitta|246|19
+Madaiyan Chaina|246|19
+Madaipalli|376|49
+Madhai ka Nagla|471|50
+Madikonda|693|51
+Maddivarigudem|122|52
+Madaino|353|53
+Madhaiya Parasram|295|54
+Maddirala|675|55
+Madira|10|56
+Madikonda|10|57
+Madiapur|464|58
+Madhai Purwa|464|59
+Madhipur|470|60
+Madhayarayanigudem|675|61
+Madhia|566|62
+Madai|566|63
+Madaiyan|307|64
+Medhi|566|65
+Medidapalli|178|66
+Madain|223|67
+Medinapur|91|68
+Madhya|458|69
+Medigadda Tanda|150|70
+Medipur|681|71
+Medikuntapalli|694|72
+Madipalli|684|73
+Madipalli Tanda|684|73
+Madyal|229|37
+Madaiya|73|74
+Medinapur|492|75
+Madiaya|73|76
+Maddimadgu|691|77
+Madhaipur|200|78
+Madaiyan|200|79
+Madhia Mai|558|80
+Madhaipur|13|81
+Madhiya|135|82
+Madhaimar|135|83
+Madeiya|135|83
+Madainiyan|624|84
+Madain|624|85
+Madaidad|622|86
+Madia|348|87
+Madhiyamau|20|88
+Madai Khera|92|89
+Madhaipur|47|90
+Madhai|47|90
+Madipur|336|91
+Madhaipur Kurmi|233|92
+Madhaipur|233|92
+Madhaipur|233|93
+Madaini|76|94
+Medhia|325|95
+Madhhi Karand|324|96
+Madai Purwa|92|97
+Medi Singh Purwa|92|98
+Madhi Purwa|700|99
+Madhi|38|100
+Madaiyan Shahbazpur|562|101
+Madaiyan|562|102
+Madaiyan|562|103
+Madipura|562|101
+Madaiyan|562|104
+Madaiyan Hadipur Kalan|562|104
+Madaiyan Majdipur|562|103
+Madaiyan Durgapur|562|103
+Madinpur|336|91
+Madhai Purwa|233|93
+Madaiyan Mewa Hasanganj|702|105
+Madaiyan Baghau|702|105
+Madhi|132|106
+Madhaipur|97|107
+Madhai Jot|233|93
+Madhi|558|108
+Madhaipur|233|109
+Maddikunta|685|110
+Maddikunta|679|111
+Medhain|319|112
+Madhaipur|461|113
+Madhaiya|38|114
+Madaiya|200|115
+Madiapar|337|116
+Madainian|461|117
+Madia|337|118
+Madhai Tola|360|119
+Madhia|360|120
+Madaina|269|121
+Madiha|466|122
+Madhia|543|123
+Madai|210|124
+Madai|210|125
+Medhi|142|126
+Madai|543|127
+Madai Kalan|210|125
+Madai Khurd|210|125
+Madhin|180|128
+Madaipur|97|129
+Madipur|348|130
+Madhaisa|348|130
+Madhaina|348|87
+Meadi|188|131
+Madioji|50|132
+Madaiatola|742|133
+Madai|742|134
+Madiyan|84|135
+Madai|299|136
+Maditarai|84|137
+Madhaipur|408|138
+Madhaibhata|755|139
+Madhia|175|140
+Madhikot|288|141
+Madiaras|400|142
+Madinpur|325|143
+Madhini|188|144
+Madhaipur|89|145
+Madiarucha|525|146
+Maddiratigudem|734|147
+Madicherla|734|148
+Madin Purwa|336|149
+Madi Purwa|92|98
+Madayattur|718|150
+Madigudem|741|151
+Mediniraopalem|741|152
+Madyam|734|153
+Madigunta|734|153
+Madigalu|735|154
+Maddivanigudem|741|155
+Maddimuttangudem|741|156
+Medivada|735|157
+Madikapalem|738|158
+Madibandha|190|159
+Madibandh|190|160
+Madigepalle|227|161
+Madigepalle|227|162
+Madiguda|320|163
+Madiyaguda|320|164
+Madinaputti|404|165
+Maddigeru|734|166
+Madividi|734|166
+Madiguda|168|167
+Mediputtu|168|168
+Madigepalle|227|169
+Madigudem|741|170
+Madigudem|741|171
+Madigegudem|164|172
+Madigegudem|164|173
+Madigegudem|164|174
+Madhirapadu|164|175
+Madiguda|402|176
+Madimaha|402|177
+Mediaputtu|404|178
+Madipanga|402|179
+Madayapanga|404|180
+Maddipanga|404|181
+Maddipadu|734|182
+Madimanguda|753|183
+Madiguda|753|183
+Maddivalasa|377|184
+Maddivalasa|753|185
+Maddirayudupeta|377|186
+Maddigudem|178
+Maddigatta|178
+Medigudem|689|187
+Maddipadu|98|188
+Madigapalle|738|189
+Madigapalle|98|190
+Maddiralapadu|98|190
+Maddirela|98|190
+Madigapalle|738|191
+Medipalaiyam|422|192
+Madimaikandigai|422|193
+Madiyur|422|193
+Medi Para|409|194
+Madiul|124|195
+Madiana|443|196
+Madhipur|269|197
+Madhia Bhagwantpur|322|198
+Madhaiya Ramsala|101|199
+Madaini|76|200
+Madhitoli|110|201
+Madaina|76|202
+Madain|305|203
+Madheya|110|204
+Madhya|276|205
+Madihal|264|206
+Madirepalle|341|207
+Medimakulapalle|758|208
+Madigageri|758|209
+Madike Chillur|58|210
+Madike Chilur|58|210
+Madigubba|758|211
+Madhya|24|212
+Maddigiripalle|758|213
+Maddipi|758|214
+Madinayakanahalli|491|215
+Madigapalya|328|216
+Maddimakulapalle|758|213
+Maddireddipalle|758|213
+Madivala|170|217
+Madivala|170|218
+Madirattu|494|219
+Madir|276|220
+Maddikere|284|221
+Medi|707|222
+Madikunta|707|223
+Medihalli|284|224
+Madihalli|219|225
+Madyolamule|276|226
+Madihalli|761|227
+Madhia|69|228
+Madhaipur|69|229
+Madayyanahatti|283|230
+Medikerinaikanakote|283|231
+Maddihalli|283|231
+Madhaipur|152|232
+Medinadka|276|233
+Madihalli|219|234
+Madihalli|283|235
+Madihalli|24|236
+Madigagere|219|234
+Madikehosahalli|219|237
+Madihalli|219|237
+Madihalli|219|238
+Madihalli|219|239
+Madihalli|140|240
+Madigarahosahalli|140|241
+Madikepatna|140|242
+Madigaragudisalu|127|243
+Madayanur|172|244
+Madihalli|140|241
+Madihalli|24|245
+Madigahalli|127|246
+Madire|162|247
+Madire|162|248
+Maddilingadahalli|162|249
+Maddikera Agraharam|162|11
+Medikunda|686|250
+Madinenidoddi|686|251
+Madhaipura|71|252
+Madimadugalu|748|253
+Madiredipalle|341|254
+Maddigubba|341|255
+Maddikunta|680|256
+Maddikunta|182|257
+Madipalli|182|258
+Madinuru|415|259
+Madira|316|260
+Madiem|578|261
+Medini|18|262
+Madhail|94|263
+Madhaipur|94|263
+Medhitola|94|264
+Madhaili|411|265
+Madhaia|396|266
+Madhaipur|296|267
+Maddimadugu|681|268
+Madinapadu|752|269
+Maddivolagudem|694|270
+Madhail|373|271
+Madila|220|272
+Madimankal|681|268
+Medibandal Penta|681|268
+Medimakalahalli|491|211
+Madigonhalli|24|245
+Madigardoddi|24|245
+Medini|127|246
+Madival|495|273
+Madaiyandoddi|495|273
+Madireddipalle|278|274
+Medidinne|278|275
+Madhirepalle|278|276
+Medikurti|341|277
+Maddivaripalle|758|278
+Maddivarigondi|758|279
+Maddimadugu|758|280
+Maddireddigaripalle|278|281
+Madirajuvandlapalle|736|282
+Maddivarikunta|736|282
+Madigamaddelavallapalle|736|283
+Madigapalle|758|284
+Maddireddipalli|491|285
+Maddireddipalle|736|286
+Maddayyagaripalle|736|286
+Madikere|491|287
+Medihala|170|217
+Madivala|170|288
+Maddinayanipalem|758|289
+Maddinayanipalle|736|290
+Madigeguntalakanama|736|291
+Medipalle|736|291
+Maddigundlapalle|736|291
+Madigapalle|736|292
+Maddinayakanahalli|170|288
+Madivala|170|293
+Madigavanipalle|281|294
+Madayyapalle|281|295
+Maddirallu|281|296
+Madivalam|487|297
+Madivalam|487|298
+Madivalam|328|299
+Madigapalayam|487|298
+Madigapalaiyam|487|300
+Madigapalaiyam|487|298
+Madiga Agraharam|487|298
+Madichakli|487|300
+Madigerhalli|170|218
+Medinaikanpalaiyam|487|297
+Madinayanpalli|487|301
+Maddigonapalaiyam|265|302
+Madaiyapattu|429|303
+Madigavandlapalle|758|304
+Madigapalle|758|305
+Maddikevandlapalle|278|306
+Maddirevula|736|307
+Maddipadu|98|308
+Madireddipalle|98|309
+Madigeguden|736|310
+Madigapalli|118|311
+Madigapalli|118|312
+Madigavada|118|311
+Madigavada|118|312
+Madigaraendlu|118|312
+Maddipatlavandlapalli|281|313
+Madigapalli|736|314
+Madigapalli|759|315
+Maditativaripalli|759|315
+Madigapalli|759|316
+Madigapalli|281|313
+Madigapalli|281|317
+Madireddigaripalli|281|317
+Maddivaripalli|281|317
+Maddinayanipalli|759|318
+Madigarpalli|759|319
+Madigapalli|759|320
+Madibaka|759|321
+Maddiledu|759|320
+Medipalagunta|759|322
+Madinenipalaiyam|759|323
+Madimangalamvada|430|324
+Madimangalam|430|325
+Madippakkam|430|326
+Maddainhundi|493|327
+Maditerai|116|328
+Madittur|279|329
+Madilassheri|145|330
+Madiyur|251|331
+Madiliseri|472|332
+Madayanakovilpudur|489|333
+Madiyampatti|70|334
+Madiyanur|719|335
+Medayakkollai|31|336
+Madigeraotottam|31|337
+Madigai|31|338
+Madirimangalam|380|339
+Madibandh|557|340
+Madai|81|341
+Madireddipatti|490|342
+Maddippatti|490|343
+Madayanaippatti|96|344
+Madiyani|96|345
+Madianallur|96|346
+Maddippanandal|83|347
+Madirimangalam|432|348
+Madirvelur|723|349
+Madirimangalam|723|350
+Madiyampatti|355|351
+Madibande|24|352
+Madhyapur|179|353
+Medinipur|179|354
+Madhyapur|179|355
+Medinipur|179|356
+Madhyapur|599|357
+Medinipur|599|357
+Madikhola|402|358
+Madikunda|402|359
+Madipanga|402|358
+Madidoba|402|360
+Madiguda|402|361
+Madigonda|402|361
+Madisargam|402|362
+Madhyapur|553|363
+Madia|73|364
+Madia|274|365

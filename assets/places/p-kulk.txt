@@ -1,0 +1,147 @@
+|Phaltan|Madgul|Lawalaung|Upleta|Varla|Coonoor|Tenali|Pardi|Bokakhat|Kanpur|Sagar|Diamond Harbour II|Ranbir Singh Pura|Arnia|Nakur|Sedam|Thoubal|Kalayat|Akkalkot|Jevargi|Agra|Mominpet|Shahabad|Suthaliya|Akola|Mahoba|Bindki|Banda|Chitapur|Lonar|Lalganj|Ghorawal|Chitrangi|Rikhanikhal|Manikpur|Tulsipur|Khalilabad|Nizamabad|Gola|Lalbahadur Nagar|Segaon|Churah|Armori|Chamba|Simariya|Boden|Saharanpur|Devipatnam|Kotdwara|Chaubatta Khal|Biswanathpur|Dungarpur|Amet|Kundapura|Udupi|Somandepalle|Sringeri|Karkal|Channagiri|Kasaragod|Krishnagiri|Koyilandi|Kozhikode|Honavar|Bodh Gaya|Kahalgaon|Kasba|Mohammad Bazar|Shikaripara|Mulakalacheruvu|Tirupathur|Natrampalli|Tiruvannamalai|Chetpet|Sulthanbathery|Udhagamandalam|Tirur|Ottappalam|Kottarakkara|Avanashi|Karunagappally|Uthukuli|Tiruppurnorth|Anthiyur|Perundurai|Modakkurichi|Sankari|Mettur|Kodumudi|Kinathukadavu|Anaimalai|Kanke|Jagannathpur|Sisai|Tiruvengadam|Gujiliamparai|Vedasandur|Dindiguleast|Thottiyam|Kadavur|Manapparai|Dharapuram|Viralimalai|Iluppur|Srirangam|Thirumayam|Vilathikulam|Melur|Sivaganga|Devakottai|Bhuvanagiri|Kadayampatti|Omalur|Salem|Kolli Hills|Alathur|Chakradharpur|Tikaetpali|Kulkacharla
+Kolkata|290||7||कोलकाता|Calcutta
+Kuala Kubu Baharu|MY||5
+Kuala Krai|MY||5
+Kaolack|SN||5
+Colcapirhua|BO||4
+Kualakapuas|ID||4
+Kuala Kangsar|MY||4
+Kuala Kurau|MY||4
+Kolki|483|1|3
+Coalcoman de Vazquez Pallares|MX||3
+Kuala Kedah|MY||3
+Kuala Ketil|MY||3
+Kolkhozobod|TJ||3
+Kulkulapalli|376|2
+Kolkole Kalan|589|3
+Kolki|85|4
+Kolaki|532|5
+Kolakambe|116|6
+Kolakaluru|227|7
+Kolak|14|8
+Kaolakhat|385|9
+Collectorganj|186|10
+Collectorganj|501|11
+Kholakhali|501|12
+Kul Kalan|202|13
+Kul Khurd|202|14
+Kaula Kheri|72|15
+Kolakunda|229|16
+Khullakpam|540|17
+Kolekha|607|18
+Kolekarwadi|44|19
+Kolkur|229|20
+Kaulakha|353|21
+Kolkunde|676|22
+Khulkipur|220|23
+Kolakho|86|24
+Kaulkhed|350|25
+Kulkuwan|564|26
+Kulkhera|245|27
+Kulkumhari|330|28
+Collector Purwa|330|28
+Kulkundi|229|29
+Kolkhed|293|30
+Kulkam Kalan|135|31
+Kolkandi|624|32
+Kolkwar|622|33
+Kaul Khand|240|34
+Kol Colony|565|35
+Koelkhar|463|36
+Kolki Chamarsan|634|37
+Kulkula|337|38
+Kol Khas|231|39
+Kholakasa|84|40
+Kolkheda|529|41
+Kulka|288|42
+Kulkuli|366|43
+Kolka|288|44
+Kolkarahiya|107|45
+Kulekela|525|46
+Kolki|72|47
+Kulkarayi|734|48
+Kolkere|58|11
+Kholkandi|240|49
+Kholkandi|240|50
+Kolkubadi|190|51
+Kolkhanda|258|52
+Kola ka Khera|443|53
+Kolkole Khurd|589|3
+Kolkebail|494|54
+Kolkebailu|494|55
+Kolakunta|758|56
+Kolekar|284|57
+Kolke|494|58
+Kollakere|438|59
+Kolkare|515|60
+Kollakonda|162|61
+Kolakkad|165|62
+Kulakkod|165|63
+Kulkod|18|64
+Kolkha|238|65
+Kulkulia|314|66
+Kula Khas|94|67
+Kulkunri|296|68
+Kulkulidangal|397|69
+Kulakalavandlapalle|736|70
+Kolkanur|722|71
+Kullkottaiyur|722|72
+Kolakkaravadi|430|73
+Kolakkudi|430|73
+Kolakkaravadi|430|74
+Kolkanni|356|75
+Kulkoramund|116|76
+Kolakkad|145|77
+Kolkalam|145|77
+Kolakkad|357|78
+Kolakkattukurisshi|357|78
+Kulakkada|472|79
+Kullakavundanpalaiyam|629|80
+Kulakkada Talattu|472|79
+Kollaka|472|81
+Kulakkada Kizhakku|472|79
+Kullakavundanpati|629|82
+Kullekavundanpudur|629|83
+Kullakavundanur|489|84
+Kolkattampalaiyam|489|85
+Kullakkavundanpalaiyam|489|86
+Kulakkattupatri|489|85
+Kullakavundanur|70|87
+Kolkaranur|70|88
+Kulakavundanur|70|87
+Kullakavundanpudur|489|89
+Kullakkavundanur|489|89
+Kullakkapalaiyam|279|90
+Kullekavundanur|279|91
+Kolhea Kanadu|81|92
+Kolka|52|93
+Kulkupi|447|94
+Kulakkattakurichchi|721|95
+Kullakavundanur|488|96
+Kullakavundanur|488|97
+Kollakottai|488|97
+Kulakkaranpatti|488|98
+Kolakkudippatti|27|99
+Kulakkaranpatti|490|100
+Kulakkaranpatti|27|101
+Kullakavundanpudur|629|102
+Kullakkalipalaiyam|629|102
+Kulakattuppatti|96|103
+Kolakkarapatti|96|104
+Kulakkattaigudi|27|105
+Kollakkudi|96|106
+Kulakkattankurichchi|378|107
+Kulakinippatti|151|108
+Kolakkataipatti|434|109
+Kulakkudi|434|110
+Kolakkaranchavadi|771
+Kulakkudi|433|111
+Kullakkavundanur|70|112
+Kullakavundanur|70|113
+Kullakavundanur|70|114
+Kulakkumedu|355|115
+Kulakkudi|27|99
+Kulakkalnattam|379|116
+Kolkera|52|117
+Kulkuta|37|118
+Kulkacherla|676|119

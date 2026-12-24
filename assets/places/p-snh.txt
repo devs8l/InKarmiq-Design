@@ -1,0 +1,23 @@
+|Sunni|Ludhiana East|Baddi|Kasimabad|Fatehpur|Amarpatan|Mankapur|Nalagarh|Rae Bareli|Gudari|Uchkagaon|Bareilly|Hosdurga|Arsikere|Channarayapattana|Nanjangud|Mohammdi|Kaniha
+Sanehwal|153||4
+Sanahu|53|1
+Sanehwal Khurd|153|2
+Sanehar|45|3
+Sanehuwan|236|4
+Sanehra|245|5
+Sannehi Budhalitola|65|6
+Sannehi Baratola|65|6
+Sannehi Sigtitola|65|6
+Sanehi Purwa|233|7
+Sanehr|45|8
+Sanahi|92|9
+Sana Humma|404|10
+Sanah Madho|232|11
+Sanehia Dhan Singh|322|12
+Sanehia Mewa Kuar|322|12
+Sanehalli|283|13
+Sanehalli|219|14
+Sanehalli|219|15
+Sannahalli|127|16
+Snahpur Raja|175|17
+Sanahar|553|18

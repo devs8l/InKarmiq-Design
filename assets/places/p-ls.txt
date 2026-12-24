@@ -1,0 +1,280 @@
+|Niphad|Indore|Naidupet|Srinagar South|Vaijapur|Nilambar Pitambarpur Lesliganj|Indapur|Chopda|Kathlal|Nimbahera|Purna|Tapan|Gird|Mandal|Marigaon|Sheoganj|Panchla|Surankote|Bhalwal|Payal|Bishnah|Handwara|Abdullapurmet|Malerkotla|Tal|Neemuch|Tonk Khurd|Ichhawar|Sehore|Thunag|Kupwara|Chhatri|Fazilka|Sarawati Nagar|Morni ST|Raipur Rani|Nahan|Dadahu|Rajgarh|Mohkhed|Ner|Sardhana|Deogarh|Bhim|Beawar|Shahpura|Jirapur|Aklera|Kekri|Sonpeth|Kalamb|Arjunda|Dhamtari|Kawardha|Loha|Makthal|Mahur|Bhogaon|Shahjahanpur|Lateri|Sikandra Rao|Martinganj|Vidisha|Hanumana|Saidpur|Nandura|Chand|Amravati|Ramgarh|Daryapur|Murtijapur|Robertsganj|Chandla|Pailani|Osmanabad|Sangod|Aurai|Sadar|Rajatalab|Ghorawal|Machhlishahr|Bighapur|Nawabganj|Samudrapur|Rae Bareli|Tiloi|Hasanpur|Kalamnuri|Bilsi|Shahabad|Beerwah|Chadoora|Syalde|Shahoora|D H Pora|Barbugh|Mau|Anantnag|Bhamragad|Drabshalla|Pathankot|Bara|Sawer|Pachora|Ajnala|Bali|Shahkot|Biswan|Churah|Bassi|Agar|Nalkheda|Makdon|Moman Badodiya|Tarana|Dewas|Attabira|Khilchipur|Khujner|Dumbriguda|Gulana|Biaora|Narsinghgarh|Kalapipal|Ashta|Khudel|Agiaon|Jaitaran|Pushkar|Garud|Rashmi|Hatpiplya|Bagli|Bareilly|Lahladpur|Behea|Obra|Jainagar|Shekhopur Sarai|Nawada|Tetiha Bambor|Kishanganj|Misrikh|Hanamkonda|Tikari|Narpatganj|Rajaun|Kasba|Boarijor|Dagarua|Nalhati I|Fatwah|Sarairanjan|Bilgram|Churchu|Chatra|Ghaghra|Duldula|Raidih|Simdega|Kolebira|Kharsawan|Mahulpalli|Kochinda|Laskein
+Lhasa|CN||6
+Leshan|CN||6
+Las Palmas de Gran Canaria|ES||6
+Las Pinas|PH||6
+Las Vegas|US||6
+La Serena|CL||5
+Las Tunas|CU||5
+Lasnamaee|EE||5
+Les Cayes|HT||5
+Lashio|MM||5
+Las Cruces|US||5
+Lashkar Gah|AF||4
+Las Flores|AR||4
+Las Heras|AR||4
+Las Brenas|AR||4
+LaSalle|CA||4
+Le Sud-Ouest|CA||4
+Les Rivieres|CA||4
+Las Animas|CL||4
+La Estrella|CO||4
+La Salud|CU||4
+Las Matas de Farfan|DO||4
+Las Torres de Cotillas|ES||4
+Las Rozas de Madrid|ES||4
+La Sagrera|ES||4
+Les Corts|ES||4
+Las Aguilas|ES||4
+Lasoano|ET||4
+Les Mureaux|FR||4
+Les Lilas|FR||4
+La Seyne-sur-Mer|FR||4
+Les Ulis|FR||4
+Lashibi|GH||4
+Les Abymes|GP||4
+Lasem|ID||4
+La Spezia|IT||4
+Las Margaritas|MX||4
+Las Choapas|MX||4
+Las Pintas de Arriba|MX||4
+Las Guacamayas|MX||4
+Las Pintitas|MX||4
+Las Cumbres|PA||4
+Leszno|PL||4
+Leskovac|RS||4
+Lesnoy|RU||4
+Lesosibirsk|RU||4
+Lesozavodsk|RU||4
+Lesnoy|RU||4
+Laascaanood|SO||4
+La Sebala du Mornag|TN||4
+Leesburg|US||4
+Lee's Summit|US||4
+Leesburg|US||4
+Las Piedras|UY||4
+La Asuncion|VE||4
+Las Vegas|VE||4
+Las Tejerias|VE||4
+Leslie|ZA||4
+Lasalgaon|482|1|3
+Lassodyameri|211|2|3
+L.A.Sagaram|759|3|3
+Lasjan|39|4|3
+Lasadiya|23||3|T
+les Escaldes|AD||3
+Las Varillas|AR||3
+Lessines|BE||3
+L'Assomption|CA||3
+Les Coteaux|CA||3
+Leaside-Bennington|CA||3
+La Sierpe|CU||3
+La Solana|ES||3
+Las Cabezas de San Juan|ES||3
+Lasarte|ES||3
+Las Tres Torres|ES||3
+Las Gabias|ES||3
+les Roquetes|ES||3
+Les Sables-d'Olonne|FR||3
+Les Pennes-Mirabeau|FR||3
+Les Pavillons-sous-Bois|FR||3
+Les Olives|FR||3
+Les Herbiers|FR||3
+Les Clayes-sous-Bois|FR||3
+Les Moulins|FR||3
+La Esperanza|GT||3
+Las Rosas|MX||3
+Las Delicias|MX||3
+Lask|PL||3
+Lasur|480|5|2
+Leslieganj|110|6
+Lasurne|484|7
+Lasur|205|8
+Lasundra|176|9
+Lasrawan|282|10
+Lasina|106|11
+Lashkarhat|499|12
+Lashkar|224|13
+Lasariya|308|14
+Lasanbari|545|15
+Las|50|16
+Laskarpar|221|17
+Lasana|611|18
+Lasu|202|19
+Lasara Pallewal|153|20
+Lasara Hakubas|153|20
+Laswara|202|21
+Lassi Banna|641|22
+Lashkarguda|376|23
+Lasara Polabas|153|20
+Lasoi|745|24
+Lasudiya Surajmal|80|25
+Lasuditanwar|528|26
+Lasudiya Kulmi|268|27
+Lasudiya Ram|63|28
+Lasudiya Dhakad|63|29
+Lasi|143|30
+Lashdat|641|31
+Lashteal|641|31
+Lhassi|143|32
+Lashkar Din|520|33
+Lesa Dogri|53|34
+Lasawa|516|35
+Lashkariwala|516|36
+Laskariwala|51|37
+Lasara|51|38
+Laseri|280|39
+Las|285|40
+Lasina|1|41
+Lashkargani|136|42
+Lasani|443|43
+Lasaria|443|44
+Lasani|351|45
+Lasaria|308|46
+Lasuriya|86|47
+Lasuriya Gend|198|48
+Lasuriya|198|48
+Lesaria|351|49
+Lasina|106|50
+Lasra|111|51
+Lasatola|653|52
+Lasanwahi|393|53
+Lasatola|412|54
+Laskari Tanda|121|55
+Laskardhandu|726|56
+Lasanwadi|121|57
+Lasrathpur|146|58
+Lashkarpur|60|59
+Lasalli Chhoti|12|60
+Lashkarganj|602|61
+Lasra Khurd|337|62
+Lasra Kalan|337|62
+Lashkarpur|12|63
+Lasuria Kankar|63|28
+Lasa|78|64
+Lsanpur|236|65
+Lasur|293|66
+Lasanri|544|67
+Lashnapur|479|68
+Lasra|544|69
+Lasur|479|70
+Lasnapur|350|71
+Lasra|624|72
+Lasgaria|286|73
+Lasrha|330|74
+Lasuna|111|75
+Lasoriya|167|76
+Lasariya Kalan|167|76
+Lasuria Kheraj|86|47
+Lasmaria|467|77
+Lashkar Purwa|13|78
+Lashkarpur|13|78
+Laskariya|13|79
+Lasri|624|80
+Lasa|200|81
+Lasri Khera|20|82
+Lasurwa|325|83
+Lasanpur|9|84
+Lasora Purwa|92|85
+Lashkari Purwa|700|86
+Lesri Buzurg|562|87
+Lasina|363|88
+Lashkarpur Qiya|295|89
+Lashkarganj|82|90
+Laspur|584|91
+Lasipur|584|91
+Lashakhalan|584|92
+Laskhola|346|93
+Lasipur|610|94
+Lasarpur|596|95
+Lasdanau|621|96
+Lasahi|565|97
+Laspur|340|98
+Laskar|366|99
+Las|585|100
+Lasian|523|101
+Lasahia|348|102
+Lasurdya Parmar|211|103
+Lasgaon|205|104
+Lashkari Nangal|342|105
+Las ka Gurha|109|106
+Lasori|193|107
+Lashkarpur|47|108
+Lason|288|109
+Lesani|351|45
+Lesaria|351|45
+Laseri|208|110
+Lasurli|669|111
+Lasurliya Kelwa|669|112
+Lasurliya|21|113
+Lasurliya ka Khera|21|113
+Lasulriyajagmal|59|114
+Lasurliakhera|21|115
+Lasurlia|21|115
+Lasuria|268|116
+Lasuria Chhatradhar|268|116
+Lasuria Kulmi|268|27
+Lasuria Bramhan|268|27
+Lastala|534|117
+Lasurliya|86|118
+Lasurli|86|119
+Laskarguda|734|120
+Lasurliya Meha|59|121
+Lasurli|86|122
+Lasurlia|86|122
+Lasurliya|86|123
+Lasurlyapata|86|123
+Lasurlayaghag|59|124
+Lasuriyasukha|63|125
+Lasurliyakhas|63|125
+Lasuriyagoyal|63|28
+Lasuriyashekhu|63|28
+Lasurliyadhakar|63|29
+Lasurliyakhas|63|29
+Lasulia Najdik|268|116
+Lasuriya Anant|211|126
+Lasarhi|305|127
+Lasani|109|128
+Lesua|351|129
+Laskarkhet|450|130
+Lesva|308|14
+Lasariakhera|282|131
+Lasaria|282|131
+Lasaria Khurd|282|131
+Lasuria Halu|268|132
+Lasuldiya|268|133
+Lashkariganj|322|134
+Lashkaripur|66|135
+Lashkara|305|136
+Lasra|338|137
+Lasuria Bijai Singh|63|125
+Lasuriapar|63|125
+Lashkaria|152|138
+Lashkari Chak|459|139
+Lesenua|119|140
+Laskara|130|141
+Lashkari|372|142
+Lashkarpur|47|143
+Lashkar Singaram|693|144
+Lashkarganj|238|145
+Leska|373|146
+Lashkari|550|147
+Lasuna|94|148
+Lasinghna|396|149
+Lasanpur|94|150
+Laskarpur|296|151
+Lashkari Chak|103|152
+Laskara|69|153
+Lashkari Purwa|220|154
+Lasodh|218|155
+Lashkaritola|589|156
+Lesatoli|447|157
+Lasiamba|454|158
+Lasra|447|159
+Lasiatoli|395|160
+Lasia|395|161
+Laspettai|772
+Lasodikir|455|162
+Lasratangar|68|163
+Lasa|68|164
+Laskein|209|165

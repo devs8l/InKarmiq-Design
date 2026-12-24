@@ -1,0 +1,148 @@
+|Dantewada|Danta Ramgarh|Thanesar|Nagpur Urban|Islampur|Dentam|Oupada|Reodar|Kotri|Dantiwada|Pavta|Dantan I|Kapadvanj|Danta|Bhaniyana|Bundi|Hindoli|B Pochampally|Jalaun|Palera|Kollegal|Danthalapalle|Sanchore|Thelkoloi|Thunag|Sidhmukh|Rajouri|Kishangarh Bas|Naugaon|Bamanwas|Todabhim|Narkhed|Meerut|Sheopur|Poshina|Sarada|Bhinay|Mandal|Hameergarh|Bhilwara|Bakani|Todaraisingh|Samana|Fatehgarh Sahib|Iglas|Kaman|Mathura|Patan|Jabera|Yadgir|Ambah|Pahari|Kasganj|Sultanpur|Mohammadabad|Kochas|Garhwa|Nalkheda|Utnoor|Mariahu|Mirzapur|Gyanpur|Colonelganj|Chenari|Chandausi|Syalde|Akbarpur|Panchari|Indora|Gangath|Sirohi|Kanker|Badnagar|Sanganer|Deoli|Agar|Nerwa|Chaubatta Khal|Dummugudem|Palvoncha|Kalyanasingpur|Kollipara|Bali|Chaukhutiya|Jhalod|Peesangan|Nasirabad|Ajmer|Hurda|Gangrar|Dhariawad|Pati|Bagli|Meerganj|Bareilly|Punasa|Banke Bazar|Katkamsandi|Kothacheruvu|Tan Kuppa|Fatehpur|Tiryani|Yellapura|Kumta|Palasi|Dighalbank|Kochadhamin|Falka|Chagalamarri|Giddalur|B Kodur|Kaligiri|Odagaon|Tandwa|Dulmi|Kasmar|Jhalda I|Shaligram Ram Narayanpur Hunterganj|Bhandra|Simdega|Pakar Tanr|Chakradharpur|Satgawan|Gawan|Jujomura|Biramaharajpur|Baunsuni|Baudh Sadar
+Denton|US||5
+Denton|GB||4
+Dantewara|591|1|3
+Danta|54|2|3
+Danta Ramgarh|54||3|T
+Dantan I|502||3|T
+Dantewada|591||3|T
+Danthalapalle|684||3|T
+Dhantori|161|3
+Dhantoli|481|4
+Dhantola|504|5
+Dentam|8|6
+Dantur|333|7
+Dantrai|50|8
+Dantra|308|9
+Dantivada|331|10
+Dantil|208|11
+Dantan|502|12
+Dantali|176|13
+Danta|331|14
+Dantal|207|15
+Dhanatri|292|16
+Danta|292|17
+Dantur|694|18
+Dhantauli|206|19
+Dantgora|29|20
+Dantalli|493|21
+Dantalpalli|684|22
+Dantiya|204|23
+Dantamura|68|24
+Danther|143|25
+Dantli|280|26
+Danti|87|27
+Dantal Mandi|345|28
+Dantal|345|28
+Dhaneta|345|29
+Dantasuti|64|30
+Dantli|441|31
+Dhantoli|481|32
+Dantal|136|33
+Dantardo Kalan|421|34
+Danta|74|35
+Dantral|74|35
+Dantarda Khurd|421|34
+Danti|23|36
+Dantol|351|37
+Danta Kalan|308|38
+Dantajati|308|39
+Danta Nilabri|308|38
+Danthal|308|40
+Dantajati|308|40
+Dantiya|198|41
+Dantob|26|42
+Dhaneta|104|43
+Danthaunda|477|44
+Dhantoli|349|45
+Dantka|312|46
+Dhana Teja|139|47
+Dantan Khurd|349|45
+Dantan Kalan|349|45
+Dhaneta|210|48
+Dhaneta|274|49
+Dantapur|496|50
+Dhaneta|131|51
+Danthet|312|52
+Dhantauria|612|53
+Dantkho|88|54
+Dhanetha|236|55
+Dhantha|76|56
+Dhanti|458|57
+Dantya|669|58
+Dantanpalli|354|59
+Dhanethu|200|60
+Danti|135|61
+Dhan Tulsi|467|62
+Dhantal|233|63
+Dhanta|76|64
+Dhaneta Sotipura|702|65
+Dhaneta Talla|346|66
+Dhaneta Malla|346|66
+Dhanetara|461|67
+Dhant|22|68
+Dhantol|188|69
+Dhaneti|188|70
+Danta|50|71
+Dhantulsi|394|72
+Dantarwas|21|73
+Dantli|208|74
+Danta|26|75
+Dhantlera|669|76
+Dhant|53|77
+Dantha|240|78
+Dantenam|689|79
+Dantalabara|689|80
+Dantalingi|404|81
+Dantaluru|227|82
+Dantiwara|109|83
+Dantola|346|84
+Dantia|409|85
+Dantra|351|86
+Dantanara|351|87
+Danta|351|88
+Dantra|308|89
+Danta|308|40
+Danta ka Khera|308|40
+Dhantol|282|90
+Dantli|497|91
+Dantola|451|92
+Dhantalab|268|93
+Dhaneta|322|94
+Dhantia|322|95
+Dantha|253|96
+Dhanheta|238|97
+Danto Kalan|218|98
+Dantalapalle|758|99
+Dhanheta|238|100
+Dhanheta|238|101
+Danto Khurd|218|98
+Dantanpalli|707|102
+Dantalgi|18|103
+Dhantot|18|104
+Dhantola|373|105
+Dhantola|414|106
+Danti|414|107
+Dhanetha|411|108
+Dantlavanipenta|748|109
+Dantilapalle|98|110
+Dantelapalli|278|111
+Dantapalem|118|112
+Dantura|555|113
+Dantha Mandar|589|114
+Dantu|632|115
+Dantu|446|116
+Dantia|93|117
+Dantar|589|118
+Dhanatoli|399|119
+Dhanthatoli|395|120
+Danthadamar|395|121
+Danti|52|122
+Danti|594|123
+Dhanheta|235|124
+Dantri|68|125
+Dantapali|635|126
+Dantapali|556|127
+Dantapali|556|128
+Dantapalli|684|22
+Danta|308|38

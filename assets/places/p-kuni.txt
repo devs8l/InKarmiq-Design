@@ -1,0 +1,267 @@
+|Bilaspur|Marakanam|Lakhanpur|Masturi|Konni|Gidderbaha|Pampore|Qaziabad|Katra|Hathnoora|Budaun|Dataganj|Tilhar|Kalan|Saifai|Etawah|Madhogarh|Baldeogarh|Karsog|Ani|Faridkot|Shimla Rural|Nankhari|Taklech|Nirmand|Sarawati Nagar|Pajhota|Dadahu|Shalai|Kesli|Tamia|Narkhed|Joshimath|Mathura|Bhatapara|Varni|Samudrapur|Patan|Majholi|Maganoor|Seoni Nagar|Jalalabad|Shahjahanpur|Shahabad|Chachaura|Geesugonda|Gurrampode|Sadar|Chandauli|Panna|Robertsganj|Medchal|Baberu|Jawa|Teonthar|Baraily|Rampur Baghelan|Ramnagar|Rampur Naikin|Shahnagar|Nagod|Unchahara|Sarai|Purwa|Maharajganj|Kunda|Itwa|Doultabad|Lambhua|Patti|Vemulawada|Nangnoor|Mau|Basti|Phulpur|Campierganj|Khalilabad|Sahjanwa|Gorakhpur|Khajni|Deoria|Vijayraghavgarh|Drabshalla|Billawar|Soraon|Kathua|Dharamkot|Rani|Amanganj|Garhshankar|Nalagarh|Padhar|Dehar|Kharar|Shimla Urban|Jhalod|Chakrata|Sagar|Kundapura|Gauriganj|Pedapadu|Gampalagudem|Chandarlapadu|Hussainganj|Ballikurava|Bishamakatak|Seskhal|Peda Bayalu|Lingapalem|Gajapathinagaram|Pusapatirega|Inkollu|Karakat|Tarari|Bichiwara|Dewal|Bhikiasain|Sahar|Arwal|Gairsain|Betalghat|Nainital|Kaler|Sonbhadra Banshi Suryapur|Almora|Dhari|Garud|Lamgada|Aonla|Kurtha|Konch|Nabinagar|Dinara|Chaugain|Sanjhauli|Jagdishpur|Savanur|Shivamogga|Honnali|Madhugiri|Harihara|Narasimharajapura|Harpanahalli|Jagalur|Holalkere|Dalsinghsarai|Barachatti|Itkhori|Narhat|Challakere|Nawada|Marauna|Taliparamba|Hiriyur|Khagaria|Surajgarha|Sakleshpur|Somvarpet|Pavagada|Iritty|Vatakara|Mananthavady|Koyilandi|Koppal|Belagavi|Karwara|Harischandrapur II|Nalhati I|Burwan|Silao|Manoharabad|Toopran|Kondapak|Mohammdi|Panyam|S Mydukur|Mulbagal|Krishnagiri|Dharmapuri|Natrampalli|Uthangarai|Tirupathur|Gudiyatham|Pullampeta|Polur|Chetpet|Villianur|Kancheepuram|Ernad|Panthalur|Mukundapuram|Palakkad|Pathanapuram|Varkala|Muvattupuzha|Kollam|Sankari|Mannargudi|Thiruvarur|Papanasam|Cheranmahadevi|Radhapuram|Ponnamaravathi|Iluppur|Kallakkurichi|Tiruchengode|Mohanur|Manmangalam|Goilkera|Gawan|Suriya|Kusheshwar Asthan Purbi|Tisri|Sono|Konijerla
+Konya|TR||7
+Kuningan|ID||5
+Konibodom|TJ||5
+Kunigal|24||4||कुणिगल
+Khoni|32||4||खोणी
+Kuniyamuttur|279||4
+Koeniz|CH||4
+Kunyang|CN||4
+Koenigs Wusterhausen|DE||4
+Koenigswinter|DE||4
+Koenigsbrunn|DE||4
+Conil de la Frontera|ES||4
+Kunitachi|JP||4
+Kunisaki|JP||4
+Konayev|KZ||4
+Konin|PL||4
+Coney Island|US||4
+Koni|299|1|3
+Kunnimangalam|771||3
+Koonimedu|432|2|3
+Kunihar|45||3|T
+Koenigstein im Taunus|DE||3
+Koenigslutter am Elm|DE||3
+Conisbrough|GB||3
+Conyers|US||3
+Kaoueni|YT||3
+Kuni|34|3
+Koni|299|4
+Koni|468|5
+Kaoni|478|6
+Kunyibal|610|7
+Kunyol|641|8
+Kunian|614|9
+Konyala|678|10
+Khuni Nagla|295|11
+Kunia Raipur|295|12
+Kunia|60|13
+Kunian Dandi|60|14
+Kunian|249|15
+Kunaia|249|16
+Kuniyapura|206|17
+Kunaita|29|18
+Kuni|143|19
+Kunir|163|20
+Kaoni|247|21
+Koni|53|22
+Khuni|53|23
+Khuni|53|24
+Kuni|163|25
+Khauni|53|26
+Kuniser|51|27
+Kuniya|51|28
+Khunil|51|29
+Koniatola|73|30
+Khuniya|285|31
+Koni|481|32
+Kuni|287|33
+Konhi|139|34
+Koni|652|35
+Khunipur|115|36
+Khuni|9|37
+Koni Kalan|210|38
+Koni Khurd|210|39
+Koni Kalan|210|39
+Konidoddi|726|40
+Koniyapar|62|41
+Kona Yakubpur|60|42
+Kuniya Jamalpur|60|43
+Kunian|220|44
+Konia Kalan|228|45
+Konaye Makula|10|46
+Konnayagudem|122|47
+Konian|13|48
+Konian|566|49
+Kauni|107|50
+Kuniwan|624|51
+Konayepalli|682|52
+Koni|330|53
+Koni|78|54
+Koniya Khurd|78|55
+Koni|78|55
+Khonia|88|56
+Konia|65|57
+Konian|65|58
+Koniya|55|59
+Kunia|107|60
+Koni|65|61
+Konia|65|62
+Koni|622|63
+Keoni|20|64
+Khunibar|301
+Koni|92|65
+Koniyan|65|62
+Koniyari|65|57
+Kunia|65|57
+Kunian|60|13
+Koni|97|66
+Khunian|359|67
+Konaipalli|677|68
+Kunia Patti|38|69
+Koni|97|70
+Konaipalli|679|71
+Konaipalli|677|72
+Koniyan|565|73
+Konai|319|74
+Koni|337|75
+Koni|231|76
+Koni|634|77
+Koni|231|78
+Khunipur|231|79
+Koni Buzurg|231|80
+Koni|231|79
+Khonaila|231|79
+Koni Khurd|231|80
+Konia|269|81
+Koniha|269|81
+Kunia|543|82
+Kuni|585|83
+Qunain|22|58
+Kunian|773
+Kunian Dube|78|55
+Kunail|180|84
+Khoninar|348|85
+Khuni Chak|180|86
+Khunianwali Basti|524|70
+Kunian Khas|518|87
+Khuni ka Gurha|109|88
+Koni|107|89
+Kunail|215|90
+Koani|45|91
+Kuni|143|92
+Kunaila|143|93
+Khuni Mazra|521|94
+Couneil Chamber|53|95
+Kuni|409|96
+Konain|569|97
+Kunigodu|58|98
+Koni|494|99
+Kunian|700|100
+Koniki|741|101
+Konicherla|750|102
+Konayapalem|750|103
+Konai|46|104
+Konidena|738|105
+Konnidi|404|106
+Konnili|404|107
+Kunigadda|775
+Kunibaripadu|734|108
+Konijerla|741|109
+Konisa|377|110
+Konayapalem|377|111
+Koniki|738|112
+Koni|76|113
+Khauni|305|114
+Kuniakod|258|115
+Kuni|287|116
+Kunidhar|346|117
+Koni|305|118
+Konika|639|119
+Kunigad|287|120
+Kuni Kharak|124|121
+Khunayan|124|122
+Koni|639|123
+Koni|639|124
+Kunyura|346|125
+Kuni|124|126
+Kunikhet|450|127
+Khuni|346|128
+Koni Partabpur|322|129
+Koni|295|11
+Kunian Taluka Sarjupur|60|13
+Koni|639|130
+Kunin|238|131
+Koni|338|132
+Kauni|76|133
+Kunhi|407|134
+Koni|76|135
+Kunai|305|136
+Kuni Melihalli|475|137
+Kunihosur|58|138
+Konaikanahalli|438|139
+Kunigaltimmanapalya|24|140
+Kuni Belakere|438|141
+Konihadlu|284|142
+Kunimadihalli|761|143
+Kunigalkatte|438|144
+Kunigali|283|145
+Konaila|69|146
+Konia|238|147
+Koni|589|148
+Konibar|119|149
+Konigarahalli|283|150
+Konia Bigha|119|151
+Koni|371|152
+Koniyankallu|289|153
+Kunikere|283|154
+Kaunia|413|155
+Konipar|416|156
+Kuniganchalli|219|157
+Koniganahalli|172|158
+Kunihalli|24|159
+Kunithala|289|160
+Kuningad|165|161
+Kunikuravu|356|162
+Kuniyott|165|163
+Kunikera|415|164
+Kunikera Tanda|415|164
+Konikop|317|165
+Kunipet|18|166
+Khuniapahar|144|167
+Kunia|296|168
+Kunia|418|169
+Konipar|123|170
+Konayapalli|137|171
+Konaipalli|137|172
+Konaipalli|677|173
+Kunian Madarpur|175|174
+Konidedu|748|175
+Konayapalle|278|176
+Kunibande|170|177
+Konaigowniyar|487|178
+Kunnikottai|265|179
+Kunilyur|722|180
+Koninayakkampatti|487|181
+Kunichchi|722|182
+Konnayattam|429|183
+Konayavaripalli|736|184
+Konayyanpalaiyam|430|185
+Konaiyur|430|186
+Kunichampattu|99|187
+Kunnipattu|431|188
+Kunimedu|432|2
+Kunipoyil|356|162
+Kunaimmal|356|162
+Kuniyil|145|189
+Konikkalvayal|116|190
+Kunniladi|116|190
+Konikara|485|191
+Kunippalli|357|192
+Kunnikkod|472|193
+Konaindesam|473|194
+Kunnaikal|251|195
+Kunayilseri|472|196
+Kunnipalaiyam|70|197
+Kunniyur|437|198
+Kunniyur|437|199
+Konikkurichchi|31|200
+Kuniyur|469|201
+Kunnilampadu|469|202
+Konnayampatti|96|203
+Kunniapatti|96|204
+Konnaiyur|96|203
+Kunniyur|719|205
+Konnaiyar|355|206
+Kunnipalaiyam|355|207
+Kunnikkattur|490|208
+Konaina|52|209
+Koni|235|210
+Kaunia|235|211
+Konitola|371|152
+Kaunia Ghat|273|212
+Kaunia|273|212
+Kuniamo|235|213
+Kaunia|549|214
+Konijerla|178|215
+Kunia|60|42

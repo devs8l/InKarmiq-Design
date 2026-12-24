@@ -1,0 +1,434 @@
+|Kangra|Belagavi|Katpadi|Nakodar|Phillaur|Khengjoy|Pipar Shahar|Hinganghat|Bangalore (South)|Kuppam|Kangti|Kamjong|Lamsang|Mukto Circle|Shaker Chiktan|Reiek|Kangchup Geljang|Changanassery|Niphad|Kangan|Yellapura|Meenachil|Kanaganapalle|Ratangarh|Balakote|Qaziabad|Jourian|Nowshera|Beri Pattan|Kalakote|Bhalwal|Sunni|Dhami|Yeldurthy|Thiruvallur|Ambala|Panchkula|Tikamgarh|Kulpahar|Phuloni|Vangai Range|Kasom Khullen|Thoubal|Bagshad|Thunag|Drugmulla|Kumarsain|Ashla|Malout|Theog|Kotkhai|Rohru|Tikar|Kandaghat|Narag|Pachhad|Rajgarh|Morni ST|Chaupal|Nahan|Dadahu|Ronhat|Rajpur|Sikri|Hardwar|Sangod|Katol|Yavatmal|Rampura Phul|Kareda|Ludhiana East|Dadri|Hoshiarpur|Patran|Aonla|Bulandshahr|Sonpeth|Purna|Lohara|Palam|Shirur Anantpal|Guhla|Antagarh|Sindhagi|Bhimbhauri|Biloli|Sedam|Mat|Etah|Rehli|Tendukheda|Sahawar|Koil|Boath|Shahabad|Shahjahanpur|Firozabad|Ghiror|Pichhore|Rehatgaon|Shahpur|Amravati|Chimur|Surapur|Chitapur|Talbehat|Hungund|Sagar|Pipariya|Jamai|Kalameshwar|Savner|Kothi|Machhlishahr|Handia|Pawai|Kapeshera|Bahraich|Kalamnuri|Surankote|Khansahib|Chadoora|Bilsi|Koteranka|Mankapur|Tarabganj|Rajpora|Pulwama|Thoguta|Konaraopet|Phulpur|Aripal|Tral|Anantnag East|Gorakhpur|Soraon|Pahalgam|Kathua|Dharkalan|Bhattiyat|Varla|Fatehpur|Kanker|Guruharsahai|Birsa|Batala|Khadur Sahib|Kapurthala|Shahkot|Gurdaspur|Dasua|Phulambri|Banga|Phagwara|Pangi|Churah|Saluni|Saho|Kotla|Mohla|Dharwala|Nawanshahr|Panjehra|Nalagarh|Balh|Sundarnagar|Baldwara|Dehar|Harlog|Bilaspur Sadar|Darlaghat|Sirsi|Siddhapura|Kalpa|Sohela|Nandapur|Dumbriguda|Pottangi|Hukumpeta|Tiruporur|Tirukalukundram|Pedakurapadu|Sadar|Kalyanasingpur|Prathipadu|Kosagumuda|Dabugan|Boipariguda|Kashipur|Mudulipada|Machh Kund|Paderu|Similiguda|Lakshmipur|Pachipenta|Gajapathinagaram|Korisapadu|Buttayagudem|Sanawad|Anandpuri|Sumerpur|Dohad|Koilwar|Ramnagar|Sikta|Sahara|Bisalpur|Hosanagara|Shiggaon|Gadag|Sorab|Ramagiri|Shikaripura|Byadgi|Honnali|Nelamangala|Koratagere|Doddaballapura|Bangalore (North)|Gauribidanur|Chik Ballapur|Davanagere|Channagiri|Tirthalli|Karkal|Narasimharajapura|Shivamogga|Chikmagalur|Mudigere|Holalkere|Mohanpur|Sonduru|Pandaul|Kadur|Hosdurga|Arsikere|Chiknayakanhalli|Tribeniganj|Chhorahi|Begusarai|Piriyapatna|Nagamangala|Hunsur|Pandavpura|Srirangapatna|Mysuru|Sakleshpur|Somvarpet|Kanekal|Peddapalli|Odela|Ellandakunta|Sindhnur|Saundatti|Bailahongal|Honavar|Dobhi|Pirpainti|Azamnagar|Nalhati I|Kunigal|Kanakapura|Kollegal|Duvvur|Pedda Thippasamudram|Chintamani|Srinivaspur|Ramasamudram|Bangarapet|Chowdepalle|Punganur|Peddapanjani|Malur|Uthangarai|Tirupathur|K V Kuppam|Jamunamarathoor|Polur|Sankarapuram|Gundlupet|Udhagamandalam|Chamrajnagar|Kotagiri|Kunnathunad|Sulur|Gobichettipalayam|Tiruppursouth|Kangeyam|Omalur|Tiruchengode|Modakkurichi|Pugalur|Dharapuram|Andimadam|Udayarpalayam|Thiruvidaimarudur|Valangaiman|Nagapattinam|Odagaon|Lawalaung|Sivakasi|Veerakeralamputhur|Tirunelveli|Agastheeswaram|Ponnamaravathi|Lalgudi|Budalur|Kulathur|Devakottai|Tiruvadanai|Aravakurichi|Viluppuram|Kadayampatti|Salem West|Mohanur|Kalvarayan Hills|Thuraiyur|Narasinghpur|Nayagarh Sadar|Baudh Sadar|Manamunda|Phulabani|Phiringia|Sarangagarh|Moirang
+Cangzhou|CN||6
+Cangaiba|BR||5
+Kangding|CN||5
+Kangson|KP||5
+Kangnyong|KP||5
+Kanggye|KP||5
+Keng Tung|MM||5
+Can Giuoc|VN||5
+Kangpokpi|711||4
+Kangayam|629||4
+Cangandala|AO||4
+Canguaretama|BR||4
+Cangucu|BR||4
+Kenge|CD||4
+Kangle|CN||4
+Cangas do Morrazo|ES||4
+Kangasala|FI||4
+Kangavar|IR||4
+Kanegusuku|JP||4
+Kangdong-up|KP||4
+Cangkat Jong|MY||4
+Kangar|MY||4
+Khangah Dogran|PK||4
+Kanganpur|PK||4
+Kangkar|SG||4
+Kaeng Khoi|TH||4
+Kaeng Khro|TH||4
+Can Gio|VN||4
+Can GJuoc|VN||4
+Kangra|188|1|3
+Kangarali-khurd|317|2|3
+Kangarali-budrukh|317|2|3
+Kangeyanallur|429|3|3
+Kangku Circle|717||3|T
+Kangoo|222||3|T
+Khengjoy|592||3|T
+Kangvai|575||3|T
+Kanagal|122||3|T
+Keng Hau|HK||3
+Kanegasaki|JP||3
+Kangaba|ML||3
+Khangarh|PK||3
+Kang Sahbu|193|4|2
+Kang Jagir|193|5|2
+Khengoi|592|6
+Khangta|194|7
+Khangaon|9|8
+Kengeri|328|9|||केन्गेरी
+Kangundi|281|10
+Kangti|678|11
+Kangpat|714|12
+Kanglatongbi|604|13
+Kangkar|636|14
+Kangi|617|15
+Kanghmun|474|16
+Kangchup Khul|711|17
+Kangazha|166|18
+Kangaon|482|19
+Kangan|640|20
+Kanegiri|18|21
+Kanagari|166|22
+Kanaganapalle|758|23
+Kangar|280|24
+Kanga|611|25
+Khanagund|641|26
+Kangar|202|27
+Kangar|87|28
+Kangota|87|28
+Kangrial|87|29
+Kangri|87|29
+Khan Gala|87|30
+Kangar|202|31
+Kangri|53|32
+Kangar|53|32
+Kangti|53|33
+Kangod|137|34
+Kangareddikuppam|422|35
+Kengeri Satellite Town|328|9
+Kangwal|344|36
+Khangesra|516|37
+Kangnakhera|29|38
+Khangara|564|39
+Khangrapara|763
+Kangjonggaon|183|40
+Kangreng|715|41
+Kang-gum|714|42
+Khangabok|540|43
+Khangal|143|44
+Kangar|143|44
+Kangar|143|45
+Khanagund FRU|641|46
+Kangal|53|47
+Kangru|143|48
+Kanganpur|478|49
+Kangar|53|50
+Kangi|53|51
+Kangar|53|52
+Khangta|53|53
+Khangteri|53|52
+Kangti|45|54
+Kangar|51|55
+Kangu Nauhra|51|56
+Khangugh|51|55
+Kangar|51|57
+Kangar|516|58
+Khangar|51|56
+Kanag|51|57
+Khangar|53|59
+Khanagan|51|56
+Kangar Kangar|51|56
+Kangar|51|60
+Kangta|51|61
+Kanga|51|61
+Kangu ka Data|51|62
+Kangra|51|63
+Kangla ka Bas|312|64
+Kangri|531|65
+Kangniya|167|66
+Khangaon|481|67
+Khangaon|1|68
+Kangar|310|69
+Kanghso ka Baria|308|70
+Kanganwal|153|71
+Khangora|563|72
+Kang|215|73
+Khang|104|74
+Kangthala|104|74
+Kangawan Shlam|322|75
+Khangaoli|294|76
+Kanhegaon|106|77
+Kanhegaon|106|78
+Kanegaon|111|79
+Kangnewadi|106|80
+Kanegaon|367|81
+Kangthali|607|82
+Kanagaon|394|83
+Kannaguddihal|302|84
+Khangarpat|655|85
+Kangti|121|86
+Kanganhalli|229|87
+Kangarhi|139|88
+Khangarpur|250|89
+Khangoriya|73|90
+Khangauriya|274|91
+Kanagadda|229|87
+Khangarnagar|612|92
+Khangarhi|349|93
+Kangutta|354|94
+Khangawan Kalan|220|95
+Khangawan Khurd|220|95
+Kaneg|60|96
+Kangraul|250|89
+Khangrai|470|97
+Kanegi|146|98
+Khanga|57|99
+Kangaon|535|100
+Kanhegaon|315|101
+Kangresnagar|479|102
+Khangaon|587|103
+Kangonhalli|496|104
+Kanganhall|229|105
+Kangirpura|157|106
+Kengal Kadpatti|492|107
+Kanghoni|73|108
+Kangighat|216|109
+Kangle|285|110
+Khangaon|481|111
+Khangaon|481|112
+Kangar|65|113
+Kangrail|200|114
+Kangapur|348|115
+Kangali|107|116
+Kanganheri|511|117
+Kanagoi Purwa|336|118
+Kanagaon|363|119
+Khangar|611|120
+Kangirpur|584|121
+Kangoipur|584|122
+Kangawah|295|123
+Kangota|87|124
+Kanglapur|233|125
+Kangali Jot|233|125
+Kangalpur|233|125
+Khanga|233|126
+Kengigom|610|127
+Kangan|610|128
+Kangal|677|129
+Kangarti|679|130
+Kangalpur|337|131
+Khanagund|610|132
+Khangund|610|133
+Kanganhal|340|134
+Kangrahwa|231|135
+Kangali ka Purwa|348|136
+Khanagund|340|137
+Kangni|180|138
+Kangriyal|180|138
+Kanguan|523|139
+Kangru|288|140
+Kangar|288|140
+Khangaon|482|19
+Kangla|532|141
+Khanghial|188|142
+Kangar|188|142
+Kanagaon|394|143
+Khangarh Pirke|244|144
+Kengitola|335|145
+Kanegil|226|146
+Kang|524|147
+Khangah|185|148
+Kang Khurd|193|149
+Kang Kalan|193|149
+Kang|226|150
+Kangra|226|146
+Kangna|193|4
+Kang Sahib Rai|193|4
+Khangwari|215|151
+Kanhegaon|480|152
+Kangniwala|193|5
+Kang Araiyan|193|5
+Kangraur|522|153
+Khangura|185|154
+Khangsar|288|155
+Khangura|288|156
+Khangu|288|156
+Kangaila|288|157
+Kangela|288|156
+Kangla|288|158
+Kanghar|188|159
+Kanglutola|747|160
+Khang|288|161
+Kang|522|162
+Kangod|18|21
+Kangota|45|163
+Kanganwal|45|164
+Kangru|143|165
+Kangar|143|166
+Kangwan|143|167
+Kangri|143|168
+Kangri|298|169
+Kango|143|168
+Khangar|298|170
+Kangar|298|169
+Kangri|45|171
+Kangod|18|172
+Khangar|51|62
+Kangod|18|173
+Kangrang Dogri|174|174
+Kanagalagatta|58|108
+Kangaon|534|175
+Kangavalasa|168|176
+Kangarsola|734|177
+Kangar Ambuguda|734|177
+Khangavalasa|168|178
+Kangput|734|179
+Kangarmamidi|734|179
+Kangvalasa|734|179
+Kangaput|734|179
+Kangayankuppam|718|180
+Kangolipettai|718|181
+Kannagappattu|718|180
+Kannegalla|752|182
+Khangarguda|190|183
+Kangcheri|404|184
+Kannegantivaripalem|227|185
+Kanaguda|551|186
+Kanaguda|551|187
+Kangarguda|168|188
+Kangutumba|404|189
+Kangarguda|403|190
+Kangarapada|168|191
+Kanganda|734|179
+Kangarput|734|192
+Kangara|168|193
+Kangusa|168|194
+Kangapadu|753|195
+Kangupadu|753|195
+Kenguva Agraharam|377|196
+Kanagalavaripalle|738|197
+Kangalgudem|741|198
+Khangaon|529|199
+Khangwara|529|199
+Kanglia|326|200
+Khangri|109|201
+Khangela|409|202
+Khangaon|305|203
+Kanghusri|105|204
+Kangli|105|205
+Kangni|308|206
+Kangawan|322|75
+Kangaon|101|207
+Kangod|58|108
+Kangod|58|208
+Kengapur|475|209
+Kanginhal|476|210
+Kanagodu|58|211
+Kanagodu|58|108
+Kanagalakunta|758|212
+Kengatte|58|213
+Kengond|475|214
+Kengatte|438|215
+Kengal|329|216
+Kenganpalya|24|217
+Kangalapur|329|218
+Kengalkempohalli|329|216
+Kangondanhalli|329|216
+Kenganhalli|328|219
+Kangankoppa|491|220
+Kanaganhalli|491|221
+Kanagondanahalli|438|222
+Kengelahalli|438|215
+Kengapur|438|223
+Kanagalgod|58|224
+Kange|494|225
+Kangeri|284|226
+Kanagalsara|58|227
+Kanegadde|284|228
+Kannagere|284|229
+Kengunte|283|230
+Kangti|238|231
+Kenganahalli|316|232
+Khangaon|152|233
+Kanagondanahalli|284|234
+Kanguvalli|283|235
+Kenganahalli|219|236
+Kannagondi|283|235
+Kengalapurapalya|24|237
+Kengalapura|24|237
+Khangharpatti|371|238
+Kangali|318|239
+Kangkol|318|240
+Kanagalu|127|241
+Kannaghatta|140|242
+Kanagal|127|241
+Kanagal|127|243
+Kanaganhalli|140|244
+Kanaganahalli|140|244
+Kanaganahallikoppal|140|244
+Kanagonahalli|140|242
+Kanaganamaradi|140|244
+Kangal Koppal|140|245
+Kannegaudana Koppal|127|246
+Kenaganahalli|219|247
+Kanagalu|172|248
+Kengunta|341|249
+Kanagarti|680|250
+Kangurti|680|251
+Kanagirthi|182|252
+Kengal|91|253
+Khangaon|317|2
+Kengeri|317|254
+Kenganur|317|255
+Kangod|18|256
+Kangati Bigha|238|257
+Kangali Chauki|314|258
+Khangawan|411|259
+Kangalpahari|296|260
+Kanguian|220|95
+Kannegowdandoddi|24|261
+Kengeri Manavarri Kaval|328|9
+Kengainatta Golhalli|495|262
+Kanganur|493|263
+Kanaguduru|278|264
+Kanagamakulapalle|736|265
+Kanagamakalapalli|491|266
+Kanagamakalahalli|170|267
+Kanagani|736|268
+Kanganallur|170|269
+Kenganapalle|281|270
+Kanaganelluru|281|271
+Kanganambanda|281|272
+Kanagalu|170|273
+Kangandlahalli|170|269
+Kanganur|487|274
+Kangarampalaiyam|722|275
+Kanguppam|429|276
+Kanaganeri|430|277
+Kengulukandigai|422|35
+Kangiyanur|430|278
+Kangiyanur|719|279
+Kannagal|493|280
+Kengodumund|116|281
+Kengal|116|281
+Kengaki|493|282
+Kannagal|493|282
+Kengamudi|116|281
+Kengarai|116|283
+Kanguturuttu|251|284
+Kangayampalaiyam|279|285
+Kangampalaiyam|489|286
+Kangayampalaiyampudur|629|287
+Kangayampalaiyam|629|287
+Kangayampalaiyam|629|288
+Kanganippatti|70|289
+Kangayampalaiyam|355|290
+Kangayampalaiyam|489|291
+Kangayampalaiyam|490|292
+Kangayam Pudur|629|293
+Kangayampalaiyam|629|293
+Kanguli|486|294
+Kangiyankurichchi|486|295
+Kangiyampettai|31|296
+Kangayanagaram|437|297
+Kangalancheri|380|298
+Khangarpalli|555|299
+Khangara|589|300
+Kangadevanpatti|436|301
+Kanganankinar|721|302
+Kangayankulam|469|303
+Kanagappapuram|187|304
+Kanganippatti|96|305
+Kannagudi|27|306
+Kangiyampatti|31|307
+Kangampatti|96|308
+Kangani|434|309
+Kanganarendal|83|310
+Kangayampalaiyam|490|311
+Kangiyanur|432|312
+Kangiyanur|70|313
+Kanganur|70|314
+Kanganippatti|355|315
+Kangappadi|719|316
+Kanganipatti|27|317
+Kanagudi|277|318
+Khanguri|555|319
+Kanagun|556|320
+Kanagun|556|321
+Kanganeda|402|322
+Kangar Kamba|402|323
+Kangolasahi|402|324
+Kangku|5
+Kangvai|537|325
+Kangchup Geljang|711|17

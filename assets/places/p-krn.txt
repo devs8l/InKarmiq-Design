@@ -1,0 +1,964 @@
+|Karambakudi|Bagli|Kupwara|Panvel|Supaul|Rairangpur|Kargahar|Arvi|Chungthang|Jodhpur|Poogal|Bajju|Jilasu|Sujangarh|Dabhoi|Mayabunder|Karempudi|Khujner|Chamakhandi|Mankapur|Sapotra|Lakhnadon|Pushparajgarh|Shahuwadi|Bajag|Bichhiya|Kelapur|Pathardi|Kulpi|Nawapur|Dindori|Karanja|Uran|Hansot|Chakai|Thrizino ADC|Karandighi|Karamchedu|Chiplun|Solapur North|Satari|Dharbandora|Tiswadi|Lar|Akhnoor|Laroka|Jammu North|Ramgarh|Jammu South|Handwara|Duni|Vandalur|Rampura|Khurai|Chhibramau|Kishni|Jalalabad|Amritpur|Sawayajpur|Bilgram|Kannauj|Auraiya|Jalaun|Garautha|Kushmundi|Kozhikode|Taranagar|Lunkaransar|Sardarshahar|Lakhanpur|Kundam|Madanpur Rampur|Rewari|Tapukara|Chachyot|Budhlada|Fatehabad|Churu|Bhadra|Kanina|Ateli|Nihri|Bagshad|Chhatri|Ani|Gidderbaha|Theog|Nankhari|Taklech|Kotkhai|Kandaghat|Pachhad|Rajgarh|Narayanpur|Thanagazi|Jagadhri|Laksar|Bassi|Niwai|Todabhim|Deoband|Sohagpur|Jamai|Narkhed|Sardhana|Poshina|Jhadol|Badoda|Delhi Cantonment|Gaunchi ST|Dhaulana|Raipur|Vallabhnagar|Kulan ST|Dehradun|Dhanaulti|Rampur|Meerganj|Jhalrapatan|Jirapur|Chhipabarod|Mantha|Manwath|Kalamb|Kaij|Patiala|Ausa|Khair|Mathura|Julana|Lakhan Majra ST|Gabhana|Aland|Pali|Bhatapara|Dondi Luhara|Dhamtari|Bemetara|Patan|Mukhed|Aurad|Tandur|Ghatanji|Wardha|Seloo|Maregaon|Warora|Etah|Patiyali|Yadgir|Koil|Mahavan|Makthal|Mahur|Kaimganj|Bhogaon|Aliganj|Bela|Parseoni|Farrukhabad|Shahjahanpur|Kheragarh|Guna|Kodair|Powayan|Hardoi|Mainpuri|Devarakonda|Sikandra Rao|Jalesar|Jasrana|Handiya|Machhlishahr|Phulpur|Kulpahar|Ghuwara|Martinganj|Kerakat|Saidpur|Shikohabad|Bah|Chakia|Narwar|Jalgaon Jamod|Badoni|Sakaldiha|Ghazipur|Chand|Chainpur|Chikhaldara|Bhimpur|Durgawati|Buxar|Itarhi|Kudra|Chandurbazar|Malegaon|Tirodi|Katangi|Talbehat|Ramna|Umred|Kuhi|Lakhandur|Kinwat|Mandawar|Ibrahimpatnam|Amrabad|Bheempur|Naigarhi|Rampur Naikin|Ralegaon|Deori|Patti|Badlapur|Jaunpur|Mariahu|Jabera|Simariya|Sirathu|Kunda|Mirzapur|Pindra|Rajatalab|Vijayraghavgarh|Gharaunda|Samalkha|Ghorawal|Bhadohi|Najibabad|Laharpur|Mahmudabad|Bahraich|Colonelganj|Gonda|Adhaura|Chenari|Nawabganj|Mohanlalganj|Chandpur|Thakurdwara|Jaspur|Maharajganj|Sultanpur|Khaga|Nandurbar|Kanpur|Narwal|Hingoli|Kaiserganj|Hasanpur|Debai|Sambhal|Mahagaon|Umarkhed|Amroha|Kanth|Bilari|Bisalpur|Dalmau|Tarabganj|Atrauli|Amethi|Shahabad|Bisauli|Balrampur|Bilsi|Bhanpur|Bansi|Bheemgal|Kakapora|Bikapur|Jaisinghpur|Lambhua|Harraiya|Faizabad|Bhiti|Tanda|Azamgarh|Mehnagar|Basti|Khalilabad|Ghanghata|Jakhania|Muhammadabad Gohna|Burhanpur|Mehdawal|Bijbehara|Khajni|Sagri|Gorakhpur|Bansgaon|Gola|Kaptanganj|Deoria|Rudrapur|Barhaj|Madhuban|Ramban|Bhamragad|Belthara Road|Mohammadabad|Mughalmaidan|Dhimarkheda|Nowrozabad|Shahpura|Bhalessa|Bari Brahamana|Samba|Dinga Amb|Marheen|Allahabad|Billawar|Lohai Malhar|Pratapgarh|Dharkalan|Baglan|Niphad|Chopda|Kannad|Bhokardan|Danta|Vadgam|Shahade|Kapurthala|Rani|Desuri|Gondiya|Amgaon|Lanji|Batala|Jaswan|Dasua|Amalner|Jalgaon|Parola|Bamhnidih|Arjuni Morgaon|Bagbahra|Malihabad|Lakhimpur|Churah|Pukhri|Chamba|Sihunta|Kotla|Kuwaria|Harchakian|Dhanora|Lalpur Thana|Pendra Road Gorella|Beawar|Baijnath|Multhan|Haripur|Takhatpur|Simga|Nawanshahr|Dhira|Khundian|Tira Sujanpur|Nalagarh|Pithora|Basna|Kotli|Padhar|Bhadrota|Sundarnagar|Dehar|Bhinay|Kalka|Shimla Rural|Deoli|Sanjeli|Komna|Sinapali|Boden|Y Ramavaram|Tarana|Palwal|Dewas Nagar|Baramkela|Saraipali|Dhanaura|Anupshahr|Shikarpur|Sohela|Moradabad|Shajapur|Bijepur|Khilchipur|Burla|Dhama|Dhanupali|Gangaloor|Fatehpur|Ramnagar|Tiloi|Gauriganj|Tiruporur|Koyyuru|Golugonda|Hussainganj|Ziradei|Sadar|Thuamul Rampur|Bishamakatak|Belaghar|Ambadala|Vatticherukuru|Bakavand|Jagdalpur|Kundura|Kashipur|Rayagada|Kalyanasingpur|Seskhal|Gudari|Gunupur|Bobbili|Amadalavalasa|Motu|Gummidipoondi|Ponneri|Ekma|Bairia|Narsinghgarh|Kapadvanj|Lunawada|Jagdishpur|Garhani|Bali|Gogunda|Petlawad|Pindwara|Haspura|Kaler|Peesangan|Marhaura|Kukshi|Sardarpur|Akrani|Sahara|Vijaynagar|Mandal|Tamkuhi Raj|Darauli|Kuchaikote|Chanpatia|Baheri|Bareilly|Dataganj|Manjha|Goriakothi|Pansemal|Kesaria|Sahebganj|Mashrakh|Faridpur|Bansdih|Ballia|Paliganj|Naubatpur|Masaurhi|Ratni Faridpur|Nabinagar|Dinara|Nokha|Shahpur|Barhampur|Charpokhari|Obra|Rafiganj|Nawadiha Bazar Nawadiha|Dumaria|Aurangabad|Banke Bazar|Imamganj|Shaligram Ram Narayanpur Hunterganj|Chewara|Karkal|Mangalore|Narpala|Shikaripura|Tumakuru|Doddaballapura|Tirthalli|Koppa|Tarikere|Puttur|Giriak|Nawada|Bihar|Bachhwara|Itkhori|Chauparan|Kudligi|Akbarpur|Roh|Andhratharhi|Tribeniganj|Hiriyur|Bakhri|Dandepally|Arkalgud|Hunsur|Chandgad|Kowthalam|Dharhara|Shambhuganj|Dhone|Kishanganj|Khaira|Khanpur|Misrikh|Vatakara|Bidhuna|Korpana|Sulya|Belagavi|Kundapura|Sagar|Deo|Kutumba|Dobhi|Bodh Gaya|Raniganj|Dhuraiya|Mahagama|Paterhi Belsar|Sonepur|Sampatchak|Modanganj|Borio|Taljhari|Harischandrapur I|Litipara|Hiranpur|Gopikandar|Raja Pakar|Ekangarsarai|Noorsarai|Parbalpur|Bakhtiarpur|Harnaut|Jhiranya|Raver|Balapur|Bodvad|Jamner|Gudibanda|Magadi|Denkanikottai|Kollegal|Kalasapadu|Lingala|Amadagur|Malur|Chowdepalle|Mahnar|Bargur|Gandlapenta|Rajampet|Yerravaripalem|Chinnagottigallu|Pakala|Buchinaidu Kandriga|Nagalapuram|Thiruvallur|Kilpennathur|Sankarapuram|Chetpet|Gingee|Nemili|Vembakkam|Uthiramerur|Vandavasi|Cheyyar|Tindivanam|Sriperumbudur|Kundrathur|Sulthanbathery|Nilambur|Nedumangad|Mavelikkara|Perundurai|Kodumudi|Virudhachalam|Papanasam|Mannargudi|Pattukkottai|Peravurani|Thanjavur|Kilvelur|Keredari|Burmu|Mandar|Bero|Karra|Lapung|Torpa|Kanke|Namkum|Khunti|Gomia|Mandu|Bundu|Ichagarh|Murhu|Sonua|Jagannathpur|Parbatta|Sarath|Dumri|Manika|Raidih|Herhanj|Kisko|Sisai|Ghaghra|Gumla|Simaria|Tandwa|Chandwa|Kuru|Chanho|Kairo|Bharno|Kunkuri|Jashpur|Pakar Tanr|Kersai|Simdega|Palkot|Basia|Kamdara|Kolebira|Bano|Kalkulam|Agastheeswaram|Manur|Nanguneri|Vedasandur|Melur|Iluppur|Ponnamaravathi|Thiruppathur|Aranthangi|Karaikkudi|Avudayarkoil|Sivaganga|Devakottai|Rajasingamangalam|Kunnam|Kandachipuram|Sankarankoil|Dharmapuri|Alangudi|Pethanaickanpalayam|Kallakkurichi|Barkagaon|Manoharpur|Chakradharpur|Hat Gamharia|Noamundi|Saraikela|Majhgaon|Samal Barrage|Kendujhar Sadar|Harichandanpur|Telkoi|Patana|Hindol|Tati Jhariya|Barkatha|Bishungarh|Pakribarawan|Kawakol|Suriya|Bagodar|Tisri|Birni|Giridih|Pirtanr|Lakshmipur|Bengabad|Tundi|Gande|Laikera|Kochinda|Chhendipada|Phulabani|Gochhapada|Baudh Sadar|Phiringia|Puruna Katak|Thakurgarh|Karnah|Hanumangarh|Hosur
+Karnal|181||6||करनाल
+Karnaphuli|BD||5
+Carnot|CF||5
+Karanpur|242||4
+Karanjia|138||4
+Karanja|361||4
+Cranbourne|AU||4
+Cranbourne East|AU||4
+Cranbourne North|AU||4
+Caranavi|BO||4
+Carangola|BR||4
+Carandai|BR||4
+Carambei|BR||4
+Cranbrook|CA||4
+Cranston|CA||4
+Krnov|CZ||4
+Cerny Most|CZ||4
+Keren|ER||4
+Karangsembung|ID||4
+Karanganom|ID||4
+Karangampel|ID||4
+Karangnongko|ID||4
+Cernusco sul Naviglio|IT||4
+Kharan|PK||4
+Carnaxide|PT||4
+Caransebes|RO||4
+Karengera|RW||4
+Karambi|RW||4
+Kranj|SI||4
+Carney|US||4
+Kernersville|US||4
+Kearney|US||4
+Cranford|US||4
+Kearny|US||4
+Cranston|US||4
+Kearns|US||4
+Cranberry Township|US||4
+Karambakkudi|96|1|3
+Karnawad|268|2|3
+Car Nicobar|117||3|T
+Kranti|203||3|T
+Carnegie|AU||3
+Cranebrook|AU||3
+Cranbourne West|AU||3
+Karnapara|BD||3
+Karankasso|BF||3
+Karnobat|BG||3
+Carnaubal|BR||3
+Carnaiba|BR||3
+Kranzadougou|CI||3
+Kraempfervorstadt|DE||3
+Cran-Gevrier|FR||3
+Cranendonck|NL||3
+Carnide|PT||3
+Cernavoda|RO||3
+Keran|641|3|2
+Karnala|369|4|2
+Karanpur|371|5|2
+Kherna|138|6
+Kharhana|76|7
+Kharangna|9|8
+Kerang|113|9
+Karani|194|10
+Karnisar|300|11
+Karnesar|300|12
+Karnaprayag|287|13
+Karnaota|280|14
+Karnali|16|15
+Karen|627|16
+Karempudi|752|17
+Karanwas|86|18
+Karantola|241|19
+Karanpur|233|20
+Karanpur|441|21
+Karanpur|62|22
+Karanpathar|582|23
+Karanjphan|169|24
+Karanjia|400|25
+Karanjia|142|26
+Karanji|1|27
+Karanji|364|28
+Karanjali|501|29
+Karanjali|370|30
+Karanjali|482|31
+Karanja|9|32
+Karanja|369|33
+Karanj|311|34
+Karangarh|549|35
+Karangania|6|36
+Karandighi|504|37
+Karanchedu|738|38
+Karambavne|79|39
+Karamba|44|40
+Caranzol|577|41
+Caranzol|578|42
+Caranzalem|577|43
+Carambolim|577|43
+Kharanyihom|640|44
+Karangi|202|45
+Karan|87|46
+Keran|202|47
+Kheranwali|597|48
+Karan Bagh|202|49
+Karnalle Chak|202|49
+Karan|641|50
+Karna ka Was|26|51
+Karania|369|33
+Keranaipudchcheri|718|52
+Karanpura|528|53
+Karampur|73|54
+Karnauli|471|55
+Karnai|146|56
+Karnapur|60|57
+Karanpur|246|58
+Karanpur Datt|246|58
+Karanpur|220|59
+Karanpur|220|60
+Karanjauli|471|61
+Kherna Purwa|471|61
+Karanpur|471|61
+Karampur|462|62
+Karanpura|206|63
+Khareni|197|64
+Karanpura|197|64
+Karanpura|499|65
+Karnewala|300|12
+Karanthoor|165|66
+Karanpura|280|67
+Karnisar|300|68
+Karansar|280|69
+Karanja|34|70
+Karanpura|210|71
+Karnikhunti|190|72
+Karnawas|571|73
+Karampur|345|74
+Kharani|345|74
+Karanda|345|74
+Karendi|345|74
+Kharans|143|75
+Karnala|143|75
+Karanpur|517|76
+Karandi|787
+Karnauli|572|77
+Karnisar|280|78
+Karanpura|460|79
+Karanpura|280|78
+Kharana|148|80
+Kharani|148|81
+Karangal|143|82
+Karangar|143|83
+Karenju|143|84
+Karana|163|85
+Karniwala|478|86
+Karana|53|87
+Karani|53|87
+Karangla|53|88
+Kharan|53|88
+Karnu|53|89
+Karnu Gharat|53|89
+Kharena|53|90
+Kharanji|45|91
+Kharana|51|92
+Karang|51|93
+Karana|345|94
+Karnawas|345|95
+Karni Majra|638|96
+Kharnawna|792
+Kharania Kutubpur|531|97
+Karangarh|208|98
+Karneda ki Dhani|26|99
+Karanpur|441|100
+Karampur|441|100
+Kharanja Admadpur|72|101
+Karanpur|216|102
+Karanpipariya|285|103
+Karanjai|285|103
+Karanjoli|481|104
+Karmabad|9|8
+Karnawal|136|105
+Kharnia|74|106
+Karnali|23|107
+Karanya Kherli|421|108
+Karanpur|531|97
+Keren Lines|514|109
+Karnera|570|110
+Karanpur Jatta|701|111
+Khera Nainpura|109|112
+Keran ka Khera|23|113
+Kheran|23|113
+Karandi|572|114
+Kherani|569|115
+Karanpur|569|115
+Kharangaon|33|116
+Karanpur|82|117
+Karampur|322|118
+Karnwas|198|119
+Karanpura|86|120
+Kharan|442|121
+Karni Jagir|442|121
+Karnavol|362|122
+Karanji|106|123
+Karanjkalla|111|124
+Karanja|297|125
+Karanpur|104|126
+Karangla|367|127
+Karanpur|349|128
+Karnawal|139|129
+Karanpur|139|129
+Kharanti|195|130
+Kharanti|77|131
+Karanpur|349|132
+Krambalga|229|133
+Karranalapara|392|134
+Karankapa|652|135
+Kharenadih|653|136
+Kharenga|393|137
+Karanjia|655|138
+Karanga|257|139
+Karna|121|140
+Karanji Kalan|303|141
+Karankot|676|142
+Karanwadi|1|143
+Karanji Bhoge|9|144
+Kharangana|9|145
+Karanji Kaji|9|145
+Karanwadi|1|146
+Karanji|587|147
+Karnpur|250|148
+Karanpur|612|149
+Karanagi|496|150
+Khera Narain Singh|349|151
+Karnau|139|152
+Karmpur|612|149
+Karni|726|153
+Karanji|121|154
+Karanpur|246|155
+Karanpur|146|156
+Karanpur|250|157
+Karanjia|354|158
+Karmbhar|481|159
+Karanpur|246|160
+Karanpur Mazra Bansmai|246|160
+Karanpur Gangtara|246|155
+Karanpur Pandri|60|161
+Karanpur|60|161
+Karna Garhi|353|162
+Karnata|228|163
+Karanpur Kakin|246|58
+Karnabanda Tanda|681|164
+Karnapur|60|165
+Karnaiapur|60|165
+Karan Purwa|220|59
+Karanpur|220|166
+Karan Chandpur|250|148
+Karanpur|146|167
+Karnatpalli|122|168
+Karmpur|602|169
+Karampur|602|169
+Khera Nuh|250|170
+Karanpura|470|171
+Karenjua|470|171
+Karanpura|535|172
+Karnul|200|173
+Karnuli|200|173
+Karnaipur|348|174
+Khera Nankari|564|175
+Kheran|286|176
+Kharant|337|177
+Karnahuan|200|178
+Karampur|236|179
+Karanpur|470|180
+Karanpura|353|181
+Karnaul|566|182
+Karangarh|57|183
+Karni|57|183
+Karanwari|293|184
+Karan ka Dera|270|185
+Kharan|566|186
+Karanda|236|187
+Karanpura|236|187
+Karanjara|566|186
+Kharanti|544|188
+Karmapur|544|188
+Kharnia|544|189
+Kharanti Khurd|544|188
+Karanikhera|479|190
+Karanjidol|315|191
+Karanpura|544|192
+Karhansi|407|193
+Kharhana|407|194
+Karanpura|544|195
+Karanja|479|196
+Karanji|361|197
+Karanditola|335|198
+Karnutola|335|199
+Kharenda|544|117
+Karenga|157|200
+Karnpura|458|201
+Karhandla|481|202
+Karandla|481|203
+Karhandia|313|204
+Karanji|121|205
+Karni Kot|345|206
+Karnamgudam|376|207
+Karnakunta|681|208
+Karanwara|354|209
+Karanji|354|209
+Kharhana|78|210
+Kharhana|55|211
+Karanpur|55|211
+Karanjpanighondi|285|103
+Karanji|285|103
+Kerana|471|55
+Karanji|1|212
+Karanpur|73|213
+Karanpur Khoji Khurd|97|214
+Karampur|200|215
+Karnepur|200|215
+Karanpur|200|215
+Karanja Khurd|200|216
+Karanja Kalan|200|216
+Karnepur|200|216
+Karanpatti|200|217
+Karanpura|274|218
+Karhna|107|219
+Karankol|62|22
+Karanpur Saunrai|558|220
+Karenti|97|221
+Karantola|62|22
+Karni Bhanwan|135|222
+Karanpur|135|222
+Karanpura|135|222
+Karampur|13|223
+Karnadandi|13|224
+Karanpura|543|225
+Karnal ka Dera|181|226
+Karhans|616|227
+Karanwah|624|228
+Karanpur|467|229
+Kharampur|301|230
+Karanpur|47|231
+Karnapur Dih|47|232
+Karnapur|47|232
+Karanj Khera|47|232
+Karnian|336|233
+Karanpur|233|234
+Karnipur|233|235
+Karhaniadih|544|236
+Karanpura|76|237
+Karand|325|238
+Karanjwara|325|238
+Karanpur|154|239
+Karanpur|301|240
+Karanpur|132|241
+Karanpur|452|242
+Karanpur|92|243
+Karnawala Jabdi|132|241
+Karnawala Khalsa|132|241
+Karampur|38|244
+Karanpur|245|245
+Karanjva|370|246
+Karanjkupa|370|246
+Karankheda|370|246
+Karampur|186|247
+Karan Khera|186|248
+Karanjala|363|249
+Karnai|336|250
+Karanpur|562|251
+Karanpuri|562|251
+Karan Khal|562|251
+Karanbas|294|252
+Karanpur Khadar|562|251
+Karanpur Kayasth|702|253
+Karanja|1|254
+Karanjkhed|1|254
+Karanji|1|255
+Karanpur|562|256
+Karanpur|132|257
+Karanpur|132|258
+Kharanka Uchasia|101|259
+Karanpur Chak|101|259
+Karanpur|101|259
+Karanmau|92|260
+Karnipur|233|261
+Karansingh ka Nagla|349|262
+Karnaipur|700|263
+Karnaipur|38|244
+Karanpur|82|264
+Karanpur|295|265
+Kharhania|463|266
+Karanpur|295|267
+Karanga|233|235
+Karma Pathak|233|235
+Karnupur Raja|233|20
+Karanwan|233|20
+Karnupur Durga|233|20
+Kharhania|233|20
+Karaen|319|268
+Karanjhar|359|269
+Karampalli|115|270
+Karan Purwa|233|261
+Karnaobal|610|271
+Karnpur|248|272
+Karnampur|248|272
+Karnaipur|38|273
+Karanpur|38|274
+Karnai|319|275
+Karanpur|319|275
+Karnapar|319|275
+Karanja Misr|319|275
+Karampur|248|276
+Karnaipur|248|272
+Karnaipur|461|277
+Karampur|461|278
+Karanpur|461|277
+Karmpur|461|277
+Karanpur|337|279
+Karnehuwan|337|280
+Karanpur Purwa|319|275
+Karanpur|319|268
+Karnipur|319|268
+Karma Patakh|319|268
+Karnaupur|319|281
+Karanpur|319|281
+Karanja|634|282
+Karanja Azmatpur|319|281
+Karanji|319|281
+Karanpur|634|283
+Karnaipur|337|280
+Karanji Harihar|236|284
+Karhan|466|285
+Karanpur|337|286
+Karhna|634|287
+Krendigom|340|288
+Kharhania|465|243
+Karnahwan|634|287
+Karanpura|231|289
+Karampur|337|290
+Karanhwan Matanpur|337|279
+Karan Jagir|231|289
+Karanjahi|231|291
+Karnauti|231|292
+Karnupur|231|293
+Karanrai Jiukar|231|292
+Karnauti|465|243
+Karnua Tola|360|294
+Karanjahi|269|295
+Karanjaha|269|295
+Karanpur|269|296
+Karanjaha|269|297
+Karanpura|466|298
+Kharan Khun|613|299
+Karampalli|366|300
+Karni|332|301
+Karanpura|236|302
+Kharnal|585|303
+Kherani|543|304
+Karanpura|559|305
+Karanpura|400|306
+Kharangal|581|307
+Karnal|597|308
+Karandi|597|309
+Karn|180|310
+Karnail Chak|180|311
+Karanpur|348|312
+Kranadabi|180|313
+Karnduru|180|314
+Karanpur|97|315
+Karanpur|348|174
+Karan|523|316
+Karanjkhed|482|317
+Karanjad|482|317
+Karanjgavan|482|197
+Karanjgaon|482|318
+Karanjana|205|319
+Karanjkhed|480|320
+Karanjgaon|362|321
+Karanpur|331|322
+Karnala|331|323
+Karankheda|370|324
+Karnpur|185|325
+Keranji ka Gurha|109|326
+Karanwa|109|327
+Karanja|365|328
+Karanji|365|329
+Karanja|335|330
+Karanjatola|764
+Karnaman|226|331
+Karhana|188|332
+Karent|188|332
+Karanwala|215|333
+Karranawapara|392|134
+Karanara|392|134
+Karankheda|205|334
+Karanj|205|335
+Karanji|205|336
+Karnod|408|337
+Karandli|365|338
+Karmapatpar|417|339
+Karend|154|340
+Karanpur Saidpur|175|341
+Kherna|288|342
+Karen|288|343
+Karantu|288|344
+Karan|288|345
+Kharandar|288|345
+Karned|288|345
+Karan|188|346
+Karanpuriya|443|347
+Karnola|188|348
+Karangori|366|349
+Karanpura|400|31
+Karandi|400|25
+Karanjiatola|400|25
+Karankapa|657|350
+Karangara|742|351
+Kharnikhera|351|352
+Karnathu|188|353
+Khara Nal|188|353
+Karan|188|354
+Kherni|188|355
+Karankapa|299|356
+Kharanga|652|357
+Karnana|522|358
+Karner|188|359
+Karnoa|188|360
+Khara Nal|222|361
+Khera Nihla|45|362
+Karankhol|417|363
+Karnapali|417|364
+Karnal|143|365
+Karnal|143|366
+Kharnal|143|367
+Karnal|143|367
+Keran|143|368
+Kherendi|143|368
+Kharni|143|369
+Keranti|351|370
+Karanpur|516|371
+Karanda|53|372
+Karansingh ki dhani|26|373
+Karamba|409|374
+Karangabhata|525|375
+Karanbahali|525|376
+Karangamal|525|377
+Karnikota|734|378
+Karanj|21|379
+Karna|609|380
+Karnakheri|268|381
+Karangjhori|755|382
+Kharniabahal|417|383
+Karanpali|755|382
+Karanpur|562|384
+Karanpur Khurd|294|385
+Karanpur Kalan|294|385
+Karena|294|386
+Karan Singhpur|294|252
+Kharnia|534|387
+Karandola|534|387
+Karanpur|132|388
+Karanpura|59|389
+Karnapa|534|390
+Karanpura|86|391
+Karmapara|401|70
+Karanpali|68|392
+Karanjola|68|393
+Karampali|68|394
+Karenar|586|395
+Karanpur|325|396
+Karandaha|325|397
+Karangaon|700|398
+Karanchapur|700|399
+Kharanwan|700|399
+Karanai|718|400
+Karnikapadu|734|401
+Karnamapeta|735|402
+Karhanu|46|403
+Kharnpur|46|404
+Kerandihapur|190|405
+Karniber|190|406
+Kerandiguda|404|407
+Karaniakona|402|408
+Karandi|404|409
+Karempudipadu|227|410
+Karanjiguda|320|411
+Karanpur|320|412
+Karenjiguda|168|413
+Karanjaguda|404|414
+Karanjakana|404|414
+Kerandi|404|415
+Karnipadu|404|416
+Kerandi|404|417
+Karanjagadda|404|418
+Karanjapadar|404|418
+Karanja|404|418
+Karnipadu|404|415
+Karniguda|404|419
+Karandoravalasa|377|420
+Karnalpeta|40|421
+Karnamagudem|403|422
+Karambedu|422|423
+Karani|422|423
+Karanjeri|422|424
+Karampandadugudem|178
+Karanpura|66|425
+Karan Chhapra|332|426
+Karanpura|86|427
+Karangar Muwara|176|428
+Karena Muwara|662|429
+Karanpur|124|397
+Karampur Nauabad|124|397
+Karampur Barua|124|397
+Karantola|305|430
+Karnaul|305|431
+Karanwa|109|432
+Keranji ki Dhani|23|433
+Karangarh|199|434
+Kernio|50|435
+Karan Bigha|338|436
+Karan Bigha|639|437
+Karnos|351|438
+Karanpura|66|439
+Karanpur|266|440
+Karnawad|266|441
+Karanipani|370|442
+Karanji ki Kheri|308|443
+Karnipura|351|444
+Karnipura|308|445
+Karanwas|308|445
+Karanpatti|360|446
+Karnai|46|447
+Karanpura|46|447
+Karanpura|232|448
+Karampatti|105|449
+Karanpur|322|450
+Karanpur|322|118
+Karanpur Thakuran|322|451
+Karanpur Chaudhri|322|451
+Karanpur Kham|295|452
+Karanpur Pukhta|295|452
+Karanpura|232|453
+Karanpura|46|454
+Karanpura|532|455
+Karhan|95|456
+Karnaul Nilkanth|128|457
+Karnaul Chaturbhuj|128|457
+Karan Kudaria|66|458
+Karanpur Ilaka Jehar|322|459
+Karanpur Ilaka Shankarpur|322|459
+Karena|322|459
+Karnapur|322|459
+Karanpur Kalan|322|459
+Karnapur|101|259
+Karampur|332|460
+Karnai|332|461
+Karanja|332|461
+Kharanti|407|193
+Karnaya|101|259
+Karanpura|103|462
+Karanja|103|463
+Kharant|103|464
+Karni Bigha|406|465
+Kharanti Buzurg|103|462
+Kharanti Kutbi|103|462
+Karma Fatehpur|338|466
+Karanjuwa|407|194
+Karanj|76|467
+Karan|76|468
+Karhansi|76|467
+Karan Chaubedera|332|461
+Karnamepur|305|469
+Karanpur|407|470
+Kharanti|305|471
+Kharanti|338|472
+Kharanti|338|473
+Karnima|110|474
+Karhani|238|475
+Karanja|338|476
+Kharanti|238|477
+Karangarh|238|478
+Kharanti|589|479
+Karani|589|479
+Karande|459|480
+Karanji Bailu|494|481
+Karnire|276|482
+Karnad|276|482
+Karnapudi|341|483
+Karenahalli|58|484
+Karenhalli|24|485
+Karenhalli|329|486
+Karnal|329|486
+Karanti|58|487
+Karanja|276|482
+Karangi|284|488
+Karanaghatta|284|489
+Karnup|276|490
+Karenki|276|490
+Karambadka|276|490
+Karampur|123|491
+Kharant|119|492
+Karangapur|123|493
+Karna|318|494
+Karni|589|495
+Karanjua|218|496
+Karnarahatti|761|497
+Karanpur|119|498
+Karanpur|119|499
+Karanpur|152|500
+Karanpatti|371|501
+Karenhatti|283|502
+Karanpur|318|503
+Karanapet|683|504
+Karanahalli|219|505
+Karnakuppe|127|506
+Karanjgaon|169|507
+Karani|162|508
+Kharant|130|509
+Karanpur|550|510
+Karanja|550|510
+Karanapikunta|748|511
+Karanti|372|512
+Karan Nawada|549|513
+Karanta|662|514
+Karanpur|47|515
+Karandott|165|516
+Karannur|165|66
+Karantur|165|66
+Carambolim-buzruco|577|41
+Kharni|471|55
+Karanpur|462|517
+Kerambori|587|518
+Karambata|276|519
+Karambala|276|519
+Karangal|276|519
+Karankuppi|317|520
+Karnigadde|494|521
+Karni|58|522
+Karandih|338|523
+Kharanti|338|524
+Karma Basantpur|338|524
+Karma Bala|338|523
+Karambigha|338|523
+Kharne Patti|238|525
+Kharanti|238|526
+Karankia|373|527
+Karanga|550|528
+Karnu|396|529
+Karneji|15|530
+Karanpur|66|531
+Karanpura|103|532
+Kharnag|406|533
+Karamba|456|534
+Karambhita|456|534
+Karambi|456|534
+Karanpur|456|535
+Karnia|411|266
+Kharampur|144|536
+Karanghati|457|537
+Karandanga|457|538
+Karampara|457|538
+Kharni|397|539
+Karanpura|15|540
+Karanganj|123|541
+Karan Bigha|123|542
+Karan Bigha|123|543
+Karnauti|103|544
+Karan Chak|123|545
+Karania|529|546
+Karanji|205|547
+Karanguda|376|548
+Karanji|205|549
+Karanphata|205|550
+Karna|220|166
+Karenahalli|491|551
+Karenhalli|495|552
+Karanur|487|553
+Karanhola|493|554
+Karanamvaripalle|278|555
+Karnapapayapalle|278|556
+Karnakuntavaripalle|758|557
+Karangutti|170|558
+Karanamvandlapalle|281|559
+Karambar|775
+Karnauti|15|560
+Karencalipatti|487|561
+Karandahalli|487|553
+Karnamvaripalle|758|562
+Karampalli|736|563
+Karanamvandlapalli|759|564
+Karanamvaripalli|759|565
+Karnakyndlavaripalli|759|566
+Karani|759|567
+Karani|759|568
+Karaninisambattu|422|569
+Karanai|422|569
+Karanampundi|430|570
+Karanasettitangal|719|571
+Karanambadi|430|572
+Karandal|432|573
+Karnavur|720|574
+Karandai|430|575
+Karani|431|576
+Karanai|430|577
+Karanai|430|578
+Karanavur|432|579
+Karanapattu|431|580
+Karanantangal|431|580
+Karanaitangal|431|581
+Karangnaikkotun|356|582
+Karanal|356|582
+Karandokund|145|583
+Karankod|473|584
+Karanma|347|585
+Karandipalaiyam|489|586
+Karanayakkanpalaiyam|489|587
+Karnattam|433|588
+Karambakudi|31|589
+Karnavur|437|590
+Karambiyam|31|591
+Karambakkadu|31|592
+Karambakkudi|437|590
+Karambai|31|593
+Karantattangudi|31|593
+Karambai|31|589
+Karambavidudi|96|1
+Kerandi|380|594
+Kerendari|218|595
+Karamba|81|596
+Karanjtoli|81|596
+Karanjtoli|81|597
+Karanjtoli|81|598
+Karanjtoli|618|599
+Karanjtoli|81|600
+Karanjtoli|618|601
+Karanjtoli|81|602
+Karanjtoli|81|603
+Karanjdih|618|604
+Kharna|446|605
+Kharnagartoli|632|606
+Karambu|81|607
+Karandih|455|608
+Karantola|618|601
+Karantoli|618|601
+Karanka|618|609
+Karanja|618|609
+Karanjtoli|618|609
+Kharanti|238|525
+Karmaba|52|610
+Karanjia|52|611
+Karna|413|612
+Kharna Nutan|557|613
+Kharnapurana|557|613
+Karambadhia|557|613
+Karanjtoli|447|614
+Karanku|447|189
+Kereng|447|189
+Karni|447|614
+Karambothwatola|398|615
+Karanjtoli|447|616
+Kerangi|447|189
+Karandag|398|617
+Karanjtoli|399|618
+Karantoli|447|619
+Karanjtoli|447|620
+Karanjtoli|447|619
+Karanjtoli|447|621
+Karanjahitoli|589|622
+Karnitoli|589|623
+Karanjua|398|624
+Karanjitoli|399|625
+Karanjtoli|399|625
+Karanjtoli|398|624
+Karambo|81|626
+Karanjtoli|399|627
+Karanjtoli|447|628
+Karanji|81|598
+Karantoli|447|628
+Karanj|447|628
+Karanjtoli|454|629
+Karangrenga|454|630
+Karang|447|616
+Karanjpur|447|616
+Karambhari|395|631
+Karangaguri|395|632
+Karanjtoli|395|633
+Karanjtoli|447|634
+Karanjtoli|447|635
+Karanjtoli|447|636
+Karanjtoli|395|637
+Karanjtoli|395|638
+Karankad|187|639
+Karampudur|187|640
+Karambai|469|641
+Karandaneri|469|642
+Karanchinnanpatti|488|643
+Karandippatti|151|644
+Karandappatti|96|645
+Karanappatti|96|646
+Karandappatti|434|647
+Karambakkadu|96|648
+Karnakkudi|434|649
+Karambakkudi|96|650
+Karambavayal|96|650
+Karambapatti|434|651
+Karankanmay|434|651
+Karanendal|434|652
+Karankadu|83|653
+Karambiyam|379|654
+Karanai|432|655
+Karanappattu|771
+Karnalayapuram|721|656
+Karangalur|265|657
+Karambaikkadu|96|658
+Karangadu|70|659
+Karanur|719|660
+Kharanti|218|661
+Karampoda|52|662
+Karanjadih|52|663
+Karamburu|52|664
+Karanjia|52|665
+Karandagora|455|666
+Karanjia|52|667
+Karnapal|553|668
+Karanjia|179|669
+Karanjia|179|670
+Kerang|179|671
+Karanjiapara|179|672
+Karnapur|263|673
+Karambatoli|218|674
+Karandih|218|675
+Kharna|218|676
+Kharant|119|677
+Karma Bigha|119|678
+Karnodih|235|679
+Karamba|235|680
+Karmabad|235|679
+Karanpura|235|681
+Karangarha|235|682
+Karmabahiar|235|614
+Karnatanr|235|683
+Karanpur|235|684
+Karandu|235|684
+Karanpur|549|685
+Karanpura|235|686
+Karanpura|267|687
+Karanpura|235|688
+Karmapara|401|689
+Karangamal|68|690
+Karnapur|553|691
+Krandipadar|402|692
+Karandijori|402|693
+Karangagadu|556|694
+Kerengeli|402|693
+Karnara|402|692
+Krandivali|402|695
+Karandagarh|402|695
+Krandimaska|402|692
+Karanjakata|556|696
+Karanjamanga|553|697
+Karnah|641|698
+Karnisar Sahjipura|460|699
+Karanur|487|700
+Kharne|238|525

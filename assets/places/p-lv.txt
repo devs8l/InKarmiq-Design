@@ -1,0 +1,254 @@
+|Amet|Sardhana|Lawan|Vapi|Bamanwas|Kolaras|Kunda|Pokaran|Kusmi|Mohkhed|Malpura|Baori|Songadh|Kondapuram|Jat|Srinagar South|Magam|Ranbir Singh Pura|Un|Bahadurgarh|Gohad|Mulshi|Sohiong|Tuipang|Lava|Berla|Baloda|Baradwar|Bandipora|Kupwara|Saraswati Nagar ST|Pajhota|Dadahu|Ramgarh Shekawati|Begamganj|Sapotra|Gadarwara|Umreth|Nagpur Rural|Nasirabad|Bhagwanpur|Rai ST|Patran|Narwana|Ghaat|Asnawar|Jirapur|Khilchipur|Mantha|Loha|Pahari|Masturi|Bemetara|Bhimbhauri|Ghatanji|Tumsar|Kurai|Bhognipur|Kulpahar|Rehti|Bhind|Chakia|Dharni|Betul|Naugarh|Chikhaldara|Mangrulpir|Maudaha|Moth|Bardiha|Dandai|Chimur|Pauni|Pandu|Gairatganj|Sangod|Bhogaon|Jawa|Teonthar|Jamai|Machhlishahr|Shahganj|Dhanora|Purwa|Najibabad|Nagina|Tarabganj|Adhaura|Bhandara|Sakri|Mahagaon|Gunnaur|Dalmau|Bhanpur|Barhaj|Ghazipur|Kishtwar|Karchhana|Narayanganj|Balaghat|Firozpur|Mandla|Lalbarra|Sakoli|Kirnapur|Rengakharkala|Churah|Kurkheda|Kuwaria|Multhan|Bhatapara|Simga|Pithora|Satpuli|Ukhimath|Bakavand|Pottangi|Gurla|Laveru|Kothuru|Etcherla|Karakat|Balasinor|Kadana|Sanjeli|Dewal|Raipur|Dhaulchhina|Salumbar|Tilouthu|Sasaram|Imamganj|Pratappur|Katkamsandi|Sagar|Fatehpur|Jhanjharpur|Baheri|Biraul|Khanpur|Sursand|Boarijor|Dhanarua|Mahnar|Tirupathur|Burmu|Itki|Gomia|Dulmi|Gola|Silli|Dumri|Panki|Manika|Latehar|Herhanj|Bariyatu|Peshrar|Kisko|Sisai|Kuru|Pakar Tanr|Rengali|Kuchai|Chakradharpur|Tisri|Sono|Lawnu Circle|Gormi
+Laval|CA||6
+Lviv|UA||6
+Lavras|BR||5
+Levis|CA||5
+Le Vieux-Longueuil|CA||5
+Leverkusen|DE||5
+La Vega|DO||5
+Lawang|ID||5
+Lewisville|US||5
+La Victoria|VE||5
+Lawngtlai|576||4
+Lavras da Mangabeira|BR||4
+Laval-des-Rapides|CA||4
+Lawson|CA||4
+La Virginia|CO||4
+Lavapies|ES||4
+la Vila de Gracia|ES||4
+la Verneda i la Pau|ES||4
+Levallois-Perret|FR||4
+La Valette-du-Var|FR||4
+Laval|FR||4
+Lewoleba|ID||4
+Lavinio|IT||4
+Lewe|MM||4
+Lawksawk|MM||4
+Lawas|MY||4
+Levanger|NO||4
+Lawa|PK||4
+Levittown|PR||4
+Lavradio|PT||4
+Levoberezhnyy|RU||4
+Levice|SK||4
+Laventille|TT||4
+Lwakyomba|UG||4
+Lawrenceville|US||4
+Lawrence|US||4
+Lawrence|US||4
+Leavenworth|US||4
+Leawood|US||4
+Lawton|US||4
+La Vergne|US||4
+Lawrence|US||4
+Lewiston|US||4
+Levittown|US||4
+Lawndale|US||4
+Levittown|US||4
+La Verne|US||4
+Lawndale|US||4
+Lewiston|US||4
+Lewiston Orchards|US||4
+La Villa del Rosario|VE||4
+La Vela de Coro|VE||4
+Lawa Sardargarh|443|1|3
+Lawar Khas|136|2|3
+Lawan|652|3|3
+Lavachha|14|4|3
+Lawan|439||3|T
+Lawnu Circle|706||3|T
+Lawrence Park South|CA||3
+Le Vesinet|FR||3
+Lewes|GB||3
+Lavasan|IR||3
+Levin|NZ||3
+Lwengo|UG||3
+La Vista|US||3
+Lewali|64|5
+Lewa|57|6
+Lawana|97|7
+Lawan|207|8
+Lawahi|55|9
+Lawaghogri|285|10
+Lawa|26|11
+Lavera Kalan|194|12
+Lavchali|567|13
+Lavanuru|278|14
+Lavangi|598|15
+Lawepur|39|16
+Lawepur|584|17
+Lawal Chak|202|18
+Lawa Dadupur|699|19
+Lawah Kalan|606|20
+Lawan Sitaram|307|21
+Lavasa|484|22|||लवासा
+Lawmei|177|23
+Lawnamosu|633|24
+Lava|703|25
+Lawatara|655|26
+Lewai|408|27
+Lawsara|754|28
+Lewada|782
+Lawaipur|583|29
+Lawajan|641|30
+Lawana|638|31
+Lawani|638|31
+Lawana|51|32
+Lawana|51|33
+Lawanda|54|34
+Lawapani|88|35
+Lawanch|441|36
+Lawasar|120|37
+Lawaghondi|285|38
+Lawatekri|285|10
+Lawa|481|39
+Lawera|351|40
+Lawa|531|41
+Lawan|43|42
+Lawanspur|43|42
+Lawala|104|43
+Lawan|195|44
+Lwani Sitel|287|45
+Lawasal|198|46
+Levramajragadiya|86|47
+Levrapura|86|48
+Lavni|362|49
+Lawhral|121|50
+Lawana|312|51
+Lawar|299|52
+Lawanband|652|3
+Lawatara|655|53
+Lawatara|655|54
+Lavhan|1|55
+Lavhan Tanda|1|55
+Lawada|313|56
+Lawasarra|62|57
+Lawasarratola|62|57
+Lewamau|464|58
+Lewa|564|59
+Lawapani|63|60
+Lawan|307|61
+Lewa|566|62
+Lawada|479|63
+Lavanya|315|64
+Lawari Khurd|566|65
+Lawari Kalan|566|65
+Lawada|479|66
+Lawada|779
+Lavan|361|67
+Lavhi|361|67
+Lewa|223|68
+Lawan|197|69
+Lewa|458|70
+Lawachampa|458|70
+Lawahi Kalan|458|71
+Lawahi Khurd|458|71
+Lawari|587|72
+Lawari|313|73
+Lawarpandu|110|74
+Lawajhir|88|75
+Lavaniya|167|76
+Lav ka Nagla|146|77
+Lawarpurwa|78|78
+Lawapurwa|78|79
+Lawadhana|285|80
+Lewa|200|81
+Lawain|200|82
+Lawasarra|62|83
+Lawa|20|84
+Lawalpur|301|85
+Lawalheri|301|86
+Lawa|233|87
+Lewa|544|88
+Lawesar|313|89
+Lavri Pada|262|90
+Lawhi|1|91
+Lawar|702|92
+Lawalpur|92|93
+Lewarpar|319|94
+Lawa Sukhdeopur|97|7
+Lawarchhi|269|95
+Lawa|236|96
+Lawe|585|97
+Lawain Kalan|348|98
+Lawermudia|142|99
+Laweri|335|100
+Lawaira|244|101
+Lawar|142|102
+Lawada Tola|335|103
+Lawada|335|103
+Lawari|313|104
+Laweri|335|105
+Lawa|412|106
+Lawien|288|107
+Lawari|366|108
+Lawana|443|109
+Lawai|188|110
+Lewai|652|111
+Lawar|652|112
+Lawamahua|417|113
+Lawar Janali|136|2
+Lawara|240|114
+Lwani|527|115
+Levarguda|320|116
+Lavudi|168|117
+Lavidam|377|118
+Laveru|40|119
+Lavahargudem|40|120
+Lavaitipeta|40|121
+Lewa|76|122
+Lawaria Muwara|662|123
+Lavar Muvada|662|124
+Lawara Muwara|409|125
+Lawani|287|126
+Lawacha|109|127
+Lweta|346|128
+Lawa|23|129
+Lewara|76|130
+Lewra|76|131
+Lawabar|238|132
+Lewariya|589|133
+Lawalong|589|7
+Lewar|589|7
+Lawakuda|218|134
+Lawaghoghritoli|218|134
+Laviggere|58|135
+Levatanr|238|136
+Lawani|152|137
+Lawanitol|152|137
+Lavtolia|273|138
+Lavtoli|273|139
+Lavana|662|140
+Lawahi|48|141
+Lawabhujani|396|142
+Lawaich|103|143
+Lawapur Narayan|15|144
+Lawapur Mehnar|15|144
+Lavanmuttukottai|722|145
+Lawagara|81|146
+Lawagain|81|147
+Lawalang|446|148
+Lawalong|632|149
+Lewatanrtoli|632|150
+Lawadag|81|151
+Lawabar|447|152
+Lawabar|110|153
+Lawagara|398|154
+Lewratanr|398|155
+Lawagara|398|156
+Lawagara|398|155
+Lewrahi|398|157
+Lawapani|399|158
+Lawadag|399|159
+Lawadagtoli|399|159
+Lawagain|399|159
+Lawagain|447|160
+Lawagain|399|161
+Lawaber|395|162
+Lawatola|68|163
+Lawadih|455|164
+Lawjora|52|165
+Lewabanwaria|235|166
+Lewa|549|167
+Lawnu|706|168
+Lawan|307|169

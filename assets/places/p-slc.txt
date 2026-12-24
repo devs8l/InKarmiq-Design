@@ -1,0 +1,8 @@
+|Nankhari|Pajhota|Dinanagar|Dhari|Balia|Gudupalle|Balumath
+Salech|53|1
+Shalhech|51|2
+Salach|226|3
+Sal Chaur|124|4
+Shale Chak|318|5
+Salachintanapalli|281|6
+Salechanwantoli|398|7

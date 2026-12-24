@@ -1,0 +1,1079 @@
+|Chakarnagar|Tirwa|Bidhuna|Rasulabad|Maitha|Derapur|Akbarpur|Bilhaur|Laundi|Sawayajpur|Auraiya|Sikandra|Bhognipur|Kannauj|Gaurihar|Purwa|Lalganj|Bindki|Fatehpur|Dhaurahara|Laharpur|Biswan|Mahmudabad|Kaiserganj|Colonelganj|Bhinga|Tarabganj|Nawabganj|Sadar|Mohanlalganj|Haidergarh|Ramsanehighat|Sirauli Gauspur|Maharajganj|Tiloi|Rae Bareli|Baldirai|Musafirkhana|Sultanpur|Milkipur|Sidhauli|Bakshi Ka Talab|Kanpur|Unnao|Narwal|Gonda|Dalmau|Sohawal|Amethi|Pratapgarh|Patti|Balrampur|Tulsipur|Ikauna|Mankapur|Manjhanpur|Utraula|Rudhauli|Faizabad|Bikapur|Lambhua|Jaisinghpur|Mau|Bhiti|Harraiya|Kadipur|Shahganj|Bhanpur|Basti|Tanda|Jalalpur|Phulpur|Ghanghata|Burhanpur|Bansi|Mehdawal|Naugarh|Campierganj|Kunda|Khalilabad|Sahjanwa|Khajni|Allapur|Sagri|Azamgarh|Gorakhpur|Chauri Chaura|Bansgaon|Soraon|Sandila|Lakhimpur|Sitapur|Nanpara|Mahasi|Ramnagar|Unchahar|Rudauli|Gauriganj|Pilibhit|Misrikh|Madhogarh|Hardoi|Bilgram|Gola Gokaran Nath|Jammalamadugu
+Purba Bardhaman|323||4|D|पूर्व बर्द्धमान
+Purwa Bhareta|249|1
+Purwa Bailam Singh|779
+Purwa Bhaggi|471|2
+Purwa Bhale|471|2
+Purwa Bhadwaria|471|2
+Purwa Basina|471|2
+Purwa Bale|471|2
+Purwa Badda|471|2
+Purwa Bisauna|471|2
+Purwa Bainia|462|3
+Purwa Basanta|462|3
+Purwa Bhadauria Bela|462|3
+Purwa Bhim|462|3
+Purwa Banjaran|462|3
+Purwa Bhola|462|3
+Purwa Bharak|462|3
+Purwa Bahelian|464|4
+Purwa Bakht|464|4
+Purwa Bhawa|464|5
+Purwa Bhikhdeo|464|4
+Purwa Bhawan|464|6
+Purwa Barhain|464|4
+Purwa Bara|464|4
+Purwa Banjaran|464|4
+Purwa Baiju|464|5
+Purwa Bhadia|464|7
+Purwa Bharatsingh|464|7
+Purwa Bhandeo|464|6
+Purwa Bicha|464|6
+Purwa Bairagan|464|6
+Purwa Banjaran|464|7
+Purwa Basti|186|8
+Purwa Babu|464|6
+Purwa Bhikka|464|6
+Purwa Baletha|464|5
+Purwa Bamhori|286|9
+Purwa Bahalian|220|10
+Purwa Bamtapur|220|10
+Purwa Baksa|462|3
+Purwa Balai|462|3
+Purwa Bhikhni|462|3
+Purwa Ban|462|11
+Purwa Bhimsingh|464|4
+Purwa Bhamia|464|6
+Purwa Bhatelan|464|12
+Purwa Badda|464|6
+Purwa Bhaga|462|11
+Purwa Bhawani|462|11
+Purwa Banjara|464|12
+Purwa Bandi|464|12
+Purwa Bihari|464|13
+Purwa Bhaga|471|14
+Purwa Ball|471|2
+Purwa Bhadu|471|14
+Purwa Bamni|186|8
+Purwa Bamba|186|8
+Purwa Bhaga|186|8
+Purwa Barewa|471|2
+Purwa Basawan|471|2
+Purwa Bhikni|471|2
+Purwa Badle|471|2
+Purwa Bathoya|471|2
+Purwa Brahmanan|471|2
+Purwa Brahaman|186|8
+Purwa Bhoj|186|8
+Purwa Bandha|471|2
+Purwa Banjara|464|13
+Purwa Baraur|464|13
+Purwa Bhuyan Rani|286|15
+Purwa Bamhauri|286|9
+Purwa Bishnath|20|16
+Purwa Baisan|20|16
+Purwa Bhagwandin|92|17
+Purwa Badli|92|17
+Purwa Baldi|92|17
+Purwa Budhi|245|18
+Purwa Baiju|92|17
+Purwa Balha|92|17
+Purwa Bahadur Singh|92|17
+Purwa Bhola|92|17
+Purwa Bisram Singh|92|17
+Purwa Bishnas Singh|92|17
+Purwa Bhukan Singh|92|17
+Purwa Bhagwan Bakhsh|92|17
+Purwa Bangla|92|17
+Purwa Baiju Singh|92|17
+Purwa Bhatran|92|17
+Purwa Bijai Singh|92|17
+Purwa Baldeo Bakhsh|92|17
+Purwa Bichau|92|17
+Purwa Bhikari|92|17
+Purwa Bechu|92|17
+Purwa Binda Singh|92|17
+Purwa Bhikhia|92|17
+Purwa Bhaironpur|245|19
+Purwa Babarahmal|245|19
+Purwa Badali|175|20
+Purwa Bargadha|175|20
+Purwa Bisa|175|20
+Purwa Belwa|175|20
+Purwa Bahelia|175|20
+Purwa Bhawani|175|20
+Purwa Bhikhari|175|20
+Purwa Beni|175|20
+Purwa Bal|175|20
+Purwa Baibaha|175|20
+Purwa Bajai|175|20
+Purwa Bhup|175|20
+Purwa Bhujia|175|20
+Purwa Bhiti|175|20
+Purwa Brahmanan|175|20
+Purwa Bhatti|175|20
+Purwa Bahraichi|175|20
+Purwa Bhola|175|20
+Purwa Bihari|175|20
+Purwa Bhajar|175|20
+Purwa Badri|175|20
+Purwa Budha|47|21
+Purwa Beni|47|21
+Purwa Brahmanan|47|21
+Purwa Budhan|47|21
+Purwa Bandha|175|20
+Purwa Behar|175|20
+Purwa Badalipur|175|20
+Purwa Bharda|175|20
+Purwa Bhagwan Din|175|20
+Purwa Bramhchari|175|20
+Purwa Balu|175|20
+Purwa Bhagwan Singh|175|20
+Purwa Baldeo Arti|175|20
+Purwa Basdeo|175|20
+Purwa Bhena|47|22
+Purwa Bonda|47|22
+Purwa Bhinehni|47|22
+Purwa Bahadurpur|47|23
+Purwa Baqarnagar|47|23
+Purwa Baz|47|23
+Purwa Brahman|47|23
+Purwa Bhaga|47|23
+Purwa Bagh|47|23
+Purwa Bhawani Singh|47|23
+Purwa Bhitaura|47|22
+Purwa Budhai Chamar|336|24
+Purwa Bawar Singh|336|24
+Purwa Bhusbhusian|233|25
+Purwa Baghban|358|26
+Purwa Bahargawa|233|25
+Purwa Banjaran|233|25
+Purwa Bhiu|233|25
+Purwa Beni Parshad|233|27
+Purwa Bhagi|325|28
+Purwa Bijaipur|154|29
+Purwa Baghamau|154|29
+Purwa Baldi|325|28
+Purwa Bahadur|325|28
+Purwa Bhur|154|30
+Purwa Bodhi|325|28
+Purwa Bhikhari|325|28
+Purwa Badli|325|28
+Purwa Babu|154|30
+Purwa Bodibhagat|325|31
+Purwa Baburia|325|31
+Purwa Birbal|325|28
+Purwa Baba|325|31
+Purwa Baba|325|32
+Purwa Bains|325|32
+Purwa Bodhi|325|32
+Purwa Belwaran|325|28
+Purwa Bhawan Dih|325|28
+Purwa Bandi|325|33
+Purwa Baj Singh|325|33
+Purwa Barjor Singh|325|32
+Purwa Bakhtawari|325|31
+Purwa Baron|325|32
+Purwa Bhagat|325|32
+Purwa Bamhua|325|32
+Purwa Bhit|325|31
+Purwa Bhawani Bakhsh|325|31
+Purwa Baz|325|31
+Purwa Beni Singh|325|31
+Purwa Bakhtawar|325|31
+Purwa Basni|325|31
+Purwa Baji Lal|325|31
+Purwa Bhali|325|31
+Purwa Barhayan|325|31
+Purwa Bhatia|325|31
+Purwa Biseri|325|31
+Purwa Barin|325|31
+Purwa Baghelan|325|31
+Purwa Barkhandi Nath|92|34
+Purwa Baghelan|92|34
+Purwa Bakhtawar|92|34
+Purwa Barjor Singh|92|34
+Purwa Baishnab|92|34
+Purwa Bhawani Kakhsh|92|34
+Purwa Bhujwa|92|34
+Purwa Bhikhari Khan|700|35
+Purwa Baldi Misr|700|35
+Purwa Bhaun Singh|700|35
+Purwa Baisan|700|35
+Purwa Basant Pande|700|35
+Purwa Barmal Singh|700|35
+Purwa Bhagan|325|31
+Purwa Bawan Singh|325|31
+Purwa Bhawandin|325|31
+Purwa Bahori|325|31
+Purwa Badan Singh|325|31
+Purwa Bhulai|325|31
+Purwa Bhikhu|325|31
+Purwa Badli|325|31
+Purwa Bhulbhulia|325|31
+Purwa Bhairon Singh|325|31
+Purwa Bariar Singh|325|31
+Purwa Bisram Dube|325|32
+Purwa Bhawan|325|32
+Purwa Bachhal|325|31
+Purwa Bhujal|325|32
+Purwa Badri Misr|325|31
+Purwa Bariar Singh|325|32
+Purwa Bishambhar|325|31
+Purwa Bhawanidin|325|31
+Purwa Baisan|325|31
+Purwa Buddhi Mir|325|31
+Purwa Balai|700|35
+Purwa Barjor|700|35
+Purwa Bani|700|35
+Purwa Bhulhulia|325|31
+Purwa Basti|325|31
+Purwa Bhul Awasthi|700|35
+Purwa Benigir Goshair|700|35
+Purwa Baus|325|31
+Purwa Bakht Singh|700|35
+Purwa Bhik|92|36
+Purwa Bazdeo|92|36
+Purwa Bhitia|92|36
+Purwa Banmanas|92|34
+Purwa Bahburia|92|34
+Purwa Bhujia|92|34
+Purwa Beria|92|34
+Purwa Bharath Ahir|92|34
+Purwa Bariar Singh|92|34
+Purwa Beni Bakhsh|92|34
+Purwa Bikhan|700|35
+Purwa Babu|700|35
+Purwa Bindha|38|37
+Purwa Barharia|38|37
+Purwa Bindha Singh|38|37
+Purwa Balwa|38|37
+Purwa Bhurai|700|38
+Purwa Baisram|700|38
+Purwa Baijnath|700|38
+Purwa Bhawani|700|38
+Purwa Bhawani Bhikh|700|38
+Purwa Baldi Singh|700|38
+Purwa Badri|38|37
+Purwa Bandha|38|37
+Purwa Beni|38|37
+Purwa Baisram|38|37
+Purwa Baldan|38|37
+Purwa Barai|38|37
+Purwa Baldiram|38|37
+Purwa Bhawani Charan|38|37
+Purwa Bichhu|38|37
+Purwa Bhale|38|37
+Purwa Baldi|38|39
+Purwa Bhari|38|39
+Purwa Behari|38|39
+Purwa Budhi|38|37
+Purwa Bhawani Parshad|38|37
+Purwa Bhalai|38|37
+Purwa Bhikhara|38|37
+Purwa Bhikhadas|38|37
+Purwa Biresa|38|37
+Purwa Bisawan|38|37
+Purwa Bakhtawar|38|37
+Purwa Bakhshi|38|37
+Purwa Baiju|38|37
+Purwa Bharesan|38|37
+Purwa Balraj|38|37
+Purwa Bankia|38|37
+Purwa Bholai|38|37
+Purwa Bhawanidin|38|37
+Purwa Baldi|38|37
+Purwa Bishanda|38|37
+Purwa Bishanram|38|37
+Purwa Bhikhi|38|37
+Purwa Babu Bhant|248|40
+Purwa Bhola|38|37
+Purwa Bhikhu|38|37
+Purwa Bakhshi|38|39
+Purwa Bishan Dat|38|39
+Purwa Beni|38|39
+Purwa Bhik|38|39
+Purwa Bandha|38|39
+Purwa Bed|38|39
+Purwa Bhagwandin|38|39
+Purwa Bhata|38|37
+Purwa Bhawani Sewak Singh|38|37
+Purwa Baljati|47|41
+Purwa Baba|154|42
+Purwa Babri|154|42
+Purwa Bagha|154|42
+Purwa Barain|47|23
+Purwa Bhakar|325|19
+Purwa Begam|186|43
+Purwa Bhikhari|20|44
+Purwa Bhagan|20|44
+Purwa Baburha|186|45
+Purwa Balaki Singh|336|24
+Purwa Bhagu Singh|336|24
+Purwa Badriahir|233|25
+Purwa Bishan|233|25
+Purwa Baiju|233|25
+Purwa Benimadho|233|25
+Purwa Bhodhar|233|46
+Purwa Banka Singh|92|47
+Purwa Bakhtawar|92|36
+Purwa Bajpai|92|36
+Purwa Baburha|92|17
+Purwa Banjholia|700|38
+Purwa Bhant|233|27
+Purwa Bhikai|233|27
+Purwa Bhaundu Ahir|233|27
+Purwa Behna|233|27
+Purwa Bhondu Ahir|248|48
+Purwa Baj|700|49
+Purwa Basawan|700|49
+Purwa Baba|700|49
+Purwa Bhola|700|49
+Purwa Bari|700|49
+Purwa Beniram|700|49
+Purwa Bakhtawar|700|49
+Purwa Bhawanj|700|49
+Purwa Bandha|700|49
+Purwa Bhup|700|49
+Purwa Bolai|700|49
+Purwa Badlu|700|49
+Purwa Baimhan|700|49
+Purwa Baisan|700|49
+Purwa Basain|700|49
+Purwa Binda|97|17
+Purwa Bhatan|97|17
+Purwa Bhagoti|700|49
+Purwa Bikarmajit Singh|700|49
+Purwa Bindha|700|49
+Purwa Bachhal|700|49
+Purwa Brahmachari|700|49
+Purwa Bartanti|700|49
+Purwa Budhu Bhagat|700|49
+Purwa Bhatan|700|49
+Purwa Benilal|700|49
+Purwa Bindha Singh|700|49
+Purwa Budhi|97|50
+Purwa Bangali|97|50
+Purwa Budhai|97|50
+Purwa Beju Singh|97|50
+Purwa Barhai|97|50
+Purwa Barkhbban Singh|97|50
+Purwa Bhojai|97|50
+Purwa Ber|97|50
+Purwa Bhaghan|97|50
+Purwa Basan|97|50
+Purwa Badal|97|50
+Purwa Bikhari|97|50
+Purwa Bamhan|97|50
+Purwa Biryar|97|51
+Purwa Birai|97|50
+Purwa Bhawani|97|50
+Purwa Bejnath|97|50
+Purwa Bajan|97|50
+Purwa Bhadi|97|50
+Purwa Bandesri|97|51
+Purwa Bejnath|700|49
+Purwa Bhikha|97|51
+Purwa Bhagwandas|700|49
+Purwa Baldu|700|49
+Purwa Bhawanipur|97|50
+Purwa Bakhshi|700|49
+Purwa Bachu|700|49
+Purwa Bhairon|700|49
+Purwa Basau|700|49
+Purwa Balkaran|700|49
+Purwa Bara|700|49
+Purwa Bamhar|700|49
+Purwa Banmarus|700|49
+Purwa Bandu|700|49
+Purwa Bhant|700|49
+Purwa Baldi|700|49
+Purwa Badal|358|26
+Purwa Bilahri|358|26
+Purwa Bhawani Parshad|358|26
+Purwa Bhagan|358|26
+Purwa Bade|358|26
+Purwa Budhan|358|26
+Purwa Bipat Kori|358|26
+Purwa Budhan Ahir|358|26
+Purwa Bale|358|26
+Purwa Balak|463|52
+Purwa Bachu Pande|463|52
+Purwa Barhaian|463|52
+Purwa Bankatwa|463|52
+Purwa Bali|463|52
+Purwa Bhaggu|463|53
+Purwa Bijai Dih|463|53
+Purwa Bhagan Pasi|358|54
+Purwa Bhabhuti Parshad|358|54
+Purwa Bihna|358|54
+Purwa Bali Ahir|358|54
+Purwa Bechai Murai|358|54
+Purwa Badri|358|54
+Purwa Banthe Khatak|463|52
+Purwa Brahman|233|46
+Purwa Badannagar|233|46
+Purwa Bhagan Kurmi|233|46
+Purwa Badri Tiwari|463|52
+Purwa Bansi Pande|233|46
+Purwa Bhatai|233|46
+Purwa Birjanand|233|46
+Purwa Badu Brahman|358|54
+Purwa Bandar Garhi|233|46
+Purwa Baldan|233|46
+Purwa Bnagwan|233|46
+Purwa Balgobind|233|46
+Purwa Bihari|233|46
+Purwa Bhichhuk|233|46
+Purwa Baba Ji|233|46
+Purwa Barai|233|46
+Purwa Bijairaj Singh|233|27
+Purwa Barjor|233|27
+Purwa Bargadiha|233|27
+Purwa Barjor Singh|233|27
+Purwa Badal|233|27
+Purwa Bhola|233|27
+Purwa Brahmchari|233|46
+Purwa Barbar|233|46
+Purwa Budhsagar|233|46
+Purwa Badri|233|46
+Purwa Belwar|233|46
+Purwa Banjariha|233|46
+Purwa Bhola Lal|233|46
+Purwa Bandhu|233|46
+Purwa Bahadur Singh|233|46
+Purwa Bansaman|233|55
+Purwa Bhopai|233|55
+Purwa Badal|233|55
+Purwa Bakhtauri|233|55
+Purwa Bagadi|558|56
+Purwa Bhikagarak|558|56
+Purwa Bhawanidin|233|46
+Purwa Bodhe Das|233|27
+Purwa Balesar|233|55
+Purwa Badai|233|55
+Purwa Balua|233|27
+Purwa Bakhtawar|233|27
+Purwa Barhai|233|27
+Purwa Basti|233|27
+Purwa Bihari|233|55
+Purwa Balesar|233|27
+Purwa Bhagan|233|27
+Purwa Balesar Dat|233|27
+Purwa Bhikhari Singh|233|27
+Purwa Badal Lunia|233|27
+Purwa Bechan|233|27
+Purwa Baldan Singh|233|46
+Purwa Bhawandin|233|46
+Purwa Bechu|463|57
+Purwa Barhai|233|46
+Purwa Barhai|233|55
+Purwa Baldan|233|55
+Purwa Bacha Singh|233|55
+Purwa Birtia|233|55
+Purwa Budhai|233|55
+Purwa Ballu|233|27
+Purwa Barhal|233|27
+Purwa Budhai Nau|463|57
+Purwa Bhagwan|233|55
+Purwa Banni|319|58
+Purwa Birja Pande|233|27
+Purwa Beni Ram Tiwari|233|27
+Purwa Bhaiya|233|27
+Purwa Baptha|233|27
+Purwa Bishandin|233|27
+Purwa Basai|233|27
+Purwa Baldeo Das|233|27
+Purwa Barwan|233|27
+Purwa Bindhachal|233|27
+Purwa Baldan|233|27
+Purwa Bhopat|233|27
+Purwa Budhan|233|27
+Purwa Bairagi|233|27
+Purwa Barhai Naji Khan|248|59
+Purwa Bheron|233|27
+Purwa Balchand|233|27
+Purwa Bisheshar Dayal|233|27
+Purwa Baraipara|233|27
+Purwa Baba|233|27
+Purwa Bhawandin|248|48
+Purwa Badri Das|248|48
+Purwa Basai|248|48
+Purwa Brijlal|248|48
+Purwa Bhulawan|248|48
+Purwa Bhagwandat|248|48
+Purwa Ban|248|48
+Purwa Badlu|248|48
+Purwa Baijnath|248|48
+Purwa Bhikari|248|48
+Purwa Baba|248|48
+Purwa Badlu|248|40
+Purwa Bisram|248|40
+Purwa Bhim|248|40
+Purwa Bhari|248|40
+Purwa Basawan Khan|248|40
+Purwa Bahori|248|40
+Purwa Bahoriram|248|48
+Purwa Bhagwan|248|48
+Purwa Bhawani Parshad|248|48
+Purwa Bindesri|248|48
+Purwa Basauli|248|40
+Purwa Bhawani Parshad|248|40
+Purwa Bishambar|248|40
+Purwa Bijai|248|40
+Purwa Bhagwandin|248|40
+Purwa Baburam|248|60
+Purwa Bahelia|248|40
+Purwa Banmanas|248|40
+Purwa Bhuindhar|248|40
+Purwa Bhinai|248|40
+Purwa Bhagat|248|40
+Purwa Bhikh|248|40
+Purwa Baljor|248|40
+Purwa Baldin|248|60
+Purwa Binhsa|248|60
+Purwa Balwa|248|60
+Purwa Brahmchari|248|60
+Purwa Bhagtan|248|60
+Purwa Bhawani Bakhsh|248|40
+Purwa Baisram|248|40
+Purwa Baijnath|248|40
+Purwa Bira|248|60
+Purwa Bhujai|248|60
+Purwa Bakhtawar|248|60
+Purwa Bhawandin|248|60
+Purwa Bari|248|60
+Purwa Bhanauh|248|60
+Purwa Bhairon|248|48
+Purwa Bhichhu|248|40
+Purwa Bhawani|248|40
+Purwa Bhawandin|248|40
+Purwa Baiju|248|40
+Purwa Badal|248|40
+Purwa Bhabut Singh|248|60
+Purwa Bodhi|248|40
+Purwa Bhori|248|40
+Purwa Bhola|248|40
+Purwa Bhagirithi|248|40
+Purwa Barju|248|40
+Purwa Bhant|248|40
+Purwa Badhai|248|40
+Purwa Bakhtawar|248|40
+Purwa Bandra|248|40
+Purwa Bishunath|248|60
+Purwa Beni|248|60
+Purwa Bhikhari|248|60
+Purwa Bhawani Bakhsh|248|60
+Purwa Bhikha|248|60
+Purwa Banmanas|248|60
+Purwa Badal|248|60
+Purwa Bhoj|248|60
+Purwa Baheri|248|60
+Purwa Bhant|248|60
+Purwa Bodhitali|248|60
+Purwa Babri|248|60
+Purwa Bargadia|248|60
+Purwa Bandhu|248|60
+Purwa Baidi|248|60
+Purwa Baisram|248|60
+Purwa Bhauni|248|60
+Purwa Balkaur|248|60
+Purwa Basheshar|248|60
+Purwa Bhawanidin|248|60
+Purwa Barhai|248|60
+Purwa Bishunram|248|60
+Purwa Bela|248|60
+Purwa Bhairon|248|60
+Purwa Basai|248|60
+Purwa Bamnahia|248|60
+Purwa Bakhsh|248|60
+Purwa Baryardas|248|60
+Purwa Bakhshi|248|60
+Purwa Bhondu|248|60
+Purwa Burha|248|60
+Purwa Bajhawan|248|60
+Purwa Bankatwa|248|60
+Purwa Bhagwatdas|248|60
+Purwa Bahori|248|60
+Purwa Bhari|248|60
+Purwa Bhola|248|60
+Purwa Baldi|248|60
+Purwa Bandeshri|248|60
+Purwa Bhagwandas|248|60
+Purwa Bandhan|248|60
+Purwa Bachchu Singh|248|60
+Purwa Abdul Kasim|248|60
+Purwa Bhawani|248|60
+Purwa Bhalai|248|60
+Purwa Bandi Raza|248|60
+Purwa Benimadho|248|60
+Purwa Bhawan|248|60
+Purwa Brahla|248|60
+Purwa Bale|248|60
+Purwa Bhakhau|248|60
+Purwa Bhagwandin|248|60
+Purwa Bisheshar|248|60
+Purwa Basawan|248|48
+Purwa Bhikham|248|60
+Purwa Baijnath|248|60
+Purwa Budhairam|248|48
+Purwa Bhawanibhikh|248|48
+Purwa Bhagwat|248|48
+Purwa Bhola|248|48
+Purwa Bhulan Khan|248|48
+Purwa Baljor|248|48
+Purwa Bhabha|248|48
+Purwa Balla Singh|248|48
+Purwa Bakhtawar|248|48
+Purwa Barai|248|48
+Purwa Baru|248|48
+Purwa Baldan|248|48
+Purwa Baldi|248|48
+Purwa Banda Singh|248|59
+Purwa Bojha|248|48
+Purwa Baba|248|59
+Purwa Bhagtin|248|48
+Purwa Birain|248|48
+Purwa Bhupat|248|48
+Purwa Bishunath|248|59
+Purwa Bhanwandin|248|59
+Purwa Bisain|248|59
+Purwa Bhandat|248|60
+Purwa Bodhi|248|60
+Purwa Bodha|248|60
+Purwa Bhakhai|248|60
+Purwa Baldeo|248|60
+Purwa Babugir|248|60
+Purwa Bhau|248|60
+Purwa Bansi|248|59
+Purwa Banmanus|248|59
+Purwa Baba|248|60
+Purwa Bhikhi|248|60
+Purwa Balanta|248|60
+Purwa Binda|248|60
+Purwa Budhai|248|60
+Purwa Bhusai|248|60
+Purwa Basanti|248|60
+Purwa Bhikh|248|60
+Purwa Bhargu|248|60
+Purwa Binda Singh|248|60
+Purwa Bichhia|248|60
+Purwa Bali Singh|248|60
+Purwa Bharia|248|60
+Purwa Bijai|248|60
+Purwa Banesarilal|248|60
+Purwa Bilbhari|248|60
+Purwa Bhakhal|248|60
+Purwa Banda|248|60
+Purwa Bishun|248|60
+Purwa Bakarma|248|60
+Purwa Biju|248|60
+Purwa Bishan|38|37
+Purwa Barti|38|37
+Purwa Bhondu|38|37
+Purwa Baichu|38|37
+Purwa Bisaina|38|37
+Purwa Bhagan|38|37
+Purwa Bhagwandin|38|37
+Purwa Bhawani Bhikh|38|37
+Purwa Bagrajpur|38|37
+Purwa Bhora|38|37
+Purwa Bichu|38|37
+Purwa Badli|38|39
+Purwa Bhagu|38|39
+Purwa Bhiki|38|37
+Purwa Babu|38|39
+Purwa Bhup|38|39
+Purwa Baldu|38|37
+Purwa Bara|38|37
+Purwa Bagahi|38|39
+Purwa Bhoj|38|39
+Purwa Bhagtin|38|37
+Purwa Bedo|38|39
+Purwa Badal|38|39
+Purwa Bansa|38|39
+Purwa Bhagan|38|39
+Purwa Bhawa Singh|38|39
+Purwa Bachu Khan|38|39
+Purwa Bhat|38|39
+Purwa Bhikai|38|39
+Purwa Bhikai|38|61
+Purwa Basan|38|61
+Purwa Bheki|38|61
+Purwa Bagia|38|62
+Purwa Bandhandas|38|62
+Purwa Bhairon|38|62
+Purwa Babu|38|62
+Purwa Barwandh|38|62
+Purwa Baiju|38|39
+Purwa Benimadho|38|39
+Purwa Bhat|38|62
+Purwa Baiju|38|62
+Purwa Basao|38|62
+Purwa Bhawandin|38|39
+Purwa Bandhu|38|62
+Purwa Basawan|38|39
+Purwa Bakhshi|38|62
+Purwa Badli|38|62
+Purwa Balesar|248|60
+Purwa Bhusia|248|60
+Purwa Bhartha|248|60
+Purwa Bakht|38|39
+Purwa Bhauni|38|39
+Purwa Bansi|248|60
+Purwa Balkishan|248|60
+Purwa Bam|38|39
+Purwa Badar Gotin|248|60
+Purwa Badlu|248|60
+Purwa Bisram|248|60
+Purwa Brahman|248|60
+Purwa Bhulai|248|60
+Purwa Bairaba|248|60
+Purwa Bujawan|248|60
+Purwa Babu|248|60
+Purwa Bhatan|248|60
+Purwa Baddu|248|60
+Purwa Bairaha|248|60
+Purwa Balli|248|60
+Purwa Bijra|248|60
+Purwa Badna|38|62
+Purwa Batiraj|38|62
+Purwa Bulaki|38|62
+Purwa Baburam|38|62
+Purwa Bhadar|38|62
+Purwa Bhola|38|62
+Purwa Bakht|38|62
+Purwa Bhagan|248|60
+Purwa Baksu|38|37
+Purwa Ban|38|62
+Purwa Beni|38|62
+Purwa Bharti|38|62
+Purwa Bhikadas|38|62
+Purwa Budhai|38|39
+Purwa Barai|38|39
+Purwa Baldi Rai|38|39
+Purwa Bindha Singh|38|61
+Purwa Basin Singh|700|49
+Purwa Bodhi|700|49
+Purwa Badli|700|49
+Purwa Bakhtawar|97|51
+Purwa Bakhtawar|38|61
+Purwa Bahadur|38|61
+Purwa Bais|38|61
+Purwa Bhallu|38|61
+Purwa Bamhan|38|61
+Purwa Brahmachari|38|61
+Purwa Bhikhi Singh|38|61
+Purwa Bhawanidin|38|61
+Purwa Beni|97|51
+Purwa Bansaman|38|61
+Purwa Basu|38|62
+Purwa Bhatua|38|61
+Purwa Baddu|38|61
+Purwa Badal|38|62
+Purwa Belra|565|63
+Purwa Bojh|565|63
+Purwa Badal|248|59
+Purwa Badlu|248|59
+Purwa Bhulai|248|59
+Purwa Boshai|248|60
+Purwa Birtaha|248|60
+Purwa Bilwar|248|60
+Purwa Bali|248|60
+Purwa Budhu|248|60
+Purwa Bhawani Parshad|248|60
+Purwa Biseshar|248|60
+Purwa Bariar|248|60
+Purwa Beni Ram|248|60
+Purwa Barautan|248|60
+Purwa Budhram|248|60
+Purwa Baldeo|461|64
+Purwa Bhadai|461|64
+Purwa Bajni|248|59
+Purwa Basisht Muni|248|59
+Purwa Bhari|248|59
+Purwa Bela|248|59
+Purwa Balbhadar|248|59
+Purwa Bishni|248|59
+Purwa Baldeo|248|59
+Purwa Balak|248|59
+Purwa Bahelwa|248|59
+Purwa Boda|461|64
+Purwa Bhar|248|59
+Purwa Beni Lal|248|59
+Purwa Bhagan|461|64
+Purwa Budh|461|64
+Purwa Bhola|461|64
+Purwa Bhar|461|64
+Purwa Bojha|461|64
+Purwa Bhawandin|461|64
+Purwa Bhar|461|7
+Purwa Biseshar|461|64
+Purwa Brijnath|319|65
+Purwa Barai|319|65
+Purwa Bahadur|248|59
+Purwa Baljor|248|59
+Purwa Bahori|248|59
+Purwa Baiju|248|59
+Purwa Bakhtawar|461|7
+Purwa Bhatan|248|59
+Purwa Bharhan|461|7
+Purwa Bhupat|461|7
+Purwa Bandhan|461|7
+Purwa Bhadain|248|59
+Purwa Basanti|248|59
+Purwa Bankhada|248|60
+Purwa Bambodh|461|64
+Purwa Bhoja|38|62
+Purwa Basheshar|38|62
+Purwa Bhul|38|62
+Purwa Bhojai|38|62
+Purwa Bhichhu|38|62
+Purwa Bunda|38|62
+Purwa Basheshar Singh|38|62
+Purwa Baldi|38|62
+Purwa Bhagwandat|461|64
+Purwa Baburam|461|64
+Purwa Bahelwa|461|64
+Purwa Basant|461|64
+Purwa Baliraj|461|64
+Purwa Brahman|461|64
+Purwa Bujhawan|461|7
+Purwa Bairagi|461|64
+Purwa Barhai|461|7
+Purwa Basayat|461|7
+Purwa Bhonuoli Kola|38|61
+Purwa Barhari|38|62
+Purwa Balak|38|61
+Purwa Bachu|38|61
+Purwa Brahman|97|51
+Purwa Bhawan|97|51
+Purwa Brahman|38|61
+Purwa Bhat|38|66
+Purwa Bachgoti|38|66
+Purwa Belochani|38|66
+Purwa Babruhi|38|66
+Purwa Bhilampur|38|66
+Purwa Bejnath|38|66
+Purwa Banwari|200|67
+Purwa Bahuri|319|65
+Purwa Bichaupur|319|65
+Purwa Baiju|319|65
+Purwa Bhar|319|65
+Purwa Bhaluia|319|65
+Purwa Bechupur|319|65
+Purwa Balaibir|319|65
+Purwa Baghia|319|65
+Purwa Bhairongani|319|65
+Purwa Badal|319|65
+Purwa Birpur|319|65
+Purwa Basahia|319|68
+Purwa Bandrahia|319|65
+Purwa Bakhtawar|319|69
+Purwa Belanpur|319|69
+Purwa Birdhi|319|65
+Purwa Baramchari|319|65
+Purwa Barohia|319|69
+Purwa Bhaupur|319|69
+Purwa Bairagi|319|69
+Purwa Balikaran|461|70
+Purwa Bhagelu|461|71
+Purwa Bidesi|461|7
+Purwa Batauki|38|66
+Purwa Bishundat|38|66
+Purwa Budhai|38|66
+Purwa Balatia|200|67
+Purwa Bandha|200|67
+Purwa Bais|200|67
+Purwa Bhat|200|67
+Purwa Babu|200|67
+Purwa Bachhun|337|72
+Purwa Bahadurpur|319|68
+Purwa Bhatrindhwa|319|58
+Purwa Bhusuri|319|58
+Purwa Bhitha|319|58
+Purwa Badhea Sardaha|319|58
+Purwa Bharose|319|69
+Purwa Bakhtawar|634|73
+Purwa Baraiyan|337|74
+Purwa Bajra|359|75
+Purwa Bazar|634|76
+Purwa Barai|634|76
+Purwa Belwanuwan|359|75
+Purwa Bandrahwa|359|77
+Purwa Buchaha|359|77
+Purwa Bhulai|231|78
+Purwa Bihari|231|78
+Purwa Bhikhsukh|231|78
+Purwa Bhawani|97|79
+Purwa Bhagal|634|73
+Purwa Bhikhi|634|80
+Purwa Bhagwat|634|80
+Purwa Barkhandi|634|80
+Purwa Belrai|634|80
+Purwa Banmanus|634|80
+Purwa Baghia|634|80
+Purwa Baba|634|76
+Purwa Bipat|231|81
+Purwa Barai|231|81
+Purwa Barhai|634|80
+Purwa Bharatpar|634|80
+Purwa Beldar|634|80
+Purwa Beldar|231|82
+Purwa Bhar|231|81
+Purwa Batau|461|83
+Purwa Bandhu|337|74
+Purwa Barhai|337|74
+Purwa Bijharia|461|83
+Purwa Bansraj|634|73
+Purwa Bhikhi|231|82
+Purwa Badri|634|73
+Purwa Bishambhar|231|82
+Purwa Bhao Singh|231|82
+Purwa Basheshar|231|82
+Purwa Badarath|231|82
+Purwa Balli|231|82
+Purwa Bangra|461|83
+Purwa Baldeo|461|83
+Purwa Badri|337|84
+Purwa Barhai|337|84
+Purwa Bhaju|337|84
+Purwa Abhilakh|337|84
+Purwa Bhikhi|337|84
+Purwa Budhu Jafar|337|84
+Purwa Bandhan|337|84
+Purwa Bairagi|337|84
+Purwa Baiju|337|84
+Purwa Bharath|337|84
+Purwa Badri|231|82
+Purwa Bharan|337|84
+Purwa Bhonu|337|84
+Purwa Bhajan|337|84
+Purwa Basheshar|337|84
+Purwa Bazar|337|84
+Purwa Ablak|337|84
+Purwa Bandhwa|337|84
+Purwa Baro|337|84
+Purwa Butan|337|84
+Purwa Bindeshri|337|84
+Purwa Badlu|337|84
+Purwa Bhagelu|337|84
+Purwa Bakhsh|337|84
+Purwa Bhirgu|337|84
+Purwa Bhikhari|337|84
+Purwa Bala|337|74
+Purwa Bhare|337|74
+Purwa Basain|337|74
+Purwa Bachhla|337|85
+Purwa Badal|337|85
+Purwa Bachhia|337|85
+Purwa Bishun|337|84
+Purwa Bhaman|337|84
+Purwa Birjmohan|231|86
+Purwa Badri|231|86
+Purwa Bhagat|231|86
+Purwa Bachchu|231|86
+Purwa Bindha|231|86
+Purwa Bhawan|231|86
+Purwa Badlu Kori|231|86
+Purwa Bidesi|231|86
+Purwa Bhulna|231|86
+Purwa Bija|231|87
+Purwa Bhon|337|84
+Purwa Basain|337|84
+Purwa Barhai|231|88
+Purwa Bhitwa|231|88
+Purwa Babu|231|88
+Purwa Bhikham Shah|97|50
+Purwa Bhawani|97|17
+Purwa Brahmchari|97|17
+Purwa Birbal|97|17
+Purwa Bholanath|97|17
+Purwa Baihat|348|89
+Purwa Bachchu|348|89
+Purwa Baji Rao|220|90
+Purwa Badhera|175|91
+Purwa Beni|175|91
+Purwa Badharia|175|91
+Purwa Barhi|175|91
+Purwa Baijnath|175|91
+Purwa Birjbasi|175|91
+Purwa Brij Basi|47|21
+Purwa Bhur|47|21
+Purwa Bhawasi|47|21
+Purwa Baijnath|47|21
+Purwa Babura|47|21
+Purwa Bahadurpur|47|92
+Purwa Bishandas|47|23
+Purwa Belwa|325|19
+Purwa Baldi|325|19
+Purwa Bhawani|325|19
+Purwa Belha|325|28
+Purwa Barela|325|28
+Purwa Baghiwala|325|28
+Purwa Beoohi|325|28
+Purwa Barha|325|28
+Purwa Bakhtawar Singh|325|19
+Purwa Barman|325|19
+Purwa Berian|325|19
+Purwa Bhagat Ram|325|19
+Purwa Badli|325|19
+Purwa Badal|325|19
+Purwa Bhoji|47|23
+Purwa Bhauna|325|28
+Purwa Bagati|325|28
+Purwa Basti Ram|47|23
+Purwa Bhadairian|336|93
+Purwa Badhayan|336|93
+Purwa Babri Ahir|336|93
+Purwa Basti Singh|47|22
+Purwa Bhadra|47|22
+Purwa Bhandaiya|336|94
+Purwa Balakram|336|94
+Purwa Bhaiya|336|94
+Purwa Bechan|336|94
+Purwa Bahadur Singh|336|94
+Purwa Basti Singh|336|94
+Purwa Baldi Ahir|336|94
+Purwa Bachai|336|94
+Purwa Bais|336|94
+Purwa Bakhtawar Singh|47|23
+Purwa Bala|336|94
+Purwa Bhagu|336|24
+Purwa Basiwa|336|94
+Purwa Basauli|325|19
+Purwa Bakera|325|95
+Purwa Baba|325|95
+Purwa Bhagwani|325|95
+Purwa Badlu|325|95
+Purwa Bhawani|325|95
+Purwa Bhojang|325|95
+Purwa Baiju Kurmi|336|24
+Purwa Basu|92|36
+Purwa Bahmanan|92|96
+Purwa Baij Nath|92|36
+Purwa Bhagauti|325|33
+Purwa Bhenwa|248|97
+Purwa Bishan|325|32
+Purwa Bhawani Parshad|700|98
+Purwa Bhola Ahir|700|38
+Purwa Budha Ahir|700|38
+Purwa Bhagu|700|38
+Purwa Baljnath Banbasa|700|98
+Purwa Badal Khan|700|98
+Purwa Bhura|101|99
+Purwa Behra|47|100
+Purwa Bikrampur|47|100
+Purwa Bhod|47|100
+Purwa Bhandaurin|249|1
+Purwa Bharain|206|101
+Purwa Billaur|206|101
+Purwa Bar|462|3
+Purwa Bhadauria Ruru|462|3
+Purwa Bharamal|462|3
+Purwa Brahmanan|220|102
+Purwa Barharfan|220|103
+Purwa Beni Singh|220|103
+Purwa Baba|175|104
+Purvabommepalle|278|105
+Purwa Baldi|336|24

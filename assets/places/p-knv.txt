@@ -1,0 +1,222 @@
+|Khendela|Thalassery|Ambala|Sonduru|Sirathu|Kanwas|Sunel|Gurur|Dahina ST|Katni Nagar|Tarapur|Quepem|Bundi|Duni|Narnaul|Kowdipally|Bhanpura|Chirawa|Badgaon Dhasan|Jaipur|Jalaun|Dharuhera ST|Chachyot|Bagachnogi|Rawatsar|Sirsa|Ani|Deha|Rohru|Pachhad|Morni ST|Nahan|Kotputli|Shalai|Lachhmangarh|Lawan|Laksar|Bijnor|Digod|Badi|Arvi|Pipalda|Malout|Badgaon|Sheopur|Dharamkot|Tigaon ST|Hapur|Raipur|Kanod|Ratia|Patran|Khanpur|Asnawar|Aklera|Bayana|Kaman|Sahaspur Lohara|Firozabad|Shahpura|Koil|Gadarwara|Piprai|Aliganj|Pahari|Kolaras|Khandwa|Shikohabad|Kasganj|Sakaldiha|Ghoda Dongri|Kasimabad|Bhabua|Mohammadabad|Ramna|Umred|Banda|Haidernagar|Pipariya|Bikaner|Shahganj|Mariahu|Gyanpur|Sadar|Salhawas ST|Kerakat|Dhaurahara|Biswan|Mahmudabad|Gonda|Haidergarh|Baldirai|Colonelganj|Sambhal|Kunda|Faizabad|Bikapur|Jaisinghpur|Chhatroo|Kundam|Pathankot|Depalpur|Ajnala|Balod|Khadur Sahib|Dasua|Seepat|Udaypur|Sandila|Rajsamand|Korchi|Nawabganj|Panjehra|Nihri|Rajpura|Mainpur|Dudhi|Raghunathnagar|Hassanpur ST|Sarangarh|Saraipali|Pusour|Ramsanehighat|Amethi|Koyyuru|Kadana|Rohat|Sojat|Bhim|Jobat|Pushkar|Deogarh|Begun|Amber|Dhari|Pati|Medininagar Daltonganj|Bairia|Dharwad|Gadag|Mundgod|Pavagada|Haveri|Hirekerur|Nelamangala|Doddaballapura|Malur|Channagiri|Narasimharajapura|Harpanahalli|Tan Kuppa|Narhat|Holalkere|Pandavpura|Hassan|Alur|Somvarpet|Misrikh|Hospet|Belagavi|Benipatti|Bhargama|Chausa|Kasba|Pusad|Denkanikottai|Khajipet|Santhipuram|Satyavedu|Thiruvallur|Coimbatore North|Mettupalayam|Anthiyur|Agastheeswaram|Vedasandur|Dindiguleast|Natham|Manapparai|Nilakkottai|Radhapuram|Oddanchatram|Idukki|Kadayampatti|Mohanur|Sendamangalam|Rasipuram|Perambalur|Bamebari|Khenawa Circle
+Canavieiras|BR||4
+Canvey Island|GB||4
+Kanevskaya|RU||4
+Kennewick|US||4
+Kanwat|54|1|3
+Kannavam|289|2|3
+Kanwala|344|3|3
+Kheenvsar|125||3|T
+Khenawa Circle|254||3|T
+Kenwood|US||3
+Kanavehalli|316|4
+Kanwar|558|5
+Kanwas|167|6
+Kanwara|198|7
+Kanwar|653|8
+Kanwali|571|9
+Kanhwara|543|10
+Kanawara|405|11
+Canvorem|578|12
+Kanwarpura|292|13
+Kanwara|26|14
+Kanwariyabas|148|15
+Kanwaram|137|16
+Kanwarpura|141|17
+Kanvali|141|17
+Kanwarpura Khurd|196|18
+Kenwar|29|19
+Kanwar ka Bas|208|20
+Kanwa|206|21
+Kanhawas|571|22
+Khanwas|143|23
+Khanwach|143|24
+Kanwani|460|25
+Kanwarpura|49|26
+Khanewin|163|27
+Kanewar|53|28
+Kanewara|53|29
+Kanewari|51|30
+Kanwal|516|31
+Kanewan|51|32
+Kanwarpura|208|33
+Khanwari|51|34
+Kanwara|345|35
+Khanwas|439|36
+Kanewali Raisingh|531|37
+Kanwalnainpur|301|38
+Kanwarpura|167|39
+Kanwar|88|40
+Khanwadi|9|41
+Kanwalda|167|42
+Khanwala|478|43
+Kanawari|23|44
+Kanwarsali|421|45
+Kanwan|518|46
+Kanwra|570|47
+Kanwi|701|48
+Khenwal|109|49
+Kanwarji ka Khera|23|50
+Kanwalgarh|572|51
+Khanewala|104|52
+Kanvalda|198|53
+Kanwarpura|198|54
+Kanwarpura|198|55
+Kanawar|312|56
+Kanwari|312|57
+Kanwara|312|57
+Kanwatola|412|58
+Kanwar|470|59
+Kanwas|210|60
+Khanwar|349|61
+Kanwas|120|62
+Kenwaha|542|63
+Kanwarpur|250|64
+Kanwari|312|65
+Kenwara|57|66
+Kanwani|253|67
+Kanawada|57|66
+Kanwara|470|68
+Kanawa|612|69
+Kanwar|566|70
+Kanhawari|315|71
+Kanwalpatti|236|72
+Khanawan|544|73
+Kanhwara Khurd|236|74
+Kanwartola|458|75
+Kanhwa|481|76
+Kanwara|330|77
+Kanawadatoli|110|78
+Kanwarpura|198|53
+Kanhwar|216|79
+Kanvni|300|80
+Kanwaria|200|81
+Kanawan|200|82
+Khanwari|558|5
+Kanwal|467|83
+Khanaw|13|84
+Kanwah|606|85
+Kanwani|200|86
+Khanwan|13|84
+Khanwanpur|175|87
+Khanwanpur|47|88
+Kanwalpur|47|89
+Kanwan Garha|233|90
+Khanwanpur|325|91
+Kanwan Khurd|325|91
+Kanwan|325|91
+Khanwahan Para|38|92
+Kanwarpur|233|93
+Khanwanpur|233|90
+Kanwalpur Sarai|702|94
+Khanwari|97|95
+Kenwalpur|233|90
+Khanwawan|248|96
+Kanwalapur|248|97
+Kanawan Purab|248|97
+Kanawan Khurd|248|97
+Khanwat|38|98
+Khanwai Khas|200|81
+Kanawan|97|95
+Khanwa ka Purwa|97|95
+Kanwas|585|99
+Kanhwara|210|100
+Kanwan|523|101
+Kanwasa|211|102
+Kanwen|342|103
+Kannewara|653|104
+Kanwah|524|105
+Kanwen|215|106
+Kanwatal|299|107
+Kanwalgiri|34|108
+Kanwan Khera|220|109
+Kanavda|443|110
+Kanwartola|366|111
+Kanwanpur|325|112
+Khanwar|325|112
+Kanwanwali|45|113
+Khanwal|143|114
+Kanwarpur|104|115
+Kanwarama|656|116
+Kanwan|624|117
+Kanwari|651|118
+Kanwarka|609|119
+Kanwargura|755|120
+Kanwarpali|417|121
+Kanwatal|90|122
+Khanewan|47|89
+Kanwa Tal|325|123
+Kanwarganj|700|124
+Kannavaram|734|125
+Kannavaram|178
+Kanavanturai|775
+Kanavada|662|126
+Kanawasia|109|127
+Kanawas|109|128
+Kanawas|443|129
+Kanwara|580|130
+Kanwlai|351|131
+Kanvera|443|132
+Kanwarpura|282|133
+Kanwarpura|208|134
+Kanwari|124|135
+Kanwar|451|136
+Kanwarpur|322|112
+Kanwarpur Dan Kuar|322|112
+Kanwarpur Tulsi Patti|322|112
+Khanwa|110|137
+Kenwan|332|138
+Kanvi Honnapur|264|139
+Kanvi|476|140
+KanviKatur|18|141
+Kanavehalli|24|142
+Kanwalli|475|143
+Kanvi Sidgeri|475|144
+Kanvalli|329|145
+Kanvapur|329|146
+Kanavihalli|170|147
+Kanavebilachi|438|148
+Kanave|284|149
+Kanavehalli|761|150
+Kanwan|238|151
+Khanawan|119|152
+Kanave Jogihalli|283|153
+Kanavahalli|283|153
+Kanavekoppal|140|154
+Kanave Aladahalli|219|155
+Kanavebasvanhalli|219|156
+Kanave Basavanahalli|172|157
+Kanawanpur|47|158
+Kanavetimmapuram|761|159
+Kanvikarvinkop|317|160
+Khanwa|152|161
+Kanwa|373|162
+Kanwanrahi|372|163
+Kanwapara|94|164
+Kanhawadi|1|165
+Kanavanhalli|329|145
+Kanavanapalli|487|166
+Kanavaripalle|278|167
+Kanavanahalli|775
+Kanavakanapalli|281|168
+Kannavaram|759|169
+Kannavaripalaiyam|422|170
+Kanavaypalaiyam|279|171
+Kanavaypalaiyam|279|172
+Kannavanur|489|173
+Kannavarayanvila|187|174
+Kanavaypatti|488|175
+Kanavaypatti|488|176
+Kanavaypatti|488|177
+Kanavaypatti|27|178
+Kanavaypatti|488|179
+Kanavankulam|469|180
+Kanavaypatti|488|181
+Kanavaikuli|212|182
+Kanavaypudur|70|183
+Kanavaypatti|355|184
+Kanavaypatti|355|185
+Kanavaypatti|355|186
+Kanavay|379|187
+Kanwarpur|179|188
+Khenawa|254|189

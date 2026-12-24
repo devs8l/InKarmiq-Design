@@ -1,0 +1,297 @@
+|Khalsi|Rafiabad|Kupwara|Barahat|Goalpokhar I|Barsar|Kotakpura|Batala|Guruharsahai|Krishnarayapuram|Bhagwah|Sulya|Balakote|Abohar|Villgam|Srinagar South|Magam|Khoie|Marh|Kalakote|Taryath|Khour|Dansal|Khanna|Suchetgarh|Karnah|Indri|Dhami|Arki|Shimla Rural|Barara|Singrauli Nagar|Talappilly|Bandipora|Kangan|Bali Chowki|Darhal|Koteranka|Nihri|Pangna|Karsog|Theog|Deha|Narag|Raipur Rani|Naraingarh|Shahzadpur ST|Jagadhri|Nahan|Nohra|Radaur|Chhachhrauli|Kamrau|Ronhat|Shalai|Rajpur|Kalsi|Gairatganj|Deori|Shamli|Ghoda Dongri|Bankhedi|Parasia|Arvi|Katol|Nagpur Rural|Hingna|Bagha Purana|Sirsa|Hoshiarpur|Dehradun|Ghaat|Bilaspur|Rampur|Ludhiana East|Samrala|Khamanon|Patiala|Rup Nagar|Ambala Cantonment|Warora|Tendukheda|Narsimhapur|Lalbarra|Seoni|Bichhua|Chand|Nagpur Urban|Kurai|Farrukhabad|Khandwa|Vidisha Nagar|Goharganj|Babai|Hoshangabad|Hatta|Akot|Mohadi|Tumsar|Katangi|Khairlanji|Prithvipur|Bhiwapur|Kuhi|Nagbhid|Bishrampur|Kinwat|Khairatabad|Kandukur|Baraily|Badi|Kalwakurthy|Sohagpur|Prabhatpattan|Chhindwara|Lalganj|Kairana|Keolari|Sirauli Gauspur|Mauda|Tirora|Chimur|Amroha|Surankote|Khawas|Chassana|Chadoora|Charar E Shrief|Keegam|Shahoora|Akbarpur|Awantipora|Qazigund|Moungri|Pahalgam|Bhalla|Bhalessa|Jammu|Majalta|Ramkote|Billawar|Lohai Malhar|Pathankot|Dharkalan|Bhattiyat|Nandgaon|Fatehpur|Ajnala|Tarn Taran|Gondiya|Mukerian|Bhagwanpura|Mhow|Sendhwa|Kannad|Sandila|Garhshankar|Saluni|Chamba|Sihunta|Dera Gopipur|Dharwala|Dharmsala|Kangra|Baijnath|Jogindarnagar|Dhira|Thural|Jawalamukhi|Panjehra|Sarkaghat|Makridi|Padhar|Mandi|Sundarnagar|Dehar|Bilaspur Sadar|Namhol|Fatehgarh Sahib|Kasauli|Haripurdhar|Raigarh|Debai|Moradabad|Tiruporur|Muniguda|Jeypore|Seethampeta|Ponneri|Kapadvanj|Dhoomakot|Bagli|Udainagar|Dinara|Kargahar|Mangalore|Madhugiri|Karkal|Beltangady|Rebbena|Bantwal|Puttur|Heggadadevanakote|Narpatganj|Jalgaon|Srinivaspur|Chowdepalle|Tirupathur|Venkatagiri|Vandavasi|Gundlupet|Paramathi Velur|Dharapuram|Palkot|Sankarankoil|Rajapalayam|Thiruvattar|Agastheeswaram|Dindiguleast|Vedasandur|Natham|Musiri|Srirangam|Kariapatti|Tiruvadanai|Rajasingamangalam|Paramakudi|Dindigulwest|Athoor|Sirkali|Sono|Manamunda|Phulabani Town|Phiringia|Antagarh
+Panjin|CN||7
+Panzhihua|CN||6
+Penza|RU||6
+Panaji|577||4||पणजी|Panjim
+Panaji|577||4||पणजी|Panjim
+Penzing|AT||4
+Penja|CM||4
+Panjim|CN||4
+Panzos|GT||4
+Panji|ID||4
+Faenza|IT||4
+Penjamo|MX||4
+Fanzeres|PT||4
+Panjakent|TJ||4
+Panjehra|45||3|T
+Penzberg|DE||3
+Penzance|GB||3
+Phanjila|160|1
+Panzul|324|2
+Panzgam|641|3
+Panjwara|550|4
+Panjipara|504|5
+Panjgraon|222|6
+Panjgirain Kalan|247|7
+Panjgirain|226|8
+Panjeke|244|9
+Panjappatti|490|10
+Panjan|581|11
+Panja|276|12
+Panjan|611|13
+Panjawa|520|14
+Panjua|641|15
+Panznor|39|16
+Panjas|584|17
+Panzipur|324|18
+Panjor|202|19
+Panjnera|87|20
+Panjhaa|87|21
+Panja|87|20
+Panjtut|202|22
+Panjal|202|23
+Panjrukha|153|24
+Panjgirain|202|25
+Panjtaran|641|26
+Panjokhra|181|27
+Panjohi|53|28
+Panjaili|53|28
+Panjail Voliran|53|28
+Panjeli|45|29
+Panjauti|53|30
+Panjhel|344|31
+Panjreh|622|32
+Panjal|485|33
+Panzgam|583|34
+Panzin|640|35
+Panjar|143|36
+Panjai|143|36
+Panj Katha|87|37
+Panjnara|87|38
+Panjogri|143|39
+Panjaro|143|40
+Panjanun|143|40
+Panjewa|143|41
+Panjkosi|520|14
+Panjol|53|42
+Panji|53|43
+Panjola|51|44
+Penjawala|516|45
+Panjalasa|344|46
+Panjeton|344|47
+Panjatton ka Majra|638|48
+Panjhal|51|49
+Panjan|51|50
+Panjupura|638|51
+Panjeton|638|52
+Panjua|51|53
+Panjaur|51|54
+Panja|51|55
+Panjabiwala|51|56
+Panjia|569|57
+Panjiti Lani|569|57
+Panjhirpa|88|58
+Panjra|73|59
+Panjara|88|59
+Panjokhera|699|60
+Panjhar|315|61
+Panjra|216|62
+Penjanwara|285|63
+Panjra|9|64
+Panjra|481|65
+Panjhara|481|65
+Panjra|481|66
+Panjri|481|67
+Panjgirain Khurd|518|68
+Panjgirain|49|69
+Panj Garain|215|70
+Panjabiwala|569|71
+Panjachaukhan|287|72
+Panjabnagar|82|73
+Panjabnagar|82|74
+Panjeta|153|75
+Panjgaraian|153|76
+Panjkoha|477|77
+Panjete|104|78
+Panjoli|75|79
+Panjola|75|79
+Panjokhra|344|80
+Panjar|9|64
+Panjara|9|64
+Panjar Bothli|9|64
+Panjurni|587|81
+Panji|274|82
+Panjra|120|83
+Panjratola|335|84
+Panjra|62|85
+Panjra|285|86
+Panjra|285|87
+Panjri Buzurg|481|88
+Panjra|62|89
+Panju Khiria|246|90
+Panjra|253|91
+Panjh|12|92
+Panjra|88|93
+Panjra Khurd|216|94
+Panjra Khurd|216|95
+Panji|274|96
+Panaj|350|97
+Panjra|313|98
+Panjra|313|99
+Panjra|335|100
+Panjratola|335|101
+Panjanbao|728|102
+Panjrepar|481|103
+Panjrepar|481|104
+Panjrepar|587|105
+Panjri Kalan|110|106
+Panjri Khurd|110|106
+Panjwari|121|107
+Panjagutta|213|108
+Panjagudam|376|109
+Panjara Kashiram|88|110
+Panjara Mansaram|88|110
+Panjhiria|88|111
+Panjugula|681|112
+Panjra|88|110
+Panjra|216|113
+Panajhiri|315|114
+Panjra|285|115
+Panjra|135|116
+Panjith|699|117
+Panjra|62|118
+Panjrauli|325|119
+Panjra|481|120
+Panjra|365|121
+Panjri|481|66
+Panjrepar|587|122
+Panj Sarai|562|123
+Panjkatha|611|124
+Panjnara|87|125
+Panji|614|126
+Panzan|584|127
+Panjpur|584|128
+Panzar|621|129
+Panzirin|610|130
+Panjupur|461|131
+Panzgom|610|132
+Panzat Wanpur|340|133
+Panjar|22|134
+Panzamul|340|135
+Panzior|340|135
+Panj Gram|581|136
+Panjal|581|137
+Panjowa|202|138
+Panji|22|139
+Panj Tirth|180|140
+Panjara|180|141
+Panjera|180|142
+Panjor|180|142
+Panjor|523|143
+Panjwal|523|144
+Panjupur|523|143
+Panjala|523|144
+Panjola|288|145
+Panjandev|482|146
+Panjkura|188|147
+Panjasaran|188|147
+Panjara|188|147
+Panjurain|342|148
+Panjgirain|342|148
+Panjwar|524|149
+Panjra|365|150
+Panjdhera Kalan|215|151
+Panjdhera Ghazi|215|151
+Panjdhera Raia|215|151
+Panjara|529|152
+Panjriya|211|153
+Panjara|532|154
+Panjra Budrukh|480|155
+Panjabi Khera|220|156
+Panjaur|215|157
+Panjana|288|158
+Panjiara|288|158
+Panjoh|288|159
+Panjiara|288|159
+Panjotri|288|145
+Panjla|288|160
+Panjukhru|188|161
+Panjral|188|161
+Panjpagh|288|162
+Panjlehr|188|163
+Panjlehr|188|164
+Panjala|188|165
+Panjoldug|143|166
+Panjbar|188|161
+Panjiehr|188|167
+Panjlehr|188|167
+Panjhal|188|167
+Panjlehr|188|168
+Panjlehr|188|169
+Panjiara|188|169
+Panjaili|45|170
+Panjenra|45|170
+Panjiatru|143|171
+Panjhetar|143|172
+Panjetan|143|173
+Panjhet|143|174
+Panjrala|143|175
+Panjrahan|143|175
+Panjiar|143|39
+Panjol|143|176
+Panjgain|298|177
+Panjot|143|176
+Phanjog|298|177
+Panjel|298|178
+Panjeli|298|177
+Panjoli|477|179
+Panji|45|180
+Panjet|53|28
+Panjah|51|181
+Panjhar|90|182
+Panjra|294|183
+Panjabnagar|132|184
+Panjantirutti|718|185
+Penjaballi|404|186
+Panjaguda|168|187
+Panjada|753|188
+Panjetti|422|189
+Panaji Muwara|176|190
+Panjiara|240|191
+Panjariya|268|192
+Panjariya|268|193
+Panjari|76|194
+Panjar|76|195
+Panja|276|196
+Panjamogara|276|196
+Panjinadasapalya|24|197
+Panjala|494|198
+Panjurli|276|199
+Panzu Mahajangura|707|200
+Panjakal|276|201
+Panjigudde Tota|276|202
+Panjaje|276|201
+Panaje|276|202
+Penjahalli|127|203
+Panjakata|373|204
+Panjrapole|205|205
+Panjurupalli|170|206
+Panjanipalle|281|207
+Panjarampatti|722|208
+Panjam|759|209
+Panjarai|430|210
+Panjanhalli|493|211
+Panjapalaiyam|355|212
+Panjappatti|629|213
+Panjanbera|447|214
+Panjuvadi|721|215
+Panjampatti|436|216
+Pannjkod|187|217
+Panjalingapuram|187|218
+Panjampatti|488|219
+Panjantangi|488|220
+Panjayampatti|488|221
+Panjampatti|27|222
+Panjappur|27|223
+Panjar|436|224
+Panjamari|83|225
+Panjanadikottai|83|226
+Panjamari|83|227
+Panjampatti|488|228
+Panjampatti|488|229
+Panjaramadaiyan|723|230
+Panjia|549|231
+Panjana|556|232
+Penji|402|233
+Panjapadar|402|234
+Penjori|394|235

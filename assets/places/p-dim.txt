@@ -1,0 +1,228 @@
+|Nagaon|Jorhat West|Odagaon|Thuamul Rampur|Harisinga|Dhimarkheda|Vav|Baraily|Lansdowne|Bina|Talbehat|Kalan|Baldeogarh|Thunag|Ashla|Kumarsain|Ani|Kotakpura|Nirmand|Nankhari|Taklech|Rampur|Jubbal|Tikar|Barara|Chaupal|Kamrau|Shalai|Kalsi|Chhindwara|Amla|Meerut|Pahari|Kiraoli|Dhamtari|Surapur|Fatehabad|Shahpura|Budaun|Koil|Mungaoli|Patiyali|Mamada|Chand|Bhogaon|Tilhar|Bamori|Aron|Sironj|Sasni|Buxwaha|Nepanagar|Ambah|Sirsaganj|Bah|Seondha|Seoni Malwa|Nasrullaganj|Jhansi|Orchha|Katangi|Khairlanji|Tirora|Prithvipur|Bhander|Basoda|Gulabganj|Niwari|Mauranipur|Badi|Malthon|Mainpuri|Kusmi|Chitrangi|Kashipur|Bisalpur|Powayan|Sambhal|Ramsanehighat|Milkipur|Sahaswan|Amethi|Bisauli|Kunda|Madhuban|Kashtigarh|Balaghat|Nainpur|Amgaon|Salekasa|Deori|Adbhar|Laharpur|Dharwala|Churah|Pushparajgarh|Jahazpur|Komna|Kupvi|Simariya|Tyuni|Rishikesh|Hasanpur|Moradabad|Mahmudabad|Yelamanchili|Ambadala|Doraguda|Jeypore|Kotagarh|Bandhugaon|Bhamini|Kothuru|Bajpur|Gadarpur|Bhatpar Rani|Bilaspur|Bareilly|Meerganj|Dataganj|Faridpur|Baheri|Nawabganj|Simri|Ron|Hanagal|Peddavadugur|Chennekothapalle|Davanagere|Meskaur|Chitradurga|Kaluahi|Arsikere|Alauli|Yemmiganur|Kishanganj|Khaira|Araria|Sikti|Banmankhi|Gopalpur|Jalalgarh|Karandighi|Shikaripara|Rampurhat II|Pusa|S Mydukur|Sissibargaon|Gudipala|Kotagiri|Anthiyur|Dasapalla|Jagannath Prasad|Nuagaon|Angara|Tamar I|Gola|Jhalda II|Gudri|Bandgaon|Duldula|Peerumade|Khamar|Narasinghpur|Nayagarh Sadar|Nayagarh|Sarankul|Charamal|Rairakhol|Debagarh|Manamunda|Baudh Sadar|Phulabani|Phiringia|Kishorenagar|Khajuripada|Chakapada|Tikabali|Harbhanga|Banigochha|Tarasingi|Dimow
+Dimitrovgrad|RU||5
+Diamond Harbour|501||4
+Dima Hasao|114||4|D
+Dimitrovgrad|BG||4
+Diamantino|BR||4
+Diamantina|BR||4
+Dimtu|ET||4
+Dimona|IL||4
+Diema|ML||4
+Diemen|NL||4
+Diamniadio|SN||4
+Diamond Bar|US||4
+Dai Mo|VN||4
+Dimaruguri|548|1|3
+Diamond Harbour I|501||3|T
+Dhimarkheda|543||3|T
+Diamante|AR||3
+Daimiel|ES||3
+Diamond Head / Kapahulu / Saint Louis Heights|US||3
+Dimruguri|387|2
+Dimiripalli|555|3
+Dimiripadar|190|4
+Dimakuchi|547|5
+Dimarkhera|543|6
+Dhima|331|7
+Dimara|88|8
+Dimar|240|9
+Dhimroli|73|10
+Dhimrau|157|11
+Dhimarpur|60|12
+Dhimruwan|29|13
+Dhim|143|14
+Dimi|143|15
+Dhimdhar|53|16
+Dim|163|17
+Dhimanwala|247|18
+Dimajan|163|19
+Dim|163|19
+Dimri|53|20
+Daim|53|20
+Dimni|53|21
+Dim|53|22
+Dim|53|23
+Dimdadi|53|24
+Dia Majra|344|25
+Deimu|53|26
+Dimnu|51|27
+Dimoti|51|28
+Dimau|569|29
+Dhimarrhana|88|8
+Dhimradhana|285|30
+Diyamau|315|31
+Dimoli|136|32
+Dhimari|312|33
+Dhimarpura|353|34
+Dhimatikur|393|35
+Dyamanal|496|36
+Dhimsiri|353|37
+Dhimarpura|353|37
+Dhimarjhojhi|210|38
+Dhimarpur|295|39
+Dhimarpura|349|40
+Dhimcholi|542|41
+Dhimroli|542|41
+Dhimariai|612|42
+Dhimarpur|612|42
+Dimadurti|691|43
+Dhimarmeta|285|44
+Dhimar|146|45
+Dhimarpur|60|46
+Dhimarpura|228|47
+Dhimrai|228|48
+Dhimroli|12|49
+Dhimarpura|602|50
+Dhimarwan|286|51
+Dhimaniya|533|52
+Dimni|131|53
+Dhimar Danda|470|54
+Dhimar Danda|353|55
+Dhimakpura|353|55
+Dhimarpura|270|56
+Dimawar|216|57
+Dimawar|63|58
+Dhimarpura|197|59
+Dhimarpur|728|60
+Dhimrurith|335|61
+Dhimartola|335|62
+Dhimartola|365|63
+Dhimron ka Khirk|728|64
+Dhimraula|157|11
+Dhimar ka Dera|270|65
+Dhimarpura|270|65
+Dhimroli|12|66
+Dhimroli|12|67
+Dhimarpura Umri|728|68
+Dhimar Khirak|197|69
+Dimaria|88|70
+Dimrai|73|71
+Dhimar ki Marhaiyan|146|72
+Dim|55|73
+Daimaniya|622|74
+Dhimarkhera|452|75
+Dhimarpura|101|76
+Dimrai|60|77
+Dhimarkheri|702|78
+Dhima|325|79
+Dhima|248|80
+Dhimron ki Mandaiyan|295|81
+Dhiman|700|82
+Dhimarpura|295|83
+Dhimi|97|84
+Dhimda|466|85
+Dimsala|581|86
+Dhimar Tola|335|87
+Dhimartola|335|87
+Dhimrutola|335|87
+Dhimartola|142|88
+Dhimartola|365|89
+Dhimartola|365|90
+Dhimrintola|365|91
+Dhimani|754|92
+Dhimaura|47|93
+Dhimla|288|94
+Dimma|288|95
+Dhimeribazartola|582|96
+Dhimeri|582|96
+Dhimeritola|582|96
+Dimla|308|97
+Diyamura|525|98
+Dimun|53|26
+Dimi|53|99
+Dhimri|107|100
+Dimich|569|101
+Dimar|569|102
+Dhimar Kheri|562|103
+Dhimri|132|104
+Daimalpur|47|105
+Dimila|735|106
+Dimarpadar|404|75
+Dimiriguda|404|107
+Dimirigam|404|107
+Dimundi|404|108
+Dimila|168|109
+Dimiriguda|402|110
+Dimtiguda|168|111
+Dimmirijhola|753|112
+Dimila|40|113
+Dhimar Khera|452|114
+Dhimar Khera|452|115
+Dimsa|269|116
+Dhimri|295|39
+Dhimri|82|117
+Dhimni|322|118
+Dhimna Deh|322|119
+Dhimarpura|295|120
+Dhimarpur|295|120
+Dhimarpura|322|121
+Dhimri|322|122
+Dhimari|322|118
+Dhimri|322|123
+Dhimra|322|123
+Diaman|407|124
+Dyamhunshi|476|125
+Dyamankop|475|126
+Dimmagudi|341|127
+Dyamajipalle|758|128
+Dyamavvanahalli|438|129
+Dhimra|119|130
+Dimagi Bigha|119|130
+Dyamavvanahalli|283|131
+Dimriahi|152|132
+Dyamenahalli|219|133
+Dimda|764
+Dhimki|413|134
+Dayyamdinne|162|135
+Dimhatola|372|136
+Dhimri|549|137
+Dimhia|373|138
+Dimia|373|139
+Dhima|94|140
+Dimha|314|141
+Dimia|94|142
+Dhimki|504|143
+Dimadaha|397|144
+Dimardah|296|145
+Dimangra|69|146
+Dayamkhanunipalle|278|147
+Dimow|383|148
+Dayamvaripalli|281|149
+Dimhatti|116|150
+Diminikarai|489|151
+Dimiria|555|152
+Dimiripalli|241|153
+Dimiria|555|154
+Dimiripadar|555|3
+Dimra|81|155
+Dimratoli|81|155
+Dimra|81|156
+Dimra|632|157
+Dimu|93|158
+Daimar|52|159
+Dimda|52|160
+Dimulongra|454|161
+Dymock|212|162
+Dimiria|553|163
+Dimiria|277|164
+Dimiripatna|555|165
+Dhaimankapatna|555|166
+Dimirijhari|555|154
+Dimisar|555|167
+Dimiribahal|68|168
+Dimirikuda|68|169
+Dimiriposi|599|170
+Dimrimunda|556|171
+Dimrikhol|556|172
+Dimrijhuli|556|172
+Dimirigora|402|173
+Dimriguda|402|174
+Dimirimunda|68|169
+Dimirimunda|553|175
+Dimirikhol|402|176
+Dimirigodo|402|177
+Dimiritoila|402|178
+Dimrikhol|556|179
+Dimiritari|555|180
+Dimirijholi|241|181
+Dimow|56|182

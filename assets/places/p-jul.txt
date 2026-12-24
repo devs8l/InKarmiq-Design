@@ -1,0 +1,393 @@
+|Kadi|Sanku|Sekruzu|Piduguralla|Rajpur|Ramganj Mandi|Nechwa|Singanamala|Khanpur|Pithoragarh|Multai|Malegaon|Jansath|Budhana|Degana|Aundha Nagnath|Latur|Mandi|Vikas Nagar|Kotdwara|B Pochampally|Payal|Dudhan Sadhan|Pehowa|Malthon|Baldeogarh|Amet|Junnar|Mhow|Chachyot|Bagachnogi|Thachi|Deha|Rampur|Kotkhai|Morni ST|Rajgarh|Chhachhrauli|Niwai|Kesli|Warud|Ashti|Narkhed|Babulgaon|Sardhana|Gogunda|Loni|Sikandrabad|Tantoli|Sarwar|Sangrur|Reodar|Nahar ST|Dehradun|Julapalli|Namchi|Samrala|Bhawanigarh|Gangakhed|Palam|Kaij|Dera Bassi|Kalayat|Bulandshahr|Antagarh|Charama|Lingsugur|Devadurga|Durg|Abhanpur|Sadabad|Yavatmal|Kelapur|Wani|Iglas|Sikandra Rao|Mohammadabad|Kamptee|Thalakondapally|Chhibramau|Sasni|Kalpi|Jasrana|Rehti|Akot|Anjangaon Surji|Bindki|Umarkhed|Risod|Karhal|Ghoda Dongri|Ralegaon|Patti|Bhadohi|Sadar|Koraon|Badhra|Bahari|Kerakat|Nagina|Dhaurahara|Nanpara|Mahasi|Bahraich|Kaiserganj|Ikauna|Colonelganj|Keolari|Haidergarh|Lansdowne|Thakurdwara|Rikhanikhal|Osmanabad|Nawapur|Sengaon|Payagpur|Pratapgarh|Amethi|Bisauli|Gonda|Balrampur|Utraula|Mehdawal|Chadoora|Jaisinghpur|Kadipur|Tanda|Akbarpur|Shahganj|Jalalpur|Phulpur|Ghanghata|Burhanpur|Nizamabad|Sagri|Maharajganj|Bansgaon|Hata|Chauri Chaura|Deoria|Maunath Bhanjan|Kaptanganj|Belthara Road|Sihora|Katni Nagar|Bunjwah|Bhalessa|Lohai Malhar|Raniganj|Kathua|Dharkalan|Kukshi|Yevla|Vaijapur|Nainpur|Fatehpur|Kanker|Bichhiya|Paraswada|Gohana|Baihar|Jind|Pamgarh|Lakhimpur|Laharpur|Pangi|Chamba|Sihunta|Kotla|Harchakian|Dondi Luhara|Bhanupratappur|Bodla|Palampur|Sulah|Nawabganj|Mungeli|Beawar|Lad Bharol|Nandghat|Pathariya|Nawanshahr|Dera Gopipur|Tira Sujanpur|Majheen|Jawalamukhi|Nadaun|Khundian|Baroh|Sundarnagar|Balh|Dehar|Harlog|Kasauli|Thandla|Khariar|Sinapali|Kupvi|Sorab|Ranka|Tyuni|Rishikesh|Pusour|Hemgir|Barapali|Rudauli|Padua|Kashipur|Ambadala|Boipariguda|Dasamantapur|Mudulipada|Rayagada|Koraput|Damonjodi|Kakiriguma|Serango|Sonkatch|Kherwara|Artuna|Dewal|Nainital|Suar|Ranikhet|Kathiwara|Petlawad|Kaladhungi|Karpi|Sardarpur|Almora|Gandhwani|Dighwara|Bagwalipokhar|Garud|Tamkuhi Raj|Bageshwar|Ganai Gangoli|Pati|Dhyari|Haldwani|Barauli|Turkaulia|Khandwa|Paliganj|Bikram|Pipra|Chhatarpur|Dumaria|Panki|Konch|Gurua|Pratappur|Katkamsandi|Doddaballapura|Somandepalle|Chik Ballapur|Chikmagalur|Channagiri|Pombhurna|Kudligi|Chandwara|Alauli|Ballari|Simri Bakhtiarpur|Saur Bazar|Ghailarh|Waddepally|Gudur|Kharagpur|Bihariganj|Korpana|Kamanpur|Paraiya|Tikari|Barhara|Korha|Punpun|Kako|Modanganj|Karai Parsurai|Tharthari|Ben|Poornagiri|Pusad|Bagepalli|Koilkuntla|Gospadu|Madanapalle|Baireddipalle|Tirupathur|Amdabad|Burmu|Mandar|Tati Jhariya|Angara|Gomia|Kasmar|Barachatti|Hat Gamharia|Palojori|Senha|Kisko|Tandwa|Jashpur|Basia|Hazaribag|Majhgaon|Mahulapada|Palalahada|Kaniha|Samal Barrage|Bamebari|Karanjia|Bishungarh|Dhanwar|Dumri|Pirtanr|Mahulpalli|Chakapada|Banigochha|Tarasingi|Julurpadu
+Juliaca|PE||5
+Jolo|PH||5
+Zhulebino|RU||5
+Joliet|US||5
+Jaoli|483||4
+Joliette|CA||4
+Zuelpich|DE||4
+Juelich|DE||4
+Joue-les-Tours|FR||4
+Zoliborz|PL||4
+Joal|SN||4
+Zolotonosha|UA||4
+Zolochiv|UA||4
+Jhulasan|147|1|3
+Julana|195||3|T
+Julurpadu|689||3|T
+Jol|444||3|T
+Zolder|BE||3
+Julio de Castilhos|BR||3
+Zeulenroda-Triebes|DE||3
+Zola Predosa|IT||3
+Julau|MY||3
+Julianadorp|NL||3
+Jhol|PK||3
+Jollyville|US||3
+Zulidok|617|2
+Zulhami|102|3
+Zulakallu|752|4
+Julvania|532|5
+Julmi|167|6
+Juliyasar|54|7
+Julakalava|341|8
+Jolpa|198|9
+Jhulaghat|100|10
+Jaulkhera|315|11
+Jaulka|361|12
+Jauli|129|13
+Jaula|129|14
+Jaola|125|15
+Jaola|363|16
+Jaola|367|17
+Jauli|611|18
+Julon|569|19
+Joli|240|20
+Jolur|694|21
+Julamgarh|153|22
+Julkan|104|23
+Zulmat|161|24
+Jholsi|73|25
+Jolgawan|29|26
+Joalia|443|27
+Julwandi|484|28
+Julaghat|100|10
+Julwaniya|211|29
+Jauli|143|30
+Jeol|143|31
+Jhuli|143|32
+Jhola|53|33
+Juli|53|34
+Jol|53|35
+Julu|516|36
+Jauli|516|36
+Jaul|51|37
+Julahon Majra|638|38
+Jauli ki Dhani|26|39
+Jauli|26|39
+Jolanpur|73|40
+Jholamba|479|41
+Jolwari|9|42
+Jolwadi|481|43
+Jhola|1|44
+Julera|136|45
+Jholawas|23|46
+Jauli|237|47
+Jauli|294|48
+Jolayan|351|49
+Jaola|351|50
+Zulmgarh|67|51
+Jolpura|50|52
+Jholri|571|53
+Joliyon|569|54
+Jolapalli|680|55
+Jhulangi|42|56
+Jula Majra|153|57
+Zulfgarh|153|57
+Jaulia|67|58
+Jaola|106|59
+Jhola|106|60
+Jaulban|297|61
+Julah Kheri|104|23
+Jauli|521|62
+Julani Khera|607|63
+Jauligarh|294|64
+Julampara|394|65
+Jholapara|394|66
+Jhulgudda|91|67
+Jolada Hedagi|91|68
+Jhola|257|69
+Zulum|89|70
+Julia Garhi|602|71
+Jhuli Chauki|1|72
+Jhuli|1|72
+Jhuli|1|73
+Jolha|1|74
+Jula Ka Bas|349|75
+Julapur|602|76
+Julapalli|150|77
+Jhular|481|78
+Zulapalli|376|79
+Jolaipur|471|80
+Jolalpur|602|81
+Jolhupur|206|82
+Julla|470|83
+Jholiapur|63|84
+Jaulka|350|85
+Jaolapur|479|86
+Jaulkhed Khurd|350|85
+Jaulkhed Buzurg|350|85
+Jolwapur|245|87
+Jaolala|1|88
+Jeoli Tanda|1|88
+Jeoli|1|88
+Jaola|361|89
+Jhulai|146|90
+Jholi|315|91
+Jhular|1|92
+Jolhapur|97|93
+Jolahapur|467|94
+Jolha|13|95
+Jhulni|348|96
+Jeoli|668|97
+Jholu|55|98
+Jolahti|200|99
+Juali|301|100
+Julahapur|175|101
+Jolahin Purwa|336|102
+Jolahin Purwa|336|103
+Jolahan Purwa|336|104
+Jolahan Purwa|336|105
+Jhulaiya|358|106
+Jhau Lal Pande|233|107
+Jhola|62|108
+Zulfipur|325|109
+Jauliyamag|240|110
+Jula Dhakya|132|111
+Julamgarh|240|112
+Jhulan Khatta|124
+Jaola|111|113
+Jolha Pada|370|114
+Jula Buzarg|363|115
+Julahju Purwa|233|107
+Julahan Purwa|336|116
+Jhulwa|336|116
+Jolatipur|97|117
+Jolahapur|700|118
+Jolahti|97|117
+Jolpur|82|34
+Julahpura|295|119
+Julahti|233|120
+Jolhapurwa|463|121
+Julaha Purwa|463|122
+Julahan Dih|463|122
+Jola Purwa|463|122
+Jolah Purwa|634|123
+Zolu|584|124
+Juli Mirganj|38|125
+Jua Alipur|38|125
+Julaha Tara|38|126
+Julahana|461|127
+Julahia|461|128
+Julhati|200|129
+Julahapur|461|130
+Julahtia|337|131
+Jholwa|634|132
+Jolhati|337|133
+Julahapur|337|134
+Jolhapur|337|135
+Jhulni|465|136
+Julahan Tola|231|137
+Julaha|231|137
+Jolapurwa|360|138
+Jolahbari|231|139
+Jolahania|360|138
+Julbari|269|140
+Julahan|466|141
+Julpatti|360|142
+Jolabapur|332|143
+Joli|210|144
+Jhula|543|145
+Joalapur|585|146
+Jullu|581|147
+Juletar|180|148
+Jolahapur|97|149
+Julakar|180|150
+Julakar|523|151
+Julwaniya|266|152
+Jaulki|482|153
+Jholegaon|480|154
+Jhulpul|142|155
+Jauli|188|156
+Jeolamari|394|157
+Jhuluf|142|158
+Jhulap|335|159
+Jauli|43|160
+Jholar|335|161
+Julani|195|162
+Jhulan|408|163
+Julahapurwa|175|164
+Julanpur|47|165
+Julas|288|166
+Jhullu|288|167
+Julara|288|168
+Jhola|288|168
+Jhuled|288|168
+Jolea|288|168
+Jol|188|169
+Jol|188|170
+Jholatola|653|171
+Jholin|394|172
+Jhola|412|173
+Jol|188|174
+Jol|188|175
+Jaulia Banaraspur|325|176
+Jhulna|657|177
+Jolkhera|351|178
+Jol|143|179
+Jhulna|655|180
+Jhulna|657|181
+Julah Majra|522|182
+Jol|188|183
+Jol Kalan|222|184
+Jhola|188|185
+Jolwand|188|185
+Jol|188|186
+Jol|222|187
+Jol|188|188
+Jol|188|189
+Jol|188|185
+Jola|143|18
+Jeol|143|190
+Joli|143|191
+Julwandni|143|192
+Jol|298|193
+Jaul|45|194
+Jholi|199|195
+Jholpathar|525|196
+Jholanbar|525|197
+Jualnu|53|198
+Joladagudde|58|199
+Jolanga|458|200
+Jaola Khera|569|201
+Joli Grant|569|202
+Jhulanpali|90|203
+Julambahal|37|204
+Jhulenbar|37|204
+Jhulopali|534|205
+Jhulpiapali|534|205
+Julat|534|205
+Jolam|336|103
+Jeoli|325|156
+Julaha Purwa|248|206
+Jollipada|168|207
+Jhulkaguda|404|208
+Jhuliguda|404|209
+Jolaguda|168|210
+Jhollakhunti|404|208
+Jollaguda|168|211
+Jollaguda|403|212
+Jolingi|404|213
+Jhollaguda|168|214
+Jhollaguda|168|215
+Jollaguda|168|216
+Jholabudi|526|217
+Jaulai|268|218
+Jauli|23|219
+Julana|326|220
+Jualasen|287|221
+Julagar|287|221
+Jolion|124|222
+Julpuri|82|223
+Jeoli|346|224
+Jholia|580|225
+Jhaulia|199|226
+Jhaulua Jali|124|227
+Jaul Timli|124|222
+Jeolikot|124|222
+Jol Bigha|639|228
+Jholana|266|229
+Julgadhera|346|230
+Julwania|266|231
+Jolahatola|66|232
+Jeoli|124|222
+Jholani|346|233
+Jaulchaura|450|234
+Julaha|360|235
+Julkya|450|236
+Jaulkande|450|236
+Juliakhet|100|237
+Jolaha|794
+Jaulari|451|238
+Jol|346|239
+Jaulasal|124|240
+Jolaha|232|241
+Jolahgawan|95|242
+Julwaniyan|253|243
+Jolha Chak|103|244
+Julahatola|103|245
+Jolhatola|110|246
+Jolah Khap|110|247
+Julmidih|238|248
+Jolahatoli|110|249
+Jolha Bigha|238|250
+Jolah Bigha|238|251
+Jolah Tetariya|589|252
+Jolah Bigha|589|252
+Jolah Bigha|790
+Jolhadiha|218|253
+Juliahnapalya|329|254
+Julukunta|758|255
+Joladarasi|491|256
+Joladahalu|284|257
+Joladahal|438|258
+Jullarvar Tukum|587|259
+Joladakudligi|761|260
+Jolah Karma|594|261
+Jolhania|413|262
+Joladarasi|316|263
+Julahatola|71|264
+Julahatola|71|265
+Julahatola|372|266
+Julukallu|686|267
+Julakallu|162|268
+Jolhatola|130|269
+Jolatoli|372|270
+Julbardi|587|271
+Julapalli|680|272
+Jolaha Bigha|238|273
+Jolah Bigha|238|274
+Juljuli|504
+Julhatoli|94|275
+Jolaha|411|276
+Jol Bigha|103|277
+Jolaha Bigha|406|278
+Zulfipur|406|279
+Jol Bigha|123|280
+Jhulan Bigha|123|281
+Jolha Bigha|123|282
+Jol|451|283
+Jeoli|1|284
+Julpalya|491|285
+Joladarasi|748|286
+Julepalle|748|287
+Jolapalem|736|288
+Jolarpalle|281|289
+Jolagoundanuru|722|290
+Jhula|411|291
+Jolhatoli|81|292
+Jolahatoli|81|293
+Julmi|218|294
+Jolangtoli|81|295
+Jolahatoli|446|296
+Jolahtoli|446|296
+Jhulatanr|446|297
+Jolhatola|238|298
+Juldiha|52|299
+Julumtanr|557|300
+Jolahatoli|399|301
+Jolahatoli|399|302
+Jhulundia|589|303
+Jolanga|454|304
+Jolo|447|305
+Juljul|218|306
+Joalibhanga|52|307
+Julu Kolsai|37|308
+Julu|37|308
+Jola|553|309
+Julubandh|553|310
+Jhulakhuntia|553|311
+Jolohuri|179|312
+Jolanda|553|309
+Julisasan|138|313
+Jhulkiani|138|313
+Jolhatola|218|314
+Jolhawadih|235|315
+Jolhabad|235|315
+Julhadih|235|316
+Jolhatanr|235|317
+Joledihi|68|318
+Jolangasai|402|319
+Juling|555|320
+Jolahatani|241|321
+Julurupad|689|322

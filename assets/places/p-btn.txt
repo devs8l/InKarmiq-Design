@@ -1,0 +1,208 @@
+|Jodhpur|Pohri|Reodar|Betanati|Bathnaha|Forbesganj|Handwara|Katra|Kargil|Karnah|Lansdowne|Amargarh|Kalan|Sawayajpur|Moran|Lalganj|Shirpur|Berasia|Chachyot|Kupwara|Nankhari|Taklech|Nohra|Dadahu|Shalai|Paonta Sahib|Chakrata|Hoshiarpur|Guraru|Dhamtari|Nagri|Patan|Abhanpur|Ghiror|Vidisha|Chand|Itarsi|Shahpur|Kasimabad|Majhiaon|Basoda|Bina|Malthon|Pali|Rajatalab|Gunnor|Machhlishahr|Mohanlalganj|Purwa|Bahraich|Ikauna|Colonelganj|Gonda|Boniyar|Unchahara|Payagpur|Rudauli|Gauriganj|Pratapgarh|Bisauli|Syalde|Domariyaganj|Shahoora|Harraiya|Phulpur|Nizamabad|Tral|Sagri|Gorakhpur|Gola|Ramban|Bhalessa|Dinanagar|Soraon|Allahabad|Nurpur|Sonipat|Bhulath|Adampur|Vaijapur|Churah|Dindori|Dharwala|Kangra|Jogindarnagar|Chaupal|Saharanpur|Chando|Mawana|Pusour|Cherla|Ramnagar|Salon|Sadar|Chandrapur|Jangareddigudem|Kapadvanj|Sonbhadra Banshi Suryapur|Chapra|Gaunaha|Dhyari|Kuchaikote|Majhaulia|Areraj|Jainti|Aonla|Narkatia|Kotwa|Kesaria|Sahebganj|Jagdishpur|Rafiganj|Bangalore (North)|Devanahalli|Beltangady|Puttur|Warisnagar|Neem Chak Bathani|Fatehpur|Pandaul|Phulparas|Ghoghardiha|Lakhnaur|Pipra|Shankarpur|Kumarkhand|Khanpur|Rosera|Shivaji Nagar|Biraul|Alauli|Saur Bazar|Banma Itahri|Murliganj|Puraini|Nadikuda|Khanapur|Hariharganj|Raniganj|Baisa|Banmankhi|Sonhaula|Jalalgarh|Dinapur Cum Khagaul|Azamnagar|Sahibganj|Borio|Kadwa|Maheshpur|Gopikandar|Kathikund|Pakuria|Bhagwanpur|Chehra Kalan|Kurhani|Jandaha|Chandi|Sakra|Palasi|Tirumakudalu Narasipura|Kolar|Mulbagal|Kambhamvaripalle|Amdabad|Odagaon|Dasapalla|Mandu|Dobhi|Senha|Sikandra|Chakai|Bengabad|Phulabani|Barhara|Mansahi
+Batna|DZ||5
+Batang|ID||5
+Battambang|KH||5
+Batangas|PH||5
+Batangafo|CF||4
+Batang|CN||4
+Batang Berjuntai|MY||4
+Bettendorf|US||4
+Bethany|US||4
+Betanati|138||3|T
+Bethnal Green|GB||3
+Bethany|US||3
+Bhetnanda|194|1
+Bhatnawar|57|2
+Bhatana|50|3
+Betnoti|138|4
+Bathnaha|48|5
+Bathnaha|373|6
+Batanwala|641|7
+Batan|614|8
+Bethang|617|9
+Batanginar|641|10
+Bhatnyudang|240|11
+Bathan|745|12
+Bheta Nagla|60|13
+Bhatan Purwa|220|14
+Betanigaon|260|15
+Bhatni|97|16
+Bhatana|262|17
+Bhatni|304|18
+Batand|143|19
+Batan|143|19
+Batnar|641|20
+Bat Nar|641|7
+Batana|53|21
+Bata Newal|53|22
+Bhatan|51|23
+Batangarh|51|24
+Bhatna|51|24
+Bhatnaul|51|25
+Bhatanwali|51|26
+Batna|569|27
+Bhatanwala|215|28
+Bathani|238|29
+Bathena|393|30
+Batanhara|393|31
+Batang|257|32
+Bathena|257|32
+Bathena|89|33
+Bhatani|146|34
+Bhatni|12|35
+Bhatani|544|36
+Bhatna|216|37
+Bhatna|315|38
+Bathna|236|39
+Bhathanitola|458|40
+Bhatni|12|41
+Bethni|73|42
+Bhatnora|73|43
+Betna|157|44
+Batan Nagla|60|13
+Bhatan|13|45
+Bhatanwara|107|46
+Batnahit|200|47
+Bhatan Khera|154|48
+Bhatan Khera|20|49
+Bhatan Purwa|336|50
+Bhatan Purwa|358|51
+Bhatnaiyan|233|52
+Bathnagra|233|53
+Batangi|324|54
+Bhatanwara|65|55
+Bhatan Purwa|336|56
+Bhatan Purwa|248|57
+Bhatanpur|700|58
+Bhatan Purwa|97|59
+Bhatani|295|60
+Bhatan Jot|233|53
+Betandhar|346|61
+Betnar Dih|359|62
+Betnar|359|62
+Batnur|610|63
+Betanwan|319|64
+Bhatenia|319|64
+Batanpur|319|64
+Bhatanpara|337|65
+Batani|337|66
+Batnur|610|67
+Bhatni|337|68
+Bhathanri Jot|231|69
+Bhatandi Padarathdas|231|70
+Batan|337|68
+Bhatandi Mannulal|231|70
+Bhatnipar Buzurg|231|70
+Bhatnipar Khurd|231|70
+Bhatni|613|71
+Bhatnag|581|72
+Bathanwala|226|73
+Bhatan ka Purwa|348|74
+Bhatni ka Pura|348|75
+Bhatni|348|75
+Batnial|188|76
+Bhatana Jafarabad|43|77
+Bhatnura Kalan|185|78
+Bhatnura Khurd|185|78
+Bhatnura Banjara|193|79
+Bhatana|480|80
+Batanka|288|81
+Batan|400|82
+Batnu|288|83
+Batanu|288|83
+Bhata Nal|188|84
+Batnahr Awwal|143|85
+Bhatna|53|86
+Batanwala|72|87
+Bathantoli|651|88
+Batnaur|136|89
+Bhathanpali|90|90
+Battenapalle|689|91
+Batnera|325|92
+Bhatnausa|92|93
+Batani Purwa|248|57
+Bhatangpadar|190|94
+Battampadar|404|95
+Battanpalem|741|96
+Bathanakua Muwara|176|97
+Batan Bigha|639|98
+Batani|66|99
+Bhatni|105|100
+Bhatnal|346|101
+Bathna|232|102
+Bathna|105|103
+Bathna|95|104
+Betan|346|105
+Batnanagar|322|106
+Bhatanahiya|95|107
+Bathna|95|108
+Bathna|95|109
+Bhatandi|128|110
+Bathan|305|111
+Bhetaniyan|338|112
+Bhatanri|338|112
+Bettangeri|328|113
+Bettenhalli|329|114
+Batteni|276|115
+Bettampadi|276|116
+Bathna|69|117
+Bathani|238|118
+Batan Bigha|238|119
+Bathne|152|120
+Bathnaha|152|121
+Bathnaha|152|122
+Bathnaha|152|123
+Batnaha|371|124
+Bathan Hindolwa|372|125
+Bhatni|372|126
+Bathnaha|69|127
+Bhatandi|69|128
+Bathnaha|69|129
+Bathnaha|273|130
+Bathnaha|413|131
+Bathnaha|71|132
+Bathnahi|71|133
+Bathnaha|372|134
+Bathna|372|135
+Batna Yenkiapalli|693|136
+Betne|317|137
+Bhat Tendua|110|138
+Bathnaha|373|139
+Bhathania|94|140
+Bathnaha|94|141
+Bathani|314|142
+Bathna|94|143
+Bathan|103|144
+Bathantoli|411|145
+Betna Chhota|456|146
+Bathani|456|147
+Bathankheti|411|148
+Bathandanga|457|149
+Bathanpahari Chhota|397|150
+Bathanpahari|397|151
+Bathanpahari|457|152
+Bhatanda|457|149
+Bhatandi|15|153
+Bathna|15|154
+Bathna|128|155
+Bhatandipur|15|156
+Bathani|123|157
+Bhatandi|128|158
+Bhatania|373|159
+Bettanhalli|127|160
+Bettani|170|161
+Bettampalli|170|162
+Battennagarepalli|736|163
+Bathna|411|164
+Betnati|555|165
+Bateni|555|166
+Bathandih|632|167
+Bathaniamautola|238|168
+Bathantoli|399|169
+Bathaniadih|549|170
+Bathnaha|371|124
+Bathnakola|549|171
+Bathanbari|235|172
+Betnipara|402|173
+Bathnaha|94|174
+Bathna|411|175

@@ -1,0 +1,106 @@
+|Rasulabad|Ilayangudi|Pangna|Maddur|Gandeed|Joura|Thorrur|Peddavangara|Gonda|Dhoomakot|Bikapur|Nurpur|Chaubatta Khal|Tiruporur|Addateegala|Nandivada|Thallarevu|Mangalagiri|Gudivada|Salur|Bandhugaon|Sarubujjili|Gara|Jangareddigudem|Kota|Ponneri|Madanpur|Peddavadugur|Tumakuru|Virajpet|Tharthari|Raver|Mylavaram|Chagalamarri|Kondapuram|Nallacheruvu|Tanakal|Pedda Thippasamudram|Punganur|Peddapanjani|Bargur|Kuppam|Vaniyambadi|Ambur|Tirupathur|Jamunamarathoor|Galiveedu|Bestawaripeta|Pedacherlo Palle|Rajampet|Kaligiri|Pakala|Irala|Katpadi|Sholinghur|Polur|Tindivanam|Cheyyur|Gobichettipalayam|Perundurai|Bhavani|Modakkurichi|Tiruchengode|Paramathi Velur|Pugalur|Udumalaipettai|Palladam|Virudhachalam|Udayarpalayam|Pattukkottai|Pakar Tanr|Manapparai|Dharapuram|Oddanchatram|Palani|Melur|Musiri|Srirangam|Ponnamaravathi|Karaikkudi|Avudayarkoil|Aruppukkottai|Manamadurai|Tiruchuli|Aravakurichi|Kunnam|Puducherry|Kadayampatti|Manmangalam|Vazhapadi|Kolli Hills|Kalvarayan Hills|Thuraiyur
+Chinnavadampatti|279||4
+Chinwapur|464|1
+Chinna Varavani|434|2
+Chinwara|143|3
+Chinnawaram|726|4
+Chinna Varwal|150|5
+Chhinwara|131|6
+Chinna Vangera Tanda|684|7
+Chinna Vangera|684|8
+Chainwapur|233|9
+Chinwari|240|10
+Chinwia|248|11
+Chainwa|188|12
+Chinwari|240|13
+Chinnavengadu|718|14
+Chinnavadisakarra|734|15
+Chinna Virivada|164|16
+Chinna Valasala|756|17
+Chinnavadlapudi|227|18
+Chinavanigudem|164|19
+Chinnavalasa|753|20
+Chinna Vutagadda|753|20
+Chinna Vallada|168|21
+Chinna Venkatapuram|40|22
+Chinna Vadada|40|23
+Chinnavarigudem|741|24
+Chinnavanjivaka|759|25
+Chinnaveppattur|422|26
+Chein Nawada|338|27
+Chinnavaduguru|341|28
+Chinavarhalli|24|29
+Chinavara Kote|172|30
+Chinware|123|31
+Chinaval|205|32
+Chinnavenuturla|278|33
+Chinnavengali|748|34
+Chinnavenkatampalle|278|35
+Chinnavenkatapalle|758|36
+Chinnavadapavandlapalle|758|37
+Chinnavenkatappapalle|758|37
+Chinnavenkataramannagaripalle|736|38
+Chinnavuru|281|39
+Chinna Velagaturu|281|40
+Chinnevarabam|487|41
+Chinnavobba|281|42
+Chinnavasanadu|281|42
+Chinnaveppainpatti|722|43
+Chinnavadachcheri|722|44
+Chinnavattanur|722|45
+Chinnavavvakuttai|430|46
+Chinnavirappagaripalle|736|47
+Chinnevanipalle|98|48
+Chinna Varimadugu|98|49
+Chinnavenkatreddigaripalli|736|50
+Chinnavuru|118|51
+Chinnavoddapalli|759|52
+Chinnavenkatapalli|281|53
+Chinnavellimalai|429|54
+Chinnavailambadi|720|55
+Chinnavirapathi|430|56
+Chinnavalavanur|432|57
+Chinnavelikkadu|718|58
+Chinnavemmani|718|58
+Chinna Valliyampalaiyam|489|59
+Chinna Virasangili|489|60
+Chinna Vadamalapalaiyam|489|61
+Chinna Vilamalai|489|60
+Chinnavelliyampalaiyam|489|62
+Chinna Vadugapalaiyam|355|63
+Chinna Vettipalaiyam|489|62
+Chinnavadugapalaiyam|355|64
+Chinna Valaiyapalaiyam|490|65
+Chinnavalavadi|629|66
+Chinna Vadugapalaiyam|629|67
+Chinnavirampatti|629|66
+Chinnavadavadi|433|68
+Chinnavettakkudi|433|68
+Chinnavalaiyam|486|69
+Chinna Avadaiyarkovil|31|70
+Chinawaritoli|395|71
+Chinna Valaiyappatti|27|72
+Chinnavalasu|629|73
+Chinna Velampatti|488|74
+Chinna Velampatti|488|75
+Chinna Vallalappatti|151|76
+Chinna Valakkanattam|27|77
+Chinnavayalur|27|78
+Chinna Veguppatti|96|79
+Chinnavadakkuppatti|434|80
+Chinnavalaiyanvayal|434|80
+Chinna Vengavayal|434|80
+Chinnaviramangalam|96|81
+Chinna Vallikkulam|436|82
+Chinna Avarangadu|434|83
+Chinna Vannankulam|436|84
+Chinna Valayapatti|490|85
+Chinnavenmani|379|86
+Chinnavirampatnam|99|87
+Chinnavaniyanur|70|88
+Chinna Vadagampatti|70|88
+Chinna Vadugappatti|490|89
+Chinna Velampatti|70|90
+Chinna Varagur|355|91
+Chinnavalavu|719|92
+Chinnavallam|27|93

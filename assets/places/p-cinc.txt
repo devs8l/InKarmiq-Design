@@ -1,0 +1,191 @@
+|Salcete|Dahanu|Chinnachintakunta|Haveli|Mumbai|Satara|Karjat|Raybag|Bagidora|Farooqnagar|Jhunjhunun|Kinwat|Jodhpur|Daund|Rahuri|Wadwani|Dhule|Bankura I|Ashti|Warud|Dhamangaon Railway|Yavatmal|Sengaon|Sindkhed Raja|Partur|Gangakhed|Kaij|Ambejogai|Ausa|Lohara|Tuljapur|Solapur South|Aland|Surapur|Manvi|Mudkhed|Bhainsa|Mudhole|Mukhed|Biloli|Birkur|Chitapur|Ghatanji|Deoli|Maregaon|Samudrapur|Dharoor|Arni|Neradigonda|Ichoda|Zari Jamani|Patancheru|Nagpur Urban|Malkapur|Muktainagar Edlabad|Burhanpur Nagar|Bodvad|Motala|Khamgaon|Barshitakli|Murtijapur|Pusad|Akot|Anjangaon Surji|Chandurbazar|Morshi|Amravati|Mangrulpir|Digras|Warora|Ner|Devadurga|Lonar|Risod|Akkalkot|Afzalpur|Adilabad Rural|Sakri|Hingoli|Kalamnuri|Mahagaon|Umarkhed|Chandausi|Gangadhara|Bhaderwah|Baglan|Malegaon|Chalisgaon|Raver|Kannad|Pachora|Khuldabad|Sillod|Chandvad|Nandgaon|Segaon|Dharangaon|Phulambri|Sarangarh|Satpuli|Pusour|Pottangi|Seskhal|Salur|Dattirajeru|Thotapalligudur|Bairia|Garhani|Kavant|Kukarmunda|Guthani|Pansemal|Sindkhede|Ballia|Ramdurg|Gadag|Mudigubba|Gudibanda|Gauribidanur|Aheri|Nanjangud|Wani|Elkathurthy|Kahalgaon|Yawal|Bhusawal|Jalgaon|Jamner|Narsapur|Bangalore (South)|Kollegal|Kadapa|Bangarapet|Gudiyatham|Pendlimarri|Hanumanthuni Padu|Rajampet|Obulavaripalle|Chinnagottigallu|Nambiyur|Erode|Khunti|Manapparai|Kulithalai|Thuraiyur
+Chincha Alta|PE||5
+Chincholi|229||4
+Chinnachowk|278||4||चिन्नाचौक
+Chinnachowk|278||4||चिन्नाचौक
+Chinchina|CO||4
+Chinch'on|KR||4
+Chinchinim|578|1|3
+Chinchani|670|2|3
+Chinnachintakunta|150|3|3
+Chinchvad|484|4
+Chinchpokli|615|5
+Chinchner|483|6
+Chinchavli|369|7
+Chinchali|317|8
+Chhinch|326|9
+Chinchod|376|10
+Chinchroli|196|11
+Chinchkher|121|12
+Chincharli|194|13
+Chincholi|484|14
+Chinchvihire|364|15
+Chinchala|297|16
+Chinchvar|262|17
+Chinchura|327|18
+Chincholi|9|19
+Chinchargavhan|479|20
+Chinchpur|479|21
+Chinchbardi|1|22
+Chinchghat|1|22
+Chinchkheda|363|23
+Chincholi|293|24
+Chincholi Tanda|293|24
+Chinchoti|297|16
+Chinchwadgaon|297|16
+Chincholi|362|25
+Chinchtakli|106|26
+Chincholi|297|27
+Chinchkandi|297|28
+Chincholi Kajle|367|29
+Chincholison|367|29
+Chincholi Tanda|367|29
+Chincholi Tapse|367|29
+Chincholi Jogan|367|29
+Chincholi|111|30
+Chincholi|111|31
+Chincholi|44|32
+Chincholi Khurd|229|33
+Chincholi Budrukh|229|33
+Chinchansur|229|33
+Chincholi|496|34
+Chinchargi|91|35
+Chincholi|121|36
+Chinchond|691|37
+Chinchala|691|38
+Chinchalwadi|121|39
+Chinchgaon|121|39
+Chinchala|121|40
+Chincholi|685|41
+Chincholi Tanda|229|42
+Chincholi|229|42
+Chincholi|1|43
+Chincholi|479|21
+Chinchala|9|44
+Chinchmandal|1|45
+Chincholi|9|46
+Chinchala|1|45
+Chinnachintarevula|686|47
+Chinchbardi|1|48
+Chincholi|354|49
+Chincholi|354|50
+Chinchpod|1|51
+Chinchalkaguda|678|52
+Chinchbhuwan|481|53
+Chincholi|293|54
+Chinchkheda Buzurg|205|55
+Chinchala|533|56
+Chinchkhed Sim|205|57
+Chinchkhed|205|57
+Chinchkhed Khurd|293|58
+Chinchkhed|293|54
+Chinchkhed Nath|293|58
+Chinchkhed Bandaji|293|59
+Chincholi|350|60
+Chinchkhed Khurd|350|60
+Chinchkhed|350|61
+Chinchghat|1|62
+Chinchkhed|350|63
+Chinchona|479|64
+Chincholi Buzurg|479|64
+Chincholi Khurd|479|64
+Chincholi|479|64
+Chincholi|479|65
+Chincholi|479|66
+Chinchkumbh|479|65
+Chinchkhed|479|67
+Chinchkhed Buzurg|350|60
+Chincholi|361|68
+Chinchkhed|361|68
+Chinchpatra|1|69
+Chinchala|587|70
+Chinchgaon|1|71
+Chincholi|91|72
+Chincholi|293|73
+Chinchamba|361|74
+Chincholi|44|75
+Chincholi|229|76
+Chinchghat|354|77
+Chinchghat|1|51
+Chinch Pada|262|78
+Chinchpur|363|79
+Chinchala|363|79
+Chincholi|363|79
+Chincholi|363|80
+Chinchpada|1|69
+Chincholi|1|81
+Chincholi|1|82
+Chainchri|702|83
+Chinna Achampalli|182|84
+Chinchora|581|85
+Chinchpada|482|86
+Chinchvad|482|87
+Chinchgavan|482|87
+Chinchkheda|262|17
+Chinchgavan|205|88
+Chinchkhede|205|88
+Chinchati|205|89
+Chinchkheda Khurd|480|90
+Chinchkheda|205|91
+Chincholi|480|92
+Chincholi|480|90
+Chinchvan|480|93
+Chinchkhed|480|93
+Chincholi|482|94
+Chinchvihir|482|95
+Chinchgad|529|96
+Chinchpur|205|97
+Chincholi Nakib|480|98
+Chincholi Budrukh|480|98
+Chhinchpani|755|99
+Chhinchha|240|100
+Chhinch|90|101
+Chinna Chikkaparu|168|102
+Chinna Chiguru|404|103
+Chinna Chipuruvalasa|753|104
+Chinna Chamalapalle|377|105
+Chinacherukuru|118|106
+Chain Chhapra|332|107
+Chaiyan Chak|305|108
+Chinchba|667|109
+Chinchoda|567|110
+Chain Chhapra|46|111
+Chinchvani|532|112
+Chinchkheda|262|113
+Chain Chapra|332|114
+Chinchkhandi|317|115
+Chinchli|476|116
+Chinnachigullarevu|758|117
+Chinna Choragiri|758|118
+Chinchanahalli|491|119
+Chinchgundi|366|120
+Chinchanahalli|127|121
+Chincholi|1|122
+Chinna Chettipalli|693|123
+Chain Chak|314|124
+Chincholi|205|125
+Chinchol|205|126
+Chincholi|205|127
+Chinchkheda Budrukh|205|128
+Chinchkheda|205|128
+Chinna Chintakunta|137|129
+Chincholi|205|128
+Chincholi|1|62
+Chincholi Buzurg|775
+Chinchankuppi|328|130
+Chinchalli|493|131
+Chinnachauku|278|132
+Chinchandlahalli|170|133
+Chinnacheri|429|134
+Chinnachapalle|278|135
+Chinnacherlopalle|98|136
+Chinnaachannapalli|736|137
+Chincherupalli|736|138
+Chinchirevandlapalli|759|139
+Chinnachettipalaiyam|489|140
+Chinnachettipalaiyam|489|141
+Chinchal|618|142
+Chinna Chettippatti|27|143
+Chinnachchireddipatti|490|144
+Chinnachellampatti|27|145
+Chinna Chittur|27|145

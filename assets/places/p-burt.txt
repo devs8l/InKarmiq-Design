@@ -1,0 +1,74 @@
+|Saja|Dongargarh|Gangtok|Amargarh|Silonijan|Bhanipura|Karsog|Rajgarh|Mohkhed|Bichhua|Ellenabad|Kosli|Palari|Dondi|Sahaspur Lohara|Kalamb|Nowgong|Timarni|Seoni Malwa|Nandura|Khaniyadhana|Chikhaldara|Bhainsdehi|Murtijapur|Kinwat|Koraon|Huzur Nagar|Rewari|Sakri|Kathua|Pachora|Bhadgaon|Gurur|Paraswada|Goregaon|Kirnapur|Deori|Arjuni Morgaon|Kurkheda|Pandariya|Lormi|Mungeli|Bhatapara|Sanganer|Hemgir|Peda Bayalu|G Madugula|Puttasing|Bagidora|Petlawad|Amber|Champawat|Shirpur|Amalner|Kannod|Chhibramau|Yawal|Hardoi|Harij|Purunakot|Anandpur|Chandwa|Palkot|Kamdara|Gidhaur|Tikabali
+Burton upon Trent|GB||5
+Burton|US||4
+Bortnychi|UA||3
+Bortara|655|1
+Bortalao|84|2
+Bhurtuk|256|3
+Bhurthala Mandher|745|4
+Bura Timung|183|5
+Burthal|280|6
+Bhurthi|143|7
+Boreta|345|8
+Bhaurtalai|285|9
+Bhurtan Savangi|285|10
+Bhurtala|49|11
+Bhurthala|571|12
+Bortara|652|13
+Bhortola|653|14
+Boretola|412|15
+Borati|1|16
+Beoratpur|286|17
+Buratiya|535|18
+Borat|216|19
+Burti|293|20
+Bhorat|57|21
+Borata|479|22
+Buretha|315|23
+Borath|350|24
+Bhura Tekri|121|25
+Bhurtiyan|348|26
+Baurtola|78|27
+Burthal Jat|571|28
+Bhurthal Thethar|571|28
+Borti Pada|262|29
+Bhortha|180|30
+Bhortek Sim|205|31
+Bhortek Khurd|205|31
+Bhortek Budrukh|205|32
+Bortara|653|33
+Burra Tola|335|34
+Bortola|365|35
+Bortola|335|36
+Bhoratola|335|36
+Bhoertola|365|37
+Bortola|365|38
+Bortola|366|39
+Bortara|412|40
+Bortara|657|41
+Bortara|657|42
+Bortara|652|43
+Burthal|208|44
+Burta|37|45
+Boratande|734|46
+Burratangi|734|47
+Burtanguda|404|48
+Bhortalai|326|49
+Burata|199|50
+Burthal|208|51
+Burathi|451|52
+Bhortek|262|53
+Bhortek|205|54
+Buratkhera|268|55
+Burat|268|55
+Bhaureta|471|56
+Bhortek|205|57
+Bhura Tikar|220|58
+Boratwada|419|59
+Burti|553|60
+Boreta|52|61
+Bhurtatoli|398|62
+Bhaoratoli|447|63
+Burhatoli|447|64
+Bhauratanr|549|65
+Burtunga|402|66

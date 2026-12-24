@@ -1,0 +1,227 @@
+|Jodiya|Ludhiana West|Raipura|Kalamb|Chikodi|Nathusari Chopta|Beas|Poogal|Sridungargarh|Malegaon|Gaighata|Dhami|Lansdowne|Khetri|Amritpur|Jaisalmer|Sidhmukh|Thunag|Chhatri|Abohar|Nankhari|Pachhad|Nahan|Pavta|Kotputli|Thanagazi|Bilaspur|Vikas Nagar|Lachhmangarh|Kathumar|Bijnor|Todabhim|Nakur|Bathinda|Gogunda|Sarada|Maur|Gangrar|Barnala|Semari|Bhilwara|Chomu|Nahar ST|Jirapur|Samrala|Selu|Guhla|Rup Nagar|Dera Bassi|Pahari|Sakti|Dhamtari|Iglas|Jabalpur|Mathura|Bhogaon|Tilhar|Sawayajpur|Tirwa|Jasrana|Bah|Mehgaon|Mugalsarai|Malkapur|Pichhore|Barshitakli|Shahpur|Karanja|Betul|Robertsganj|Gyaraspur|Bina|Afzalpur|Teonthar|Naigarhi|Amarpatan|Gyanpur|Mirzapur|Aurai|Sadar|Marihan|Ghorawal|Dhaurahara|Ikauna|Maharajganj|Musafirkhana|Tarabganj|Surankote|Bhinga|Gonda|Bansi|Pulwama|Harraiya|Rudhauli|Pharenda|Anantnag|Salon|Chauri Chaura|Doda|Mohalla|Semaria|Bhikhiwind|Baihar|Tarn Taran|Baba Bakala|Jaitaran|Kirnapur|Jharbandha|Malihabad|Churah|Kawardha|Masuda|Tira Sujanpur|Bassi Pathana|Baddi|Parwanoo|Kalka|Moman Badodiya|Chando|Palwal|Gauriganj|Lalganj|Dumbriguda|Paderu|Kashipur|Lanjigarh|Bakavand|Boipariguda|Rayagada|Mudulipada|Munchingi Puttu|Kalyanasingpur|Bishamakatak|Koraput|Nandapur|Dasamantapur|Kakiriguma|Damonjodi|Similiguda|Sunabeda|Narayanpatana|Makkuva|Jami|Bastanar|Regidi Amadalavalasa|Paralakhemundi|Seethampeta|Bayad|Virpur|Santrampur|Danta|Rohat|Mavli|Marhaura|Amet|Badnor|Tamkuhi Raj|Bhatpar Rani|Begun|Salumbar|Ariari|Sorab|Peddapappur|Chik Ballapur|Karkal|Shekhopur Sarai|Bodh Gaya|Nagamangala|Kamalapur|Deo|Rajpur|Daniawan|Belchhi|Washim|Devanahalli|Bargur|Pranpur|Odagaon|Raidih|Karur|Kadayampatti|Gobindpur Rajnagar|Saraikela|Kendujhar Sadar|Birni|Bengabad|Sarangagarh|Kiakata|Chakapada|Jodamba
+Jodhpur|194||7||जोधपुर
+Zhaodong|CN||5
+Jodhpur|201||4
+Joda|179||4
+Judian|CN||4
+Zhaodun|CN||4
+Judeida Makr|IL||4
+Judita|JO||4
+Zhudong|TW||4
+Judibana|VE||4
+Jodiya Bandar|201|1|3
+Jodhan|153|2|2
+Jodhpur|107|3
+Jodmoha|1|4
+Jodkurh|317|5
+Jodiya|201|1
+Jodhka|49|6
+Jodhe|342|7
+Jodhatti|317|5
+Jodasar|300|8
+Jodasar|300|9
+Jhodge|482|10
+Jhaudanga|505|11
+Judlu|53|12
+Jud|240|13
+Jodhiji ki Dhani|196|14
+Jodhpur|789
+Jodhanpura|246|15
+Jodheri Nadi|207|16
+Jodhkawali Dhani|49|6
+Jodhawas|280|17
+Judli|143|18
+Jud|143|19
+Jodhpur|520|20
+Jaodim|53|21
+Judab|51|22
+Judde ka Johar|51|23
+Jodhpura|208|24
+Jodhpura|208|25
+Jodhawas|345|26
+Judha Shekhan|638|27
+Judha Jatan|638|27
+Judli|569|28
+Jodhpur|345|29
+Jodhpura|345|30
+Juddi|301|31
+Jodhpur|441|32
+Juddi|72|33
+Jodhpur Ramana|310|34
+Jodi ka Gurha|23|35
+Jodhpur|23|36
+Jodhpur Pakhar|310|37
+Jodhsinghji ka Khera|282|38
+Jodhpur|519|39
+Jodhpura|23|36
+Jodhpura|23|40
+Jodhras|308|41
+Jodhpura|208|42
+Judi|571|43
+Jodhpura|86|44
+Jodhwal|153|45
+Jodgaon|106|46
+Jod Saundana|111|4
+Jodhwa|607|47
+Jodhpur|75|48
+Jodhpur|521|49
+Jodhpur|312|50
+Jodhpur ka Bas|312|50
+Judga|754|51
+Jodhapur|393|52
+Jodha Nagla|349|53
+Jodhpur|210|54
+Jodhpur|139|55
+Judera|146|56
+Jodhpur|60|57
+Jodhan Purwa|220|58
+Jodh Purwa|220|58
+Jodh Purwa|471|59
+Jodhpur|470|60
+Jodhpura|353|61
+Jodhapura|307|62
+Jeodipur|566|63
+Jhodgaon|293|64
+Jodhpur|57|65
+Jhodga|350|66
+Jodiyamau|315|67
+Jhodag|361|68
+Jodkya|315|69
+Judi|624|70
+Jodgawhan|361|10
+Jodgawhan Tanda|361|10
+Jodhpur|12|71
+Jodh|73|72
+Jodki Khurd|229|73
+Jodki Buzurg|229|73
+Jodhpur|78|74
+Jodhpur|78|75
+Jodhpura|65|76
+Jodhipatti|467|77
+Jodhapur|467|77
+Jodhipur|135|78
+Jodhi Chak|467|79
+Jodipur|13|80
+Jodhipur|135|81
+Judwariya|624|82
+Judi|624|82
+Jodhipur|175|83
+Jodha Purwa|358|84
+Jodhi Khera|92|85
+Jodilmau|700|86
+Jodh Purwa|233|87
+Jaudarwali|611|88
+Jodhi Purwa|358|89
+Jhaude|233|90
+Jeudhan Dih|359|91
+Zudur|610|92
+Judaipur|319|93
+Jodhi Jot|319|94
+Jodhpur|465|95
+Zodar|340|96
+Jaudana|92|97
+Jodhpur|231|98
+Jodhpur|581|99
+Juddi|581|100
+Jodhidanri|78|101
+Jodh Singhwala|524|102
+Joditola|335|103
+Jodhpur|524|104
+Jhodanagri|342|105
+Jodhawas|109|106
+Jodhitola|335|107
+Jodhpur|534|108
+Jhudbaria|154|109
+Judda|288|110
+Jeodand|412|111
+Jodha ka Baria|351|112
+Jodha|222|113
+Jodhpur|477|114
+Judi Uparwali|45|115
+Judi|45|115
+Jodhpur|45|116
+Jodhpur|516|117
+Judi|53|12
+Jaodi|59|118
+Jodar|651|119
+Jodhpur|609|120
+Jodhanpur|700|121
+Jodhipur|97|122
+Jodhipur Khurd|97|122
+Jodiguda|734|123
+Joduru|734|124
+Jodamb|404|125
+Judabandh|190|126
+Judduguda|320|127
+Judunga|168|128
+Jodaputtu|168|128
+Jodiguda|168|128
+Joddaputtu|404|129
+Jodiguda|403|130
+Jodipodoro|734|131
+Jodi|404|132
+Judu|404|133
+Jodikibera|168|134
+Jodiguda|168|134
+Jodiputtu|168|135
+Jodipai|168|136
+Jodikhenda|168|137
+Jodiguda|168|138
+Jodaputtu|168|139
+Jodipodoro|168|135
+Jodiputtu|168|140
+Jodijambu|168|141
+Jodimamidivalasa|753|142
+Juddedivalasa|377|143
+Jodiapara|320|144
+Jodubandala Agraharam|377|145
+Jodur|526|146
+Jodumamaluguda|753|147
+Jodhpura|663|148
+Jodhpur|662|149
+Jodhpura Muwara|662|150
+Jodhsar|331|151
+Jodha-ka-Mazra|792
+Jodhaji ki Dhani|109|152
+Jaodo|23|153
+Jodhauli|66|154
+Jodhpura|443|155
+Jodhgarh|308|156
+Jodhi Rai|360|157
+Jodhi|269|158
+Jodhi|360|157
+Jodhpuriya|282|159
+Jodpur|23|160
+Jodhan Bigha|459|161
+Jodgere|58|162
+Jodidharmapuram|341|163
+Jodi Anaknur|491|164
+Jodukatte|494|165
+Jodhan Bigha|459|166
+Jodhpur|238|167
+Jodi Honnenahalli|140|168
+Jodnurpalli|693|169
+Jodhpur|338|170
+Judai|532|171
+Jodhan Bigha|103|172
+Jodhan Bigha|103|173
+Jodgawhan|361|174
+Jodi Pulthamanahalli|491|164
+Jodi Puttnunanhalli|491|164
+Jodi Inam Pura|329|175
+Jodi Inam Gajaguppe|329|175
+Jodukottur|487|176
+Jaudanga|411|177
+Jodasahi|555|178
+Judhotoli|447|179
+Jodivadam|490|180
+Jodukuli|70|181
+Joddiha|455|182
+Joddiha|455|183
+Jaudih|179|184
+Joadih|235|185
+Judpania|235|186
+Jodigia|402|187
+Jhudungamal|553|188
+Jodupur|402|189
+Jodamba|403|190

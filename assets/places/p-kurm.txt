@@ -1,0 +1,264 @@
+|Damonjodi|Aurangabad|Murtijapur|Bangalore (South)|Kolayat|Oudgi|Dharbandora|Thanesar|Bangalore (East)|Sawayajpur|Rampur|Rajgarh|Shamli|Mohkhed|Savner|Tatgarh|Pithora|Sonakhan|Dondi|Nagri|Bhimbhauri|Patan|Mat|Kasganj|Seoni|Naraini|Phulpur|Hanumana|Chandauli|Talbehat|Tumsar|Bindki|Baberu|Malthon|Rampur Baghelan|Sirathu|Handia|Gyanpur|Ghansaur|Obra|Chitrangi|Meja|Machhlishahr|Bahraich|Jamunaha|Rasra|Bhinga|Ikauna|Colonelganj|Gonda|Adhaura|Mohanlalganj|Sultanpur|Kaiserganj|Payagpur|Kanth|Bilari|Dalmau|Tarabganj|Manjhanpur|Mau|Utraula|Mankapur|Domariyaganj|Sohawal|Jaisinghpur|Lambhua|Patti|Boinpalli|Harraiya|Akbarpur|Kadipur|Tanda|Basti|Shahganj|Rudhauli|Muhammadabad Gohna|Jalalpur|Ghanghata|Sahjanwa|Sagri|Gola|Maharajganj|Rudrapur|Kunda|Kasya|Padrauna|Belthara Road|Sihora|Lohai Malhar|Sihunta|Amritsar II|Balaghat|Dhamtari|Paraswada|Ghughari|Rengakharkala|Bilaspur|Chhuikhadan|Dongargarh|Kasdol|Bagbahra|Churah|Saho|Mohla|Bemetara|Tilda|Dharsiwa|Basna|Jharbandha|Gangavaram|Saraipali|Rengali|Usur|Nanpara|Biswan|Mahmudabad|Mahasi|Rae Bareli|Madugula|Sadar|Paparmetla|Salur|Lakkavarapukota|Darbha|Chhindgarh|Palakonda|Bhamini|Hiramandalam|Etcherla|Agiaon|Chaukhutiya|Sonbhadra Banshi Suryapur|Maner|Bhatpar Rani|Nautan|Guthani|Mairwa|Adapur|Faridpur|Belaganj|Jehanabad|Tarari|Nawadiha Bazar Nawadiha|Goh|Ghoswari|Sheikhpura|Majhgawan|Koratagere|Magadi|Pombhurna|Bibhutpur|Nawada|Chandwara|Tiptur|Marauna|Hasanpur|Sahebpur Kamal|Krishnagiri|Shambhuganj|Beldaur|Konch|Guraru|Paraiya|Amas|Bodh Gaya|Kahalgaon|Mahagama|Dhuraiya|Ghoshi|Mohammad Bazar|Hilsa|Ghatkesar|Bhongir|Mohammdi|Mitauli|Devanahalli|Kollegal|Chintamani|Peddamandyam|Palamaner|Tiruttani|Kancheepuram|Nambiyur|Burmu|Kanke|Gomia|Angara|Bundu|Kasmar|Sonahatu|Ichagarh|Manoharpur|Murhu|Dobhi|Chandwa|Thethaitangar|Kamdara|Kalvarayan Hills|Chakradharpur|Baria|Chewara|Laikera|Banigochha
+Khorramshahr|IR||6
+Korem|ET||4
+Cormeilles-en-Parisis|FR||4
+Khorramdarreh|IR||4
+Khurmuj|IR||4
+Cormano|IT||4
+KeurMedoune|SN||4
+Coram|US||4
+Kurmur|168|1|3
+Coremas|BR||3
+Qormi|MT||3
+Kurma|338|2
+Kuram|350|3
+Kormangala|328|4
+Koramdesar|300|5
+Khormul|650|6
+Cormonem|578|7
+Kurhami|161|8
+Kormangla 4Th Block|328|4
+Kormangla 8th Block|328|4
+Kormangala IRR|328|9
+Koramangala Teachers Colony|772
+Koramangala|328|4|||कोरमंगला
+Khuramsingh Purwa|220|10
+Kurmi|53|11
+Kuram|51|12
+Kurmali|699|13
+Koramau|285|14
+Kormeta|481|15
+Khormal|351|16
+Kurmadih|417|17
+Kurmajhar|652|18
+Kurmipeti|653|19
+Kurmajhar|393|20
+Kurmia|393|20
+Kormura|393|20
+Khurmura|655|21
+Khurmuri|655|21
+Khurmuri|257|22
+Khurmura|257|22
+Khurram|139|23
+Kuramai|612|24
+Kurmitola|62|25
+Kurmin Khera|330|26
+Kauraman Dih|348|27
+Khorhmani|78|28
+Kurmi|566|29
+Kurmai Purwa|157|30
+Kurmura|313|31
+Khurmanagar|245|32
+Kurram|330|33
+Kurman|73|34
+Kurmihatola|65|35
+Kura Muridan|558|36
+Khurramshahpur|348|37
+Kurmaicha|467|38
+Kurmithel Tola|62|39
+Kurmithel Kalan|62|39
+Kuramdand|624|40
+Khurmucha|622|41
+Kurman|348|42
+Kurmalpur|200|43
+Kurmi Purwa|336|44
+Kurmian Purwa|358|45
+Kauremau|336|44
+Kurem|332|46
+Kurmian Purwa|358|47
+Kurmian Purwa|358|48
+Kurmi Purwa|358|47
+Kurmi Purwa|358|48
+Kurmi Purwa|233|49
+Kormi Purwa|233|49
+Kurmi Purwa|233|50
+Kurmin Purwa|233|50
+Kurmura|544|51
+Kuramau|154|52
+Kurmi Purwa|38|53
+Kurmi Purwa|336|54
+Kurmaura|336|54
+Kurmi|233|49
+Kurmian Purwa|336|55
+Kurmi Bankati|233|50
+Kura Mirpur|132|56
+Khurramnagar Bichaula|132|57
+Kormau Pakri|92|58
+Kurmi Purwa|233|59
+Kurmin ka Purwa|558|60
+Kurmian|565|61
+Kurmipurwa|233|50
+Kurmi Dih|233|50
+Kurmi Dih|463|62
+Kurmi|463|62
+Kurmin Dih|463|62
+Kurmi Purwa|233|63
+Kurmi Dih|359|64
+Kurmi Purwa|248|65
+Kurmenwan|38|66
+Kurmian|38|53
+Kurmian|38|67
+Kurmian|97|68
+Korem|679|69
+Kurmiyan ka Purwa|565|61
+Kurmi Purwa|319|70
+Kurmi Patti|319|70
+Kurmi|233|63
+Kurmi Diha|461|71
+Kurmi Purwa|38|66
+Kurmi Purwa|38|72
+Kurmaul|461|73
+Korma|319|74
+Kurha Muhammadgarh|461|71
+Kurmiana|461|73
+Kurmiana|461|71
+Kurmiana|38|72
+Kurmiana|200|75
+Kurmiana|337|27
+Kurmi Purwa|319|76
+Kurmaul|319|74
+Kurmi Khurd|466|77
+Kurmipur|461|78
+Kurmaul|634|79
+Kurmaul|231|80
+Kurmiana|337|81
+Kurmian|231|82
+Kurmi Tola|465|83
+Khurma|269|84
+Kurmiyan|97|85
+Kurmauta|360|86
+Kurmaul|360|87
+Kurmipur|332|88
+Koramakor|210|89
+Kurmuli|180|90
+Kurmara|288|91
+Khurmanian|342|92
+Kuramtola|335|93
+Kurmatarai|393|94
+Khurmundi|335|95
+Kurmitola|142|96
+Kurma|412|97
+Kormi|299|98
+Kurma|743|99
+Khurmuri|743|99
+Khurmuri|84|100
+Khurmuri|652|101
+Khurmuri|417|102
+Kurmuna|288|103
+Kurmol|288|103
+Kurmarar|288|104
+Kurmar|288|91
+Koremara|747|105
+Korramtola|747|105
+Khurmuri|655|106
+Khurmuri|89|107
+Khurmuri|89|108
+Kurmadih|417|109
+Kurma|534|110
+Kuramgondi|734|111
+Kurmipali|417|112
+Kuremal|401|113
+Kormanar|586|114
+Kurmipurwa|336|115
+Kurmi Purwa|47|116
+Kurmin Purwa|47|117
+Kurmian Purwa|336|118
+Kurmin Purwa|92|119
+Kurmanadhapuram Agraharam|735|120
+Kurmachuva|190|121
+Korametta|403|122
+Kurmurguda|168|1
+Kurmarajupeta|753|123
+Kurmavaram|377|124
+Kuram Khurd|320|125
+Kormagondi|658|126
+Kurmarajupuram|753|127
+Korama|753|128
+Kurmavalasa|40|129
+Kurmayyapeta|40|130
+Kurmi Chak|305|131
+Kurman|346|132
+Kurmi Bigha|639|133
+Kurmitoli|103|134
+Kurmi|360|86
+Kurmi|269|135
+Kurmauta|46|136
+Kurmauli|46|137
+Kurmha|46|137
+Kurmi|46|138
+Kurminia|95|139
+Kurmuri|322|140
+Kormathu|238|141
+Kurma|406|142
+Kurmorhi|305|143
+Kurmain|338|40
+Korami|110|144
+Kurmain|338|145
+Kurmi Chak|103|146
+Kurmitola|459|147
+Kurmintala|65|148
+Kuramkote|24|149
+Kormangala|495|150
+Kurmaj|587|151
+Kurama|69|152
+Kurma|119|153
+Kurmidih|594|154
+Koramarahatti|24|155
+Khorman|371|156
+Kurman|69|157
+Kurmitola|318|158
+Kurmagiri|162|159
+Kurmadih|550|160
+Kurma|550|160
+Kurman|413|161
+Khor Mansukhhpura|206|162
+Koramthu|238|163
+Kurmain|238|164
+Kurmanwan|238|162
+Kurmathu|238|165
+Kurmain|238|165
+Kurmawan|238|166
+Kurma|314|167
+Kurmikita|396|168
+Kurma|550|169
+Korma|406|170
+Kurmi Bigha|406|170
+Kaurmaradanga|296|171
+Kurmia Bigha|123|172
+Koremallu|682|173
+Kurmaguda|694|174
+Khurramnagar|175|175
+Khurramnagar|175|176
+Koramangala|329|177
+Koramarpalya|495|150
+Koramangala|495|150
+Koramardoddi|493|178
+Kurmarpalli|491|179
+Kuramareddigaripalle|736|180
+Kurmayi|281|181
+Koramakulapalle|281|181
+Koramangalam|422|182
+Kurmavilasapuram|422|182
+Kuram|431|183
+Koramadai|489|184
+Kurmitoli|81|185
+Kurmitoli|81|186
+Kurmitoli|446|187
+Kurmijaratoli|81|188
+Kurmatoli|81|189
+Kurmitoli|446|190
+Kurmadih|81|191
+Kurmadih|455|192
+Kurmipotka|52|193
+Kurmadih|618|194
+Kurmawan|238|195
+Kuramu|398|196
+Kuramubaratpur|398|196
+Kormia|395|197
+Kurmul|447|198
+Koramaduttuvalavu|719|199
+Kurmunda|52|200
+Kurmisai|179|201
+Kurmuri|459|202
+Kurmimunda|401|203
+Kurmi|555|204

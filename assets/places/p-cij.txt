@@ -1,0 +1,12 @@
+|Chizami|Rafiabad|Bhiwani|Huzur|Gunnor|Utraula|Bansi|Chhatroo|Basohli|Kukshi
+Chizhou|CN||6
+Chizami|102|1
+Chijaham|324|2
+Chhijana|306|3
+Chhijwar|78|4
+Chhijora|107|5
+Chai Jot|463|6
+Chai Jot|359|7
+Chhijlgot|585|8
+Chijagarh|180|9
+Chijba|266|10

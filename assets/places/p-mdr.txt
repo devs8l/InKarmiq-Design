@@ -1,0 +1,412 @@
+|Gummidipoondi|Korisapadu|Jhadol|Warora|Shahapur|Kalchini|Baruipur|Dhami|Ghatkesar|Sawayajpur|Kannauj|Jalaun|Tirwa|Rasulabad|Palera|Polasara|Kharagpur II|Bandipora|Taoru|Thunag|Muktsar|Pajhota|Pachhad|Junga|Dadahu|Thanagazi|Alwar|Niwai|Sardhana|Khamnor|Badgaon|Girwa|Kanwas|Deogarh|Jagraon|Laksar|Tanda|Dharmaram|Sironcha|Kataram|Afzalpur|Bharatpur|Aland|Jevargi|Sindhagi|Homnabad|Agra|Tundla|Iglas|Marikal|Karhal|Hanwada|Aliganj|Chand|Firozpur Jhirka|Chhibramau|Khalwa|Guna|Sasni|Sikandra|Pedda Adesherlapally|Bilhaur|Akbarpur|Kalpi|Gaurihar|Machhlishahr|Mauranipur|Nowgong|Maharajpur|Shahgarh|Saidpur|Sadar|Chunar|Chainpur|Robertsganj|Tirumalayapalem|Maudaha|Bindki|Fatehpur|Lingsugur|Urkonda|Ragunathpally|Muddebihal|Bela|Teonthar|Mangawan|Sirmour|Hanumana|Churhat|Sarai|Kaimganj|Ajaigarh|Patti|Shahganj|Jaunpur|Pindra|Handia|Marihan|Purwa|Sarojani Nagar|Lalganj|Biswan|Mahmudabad|Bahraich|Ikauna|Bhinga|Nawabganj|Mohanlalganj|Haidergarh|Sirauli Gauspur|Chandpur|Maharajganj|Thakurdwara|Amethi|Khaga|Unchahar|Bakshi Ka Talab|Sidhauli|Kanpur|Kaiserganj|Hasanpur|Colonelganj|Tilhar|Bilari|Chandausi|Musafirkhana|Rudauli|Tarabganj|Sahaswan|Balrampur|Tulsipur|Mendora|Gonda|Utraula|Domariyaganj|Bhanpur|Bheemgal|Mehdawal|Bansi|Bikapur|Kulgam|Jawa|Bhiti|Mehnagar|Lambhua|Harraiya|Basti|Rudhauli|Khalilabad|Allapur|Ghanghata|Jalalpur|Nizamabad|Naugarh|Pharenda|Nautanwa|Gorakhpur|Khajni|Sagri|Gola|Hata|Kaptanganj|Kunda|Deoria|Maunath Bhanjan|Mutharam Mahadevpur|Kasya|Belthara Road|Tadvai|Kasimabad|Doda|Bhaderwah|Ghagwal|Bara|Pathankot|Billawar|Pratapgarh|Soraon|Phulpur|Etapalli|Allahabad|Nurpur|Thikri|Bhikhiwind|Firozpur|Dharamkot|Batala|Birsa|Sandila|Lakhimpur|Laharpur|Sitapur|Saho|Rajsamand|Kuwaria|Tikken|Sanganer|Mihinpurwa Motipur|Mahasi|Ramnagar|Ramsanehighat|Hukumpeta|Manuguru|Daraundha|G Madugula|Nellore Rural|Pali|Bali|Gogunda|Meghnagar|Nathdwara|Delwara|Mavli|Nagra|Amnour|Ajmer|Jogapatti|Vijaynagar|Bhagwanpur Hat|Lakri Nabiganj|Bisalpur|Paliganj|Kurtha|Tikari|Belaganj|Jehanabad|Tilouthu|Patan|Charpokhari|Aurangabad|Nawadiha Bazar Nawadiha|Dumaria|Rafiganj|Banke Bazar|Sheikhpura|Sirsi|Shikaripura|Doddaballapura|Shivamogga|Tandur|Barbigha|Wazirganj|Holalkere|Arsikere|Tardih|Baheri|Dharmapuri|Alur|Krishnarajpet|Pandavpura|Nanjangud|Srirangapatna|Maddur|Tirumakudalu Narasipura|Veldurthi|Asarganj|Mandamarri|Misrikh|Dandepally|Mogullapally|Parkal|Sonduru|Thakurganj|Rangra Chowk|Sonhaula|Sameli|Kasba|Purnia East|Vaishali|Hajipur|Punpun|Karandighi|Barsoi|Daniawan|Bausi|Kako|Islampur|Hilsa|Medipally|Bibinagar|Shahabad|Mohammdi|Hardoi|Bilgram|Mitauli|Kunigal|Kanakapura|Banaganapalle|Chintamani|Kolar|Srinivaspur|Mulbagal|Lingasamudram|Katpadi|Sulthanbathery|Gundlupet|Palakkad|Gogri|Raidih|Balumath|Chandwa|Senha|Viralimalai|Vilathikulam|Kattumannarkoil|Parajang|Kendujhar Sadar|Karanjia|Odagaon|Tundi
+Chennai|428||7||चेन्नई|Madras
+Madrid|ES||7
+Madrid|CO||5
+Madrid Centro|ES||5
+Madaripur|BD||4
+Madre de Deus|BR||4
+Madruga|CU||4
+Madera|US||4
+Madera|MX||3
+Madarounfa|NE||3
+Madarpakkam|422|1|2
+Medarametla|738|2
+Madri|23|3
+Madheri|587|4
+Madarki|496|5
+Madari Hat|705|6
+Madarhat|501|7
+Madrayah|53|8
+Madharam|682|9
+Madarpur|220|10
+Madari Purwa|471|11
+Madarpur|471|11
+Madaripur|206|12
+Madaripur|471|13
+Madarwali|464|14
+Madarpur|464|14
+Madri|29|15
+Madarangapalli|241|16
+Madarchak Urf Asudchak|502|17
+Madar|583|18
+Madarka|626|19
+Madhar|143|20
+Madarsa|478|21
+Madrai|51|22
+Madhari|51|23
+Madhar|53|24
+Madriya|51|25
+Madri|345|26
+Madari Ki Dhani|345|27
+Medar Kalan|26|28
+Madarpura|136|29
+Madaripur|136|29
+Madar Charan|443|30
+Madar|23|31
+Madri ka Math|23|32
+Madariya|167|33
+Madaria|443|34
+Madarpura|153|35
+Madarpur|531|36
+Madari-ki-mandaiyan|82|37
+Medaram|680|38
+Medaram|366|39
+Madaram|687|40
+Madaram|366|39
+Madra Khurd|229|41
+Madra Buzurg|229|41
+Madarpur|312|42
+Madargi|229|43
+Madri|229|44
+Madari|302|45
+Madarakal|496|5
+Madargi Tanda|303|46
+Madargi|303|46
+Madra|353|47
+Madari Garhi|470|48
+Madara|349|49
+Madharam|726|50
+Madraoli|146|51
+Madharam|150|52
+Madarpur|250|53
+Madariyadhana|285|54
+Madari Ka Bas|626|55
+Madarpur|471|56
+Madaripur Kasawa|471|56
+Madrani|253|57
+Madriya|228|58
+Madargaddha|602|59
+Madaripur|464|60
+Madargudem|122|61
+Madarpur|186|62
+Madarpur|464|63
+Madra Lalpur|206|64
+Madarpur|286|65
+Madari Khera|286|65
+Madra|200|66
+Madarwas|197|67
+Madarka|286|68
+Madari|286|69
+Madarkha|73|70
+Madaripur|236|71
+Madarwa|13|72
+Madhraina|13|72
+Madarpur|135|73
+Madra|135|73
+Madarpur|236|71
+Madra|544|74
+Madrian|135|73
+Madar|624|75
+Madrapuram|178|76
+Madarpur|223|77
+Madri|245|78
+Madraon|245|78
+Madaripur|245|79
+Madaripur Khurd|245|79
+Madrainakota|91|80
+Madharam|681|81
+Madharam|688|82
+Madri|302|83
+Madra|354|84
+Madaro|78|85
+Madri|78|86
+Madri|78|87
+Madrawal|78|88
+Madarahai|55|89
+Madraich|622|90
+Madaripur Kalan|245|79
+Madarpur|246|91
+Madarka|107|92
+Madramau|97|93
+Madrah|200|94
+Madarpur|200|95
+Madre|13|96
+Madaripur|348|97
+Madaria|135|98
+Madra|624|75
+Madarpur|20|99
+Madar Khera|154|100
+Madari Khera|20|99
+Madar Bakhsh Khera|92|101
+Madharmau|47|102
+Madaripur|47|102
+Madarpur|47|103
+Madaripur|47|103
+Madari Bagh|47|102
+Madraha|336|104
+Madara|358|105
+Madrahwa|358|106
+Madarpur|325|107
+Madarpur|154|108
+Madari Khera|154|108
+Madaran|325|107
+Madarpur|325|109
+Madarpur|325|110
+Madaripur|301|111
+Madarpur Bahadur Singh|325|109
+Madaripur|325|109
+Madar Khera|92|112
+Madarpur|132|113
+Madarka|700|114
+Madarpur|245|115
+Madaripur|92|116
+Madaripur|154|117
+Madaripur|47|118
+Madarpur|186|119
+Madrahi|336|120
+Madarpur|336|120
+Madaripur|562|121
+Madarpur|233|122
+Madara|233|122
+Madaripur|60|123
+Madarpura|132|124
+Madara|702|125
+Madarpur|700|126
+Madarpur|248|127
+Madraha|233|128
+Madarpur|295|129
+Madhrahwa|463|130
+Madrahan|463|131
+Madargarh|463|130
+Medaram|115|132
+Madarnagar|233|133
+Madara|463|130
+Madrahwa|233|133
+Madar Dih|463|134
+Madar Dih|359|135
+Madrahwan|463|134
+Madhrawa|463|134
+Madhrahwa|463|131
+Madrahia|463|131
+Madarpur|359|135
+Madara|359|135
+Madhrahwa|319|136
+Medaram|115|137
+Madarha|634|138
+Madrahnan|359|139
+Madrahnan Lala|359|139
+Madharha|233|128
+Madarha|233|128
+Madarpur|233|128
+Madrahia|233|128
+Madrawa Bara|248|140
+Madrawa Chhota|248|140
+Madargom|596|141
+Madri|78|142
+Madar Bhari|461|143
+Madarpur|337|144
+Madar Dih|38|145
+Madarpur|200|94
+Madrahwa|319|146
+Madarpur|461|37
+Madarpur Siswa|319|147
+Madrahwa|319|147
+Madarabad|461|63
+Madraha|200|94
+Madrahna|319|148
+Madaripur|319|147
+Madar Jot|319|147
+Madarpur|634|149
+Madar Dih|461|150
+Madra|319|147
+Madraha|634|151
+Madra|634|151
+Madraha|461|152
+Madra|337|153
+Madarpur|337|153
+Madrahna|359|139
+Madrahna|359|154
+Madrahna Purab|465|155
+Madrahna|465|155
+Madaripur|465|155
+Madrahwa|465|156
+Madrahwa|465|112
+Madra|465|112
+Madradiha|634|149
+Madraha|634|149
+Madraha|231|157
+Madaria|231|158
+Madrahi|337|159
+Madripur|337|159
+Madrahwa|231|157
+Madari Chak|231|157
+Madrahwa Tai|231|157
+Madaria|231|160
+Madrahwa|231|160
+Madraha|231|160
+Madarha Pakri|360|161
+Madraha|360|162
+Madariyapur|97|163
+Madarsand|269|164
+Madarha|360|161
+Madari|466|165
+Madaram|687|166
+Madarha|360|167
+Madra|360|167
+Madari|332|168
+Medaram|727|169
+Madaria|236|170
+Madraian|581|171
+Medhar|581|172
+Madhera|597|173
+Madraha|348|174
+Madarpur|523|175
+Madera|180|176
+Madari Purwa|97|177
+Madra|97|177
+Madari|348|178
+Madarpur|348|179
+Madra|348|179
+Medhri|366|180
+Madaripur|348|181
+Madarian da Basa|188|182
+Madrania|532|183
+Maddar Mathra Bhagi|524|184
+Madre|244|185
+Madhra|244|185
+Madarpur|518|186
+Madrah|226|187
+Madaritola|335|188
+Madari Khera|220|189
+Madarpur|220|189
+Madarpur|175|190
+Madarpur|47|191
+Madarpur|47|192
+Madarha|47|192
+Madari Purwa|47|118
+Madaron|288|193
+Madri|443|194
+Madra|443|195
+Madri|443|195
+Madra|443|194
+Madarpur|325|79
+Madharwan|143|196
+Madrampura|208|197
+Madaria|336|198
+Madara Nahkatia|336|199
+Madraha|325|200
+Madarpur|325|201
+Madravi|734|202
+Madarigudem|689|203
+Madari Chak|46|204
+Madrumamidi|734|205
+Madarajugudur|118|206
+Madri|109|207
+Madra|109|208
+Madrawan|23|209
+Madrani|199|210
+Madri Choti|443|211
+Madri|443|212
+Madera|443|212
+Madri|23|213
+Madaria|66|214
+Madarpur|66|215
+Madarpura|351|216
+Madarpur|105|217
+Madari Chak|794
+Madhari|74|218
+Madar Khurd|46|219
+Madarpur|46|220
+Madra Man Madra Sukhai|101|221
+Madaripur|103|222
+Madarpur|639|223
+Madarpur|238|224
+Madrasatola|238|225
+Madarpur|406|226
+Madaripur|76|227
+Madaria|110|228
+Madarhi|305|229
+Madarha|305|229
+Madariha|305|229
+Madarpura|338|230
+Madar|110|231
+Madarpur|238|232
+Madarpur|338|233
+Madarpur|238|234
+Madarpur|589|163
+Madari|459|235
+Madralli|18|236
+Madaravalli|58|237
+Madranhoshalli|329|238
+Madhari|329|238
+Madarapalya|58|239
+Madaram|683|240
+Madari Chak|459|241
+Madardih|238|242
+Madderu|283|243
+Madarahalli|219|244
+Madaria|273|245
+Madarhi|273|246
+Madre Damanapet|690|247
+Madranahalli|219|248
+Madrahalli|140|249
+Madrahalli|140|250
+Madarahalli|140|250
+Madrahalli|127|251
+Madrahalli|140|252
+Madarahalli|140|253
+Madrahalli|127|254
+Madarupuram|162|255
+Madarpur|130|256
+Madharam|683|257
+Madarwah|47|258
+Madari|47|258
+Madaripet|683|259
+Medarametta|687|260
+Madaram|693|261
+Medarahalli|316|262
+Madargachhi|414|263
+Madrauni Gobindpur|314|264
+Madarganj|314|265
+Madarsa|411|266
+Madarghat|94|267
+Madarpur|94|268
+Madarna|15|269
+Madarpur|15|270
+Madarpur|103|271
+Madargachhi|504|272
+Madargachhi|411|273
+Madari Chak|103|274
+Madari|550|275
+Madarpur|406|276
+Madarganj|123|277
+Madarpur|123|278
+Madar Chak|123|278
+Madara|682|279
+Madharam|694|280
+Madari Purwa|220|281
+Madarpur|175|282
+Madrawan|220|283
+Madara|220|284
+Madara|220|283
+Madaria|175|285
+Madari Purwa|175|285
+Medardoddi|24|286
+Madarhalli|495|287
+Madarisupalle|748|288
+Madarkallu|491|289
+Madderi|170|290
+Madderi Mallandahalli|170|290
+Maderahalli|170|290
+Madarangapalli|170|291
+Madderi|170|292
+Medarametlapalem|118|293
+Madarsahibkhandigai|429|294
+Maddaru|356|295
+Madarhalli|493|296
+Madaraivirankoyil|357|297
+Madarpur|413|298
+Medaritoli|447|299
+Madartoli|398|300
+Madartola|398|301
+Madaritoli|399|302
+Madarappatti|96|303
+Madarsupuram|378|304
+Medarajapuram|378|304
+Madar Sudamani|433|305
+Madrangamunda|263|306
+Madrangajuri|179|307
+Madarangajori|138|308
+Madarangagaria|555|309
+Madarsa|267|310
+Madar|337|179

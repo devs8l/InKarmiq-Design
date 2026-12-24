@@ -1,0 +1,383 @@
+|Mhasla|Wardha|Ujiarpur|Giridih|Dharuhera ST|Parola|Khatav|Buldana|Sakri|Basti|Maheshpur|Gande|Serampur Uttarpara|Mayur Hand|Baliguda|Padra|Khaniyadhana|Todabhim|Jammu|Panchkula|Kishni|Kannauj|Bidupur|Azamnagar|Kaij|Tapukara|Ateli|Moga|Theog|Kotkhai|Saraswati Nagar ST|Renuka|Dadahu|Kalsi|Najibabad|Bijnor|Kotkhawda|Rampur Maniharan|Saikheda|Katol|Laksar|Amber|Bhawanigarh|Bilaspur|Bakani|Atru|Chhabra|Bulandshahr|Rajnandgaon|Nabha|Khamanon|Narharpur|Kosgi|Firozabad|Arni|Kalamb|Seloo|Warora|Iglas|Rehli|Garhakota|Koil|Lalitpur|Aliganj|Jalalabad|Kaimganj|Amritpur|Shahbad|Shivpuri|Sawayajpur|Chachaura|Sikandra Rao|Kasganj|Sahawar|Narsampet|Sikandra|Tirwa|Gaurihar|Naraini|Khaga|Sadar|Sakaldiha|Jhansi|Karanja|Bhabua|Mohammadabad|Nandgaon Khandeshwar|Achalpur|Washim|Mangrulpir|Gandimaisamma Dundigal|Gairatganj|Baraily|Raipur Karchuliyan|Kalameshwar|Jaunpur|Bhadohi|Rajatalab|Lalganj|Fatehpur|Nagina|Colonelganj|Ikauna|Rampur|Chenari|Kuhi|Tiloi|Purwa|Rae Bareli|Thakurdwara|Kashipur|Nagbhid|Dhanaura|Sandila|Payagpur|Unchahar|Kunda|Amethi|Gonda|Balrampur|Mankapur|Tarabganj|Harraiya|Faizabad|Jaisinghpur|Lambhua|Mahore|Bhiti|Tanda|Jalalpur|Rudhauli|Ghanghata|Muhammadabad Gohna|Jakhania|Allapur|Pharenda|Maharajganj|Khalilabad|Sagri|Gorakhpur|Khajni|Hata|Rudrapur|Kasimabad|Kundam|Marheen|Dinanagar|Soraon|Phulpur|Jalgaon|Soegaon|Sillod|Baba Bakala|Shahade|Sadak Arjuni|Batala|Amalner|Katghora|Udaypur|Laharpur|Sitapur|Sidhauli|Deori|Phillaur|Nakodar|Dera Gopipur|Majheen|Sinapali|Saharanpur|Moradabad|Rengali|Mihinpurwa Motipur|Nanpara|Biswan|Mahasi|Musafirkhana|Salon|Eluru|Kothuru|Kasinagar|Tarari|Bajpur|Deogarh|Jaitaran|Maker|Dariapur|Nainital|Narkatiaganj|Raipur|Tamkuhi Raj|Kasya|Bhilwara|Begun|Nawabganj|Bareilly|Budaun|Daraundha|Mashrakh|Faridpur|Bisalpur|Pilibhit|Karpi|Tilouthu|Nabinagar|Dinara|Kargahar|Obra|Hamirpur|Sheikhpura|Ramgarh Chowk|Chewara|Laukaha|Kashi Chak|Pakribarawan|Baheri|Bibhutpur|Bhagwanpur|Akbarpur|Jainagar|Domchanch|Babubarhi|Jhanjharpur|Madhepur|Pipra|Tribeniganj|Shivaji Nagar|Rosera|Naokothi|Chhorahi|Halsi|Lakhisarai|Chanan|Surajgarha|Saur Bazar|Khagaria|Tarapur|Madhepura|Kishanganj|Bihpur|Jamui|Misrikh|Chakarnagar|Konch|Bhadravati|Kutumba|Madanpur|Narpatganj|Forbesganj|Kursakatta|Raniganj|Terhagachh|Bahadurganj|Baisa|Bhawanipur|Sameli|Gopalpur|Rajaun|Sabour|Sonhaula|Falka|Korha|Kahalgaon|Pirpainti|Dagarua|Patna Rural|Hilsa|Purnia East|Dandkhora|Mandro|Amour|Baisi|Barsoi|Bashant Rai|Farakka|Nalhati I|Rampurhat I|Rampurhat II|Chandi|Ben|Patepur|Morwa|Harnaut|Pachora|Badnapur|Powayan|Hardoi|Bilgram|Gogri|Dakkili|Bangarupalem|Manihari|Angara|Rahe|Palojori|Chainpur|Daru|Islamnagar Aliganj|Kishanpur|Supaul|Mahishi|Pirtanr|Sono|Chakai|Kundheigola|Manamunda
+Maheshtala|501||6
+Mahesana|147||5
+Mhaswad|483||4||म्हसवड
+Mehsi|95||4
+Maheshwar|529||4||महेश्वर
+Mahasamund|417||4
+Mehestan|IR||4
+Maha Sarakham|TH||4
+Mhasla|369|1|3||म्हसला
+Mhasal|9|2|3
+Mehsari|69|3|3
+Maheshlundi|235|4|3
+Maheshari|571|5|3
+Maheshwaram|376||3|T
+Mhasva|205|6
+Mhasurna|483|7
+Mhasla|293|8
+Mhasdi|262|9
+Mahson|319|10
+Maheshpur|457|11
+Maheshmunda|235|12
+Mahesh|214|13
+Mahesa|589|14
+Mahasingha|402|15
+Mahasar|16|16
+Mahasa|57|17
+Maheswa|441|18
+Maheshpur|202|19
+Maheshpur|516|20
+Maheshpur|146|21
+Maheshpur|471|22
+Maheshwarpur|15|23
+Maheshpur|411|24
+Mhasa Jogi|297|25
+Mahesra|345|26
+Mahesri|571|5
+Mahasar|148|27
+Mahesri|518|28
+Mahasu|53|29
+Mahasu|53|30
+Mahesri|638|31
+Mahswa|51|32
+Mahasu|51|33
+Mahesasa|569|34
+Maheshpur|301|35
+Mahesar|301|36
+Maheshpura|208|37
+Maheshpur|72|38
+Mahesur|120|39
+Mhasala|481|40
+Mahesra|531|41
+Mahesri|531|41
+Maheshwas Khurd|208|42
+Maheshwas Kalan|208|42
+Maheshpura|208|42
+Mahsampur|67|43
+Maheshpur|82|44
+Maheshwar|198|45
+Maheshpura|442|46
+Maheshpura|442|47
+Maheshpur|294|48
+Mahsul|84|49
+Mahesh|104|50
+Maheshpura|477|51
+Maheshpur|394|52
+Maheswaram|726|53
+Maha Singhpur|470|54
+Mhasola|1|55
+Mahsola|1|56
+Mhasala|9|57
+Mahasal|587|58
+Mahasua|349|59
+Mahesha Kalan|73|60
+Mahesha Khurd|73|61
+Maheshpur|349|62
+Maheshpura|157|63
+Mahesh|250|64
+Mahsulpur|60|65
+Mahsud Patti|246|66
+Maheshpur|246|67
+Maheshpur|442|68
+Maheshpur|57|69
+Mahsulapur|220|70
+Maheshpura|228|71
+Mahasinghpur|602|72
+Maheshpur|612|73
+Maheshpur|612|74
+Maheshwaram|10|75
+Mahesgwaram|10|75
+Maheshpur|464|76
+Mahsaian|471|77
+Mahsona Purwa|471|77
+Maheshan Marhia|286|78
+Mahsona|330|79
+Maheshpur|245|80
+Mahasipur|13|81
+Maheshpur|566|82
+Maheshi|566|82
+Maheshgarh|197|83
+Mhasla Lodhipur|361|84
+Mahsua|544|85
+Maheshpur|236|86
+Mhasala|479|87
+Mhasona|479|88
+Mahsla Buzurg|361|89
+Mhasola|361|90
+Mhasol Khurd|361|90
+Maheshwaram|682|91
+Maheshwari|88|92
+Mahesur|88|93
+Mahasuwa|78|94
+Mhasepathar|481|95
+Maheshpur|200|96
+Mahasinghpatti|467|97
+Maheshpatti|13|98
+Maheshpur|13|81
+Maheshpur|135|99
+Mahesh Khera|92|99
+Maheshpur|245|100
+Maheshwari Jat|301|101
+Maheshpur|233|102
+Maheshra|358|103
+Maha Singh|358|103
+Mahesh Purwa|233|102
+Maheshpur|544|104
+Mahasi|76|105
+Mahasli|481|106
+Maheshpur|700|107
+Mahesh Kunwar Khera|20|108
+Mahesh Bakhsh Purwa|92|109
+Maheshpur|132|110
+Mahsuwala|132|110
+Maheshpura|452|111
+Mhasli|587|112
+Mhasala|262|9
+Mahesra|562|113
+Mahsua|220|114
+Maheshra|336|115
+Maheshganj|92|116
+Maheshipur|92|116
+Maheshpur|97|117
+Maheshpur|700|118
+Mahson|700|118
+Maheshpur|233|119
+Maheshnagar|233|119
+Mahesh Bhari|463|120
+Mahesh Bhari|233|119
+Mahesh Misr|233|121
+Mahesh Ahir|233|121
+Maheshpur|233|122
+Maheshia|319|123
+Maheshpur|248|124
+Maheshpur|38|125
+Maheshwa|38|126
+Maheshpur|38|126
+Mahsal|614|127
+Maheshpur|319|123
+Mahesh Singh|233|121
+Maheshpur|461|128
+Maheshpur|461|129
+Maheshpur|461|130
+Mahsin|319|131
+Mahsauna|319|10
+Mahesharpur|634|132
+Mahason|466|133
+Mahsua|236|134
+Maheshpur|461|135
+Maheshpur|465|136
+Maheshpur|465|137
+Mahsin|634|138
+Mahasinghpur|97|99
+Maheshganj|97|117
+Maheshpur|337|139
+Maheshwapar|337|139
+Mahsudabad|231|140
+Mahesa|231|140
+Mahsan|231|141
+Maheshpur|360|142
+Maheshpur|269|143
+Maheshpur|236|144
+Maheshpur|210|145
+Mehesha Chak|180|146
+Maheshpur|226|147
+Maheshpur|97|99
+Maheshpur|348|148
+Maheshpur|348|149
+Mhasawad|205|150
+Mhasekotha|480|151
+Maheshala Buzurg|480|152
+Maheshala Khurd|480|152
+Mhasla Buzurg|293|8
+Mhasla Khurd|293|8
+Mahsampur|342|153
+Mhasavad|370|154
+Mahaswani|365|155
+Mahesh Khojkepur|226|156
+Mahesh Dogar|226|156
+Mhasla|205|157
+Maheshpur|392|158
+Maheshpur|34|159
+Mahsi|47|160
+Mahasinghpur|47|161
+Maheshpur|47|162
+Mehsuli|365|163
+Mahshampur|193|164
+Mahshampur|193|165
+Mahesra|188|166
+Maheshi|188|167
+Mahesar|525|168
+Mahespur|651|120
+Mahesri|72|169
+Maheshpur Khem|132|170
+Maheshpur Bhela|132|170
+Mahasingh|401|171
+Maheshpur|336|172
+Mahesh Dube|336|173
+Mahsapurwa|336|172
+Maheshpur|47|174
+Mahsi|336|175
+Mahesh Purwa|336|175
+Maheshpur|700|176
+Maheshpur|92|177
+Mahesvarapuram|741|178
+Mahasingi|40|179
+Mahasingiguda|526|180
+Maheshdih|305|181
+Maheshpura|452|182
+Mahasinghji ka Khera|443|183
+Mahesoia|109|184
+Mahesh Chhapra|66|185
+Mahesia|66|186
+Mahesh Khan|124|187
+Mahespur|105|188
+Mahasingpura|308|189
+Maheshpur|360|190
+Mahason|360|191
+Maheshpura|308|192
+Mahesran|282|193
+Maheshpur Shib Singh|322|194
+Maheshpur|322|195
+Mahsumpur|295|196
+Maheshdat|46|197
+Mahesh Chhapra|66|198
+Maheshpur|322|199
+Maheshpur|322|194
+Mahesnagar|101|200
+Maheshpur|101|201
+Maheshpur|101|200
+Mahasi Chak|639|202
+Maheshdih|76|203
+Mahsu|338|204
+Mahesh Dehri|76|205
+Maheshpur|76|206
+Mahsi|338|207
+Maheshwarnath|223|208
+Mahsar|459|209
+Mahsaura|416|210
+Maheshpur|459|211
+Mahsey|152|212
+Maheshpur|119|213
+Maheshpur|119|214
+Maheshpatti|69|3
+Maheshpur|273|215
+Mehsi|69|216
+Maheshpur|318|217
+Maheshdih|119|218
+Maheshmarai|594|219
+Mahespur|594|220
+Maheshwara|152|221
+Maheshpura|152|222
+Mahsa|152|223
+Maheshpur|371|224
+Mahesua|371|225
+Maheshwara|69|226
+Maheshpur|69|227
+Maheshwara|318|228
+Maheshpur|318|229
+Mahsauni|416|230
+Mahsauna|416|231
+Mahesleta|416|232
+Maheshpur|416|232
+Maheshpur|416|233
+Mahasaunhi|416|233
+Maheshpur Bahilwa|71|234
+Maheshpur Got|71|234
+Maheshpur|71|234
+Mahsaurhi|413|235
+Mahespur|130|236
+Maheswa|372|237
+Maheshwa|372|238
+Maheshpur|314|239
+Mahsauri|549|240
+Mahsunian|47|241
+Mahsui|47|241
+Mahasinghpur|249|242
+Maheshpura|206|243
+Mahasal|587|244
+Mahsu|338|245
+Maheshbigha|338|246
+Maheshpatti|373|247
+Maheshri Dakhinawri|373|248
+Maheshri Uttarwari|373|248
+Maheshri Dakhinwari|373|248
+Maheshri|373|248
+Maheshkhunt Jagir|373|249
+Maheshkhunt|373|249
+Mahsaili|373|250
+Mahsaili Gidhwas|373|250
+Mahesh Bathna|414|251
+Maheshbathna|414|252
+Mahsail|94|253
+Maheshbhatna|94|253
+Mahesh Bathna|414|238
+Maheshpur|94|254
+Maheshpur|411|255
+Mahesh Pande|314|256
+Mahesha Chanda|550|257
+Maheshpur|314|258
+Maheshpur|314|259
+Maheshkhor|314|259
+Maheshpur|411|260
+Maheshpur|411|261
+Maheshwa|411|261
+Maheshamunda|314|262
+Maheshpur|314|263
+Maheshkhunt|94|264
+Maheshram|314|263
+Maheshpur|103|265
+Maheshpur|123|266
+Maheshpur|94|267
+Maheshpur|94|264
+Maheshpur|411|268
+Maheshpur|456|269
+Mahesh Bathna|94|270
+Mahesh Sathna|94|271
+Maheshpatna|411|120
+Maheshpur|411|272
+Mahespur|396|273
+Mahesloti|396|273
+Maheshgaria|457|11
+Mahespur|418|274
+Maheshpur|296|275
+Maheshkanda|296|276
+Mahespur|296|277
+Maheshpur|123|278
+Maheshpur|123|279
+Mehsi|15|280
+Maheshpur|69|281
+Maheshpur|123|282
+Mhasas|205|283
+Mhasola|362|284
+Mahasir|60|285
+Maheshpur|220|286
+Mahsonamau|220|287
+Maheshkhunt|413|288
+Mahasamudram|759|289
+Mahasamudram|281|290
+Maheshpur|411|291
+Maheshpur|81|292
+Maheshpur|81|293
+Maheshbathan|557|294
+Maheshpur|447|295
+Mahesra|218|296
+Mahsandha|549|297
+Mehasimar|371|298
+Maheshpur|371|299
+Maheshpur|71|300
+Maheshraho|71|300
+Maheshpur|235|4
+Maheshpur|235|301
+Mahesri|549|302
+Maheskisor|235|163
+Mahesri|549|303
+Mahasapathal|549|303
+Mahesiadighi|235|163
+Maheshmarwa|235|12
+Maheshpur|235|12
+Mahesliti|235|301
+Maheshmundi|235|12
+Mahasindhu|599|304
+Maheswarpinda|556|305
+Mahasi|336|175

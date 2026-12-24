@@ -1,0 +1,431 @@
+|Kapurthala|Agra|Beawar|Poshina|Silonijan|Rajouri|Daloda|Thakurdwara|Jaisalmer|Rampura Phul|Kolayat|Lar|Kalakote|Bahu|Karnah|Bundi|Dhami|Manoharabad|Gajwel|Dera Bassi|Banda|Kishni|Kaimganj|Bharthana|Tirwa|Chhatarpur|Badlapur|Kurseong|Diphu|Golaghat|Taoru|Nohar|Malsisar|Thanesar|Nilokheri|Faridkot|Solan|Narag|Radaur|Rajgarh|Dadahu|Alwar|Bilaspur|Jagadhri|Ramgarh Pachwara|Mandawa|Chirawa|Bijnor|Niwai|Begamganj|Silwani|Baraily|Kesli|Tendukheda|Karnal|Ashti|Chandur Railway|Meerut|Kotakpura|Bagha Purana|Rishabhdeo|Bathinda|Nasirabad|Tapa|Mansa|Dayalpur ST|Modinagar|Amargarh|Lehra|Matenhail|Dhampur|Suar|Rampur|Milak|Atru|Chhabra|Kekri|Todaraisingh|Darjeeling Pulbazar|Mawana|Buhana|Samrala|Bhawanigarh|Dirba|Patiala|Khair|Kaman|Gabhana|Barpali|Rajnandgaon|Nawagarh|Wardha|Hathras|Etah|Budaun|Sahawar|Kareli|Patiyali|Dilawarpur|Bhogaon|Kaddam Peddur|Khanapur|Chand|Farooqnagar|Shabad|Farrukhabad|Shahabad|Chhibramau|Shahjahanpur|Powayan|Sawayajpur|Jalesar|Kasganj|Sikandra|Kannauj|Derapur|Bhognipur|Naraini|Kannod|Phulpur|Charkhari|Nizamabad|Chhatarpur Nagar|Mugalsarai|Bijawar|Chunar|Jakhania|Ghazipur|Chandauli|Prithvipur|Sevrai|Zamania|Kasimabad|Rajpur|Chandurbazar|Bindki|Kinwat|Gairatganj|Sangod|Baran|Motakonduru|Ichoda|Naigarhi|Parasia|Baberu|Mariahu|Raghurajnagar Nagareey|Sirathu|Bhadohi|Aurai|Rajatalab|Pindra|Mirzapur|Handia|Sadar|Robertsganj|Chitrangi|Meja|Purwa|Mohanlalganj|Lalganj|Najibabad|Nagina|Dhaurahara|Sidhauli|Biswan|Colonelganj|Nawabganj|Haidergarh|Khaga|Unchahar|Bakshi Ka Talab|Washim|Kanth|Kunda|Chandausi|Dalmau|Ramsanehighat|Tiloi|Sohawal|Amethi|Bisauli|Manjhanpur|Utraula|Tulsipur|Balrampur|Bhanpur|Domariyaganj|Tarabganj|Chadoora|Bikapur|Lambhua|Mankapur|Faizabad|Bhiti|Azamgarh|Mehnagar|Harraiya|Basti|Akbarpur|Allapur|Pharenda|Campierganj|Khajni|Gola|Sagri|Madhuban|Belthara Road|Chhatroo|Hiranagar|Billawar|Raniganj|Soraon|Kathua|Koraon|Kakira|Gangath|Fatehpur|Jawali|Jafrabad|Bhikhiwind|Nainpur|Bichhiya|Ajnala|Tarn Taran|Dera Baba Nanak|Majitha|Alewa|Khadur Sahib|Batala|Marwar Junction|Korba|Sandila|Sitapur|Phillaur|Churah|Telka|Saho|Dharwala|Rajsamand|Kotla|Pangi|Dareeni|Dharmsala|Lalpur Thana|Balachaur|Nawanshahr|Padhar|SAS Nagar Mohali|Sanganer|Sunni|Deoli|Nerwa|Behat|Kalimela|Tarana|Shajapur|Gunnaur|Moradabad|Bahraich|Salon|Rudauli|Bhimavaram|Biswanathpur|Bastanar|Darbha|Kota|Tarari|Pali|Udwant Nagar|Charpokhari|Agiaon|Rani|Desuri|Garhbor|Ranikhet|Jaitaran|Kaler|Haspura|Almora|Lamgada|Marhaura|Chapra|Maner|Bihta|Bagaha|Padrauna|Tamkuhi Raj|Bageshwar|Dugnakuri|Jainti|Dataganj|Lahladpur|Bhagwanpur Hat|Kotwa|Baikunthpur|Pilibhit|Bansdih|Dulhin Bazar|Ratni Faridpur|Makhdumpur|Sasaram|Dehri|Shahpur|Dawath|Jagdishpur|Barbigha|Bukkaraya Samudram|Wazirganj|Gobindpur|Gamharia|Yadiki|Chakarnagar|Bidhuna|Kutumba|Mandro|Pirpainti|Purnia East|Kadwa|Amdabad|Mahua|Kurhani|Hajipur|Bidupur|Chandi|Rajgir|Harnaut|Gogaon|Mohammdi|Bilgram|Anantnag|Bagepalli|Thamballapalle|Venkatagirikota|Chitvel|Manihari|Murhu|Simaria|Palkot|Basia|Erki Tamar II|Majhgaon|Dhanwar|Giridih
+Delhi|793||7||दिल्ली
+Dila|ET||5
+Dili|TL||5
+Dayal Pur|510||4
+Dilbeek|BE||4
+Dillingen|DE||4
+Dillenburg|DE||4
+Dialakorodji|ML||4
+Dailekh|NP||4
+Dilling|SD||4
+Da'il|SY||4
+Dhilwan|185|1|3||धिल्वन
+Dayalpur ST|570||3|T
+Dilijan|AM||3
+Dillingen an der Donau|DE||3
+Dayal|PK||3
+Dayal Bagh|353|2|2
+Dilwara|351|3
+Dilwara|74|4
+Dili Terang|183|5
+Dilhori|87|6
+Dilauda|141|7
+Dilari Changeri|132|8
+Dilaowala|207|9
+Dialpura Bhaika|310|10
+Daiali Dhani|300|11
+Dialri|640|12
+Diala|87|13
+Dili|202|14
+Dildhar|641|15
+Dayalpura|292|16
+Dhaila|53|17
+Dayelli|137|18
+Dilalpur|677|19
+Dialpura|521|20
+Dilakheri|73|21
+Dilah|146|22
+Dilawarganj|246|23
+Dayali ka Nagla|249|24
+Dilipnagar|471|25
+Dilli ka Purwa|286|26
+Dhilapur|286|26
+Dilshadpur|200|27
+Dilaram|272|28
+Dilai Gate|183|29
+Dilibari Tiniali|385|30
+Dilam|626|31
+Dhilki|460|32
+Dhilki Chailan|460|32
+Dhilsar|196|33
+Dialpur|161|34
+Dialpur|181|35
+Dhilwan Khurd|247|36
+Dhilon|45|37
+Dilman Johri|51|38
+Dayalnagar|638|39
+Dhaila|51|40
+Dhaili|51|41
+Dilawarpur|345|42
+Dyalgarh|638|43
+Dayalgarh|638|44
+Dayalpura|439|45
+Dilol ka Bas|196|46
+Dilawarpur|196|47
+Diyalwala|301|48
+Dayalpura ka Badh|26|49
+Dayalpura|26|49
+Dhilwar|88|50
+Dilhari|88|51
+Dhilwar|88|52
+Dhilwar|73|53
+Dilahari|73|53
+Dhilwar|120|54
+Dilawara|181|55
+Dilwadi|9|56
+Dilavarpur|479|57
+Dilawra|136|58
+Dhilwan Kalan|247|59
+Dhilwan|518|60
+Dilhi|23|61
+Dhilwan|310|62
+Dialpura Mirza|310|10
+Dilwari|351|63
+Dhilwan|519|64
+Dialgarh|517|65
+Dayalpur|570|66
+Dilna|237|67
+Dialpura|745|68
+Dialpura|67|69
+Dhilanwas|606|70
+Dilhiwala|301|71
+Dilari|82|72
+Dilpura|82|73
+Dilari|82|74
+Dilod Hathi|442|75
+Dilod|442|76
+Dialpura|351|77
+Dayalpura|26|78
+Dilpa|272|79
+Dayalpur|136|80
+Dailwas|196|81
+Dailpura|153|82
+Dayalpura|67|83
+Dialgarh|67|84
+Dilwal|104|85
+Dilawarpur|104|85
+Dayalnagar|349|86
+Dhilawati|312|87
+Dilawarpur|349|88
+Diluatendu|392|89
+Dilapahri|84|90
+Dialpur|655|91
+Dayalnagar|9|92
+Dayalpur|602|93
+Dildarnagar|250|94
+Dilaur|295|95
+Dilawarnagar|612|96
+Dilhari|120|97
+Dilauri|612|98
+Dilawarpur|691|99
+Dayalpur|146|100
+Dildarnagar|691|101
+Dilawarpur|691|102
+Dilawar Mohgaon|285|103
+Dayalgadda|376|104
+Dayalguda|376|105
+Dhilawal|246|106
+Dilawarpur|220|107
+Dilu ka Nagla|471|108
+Dilla Bhur|471|108
+Dilawarpur|471|108
+Dilawarpur|60|109
+Dilawarpur|60|110
+Dayalpur|220|111
+Dilshahpur|250|112
+Dhilauli|612|113
+Dilwal|464|114
+Dhilauri|471|115
+Dilaulia|464|116
+Dayaltala|464|117
+Dilaulia Bangar|464|117
+Dilawarnagar|330|118
+Dhaili|268|119
+Dayalpur|348|120
+Dayalpur|564|121
+Dayalpur|337|122
+Dilanlyan|286|123
+Dayalpur|566|124
+Dilari|286|125
+Dilhi|135|126
+Dayalpur|236|127
+Dilia|236|128
+Dailupatti|566|129
+Dilia|566|129
+Dhilla|728|130
+Dildarnagar|236|131
+Dilachaur|236|132
+Dilshadpur|236|133
+Dayalpur|407|134
+Dilalpur|479|135
+Dilawarpur|245|136
+Dayal Dhanur|121|137
+Dilai|137|18
+Dilwar|88|138
+Dillipura|167|139
+Diloda|442|140
+Dilavarpet|694|141
+Dayalamadri|354|142
+Dilakhar|146|100
+Dilha|78|143
+Daili Dhana|285|144
+Dilpapur|330|145
+Dayalapur|200|27
+Dayalpatti|200|27
+Dilawarpur|200|146
+Dilaora|65|147
+Dilawarpur|558|148
+Dayalpur|467|149
+Dayalapur|467|150
+Dilawalpur|13|151
+Dayalpur|13|152
+Dayalpur|135|153
+Dilman Deoria|135|153
+Dayalpur Khurd|13|152
+Dayalpur Kalan|13|152
+Dayalapur|348|154
+Dilhnan|13|155
+Dayalpur|135|126
+Dilahi|624|156
+Dilari|622|157
+Dilauhan|348|158
+Dayal Khera|20|159
+Dialpur|154|160
+Dial Shankar Khera|20|159
+Dialpur|92|161
+Diyalpur|301|162
+Dilpura|301|163
+Dilli Murshadpur|301|71
+Dilawalpur|175|164
+Dilli Agra|47|165
+Diyal Singhpur|47|166
+Dayal Chamar Purwa|233|167
+Dayal Purwa|325|168
+Dayalpur|325|169
+Dayalganj|325|169
+Dilra|132|8
+Dayalpur|245|170
+Dayalpur|92|171
+Dilwansi|154|172
+Dilli|361|173
+Diljit Singh Purwa|233|167
+Dilil ki Mandaiyan|132|174
+Dilawarpur Muttasil Ladhaula|60|110
+Dilauli|92|171
+Dayalpur|97|175
+Dilghora|702|176
+Dilha|92|177
+Dilawalpur|325|178
+Dilwalgarh|700|179
+Dilsukh Purwa|233|167
+Dayalpur|248|180
+Dilaharpur|700|181
+Dilraipur|700|181
+Dhilwari|295|182
+Dilaiya|558|183
+Dilharpur|463|184
+Dayalpur|463|185
+Dilman Jot|463|186
+Dilawalpur|463|184
+Dayal Pura|319|187
+Dilawar Chak|319|187
+Dayalpur|359|188
+Dayal Dube Purwa|248|180
+Dayal Purwa|233|189
+Dayalpur|233|189
+Dilpur|584|190
+Dayaljot|248|191
+Dilawalpur|38|192
+Dilthaman|233|193
+Dilasiganj|248|194
+Dilawarpur|461|195
+Dilawalpur|461|195
+Dialapur|337|196
+Dilmanpur|337|197
+Dilauri|337|122
+Dailapur|319|198
+Dayalpur|319|199
+Dayalpur|461|200
+Dilia|319|199
+Dilhapar|319|199
+Dayalpur|337|196
+Dilawalpur|461|201
+Dhilwari|337|120
+Dayalipur|465|202
+Dayalpur|231|203
+Dayalpur|461|201
+Dilmanpur Mustakil|231|204
+Dilmanpur Ahtimali|231|204
+Dilawar Chak|231|205
+Dilawal Chak|231|205
+Dayalapur|337|196
+Dayalpur|337|206
+Dayalganj|337|206
+Dhilai Firozpur|466|207
+Dilmanpur|332|208
+Dilar|585|209
+Diyala Chak|180|210
+Dillu|180|211
+Dayalpur|97|212
+Dayalpur|348|213
+Dilawalpur|348|213
+Dilshadpur|348|213
+Diluan Di Dhar|180|214
+Diluan|180|214
+Dil|348|215
+Dilhori|288|216
+Dhiala|188|217
+Dhial|188|218
+Dhial|188|219
+Dial|188|218
+Dilegavhan|362|220
+Dialpura|524|221
+Dilwara|142|222
+Dilwara|142|223
+Dayal Rangran|342|224
+Dayalpur|342|224
+Dayal Bharang|342|224
+Dial Rajputan|524|225
+Dial|524|225
+Dhilwan|226|226
+Dialpur|342|227
+Dhilowal|195|228
+Dilawalpur|524|229
+Dilawalpur|524|225
+Dialgarh|226|230
+Dayalpur|185|1
+Dailpura|109|231
+Dayaltola|774
+Dilapaharitola|84|90
+Dhiladera|392|232
+Dilawalpur|220|233
+Dilawarnagar|220|233
+Dhila|47|234
+Dialpur|193|235
+Dilni Adwar|288|236
+Dilwara|288|236
+Dileo|288|237
+Dilla|288|238
+Dilkha|288|239
+Dhayala|443|240
+Dhiala|188|241
+Dialere|288|242
+Diledh Got|188|243
+Dhial|188|244
+Dayalpur|657|245
+Dial|522|246
+Dilawarpur|522|247
+Dilausa|143|248
+Dhilpur|521|249
+Dhilwan|208|250
+Daila|53|251
+Dilwasa|26|252
+Deyali|53|253
+Dialpur|72|254
+Dayyalagondi|403|255
+Dilodri|21|256
+Dilodri|59|257
+Dilipur|702|258
+Dillod|59|257
+Dilrai Rampur|132|259
+Dayal|336|260
+Dayalpur|92|261
+Dilawalpur|92|261
+Dilona|325|178
+Dilwal|248|262
+Dilawargarh|700|179
+Diyyaladibba|7|263
+Dayalbahali|190|264
+Dilmili|320|265
+Dilmili|320|266
+Dayyaladibba|759|267
+Diliya|305|268
+Dayalpura|109|269
+Diliya|305|270
+Diyal Chapra|305|271
+Diliya|305|272
+Dailana Kalan|109|273
+Dailana Khurd|109|274
+Diloria|443|275
+Dialekh|346|276
+Dayalpura|109|277
+Dilawarpur|639|278
+Dilawarpur|338|279
+Dhaili|346|280
+Dilkot|346|280
+Dayal|346|281
+Dhaili|346|281
+Dayalpur|66|282
+Dayal Chak|66|283
+Dayal Chak|103|284
+Dilawarpur|103|285
+Dilarampur|105|286
+Dilwara|351|63
+Dhilpatti|360|287
+Dil Ram|360|288
+Dhilauli|450|289
+Dayali|450|290
+Dayal|346|291
+Dilawarganj|82|74
+Dhilwari|295|292
+Dayalpur|66|293
+Dilshadpur|46|294
+Dileman|95|295
+Dila Tola|232|296
+Dilawarganj|101|297
+Dilua|332|298
+Dayal Chak|103|299
+Deyal Chak|406|300
+Dila Bigha|406|301
+Dayalpur|76|302
+Diliya|76|302
+Diliya|76|303
+Diliya|76|134
+Dayalganj|76|134
+Dilmanpur|305|304
+Diliya|76|305
+Diliya|305|306
+Dayali Bigha|459|307
+Dayyalakuntapalle|341|308
+Dayal Chak|238|309
+Dilhua|119|310
+Dayalpur|372|311
+Dayyalamadugu|341|312
+Diloli|249|313
+Dayalpur|462|314
+Dilalpur|462|314
+Dilabigha|338|315
+Dayalpur|456|316
+Dilori|314|317
+Dilawarpur|15|161
+Dilia Hasanabad|94|318
+Dilshadpur|411|319
+Dilli|784
+Dilawarpur|411|320
+Dayalpur|15|321
+Dayalpur|128|322
+Dayalpur Sapha|15|323
+Dilawarpur Hemti|15|324
+Dilawapur Gobardhan|15|324
+Dialpur|123|325
+Dilu Bigha|123|326
+Daili|123|327
+Dayalpur|529|328
+Dilawarpur|175|329
+Dildar Purwa|220|330
+Dilawarnagar|175|329
+Dialgam|340|331
+Dayyalapalli|491|332
+Dayyalavandlapalle|736|333
+Dayyalupalle|281|334
+Daylavaripalli|736|335
+Dilarpur|411|336
+Diltagatoli|618|337
+Dilho|589|338
+Dilkadamartoli|447|339
+Dilgatoli|447|340
+Dilsurjam|618|341
+Dilasai|52|342
+Deyalpur|235|343
+Dilibad|235|344

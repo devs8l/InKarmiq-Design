@@ -1,0 +1,105 @@
+|West Bunghmun|Marsaghai|Handwara|Bhanipura|Dhamdha|Purna|Shankarampet A|Damoh|Gadarwara|Sarmathura|Seondha|Bhawnathpur|Indi|Churhat|Kalameshwar|Gyanpur|Ghorawal|Umarkhed|Domariyaganj|Salempur|Dhimarkheda|Dhule|Laharpur|Biswan|Dondi Luhara|Pottangi|Riyan Badi|Daraundha|Ratni Faridpur|Dumraon|Sagar|Shivamogga|Magadi|Koratagere|Doddaballapura|Chik Ballapur|Bangalore (North)|Hosakote|Mudigere|Bhadravathi|Dahegoan|Teghra|Pandavpura|Mysuru|Holenarsipur|Mandya|Srirangapatna|Patna Rural|Makhdumpur|Ben|Hardoi|Maddur|Kanakapura|Bangarapet|Hosur|Malur|Krishnagiri|Yerravaripalem|Champua|Bharno|Kuchai|Nayakote|Jhumpura|Phulabani
+Marseille|FR||6
+Mersin|TR||6
+Marsa Matruh|EG||5
+Merseburg|DE||4
+Marsberg|DE||4
+Mers el Kebir|DZ||4
+Mersa|ET||4
+Marseille 01|FR||4
+Marseille 02|FR||4
+Marseille 03|FR||4
+Marseille 04|FR||4
+Marseille 05|FR||4
+Marseille 06|FR||4
+Marseille 07|FR||4
+Marseille 08|FR||4
+Marseille 10|FR||4
+Marseille 09|FR||4
+Marseille 11|FR||4
+Marseille 12|FR||4
+Marseille 13|FR||4
+Marseille 14|FR||4
+Marseille 15|FR||4
+Marsala|IT||4
+Marsabit|KE||4
+Mersing|MY||4
+Maarssen|NL||4
+Maersta|SE||4
+Marsiling|SG||4
+Marshall|US||4
+Marshalltown|US||4
+Marsella|CO||3
+Marseille 16|FR||3
+Mers El Kheir|MA||3
+Marshfield|US||3
+Mar?S?|375|1|2
+Marshaghai|425|2
+Marsar|641|3
+Merasar Chhanna|280|4
+Meresara|257|5
+Marsul|106|6
+Marsatpalli|137|7
+Marasukhi|274|8
+Maresur|120|9
+Marasil|440|10
+Marseni Khurd|270|11
+Marseni Buzurg|270|11
+Marsari|458|12
+Marsanhalli|302|13
+Marsar|55|14
+Marhasaongi|481|15
+Marsara|467|16
+Marsanda|624|17
+Marsul|1|18
+Marsatwa|359|19
+Marason Tilochanpur|269|20
+Marsihunri|543|21
+Marshevadi|262|22
+Marsanda|47|23
+Marsanda|47|24
+Maraskola|653|25
+Mersipadu|168|26
+Meras|125|27
+Meras Dhani|125|27
+Marsara|46|28
+Marsanda|406|29
+Marsara|407|30
+Marasa|58|31
+Marasa|58|32
+Marsandra|495|33
+Marasarhalli|24|34
+Marsandra|329|35
+Marsannalli|491|36
+Marsandra|328|37
+Marsandhalli|329|38
+Marasanige|284|39
+Marasettihalli|58|40
+Marsalpet|707|41
+Marsaiti|318|42
+Marasarahalli|140|43
+Marasettihalli|127|44
+Marase|127|44
+Marasettihalli|219|45
+Marasinganahalli|140|46
+Marasinganahalli|140|47
+Marsalami|103|48
+Marsua|406|49
+Marsua|123|50
+Marsa|220|51
+Marasinganhalli|140|52
+Marasandra|495|53
+Marasandradoddi|495|53
+Marsandra|495|53
+Marasarhalli|495|53
+Marrasandra|170|54
+Marasandiram|487|55
+Marsandra|170|56
+Marasamudram|487|57
+Marasanipalli|759|58
+Marsuan|179|59
+Marasili|447|60
+Mara Susun|455|61
+Marsua|179|62
+Marsuan|179|63
+Marasukuppa|402|64

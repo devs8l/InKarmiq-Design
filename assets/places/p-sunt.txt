@@ -1,0 +1,153 @@
+|Somvarpet|Gudur|Sheopur|Kochadhamin|Handiya|Sonhat|Kalburgi|Tarakeswar|Barasat II|Laroka|Ladwa|Shamli|Amloh|Ambala|Kurwai|Khurai|Khargapur|Kalimpong I|Bodla|Purusottampur|Bargarh|Taoru|Thunag|Theog|Solan|Shahzadpur ST|Nahan|Begamganj|Silwani|Tendukheda|Parasia|Amla|Vijaynagar|Ludhiana East|Baraut|Soreng|Rongli|Gorubathan|Majalgaon|Rajpura|Aland|Pali|Sakti|Durg|Gobra Navapara|Patan|Kurai|Guna|Hathras|Bidhuna|Derapur|Vidisha Nagar|Vidisha|Goharganj|Itarsi|Bodvad|Rehatgaon|Bhimpur|Naraini|Tyonda|Sagar|Gurh|Sohagpur|Ghorawal|Purwa|Ramnagar|Rae Bareli|Sultanpur|Khaga|Hasanpur|Bhinga|Utraula|Bhanpur|Rajpora|Shahganj|Anantnag East|Dhimarkheda|Kathua|Chail|Fatehpur|Ghughari|Khatauli|Sadak Arjuni|Seepat|Khargone|Udaypur|Bamhnidih|Pukhri|Saho|Dharwala|Sihunta|Beawar|Dadasiba|Jaswan|Dera Gopipur|Pragpur|Kharora|Sorab|Kotdwara|Ambabhona|Gauriganj|Vepada|Chaukhutiya|Dugnakuri|Haspura|Hosanagara|Bangalore (East)|Muhra|Sonduru|Belagavi|Kishanganj|Chausa|Jalalgarh|Amour|Karandighi|Hardoi|Kanakapura|Natrampalli|Palojori|Sarath|Chainpur|Sisai|Thethaitangar|Simdega|Kamdara|Bano|Palalahada|Pandapara|Bagodar|Jamua|Jamankira
+Son Tay|VN||5
+Sonthofen|DE||4
+Suntu|ET||4
+Son Tra|VN||4
+Sun Tin Wai|HK||3
+Suntikoppa|172|1|2
+Suntadasupalli|759|2
+Sonthwa|421|3
+Sontha|414|4
+Sontalai|535|5
+Sonhat|453|6
+Sonath|229|7
+Sonatikri|214|8
+Sonatikri|505|9
+Saonti|87|10
+Seonti|161|11
+Sonta Rasulpur|699|12
+Saunti|477|13
+Saunti|344|14
+Saunta|344|14
+Suneti|12|15
+Suneti|73|16
+Sontala|29|17
+Suntalay|703|18
+Sontara|412|19
+Sunathar|241|20
+Sauntipur|534|21
+Sunthaka|626|22
+Saunt|143|23
+Sonthal|53|24
+Seonthal|45|25
+Sauntli|344|26
+Sonthai|51|27
+Suneti|88|28
+Suneti|88|29
+Suneti|120|30
+Sonta|699|12
+Sunthia|285|31
+Sontalai|315|32
+Suntal|74|33
+Sunet|153|34
+Sonthi|561|35
+Suntale|757|36
+Suntalitar|751|37
+Suntale|703|38
+Sonnathadi|297|39
+Saunta|104|40
+Suntnur|229|41
+Sontapara|392|42
+Sonthi|754|43
+Sonth|257|44
+Sonth|89|45
+Sontalai|210|46
+Sonatola|62|47
+Sonthi|228|48
+Suntikra|602|49
+Saunthra|462|50
+Seontara|462|50
+Sonatha Bara|464|51
+Sonatha Chhota|464|51
+Sonthiya|12|52
+Saunthar|12|53
+Sauntar|88|54
+Sontalai|216|55
+Sonati|205|56
+Sauntara|535|57
+Sonthdhana|315|58
+Saunta|330|59
+Saunta ka Pura|330|59
+Suneti|12|60
+Suneti|73|61
+Sontha|78|62
+Sonthar|216|63
+Sunhati|624|64
+Sheonath Khera|20|65
+Sheonathpur|124|66
+Seunthi Purwa|92|67
+Seunthi|92|67
+Sheonathganj|38|68
+Saunt|245|69
+Sonhat|562|70
+Sonhat ki Mandaiyan|562|70
+Sonhat Khurd|562|70
+Seontha|92|67
+Suntalia|358|71
+Sonhat|463|72
+Sonhatia Pura|319|73
+Sonatsuk|610|74
+Sontabug|610|74
+Soentha Khurd|200|75
+Shontsapur|340|76
+Sontara|543|77
+Sonta|180|78
+Seontha|558|79
+Sunth|180|78
+Sunet|188|80
+Sontekri|142|81
+Sonta|129|82
+Seontola|365|83
+Sonthi|299|84
+Sontalav|529|85
+Sontarai|34|86
+Sonthi|408|87
+Sonthala|288|88
+Saunthari|288|89
+Saunthal|288|90
+Saunta Dramman|288|91
+Sheonathpura|351|92
+Soantha|188|93
+Sunnet|188|94
+Sunnet|188|95
+Seontha|188|95
+Seontha|188|96
+Sontara|89|97
+Saunti|104|40
+Suntrahalli|58|98
+Suntikoppa|58|61
+Sauntaldhar|240|99
+Sauntamal|534|100
+Sheonathpur|700|101
+Sontivanipalem|377|102
+Sauntar|346|103
+Suntil|450|104
+Sonhathu|338|105
+Suntikoppa|58|106
+Sontammanhalli|328|107
+Sauntar|238|108
+Sunti|172|1
+Suntanapuram|316|109
+Sonhatti|317|110
+Sontarri|372|111
+Sontarri|372|112
+Sauntha|94|113
+Sontola|94|114
+Sonthaltola|504|115
+Sauntara|220|116
+Sontenahalli|495|117
+Sontiyur|722|118
+Sonatanr|557|119
+Sonatanr|557|120
+Sontadih|557|120
+Sonatoli|447|121
+Sunatoli|447|122
+Sunatoli|395|123
+Suntatoli|395|124
+Sunatoli|447|125
+Sunatoli|395|126
+Sontaibhanj|553|127
+Sunatangir|179|128
+Sonturpi|235|129
+Sauntraidih|235|130
+Sauntimal|68|131

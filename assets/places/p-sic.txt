@@ -1,0 +1,20 @@
+|Ngopa|Bhalukpong EAC|Henglep|Chakrata|Dhanaulti|Sikandra Rao|Mahoba|Saidpur|Chandauli|Maudaha|Gaurihar|Fatehpur|Bisauli|Shahpura|Shahkot|Marwar Junction|Pangi|Raghunathpur
+Shichuan|CN||4
+Saichal|731|1
+Sicham|6|2
+Saichang|575|3
+Sichar|569|4
+Siyachar|33|5
+Sichawali|602|6
+Sichaura|564|7
+Saichanan|236|8
+Saichana|566|9
+Sichauli|223|10
+Sichahari|286|11
+Sichauli|245|12
+Sichauli|295|13
+Sicholi|400|14
+Sichewali|193|15
+Sichana|109|16
+Saichu|288|17
+Saichani|46|18

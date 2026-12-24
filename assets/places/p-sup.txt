@@ -1,0 +1,296 @@
+|Shopian|Ujiarpur|Jalandhar I|Khatra|Sohagpur|Baihar|Gangakhed|Dhoraji|Parner|Biraul|Baramati|Supa|Spiti|Palghar|Vijaynagar|Budgam|Qaziabad|Kalakote|Mandal|Murud|Saifai|Bharthana|Etawah|Madhogarh|Jaipur|Nohar|Bhadra|Ani|Mandawar|Ramgarh|Kalsi|Najibabad|Niwai|Nadoti|Saikheda|Tamia|Gadarwara|Chandur Railway|Meerut|Kareda|Palwal|Suar|Aonla|Kotapally|Bakani|Aklera|Mawana|Namchi|Bayana|Murar|Partur|Patiala|Khair|Chhata|Omarga|Kiraoli|Barpali|Durg|Patan|Etah|Kumbhraj|Bahadurpur|Firozabad|Moth|Naraini|Charkhari|Lalganj|Nasrullaganj|Sihawal|Chakia|Karera|Jakhania|Saidpur|Bhainsdehi|Washim|Dudhi|Bhander|Fatehpur|Bhogaon|Huzur|Betul|Narsimhapur|Patti|Koraon|Deosar|Sarojani Nagar|Purwa|Laharpur|Rasra|Kaiserganj|Uri|Unnao|Sambhal|Hadgaon|Ramsanehighat|Tarabganj|Amethi|Chadoora|Mankapur|Bansi|Kakapora|Sohawal|Faizabad|Lambhua|Mahore|Tanda|Basti|Burhanpur|Maharajganj|Nichlaul|Kulgam|Devsar|Khalilabad|Ghanghata|Khajni|Nizamabad|Deoria|Belthara Road|Mughalmaidan|Bahoriband|Vijaypur|Phulpur|Kurud|Ajnala|Amgaon|Pali|Udaypur|Dareeni|Saho|Dharmsala|Bharmour|Masuda|Nuapada|Tarana|Kirtinagar|Pusour|Anupshahr|Mihinpurwa Motipur|Pachrukhi|Junagarh|Biswanathpur|Kashipur|Paparmetla|Machh Kund|Pottangi|Kotagarh|Chhindgarh|Sukma|Podia|Rajam|Amadalavalasa|Etcherla|Ramnagar|Bajpur|Sojat|Peesangan|Narkatiaganj|Gaunaha|Bhim|Asind|Bhilwara|Dhaulchhina|Begun|Nautan|Sarwar|Sidhwalia|Pilibhit|Ballia|Naubatpur|Tikari|Tilouthu|Akorhi Gola|Bishrampur|Saundatti|Tumakuru|Gondpipri|Sarairanjan|Tan Kuppa|Akbarpur|Nawada|Benipur|Arsikere|Ghanshyampur|Singhia|Alur|Sangrampur|Misrikh|Chandgad|Bidhuna|Ajitmal|Kumta|Amas|Bhawanipur|Rupauli|Barari|Makhdumpur|Khizirsarai|Mahua|Fatwah|Rahui|Bilgram|Chik Ballapur|Anekal|Kolar|Hosur|Gangadhara Nellore|Paramathi Velur|Chanho|Angara|Bagmundi|Dobhi|Raidih|Sisai|Balumath|Tandwa|Bharno|Tiruvengadam|Alangudi|Vilathikulam|Andipatti|Usilampatti|Satgawan|Mahishi|Manamunda|Suppi
+Sofia|BG||7
+Sao Paulo|BR||7
+Sopara|670||5
+Sao Felix do Xingu|BR||5
+Sao Pedro da Aldeia|BR||5
+Supaul|371||4
+Sopur|324||4
+Sheopur|421||4||श्योपुर
+Sao Pedro|BR||4
+Sao Francisco do Sul|BR||4
+Sao Francisco do Conde|BR||4
+Sao Francisco de Paula|BR||4
+Sao Francisco|BR||4
+Sao Felipe|BR||4
+Sao Fidelis|BR||4
+Sao Paulo de Olivenca|BR||4
+Sao Francisco de Itabapoana|BR||4
+Sao Pedro|BR||4
+Supia|CO||4
+Sopron|HU||4
+Sofifi|ID||4
+Sofo-Birnin-Gwari|NG||4
+Sufalat Sama'il|OM||4
+Sopot|PL||4
+Shu'fat|PS||4
+Suphan Buri|TH||4
+Sofiivska Borschahivka|UA||4
+Suffolk|US||4
+Superior|US||4
+Shofirkon Shahri|UZ||4
+Shopian|621|1|3||शोपियां
+Supaul|69|2|3
+Sufipind|193|3|3
+Sao Paulo do Potengi|BR||3
+Sao Pedro do Sul|BR||3
+Sao Francisco de Assis|BR||3
+Sao Felix do Coribe|BR||3
+Sao Francisco do Guapore|BR||3
+Sao Pedro da Cova|PT||3
+Sao Paulo de Frades|PT||3
+Sofrino|RU||3
+Suffolk Downs Station|US||3
+Supur|327|4
+Suplai|216|5
+Supkhar|335|6
+Supegaon|106|7
+Supedi|85|8
+Supe|364|9
+Supaul|273|10
+Supa|484|11
+Supa|18|12
+Sopona|159|13
+Sofale|670|14
+Shupkanjan|780
+Sheopura|351|15
+Shupurbagh|584|16
+Supar Naghom|641|17
+Superni|87|18
+Suparahpur Kulian|202|19
+Supegan|369|20
+Sheopuri Tamarwa|249|21
+Sheopur|249|22
+Sheopuri|249|23
+Supa|206|24
+Sheopura|208|25
+Supura|460|26
+Sheupura|460|27
+Shupaser|163|28
+Sheopur|345|29
+Supeda Ka Bas|345|30
+Supau|569|31
+Sofatpur|301|32
+Shopura ki Dhani|26|33
+Shopura|26|33
+Sopra ki Dhani|26|33
+Sop|441|34
+Supari|120|35
+Supadhiya|285|36
+Supari|120|37
+Supalvada|479|38
+Saufipur|136|39
+Sheopura|308|40
+Softa|609|41
+Sheopuri|82|42
+Sheopuri|322|43
+Supaka|683|44
+Sheopura|198|45
+Shopura|198|46
+Sheopuri|136|47
+Shupa|42|48
+Seupura|312|49
+Supa|312|49
+Supawali|224|50
+Sopara|362|51
+Suphera|104|52
+Sopha|349|53
+Suphana|139|54
+Supatgaon|111|55
+Supaira|353|56
+Supatarai|392|57
+Supela|257|58
+Supkona|257|59
+Sopur|775
+Supeti|250|60
+Sopra|228|61
+Sopara|542|62
+Sofisahab Ki Mazar|470|63
+Sofipur|470|63
+Suphupura|197|64
+Sofiapur|330|65
+Supa|564|66
+Sufipur|337|67
+Suapani|63|68
+Supela|55|69
+Supa|566|70
+Sheopura|57|71
+Sufipur|236|72
+Suapur|236|73
+Supala|315|74
+Supkhela|361|75
+Supachunwa|624|76
+Sophta|270|77
+Saupur|245|78
+Sheopuri|146|79
+Supiya|78|80
+Sopai|315|81
+Supa|245|78
+Supla|120|82
+Sheopura|97|83
+Sheopur|348|84
+Supela|622|85
+Sheopura|154|86
+Sheopal Khera|92|67
+Sheopuri|92|67
+Sheo Partab Khera|20|87
+Sheopura|20|87
+Shaupuri|301|32
+Supauli|47|88
+Sheopur|332|89
+Supni|336|90
+Sopurgoh|324|91
+Suphalpur|325|78
+Supasi|20|92
+Sheopuri|702|93
+Seopuri|121|94
+Supamau|325|95
+Sopaltan Dube|233|96
+Sopalpur|700|97
+Sheopur Khurd|97|83
+Sheopur Kalan|97|83
+Sheopur|700|97
+Sheopuri|700|97
+Sheupur|584|98
+Sheopal Bhar|233|99
+Sheopal Singh|233|99
+Supa Ghat|359|100
+Supa Raja|359|100
+Supa Bakhshi|359|100
+Sopauli|359|100
+Shupadain|610|101
+Sufia Para|248|102
+Suptaha|248|103
+Sheopur|38|104
+Supras|614|105
+Sofipur|461|106
+Supelwa|319|107
+Sofigarh|337|108
+Sheopur|465|109
+Sophara|465|110
+Supar|596|111
+Sopat|596|112
+Supa|634|113
+Supri|634|114
+Supra|231|115
+Sheopur|634|114
+Sopai|231|115
+Sufipur|337|116
+Supri|269|117
+Sheopur|332|118
+Supapali Firozpur|332|118
+Supinai|585|119
+Supeli|543|120
+Supwal|597|121
+Suprabari|348|122
+Supela|393|123
+Sufian|342|124
+Suplipar|365|125
+Sheopur|392|126
+Sheopur|34|127
+Supa Purwa|47|88
+Supiara|188|128
+Sup|288|129
+Supainu|188|130
+Sop|288|131
+Sheopur|351|132
+Supali|525|133
+Sheopura|21|134
+Supana|33|135
+Supa|90|136
+Sheopuri|294|137
+Sheopura|336|138
+Supauli|46|139
+Supel|190|140
+Supadar|190|141
+Supel|404|142
+Suapalle|403|143
+Soputtu|168|144
+Supakonda|168|145
+Supama|402|146
+Supail|658|147
+Supanar|658|148
+Suppuluru|403|149
+Soperu|377|150
+Sopanpeta|40|151
+Sopadarupeta|40|152
+Sheopur Beljum|124|153
+Sheopuri|452|154
+Sheopura|109|155
+Sheopura|351|156
+Supi|124|30
+Sophwa|105|157
+Supaul|105|158
+Sheopura|443|159
+Sheopura|308|160
+Sopura|308|161
+Supaili|346|162
+Supai|346|162
+Shopura|282|163
+Sophwa|105|164
+Supan|351|165
+Supauli|232|166
+Sheopuria|101|167
+Sheopur|332|168
+Supahuli|103|169
+Supta|238|170
+Supa Sarae|76|171
+Supa Bigha|76|172
+Supwa|110|173
+Sopadla|317|174
+Sopanahalli|24|175
+Supgaon|587|176
+Suapakar|69|177
+Sophahi|238|178
+Supai|119|179
+Suphal Bigha|119|180
+Supaul|119|179
+Supaul|273|181
+Sufadarahalli|219|182
+Supaul|273|183
+Sopra|69|184
+Soppinhalli|219|185
+Supaur|130|186
+Supai|47|187
+Supa|169|188
+Sopta|206|24
+Saopur|462|189
+Sheopur|462|190
+Sheopur|462|189
+Soppinhosalli|18|191
+Supai|238|192
+Supauli|94|193
+Supaili Kamat|94|194
+Suphi Chak|411|195
+Supi|406|196
+Supneri|238|197
+Supaultola|15|198
+Supan Chak|103|199
+Supasang|123|200
+Suapur|220|201
+Soppahalli|491|202
+Soppanhalli|328|203
+Soppanahalli|170|204
+Soppatti|487|205
+Suparvarajupuram|281|206
+Suppam[alaiyam|355|207
+Soparam|81|208
+Supatoli|81|209
+Sopa|93|210
+Sopalo|238|211
+Sopotoli|447|212
+Supali|447|213
+Soparam|398|214
+Soparam|589|215
+Supa|447|216
+Suppilapuram|721|217
+Suppammalpatti|96|218
+Suppulapuram|378|219
+Suppalapuram|435|220
+Suppamuppampatti|151|221
+Sheopur|594|222
+Suphraul|71|223
+Supaul|71|223
+Saupara|556|224
+Suppi|48|225
+Shupiyan Batapur|621|1

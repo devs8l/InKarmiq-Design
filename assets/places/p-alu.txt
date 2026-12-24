@@ -1,0 +1,247 @@
+|Alur|Kunnamkulam|Kalkulam|Kanpur|Nakodar|Chandwa|Kotha Patnam|Omarga|Chevella|Ron|Nangal Rajawatan|Morwa Hadaf|Pernem|Singoli|Chiplun|Dambuk ADC|Hindoli|Allur|Budgam|Payal|Kandi|Ambala|Patiyali|Palera|Udaipur Dharamjaigarh|Singla|Tapukara|Assandh|Ramgarh|Behat|Jansath|Bonli|Un|Rampur Maniharan|Ludhiana West|Alipur|Sikandrabad|Hoshiarpur|Khanpur|Jewar|Jadcherla|Gohad|Bhawanigarh|Nabha|Aland|Naigaon Khairgaon|Biloli|Aurad|Dharmabad|Chitapur|Kalamb|Wardha|Deoli|Jabera|Seoni|Kurawali|Farrukhabad|Sadar|Sakaldiha|Chunar|Pailani|Jevargi|Muddebihal|Naigarhi|Badlapur|Narsimhapur|Aurai|Obra|Loharu|Purwa|Najibabad|Keolari|Mohanlalganj|Nawabganj|Armoor|Dalmau|Rudauli|Sohawal|Utraula|Mankapur|Raikal|Kadipur|Azamgarh|Allapur|Burhanpur|Sagri|Gurdaspur|Dinanagar|Allahabad|Mukerian|Kukshi|Kakira|Dindori|Indi|Matlauda|Khadur Sahib|Biswan|Sidhauli|Pakhanjur|Nawanshahr|Khundian|Rup Nagar|Khanna|Rajpura|Raipura|Y Ramavaram|Tarana|Shajapur|Rolugunta|Paderu|Narasaraopet|Veerullapadu|Kosagumuda|Kashipur|Seskhal|Gunupur|Pachipenta|Komarada|Badangi|Malkangiri|Jiyyammavalasa|Nellimarla|Kasinagar|Pittalavanipalem|Kodavalur|Pachore|Kapadvanj|Garkha|Sahara|Sawar|Sagar|Badami|Mundargi|Hanagal|Magadi|Bangalore (North)|Devanahalli|Channagiri|Tirthalli|Belur|Davanagere|Kudligi|Ichak|Jainagar|Ghoghardiha|Tiptur|Hiriyur|Nanjangud|Alauli|Veldurthi|Chhibramau|Anthergaon|Khanapur|Barhara|Mahagama|Pakuria|Rampurhat I|Bhagwanpur|Macherla|Dachepalle|Maddur|Nandikotkur|Uyyalawada|Tadpatri|Nallacheruvu|Chintamani|Baireddipalle|Hosur|Krishnagiri|Bargur|Pendlimarri|Galiveedu|Maduranthakam|Vythiri|Chamrajnagar|Pattambi|Chalakkudy|Chirayinkeezhu|Nambiyur|Kangeyam|Palladam|Thiruvaiyaru|Khunti|Sarath|Senha|Sathankulam|Srirangam|Kulathur|Sivaganga|Kalaiyarkoil|Tirukkoyilur|Chidambaram|Lalgudi|Khamar|Phulabani|Alongkima
+Al Hoceima|MA||6
+Alor Setar|MY||6
+Al Hudaydah|YE||6
+Al-'Ubur|EG||5
+Al Hufuf|SA||5
+Alot|80||4||अलोट
+Along|5||4
+Aluva|251||4||अलुवा
+Alluri Sitharama Raju|734||4|D
+Al Husayniyah|EG||4
+Alhaurin el Grande|ES||4
+Alhaurin de la Torre|ES||4
+Aluche|ES||4
+Allauch|FR||4
+Alloa|GB||4
+Alotenango|GT||4
+Al Hurshah|LY||4
+Alor Gajah|MY||4
+Al 'Unayzah|QA||4
+Al-`Ula|SA||4
+Alushta|UA||4
+Aloha|US||4
+Alur|219|1|3
+Alur|485|2|3
+Alur|187|3|3
+Aalo HQ|5||3|T
+Aloosa|583||3|T
+Aluminio|BR||3
+Alum Rock|US||3
+Alok Mishra|186|4|2
+Alowal|193|5|2
+Alaudia|398|6|2
+Aluru|98|7
+Alur|111|8
+Alur|376|9
+Alur|476|10
+Alur|162|1
+Alu Pahar|774
+Aluda|439|11
+Alu|108|12
+Alorna|577|13
+Alorigarwara|528|14
+Alora|79|15
+Alonung|623|16
+Alod|292|17
+Allur|118|18
+Allur|98|7
+Alupura|584|19
+Aluna Palla|153|20
+Aluna Miana|153|20
+Aluna Tola|153|20
+Alur|678|21
+Alauddin Majra|344|22
+Alokhar|612|23
+Alopa|29|24
+Alola|90|25
+Alumeda|333|26
+Alupur|345|27
+Alola|181|28
+Alaora|345|29
+Alauddinpurbas|72|30
+Alluwala|129|31
+Aluda|64|32
+Alauddinpur|699|33
+Alauddinpur|72|34
+Allowal|153|35
+Alumgirpur|507|36
+Alauda|294|37
+Alowal|215|38
+Aloda|198|39
+Alodi|198|39
+Alugaon|764
+Alauddinnagar|563|40
+Alur|150|41
+Alauri ka Pura|307|42
+Alauri|307|42
+Aluharka|67|43
+Allowal|104|44
+Alur|229|45
+Aluwadgaon|121|46
+Alur|121|47
+Alur Khurd|303|48
+Alur|121|49
+Alur|229|50
+Aloda|1|51
+Alodi|9|52
+Aloda|9|53
+Aloni|274|54
+Aloniya|62|55
+Alupura|146|56
+Alurkothar|376|9
+Alupur|246|57
+Alauddinpur|246|57
+Allopur|13|58
+Aludanr|566|59
+Alhua|135|60
+Alona|330|61
+Alur|229|62
+Alur|303|48
+Alur|302|63
+Alhauwa|78|64
+Alauddinpur|200|65
+Alod|120|66
+Alua|467|67
+Alauddinpur|13|58
+Alaur|624|68
+Alaudinpur|306|69
+Alaudimau|20|70
+Alupur|301|71
+Aluwala|301|71
+Aloni Khapa|62|72
+Alaudal Kuti|154|73
+Alauna|154|73
+Aluhamau|325|74
+Allur|115|75
+Alaudipur|92|76
+Alhuana|248|77
+Alauddinpur|248|78
+Alauddinpur|463|79
+Alauddinpur|233|80
+Alur|690|81
+Alaudia|233|80
+Alauddinpur|38|82
+Alauddinpur|337|83
+Alaupur|461|84
+Alauwa|337|85
+Alauddin Patti|337|86
+Aluna|226|87
+Aluwal|226|88
+Alopibagh|348|89
+Alobhatti|215|90
+Aloda|266|91
+Alut|288|92
+Aloni|400|93
+Alur Tanda|302|94
+Alupur|616|95
+Alhuwal|524|96
+Alowal|226|87
+Aludipur|47|97
+Aloiya|47|98
+Alauddinpur|47|97
+Alondi|774
+Alor|394|99
+Alowal|522|100
+Aloh|188|101
+Alowal|75|102
+Alaur|153|103
+Aluna|104|104
+Aloni|107|105
+Allurukota|734|106
+Alukheri|21|107
+Ala Umrod|59|108
+Alugaurammapeta|735|109
+Aluguru|734|110
+Allurivaripalem|752|111
+Alluru|750|112
+Alupadar|551|113
+Alutunga|404|114
+Allubadi|404|115
+Allubadi|404|116
+Alluru|753|117
+Alluvada|753|118
+Alluduvalasa|377|119
+Allu Palteru|377|119
+Allul|403|120
+Alluvada|753|121
+Alugolu|377|122
+Alusingi Barru|526|123
+Alluru|738|124
+Alurupadureddipalem|118|125
+Aluni|86|126
+Aluwa|176|127
+Aloni|66|128
+Aloli|308|129
+Alola|351|130
+Aloli|351|130
+Alur|58|131
+Alur|492|132
+Alur|476|133
+Alur|475|134
+Aluru|495|135
+Alur|328|136
+Aluru|329|137
+Alur|438|138
+Alur|58|139
+Alur|219|140
+Alur|438|141
+Aluru|761|142
+Alaunja Khurd|218|143
+Alaunja Kalan|218|143
+Alho|594|144
+Alola|152|145
+Alur|24|146
+Alur|283|147
+Alumbur|127|148
+Alauli|413|149
+Allugundam|162|150
+Alupur|471|151
+Alur|680|152
+Alloli Kansoli|317|153
+Alubathan|94|154
+Alola|396|155
+Aludaha|457|156
+Alupahari|296|157
+Alaulpur|15|158
+Alugurajupalle|752|159
+Alugumallipadu|752|160
+Allur|775
+Allur|329|137
+Aluru|140|161
+Alluru|748|162
+Alluru|748|163
+Aluru|341|164
+Allugundu|758|165
+Alumgiri|491|166
+Alukurallapalle|281|167
+Alur|487|168
+Alur|487|169
+Alunalapalli|487|170
+Alukhanpalle|278|171
+Alugontevandlapalle|736|172
+Allur|718|173
+Alurummal|356|174
+Alur|493|175
+Alur|357|176
+Alur|485|177
+Alur|473|178
+Alukkuli|489|179
+Alukkuttivalasu|629|180
+Aluttuppalaiyam|629|181
+Allur|31|182
+Alaundih|618|183
+Alaura|557|184
+Alaundi|399|185
+Allur|378|186
+Allur|27|187
+Alundur|27|187
+Aluvampatti|96|188
+Alupillaitangi|434|189
+Allur|434|190
+Alur|719|191
+Allur|433|192
+Alundalippur|27|193
+Aluri|553|194
+Alomi|402|195
+Alongkima|134|196

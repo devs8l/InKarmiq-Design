@@ -1,0 +1,20 @@
+|Deh|Khalsi|Karnal|Hisar|Deha|Baraut|Batiyagarh|Sirmour|Mauganj|Machhlishahr|Rudrapur|Indora|Anandpur Sahib|Chakia Pipra|Khatima|Baberu|Gamharia|Simri Bakhtiarpur|Shaligram Ram Narayanpur Hunterganj
+Deh|125|1
+Dah|160|2
+Daha|181|3
+Daha|217|4
+Deha|53|5
+Daha|561|6
+Daha|274|7
+Daha|78|8
+Dah|78|9
+Deha|200|10
+Dah|269|11
+Dah|188|12
+Dhah|75|13
+Daha|95|14
+Deh|452|15
+Deh|330|16
+Daha|372|17
+Dah|71|18
+Daha|589|19

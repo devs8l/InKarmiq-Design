@@ -1,0 +1,344 @@
+|Rohru|Ramgarh Shekawati|Nabha|Baliapur|Khambhat|Chhindwara|Arvi|Dhorimanna|Jafrabad|Nagaur|Deoghar|Sankrail|Jayal|Pindwara|Rohat|Motala|Manpur|Sohagpur|Muzaffarnagar|Barasat II|Ganganagar|Khanna|Sonipat|Jammu South|Kotdwara|Dudhan Sadhan|Pehowa|Auraiya|Baldeogarh|Pokaran|Bap|Pusad|Bamhnidih|Kharkhoda|Thunag|Nihri|Chachyot|Pangna|Bagshad|Karsog|Ani|Abohar|Junga|Kalbog|Kandaghat|Pachhad|Jagadhri|Pajhota|Rajgarh|Kamrau|Hardwar|Prabhatpattan|Narkhed|Mohkhed|Sausar|Sardhana|Sangaria|Bhagwanpur|Laksar|Shahdara|Dadri|Gautam Budh Nagar|Modinagar|Kalanwali|Kotapally|Jewar|Chinour|Samrala|Partur|Chakur|Kaithal|Rajaund ST|Palari|Patan|Mudkhed|Agra|Jalesar|Deoli|Yavatmal|Hinganghat|Zari Jamani|Koil|Gotegaon|Parseoni|Bhogaon|Farrukhabad|Sepau|Shahjahanpur|Shahabad|Punahana|Chhibramau|Kolaras|Khandwa|Sasni|Hathras|Sikandra|Jasrana|Charkhari|Khaga|Raniganj|Machhlishahr|Fatehabad|Nepanagar|Ater|Seondha|Khamgaon|Zamania|Nuaon|Bhimpur|Chikhaldara|Chausa|Kargahar|Digras|Nandgaon Khandeshwar|Morshi|Amravati|Akot|Akola|Manora|Murtijapur|Tumsar|Mohadi|Obra|Bhawnathpur|Bishunpura|Lakhandur|Mungaoli|Ghatanji|Amarpatan|Ralegaon|Shahnagar|Majhgawan|Patti|Narsimhapur|Jabera|Pawai|Gyanpur|Sadar|Chunar|Maihar|Bahadurgarh|Palhawas ST|Laharpur|Rasra|Colonelganj|Bhandara|Birsinghpur|Bhiwapur|Pauni|Sakri|Manikpur|Payagpur|Bisalpur|Powayan|Unchahar|Haidergarh|Gonda|Gairsain|Itwa|Bansi|Bikapur|Mankapur|Faizabad|Bhiti|Lalganj|Jaisinghpur|Kadipur|Basti|Akbarpur|Shahganj|Pahloo|Khajni|Gorakhpur|Hata|Kaptanganj|Chail|Deoria|Gola|Ghazipur|Kasimabad|Badwara|Vijayraghavgarh|Soraon|Phulpur|Karchhana|Kakira|Shirpur|Amirgadh|Chalisgaon|Nandgaon|Kannad|Bhatgaon|Lakhimpur|Sihunta|Bhattiyat|Kangra|Mungeli|Pathariya|Simga|Khundian|Jawalamukhi|Basna|Bhadrota|Harlog|Fatehgarh Sahib|Shimla Rural|Gangadtalai|Khariar|Behat|Ramkanda|Baramkela|Sarangarh|Anupshahr|Hemgir|Ramnagar|Sirauli Gauspur|Gauriganj|Junagarh|Dungarpur|Santrampur|Anandpuri|Karpi|Beawar|Baheri|Dataganj|Baikunthpur|Banjaria|Kotwa|Punasa|Sindkhede|Paliganj|Kutumba|Ballia|Satwas|Pratappur|Imamganj|Gidhaur|Karwi|Rosera|Barachatti|Koderma|Pakribarawan|Andhratharhi|Madhepur|Biraul|Lakhisarai|Sahebpur Kamal|Kahara|Saur Bazar|Chautham|Beldaur|Udaipur|Belaganj|Gaya Town|Bodh Gaya|Bhargama|Kochadhamin|Barhara|Krityanand Nagar|Amour|Baisi|Vaishali|Dhanarua|Azamnagar|Jandaha|Neem Chak Bathani|Rajgir|Hardoi|Gomia|Ormanjhi|Peterwar|Rania|Sarath|Latehar|Herhanj|Khelari|Chandwa|Bansjor|Khamar|Harichandanpur|Nayagarh Sadar|Dhanwar|Giridih|Sono|Bengabad|Naktideul|Rohtas
+Rohtak|77||6||रोहतक
+Rohini|507||6||रोहिणी
+Rohri|PK||4
+Ruhango|RW||4
+Rohnert Park|US||4
+Rohru|53|1|3||रोहड़ू
+Rohini|512||3|T
+Roehampton|GB||3
+Rohal|54|2
+Rohti|104|3
+Rohrabandh|267|4
+Rohoni|405|5
+Rohna Kalan|285|6
+Rohna|9|7
+Rohla|321|8
+Rohisa|343|9
+Rohini|125|10
+Rohini|557|11
+Rohini|704|12
+Rohina|125|13
+Rohera|50|14
+Rohat|109|15
+Rohankhed|293|16
+Rohania|559|17
+Rohania|61|18
+Rohana|129|19
+Rohand|505|20
+Rohiranwali Satharan|242|21
+Rohiranwali Rathan|242|21
+Rohno Khurd|153|22
+Rohat|43|23
+Rohi|202|24
+Rohni|240|25
+Rohno Kalan|153|22
+Rohar Jagir|104|26
+Rohti|161|27
+Ruheli|462|28
+Rohaniya|29|29
+Roherewala|207|30
+Rohida|50|14
+Rohina|194|31
+Rohoda|1|32
+Rohda|408|33
+Rohna|43|34
+Ruhara|143|35
+Rohandah|143|36
+Roharah|143|36
+Rohni|143|37
+Rohal|143|37
+Rohal|143|38
+Ruhni|143|39
+Ruhali|143|40
+Rohchha|163|41
+Roheranwali|520|42
+Rohalti|53|43
+Rohila|53|44
+Rohar|45|45
+Rohi|51|46
+Ruhala Kheri|638|47
+Rohari|51|48
+Ruhata|51|48
+Rohru|51|49
+Rohana|51|50
+Rohalki|531|51
+Rohna|285|6
+Rohnadhana|285|6
+Rohna|315|52
+Rohna|481|53
+Rohna|285|54
+Rohna|285|55
+Ruhansa|136|56
+Rohirawala|460|57
+Rohalki Dayalpur|531|58
+Rohalki|531|59
+Rohtasnagar|660|60
+Rohillapur|563|61
+Ruhullahpur|563|62
+Rohtasgarhi|237|63
+Rohan|49|64
+Rohilapalli|683|65
+Rohi|563|66
+Ruehaura|224|67
+Rohala|153|68
+Rohina|362|69
+Rohti Basta Singhwali|104|3
+Rohta|104|3
+Rohti Mauran|104|3
+Rohina|367|70
+Roherian|607|71
+Rohera|607|72
+Rohasi|652|73
+Ruhi|257|74
+Rohi Pimpalgaon Tanda|121|75
+Rohta|353|76
+Rohna|250|77
+Rohani|9|78
+Rohtek|1|79
+Rohankhera|9|80
+Rohpat|1|81
+Rohna Singhpur|349|82
+Rohiya|120|83
+Rohna|481|84
+Rohana|481|84
+Rohan|146|85
+Rohilla|246|86
+Rohai|440|87
+Ruhdewa|60|88
+Rohra|220|89
+Ruhera|626|90
+Rohli|471|91
+Ruhani|57|92
+Rohni|253|93
+Rohal|602|94
+Ruheri|602|94
+Rohi|602|95
+Ruheri|462|28
+Rohini|464|96
+Rohansi|470|97
+Rohinia|564|98
+Ruhullahpur|245|99
+Roh Khurd|97|100
+Roh Kalan|97|100
+Rohiaon|200|101
+Rohani|253|93
+Rohi Khas|353|102
+Rohni|533|103
+Rohanda|307|104
+Ruhera|270|105
+Rohna|293|106
+Rohankhi|794
+Rohda|236|107
+Ruhia|544|108
+Rohinikhera|315|109
+Ruhipathar|479|110
+Rohnibhan|407|111
+Rohdaspatti|76|112
+Rohana|1|113
+Rohana|479|114
+Rohankhed|479|115
+Rohankhed|479|116
+Rohankheda|350|117
+Rohana|350|118
+Rohana|361|119
+Rohan|350|120
+Rohanitola|313|121
+Rohana|313|122
+Rohinwan|624|123
+Rohiniyan|458|124
+Rohiniyandamar|624|123
+Rohila|458|125
+Rohni|313|126
+Ruhana|542|127
+Rohopetti|1|128
+Rohilla|146|85
+Reuhin|773
+Ruhia|65|129
+Rohni|1|130
+Rohinia|107|131
+Rohinia|65|132
+Rohri|97|133
+Rohni|120|134
+Rohni|274|135
+Rohanbari|107|136
+Rohi|467|137
+Rohania|107|131
+Rohania|13|138
+Rohelapur|135|139
+Rohania Khurd|65|140
+Rohanla|65|140
+Rohinahwan|624|123
+Rohad|606|141
+Rauhral|571|142
+Roha Chandi Khera|47|143
+Ruhia Shivpur|47|143
+Rohna|332|144
+Rohni Purwa|233|145
+Ruhian Purwa|233|145
+Rohna|313|146
+Reuhan|65|147
+Rohna|481|148
+Rohna|313|149
+Rohnian|559|17
+Rohod|262|150
+Rohaniya|565|151
+Rohnibhari|336|152
+Rohanian|101|153
+Rohela|60|154
+Rohinia|92|155
+Rohna Miranpur|325|156
+Ruhanwan|233|157
+Rohida|287|158
+Rohnibhari|359|159
+Ruhaon Khurd|359|159
+Rohuwa|359|160
+Rohari|248|161
+Ruhin|233|162
+Rohtamnagar|248|163
+Rohanpara|461|164
+Rohua Mustafabad|337|165
+Rohiawan|38|166
+Rohi Patti|97|133
+Rohianwan|38|167
+Rohni|38|167
+Ruhipur|319|168
+Ruhullahpur|461|169
+Rohsa|200|170
+Rohra|200|170
+Rohal|596|171
+Rohwa|231|172
+Rohari|231|172
+Rohuwa|231|173
+Rohua|360|174
+Rohua Satbharia|360|175
+Rohi|558|176
+Rohia|269|177
+Rohua|231|178
+Ruhipur|236|179
+Ruheli|236|180
+Ruhania|543|181
+Ruhania|543|182
+Rohna|97|165
+Rohi|348|183
+Rohera|348|184
+Rauhan|348|185
+Rohro|288|186
+Rohru|288|186
+Rohini|262|187
+Roho|331|188
+Rohini|205|189
+Rohile Budrukh|482|190
+Rohile Khurd|480|191
+Rohina|755|192
+Rohin|175|193
+Rohar|288|194
+Ruhni|288|195
+Ruhalkar|188|196
+Rohra|657|197
+Rohra|657|198
+Rohra|652|199
+Ruhl|188|200
+Ruhara|188|201
+Rohina|417|202
+Rohan|143|203
+Rohan|298|204
+Ruhna Bhola|477|205
+Ruhna Uncha|477|205
+Ruhna Niwan|477|205
+Rohela|53|206
+Rohinia|326|207
+Rohanpadar|525|208
+Rohalka|72|209
+Rohalki|72|209
+Rohra|458|210
+Rohinapali|755|211
+Rohinapali|755|212
+Ruhallapur|294|213
+Rohini|37|214
+Ruhera|325|215
+Ruhullanagar Kanti|325|216
+Rohara|97|165
+Rohnsi Narauli|700|217
+Rohnsi Buzurg|700|217
+Rohinipalli|190|218
+Rohinipalli|190|138
+Rohan Wara|258|219
+Rohinia Muwara|662|220
+Rohnia|326|221
+Rohat ki Dhani|109|15
+Rohai|639|222
+Roherakhera|351|223
+Rohania|322|224
+Roheli|322|224
+Rohela|322|224
+Rohri|295|225
+Rohua Tal|232|226
+Rohinia|95|227
+Rohua|95|228
+Rohua Khas|95|228
+Rohani|253|229
+Rohana|262|230
+Rohilatola|103|231
+Rohidas Khap|338|232
+Rohua|332|233
+Rohinya|268|234
+Rohariya|589|235
+Rohwe|238|236
+Rohmar|589|237
+Rohani Purwa|565|238
+Rohua|69|239
+Rohi|238|240
+Rohanyantanr|594|241
+Rohua|119|242
+Rohitol|152|243
+Rohua|152|244
+Rohar|273|245
+Rohua|416|246
+Rohua|318|247
+Rohuaman|71|248
+Rohua|71|249
+Rohua|71|248
+Rohiar|413|250
+Rohinwa|413|251
+Ruhling|159|252
+Rohan Bigha|238|253
+Rohuatola|238|254
+Rohi Bigha|238|255
+Roharia|373|256
+Rohia|414|257
+Rohua|94|258
+Rohua|94|259
+Roharia|94|260
+Rohua|94|261
+Rohna|15|262
+Rohila Chak|103|263
+Rohia|411|264
+Rohua Shahmian|15|58
+Rohua|15|265
+Rohua|238|266
+Rohariapind|123|267
+Rohania|414|257
+Ruhi|220|268
+Rohilia|220|268
+Ruhnian Purwa|220|268
+Rohniatoli|446|269
+Rohinidih|81|270
+Rohanitanrtoli|446|271
+Rohar|446|271
+Ruhanpanitoli|618|272
+Rohini|557|273
+Rohantoli|398|274
+Rohan|398|275
+Rohiniatanrtoli|81|276
+Rohum|398|277
+Rohga|395|278
+Rohila|553|279
+Rohi|179|280
+Rohisahi|555|281
+Rohiniatanr|235|282
+Rohniatanr|235|283
+Rohania|549|284
+Rohniatanr|235|285
+Rohinigadia|68|286
+Rohtas|76|287

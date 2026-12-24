@@ -1,0 +1,23 @@
+|Dichpally|Najafgarh|Sawayajpur|Nekkonda|Chunar|Mungaoli|Basti|Gola|Chhatroo|Sidhauli|Musafirkhana|Bhatpar Rani|Kuchaikote|Goriakothi|Motihari|Chakia Pipra|Bairia|Champawat|Mitauli|Jhajha
+Dich Vong|VN||4
+Dichpalli|115|1
+Dichaon Kalan|511|2
+Daichaur|220|3
+Dichkonda|10|4
+Dichhitpur|135|5
+Dhichri|542|6
+Dichhapar|319|7
+Dichhtauli|231|8
+Dichhur|585|9
+Dichhit Purwa|47|10
+Dichhauli|700|11
+Dichtauli|269|12
+Daya Chhapra|232|13
+Dichhitpur|46|14
+Dichhit Tola|95|15
+Daya Chapra|95|16
+Daya Chhapra|332|17
+Dichkra|451|18
+Dichhitpur|175|19
+Dicha|549|20
+Dichpally|115|1

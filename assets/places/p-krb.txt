@@ -1,0 +1,200 @@
+|Bhiwandi|Banarhat|Drass|Chhatargarh|Chanchal I|Lalpur|Batiyagarh|Kokernag|Ramgarh|Narwal|Tharad|Mainpat|Wakoora|Marh|Shaker Chiktan|Vikas Nagar|Un|Dudhan Sadhan|Patiyali|Korba|Katigora|Dudhnai|Adampur|Sundarnagar|Kupwara|Karsog|Theog|Kotputli|Bilaspur|Chhindwara|Chhindwara Nagar|Narkhed|Jhadol|Gogunda|Rishabhdeo|Hameergarh|Meerut|Matenhail|Nichar|Kumbhraj|Jorethang|Manwath|Gangakhed|Bass|Julana|Afzalpur|Pali|Kalburgi|Raipur|Loha|Jalesar|Agra|Mat|Hathras|Amarwara|Mahavan|Ambah|Chhapara|Jaswantnagar|Zari Jamani|Nagpur Urban|Kuhi|Farrukhabad|Shahabad|Baldeogarh|Jakhania|Akola|Chicholi|Bhatkuli|Nandgaon Khandeshwar|Achalpur|Chandur Railway|Murtijapur|Mangrulpir|Tumsar|Mohangarh|Brahmapuri|Chimur|Chandla|Ner|Banda|Sonpeth|Umarkhed|Panna|Kaimganj|Lakhnadon|Chaurai|Pindra|Lalganj|Laharpur|Mahmudabad|Gonda|Dhanora|Bhandara|Nagbhid|Bansi|Faizabad|Kakapora|Mandal|Bhiti|Ghanghata|Kulgam|Gorakhpur|Soraon|Dhimarkheda|Karchhana|Bhadgaon|Hoshiarpur|Dharwala|Sihunta|Mohla|Dondi Luhara|Pandariya|Anandpur Sahib|Basna|Komna|Debai|Shajapur|Araku Valley|Sadar|Bakavand|Kotagarh|Pachipenta|Luni|Agiaon|Girwa|Sahar|Mainatanr|Railmagra|Kapkot|Budaun|Kundapura|Karkal|Channagiri|Tirthalli|Narasimharajapura|Mudigere|Mohanpur|Hazaribag|Koderma|Tiptur|Puttur|Nagamangala|Asarganj|Konch|Kumta|Siddhapura|Chhatapur|Daniawan|Hasanganj|Rampurhat I|Fatwah|Jokihat|Baisa|Bangalore (South)|Ojili|Kotagiri|Peterwar|Sonua|Chainpur|Tonto|Hindol|Itamati|Sono|Bengabad|Gande|Debagarh|Harbhanga|Banigochha|Karbook|Harichandanpur
+Karbala|IQ||7
+Karabaglar|TR||6
+Carabanchel|ES||5
+Karabuek|TR||5
+Karbi Anglong|183||4|D
+Karben|DE||4
+Carballo|ES||4
+Carbonia|IT||4
+Carbonara di Bari|IT||4
+Kara-Balta|KG||4
+Karabulak|RU||4
+Krabi|TH||4
+Carbondale|US||4
+Carrboro|US||4
+Caraballeda|VE||4
+Kharbav|32|1|3
+Karbala Tea Garden|203|2|3
+Karabulak|KZ||3
+Kharabali|RU||3
+Karabanovo|RU||3
+Karabash|RU||3
+Kharbu|617|3
+Kharbara|300|4
+Kharba|144|5
+Kharba|201|6
+Kerbana|274|7
+Karbudurun|340|8
+Karbindha|397|9
+Karbigwan|186|10
+Karban|331|11
+Karabel|34|12
+Kharabagh|640|13
+Khare Burj|202|14
+Kharbudu|617|15
+Carbery Grant|569|16
+Khera Bhau|699|17
+Kharabgarh|104|18
+Khera Bhat|612|19
+Karbitla|392|20
+Kherbari|788
+Karaballe Grant|291|21
+Khara Bagaribari|234|22
+Khara Barwala|217|23
+Kharab|143|24
+Kharabana|641|25
+Kharbot|143|26
+Kharaban|53|27
+Kharab|208|28
+Khera Brahman|638|29
+Karaboh Talab|285|30
+Karaboh|285|31
+Kharbadi|481|32
+Kara Bara|23|33
+Karbara ka Gurha|23|34
+Kharbar|23|35
+Kherabad|308|36
+Khera Balrampur|136|37
+Khera Bahu|606|38
+Karaba|174|39
+Kherbeh|228|40
+Kerabari|42|41
+Kharba|106|42
+Kharbada|106|43
+Kharbala|217|44
+Khera Bakhta|195|45
+Karabosga|229|46
+Kharabahar|392|47
+Karbur|229|48
+Karbala|89|49
+Kharbi|121|50
+Khera Bichpuri|250|51
+Karbhana|353|52
+Kharba|139|53
+Khera Baramal|602|54
+Karabdol|285|55
+Karab|139|56
+Kherabare ka Pura|131|57
+Karbi|62|58
+Khera Buzurg|249|59
+Kharbada|1|60
+Kharbi|481|61
+Kharbi|481|62
+Kharbandi Nagla Wazir|246|63
+Karbala|220|64
+Kherabanpura|29|65
+Kharba Dih|236|66
+Kharab Buzurg|350|67
+Kharbadhana|315|68
+Kharbi|479|69
+Kharbi|479|70
+Kharbi|479|71
+Kharbigund|479|70
+Kharbi Mandavgarh|479|72
+Kharbadi|350|73
+Kharab|350|73
+Kharbi|361|74
+Kharbi|313|75
+Khar Bamori|29|76
+Kharbi|587|77
+Karbada|587|78
+Kharaba|286|79
+Kharbi|1|80
+Karbai|330|81
+Karbetwadi|106|82
+Kharbi|1|83
+Kherband|107|84
+Karab|246|85
+Karbe Piparia|285|30
+Karabdol|62|86
+Karaboh|285|87
+Karbalwapur|13|88
+Khera Bhabutaprasad|135|89
+Karbara|47|90
+Karbala|47|91
+Khera Bhagauti|233|92
+Karbe Thaopri|62|93
+Kharbi|313|94
+Kharbi|587|95
+Kharbuzaha|359|96
+Karbala|248|97
+Kharbatpur|610|98
+Kharbuja|202|99
+Kerabari|461|100
+Kharbuza|634|101
+Kharbiror|596|102
+Kharbujahwa|231|103
+Karbala|231|103
+Karbalwapur|348|104
+Kherbata|543|105
+Karbalpura|348|106
+Karab|205|107
+Karabla|215|108
+Kharbathi|288|109
+Khar Bahi|288|110
+Kharbattar|747|111
+Kharbattar|653|112
+Kerabhanwar|412|113
+Karbarpura|75|114
+Karrabhona|417|115
+Karbai|525|116
+Khera Bakhsh|294|117
+Khera Bamori|59|118
+Karaballi|734|119
+Kharbahali|190|120
+Kharabhata|320|121
+Kharaballi|402|122
+Karbeli|753|123
+Kharabera Patarobas|194|124
+Kharabera Bhiotan|194|124
+Karbasin|305|125
+Karbaria ka Gura|23|126
+Karbasin|305|127
+Kherbaria|105|128
+Khar Bamania|443|129
+Kharbagar|450|130
+Khera Buzurg|295|131
+Karebailu|494|132
+Kerebettu|494|133
+Karebilachi|438|134
+Karbail|58|135
+Karbail|284|136
+Karbyle|284|137
+Karbhatola|238|138
+Kharba|218|139
+Kareabar|594|140
+Kerebandipalya|24|141
+Karabail|276|142
+Karabailu|140|143
+Kharbhatua|130|144
+Khera Benrha|206|145
+Karebail|18|146
+Karebal|18|147
+Karbana|371|148
+Kharbhaiya|103|149
+Kharbanna|411|150
+Kharbona|296|151
+Kar Bigha|103|152
+Karbola|373|153
+Karbalatola|94|154
+Karbele|328|155
+Karaballavolu|759|156
+Kerbetta|116|157
+Kherhabera|446|158
+Kerabir|52|159
+Kerabar|447|160
+Karbe Khurd|218|139
+Karbe Kalan|218|139
+Karbarapi|52|161
+Karabira|263|162
+Kherbarana|555|163
+Karbari|549|164
+Kharbariatoli|235|165
+Kharbaria|235|166
+Kharbari|235|166
+Kerabahal|599|167
+Kharbhuin|556|168
+Kerabari|555|169
+Karbook|695|170
+Kharba|179|171

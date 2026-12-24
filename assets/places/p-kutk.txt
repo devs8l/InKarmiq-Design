@@ -1,0 +1,255 @@
+|Kothakota|Mangalore|Kotkhai|Bhandaria|Rolugunta|B Kothakota|Kotkasim|Narayanpet|Kotkhawda|Kheri Jalab ST|Bundi|Kundapura|Jalalabad|Arnia|Yemmiganur|Sonkatch|Barpeta|Mahanga|Taoru|Firozpur|Pachhad|Dadahu|Naugaon|Ramgarh|Lalsot|Mitrapura|Silwani|Mahwa|Hindaun|Parasia|Amla|Ramganj Mandi|Kaman|Sahaspur Lohara|Biloli|Tundla|Seloo|Hinganghat|Mominpet|Mahabubnagar Rural|Boath|Kurai|Tilhar|Maheshwaram|Fatehabad|Jhansi|Ghoda Dongri|Bhainsdehi|Manvi|Lingal|Rayaparthy|Multai|Tendukheda|Pindra|Jhajjar|Lalganj|Nagina|Biswan|Medipalli|Manikpur|Mankapur|Bhanpur|Mehnagar|Nautanwa|Bansgaon|Dinanagar|Pratapgarh|Etapalli|Baglan|Fatehpur|Antagarh|Ajnala|Baba Bakala|Kapurthala|Gurdaspur|Sendhwa|Gogaon|Kangra|Pendra Road Gorella|Kawardha|Sirsi|Chakrata|Srinagar|Gabhana|Gauriganj|Musafirkhana|Rajavommangi|Kalidindi|Mogalthur|Madugula|Thuamul Rampur|Kakumanu|Nandapur|Ramabhadrapuram|Merakamudidam|Vangara|Seethampeta|Laveru|Bhamini|Sarubujjili|Etcherla|Naguluppala Padu|Kavali|Nizampatnam|Thotapalligudur|Uthukkottai|Manjhi|Udainagar|Gairsain|Dohad|Tamkuhi Raj|Bhanoli|Nilambar Pitambarpur Lesliganj|Dumaria|Satwas|Rafiganj|Manjeswaram|Badami|Sorab|Sagar|Bukkapatnam|Gudibanda|Doddaballapura|Bagepalli|Tirthalli|Koppa|Hosdurg|Arkalgud|Vidapanakal|Pamidi|C Belagal|Devanakonda|Dhone|Kundurpi|Sikandra|Koppal|Siruguppa|Murarai II|Kanakapura|Jammalamadugu|Rudravaram|Allagadda|T Sundupalle|Nallacheruvu|Chowdepalle|Peddapanjani|Shoolagiri|Krishnagiri|Tirupathur|Pochampalli|Uthangarai|Gudiyatham|Giddalur|Kurichedu|Ulavapadu|Yerravaripalem|Puthalapattu|Chittoor|Pallipattu|Thottambedu|Renigunta|K V B Puram|Vijayapuram|Doravarisatram|Buchinaidu Kandriga|Nagalapuram|Kilpennathur|Kancheepuram|Vanur|Gundlupet|Trichur|Ottappalam|Alathur|Aluva|Palakkad|Varkala|Karunagappally|Kollam|Omalur|Kumarapalayam|Modakkurichi|Kodumudi|Thiruvidaimarudur|Tandwa|Simaria|Noamundi|Dumri|Kadavur|Vedasandur|Manapparai|Devikulam|Oddanchatram|Iluppur|Viralimalai|Thirumayam|Madurai East|Tiruchuli|Melur|Sivaganga|Mudukulathur|Kalaiyarkoil|Devakottai|Rajasingamangalam|Tiruchendur|Kallakkurichi|Paramathi Velur|Kolli Hills|Attur|Vajrakarur|Baudh Sadar
+Cuttack|277||6||कटक
+Kota Kinabalu|MY||6
+Kota Kuala Muda|MY||6
+Kottakkal|145||4
+Kot Kapura|247||4
+Kotkapura|247||4
+Kotka|FI||4
+Kutkai|MM||4
+Khot'kovo|RU||4
+Kothakota|692|1|3
+Kotekara|276|2|3
+Cuttack Sadar|277||3|T
+Cuttack M Corp P S|277||3|T
+Kot Khaira|PK||3
+Kotkhai|53|3|2||कोटखाई
+Kutku|458|4
+Kottakota|735|5
+Kottakota|736|6
+Kotkasim|345|7|||कोट कासिम
+Kotakunda|726|8
+Kotkhawda|208|9
+Khot Khurd|217|10
+Khot Kalan|217|10
+Kotkhera|292|11
+Kotekere|494|12
+Kotha Kurari|60|13
+Kot Kubbah|202|14
+Kotekallu|162|15
+Khutkhera|268|16
+Keotkuchi|381|17
+Keutakhandi|277|18
+Kota Khandeola|626|19
+Kot Karor Kalan|244|20
+Kot Karor Khurd|244|20
+Kotkhai Darbar|53|3
+Kot ka Tibba|51|21
+Kot ka Ghat|51|22
+Kota Kalan|345|23
+Kota Khurd|345|24
+Kutkiya|439|25
+Kutka|64|26
+Kotakhajuri|88|27
+Kutakpur|439|28
+Kutakpur|441|29
+Kotakhera|285|30
+Kutkheri|315|31
+Kutkya|167|32
+Kotka|312|33
+Kutkipara|412|34
+Kotekallur|121|35
+Kutakpur Sahib|470|36
+Kotki|470|36
+Kutki|9|37
+Kuthki|9|38
+Kotta Kolkunde|676|39
+Kotakadira|150|40
+Kota Khurd|354|41
+Kotkasa|62|42
+Kota Khas|60|43
+Kottakapubasti|376|44
+Kutakpur|470|36
+Kutakpur Rohi|353|45
+Kotakpur|353|45
+Kotkhera|197|46
+Kotkhera|315|47
+Kotka Dhana|315|48
+Kotekallu|91|49
+Kottakuntapalli|681|50
+Kottakunta Tanda|681|50
+Kothakunta|10|51
+Kutkheri|315|52
+Kotkhera|274|53
+Kot Khamaria|274|53
+Kot Khas|13|54
+Kot Kalal|606|55
+Kutkuri|92|56
+Kot Kadir|301|57
+Khutkura|47|58
+Kothakunta|690|59
+Kota Kandela|565|60
+Kota Khurd|337|56
+Kot Khas|233|61
+Keota Khor|319|62
+Kot Khuthan|337|63
+Kot Kamharia|465|64
+Kotha Khas|231|65
+Kothe Khan Bahadur|226|66
+Kot ka Purwa|97|67
+Kottakonda|366|68
+Kottakondatola|366|68
+Kautakpada|482|69
+Kut Kana|188|70
+Kotkur|394|71
+Kot Kiwan|342|72
+Kot Khera|342|73
+Kot Kazi|342|73
+Kot Qarar Khan|185|74
+Kot Khan Muhammad|226|75
+Kotkiradi|532|76
+Kotha Khurd|529|77
+Kot Kawal|188|78
+Kotkharra|742|79
+Kutkipara|412|80
+Kotekop|18|81
+Kota Khera|569|82
+Kuta Kholi|240|83
+Kota Khas|349|84
+Kot Katari|700|85
+Kot Kankupr|700|86
+Kotta Kindra|734|87
+Kotta Kalidindi|741|88
+Kottkota|7|89
+Kottakotatippa|7|89
+Kotta Krishnapuram|735|90
+Kuttakallu|190|91
+Kotta Kollimarla|227|92
+Kotakari|168|93
+Kottakki|377|94
+Kottakarra|377|95
+Kotta Kodivalasa|377|96
+Kottakota|753|97
+Kottakota|40|98
+Kotta Kunkam|40|98
+Kotta Kannavaram|178
+Kotta Kotakonda|767
+Kotakonda|753|99
+Kottakota|40|100
+Kotta Kuriminayudupeta|40|101
+Kottakota|98|102
+Kottakindipalem|118|103
+Kotta Kuchinapudi|738|104
+Kothakoduru|118|105
+Kottakuppam|422|106
+Khutkarwan|66|107
+Kot Kheri|268|108
+Kot Khansar|287|109
+Khutkhera|409|110
+Kutkuiyan|360|111
+Kotakuna|346|112
+Kotha Khetal|60|43
+Kot Khas|110|113
+Kutkania|238|114
+Kotkhera|268|115
+Kutkuri|338|116
+Kotekar|515|117
+Kutkankeri|492|118
+Kotekoppa|58|119
+Kotekoppa|58|120
+Kottakota|758|121
+Kottakundapalem|758|122
+Kotkolapalya|329|123
+Kottakota|491|124
+Kottekoppa|58|125
+Kotakal|284|126
+Kotekurpu|515|127
+Khutkhat|238|70
+Kote Kapparavalli|219|128
+Kottakota|341|129
+Kottakindapalle|341|130
+Kotta Kondapuram|162|131
+Kotakonda|162|132
+Kottakota|162|131
+Kottakota|748|133
+Kotta Kristnapuram|341|134
+Khutkat|549|135
+Kotakkanahalli|415|136
+Kottakuruvalli|316|137
+Khutkail|296|138
+Kottekoppa|495|139
+Kottakuntapalle|278|140
+Kottakolakunta|278|140
+Kotakonda|748|141
+Kotakandukuru|748|142
+Kotakondayapalle|736|143
+Kotakapavandlapalle|758|144
+Kottakotavandlapalli|491|124
+Kottakota|281|145
+Kothakubarlapalle|281|146
+Kotta Kota|487|147
+Kottakrishnapalli|487|148
+Kuttakarankuttai|722|149
+Kutkariapur|722|149
+Kottakotta|487|150
+Kottakulam|487|151
+Kottakuppam|429|152
+Kottakota|98|153
+Kottakalluru|98|154
+Kottakollurupad|118|155
+Kotakadapalli|759|156
+Kottakota|281|157
+Kotakonapalli|281|157
+Kottakota|281|158
+Kothakuppam|422|159
+Kottakhandrika|759|160
+Kottakalava|759|161
+Kottakhandrika|759|162
+Kotakhandrika|759|162
+Kottakhandriga|281|163
+Kottakiralam|422|159
+Kottakhandriga|422|159
+Kottakhandrika|759|164
+Kotakallivedu|759|165
+Kottakhandrika|759|166
+Kottakkadu|759|166
+Kottakolani|430|167
+Kottakaval|431|168
+Kottakkarai|432|169
+Kotekere|493|170
+Kotkepur|493|170
+Kottekad|485|171
+Kottakkara|357|172
+Kothakurisshi|357|172
+Kottekulam|357|173
+Kotakulangara|251|174
+Kottekkad|357|175
+Kottakkalinala|473|176
+Kottakkagam|472|177
+Kottakkakamseri|472|178
+Kuttakkattanur|70|179
+Kottakavundanpalaiyam|355|180
+Kuttakkattuvalasu|489|181
+Kottakkattuvalasu|489|182
+Kuttakkudi|31|183
+Kutki Khurd|589|184
+Kutki|589|184
+Khutekatola|589|185
+Kotko|52|186
+Khutakona|447|187
+Kottakkaraippatti|490|188
+Kuttakkaranpatti|488|189
+Kottakarayampatti|27|190
+Kottakkaraiyanpatti|27|190
+Kotta Kombu|212|191
+Kuttakkaranpudur|488|192
+Kuttakudi|96|193
+Kottakattanpatti|96|194
+Kuttakkaranpatti|96|195
+Kottakulam|151|196
+Kottakkaraipudur|436|197
+Kottakudi|151|198
+Kottakudi|434|199
+Kottakachivur|436|197
+Kottakudi|83|200
+Kuttakudi|434|201
+Kottakkudi|434|202
+Kottakkudi|83|203
+Kottakkurichi|378|204
+Kuttakudi|719|205
+Kottakkalpalaiyam|355|206
+Kuttakkadu|355|207
+Kottakkadu|70|208
+Kottakadamalakunta|341|209
+Kottakota|341|209
+Kutkur|556|210

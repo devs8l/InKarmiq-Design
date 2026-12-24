@@ -1,0 +1,113 @@
+|Kalapipal|Kanpur|Panki|Kurseong|Bishnupur I|Pehowa|Budaun|Tilhar|Pokaran|Kesamudram|Nirmand|Gorubathan|Sengaon|Rajnandgaon|Porsa|Nekkonda|Nasrullaganj|Saidpur|Kalan|Purwa|Nawabganj|Maharajganj|Beerwah|Basti|Kaptanganj|Bijapur|Palimela|Usur|Gundna|Mukerian|Gurur|Pendra|Pakhanjur|Dindori|Pandariya|Nagrota Bagwan|Kawardha|Nalkheda|Devipatnam|Y Ramavaram|Rampachodavaram|Khilchipur|Dunguripali|Bheden|Palacole|Rolugunta|G Madugula|Rayagada|Gunupur|Gudari|Chandrapur|Ponduru|Ongole|Devarapalle|Kadana|Almora|Kapkot|Pati|Udainagar|Dumaria|Barbigha|Beltangady|Kasaragod|Mandya|Lunawada|Thamarassery|Kahalgaon|Pranpur|Baisa|Shirpur|Vinukonda|Krishnagiri|Pennagaram|Srikalahasti|Tindivanam|Thalavadi|Alathur|Paravur|Pathanapuram|Thiruvananthapuram|Palladam|Perundurai|Kodumudi|Sankari|Dasapalla|Odagaon|Nawadih|Chanho|Raidih|Laikera|Devakottai|Tiruvadanai|Rajasingamangalam|Kunnam|Vikravandi|Kadayampatti|Omalur|Sirkali|Garladinne|Giridih|Baudh Sadar
+Panakkudi|469||4
+Penco|CL||4
+Pankow|DE||4
+Pankshin|NG||4
+Pancevo|RS||4
+Pankhedi|59|1|3
+Pankhu|100||3|T
+Pancas|BR||3
+Panki|186|2
+Panki|110|3
+Pankhabari|272|4
+Panakua|501|5
+Pane ka Plot|161|6
+Pankhi|295|7
+Pankhakhera|60|8
+Pancoron ka Khu|207|9
+Penkonda|684|10
+Pankua|163|11
+Pankhashari|703|12
+Pankanergaon|363|13
+Paneka|84|14
+Pan ka Pura|131|15
+Pankera|10|16
+Phankipani|63|17
+Pankhipur|236|18
+Pankhia|60|19
+Pankuar|20|20
+Pankha Bhar|325|21
+Pan Kunr Khera|92|22
+Penkapur|584|23
+Pankhobari|319|24
+Pankhori|360|25
+Penkaram|586|26
+Pankana|687|27
+Penkaram|586|28
+Pankhra|581|29
+Pankhu|215|30
+Pankibhat|653|31
+Pankota|742|32
+Penkodo|394|33
+Pankatola|400|34
+Panka Charbhata|412|35
+Pankhar|188|36
+Paneka|412|37
+Pan Kheri|669|38
+Penkilapadu|734|39
+Penkilapadu|734|40
+Penkilapadu|734|41
+Pan Kheri|86|42
+Pankil|635|43
+Pankeldadar|534|44
+Penkillapadu|7|45
+Panakupalem|735|46
+Penkulpadu|734|47
+Pankachatra|404|48
+Penakam|404|49
+Pankabadi|404|50
+Pankalgudi|404|51
+Penkivanipeta|40|52
+Panakalapalem|98|53
+Pankapuram|255|54
+Pankhan|662|55
+Pankot|346|56
+Pankar|450|57
+Panakat|451|58
+Pankuan|268|59
+Pankara|238|60
+Pank|459|61
+Panekal|276|62
+Panakola|515|63
+Panakanahalli|140|64
+Pankhi|662|65
+Panakkod|165|66
+Pankhoria|314|67
+Panki|411|68
+Panki Milik|94|69
+Panka|784
+Panakargaon|262|70
+Panakalpalem|752|71
+Panakamutlu|487|72
+Panekulam|265|73
+Penkulapadu|759|74
+Pankalattur|432|75
+Panakallipadi|489|76
+Panakahalli|489|76
+Pankulamba|357|77
+Pannakad|251|78
+Pankalanji|472|79
+Panakottukonam|473|80
+Pannakkinar|629|81
+Pannakattur|489|82
+Pannakkinar|489|83
+Pannakkinattur|70|84
+Pankalsahi|555|85
+Pankua|555|85
+Pankhajuria|555|86
+Penk|446|87
+Pankartoli|81|88
+Panekpani|447|89
+Pankelkhol|401|90
+Panakkarai|434|91
+Panakkudi|83|92
+Pannakottai|83|93
+Pennakkonam|379|94
+Pannakuppam|432|95
+Panakattur|70|96
+Panakattur|70|97
+Pannakkarakottagam|723|98
+Penakacherla|341|99
+Pankharo|235|100
+Pankelpara|401|90
+Pankual|556|101

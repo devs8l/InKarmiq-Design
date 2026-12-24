@@ -1,0 +1,4593 @@
+West Bengal|पश्चिम बंगाल
+Uttar Pradesh|उत्तर प्रदेश
+Tripura|त्रिपुरा
+Telangana|तेलंगाना
+Tamil Nadu|तमिलनाडु
+Sikkim|सिक्किम
+Rajasthan|राजस्थान
+Punjab|पंजाब
+Puducherry|पुदुचेरी
+Odisha|ओडिशा
+Nagaland|नागालैंड
+Mizoram|मिज़ोरम
+Meghalaya|मेघालय
+Manipur|मणिपुर
+Maharashtra|महाराष्ट्र
+Madhya Pradesh|मध्य प्रदेश
+Lakshadweep|लक्षद्वीप
+Kerala|केरल
+Karnataka|कर्नाटक
+Jammu and Kashmir|जम्मू और कश्मीर
+Himachal Pradesh|हिमाचल प्रदेश
+Haryana|हरियाणा
+Gujarat|गुजरात
+Goa|गोवा
+Delhi|दिल्ली
+Chandigarh|चंडीगढ़
+Bihar|बिहार
+Assam|असम
+Arunachal Pradesh|अरुणाचल प्रदेश
+Andhra Pradesh|आंध्र प्रदेश
+Andaman and Nicobar|अंडमान और निकोबार
+Chhattisgarh|छत्तीसगढ़
+Jharkhand|झारखंड
+Uttarakhand|उत्तराखंड
+Ladakh|लद्दाख
+Dadra and Nagar Haveli and Daman and Diu|दादरा और नगर हवेली और दमन और दीव
+
+Zunheboto|10
+Yavatmal|14|यवतमाल
+Yanam|8
+Wokha|10
+West Tripura|2
+West Siang|28
+West Kameng|28
+West Godavari|29
+Gyalshing|5
+Wardha|14|वर्धा
+Warangal Rural|3
+Visakhapatnam|29|विशाखापत्तनम
+Vidisha|15|विदिशा
+Varanasi|1|वाराणसी
+Valsad|22
+Vaishali|26|वैशाली
+Vadodara|22|वडोदरा
+Uttarkashi|33|उत्तरकाशी
+Uttar Kannada|18
+Upper Subansiri|28
+Unnao|1|उन्नाव
+Ujjain|15|उज्जैन
+Udhampur|19|उधमपुर
+Udaipur|6|उदयपुर
+Tumkur|18|तुमकुर
+Tuensang|10
+Tonk|6|टोंक
+Tiruchirappalli|4|तिरुचिरापल्ली
+Tirap|28
+Tikamgarh|15
+The Dangs|22
+Thanjavur|4|तंजावुर
+Thane|14|ठाणे
+Tehri Garhwal|33|टिहरी गढ़वाल
+Surguja|31|सुरगुजा
+Surendranagar|22
+Surat|22|सूरत
+Sundargarh|9|सुंदरगढ
+Sultanpur|1|सुल्तानपुर
+Srinagar|19|श्रीनगर
+Srikakulam|29|श्रीकाकुलम
+South Tripura|2
+Namchi|5|नामची
+Sonipat|21|सोनीपत
+Solapur|14|सोलापुर
+Solan|20
+Siwan|26|सिवान
+Sitapur|1|सीतापुर
+Sitamarhi|26|सीतामढी
+Sirsa|21|सिरसा
+Sirohi|6|सिरोही
+Sirmaur|20
+Pashchim Singhbhum|32|पश्चिमी सिंघभूम
+Shimla|20|शिमला
+Sikar|6|सीकर
+Sidhi|15
+Sibsagar|27
+Shivpuri|15|शिवपुरी
+Shimoga|18
+Shajapur|15|शाजापुर
+Shajahanpur|1|शाहजहांपुर
+Shahdol|15|शहडोल
+Seoni|15|सिवनी
+Sehore|15|सीहोर
+Sawai Madhopur|6|सवाई माधोपुर
+Satna|15|सतना
+Saran|26|सारण
+Sangrur|7
+Sambalpur|9|संबलपुर
+Samastipur|26|समस्तीपुर
+Salem|4|सलेम
+Saharsa|26|सहरसा
+Saharanpur|1|सहारनपुर
+Sagar|15|सागर
+Sabarkantha|22
+Rupnagar|7|रुपनगर
+Rohtas|26|रोहतास
+Rohtak|21|रोहतक
+Rewa|15|रीवा
+Ratnagiri|14|रत्नागिरि
+Ratlam|15|रतलाम
+Ranchi|32|रांची
+Rampur|1|रामपुर
+Ramanathapuram|4|रामनाथपुरम
+Raj Nandgaon|31|राजनंदगांव
+Rajkot|22|राजकोट
+Rajgarh|15
+Rajauri|19
+Raisen|15|रायसेन
+Raipur|31|रायपुर
+Raigarh|31|रायगढ़
+Raichur|18|रायचूड़
+Raebareli|1|रायबरेली
+Puruliya|0|पुरुलिया
+Purnia|26|पूर्णिया
+Purba Champaran|26|पूर्वी चंपारण
+Pudukkottai|4
+Pratapgarh|1|प्रतापगढ़
+Prakasam|29|प्रकाशम
+Puducherry|8|पुदुचेरी
+Pithoragarh|33|पिथौरागढ़
+Pilibhit|1|पीलीभीत
+Phek|10
+Patna|26|पटना
+Patiala|7|पटियाला
+Pashchim Champaran|26|पश्चिम चम्पारण
+Parbhani|14|परभणी
+Panna|15
+Panch Mahals|22
+Pali|6|पाली
+Palamu|32|पलामू
+Osmanabad|14|उस्मानाबाद
+North Tripura|2
+Mangan|5
+Dima Hasao|27
+Nizamabad|3|निज़ामाबाद
+Nilgiris|4
+Nicobar|30
+Nellore|29|नेल्लोर
+Nawada|26|नवादा
+Narsimhapur|15
+Nanded|14|नांदेड
+Nalgonda|3|नलगोंडा
+Nalanda|26|नालंदा
+Nainital|33|नैनीताल
+Nagaur|6|नागौर
+Nadia|0|नादिया
+Mysore|18
+Muzaffarpur|26|मुजफ्फरपुर
+Muzaffarnagar|1|मुज़फ़्फ़रनगर
+Munger|26|मुंगेर
+Morena|15|मुरैना
+Moradabad|1|मुरादाबाद
+Mon|10
+Mokokchung|10
+Mirzapur|1|मिर्ज़ापुर
+Meerut|1|मेरठ
+Medak|3|मेदक
+Mayurbhanj|9
+Mathura|1|मथुरा
+Mandya|18|मंड्या
+Mandsaur|15|मंदसौर
+Mandla|15|मंडला
+Mandi|20|मंडी
+Malda|0|मालदह
+Malappuram|17|मलप्पुरम
+Mainpuri|1|मैनपुरी
+Mahesana|22
+Mahendragarh|21|महेंद्रगढ़
+Mahe|8
+Mahbubnagar|3
+Madurai|4|मदुरै
+Madhubani|26|मधुबनी
+Ludhiana|7|लुधिआणा
+Lucknow|1|लखनऊ
+Lower Subansiri|28
+Lohit|28
+Lalitpur|1|ललितपुर
+Lakhimpur|27|लखिमपुर
+Lahul and Spiti|20
+Leh|34|लेह
+Kurukshetra|21|कुरुक्षेत्र
+Kurnool|29|कुर्नूल
+Kulu|20
+Krishna|29
+Kozhikode|17|कोझिकोड
+Kottayam|17|कोट्टायम
+Kota|6|कोटा
+Koraput|9|कोरापुट
+Kolhapur|14|कोल्हापुर
+Kolar|18|कोलार
+Kohima|10|कोहिमा
+Kodagu|18
+Cooch Behar|0|कोच बिहार
+Kinnaur|20|किन्नौर
+Kheri|1|खीरी
+Kheda|22|खेडा
+East Khasi Hills|12
+Khammam|3|खम्मम
+Kendujhar|9
+Kathua|19|कठुआ
+Karnal|21|करनाल
+Karimnagar|3
+Karbi Anglong|27
+Karaikal|8
+Kapurthala|7|कपुरथला
+Kanpur|1|कानपुर
+Kanniyakumari|4
+Kangra|20
+Kamrup|27
+Kalahandi|9
+Kutch|22
+Junagadh|22|जूनागढ़
+Jalandhar|7|जालंधर
+Jodhpur|6|जोधपुर
+Jind|21|जींद
+Jhunjhunu|6|झुंझुनू
+Jhansi|1|झांसी
+Jhalawar|6|झालावाड़
+Jhabua|15
+Jaunpur|1|जौनपुर
+Jamnagar|22|जामनगर
+Jammu|19|जम्मू
+Jalpaiguri|0
+Jalore|6|जालौर
+Jalgaon|14|जलगांव
+Jalaun|1|जालौन
+Jaisalmer|6|जैसलमेर
+Jaipur|6|जयपुर
+West Jaintia Hills|12
+Jabalpur|15|जबलपुर
+Indore|15|इंदौर
+Idukki|17|इडुक्कि
+Hyderabad|3|हैदराबाद
+Hugli|0
+Hoshiarpur|7|होशियारपुर
+Narmadapuram|15|नर्मदापुरम
+Hisar|21|हिसार
+Hazaribag|32|हज़ारीबाग
+Hassan|18|हसन
+Hardoi|1|हरदोई
+Haora|0
+Hamirpur|20
+Hamirpur|1|हमीरपुर
+Gwalior|15|ग्वालियर
+Gurugram|21|गुड़गांव
+Gurdaspur|7|गुरदासपुर
+Guntur|29|गुंटूर
+Guna|15|गुना
+Gulbarga|18
+Mumbai Suburban|14
+Gorakhpur|1|गोरखपुर
+Gopalganj|26|गोपालगंज
+Gonda|1|गोंडा
+Goalpara|27
+Giridih|32|गिरिडीह
+Ghazipur|1|गाज़ीपुर
+Ghaziabad|1|गाज़ियाबाद
+Gaya|26|गया
+East Garo Hills|12
+Garhwal|33
+Ganjam|9
+Ganganagar|6
+Gandhinagar|22|गांधीनगर
+Firozpur|7
+Fatehpur|1|फ़तेहपुर
+Ferrukhabad|1|फर्रुखाबाद
+Faridkot|7
+Ayodhya|1|अयोध्या
+Etawah|1|इटावा
+Etah|1|एटा
+Ernakulam|17
+East Siang|28
+Khandwa|15|खंडवा
+East Kameng|28
+East Godavari|29
+Gangtok|5|गंगटोक
+Durg|31|दुर्ग
+Dungarpur|6|डूंगरपुर
+Diu|35|दिउ
+Dibrugarh|27|डिब्रूगढ़
+Dibang Valley|28
+Dhule|14|धुले
+Dhenkanal|9
+Dharwad|18|धारवाड
+Dharmapuri|4|धर्मपुरी
+Dhar|15|धार
+Dhanbad|32|धनबाद
+Dewas|15|देवास
+Deoria|1|देवरिया
+Datia|15|दतिया
+Darrang|27|दर्रांग
+Darjeeling|0|दार्जिलिंग
+Darbhanga|26|दरभंगा
+Damoh|15|दमोह
+Daman|35|दमण
+Dakshina Kannada|18|दक्षिण कन्नड
+Cuttack|9|कटक
+YSR|29
+Coimbatore|4|कोयंबटूर
+Churu|6|चूरू
+Chittoor|29|चितूर
+Chittaurgarh|6|चित्तौड़गढ़
+Chitradurga|18|चित्रदुर्ग
+Chikmagalur|18
+Chhindwara|15|छिंदवाड़ा
+Chhatarpur|15|छ्तरपुर
+Chamoli|33|चमोली
+Chamba|20|चंबा
+Kannur|17|कण्णूर
+Kolkata|0|कोलकाता
+Cachar|27
+Bundi|6|बूंदी
+Buldhana|14|बुलढाणा
+Bulandshahr|1|बुलंदशहर
+Budaun|1|बदायूं
+Birbhum|0|बीरभूम
+Bid|14|बीड
+Bilaspur|20|बिलासपुर
+Bilaspur|31|बिलासपुर
+Bikaner|6|बीकानेर
+Bijnor|1|बिजनौर
+Bijapur|18
+Bidar|18|बीदर
+Bhopal|15|भोपाल
+Bhojpur|26|भोजपुर
+Bhiwani|21|भिवानी
+Bhind|15|भिंड
+Bhilwara|6|भीलवाड़ा
+Bhavnagar|22|भावनगर
+Bathinda|7|बठिंडा
+Bharuch|22
+Bharatpur|6|भरतपुर
+Bhandara|14|भंडारा
+Bhagalpur|26|भागलपुर
+Betul|15|बैतूल
+Ballari|18|बेल्लारी
+Belgaum|18|बेलगाम
+Begusarai|26|बेगूसराय
+Basti|1|बस्ती
+Bastar|31|बस्तर
+Barmer|6|बाड़मेर
+Bareilly|1|बरेली
+Purba Bardhaman|0|पूर्व बर्द्धमान
+Baramula|19
+Bara Banki|1
+Banswara|6|बांसवाड़ा
+Bankura|0|बांकुड़ा
+Bangalore Urban|18
+Bangalore Rural|18
+Banda|1|बांदा
+Banas Kantha|22
+Ballia|1|बलिया
+Baleshwar|9
+Balangir|9
+Balaghat|15|बालाघाट
+Bahraich|1|बहराइच
+Azamgarh|1|आज़मगढ़
+Aurangabad|26|औरंगाबाद
+South Andaman|30
+Anantnag|19|अनंतनाग
+Anantapur|29|अनंतपूर
+Amritsar|7|अमृतसर
+Amreli|22|अमरेली
+Ambala|21|अंबाला
+Alwar|6|अलवर
+Almora|33|अलमोरा
+Alappuzha|17
+Prayagraj|1|प्रयागराज
+Aligarh|1|अलीगढ़
+Akola|14|अकोला
+Ajmer|6|अजमेर
+Ahmadabad|22|अहमदाबाद
+Agra|1|आगरा
+Adilabad|3|आदिलाबाद
+Namakkal|4|नमक्कल
+Wayanad|17|वयनाड
+Palakkad|17|पलक्कड
+Shrawasti|1
+Siddharthnagar|1
+Kushinagar|1|कुशीनगर
+Washim|14|वाशिम
+Jalna|14|जालना
+Hingoli|14|हिंगोली
+Ahmadnagar|14|अहमदनगर
+Gondiya|14|गोंदीया
+Gadchiroli|14|गडचिरोली
+Latur|14|लातूर
+Sindhudurg|14|सिंधुदुर्ग
+Raigarh|14|रायगढ़
+Nandurbar|14|नंदुरबार
+Supaul|26|सुपौल
+Madhepura|26|मधेपुरा
+Araria|26|अररिया
+Aizawl|11|आइजोल
+Lunglei|11|लुंगलेई
+Rangareddi|3
+Vizianagaram|29|विजयनगरम
+Thoothukkudi|4|तूतुकुडि
+Perambalur|4|पेरम्बलूरु
+Nagapattinam|4
+Barpeta|27|बारपेटा
+Bongaigaon|27|बंगाईगाँव
+Dhemaji|27
+Dhubri|27|धुबरी
+Golaghat|27
+Hailakandi|27
+Jorhat|27|जोरहट
+Karimganj|27|करीमगंज
+Kokrajhar|27|कोकराझाड़
+Nalbari|27
+Tinsukia|27
+Korba|31|कोरबा
+Dhamtari|31|धमतरी
+Uttar Bastar Kanker|31
+Simdega|32|सिमडेगा
+Godda|32|गोड्डा
+Dumka|32|दुमका
+Latehar|32|लातेहार
+Lohardaga|32|लोहरदगा
+Dindori|15
+Jharsuguda|9|झर्सुगुडा
+Kandhamal|9
+Malkangiri|9
+Rayagada|9
+Anand|22|आनंद
+Jehanabad|26|जहानाबाद
+Buxar|26|बक्सर
+Janjgir-Champa|31
+Dohad|22
+Jamtara|32|जामताड़ा
+Katihar|26|कटिहार
+Kabeerdham|31|कबीरधाम
+Khagaria|26|खगड़िया
+Kishanganj|26|किशनगंज
+Koppal|18|कोप्पल
+Lakhisarai|26|लखीसराय
+Mahasamund|31|महासमुंद
+Murshidabad|0|मुर्शिदाबाद
+Patan|22
+Sheohar|26|शिवहर
+Sheopur|15|श्योपुर
+Thiruvallur|4|तिरुवल्लुर
+Bhadrak|9|भद्रक
+Jagatsinghpur|9
+Kendrapara|9
+Khordha|9|खुर्दा
+Puri|9
+Chennai|4|चेन्नई
+Vellore|4|वेल्लोर
+Tiruvannamalai|4
+Kancheepuram|4
+Villupuram|4
+Cuddalore|4|कडलूर
+Sivaganga|4|शिवगंगा
+Theni|4
+Virudhunagar|4
+Thiruvarur|4|तिरुवरुर
+Davanagere|18|दावणगेरे
+Dausa|6|दौसा
+Dhaulpur|6
+Karauli|6|करौली
+Baran|6
+Rajsamand|6
+Una|20
+Purbi Singhbhum|32|पूर्वी सिंघभूम
+Bokaro|32|बोकारो
+Gumla|32|गुमला
+Ri-Bhoi|12
+West Khasi Hills|12
+Bageshwar|33
+Champawat|33
+Udham Singh Nagar|33
+Koriya|31|कोरिया
+Jashpur|31|जशपुर
+Saraikela|32
+Sahibganj|32|साहेबगंज
+Pakur|32|पाकुर
+Garhwa|32|गढ़वा
+Sheikhpura|26|शेखपुरा
+Hanumangarh|6
+Ambedkar Nagar|1
+Auraiya|1|औरया
+Balrampur|1
+Kanpur Dehat|1|कानपुर देहात
+Maharajganj|1
+Mau|1|मऊ
+Bhadohi|1|भदोही
+Pattanamtitta|17
+Tirunelveli Kattabo|4
+Firozabad|1|फ़िरोज़ाबाद
+Kannauj|1|कनौज
+Kollam|17|कोल्लम
+Thiruvananthapuram|17|तिरुवनन्तपुरम
+Mamit|11|ममित
+Haveri|18|हावेरी
+Gadag|18
+Fatehgarh Sahib|7
+Muktsar|7
+Amravati Division|14
+Aurangabad|14|औरंगाबाद
+Nagpur Division|14
+Nashik Division|14
+Satara Division|14
+Pune Division|14
+Thrissur|17|त्रिशूर
+Ariyalur|4
+Krishnagiri|4|कृष्णगिरि
+Dindigul|4|दिन्दिगुल
+Erode|4|इरोड
+Karur|4|करुर
+Chikkaballapur|18
+Bagalkot|18|बागलकोट
+Chamrajnagar|18
+Udupi|18|उडुपी
+Ramanagara|18
+Yadgir|18|यादगिर
+Pratapgarh|6
+Kolasib|11|कोलसिब
+Dakshin Dinajpur|0|दक्षिण दिनाजपुर
+Peren|10
+South 24 Parganas|0
+Paschim Medinipur|0
+Purba Medinipur|0
+Uttar Dinajpur|0|उत्तर दिनाजपुर
+North 24 Parganas|0
+Central Delhi|24
+North Delhi|24
+South Delhi|24
+East Delhi|24
+North East Delhi|24
+South West Delhi|24
+North West Delhi|24
+West Delhi|24
+New Delhi|24|नई दिल्ली
+Kasaragod|17
+Panchkula|21|पंचकुला
+Mansa|7
+Moga|7|मोगा
+Barnala|7
+Fazilka|7
+Ajitgarh|7
+Shahid Bhagat Singh Nagar|7
+Pathankot|7|पठानकोट
+Tarn Taran|7
+Nuapada|9
+Gajapati|9
+Rudraprayag|33
+Neemuch|15|नीमच
+Khargone|15|खरगोन
+Sonitpur|27
+Haridwar|33|हरिद्वार
+Barwani|15|बड़वानी
+Burhanpur|15|बुरहानपुर
+Baragarh|9|बरगढ़
+Harda|15
+Serchhip|11|सेरछिप
+Bishnupur|13
+Tamenglong|13
+Senapati|13
+Thoubal|13
+Ukhrul|13|उखरुल
+Ashoknagar|15|अशोकनगर
+Katni|15|कटनी
+Kaimur|26
+Morigaon|27
+Chirang|27
+Udalguri|27
+Nagaon|27|नगाँओ
+Jamui|26|जमुई
+Banka|26|बांका
+Nabarangpur|9
+Baksa|27
+Angul|9|अंगुल
+West Garo Hills|12
+Nayagarh|9
+Baudh|9
+Deogarh|32|देवघर
+Kaushambi|1
+Umaria|15|उमरिया
+Porbandar|22|पोरबंदर
+Baghpat|1
+Amroha|1|अमरोहा
+Gautam Buddha Nagar|1
+Mahoba|1|महोबा
+Chitrakoot|1
+Chandauli|1|चंदौली
+Tapi|22
+Navsari|22
+Dehradun|33|देहरादून
+Faridabad|21|फरीदाबाद
+Rewari|21|रेवाड़ी
+Fatehabad|21
+Narmada|22
+Champhai|11|चंफाई
+Churachandpur|13
+Lawngtlai|11
+North Goa|23
+South Goa|23
+Jajpur|9
+Alirajpur|15|अलिराजपुर
+Doda|19
+Anuppur|15
+Bandipore|19
+Badgam|19
+Kishtwar|19
+Bijapur|31|बीजापुर
+Chandrapur|14|चंद्रपुर
+Changlang|28
+Chatra|32|चतरा
+Anjaw|28
+Dakshin Bastar Dantewada|31
+Chandel|13
+Chandigarh|25|चंडीगढ़
+Kodarma|32|कोडरमा
+Dadra & Nagar Haveli|35
+Kulgam|19|कुलगाम
+Samba|19
+Sangli|14|सांगली
+Debagarh|9
+Dhalai|2
+Dimapur|10
+Hathras|1|हाथरस
+Imphal East|13
+Imphal West|13
+Longleng|10
+Jhajjar|21|झज्जर
+Kaithal|21|कैथल
+Kamrup Metropolitan|27
+Palwal|21|पलवल
+Pulwama|19
+Punch|19|पुंछ
+Kasganj|1|कासगंज
+Ramban|19
+Reasi|19
+Mumbai|14|मुंबई
+Panipat|21|पानीपत
+Kargil|34|करगिल
+Khunti|32|खूंटी
+Kiphire|10
+Kurung Kumey|28
+Shupiyan|19
+Singrauli|15|सिंगरौली
+Lower Dibang Valley|28
+Sonbhadra|1
+South Garo Hills|12
+Nuh|21
+North  & Middle Andaman|30
+Lakshadweep|16
+Tiruppur|4|तिरुपुर
+Narayanpur|31|नारायणपुर
+Papum Pare|28
+Ramgarh|32|रामगढ़
+Saiha|11
+Sant Kabir Nagar|1|संत कबीर नगर
+Subarnapur|9
+Tawang|28
+Upper Siang|28
+Yamunanagar|21|यमुनानगर
+Arwal|26|अरवल
+Ganderbal|19|गंदेरबल
+Kupwara|19
+Biswanath|27
+Namsai|28
+Kra Daadi|28
+Siang|28
+Charaideo|27
+Hojai|27
+West Karbi Anglong|27
+South Salmara Mancachar|27
+Surajpur|31|सूरजपुर
+Balrampur|31|बलरामपुर
+Baloda Bazar|31|बलोदा बाज़ार
+Balod|31|बालोद
+Kondagaon|31|कोंडागांव
+Bemetara|31|बेमेतरा
+Gariyaband|31|गरियाबंद
+Mungeli|31|मुंगेली
+Sukma|31|सुकमा
+South East|24
+Shahdara|24
+Devbhumi Dwarka|22
+Mahisagar|22
+Arvalli|22
+Morbi|22
+Gir Somnath|22
+Botad|22
+Chhotaudepur|22
+Charki Dadri|21
+Agar Malwa|15
+Palghar|14|पालघर
+East Jaintia Hills|12
+North Garo Hills|12
+South West Khasi Hills|12
+South West Garo Hills|12
+Suryapet|3
+Vikarabad|3
+Siddipet|3
+Sangareddy|3
+Rajanna Sircilla|3
+Peddapalli|3
+Nagarkurnool|3
+Medchal Malkajgiri|3
+Mancherial|3
+Mahabubabad|3
+Kamareddy|3
+Jogulamba Gadwal|3
+Jayashankar Bhupalapally|3
+Jangoan|3
+Bhadradri Kothagudem|3
+Jagitial|3
+Nirmal|3|निर्मल
+Wanaparthy|3
+Hanamkonda|3
+Yadadri Bhuvanagiri|3
+Gomati|2
+Unakoti|2
+Sepahijala|2
+Khowai|2
+Shamli|1
+Amethi|1
+Hapur|1|हापुड़
+Sambhal|1|संभल
+Kalimpong|0
+Jhargram|0
+Alipurduar|0
+Longding|28
+Kumuram Bheem Asifabad|3
+Majuli|27
+Paschim Bardhaman|0
+Jiribam|13
+Kangpokpi|13
+Noney|13
+Kakching|13
+Kamjong|13
+Pherzawl|13
+Tengnoupal|13
+Lower Siang|28
+Chengalpattu|4|चेंगलपट्टु
+Kallakurichi|4
+Ranipet|4
+Tenkasi|4
+Tirupattur|4
+Mayiladuthurai|4|मयिलदुथुराय
+Shi Yomi|28
+Pakke Kessang|28
+Narayanpet|3
+Mulugu|3
+Niwari|15
+Kamle|28
+Lepa Rada|28
+Saitual|11
+Khawzawl|11|खव्ज्वाल
+Hnahthial|11
+Alluri Sitharama Raju|29
+Anakapalli|29
+Annamayya|29
+Bajali|27
+Bapatla|29
+Chumoukedima|10
+Eastern West Khasi Hills|12
+Eluru|29|एलुरु
+Gaurella Pendra Marwahi|31
+Khairgarh Chhuikhadan Gandai|31
+Konaseema|29
+Malerkotla|7
+Manendragarh Chirimiri Bharatpur|31
+Mohla Manpur Ambagarh Chouki|31
+Nandyal|29
+Noklak|10
+NTR|29
+Pakyong|5
+Palnadu|29
+Parvathipuram Manyam|29
+Sakti|31
+Sarangarh Bilaigarh|31
+Kakinada|29|काकीनाडा
+Soreng|5
+Sri Sathya Sai|29
+Tirupati|29|तिरुपति
+Tseminyu|10
+Vijayanagar|18
+Tamulpur|27
+|27
+|14
+|12
+|13
+|9
+|17
+|22
+|23
+|8
+|4
+|1
+|31
+|29
+|2
+|30
+|28
+|15
+|34
+|18
+|6
+|20
+|0
+|35
+|11
+|21
+|10
+|7
+|32
+|19
+|33
+|24
+|26
+|5
+|25
+
+v vi vr vd vu vn vl vp vs vk vh vj vt vm vg vv vc vb b bj bn bnr bng bnd bni bnu bnn bnk bnj bns bnp bnt bnv bnm bnb bnl bnh bnc br bru bri brs brj brn brl brk brh brd brm brt brv brg brb brc brp brr bu bun bup buj bus bud but bug buc bur burs buri buru burv burm burn burh burr burg burl burd burt burj burb burk burp burc buk bub buv bul bum bui buh bk bl blm blu blg blr blp blb bli bln blt bls blk blv bld blc bll blj blh bi bij bin bir bil bik biv bis bih bic bid bim bit bip bib biu big bt btm btp btr bti btg btu btl btn bts btk btt btb btv btd btj bth btc bg bgd bgl bgk bgu bgr bgj bgm bgp bgs bgn bgb bgv bgi bgt bgc bgh bgg bs bsr bsu bst bsi bsl bsn bsk bsv bsm bsp bsb bsg bsh bsd bsj bsc bss bm bv bp bh bd bdi bdr bdl bdj bdp bdu bdg bds bdv bdn bdm bdb bdk bdc bdt bdd bdh bc bb t ti tir tin tij tiu tip tic tik til tis tit tim tib tig tiv tih tii tid tr tn tng tnj tnt tnp tnd tnu tnb tns tnl tnc tnn tnk tnr tni tnh tnm tnv tu tur tuk tub tum tut tun tup tul tui tus tug tud tuv tuj tuc tuh tb th tg ts tl tm tk tt tp tv td tc tj s su sur sup suj suk sun sung suns sunc sunb suni sunr sund sunn sunl sunt sunm sunp sunj sunv sunk sunu sunh sug sub sut suv sul sum sui suc sus suh sud sr sri srj srk srn srg srt srp srb srv src srd sru srl srm srr srs srh sn snb snt sng snj sni snd snn snm snp snv snl sns snk snr snu snc snh si siv sid sin sij sir sit sim sil sib sih sis sip sik sig siu sic sii sl slv slm slt sli slj slk slu slp slr sll sld slg slb slh sln sls slc sm sd sp st sh sv sk sg sj sb ss sc r rs rn rnc rng rnd rni rnb rnp rnk rns rnt rnl rnu rnv rnj rnn rnm rnr rnh rj ri rk ru rui rum rus ruh rut rud rur rub run rug ruk rup ruc ruj ruv rul rb rv rm rmg rmi rmn rms rmt rmd rmu rmc rmv rml rmh rmk rmj rmm rmr rd rh rl rc rt rp rg rr p pu pun pur purt puru purn puri purb purm purd purj purv purvu purvk purvi purvb purvc purvl purvp purvn purvd purvm purvg purvt purvr purvs purvj purvh purvv purl purs purk purc purp purr purg purh pui put pud puj pus puk pub pul pup puh puc pug pum puv pi pin piu pis pik pil pir pij pic pit pid pii pip pih pim pig piv pib pt ptn pti ptr ptl pth ptu ptp ptm ptv ptj ptt ptg pts ptc ptd ptk ptb pr pri prt prg prb prn pru prs prk prm prl prj prd prp prr prv prc prh pn pnj png pnu pni pns pnm pnv pnd pnc pnl pnp pnb pnt pnr pnk pnn pnh ps pk pl pln plb plu plm plr plv pli plk plg plt plj plp pld pls plh plc pll pd pj pv pg pb pm pc ph pp n nu nuv nuk nur nut nui nud nus nun nub num nug nuj nuh nuc nup nul nuu ns nj ng ngp ngu ngs ngn ngi ngr ngd ngh ngb ngl nglp nglv ngld nglu nglm nglr nglt ngln ngls nglk nglj nglg nglb nglc nglh ngll ngli ngv ngg ngk ngm ngt ngj ngc nv nb ni nin nij nir nim nid nit niv nik nis nig nip nil nih niu nib nic nii nn np nd nl nr nrl nrs nrm nri nru nrv nrn nrk nrg nrj nrb nrd nrt nrr nrp nrc nrh nt nk nm nh nc m mr mru mrt mri mrk mrd mrs mrn mrl mrb mrj mrv mrg mrm mrp mrc mrr mrh md mdu mdr mdl mdn mdi mdv mds mdc mdk mdp mdg mdt mdb mdj mdd mdm mdh mu mun mum mus mul mug muj mur mud muh muk mut mup mub muv mui muc ml mlb mli mlg mln mlk mlm mlt mlr mlp mld mlv mlu mlj mlc mls mlh mll mk mn mnu mnd mni mnt mng mns mnc mnp mnm mnk mnj mnv mnr mnl mnn mnb mnh mi min mis mil mid mir mip mij mik mig mim mit mii mih mib miu mic miv ms mt mv mhs mhi mhb mhr mhj mhu mhn mhk mhv mhm mhg mhl mhd mht mhp mhc mhh mj mc mg mm c cn cni cng cnd cnj cnb cnr cnp cnl cnt cns cnc cnk cnm cnu cnn cnv cnh ct cu cun cuj cuk cui cul cur cuh cup cuc cum cus cut cud cug cuv cub cl ci cik cij cip cib cin cinj cinb cini cind cinu cinn cinc cing cint cins cinm cinl cinv cinh cinp cink cinr cis cih cim cit cil cir cic cig cii cid civ ciu cr ck cb cp cs cm cv cc cj cg cd ch l lu lud luk lun lub lui luh lul lum lus lug luj luv lur lup lut luu luc lk lp li ln lg lh lt lv ls ld lr ll lm lj lc lb k ku kut kutk kutu kutj kutb kutd kuti kutp kutm kutr kuth kutn kutg kutc kuts kutt kutl kutv kui kul kulk kuln kull kulm kult kulp kulv kulu kuli kulr kulc kuld kulg kuls kulb kulj kulh kur kurd kuri kurn kurb kuru kurl kurm kurs kurg kurp kurj kurk kurt kurc kurv kurr kurh kun kuns kunj kunm kunk kuni kunt kunb kund kunu kunr kung kunc kunp kunv kunn kunl kunh kuj kup kum kuv kub kuh kuk kuc kud kus kuu kug kn knp knn knu knt kni knd knb kng knj knk kns knc knm knl knv knr knh kv kl kli klk klg klu klb klm kln klv klr klt kld kls klp klh kll klc klj kb ki kis kin kip kik kir kiu kig kiv kim kit kil kib kij kii kid kic kih ks ksu ksi ksb ksk ksg ksn ksl kst ksm ksr ksv kss ksd ksp ksj ksh ksc km kr krb krj krc krs krt krk kru krn kri krp krd krv krm krg krl krr krh kk kd kt ktm ktk ktn kts kti ktc ktl ktb ktu ktg ktr ktp ktt ktv ktd kth ktj kj kp kg kc kh j ju jud jun juc juj juk juh jus juu jui jur jum jut jub jug jul juv jup jm ji jip jig jib jii jin jiu jik jid jil jij jim jit jic jis jiv jir jih jb jn jp jk jd jl jj jr jg jh jt js jv jc i in ir id iu is ic ik iv ij il ib it ip im ig ii ih h hi hu huv hui huj huh hun hus huc hub hum hul hug hur hud hup huk hut huu hv hj hs hn hp hr hrb hrr hrt hru hrm hrg hri hrd hrn hrj hrl hrp hrs hrv hrk hrh hrc ht hm hl hc hk hb hg hd hh g gv gj gu gur guru gurg gurk guri gurt gurp gurj gurn gurs gurm gurd gurb gurl gurr gurv gurh gurc gui gun gus gud guj gul guv guh gum gut guk gup gug gub guc guu gn gnj gnu gnr gng gnd gnt gnv gnk gnb gns gnn gni gnp gnl gnh gnc gnm gi gk gr grj grt grd grn grv grk gru gri grl grs grm grc grr grp grb grg grh gt gl gb gd gm gg gs gp gc gh d du dun dub dul dur duk dus dui dum dud dug duh duj duv dup duc dut dn dnb dnn dnd dnp dni dnv dng dns dnl dnt dnk dnr dnu dnm dnj dnc dnh dl di dil dir did din dih dip dib div dij dis dik dit dig dim diu dic dii dk dj dt dp dg dv dm dr drs drv dri drg drn drm drj drb drt dru drp drk drl drc drh drd drr dh dc ds db dd a au am amr amn amg ams ami amu amd amh aml amt amm amk amv amj amc al alh alg alk alm alp alv ali ald alu als aln alb alt alr alj alc all ah ag ab ad an ani ans ant ank anb ann anp ang anh and anu anl anj anr anc anm anv ak as ar ark arm ard ari aru arl arb arp arg arr art arc arj arn ars arv arh av aj ap at ai ac u ug ut ur us ul un up um uj ud ui ub uv uk uh uc uu
+
+Visakhapatnam|11||7||विशाखापत्तनम|Vizag
+Virar|670||7||विरार
+Vijayawada|750||7||विजयवाड़ा|Bezawada
+Varanasi|13||7||वाराणसी|Banaras
+Vadodara|16||7||वडोदरा|Baroda
+Tirunelveli|469||7||तिरुनलवेली
+Tiruchirappalli|27||7||तिरुचिरापल्ली|Trichy
+Thane|32||7||ठाणे
+Surat|36||7||सूरत
+Srinagar|39||7||श्रीनगर
+Rasapudipalem|11||7
+Ranchi|81||7||राँची
+Rajkot|85||7||राजकोट
+Raipur|89||7||रायपुर
+Pune|484||7||पुणे|Poona
+Pimpri|484||7||पिंपरी
+Patna|103||7||पटना
+Nowrangapur|551||7
+Nashik|482||7||नाशिक
+Najafgarh|511||7||नजफगढ़
+Nagpur|481||7||नागपुर
+Meerut|136||7||मेरठ
+Madurai|151||7||मदुरै
+Chennai|428||7||चेन्नई|Madras
+Ludhiana|153||7||लुधियाना
+Lucknow|154||7||लखनऊ
+Kota|167||7||कोटा
+Kanpur|186||7||कानपुर|Cawnpore
+Kalyan|32||7||कल्याण
+Jodhpur|194||7||जोधपुर
+Jamshedpur|445||7||जमशेदपुर
+Jaipur|208||7||जयपुर
+Jabalpur|210||7||जबलपुर
+Indore|211||7||इंदौर
+Hyderabad|213||7||हैदराबाद
+Howrah|221||7||हावड़ा
+Gwalior|224||7||ग्वालियर
+Ghaziabad|237||7||गाज़ियाबाद
+Faridabad|570||7||फरीदाबाद
+Dombivali|32||7||डोंबिवली
+Dhanbad|267||7||धनबाद
+Delhi|793||7||दिल्ली
+Coimbatore|279||7||कोयंबटूर
+Kolkata|290||7||कोलकाता|Calcutta
+Mumbai|764||7||मुंबई|Bombay
+Bhopal|304||7||भोपाल
+Bengaluru|328||7||बेंगलुरु|Bangalore
+Aurangabad|480||7||औरंगाबाद|Sambhajinagar
+Amritsar|342||7||अमृतसर
+Prayagraj|348||7||प्रयागराज|Allahabad
+Ahmedabad|352||7||अहमदाबाद
+Agra|353||7||आगरा
+Navi Mumbai|32||7||नवी मुंबई
+Shivaji Nagar|484||7
+Pimpri-Chinchwad|484||7||पिंपरी-चिंचवड़
+Kallakurichi|719||7
+Dubai|AE||7
+Sharjah|AE||7
+Abu Dhabi|AE||7
+Kabul|AF||7
+Yerevan|AM||7
+Luanda|AO||7
+Buenos Aires|AR||7
+Cordoba|AR||7
+Vienna|AT||7
+Perth|AU||7
+Adelaide|AU||7
+Sydney|AU||7
+Melbourne|AU||7
+Brisbane|AU||7
+Baku|AZ||7
+Rangpur|BD||7
+Dhaka|BD||7
+Gazipur|BD||7
+Chattogram|BD||7
+Khulna|BD||7
+Brussels|BE||7
+Ouagadougou|BF||7
+Sofia|BG||7
+Santa Cruz de la Sierra|BO||7
+La Paz|BO||7
+Recife|BR||7
+Maceio|BR||7
+Fortaleza|BR||7
+Belem|BR||7
+Sao Paulo|BR||7
+Salvador|BR||7
+Rio de Janeiro|BR||7
+Porto Alegre|BR||7
+Guarulhos|BR||7
+Goiania|BR||7
+Curitiba|BR||7
+Campinas|BR||7
+Brasilia|BR||7
+Belo Horizonte|BR||7
+Manaus|BR||7
+Minsk|BY||7
+Calgary|CA||7
+Edmonton|CA||7
+Montreal|CA||7
+Ottawa|CA||7
+Toronto|CA||7
+Mbuji-Mayi|CD||7
+Kisangani|CD||7
+Kananga|CD||7
+Lubumbashi|CD||7
+Kinshasa|CD||7
+Pointe-Noire|CG||7
+Brazzaville|CG||7
+Abobo|CI||7
+Abidjan|CI||7
+Santiago|CL||7
+Yaounde|CM||7
+Douala|CM||7
+UEruemqi|CN||7
+Zunyi|CN||7
+Zoucheng|CN||7
+Zigong|CN||7
+Zhuzhou|CN||7
+Zhongwei|CN||7
+Zhengzhou|CN||7
+Zhaoqing|CN||7
+Zhanjiang|CN||7
+Zibo|CN||7
+Anyang|CN||7
+Zaozhuang|CN||7
+Kunshan|CN||7
+Yunfu|CN||7
+Yulin|CN||7
+Yongzhou|CN||7
+Yishui|CN||7
+Yinchuan|CN||7
+Yichun|CN||7
+Yixing|CN||7
+Yichang|CN||7
+Yantai|CN||7
+Yangzhou|CN||7
+Zhangjiagang|CN||7
+Yangpu|CN||7
+Yancheng|CN||7
+Shangrao|CN||7
+Xuhui|CN||7
+Xuchang|CN||7
+Xinyang|CN||7
+Xinxiang|CN||7
+Xining|CN||7
+Xianyang|CN||7
+Zhuhai|CN||7
+Xiangyang|CN||7
+Xi'an|CN||7
+Xiamen|CN||7
+Wuzhong|CN||7
+Wuxi|CN||7
+Changde|CN||7
+Wuhu|CN||7
+Wuhan|CN||7
+Wuchang|CN||7
+Wenzhou|CN||7
+Weinan|CN||7
+Weifang|CN||7
+Tianshui|CN||7
+Tianjin|CN||7
+Chengtangcun|CN||7
+Tangshan|CN||7
+Taizhou|CN||7
+Taiyuan|CN||7
+Tai'an|CN||7
+Suzhou|CN||7
+Suqian|CN||7
+Songjiang|CN||7
+Shiyan|CN||7
+Shijiazhuang|CN||7
+Shenzhen|CN||7
+Shaoxing|CN||7
+Shaoguan|CN||7
+Shantou|CN||7
+Shangqiu|CN||7
+Shanghai|CN||7
+Sanya|CN||7
+Rui'an|CN||7
+Jieyang|CN||7
+Qujing|CN||7
+Quanzhou|CN||7
+Qinzhou|CN||7
+Jinjiang|CN||7
+Qingpu|CN||7
+Huai'an|CN||7
+Qingdao|CN||7
+Qingyuan|CN||7
+Puyang|CN||7
+Putuo|CN||7
+Putian|CN||7
+Pudong|CN||7
+Ningbo|CN||7
+Neijiang|CN||7
+Nanyang|CN||7
+Nantong|CN||7
+Nanning|CN||7
+Nanjing|CN||7
+Nanchong|CN||7
+Nanchang|CN||7
+Minhang|CN||7
+Mianyang|CN||7
+Meishan|CN||7
+Maoming|CN||7
+Luoyang|CN||7
+Luohe|CN||7
+Lu'an|CN||7
+Longyan|CN||7
+Guankou|CN||7
+Puning|CN||7
+Liuzhou|CN||7
+Linyi|CN||7
+Liaocheng|CN||7
+Wuwei|CN||7
+Lianjiang|CN||7
+Lanzhou|CN||7
+Kunming|CN||7
+Kaifeng|CN||7
+Jiujiang|CN||7
+Jining|CN||7
+Jinhua|CN||7
+Jingzhou|CN||7
+Jinan|CN||7
+Jiaxing|CN||7
+Jiangmen|CN||7
+Yangjiang|CN||7
+Jiading|CN||7
+Huzhou|CN||7
+Cixi|CN||7
+Huizhou|CN||7
+Huainan|CN||7
+Huaibei|CN||7
+Heze|CN||7
+Heshan|CN||7
+Hengyang|CN||7
+Hefei|CN||7
+Hanzhong|CN||7
+Hangzhou|CN||7
+Changzhi|CN||7
+Handan|CN||7
+Haikou|CN||7
+Guiyang|CN||7
+Guilin|CN||7
+Guigang|CN||7
+Guangzhou|CN||7
+Ganzhou|CN||7
+Fuzhou|CN||7
+Fuzhou|CN||7
+Fuyang|CN||7
+Foshan|CN||7
+Xinyi|CN||7
+Dongguan|CN||7
+Dazhou|CN||7
+Dalian|CN||7
+Yiwu|CN||7
+Chongqing|CN||7
+Jiangyin|CN||7
+Chengdu|CN||7
+Chaozhou|CN||7
+Changzhou|CN||7
+Changsha|CN||7
+Bozhou|CN||7
+Bijie|CN||7
+Beijing|CN||7
+Baoshan|CN||7
+Baoding|CN||7
+Suzhou|CN||7
+Nanhai|CN||7
+Shenyang|CN||7
+Jinzhou|CN||7
+Jilin|CN||7
+Hohhot|CN||7
+Harbin|CN||7
+Fushun|CN||7
+Datong|CN||7
+Daqing|CN||7
+Changchun|CN||7
+Baotou|CN||7
+Anshan|CN||7
+Zhongshan|CN||7
+Changshu|CN||7
+Hezhou|CN||7
+Zhu Cheng City|CN||7
+Ordos|CN||7
+Taizhou|CN||7
+Liupanshui|CN||7
+Xuzhou|CN||7
+Panjin|CN||7
+Lianyungang|CN||7
+Jinzhong|CN||7
+Baoji|CN||7
+Puxi|CN||7
+Bayan Nur|CN||7
+Bazhong|CN||7
+Wanzhou|CN||7
+Qingyang|CN||7
+Bao'an|CN||7
+Luohu|CN||7
+Lueliang|CN||7
+Fengxiang|CN||7
+Medellin|CO||7
+Cali|CO||7
+Bogota|CO||7
+Barranquilla|CO||7
+Havana|CU||7
+Prague|CZ||7
+Munich|DE||7
+Koeln|DE||7
+Hamburg|DE||7
+Berlin|DE||7
+Copenhagen|DK||7
+Santo Domingo|DO||7
+Santiago de los Caballeros|DO||7
+Algiers|DZ||7
+Quito|EC||7
+Guayaquil|EC||7
+Shubra al Khaymah|EG||7
+Cairo|EG||7
+Giza|EG||7
+Alexandria|EG||7
+Madrid|ES||7
+Barcelona|ES||7
+Addis Ababa|ET||7
+Paris|FR||7
+London|GB||7
+Birmingham|GB||7
+Tbilisi|GE||7
+Kumasi|GH||7
+Accra|GH||7
+Conakry|GN||7
+Camayenne|GN||7
+Kowloon|HK||7
+Hong Kong|HK||7
+New Territories|HK||7
+Hong Kong Island|HK||7
+Port-au-Prince|HT||7
+Pest|HU||7
+Budapest|HU||7
+Medan|ID||7
+Makassar|ID||7
+Bandar Lampung|ID||7
+Tangerang|ID||7
+Surabaya|ID||7
+Semarang|ID||7
+Pekanbaru|ID||7
+Palembang|ID||7
+Jepara|ID||7
+Jakarta|ID||7
+Depok|ID||7
+Bogor|ID||7
+Bekasi|ID||7
+Bandung|ID||7
+Batam|ID||7
+South Tangerang|ID||7
+Dublin|IE||7
+Kirkuk|IQ||7
+Karbala|IQ||7
+Erbil|IQ||7
+Baghdad|IQ||7
+Al Mawsil al Jadidah|IQ||7
+Mosul|IQ||7
+Basrah|IQ||7
+Sadr City|IQ||7
+Tehran|IR||7
+Tabriz|IR||7
+Shiraz|IR||7
+Mashhad|IR||7
+Karaj|IR||7
+Isfahan|IR||7
+Rome|IT||7
+Milan|IT||7
+Amman|JO||7
+Yokohama|JP||7
+Tokyo|JP||7
+Osaka|JP||7
+Nagoya|JP||7
+Kyoto|JP||7
+Kobe|JP||7
+Kawasaki|JP||7
+Hiroshima|JP||7
+Fukuoka|JP||7
+Sendai|JP||7
+Sapporo|JP||7
+Saitama|JP||7
+Nairobi|KE||7
+Mombasa|KE||7
+Kakamega|KE||7
+Phnom Penh|KH||7
+Pyongyang|KP||7
+Ulsan|KR||7
+Daejeon|KR||7
+Daegu|KR||7
+Suwon|KR||7
+Seoul|KR||7
+Busan|KR||7
+Gwangju|KR||7
+Goyang-si|KR||7
+Incheon|KR||7
+Changwon|KR||7
+Shymkent|KZ||7
+Astana|KZ||7
+Almaty|KZ||7
+Ra's Bayrut|LB||7
+Beirut|LB||7
+Monrovia|LR||7
+Tripoli|LY||7
+Tangier|MA||7
+Rabat|MA||7
+Fes|MA||7
+Casablanca|MA||7
+Antananarivo|MG||7
+Bamako|ML||7
+Yangon|MM||7
+Mandalay|MM||7
+Nouakchott|MR||7
+Lilongwe|MW||7
+Gustavo Adolfo Madero|MX||7
+Puebla|MX||7
+Merida|MX||7
+Iztapalapa|MX||7
+Ecatepec de Morelos|MX||7
+Ciudad Nezahualcoyotl|MX||7
+Mexico City|MX||7
+Zapopan|MX||7
+Tijuana|MX||7
+Santiago de Queretaro|MX||7
+Monterrey|MX||7
+Mexicali|MX||7
+Leon de los Aldama|MX||7
+Guadalajara|MX||7
+Ciudad Juarez|MX||7
+Kuala Lumpur|MY||7
+Matola|MZ||7
+Maputo|MZ||7
+Niamey|NE||7
+Sokoto|NG||7
+Port Harcourt|NG||7
+Onitsha|NG||7
+Maiduguri|NG||7
+Lagos|NG||7
+Kano|NG||7
+Kaduna|NG||7
+Jos|NG||7
+Ilorin|NG||7
+Ibadan|NG||7
+Benin City|NG||7
+Abuja|NG||7
+Aba|NG||7
+Oslo|NO||7
+Kathmandu|NP||7
+Auckland|NZ||7
+Trujillo|PE||7
+Lima|PE||7
+Callao|PE||7
+Arequipa|PE||7
+Zamboanga|PH||7
+Taguig|PH||7
+Quezon City|PH||7
+Manila|PH||7
+Davao|PH||7
+Caloocan|PH||7
+Budta|PH||7
+Malingao|PH||7
+Rawalpindi|PK||7
+Quetta|PK||7
+Peshawar|PK||7
+Multan|PK||7
+Lahore|PK||7
+Karachi|PK||7
+Hyderabad|PK||7
+Gujranwala|PK||7
+Faisalabad|PK||7
+Bannu|PK||7
+Warsaw|PL||7
+Asuncion|PY||7
+Bucharest|RO||7
+Belgrade|RS||7
+Voronezh|RU||7
+Volgograd|RU||7
+Ufa|RU||7
+Saint Petersburg|RU||7
+Samara|RU||7
+Rostov-on-Don|RU||7
+Nizhniy Novgorod|RU||7
+Moscow|RU||7
+Kazan|RU||7
+Yekaterinburg|RU||7
+Omsk|RU||7
+Novosibirsk|RU||7
+Krasnoyarsk|RU||7
+Chelyabinsk|RU||7
+Kigali|RW||7
+Makkah|SA||7
+Jeddah|SA||7
+Riyadh|SA||7
+Madinah|SA||7
+Dammam|SA||7
+Omdurman|SD||7
+Khartoum North|SD||7
+Khartoum|SD||7
+Stockholm|SE||7
+Singapore|SG||7
+Touba|SN||7
+Pikine|SN||7
+Dakar|SN||7
+Mogadishu|SO||7
+Aleppo|SY||7
+Damascus|SY||7
+N'Djamena|TD||7
+Lome|TG||7
+Bangkok|TH||7
+Ashgabat|TM||7
+Konya|TR||7
+Kayseri|TR||7
+Izmir|TR||7
+Gaziantep|TR||7
+Diyarbakir|TR||7
+Antalya|TR||7
+Ankara|TR||7
+Adana|TR||7
+Istanbul|TR||7
+Bursa|TR||7
+Taipei|TW||7
+Tainan|TW||7
+Taichung|TW||7
+Kaohsiung|TW||7
+New Taipei City|TW||7
+Mwanza|TZ||7
+Dar es Salaam|TZ||7
+Kyiv|UA||7
+Kharkiv|UA||7
+Kampala|UG||7
+Jacksonville|US||7
+Philadelphia|US||7
+Dallas|US||7
+Fort Worth|US||7
+Houston|US||7
+San Antonio|US||7
+Chicago|US||7
+The Bronx|US||7
+Brooklyn|US||7
+Manhattan|US||7
+New York City|US||7
+Queens|US||7
+Phoenix|US||7
+Los Angeles|US||7
+San Diego|US||7
+Montevideo|UY||7
+Tashkent|UZ||7
+Valencia|VE||7
+Maracaibo|VE||7
+Caracas|VE||7
+Barquisimeto|VE||7
+Ho Chi Minh City|VN||7
+Hue|VN||7
+Hanoi|VN||7
+Haiphong|VN||7
+Da Nang|VN||7
+Can Tho|VN||7
+Bien Hoa|VN||7
+Sanaa|YE||7
+Aden|YE||7
+Soweto|ZA||7
+Pretoria|ZA||7
+Gqeberha|ZA||7
+Johannesburg|ZA||7
+Durban|ZA||7
+Cape Town|ZA||7
+Lusaka|ZM||7
+Harare|ZW||7
+Warangal|693||6||वारंगल
+Vellore|429||6||वेल्लोर
+Ulhasnagar|32||6||उल्हासनगर
+Ujjain|21||6||उज्जैन
+Udaipur|23||6||उदयपुर
+Tumakuru|24||6||तुमकुरु|Tumkur
+Thiruvananthapuram|473||6||तिरुवनंतपुरम|Trivandrum
+Thrissur|485||6||त्रिशूर|Trichur
+Tiruppur|629||6||तिरुपुर
+Rajpur Sonarpur|501||6
+Shyamnagar|214||6
+Solapur|44||6||सोलापुर|Sholapur
+Shivamogga|58||6||शिवमोगा|Shimoga
+Siliguri|272||6||सिलीगुड़ी
+Shahjahanpur|60||6||शाहजहाँपुर
+Sangli|598||6||सांगली
+Salem|70||6||सेलम
+Saharanpur|72||6||सहारनपुर
+Rohtak|77||6||रोहतक
+Ramgundam|680||6
+Rajamahendravaram|255||6
+Kollam|472||6||कोल्लम|Quilon
+Punasa|253||6
+Puducherry|99||6||पुदुचेरी|Pondicherry
+Patiala|104||6||पटियाला
+Parbhani|106||6||परभणी
+Panihati|505||6||पानीहाटी
+Nizamabad|115||6||निज़ामाबाद
+New Delhi|514||6||नई दिल्ली
+Nellore|118||6||नेल्लोर
+Narela|507||6
+Nanded|121||6||नांदेड
+Mysuru|127||6||मैसूरु|Mysore
+Muzaffarpur|128||6||मुजफ्फरपुर
+Muzaffarnagar|129||6||मुज़फ़्फ़रनगर
+Moradabad|132||6||मुरादाबाद
+Mathura|139||6||मथुरा
+Mangaluru|276||6||मंगलुरु|Mangalore
+Malegaon|482||6||मालेगांव
+Loni|237||6||लोनी
+Latur|367||6||लातूर
+Kurnool|162||6||कुरनूल
+Kulti|709||6
+Kukatpally|682||6||कुकातपल्ले
+Kozhikode|165||6||कोझिकोड|Calicut
+Korba|392||6||कोरबा
+Kolhapur|169||6||कोल्हापुर
+Karol Bagh|506||6||करोल बाग
+Karnal|181||6||करनाल
+Kamarhati|505||6
+Kakinada|756||6||काकीनाडा
+Junagadh|192||6||जूनागढ़
+Jalandhar|193||6||जालंधर
+Jhansi|197||6||झांसी
+Jamnagar|201||6||जामनगर
+Jammu|202||6||जम्मू
+Jalgaon|205||6||जलगांव
+Hubballi|264||6||हुबली|Hubli
+Hisar|217||6||हिसार
+Gurugram|225||6||गुरुग्राम|Gurgaon
+Guntur|227||6||गुंटूर
+Kalaburagi|229||6||कलबुर्गी|Gulbarga
+Gorakhpur|231||6||गोरखपुर
+Gaya|238||6||गया
+Gauriganj|700||6||गौरीगंज
+Guwahati|608||6||गुवाहाटी|Gauhati
+Firozabad|470||6||फ़िरोज़ाबाद
+Erode|489||6||इरोड
+Durgapur|709||6||दुर्गापुर
+Dhule|262||6||धुले
+Dharavi|615||6||धारावी
+Dehradun|569||6||देहरादून
+Davangere|438||6||दावणगेरे
+Cuttack|277||6||कटक
+Kadapa|278||6||कडपा
+Kochi|251||6||कोच्चि|Cochin
+Chandrapur|587||6||चंद्रपुर|Chanda
+Chandigarh|593||6||चंडीगढ़
+Brahmapur|241||6||ब्रह्मपुर
+Borivli|230||6||बोरिवली
+Bokaro|446||6||बोकारो
+Bilimora|568||6
+Bilaspur|299||6||बिलासपुर
+Bikaner|300||6||बीकानेर
+Vijayapura|302||6||विजयपुरा|Bijapur
+Bhubaneswar|426||6||भुवनेश्वर
+Bhiwandi|32||6||भिवंडी
+Bhilwara|308||6||भीलवाड़ा
+Bhilai|257||6||भिलाई
+Bhayandar|32||6||भायंदर
+Bhavnagar|309||6||भावनगर
+Bhatpara|505||6||भाटपाड़ा
+Bhagalpur|314||6||भागलपुर
+Ballari|316||6||बेल्लारी|Bellary
+Belagavi|317||6||बेलगावी|Belgaum
+Bareilly|322||6||बरेली
+Bardhaman|323||6||बर्धमान
+Avadi|422||6
+Asansol|709||6||आसनसोल
+Amravati|479||6||अमरावती
+Ambattur|422||6
+Alwar|345||6||अलवर
+Aligarh|349||6||अलीगढ़
+Akola|350||6||अकोला
+Ajmer|351||6||अजमेर
+Ahilyanagar|364||6||अहिल्यानगर
+Agartala|4||6||अगरतला
+Maheshtala|501||6
+Modinagar|237||6||मोदीनगर
+Thoothukudi|378||6||तूतुकुडि
+Jajmau|186||6||जाजमऊ
+Gundupalaiyam|99||6
+Rohini|507||6||रोहिणी
+Kanayannur|251||6
+Yelahanka|328||5||यलहंक
+Yavatmal|1||5
+Yamuna Nagar|638||5
+Wardha|9||5||वर्धा
+Vizianagaram|377||5||विजयनगरम
+Vidisha|12||5||विदिशा
+Veraval|665||5
+Vejalpur|108||5
+Vasco da Gama|578||5
+Valsad|14||5
+Uppal Kalan|682||5
+Unnao|20||5||उन्नाव
+Uluberiya|221||5
+Udupi|494||5||उडुपी
+Udgir|367||5
+Ooty|116||5
+Tonk|26||5||टोंक
+Titagarh|505||5
+Tiruvottiyur|428||5
+Tiruvannamalai|430||5
+Tirupati|759||5||तिरुपति
+Tinsukia|391||5
+Thanjavur|31||5||तंजावुर|Tanjore
+Thanesar|161||5
+Thenali|227||5
+Tambaram|718||5||तांबरम
+Tadpatri|341||5
+Tadepalligudem|7||5
+Suriapet|675||5
+Surendranagar|35||5
+Sultanpur|38||5||सुल्तानपुर
+Sujangarh|280||5
+Srikakulam|40||5||श्रीकाकुलम
+Sopara|670||5
+Sonipat|43||5||सोनीपत
+Siwan|46||5||सिवान
+Sivakasi|436||5||शिवकाशी
+Sitapur|47||5||सीतापुर
+Sirsa|49||5||सिरसा
+Shimla|53||5||शिमला|Simla
+Silchar|291||5||सिलचर
+Sikar|54||5||सीकर
+Shrirampur|214||5
+Shivpuri|57||5||शिवपुरी
+Shillong|177||5||शिलोंग
+Shantipur|126||5
+Seoni|62||5||सिवनी
+Sehore|63||5||सीहोर
+Secunderabad|682||5||सिकंदराबाद
+Sawai Madhopur|64||5||सवाई माधोपुर
+Satna|65||5||सतना
+Satara|483||5
+Sasaram|76||5||सासाराम
+Sambhal|702||5||संभल
+Sambalpur|68||5||संबलपुर
+Saharsa|71||5||सहरसा
+Saugor|73||5
+Roorkee|531||5||रुड़की
+Robertsonpet|170||5||रॉबर्टसनपेट
+Rishra|214||5
+Rewari|571||5||रेवाड़ी
+Rewa|78||5||रीवा
+Rourkela|37||5||राउरकेला
+Ratlam|80||5||रतलाम
+Ranipet|720||5
+Raniganj|709||5
+Ranebennur|475||5
+Rampur|82||5||रामपुर
+Raj-Nandgaon|84||5
+Rajapalayam|436||5
+Raigarh|90||5||रायगढ़
+Raiganj|504||5
+Raichur|91||5
+Raebareli|92||5||रायबरेली
+Puruliya|93||5
+Purnia|94||5||पूर्णिया
+Puri|427||5
+Pudukkottai|96||5
+Proddatur|278||5
+Port Blair|339||5||पोर्ट ब्लेयर
+Porbandar|560||5||पोरबंदर
+Ponnani|145||5
+Pilibhit|101||5||पीलीभीत
+Phagwara|185||5
+Pathankot|523||5||पठानकोट
+Patan|419||5
+Panvel|369||5||पनवेल
+Panipat|616||5||पानीपत
+Palwal|609||5||पलवल
+Pallavaram|718||5
+Pali|109||5||पाली
+Palakkad|357||5||पलक्कड|Palghat
+Palanpur|331||5
+Dharashiv|111||5|||Osmanabad
+Orai|206||5||उरई
+Ongole|98||5||ओंगोल
+Nagaon|548||5
+Neyveli|433||5
+Navsari|568||5
+Navadwip|126||5
+Narasaraopet|752||5||नरसरावुपेट
+Nangloi Jat|513||5
+Nandyal|748||5
+Nandurbar|370||5||नंदुरबार
+Nalgonda|122||5||नलगोंडा
+Naihati|505||5
+Nagercoil|187||5
+Nagda|21||5||नागदा
+Nagaur|125||5||नागौर
+Nagapattinam|380||5
+Nadiad|176||5||नडियाद
+Murwara|543||5
+Munger|130||5||मुंगेर
+Muktsar|478||5
+Pandit Deen Dayal Upadhyaya Nagar|566||5
+Mothihari|95||5||मोतिहारी
+Morena|131||5||मुरैना
+Morvi|664||5
+Moga|518||5||मोगा
+Mirzapur|135||5||मिर्ज़ापुर
+Miryalaguda|122||5
+Medinipur|502||5
+Mau|466||5||मऊ
+Mormugao|578||5
+Mangalagiri|227||5||मंगलगिरी
+Mandya|140||5||मंड्या
+Mandsaur|141||5||मंदसौर
+Maler Kotla|745||5
+Malappuram|145||5||मलप्पुरम
+Mahesana|147||5
+Mahbubnagar|150||5
+Madhyamgram|505||5||मध्यमग्राम
+Madanapalle|736||5||मदनपल्ले
+Machilipatnam|164||5
+Lalitpur|157||5||ललितपुर
+Lakhimpur|175||5
+Kumbakonam|31||5||कुंभकोणम
+Krishnanagar|126||5||कृष्णनगर
+Kolar|170||5
+Kishangarh|351||5||किशनगढ़
+Kishanganj|414||5
+Khurja|294||5||खुर्जा
+Khargone|529||5||खरगोन
+Khardah|505||5
+Kharagpur|502||5||खरगपुर
+Khanna|153||5||खन्ना
+Khandwa|253||5||खंडवा
+Khammam|178||5||खम्मम
+Katihar|411||5||कटिहार
+Kashipur|452||5||काशीपुर
+Karur|490||5||करुर
+Karimnagar|182||5
+Karaikkudi|434||5
+Kanhangad|515||5
+Kanchipuram|431||5||कांचिपुरम
+Kalol|243||5
+Kaithal|607||5||कैथल
+Kanchrapara|126||5
+Jorhat|387||5
+Jind|195||5||जींद
+Jhunjhunun|196||5
+Jetpur|85||5
+Jaunpur|200||5||जौनपुर
+Jamuria|709||5
+Jamalpur|130||5
+Jalpaiguri|203||5
+Jalna|362||5
+Jahanabad|406||5
+Jagtial|690||5
+Jagdalpur|320||5||जगदलपुर
+Jagadhri|638||5
+Itarsi|216||5||इटारसी
+Malda|144||5
+Imphal|603||5||इंफाल
+Ichalkaranji|169||5||इचलकरंजी
+Hugli|214||5
+Hosur|487||5
+Hosapete|761||5||होसपेटे
+Hoshiarpur|215||5||होशियारपुर
+Narmadapuram|216||5||नर्मदापुरम
+Hinganghat|9||5
+Hindupur|758||5
+Hindaun|441||5||हिंडोन
+Hazaribagh|218||5||हज़ारीबाग
+Hathras|602||5||हाथरस
+Hassan|219||5||हसन
+Haridwar|531||5||हरिद्वार
+Hardoi|220||5||हरदोई
+Hapur|701||5||हापुड़
+Hanumangarh|460||5
+Halisahar|505||5
+Haldwani|124||5||हल्द्वानी
+Hajipur|15||5||हाजीपुर
+Habra|505||5
+Gyanpur|467||5
+Guntakal|341||5||गुंटकल
+Guna|228||5||गुना
+Gudivada|164||5
+Gondia|365||5||गोंदिया
+Gondal|85||5
+Gonda City|233||5
+Godhra|108||5||गोधरा
+Giridih|235||5||गिरिडीह
+Ghazipur|236||5||गाज़ीपुर
+Gangtok|256||5||गंगटोक
+Gangavati|415||5
+Gangapur|64||5
+Sri Ganganagar|242||5
+Gandhinagar|243||5||गांधीनगर
+Gandhidham|191||5
+Gadag|476||5
+Firozpur|244||5
+Fatehpur|245||5||फ़तेहपुर
+Farrukhabad|246||5
+Fyzabad|248||5
+Etawah|249||5||इटावा
+Etah|250||5||एटा
+Eluru|741||5||एलुरु
+Durg|257||5||दुर्ग
+Dam Dam|505||5
+Deesa|331||5
+Dindigul|488||5||दिन्दिगुल
+Dimapur|601||5
+Dibrugarh|260||5||डिब्रूगढ़
+Dhaulpur|440||5
+Dharmavaram|758||5
+Dhamtari|393||5
+Dewas|268||5||देवास
+Deoria|269||5||देवरिया
+Deoghar|557||5||देवघर
+Delhi Cantonment|514||5
+Datia|270||5||दतिया
+Darjiling|272||5
+Darbhanga|273||5||दरभंगा
+Dinapore|103||5
+Damoh|274||5||दमोह
+Dohad|409||5
+Cuddalore|433||5||कडलूर
+Churu|280||5||चूरू
+Chittoor|281||5||चितूर
+Chittorgarh|282||5||चित्तौड़गढ़
+Chitradurga|283||5||चित्रदुर्ग
+Chilakalurupet|752||5
+Chikmagalur|284||5
+Chhindwara|285||5||छिंदवाड़ा
+Chhatarpur|286||5||छतरपुर
+Chapra|66||5||छपरा
+Chas|446||5||चस
+Chanduasi|702||5
+Chandannagar|214||5||चंदनगर
+Buxar|407||5
+Burhanpur|533||5||बुरहानपुर
+Bundi|292||5
+Bulandshahr|294||5||बुलंदशहर
+Budaun|295||5||बदायूं
+Botad|666||5
+Beed|297||5||बीड
+Bihar Sharif|123||5
+Bidar|303||5||बीदर
+Bhusawal|205||5
+Bhuj|191||5||भुज
+Bhiwani|306||5||भिवानी
+Bhind|307||5||भिंड
+Bhimavaram|7||5
+Bhetia|455||5
+Bathinda|310||5||बठिंडा
+Bharuch|311||5
+Bharatpur|312||5||भरतपुर
+Bhadreswar|214||5
+Bhadravati|58||5
+Bhadrak|423||5||भद्रक
+Betul|315||5||बैतूल
+Bettiah|105||5||बेतिया
+Begusarai|318||5||बेगूसराय
+Beawar|351||5
+Batala|226||5
+Basti|319||5||बस्ती
+Basirhat City|505||5
+Barshi|44||5||बर्शि
+Barnala|519||5
+Baripada|138||5
+Barasat|505||5
+Baranagar|505||5||बारानगर
+Baran|442||5
+Barakpur|505||5
+Banswara|326||5||बांसवाड़ा
+Bansbaria|214||5
+Bankura|327||5
+Bangaon|505||5||बानगावं
+Banda|330||5||बांदा
+Balurghat|499||5
+Bali|221||5
+Balasore|333||5||बालेश्वर
+Baidyabati|214||5
+Bahraigh|336||5
+Baharampur|418||5||बहरमपुर
+Bahadurgarh|606||5||बहादुरगढ़
+Bagalkot|492||5||बागलकोट
+Bagaha|105||5
+Badlapur|32||5||बदलापूर
+Azamgarh|337||5||आज़मगढ़
+Aurangabad|338||5|||Sambhajinagar
+Arrah|305||5||आरा
+Anantnag|340||5||अनंतनाग
+Anantapur|341||5||अनंतपूर
+Anand|405||5||आनंद
+Amroha|562||5||अमरोहा
+Amreli|343||5||अमरेली
+Ambur|722||5||अम्बुर
+Ambikapur|34||5||अंबिकापुर
+Ambala|344||5||अंबाला
+Ambarnath|32||5
+Alappuzha|347||5|||Alleppey
+Alandur|718||5
+Aizawl|374||5||ऐजव्ल
+Adoni|162||5
+Adilabad|354||5
+Achalpur|479||5||अचलपुर
+Abohar|520||5||अबोहर
+Haldia|503||5
+Soyibug|584||5
+Madhavaram|428||5||मदावरम
+Panchkula|516||5||पंचकुला
+Greater Noida|563||5||ग्रेटर नोएडा
+Mohali|521||5
+Pithampur|211||5
+Airoli|32||5
+Vapi|14||5||वापि
+Noida|563||5||नोएडा
+Bhiwadi|345||5||भिवाडी
+Singrauli|622||5||सिंगरौली
+Jaigaon|705||5
+Lal Bahadur Nagar|376||5
+Malkajgiri|682||5||मलकाजगिरि
+Gajuwaka|11||5||गजुवका
+Quthbullapur|682||5||कुत्बुल्लापुर
+Serilingampalle|678||5
+Ashoknagar Kalyangarh|505||5
+Kumarapalayam|355||5
+Ramagundam|680||5||रामगुंडं
+Nimach|782||5
+Gadag-Betageri|476||5
+Rudrapur|452||5||रुद्रपुर
+Burari|506||5
+Hashtsal|513||5
+Kirari Sulemannagar|512||5
+Bhalswa Jahangirpur|507||5
+Deoli|508||5
+Karawalnagar|510||5
+Mustafabad|510||5
+Gokalpur|510||5
+Mandoli|660||5
+Dalupura|509||5
+Raniganj|213||5
+Madhurampur Dehri|76||5
+Phusro|446||5
+Kurichchi|279||5
+Kushinagar|360||5
+Mulugu|727||5
+Amaravati|227||5
+Chirmiri|746||5
+Shahuwadi|169||5
+Dinapur Nizamat|103||5
+Sultan Pur Majra|512||5
+Ambala Sadar|344||5
+Raurkela Industrial Township|37||5
+Mango|445||5
+Kanpur Cantonment|186||5
+Punch|611||4
+Kilakarai|83||4||कीलाकाराई
+Zunheboto|0||4
+Zamania|236||4
+Zaidpur|325||4||ज़ैदपुर
+Zahirabad|678||4
+Yeola|482||4||येभ्ल
+Yellapur|18||4
+Yellandu|689||4
+Yaval|205||4
+Yanam|255||4
+Yadgir|496||4||यादगिर
+Wokha|3||4
+Wellington|116||4
+Washim|361||4
+Warud|479||4||वरुड
+Warora|587||4||वरोरा
+Waris Aliganj|119||4
+Waraseoni|335||4
+Wanparti|692||4
+Wankaner|664||4
+Wani|1||4
+Waluj Buzurg|480||4
+Walajapet|720||4
+Wai|483||4||वाई
+Wadi|229||4
+Wadgaon|169||4
+Vypin|251||4
+Vyara|567||4
+Vuyyuru|164||4
+Vrindavan|139||4
+Vriddhachalam|433||4
+Vite|598||4
+Visnagar|147||4
+Visharam|720||4
+Virudunagar|436||4
+Viramgam|352||4
+Vinukonda|752||4
+Villupuram|432||4
+Villianur|99||4||विल्लियानूर
+Vikramasingapuram|469||4
+Vikarabad|676||4
+Vijapur|147||4
+Vettur|473||4
+Vetapalem|738||4
+Vepagunta|11||4
+Venkatagiri|759||4
+Vemalwada|679||4
+Velur|355||4
+Vellakkovil|629||4
+Vedaraniyam|380||4
+Vayalar|347||4
+Vattalkundu|488||4
+Vasudevanallur|721||4
+Vasind|32||4
+Varkala|473||4||वर्कला
+Varangaon|205||4
+Vaniyambadi|722||4||वनियामबादी
+Vandavasi|430||4
+Valparai|279||4
+Vallabh Vidyanagar|405||4
+Vaikam|166||4
+Vaijapur|480||4
+Vagholi|484||4
+Vadnagar|147||4
+Vadipatti|151||4||वाडिपट्टी
+Vadasinor|662||4
+Vadali|74||4
+Vadakku Valliyur|469||4
+Uttiramerur|431||4
+Uttamapalaiyam|435||4
+Utraula|463||4||उतरैला
+Usilampatti|151||4
+Urun-Islampur|598||4
+Urmar|215||4
+Uravakonda|341||4
+Uran|369||4||उरण
+Upleta|85||4
+Unjha|147||4
+Unchagao|169||4
+Una|665||4
+Un|331||4
+Umreth|405||4
+Umred|481||4||उमरेड
+Umarkot|774||4
+Umarkhed|1||4
+Umaria|559||4
+Umargam|14||4
+Umarga|111||4||उमरगा
+Ullal|276||4
+Ukhrul|541||4||उखरुल
+Ujhani|295||4
+Udumalaippettai|629||4
+Udhampur|22||4||उधमपुर
+Udaipur|196||4
+Udaipur|695||4
+Ubaidullahganj|88||4
+Turaiyur|27||4
+Tura|554||4
+Tuni|756||4
+Tundla|470||4
+Tumsar|313||4||तुमसर
+Tulsipur|463||4
+Tuljapur|111||4
+Tufanganj|173||4
+Tuensang|25||4
+Tudiyalur|279||4
+Trittala|357||4
+Tripunittura|251||4
+Tohana|572||4
+Todaraisingh|26||4||टोडारायसिंह
+Todabhim|441||4||तोडाभीम
+Tittagudi|433||4
+Titlagarh|334||4
+Tisaiyanvilai|469||4
+Cheyyar|430||4
+Tiruvallur|422||4||तिरुवल्लुर
+Tiruvalla|468||4
+Thiruthuraipoondi|437||4
+Thiruthani|422||4
+Tiruttangal|436||4
+Tirurangadi|145||4
+Tirur|145||4
+Tiruppuvanam|434||4
+Tirupattur|722||4
+Tirupparangunram|151||4
+Tirumangalam|151||4
+Tirukkoyilur|719||4
+Tirukkalikkunram|718||4
+Tiruchengode|355||4||तिरुचेंगोड
+Tiruchchendur|378||4
+Tirawari|181||4
+Tiptur|24||4
+Tinnanur|422||4
+Tindivanam|432||4
+Timurni|535||4
+Tilhar|60||4
+Tikkotti|768||4
+Tikamgarh|29||4
+Tijara|345||4
+Thoubal|540||4
+Thiruvarur|437||4||तिरुवरुर
+Tharad|331||4
+Thana Bhawan|699||4
+Than|35||4
+Thakurdwara|132||4
+Tezpur|530||4||तेजपुर
+Terdal|492||4
+Thenkasi|721||4
+Tellicherry|289||4||तालासेरी
+Telhara|350||4
+Tekkali|40||4
+Tekkalakote|316||4
+Tekari|238||4
+Tehri|33||4||टिहरी
+Teghra|318||4
+Tasgaon|598||4
+Tarn Taran|524||4
+Tarikere|284||4
+Tharangambadi|723||4
+Taranagar|280||4
+Tarana|21||4
+Taramangalam|70||4
+Tarakeswar|214||4
+Taoru|626||4
+Tanuku|7||4||तणुकु
+Tandur|676||4
+Tanda|82||4
+Tanda|461||4
+Tammampatti|70||4
+Tamluk|503||4
+Talwara|215||4
+Talwandi Sabo|310||4
+Taloda|370||4
+Taliparamba|289||4
+Talikota|302||4
+Talegaon Dabhade|484||4
+Talcher|553||4
+Talakkad|145||4
+Talaja|309||4
+Taki|505||4
+Tadepalle|227||4
+Sutrapara|665||4
+Suratgarh|242||4
+Surandai|721||4
+Surajpur|650||4
+Surajgarh|196||4
+Supaul|371||4
+Sundarnagar|143||4
+Sundergarh|37||4||सुंदरगढ
+Sunam|67||4
+Suluru|759||4
+Sulur|279||4||सुलूर
+Sukma|658||4
+Suket|167||4
+Suar|82||4
+Srivilliputhur|436||4||श्रीविल्लीपुतूर
+Srisailain|748||4
+Sriperumbudur|431||4
+Srinivaspur|170||4
+Srinagar|240||4
+Sri Madhopur|54||4
+Karanpur|242||4
+Sri Dungargarh|300||4
+Soygaon|480||4
+Soron|612||4
+Soro|333||4
+Sopur|324||4
+Songadh|567||4
+Sonepur|635||4||सोनपुर
+Sonamukhi|327||4
+Someshwar|494||4
+Solan|45||4
+Sojat|109||4||सॉजत
+Sohna|225||4||सोहना
+Sohagpur|216||4
+Siwana|321||4
+Sivagiri|721||4
+Sivaganga|434||4
+Siuri|296||4
+Sitarganj|452||4
+Sitamarhi|48||4
+Sirur|484||4
+Sirumugai|279||4
+Siruguppa|316||4
+Sirsilla|679||4
+Sirsi|702||4
+Sirsi|18||4||शिरसि
+Sirsaganj|470||4
+Sironj|12||4
+Sirohi|50||4||सिरोही
+Sirkazhi|723||4
+Sirhind|477||4
+Sira|24||4
+Sinnar|482||4||सिन्नर
+Singanallur|279||4
+Sindhnur|91||4
+Sindgi|302||4
+Simdega|395||4||सिमडेगा
+Silvassa|595||4||सिलवास
+Sillod|480||4||सिल्लोड
+Silao|123||4
+Sikandra Rao|602||4
+Sikandarpur|332||4
+Sikandarabad|294||4
+Sikka|201||4
+Sijua|267||4
+Sihora|210||4
+Sihor|309||4||सिहोर
+Sidlaghatta|491||4||शिदलाघट्टा
+Sidhi|55||4
+Sidhauli|47||4
+Siddipet|677||4
+Siddhapur|419||4
+Sibsagar|56||4
+Shujalpur|59||4
+Shrirangapattana|140||4
+Shrigonda|364||4
+Shorapur|496||4
+Shoranur|357||4
+Sholinghur|720||4
+Shishgarh|322||4
+Shirpur|262||4||शिरपुर
+Shirdi|364||4||शिरडी
+Shikohabad|470||4
+Shikarpur|294||4
+Shikaripura|58||4
+Shiggaon|475||4
+Shertallai|347||4
+Sherkot|301||4
+Sherghati|238||4
+Sheopur|421||4||श्योपुर
+Sheohar|420||4
+Sheoganj|50||4
+Shenkottai|721||4
+Shegaon|293||4||शेगांव
+Shamsabad|246||4
+Shamsabad|353||4
+Shamli|699||4
+Shamgarh|141||4
+Shajapur|59||4||शाजापुर
+Sheikhpura|459||4
+Shahpura|208||4
+Shahpura|308||4
+Shahpur|496||4
+Shahganj|200||4
+Shahdol|61||4||शहडोल
+Shahada|370||4
+Shahabad|161||4
+Shahabad|82||4
+Shahabad|220||4
+Shahabad|229||4
+Settur|436||4
+Serchhip|536||4
+Sedam|229||4||सेडम
+Seoni Malwa|216||4
+Seondha|270||4||सेवढ़ा
+Seohara|301||4
+Shendurjana|479||4
+Sendhwa|532||4||सेंधवा
+Savda|205||4
+Savanur|475||4
+Savantvadi|368||4
+Sausar|285||4
+Saundatti|317||4
+Sathyamangalam|489||4||सत्यमंगलम
+Sattur|436||4
+Sattenapalle|752||4
+Satana|482||4
+Sasvad|484||4
+Sawar|351||4||सावर
+Sarkhej|352||4
+Sardhana|136||4||सरधना
+Sardarshahr|280||4
+Sarauli|322||4
+Sarangpur|86||4
+Saraipali|417||4
+Saoner|481||4||सावनेर
+Sankrail|221||4
+Sankeshwar|317||4
+Sankarankovil|721||4
+Sangrur|67||4
+Sangola|44||4
+Sangod|167||4
+Sangaria|460||4
+Sangareddi|678||4
+Sangamner|364||4
+Sandur|316||4
+Sandila|220||4
+Sandi|220||4
+Sancoale|578||4||सांकोले
+Sanchor|204||4
+Sanawad|529||4
+Sanaur|104||4||सनौर
+Sanand|352||4
+Samthar|197||4
+Sampla|77||4
+Sambhar|208||4
+Samba|597||4
+Samastipur|69||4
+Samana|104||4
+Samalkot|756||4
+Samalkha|616||4
+Salur|753||4
+Salaya|661||4
+Sakti|754||4
+Sakri|262||4||साक्री
+Sakleshpur|219||4
+Saint Thomas Mount|718||4
+Sainthia|296||4
+Selu|106||4
+Saiha|633||4
+Saidpur|236||4
+Sahibganj|128||4
+Sahibganj|456||4
+Sahawar|612||4
+Sahaswan|295||4
+Sahaspur|301||4||सहासपुर
+Sagwara|258||4
+Sagauli|95||4
+Sagar|58||4||सागर
+Safipur|20||4
+Safidon|195||4
+Sadri|109||4
+Sadasivpet|678||4
+Sadalgi|317||4
+Sadabad|602||4
+Sachin|36||4
+Sabalgarh|131||4||सबलगढ़
+Rusera|69||4
+Ropar|75||4
+Rudarpur|269||4
+Ron|476||4
+Roha|369||4||रोहे
+Robertsganj|624||4
+Risod|361||4
+Rishikesh|569||4||ऋषिकेश
+Reengus|54||4||रींगस
+Revelganj|66||4
+Repalle|738||4||रेपल्ले
+Reoti|332||4||रेवती
+Renukut|624||4
+Renigunta|759||4||रेणिगुंट
+Remuna|333||4||रेमुना
+Rehli|73||4
+Razam|377||4
+Rayagada|404||4
+Rayadrug|341||4
+Rayachoti|736||4
+Raya|139||4
+Raxaul|95||4||रक्सौल
+Rawatsar|460||4
+Rawatbhata|282||4
+Raver|205||4
+Ratu|81||4
+Ratnagiri|79||4||रत्नगिरी
+Ratia|572||4
+Rath|223||4
+Ratanpur|299||4
+Ratangarh|280||4
+Rasra|332||4
+Rasipuram|355||4
+Rapar|191||4
+Rania|49||4
+Rangia|189||4
+Ranavav|560||4
+Ranaghat|126||4
+Ramtek|481||4
+Rampur Hat|296||4
+Rampura|310||4
+Rampur|72||4||रामपुर
+Ramnagar|124||4
+Ramnagar|105||4
+Ramnagar|13||4
+Ramgarh|54||4
+Ramgarh|54||4
+Ramgarh|632||4
+Ramganj Mandi|167||4
+Rameswaram|83||4||रामेश्वरम
+Ramdurg|317||4
+Ramapuram|281||4
+Ramanathapuram|83||4||रामनाथपुरम
+Closepet|495||4
+Ramachandrapuram|744||4
+Rajura|587||4
+Rajula|343||4
+Rajsamand|443||4
+Rajpura|104||4
+Alirajpur|580||4||अलिराजपुर
+Rajpur|532||4
+Rajpipla|573||4
+Rajmahal|456||4
+Rajgurunagar|484||4
+Rajgir|123||4
+Rajgarh|280||4||राजगढ़
+Rajgarh|345||4
+Rajgarh|86||4
+Rajaori|87||4
+Rajauli|119||4
+Razampeta|736||4
+Rajaldesar|280||4
+Rajakhera|440||4
+Raisinghnagar|242||4
+Raisen|88||4||रायसेन
+Raipur|569||4
+Raikot|153||4
+Rahuri|364||4
+Rahatgarh|73||4
+Rahata|364||4
+Raghunathpur|93||4
+Raghogarh|228||4
+Rafiganj|338||4
+Radhanpur|419||4
+Rabkavi|492||4
+Koyilandy|165||4
+Kasba|94||4
+Qadian|226||4||कादियां
+Puttur|759||4
+Puttur|276||4
+Pushkar|351||4||पुष्कर
+Pusad|1||4
+Purwa|20||4
+Purna|106||4
+Puranpur|101||4
+Puraini|314||4
+Punganuru|281||4
+Pundri|607||4
+Punalur|472||4
+Punahana|626||4
+Pulwama|610||4
+Puliyankudi|721||4
+Pulivendla|278||4
+Pulgaon|9||4
+Pukhrayan|464||4
+Pugalur|490||4
+Pratapgarh|497||4
+Porsa|131||4||पोरसा
+Poonamalle|422||4
+Ponnuru|227||4
+Ponneri|422||4
+Ponda|577||4||पोंडा
+Polur|430||4
+Pollachi|279||4||पोल्लाची
+Polavaram|741||4
+Polasara|241||4||पोलसरा
+Pokaran|207||4
+Podili|98||4
+Pithoragarh|100||4
+Pithapuram|756||4
+Pirthipur|728||4
+Piro|305||4
+Piravam|251||4
+Pipri|480||4
+Piparia|216||4
+Pipar|194||4
+Pinjaur|516||4
+Pindwara|50||4
+Pilkhua|701||4
+Pilibangan|460||4
+Pileru|736||4
+Pilani|196||4
+Pihani|220||4
+Piduguralla|752||4
+Phulpur|348||4
+Phulera|208||4
+Phulbani|402||4
+Phillaur|193||4
+Phaltan|483||4||फलटण
+Phalodi|194||4||फलोदी
+Petlad|405||4
+Pethapur|243||4
+Perundurai|489||4
+Perumpavur|251||4
+Periyanayakkanpalaiyam|279||4
+Periyakulam|435||4
+Perintalmanna|145||4||पेरिंतलमन्ना
+Peravurani|31||4
+Peranampattu|429||4
+Perambalur|379||4||पेरम्बलूरु
+Penukonda|758||4
+Penugonda|7||4
+Pen|369||4
+Pehowa|161||4||पिहोवा
+Peddapuram|756||4
+Peddapalli|680||4
+Pedana|164||4
+Payyanur|289||4
+Pawayan|60||4
+Pavugada|24||4
+Pauri|240||4||पौड़ी
+Pawni|313||4
+Patur|350||4
+Pattukkottai|31||4||पट्टुक्कोटै
+Pattiyurgramam|347||4
+Patti|524||4
+Pattambi|357||4
+Patratu|632||4
+Patnagarh|334||4
+Pathri|106||4
+Patharia|274||4||पथरिया
+Pathardih|267||4
+Pathardi|364||4
+Pathanamthitta|468||4
+Pataudi|225||4||पटौदी
+Patancheru|678||4
+Patamundai|425||4
+Pasighat|252||4
+Pasan|392||4
+Parvatipuram|753||4
+Parur|251||4
+Partur|362||4
+Parola|205||4||पारोला
+Parli Vaijnath|297||4||परली वैजनाथ
+Pariyapuram|145||4
+Pardi|14||4
+Paravur Tekkumbhagam|472||4
+Parassala|772||4
+Parasia|285||4
+Paramagudi|83||4
+Paralakhemundi|526||4||पारलाखेमूंदी
+Paradip Garh|424||4
+Pappinissheri|289||4
+Paonta Sahib|51||4
+Panruti|433||4
+Panna|107||4
+Ponmana|472||4
+Pandua|214||4
+Pandhurna|285||4
+Pandharpur|44||4||पंढरपुर
+Pandharkawada|1||4
+French Rocks|140||4
+Panaji|577||4||पणजी|Panjim
+Panakkudi|469||4
+Panagar|210||4
+Pamuru|98||4
+Pampur|610||4
+Pamban|83||4
+Paloncha|689||4
+Palani|488||4||पलनी
+Palmaner|281||4
+Pallippatti|265||4
+Pallikonda|429||4
+Pallappatti|490||4
+Palladam|629||4
+Palkonda|753||4
+Palitana|309||4
+Palia Kalan|175||4
+Pali|559||4||पाली
+Palghar|670||4
+Palasa|40||4
+Palakollu|7||4
+Palakkodu|265||4
+Pakur|457||4
+Pakala|759||4
+Paithan|480||4||पैठण
+Padrauna|360||4||पडरौना
+Padra|16||4
+Padmanabhapuram|187||4
+Padiyanallur|422||4
+Padam|617||4
+Pachora|205||4
+Pachor|86||4
+Ottapalam|357||4||ओट्टापालम
+Okha|661||4
+Ozar|482||4||ओझर
+Od|405||4
+Obra|624||4
+Nuzvid|741||4
+Nurpur|301||4
+Nowgong|286||4
+North Lakhimpur|158||4
+Nongstoin|449||4||नोंग्स्टोइन
+Nokha|300||4
+Nohar|460||4||नोहर
+Nirmali|371||4
+Nirmal|691||4||निर्मल
+Nipani|764||4
+Neem ka Thana|54||4
+Nimbahera|282||4
+Nimaj|109||4
+Nileshwar|515||4
+Nilanga|367||4||निलंगा
+Nilambur|145||4
+Nilakottai|488||4
+Nihtaur|301||4
+Nidadavole|255||4
+Ngur|574||4
+Neyyattinkara|473||4
+Ner|1||4
+Nepanagar|533||4
+Nellimarla|377||4
+Nellikkuppam|433||4
+Nelamangala|329||4
+Nedumangad|473||4
+Nayudupet|759||4
+Nawanshahr|522||4||नवनशहर
+Nawapara|89||4
+Nawalgarh|196||4||नवलगढ
+Niwai|26||4
+Nawada|119||4
+Nawabganj|322||4
+Nawabganj|325||4
+Nawa|125||4
+Navapur|370||4
+Navalgund|264||4
+Nautanwa|465||4
+Naugachhia|314||4
+Naubatpur|103||4
+Natham|488||4
+Nathdwara|443||4
+Nasrullahganj|63||4
+Nasriganj|76||4
+Naspur|683||4
+Nasirabad|351||4
+Narwana|195||4
+Narsipatnam|735||4
+Narsinghgarh|86||4
+Narsimhapur|120||4
+Narsampet|10||4
+Narnaul|148||4||नर्नौल
+Narkher|481||4
+Narkatiaganj|105||4
+Nargund|476||4||नरगुंद
+Narayanpet|726||4
+Naraingarh|344||4||नारायणगढ़
+Naravarikuppam|428||4
+Naraura|294||4
+Narasapur|7||4||नरसापुरं
+Narasannapeta|40||4
+Narakal|251||4
+Narayanpur|630||4
+Napasar|300||4
+Nanpara|336||4
+Nanjangud|127||4
+Nangal|75||4
+Nandura|293||4
+Nandikotkur|748||4
+Nandigama|750||4
+Nandgaon|482||4
+Namakkal|355||4
+Namagiripettai|355||4
+Nalhati|296||4
+Nalbari|390||4
+Nakur|72||4
+Naksalbari|272||4
+Nakrekal|122||4
+Nakodar|193||4||नकोदार
+Najibabad|301||4
+Nainpur|142||4
+Naini Tal|124||4
+Nahan|51||4
+Nagod|65||4
+Nagina|301||4
+Nagar Karnul|681||4
+Nagari|281||4
+Nagar|312||4||नगर
+Nagalapuram|759||4
+Naduvannur|165||4
+Nadbai|312||4
+Nadapuram|165||4
+Nabinagar|338||4
+Nabha|104||4
+Muvattupula|251||4
+Muthupet|437||4
+Mussoorie|569||4||मसुरी
+Musiri|27||4
+Mushabani|445||4
+Murtajapur|350||4
+Murshidabad|418||4
+Murliganj|372||4
+Morinda|75||4||मोरिंडा
+Muradnagar|237||4||मुरादनगर
+Munnar|212||4||मुन्नार
+Mungeli|657||4
+Mungaoli|542||4
+Mundra|191||4
+Mundargi|476||4||मुन्दर्गी
+Multai|315||4||मुल्ताई
+Mulbagal|170||4
+Muluppilagadu|289||4
+Mul|587||4
+Mukher|121||4
+Mukerian|215||4
+Muhammadabad|246||4
+Muhammadabad|466||4
+Muhammadabad|236||4
+Mudkhed|121||4
+Mudhol|492||4||मुधोल
+Mudgal|91||4||मिद्गल
+Muddebihal|302||4
+Mudbidri|276||4
+Mubarakpur|337||4
+Morwa|108||4
+Morsi|479||4
+Morar|224||4
+Mon|133||4
+Mokokchung|134||4
+Mokameh|103||4
+Modasa|663||4
+Miranpur Katra|60||4
+Miranpur|129||4
+Minjur|422||4
+Milak|82||4||मिलक
+Mhow|211||4||महू
+Mhaswad|483||4||म्हसवड
+Mettur|70||4
+Mettupalayam|279||4||मेट्टुपालयम
+Merta|125||4
+Memari|323||4
+Melur|151||4
+Mehsi|95||4
+Mehndawal|634||4
+Mehkar|293||4||मेहकर
+Medchal|682||4
+Medak|137||4||मेडक
+Mayiladuthurai|723||4||मयिलदुथुराय
+Mayang Imphal|604||4
+Mayabandar|627||4
+Mawana|136||4||मवना
+Mavoor|165||4
+Mavelikara|347||4
+Maur|310||4
+Mauganj|78||4
+Maudaha|223||4||मौदहा
+Mau Aimma|348||4||मऊ आइमा
+Mau|307||4||मऊ
+Mattigiri|487||4
+Mattanur|289||4
+Matabhanga|173||4
+Masaurhi Buzurg|103||4
+Markapur|98||4
+Mariani|387||4
+Mariahu|200||4
+Marhaura|66||4||मढ़ौरा
+Margherita|391||4
+Marakkanam|432||4
+Marayur|212||4
+Mapusa|577||4
+Manwath|106||4||मन्वथ
+Manvi|91||4
+Mansa|517||4
+Mansa|243||4
+Manoharpur|208||4
+Mannargudi|437||4||मन्नर्गुडी
+Mannarakkat|357||4
+Manmad|482||4
+Mankachar|765||4
+Majalgaon|297||4
+Manjeri|145||4||मंजेरी
+Manipal|494||4
+Manihari|411||4
+Maniar|332||4
+Mangrul Pir|361||4
+Mangrol|442||4
+Mangrol|192||4
+Manglaur|531||4
+Mangalvedha|44||4
+Mangaldai|271||4
+Maner|103||4||मनेर
+Mandvi|191||4
+Mandla|142||4
+Mandi Dabwali|49||4
+Mandi|143||4||मंडी
+Mandawar|301||4
+Mandawa|196||4
+Mandapeta|744||4
+Mandalgarh|308||4
+Mandal|308||4
+Mancherial|683||4
+Manawar|266||4
+Manavadar|192||4
+Manasa|528||4
+Manapparai|27||4
+Manamadurai|434||4||मनमदुराय
+Manali|428||4
+Malur|170||4
+Malpura|26||4
+Malpe|494||4
+Malkapur|293||4
+Malakanagiri|403||4
+Malavalli|140||4
+Malout|478||4
+Maksi|59||4
+Makrana|125||4
+Mairwa|46||4
+Mainpuri|146||4||मैनपुरी
+Mainaguri|203||4
+Maihar|65||4
+Mahwa|439||4||महवा
+Mahuva|309||4
+Mahoba|564||4
+Mahmudabad|47||4
+Mahgawan|307||4
+Maheshwar|529||4||महेश्वर
+Mahendragarh|148||4
+Mahemdavad|176||4
+Mahe|768||4
+Mahbubabad|684||4
+Mahasamund|417||4
+Maharaganj|465||4
+Maharajgani|46||4
+Maham|77||4
+Mahalingpur|492||4
+Mahad|369||4
+Magadi|495||4
+Madurantakam|718||4
+Madukkarai|279||4||मदुकरै
+Madikeri|172||4
+Madhupur|557||4
+Madhugiri|24||4||मधुगिरि
+Madhubani|152||4
+Madhepura|372||4||मधेपुरा
+Madgaon|578||4
+Maddur|140||4
+Madattukkulam|629||4
+Machhlishahr|200||4
+Machhiwara|153||4
+Macherla|752||4
+Lunglei|375||4||लुंग्लेइ
+Lunavada|662||4
+Luckeesarai|416||4
+Losal|54||4||लोसल
+Lonavla|484||4
+Lonar|293||4||लोणार
+Lohardaga|399||4
+Lohara|1||4
+Lingsugur|91||4
+Limbdi|35||4
+Leh|160||4||लेह
+Lawngtlai|576||4
+Loha|121||4
+Lauri|286||4
+Laungowal|67||4
+Lathi|343||4
+Latehar|398||4
+Lar|269||4
+Lalsot|439||4
+Lalgudi|27||4||लालगुडी
+Lalgola|418||4
+Lalganj|97||4
+Lalganj|15||4
+Lakshmeshwar|476||4
+Lakhyabad|93||4||लोयाबाद
+Lakheri|292||4
+Laharpur|47||4
+Lahar|307||4
+Ladwa|161||4
+Ladnun|125||4
+Laxmangarh|54||4||लक्ष्मणगढ़
+Kuzhithurai|187||4
+Kuttuparamba|289||4
+Kuttippuram|145||4
+Koothanallur|437||4||कूतानल्लूर
+Kuttampuzha|251||4
+Kutiatodu|347||4
+Kushtagi|415||4
+Kurinjippadi|433||4
+Kurduvadi|44||4
+Kurandvad|169||4
+Kurali|521||4
+Kuppam|281||4
+Kunnamkulam|485||4
+Kunnamangalam|165||4
+Kunigal|24||4||कुणिगल
+Kundla|343||4
+Kundarkhi|132||4||कुन्दरकी
+Kunda|97||4||कुंडा
+Kumta|18||4||कुम्ता
+Kumher|312||4
+Kumhari|257||4
+Kulittalai|490||4
+Kulgam|596||4||कुलगाम
+Kukshi|266||4
+Kuju|632||4
+Kudligi|761||4
+Kudachi|317||4||कुडची
+Kuchera|125||4||कुचेरा
+Kuchaman|125||4
+Rairangpur|138||4||राइरंगपुर
+Krishnarajpet|140||4
+Krishnarajasagara|127||4
+Krishnagiri|487||4||कृष्णगिरि
+Koynanagar|483||4||कोयनानगर
+Kovvur|255||4
+Kovur|118||4
+Kovilpatti|378||4||कोभिलपट्टी
+Kotturu|761||4
+Kottayam|166||4||कोट्टायम
+Kottarakara|472||4
+Kottakkal|145||4
+Kottagudem|689||4
+Kotputli|208||4
+Kotma|582||4
+Kot Kapura|247||4
+Kotharia|85||4
+Kotdwara|240||4
+Kotamangalam|251||4
+Kotagiri|116||4||कोटागिरी
+Kosi|139||4
+Kosamba|36||4
+Koregaon|484||4
+Koregaon|483||4
+Koratla|690||4
+Koraput|168||4||कोरापुट
+Koppal|415||4||कोप्पल
+Kopargaon|364||4||कोपरगाँव
+Kopaganj|466||4
+Konnagar|214||4
+Kondotty|145||4
+Kondapalle|750||4
+Kondagaon|654||4
+Konch|206||4
+Kolasib|498||4||कोलसिब
+Kollegal|493||4
+Colachel|187||4
+Kokrajhar|389||4||कोकराझाड़
+Kohima|171||4||कोहिमा
+Koelwar|305||4
+Kodungallur|485||4
+Kodinar|665||4
+Kodarma|594||4||कोडरमा
+Kodar|675||4
+Kodaikanal|488||4
+Koch Bihar|173||4
+Kizhake Chalakudi|485||4
+Kithor|136||4
+Kishtwar|585||4
+Renwal|208||4
+Kiratpur|301||4
+Kiraoli|353||4
+Ulundurpet|719||4
+Kinwat|121||4||किनवट
+Kichha|452||4
+Khordha|426||4||खुर्दा
+Khurai|73||4
+Khunti|618||4
+Khowai|698||4
+Khopoli|369||4||खोपोली
+Khirkiya|535||4||खिरकिया
+Kheri|175||4||खेरी
+Kheralu|147||4
+Khekra|561||4
+Khedbrahma|74||4
+Kheda|176||4
+Khategaon|268||4
+Khatauli|129||4||खटौली
+Kharkhauda|43||4
+Kharar|521||4||खरड़
+Kharakvasla|484||4
+Kharagpur|130||4||खरगपुर
+Khandela|54||4||खण्डेला
+Khamgaon|293||4
+Khambhat|405||4
+Khambhaliya|661||4
+Khalilabad|634||4
+Khalari|81||4
+Khajuraho Group of Monuments|286||4
+Khairagarh|353||4
+Khairagarh|743||4
+Khairabad|47||4||खैराबाद
+Khair|349||4||खैर
+Khagaul|103||4||खगौल
+Khagaria|413||4
+Khadki|484||4
+Khachrod|21||4
+Kaithoon|167||4
+Keshorai Patan|292||4
+Keshod|192||4
+Keonjhargarh|179||4
+Kendraparha|425||4
+Kemri|82||4||केमरी
+Kekri|351||4||केकड़ी
+Kayamkulam|347||4
+Kayalpattinam|378||4||कयल्पट्टिनम
+Kawardha|412||4
+Kavaratti|628||4||कवरत्ती
+Kavali|118||4
+Kattivakkam|428||4
+Katras|267||4
+Katpadi|429||4
+Katoya|323||4
+Katol|481||4
+Kathua|180||4||कठुआ
+Kathlal|176||4
+Katghora|392||4||कटघोरा
+Kasrawad|529||4
+Kasibugga|40||4
+Kasganj|612||4||कासगंज
+Kasaragod|515||4
+Chitrakoot Dham|565||4
+Karwar|18||4||करवर
+Karungappalli|472||4
+Karumattampatti|279||4
+Kartarpur|193||4
+Kurseong|272||4
+Karmala|44||4
+Karkala|494||4
+Karjat|369||4||कर्जत
+Karimganj|388||4
+Karhal|146||4
+Kargil|617||4||करगिल
+Karera|57||4
+Kareli|120||4
+Karauli|441||4||करौली
+Karanjia|138||4
+Karanja|361||4
+Karamsad|405||4
+Karamadai|279||4
+Karaikal|184||4
+Karad|483||4
+Kapurthala Town|185||4
+Kapren|292||4
+Kapasan|282||4
+Kapadvanj|176||4
+Kanth|132||4
+Kantai|128||4
+Kantabanji|334||4
+Kant|60||4
+Kanniyakumari|187||4
+Kannauj|471||4||कनौज
+Kannad|480||4
+Kanker|394||4
+Kanigiri|98||4
+Kangpokpi|711||4
+Kangayam|629||4
+Kandukur|118||4
+Kandla|191||4
+Kandi|418||4
+Kandhla|699||4
+Kandahar|121||4
+Kanakapura|495||4||कनकपुरा
+Kamthi|481||4
+Kampli|761||4
+Cumbum|435||4
+Kamareddi|685||4
+Kaman|312||4
+Kalyani|126||4
+Kalwakurti|681||4
+Kalpi|206||4
+Kalpatta|356||4||कल्पेट्टा
+Kalol|108||4
+Kalna|323||4
+Kallidaikurichi|469||4
+Kallakkurichchi|719||4
+Kalka|783||4||कालका
+Kaliyaganj|504||4
+Kalimpong|703||4
+Kalavad|201||4
+Kalanwali|49||4
+Kalanaur|77||4
+Kalamnuri|363||4
+Kalamb|484||4
+Kallam|111||4
+Kalakkadu|469||4
+Kakrala|295||4
+Kakching|713||4
+Kairana|699||4||कैराना
+Kaimori|210||4||कीमोर
+Kaimganj|246||4||कायमगंज
+Kailashahar|696||4
+Kailaras|131||4
+Kaikalur|741||4
+Kaij|297||4
+Kagal|169||4
+Kadur|284||4
+Kadiri|758||4
+Kadi|147||4
+Kadayanallur|721||4
+Kabrai|564||4
+Junnar|484||4||जुन्नर
+Jhumri Telaiya|594||4
+Jugsalai|445||4
+Jowai|209||4||जोवाइ
+Jora|131||4
+Jalarpet|722||4
+Jogbani|373||4
+Jodhpur|201||4
+Jintur|106||4
+Jining|5||4
+Jhinjhak|464||4
+Jharsuguda|401||4||झर्सुगुडा
+Jharia|267||4||झरिया
+Jhargram|704||4
+Jhanjharpur|152||4
+Jhalu|301||4
+Jhalrapatan|198||4
+Jhalod|409||4
+Jhalawar|198||4
+Jhajjar|606||4||झज्जर
+Jhajha|549||4||झाझा
+Jhabua|199||4
+Jewar|563||4
+Jevargi|229||4||जेवर्गी
+Jeypore|168||4
+Jainagar|152||4||जयनगर
+Jaynagar Majilpur|501||4
+Jayamkondacholapuram|486||4
+Jatani|426||4
+Jaswantnagar|249||4||जसवंतनगर
+Jaspur|452||4||जसपुर
+Jashpur Nagar|454||4
+Jasdan|85||4
+Jaora|80||4||जावरा
+Janjgir|408||4
+Jangipur|418||4
+Jangaon|688||4
+Jandiala Guru|342||4
+Jandiala|193||4
+Jamul|257||4
+Jamui|549||4
+Jamtara|410||4
+Jamner|205||4
+Jammalamadugu|278||4
+Jamkhed|364||4
+Jamkhandi|492||4
+Jambusar|311||4
+Gogri Jamalpur|413||4
+Jamai|285||4
+Jamadoba|267||4
+Jalor|204||4||जालौर
+Jalgaon Jamod|293||4||जलगाँव जामोद
+Jaleshwar|333||4
+Jalesar|250||4
+Jalaun|206||4
+Jalalpur|461||4
+Jalalabad|520||4
+Jalalabad|699||4
+Jalalabad|60||4
+Jajpur|579||4
+Jaito|247||4
+Jaitaran|109||4
+Jaisingpur|169||4
+Jaisalmer|207||4||जैसलमेर
+Jais|700||4
+Jahazpur|308||4
+Jahangirabad|294||4
+Jagraon|153||4||जग्रावं
+Jaggayyapeta|750||4
+Jagdispur|305||4
+Jagdishpur|20||4
+Jagatsinghapur|424||4
+Jafarabad|343||4
+Etmadpur|353||4
+Itanagar|631||4||ईटानगर
+Islampur|504||4
+Islampur|123||4
+Islamnagar|295||4
+Irugur|279||4
+Irinjalakuda|485||4
+Iringal|165||4
+Indi|302||4
+Indargarh|270||4
+Indapur|369||4
+Indapur|484||4
+Ilkal|492||4
+Ilaiyankudi|434||4
+Igatpuri|482||4||इगतपुरी
+Idar|74||4||ईदार
+Idappadi|70||4
+Ichchapuram|40||4
+Hadagalli|761||4
+Husainabad|110||4
+Hunsur|127||4
+Hungund|492||4
+Hukeri|317||4||हुकेरी
+Hoskote|329||4||होसकोटे
+Hosadurga|283||4||होसदुर्ग
+Homnabad|303||4
+Holenarasipura|219||4
+Hojai|647||4
+Hodal|609||4||होडल
+Hisua|119||4||हिसुआ
+Hiriyur|283||4
+Hirakud|68||4
+Hinjilicut|241||4||हिंजिलिकट
+Hingoli|363||4||हिंगोली
+Himatnagar|74||4
+Hilsa|123||4
+Haveri|475||4
+Hatta|274||4
+Hastinapur|136||4
+Hasimara|705||4
+Hasanpur|562||4
+Harur|265||4
+Harpanahalli|761||4
+Harij|419||4
+Harihar|438||4||हरिहर
+Harda|535||4
+Hansi|217||4
+Hangal|475||4
+Hamirpur|223||4
+Halvad|664||4
+Halol|108||4
+Haliyal|18||4||हलियाल
+Hailakandi|386||4
+Haflong|114||4
+Hadgaon|121||4
+Gyalshing|8||4
+Guskhara|323||4
+Guruvayur|485||4
+Gursarai|197||4
+Gursahaiganj|471||4
+Gurmatkal|496||4
+Gurdaspur|226||4||गुरदासपुर
+Gunupur|404||4
+Gunnaur|702||4
+Gundlupet|493||4
+Gumla|447||4
+Gumia|446||4
+Guledagudda|492||4
+Gulaothi|294||4
+Gulabpura|308||4
+Guduvancheri|718||4
+Gudur|759||4
+Gudiyatham|429||4
+Gudalur|116||4
+Gudalur|435||4
+Goyerkata|203||4
+Govardhan|139||4
+Gormi|307||4||गोरमी
+Gorantla|758||4
+Gorai|230||4
+Gobichettipalayam|489||4||गोबिचेट्टिपलयम
+Gopalganj|232||4
+Gooty|341||4||गूटी
+Gomoh|267||4
+Gola Gokarannath|175||4
+Golaghat|385||4
+Gokarna|18||4||गोकर्ण
+Gokak|317||4
+Gohana|43||4
+Gohad|307||4||गोहद
+Godda|396||4||गोड्डा
+Gobindpur|455||4
+Gobardanga|505||4
+Goalpara|234||4
+Gingee|432||4||गिन्जी
+Giddarbaha|478||4
+Giddalur|98||4
+Ghugus|587||4
+Ghoti Budrukh|482||4
+Ghosi|466||4||घोसी
+Ghatsila|445||4
+Ghatanji|1||4
+Ghatampur|186||4
+Ghatal|502||4
+Gharaunda|181||4||घरौंडा
+Gevrai|297||4
+George Town|428||4
+Gauripur|384||4
+Gauribidanur|491||4
+Garhwa|458||4
+Gariadhar|309||4
+Gariaband|656||4
+Garhmuktesar|701||4
+Garhchiroli|366||4
+Garhakota|73||4
+Gangoh|72||4
+Gangarampur|499||4
+Gangapur|480||4
+Gangakher|106||4
+Ganderbal|640||4||गंदेरबल
+Gajwel|677||4
+Gajraula|562||4
+Gajendragarh|476||4
+Gadwal|686||4
+Gadhinglaj|169||4||गधिंगलज
+Gadhada|666||4
+Gadarwara|120||4
+Forbesganj|373||4
+Firozpur Jhirka|626||4
+Ferokh|165||4
+Fazilka|520||4
+Fatwa|103||4
+Fatehpur Sikri|353||4||फ़तेहपुर सीकरी
+Fatehpur|54||4||फ़तेहपुर
+Fatehpur|325||4||फ़तेहपुर
+Fatehganj West|322||4
+Fatehabad|572||4
+Fatehabad|353||4
+Farrukhnagar|376||4
+Faridpur|322||4
+Faridkot|247||4
+Farakka|418||4||फ़रक्का
+Falakata|705||4
+Faizpur|205||4
+Ettumanur|166||4
+Erraguntla|278||4
+Erattupetta|166||4
+Erandol|205||4||एरंडोल
+Emmiganur|162||4
+Elur|251||4
+Ellenabad|49||4
+Elamanchili|735||4
+Egra|503||4
+Edappal|145||4
+Dwarka|661||4
+Dungarpur|258||4||डूंगरपुर
+Ganj Dundwara|612||4
+Dumraon|407||4||डुमराँव
+Dumka|397||4||डुम्का
+Dum Duma|391||4
+Duliajan|260||4||दुलियाजान
+Dugda|446||4
+Dubrajpur|296||4
+Doraha|153||4
+Dongargarh|84||4||डोंगरगढ़
+Dondaicha|262||4
+Doddaballapura|329||4
+Doda|581||4
+Diu|259||4||दिउ
+Dispur|608||4||दिसपुर
+Diphu|183||4
+Dinhata|173||4
+Dindori|400||4
+Dinanagar|226||4
+Digras|1||4
+Deglur|121||4||देगलूर
+Diglipur|627||4||दिगलीपुर
+Dighwara|66||4
+Digboi|391||4
+Dig|312||4
+Didwana|125||4
+Bicholim|577||4||बिचोलिम
+Dibai|294||4
+Diamond Harbour|501||4
+Dhuri|67||4
+Dhupgari|203||4
+Dhulian|418||4
+Dhubri|384||4||धुबरी
+Dhrol|201||4
+Dhrangadhra|35||4
+Dhoraji|85||4
+Dhone|748||4
+Dholka|352||4
+Dhing|548||4||ढिंग
+Dhenkanal|263||4
+Dhekiajuli|530||4
+Dhaurahra|175||4
+Dharur|297||4
+Dharuhera|571||4
+Dharamsala|188||4||धरमशाला
+Dharmapuri|265||4||धर्मपुरी
+Dharmanagar|112||4
+Dharmadam|289||4
+Dharmabad|121||4
+Dhariwal|226||4
+Dhari|343||4
+Dharapuram|629||4||धारापुरम
+Dharangaon|205||4||धरणगाव
+Dharampur|14||4
+Dhar|266||4||धार
+Dhanera|331||4
+Dhandhuka|352||4
+Dhanaura|562||4
+Dhampur|301||4
+Dhamnod|266||4
+Dhaka|95||4
+Deoli|26||4||देवली
+Devgadh Bariya|409||4
+Devarkonda|122||4
+Devanahalli|329||4||देवनहल्ली
+Devakottai|434||4||देवकोट्टई
+Deulgaon Raja|293||4
+Dergaon|385||4||देरगाँव
+Deori Khas|73||4
+Deolali|482||4
+Deolali|364||4
+Deogarh|599||4
+Deoband|72||4||देवबंद
+Denkanikota|487||4
+Dausa|439||4||दौसा
+Daund|484||4||दौंड
+Daudnagar|338||4
+Dattapur|479||4
+Dataganj|295||4
+Dasuya|215||4
+Dasna|237||4
+Daryapur|479||4
+Darwha|1||4
+Darsi|98||4
+Dandeli|18||4||डन्डेलि
+Daman|275||4||दमण
+Medininagar|110||4||मेदिनीनगर
+Dalsingh Sarai|69||4
+Dakor|176||4
+Dahegam|243||4
+Dahanu|670||4
+Dadri|563||4
+Dabwali|49||4
+Dabra|224||4
+Dabhoi|16||4
+Dabhel|275||4
+Curchorem|578||4
+Cumbum|98||4
+Coonoor|116||4||कुन्नूर
+Kundapura|494||4
+Colonelganj|233||4
+Colgong|314||4
+Clement Town|569||4||क्लेमेंट टाऊन
+Churachandpur|575||4
+Chunar|135||4
+Chotila|35||4
+Chorwad|192||4
+Chopda|205||4||चोपडा
+Sholavandan|151||4
+Chodavaram|735||4
+Rampachodavaram|734||4
+Chittur|357||4
+Chittaranjan|709||4
+Chitarpur|632||4
+Chitapur|229||4
+Chidawa|196||4
+Chirala|738||4
+Chipurupalle|377||4
+Chiplun|79||4
+Chintamani|491||4
+Chinnur|683||4
+Chinna Salem|719||4
+Chinnamanur|435||4
+Chincholi|229||4
+Chillupar|231||4
+Chikodi|317||4||चिकोडी
+Chiknayakanhalli|24||4
+Chikhli|293||4||चिखली
+Chik Ballapur|491||4
+Chika|607||4
+Chidambaram|433||4||चिदंबरम
+Chhota Udepur|667||4
+Chhibramau|471||4
+Chhatarpur|508||4
+Chhatapur|371||4
+Chhata|139||4
+Chharra|349||4
+Chhanera|253||4
+Chhabra|442||4
+Chettipalaiyam|279||4
+Chengannur|347||4
+Chengam|430||4
+Chengalpattu|718||4||चेंगलपट्टु
+Chavara|472||4
+Chetwayi|485||4
+Chaumu|208||4
+Chaksu|208||4||चक्षु
+Chhatrapur|241||4||छत्रपुर
+Chatra|589||4
+Charkhi Dadri|668||4
+Charkhari|564||4
+Chapar|384||4
+Channarayapatna|219||4
+Channapatna|495||4||चन्नपटण
+Channagiri|438||4||चन्नगिरि
+Changanacheri|166||4
+Chandor|482||4
+Chandur|587||4
+Chandrakona|502||4
+Chandpur|301||4
+Chanderi|542||4||चंदेरी
+Chandauli|566||4||चंदौली
+Chamrajnagar|493||4
+Champa|408||4
+Chamba|288||4||चंबा
+Challakere|283||4||चल्लकेरे
+Chalisgaon|205||4
+Chakradharpur|52||4||चक्रधरपुर
+Chaklasi|176||4
+Chakia|95||4
+Chakan|484||4
+Chaibasa|52||4
+Chachaura|228||4
+Canning|501||4
+Kannur|289||4||कण्णुर|Cannanore
+Byadgi|475||4
+Burla|68||4
+Bundu|81||4
+Buldana|293||4
+Budhlada|517||4
+Budhana|129||4||बुधना
+Bramhapuri|587||4
+Brajarajnagar|401||4||ब्रजराजनगर
+Borsad|405||4
+Borawar|125||4
+Bongaigaon|382||4
+Bolpur|296||4||बोलपुर
+Boisar|670||4||बोइसर
+Bodinayakkanur|435||4
+Bodh Gaya|238||4||बोद्ध गया
+Bodhan|115||4
+Bobbili|377||4||बोब्बिलि
+Biswan|47||4
+Bissau|196||4
+Bishrampur|110||4
+Bishnupur|327||4
+Bisauli|295||4
+Bisalpur|101||4||बीसलपुर
+Bisalgarh|697||4
+Birur|284||4
+Birmitrapur|37||4
+Bindki|245||4
+Etawa|73||4
+Bilsi|295||4||बिल्सी
+Bilgram|220||4
+Bilaspur|82||4||बिलासपुर
+Bilasipara|384||4
+Bilari|132||4
+Bilara|194||4
+Bikramganj|76||4
+Bikram|103||4
+Bijnor|301||4||बिजनौर
+Bijbehara|340||4||बिजबेहरा
+Bijawar|286||4
+Bijaynagar|351||4
+Bihta|103||4
+Bihariganj|372||4
+Bidhuna|462||4
+Bidasar|280||4
+Biaora|86||4
+Kil Bhuvanagiri|433||4
+Bhuban|263||4||भुबन
+Bhongir|694||4
+Bhongaon|146||4
+Bhokardan|362||4
+Bhokar|121||4||भोकर
+Bhinmal|204||4
+Bhinga|358||4||भिंगा
+Bhimunipatnam|11||4
+Bhikkiwind Uttar|524||4
+Bhelai|392||4
+Bhawanipatna|190||4
+Bhawanigarh|67||4
+Bhawani Mandi|141||4
+Bhavani|489||4
+Bhatkal|18||4
+Bhatapara|652||4
+Bharthana|249||4||भरथना
+Bhanvad|661||4
+Bhanpura|141||4
+Bhanjanagar|241||4||भंजनगर
+Bhander|270||4
+Bhandara|313||4
+Bhalki|303||4
+Bhaisa|691||4
+Bhadrachalam|689||4
+Bhadra|460||4
+Bhadohi|467||4||भदोही
+Bhadgaon|205||4
+Bhadasar|280||4
+Bhachau|191||4
+Bhabhua|544||4
+Bhabhar|331||4
+Beypore|165||4||बेपुर
+Bewar|146||4
+Betamcherla|748||4
+Berasia|304||4||बेरासिया
+Beohari|61||4
+Bemetara|655||4
+Belur|219||4
+Belsand|48||4||बेलसंड
+Belonia|41||4
+Beldanga|418||4
+Bela|97||4
+Behror|345||4||बेह्रोर
+Begun|282||4
+Begamganj|88||4
+Bedi|201||4||बेडी
+Bazpur|452||4
+Bayana|312||4
+Bawani Khera|306||4
+Bawana|507||4
+Baud|556||4
+Baswa|439||4
+Basudebpur|423||4
+Basoda|12||4
+Basni|125||4
+Basmat|363||4
+Basi|477||4
+Basi|521||4
+Basi|208||4
+Basavana Bagevadi|302||4
+Basavakalyan|303||4||बसवकल्याण
+Basar|730||4
+Barwani|532||4
+Barwala|217||4
+Barwah|529||4
+Baruni|318||4
+Baruipur|501||4
+Barpeta|381||4||बारपेटा
+Barpali|534||4
+Barnagar|21||4
+Barmer|321||4||बाड़मेर
+Barki Saria|235||4
+Bari|440||4
+Barhiya|416||4
+Barh|103||4
+Bargarh|534||4||बरगढ़
+Bareli|88||4||बरेली
+Bardoli|36||4
+Bar Bigha|459||4
+Baraut|561||4
+Barauli|232||4
+Baramula|324||4
+Baramati|484||4
+Bapatla|738||4
+Baola|352||4
+Bantval|276||4
+Banswada|685||4
+Bansi|359||4
+Bansdih|332||4
+Bannur|127||4
+Banmankhi|94||4
+Bankapur|475||4
+Banka|550||4
+Bangarmau|20||4
+Bangarapet|170||4
+Bangaon|71||4
+Banganapalle|748||4
+Banga|522||4
+Bandipura|583||4
+Bandikui|439||4
+Banda|73||4||बांदा
+Banat|699||4||बनत
+Bamor Kalan|57||4
+Bamaur|131||4
+Balussheri|165||4
+Balrampur|463||4
+Balotra|321||4
+Baloda Bazar|652||4
+Balod|653||4
+Ballia|318||4||बलिया
+Ballarpur|587||4
+Balarampur|93||4
+Balapur|350||4
+Balangir|334||4
+Balaghat|335||4||बालाघाट
+Balachor|522||4
+Bakhtiyarpur|103||4
+Bakhri|318||4
+Budge Budge|501||4
+Viratnagar|208||4
+Bairagnia|48||4
+Byndoor|494||4
+Bail-Hongal|317||4
+Baikunthpur|453||4
+Bahjoi|702||4||बहज़ोई
+Baheri|322||4
+Bahadurganj|414||4
+Bagula|126||4
+Baghpat|561||4
+Bagha Purana|518||4
+Bagepalli|491||4
+Bagasra|343||4
+Bagaha|238||4
+Badvel|278||4
+Baduria|505||4
+Badnawar|266||4
+Badami|492||4
+Badagara|165||4
+Bada Barabil|179||4
+Bachhraon|562||4
+Babra|343||4
+Babina|197||4
+Ayodhya|248||4||अयोध्या|Faizabad
+Ayakudi|488||4
+Avanigadda|164||4
+Avinashi|629||4
+Ausa|367||4||औसा
+Auraiya|462||4||औरया
+Attur|70||4||अत्तुर
+Attingal|473||4||अत्तिनगल
+Attili|7||4
+Attibele|328||4||अतिबेले
+Atrauli|349||4
+Atmakur|748||4
+Adirampattinam|31||4
+Athani|317||4||अथणी
+Atarra|330||4
+Asika|241||4
+Asifabad|707||4
+Ashta|63||4
+Ashta|598||4||आष्टा
+Ashoknagar|542||4||अशोकनगर
+Asandh|181||4
+Arwal|639||4
+Arvi|9||4
+Aruppukkottai|436||4
+Arumuganeri|378||4
+Arsikere|219||4||अरसीकेरे
+Aron|228||4
+Ariyalur|486||4
+Arcot|720||4
+Araria|373||4||अररिया
+Arantangi|96||4
+Arni|430||4
+Arangaon|364||4
+Aramboli|187||4
+Arambagh|214||4
+Arakkonam|720||4
+Aonla|322||4
+Anupshahr|294||4
+Anupgarh|242||4
+Anta|442||4
+Annur|279||4||अन्नुर
+Annigeri|264||4
+Ankola|18||4||अंकोल
+Ankleshwar|311||4
+Anjar|191||4
+Anjangaon|479||4
+Anjad|532||4
+Angul|553||4||अंगुल
+Angamali|251||4
+Anekal|328||4||आनॆकल
+Andol|678||4
+Anthiyur|489||4
+Andippatti|435||4
+Anandpur|179||4
+Anakapalle|735||4
+Amur|115||4
+Amudalavalasa|40||4
+Amli|595||4
+Amla|315||4
+Ambasamudram|469||4||अम्बसमुद्राम
+Ambajogai|297||4
+Ambah|131||4
+Ambad|362||4
+Amarpur|550||4
+Amalner|205||4||अमल्नेर
+Amalapuram|744||4
+Alwaye|251||4
+Alot|80||4||अलोट
+Along|5||4
+Almora|346||4||अल्मोड़ा
+Allinagaram|435||4
+Alipur Duar|705||4
+Alipur|507||4
+Aliganj|250||4
+Alibag|369||4||अलिबाग
+Alattur|357||4
+Alangulam|721||4
+Alandi|484||4||अलन्दी
+Aland|229||4||आलंद
+Akot|350||4||अकोट
+Akluj|44||4
+Aklera|198||4
+Akividu|7||4
+Akhnur|202||4
+Akbarpur|461||4
+Akaltara|408||4||अकलतरा
+Akalkot|44||4
+Ajnala|342||4
+Ahraura|135||4
+Ahmadpur|367||4
+Agar|669||4
+Afzalpur|229||4
+Afzalgarh|301||4||अफज़लगढ़
+Adur|468||4
+Adra|93||4
+Addanki|738||4
+Achhnera|353||4
+Abu Road|50||4
+Abu|50||4
+Abhanpur|89||4||अभनपुर
+Dalli Rajhara|653||4
+Contai|503||4
+Bankra|221||4
+Chakapara|221||4
+Dhulagari|221||4
+Panchla|221||4
+Pujali|501||4
+Monoharpur|503||4
+Badamibagh|39||4
+Roshanpura|511||4
+Dindarpur|511||4
+Singapur|376||4
+Nagavaram|682||4
+Jiladiguda|376||4
+Shahmirpet|682||4
+Vijayapura|329||4||विजयपुरा|Bijapur
+Adampur|193||4||आदमपुर
+Porur|422||4
+Mugalivakkam|431||4
+Virugambakkam|428||4
+Madipakkam|718||4||मदिप्पक्कम
+Ullagaram|718||4
+Perungudi|718||4
+Kotivakkam|718||4
+Rajakilpakkam|718||4
+Meddappakkam|718||4
+Kullattur|718||4
+Kavanur|431||4
+Kallamchavadi|718||4
+Unamaucheri|718||4
+Perunkalattu|718||4
+Nalambur|422||4
+Nerkunram|428||4
+Kaikalapettai|431||4
+Viraraghavapuram|422||4
+Reddipalaiyam|422||4
+Vengattur|422||4
+Powai|230||4||पवई
+Chockli|768||4
+Sholinganallur|718||4
+koppana Agrahara|328||4
+Hebbagodi|328||4||हेब्बगोडी
+Zerakpur|521||4
+Bina|73||4
+Barbil|179||4
+Aluva|251||4||अलुवा
+Kotkapura|247||4
+Muvattupuzha|251||4||मुवात्तुपुझा
+Perumbavoor|251||4
+Baddi|45||4
+Mandideep|88||4
+Birpara|705||4
+Akkarampalle|759||4
+Bellampalli|683||4
+Chemmumiahpet|278||4
+Gaddi Annaram|376||4
+Dasnapur|354||4
+Kanuru|164||4||कनुरु
+Madhira|178||4
+Mandamarri|683||4
+Chinnachowk|278||4||चिन्नाचौक
+Kyathampalle|354||4
+Katheru|255||4
+Metpalle|690||4
+Manuguru|689||4
+Kalyandurg|341||4
+Payakaraopeta|735||4
+Ponnur|227||4
+Ramanayyapeta|756||4
+Palwancha|689||4
+Barpeta Road|381||4||बरपेटा रोड
+Sathupalli|178||4
+Yanamalakuduru|164||4
+Morigaon|545||4
+Naharlagun|631||4||नहार्लगुन
+Silapathar|383||4||सिलापथार
+Lumding Railway Colony|647||4
+Thanneermukkom|347||4
+Aymanam|166||4
+Bhawanipur|371||4
+Bakhtiarpur|103||4
+Zira|244||4||ज़ीरा
+Longowal|67||4
+Adampur|217||4
+Shamshabad|376||4
+Thottada|289||4
+Williamnagar|239||4
+Nongthymmai|177||4||नोंगथिम्माई
+Kumbalangy|251||4
+Devadurga|91||4||देवादुर्गा
+Patran|104||4
+Kharghar|369||4||खारघर
+Chendamangalam|251||4
+Mannachanallur|27||4
+Thuraiyur|27||4
+Pallipalayam|355||4
+Parangipettai|433||4
+Virudhachalam|433||4||विरुधाचलम
+Kattumannarkoil|433||4||कत्तुमन्नरकोइल
+Oddanchathiram|488||4
+Udaipurwati|196||4
+Sumerpur|109||4
+Kottur|279||4
+Sankagiri|70||4
+Electronic City Phase I|328||4
+Shella|177||4
+Mirganj|232||4
+Sultanganj|314||4
+Bagru|208||4
+Azhikkod|289||4
+Kamalapuram|761||4
+Nannambra|145||4
+Vellalur|279||4
+Mechcheri|70||4
+Mehidpur|21||4
+Khoni|32||4||खोणी
+Karjan|16||4
+Cherpulassery|357||4
+Biswanath Chariali|642||4
+Jalandhar Cantonment|193||4
+Kagaznagar|707||4
+Prantij|74||4
+Nedumbassery|251||4
+Ganaur|43||4
+Kalimpong, Kruketi|703||4
+Shiraguppi|764||4
+Rabkavi-Banhatti|492||4
+Bishnupur|537||4
+Laitumkhrah|177||4
+Jirapur|86||4
+Areraj|95||4
+Sunabeda|168||4
+Rajgangpur|37||4
+Neemuch|782||4||नीमच
+Dhamanagar|423||4
+Barbigha|459||4
+Joda|179||4
+Khawzawl|732||4||खव्ज्वाल
+Kadodara|36||4
+Thodupuzha|212||4||तोडुपुज़ा
+Dasarahalli|329||4
+Neelankarai|718||4||नीलंकरई
+Injambakkam|718||4||इन्जम्बक्कम
+Palavakkam|718||4
+Srikalahasti|759||4||श्रीकालहस्ति
+Mushalpur|552||4
+Nambol|537||4
+Shahbazpur|373||4||शाहबाजपुर
+Heli Mandi|225||4
+Manesar|225||4
+Pammal|718||4
+Anakaputhur|718||4
+Valasaravakkam|422||4
+Maduravoyal|422||4||मदुरभोयल
+Meenambakkam|718||4
+Pallikaranai|718||4
+Ganguwa|217||4
+Kopawor|641||4
+Barara|344||4
+Khairtal|345||4
+Sisauli|638||4
+Sarni|315||4
+Wanadongri|481||4
+Nildoh|481||4
+Vadgaon|1||4
+Umarsera|1||4
+Belpahar|401||4
+Mahna|310||4
+Raman|310||4
+Tapa|519||4
+Pehladpur Bangar|507||4
+Siraspur|507||4
+Kundli|43||4
+Libaspur|507||4
+Gil|153||4
+Sanehwal|153||4
+Karala|512||4
+Begampur|512||4
+Puth Kalan|512||4
+Kamaruddinnagar|513||4
+Mundka|513||4
+Nilithi|513||4
+Baprola|513||4
+Kapas Herd|514||4
+Malakpur Kohi Rangpur|514||4
+Sahibabad Daulotpur|507||4
+Mukandpur|506||4
+Tighri|508||4
+Defence Colony|659||4
+Sadatpur Gujran|510||4
+Jharoda Mazra Burari|506||4
+Jiwanpur|773||4
+Babarpur|660||4
+Jafarabad|660||4
+Chilla Soroda Bangar|509||4
+Ali|659||4
+Molarband|659||4
+Jaitpur|787||4
+Kondli|509||4
+Gharroli|509||4
+Tilpat|570||4
+Mithepur|659||4
+Choudwar|277||4
+Singanuram|683||4
+Bada|351||4
+Sarwar|351||4||सरवाड़
+Ettumanoor|166||4
+Benipur|273||4
+Rosera|69||4
+Sonepur|66||4
+Mahnar Bazar|15||4
+Jora Khurd|131||4
+Lalru|521||4
+Bablai|344||4
+Ahiwara|257||4
+Birgaon|89||4
+Pipri|9||4
+Sindi|9||4
+Mahadula|481||4
+Kanhan|481||4
+Hudkeshwar Buzurg|481||4
+Wari|481||4
+Maharajpur|286||4
+Umbri|350||4
+Desaiganj|366||4
+Aminpur|678||4
+Bolarum|678||4
+Baspalli|678||4
+Nivari|728||4
+Badepalli|150||4
+Achampet|681||4
+Rajakheri|73||4
+Makronia|73||4
+Damua|285||4
+Gotegaon|120||4
+Ugrakheri|616||4
+Nangli Sakrawat|511||4
+Tirora|365||4
+Kumbalam|251||4
+Aroor|347||4||अरूर
+Kadakkavoor|473||4
+Kalavoor|347||4
+Kalamassery|251||4
+Sujanpur|523||4
+Mamun|523||4
+Dyane|482||4
+Soyagaon|482||4
+Bangarda Chhota|211||4
+Ravu|211||4
+Lingiadih|299||4
+Tifra|299||4
+Naila|408||4
+Gobindgarh|477||4
+Pudupattanam|718||4
+Sarapaka|689||4
+Sadpalli|178||4
+Ibrahimpatnam|750||4
+Ramavarappadu|750||4
+Kanuru|164||4
+Poranki|164||4
+Bacheli|591||4
+Cherthala|347||4||चेर्तला
+Cheppad|347||4
+Keru|194||4
+Sangaria|194||4
+Falna|109||4
+Makhdumpur|406||4
+Nokha|76||4
+Bela|305||4
+Someshvara|276||4
+Kudlu|515||4
+Kakkalapalle|341||4
+Ramanattukara|165||4
+Ajanur|515||4
+Trikarpur South|515||4
+Madayi|771||4
+Chand Chaur|69||4
+Bhadauni|119||4
+Pariyaram|289||4
+Bihat|318||4
+Hinakallu|127||4
+Pallikunnu|289||4
+Chirakkal|289||4
+Kalliyassheri|289||4
+Puzhathi|289||4
+Elayavur|289||4
+Chelora|289||4
+Munderi|289||4
+Saknepalli|683||4
+Keevallur|289||4
+Patuvilayi|289||4
+Katirur|289||4
+Erannoli|289||4
+Pattyam|289||4
+Maniyur|165||4
+Chorod|165||4
+Edaccheri|165||4
+Eramala|165||4
+Azhiyur|165||4
+Tuneri|165||4
+Panniyannur|289||4
+Chekkiad|165||4
+Ayancheri|165||4
+Chemancheri|165||4
+Nangli|342||4
+Nocchad|165||4
+Ulliyeri|165||4
+Icchannur|165||4
+Talakkolattur|165||4
+Nanminda|165||4
+Kuruvattur|165||4
+Perumanna|165||4
+Kuttikkattur|165||4
+Puvatuparamba|165||4
+Pulakkod|165||4
+Tennala|145||4
+Ponmundam|145||4
+Cheriyamundam|145||4
+Triprangod|145||4
+Tanalur|145||4
+Marancheri|145||4
+Kurikuppi|316||4
+Thirunavaya|145||4
+Bodupal|682||4
+Pirzadaguda|682||4
+Meerpet|376||4
+Kakkanad|251||4
+Abrama|568||4
+Hawai|590||4
+Alangad|251||4
+Andipalayam|629||4
+Anklav|405||4
+Longleng|605||4
+Bagbera|445||4
+Barauni|318||4
+Vadakkanandal|719||4
+Shrirampur|364||4
+Savarkundla|343||4
+Resubelpara|672||4
+Rangat|627||4
+Rampura Phul|310||4
+Puthencruz|251||4
+Peruvallur|145||4
+Paravai|151||4
+Nedumpana|472||4
+Namsai|643||4
+Chandrapura|446||4
+Chinnalapatti|488||4
+Chirkunda|267||4
+Mulavukad|251||4
+Edavilangu|485||4
+Elamkunnapuzha|251||4
+Hatsingimari|649||4
+Jamjodhpur|201||4
+Malkapur|483||4
+Kondalampatti|70||4
+Koovappady|251||4
+Madhapar|191||4
+Manendragarh|746||4
+Maradu|251||4
+Marthandam|187||4
+Moothakunnam|251||4
+Vadavalli|279||4
+Vilankurichi|279||4
+Chalthan|36||4
+Iroopara|473||4
+Kidarakulam|473||4
+Mamidalapadu|162||4
+Gopavaram|278||4
+Jujuvadi|487||4
+Mukondapalli|487||4
+Kadiganpalli|487||4
+Lakkanahalli|265||4
+Kondasamudram|429||4
+Podaturpet|422||4
+Vinnamala|759||4
+Puliyankannu|720||4
+Sevilimedu|431||4
+Kottaikadu|718||4
+Kizhuparamba|145||4
+Peringottupulam|145||4
+Kodur|145||4
+Devarshola|116||4
+Tondalam|116||4
+Kollivayal|116||4
+Kerkandi|116||4
+Virakeralam|279||4
+Idaiyarpalaiyam|279||4
+Chinnavadampatti|279||4
+Kattipparutti|145||4
+Naduvattam|145||4
+Kaladi|145||4
+Irimbiliyam|145||4
+Muthutala|357||4
+Alankod|145||4
+Karakkad|485||4
+Kottuvalli|251||4
+Vadakakarai|251||4
+Puthenvelikara|251||4
+Amballur|485||4
+Kallur Vadakummuri|485||4
+Karumalur|251||4
+Alengad|251||4
+Kadungalur|251||4
+Cheranellur|251||4
+Edattala|251||4
+Chengamanad|251||4
+Kunnatnad|251||4
+Vengola Kizhakkumbagam|251||4
+Pirayiri|357||4
+Ambikapuram|357||4
+Puthuppariyaram|357||4
+Marutharod|357||4
+Kumarapuram|347||4
+Vellur|473||4
+Vettanad|473||4
+Vattiyurkavu|473||4
+Srvanampatti|279||4
+Kalappatti|279||4
+Samalapuram|279||4
+Iramallur|251||4
+Kuniyamuttur|279||4
+Mannanchori|347||4
+Srikandamangalam|347||4
+Krishnapuram|347||4
+Ochira|472||4
+Kulasekarapuram|472||4
+Adanattutekkumuri Kizhakku|472||4
+Ayanavelikulangara Vadakku|472||4
+Kalleribhagam|472||4
+Panayattur Vadakkumbhagam|472||4
+Karuva|472||4
+Perunad|472||4
+Tirkadavur|472||4
+Kottangara|472||4
+Mayyanad|472||4
+Trikonavattam|472||4
+Adichanallur|472||4
+Talattala|472||4
+Minad|472||4
+Puttankulam|472||4
+Edavai|473||4
+Tirumuruganpundi|629||4
+Velampalaiyam|629||4
+Chettipalaiyam|629||4
+Boyampalaiyam|629||4
+Nerupperichchal|629||4
+Murugampalaiyam|629||4
+Muttanampalaiyam|629||4
+Karaippudur|629||4
+Virapandi|629||4
+Nallur|629||4
+Tattankuttai|355||4
+Suryampalaiyam|355||4
+Periya Semur|489||4
+Brahmana Periya Agraharam|489||4
+Virappanchathiram|489||4
+Kasipalaiyam|489||4
+Surampatti|489||4
+Karumandi Chellipalaiyam|489||4
+Cheruthazham|289||4
+Idangansalai|70||4
+Pottaneri Nallakavundanpatti|70||4
+Alampalaiyam|355||4
+Suleswaranpatti|279||4
+Nanjikkottai|31||4
+Churi|81||4
+Saunda|632||4
+Karo|446||4
+Kathhara|446||4
+Jaridih|446||4
+Kadayal|187||4
+Triparappu|187||4
+Tandoni|490||4
+Senapparetti|490||4
+Pappakurichchi|27||4
+Tuvagudi|27||4
+Sankarapatti|434||4
+Tiruverumbur|27||4
+Melmadai|151||4
+Anuppanadi|151||4
+Vandiyur|151||4
+Vilangudi|151||4
+Anaiyur|151||4
+Nayanakulam|151||4
+Kannanendal|151||4
+Avaniyapuram|151||4
+Attimarappatti|378||4
+Muttayyapuram|378||4
+Salamedu|432||4
+Ariyankuppam|99||4
+Kottaikuppam|432||4
+Vadakarai Kil Pidagai|721||4
+Narasingapuram|70||4
+Hardi|371||4
+Jiribam|710||4
+Kamjong|714||4
+Pherzawl|715||4
+Chandel|592||4
+Tengnoupal|716||4
+Garamur|708||4
+Bishramganj|697||4
+Ampati|674||4
+Khliehriat|671||4
+Shahdara|514||4
+Balrampur|651||4
+Hamren|648||4
+Sonari|646||4
+Pangin|645||4
+Lemmi|631||4
+Hnahthial|375||4
+S. Rayavaram|735||4
+Pedda bhogili|753||4
+Andrott|628||4
+Paramathi Velur|355||4
+Haveli|484||4
+Jaoli|483||4
+Lalganj|337||4
+Sadulshahar|242||4
+Lehragaga|67||4
+Nautan|105||4
+Chanpatia|105||4
+Khanpur|662||4
+Bhadravati|587||4
+Talala|665||4
+Nowrozabad|559||4
+Pakridayal|95||4
+Motipur|128||4
+Tato|724||4
+Dooru Verinag|340||4
+Bhupalpally|687||4
+Byasanagar|579||4
+Mawlai-Mawiong|177||4
+Teliamura|698||4
+Hnahthial|733||4
+Keirao Bitra|540||4
+Chumukedima|739||4
+Lanka|647||4
+Raga|729||4
+Saitual|731||4
+Thaikkattussery|347||4
+Pallipuram|347||4
+Mudalgi|317||4
+Chitaguppa|303||4
+Srisailam Project RFC Township|748||4
+Tiruchanur|759||4
+Suryaraopeta|756||4
+Avilala|759||4
+Kanigiri U|98||4
+Tirupati NMA|759||4
+Dowleswaram|255||4
+Jaggaiahpet|750||4
+Duliajan Oil Town|260||4
+Kataiya|232||4
+Dinapur Cantonment|103||4
+Banmankhi Bazar|94||4
+Phulwari Sharif|103||4
+Shivpur Charcha|453||4
+Tilda Newra|89||4
+Bhilai Charoda|257||4
+Dayal Pur|510||4
+Shafi Pur Ranhola|513||4
+Aya Nagar|508||4
+Gharonda Neemka Bangar|509||4
+Kamal Pur Majra Burari|506||4
+Nithari|512||4
+Taj Pul|659||4
+Ziauddin Pur|510||4
+Pul Pehlad|659||4
+Khajoori Khas|510||4
+Bholav|311||4
+Anklesvar INA|311||4
+Gadkhol|311||4
+Jhadeshwar|311||4
+Kansad|36||4
+Tarsadi|36||4
+Vapi INA|14||4
+Bopal|352||4
+Chhaya|560||4
+Vijalpor|568||4
+Palwal Rural|609||4
+Panipat Taraf Rajputan|616||4
+Panipat Taraf Ansar|616||4
+Panipat Taraf Makhdum Zadgan|616||4
+Raipur Domana|202||4
+Jammu Cantonment|202||4
+Ghorabandha|445||4
+Sarjamda|445||4
+Siuliban|267||4
+Haludbani|445||4
+Chhota Gobindpur|445||4
+Kopali|455||4
+Pudussery West|357||4
+Killannur|485||4
+Puthuppally|166||4
+Koduvayur|357||4
+Muthukulam|347||4
+Perinjanam|485||4
+Kottappally|165||4
+Kodamthuruth|347||4
+Paippad|166||4
+Karuvanthuruthy|165||4
+Palai|166||4
+Ariyallur|145||4
+Ancharakandy|289||4
+Thiruvankulam|251||4
+Marampilly|251||4
+Kannamangalam|145||4
+Sreekaryam|473||4
+Pantheeramkavu|165||4
+Thazhecode|165||4
+Talikkulam|485||4
+Mulamthuruthy|251||4
+Muhamma|347||4
+Thodiyoor|472||4
+Ongallur-II|357||4
+Varappuzha|251||4
+Azhoor|473||4
+Pathirappally|347||4
+Ezhupunna|347||4
+Atholi|165||4
+Uliyazhathura|473||4
+Urakam|145||4
+Vijayapuram|166||4
+Cherukavu|145||4
+Vadanappally|485||4
+Kizhuvalam-Koonthalloor|473||4
+Vilavoorkkal|473||4
+Thenhippalam|145||4
+Elampalloor|472||4
+Chelambra|145||4
+Villiappally|165||4
+Kaipamangalam|485||4
+Venganoor|473||4
+Neduva|145||4
+Vilappil|473||4
+Parappur|145||4
+Vazhayur|145||4
+Malayinkeezhu|473||4
+Nattakam|166||4
+Othukkungal|145||4
+Manakunnam|251||4
+Peringathur|289||4
+Kulathummal|473||4
+Athiyannur|473||4
+Kalliyoor|473||4
+Kudappanakkunnu|473||4
+Abdu Rahiman Nagar|145||4
+Perumbaikad|166||4
+Kakkodi|165||4
+Choornikkara|251||4
+Panachikkad|166||4
+Olavanna|165||4
+Pallikal|145||4
+Komalapuram|347||4
+Vengara|145||4
+Vazhakkala|251||4
+Pallichal|473||4
+Moonniyur|145||4
+Cheruvannur|165||4
+Bangawan|582||4
+Pasan|582||4
+Amlai|61||4
+Bijuri|582||4
+Malajkhand|335||4
+Dhanpuri|61||4
+Kolar|304||4
+Korochi|169||4
+Ghulewadi|364||4
+Pachgaon|169||4
+Godoli|483||4
+Kodoli|483||4
+Hupari|169||4
+Mharal Bk|32||4
+Walwadi|262||4
+Khaira|670||4
+Kabnur|169||4
+Ranjangaon S|480||4
+Dehu Road|484||4
+Wadgaon Kolhati|480||4
+Kurumbapet|99||4
+Ahmedgarh|745||4
+Naya Gaon|521||4
+Nandri|194||4
+Fatehnagar|23||4
+Reethapuram|187||4
+Polichalur|718||4
+Palavansathu|429||4
+Kilapavoor|721||4
+Painkulam|187||4
+Unnamalaikadai|187||4
+Pacode|187||4
+Ezhudesam|187||4
+Edaicode|187||4
+Viswanatham|436||4
+Balakrishnapuram|488||4
+Mathur|428||4
+Allapuram|429||4
+Puzhal|428||4
+Kollancode|187||4
+Mappilaiurani|378||4
+Milavittan|378||4
+Ramapuram|422||4
+Maraimalainagar|718||4
+Jawaharnagar|682||4
+Khanapuram Haveli|178||4
+Harsiddhi Society, Ram Talavadi, Mission Road, Nadiad|176||4
+Nani Daman|275||4
+Cooper's Camp|126||4
+West Tripura|4||4|D
+West Siang|5||4|D
+West Kameng|6||4|D
+West Godavari|7||4|D
+Warangal Rural|10||4|D
+Uttar Kannada|18||4|D
+Upper Subansiri|19||4|D
+Tumkur|24||4|D|तुमकुर
+Tirap|28||4|D
+The Dangs|30||4|D
+Tehri Garhwal|33||4|D|टिहरी गढ़वाल
+Surguja|34||4|D|सुरगुजा
+South Tripura|41||4|D
+Sirmaur|51||4|D
+Pashchim Singhbhum|52||4|D|पश्चिमी सिंघभूम
+Shimoga|58||4|D
+Shajahanpur|60||4|D|शाहजहांपुर
+Saran|66||4|D|सारण
+Sabarkantha|74||4|D
+Purba Champaran|95||4|D|पूर्वी चंपारण
+Prakasam|98||4|D|प्रकाशम
+Phek|102||4|D
+Pashchim Champaran|105||4|D|पश्चिम चम्पारण
+Panch Mahals|108||4|D
+Palamu|110||4|D|पलामू
+North Tripura|112||4|D
+Dima Hasao|114||4|D
+Nilgiris|116||4|D
+Nicobar|117||4|D
+Nalanda|123||4|D|नालंदा
+Nadia|126||4|D|नादिया
+Mysore|127||4|D
+Mayurbhanj|138||4|D
+Lower Subansiri|155||4|D
+Lohit|156||4|D
+Lakhimpur|158||4|D|लखिमपुर
+Lahul and Spiti|159||4|D
+Krishna|164||4|D
+Kodagu|172||4|D
+Cooch Behar|173||4|D|कोच बिहार
+Kinnaur|174||4|D|किन्नौर
+East Khasi Hills|177||4|D
+Kendujhar|179||4|D
+Karbi Anglong|183||4|D
+Kamrup|189||4|D
+Kalahandi|190||4|D
+Kutch|191||4|D
+Jhunjhunu|196||4|D|झुंझुनू
+West Jaintia Hills|209||4|D
+Haora|221||4|D
+Gulbarga|229||4|D
+East Garo Hills|239||4|D
+Garhwal|240||4|D
+East Siang|252||4|D
+East Kameng|254||4|D
+East Godavari|255||4|D
+Dibang Valley|261||4|D
+Darrang|271||4|D|दर्रांग
+Darjeeling|272||4|D|दार्जिलिंग
+Dakshina Kannada|276||4|D|दक्षिण कन्नड
+YSR|278||4|D
+Cachar|291||4|D
+Birbhum|296||4|D|बीरभूम
+Bid|297||4|D|बीड
+Bijapur|302||4|D
+Bhojpur|305||4|D|भोजपुर
+Belgaum|317||4|D|बेलगाम
+Purba Bardhaman|323||4|D|पूर्व बर्द्धमान
+Bangalore Urban|328||4|D
+Bangalore Rural|329||4|D
+Banas Kantha|331||4|D
+Baleshwar|333||4|D
+South Andaman|339||4|D
+Wayanad|356||4|D|वयनाड
+Shrawasti|358||4|D
+Siddharthnagar|359||4|D
+Ahmadnagar|364||4|D|अहमदनगर
+Sindhudurg|368||4|D|सिंधुदुर्ग
+Raigarh|369||4|D|रायगढ़
+Rangareddi|376||4|D
+Uttar Bastar Kanker|394||4|D
+Kandhamal|402||4|D
+Janjgir-Champa|408||4|D
+Kabeerdham|412||4|D|कबीरधाम
+Purbi Singhbhum|445||4|D|पूर्वी सिंघभूम
+Ri-Bhoi|448||4|D
+West Khasi Hills|449||4|D
+Udham Singh Nagar|452||4|D
+Koriya|453||4|D|कोरिया
+Ambedkar Nagar|461||4|D
+Kanpur Dehat|464||4|D|कानपुर देहात
+Tirunelveli Kattabo|469||4|D
+Amravati Division|479||4|D
+Nagpur Division|481||4|D
+Nashik Division|482||4|D
+Satara Division|483||4|D
+Pune Division|484||4|D
+Ramanagara|495||4|D
+Dakshin Dinajpur|499||4|D|दक्षिण दिनाजपुर
+South 24 Parganas|501||4|D
+Paschim Medinipur|502||4|D
+Purba Medinipur|503||4|D
+Uttar Dinajpur|504||4|D|उत्तर दिनाजपुर
+North 24 Parganas|505||4|D
+Central Delhi|506||4|D
+North Delhi|507||4|D
+South Delhi|508||4|D
+East Delhi|509||4|D
+North East Delhi|510||4|D
+South West Delhi|511||4|D
+North West Delhi|512||4|D
+West Delhi|513||4|D
+Ajitgarh|521||4|D
+Shahid Bhagat Singh Nagar|522||4|D
+Gajapati|526||4|D
+Senapati|539||4|D
+Kaimur|544||4|D
+Chirang|546||4|D
+Nabarangpur|551||4|D
+Baksa|552||4|D
+West Garo Hills|554||4|D
+Kaushambi|558||4|D
+Chitrakoot|565||4|D
+Tapi|567||4|D
+Narmada|573||4|D
+North Goa|577||4|D
+South Goa|578||4|D
+Anjaw|590||4|D
+Dakshin Bastar Dantewada|591||4|D
+Dadra & Nagar Haveli|595||4|D
+Dhalai|600||4|D
+Imphal East|603||4|D
+Imphal West|604||4|D
+Kamrup Metropolitan|608||4|D
+Kurung Kumey|620||4|D
+Lower Dibang Valley|623||4|D
+Sonbhadra|624||4|D
+South Garo Hills|625||4|D
+North  & Middle Andaman|627||4|D
+Lakshadweep|628||4|D
+Papum Pare|631||4|D
+Sant Kabir Nagar|634||4|D|संत कबीर नगर
+Subarnapur|635||4|D
+Tawang|636||4|D
+Upper Siang|637||4|D
+Kra Daadi|644||4|D
+Siang|645||4|D
+Charaideo|646||4|D
+West Karbi Anglong|648||4|D
+South Salmara Mancachar|649||4|D
+South East|659||4|D
+Devbhumi Dwarka|661||4|D
+Mahisagar|662||4|D
+Arvalli|663||4|D
+Morbi|664||4|D
+Gir Somnath|665||4|D
+Agar Malwa|669||4|D
+East Jaintia Hills|671||4|D
+North Garo Hills|672||4|D
+South West Khasi Hills|673||4|D
+South West Garo Hills|674||4|D
+Rajanna Sircilla|679||4|D
+Medchal Malkajgiri|682||4|D
+Jogulamba Gadwal|686||4|D
+Jayashankar Bhupalapally|687||4|D
+Bhadradri Kothagudem|689||4|D
+Yadadri Bhuvanagiri|694||4|D
+Gomati|695||4|D
+Unakoti|696||4|D
+Sepahijala|697||4|D
+Kumuram Bheem Asifabad|707||4|D
+Paschim Bardhaman|709||4|D
+Noney|712||4|D
+Lower Siang|717||4|D
+Pakke Kessang|725||4|D
+Kamle|729||4|D
+Lepa Rada|730||4|D
+Alluri Sitharama Raju|734||4|D
+Anakapalli|735||4|D
+Annamayya|736||4|D
+Bajali|737||4|D
+Eastern West Khasi Hills|740||4|D
+Gaurella Pendra Marwahi|742||4|D
+Khairgarh Chhuikhadan Gandai|743||4|D
+Konaseema|744||4|D
+Manendragarh Chirimiri Bharatpur|746||4|D
+Mohla Manpur Ambagarh Chouki|747||4|D
+NTR|750||4|D
+Palnadu|752||4|D
+Parvathipuram Manyam|753||4|D
+Sarangarh Bilaigarh|755||4|D
+Sri Sathya Sai|758||4|D
+Vijayanagar|761||4|D

@@ -1,0 +1,314 @@
+|Bhattiprolu|Ludhiana West|Saket|Dhauntari|Mawana|Kalyanpur|Bardez|Gadag|Pakhanjur|Tiswadi|Batiyagarh|Sono|Sardarshahar|Mendhar|Rajouri|Hajin|Kalakote|Karnah|Pauri|Khanna|Bharthana|Taranagar|Bongaigaon Pt|Kansabel|Ratlam|Barpeta|Kishorenagar|Karsog|Theog|Shalai|Hardwar|Un|Digod|Sohagpur|Dodra Kwar|Pindwara|Badgaon|Sarada|Dhaulana|Nasirabad|Aonla|Pegadapalli|Samrala|Amargarh|Bhawanigarh|Guhla|Khamanon|Patiala|Chhata|Mathura|Arang|Naigaon Khairgaon|Agra|Seoni|Sarmathura|Ramtek|Tilhar|Kolaras|Sasni|Sikandra Rao|Mahoba|Patera|Chandauli|Rajnagar|Sawali|Basoda|Rahatgarh|Kotar|Rampur Baghelan|Jawa|Naigarhi|Mauganj|Ramnagar|Fatehpur|Majhgawan|Patti|Raghurajnagar Nagareey|Sadar|Gunnor|Ghansaur|Hanumana|Sarai|Sarojani Nagar|Najafgarh|Dhampur|Dhaurahara|Kaiserganj|Sheosagar|Mohanlalganj|Haidergarh|Maihar|Tanda|Colonelganj|Payagpur|Syalde|Bansi|Sultanpur|Bikapur|Pampore|Naugarh|Tral|Devsar|Anantnag|Khajni|Burhanpur|Azamgarh|Barhaj|Madhuban|Moungri|Panchari|Pogal Paristan|Ramban|Kaptanganj|Bhopalpattnam|Palimela|Mughalmaidan|Usur|Kundam|Bhalla|Ramkote|Gurdaspur|Akhnoor|Billawar|Basohli|Kathua|Nurpur|Bhattiyat|Maheshwar|Kasrawad|Niwas|Indora|Gangath|Jawali|Mandla|Bichhiya|Baba Bakala|Raipur|Mukerian|Adampur|Dasua|Chalisgaon|Salhewara|Kannad|Sidhauli|Hoshiarpur|Phillaur|Sihunta|Shahpur|Harchakian|Dindori|Durgkondal|Dareeni|Nagrota Bagwan|Kangra|Bhawarna|Dera Gopipur|Dhira|Thural|Khundian|Jawalamukhi|Nalagarh|Rajpura|Shimla Rural|Mainpur|Komna|Srinagar|Kotdwara|Chaubatta Khal|Bijepur|Attabira|Ukhimath|Barapali|Nanpara|Rudauli|Dumbriguda|Chintalapudi|Jeypore|Boipariguda|Rayagada|Bandhugaon|Bishamakatak|Bade Bacheli|Kuakonda|Ananthagiri|Pachipenta|Konta|K Kotapadu|Sabbavaram|Kapadvanj|Simalwara|Chamoli|Dhoomakot|Sahar|Gairsain|Dohad|Jhabua|Karpi|Kukshi|Someshwar|Sardarpur|Padrauna|Chanpatia|Amber|Dhari|Jawar|Kotwa|Patan|Hirekerur|Hosanagara|Shivaji Nagar|Challakere|Krishnarajanagara|Tardih|Somvarpet|Meghraj|Kadana|Misrikh|Shankarapatnam|Kumta|Kundapura|Forbesganj|Palasi|Terhagachh|Kishanganj|Jalalgarh|Katihar|Rampurhat I|Nalhati I|Rampurhat II|Harnaut|Bagepalli|Tanakal|Shoolagiri|Krishnagiri|Nallampalli|Gopavaram|Vinjamur|Pakala|Panthalur|Gania|Kanke|Angara|Bano|Bishunpur|Ghaghra|Bharno|Kurdeg|Tonto|Saraikela|Jhinkpani|Tantnagar|Jashipur|Palalahada|Khamar|Kanpur|Supaul|Nauhatta|Dumri|Naktideul|Banei|G. Udayagiri
+Betim|BR||6
+Batikent|TR||6
+Bhetia|455||5
+Bathinda|310||5||बठिंडा
+Bettiah|105||5||बेतिया
+Bat Yam|IL||5
+Bataysk|RU||5
+Bati|ET||4
+Batifa|IQ||4
+Battipaglia|IT||4
+Batticaloa|LK||4
+Betioky|MG||4
+Battir|PS||4
+Bhattiprolu|738|1|3
+Bhattian|153|2|3
+Bhati|508|3|3
+Bhattiyat|288||3|T
+Batie|BF||3
+Bhetiara|17|4
+Bhatipura Manakpur|136|5
+Bhatigan|774
+Bhatiya|661|6
+Betim|577|7
+Betigeri|476|8
+Bethia Chhote|394|9
+Battili|767
+Batim|577|10
+Batiagarh|274|11
+Batia|549|12
+Bhatiyawas|280|13
+Bhatidhar|611|14
+Batti Motti|87|15
+Bathipur|583|16
+Batiar|87|17
+Batai|641|18
+Bheti|240|19
+Bhatian|153|20
+Batiapur|249|21
+Bhatiyon ki Dhani|280|22
+Bhatipara|382|23
+Bataikela|454|24
+Bhati Badodiya|80|25
+Batikuriha|381|26
+Batimunda|553|27
+Bhati|87|15
+Bathi Dogri|143|28
+Betinali|53|29
+Batiyuda|53|29
+Bhatyana|51|30
+Bhattipur|531|31
+Bhati Mazra|699|32
+Bhattipura|167|33
+Bhatti|216|34
+Bhatirsar|53|35
+Batia|50|36
+Batia|23|37
+Batia|23|38
+Bhatiana|701|39
+Bhatiani|351|40
+Batia|322|41
+Batikepalle|690|42
+Bhatian|153|43
+Bhatian Khurd|745|44
+Bhatian Kalan|745|44
+Bhatiwal Kalan|67|45
+Bhatiwal Khurd|67|45
+Bhatian|607|46
+Bhatian|477|47
+Bhatian|104|48
+Batti|104|48
+Bathain Khurd|139|49
+Bathain Kalan|139|49
+Bati|139|50
+Bhatia|89|51
+Betibilli|121|52
+Batisa|353|53
+Bhatiwara|62|54
+Bhatikra|440|55
+Bhattitola|481|56
+Bhatia|60|57
+Bhati|57|58
+Battisa Nagla|602|59
+Bhatikra|602|60
+Bhatipura|564|61
+Bhatiya|274|62
+Bhatija|566|63
+Bhatiyapura|286|64
+Bhatti Jamb|587|65
+Battisa|12|66
+Batyawada|73|67
+Bhatigawan|65|68
+Bathia|65|69
+Bhatigawan|78|70
+Bhatigawan|78|71
+Bhathi|78|72
+Bhatiyara|78|72
+Bataiya|65|73
+Beti Sadat|245|74
+Bhatia|65|75
+Bhati Kalan|97|76
+Bhati Khurd|97|76
+Bathia|65|77
+Bhatti|13|78
+Bhatia|107|79
+Bhatikhari|62|80
+Bhathi|78|81
+Bhatiya|622|82
+Beti|154|83
+Bhatai Khera|154|83
+Betaista Enclave|511|84
+Bhatiana Khushhalpur|301|85
+Beti Shahdeo|175|86
+Bhati Kunda|336|87
+Bhatitola|76|88
+Bhati Barkatnagar|154|89
+Bhatia|325|90
+Batia|65|91
+Bhatikhera|82|92
+Bhathia|65|91
+Bhatiar|233|93
+Batai Purwa|233|93
+Bhati Purwa|336|94
+Bhati|346|95
+Batiapur Gaura|359|96
+Bhatti Jurauli|38|97
+Bhati|97|76
+Bhatihwa|248|98
+Bhatia Bhat|97|76
+Bathyan|610|99
+Bhatia|359|100
+Batipur|610|101
+Batiyung|596|102
+Batiyung|340|103
+Bhatiari|231|104
+Bhathi|337|105
+Bhathia|337|106
+Batai|269|107
+Bhatia|466|108
+Bhati|22|109
+Bhati|22|110
+Bhatti|613|111
+Batiya|613|112
+Bhatin|613|112
+Bhathai Khurd|360|113
+Bhatai|360|113
+Bhattiguda|586|114
+Bhattigudem|687|115
+Batiwor|585|116
+Bhattiguda|586|117
+Batai|210|118
+Bhatai|581|119
+Bhetia|180|120
+Bhatiyar|180|120
+Bhatian|226|121
+Bhatiari|202|122
+Bhati|180|123
+Batai|180|124
+Bhati|180|125
+Bhati|188|126
+Bhati da Basa|188|126
+Bati|288|127
+Bhatyan Buzurg|529|128
+Bhatyan|529|129
+Bataiganj Tola|142|130
+Bataiganj|142|130
+Bhati Joghian|188|74
+Bhati Uparli|188|74
+Bhati Anurran|188|131
+Bhati Dangwallan|188|74
+Bhati|188|74
+Bhati|188|132
+Bhati Riala|188|74
+Bhati|188|133
+Bhati Tola|142|134
+Bhatiatola|142|135
+Bhattike|342|136
+Bhatino|109|137
+Bhattian|226|121
+Bhattia|226|121
+Bhattian Rajputan|215|138
+Bhattian Jattan|215|138
+Bhattian|193|139
+Bhatian|215|140
+Bhattian|215|92
+Bathis Nambar|205|141
+Bhatti|743|142
+Bhatti|480|143
+Bhatiana|47|144
+Bhattian|215|145
+Bhattian|193|146
+Bhati|288|147
+Batti|288|147
+Bhati|188|148
+Bhati|188|149
+Batia|400|150
+Batingtola|394|151
+Bhatti|188|152
+Bhati|188|153
+Bhati|188|154
+Bhati|188|155
+Bhati|188|156
+Bhatiara|188|157
+Bhati Lohar Panga|188|158
+Bhati|188|159
+Bhati|188|160
+Bhatian|45|161
+Bhatiras|104|162
+Batiana|53|163
+Bhatigarh|656|164
+Batibahal|525|165
+Bhatigaon|240|19
+Bhattisera|240|166
+Bhatigaon|240|167
+Bheti|240|168
+Bhatigaon|534|169
+Bhatibahal|534|169
+Bhetiapadar|534|169
+Batimunda|534|170
+Bheti|527|171
+Bhatigaon|534|172
+Bhatisai|336|173
+Bataiya|248|174
+Batyaguda|734|175
+Battivarigudem|741|176
+Batiriguda|168|177
+Battiguda|168|178
+Battipada|168|178
+Battidora|168|178
+Bettidi|404|179
+Battitambelu|168|180
+Betyapadu|404|181
+Bhatipara|591|182
+Bhatipara|591|183
+Bathilabadi|734|184
+Battivalasa|753|185
+Bhattigudem|658|186
+Battivanipalem|735|187
+Bathireddivanipalem|735|188
+Betia Chayara Muwara|176|189
+Bhatia|258|190
+Bheti|287|191
+Bhatiya|240|192
+Bhatibagaha|305|193
+Batiashen|287|194
+Bhatiwara|409|195
+Bhatiwara Para|409|195
+Bhatti|199|196
+Bhatipar|639|197
+Bhatiari|266|198
+Bhatiyula|346|199
+Batia Barli|266|200
+Betia|360|201
+Bettiahdih|105|202
+Bhatian|208|203
+Bheti|124|204
+Bhatikhera|63|205
+Betia Basant|95|206
+Betibandh|110|207
+Battikop|475|208
+Battiga|58|209
+Bhathi|69|210
+Bettayyanahatti|283|211
+Bettigahahalli|127|212
+Bathay|273|213
+Bettiganahalli|172|214
+Bativada|663|215
+Bhatia Mota|662|216
+Bhatilia|47|217
+Bettigal|182|218
+Betikeri|18|219
+Betiyane|494|220
+Bhatiahi|373|221
+Bhataiya|373|222
+Bhatiatoli|414|223
+Bhatiatoli|414|224
+Bhataili|94|225
+Bathaili|411|226
+Bhatina|296|227
+Bati|296|228
+Batina|296|229
+Bhatiar|123|230
+Battinapalli|491|231
+Battinivaripalle|758|232
+Betiganapalli|487|233
+Batimadagu|487|234
+Battikonahalli|265|235
+Batayapalli|278|236
+Battinivaripalle|118|237
+Battinavanlapalli|759|238
+Bettichal|116|239
+Bethiasahi|555|240
+Bhatitoli|81|241
+Beti|81|242
+Batideritoli|395|243
+Beti|447|244
+Bhattitoli|447|244
+Beti|447|245
+Bhatitoli|447|246
+Batia|395|247
+Batiasai|52|248
+Batidih|455|249
+Bhetia|52|250
+Batigutu|52|251
+Batisai|138|252
+Batisuan|553|253
+Bhetia|553|254
+Bhatiadihi|277|255
+Bhataimandar|371|256
+Beti|71|257
+Betibandhtoli|235|258
+Bhetiaberni|68|259
+Bhatimal|37|260
+Betikola|402|261

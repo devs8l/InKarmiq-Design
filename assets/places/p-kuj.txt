@@ -1,0 +1,289 @@
+|Thiruvalla|Khujner|Uthamapalayam|Trichur|Koyilandi|Kujang|Chittur|Khuza|Dongargaon|Shrivardhan|Batala|Mandvi|Gokak|Bhanipura|Ganderbal|Srinagar North|Bishnah|Khetri|Kurwai|Khurai|Banda|Bharthana|Raghunathpur|Qazigund|Pangna|Kupwara|Kotkhai|Chaupal|Pachhad|Narag|Kotputli|Dadahu|Ronhat|Kamrau|Tijara|Ramgarh|Jamai|Amla|Pindwara|Kherwara|Girwa|Gangrar|Muzaffarnagar|Jansath|Ludhiana East|Baraut|Rajnandgaon|Ambala Cantonment|Purna|Mudkhed|Mat|Patharia|Sahawar|Shankarpalle|Chhibramau|Suthaliya|Aron|Sironj|Naraini|Sirathu|Gulabganj|Lalganj|Saidpur|Chakia|Achalpur|Robertsganj|Lahar|Moth|Hungund|Raipur Karchuliyan|Naigarhi|Mauganj|Bankhedi|Patti|Machhlishahr|Jaunpur|Raghurajnagar Nagareey|Sadar|Bapoli|Kerakat|Mohanlalganj|Kuhi|Unchahara|Sakri|Fatehpur|Narwal|Payagpur|Unchahar|Tarabganj|Beerwah|Balkonda|Manjhanpur|Bansi|Faizabad|Chadoora|Zainapora|Milkipur|Sohawal|Arnia|Bhiti|Kadipur|Jakhania|Frisal|Khalilabad|Sagri|Azamgarh|Gorakhpur|Bansgaon|Pathankot|Bara|Dinanagar|Pratapgarh|Sanawad|Lalbarra|Khadur Sahib|Sadak Arjuni|Kirnapur|Kapurthala|Gurdaspur|Adampur|Marwahi|Sakola|Poundi Uproda|Ratanpur|Udaypur|Mungeli|Nawanshahr|Yellapura|Fatehgarh Sahib|Chandigarh|Turekela|Kupvi|Padmapur|Melchhamunda|Attabira|Ramnagar|Lanjigarh|Muniguda|Bishamakatak|Belaghar|Machh Kund|Rayagada|Nandapur|Kakiriguma|Gunupur|Narayanpatana|Bayad|Almora|Gandhwani|Bihta|Garud|Ganai Gangoli|Bhanoli|Dhari|Faridpur|Karpi|Makhdumpur|Rajpur|Goh|Imamganj|Kunda|Ladania|Barbigha|Wazirganj|Nardiganj|Babubarhi|Puttur|Somvarpet|Sikandra|Sulya|Kumta|Kutumba|Gaya Town|Baisa|Kahalgaon|Kadwa|Pranpur|Rampurhat II|Silao|Palasi|Kottayam|Karunagappally|Chalakkudy|Mananthavady|Nilambur|Ernad|Kondotty|Perinthalmanna|Sulthanbathery|Pattambi|Ponnani|Kochi|Paravur|Talappilly|Chirayinkeezhu|Kottarakkara|Kunnathunad|Kothamangalam|Tarasingi|Burmu|Namkum|Khunti|Gola|Erki Tamar II|Nawadih|Murhu|Chainpur|Latehar|Bariyatu|Chandwa|Lohardaga|Manora|Raidih|Laikera|Gobindpur Rajnagar|Bamebari|Pandapara|Raruan|Suriya|Handapa|Banigochha|Phek Sadar
+Qujing|CN||7
+Quezon City|PH||7
+Kozhikode|165||6||कोझिकोड|Calicut
+Quzhou|CN||6
+Quezon|PH||5
+Khuzdar|PK||5
+Kuz'minki|RU||5
+Khujand|TJ||5
+Kuzhithurai|187||4
+Kuju|632||4
+Caojie|CN||4
+Cojimar|CU||4
+Kozani|GR||4
+Koezepso-Ferencvaros|HU||4
+Kozakai-cho|JP||4
+Kuji|JP||4
+Kojomkul|KG||4
+Cozumel|MX||4
+Kuje|NG||4
+Kuznetsk|RU||4
+Koz'modem'yansk|RU||4
+Kozhukhovo|RU||4
+Kozeyevo|RU||4
+Quezaltepeque|SV||4
+Cojutepeque|SV||4
+Kozluk|TR||4
+Kozan|TR||4
+Kozyatyn|UA||4
+Kozhancheri|468|1|3
+Khujner|86|2|3
+Kujjanur|435|3|3
+Kozhukkully|485|4|3
+Kozhukkallur|165|5|3
+Kozan|JP||3
+Kujang-up|KP||3
+Quezon|PH||3
+Kozienice|PL||3
+Kozanow|PL||3
+Kozel'sk|RU||3
+Kujang|424|6
+Kozhinjampara|357|7
+Khuzami|102|8
+Khujji|84|9
+Khujare|369|10
+Khojala|226|11
+Khojachora|191|12
+Kaujalgi|317|13
+Khojer|280|14
+Kujar|640|15
+Khojiarbal|39|16
+Khojipur|202|17
+Khojiyon ki Dhani|196|18
+Khojakheri|12|19
+Khaujakheri|73|20
+Khojampur|73|21
+Khojipura|249|22
+Khujwa|46|23
+Quazigund|340|24
+Kujhu|143|25
+Khoja Baihk|641|26
+Kojubar|53|27
+Kujwi|53|28
+Khojar Nadab|51|29
+Kujji|51|30
+Kujota|208|31
+Kujuwala|51|32
+Kujnal|51|33
+Kujog|51|34
+Khoja Ka Bas|345|35
+Khojaka|345|36
+Kauajhiri|285|37
+Kujba|315|38
+Kojra|50|39
+Khojawara|23|40
+Kuja ka Garh|23|41
+Kojunda|282|42
+Khoja Nagla|129|43
+Khujera|129|44
+Khuajke|153|45
+Khuajeh Nagla|561|46
+Khuajgipur|561|46
+Kuajhorki|84|47
+Khojkipur|344|48
+Khujra|106|49
+Khujda|121|50
+Khujia|139|51
+Khojakheri|274|52
+Khojpur|612|53
+Kojjagudam|376|54
+Khojipur|471|55
+Khujni|86|56
+Khuja|228|57
+Kuja|12|58
+Khojhauha|330|59
+Khujha|558|60
+Khujarhar|12|61
+Khujra|337|62
+Khojanpur|236|63
+Khojapur|566|64
+Khojampur|479|65
+Khujja|624|66
+Khuja|307|67
+Khuja|197|68
+Kaujagnur|492|69
+Khujh|78|70
+Khujh|78|71
+Khujhwa|78|72
+Khujhwa|78|71
+Kujiakhera|216|73
+Khoji Kalan|97|74
+Khoji Dih|200|75
+Khojanpur|200|76
+Khuja|65|77
+Khojwa|13|78
+Khojgipur Khurd|616|79
+Khojgipur Kalan|616|79
+Khujhi|200|80
+Khojapur|200|76
+Khujauli|154|81
+Kujahta|154|81
+Kujwa|481|82
+Khujha|65|83
+Khojdar Pada|262|84
+Khujhi|325|85
+Khujauli|186|86
+Khujupur|186|86
+Khojnapur|336|87
+Khojanpur|92|88
+Khoje Kalapur|92|88
+Khojanpur|233|89
+Kojagund|584|90
+Khojan Kottur|115|91
+Khojwapur|558|92
+Khojipur|359|93
+Khojanpur|248|94
+Kuzur|584|95
+Khujipur|621|96
+Khojua|248|97
+Khojanpur|248|98
+Khoju Chak|202|99
+Khojapur|461|100
+Khozadpur|461|100
+Khojgipur|38|101
+Khojapur|236|102
+Khojwa|236|102
+Kujur|596|103
+Khojwa|634|104
+Khojapur|337|105
+Khojia|337|106
+Khujrahwa|231|107
+Khujra|231|108
+Kuzuz|780
+Khojki Chak|523|109
+Khojwa|348|110
+Khojapur|226|111
+Khoji|97|112
+Khujhi|348|110
+Khujcarli|226
+Khujratkhera|529|113
+Khojewal|226|11
+Khuji Tola|335|114
+Khojkipur|524|115
+Kojbitola|365|116
+Kojbi|365|116
+Khujitola|335|117
+Khojewala|185|118
+Khojkepur|226|119
+Khojpur|193|120
+Kauja|193|120
+Khujjitola|742|121
+Khujjitola|742|122
+Khujjipara|392|123
+Kuajati|299|124
+Khujhi|34|125
+Khuja|657|126
+Khoja|522|127
+Kujagaon|18|128
+Khoja Mazra|477|129
+Kujheri|593|130
+Khujen|334|131
+Kojun|53|132
+Khujiani|534|133
+Kujamunda|534|134
+Kujapali|534|135
+Khoji|325|136
+Khojahanpur|325|136
+Kojerguda|190|137
+Khojiri|404|138
+Khojiri|404|139
+Kujika|402|140
+Kujambo|168|141
+Khojiriguda|404|142
+Khojiriputtu|168|141
+Kujjelu|168|143
+Khojiriputtu|168|144
+Kujindriguda|404|145
+Kujindri|404|145
+Kojaguda|168|146
+Kojan|663|147
+Kujyari|346|148
+Khujiakhoa|266|149
+Kujawan|103|150
+Kujkhet|450|151
+Kuzyari Malli|100|152
+Kuzyari Talli|100|152
+Kujeli|346|153
+Khujeti|124|154
+Kujan Ilaka Pachomi|322|155
+Khojan|639|156
+Khojpura|406|157
+Kujhi|76|158
+Khoji|338|159
+Kujesar|238|160
+Kojram|589|161
+Khojmariya|330|59
+Khoja|152|162
+Khojagachhi|459|163
+Kujhi|238|164
+Kujha|119|165
+Khojpur|152|166
+Kujala|276|167
+Kujageri|172|168
+Khojdih|549|169
+Kozhipram|165|5
+Kujikodu|276|170
+Kujumbar|276|170
+Kujalli|18|171
+Kojhi|338|172
+Kujapi|238|173
+Kujap|238|173
+Kaujia|94|174
+Khoja Dhanaura|314|175
+Kojibana|411|176
+Khojatehat|411|177
+Kujopara|296|178
+Khoja Gachhi|123|179
+Kujri|373|180
+Kuzhimattom|166|181
+Kuzhithura|472|182
+Kuzhur|485|183
+Kuzhi Vayal|356|184
+Kozhichar Vayilu|145|185
+Kozhakkottur|145|186
+Kuzhimanna|145|187
+Kozhinnil|145|188
+Kozhuvana|356|189
+Kuzhantara|145|188
+Kozhikkottissheri|357|190
+Kozhikkaru|145|191
+Kuzhippilli|251|192
+Kuzhupilli|251|193
+Kuzhiyanpadam|485|194
+Kuzhukattisheri|485|183
+Kujur Tekkancheri|485|183
+Kozhithottam|473|195
+Kuzhakedikil|472|196
+Kozhikkod|472|196
+Kuzhur|251|197
+Koznipalli|251|198
+Kozhipalli Kara|251|198
+Kozhikkottu Kizhakku|472|182
+Kozhikkottu Mekku|472|182
+Khojiripalli|241|199
+Koejam|81|200
+Kojatoli|81|201
+Kujram|618|202
+Kuju Kalan|632|203
+Kujbantoli|618|204
+Kujubera|446|205
+Kojrong|618|206
+Kujabera|618|204
+Khujia|110|207
+Kojram|398|208
+Kujitoli|398|209
+Kujri|398|210
+Kujji|399|211
+Kujra|399|211
+Khujri|454|212
+Kozang|447|213
+Kujimal|401|214
+Kuju|455|215
+Khujirdhi|179|216
+Kuajharan|179|217
+Kujiamba|138|218
+Kojritoli|235|219
+Kuajhari|553|220
+Kujamendhi|555|221
+Khuza|102|222

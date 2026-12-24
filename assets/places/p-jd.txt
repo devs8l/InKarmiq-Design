@@ -1,0 +1,319 @@
+|Jadcherla|Musabani|Kanchili|Jagannath Prasad|Dhanera|Rewari|Nawanshahr|Kundapura|Man|Chakur|Hosakote|Sorab|Rajavommangi|Marwar Junction|Kolkata|Habra I|Srinagar North|Jourian|Karnah|Narnaul|Dhami|Lansdowne|Patiyali|Etawah|Tirwa|Kumarkhand|Maldah Old|Baduria|Chakrata|Aut|Karsog|Ani|Theog|Kumarsain|Nirmand|Kandaghat|Pajhota|Nohra|Behat|Govindgarh|Majalgaon|Parbhani|Devadurga|Bodhan|Dhamangaon Railway|Kalamb|Wardha|Seloo|Jabera|Mahavan|Ghatigaon|Khaga|Phulpur|Bada Malhera|Chunar|Jakhania|Maunath Bhanjan|Bhabua|Ballia|Chausa|Mangrulpir|Bhander|Bindki|Semaria|Ralegaon|Mariahu|Sirathu|Kunda|Mirzapur|Aurai|Bhadohi|Pindra|Rajatalab|Koraon|Purwa|Lalganj|Dhaurahara|Biswan|Mahmudabad|Mahasi|Kaiserganj|Payagpur|Colonelganj|Gonda|Nawabganj|Sultanpur|Bisalpur|Lingampet|Amethi|Shahabad|Tulsipur|Tarabganj|Sohawal|Bikapur|Lambhua|Harraiya|Faizabad|Bhiti|Tanda|Ghanghata|Allapur|Pharenda|Khajni|Burhanpur|Bansgaon|Sagri|Gorakhpur|Chauri Chaura|Rudrapur|Banihal|Pogal Paristan|Pratapgarh|Soraon|Raniganj|Bhattiyat|Palanpur|Deori|Hoshiarpur|Churah|Saluni|Dharwala|Ambagarh|Dharmsala|Marwahi|Multhan|Balachaur|Yellapura|Bhawarna|Dehar|Nihri|Sirsi|Mamlig|Tyuni|Shajapur|Gangavaram|Atrauli|Bhatli|Ramnagar|Sirauli Gauspur|Dumbriguda|Jagdalpur|Kashipur|Munchingi Puttu|Rayagada|Bishamakatak|Peda Bayalu|Paderu|Kundei|Raighar|Padmapur|Narayanpatana|Malkangiri|Regidi Amadalavalasa|Therlam|Ganguvarisigadam|Lakshminarsupeta|Balasinor|Kadana|Dewal|Arrah|Suar|Haspura|Parsa|Gandhwani|Kareda|Sahara|Rashmi|Bairia|Dhaulchhina|Gopalganj|Harsidhi|Bareilly|Dataganj|Barwani|Baikunthpur|Amalner|Faridpur|Khatima|Dinara|Akorhi Gola|Behea|Rafiganj|Pandarak|Sagar|Madhugiri|Davanagere|Tirthalli|Bhadravathi|Puttur|Mohanpur|Nardiganj|Hiriyur|Challakere|Koderma|Jainagar|Kadur|Arsikere|Ghanshyampur|Rosera|Beltangady|Sakleshpur|Piriyapatna|Malavalli|Saur Bazar|Yadiki|Belagavi|Bidhuna|Ajitmal|Chityal|Karwara|Honavar|Deo|Aurangabad|Belaganj|Charaut|Thakurgangti|Pirpainti|Dariapur|Borio|Karandighi|Amdabad|Shikaripara|Pakaur|Nabagram|Ramsar|Kochadhamin|Chik Ballapur|Kolar|Denkanikottai|Krishnagiri|Pochampalli|Karimangalam|Harur|Polur|Penumuru|Arakonam|Satyavedu|Cheyyar|Mettupalayam|Sulur|Mettur|Omalur|Odagaon|Angara|Albert Ekka Jari|Raidih|Latehar|Bolba|Manachanallur|Tiruchengode|Rasipuram|Musiri|Chakradharpur|Tamar I|Gobindpur Rajnagar|Lahunipara|Kaniha|Talcher Sadar|Telkoi|Nayagarh|Dhama|Kisinda|Baunsuni|Manamunda|Athmallik|Tarasingi|Tribeniganj
+Jeddah|SA||7
+Jhadeshwar|311||4
+Zedelgem|BE||4
+Ze Doca|BR||4
+Zadar|HR||4
+Zdunska Wola|PL||4
+Jedeida|TN||4
+Zdolbuniv|UA||4
+Jadcherla|150|1|3
+Jadugora|445|2|3
+Jhadol|23||3|T
+Jedrzejow|PL||3
+Jhadupudi|40|3
+Jhadabhumi|241|4
+Jadiya|331|5
+Jadra|571|6
+Jadla|522|7
+Jadkal|494|8
+Jadho|483|9
+Jadhala|367|10
+Jadgenhalli|329|11
+Jade|58|12
+Jaddangi|734|13
+Jadan|109|14
+Jadavpur|290|15
+Jadabpur|505|16
+Zadibal|39|17
+Jad|202|18
+Jada|641|19
+Jadupur|148|20
+Jadhog|53|21
+Jadla|240|22
+Jadhai|612|23
+Jadaunpur|249|24
+Jade Purwa|471|25
+Jadia|372|26
+Jadapur|144|27
+Jadurhati|505|28
+Jadi|569|29
+Jadaon|143|30
+Jadisar|143|31
+Jadar|163|32
+Jadog|53|33
+Jedarla|53|33
+Jadun|53|33
+Jadeog|53|33
+Jadon|53|34
+Jadani|163|35
+Jadoli|163|35
+Jadhal|45|36
+Jadaul|51|37
+Jadi|51|38
+Jadhewala|72|39
+Jadoli ka Bas|345|40
+Jadidjavla|297|41
+Jadidjavla Tanda|297|41
+Jhadgaon|106|42
+Jadaladinni|91|43
+Jadi Jamalpur|115|44
+Jhada|479|45
+Jhadgaon|479|45
+Jhadkinhi|1|46
+Jhadgaon|9|47
+Jhadsi|9|48
+Jhada|274|49
+Jadonpur|139|50
+Jaddhe ka Pura|224|51
+Jadunandanpur|245|52
+Zadipur|348|53
+Jhadwan|286|54
+Jadopur|135|55
+Jadu Tanda|236|56
+Jadurmanpur|466|57
+Jadupur|544|58
+Jadabur|332|59
+Jadu Purwa|407|60
+Jhadegaon|361|61
+Jadonpur|270|62
+Jaddupur|245|63
+Jaduwa|78|64
+Jhadgaon|1|65
+Jaddupur|200|66
+Jadhirpur|558|67
+Jadupatti|97|68
+Jadopur|135|69
+Jadupur|467|70
+Jaddupur|467|71
+Jaddupur|135|69
+Jadwa Tara|13|72
+Jaddupur|13|73
+Jadaupur|348|74
+Jadipur|348|74
+Jdaud Khera|20|75
+Jadai Khera|92|76
+Jad Bhareth|175|77
+Jadid|47|78
+Jadwapur|47|79
+Jadopur|336|80
+Jadupur Mathia|336|81
+Jadunath Singh|336|82
+Jaddu Purwa|233|83
+Jadunath|233|84
+Jadu Purwa|233|84
+Jadid|325|85
+Jadid Mutassil Katra|325|85
+Jadopur|38|86
+Jadhan Purwa|233|84
+Jadaunpur Khurd|101|87
+Jadaunpur Natha|101|87
+Jedipalli|685|88
+Jadupur|700|89
+Jadoli|82|90
+Jaddapur|463|91
+Jadu Purwa|233|92
+Jadbanspur|248|93
+Jadopur|248|94
+Jadopur|38|95
+Jadipur|38|95
+Jadu Purwa|319|96
+Jadupur|248|97
+Jadopur|248|97
+Jadupur|461|98
+Jadopur|461|99
+Jadunathpur|634|100
+Jadaipur|461|101
+Jadunathpur|465|102
+Jadu Patti|231|103
+Jadwapur|231|103
+Jadopur|337|104
+Jado Pali|231|105
+Jhadhar|337|106
+Jadupur|231|107
+Jadupur|231|108
+Jadupur|269|109
+Jadani Trag|613|110
+Jadimarg|613|111
+Jadupur|97|112
+Jadopur|348|113
+Jadupur|97|114
+Jadoli|288|115
+Jadial|331|116
+Jadbhaoda|365|117
+Jadujanda|215|118
+Jaddna|288|119
+Jadu|288|120
+Jadda|288|121
+Jadutola|747|122
+Jadoli|288|121
+Jadrangal|188|123
+Jhadutola|742|124
+Jadhar|188|125
+Jadli|522|126
+Jaddigadde|18|127
+Jadwana|188|128
+Jadginkop|18|127
+Jadron|143|129
+Jader|143|130
+Jaddikuni|18|131
+Jadhana|45|132
+Jadar|569|133
+Jadmi|59|134
+Jaderu|734|135
+Jadonpur|349|136
+Jhadupada|534|137
+Jadai Purwa|47|79
+Jadu Purwa|47|79
+Jadupur|325|138
+Jadwamau|325|139
+Jadiguda|734|140
+Jadiguda|320|141
+Jadipai|404|142
+Jadigumma|404|142
+Jadiguda|734|143
+Jadighati|404|144
+Jedipada|404|145
+Jadiguda|734|146
+Jedaput|734|147
+Jadigudem|734|146
+Jadapara|551|148
+Jadinga|551|149
+Jadaguda|404|150
+Jadipodoro|168|151
+Zadaba|775
+Jaddaguda|403|152
+Jadipeta|377|153
+Jadavari Kottavalasa|377|154
+Jada|40|155
+Jadapeta|40|156
+Jadao Muwara|662|157
+Jadeli Muwara|662|158
+Jhadina|287|159
+Jadopur|305|160
+Jadhonwala Mazra|82|161
+Jadu Bigha|338|162
+Jadopur|66|163
+Jhda|266|164
+Jadana|308|165
+Jadukhera|308|166
+Jadana|282|167
+Jhadwa|105|168
+Jaduri|346|169
+Jadopur Shukul|232|170
+Jadopur Dukhharam|232|170
+Jadopur|95|171
+Jadonpur|322|172
+Jadonpur|295|173
+Jadakahu|532|174
+Jadopur|232|175
+Jhadi|205|176
+Jadonpur Boseha|322|177
+Jhada|322|177
+Jadaunpur|322|177
+Jadupur|452|178
+Jadonpur Patti|101|87
+Jadutola|76|179
+Jadwa|76|180
+Jadopur|305|181
+Jadu Bigha|338|182
+Jadopur|103|183
+Jaddur|494|8
+Jeddihalli|58|12
+Jedikuni|58|184
+Jadegondanahalli|24|185
+Jadaganahalli|438|186
+Jedikuni|58|187
+Jaddinagadde|494|8
+Jedigadde|58|187
+Jedikatte Matha|58|188
+Jedikatte|58|188
+Jadengi|276|189
+Jadu Chak|238|190
+Jadua Chak|238|190
+Jaddupur|119|191
+Jadegondanahalli|283|192
+Jadekunte|283|193
+Jadutanr|594|194
+Jadudih|594|195
+Jadakanakatte|284|196
+Jadagatte|219|197
+Jadupatti|273|198
+Jadupatti|69|199
+Jedladka|276|200
+Jadgatta|219|201
+Jadegadde|219|201
+Jadaganaikan Koppal|127|202
+Jadakanapura|140|203
+Jadi Chanaur|71|204
+Jeduvagupalle|341|205
+Jhadsapur|317|206
+Jadonpur|462|207
+Jadbanspur|462|208
+Jadalpet|687|209
+Jhadti|18|210
+Jadligat|18|211
+Jadigat|18|211
+Jaddipal|18|127
+Jedigadde|18|131
+Jadudih|338|212
+Jadubigha|338|213
+Jadupur|338|212
+Jadopur|238|214
+Jadupatti|48|215
+Jaduapatti|372|26
+Jadwapatti|372|26
+Jadukita|396|216
+Jadu Bhalua|314|217
+Jadopur|66|218
+Jadurampur|66|218
+Jadunathpur Chandwara|15|76
+Jadutola Ghaghra|456|219
+Jadopur|504|220
+Jaduapara|411|221
+Jadupara|397|222
+Jadupur|457|223
+Jadabpur|418|224
+Jadam ki Dhani|321|225
+Jadhail|414|226
+Jhadihalli|491|227
+Jaderi|170|228
+Jadenhatti|487|229
+Jadukottur|487|230
+Jadakkal|487|231
+Jadayankottai|265|232
+Jadayamapatti|265|233
+Jadayanur|430|234
+Jadabapanapalle|281|235
+Jadaiyeri|720|236
+Jaderikhandrika|759|237
+Jadayeri|430|238
+Jadayampalaiyam|279|239
+Jedarpalaiyam|279|240
+Jedateruvu|70|241
+Jedappatti|70|242
+Jadupalli|555|243
+Jadubudhutoli|81|244
+Jadnathpur|447|245
+Jadi|447|246
+Jadiang|398|247
+Jaduatoli|395|248
+Jadikkachattram|27|249
+Jedarpalaiyam|355|250
+Jedarpalaiyam|355|251
+Jadamangalam|27|252
+Jadabdih|52|253
+Jadudih|81|254
+Jadudih|455|255
+Jadibahal|37|256
+Jhadabandh|553|257
+Jadunathpur|553|258
+Jhadbeda|179|259
+Jadupur|555|260
+Jaduloi Singh|68|261
+Jadagola|68|262
+Jadapal|556|263
+Jadapal|556|264
+Jadupur|553|265
+Jadodharo|241|266
+Jadia|371|267

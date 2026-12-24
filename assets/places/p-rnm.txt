@@ -1,0 +1,19 @@
+|Mantha|Sahawar|Kamptee|Bhiwapur|Brahmapuri|Laundi|Bindki|Sohagpur|Mohanlalganj|Dalmau|Dhule|Depalpur|Gadchiroli|Balasinor|Kadana|Uthangarai
+Ranam|KP||4
+Ranmala|362|1
+Ranamau|612|2
+Ran Mangli|481|3
+Ran Mangli|481|4
+Ranmochan|587|5
+Ranmau|286|6
+Ranmastpur|245|7
+Ranmotha|216|8
+Rana Majra|773
+Ranmawia|154|9
+Ranmau|92|10
+Ranmala|262|11
+Ranmal Bilod|211|12
+Ranmul|366|13
+Rana Muwara|662|14
+Ran Muwara|662|15
+Ranamarathuppatti|487|16

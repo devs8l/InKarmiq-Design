@@ -1,0 +1,301 @@
+|Saroornagar|Patan Veraval|Pen|Kulpi|Nevasa|Kaladhungi|Belpara|Thane|Shrirampur|Kalamnuri|Simhadripuram|Bethamcherla|Deganga|Bundi|Nainwa|Hindoli|Deoli|Duni|Bangalore (North)|Bidhuna|Bilasipara Pt|Khowai|Chenga|Titlagarh|Jalpaiguri|Binpur II|Sikrai|Saharanpur|Wazeerpur|Ladpura|Sheopur|Badoda|Kishangarh|Kanwas|Bhinay|Raipur|Kotri|Sawar|Atru|Kishanganj|Chhabra|Sarwar|Kekri|Malpura|Todaraisingh|Jewar|Fatehgarh Sahib|Beltara|Rengakharkala|Dharmabad|Jalesar|Ghiror|Harrai|Narsimhapur|Dhanora|Seoni Nagar|Chhibramau|Bairad|Kolaras|Guna|Aron|Hathras|Gudur|Sarila|Lalganj|Khaknar|Saidpur|Ramgarh|Mohammadabad|Murtijapur|Tumsar|Katangi|Bhawnathpur|Ramna|Nagbhid|Brahmapuri|Jainath|Karwi|Jaunpur|Handia|Gyanpur|Mirzapur|Meja|Ghansaur|Koraon|Bahraich|Jamunaha|Gonda|Colonelganj|Nawabganj|Dhampur|Tirora|Umred|Thakurdwara|Rae Bareli|Sultanpur|Sidhauli|Payagpur|Ramsanehighat|Musafirkhana|Pratapgarh|Bhinga|Balrampur|Bisauli|Khansahib|Mankapur|Mehdawal|Tarabganj|Keegam|Bikapur|Jagitial Rural|Lambhua|Tanda|Khalilabad|Khajni|Burhanpur|Gorakhpur|Gola|Rudrapur|Dindori|Nagseni|Dinanagar|Mahanpur|Karchhana|Dhule|Yevla|Sillod|Gangath|Niwas|Ajnala|Bichhiya|Baihar|Pendra Road Gorella|Poundi Uproda|Champa|Bhatgaon|Biswan|Deori|Chamba|Mohla|Bodla|Fatehpur|Mungeli|Takhatpur|Yellapura|Bassi|Jaipur|Jahazpur|Komna|Boden|Raipura|Sarangarh|Pusour|Dabhra|Brajarajnagar|Dhama|Mahasi|Unchahar|Tiloi|Bishamakatak|Bakavand|Kosagumuda|Jagdalpur|Machh Kund|Boipariguda|Kalyanasingpur|Bandhugaon|Seskhal|Chintapalle|Peda Bayalu|Dantewada|Komarada|Biaora|Ichhawar|Badnor|Bhatpar Rani|Phulwaria|Baheri|Dataganj|Barharia|Amariya|Punasa|Pilibhit|Bansdih|Buxar|Sasaram|Kargahar|Jainagar|Bantwal|Putlur|Obuladevaracheruvu|Tumakuru|Devanahalli|Karkal|Settur|Sulya|Darbhanga|Tribeniganj|Matihani|Takha|Ajitmal|Ballari|Deo|Tikari|Forbesganj|Barhara|Rupauli|Kahalgaon|Dhanarua|Harischandrapur II|Hiranpur|Rampurhat I|Kalyanpur|Manch|Hardoi|Gudibanda|Channapatna|Kanakapura|Denkanikottai|Peddamudium|Panyam|S Mydukur|Amadagur|Thamballapalle|Tanakal|Mulbagal|Peddapanjani|Nallampalli|Gudupalle|Vaniyambadi|Gangadhara Nellore|Wallajah|Sonua|Jagannathpur|Talcher Sadar|Kendujhar Sadar|Turumunga|Gania|Motunga|Islamnagar Aliganj|Hasanpur|Jhajha|Bengabad|Gande|Jujomura|Phulabani|Gochhapada|Athmallik|Harbhanga|Khajuripada|Tikabali|Chakapada
+Belford Roxo|BR||6
+Belfast|GB||6
+Balapur|350||4
+Belpahar|401||4
+Belfort|FR||4
+Belper|GB||4
+Balapulang|ID||4
+Bellflower|US||4
+Belfast|ZA||4
+Balfour|ZA||4
+Balapur|376|1|3
+Bhalpara|665|2|3
+Belpasso|IT||3
+Bhalpada|369|3
+Belpukur|501|4
+Bel Pimpalgaon|364|5
+Belparao|124|6
+Belpara|334|7
+Belapurpada|32|8
+Belapur|364|9
+Balapur|363|10
+Balapanuru|278|11
+Balapalapalle|748|12
+Belpur|505|13
+Balapura|292|14
+Balapura|292|15
+Balapura|292|16
+Balapura|26|17
+Balapura|26|18
+Balepette|328|19
+Balapur|789
+Belpur Bela|462|20
+Belpara|384|21
+Belphabari|698|22
+Balapara|381|23
+Belpada|334|24
+Balapara|203|25
+Belpahari|704|26
+Bhalpur|439|27
+Balpur|72|28
+Bhalpur|64|29
+Balapura|167|30
+Balapura|421|31
+Balapura|421|32
+Balapur|421|31
+Balapura|351|33
+Balapura|167|34
+Balapura|351|35
+Belphana|109|36
+Balapura|308|37
+Balapura|351|38
+Balapura|442|39
+Balapura|442|40
+Balapura|442|41
+Balapura|351|42
+Balapura|351|43
+Balapura|26|44
+Balapura|26|45
+Bhalpur|563|46
+Balpur|477|47
+Belpara|299|48
+Bhalapuri|412|49
+Belapur|121|50
+Bel Pipri|250|51
+Balpura|146|52
+Bhalpani|285|53
+Bhalpani|120|54
+Balpura|62|55
+Balpura|62|56
+Balla Purwa|471|57
+Balapur|57|58
+Balapura|57|59
+Balapur|228|60
+Balapur|228|61
+Bala Patti|602|62
+Ballepalli|684|63
+Bale Purwa|462|20
+Belpur|223|64
+Balpur|337|65
+Balapat|533|66
+Belapur|236|67
+Balpur|544|68
+Balapur|236|69
+Balapur|350|70
+Balapur Hamesha|313|71
+Balapur|335|72
+Belpahari|458|73
+Bhelpaharitola|458|74
+Balapur Khurd|587|75
+Belpatri|587|76
+Balapur Buzurg|587|75
+Balapur|354|77
+Belpathar|285|53
+Balapur Khalsa|565|78
+Belapar|200|79
+Balapur|348|80
+Balapur|467|81
+Balapur|135|82
+Bhelpur|348|83
+Bhalpani|62|55
+Bhalpani|62|84
+Balpur|62|84
+Balpur Khurd|62|84
+Balapur|348|85
+Bale Purwa|336|86
+Bale Purwa|358|87
+Balpur Bazar|233|88
+Balpur Hazari|233|89
+Balpur Dhobian|233|88
+Balpur Jat|233|88
+Bale Purwa|233|88
+Belha Purwa|325|90
+Balapur|301|91
+Balapui Hamesha|365|92
+Bellpeth|481|93
+Balapur Mustahkam|132|94
+Bala Pandit Purwa|92|95
+Bela Pachhim|38|96
+Balpur|47|97
+Balapur|336|98
+Balpur|233|88
+Belpur|325|99
+Balapur|700|100
+Balapur|97|101
+Balapur|358|102
+Balapur Jangli|463|103
+Balpur|295|104
+Balapur Mirza|463|103
+Balapur|584|105
+Balpur|463|103
+Bal Purwa|233|88
+Balpur|233|106
+Balphadar|233|106
+Balepar|634|107
+Balapur|233|108
+Balapur|621|109
+Balapur|248|110
+Ballapalli|690|111
+Bela Purwa|38|112
+Bela Parsa|461|113
+Belpokhri|634|114
+Belpar|231|115
+Bale Patti|337|116
+Balapar|231|117
+Belpar|231|117
+Belpar Pathak|231|118
+Belpar|231|118
+Belapar|269|119
+Bel Pathar|236|69
+Balpur|400|120
+Balpan|585|121
+Balapindi|226|122
+Balaphar|180|123
+Balapur|348|124
+Balapuri|262|125
+Balapur|482|126
+Balapur|480|127
+Bhelpur|188|128
+Balpur|142|129
+Bhalla Pind|342|130
+Bhalapuri|142|131
+Bhalapuri|335|132
+Belpat|742|133
+Belpara|392|134
+Bhalpahri|392|134
+Balpur|408|135
+Balpur|755|136
+Bhelapur|47|97
+Balpur|47|137
+Balapur|365|138
+Bhalpi|288|139
+Bhalapur|747|140
+Bhalapuri|400|120
+Bhalpahari|412|141
+Ballapur|325|142
+Bhalapur|657|143
+Belpan|299|144
+Belpal|18|145
+Balapura|208|146
+Balapura ki Dhani|208|147
+Balapura|308|148
+Belpatipara|525|149
+Belpara|525|150
+Belpura|107|151
+Belpali|755|152
+Belpali|90|153
+Belpali|754|154
+Balpur|754|154
+Balpur|401|155
+Balpur|68|156
+Balapur|336|157
+Bala Purwa|336|157
+Balapur|92|95
+Bal Purwa|92|158
+Balapur|700|159
+Ballapayi|404|160
+Belputti|320|161
+Bellaputtu|551|162
+Balputti|320|163
+Balpada|168|164
+Ballapodoro|168|165
+Ballapai|404|166
+Bellaputtu|168|167
+Ballapadu|404|168
+Ballaputti|404|168
+Balapam|734|169
+Balaparay|734|170
+Balpet|591|171
+Ballapadu|753|172
+Balapura|86|173
+Balapura|63|174
+Belpokhra|124|6
+Balapura|308|175
+Belpar Pandit|269|176
+Balepur|232|177
+Balpur|322|178
+Bela Pukhta|295|179
+Bhelpur|46|180
+Balpur Mafi|101|181
+Balapat|253|182
+Balpur Patti|101|183
+Balpura|101|183
+Balapur|332|184
+Balapur|407|185
+Balapar|76|186
+Balapur|76|187
+Balpar|76|187
+Balapatti|152|188
+Balepuni|276|189
+Balapuram|341|190
+Balappapalle|758|191
+Balapur|24|192
+Belappanapalya|328|19
+Balepur|329|193
+Balpahadi|494|194
+Balapampalle|341|195
+Balpa|276|196
+Bhalpatti|273|197
+Belapatti|371|198
+Balhapur|318|199
+Belpur Airwa|462|20
+Balapur|249|200
+Balpur|462|20
+Ballapur|462|201
+Ballapuram|316|202
+Bala Pokhar|338|203
+Balapur Bigha|238|204
+Bhalpatti|373|205
+Bela Peamu|94|206
+Belaparsadi|94|207
+Balpura|314|208
+Balapar|103|209
+Bala Pathar|144|210
+Belpahari|457|211
+Belpahari|296|212
+Balapur|69|213
+Balapipal|451|214
+Bhala Purwa|220|215
+Balepalli|491|216
+Balapatna|495|217
+Balepura|495|218
+Ballapalli|487|219
+Balapuram|748|12
+Balapanaguduru|278|220
+Balapanuru|748|221
+Balappabhavi|278|222
+Balappagaripalle|758|223
+Ballapuramvandlapalle|736|224
+Balappagaripalle|758|225
+Ballapallli|170|226
+Belapanahalli|170|226
+Balepalle|281|227
+Balpanapalli|772
+Bellappakavundanhalli|265|228
+Ballapalli|281|229
+Balappanur|722|230
+Balapuram|281|231
+Balapuram|720|232
+Belpos|52|233
+Belposi|52|234
+Belapada|553|235
+Belpasi|179|236
+Belaposi|179|237
+Belparapatna|555|238
+Belpara|263|239
+Balapursanda|549|240
+Balapur|69|241
+Balapanrar|549|242
+Balapanrai|549|242
+Belpahari|235|243
+Bhalpahari|235|244
+Balpahari|235|244
+Belpan|68|245
+Belpadar|402|246
+Belapader|402|247
+Belpunji|553|248
+Belpadar|556|249
+Belpadar|402|250
+Belapodoro|402|251
+Belapodoro|402|252

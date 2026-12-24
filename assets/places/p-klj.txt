@@ -1,0 +1,47 @@
+|Mul|Phaltan|Siot|Jalog|Theog|Gogunda|Kanwas|Bhawanigarh|Arni|Seloo|Farrukhabad|Thakurdwara|Moradabad|Syalde|Dasua|Holi|Tikken|Shimla Rural|Narala|Kapadvanj|Bayad|Balasinor|Chaukhutiya|Jobat|Nainital|Kundapura|Karkal|Mangalore|Rajura|Sulya|Mahagama|Mandro|Taljhari|Amrapara|Hiranpur|Gopikandar|Pakaur|Simaria|Lapung|Saraikela|Birni|Jhajha|Debagarh
+Celje|SI||4
+Kelzar|587|1
+Kalaj|483|2
+Kalajhang|87|3
+Kalju|53|4
+Kaljer|53|5
+Kalji ka Gurna|23|6
+Kalaji Ka Mandir|167|7
+Kala Jhar|67|8
+Keljhara|1|9
+Keljhar|9|10
+Kalajhala|246|11
+Kala Jhanda|132|12
+Kala Jhanda|132|13
+Kaljhipa Joshi|346|14
+Kala Jhinga|215|15
+Kaljund|288|16
+Kaljhan|143|17
+Khaljog|53|18
+Kaljun|53|18
+Kaljani|190|19
+Kalaji Muwara|176|20
+Kalaji Muwara|663|21
+Kalaji Muwara|662|22
+Kalajabar|346|23
+Keljhar|580|24
+Khaljala|124|25
+Kelajambe|494|26
+Kelajeddu|494|27
+Kaljal|276|28
+Kallaje|494|27
+Kelzar|587|29
+Kallaje|276|30
+Kaljhara|396|31
+Kalajhor|456|32
+Kalajhor|456|33
+Kalajhor|457|34
+Kalajhor|457|35
+Kalajora|397|36
+Kalajor|457|37
+Kala Jirua|589|38
+Kalje|81|39
+Kalajor|455|40
+Kalhajori|235|41
+Kaljugana|549|42
+Kalajiri|599|43

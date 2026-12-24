@@ -1,0 +1,173 @@
+|Anekal|Guhagar|Velhe|Sonapur|Maregaon|Kangan|Narbal|Satpuli|Kotdwara|Jhunjhunun|Lidhora|Tikamgarh|Kulpahar|Rampurhat II|Kalburgi|Darhal|Kupwara|Ani|Saikheda|Babai|Gadarwara|Karanja|Katol|Roorkee|Joshimath|Bhitarwar|Bulandshahr|Chitapur|Kalamb|Ghatanji|Kelapur|Wani|Fatehabad|Dilawarpur|Sawayajpur|Etah|Kalpi|Datia|Moth|Mohammadabad|Ketar|Lakhani|Sindewahi|Gangakhed|Kinwat|Beohari|Jaunpur|Patti|Badlapur|Shahpura|Bahraich|Rasra|Colonelganj|Bhandara|Mul|Khawas|Chassana|D H Pora|Harraiya|Lambhua|Burhanpur|Gorakhpur|Banihal|Anantnag East|Pogal Paristan|Chhatroo|Bhagwah|Bharath Bagla|Drabshalla|Kishtwar|Bichhiya|Balaghat|Dongargarh|Dongargaon|Gadchiroli|Ambagarh|Durgkondal|Dindori|Udaipur|Sirsi|Magarlod|Fatepura|Boden|Chaupal|Malkharoda|Pauri|Kirtinagar|Rudraprayag|Chakisain|Dhanaura|Tanda|Thuamul Rampur|Kotagarh|Rama|Tamkuhi Raj|Pati|Bhagwanpur Hat|Faridpur|Kunda|Mundgod|Honnali|Koratagere|Nelamangala|Devanahalli|Bangalore (East)|Tirthalli|Koppa|Beltangady|Chitradurga|Krishnarajanagara|Hunsur|Sulya|Arsikere|Hosdurga|Tiptur|Sakleshpur|Holenarsipur|Hassan|Piriyapatna|Krishnarajpet|Mandya|Tirumakudalu Narasipura|Arkalgud|Madhogarh|Barari|Shahabad|Sidlaghatta|Chik Ballapur|Malavalli|Bangalore (South)|Denkanikottai|Pedda Thippasamudram|Bangarapet|Angara|Murhu|Chainpur|Gande|Margo Munda
+Maragheh|IR||5
+Maragheh|IR||5
+Marg'ilon|UZ||5
+Margherita|391||4
+Margareten|AT||4
+Maragogi|BR||4
+Maragogipe|BR||4
+Margate|GB||4
+Margasari|ID||4
+Margahayukencana|ID||4
+Marghera|IT||4
+Maragondon|PH||4
+Mragowo|PL||4
+Margaret Drive|SG||4
+Margate|US||4
+Margate|ZA||4
+Maragondahalli|328|1|3
+Meerganj|322||3|T
+Marg Tamhana|79|2
+Marg Asni|484|3
+Margang|608|4
+Maregaon|1|5
+Margund|640|6
+Marglar|584|7
+Margaon|240|8
+Margaon|240|9
+Maragsar|196|10
+Margawan|29|11
+Margarh|29|12
+Maragpura|564|13
+Margram|296|14
+Margutti|229|15
+Margari|87|16
+Marg Baihk|641|17
+Margehr|163|18
+Maragula|120|19
+Maragaon|216|20
+Maregaon|120|21
+Maragsur|9|22
+Maragsur|481|23
+Marghubpur Didaheri|531|24
+Margaon|287|25
+Maragpur|224|26
+Marghubpur|294|27
+Margul|229|28
+Maregaon|1|29
+Maregaon|1|30
+Maregaon Tanda|1|31
+Maregaon|1|31
+Maregaon|1|32
+Maragpur|353|33
+Maregaon|691|34
+Margawan|220|35
+Margayan|250|36
+Margayan|206|37
+Margawan|270|38
+Margawan|197|39
+Marghulepur|236|40
+Margawantola|458|41
+Marhegaon|313|42
+Maregaon|587|43
+Maregaontola|587|43
+Margalwadi|106|44
+Maregaon Khurd|121|45
+Maregaon Buzurg|121|45
+Margarh|61|46
+Margupur|200|47
+Marghupur|97|48
+Marghupur|200|49
+Meragaon|210|50
+Mer Gurian Purwa|336|51
+Margupur|332|52
+Margad Purwa|233|53
+Maregaon|313|54
+Maregaon|587|55
+Marg|87|56
+Marg|614|57
+Margibal|596|58
+Marghatia|319|59
+Margupur|38|60
+Marghubpur|337|61
+Marha Gokuli|231|62
+Marg|613|63
+Margund|340|64
+Marg|613|65
+Mareg|780
+Marg|585|66
+Marg|581|67
+Marg|581|68
+Margan|585|66
+Marg|585|69
+Marg|585|70
+Margaon|142|71
+Margutola|335|72
+Meregaon|84|73
+Margaon|84|74
+Marhegaon|366|75
+Marhegaontola|366|75
+Maragbori|366|75
+Meregaon|747|76
+Meregaon|394|77
+Maragor|400|78
+Margaon|400|78
+Margaraon|159|79
+Margundi|18|80
+Maragaon Kalan|393|81
+Maragaon|393|81
+Margala|409|82
+Margaon|525|83
+Margari|53|84
+Marghati|754|85
+Margaon Gad|240|86
+Margaon|33|87
+Margaon|527|88
+Margaon|240|89
+Marghubpur|562|90
+Marghati|82|91
+Merghara|190|92
+Meragudi|402|93
+Margarundi|199|94
+Margia|360|95
+Margaon|451|96
+Marghat|46|97
+Margapur Margaiya|322|98
+Margarha|589|99
+Margadi|18|100
+Mara Gondanahalli|438|101
+Margondanhalli|24|102
+Margondanhalli|329|103
+Margondanhalli|329|104
+Margondhalli|328|105
+Maragalale|58|106
+Maragale|284|107
+Marge|276|108
+Maragatta|283|109
+Maragaudanahalli|127|110
+Maragaudanahalli|127|111
+Maragondanahalli|127|111
+Marga|276|112
+Maragondanahalli|219|113
+Maraganadibba|283|114
+Maragondanahalli|24|115
+Margunda|219|116
+Maragaudanahalli|219|117
+Maragonahalli|219|118
+Margondanahalli|219|117
+Maregaudan Koppal|127|119
+Maragonahalli|140|120
+Maragonhalli|140|120
+Maragaudanahalli|140|121
+Marganahalli|127|122
+Maragahalli|219|116
+Marganhalli|219|123
+Margattur|219|116
+Maragpura|206|124
+Marghia|411|125
+Marghatia|220|126
+Marraganaparti|491|127
+Maraganahalli|491|128
+Marganparti|491|128
+Margaudanhalli|140|129
+Margondanhalli|328|130
+Maragulladoddi|487|131
+Maraganipalle|736|132
+Maragal|170|133
+Marganpalli|487|131
+Maragutta|487|131
+Margidih|81|134
+Margaon|618|135
+Margara|110|136
+Margodih|235|137
+Margo Munda|557|138

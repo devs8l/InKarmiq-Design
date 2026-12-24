@@ -1,0 +1,380 @@
+|Dharmasala|Kareli|Baramkela|Bermo|Reodar|Rangli Rangliot|Bada Malhera|Brahmagiri|Jaisalmer|Nuagaon|Chitradurga|Jawali|Lakhpat|Basukedar|Namchi|Ratlam|Sardarpur|Pallu|Surankote|Shikaripara|Dechu|Basta|Barama Pt|Boram|Handwara|Bishnah|Bahu|Hindoli|Thanesar|Jatara|Tikamgarh|Kannauj|Rasulabad|Badgaon Dhasan|Bijawar|Chhal|Yevla|Sarthebari|Pillukhera ST|Kumarsain|Zira|Theog|Kotkhai|Pachhad|Nahan|Bilaspur|Naugaon|Meerut|Dhanaulti|Khanpur|Chhipabarod|Choppadandi|Dentam|Lava|Payal|Selu|Samrala|Chamkaur Sahib|Rup Nagar|Akkalkot|Keskal|Nanded|Arni|Karhal|Sadabad|Baseri|Nagpur Urban|Sawayajpur|Pahari|Khandwa|Kolaras|Ashoknagar|Hathras|Sikandra Rao|Firozabad|Auraiya|Garautha|Bhognipur|Gaurihar|Harsud|Khargapur|Itarsi|Bhainsdehi|Akola|Murtijapur|Mahoba|Fatehpur|Parli|Tyonda|Kubeer|Medchal|Bina|Jirapur|Karwi|Rajapur|Kalan|Majhgawan|Shahpura|Pawai|Unchahara|Bhadohi|Rajatalab|Lalganj|Kerakat|Mohanlalganj|Birsinghpur|Baldirai|Sultanpur|Sidhauli|Mahagaon|Kunda|Tarabganj|Utraula|Tadwai|Mankapur|Bansi|Mahore|Bhiti|Akbarpur|Mehnagar|Azamgarh|Kadipur|Allapur|Phulpur|Khajni|Sagri|Bansgaon|Banihal|Kasimabad|Chhatroo|Kishtwar|Bijapur|Chandia|Bhalessa|Ghagwal|Nagri|Pathankot|Billawar|Lohai Malhar|Soraon|Kathua|Karchhana|Kakira|Nurpur|Batala|Kartala|Sandila|Sitapur|Chamba|Kotla|Pakhanjur|Saho|Palampur|Tira Sujanpur|Nadaun|Chachyot|Bilaspur Sadar|Khariar|Nerwa|Ranka|Ramgarh|Malkharoda|Raigarh|Bijepur|Bargarh|Barapali|Attabira|Gaisilet|Salon|Gauriganj|Dumbriguda|Kundura|Boipariguda|Hukumpeta|Kuakonda|Chitrangi|Karakat|Daudnagar|Jagdishpur|Dohad|Dhari|Peesangan|Amet|Tamkuhi Raj|Dhaulchhina|Dhyari|Jainti|Pati|Budaun|Idar|Bhagwanpur Hat|Ballia|Bisalpur|Nabinagar|Kutumba|Nawa Bazar|Bishrampur|Patan|Manatu|Sheikhpura|Ladania|Laukaha|Madhugiri|Tumakuru|Gudibanda|Beltangady|Holalkere|Jagalur|Tan Kuppa|Rajauli|Challakere|Nawada|Domchanch|Rajnagar|Khajauli|Jhanjharpur|Pandaul|Lakhnaur|Ghoghardiha|Hiriyur|Hosdurga|Marauna|Garhpura|Kusheshwar Asthan Purbi|Dharhara|Surajgarha|Chautham|Krishnagiri|Khaira|Lunawada|Misrikh|Satari|Belagavi|Gurua|Dobhi|Charaut|Bhargama|Meherma|Pirpainti|Amour|Mandro|Borio|Azamnagar|Maheshpur|Litipara|Amrapara|Hiranpur|Kathikund|Pakuria|Ghoshi|Mohammad Bazar|Rampurhat I|Pakaur|Poornagiri|Shahjahanpur|Shahabad|Mitauli|Marripadu|Podalakur|Udhagamandalam|Mansahi|Sankari|Gania|Kanke|Namkum|Tati Jhariya|Bishungarh|Mandu|Sarath|Palojori|Masalia|Karma Tanr Vidyasagar|Kuru|Bano|Jharsuguda|Laikera|Sasan|Katarbaga|Ambasamudram|Hat Gamharia|Ichagarh|Kharsawan|Adityapur Gamharia|Kumardungi|Barkot|Palalahada|Kendujhar Sadar|Raruan|Khandapada|Gawan|Birni|Tisri|Deori|Sono|Giridih|Dumri|Pirtanr|Jhajha|Chakai|Jamua|Bengabad|Gande|Jamankira|Reamal|Banei|Biramaharajpur|Harbhanga
+Bremen|DE||6
+Barra Mansa|BR||5
+Bremerhaven|DE||5
+Bramhapuri|587||4
+Barmer|321||4||बाड़मेर
+Baramula|324||4
+Baramati|484||4
+Bheramara|BD||4
+Bermejo|BO||4
+Bramsche|DE||4
+Bremerton|US||4
+Bramhabarada|579|1|3
+Barmhan Kalan|120|2|3
+Baramkela|755|3|3
+Bermo|446|4|3
+Bharmour|288||3|T
+Bremervoerde|DE||3
+Bermeo|ES||3
+Bramhall|GB||3
+Braemar Hill|HK||3
+Barman|50|5
+Bara Mangwa|272|6
+Bara Malehra|286|7
+Bramhagiri|427|8
+Baramsar|207|9
+Bhramarapur|241|10
+Bharmasagara|283|11
+Bharmar|188|12
+Ber Mota|191|13
+Barmoari|527|14
+Barmiak|42|15
+Barmawal|80|16
+Barmandal|266|17
+Baramsar|460|18
+Baramgala|611|19
+Baramasia|397|20
+Bara Mandla|194|21
+Baramaria|333|22
+Barama|552|23
+Baram|445|24
+Bramar|641|25
+Barmhal|202|26
+Barhmini|202|27
+Bharmal ka Khera|292|28
+Baram|161|29
+Barmatal|29|30
+Barmamanjh|29|30
+Barmadang|29|30
+Barmarai|29|31
+Baramau Bangar|471|32
+Bara Math|464|33
+Barmarai|29|34
+Barma|286|7
+Bara Mahua ka Purwa|286|35
+Bharama|90|36
+Bharam|482|37
+Barmara|381|38
+Baram Chari Siwala|195|39
+Barmot|53|40
+Bara Mansurwal|244|41
+Barmai|53|42
+Baramu|53|43
+Bharmora|51|44
+Barma|51|45
+Bharmur|51|44
+Bharmanu ki Ser|51|44
+Barman|51|45
+Bara Marwa|638|46
+Baramda|345|47
+Baram|136|48
+Barmasari|33|49
+Bramkheri|198|50
+Barmakheri|442|51
+Beramrajupalli|182|52
+Barmiak|8|53
+Barmek|703|54
+Barmalipur|153|55
+Bramawakdi|106|56
+Bharma|153|57
+Bara Makrona|75|58
+Bara Mansuha|75|59
+Baramshettiwadi|44|60
+Berma|654|61
+Bramhanwada|121|62
+Bramhanvada|1|63
+Bara Mohanpur|146|64
+Baramal|602|65
+Baramai Khera|602|65
+Barman|440|66
+Beramjitown|481|67
+Baramau|220|68
+Barmanwari|312|69
+Baramgir|253|70
+Baram Thand|57|71
+Barmahu|542|72
+Baramai|602|73
+Barmau|602|74
+Baramai|602|74
+Baramai|470|75
+Bramhipur|462|76
+Bharamau|464|33
+Barman|197|77
+Beramau|464|78
+Bharamau|286|79
+Barmalai|253|80
+Barmai|29|81
+Barmar|216|82
+Baramahu|315|83
+Bramhapuri|350|84
+Bramhi Buzurg|350|85
+Bramhi Khurd|350|85
+Bramhi Bai|350|85
+Barmhauli|564|86
+Barmatpur|245|87
+Bramhwadi|297|88
+Barmarhi|12|89
+Brameshwar|691|90
+Barmajiguda|682|91
+Barman|73|92
+Barmankheri|86|93
+Bara Muafi|565|94
+Baramsila|565|95
+Bharramai Chandpur|60|96
+Barmipur|65|97
+Barmhan Khurd|120|2
+Barmhan|210|98
+Bara Mahor|107|99
+Berme|65|100
+Bar Mohni|467|101
+Bar Mohn|467|101
+Bareman|13|102
+Berman Bishambarpur|337|103
+Barmalpur|200|104
+Baramdaspur|154|105
+Bara Majhakhara|65|106
+Baramau|38|107
+Baramjitpur|38|108
+Barmanpur|47|109
+Bramhi|1|110
+Barmhauli|97|111
+Barman Chari|233|112
+Baram|463|113
+Barmajiwadi|685|114
+Baramdin Purwa|233|115
+Baram|233|115
+Bharma|359|116
+Barhamjitpur|38|108
+Barhma Dhar|614|117
+Baramadpur Jariari|461|118
+Baramadpur|461|119
+Baramadpatti|337|120
+Baramadpur|337|121
+Baramadpur|38|122
+Barhmsapur|461|123
+Bharman|337|124
+Baramadpur|337|124
+Barhamdewa|231|125
+Baramsari|231|125
+Baramadpur|337|126
+Baram Kathan|231|127
+Barmathar|613|128
+Baramdaspur|236|129
+Barmiwali|585|130
+Bramani|585|131
+Baremaharapara|586|132
+Barmani|559|133
+Bramon|585|131
+Barmi|581|134
+Barmai|597|135
+Barmori|180|136
+Barmal Jattan|523|137
+Barhmari Bari|180|138
+Barmi|180|139
+Baramai|348|140
+Barmora|180|141
+Baramar|348|142
+Bharmal|288|143
+Bharmal|188|144
+Barmoli Jhikli|188|144
+Barmoli Uparli|188|144
+Bharmara|188|12
+Bermamari|654|61
+Barham|226|145
+Barmar|392|146
+Bere Mau|220|147
+Bhera Muafi|47|148
+Bharmoli|288|149
+Bharmara|188|150
+Bare Matoli|394|151
+Bharmari|288|152
+Bharmat|188|153
+Bharmar|222|154
+Bharmoti Chhoti|222|155
+Bharmoti Kalan|222|155
+Bharmoth|143|156
+Barmanan|298|157
+Bar Mahesar|525|158
+Barmana|53|159
+Barmthi|53|159
+Baramureatoli|458|160
+Berma|110|161
+Bare Murpar|754|162
+Barmunda|90|163
+Barmunda|534|164
+Bramhachari|534|165
+Baramkela|534|166
+Barhamunda|534|167
+Barhamunda|534|168
+Baramjitpur|92|169
+Barmansapur|700|170
+Barmel|734|171
+Baramguda|168|172
+Barhamguda|168|173
+Baramangaguda|734|174
+Baramasi|734|174
+Barrem|591|175
+Barmagori|622|176
+Barmadih|76|177
+Barmah Than|338|178
+Bharmelatola|305|179
+Bhramkhera|409|180
+Baramdhar|124|181
+Bara Meda|351|182
+Bara Mataji|351|182
+Bara Majra Lodhiana|443|183
+Barmahpur|360|184
+Barmtanda|346|185
+Baramtanda|346|186
+Barma|346|187
+Baramtora|451|188
+Baram|451|188
+Bara Maldeo|295|189
+Bramhapuri|74|190
+Baramh Asthan|46|191
+Barhmain|332|192
+Barmahni|332|192
+Bara Mau|101|193
+Barem|338|194
+Barman|338|195
+Barmoria Kalan|110|196
+Barmoria Khurd|110|197
+Barmuria|110|198
+Baramana|110|199
+Barma|459|200
+Barhmotra|152|201
+Barmotar|152|202
+Barmudenahalli|24|203
+Bramhasandra|24|204
+Bramharahalli|491|205
+Bhramasthana|276|206
+Bharmanaikanadurga|283|207
+Bharmasamudra|438|208
+Barman|238|209
+Baram Chak|119|210
+Bharmasagar|283|211
+Bermi|119|212
+Barhamasia|594|213
+Barhmotra|152|214
+Barhmotar|152|215
+Barhmotar|152|214
+Bharam|152|216
+Barhmotra|152|217
+Berma|152|218
+Barmotar Bhajnaha|152|202
+Barmotra|152|219
+Bharamgiri|283|220
+Barmainapalya|283|221
+Barhmotra|371|222
+Barmotra|318|223
+Barmatanr|273|224
+Barhmasia|130|225
+Barhmasia|416|226
+Barhmain|413|227
+Brammanadoddi|162|228
+Barmasia|549|229
+Bramhapuri|662|230
+Barmi|47|231
+Barmahauli|47|231
+Bramacarambolim|577|232
+Bharmenhatti|317|233
+Barma|238|234
+Barmoriya|238|235
+Barmotra|48|236
+Barma|48|236
+Barhmotah|373|237
+Barmotara|373|237
+Barma|396|238
+Barmasia|314|239
+Bheramara|94|240
+Barmotar Lakheraj|790
+Baramasia|456|241
+Baramasia|456|242
+Bara Madansai|456|242
+Baramhaen|411|243
+Baramasia|457|244
+Baramasia|457|245
+Baramasia|457|246
+Baramasia|457|247
+Baramasia|397|248
+Baramasia|457|249
+Baramasla|457|244
+Baramasia Chhota|457|249
+Baram Sarai|406|250
+Baramasia|296|251
+Baramasia|296|252
+Baramasia|457|253
+Barmdeo|451|254
+Barmaula Arjunpur|60|255
+Barmaula|220|256
+Bhera Moti|175|257
+Baramallur|487|228
+Bramhanapalli|118|258
+Bramhanapalle|118|259
+Baramannu|116|260
+Bhermara|411|261
+Bara Mohanpur|411|261
+Beramachchipalaiyam|70|262
+Baramul|555|263
+Bharamdih|81|264
+Baram|81|265
+Beram|218|266
+Barhamoria|218|267
+Barhmasiatoli|632|268
+Barmaria|557|269
+Baramasia|557|269
+Baramasia|557|270
+Barhamsol|557|270
+Baramasia|397|271
+Baramasia|410|87
+Baramasia|410|272
+Barmaratola Itra|399|273
+Barmuda|395|274
+Barmal|401|275
+Barhamunda|401|276
+Barmunda|68|277
+Barmal|68|278
+Bramadesam|469|279
+Bara Mirgilindi|52|280
+Bara Amra|455|281
+Baramsal|455|282
+Barhmatand|455|283
+Barmita|52|280
+Beramundui|52|284
+Bar Manpur|599|285
+Bar Munda|553|286
+Bara Amni|179|287
+Bhramorposi|138|288
+Bhramarbarprasad|555|289
+Barhamara|555|289
+Bermaka|218|266
+Barmasia|235|290
+Baramasia|235|291
+Baramasia|235|292
+Baramthan|235|293
+Bermi|235|292
+Barmoria|549|294
+Baramasia|235|293
+Baramasia|235|295
+Baramasia|235|296
+Baramasia|235|297
+Barmasia|549|298
+Barmania|549|294
+Barmoria|549|299
+Barmasia|549|299
+Barmasia|549|294
+Baramoria|235|300
+Baramo|235|293
+Baramasia|235|300
+Baramasia|235|301
+Baramasia|235|302
+Baramasiatanr|235|302
+Barmoria|235|295
+Barhamusa|401|276
+Baramal|68|303
+Barhamundi|68|303
+Barhamusa|599|304
+Baramusa|37|305
+Barmal|635|306
+Baramunda|556|307

@@ -1,0 +1,549 @@
+|Buhana|Longtharai Valley|Dhaniakhali|Sardarshahar|Pharenda|Tezu HQ|Bichhiya|Kadayampatti|Daniawan|Nambulipulikunta|Ramgarh Shekawati|Taranagar|Haripal|Mandirbazar|Srinagar North|Haveli|Karnah|Dadri|Narnaul|Jakhanikhal|Lansdowne|Malsisar|Hisar|Siwani|Tosham|Morni ST|Dataganj|Chhibramau|Kannauj|Rajgarh|Loharu|Pallu|Churu|Garhbor|Ranapur|Islampur|Pehowa|Manethi ST|Bawal|Mandawar|Kotkasim|Manesar|Harsaru ST|Dharuhera ST|Taoru|Thunag|Bali Chowki|Nathusari Chopta|Fatehabad|Ratia|Bhadra|Adampur|Tohana|Barwala|Uklana ST|Sidhmukh|Neemrana|Bawani Khera|Bhiwani|Rajouri|Fazilka|Abohar|Pavta|Narayanpur|Kotputli|Karnal|Kanwas|Ramganj Mandi|Rishabhdeo|Bhindar|Bhopalsagar|Chomu|Bhuna ST|Hansi|Kanina|Salhawas ST|Dehradun|Khanpur|Palwal|Gandai|Khetri|Samana|Sikri|Pahari|Narnaund|Sakti|Dondi|Sahaspur Lohara|Dhamdha|Iglas|Mahavan|Koil|Harrai|Bichhua|Mauda|Kheragarh|Sawayajpur|Nuh|Shahjahanpur|Kasganj|Bidhuna|Akbarpur|Hamirpur|Kalpi|Gulabganj|Raisen|Lalganj|Sadar|Mehgaon|Saidpur|Durgawati|Chakia|Chicholi|Maunath Bhanjan|Jhansi|Mohania|Rajpur|Kargahar|Waraseoni|Bhawnathpur|Kuhi|Fatehpur|Bansur|Gairatganj|Mauranipur|Sangod|Atru|Gurh|Karwi|Badlapur|Tendukheda|Mariahu|Unchahara|Gyanpur|Mirzapur|Phulpur|Chunar|Koraon|Satnali ST|Surajgarh|Chitrangi|Matenhail|Machhlishahr|Hasanganj|Bighapur|Farrukhnagar|Jhajjar|Palhawas ST|Pataudi|Dhaurahara|Biswan|Mahmudabad|Bahraich|Rasra|Bhinga|Colonelganj|Nawabganj|Haidergarh|Uri|Baldirai|Sultanpur|Sirauli Gauspur|Sohawal|Gunnaur|Patti|Shahabad|Bisauli|Balrampur|Mankapur|Bhanpur|Lambhua|Mau|Bhiti|Harraiya|Mehnagar|Kadipur|Burhanpur|Qaimoh|Kunda|Nizamabad|Khajni|Chail|Rudrapur|Madhuban|Samba|Kathua|Ramkote|Billawar|Mahanpur|Basohli|Pratapgarh|Nurpur|Palanpur|Gunderdehi|Gurur|Baihar|Baba Bakala|Jind|Budhana|Sojat|Paraswada|Gurdaspur|Marwar Junction|Marwahi|Seepat|Laharpur|Phillaur|Pukhri|Chhuriya|Pushparajgarh|Lormi|Raipur|Peesangan|Beawar|Jogindarnagar|Thural|Nadaun|Kotli|Mandi|Chachyot|Bhinay|Baddi|Shimla Rural|Kekri|Chaupal|Susner|Saharanpur|Makdon|Nalkheda|Chakrata|Gangavaram|Baramkela|Siana|Shikarpur|Ukhimath|Dhanupali|Mahasi|Salon|Rudauli|Gauriganj|Araku Valley|Barharia|Kalyanasingpur|Belaghar|Jagdalpur|Mathili|Gudari|Rayagada|Malkangiri|Manjhi|Biaora|Lunawada|Dungarpur|Bilara|Machhor|Bhikiasain|Barhara|Rohat|Desuri|Jalali|Meghnagar|Kosya Kutauli|Mavli|Jaitaran|Sonbhadra Banshi Suryapur|Riyan Badi|Dhaulchhina|Parbatsar|Ajmer|Roopangarh|Someshwar|Nasirabad|Kishangarh|Kareda|Vijaynagar|Hameergarh|Phulwaria|Thakrahan|Tamkuhi Raj|Bhanoli|Salumbar|Paharpur|Sugauli|Jainti|Pati|Meerganj|Harsidhi|Ishupur|Sahebganj|Faridpur|Ballia|Masaurhi|Dehri|Satwas|Rafiganj|Lawalaung|Parigi|Chikmagalur|Tarikere|Belur|Mohiuddinagar|Mohanpur|Nardiganj|Kaluahi|Baheri|Hassan|Khagaria|Mandya|Tirumakudalu Narasipura|Dharhara|Shambhuganj|Meghraj|Chhapara|Hospet|Barun|Kutumba|Gaya Town|Rajaun|Borio|Azamnagar|Amdabad|Harischandrapur II|Ratua I|Kathikund|Kako|Ekangarsarai|Khargram|Hardoi|Bilgram|Mitauli|Basirhat II|Ramanagaram|Venkatagirikota|Kanke|Satbarwa|Ghagarbeda|Champua|Narasinghpur|Kawakol|Dhanwar|Giridih|Jhajha|Phiringia|Dahina ST
+Denizli|TR||6
+Dnipro|UA||6
+Dniprovskyi|UA||6
+Denia|ES||4
+Denain|FR||4
+Danai|MM||4
+Da Nyin Kone|MM||4
+Denai Alam|MY||4
+Dania Beach|US||4
+Denison|US||4
+Deneysville|ZA||4
+Danyantinagar|274||3|T
+Danilov|RU||3
+Denizciler|TR||3
+Dniprorudne|UA||3
+Dhani Pacheri|196|1
+Dhanyacharanbari|600|2
+Dhanipiplia|779
+Dhaniakhali|214|3
+Dhani|280|4
+Dhani|465|5
+Dening|156|6
+Danitola|142|7
+Danishpet|70|8
+Daniawan|103|9
+Danayanicheruvu|758|10
+Dhani|54|11
+Dhani Baroa|54|11
+Dhani Budali|280|12
+Dhanyahana|214|13
+Dhanyaghata|501|14
+Dhaniahama|39|15
+Danni na Pir|611|16
+Dhani Pancheran|280|4
+Dhanni|641|17
+Dhani Gujaranwali|668|18
+Dhani Faizabad|148|19
+Dhani Shaikhpura|148|19
+Dhani Kanwariyabas|148|19
+Dhaniar|240|20
+Dhaniyakot|240|21
+Dhani Charan|196|22
+Dhani Chanahariwas|217|23
+Dhani Runhat|306|24
+Dhani Daryapur|306|25
+Dhani Miran|306|24
+Dhani Katwar|306|25
+Dhani Sahalenwali|306|24
+Dhani Bhakran|306|24
+Danipur|789
+Dhaniram|516|26
+Dhani Nagla|295|27
+Dhanidharpur Nagaria|471|28
+Dhanidhar Purwa|471|29
+Dhani|280|30
+Dhani|306|31
+Daniyasar|460|32
+Dhani Dungarsinghpura|280|33
+Dhanin|443|34
+Dhanai|555|35
+Daniyawan|123|36
+Dhani Rampura|161|37
+Dhani Santo|571|38
+Dhani Nangal Ogra|571|39
+Dhani Sothani|571|39
+Dhani Silgaon|345|40
+Dhani Gujriwas|345|41
+Dhani Maswasi|345|41
+Dhani Jamalpur|345|41
+Dhani Rajawali|225|42
+Dhani Ramnagar|225|43
+Dhani Rampur|225|42
+Dhani Bas Bitori|571|44
+Dhani Dalawas|345|41
+Dhanimali|626|45
+Dhanir|143|46
+Dani|143|47
+Dhani Purbi|49|48
+Dhani Gahlakhera|572|49
+Dhani Majra|49|48
+Dhani Rupa|572|49
+Dhani Bhejha Dhaka|572|49
+Dhani Isarki|572|49
+Dhani Chuharki|572|49
+Dhani Thoba|572|49
+Dhani Ayalki|572|50
+Dhani Telian|460|51
+Dhani Shamian|460|51
+Dhani Mian Khanwali|572|49
+Dhani Maliyan|217|52
+Dhani Dhanu|217|23
+Dhani Shyamlal|217|23
+Dhani Bhojraj|572|53
+Dhani Sanchla|572|53
+Dhani Garan|217|54
+Dhani Premnagar|217|54
+Dhani Sardaronwali|217|55
+Dhani Khan Bahadur|217|54
+Dhani Mirdad|217|54
+Dhani Kumharan|280|12
+Dhani|280|12
+Dhani Puniyan|280|33
+Dhani|280|56
+Dhani Uncha|571|38
+Dhani|345|57
+Dhani Sobha|571|38
+Dhani Radha|571|38
+Dhani Ahir|782
+Dhani Dabarwas|345|57
+Dhani Naitari|345|57
+Dhani Sanjanpur|306|58
+Dhani Malian|306|59
+Dhani Gujrani|306|59
+Dhani Sukkhan|306|59
+Dhani Maliyan|306|59
+Dhani Harsukh|306|59
+Danidhar|87|60
+Dhani Chandan Mal|520|61
+Dhani Abdur Rahman|520|62
+Dhani Ghulam Rasul|520|62
+Dhani Bakhshan|520|62
+Dhani Gheru Lal|520|62
+Dhani Ilamdin|520|62
+Dhani Sadik|520|62
+Dhanir|783
+Dhani Chanchuki|208|63
+Dhani Chaulawa|208|63
+Dhani Burja|208|63
+Dhani Pilipal|208|63
+Dhani Palyawala|208|63
+Dhani Chandaura|208|63
+Dhani Nimdiwali|208|63
+Dhani Narasingh|345|64
+Dhani Nakya|208|63
+Dhani Kairodi|208|63
+Dhani Banswali|208|63
+Dhani Jatawali|208|65
+Dhani Mallawali|208|65
+Dhani|208|65
+Dhani Todawali|208|65
+Dhani Shivagramwali|208|65
+Dhani Amarsingh|345|40
+Dhani Mirchand|345|40
+Dhani Majra|572|49
+Dhani Hathiram|280|30
+Dhani Jagmalsingh|280|30
+Dhani Lamba|280|12
+Dhani Charanwali|196|22
+Dhani Jiwanpuri|280|30
+Dhani Amargir|280|30
+Dhani Moji|280|30
+Danialpur|181|66
+Dhani|167|67
+Dhani|167|68
+Dhani Rewari ki Wali|23|69
+Dhani|23|70
+Dhani|282|71
+Dhani|208|72
+Dhani Raepur|572|50
+Dhani Dulat|572|73
+Dhani Raepur|217|23
+Dhani Sangri|217|74
+Dhani Gujranwali|217|74
+Dhani Thakaria|217|74
+Dhani|217|74
+Dhani Rajuwali|217|74
+Dhani Sobha|217|74
+Dhani Pranwa|217|74
+Dhani Pirwali|217|74
+Dhani Kumharwali|217|74
+Dhani Khushhal|306|58
+Dhani|668|18
+Dhani Dunga|148|75
+Dhani Partal|148|75
+Dhanirwas|606|76
+Dhaniah|606|76
+Daniyon Ka Danda|569|77
+Dhani|198|78
+Dhani Kashmirsingh|609|79
+Dhani Shankarsingh|609|79
+Dhani Harnamsingh|609|79
+Dhani Sohansingh|773
+Dhani Diwansingh|773
+Dania|743|80
+Dhani Kherana|196|1
+Dhani Khatati|196|1
+Dhani Navata|196|1
+Dhani Dochana|196|81
+Danipur|104|82
+Daniyalpur Khera|312|83
+Danishpur|312|84
+Dhani Kumharan|217|74
+Dhani Brahmanan|217|85
+Dhani Shahamad Khan|217|74
+Dhani Pir Qalandar Bakhsh|217|74
+Dhani Kainduwali|217|74
+Dhani|754|86
+Danitola|653|87
+Dania|412|88
+Dania|257|89
+Dhani Ka Nagla|349|90
+Dhaniyagarhi|139|91
+Dhanipur|349|92
+Danikhudra|285|93
+Deni|285|94
+Dhani|481|95
+Dhanina|353|96
+Dhaniamau|220|97
+Danibas|626|98
+Danihar|471|29
+Daniapur|60|99
+Daniyalganj|612|100
+Dhanai Purwa|462|101
+Dhanirampur|464|102
+Dhaniram ka Pura|223|103
+Dani Baba|206|104
+Dhaniyankheri|12|105
+Dhaniyakheri Khurd|88|106
+Dhaniyakheri|88|106
+Dani Ka Pura|337|107
+Dhanipur|13|108
+Danipura|307|109
+Dhanaipur|236|110
+Dhanaitpur|794
+Dhanaichha|544|111
+Dhaniaritola|544|111
+Dhannipur|566|112
+Dhaniyajam|315|113
+Daniyalpur|466|114
+Danipura Khirk|197|115
+Dhanipur|544|111
+Danialpur Kurai|544|116
+Dhanaipur|407|117
+Dhanei|76|118
+Dhanitola|335|119
+Dhanimandra|458|120
+Deni|481|121
+Dhanipur|245|122
+Dhani|345|123
+Dhaniyakheri|88|124
+Dhanai|197|125
+Dhani|167|126
+Dhani|442|127
+Dani|78|128
+Dhanipur|565|129
+Dhaniamau|200|130
+Dhanaita|274|131
+Dhanipur|200|132
+Dania|65|133
+Danipatti|467|134
+Dhanaipatti|467|134
+Dhanipatti|135|135
+Danaipatti|135|135
+Dhannipur|13|108
+Danialpur|13|108
+Dhanaicha Atarsuiya Malkhanpur|348|136
+Dhanaita|135|137
+Dhanhi Purwa|135|135
+Dhaniha|348|138
+Dhani Mansukh|306|31
+Dhani Asiya|148|139
+Dhani Samsawas|306|31
+Dhani Chandu|306|31
+Dhani Shama|306|31
+Dhani Marur|196|140
+Dhani Dhayalan|196|140
+Dhani Jiwansar|196|140
+Dhani Khetaram|196|140
+Dhani Jawanisingh|196|140
+Dhani Chananiyan|196|140
+Dhani Brahmanan|196|140
+Dhani Sampatsingh|196|1
+Dhani Ahir|196|140
+Dhani Surjit|196|140
+Dhani Triloka|196|140
+Dhani Chandusingh|196|140
+Dhani Deda|196|140
+Dhani Jhanjhwati|196|140
+Dhani Sahiram|196|140
+Dhani Syamiyan|196|140
+Dhani Jodha|196|140
+Dhani Bachchansingh|196|140
+Dhani Rathan|196|140
+Dhani Moharsingh|196|140
+Dhani Kumhar|196|1
+Dhani Laduram|196|140
+Dhani Khedran|196|140
+Dhani Kumhar|196|140
+Dhani Dharmshala|196|140
+Dhani Madha|196|1
+Dhani Ramjilal|196|1
+Dhani Radhu|196|1
+Dhani|622|141
+Dhani Surat|306|59
+Dhani Gahar|306|59
+Dhani Nathusingh|306|59
+Dhani Islamgarh|606|142
+Dhanipur|200|143
+Dhani Khera|20|144
+Dhanni Khera|20|145
+Dhani Hiran|225|146
+Dhani Sunderpur|225|146
+Dhani Malian|606|147
+Dhani Kulana|606|147
+Dhani Ahiran|606|147
+Dhani|571|148
+Dhanigarh|225|149
+Dhani Haud|571|148
+Dhannipur|92|107
+Dhani Purwa|175|150
+Danialpur|47|151
+Dhanipur|47|151
+Daniapur|47|152
+Dhani Purwa|336|153
+Dhanaipur|332|154
+Dhani Purwa|358|155
+Dhanigaon|233|156
+Danialpur|325|157
+Danigarh|325|158
+Dhanni Saiyidan|324|159
+Dhanni|324|159
+Dhani|38|160
+Dhani Purwa|38|160
+Dhani|38|161
+Dhani Purwa|325|162
+Dhani Pande|233|156
+Dhani Dube|233|156
+Dhanipur|248|163
+Dhanipur|702|164
+Dhani Purwa|97|165
+Dhanipur|97|165
+Daniapur|82|166
+Dhanni Dih|358|155
+Dhanyawali|295|167
+Dani Dih|463|168
+Dhanipur|233|169
+Dhanai Purwa|233|169
+Dhani Murao|233|169
+Dhani Pura|319|170
+Dhanipur|38|171
+Danima|565|172
+Dhanipatti|461|173
+Dhanai Jot|319|174
+Dhanipur|337|175
+Dhanipur|38|176
+Dhaniagaon|38|176
+Danyalpur|337|136
+Dhanipur|337|177
+Danyalpur|337|177
+Danyau|596|178
+Dhanipur|97|179
+Dhania Kundi|337|180
+Dhanaipur|231|181
+Dhanni|558|182
+Dhanai|269|183
+Dhanai|466|184
+Danipura|466|184
+Danai|597|185
+Dani|180|186
+Dani|180|187
+Danialpur|558|182
+Danni|180|188
+Danni|180|189
+Danni|180|190
+Dhani ka Purwa|97|107
+Dhanipur|97|191
+Dhani ka Purwa|97|191
+Dani|188|192
+Dhaniana|331|193
+Dania|653|194
+Danitola|653|195
+Dhaniajhor|335|196
+Danial|342|197
+Dhani|195|198
+Dhanaian|129|199
+Dhani|109|200
+Dhanitola|335|201
+Danianwali|226|202
+Dhani|109|203
+Danikundi|742|204
+Dhania|299|205
+Danialpur|47|206
+Danyalpur|47|206
+Dhani Purwa|47|151
+Dhanipind|193|207
+Dhaniali|288|208
+Danitola|84|209
+Dania|582|210
+Dhaniadolipara|657|211
+Dhaniadoli|657|211
+Daniatola|582|210
+Dhani|109|212
+Dhani Rewar|351|213
+Dhani|351|214
+Dhanyatri|143|215
+Dhaniara|188|216
+Dhani|222|217
+Dhaniara|143|218
+Dhaniari|143|219
+Dhaniot|143|220
+Dhani|351|221
+Dhaniawan|45|222
+Dhani|53|223
+Dhani Ka jhonpra|351|224
+Dhania|53|225
+Dhanya Kheri|669|226
+Danitpur|72|227
+Dhaniakheri|21|228
+Dhanyakher|669|229
+Dhanyatra|569|230
+Dhanyapalem|734|231
+Dhanigaon|755|232
+Danighati|755|232
+Dhaniaoli|294|233
+Dani|294|234
+Dhani|527|235
+Danipali|68|236
+Dhani Purwa|336|237
+Dhani Misr Purwa|92|238
+Danialpur|248|239
+Dhani Jalalpur|700|240
+Daniamguda|734|241
+Danialpur|46|242
+Deniguda|190|108
+Danimiguda|404|243
+Dhanimaska|402|244
+Dhaniyalur|320|245
+Danniguda|403|246
+Dhani|404|247
+Danimiguda|404|248
+Danniguda|403|249
+Dhani Chhapra|66|250
+Dhaniakheri|86|251
+Dani Muwara|662|252
+Dhani|258|253
+Dhani|194|254
+Danyur|346|255
+Daniyura|346|256
+Dhanidastola|305|257
+Dhani|109|258
+Danion ka Bas|109|259
+Dhanaika|443|34
+Dhaniari|346|260
+Dhania|199|261
+Dhania Kot|124|262
+Dhani|23|263
+Dani|23|263
+Dhani|109|264
+Dhani Rawatanki|109|264
+Daniala|639|265
+Dhani|125|266
+Dhani|351|213
+Dhanyan|346|267
+Dhani Mamroli|125|268
+Dhani Khatian|125|268
+Dhani|351|269
+Dhani Jatan|351|270
+Dhani|125|268
+Dhanyari|346|271
+Dani|351|272
+Dhani Rathoran|351|273
+Dhani Parohitan|351|273
+Dhaniya|308|274
+Dhani|308|212
+Dhanikhera|351|275
+Dhani|308|274
+Dhani|308|276
+Dhani Chak|232|277
+Dhani Chak|794
+Dhanhi|105|278
+Daniari|360|279
+Daniya|346|280
+Dani Sibora|23|281
+Dhanai Sahu|95|282
+Dhanipur|95|283
+Danioli|346|284
+Deni|451|285
+Dhanaiti Kharagpur|322|286
+Danhi|95|287
+Dhani Raut|66|288
+Dhania Hazratpur|128|289
+Dhanidhar Nagla|322|290
+Danigir Mathiya|332|291
+Dhani Chak|103|292
+Dhani Bigha|76|293
+Dani|268|294
+Dhani|268|294
+Danai|338|295
+Dhanihanwa|589|296
+Dhanayakapuram|758|297
+Danihalli|284|298
+Danaikapur|284|299
+Danaikanahalli|219|300
+Dani Mahato|69|301
+Dhani Chak|238|302
+Dhaniyawan|119|303
+Dhaniyawan Pahari|119|303
+Dhenitola|152|304
+Denikhon|273|305
+Danayakanahalli|219|306
+Dhaniamatola|413|307
+Danayakanapura|140|308
+Danayakanapura|127|309
+Danialpur|130|310
+Dhanihar|550|311
+Dhanivada|663|312
+Daniana Mota|662|252
+Danimeta|62|313
+Dhanayakanakere|761|314
+Dhanibar|338|315
+Dhanibar|338|316
+Dhani Bigha|238|317
+Dhania Gorihia|550|318
+Dhanaila|456|319
+Dhania|411|320
+Dhanitola|411|321
+Dhanipara|144|322
+Dhani Kuji|144|323
+Dhaniapahari Chhota|397|324
+Dhaniapahari Bara|397|324
+Dhani Bigha|406|325
+Daniawan|123|326
+Dhenigram|418|327
+Danialganj|220|328
+Daniatganj|220|328
+Dhani Purwa|220|329
+Dhaniganj|220|329
+Dhani Khera|220|329
+Dhani Tasaura|220|328
+Dhanipur|175|330
+Dhanyakuria|505|331
+Dhani|775
+Dannayakanhalli|495|332
+Danayyagarivuru|281|333
+Dhanaisoso|81|334
+Dhanitanr|110|335
+Dhanyatiri|138|336
+Dhanaigaria|179|337
+Dhanipur|277|338
+Dania|119|339
+Dhanaipur|235|340
+Dhaniabara|235|340
+Dhanaidih|235|341
+Dhaniredih|549|342
+Dani|402|343
+Dhani|217|52
+Dhani|571|344
+Dhani|345|40

@@ -1,0 +1,503 @@
+|Kuthalam|Nurpur|Koyilandi|Sarita Vihar|Tenkasi|Rup Nagar|Drabshalla|Dera Baba Nanak|Mansa|Sainj|Anandpur Sahib|Ghansawangi|Taljhari|Qila Darhal|Qalamabad|Akhnoor|Marh|Bhalwal|Katra|Payal|Arnia|Ramgarh|Suchetgarh|Ranbir Singh Pura|Bishnah|Bari Brahamana|Dhami|Satpuli|Lansdowne|Abdullapurmet|Narayanpur|Munugode|Mulug|Kowdipally|Khanna|Amloh|Kalan|Chhibramau|Jalaun|Firozabad|Kowthalam|Chachyot|Maur|Rajouri|Nihri|Bagshad|Karsog|Ashla|Kumarsain|Muktsar|Bathinda|Firozpur|Shimla Rural|Theog|Kotkhai|Nither|Nankhari|Taklech|Kandaghat|Solan|Narag|Nahan|Pajhota|Rajgarh|Dadahu|Nohra|Bilaspur|Nuh|Khandar|Bagha Purana|Jhalrapatan|Jagraon|Jansath|Ludhiana East|Preet Vihar|Gidderbaha|Ellenabad|Hoshiarpur|Dehradun|Doiwala|Kotapally|Dhaulana|Chhuikhadan|Samrala|Nabha|Samana|Kalamb|Chamkaur Sahib|Khamanon|Morinda|Fatehgarh Sahib|Parli|Patiala|Rajpura|Pahari|Bulandshahr|Omarga|Pali|Masturi|Arang|Narharpur|Durg|Naigaon Khairgaon|Agra|Etah|Marpalle|Koilkonda|Patiyali|Bhainsa|Sangareddy|Chevella|Chhindwara|Amritpur|Shahabad|Muktainagar Edlabad|Nalgonda|Gurrampode|Anumula|Rasulabad|Karera|Motala|Harda|Barshitakli|Bhainsdehi|Pauni|Chimur|Sonpeth|Balanagar|Bijinapally|Korpana|Amla|Majhgawan|Badlapur|Patti|Jaunpur|Bahari|Chitrangi|Bakshi Ka Talab|Nawabganj|Bhadravati|Moradabad|Nagbhid|Baldirai|Khaga|Nandurbar|Aundha Nagnath|Hadgaon|Amethi|Manjakote|Yellareddy|Gonda|Bironkhal|Ramareddy|Chassana|Harraiya|Tanda|Ghanghata|Naugarh|Campierganj|Khajni|Allapur|Gorakhpur|Sahjanwa|Rudrapur|Moungri|Panchari|Jabalpur|Murwara Or Katni|Kundam|Manpur|Vijaypur|Pathankot|Gurdaspur|Lohai Malhar|Kathua|Mukerian|Gangath|Shahade|Bhadgaon|Mandla|Fatehpur|Ajnala|Bhikhiwind|Charama|Majitha|Baihar|Fatehgarh Churian|Batala|Khadur Sahib|Shahkot|Kapurthala|Jalandhar II|Sultanpur Lodhi|Nakodar|Dasua|Adampur|Jaswan|Dongargarh|Premnagar|Tundra|Jalandhar I|Garhshankar|Phillaur|Churah|Saluni|Dharwala|Pangi|Bharmour|Dindori|Dareeni|Bajag|Dharmsala|Baijnath|Bharwain|Kawardha|Alampur|Jawalamukhi|Panjehra|Makridi|Kotli|Mandi|Balh|Sundarnagar|Dehar|Bilaspur Sadar|Bassi Pathana|Krishangarh|Baddi|Sinapali|Siddhapura|Sarangarh|Saraipali|Pauri|Kotdwara|Garhmukteshwar|Debai|Lephripara|Bheden|Ramnagar|Lalganj|Eluru|Golugonda|Nathavaram|Narsipatnam|Yelamanchili|Narala|Bakavand|Kundura|Jeypore|Boipariguda|Kalyanasingpur|Rayagada|Gudari|Paderu|Nandapur|Gunupur|Ulavapadu|Sanawad|Machhor|Betalghat|Ranikhet|Jalali|Bagwalipokhar|Pindwara|Almora|Bihta|Dhari|Garud|Kukarmunda|Okhalkanda|Barauli|Punasa|Mashrakh|Dhule|Tikari|Savalyapuram H O Kanamarlapudi|Madakasira|Garladinne|Bukkaraya Samudram|Puttaparthi|Peddapappur|Tadpatri|Narpala|Bukkapatnam|Nallamada|Gauribidanur|Sringeri|Karkal|Tirthalli|Balakote|Kasaragod|Koutala|Rajauli|Chauparan|Velgatur|Siruguppa|Vidapanakal|Guntakal|Kallur|Veldurthi|Yadiki|Beluguppa|Amritsar II|Tarn Taran|Belagavi|Huzurabad|Elkathurthy|Ballari|Rangra Chowk|Harischandrapur I|Pakuria|Barharwa|Sagardighi|Parbalpur|Ben|Bilgram|Mitauli|Kottayam|Kanakapura|Panyam|Orvakal|Bethamcherla|Jammalamadugu|Peddamudium|Rajupalem|Rudravaram|Sirvel|Nandyal|Sri Avadhutha Kasinayana|Kondapuram|Vemula|Pedda Thippasamudram|Thamballapalle|Hosur|Palakkodu|Ramakuppam|Kuppam|Podili|Veligandla|Udayagiri|Rajampet|Pullampeta|Sangam|Yadamarri|Varadaiahpalem|Tiruvannamalai|Chamrajnagar|Trichur|Kollam|Nagapattinam|Karra|Thethaitangar|Manur|Kayathar|Karaikkudi|Avudayarkoil|Kallakkurichi|Panruti|Sankarankoil|Andipatti|Kadayampatti|Rasipuram|Khajuripada|Athmallik|Manwath
+Kotli Loharan|PK||4
+Kotli|PK||4
+Kotlovka|RU||4
+Kotlas|RU||4
+Kotel'nich|RU||4
+Cutler Ridge|US||4
+Cutler Bay|US||4
+Kutloanong|ZA||4
+Kuthalam|723|1|3
+Kotla|188|2|3
+Kuttali|165|3|3
+Kotla Mahigiran|659|4|3
+Kotel'nikovo|RU||3
+Kotel'niki|RU||3
+Cutler|US||3
+Kuttalam|721|5|2
+Kotla Nihang|75|6|2
+Kutal|585|7
+Kottalgi|764
+Kotli Surat Malii|226|8
+Kotli Mauran|517|9
+Kotla|163|10
+Kotla|75|11
+Kothala Buzurg|362|12
+Kotalbari|456|13
+Kotli|87|14
+Kotlari|641|15
+Kotli|202|16
+Kotla|202|17
+Kotli Panditan|202|18
+Kotla|614|19
+Kotli Gujran|202|18
+Kotla|153|20
+Kotla Pathane da|202|21
+Kotli|202|21
+Kotli|597|22
+Kotla|202|21
+Kotli Raiyan di|202|23
+Kotli Mien di|202|24
+Kotli Charkan|202|25
+Kotli Shadaula|202|24
+Kotli|597|26
+Kotla|53|27
+Kutli|240|28
+Kotal|240|28
+Kotalmanda|240|29
+Kotla|240|29
+Kotlapuram|376|30
+Kotlapur|694|31
+Kotlaram|122|32
+Kottal|677|33
+Kotala|137|34
+Kotla Dhak|153|35
+Kotla|477|36
+Kuthlu|60|37
+Kuthla|471|38
+Kuthela|206|39
+Kutlupur|206|39
+Kotla|597|22
+Kotla|470|40
+Kautalam|162|41
+Kotla|143|42
+Kotli Khurd|310|43
+Kotli-na Malra|87|44
+Kotlu|143|45
+Kotla|143|46
+Kotlu|143|47
+Kutlu|143|47
+Kotlu|143|48
+Kotla|53|49
+Kotli Dewan|478|50
+Kotli Sanghar|478|50
+Kotli Sabo|310|51
+Kotla|244|52
+Kotli|53|53
+Kotla|53|54
+Kotla|53|55
+Kutal|163|56
+Kotla|53|57
+Kotlu|53|58
+Kotli|53|57
+Kotla|45|59
+Kotla|45|60
+Kotla|51|61
+Kothl|45|60
+Kotla|51|62
+Kotla|51|63
+Kotli|51|63
+Kotli|51|64
+Kotla|51|64
+Kotla|51|65
+Kotla|51|66
+Kotla|638|67
+Kotla|626|68
+Kutalpur|64|69
+Kotla Mehr Singhwala|518|70
+Kotla Raika|518|70
+Kothlaghati|198|71
+Kotli|153|72
+Kotla|129|73
+Kotla|153|74
+Kotla|509|75
+Kotli Ablu|478|76
+Kotli|49|77
+Kotli|215|78
+Kotla|215|78
+Kotli Babadas|215|78
+Kutalgaon|569|79
+Kotla|569|79
+Kotla|569|80
+Kotli|569|79
+Kotta Alugaon|683|81
+Kotla|701|82
+Kuteli Khurd|743|83
+Kuteli Kalan|743|83
+Kotla Shamspur|153|84
+Kotli|104|85
+Kotli|104|86
+Kothla|111|87
+Kotala|153|84
+Kotla Sarmukhsingh|75|88
+Kutala|153|84
+Kotla Bharl|153|84
+Kotla Badla|477|89
+Kotli|75|90
+Kotla|75|90
+Kotli|75|88
+Kotla|75|88
+Kotla Jattan|477|91
+Kotla Nasru|104|86
+Kotla Adhrera|75|90
+Kauthali|297|92
+Kotla Garu|104|93
+Kotla Har|104|94
+Kotla ka Bas|312|95
+Kotla|294|96
+Kothli|111|97
+Kutelamura|392|98
+Kutela|299|99
+Kutela|89|100
+Kotalbhatti|394|101
+Kutelabhata|257|102
+Kotala|121|103
+Kotli|353|104
+Khutala|1|87
+Kuthla|250|105
+Kotlapuram|676|106
+Kotalabad|150|107
+Kotha Lahauri|612|108
+Kotalgaon|691|109
+Kotlapur|678|110
+Kotala|376|111
+Kotalbarri|285|112
+Kutlupur Kuberpur|246|113
+Kutlupur|246|113
+Kutla|220|114
+Kothali|205|115
+Kottalagudem|122|116
+Kottalapuram|122|117
+Kottalur|122|118
+Kuthalwa|464|119
+Khutela|57|120
+Kothli|293|121
+Kotlakheri|535|122
+Kothali|350|123
+Kothalkund|315|124
+Kotalpar|313|125
+Khutala|587|126
+Kothala|106|127
+Kotlapur|682|128
+Kothalagadda|681|129
+Kotala|587|130
+Kothladhana|315|131
+Kutla|65|132
+Keotali Khurd|200|133
+Keotali Kalan|200|133
+Keotali|97|134
+Keothali|200|133
+Keotali|200|133
+Keotli Khurd|200|135
+Keotli Kalan|200|135
+Qutlupur|200|135
+Khutali|55|136
+Kutli|622|137
+Kutli|154|138
+Kutli Purwa|325|139
+Khutala|587|140
+Kotla Nagla|132|141
+Kothalna|587|142
+Kootli|38|143
+Kuthli|245|144
+Kotla|245|144
+Kothli|370|145
+Kotlaj|363|146
+Kothala|121|147
+Khutli|700|148
+Kotli|87|149
+Kotal|685|150
+Kutl Dandi Baba|233|151
+Kotli|240|152
+Kothalpalli|685|153
+Kotli|614|154
+Kotli Minen da|202|25
+Keotali|319|155
+Keotala|461|156
+Keotali|634|157
+Keotalia|359|158
+Keotalia|231|159
+Keotali|231|160
+Keotali|461|161
+Keotalia|231|162
+Keotal|231|163
+Keotali|231|162
+Keotalia|269|164
+Kothle|22|165
+Kotla|22|166
+Kotler Bala|22|166
+Kotler Pain|22|166
+Kuteli Bamhni|210|167
+Kuthla|543|168
+Kotaldo|559|67
+Kotali Tola|210|169
+Kotalwah|559|170
+Khu Talao|597|171
+Kotli Jawahar|523|172
+Kotli Mamian|226|173
+Kotli Shahpur|226|173
+Kotli Nangal|226|173
+Kotla|180|174
+Kotla|180|175
+Kutlar|180|175
+Kotli|523|172
+Kotli Mughlan|523|172
+Kotli Khas|215|176
+Kotli Gujhar|188|177
+Kothli|370|178
+Kotli|205|179
+Kuteli|142|180
+Kutlar|188|181
+Kotla Duman|342|182
+Kotli Wasawa Singh|524|183
+Kotela|394|184
+Kotli Shah Habib|342|182
+Kotli Jamiat Singh|342|182
+Kotli Rajada|342|182
+Kotli Qazian|342|182
+Kotli Amb|342|182
+Kotla Qazian|342|182
+Kotla Sadr|342|182
+Kotla Kesar Singh|342|182
+Kotla Gujran|342|185
+Kotla|342|182
+Kotli Saqqianwali|342|182
+Kotla Khurd|342|185
+Kotaldehi|335|186
+Kotli Thapalan|226|187
+Kotli Dhadian|226|187
+Kotla Araian|342|185
+Kotla Pita|342|185
+Kotla Sultan Singh|342|185
+Kotli Kadirabad|342|185
+Kotla Sharaf|226|188
+Kotla Baman|226|188
+Kotla Pasi|226|188
+Kotla Saya|226|188
+Kotla Bhan Singh|226|188
+Kotla Saiyidan|342|185
+Kotla|342|185
+Kotli Dhole Shah|342|185
+Kotla Mallian|342|185
+Kothali|370|178
+Kotli Saru Khan|524|189
+Kotli Kambohan|193|190
+Kotla Chalan|226|173
+Kotla Musa|226|188
+Kotla|226|188
+Kotli Rawalan|226|173
+Kotla Gujaran|226|173
+Kotli Harchandan|226|173
+Kotli Samian|226|173
+Kotla Suba Singh|226|188
+Kotli|226|188
+Kotli|185|191
+Kotli Baghbanan|193|192
+Kotla|185|193
+Kotla Heran|193|190
+Kotla Jangan|193|194
+Kotla Bhago|193|194
+Kotla Sodan|193|194
+Kotli Gazran|193|190
+Kotla Surajmal|193|190
+Kotli|215|195
+Kotli Khurd|215|195
+Kotli Khera|215|195
+Kotli|215|156
+Kotli Sazawar|193|196
+Kotla|193|196
+Kutlehr|188|181
+Kotla|188|197
+Kutli|84|198
+Kotal|650|199
+Kauatal|652|200
+Kotli Jamiat Singh|193|201
+Kotla|215|202
+Kotli Khokhan|193|203
+Kotla Adwar|288|204
+Kotla|288|205
+Kuttal|288|206
+Kuthal|288|207
+Kuttal|288|208
+Kutela|400|209
+Kotlu|288|206
+Kutli|188|210
+Koteli|400|211
+Kotla|188|212
+Qutlupur|325|181
+Kotli|188|213
+Kotli Dhar|444|214
+Kuteli|412|215
+Kotlu|188|216
+Kotlu|188|217
+Kotla|188|217
+Kotla Jajjar|45|218
+Kotla Kalan|45|218
+Kotla|143|219
+Kotli|143|220
+Kotal|143|221
+Kotla|143|221
+Kotlu|143|222
+Kotla|143|223
+Kotlu|143|224
+Kotlu|298|225
+Kotla|298|225
+Kotla Ajner|477|89
+Kotla Masaud|477|89
+Kotla|477|226
+Kotla Dadheri|477|36
+Kotla Manda|477|226
+Kotla Fazil|477|226
+Kotla Bajwara|477|91
+Kotla Bhaika|477|91
+Kotla Sulaiman|477|91
+Kotla|104|94
+Kotla|45|227
+Kotla|45|228
+Khotlabhata|525|229
+Kotalli|18|230
+Kutela|755|231
+Kauatal|755|231
+Kutela|417|232
+Kotli|240|233
+Kutala|240|233
+Kothla|240|234
+Kothla|701|235
+Kotla|294|236
+Khutlapali|37|237
+Khutlipali|534|238
+Kutlupur|325|239
+Keotali|325|181
+Kot Lal Basant Singh|97|240
+Kotlampudi|741|241
+Kotta Ellavaram|735|242
+Kotta Ellavaram|735|243
+Kotta Lakshmipuram|735|244
+Kottali|735|245
+Kutel|190|246
+Khotlapal|320|247
+Kotlapodoro|168|248
+Kotlaguda|168|249
+Kottalipada|168|250
+Kottaliput|168|250
+Kotlangi|404|251
+Kotlaguda|404|252
+Kottalaguda|404|253
+Kotelguda|734|254
+Kotlaputtu|168|255
+Kotlaguda|404|256
+Kotta Lakshimipuram|178
+Kotta Alagayapalem|118|257
+Kotlakheri|529|258
+Kothalgaon|346|259
+Kothla|124|260
+Kotli Puranian|346|261
+Kotli Gadholia|346|262
+Kotli Bisht|346|263
+Kotli Panth|346|261
+Kotli|346|261
+Kotli|346|263
+Kotal|50|264
+Kotalgaon|346|265
+Kutlupur|103|266
+Kotlachhor|124|267
+Kotli|450|268
+Kothali|567|269
+Kutla|124|267
+Kotli|124|270
+Kotal Khera|82|67
+Kutlupur|232|271
+Khutla Khurd|253|272
+Khutla|253|272
+Kotalpur|66|273
+Kauthal|262|274
+Kutlupur|238|275
+Kottaluru|752|276
+Kottalam|758|277
+Kottalapalle|341|278
+Kottalapalle|341|279
+Kotlapalle|758|280
+Kottalapalle|341|281
+Kotalapalle|341|282
+Kottala|341|283
+Kottalapalle|758|284
+Kutalacheruvupalle|758|285
+Kotaldinne|491|286
+Kotli|284|287
+Kotalkyar|494|288
+Kutlugar|58|289
+Kotli Datat|611|290
+Kutal|515|291
+Kuthale|515|291
+Kauthala|707|292
+Kutlupur|119|293
+Kutlu|218|294
+Kotlingala|690|295
+Kottalachinta|316|296
+Kottalapalle|341|297
+Kottala|341|298
+Kottala|162|299
+Kottala|162|300
+Kottala|341|301
+Kottala|341|302
+Kotla Dal Singh|342|303
+Kotli Mian Khan|342|303
+Kotli Nasir Khan|342|303
+Kotli|524|304
+Kuttalvadi|317|305
+Kotlapalli|182|306
+Kottalnadama|693|307
+Kottalu|316|308
+Kutlumandaltola|314|309
+Kotal|144|310
+Kotaldighi|457|311
+Kotalpukur|456|312
+Kothlapara|418|313
+Qutlupur|123|314
+Qutlupur|123|315
+Qutlupur|220|316
+Kutlupur|175|317
+Kothala|166|318
+Kautla|775
+Kotalsandra|495|319
+Kottala|748|320
+Kottala|162|321
+Kottala|748|322
+Kottalapalle|278|323
+Kottala|278|323
+Kotalapalle|278|324
+Kottala|278|325
+Kottala|748|326
+Kottalapalle|748|327
+Kottala|748|328
+Kottalachampalle|278|329
+Kottala|278|329
+Kothalapalle|278|330
+Kottalu|278|331
+Kotalavandlapalle|736|332
+Kothala|736|333
+Kutalur|487|334
+Kottalam|265|335
+Kotlagurike|281|336
+Kotalubudaguru|281|337
+Kotalapalle|98|338
+Kotalapalle|98|339
+Kottalapalli|118|340
+Kutalamma Devala|736|341
+Kotala|736|342
+Kottalingareddipalem|118|343
+Kotalam|281|344
+Kottalakhandrika|759|345
+Kotli Araian|202|21
+Kuttalavadi|430|346
+Kottalvadi|493|347
+Kuttali|485|348
+Kottalakavu|472|349
+Kuttalam|380|350
+Kotlo|618|351
+Kutlutoli|395|352
+Kuttalapperi|469|353
+Kottali|378|354
+Kuttalur|434|355
+Kottalangudi|96|356
+Kottalam|719|357
+Kotlambakkam|433|358
+Kuttalapper|721|359
+Kottaluttu|435|360
+Kottalur|70|361
+Kuttaladampatti|355|362
+Khutladar|402|363
+Kothala Malik|553|364
+Kothala|106|365
+Kotlu|143|223
+Kottalapalle|341|301

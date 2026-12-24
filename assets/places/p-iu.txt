@@ -1,0 +1,318 @@
+|Shahpur|Dharmsala|Yuksom|Kaij|Marwah|Chungthang|Devsar|Koloriang HQ|Liromoba EAC|Tali ADC|Payum Circle|Banaganapalle|Nancowry|Sakaldiha|Langate|Kargil|Shaker Chiktan|Un|Kannauj|Seppa HQ|Khengjoy|Jakhania|Koteranka|Karsog|Kalsi|Bijnor|Kairana|Morshi|Jansath|Mehrauli|Dadri|Modinagar|Nichar|Tapri|Tanda|Pegadapalli|Kalimpong I|Khurja|Nagri|Mukhed|Warora|Akola|Maunath Bhanjan|Achalpur|Talbehat|Nagbhid|Gadchiroli|Gyaraspur|Khairatabad|Ralegaon|Jaunpur|Shahganj|Phulpur|Chandpur|Khaga|Bilari|Chandausi|Lalganj|Shahabad|Chassana|Domariyaganj|D H Pora|Raikal|Martinganj|Sagri|Madhuban|Chail|Soraon|Shahkot|Sultanpur Lodhi|Biswan|Behat|Khatauli|Kalpa|Morang|Tiloi|Dighwara|Dhari|Budaun|Rudrapur|Aonla|Hirekerur|Tirthalli|Warisaliganj|Hassan|Naokothi|Sakleshpur|Hajipur|Bhagwanpur|Khusrupur|Markook|Naharlagun EAC|Pellakur|Sulthanbathery|Jaldega|Thirumayam|Erki Tamar II|Yongnyah
+Yaounde|CM||7
+Yunfu|CN||7
+Yulin|CN||7
+Yongzhou|CN||7
+Yokohama|JP||7
+Yongji|CN||6
+Yuncheng|CN||6
+Yuanping|CN||6
+Yueyang|CN||6
+Yunlong|CN||6
+Yogyakarta|ID||6
+Yokosuka|JP||6
+Yokkaichi|JP||6
+Yola|NG||6
+Yunusobod|UZ||6
+Eunapolis|BR||5
+Yushu|CN||5
+Yuxi|CN||5
+Yuyao|CN||5
+Yunjinghong|CN||5
+Yuepu|CN||5
+Yuci|CN||5
+Yongchuan|CN||5
+Yong'an|CN||5
+Yushu|CN||5
+Yopal|CO||5
+York|GB||5
+Yuen Long San Hui|HK||5
+Yuen Long Kau Hui|HK||5
+Yuen Long|HK||5
+Yono|JP||5
+Yonago|JP||5
+Youkaichi|JP||5
+Yao|JP||5
+Yeoju|KR||5
+Yeosu|KR||5
+Yautepec|MX||5
+Yoshkar-Ola|RU||5
+Yuzhno-Sakhalinsk|RU||5
+Yongkang|TW||5
+Yuanlin|TW||5
+Yonkers|US||5
+Eugene|US||5
+Yeola|482||4||येभ्ल
+Eusebio|BR||4
+Iuna|BR||4
+Euclides da Cunha|BR||4
+York University Heights|CA||4
+Yokadouma|CM||4
+Yuli|CN||4
+Yuqunweng|CN||4
+Yuzhou|CN||4
+Yuxia|CN||4
+Yushan|CN||4
+Yunyang|CN||4
+Yuntai|CN||4
+Yunnanyi|CN||4
+Yunmeng Chengguanzhen|CN||4
+Yunmen|CN||4
+Yunjin|CN||4
+Yulinshi|CN||4
+Yujia|CN||4
+Yuexi|CN||4
+Yudong|CN||4
+Yucheng|CN||4
+Yuanyang|CN||4
+Yuanshang|CN||4
+Youxi|CN||4
+Youting|CN||4
+Yongxing|CN||4
+Yongxing|CN||4
+Yongxin|CN||4
+Yongqing|CN||4
+Yongning|CN||4
+Yongjia|CN||4
+Yongfeng|CN||4
+Yongbei|CN||4
+Yaowan|CN||4
+Yaoji|CN||4
+Yunlong|CN||4
+Yongning|CN||4
+Yutan|CN||4
+Yunshan|CN||4
+Yufengshan|CN||4
+Youhao|CN||4
+Yuanyang|CN||4
+Yongle|CN||4
+Yong'an|CN||4
+Yunji|CN||4
+Yongjian|CN||4
+Yousuo|CN||4
+Yumbo|CO||4
+Euskirchen|DE||4
+Yusuf as-Siddiq|EG||4
+Eaubonne|FR||4
+Yeovil|GB||4
+Ioannina|GR||4
+Yau Tong|HK||4
+Yau Ma Tei|HK||4
+Yoqne'am 'Illit|IL||4
+Yukuhashi|JP||4
+Yuki|JP||4
+Yugawara|JP||4
+Yotsutsuji|JP||4
+Yoshikawa|JP||4
+Yoshii|JP||4
+Yoshida-kasugacho|JP||4
+Yorii|JP||4
+Yokota|JP||4
+Yokkaichi|JP||4
+Iyo|JP||4
+Yuzawa|JP||4
+Yotsukaido|JP||4
+Yoshioka|JP||4
+Yonezawa|JP||4
+Yokote|JP||4
+Yokoshiba|JP||4
+Yokaichiba|JP||4
+Yurihonjo|JP||4
+Yotsuya|JP||4
+Yurigaoka|JP||4
+Yomitan|JP||4
+Yoyogi|JP||4
+Yufu|JP||4
+Yoshinogawa|JP||4
+Yonan-up|KP||4
+Yuktae-dong|KP||4
+Yonsa-up|KP||4
+Yonggwang-up|KP||4
+Yoch'im-dong|KP||4
+Yeonil|KR||4
+Yeongju|KR||4
+Yeonggwang|KR||4
+Yeongdong|KR||4
+Yonmu|KR||4
+Yeongam|KR||4
+Youssoufia|MA||4
+Ye-u|MM||4
+Yuriria|MX||4
+Yurecuaro|MX||4
+Yong Peng|MY||4
+Youri Kourtere|NE||4
+Yurimaguas|PE||4
+Yauri|PE||4
+Yauco|PR||4
+Yushkovo|RU||4
+Yubileyny|RU||4
+Yuzhnoural'sk|RU||4
+Yurga|RU||4
+Yugorsk|RU||4
+Yio Chu Kang|SG||4
+Eunos|SG||4
+Yoff|SN||4
+Yoloeten|TM||4
+Yueksekova|TR||4
+Yozgat|TR||4
+Yongjing|TW||4
+Yuzivskyi|UA||4
+Yumbe|UG||4
+Yukon|US||4
+York|US||4
+Euless|US||4
+Iowa City|US||4
+Euclid|US||4
+Youngstown|US||4
+Eau Claire|US||4
+Yuma|US||4
+Yorba Linda|US||4
+Yuba City|US||4
+Yucaipa|US||4
+Yucca Valley|US||4
+Eureka|US||4
+Yol|188|1|3||योल
+Yol Cantonment|188|2|3
+Yongnyah|605||3|T
+Yomcha ADC|5||3|T
+Eupen|BE||3
+Yorkton|CA||3
+Yuxi|CN||3
+Yunshan|CN||3
+Youchou|CN||3
+Yongxi|CN||3
+Yongping|CN||3
+Yulong|CN||3
+Yulong|CN||3
+Yongcheng|CN||3
+Yumen|CN||3
+Yondo|CO||3
+Eutin|DE||3
+Yutz|FR||3
+Yeung Uk Tsuen|HK||3
+Yiu Tung Estate|HK||3
+Yoro|HN||3
+Yorito|HN||3
+Yonabaru|JP||3
+Yoichi|JP||3
+Yoga|JP||3
+Yono|JP||3
+Yorosso|ML||3
+Yur'yev-Pol'skiy|RU||3
+Yuzhnyy|RU||3
+Yovon|TJ||3
+Yumurtalik|TR||3
+Yomra|TR||3
+Yujing|TW||3
+Eustis|US||3
+Iona|US||3
+Yorkville|US||3
+Young|UY||3
+Yumare|VE||3
+Yuksom|8|3|2||युकसोम
+Yusufwadgaon|297|4
+Yurod|585|5
+Yumtang|113|6
+Yume Samdong|113|6
+Yor Khoshpur|596|7
+Yomtam|620|8
+Yomcha|5|9
+Yoba|644|10
+Yiyu|645|11
+Iiiuru Kottapeta|748|12
+Eoya|117|13
+Eonti|566|14
+Yuhus|641|15
+Yogma|617|16
+Yurbathak|617|16
+Yogma Kharbu|617|17
+Yogmathang|617|16
+Yunaspur|699|18
+Yusufpur Bhagwan|471|19
+Yoto|254|20
+Youpi|592|21
+Yusufpur|236|22
+Iohhan|87|23
+Eothi|143|24
+Iuni|569|25
+Yusufpur Hamid|301|26
+Yusufpur|699|27
+Yaoli|479|28
+Yusufpur|129|29
+Yusuf Sarai|508|30
+Yusufpur|563|31
+Yusufpur|237|32
+Yotarang|174|33
+Yula|174|34
+Yusufnagar|82|35
+Yodamotalapalli|690|36
+Yodu Pullagaon|366
+Yok|703|37
+Yusufpur Malgosa|294|38
+Eokal|393|39
+Yeoti|121|40
+Yeoti|587|41
+Yeulkhed|350|42
+Yeota|350|42
+Yusufpur|466|43
+Yeota|479|44
+Eoni|157|45
+Yeonoli|587|46
+Yeoli|366|47
+Yusufganj|12|48
+Yusufguda|213|49
+Yeoti|1|50
+Yusuf Chaukia|200|51
+Yunispur|200|52
+Yurnan|348|53
+Yusfa|301|54
+Yohan|245|55
+Yusufpur Nagli|132|56
+Yusufpur|702|57
+Yusufpur|92|58
+Yusufnagar|82|59
+Iohni|614|60
+Iohkanju|614|60
+Yusuf Jot|359|61
+Yor|596|62
+Iodhia|690|63
+Yusufpur|337|64
+Yusufpur|337|65
+Yusufpur|466|66
+Yusufpur|558|67
+Iurapur Karnai|348|68
+Yusufpur Aliwal|193|69
+Yusufpur Darewala|185|70
+Yusufpur Darewala|193|69
+Yusufpur|47|71
+Yusufkheri Hushand|72|72
+Yusufpur Ripalhera|129|73
+Yuwarangi|174|74
+Yuling Dogri|174|75
+Yusafnagar|700|76
+Yusufpur|66|77
+Ior Dolia|124|78
+Yusufnagar|295|79
+Yusuf|452|80
+Yusufpur|322|81
+Yogikop|475|82
+Yoganarasipur|58|83
+Yogimalali|58|83
+Yurar Bigha|119|84
+Yogihalli|219|85
+Yusufa|318|86
+Yottahalli|219|87
+Yusufpur|15|58
+Yusufpur Dighi Khurd|15|88
+Yusufpur Pachkhurwa|15|88
+Yusufpur|15|88
+Yusufpur|15|89
+Yusufpur|103|90
+Yusufkhanpalli|677|91
+Yupia|631|92
+Yummalagunta|759|93
+Yogimula|356|94
+Yuntantoli|395|95
+Yogambalpuram|96|96
+Iohakuti|618|97
+Yongya|605|98

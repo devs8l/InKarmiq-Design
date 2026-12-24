@@ -1,0 +1,69 @@
+|Kundapura|Patnagarh|Kailaras|Lakhpat|Biramaharajpur|Kangan|Suchetgarh|Akot|Ani|Chhachhrauli|Najibabad|Muzaffarnagar|Kotakpura|Dharamkot|Bathinda|Kotapally|Khanna|Palam|Deoli|Khategaon|Saidpur|Durgawati|Mohadi|Bhandara|Lalganj|Colonelganj|Rae Bareli|Syalde|Sohawal|Harraiya|Sironcha|Vijayraghavgarh|Dinanagar|Khadur Sahib|Gurdaspur|Tanda|Sihunta|Arang|Srinagar|Pusour|Eluru|Addateegala|Yelamanchili|Kalyanasingpur|Danta|Bhikiasain|Chilamathur|Amritsar II|Tarn Taran|Shoolagiri|Pendlimarri|Pichatur|Churchu|Murhu|Peshrar|Gumla|Amarapuram|Chakradharpur|Khuntpani|Naktideul|Athmallik|Jhalda II
+Cote-Saint-Luc|CA||4
+Kota Sambas|ID||4
+Kot Samaba|PK||4
+Koteshwar|494|1|3
+Kotsyubynske|UA||3
+Kutsomli|334|2
+Kot Sirthara|131|3
+Koteshvar|191|4
+Kotsamlai|635|5
+Kau Tserwan|640|6
+Kothe Sudaman|202|7
+Kutasa|350|8
+Kotaser|163|9
+Kot Sarkari|638|10
+Kot Sarai|301|11
+Kotesra|129|12
+Kot Sukhya|247|13
+Kot Sadr Khan|518|14
+Kot Shamir|310|15
+Kotta Supaka|683|16
+Kot Sikhon|153|17
+Koteshwar|106|18
+Koteshwar|9|19
+Kot Sirthara ka Pura|131|3
+Kautasa|268|20
+Kotsa|236|21
+Kotsa|544|22
+Khutsawri|313|23
+Khutsanwari|313|24
+Kota Shivpratapsingh|135|25
+Kot Samad|233|26
+Koteshar Mahadeo|92|27
+Kotsari|346|28
+Kot Sarawan|248|29
+Kot Sara|248|29
+Kotsarwa|319|30
+Kotta Somnur|366|31
+Khutesar|543|32
+Kotha Asir Singh|226|33
+Kot Sangar|524|34
+Kot Santokhrai|226|35
+Kot Satar Khan|215|36
+Kut Seri|288|37
+Kutesar|89|38
+Kotesar|240|39
+Kotasura|90|40
+Kotesvardurgapuram|741|41
+Kotsavarividi|734|42
+Kottasheikallipalem|735|43
+Kottasai|404|44
+Kotesar|331|45
+Kot Aswal|346|46
+Kottasamalapalle|758|47
+Kot Said Mahmud|342|48
+Kot Sivia|524|49
+Kotasadanapalli|487|50
+Kotasanikottapalle|278|51
+Kothasivagiri|759|52
+Kutse|218|53
+Kotasakhaguti|618|54
+Kotsa|399|55
+Kutasi|447|56
+Kotta Sivaram|758|57
+Kotsa|52|58
+Kotsan|52|59
+Kutasingha|68|60
+Kutaswar|553|61
+Kotshila|93|62

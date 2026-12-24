@@ -1,0 +1,805 @@
+|Kunnamkulam|Ganaur|Golaghat|Jammu North|Bhind|Khargapur|Bamanwas|Dehradun|Rup Nagar|Fatehabad|Sepau|Baseri|Mania|Maksoodangarh|Shadhora|Hathras|Bidhuna|Jasrana|Raniganj|Rajakhera|Bah|Ambah|Porsa|Bhandara|Talbehat|Fatehpur|Patti|Badlapur|Kunda|Handia|Gyanpur|Bhadohi|Sadar|Lalganj|Ghorawal|Jamunaha|Ikauna|Mahasi|Kaiserganj|Bahraich|Payagpur|Colonelganj|Rasra|Bhinga|Tarabganj|Gonda|Haidergarh|Nawabganj|Sirauli Gauspur|Rae Bareli|Maharajganj|Tiloi|Gauriganj|Musafirkhana|Sultanpur|Unchahar|Khaga|Manjhanpur|Rajapur|Narwal|Dalmau|Ramsanehighat|Rudauli|Milkipur|Sohawal|Amethi|Pratapgarh|Balrampur|Mankapur|Utraula|Rudhauli|Bansi|Harraiya|Faizabad|Bikapur|Lambhua|Bhiti|Akbarpur|Kadipur|Shahganj|Jaisinghpur|Basti|Tanda|Jalalpur|Phulpur|Khalilabad|Mehdawal|Ghanghata|Allapur|Burhanpur|Nizamabad|Belthara Road|Chail|Bara|Soraon|Karchhana|Meja|Bhattiyat|Kotla|Mohla|Durgkondal|Boden|Nanpara|Salon|Kuchaikote|Kapkot|Dumaria|Hirekerur|Kalyanpur|Khanpur|Darbhanga|Koyilandi|Channapatna|Morwa|Kuppam|Vedurukuppam|Tiruvannamalai|Melmalaiyanur|Maduranthakam|Sulthanbathery|Gudalur|Devikulam|Kumbakonam|Papanasam|Kilvelur|Nagapattinam|Tamar I|Erki Tamar II|Kulithalai|Thirumayam|Aranthangi|Avudayarkoil|Devakottai|Debagarh|Baunsuni
+Forquilha|BR||4
+Forquilhinha|BR||4
+Forecariah|GN||4
+Porac|PH||4
+Four Corners|US||4
+Porkolam|485|1|3
+Porciuncula|BR||3
+Four Corners|US||3
+Pur Khas|43|2
+Furkating|385|3
+Porkhu|202|4
+Pura Khojar|307|5
+Purakhera|29|6
+Pura Kakrala|64|7
+Purkalgaon|569|8
+Purkhali|75|9
+Pura Khadar|353|10
+Pura Qiledar|440|11
+Pura Kallu|440|12
+Pura Kharer|779
+Pura Kanasil|440|11
+Pura Kirpa|440|13
+Pura Kishan|228|14
+Porkhi|542|15
+Pura Kalan|602|16
+Pura Khurd|602|16
+Pura Khajurian|353|10
+Pura Khurd|462|17
+Purkhera|470|18
+Pure Kharagra|97|19
+Pura Khalka|782
+Pura Katar|440|20
+Pura Kasia|440|20
+Pura Kurkiyan|353|21
+Pura Karansingh|440|20
+Pura Khareta|131|22
+Pura Khokhal|131|22
+Pura Kankar|353|10
+Pura Khushali|353|10
+Pura Khande|353|10
+Pura Kanaira|353|21
+Pura Kuretha|131|23
+Pura Kachhian|353|21
+Purkabori|313|24
+Pura Khurd|157|25
+Pura Kalan|157|25
+Pura Kharswan|245|26
+Pura Kusal|245|26
+Pura Khirodhar|97|27
+Pura Khansa|200|28
+Pura Karam Ali|97|29
+Pure Kanta|348|30
+Pura Kudaria|467|31
+Pura Kishanpur|467|32
+Pura Kohran|13|33
+Pura Khudi|348|30
+Pura Kashinath|135|34
+Purkhas|624|35
+Pura Khushhal|467|32
+Purkhipur|358|36
+Purkhipur Dihwa|358|37
+Pura Kari Ahir|336|38
+Pura Karia Singh|336|39
+Pura Kumharan|336|39
+Pura Kallcharan|336|39
+Pura Karam Khan|336|39
+Pura Kothar|336|39
+Pura Khale|336|39
+Pura Keshoram|336|40
+Pura Kali|336|40
+Pura Kaharan|336|39
+Pura Kathkan|336|39
+Pura Kaluf Jolaha|336|39
+Pura Kumri|336|39
+Pura Kunjal Singh|336|39
+Pura Kishan Kurmi|336|39
+Pura Kishan Bot|336|39
+Pura Kawarian|336|39
+Pura Kishan Kumar|336|39
+Pura Khalitatpur|336|39
+Pura Kalka Ahir|336|39
+Pura Kharban Lodh|336|39
+Pura Kalwar|336|39
+Pura Kalidin|336|39
+Pura Kalhans|336|39
+Pura Akbar Khan|336|39
+Pura Kashi Ram|336|39
+Pura Khalik|336|39
+Pura Kandhai Sahai|336|39
+Pura Kalian Goria|336|39
+Pura Kali|336|39
+Pura Korian|336|39
+Pura Kunar|336|39
+Pura Kanji|336|39
+Pura Khushha|336|39
+Pura Kandhai Murao|336|39
+Pura Kalap Singh|336|39
+Pura Kirpa Ahir|336|39
+Pura Khushhal|336|39
+Pura Khatik|336|39
+Pura Kaharan|336|41
+Pura Kalidin Tiwari|336|39
+Pura Kalhans|233|42
+Pura Kothar|233|42
+Purkhupur|332|43
+Pura Korian|233|42
+Pura Ekgharwa|336|41
+Pura Kidhi|336|41
+Pura Korian|336|41
+Pura Khelari Lodh|336|41
+Pura Kalhans|336|41
+Pura Kushhal Chamar|336|41
+Pura Kushli Abi|336|41
+Pura Khedu Lodh|336|41
+Pura Kori|336|41
+Pura Kandhar|336|40
+Pura Khedu|336|41
+Pura Akbar Shah|336|41
+Pura Kali Lunia|336|40
+Pura Kali Singh|336|40
+Pura Kabiraj|336|41
+Pura Kothar|336|41
+Pura Khakidin Singh|336|39
+Pura Kaunri|336|39
+Pura Kankar|336|39
+Pura Kankane|336|39
+Pura Kesri|336|39
+Pura Kandai|336|40
+Pura Kali Dube|336|41
+Pura Kinghria|336|41
+Pura Khedu Ahir|233|42
+Pura Kakulat|336|39
+Pura Kali Parshad|336|40
+Pura Kurmi|336|39
+Pura Kalian|336|39
+Pura Kahar|336|38
+Pura Kurman|336|39
+Pura Kondi|336|41
+Pura Kallu Behna|336|40
+Pura Khairi|358|44
+Pura Kunj Bahari|233|42
+Pura Kharudhar Singh|233|42
+Pura Kori|233|42
+Pura Keshoram Dube|233|42
+Pura Korin|233|42
+Pura Kundri|233|42
+Pura Kurmi|233|42
+Pura Kali Singh|233|42
+Pura Kali Parshad|233|45
+Pura Khal|233|42
+Pura Kosali|233|46
+Pura Khem Karan|233|46
+Pura Kisab|233|42
+Pura Karim Bakhsh|233|42
+Pura Kashi|233|42
+Pura Kharthari|233|42
+Pura Kishan|233|42
+Pura Kumhar|233|42
+Pura Kandu|233|46
+Pura Kabulpur|325|47
+Pura Khushal|325|48
+Pura Karideo|325|48
+Pura Kesri|325|48
+Pura Kirati|325|49
+Pura Kateri|325|49
+Pura Konti|325|49
+Pura Kulman|325|49
+Pura Khale|325|48
+Pura Kalidin|325|47
+Pura Kanduri|92|50
+Pura Khizrpur|92|50
+Pura Kathbaisan|92|50
+Pura Koeli|92|50
+Pura Khale|92|50
+Pura Kathkant|92|50
+Pura Koeli|92|51
+Pura Kumharan|92|51
+Pura Khamai|92|50
+Pura Kurmi|700|52
+Pura Kalias|92|51
+Pura Karhia|92|51
+Pura Kashi|700|52
+Pura Khaspari|92|50
+Pura Kadir Khan|700|52
+Pura Koeli|700|52
+Pura Kashi Ram|700|52
+Pura Kashiram|700|52
+Purkhipur|700|53
+Pura Kaledin|700|54
+Pura Kangal|700|54
+Pura Kishn|38|55
+Pura Kallu|38|55
+Pura Kanehah|38|55
+Pura Akhbal|38|55
+Pura Khiran|38|55
+Pura Khubchand|92|56
+Pura Kaithan|245|57
+Pura Khandhiya Bakhsh|92|56
+Paur Kashirampur|558|58
+Pura Keotan|565|59
+Pura Kachhi|186|60
+Pura Kalwat|336|39
+Pura Kalhansan|336|39
+Pura Kalhansan|233|42
+Pura Kaptan|233|42
+Pura Kisri|233|42
+Pura Kabtan|233|42
+Pura Kurmi|336|41
+Pura Khedan|336|41
+Pura Kharkata|336|41
+Pura Kumhar|336|41
+Pura Kallu|233|42
+Pura Khantha|233|46
+Pura Kahar|336|41
+Pura Kishun Parshad|233|46
+Pura Khatik|233|46
+Pura Kanaujia|233|46
+Pura Kamta|233|46
+Pura Kali|233|46
+Pura Kamta|336|41
+Pura Kandu|336|41
+Pure Kashi|245|57
+Pura Kunj Bihari|97|29
+Pure Kalidin|97|29
+Pure Kherodhar|92|56
+Pura Kauli|92|50
+Pura Kalidas|92|50
+Pura Kirti Lodh|92|61
+Pura Kesri|92|50
+Pura Kalka Pakhsh|92|61
+Pura Katauli|92|61
+Pura Kaili|92|61
+Pura Kachhohan|92|61
+Pura Koli Talanga|92|61
+Pura Kumharan|92|61
+Pura Kachhin|92|61
+Pura Kandhaya Bakhsh|92|61
+Pura Kandharpur|92|61
+Pura Kaisthan|92|61
+Pura Kunjal|92|61
+Pura Kazi|92|61
+Pura Kishori Balampur|92|61
+Pura Kusli|92|61
+Pura Kalandar Singh|92|61
+Pura Kaithan|92|61
+Pura Katra|92|61
+Pura Kunwarar|92|61
+Pura Kamta Bakhsh|92|61
+Pura Kataiya|92|61
+Pura Kandai|92|50
+Pura Kallu|92|50
+Pura Kalsa|92|50
+Pura Kolhar|92|61
+Pura Kuwarar|92|61
+Pura Katra|92|56
+Pura Khargawanpur|92|56
+Pura Khargi|92|61
+Pura Khalarai|92|50
+Pura Koeli|92|61
+Pura Akbar Singh|325|62
+Pura Khali|325|62
+Pura Khatik|325|47
+Pura Khaimi|248|63
+Pura Kuber|325|47
+Pura Kazi|325|47
+Pura Kerahan|325|47
+Pura Kalu Goria|325|62
+Pura Kamar Das|325|47
+Pura Kuwal Singh|325|47
+Pura Khemi Misr|700|54
+Pura Khaga Gujar|700|54
+Pura Kabaria|700|54
+Pura Khwaja|700|54
+Pura Kuseria|700|54
+Pura Kumhar|700|54
+Pura Captain|700|54
+Pura Kalidin|700|54
+Pura Kazi|700|54
+Pura Khushhat Ahir|700|54
+Pura Kunjra|700|54
+Pura Kuni|700|54
+Pura Akbar Singh|700|54
+Pura Kuti Ghat|700|54
+Pura Khadim Ali Khan|248|64
+Pura Khirki Ghat|700|54
+Pura Karmanpur|248|64
+Pura Kishah|248|64
+Pura Kali Pasi|248|64
+Pura Kalandar Shukul|248|63
+Pura Akbar Singh|248|63
+Pura Khandhi Ahir|248|63
+Pura Koili Chamar|248|63
+Pura Khirgi|248|63
+Pura Kanchan Singh|248|63
+Pura Kalhans|248|63
+Pura Kadai Ahir|248|63
+Pura Kalian Singh|325|47
+Pura Kali Bir|233|42
+Pura Kali Lunian|233|42
+Pura Kosahi|233|42
+Pura Kesri|233|45
+Pura Kaharan|248|63
+Pura Khaparian|233|45
+Pura Khalia|233|42
+Pura Kolhi Lodh|233|42
+Pura Kharaiya|233|42
+Pura Kalap|233|42
+Pura Karyan|233|45
+Pura Kundari|233|45
+Pura Kulfat Misr|233|45
+Pura Akhdat|233|45
+Pura Karaiya Singh|233|45
+Pura Kurmi|248|65
+Pura Kirat Singh|248|65
+Pura Kazi|233|45
+Pura Khem|233|45
+Pura Kanpuria|233|45
+Pura Kumar Bhat|233|45
+Pura Kumharan|233|45
+Pura Kurmi|233|45
+Pura Kewal Pande|233|45
+Pura Khatauli Bagh|233|45
+Pura Kotin|248|65
+Pura Kandi|700|53
+Pura Kumhar|700|66
+Pura Kudai|700|66
+Pure Kewal|97|67
+Pura Kalu|97|27
+Pura Kurmi|700|66
+Pura Akbar|700|66
+Pura Kumar Shal|700|66
+Pura Kumhar|38|55
+Pura Kundai|38|55
+Pura Kurmi|38|55
+Pura Kori|38|55
+Pura Kallu|358|37
+Pura Kaharan|463|68
+Pura Kothar|358|37
+Pura Karkhait|463|68
+Pura Kori|463|68
+Pura Kesai|233|46
+Pura Kutia|233|46
+Pura Kathwa|233|46
+Pura Kedar|233|46
+Pura Kakraha|233|46
+Pura Kaharan|233|46
+Pura Kunj Bihari|233|46
+Pura Kurmi|233|46
+Pura Koharan|233|46
+Pura Kanhaiya|233|46
+Pura Kori|233|46
+Pura Kalidin|463|68
+Pura Karia|233|46
+Pura Kewat|233|46
+Pura Khanta|233|46
+Pura Khairia|233|46
+Pura Kalian|233|46
+Pura Kashi|233|46
+Pura Kurmi Dih|233|46
+Pura Khalia|233|46
+Pura Khajua|233|46
+Pura Kahar|233|46
+Pura Akbar Khan|233|46
+Pura Kandhai|233|46
+Pura Kuti|233|46
+Pura Konarwa|233|46
+Pura Kumhar|233|46
+Pura Khala|233|45
+Pura Kumhar|233|45
+Pura Khal|233|45
+Pura Kori|233|45
+Pura Khushhal|233|45
+Pura Khedu|233|45
+Pura Kazi|233|46
+Pura Khakhraiya|233|46
+Pura Akbar Singh|233|46
+Pura Kot|233|46
+Pura Kurman|233|46
+Pura Keotara|558|58
+Pura Kalap|233|46
+Pura Kalu Rai|233|46
+Pura Kondri|233|46
+Pura Kesho Parshad|233|46
+Pura Kalwar|233|46
+Pura Khatkan|233|46
+Pura Karta Ram|233|46
+Pura Kori|233|69
+Pura Kaharan|233|69
+Pura Kolhui|233|45
+Pura Kandail|233|45
+Pura Kandra|233|46
+Pura Kukurbhukwa|233|46
+Pura Karia Lal|233|46
+Pura Kusmhi|233|46
+Pura Kanchan|233|46
+Pura Khariha Khas|233|46
+Pura Kali|463|70
+Pura Khariha|233|46
+Pura Akram Lal|233|46
+Pura Kumnar|233|69
+Pura Kanwapur|233|69
+Pura Karmohni|233|46
+Pura Kalu|233|69
+Pura Kazai|463|70
+Pura Kaharan|463|70
+Pura Khushal|233|46
+Pura Kharia|233|46
+Pura Kali Pande|233|46
+Pura Khushiram|463|70
+Pura Kusli|463|70
+Pura Kali Din|463|70
+Pura Kalu Jot|463|70
+Pura Kadar|463|70
+Pura Karim|463|70
+Pura Kotia|463|70
+Pura Kalap|463|70
+Pura Kali Murao|233|69
+Pura Kurmi|233|69
+Pura Khojhawa|463|70
+Pura Kalut Ahir|463|70
+Pura Kanchhar|463|70
+Pura Kakraia|463|70
+Pura Kurmin|463|70
+Pura Kalawan Singh|233|69
+Pura Kalu|463|70
+Pura Kutahwa|463|70
+Pura Kashi|463|70
+Pura Karim Khan|463|70
+Pura Kasai|463|70
+Pura Khandaur Khan|463|70
+Pura Kazi Chandhri|463|70
+Pura Kanhaia Lal|463|70
+Pura Kakraha|463|70
+Pura Kalo|463|70
+Pura Kanhaiya Lal|463|70
+Pura Kalkaparshad|463|70
+Pura Kalwar|233|69
+Pura Koluhi|463|70
+Pura Kallu|233|69
+Pura Keotahia|233|69
+Pura Kachrauli|233|69
+Pura Kuchurwa|319|71
+Pura Kutia|359|72
+Pura Khagi Rahua|233|45
+Pura Kamrili|233|45
+Pura Kurwa|233|45
+Pura Khema|233|45
+Pura Kishan|233|45
+Pura Kothan|233|45
+Pura Kotori|233|45
+Pura Kondri|233|45
+Pura Kayast|233|45
+Pura Korian|233|45
+Pura Katra|233|45
+Pura Kalandar|233|45
+Pura Kalpi|233|45
+Pura Khairgarha|233|45
+Pura Kaharan|233|45
+Pura Karim|233|45
+Pura Kundlia|233|45
+Pura Kali|233|45
+Pura Kholi Jot|233|45
+Pura Kishan Dat Singh|233|45
+Pura Kabiraj|233|45
+Pura Kumar|233|45
+Pura Kirthi Patak|233|45
+Pura Kali Patak|233|45
+Pura Karia Pandit|233|45
+Pura Khundaha|233|45
+Pura Kalidin Upadbia|233|45
+Pura Kaika Tiwari|233|45
+Pura Kharedu|233|45
+Pura Kotia|233|45
+Pura Kalka|233|45
+Pura Kewatia|233|45
+Pura Khale|233|45
+Pura Kombar|233|45
+Pura Kewat|319|73
+Pura Kasai Tola|233|45
+Pura Kali Din|233|45
+Pura Kewat|233|45
+Pura Khajanchi|233|45
+Pura Kashi Barhai|233|45
+Pura Kali Teli|233|45
+Pura Kharauwan|233|45
+Pura Kusuha|233|45
+Pura Kusmha|248|74
+Purkhepur|248|74
+Purkhipur|248|75
+Purkhotampur|38|55
+Purkhipur|38|55
+Pura Kalu|38|55
+Pura Karta|38|76
+Pura Kishangir|97|27
+Pura Kashiram|319|73
+Pura Kumar|319|73
+Pura Kashi|248|74
+Pura Kurmian|319|73
+Pura Kisraha|319|73
+Pura Kali|248|75
+Pura Karaundi|461|77
+Pura Kalpi|461|77
+Pura Korian|461|77
+Pura Kurmi|461|77
+Pura Kulwant|461|78
+Pura Kewat|461|77
+Pura Khadar|38|76
+Pura Kewat|38|76
+Pura Kurmi|38|76
+Pura Khanzada|38|76
+Pura Kurmi|38|79
+Pura Kali|38|79
+Pura Kumhar|38|79
+Pura Kurmi|200|80
+Pura Khanzada|200|80
+Pura Kori|38|79
+Pura Kaithan|200|80
+Pura Kabsan|38|79
+Pura Kewat|38|79
+Pura Kaithan|38|79
+Pura Kalwar|38|79
+Pura Kewat|200|80
+Pura Kuhat|38|81
+Pura Kathuwa|319|73
+Pura Koeri|319|73
+Pura Kalibagh|319|73
+Pura Kurmi|319|73
+Pura Keotahia|319|73
+Pura Kharthuwa|319|73
+Pura Khalgawa|319|82
+Pura Karmahwa|319|82
+Pura Katha|319|82
+Pura Kewai|319|82
+Pura Karmian|319|73
+Pura Kunwar|319|73
+Pura Kantiai|319|73
+Pura Kurmian|461|83
+Pura Kashi|461|78
+Pura Kuti|461|83
+Pura Khale|319|82
+Pura Kallar|319|82
+Pura Kurhwa|319|82
+Pura Khatik|319|82
+Pura Kanak|319|82
+Pura Kanhai|461|83
+Pura Khune|461|83
+Pura Khushla|461|83
+Pura Kharag Das|461|83
+Pura Kadipur|461|78
+Pura Khushli|461|78
+Pura Kondra|461|78
+Pura Kandhal|461|78
+Pura Kali|461|78
+Pura Kulhar|461|78
+Pura Kutiwa|461|78
+Pura Keotahi|38|79
+Pura Kardashia|38|79
+Pura Kulfat|461|84
+Pura Kundai|38|79
+Pura Kurmi|461|84
+Pura Kasim|461|84
+Pura Kumhar|200|80
+Pura Kudai|200|80
+Pura Kahar|337|85
+Pura Kurthia|634|86
+Pura Karanja|634|86
+Pura Kandh Para|634|86
+Pura Kaithaulia|634|87
+Pura Kusmauni|634|86
+Pura Katia|634|87
+Pura Kalu|319|82
+Pura Kunjal|319|82
+Pura Koeri|319|82
+Pura Kurmi|461|83
+Pura Akelwa|461|83
+Pura Kurmi|319|82
+Pura Kewat|319|82
+Pura Kosri|319|82
+Pura Kcari|319|82
+Pura Kahar|319|82
+Pura Kankali|319|82
+Pura Kahar|634|88
+Pura Kunj Bihari|461|83
+Pura Koel|319|82
+Pura Kurmian|319|82
+Pura Khelawan|319|82
+Pura Kewat|634|88
+Pura Kalapnath|634|88
+Pura Khaniaha|634|88
+Pura Kurmia|634|88
+Pura Khatik|634|88
+Pura Kewat|634|86
+Pura Kunj Bihari|634|86
+Pura Kori|461|84
+Pura Kohar|461|89
+Pura Kori|337|90
+Pura Kurmian|461|89
+Pura Kumhar|337|90
+Purkhipur|337|90
+Pura Katwaru|337|85
+Pura Kori|337|85
+Pura Karim|337|85
+Pura Khedu|337|85
+Pura Kodai|337|85
+Pura Kewatia|337|90
+Pura Keotan|337|91
+Pura Koharan|337|91
+Pura Kothia|337|91
+Pure Qazi|97|34
+Pure Kasanrai|97|34
+Pure Kusli|97|29
+Pura Khande|97|29
+Pure Kewal|97|34
+Pure Kan|97|34
+Pure Kalandar|97|34
+Pure Katibbagat|97|29
+Pure Khan Bibi|97|29
+Pura Kandhai|332|92
+Pura Khushi|332|92
+Purkhas|558|93
+Pura Kinnar|348|94
+Pure Khushiali|97|34
+Pure Kharagrai|97|67
+Pure Khusai|97|67
+Pure Keshavrai|97|67
+Purkhipur|348|95
+Pura Khusial|348|95
+Pura Khagan|348|96
+Pura Katra|348|97
+Purkara|288|98
+Purkher|188|99
+Paurkhera|747|100
+Paurkheratola|747|100
+Paurkhera|394|101
+Purakhut|525|102
+Pura Kasbati|336|103
+Pura Kuchbandhia|336|38
+Pura Kalan Singh|336|38
+Pura Kari|336|38
+Pura Kumbar|92|50
+Pura Khushal Ahir|92|50
+Pura Kandhai|92|50
+Pura Kesari|92|50
+Pura Kumharan|92|50
+Pura Kudan|92|50
+Pura Kuir Ahir|92|50
+Pura Kushewan|92|56
+Pura Khara|92|56
+Pura Karanpan|92|56
+Pura Kumharan|92|56
+Pura Kesri|92|56
+Pura Kumharan|92|104
+Pura Kashi|92|104
+Pura Karamatali|92|104
+Pura Kishanand|92|104
+Pura Khushal|92|104
+Pura Kalka|700|52
+Pura Kamta|92|104
+Pura Kanpuria|92|104
+Pura Khausaha|92|104
+Pura Kati|700|52
+Pura Khoi|92|104
+Pura Kalu Singh|92|104
+Pura Kanauhar|92|104
+Pura Kalau Pasi|92|104
+Pura Kalandar|92|104
+Pura Kali Bakhsh|92|104
+Pura Kishan|92|104
+Pura Kalka Singh|92|104
+Pura Khuda Bakhsh|700|52
+Pura Kali Pasi|92|104
+Pura Kunjan Pande|92|104
+Pura Kunha Dih|92|104
+Pura Kesri Singh|92|104
+Pura Kanhaiya Bakhsh|92|104
+Pura Kamela|92|104
+Pura Akbar|92|104
+Pura Kama|92|104
+Pura Kothi|92|104
+Pura Kusal|92|104
+Pura Kunwar|92|56
+Pura Kamgar|325|62
+Pura Kanjaran|233|42
+Pura Koli Pasi|700|54
+Pura Khande Rae|700|54
+Pura Keshu Das|700|54
+Pura Kesri|700|52
+Pura Kulai|700|52
+Pura Kurmian|700|52
+Pura Kumedan|700|52
+Pura Kanhai|700|53
+Pura Khushhalgarh|700|53
+Pura Kali Bakhsh|700|53
+Pura Kishan Misr|700|53
+Pura Kaholi|700|53
+Pura Kalandar|700|53
+Pura Kishunath|700|53
+Pura Katkan|700|54
+Pura Kurmi|700|54
+Pura Khudawand|700|54
+Pura Kalka Parshad|700|53
+Pura Khushhal|700|53
+Pura Kale Khan|700|53
+Pura Kali Pathak|700|53
+Pura Kanpuria|700|53
+Pura Kanhai Lal|700|53
+Pura Kali Pande|700|53
+Pura Khunna|700|53
+Pura Khale Khan|700|54
+Pura Kudai Pasi|700|53
+Pura Ekaram Dube|700|53
+Pura Kalu|92|104
+Pura Kanta Singh|92|104
+Pura Koharan|92|104
+Pura Kaithal|92|104
+Pura Kawahi|92|104
+Pura Khushhal Gujar|92|104
+Pura Kalandar Singh|92|104
+Pura Kali Pande|92|104
+Pura Kirpal Singh|92|104
+Pura Kandha|92|104
+Pura Kalian|97|34
+Pura Khan Singh|97|34
+Pura Kaithan|97|34
+Pura Kanhaia Pande|97|34
+Pura Kachhwan|97|34
+Pura Kachhoh|92|104
+Pura Kumedan|92|104
+Pura Kadim|97|34
+Pura Kuresi|97|34
+Pura Khuda Bakhsh|97|34
+Pura Akbar|97|34
+Pura Khushhal Bhagat|97|34
+Pura Koilasa|97|34
+Pura Kunjan Ahir|97|34
+Pura Kesai Tiwari|97|34
+Pura Kali Tiwari|92|104
+Pura Khatik|92|104
+Pura Koli|92|104
+Pura Kesho|92|104
+Pura Kurmi|97|34
+Pura Kalu Kahar|97|34
+Pura Kam Singh|97|34
+Pura Khushhal Misr|700|53
+Pura Keshri|700|53
+Pura Kurmi|700|53
+Pura Kumedan|700|53
+Pura Kutia|700|53
+Pura Keshri|97|34
+Pura Kale Singh|97|34
+Pura Khushhal|97|34
+Pura Kalka Pande|97|34
+Pura Kalka Misr|97|34
+Pura Khaga Pathak|700|53
+Pura Kalidin|700|53
+Pura Kanthi|97|34
+Pura Kachhwa|97|34
+Pura Khem Karan|700|66
+Pura Khushhal Tiwarn|700|66
+Pura Kanak Singh|700|53
+Pura Kauba Mal|700|53
+Pura Khemau Tiwari|700|53
+Pura Katra|700|53
+Pura Kalu|700|66
+Pura Kali Ahir|700|66
+Pura Kalka|97|67
+Pura Kalka|97|34
+Purkhas|232|105
+Purkuni|450|106
+Purkhanchak|238|107
+Purkondikop|475|108
+Purkhotimpur|69|109
+Purkhotimpur|69|110
+Purkhotimpur|273|111
+Purakkal|165|112
+Purakkad|165|112
+Purkhauli|15|34
+Purkardoddi|495|113
+Purkhotimpur|69|114
+Porakundlapalli|281|115
+Porakapalle|281|116
+Porkunam|430|117
+Porkunam|432|118
+Purakai|718|119
+Purakadi|356|120
+Porakkal|116|121
+Porkolangad|485|1
+Porkai|212|122
+Porkalakkudi|31|123
+Purakkudi|31|124
+Porkaraikkudi|380|125
+Purakkudi|380|126
+Porkatoli|81|127
+Porka|618|128
+Porakkalampatti|490|129
+Purakaraippatti|96|130
+Purakkudikkadu|96|131
+Purakaraivayal|96|130
+Porkudi|96|132
+Porkudi|434|133
+Purkunda|599|134
+Purakhol|599|134
+Porhakhol|556|135
+Pura Akelwa|461|89

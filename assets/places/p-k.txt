@@ -1,0 +1,8 @@
+|Nowshera|Kalakote|Koteranka|Ramkote|Lohai Malhar|Dohad
+Qaha|EG||4
+Kea|87|1
+Kha|87|2
+Khah|87|3
+Kah|180|4
+Ka|180|5
+Kh|409|6

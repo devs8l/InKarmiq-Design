@@ -1,0 +1,139 @@
+|Ranbir Singh Pura|Dornala|Boath|Bidhuna|Shrivardhan|Kalsi|Udaipura|Bagha Purana|Mat|Magarlod|Surapur|Nanded|Vatpally|Rehli|Majholi|Aliganj|Maheshwaram|Chhibramau|Meral Pipra Kalan|Brahmapuri|Parli|Lingsugur|Kubeer|Kinwat|Valigonda|Jainoor|Koraon|Hadgaon|Umarkhed|Domariyaganj|Chassana|Pogal Paristan|Niphad|Sidhauli|Churah|Saluni|Nawanshahr|Bassi Pathana|Hukumpeta|Peddapuram|Nallajerla|Tuni|Aswapuram|Madhira|Chatrai|Salur|Lakkavarapukota|Maddipadu|Kavali|Buttayagudem|Bisalpur|Patan|Medininagar Daltonganj|Pathalgora|Mangalore|Puttaparthi|Bukkapatnam|Tumakuru|Gauribidanur|Nelamangala|Doddaballapura|Bangalore (North)|Tirthalli|Karkal|Dahegoan|Molakalmuru|Hunsur|Pakribarawan|Kadur|Mandya|Srirangapatna|Maddur|Kowthalam|Holagunda|Tuggali|Kalyandurg|Koyilandi|Gangawati|Yellapura|Siddhapura|Sidlaghatta|Chik Ballapur|Magadi|Malavalli|Ramanagaram|Kanakapura|Tanakal|Pedda Thippasamudram|B Kothakota|Baireddipalle|Malur|Chakrayapet|Kurichedu|Pedacherlo Palle|Nuzendla|Mundlamuru|Hanumanthuni Padu|Penagalur|Sydapuram|Dakkili|Dagadarthi|Yadamarri|Yerpedu|Naidupet|Gundlupet|Kotagiri|Kollegal|Nagri|Karra|Murhu|Anandpur|Bandgaon|Herhanj|Kisko|Kuru|Ichagarh|Kumardungi
+Merlo|AR||5
+Marl|DE||4
+Maralal|KE||4
+Merelani|TZ||4
+Marlborough|US||4
+Marlboro|US||4
+Meral Pipra Kalan|458||3|T
+Merelbeke|BE||3
+Marly-le-Roi|FR||3
+Marlow|GB||3
+Merlimau|MY||3
+Maralia|202|1|2
+Marlapenta|98|2
+Marlapalli|354|3
+Marhalyan|462|4
+Maral|369|5
+Maralhau|569|6
+Marhla|88|7
+Marl|518|8
+Marela Mukha|139|9
+Marhalan|139|9
+Mareli|393|10
+Maralbhavi|496|11
+Marlak Khurd|121|12
+Marlak Buzurg|121|12
+Marelli|678|13
+Marla|73|14
+Marla|210|15
+Marhala|250|16
+Marlagadda Tanda|376|17
+Marhalyan|471|18
+Meral|458|19
+Maral Mendha|587|20
+Maralwadi|297|21
+Maraldinni|91|22
+Marlagunda|691|23
+Marlagunda Tanda|121|24
+Marlapahad|694|25
+Marlawai|707|26
+Marlipur|348|27
+Marlegaon|121|28
+Marlegaon|1|29
+Marhali|359|30
+Marlan|614|31
+Marlab|613|32
+Marel|783
+Maralgoi Khurd|482|33
+Maralgoi Budrukh|482|33
+Marela|47|34
+Marala Adwar|288|35
+Maralon Got|288|35
+Marali Adwar|288|36
+Maralipur|522|37
+Marlao|477|38
+Marel|734|39
+Marlava|756|40
+Marellamudi|255|41
+Marlapadu|756|42
+Marellapadu|689|43
+Marlapadu|178|44
+Marlapadu|741|45
+Marlavalasa|753|46
+Marlapalle|377|47
+Marellaguntapalem|98|48
+Marlavanipalem|118|49
+Marlagudem|741|50
+Marhala|101|51
+Maral|110|52
+Marlatoli|110|53
+Meral|589|54
+Marali|276|55
+Maralapalle|758|56
+Marala|758|57
+Marlenhalli|24|58
+Marlur|24|58
+Maraluru|491|59
+Maralukunte|329|60
+Marhalli|329|61
+Marlkunti|328|62
+Marali|58|63
+Marli|494|64
+Marligudem|707|65
+Marlahalli|283|66
+Maralaiyana Koppal|127|67
+Marhal Kalan|119|68
+Marhal Khurd|119|68
+Maralanhalli|284|69
+Maralekere|140|70
+Maralagala|140|71
+Marliga|140|72
+Marlinganadoddi|140|72
+Marali|162|73
+Marlamadiki|162|74
+Marella|162|75
+Maralehalli|341|76
+Maralur|165|77
+Marali|415|78
+Maralmane|18|79
+Marlagadde|18|80
+Maralappanahalli|491|81
+Maralkunti|491|82
+Marladevanapura|495|83
+Marhalli|140|84
+Maralgondlu|495|83
+Marhalli|495|85
+Maralebekuppe|495|86
+Marlematta|495|86
+Maralapalle|758|87
+Marellagadda|736|88
+Marlabailu|736|89
+Marlopalle|281|90
+Maralhalli|170|91
+Marellamadaka|278|92
+Marlapalem|98|93
+Marella|98|94
+Marellavaripalem|752|95
+Marella|98|96
+Marlapalle|98|97
+Marlabailu|736|98
+Marlapudi|118|99
+Marlagunta|759|100
+Marellapadu|118|101
+Marlabanda|281|102
+Merlapakkam|759|103
+Marlapalli|759|104
+Marlapur|493|105
+Maralukambe|116|106
+Maralkani|493|107
+Meral|81|108
+Merle|618|109
+Meral|618|110
+Meral Ikir|52|111
+Marla|52|112
+Meral|398|113
+Merle|399|114
+Merle|399|115
+Merelchandi|455|116
+Merlepi|52|117

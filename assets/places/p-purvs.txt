@@ -1,0 +1,671 @@
+|Tirwa|Bidhuna|Rasulabad|Maitha|Derapur|Ambah|Bilgram|Auraiya|Sikandra|Bilhaur|Bhognipur|Lalganj|Dalmau|Dhaurahara|Laharpur|Mahmudabad|Ikauna|Sadar|Mohanlalganj|Nawabganj|Haidergarh|Ramsanehighat|Sirauli Gauspur|Maharajganj|Tiloi|Rae Bareli|Baldirai|Musafirkhana|Sultanpur|Bakshi Ka Talab|Kaiserganj|Rudauli|Amethi|Pratapgarh|Patti|Bhinga|Balrampur|Tulsipur|Gonda|Utraula|Tarabganj|Mankapur|Faizabad|Sohawal|Bikapur|Milkipur|Lambhua|Jaisinghpur|Bhiti|Tanda|Akbarpur|Kadipur|Shahganj|Harraiya|Basti|Phulpur|Rudhauli|Khalilabad|Jalalpur|Nizamabad|Bansi|Mehdawal|Campierganj|Sahjanwa|Khajni|Allapur|Burhanpur|Ghanghata|Sagri|Azamgarh|Gorakhpur|Bansgaon|Chauri Chaura|Gola|Soraon|Lakhimpur|Biswan|Fatehpur|Mihinpurwa Motipur|Nanpara|Mahasi|Ramnagar|Gauriganj|Misrikh|Jammalamadugu|Kendujhar Sadar
+Purwa Sital|471|1
+Purwa Sati|471|1
+Purwa Sukhman|462|2
+Purwa Semra|462|2
+Purwa Sombansi|462|2
+Purwa Sarsain|464|3
+Purwa Asni|464|4
+Purwa Sathau|464|3
+Purwa Sukha|464|5
+Purwa Sundar|464|5
+Purwa Simar|464|5
+Purwa Sutan|464|4
+Purawas Khurd|131|6
+Purawas Kalan|131|6
+Purwa Sipahia|220|7
+Purwa Sithau Matano|464|3
+Purwa Shamai|462|2
+Purwa Sardar|464|5
+Purwa Sadhramau|464|5
+Purwa Sukhwant|462|8
+Purwa Samadhan|462|8
+Purwa Sihora|464|9
+Purwa Shersingh|464|5
+Purwa Sisaian|471|1
+Purwa Sukha|186|10
+Purwa Sambal|471|1
+Purwa Shukla|471|1
+Purwa Sadle|471|1
+Purwa Santu|186|10
+Purwa Asa|464|11
+Purwa Sargaiyan|779
+Purwa Shankar Singh|92|12
+Purwa Subedar|92|12
+Purwa Sadh|92|12
+Purwa Sirtal Singh|92|12
+Purwa Sheodin Singh|92|12
+Purwa Sheoraj Singh|92|12
+Purwa Surji|92|12
+Purwa Sardar Singh|92|12
+Purwa Sambhar Singh|92|12
+Purwa Sita Ram|92|12
+Purwa Sheo Singh|92|12
+Purwa Satidin|92|12
+Purwa Subhan Beg|92|13
+Purwa Shiu Singh|175|14
+Purwa Sadhu|175|14
+Purwa Sheikhu|175|14
+Purwa Sikbaha|175|14
+Purwa Salar Bakhsh|175|14
+Purwa Samrahna|175|14
+Purwa Sitaram|175|14
+Purwa Sadhar|175|14
+Purwa Shiudin|175|14
+Purwa Sheikhan|175|14
+Purwa Sital|47|15
+Purwa Saidapur|175|14
+Purwa Sarju|47|15
+Purwa Suklan|47|15
+Purwa Sangam|47|15
+Purwa Sain|175|14
+Purwa Sukha Singh|175|14
+Purwa Sukha Behar|175|14
+Purwa Sukha|175|14
+Purwa Shiu Din|175|14
+Purwa Simra|175|14
+Purwa Sumeran|175|14
+Purwa Shiupuri|175|14
+Purwa Surji|175|14
+Purwa Satanand|175|14
+Purwa Sandhnan|47|16
+Purwa Sohela|47|16
+Purwa Sekligar|358|17
+Purwa Asi Bigha|154|18
+Purwa Shahji|154|19
+Purwa Sardar|154|19
+Purwa Sarkona|325|20
+Purwa Saiyid Ahmadali Khan|154|19
+Purwa Sifatnagar|154|19
+Purwa Shivala|325|21
+Purwa Shdahi|325|21
+Purwa Sandi Dih|325|21
+Purwa Satgur|325|22
+Purwa Suklan|325|23
+Purwa Shama|325|22
+Purwa Sitaunki|325|22
+Purwa Sadni|325|22
+Purwa Siwa|325|21
+Purwa Shunkar|325|22
+Purwa Subadar|325|21
+Purwa Sher Ali|325|21
+Purwa Sant Bakhsh|325|21
+Purwa Shiudal Das|325|21
+Purwa Shukul|92|24
+Purwa Shiughulam Singh|92|24
+Purwa Shawani Singh|325|21
+Purwa Shiu Bakhsh|92|24
+Purwa Shiudin Singh|92|24
+Purwa Shiudarsan|92|24
+Purwa Satan|92|24
+Purwa Subadar|92|24
+Purwa Shuklan|700|25
+Purwa Samia Singh|700|25
+Purwa Shukul|700|25
+Purwa Shiu Sakhsh|700|25
+Purwa Subadar|700|25
+Purwa Shohrat Singh|325|21
+Purwa Shiruatan Misr|325|21
+Purwa Sadhan Singh|325|21
+Purwa Shukul|325|21
+Purwa Sari|325|21
+Purwa Sabir Ali|325|22
+Purwa Suba|325|22
+Purwa Asre Singh|325|21
+Purwa Shukul|325|22
+Purwa Shankar|325|21
+Purwa Sukh Lal|325|21
+Purwa Shiva Singh|325|21
+Purwa Sambha|325|21
+Purwa Suchit Singh|325|21
+Purwa Shiudin Singh|325|21
+Purwa Sukhai|92|24
+Purwa Siu|92|26
+Purwa Sukha Singh|700|25
+Purwa Shiu Singh|700|25
+Purwa Siu Singh|700|25
+Purwa Sewa Ram|700|25
+Purwa Sheocharan|38|27
+Purwa Shukul|38|27
+Purwa Sheoraj|700|28
+Purwa Sheodin|38|27
+Purwa Sadhirai|700|28
+Purwa Sheodayal|700|28
+Purwa Senkar|700|28
+Purwa Salam|700|28
+Purwa Sukha|38|27
+Purwa Sheodayal|38|27
+Purwa Subdahan|38|27
+Purwa Sheoratan|38|27
+Purwa Shewa|38|27
+Purwa Sukhlal|38|27
+Purwa Sundarlal|38|27
+Purwa Shamsherali|38|27
+Purwa Subedar|38|27
+Purwa Sitaram|38|27
+Purwa Sukan|38|27
+Purwa Sagram|38|27
+Purwa Sukku|38|29
+Purwa Sheoka|38|27
+Purwa Sadhai|38|27
+Purwa Sheoraj|38|27
+Purwa Sanam Singh|38|27
+Purwa Sri|38|27
+Purwa Sital|38|27
+Purwa Santdin|38|27
+Purwa Sheodarshan|38|27
+Purwa Sheodat|38|27
+Purwa Sidal|38|27
+Purwa Sirtaram|38|27
+Purwa Scharai|38|27
+Purwa Sheodat|38|29
+Purwa Subdan|38|29
+Purwa Sadi|38|27
+Purwa Shedi Parshad|38|27
+Purwa Sisti|38|27
+Purwa Shukul|38|29
+Purwa Subha|38|29
+Purwa Sarfaraz Khan|38|29
+Purwa Senkar|38|27
+Purwa Suchet|38|27
+Purwa Asni|154|30
+Purwa Shiu Singh|336|31
+Purwa Sitaram|325|23
+Purwa Sagram Singh|325|23
+Purwa Surjan Singh|336|31
+Purwa Sultan Singh|336|31
+Purwa Sildi Misr|336|31
+Purwa Sitaram|92|26
+Pura Awasti|92|13
+Purwa Saidan|700|28
+Purwa Sadhu Kurmi|248|32
+Purwa Sheoparshad|700|33
+Purwa Subedar|700|33
+Purwa Sitli|700|33
+Purwa Sheodin|700|33
+Purwa Simri|700|33
+Purwa Shukul|700|33
+Purwa Sheoraj|700|33
+Purwa Sithlabakhsh|700|33
+Purwa Sadhwa|700|33
+Purwa Sheopal|700|33
+Purwa Senchra|700|33
+Purwa Sitlu|97|34
+Purwa Sitaram|97|34
+Purwa Sombansi|700|33
+Purwa Sitlabakhsh|700|33
+Purwa Sadan|700|33
+Purwa Sital|700|33
+Purwa Sakolahi|700|33
+Purwa Sahjad Sidaganj|700|33
+Purwa Sheo Parshad|700|33
+Purwa Sukha|97|34
+Purwa Sewa|97|34
+Purwa Sagha|97|34
+Purwa Sheodin|97|34
+Purwa Sakhu|700|33
+Purwa Sami|97|34
+Purwa Sarwaran|97|34
+Purwa Subedan|97|34
+Purwa Shukul|97|34
+Purwa Sewakrai|97|34
+Purwa Subedar|97|34
+Purwa Sheobalak|97|35
+Purwa Sobansi|97|34
+Purwa Sukali|97|35
+Purwa Saroman|97|35
+Purwa Shukul|97|35
+Purwa Sadhau|700|33
+Purwa Sitai|700|33
+Purwa Sadal|700|33
+Purwa Sital Lal|700|33
+Purwa Sheodas|700|33
+Purwa Subedar|38|29
+Purwa Shankar Singh|97|34
+Purwa Sati|358|36
+Purwa Sukai|358|36
+Purwa Sita Ram|358|36
+Purwa Shiu Lal|463|37
+Purwa Surajbali|358|36
+Purwa Shukul|463|38
+Purwa Srinagar|463|37
+Purwa Shiu Parshad|463|37
+Purwa Surajbali|358|17
+Purwa Shiudin|358|17
+Purwa Sukai Ahir|358|17
+Purwa Sarup Kurmi|233|39
+Purwa Shiu Narayan|463|40
+Purwa Sukha Ganga Lunia Dih|233|39
+Purwa Satnami|233|39
+Purwa Sanwat Band|233|39
+Purwa Shiu Parshad|233|39
+Purwa Sarfaraz Khan|233|39
+Purwa Samtharwa|233|39
+Purwa Shukul|233|39
+Purwa Shiudayal|233|39
+Purwa Sahadat Khan|233|39
+Purwa Sarai Zargar|233|39
+Purwa Sital|233|41
+Purwa Sukhdeo|233|41
+Purwa Sanehi|233|41
+Purwa Samjhu|233|41
+Purwa Shiupal|233|41
+Purwa Shiudat|233|41
+Purwa Shohrat Singh|233|41
+Purwa Suhkha|233|41
+Purwa Samdhan|233|41
+Purwa Sukhram|233|39
+Purwa Shiucharan|233|39
+Purwa Sukai|233|39
+Purwa Shiuram Lal|233|39
+Purwa Sumran|233|39
+Purwa Sampat|233|39
+Purwa Shankar Dat Singh|233|39
+Pura Awasthi|233|39
+Purwa Sombar|233|42
+Purwa Sumeri|233|42
+Purwa Sudhai|233|42
+Purwa Shankar Singh|233|41
+Purwa Sahaspal|233|41
+Purwa Sahibu|233|41
+Purwa Subkaran|233|42
+Purwa Shukul|233|42
+Purwa Shiubansi|233|41
+Purwa Sukhraj|233|41
+Purwa Sitaram|233|39
+Purwa Sakre|233|39
+Purwa Sarju|233|39
+Purwa Shiu|233|42
+Purwa Sonar|233|42
+Purwa Subba|233|42
+Pura Awasthi|233|42
+Purwa Sudhu|233|42
+Purwa Shiudayat|233|42
+Purwa Surajbali|233|42
+Purwa Sewa Singh|233|41
+Purwa Surajbali|463|40
+Purwa Sidhi Pande|463|40
+Purwa Shukul|233|41
+Purwa Sarju|233|41
+Purwa Surajbali|233|41
+Purwa Shiulal|233|41
+Purwa Asai|233|41
+Purwa Sant Bakhsh|233|41
+Purwa Suchit Pande|233|41
+Purwa Shiusahai|233|41
+Purwa Shiu Dayal|233|41
+Purwa Shakaldip|233|41
+Purwa Sir|233|41
+Purwa Subadar|248|43
+Purwa Shankar|233|41
+Purwa Sadhai|233|41
+Purwa Shahi|233|41
+Purwa Sarabjit|233|41
+Purwa Suraj Bakhsh Singh|233|41
+Purwa Shabrati Shah|248|44
+Purwa Shamsherali|248|45
+Purwa Shiuparshad|248|44
+Purwa Sukhlal|248|46
+Purwa Shiudat|248|44
+Purwa Shiupal|248|44
+Purwa Sital|248|44
+Purwa Suchit|248|44
+Purwa Sankal|248|44
+Purwa Shankar|248|44
+Purwa Subedar|248|44
+Purwa Shiucharan|248|44
+Purwa Suphal|248|44
+Purwa Shukul|248|44
+Purwa Sitaram|248|44
+Purwa Sairon|248|44
+Purwa Sukhnandan|248|46
+Purwa Sheoki|248|45
+Purwa Singharai|248|46
+Purwa Sarju|248|46
+Purwa Shiughulam|248|46
+Purwa Sitaram|248|46
+Purwa Shukul|248|46
+Purwa Sangam|248|46
+Purwa Subedar|248|46
+Purwa Sitaram|248|45
+Purwa Sarfraz|248|46
+Purwa Sahibdin|248|46
+Purwa Shiu Ghulam|248|45
+Purwa Shiudin|248|45
+Purwa Shiudeo|248|45
+Purwa Subedar|248|45
+Purwa Shiusahai|248|46
+Purwa Sukhraj|248|44
+Purwa Sidhai|248|46
+Purwa Suraj Bakhsh|248|46
+Purwa Salagram|248|46
+Purwa Shiuratan|248|46
+Purwa Seokali|248|46
+Purwa Shiucharan|248|46
+Purwa Sidhi|248|46
+Purwa Saraiya|248|46
+Purwa Shiudayal Singh|248|46
+Purwa Santoki|248|46
+Purwa Shiudin|248|46
+Purwa Sugdhan|248|46
+Purwa Shiugopal|248|46
+Purwa Salagram|248|45
+Purwa Sadhai|248|45
+Purwa Shiughulam|248|45
+Purwa Surajbali|248|45
+Purwa Sukhdai|248|45
+Purwa Suchit|248|45
+Purwa Shiuparshad|248|45
+Purwa Sarju Singh|248|45
+Purwa Shiambihari|248|45
+Purwa Sitla Bakhsh|248|45
+Purwa Shankar|248|45
+Purwa Shiudat|248|45
+Purwa Sadhairam|248|45
+Purwa Saadatbeg|248|45
+Purwa Sufa|248|45
+Purwa Sobhadas|248|45
+Purwa Sobha|248|45
+Purwa Sultan Begam|248|45
+Purwa Subdhan|248|45
+Purwa Sahol|248|45
+Purwa Sital|248|45
+Purwa Sahjram|248|45
+Purwa Shiunarayan|248|45
+Purwa Shiu|248|45
+Purwa Surat Singh|248|45
+Purwa Sukhan|248|45
+Purwa Sahu|248|45
+Purwa Shiudas|248|45
+Purwa Sahai|248|44
+Purwa Shiuraj|248|44
+Purwa Sarju|248|44
+Purwa Shiunandan|248|44
+Purwa Salhant Singh|248|44
+Purwa Sakhia|248|44
+Purwa Sri Kishan|248|44
+Purwa Shiuraj|248|43
+Purwa Sirdharlal|248|44
+Purwa Shiudin|248|44
+Purwa Subedar|248|43
+Purwa Sarnam Singh|248|43
+Purwa Shiudat|248|43
+Purwa Shahzad Singh|248|43
+Purwa Shukul|248|43
+Purwa Sarsanthi|248|44
+Purwa Sada|248|43
+Purwa Shiunarayan|248|43
+Purwa Sadhu|248|43
+Purwa Sadho|248|43
+Purwa Shiubakhsh|248|43
+Purwa Sukha Singh|248|45
+Purwa Shiunath|248|45
+Purwa Sukha|248|45
+Purwa Shiucharan|248|45
+Purwa Sridat|248|45
+Purwa Shiuraj|248|45
+Purwa Suklahia|248|45
+Purwa Saun|248|45
+Purwa Sahal|248|45
+Purwa Sukhla|248|45
+Purwa Shukul|248|45
+Purwa Ashraflal|248|45
+Purwa Subedal|38|27
+Purwa Suchit|38|27
+Purwa Sital Singh|38|27
+Purwa Sahai|38|27
+Purwa Sarju|38|27
+Purwa Shiudayal|38|27
+Purwa Sukhu|38|27
+Purwa Sucha|38|27
+Purwa Shiuparayan|38|29
+Purwa Shiudat|38|29
+Purwa Shiunandao|38|29
+Purwa Shiuparshad|38|27
+Purwa Sewak|38|29
+Purwa Safal|38|27
+Purwa Sital|38|29
+Purwa Sahai|38|29
+Purwa Sahbaj Khan|38|29
+Purwa Shah|38|47
+Purwa Sadhai|38|48
+Purwa Sarju|38|29
+Purwa Shiv|38|48
+Purwa Sukhaiohain|38|29
+Purwa Sahal|38|48
+Purwa Sukali|38|48
+Purwa Shiupaltan|38|29
+Purwa Shiunand|38|48
+Purwa Shiudayal|38|29
+Purwa Shiuraji|248|45
+Purwa Sheodayal|248|45
+Purwa Samar|248|45
+Purwa Sahi|38|29
+Purwa Shyam Sendar|248|45
+Purwa Sisam|38|29
+Purwa Sangti|248|45
+Purwa Sudin|248|45
+Purwa Shiudayal|248|45
+Purwa Shiupal|248|45
+Purwa Supai|461|49
+Purwa Sadhar|38|48
+Purwa Shri|38|48
+Purwa Shukul|38|48
+Purwa Shiuraj|38|27
+Purwa Subha|248|45
+Purwa Sukhram|38|27
+Purwa Sada|38|48
+Purwa Shiuratan|38|29
+Purwa Shibdayal|38|29
+Purwa Shib Daj|38|29
+Purwa Shiudas|38|48
+Purwa Sitagam|248|45
+Purwa Sanwan|38|29
+Purwa Sheonarayan Singh|700|33
+Purwa Sheobakhsh|97|35
+Purwa Sheobalak|38|29
+Purwa Sheolal|38|47
+Purwa Shukul|38|47
+Purwa Shamsher|38|47
+Purwa Shankar Dat|38|47
+Purwa Sadwain|38|47
+Purwa Shankar|38|48
+Purwa Sadawan|38|48
+Purwa Sahai|38|48
+Purwa Sabdhan|248|45
+Purwa Sital|248|43
+Purwa Srinawas|248|43
+Purwa Supali|248|43
+Purwa Surat Rai|248|45
+Purwa Sanwan|248|45
+Purwa Sukhdeo|248|45
+Purwa Sarauti|248|45
+Purwa Sahin|248|45
+Purwa Shiuram|248|45
+Purwa Sahai|248|45
+Purwa Shiu Lal|248|43
+Purwa Sewa|248|43
+Purwa Sadhai|248|43
+Purwa Sampat|248|43
+Purwa Shiu Ghulam|248|43
+Purwa Sunhane|248|43
+Purwa Subdan|248|43
+Purwa Sumeri|248|43
+Purwa Sahibuddin|248|43
+Purwa Sanehi|248|43
+Purwa Shankar|248|43
+Purwa Salar|461|49
+Purwa Sukhram|461|49
+Purwa Surajbali|248|43
+Purwa Suphal|248|43
+Purwa Shiudin|248|43
+Purwa Shiunandan|461|49
+Purwa Santahal|461|49
+Purwa Saini|461|50
+Purwa Sangam|248|43
+Purwa Sundardei|461|51
+Purwa Simneth|461|51
+Purwa Shukul|461|51
+Purwa Subedar|461|51
+Purwa Semar|461|51
+Purwa Shiunandan|248|43
+Purwa Santi|248|43
+Purwa Sarhai|248|45
+Purwa Shabraha|461|49
+Purwa Subedar|461|49
+Purwa Sukram|461|49
+Purwa Shiuratan|248|45
+Purwa Sufli|461|49
+Purwa Sukhdeo|461|49
+Purwa Shiudin|461|49
+Purwa Sital|38|48
+Purwa Shiudayal|38|48
+Purwa Sain|38|48
+Purwa Sidhi|38|48
+Purwa Shiuhark|38|48
+Purwa Srineth|38|48
+Purwa Asain|38|48
+Purwa Shukul|461|49
+Purwa Shiu Harakhlal|461|49
+Purwa Sital|461|49
+Purwa Sawaddi|38|48
+Purwa Singhu|38|48
+Purwa Shiudat|38|48
+Purwa Shri Tewari|461|51
+Purwa Sital Bakhsh|461|51
+Purwa Shankar|461|51
+Purwa Sitaram|461|51
+Purwa Sattu|461|49
+Purwa Sarai|38|52
+Purwa Sukhdin|38|47
+Purwa Salahpur|38|52
+Purwa Sheobaran|38|47
+Purwa Shukul|38|52
+Purwa Asalat Khan|200|53
+Purwa Shiunath|319|54
+Purwa Shiu Bakhsh|319|54
+Purwa Sarjudin|319|54
+Purwa Saimarpur|319|54
+Purwa Sorahia|319|54
+Purwa Semrahia|319|54
+Purwa Suchit|319|54
+Purwa Suifal Kurmi|319|54
+Purwa Singahi|319|55
+Purwa Sukhraj Kurmi|319|54
+Purwa Sentha|319|54
+Purwa Sunarpur|319|54
+Purwa Samjhawan|319|55
+Purwa Singahia|319|55
+Purwa Sonaran|319|55
+Purwa Shiu Lal|319|54
+Purwa Saharanpur|319|55
+Purwa Sannu Singh|200|53
+Purwa Subansa|337|56
+Purwa Sheonand Kurmi|319|57
+Purwa Sukhdeo|319|57
+Purwa Siswa|319|57
+Purwa Siswari|319|57
+Purwa Sehunda|634|58
+Purwa Shukul|461|50
+Purwa Shiu Ghulam|461|59
+Purwa Shaikh Abmadpur|337|60
+Purwa Sandasi|359|61
+Purwa Shiunandan|634|62
+Purwa Shaikh|359|61
+Purwa Sanman|231|63
+Purwa Sahai|634|62
+Purwa Sugapankhi|634|58
+Purwa Shiu Bakhsh|231|64
+Purwa Sahai|231|63
+Purwa Sursi|231|65
+Purwa Shukul|461|66
+Purwa Shiamsundar|461|66
+Purwa Sukhraj Singh|337|67
+Purwa Sital|634|68
+Purwa Shiubaran|634|68
+Purwa Sarju|231|65
+Purwa Sardaha|231|65
+Purwa Sewak|337|69
+Purwa Shiulal|461|66
+Purwa Saran|337|69
+Purwa Shiutahal|337|69
+Purwa Shiughulam|337|69
+Purwa Shiubaran|337|69
+Purwa Swarath|337|69
+Purwa Sukhu|337|69
+Purwa Sidhu|337|69
+Purwa Sarju|337|69
+Purwa Shiamdat|231|65
+Purwa Sahi|337|69
+Purwa Samru|337|69
+Purwa Surajbali|337|69
+Purwa Sri|337|69
+Purwa Shiunandan|337|69
+Purwa Shiunath|337|69
+Purwa Shiuparshad|337|69
+Purwa Sonbar|337|69
+Purwa Shukul|337|69
+Purwa Sripal|337|69
+Purwa Selu|337|69
+Purwa Shiumangal|337|69
+Purwa Shukul|337|60
+Purwa Sudhan|337|60
+Purwa Sajni|337|60
+Purwa Surat|337|60
+Purwa Santu|337|70
+Purwa Salamat|337|60
+Purwa Subha|337|69
+Purwa Shiucharan|231|63
+Purwa Surat|231|71
+Purwa Shukul|231|72
+Purwa Shiu Sampat|231|71
+Purwa Shankar Dayal|231|71
+Purwa Suchit|231|73
+Purwa Sadanand|231|71
+Purwa Sugaha|231|73
+Purwa Sarju|231|71
+Purwa Shaikh|231|71
+Purwa Shankarbari|231|74
+Purwa Sukul|97|12
+Purwa Surat|348|75
+Purwa Shiwala|175|76
+Purwa Sakta|175|76
+Purwa Surji|175|76
+Purwa Singhan|175|76
+Purwa Surji|47|15
+Purwa Sirkirah|175|76
+Purwa Sital|47|77
+Purwa Shahpur|47|77
+Purwa Said|325|78
+Purwa Satian|325|78
+Purwa Sarayan|325|78
+Purwa Sobha|336|79
+Purwa Ashraf Ali|336|80
+Purwa Sanwal Singh|47|77
+Purwa Sher Khan|47|77
+Purwa Sheodin Misar|47|77
+Purwa Sukha Singh|336|81
+Purwa Sadhu Das|336|81
+Purwa Sital Pande|336|81
+Purwa Shiu Dutt|336|81
+Purwa Shankalpa|336|81
+Purwa Salik Misr|336|81
+Purwa Sophal Singh|336|81
+Purwa Shiuratan Singh|336|81
+Purwa Sarju Parshad|336|81
+Purwa Sukran Singh|336|81
+Purwa Sipaiya|336|81
+Purwa Shiudarshan Singh|336|81
+Purwa Shankar|336|31
+Purwa Sohai|325|78
+Purwa Subedar|325|82
+Purwa Satian|325|82
+Purwa Siri Kishan|336|31
+Purwa Shakhan|325|82
+Purwa Sahib|325|23
+Purwa Sarju Shukul|700|83
+Purwa Sitalia|47|84
+Purwa Sahaspur|47|84
+Purwa Asa|462|2
+Purvasungamanchipalle|278|85
+Purawas|179|86

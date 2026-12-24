@@ -1,0 +1,295 @@
+|Lamphelpat|Ajgarbahar|Chungthang|Ngopa|Balaghat|Lormi|Chintapalle|Bhokar|Ausa|Khalsi|Talera|Kumbhraj|Mahabaleshwar|Poo|Srinagar North|Laroka|Khour|Vikas Nagar|Lansdowne|Kandukur|Khurai|Shahgarh|Maitha|Badgaon Dhasan|Haflong|Longmai|Karimganj|Lanka|Mandawar|Koteranka|Darhal|Karsog|Ani|Kandaghat|Udaipura|Silwani|Bankhedi|Jamai|Malpura|Darjeeling Pulbazar|Rangli Rangliot|Rongli|Wadwani|Latur|Chakur|Omarga|Antagarh|Abhanpur|Mukhed|Damoh|Shahpura|Jabera|Majholi|Patan|Jabalpur|Gorakhpur|Adhartal|Etah|Gotegaon|Dhanora|Seoni|Keshampet|Sawayajpur|Ghatigaon|Kalpi|Chunar|Chakia|Badoni|Datia Nagar|Zamania|Bhainsdehi|Ramchandrapur|Dandai|Banda|Bindki|Mohammad Ganj|Kandi|Basoda|Garhwa|Fatehpur|Jiwati|Atarra|Panna|Majhgawan|Badlapur|Shahnagar|Handia|Sadar|Gunnor|Lalganj|Chitrangi|Buhana|Sarai|Gonda|Dhampur|Rikhanikhal|Rajapur|Syalde|Mankapur|Tulsipur|Itwa|Bansi|Jaisinghpur|D H Pora|Kadipur|Patti|Shahganj|Harraiya|Aripal|Campierganj|Khajni|Gola|Rudrapur|Padrauna|Chhatroo|Sihora|Badwara|Jalalabad|Pathankot|Dalhousie|Jalgaon|Khuldabad|Bichhiya|Baihar|Muzaffarnagar|Dinanagar|Chhuikhadan|Dasua|Hoshiarpur|Belgahana|Pendra Road Gorella|Poundi Uproda|Birsa|Kota|Sakri|Gandai|Dongargarh|Pithora|Bagbahra|Churah|Saluni|Dareeni|Chhuriya|Mohla|Dondi Luhara|Dindori|Bajag|Holi|Baijnath|Pathariya|Bhatapara|Khundian|Bhinay|Basna|Saraipali|Wadrafnagar|Chainpur|Pauri|Yamkeshwar|Raigarh|Ambabhona|Baramkela|Bijepur|Orient|Ulunda|Mahasi|Vatticherukuru|Jagdalpur|Nandapur|Gairsain|Chaukhutiya|Ramnagar|Bagwalipokhar|Lamgada|Nainital|Dhari|Nanakmatta|Haldwani|Someshwar|Garud|Pach Deuri|Bhorey|Kafligair|Meerganj|Nawabganj|Bisalpur|Hussainabad|Nabinagar|Padwa|Bairia|Amas|Banke Bazar|Lawalaung|Pathalgora|Itkhori|Badami|Karkal|Darbhanga|Madhogarh|Sikti|Baisi|Godda|Poornagiri|Shahabad|Amaravathi|Kollam|Patratu|Kanke|Khunti|Bandgaon|Dobhi|Chatra|Gudri|Tandwa|Bero|Bharno|Simdega|Palkot|Kolebira|Jaldega|Bano|Sasan|Manjhari|Lahunipara|Tikaetpali|Raikia
+Leme|BR||5
+Le Mans|FR||5
+Lemmi|631||4
+Lama|BD||4
+Leamington|CA||4
+L'Amoreaux|CA||4
+La Mesa|CO||4
+Lemgo|DE||4
+la Maternitat i Sant Ramon|ES||4
+la Marina de Port|ES||4
+Lami|FJ||4
+Le Mee-sur-Seine|FR||4
+La Madeleine|FR||4
+Lamin|GM||4
+Le Moule|GP||4
+Lamia|GR||4
+Lamongan|ID||4
+Lamerd|IR||4
+Lamezia Terme|IT||4
+Lamu|KE||4
+La Magdalena Atlicpac|MX||4
+Laem Chabang|TH||4
+La Mornaghia|TN||4
+La Mohammedia|TN||4
+La Marsa|TN||4
+La Mesa|US||4
+La Mirada|US||4
+Lemon Grove|US||4
+Lemoore|US||4
+Lamshang|604|1|3
+Lm|541||3|T
+La Mana|EC||3
+Lam Tin|HK||3
+La Magdalena Tlaltelulco|MX||3
+Laem Sing|TH||3
+Laem Ngop|TH||3
+Lemay|US||3
+La Marque|US||3
+Lemont|US||3
+Lamont|US||3
+Lemru|392|2
+Lema|113|3
+Lamzawl|731|4
+Lamta|335|5
+Lamni|657|6
+Lammasingi|734|7
+Lamkane|121|8
+Lamjan|367|9
+Lamayuru|160|10
+Lamakho|292|11
+Lamakhera|228|12
+Lamaj|483|13
+Lamache|174|14
+Lam|39|15
+Lam|87|16
+Lam|202|17
+Lamanipur|569|18
+Lamrara|240|19
+Lemur|376|20
+Lamethi|73|21
+Lamnau|73|22
+Lamahra|464|23
+Lamera|29|24
+Lama Disa|114|25
+Lamdanmai|712|26
+Lamajuar|388|27
+Lamsakhang|647|28
+Lamachpur|345|29
+Lamadar|87|30
+Lami Baihk|87|31
+Lamtir|143|32
+Lami Bathrew|143|32
+Lamidhar|163|33
+Lamsar|45|34
+Lamta|88|35
+Lamanav|88|36
+Lamta|216|37
+Laminiya|285|38
+Lamia|26|39
+Lamagaon|272|40
+Lamahata|272|41
+Lamaten|751|42
+Laman Tanda|297|43
+Laman Tanda|367|44
+Laman Tanda|367|9
+Laman Tanda|367|45
+Laman Tanda|111|46
+Laman|394|47
+Lamkanhar|394|47
+Lamkeni|89|48
+Laman Tanda|121|49
+Lamti Khurd|274|50
+Lamti Kalan|274|50
+Lamheta|210|51
+Lamtara|274|52
+Lamti|210|53
+Lamheta|210|54
+Lamkana|210|53
+Lami|210|51
+Lamheti|210|55
+Lamheta|210|56
+Lamti|210|57
+Lameta|250|58
+Lamheta|120|59
+Lamta|62|60
+Lamajoti|62|61
+Lemamidi|376|62
+Lamkan|220|63
+Lamanpura|224|64
+Lamsar|206|65
+Lamuwan|135|66
+Lamia|566|67
+Lamkana|270|68
+Lamayacha|270|69
+Lamui|236|70
+Lamghati|315|71
+Lamhartola|651|72
+Lamitola|458|73
+Laman|330|74
+Lamehcha|245|75
+Lemuatikartola|110|76
+Lamari Kalan|458|77
+Lamari Khurd|458|77
+Lamaniya|12|78
+Lemral|458|79
+Lamehta|245|80
+Lamuri|587|81
+Lamehta|330|82
+Lamd|107|83
+Lama|65|84
+Lamhan|200|85
+Lamtara|107|86
+Lamhai|348|87
+Lamahi|13|88
+Lamkush|107|89
+Lamaua|135|90
+Lamsarai|622|91
+Lamiya ki Dhani|196|92
+Lamidah|622|93
+Lamti|233|94
+Lamia|301|95
+Lamdhar|240|96
+Lamiyari|565|97
+Lamheta|565|97
+Lamadhunga|346|98
+Lamti Ukrahwa|233|99
+Lamuia Dih|463|100
+Lamuia|359|101
+Lamui|359|102
+Lamkana|38|103
+Lamimarg|596|104
+Lamoli|38|105
+Lamiah|97|106
+Lamia|200|107
+Lamti|319|108
+Lamtihwa|200|107
+Lam|610|109
+Laminiohhan|780
+Lamui Tal|359|102
+Lamar|596|104
+Lamuiya|231|110
+Lamuhi|231|56
+Lamti|231|111
+Lamatia|231|112
+Lamkani|269|113
+Lamuha|360|114
+Lamridhar|585|115
+Lamtara|210|116
+Lamkana|543|117
+Lamochar Khurd|520|118
+Lamochan Kalan Uttar|520|118
+Lamin|523|119
+Lamera|288|120
+Lamanjan Budrukh|205|121
+Lamangaon|480|122
+Lamantola|142|123
+Lamantola|335|124
+Llmaspur|129|125
+Lamin|226|126
+Lamra|743|127
+Lamin|215|128
+Lama|215|129
+Lamridabri|299|130
+Lamna|742|131
+Lamna|392|132
+Lamantola|335|133
+Lamerpara|299|134
+Lamer|299|135
+Lamti|743|127
+Lamrapara|743|136
+Lamaninbhata|84|137
+Lamidih|417|138
+Lamkeni|417|139
+Lamhag|288|140
+Lamipatti|288|140
+Lamhaota|288|141
+Lam|188|142
+Lammeta|84|143
+Lamti|747|144
+Lamti|653|145
+Lamantola|400|146
+Lamsantola|400|147
+Lamu|288|148
+Lamehr|188|149
+Lamkena|299|134
+Lamti|657|150
+Lamti|652|151
+Lamehr|188|152
+Lamgara|351|153
+Lamkasa|417|154
+Lamkeni|417|155
+Lamisarar|417|139
+Lamori|651|156
+Lamoiyatanr|110|157
+Lamtitoli|110|157
+Lamkhani Tok|240|158
+Lamkhet|240|159
+Lamidarha|90|160
+Lamipali|534|161
+Lamipali|755|162
+Lemdher|534|163
+Lamtibahal|401|164
+Lamtur|635|165
+Lamri Ahlad Singh|336|166
+Lemallepadu|227|167
+Lamani|320|168
+Lamdampalle|734|7
+Lamada|168|169
+Lamidhar|287|170
+Lamiari|346|98
+Lamkason|346|171
+Lamtanda|124|172
+Lamgadha|346|173
+Lamgara|346|174
+Lamjala|124|175
+Lama Ijar|124|176
+Lama Khera|452|177
+Lama Khatta|124|178
+Lamgara|346|179
+Lamchula|450|180
+Lamkan|360|114
+Lami Chaur|232|181
+Lami Chaur|232|182
+Lamgarh|450|183
+Lamkot|346|174
+Lamra|452|113
+Lamkan|322|184
+Lamkhera|322|185
+Lamaua|101|186
+Lamar|110|187
+Lemo Khap|338|188
+Lami|110|189
+Lamuhi|332|190
+Lemua|238|191
+Lemuiya|238|192
+Lemodih|589|193
+Lemoia|589|194
+Lemodih|589|195
+Lamana Tanda|492|196
+Lamadel|494|197
+Leama|273|198
+Lamta|62|61
+Lamgampura|206|199
+Lemwa|373|200
+Lamat Phulbari|94|201
+Lamhatikar|396|202
+Lamsatri|451|203
+Lamhara|220|204
+Lemalle|752|205
+Lamdachiraseri|472|206
+Lemruatoli|632|207
+Lem|632|207
+Lem|81|208
+Lamlum|618|209
+Lamtar|52|210
+Lemogara|238|211
+Lamta|589|193
+Lem|589|212
+Lamdar|52|213
+Lemua|589|214
+Lamkana|81|215
+Lamkitoli|447|216
+Lamkitoli|395|217
+Lamduntoli|447|218
+Lamkitoli|395|219
+Lamdega|395|220
+Lamdegabiru|395|220
+Lemsatoli|395|220
+Lamgarh|395|221
+Lammal|68|222
+Lamjhori|52|223
+Lamsi|37|224
+Lamsi|37|225
+Lamungia|402|226

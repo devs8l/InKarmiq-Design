@@ -1,0 +1,39 @@
+|Chikhli|Karnah|Kannauj|Mat|Bilgram|Gyaraspur|Ramsanehighat|Haidergarh|Maharajganj|Sultanpur|Khaga|Rudauli|Jalalpur|Nizamabad|Mahanpur|Phulpur|Nainpur|Churah|Chamba|Multhan|Kasaragod|Jhalda I|Bishunpur
+Ouahigouya|BF||5
+Uherske Hradiste|CZ||4
+Ohringen|DE||4
+Ohligs|DE||4
+Ohegy|HU||4
+Ohara|JP||4
+Oharu|JP||4
+Ohrid|MK||4
+Ohafia-Ifigh|NG||4
+Ohangaron|UZ||4
+Uhersky Brod|CZ||3
+Ohond|568|1
+Uohhan|641|2
+Uhidapur|471|3
+Ohawa|139|4
+Ohadpur|220|5
+Uhar Kotra|12|6
+Oharpur|325|7
+Ohramau|325|8
+Oharpur|92|9
+Uharpur|38|10
+Ohadpur|245|11
+Ohramau|248|12
+Ohadpur|461|13
+Ohadpur|337|14
+Ohdaripur|337|14
+Ohni|337|14
+Uohha Pind|180|15
+Oharpur|348|16
+Ohani|142|17
+Ohia|288|18
+Uhar|288|18
+Ohli|288|19
+Uhldhar|188|20
+Uhrangala|515|21
+Uhupiri|93|22
+Uhatu|93|22
+Ohdartoli|447|23

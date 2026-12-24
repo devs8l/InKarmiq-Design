@@ -1,0 +1,236 @@
+|Berla|Jabalpur|Ajmer|Medininagar Daltonganj|Vijaynagar|Patan Veraval|Sirohi|Kotri|Luni|Bhinay|Atru|Atrauli|Durgkondal|Titabor|Bhangar I|Kalka|Dataganj|Etawah|Ghuwara|Pokaran|Bhuragaon|Diphu|Chand|Badhra|Kupwara|Ashla|Kalbog|Jubbal|Narag|Rajpur|Tijara|Lachhmangarh|Kathumar|Kalsi|Niwai|Begamganj|Silwani|Tendukheda|Shamli|Baraut|Muzaffarnagar|Ghoda Dongri|Gadarwara|Sardhana|Kotra|Gangrar|Sarwar|Beawar|Atholi Paddar|Dehradun|Kotepally|Buhana|Bulandshahr|Bhimbhauri|Loha|Mukhed|Jalesar|Lakhnadon|Seoni|Kurai|Baseri|Mania|Kasganj|Konch|Rath|Jhiranya|Burhanpur Nagar|Chandauli|Seoni Malwa|Maunath Bhanjan|Mothey|Rampur|Moth|Sohagpur|Jamai|Pandhurna|Amarwara|Mirzapur|Sadar|Dhanora|Ghansaur|Kairana|Surajgarh|Palhawas ST|Laharpur|Gonda|Robertsganj|Ramsanehighat|Chandpur|Uri|Colonelganj|Payagpur|Bilari|Manjhanpur|Utraula|Azamgarh|Campierganj|Khajni|Gola|Gool|Dhimarkheda|Sihora|Venkatapuram|Barhi|Majalta|Jammu|Ramkote|Billawar|Mahanpur|Meghnagar|Indora|Nurpur|Bhattiyat|Sawer|Dera Gopipur|Jawali|Dindori|Bichhiya|Deori|Daulatpur Chowk|Badnagar|Seepat|Tundra|Pithora|Biswan|Churah|Saluni|Chamba|Sihunta|Bodla|Fatehpur|Mungeli|Jawalamukhi|Panjehra|Mandap|Kotli|Padhar|Dehar|Darlaghat|Phooliya Kalan|Jahazpur|Deoli|Turekela|Chaupal|Makdon|Kalpa|Sagar|Raigarh|Baramkela|Khujner|Barapali|Bhairamgarh|Jeypore|Machh Kund|Narayanpatana|Bandhugaon|Balijipeta|Gurla|Narsinghgarh|Barhara|Sumerpur|Jhabua|Ranapur|Haldwani|Sardarpur|Kuwaria|Badnor|Hurda|Bhilwara|Nawanagar|Ashta|Kasaragod|Puttur|Misrikh|Mandro|Borio|Maheshpur|Powayan|Shahabad|Hardoi|Mitauli|Madha|Madanapalle|Bangarapet|Bestawaripeta|Nuagaon|Ramgarh|Tamar I|Gudri|Jagannathpur|Manora|Pakar Tanr|Khuntpani|Tonto|Palalahada|Jujomura|Banigochha
+Berlin|DE||7
+Bareilly|322||6||बरेली
+Bareli|88||4||बरेली
+Berlin Koepenick|DE||4
+Barletta|IT||4
+Barlad|RO||4
+Berla|655|1|3
+Barela|210|2|3||बरेल
+Barla|351|3|3
+Baralota|110|4|3
+Baral|351|5|3
+Bar-le-Duc|FR||3
+Bherala|665|6
+Barlot|50|7
+Barliyas|308|8
+Barliya|194|9
+Barali|351|10
+Barlanga|784
+Barlan|442|11
+Barla|349|12
+Barheli|394|13
+Barhalla|387|14
+Baral|501|15
+Bharal|516|16
+Bherla|295|17
+Baralokpur|249|18
+Barelakhera|286|19
+Barla|207|20
+Bara Laokuti|384
+Baralimarigaon|545|21
+Barlum|183|22
+Barelipar Mal|285|23
+Berla|668|24
+Bralan|641|25
+Berl|143|26
+Bharal|53|27
+Berli|53|28
+Beral|53|28
+Barl Bhun|51|29
+Bharli|51|30
+Berla|345|31
+Berla|345|32
+Barla|345|33
+Baral|569|34
+Barhhala ki Dhani|26|35
+Bareli|88|36
+Bareli|88|37
+Bareli|120|38
+Barla Jat|699|39
+Bharal|561|40
+Baralsi|129|41
+Bareli|315|42
+Bareli|120|43
+Bareli Kalan|120|43
+Bharala|136|44
+Barli|23|45
+Barliya|282|46
+Barla|129|41
+Barla|351|10
+Barla|351|47
+Barl|351|48
+Bharliot|585|49
+Barlowganj|569|50
+Beral|676|51
+Barala ki Dhani|196|52
+Baral|294|53
+Berla|655|54
+Berali|121|55
+Berli Buzurg|121|56
+Berli Khurd|121|56
+Baral Kalyanpur|250|57
+Barela|62|58
+Barelipar|62|59
+Barelipar|62|60
+Bharli|440|61
+Barelpura|440|62
+Barela|612|63
+Barhal|206|64
+Barel|223|65
+Bharlen|529|66
+Barli|533|67
+Barla|566|68
+Barli|566|68
+Bharlay|216|69
+Barlai|466|70
+Barlakonda Tanda|675|71
+Barli|544|72
+Baral|197|73
+Bareli|216|74
+Barelipar|285|75
+Barelipar|285|76
+Barela|285|77
+Baral Bari|135|78
+Baralpur|135|78
+Bharlai|13|79
+Barela|62|80
+Bareli|62|80
+Barela|62|81
+Barala Kukarheri|699|82
+Berla|196|83
+Berli Khurd|571|84
+Berli Kalan|571|84
+Barela|47|85
+Barlar Purwa|233|86
+Barela|624|87
+Bareli Kalan|62|80
+Barela|325|88
+Baral|301|89
+Bralipura|324|90
+Baral|233|91
+Barhal Purwa|336|92
+Bharli|132|93
+Bharla|132|93
+Bareli|233|86
+Barlaha|558|94
+Bareli|463|95
+Barhalganj|337|96
+Barlighat|231|97
+Barla|231|98
+Barela|231|99
+Barala|613|100
+Bareli|543|101
+Bareli|210|102
+Barlagudem|727|103
+Barela|543|104
+Baral|22|105
+Baral|202|106
+Beral|180|107
+Berla|180|108
+Barlar|180|109
+Barli|180|109
+Barliapara|199|110
+Bharlahr|188|111
+Baral|188|112
+Baral Bhalun Protected Forest|188|112
+Barlialan da Bagh|288|113
+Barlai|211|114
+Bareli|62|81
+Barla|188|115
+Barela|188|116
+Barelatola|400|117
+Bharli Lutiachuha|142|118
+Baralghat|365|119
+Barlag|444|120
+Barlia|21|121
+Bareli|299|122
+Bareli|652|123
+Bara Loramtola|417|124
+Bara Loram|417|124
+Bareli|47|85
+Barela|47|125
+Bharala|288|126
+Baral|288|127
+Baralka|288|126
+Bharali|288|128
+Bharela|288|129
+Barhelitola|394|13
+Bhareli|412|130
+Barlara|325|131
+Barela|325|131
+Barela Kalan|657|132
+Barela Khurd|657|132
+Bar Lahr|188|133
+Bharal|188|133
+Berli|188|133
+Berla|45|134
+Barl|143|135
+Beral|143|136
+Bharelan|143|137
+Bharalang|143|137
+Baral|143|138
+Berl|45|139
+Barlakhera|351|10
+Barla|308|140
+Barla Polia|308|141
+Barla|26|142
+Barla|334|143
+Baral|53|144
+Bharliya|21|145
+Brelangi|174|146
+Berala|58|147
+Barlia|90|148
+Bharali|755|149
+Barlawda|86|150
+Barlabahal|534|151
+Barla|586|152
+Barlahandl|168|153
+Barlipada|168|154
+Berla|168|155
+Barla Alamanda|168|156
+Barli|753|157
+Barlapeta|377|158
+Barliya|86|159
+Bara Lauhar|305|160
+Barli|109|161
+Barlipara|199|162
+Barlipara|199|163
+Bharalpur Number Two|124|164
+Barla|266|165
+Barlia|443|166
+Bharalia|308|167
+Bharlias|308|168
+Barlabhira ka Khera|308|169
+Barla Maphi|308|8
+Baraleo|407|170
+Barlia|63|171
+Barlia Baramad|63|171
+Beralum|515|172
+Barla|276|173
+Barela|47|174
+Bara Lachhmi|456|175
+Bara Lohanda|456|176
+Baralpukhar|457|177
+Barhela|60|178
+Barela|220|179
+Barela|220|180
+Bhera Lal|175|181
+Barloni|44|182
+Barlapalle|736|183
+Barli|170|184
+Barlakunta|98|185
+Bara Luni|555|186
+Barlong|632|187
+Barlanga|81|188
+Bera Lumin|52|189
+Barla|52|190
+Barlao|454|191
+Barhaleta|395|192
+Bara Lagia|52|193
+Bara Lisia|52|194
+Bara Lota|52|193
+Bar Ludung|553|195
+Barloi|68|196
+Barhalia|555|197
+Barelipar|285|23

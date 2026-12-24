@@ -1,0 +1,137 @@
+|Tiruppursouth|Kattumannarkoil|Ferrargunj|Bhatwari|Niwas|Shahpura|Lanji|Dodamarg|Tasgaon|Bandipora|Katra|Bhadra|Prithvipur|Jalalabad|Bagachnogi|Theog|Kotkhai|Pachhad|Malsisar|Arvi|Amla|Dhampur|Balod|Mudkhed|Mandrayal|Tilhar|Shahabad|Kolaras|Achampet|Machhlishahr|Muktainagar Edlabad|Sakaldiha|Kargahar|Dudhi|Adhaura|Narayanganj|Deosar|Chitrangi|Kerakat|Jamunaha|Unchahar|Payagpur|Kunda|Utraula|Tanda|Allapur|Phulpur|Khalilabad|Kundam|Nowrozabad|Kurud|Shahade|Sadak Arjuni|Mukerian|Malihabad|Jawali|Dongargaon|Bemetara|Majheen|Jogindarnagar|Bilaspur Sadar|Fatehgarh Sahib|Mahmudabad|Kalyanasingpur|Chandrapur|Daudnagar|Bhikiasain|Ranikhet|Kosya Kutauli|Kanda|Dataganj|Bhagwanpur Hat|Baniapur|Jehanabad|Siswan|Jagdishpur|Dumaria|Panki|Katkamsandi|Ladania|Badami|Hoovina Hadagalli|Bangalore (North)|Bibhutpur|Mohanpur|Mayur Hand|Roh|Madhepur|Naokothi|Kharagpur|Madhepura|Kutumba|Deo|Bodh Gaya|Parsa|Dhuraiya|Noorsarai|Duvvur|Ramapuram|Chowdepalle|Puthalapattu|Puttur|Sullurpeta|Perinthalmanna|Mettupalayam|Kottarakkara|Thiruvananthapuram|Raidih|Peshrar|Thethaitangar|Ambasamudram|Cheranmahadevi|Eral|Aravakurichi|Dindigulwest|Salem|Vazhapadi|Kumardungi|Champua|Kawakol|Marauna|Satar Kataiya|Athmallik
+Mannargudi|437||4||मन्नर्गुडी
+Mannarakkat|357||4
+Maner|103||4||मनेर
+Manari|BR||4
+Manresa|ES||4
+Mannar|LK||4
+Mannarai|629|1|3
+Mannarkad|357||3|T
+Mannargudi|433|2
+Mannar Ghat|339|3
+Maneri|17|4
+Maneri|142|5
+Maneri|400|6
+Maneri|335|7
+Maneri|368|8
+Manerajuri|598|9
+Manarnar|583|10
+Manara|614|11
+Menhariyan|460|12
+Manertha|728|13
+Manhar|60|14
+Manharla|143|15
+Manra|53|16
+Manroli|53|17
+Manraya|51|18
+Manruppura|196|19
+Maneri|9|20
+Manrai|315|21
+Manraia|301|22
+Menrki|653|23
+Manarwadi|121|24
+Manrhi Bhat|441|25
+Manrai|60|26
+Menrai|220|27
+Manhro|57|28
+Mannervarupalli|681|29
+Manrar Dih|200|30
+Manarkhed|205|31
+Menrhwa|566|32
+Man Rupaitha|76|33
+Manrutola|624|34
+Manradag|544|35
+Maneri|142|36
+Manrwa|622|37
+Manriha|622|38
+Manera|200|39
+Manhar Tara|358|40
+Manhar|92|41
+Manhar Sharqi|92|41
+Manera|336|42
+Manar|97|43
+Maneria|463|44
+Maneripur|461|45
+Manrarmau|461|46
+Maner Kalan|337|47
+Maner Khurd|337|47
+Manraulia|634|48
+Manera|210|49
+Maneri|559|50
+Manreli|393|51
+Manrad|370|52
+Maneri|365|53
+Maner|215|54
+Manhar Khera|154|55
+Manara|188|56
+Maneri|84|57
+Manrai|655|58
+Manera|188|59
+Manaru Dom|143|60
+Manaru|143|60
+Manr|298|61
+Manhera|477|62
+Manera|47|63
+Manarguda|404|64
+Mannarigam|404|65
+Manar|338|66
+Manral Dhura|346|67
+Manri|346|67
+Manari|346|68
+Manarsa|124|69
+Manran Kamra|450|70
+Manharia|295|71
+Manrar Kalan|46|72
+Menruka|66|73
+Manrua|406|74
+Manara|46|75
+Manrai|305|76
+Manrar|238|77
+Manran|110|78
+Manrarpatti|589|43
+Manar|218|79
+Manharwa|152|80
+Maneri|492|81
+Mannerumasalavada|761|82
+Mannarayanpalya|328|83
+Manaratola|69|84
+Manrar|238|85
+Manhari|589|86
+Manra|119|87
+Menarahi|152|88
+Manerpur|318|89
+Manari|130|90
+Manhara|372|91
+Manrar Gopal|338|92
+Manrwa|338|93
+Manrai|238|94
+Manrar|66|95
+Manharpur|550|96
+Manara|123|97
+Manerampalle|278|98
+Mannaruvandlapalle|736|99
+Manrimakulapalle|281|100
+Mannaravandlapalli|281|101
+Mannaruayyakhandriga|759|102
+Mannarupoluru|759|103
+Mannarmala|145|104
+Mannar|279|105
+Manarakod|472|106
+Mannara|473|107
+Manrokonatoli|447|108
+Manra|399|109
+Manrakhantoli|395|110
+Mannarkovil|469|111
+Manarmangalam|469|112
+Mannarayantattu|378|113
+Manarpatti|490|114
+Mannarkottai|488|115
+Mannarkulakkudi|433|2
+Mannarpalaiyam|70|116
+Mannarpalaiyam|70|117
+Manrada|52|118
+Manarpur|179|119
+Manara|119|120
+Manharpatti|371|121
+Manhara|71|122
+Manarbera|553|123

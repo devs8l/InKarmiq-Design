@@ -1,0 +1,131 @@
+|Unguturu|Hosdurg|Satakha|Krishnarajpet|Bangalore (East)|Siwani|Kolayat|Sardarshahar|Udayarpalayam|Mandavalli|Nohar|Fazilka|Abohar|Muzaffarnagar|Jansath|Bahin ST|Nanded|Pali|Sawayajpur|Badarwas|Shadhora|Bada Malhera|Nateran|Vidisha|Hatta|Indergarh|Dudhi|Danda|Najibabad|Gonda|Chandpur|Dhampur|Thakurdwara|Tiloi|Harraiya|Ghazipur|Dahi|Baglan|Depalpur|Khargone|Narayanganj|Patan|Amgaon|Jaijaipur|Chamba|Dindori|Naina Devi|Khariar|Chando|Mawana|Moradabad|Bijapur|Gangaloor|Kundapura|Narala|Jagdalpur|Gummalakshmipuram|Dohad|Sikanderpur|Nawabganj|Pilibhit|Rafiganj|Tirthalli|Sringeri|Kasaragod|Vellarikkundu|Harpanahalli|Puttur|Vatakara|Jiwati|Virajpet|Dandkhora|Karandighi|Goalpokhar II|Wallajah|Kilpennathur|Annur|Perundurai|Uthukuli|Sankari|Thiruvarur|Bandgaon|Srirangam|Marungapuri|Alangudi|Devakottai|Rajasingamangalam|Aravakurichi|Veppanthattai|Jujomura|Gochhapada|Kiakata
+Cixi|CN||7
+Kikolo|AO||6
+Kikwit|CD||6
+Qiqihar|CN||6
+Kikuyu|KE||6
+Cikarang|ID||5
+Cikampek|ID||5
+Cikupa|ID||5
+Kaikalur|741||4
+Kaikalapettai|431||4
+Caico|BR||4
+Cicero Dantas|BR||4
+Caicedonia|CO||4
+Cicurug|ID||4
+Kikuchi|JP||4
+Kikugawa|JP||4
+Kicevo|MK||4
+Kikinda|RS||4
+Caycuma|TR||4
+Cikcilli|TR||4
+Kyaka II Refugee Camp|UG||4
+Cicero|US||4
+Cicero|US||4
+Caicara|VE||4
+Caicara del Orinoco|VE||4
+Kaikaram|741|1|3
+Kikana|515|2|3
+Kikruma|102||3|T
+Kyakhta|RU||3
+Kikube|UG||3
+Kiyekhu|0|3
+Kikkeri|140|4
+Kaikondra Halli|328|5
+Kikra Dhani|306|6
+Khikhania|300|7
+Kikasar|280|8
+Kayikolattattanur|486|9
+Kaikalui|741|10
+Kikarali|460|11
+Kikarwala Rupa|520|12
+Kikar Khera|520|13
+Khaikhari|129|14
+Khaikhera|129|15
+Khaika|609|16
+Kiki|121|17
+Khaikhera|157|18
+Kaikhai|220|19
+Khaikhera|57|20
+Khaikhera|542|21
+Kaikali|286|22
+Khaikhera|12|23
+Khaikhera|12|24
+Kaikhera|274|25
+Khaikhera|270|26
+Kikrihwa|624|27
+Kikratoli|458|28
+Khaikheri|301|29
+Kaika Murao|233|30
+Kikar|301|31
+Khaikhera|301|32
+Khaikhera|132|33
+Khikarwa|700|34
+Khaikhera|82
+Kikrahwa|319|35
+Kaya Kot|236|36
+Kaikut|780
+Kikarwas|266|37
+Kikvadi Budrukh|482|38
+Kikvadi Khurd|482|38
+Kikhera|211|39
+Khaikheda|529|40
+Kikra|142|41
+Kikaria|142|41
+Kikarmeta|257|42
+Kikripartola|365|43
+Kikripar|365|43
+Kikirda|754|44
+Kikar|288|45
+Kikarjhari|400|46
+Kikaria|400|46
+Kikkarwali|298|47
+Kikribera|525|48
+Kaikhartoli|651|49
+Khai Khera|136|50
+Khiya Khadar|132|51
+Khaikhera|132|51
+Kaika|586|52
+Kikler|586|53
+Kaikana|494|54
+Khiksabhata|190|55
+Kaikagod|320|56
+Kikripal|767
+Kikkava|753|57
+Kiklatalai Para|409|58
+Kikorha|332|59
+Khai Khera|322|60
+Khai Khera|101|61
+Kiya Khap|338|62
+Kikkeri|58|63
+Kikari|284|64
+Kikana|515|65
+Kikanam|515|66
+Kaikotkado|515|2
+Kayakadahalli|761|67
+Kayakude|276|68
+Kayakkodi|165|69
+Kikajeri|587|70
+Kaikeri|172|71
+Khikria|411|72
+Khikhi|504|73
+Khikhirtola|504|74
+Kaikkiliyarpettai|720|75
+Kikkaiur|430|76
+Kaikkolapalaiyam|279|77
+Kaikkolanpalaiyam|489|78
+Kaikolapalaiyam|629|79
+Kaikkulapalaiyam|70|80
+Kayakkarai|437|81
+Kaika|52|82
+Kayakkudi|27|83
+Kaikkalatteru|27|84
+Kaikkurichchi|96|85
+Kaikkudi|434|86
+Kaikkachchiendal|434|86
+Kaikkudi|83|87
+Kaykinampatti|490|88
+Kaikalattur|379|89
+Kayakud|68|90
+Kikijora|402|91
+Kiakata|553|92

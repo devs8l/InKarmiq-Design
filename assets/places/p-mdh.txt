@@ -1,0 +1,19 @@
+|Kannauj|Muktsar|Nakodar|Harraiya|Baba Bakala|Zira|Chitradurga|Holenarsipur|Krishnarajanagara|Hunsur|Mysuru|Nagamangala|Nanjangud|Halaharvi|Pennagaram|Gundlupet|Thalavadi
+Madaharpur|471|1
+Madahar|478|2
+Madehpur|193|3
+Madahi|319|4
+Madahpur|342|5
+Madahar Shera|244|6
+Madehalli|283|7
+Madahalli|219|8
+Madahalli|127|9
+Madahalli Matha|127|10
+Madahalli Koppal|127|10
+Madahalli|127|11
+Madahalli|140|12
+Madahalli|127|13
+Medehalu|162|14
+Madehalli|265|15
+Madahalli|493|16
+Madahalli|489|17

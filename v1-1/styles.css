@@ -1,0 +1,2321 @@
+/* ---------- Theme tokens ---------- */
+:root {
+  /* Light (default) */
+
+  --ground: #cbe0f3;
+  --stars: 0;
+
+  --line: rgba(30, 50, 110, 0.22);
+  --divider: rgba(38, 34, 110, 0.16);
+
+  --ink: #10204a;
+  --ink-soft: #2f426e;
+  --accent: #1f4396;
+  --glass: rgba(255, 255, 255, 0.5);
+  --glass-edge: rgba(255, 255, 255, 0.75);
+  --focus: #142a63;
+}
+
+[data-theme="dark"] {
+
+  --ground: #060a17;
+  --stars: 1;
+
+  --line: rgba(255, 255, 255, 0.16);
+  --divider: rgba(255, 255, 255, 0.1);
+
+  --ink: #f6f3ff;
+  --ink-soft: #d5cff2;
+  --accent: #9cc4ff;
+  --glass: rgba(8, 14, 34, 0.62);
+  --glass-edge: rgba(255, 255, 255, 0.16);
+  --focus: #9cc4ff;
+}
+
+/* ---------- Base ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  font-family: "Geist", "Noto Sans Devanagari", system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: var(--ink);
+  background: var(--ground);
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: inherit; }
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+/* ---------- Hero shell ---------- */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  isolation: isolate;
+  background: var(--ground);
+  transition: background-color 0.9s ease;
+}
+
+/* ---------- Sky ---------- */
+.sky {
+  /* no z-index here: the planets must blend with the hero background itself */
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.stars,
+.trajectory {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.stars { fill: #fff; opacity: var(--stars); transition: opacity 0.9s ease; }
+.trajectory path {
+  fill: none;
+  stroke: var(--line);
+  stroke-width: 1;
+  stroke-dasharray: 26 16;
+  vector-effect: non-scaling-stroke;
+  transition: stroke 0.9s ease;
+}
+
+/* ---------- Planets ---------- */
+.planets {
+  position: absolute;
+  inset: 0;
+  /* Light mode: screen-blend so the shadowed side melts into the sky and the
+     lit side shows as a pale ghost, like the moon in daytime. */
+  mix-blend-mode: screen;
+  filter: grayscale(0.75) brightness(1.05);
+  opacity: 0.9;
+  transition: opacity 0.9s ease, filter 0.9s ease;
+}
+[data-theme="dark"] .planets {
+  mix-blend-mode: normal;
+  filter: brightness(0.86);
+  opacity: 1;
+}
+
+.planet {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: var(--d);
+  height: var(--d);
+  margin: calc(var(--d) / -2) 0 0 calc(var(--d) / -2);
+  visibility: hidden;
+  will-change: transform;
+}
+
+.globe {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  overflow: hidden;
+  transform: rotate(var(--tilt, 0deg));
+  background: #000;
+}
+[data-theme="dark"] .globe { box-shadow: 0 0 90px -10px var(--air, transparent); }
+
+/* The surface map is two tiles wide per half-turn and slides sideways to spin the globe. */
+.surface {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 400%;
+  height: 100%;
+  background-size: 50% 100%;
+  background-repeat: repeat-x;
+  will-change: transform;
+}
+
+/* Sunlight from the upper left, falling off into night on the far side. */
+.shade {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  transform: rotate(calc(var(--tilt, 0deg) * -1));
+  background:
+    radial-gradient(circle at 30% 26%, rgba(255, 255, 255, 0.16) 0%, rgba(255, 255, 255, 0) 34%),
+    radial-gradient(circle at 26% 22%, rgba(0, 0, 0, 0) 38%, rgba(0, 0, 0, 0.5) 62%, rgba(0, 0, 0, 0.92) 84%, #000 100%);
+}
+
+.ring {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 236%;
+  height: 236%;
+  margin: -118% 0 0 -118%;
+  border-radius: 50%;
+  transform: rotate(var(--tilt, 0deg)) scaleY(0.2);
+  background: radial-gradient(closest-side,
+    transparent 53%,
+    rgba(196, 172, 128, 0.5) 54%, rgba(226, 206, 160, 0.78) 61%,
+    rgba(150, 130, 100, 0.3) 65%, rgba(232, 212, 172, 0.84) 69%, rgba(214, 190, 146, 0.68) 80%,
+    transparent 81%, transparent 84%,
+    rgba(200, 180, 140, 0.48) 85%, rgba(200, 180, 140, 0.3) 96%, transparent 97%);
+}
+.ring-front { clip-path: inset(50% 0 0 0); }
+
+/* ---------- Versions ----------
+   painted artwork: one fixed dark scene; its light/dark switch recolours the sidebar only. planets artwork: the drifting planets. */
+[data-art="temple"] {
+  --ground: #04060e;
+  --glass: rgba(8, 12, 30, 0.66);
+}
+[data-art="temple"] .sky,
+[data-art="planets"] .scene12,
+[data-art="planets"] .vignette12 { display: none; }
+
+/* the link sits on the bright horizon in painted artwork, so give it a dark pill */
+[data-art="temple"] .blog-link {
+  padding: 7px 16px;
+  border-radius: 999px;
+  border: 1px solid var(--glass-edge);
+  background: var(--glass);
+  text-decoration: none;
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+}
+
+/* vignette over the painted artwork: clear in the centre, 40% black at the corners */
+.vignette12 {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(farthest-corner at 50% 50%, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.4) 100%);
+}
+
+.scene12 {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+/* painted artwork: night scene in dark mode, sunset scene in light mode */
+.scene12 .art-day { display: none; }
+[data-mode="light"] .scene12 .art-day { display: inline; }
+[data-mode="light"] .scene12 .art-night { display: none; }
+#orbits12 { display: none; } /* the artwork has its own orbits; remove this rule to bring the drawn lines back */
+#orbits12 circle { stroke: #fff; stroke-opacity: 0.2; stroke-width: 0.5px; vector-effect: non-scaling-stroke; }
+
+.controls { display: flex; align-items: center; gap: 10px; }
+
+.version { position: relative; display: inline-flex; }
+.version[hidden] { display: none; }
+.version :is(select, .lang-button) {
+  height: 40px;
+  padding: 0 34px 0 16px;
+  border-radius: 999px;
+  border: 1px solid var(--glass-edge);
+  background: var(--glass);
+  color: var(--ink);
+  font: 500 13px/1 "Geist", "Noto Sans Devanagari", system-ui, sans-serif;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  transition: background 0.4s ease, color 0.4s ease, border-color 0.4s ease;
+}
+.version select option { color: #10204a; background: #ffffff; }
+.version::after {
+  content: "";
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  width: 6px;
+  height: 6px;
+  margin-top: -5px;
+  border-right: 1.5px solid var(--ink);
+  border-bottom: 1.5px solid var(--ink);
+  transform: rotate(45deg);
+  pointer-events: none;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* ---------- Top bar ---------- */
+.topbar {
+  position: relative;
+  z-index: 6;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  width: 100%;
+  padding: 22px 32px 0;
+}
+
+.brand { display: inline-flex; align-items: center; }
+.logo { height: 28px; width: auto; display: block; }
+.logo-on-dark { display: none; }
+[data-theme="dark"] .logo-on-light { display: none; }
+[data-theme="dark"] .logo-on-dark { display: block; }
+
+/* ---------- Side column: tabs stacked under the logo, a hairline to its right ----------
+   The column is 199px wide. Tab icons and stat icons line up with the left edge of the
+   logo's monogram (34px from the screen edge: the logo sits at 32px and its artwork has a
+   2px inset), so the tab boxes start 12px further left to leave room for their padding. */
+.tabs {
+  position: absolute;
+  left: 22px;
+  top: 96px;
+  width: 145px;   /* ends at the right edge of the 135px-wide logo */
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.tab {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 32px;
+  padding: 0 14px 0 12px;
+  border: 0;
+  border-radius: 12px;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.8);
+  font: 500 14px/1 "Geist", "Noto Sans Devanagari", system-ui, sans-serif;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+.tab .icon { width: 16px; height: 16px; flex: none; }
+.tab:hover { color: #ffffff; }
+/* selected: the frosted-glass fill */
+.tab[aria-selected="true"] {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.22), rgba(255, 255, 255, 0.08));
+  -webkit-backdrop-filter: blur(18px) saturate(1.5);
+  backdrop-filter: blur(18px) saturate(1.5);
+}
+/* planets artwork light: white text would vanish on the pale sky */
+[data-theme="light"] .tab { color: rgba(20, 42, 99, 0.8); }
+[data-theme="light"] .tab:hover { color: #142a63; }
+[data-theme="light"] .tab[aria-selected="true"] { background: linear-gradient(135deg, rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0.3)); }
+
+.side-line {
+  position: absolute;
+  left: 199px;   /* 32px past the logo, the same gap the logo has on its left */
+  top: 32px;
+  bottom: 28px;
+  z-index: 4;
+  width: 0.5px;
+  background: rgba(255, 255, 255, 0.2);
+  pointer-events: none;
+}
+[data-theme="light"] .side-line { background: rgba(20, 42, 99, 0.2); }
+.btn[hidden] { display: none; }
+
+/* mute / unmute for the background drone */
+.sound-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border-radius: 999px;
+  border: 1px solid var(--glass-edge);
+  background: var(--glass);
+  color: var(--ink);
+  cursor: pointer;
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  transition: background 0.4s ease, color 0.4s ease, border-color 0.4s ease;
+}
+.sound-toggle svg { width: 18px; height: 18px; }
+.sound-toggle .icon-sound-on { display: none; }
+.sound-toggle[aria-pressed="true"] .icon-sound-on { display: block; }
+.sound-toggle[aria-pressed="true"] .icon-sound-off { display: none; }
+
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 40px;
+  padding: 0 14px 0 12px;
+  border-radius: 999px;
+  border: 1px solid var(--glass-edge);
+  background: var(--glass);
+  color: var(--ink);
+  font: 500 13px/1 "Geist", "Noto Sans Devanagari", system-ui, sans-serif;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  transition: background 0.4s ease, color 0.4s ease, border-color 0.4s ease;
+}
+.theme-toggle svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.icon-moon { display: none; }
+[data-theme="dark"] .icon-sun { display: none; }
+[data-theme="dark"] .icon-moon { display: block; }
+
+/* ---------- Content ---------- */
+.content {
+  position: relative;
+  z-index: 5;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 36px 24px calc(44px + 12vh);   /* extra space below lifts the block above centre */
+  text-align: center;
+}
+
+.eyebrow {
+  margin: 0 0 20px;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  padding: 7px 16px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+}
+/* white on the pale planets artwork light sky is unreadable, so use the dark ink there */
+[data-theme="light"] .eyebrow { background: rgba(20, 42, 99, 0.1); color: #142a63; }
+
+h1 {
+  margin: 0;
+  font-family: "Merriweather", "Tiro Devanagari Hindi", Georgia, "Times New Roman", serif;
+  font-weight: 300;
+  font-size: clamp(2rem, 4.2vw, 3.3rem);
+  line-height: 1.06;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+  color: var(--ink);
+  transition: color 0.9s ease;
+}
+
+.hindi {
+  margin: 16px 0 0;
+  font-family: "Tiro Devanagari Hindi", "Nirmala UI", "Mangal", serif;
+  font-size: clamp(1.15rem, 2.1vw, 1.55rem);
+  line-height: 1.5;
+  color: var(--ink-soft);
+  transition: color 0.9s ease;
+}
+
+.lede {
+  margin: 16px 0 0;
+  max-width: 64ch;
+  font-size: clamp(0.94rem, 1.15vw, 1rem);
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--ink-soft);
+  text-wrap: balance;
+  transition: color 0.9s ease;
+}
+
+/* ---------- Action buttons ---------- */
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 32px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  height: 32px;            /* same size properties as a tab */
+  padding: 0 16px 0 12px;   /* less on the left: the icon already carries its own space */
+  border-radius: 12px;
+  font-size: 14px;
+  line-height: 1;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background 0.3s ease, filter 0.3s ease, transform 0.2s ease;
+}
+.btn:hover { transform: translateY(-1px); }
+
+/* primary: near-white, top to bottom */
+.btn-primary {
+  background: linear-gradient(180deg, #ffffff 0%, #fafafa 100%);
+  color: #16181d;
+}
+.btn-primary:hover { filter: brightness(0.97); }
+
+/* secondary: 20% black fill, pure white text */
+.btn-secondary {
+  background: rgba(0, 0, 0, 0.2);
+  color: #ffffff;
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+}
+.btn-secondary:hover { background: rgba(0, 0, 0, 0.3); }
+/* on the pale planets artwork light sky white-on-white is unreadable, so use the dark ink there */
+[data-theme="light"] .btn-secondary { background: rgba(20, 42, 99, 0.12); color: #142a63; }
+[data-theme="light"] .btn-secondary:hover { background: rgba(20, 42, 99, 0.2); }
+
+.btn .icon { width: 16px; height: 16px; flex: none; }
+
+.blog-link {
+  margin-top: 22px;
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 5px;
+}
+
+/* ---------- Stats: a small plain list, bottom left of the hero ---------- */
+.stats {
+  position: absolute;
+  left: 34px;
+  bottom: 32px;
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+}
+.stats > div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--ink);
+  font-size: 13px;
+  line-height: 1.2;
+}
+[data-theme="dark"] .stats > div { color: #ffffff; }
+.stats .icon { width: 14px; height: 14px; flex: none; opacity: 0.85; }
+.stats dd {
+  margin: 0;
+  font-family: "Geist", "Noto Sans Devanagari", system-ui, sans-serif;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.stats dt { order: 3; font-weight: 400; opacity: 0.85; white-space: nowrap; }
+
+/* ---------- Small screens ---------- */
+@media (max-width: 760px) {
+  .topbar { padding: 16px 18px 0; }
+  .topbar { flex-wrap: wrap; }
+  /* phones: no side column; tabs become a row under the logo */
+  .tabs { position: static; order: 3; width: 100%; flex-direction: row; }
+  .tab { flex: 1; justify-content: center; padding: 0 8px; }
+  .side-line { display: none; }
+  .lede-break { display: none; }   /* phones: let the lines balance on their own */
+  .btn { height: 44px; }   /* taller on phones so it is easy to tap */
+  .logo { height: 24px; }
+  .theme-label { display: none; }
+  .theme-toggle { width: 40px; padding: 0; justify-content: center; }
+
+  .content { padding: 28px 18px 36px; }
+  .eyebrow { font-size: 13px; }
+  .actions { flex-direction: column; align-items: stretch; width: 100%; margin-top: 26px; }
+
+  /* phones: the list goes back into the page flow, under the content */
+  .stats { position: static; align-self: center; flex-direction: row; flex-wrap: wrap; justify-content: center; gap: 8px 16px; margin: 0 18px 24px; }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition-duration: 0.01ms !important; }
+}
+
+/* the lede crosses bright clouds in the painted artwork, so it is pure white */
+[data-art="temple"] .lede { color: #ffffff; }
+
+/* soft dark halo behind the title, body text and buttons so they lift off bright artwork */
+h1 { text-shadow: 0 0 40px rgba(0, 0, 0, 0.3), 0 0 100px rgba(0, 0, 0, 0.45); }
+/* thin body text casts less shadow per letter, so it needs a denser one to match */
+.lede { text-shadow: 0 0 20px rgba(0, 0, 0, 0.5), 0 0 50px rgba(0, 0, 0, 0.5), 0 0 100px rgba(0, 0, 0, 0.5); }
+.btn { box-shadow: 0 6px 40px rgba(0, 0, 0, 0.18), 0 0 100px rgba(0, 0, 0, 0.25); }
+
+/* Smoothed (squircle) corners, approximating 60% corner smoothing in Figma.
+   Only browsers that support corner-shape get it; others keep the plain 12px / 16px radius.
+   A smoothed corner spreads over a longer stretch of the edge, hence the larger radius here. */
+@supports (corner-shape: squircle) {
+  .btn, .tab { border-radius: 18px; corner-shape: squircle; }
+  .tabs { border-radius: 24px; corner-shape: squircle; }
+}
+
+/* ---------- Consultation pop-up (white card, dark text) ---------- */
+.consult {
+  --c-ink: 22, 24, 29;   /* every dark tone in the pop-up is this color at some strength */
+  width: min(760px, calc(100vw - 32px));
+  max-width: none;
+  max-height: min(920px, calc(100dvh - 32px));
+  padding: 0;
+  border: 1px solid rgba(var(--c-ink), 0.16);
+  border-radius: 20px;
+  background: #ffffff;
+  color: rgb(var(--c-ink));
+  color-scheme: light;
+  font-family: "Geist", "Noto Sans Devanagari", system-ui, sans-serif;
+  overflow: hidden;
+}
+.consult[open] { display: flex; flex-direction: column; overflow: clip; }
+.consult::backdrop { background: rgba(0, 0, 0, 0.5); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+.consult-form, .consult-review { display: flex; flex-direction: column; min-height: 0; flex: 1; }
+.consult-review[hidden], .consult-form[hidden] { display: none; }
+
+.consult-head { padding: 26px 32px 18px; border-bottom: 1px solid rgba(var(--c-ink), 0.12); }   /* line runs edge to edge */
+.consult-review .consult-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; }
+.consult-form .consult-head { padding-bottom: 0; }   /* the tabs sit on the dividing line */
+.consult-bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.mode-tabs { display: flex; gap: 28px; margin-top: 18px; }
+.mode-tabs button {
+  position: relative;
+  padding: 12px 0 14px;
+  border: 0;
+  background: none;
+  color: rgba(var(--c-ink), 0.62);
+  font: 500 15px/1.2 "Geist", "Noto Sans Devanagari", system-ui, sans-serif;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+.mode-tabs button::after { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; background: rgb(var(--c-ink)); transform: scaleX(0); transition: transform 0.25s ease; }
+.mode-tabs button:hover, .mode-tabs button[aria-selected="true"] { color: rgb(var(--c-ink)); }
+.mode-tabs button[aria-selected="true"]::after { transform: none; }
+.mode-tabs button:focus-visible { outline: 2px solid #ef8341; outline-offset: 2px; border-radius: 4px; }
+.form-intro { margin-bottom: 22px; }
+.form-intro h3 { margin: 0; font-size: 19px; font-weight: 600; line-height: 1.3; letter-spacing: -0.01em; }
+.form-intro p { margin: 6px 0 0; font-size: 14.5px; line-height: 1.55; color: rgba(var(--c-ink), 0.72); }
+.consult-head h2 {
+  margin: 0;
+  font-family: "Merriweather", "Tiro Devanagari Hindi", Georgia, serif;
+  font-weight: 300;
+  font-size: 1.6rem;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+.consult-head p { margin: 6px 0 0; font-size: 14px; line-height: 1.5; color: rgba(var(--c-ink), 0.72); }
+.consult-close {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border: 0;
+  border-radius: 10px;
+  background: rgba(var(--c-ink), 0.1);
+  color: rgb(var(--c-ink));
+  cursor: pointer;
+}
+.consult-close:hover { background: rgba(var(--c-ink), 0.18); }
+.consult-close .icon { width: 16px; height: 16px; }
+
+.consult-body { position: relative; flex: 1; min-height: 0; overflow-y: auto; padding: 26px 32px 32px; background: #fafafa; scrollbar-width: thin; scrollbar-color: rgba(var(--c-ink), 0.25) transparent; }
+.consult fieldset { margin: 0 0 20px; padding: 0; border: 0; min-width: 0; }
+.consult fieldset:last-child { margin-bottom: 0; }
+.consult legend { padding: 0; margin-bottom: 10px; font-size: 13px; font-weight: 600; color: rgba(var(--c-ink), 0.9); }
+.legend-note { margin-left: 6px; font-weight: 400; color: rgba(var(--c-ink), 0.6); }
+
+.field { display: block; margin-bottom: 18px; }
+.field > span { display: block; margin-bottom: 8px; font-size: 14px; color: rgba(var(--c-ink), 0.72); }
+.field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.consult input, .consult select, .consult textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid rgba(var(--c-ink), 0.16);
+  border-radius: 10px;
+  background: rgba(var(--c-ink), 0.03);
+  color: rgb(var(--c-ink));
+  font: 400 15px/1.4 "Geist", "Noto Sans Devanagari", system-ui, sans-serif;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+.consult textarea { resize: vertical; min-height: 44px; }
+.consult select { appearance: none; -webkit-appearance: none; cursor: pointer; }
+.consult select option { color: rgb(var(--c-ink)); background: #ffffff; }
+.consult ::placeholder { color: rgba(var(--c-ink), 0.4); }
+.consult input:focus, .consult select:focus, .consult textarea:focus {
+  outline: none;
+  border-color: rgba(var(--c-ink), 0.6);
+  background: #ffffff;
+}
+/* fields are only marked wrong after the visitor has tried to continue */
+.consult-form.checked :is(input, select, textarea):invalid { border-color: #d14334; }
+.field-error { display: none; margin-top: 5px; font-size: 12.5px; color: #c0392b; }
+.consult-form.checked :is(input, select, textarea):invalid ~ .field-error { display: block; }
+
+/* numbered cards, one per step; hidden steps are not counted */
+.consult-body { counter-reset: step; }
+.consult .step {
+  margin: 0 0 22px;
+  padding: 24px;
+  border: 1px solid rgba(var(--c-ink), 0.08);
+  border-radius: 16px;
+  background: #ffffff;
+  box-shadow: 0 2px 4px rgba(var(--c-ink), 0.03), 0 10px 28px rgba(var(--c-ink), 0.07);   /* soft lift, asked for on these cards */
+}
+.consult .step[hidden] { display: none; }
+.consult .step legend { float: left; width: 100%; margin-bottom: 18px; font-size: 16px; }
+.consult .step legend::before { counter-increment: step; content: counter(step) " · "; }
+.consult .step legend + * { clear: both; }
+.step .field:last-child, .step .field-row:last-child .field { margin-bottom: 0; }
+.hint { margin: 10px 0 0; font-size: 12.5px; line-height: 1.5; color: rgba(var(--c-ink), 0.62); }
+.consult-note { margin: 4px 0 0; text-align: center; }
+
+.check { display: flex; align-items: flex-start; gap: 9px; font-size: 13.5px; line-height: 1.45; color: rgba(var(--c-ink), 0.8); cursor: pointer; }
+.consult .check input { flex: none; width: 16px; height: 16px; margin: 2px 0 0; accent-color: rgb(var(--c-ink)); }
+
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chips label { position: relative; }
+.consult .chips input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.chips span {
+  display: block;
+  padding: 9px 14px;
+  border: 1px solid rgba(var(--c-ink), 0.16);
+  border-radius: 999px;
+  font-size: 13.5px;
+  font-weight: 500;
+  line-height: 1.2;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+.chips label:hover span { border-color: rgba(var(--c-ink), 0.45); }
+.chips input:checked + span { background: rgb(var(--c-ink)); border-color: rgb(var(--c-ink)); color: #ffffff; }
+.chips input:focus-visible + span { outline: 2px solid #ef8341; outline-offset: 2px; }
+.consult-form.checked .chips:has(:invalid) ~ .field-error { display: block; }
+.consult-form.checked .q-block textarea:invalid:placeholder-shown ~ .field-error { display: block; }
+
+.q-hint { display: flex; justify-content: space-between; gap: 12px; margin-top: 6px; }
+.q-count { flex: none; font-variant-numeric: tabular-nums; }
+.q-block + .smart, .smart + .q-block, .q-block + .q-block { margin-top: 12px; }
+.smart { margin-top: 12px; padding: 14px; border: 1px solid #f3cfae; border-radius: 12px; background: #fdf1e6; }
+.smart[hidden], .q-block[hidden] { display: none; }
+.smart strong { display: block; font-size: 14px; font-weight: 600; color: #8f4713; }
+.smart p { margin: 4px 0 0; font-size: 13px; line-height: 1.5; color: rgba(var(--c-ink), 0.78); }
+.smart button {
+  display: block;
+  width: 100%;
+  margin-top: 8px;
+  padding: 11px 12px;
+  border: 1px solid #f0d9c3;
+  border-radius: 10px;
+  background: #ffffff;
+  color: rgb(var(--c-ink));
+  font: 500 13.5px/1.3 "Geist", "Noto Sans Devanagari", system-ui, sans-serif;
+  text-align: left;
+  cursor: pointer;
+}
+.smart button.strong { border-color: #d08a52; }
+.smart button:hover { border-color: #ef8341; }
+.smart.note { border-color: rgba(var(--c-ink), 0.12); background: rgba(var(--c-ink), 0.04); }
+.smart.note strong { color: rgb(var(--c-ink)); }
+.smart.note button { border-color: rgba(var(--c-ink), 0.16); }
+.smart.stop { border-color: #efc2bc; background: #fdf0ee; }
+.smart.stop strong { color: #a32c1f; }
+.q-second-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 6px; font-size: 13px; color: rgba(var(--c-ink), 0.8); }
+.q-second-head em { font-style: normal; color: #8f4713; }
+.q-second-head button { padding: 4px 0; border: 0; background: none; color: rgba(var(--c-ink), 0.7); font: 500 13px/1 "Geist", "Noto Sans Devanagari", system-ui, sans-serif; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+
+.speed { position: relative; display: flex; align-items: center; gap: 12px; padding: 12px 14px; border: 1px solid rgba(var(--c-ink), 0.14); border-radius: 12px; cursor: pointer; transition: border-color 0.2s ease, background 0.2s ease; }
+.speed + .speed { margin-top: 8px; }
+.speed:hover { border-color: rgba(var(--c-ink), 0.4); }
+.consult .speed input { position: absolute; width: 1px; height: 1px; padding: 0; margin: 0; opacity: 0; }
+.speed > span { flex: 1; }
+.speed strong { display: block; font-size: 14px; font-weight: 600; }
+.speed small { display: block; margin-top: 3px; font-size: 12.5px; color: rgba(var(--c-ink), 0.65); }
+.speed b { font-size: 15px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.speed:has(input:checked) { border-color: #d08a52; background: #fdf6ee; outline: 1px solid #d08a52; outline-offset: -2px; }
+.speed:has(input:focus-visible) { outline: 2px solid #ef8341; outline-offset: 2px; }
+
+.gets-title { margin: 20px 0 10px; font-size: 14px; font-weight: 600; }
+.gets { list-style: none; margin: 0; padding: 0; }
+.gets li { position: relative; padding: 5px 0 5px 24px; font-size: 14px; line-height: 1.45; }
+.gets li::before { content: ""; position: absolute; left: 4px; top: 8px; width: 5px; height: 10px; border-right: 2px solid #d9621b; border-bottom: 2px solid #d9621b; transform: rotate(45deg); }
+
+.consult-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px 32px;
+  border-top: 1px solid rgba(var(--c-ink), 0.12);
+}
+.consult .btn { box-shadow: none; height: 40px; }
+.consult .btn:disabled { opacity: 0.5; cursor: not-allowed; transform: none; filter: none; }
+.consult button.btn { border: 0; cursor: pointer; font-family: inherit; }
+/* the page's white primary button would vanish on a white card, so it is dark here */
+.consult .btn-primary { background: rgb(var(--c-ink)); color: #ffffff; }
+.btn-ghost { background: rgba(var(--c-ink), 0.07); color: rgb(var(--c-ink)); }
+.btn-ghost:hover { background: rgba(var(--c-ink), 0.12); }
+.total { display: flex; flex-direction: column; gap: 2px; margin: 0; }
+.total span { font-size: 12.5px; color: rgba(var(--c-ink), 0.65); }
+.total strong { font-size: 1.35rem; font-weight: 600; letter-spacing: -0.01em; font-variant-numeric: tabular-nums; }
+
+.summary { margin: 0; }
+.summary > div { display: grid; grid-template-columns: 120px 1fr; gap: 12px; padding: 10px 0; border-bottom: 1px solid rgba(var(--c-ink), 0.1); }
+.summary dt { font-size: 13px; color: rgba(var(--c-ink), 0.6); }
+.summary dd { margin: 0; font-size: 14.5px; line-height: 1.5; overflow-wrap: anywhere; }
+.summary ol { margin: 0; padding-left: 18px; }
+.pay-note { margin: 16px 0 0; padding: 12px 14px; border-radius: 12px; background: rgba(var(--c-ink), 0.07); font-size: 13.5px; line-height: 1.55; color: rgba(var(--c-ink), 0.8); }
+
+@media (max-width: 520px) {
+  .field-row { grid-template-columns: 1fr; gap: 0; }
+  .step .field-row .field:last-child { margin-bottom: 18px; }
+  .step .field-row:last-child .field:last-child { margin-bottom: 0; }
+  .step .field-row:last-child .field:first-child { margin-bottom: 18px; }
+  .consult { width: calc(100vw - 16px); max-height: calc(100dvh - 16px); }
+  .consult-head { padding: 18px 18px 14px; }
+  .mode-tabs { margin-top: 10px; }
+  .consult-body { padding: 20px 14px 20px; }
+  .consult .step { padding: 18px 16px; margin-bottom: 16px; }
+  .form-intro { padding: 0 4px; margin-bottom: 18px; }
+  .consult-foot { padding: 12px 18px; }
+  .summary > div { grid-template-columns: 1fr; gap: 2px; }
+}
+
+/* consent and privacy */
+.consents { display: grid; gap: 12px; }
+.check em { font-style: normal; color: #8f4713; white-space: nowrap; }
+.consult-form.checked .check:has(:invalid) + .field-error { display: block; margin-left: 25px; }
+.consult-form.checked .check input:invalid { outline: 2px solid #d14334; outline-offset: 1px; border-radius: 3px; }
+.privacy { margin-top: 14px; padding: 12px 14px; border-radius: 10px; background: rgba(var(--c-ink), 0.04); }
+.privacy .privacy-title { margin: 0 0 6px; font: 600 13px/1.5 "Geist", "Noto Sans Devanagari", system-ui, sans-serif; color: rgb(var(--c-ink)); }
+.privacy ul { margin: 0; padding: 0; list-style: none; }
+.privacy li { margin: 0; font-size: 12.5px; line-height: 1.55; color: rgba(var(--c-ink), 0.72); }
+.privacy button { margin-top: 6px; padding: 4px 0; border: 0; background: none; color: rgb(var(--c-ink)); font: 500 12.5px/1.4 "Geist", "Noto Sans Devanagari", system-ui, sans-serif; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+
+/* confirmation */
+.done-body { padding-top: 32px; text-align: center; }
+.done-tick { display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: 50%; background: #e6f1e9; color: #2c6b43; }
+.done-tick .icon { width: 24px; height: 24px; }
+.done-body h2 { margin: 16px 0 0; font-family: "Merriweather", "Tiro Devanagari Hindi", Georgia, serif; font-weight: 300; font-size: 1.7rem; line-height: 1.2; letter-spacing: -0.01em; outline: none; overflow-wrap: anywhere; }
+.done-text { max-width: 40ch; margin: 8px auto 22px; font-size: 14.5px; line-height: 1.55; color: rgba(var(--c-ink), 0.78); }
+.done-text strong { font-weight: 600; color: rgb(var(--c-ink)); }
+.done-card { text-align: left; }
+.done-order { margin: 0 0 14px; font-size: 15px; font-weight: 500; line-height: 1.45; overflow-wrap: anywhere; }
+.track { list-style: none; margin: 0; padding: 0; }
+.track li { position: relative; padding: 0 0 16px 26px; font-size: 14px; line-height: 1.4; color: rgba(var(--c-ink), 0.6); }
+.track li:last-child { padding-bottom: 0; }
+.track li::before { content: ""; position: absolute; z-index: 1; left: 0; top: 4px; box-sizing: border-box; width: 12px; height: 12px; border-radius: 50%; background: #dcd8d2; }
+.track li:not(:last-child)::after { content: ""; position: absolute; left: 5px; top: 10px; bottom: -6px; width: 2px; background: #e6e3de; }
+.track .past { color: rgb(var(--c-ink)); }
+.track .past::before, .track .past::after { background: #2c6b43 !important; }
+.track .now { font-weight: 500; color: #8f4713; }
+.track .now::before { border: 3px solid #d9621b; background: #ffffff; }
+
+/* ---------- Side column over the full artwork (painted artwork, tablet and desktop) ----------
+   The artwork fills the whole screen. The column is 16px + 145px tabs + 16px = 177px wide
+   and is separated from the rest by the hairline (.side-line). The logo starts at the same
+   16px as the tab boxes; the stats line up with the tab icons (28px from the screen edge).
+   Light/dark mode only swaps the artwork: sunset in light, night in dark. */
+@media (min-width: 761px) {
+  [data-art="temple"] .topbar { padding-left: 16px; }
+  [data-art="temple"] .tabs { left: 16px; }
+  [data-art="temple"] .stats { left: 28px; }
+  [data-art="temple"] .stats > div { font-size: 12px; gap: 7px; }
+  [data-art="temple"] .side-line { left: 177px; }
+}
+
+/* ---------- Blog page ----------
+   Selecting the Blogs tab sets data-view="blogs" on <html>: the artwork, vignette and hero
+   text are hidden and this solid page takes their place. White in light mode, near-black
+   in dark mode. It scrolls on its own inside the hero. */
+[data-view="blogs"] .scene12,
+[data-view="blogs"] .vignette12,
+[data-view="blogs"] .content { display: none; }
+
+.blog {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  overflow-y: auto;
+  padding: 88px 48px 64px calc(177px + 48px);
+  background: #ffffff;
+  color: #16181d;
+  scrollbar-width: thin;
+}
+.blog[hidden] { display: none; }
+.blog-inner { max-width: 1040px; }
+.blog-head h1 {
+  margin: 0;
+  font-size: clamp(2rem, 3.4vw, 2.8rem);
+  color: inherit;
+  text-shadow: none;
+}
+.blog-head p { margin: 12px 0 0; max-width: 60ch; font-size: 15px; line-height: 1.6; color: rgba(22, 24, 29, 0.7); }
+
+.posts { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; margin-top: 36px; }
+.post {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 20px;
+  border: 1px solid rgba(22, 24, 29, 0.12);
+  border-radius: 16px;
+  color: inherit;
+  text-decoration: none;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+.post:hover { border-color: rgba(22, 24, 29, 0.3); background: rgba(22, 24, 29, 0.025); }
+.post-tag { padding: 4px 10px; border-radius: 999px; background: rgba(22, 24, 29, 0.07); font-size: 12px; font-weight: 500; }
+.post h2 { margin: 14px 0 0; font: 600 18px/1.3 "Geist", "Noto Sans Devanagari", system-ui, sans-serif; letter-spacing: -0.01em; }
+.post p { margin: 8px 0 18px; font-size: 14px; line-height: 1.55; color: rgba(22, 24, 29, 0.7); }
+.post-meta { margin-top: auto; font-size: 12.5px; color: rgba(22, 24, 29, 0.55); }
+
+[data-mode="dark"] .blog { background: #0b0d12; color: #ffffff; }
+[data-mode="dark"] .blog-head p,
+[data-mode="dark"] .post p { color: rgba(255, 255, 255, 0.7); }
+[data-mode="dark"] .post { border-color: rgba(255, 255, 255, 0.14); }
+[data-mode="dark"] .post:hover { border-color: rgba(255, 255, 255, 0.34); background: rgba(255, 255, 255, 0.04); }
+[data-mode="dark"] .post-tag { background: rgba(255, 255, 255, 0.1); }
+[data-mode="dark"] .post-meta { color: rgba(255, 255, 255, 0.55); }
+
+/* on the white blog page the logo, tabs, stats and divider turn dark */
+[data-view="blogs"][data-mode="light"] .logo-on-light { display: block; }
+[data-view="blogs"][data-mode="light"] .logo-on-dark { display: none; }
+[data-view="blogs"][data-mode="light"] .tab { color: rgba(22, 24, 29, 0.8); }
+[data-view="blogs"][data-mode="light"] .tab:hover { color: #16181d; }
+[data-view="blogs"][data-mode="light"] .tab[aria-selected="true"] { background: rgba(22, 24, 29, 0.07); -webkit-backdrop-filter: none; backdrop-filter: none; }
+[data-view="blogs"][data-mode="light"] .stats > div { color: #16181d; }
+[data-view="blogs"][data-mode="light"] .side-line { background: rgba(22, 24, 29, 0.14); }
+
+@media (max-width: 760px) {
+  .blog { padding: 132px 18px 40px; }
+  .posts { grid-template-columns: 1fr; margin-top: 24px; }
+  [data-view="blogs"] .stats { display: none; }
+}
+
+/* ---------- Temple painting background (painted artwork) ----------
+   Landscape painting that fills the screen; phones show the part with the Ganesha statue. To bring the hilltop scene back, remove
+   this block and the .temple image, and rename data-href to href on its two pictures. */
+.temple {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 0% 80%;   /* keeps the statue to the right of the text */
+  pointer-events: none;
+}
+.scene12,
+[data-art="planets"] .temple,
+[data-view="blogs"] .temple { display: none; }
+@media (max-width: 760px) {
+  .temple { object-position: 78% 50%; }
+}
+
+/* ---------- Light from the palm (painted artwork home) ----------
+   Always on: script.js adds .is-lit to #hero and sets the palm position, angle, length and
+   spread. On each page load <html data-intro="play"> runs the opening sequence:
+   title, body text, button, 0.6s apart. The light from the palm (--reach goes from 0 to 1)
+   completes just as the button starts to appear. Delays are below. */
+@property --reach { syntax: "<number>"; inherits: true; initial-value: 0; }
+.palm-light {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 0;
+  height: 0;
+  z-index: 2;
+  opacity: 0;
+  --reach: 0;
+  pointer-events: none;
+  mix-blend-mode: screen;
+}
+.is-lit .palm-light { opacity: 1; --reach: 1; }
+[data-intro="play"] .palm-light { animation: intro-fade 0.4s ease 0.2s both, intro-beam 0.85s cubic-bezier(0.4, 0, 0.4, 1) 0.35s both; }   /* complete at 1.2s, when the button starts */
+[data-intro="wait"] .content > h1,
+[data-intro="wait"] .content > .lede,
+[data-intro="wait"] #createKundali,
+[data-intro="wait"] #askQuestion { opacity: 0; }
+[data-intro="play"] #askQuestion { animation: intro-fade 1s cubic-bezier(0.2, 0.6, 0.3, 1) 1.5s both; }
+[data-intro="play"] .content > h1 { animation: intro-rise 1s cubic-bezier(0.2, 0.6, 0.3, 1) both; }
+[data-intro="play"] .content > .lede { animation: intro-rise 1s cubic-bezier(0.2, 0.6, 0.3, 1) 0.6s both; }
+[data-intro="play"] #createKundali { animation: intro-fade 1s cubic-bezier(0.2, 0.6, 0.3, 1) 1.2s both; }   /* title 0s, text 0.6s, button 1.2s */
+@keyframes intro-rise { from { opacity: 0; transform: translateY(12px); } }
+@keyframes intro-fade { from { opacity: 0; } }
+@keyframes intro-beam { from { --reach: 0; } }
+.palm-beam {
+  position: absolute;
+  left: 0;
+  top: calc(var(--len) * -1);
+  width: var(--len);
+  height: calc(var(--len) * 2);
+  transform-origin: 0 50%;
+  transform: rotate(var(--angle));
+  /* a bright core inside a wide, soft-edged cone */
+  background:
+    conic-gradient(from calc(90deg - var(--spread) * 0.4) at 0 50%, transparent 0, rgba(255, 250, 235, 0.1) calc(var(--spread) * 0.16), rgba(255, 250, 235, 0.34) calc(var(--spread) * 0.4), rgba(255, 250, 235, 0.1) calc(var(--spread) * 0.64), transparent calc(var(--spread) * 0.8)),
+    conic-gradient(from calc(90deg - var(--spread)) at 0 50%, transparent 0, rgba(255, 232, 190, 0.12) calc(var(--spread) * 0.25), rgba(255, 234, 196, 0.27) calc(var(--spread) * 0.6), rgba(255, 238, 206, 0.36) var(--spread), rgba(255, 234, 196, 0.27) calc(var(--spread) * 1.4), rgba(255, 232, 190, 0.12) calc(var(--spread) * 1.75), transparent calc(var(--spread) * 2));
+  /* full strength up to the button (--hit), then a long fade to nothing at --len */
+  --tip: calc(var(--len) * var(--reach));
+  --fade: radial-gradient(circle at 0 50%, #000 calc(var(--tip) * var(--hit) * 0.85), rgba(0, 0, 0, 0.75) calc(var(--tip) * (var(--hit) + (1 - var(--hit)) * 0.22)), rgba(0, 0, 0, 0.4) calc(var(--tip) * (var(--hit) + (1 - var(--hit)) * 0.5)), rgba(0, 0, 0, 0.13) calc(var(--tip) * (var(--hit) + (1 - var(--hit)) * 0.77)), transparent var(--tip));
+  -webkit-mask-image: var(--fade);
+  mask-image: var(--fade);
+}
+.palm-glow {
+  position: absolute;
+  left: calc(var(--palm) * -1);
+  top: calc(var(--palm) * -1);
+  width: calc(var(--palm) * 2);
+  height: calc(var(--palm) * 2);
+  background: radial-gradient(circle, rgba(255, 248, 228, 0.85) 0, rgba(255, 226, 165, 0.4) 28%, rgba(255, 214, 140, 0.12) 55%, transparent 72%);
+}
+.is-lit #createKundali {
+  box-shadow: 0 0 18px 3px rgba(255, 253, 246, 0.7), 0 0 52px 10px rgba(255, 248, 230, 0.5), 0 0 120px 20px rgba(255, 240, 210, 0.28);
+}
+#createKundali:hover { transform: none; filter: none; }   /* no hover animation */
+a.tab { text-decoration: none; }
+[data-art="planets"] .palm-light,
+[data-view="blogs"] .palm-light { display: none; }
+
+/* ---------- Layouts V1.2 and V1.3 ----------
+   Both put the text on a solid panel, white in light mode and black in dark mode, and show the
+   painting beside it.
+   V1.2: floating card on the right (12px from the edges) holding everything (logo, tabs, controls, text, stats); no sidebar.
+   V1.3: the sidebar stays solid; the text sits on a blurred veil over the painting, solid next to
+         the sidebar and fading to nothing on its right.
+   Phones: the painting is on top and the panel is a sheet below it, in both. */
+.panel { display: none; }
+/* V1.2 mirrors the painting so the statue faces the text; aim() in script.js allows for this */
+[data-version="1.2"] .temple { transform: scaleX(-1); }
+:is([data-version="1.2"], [data-version="1.3"]) {
+  --solid: #000000;
+  --solid-ink: #ffffff;
+  --solid-soft: rgba(255, 255, 255, 0.72);
+  --solid-line: rgba(255, 255, 255, 0.16);
+  --solid-fill: rgba(255, 255, 255, 0.12);
+}
+:is([data-version="1.2"], [data-version="1.3"])[data-mode="light"] {
+  --solid: #ffffff;
+  --solid-ink: #16181d;
+  --solid-soft: rgba(22, 24, 29, 0.72);
+  --solid-line: rgba(22, 24, 29, 0.14);
+  --solid-fill: rgba(22, 24, 29, 0.06);
+}
+:is([data-version="1.2"], [data-version="1.3"]):not([data-view="blogs"]) .panel {
+  display: block;
+  position: absolute;
+  z-index: 1;
+  background: var(--solid);
+  transition: background-color 0.4s ease;
+}
+:is([data-version="1.2"], [data-version="1.3"]) .content { align-items: flex-start; text-align: left; max-width: none; }
+:is([data-version="1.2"], [data-version="1.3"]) .content h1 { color: var(--solid-ink); text-shadow: none; transition: color 0.4s ease; }
+:is([data-version="1.2"], [data-version="1.3"]) .content .lede { color: var(--solid-soft); text-shadow: none; text-wrap: pretty; transition: color 0.4s ease; }
+:is([data-version="1.2"], [data-version="1.3"]) .lede-break { display: none; }
+:is([data-version="1.2"], [data-version="1.3"]) .stats > div { color: var(--solid-ink); }
+/* white button in both modes; on the white panel a hairline edge keeps it visible */
+:is([data-version="1.2"], [data-version="1.3"]) #createKundali {
+  height: 40px;
+  padding: 0 20px 0 16px;
+  background: #ffffff;
+  color: #16181d;
+}
+:is([data-version="1.2"], [data-version="1.3"]) .hero #createKundali { box-shadow: 0 0 28px 2px rgba(255, 255, 255, 0.35), 0 0 80px 8px rgba(255, 255, 255, 0.18); }
+:is([data-version="1.2"], [data-version="1.3"])[data-mode="light"] .hero #createKundali { box-shadow: 0 0 0 1px rgba(22, 24, 29, 0.18), 0 0 28px rgba(22, 24, 29, 0.08); }
+
+@media (min-width: 761px) {
+  /* V1.2 */
+  [data-version="1.2"] {
+    --panel-w: clamp(440px, 40vw, 620px);
+    --pad: clamp(28px, 3.2vw, 52px);
+    --gap: 12px;                                    /* space around the card */
+    --img-w: max(100vw, 177.684svh);                /* width of the painting as drawn (object-fit: cover) */
+    --img-x: max(-0.15 * var(--img-w), -0.33 * (var(--img-w) - 100vw + var(--panel-w) + var(--gap)));   /* its left edge */
+  }
+  [data-version="1.2"] .panel { top: var(--gap); right: var(--gap); bottom: var(--gap); width: var(--panel-w); border-radius: 20px; }
+  /* the painting fills the window. It is mirrored, so its offset counts from the right. Past its
+     right edge (behind the card) a reflected copy continues it, so the gap never shows a blank strip */
+  [data-version="1.2"] .temple { object-position: calc(100vw - var(--img-w) - var(--img-x)) 80%; }
+  [data-version="1.2"]:not([data-view="blogs"]) .hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url("assets/temple-palm.webp") calc(var(--img-x) + var(--img-w) - 1px) 80% / var(--img-w) auto no-repeat;
+    pointer-events: none;
+  }
+  [data-version="1.2"] .side-line { display: none; }
+  [data-version="1.2"]:not([data-view="blogs"]) .topbar { position: absolute; top: var(--gap); right: var(--gap); width: var(--panel-w); flex-wrap: wrap; row-gap: 22px; padding: 28px var(--pad) 0; }
+  [data-version="1.2"] .tabs { position: static; flex-direction: row; gap: 4px; width: auto; }
+  [data-version="1.2"]:not([data-view="blogs"]) .tabs { order: 3; width: 100%; margin-left: -12px; }   /* icons line up with the logo */
+  [data-version="1.2"] .theme-label { display: none; }
+  [data-version="1.2"] .theme-toggle { width: 40px; padding: 0; justify-content: center; }
+  [data-version="1.2"] .controls { gap: 8px; }
+  [data-version="1.2"] .content { width: var(--panel-w); margin: 0 var(--gap) 0 auto; padding: 160px var(--pad) 140px; }
+  [data-version="1.2"] .content h1 { font-size: clamp(1.8rem, 2.55vw, 2.6rem); }
+  [data-version="1.2"] .stats {
+    left: auto;
+    right: calc(var(--pad) + var(--gap));
+    bottom: calc(28px + var(--gap));
+    width: calc(var(--panel-w) - 2 * var(--pad));
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px 16px;
+    padding-top: 22px;
+    border-top: 0.5px solid var(--solid-line);
+  }
+  [data-version="1.2"] .stats > div { font-size: 13px; }
+  /* its blog page: the logo, tabs and controls become a bar across the top */
+  [data-version="1.2"][data-view="blogs"] .topbar { height: 72px; padding: 0 48px; background: #0b0d12; }
+  [data-version="1.2"][data-view="blogs"][data-mode="light"] .topbar { background: #ffffff; }
+  [data-version="1.2"][data-view="blogs"] .blog { top: 72px; padding: 40px 48px 64px; }
+  [data-version="1.2"][data-view="blogs"] .blog-inner { margin: 0 auto; }
+  [data-version="1.2"][data-view="blogs"] .stats { display: none; }
+
+  /* V1.3 */
+  [data-version="1.3"] { --text-w: clamp(380px, 36vw, 560px); --panel-w: calc(177px + var(--text-w)); }
+  /* the panel is only the solid sidebar; ::before (blur) and ::after (colour) make the veil beside it */
+  [data-version="1.3"] { --veil-w: calc(var(--text-w) * 1.4); }
+  [data-version="1.3"]:not([data-view="blogs"]) .panel { top: 0; left: 0; bottom: 0; width: 177px; }
+  [data-version="1.3"] .panel::before,
+  [data-version="1.3"] .panel::after { content: ""; position: absolute; top: 0; bottom: 0; left: 100%; width: var(--veil-w); pointer-events: none; }
+  [data-version="1.3"] .panel::before {
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+    -webkit-mask-image: linear-gradient(90deg, #000 55%, transparent);
+    mask-image: linear-gradient(90deg, #000 55%, transparent);
+  }
+  [data-version="1.3"] .panel::after {
+    background: var(--solid);
+    --veil: linear-gradient(90deg, #000 0%, rgba(0, 0, 0, 0.9) 18%, rgba(0, 0, 0, 0.74) 40%, rgba(0, 0, 0, 0.52) 62%, rgba(0, 0, 0, 0.24) 82%, rgba(0, 0, 0, 0.07) 94%, transparent 100%);
+    -webkit-mask-image: var(--veil);
+    mask-image: var(--veil);
+    transition: background-color 0.4s ease;
+  }
+  /* dark text needs more white behind it, so light mode holds on longer before fading */
+  [data-version="1.3"][data-mode="light"] .panel::after {
+    --veil: linear-gradient(90deg, #000 0%, rgba(0, 0, 0, 0.95) 22%, rgba(0, 0, 0, 0.88) 48%, rgba(0, 0, 0, 0.74) 66%, rgba(0, 0, 0, 0.36) 84%, rgba(0, 0, 0, 0.1) 95%, transparent 100%);
+  }
+  /* the painting runs behind the veil up to the sidebar; the offset keeps the statue where it was
+     (177.7svh is the painting's width when it fills the height) */
+  [data-version="1.3"] .temple {
+    left: 177px;
+    width: calc(100% - 177px);
+    object-position: clamp(min(0px, 100vw - 177px - 177.7svh), var(--text-w) + 0.8 * (100vw - var(--panel-w) - 177.7svh), 0px) 80%;
+  }
+  [data-version="1.3"] .vignette12 { left: 177px; }
+  [data-version="1.3"] .content { width: var(--text-w); margin: 0 0 0 177px; padding-left: clamp(28px, 3.2vw, 52px); padding-right: clamp(28px, 3.2vw, 52px); }
+  [data-version="1.3"] .content h1 { font-size: clamp(1.4rem, 2.3vw, 2.1rem); }
+  [data-version="1.3"] .side-line { top: 0; bottom: 0; background: var(--solid-line); }
+}
+
+/* logo and tabs sit on the panel: V1.2 and V1.3 on wide screens; only the tabs on phones */
+@media (min-width: 761px) {
+  :is([data-version="1.2"], [data-version="1.3"])[data-mode="light"] .logo-on-light { display: block; }
+  :is([data-version="1.2"], [data-version="1.3"])[data-mode="light"] .logo-on-dark { display: none; }
+  [data-version="1.2"] .controls { --glass: var(--solid-fill); --glass-edge: transparent; --ink: var(--solid-ink); }
+}
+:is([data-version="1.2"], [data-version="1.3"]) .tab { color: var(--solid-soft); }
+:is([data-version="1.2"], [data-version="1.3"]) .tab:hover,
+:is([data-version="1.2"], [data-version="1.3"]) .tab[aria-selected="true"] { color: var(--solid-ink); }
+:is([data-version="1.2"], [data-version="1.3"]) .tab[aria-selected="true"] { background: var(--solid-fill); -webkit-backdrop-filter: none; backdrop-filter: none; }
+
+@media (max-width: 760px) {
+  :is([data-version="1.2"], [data-version="1.3"]):not([data-view="blogs"]) { --art-h: 46svh; }
+  :is([data-version="1.2"], [data-version="1.3"]) .temple { height: calc(var(--art-h) + 24px); object-position: 76% 50%; }
+  :is([data-version="1.2"], [data-version="1.3"]) .vignette12 { bottom: auto; height: calc(var(--art-h) + 24px); }
+  :is([data-version="1.2"], [data-version="1.3"]) .panel { inset: var(--art-h) 0 0; border-radius: 24px 24px 0 0; }
+  :is([data-version="1.2"], [data-version="1.3"]):not([data-view="blogs"]) .topbar { position: absolute; top: 0; left: 0; }
+  :is([data-version="1.2"], [data-version="1.3"]):not([data-view="blogs"]) .tabs { position: absolute; top: calc(var(--art-h) + 14px); left: 18px; right: 18px; width: auto; }
+  :is([data-version="1.2"], [data-version="1.3"]) .content { margin-top: var(--art-h); padding: 64px 20px 20px; }
+  :is([data-version="1.2"], [data-version="1.3"]) #createKundali { height: 48px; }
+  .controls { gap: 8px; }
+}
+
+/* ---------- V1.1 stats: a row of tags, bottom centre ---------- */
+[data-version="1.1"] .stats > div {
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+}
+@media (min-width: 761px) {
+  [data-version="1.1"] .stats {
+    left: 0;
+    right: 0;
+    bottom: 20px;
+    flex-direction: row;
+    justify-content: center;
+    gap: 8px;
+    pointer-events: none;
+  }
+  [data-version="1.1"][data-view="blogs"] .stats { display: none; }   /* would cover the posts */
+}
+@media (max-width: 760px) {
+  [data-version="1.1"] .stats { gap: 8px; margin: 0 12px 16px; }
+}
+
+/* ---------- "Have a specific question? Ask": quiet text button under the main one ---------- */
+.actions { flex-direction: column; align-items: center; }
+.ask-link {
+  padding: 6px 4px;
+  border: 0;
+  background: none;
+  color: #ffffff;
+  font: 400 14px/1.3 "Geist", "Noto Sans Devanagari", system-ui, sans-serif;
+  text-shadow: 0 0 20px rgba(0, 0, 0, 0.5), 0 0 50px rgba(0, 0, 0, 0.5);
+  cursor: pointer;
+}
+.ask-link span { font-weight: 500; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.ask-link:hover span { text-decoration-thickness: 2px; }
+:is([data-version="1.2"], [data-version="1.3"]) .actions { align-items: flex-start; }
+:is([data-version="1.2"], [data-version="1.3"]) .ask-link { padding-left: 0; color: var(--solid-ink); text-shadow: none; }
+@media (max-width: 760px) {
+  .actions, :is([data-version="1.2"], [data-version="1.3"]) .actions { align-items: stretch; }
+  .ask-link, :is([data-version="1.2"], [data-version="1.3"]) .ask-link { min-height: 44px; text-align: center; }
+}
+
+/* ---------- V1.2: heading, text and buttons centred in the card ---------- */
+[data-version="1.2"] .content { align-items: center; text-align: center; }
+[data-version="1.2"] .content .lede { text-wrap: balance; }
+@media (min-width: 761px) { [data-version="1.2"] .actions { align-items: center; } }
+
+/* phones: V1.1 to V1.3 headings stay on two lines */
+@media (max-width: 760px) { html:not([data-version="1.4"]) .content h1 { font-size: clamp(1.3rem, 6.7vw, 2rem); } }
+
+/* ---------- V1.4: a turning chakra in the middle of the page, with the text inside it ----------
+   --wheel: its size, slightly taller than the window so it runs off the top and bottom. --fit: the size the text scales with.
+   --cx / --cy: the centre, a little below the middle of the window to clear the top bar. */
+.chakra { display: none; }
+html:not([data-version="1.4"]) .v14-only,
+[data-version="1.4"] .v14-hide,
+[data-version="1.4"] .tabs,
+[data-version="1.4"] .side-line,
+[data-version="1.4"] .vignette12,
+[data-version="1.4"] .stats { display: none; }
+
+[data-version="1.4"] {
+  --ground: #0b151e;
+  --edge: clamp(20px, 5vw, 72px);
+  --wheel: min(max(108svh, 60vw), 130vw);
+  --fit: clamp(620px, min(100svh - 100px, 92vw), 960px);
+  --cx: 50%;
+  --cy: max(50svh + 20px, 300px);
+}
+[data-version="1.4"] .hero { min-height: max(100svh, 540px); }
+[data-version="1.4"] .topbar { padding: 22px var(--edge) 0; }
+[data-version="1.4"] .logo { margin-left: -2px; }   /* the artwork has a 2px inset: line it up with the page edge */
+.nav14 { display: flex; gap: 4px; margin-left: auto; }
+.nav14 a {
+  padding: 9px 12px;
+  border-radius: 12px;
+  color: rgba(255, 255, 255, 0.8);
+  font: 500 14px/1 "Geist", "Noto Sans Devanagari", system-ui, sans-serif;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.3s ease;
+}
+.nav14 a:hover { color: #ffffff; }
+
+/* the text sits in the chakra's inner circle and scales with it */
+[data-version="1.4"] .content {
+  position: absolute;
+  left: var(--cx);
+  top: var(--cy);
+  width: calc(var(--fit) * 0.7);
+  margin: 0;
+  padding: 0;
+  transform: translate(-50%, -50%);
+}
+[data-version="1.4"] .content h1 { font-size: calc(var(--fit) * 0.054); line-height: 1.14; white-space: nowrap; }
+[data-version="1.4"] .lede { max-width: calc(var(--fit) * 0.52); margin-top: calc(var(--fit) * 0.026); font-size: clamp(14px, var(--fit) * 0.02, 18px); }
+[data-version="1.4"] .actions { width: auto; align-items: center; margin-top: calc(var(--fit) * 0.038); }
+[data-version="1.4"] #createKundali { height: 40px; }
+
+/* background: its middle goes on the chakra's centre */
+[data-version="1.4"] .temple {
+  --w: max(100vw, calc(var(--cy) * 3.556));
+  inset: auto;
+  left: calc(50% - var(--w) / 2);
+  top: calc(var(--cy) - var(--w) / 3.556);
+  width: var(--w);
+  max-width: none;
+  height: calc(var(--w) / 1.778);
+  object-position: 50% 50%;
+}
+
+/* the chakra */
+[data-version="1.4"]:not([data-view="blogs"]) .chakra {
+  display: block;
+  position: absolute;
+  left: calc(var(--cx) - var(--wheel) / 2);
+  top: calc(var(--cy) - var(--wheel) / 2);
+  z-index: 1;
+  width: var(--wheel);
+  height: var(--wheel);
+  overflow: visible;
+  pointer-events: none;
+}
+[data-version="1.4"] { --wheel-ink: 255, 240, 212; }
+.chakra-ring { display: block; width: 100%; height: 100%; overflow: visible; will-change: transform; }   /* its own layer, so the ink texture is drawn once and only turned */
+.chakra circle, .chakra path { fill: none; stroke: rgba(var(--wheel-ink), 0.72); stroke-width: 0.9; stroke-linecap: round; stroke-linejoin: round; }
+/* the repeated ornaments are drawn with <use>, which only matches single-class selectors like these */
+.c-petal { fill: rgba(var(--wheel-ink), 0.1); stroke: rgba(var(--wheel-ink), 0.78); stroke-width: 0.9; stroke-linejoin: round; }
+.c-fine { fill: none; stroke: rgba(var(--wheel-ink), 0.66); stroke-width: 0.7; stroke-linecap: round; }
+.c-solid { fill: rgba(var(--wheel-ink), 0.7); stroke: none; }
+.c-hair, .chakra .c-hair { fill: none; stroke: rgba(var(--wheel-ink), 0.5); stroke-width: 0.65; stroke-linecap: round; stroke-linejoin: round; }
+.chakra .c-fine { stroke: rgba(var(--wheel-ink), 0.6); stroke-width: 0.7; }
+.chakra .c-pearls { stroke: rgba(var(--wheel-ink), 0.5); stroke-width: 2.2; }
+.chakra text { fill: rgba(var(--wheel-ink), 0.78); font: 400 17px "Tiro Devanagari Hindi", "Nirmala UI", "Mangal", serif; text-anchor: middle; dominant-baseline: central; }
+@media (prefers-reduced-motion: no-preference) { .chakra-ring { animation: chakra-turn 240s linear infinite; } }
+@keyframes chakra-turn { to { transform: rotate(360deg); } }
+
+/* no light beam in this version, and no pool of light around the button */
+[data-version="1.4"] .palm-light { display: none; }
+[data-version="1.4"] .hero #createKundali { box-shadow: 0 6px 40px rgba(0, 0, 0, 0.18); }
+
+/* opening sequence: the chakra fades in with the title */
+[data-intro="wait"] .chakra { opacity: 0; }
+[data-intro="play"] .chakra { animation: intro-fade 1.4s ease both; }
+
+@media (min-width: 761px) {
+  /* blog page: no sidebar here, so a plain bar on top and the posts centred */
+  [data-version="1.4"][data-view="blogs"] .topbar { height: 72px; padding-top: 0; background: #0b0d12; }
+  [data-version="1.4"][data-view="blogs"][data-mode="light"] .topbar { background: #ffffff; }
+  [data-version="1.4"][data-view="blogs"] .blog { top: 72px; padding: 40px 48px 64px; }
+  [data-version="1.4"][data-view="blogs"] .blog-inner { margin: 0 auto; }
+}
+@media (max-width: 760px) {
+  [data-version="1.4"] { --wheel: 160vw; --fit: clamp(500px, 140vw, 640px); --cy: max(50svh + 30px, 340px); }
+  [data-version="1.4"] .nav14 { order: 3; width: calc(100% + 16px); margin: 0 -8px; justify-content: space-between; }
+  [data-version="1.4"] .nav14 a { padding: 9px 8px; }
+  [data-version="1.4"] .content { width: 86vw; }
+  [data-version="1.4"] #createKundali { height: 44px; }
+}
+
+/* ---------- V1.4, light mode: golden gradient, text and Kundali button in #383431 ---------- */
+[data-version="1.4"][data-mode="light"] {
+  --ground: #f3cb7a;
+  --ink: #383431;
+  --ink-soft: #383431;
+  --glass: rgba(56, 52, 49, 0.07);
+  --glass-edge: transparent;
+  --focus: #142a63;
+  --wheel-ink: 74, 44, 12;
+}
+[data-version="1.4"][data-mode="light"] .logo-on-light { display: block; }
+[data-version="1.4"][data-mode="light"] .logo-on-dark { display: none; }
+[data-version="1.4"][data-mode="light"] .icon-sun { display: block; }
+[data-version="1.4"][data-mode="light"] .icon-moon { display: none; }
+[data-version="1.4"][data-mode="light"] :is(h1, .lede) { text-shadow: none; }
+[data-version="1.4"][data-mode="light"] .nav14 a { color: #383431; }
+[data-version="1.4"][data-mode="light"] .nav14 a:hover { color: #000000; }
+[data-version="1.4"][data-mode="light"] :is(h1, .lede) { color: #383431; }
+[data-version="1.4"][data-mode="light"] .hero #createKundali, [data-version="1.4"][data-mode="light"] .hero #createKundali:hover { background: #383431; color: #ffffff; }
+[data-version="1.4"][data-mode="light"] .hero #createKundali { box-shadow: 0 0 0 1px rgba(22, 24, 29, 0.08); }
+/* very narrow phones: keep all four top links in view */
+@media (max-width: 350px) { [data-version="1.4"] .nav14 a { padding: 9px 5px; font-size: 13px; } }
+
+/* V1.4: the chakra fades out under the top bar, so its signs never run into the links (--bar: the bar's height) */
+[data-version="1.4"] { --bar: 58px; }
+[data-version="1.4"] .chakra {
+  --top: calc(var(--wheel) / 2 - var(--cy) + var(--bar));   /* bottom of the bar, measured inside the chakra */
+  -webkit-mask-image: linear-gradient(transparent var(--top), #000 calc(var(--top) + 56px));
+  mask-image: linear-gradient(transparent var(--top), #000 calc(var(--top) + 56px));
+}
+@media (max-width: 760px) {
+  [data-version="1.4"] { --bar: 104px; }
+}
+
+
+/* V1.4: no shadows or glows behind the title, description or button, in either mode */
+[data-version="1.4"][data-mode] .hero #createKundali { box-shadow: none; }
+[data-version="1.4"] :is(h1, .lede) { text-shadow: none; }
+
+/* V1.4: tabs in the centre of the top bar, logo on the left, controls on the right (phones keep the tabs on their own row) */
+@media (min-width: 761px) {
+  [data-version="1.4"] .topbar { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; column-gap: 12px; }
+  [data-version="1.4"] .topbar > :first-child { justify-self: start; }
+  [data-version="1.4"] .nav14 { margin: 0; }
+  [data-version="1.4"] .controls { justify-self: end; margin: 0; }
+}
+/* small tablets: icon-only mode button and tighter tabs, so everything fits and the tabs stay centred */
+@media (min-width: 761px) and (max-width: 940px) {
+  [data-version="1.4"] .topbar { padding-left: 24px; padding-right: 24px; }
+  [data-version="1.4"] .theme-label { display: none; }
+  [data-version="1.4"] .theme-toggle { width: 40px; padding: 0; justify-content: center; }
+  [data-version="1.4"] .nav14 { gap: 0; }
+  [data-version="1.4"] .nav14 a { padding: 9px 8px; }
+}
+
+/* ---------- Light/dark switch: a quick, soft crossfade (started by blink() in script.js) ---------- */
+/* colours change at once underneath, so the fade is the only movement */
+.is-blinking, .is-blinking *, .is-blinking *::before, .is-blinking *::after { transition: none !important; }
+.is-blinking .chakra-ring { animation-play-state: paused; }   /* the wheel holds still for the half second */
+::view-transition { pointer-events: none; }
+/* the old look stays solid underneath while the new one fades in over it, so nothing dims halfway */
+::view-transition-old(root) { animation: none; mix-blend-mode: normal; }
+::view-transition-new(root) { animation: blink-in 0.38s cubic-bezier(0.4, 0, 0.2, 1) 0.1s both; mix-blend-mode: normal; }   /* the short wait lets the browser draw the new look first */
+@keyframes blink-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* V1.4 on wide screens: tabs stacked under the logo. The logo sits 28px from the left and 28px from the top.
+   Upright tablets keep the row above, since the chakra fills the whole width there. */
+@media (min-width: 941px) and (min-aspect-ratio: 11/10) {
+  [data-version="1.4"] .topbar { padding: 20px 28px 0; }
+  [data-version="1.4"] .logo { margin-left: 0; }
+  [data-version="1.4"] .controls { grid-column: 3; }
+  [data-version="1.4"] .nav14 { position: absolute; left: 28px; top: 78px; flex-direction: column; align-items: flex-start; gap: 2px; }
+  [data-version="1.4"] .nav14 a { padding: 9px 12px; margin-left: -12px; }
+  /* no links in the middle any more, so the chakra runs off the top edge without fading */
+  [data-version="1.4"] .chakra { -webkit-mask-image: none; mask-image: none; }
+
+  /* blog page: same logo and tabs, posts to the right of them */
+  [data-version="1.4"][data-view="blogs"] .topbar { height: 80px; padding-top: 0; }
+  [data-version="1.4"][data-view="blogs"] .blog { top: 80px; padding-left: 176px; }
+}
+
+/* "Powered by InQuantic AI": bottom right corner on wide screens, in line with the controls above
+   (bottom left on the blog page, where posts scroll on the right);
+   bottom centre of the home page on phones and upright tablets */
+[data-version="1.4"] .nav14 .powered { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+@media (min-width: 941px) and (min-aspect-ratio: 11/10) {
+  [data-version="1.4"] .nav14 .powered { position: fixed; right: 28px; bottom: 19px; margin: 0; padding-left: 0; padding-right: 0; }
+  [data-version="1.4"][data-view="blogs"] .nav14 .powered { right: auto; left: 28px; }
+}
+@media (max-width: 940px), (max-aspect-ratio: 1099/1000) {
+  [data-version="1.4"] .nav14 .powered { position: absolute; left: 50%; top: calc(max(100svh, 540px) - 48px); transform: translateX(-50%); }
+  [data-version="1.4"][data-view="blogs"] .nav14 .powered { display: none; }
+}
+
+/* V1.4 tab icons: shown in the stacked list; the row on phones and upright tablets has no room for them */
+.nav14 .icon { display: none; }
+@media (min-width: 941px) and (min-aspect-ratio: 11/10) {
+  [data-version="1.4"] .nav14 a { display: flex; align-items: center; gap: 10px; }
+  .nav14 .icon { display: block; flex: none; width: 16px; height: 16px; }
+}
+
+/* ---------- Language: English / Hindi (texts are in i18n.js) ---------- */
+[data-translating] body { visibility: hidden; }
+.language .icon { position: absolute; left: 13px; top: 50%; z-index: 1; width: 16px; height: 16px; margin-top: -8px; color: var(--ink); pointer-events: none; }
+.language .lang-button { padding-left: 37px; line-height: 1.5; }
+/* Devanagari has marks above and below the line, and must not be letter-spaced */
+[lang="hi"] :is(h1, h2, h3, button, select, .btn, .tab, .nav14 a, .total strong) { letter-spacing: 0; }
+html[lang="hi"][data-version] .content h1 { line-height: 1.14; letter-spacing: 0; }
+html[lang="hi"] :is(.blog-head h1, .consult-head h2, .done-body h2, .post h2) { line-height: 1.4; letter-spacing: 0; }
+/* phones and tablets: an icon button; tapping it opens the list */
+@media (max-width: 1000px) {
+  .language .lang-button { width: 40px; padding: 0; color: transparent; }
+  .language .icon { left: 12px; }
+  .language::after { display: none; }
+}
+/* V1.2's container is narrow, so it switches earlier */
+@media (max-width: 1300px) {
+  [data-version="1.2"] .language .lang-button { width: 40px; padding: 0; color: transparent; }
+  [data-version="1.2"] .language .icon { left: 12px; }
+  [data-version="1.2"] .language::after { display: none; }
+}
+@media (max-width: 760px) { .controls { gap: 6px; } }
+@media (max-width: 420px) {
+  .controls { gap: 5px; }
+  .topbar { column-gap: 8px; }
+  .version:not(.language) select { padding: 0 24px 0 11px; }
+  .version:not(.language)::after { right: 11px; }
+  .language .lang-button, [data-version] .language .lang-button, .theme-toggle, .sound-toggle { width: 36px; }
+  .language .icon, [data-version] .language .icon { left: 10px; }
+}
+
+/* how strong the chakra looks as a whole: 1 = full, lower = more faded */
+.chakra-ring { opacity: 0.58; }
+
+/* V1.4 light mode, wide screens: logo and tabs in a pale tint of the golden image's centre (#FFAC57 -> --glow).
+   Phones, squarer screens (pale yellow behind the links) and the white blog page keep the dark color. */
+@media (min-width: 941px) and (min-aspect-ratio: 3/2) {
+  [data-version="1.4"][data-mode="light"]:not([data-view="blogs"]) { --glow: #fff1e0; }
+  [data-version="1.4"][data-mode="light"]:not([data-view="blogs"]) .nav14 a { color: var(--glow); }
+  [data-version="1.4"][data-mode="light"]:not([data-view="blogs"]) .nav14 a:hover { color: #ffffff; }
+  /* the whole logo, monogram included, in one color: the artwork is used as a stencil */
+  [data-version="1.4"][data-mode="light"]:not([data-view="blogs"]) .brand { position: relative; }
+  [data-version="1.4"][data-mode="light"]:not([data-view="blogs"]) .brand .logo { visibility: hidden; }
+  [data-version="1.4"][data-mode="light"]:not([data-view="blogs"]) .brand::after {
+    content: ""; position: absolute; inset: 0; background: var(--glow);
+    -webkit-mask: url("assets/logo-black.svg") center / 100% 100% no-repeat;
+    mask: url("assets/logo-black.svg") center / 100% 100% no-repeat;
+  }
+}
+
+/* V1.4 light mode button: solid #383431 with a subtle shine near the top in the yellow of the golden image (#F8C874); it slides across on hover */
+[data-version="1.4"][data-mode="light"] .hero #createKundali,
+[data-version="1.4"][data-mode="light"] .hero #createKundali:hover {
+  background: radial-gradient(34% 90% at 50% 0%, rgba(248, 200, 116, 0.24), rgba(248, 200, 116, 0) 100%) 22% 0 / 170% 100% no-repeat #383431;
+  color: #ffffff;
+  box-shadow: none;
+  transition: background-position 0.6s ease;
+}
+[data-version="1.4"][data-mode="light"] .hero #createKundali:hover { background-position: 78% 0; }
+
+/* V1.4 dark mode, all sizes and the blog page: logo and tabs in a pale tint of the slate image's centre (#465D75 -> --glow) */
+[data-version="1.4"][data-mode="dark"] { --glow: #e6edf4; }
+[data-version="1.4"][data-mode="dark"] .nav14 a { color: var(--glow); }
+[data-version="1.4"][data-mode="dark"] .nav14 a:hover { color: #ffffff; }
+[data-version="1.4"][data-mode="dark"] .brand { position: relative; }
+[data-version="1.4"][data-mode="dark"] .brand .logo { visibility: hidden; }
+[data-version="1.4"][data-mode="dark"] .brand::after {
+  content: ""; position: absolute; inset: 0; background: var(--glow);
+  -webkit-mask: url("assets/logo-black.svg") center / 100% 100% no-repeat;
+  mask: url("assets/logo-black.svg") center / 100% 100% no-repeat;
+}
+
+/* "Powered by" is quieter than the tabs: the same color as they have, at 60% */
+[data-version="1.4"] .nav14 a.powered { opacity: 0.6; transition: color 0.3s ease, opacity 0.3s ease; }
+[data-version="1.4"] .nav14 a.powered:is(:hover, :focus-visible) { opacity: 1; }
+
+/* phones: the longer of the two heading lines fills the text width */
+@media (max-width: 760px) { [data-version="1.4"] .content h1 { font-size: min(6.8vw, 34px); } }
+
+/* ---------- V1.4: the pop-up as a classic paper sheet ----------
+   It rises from the bottom edge, centred, over the heading, text and button. It grows up to the height of the
+   logo (--sheet-top); anything longer scrolls inside, between the fixed title and the fixed price bar. */
+[data-version="1.4"] .consult {
+  --sheet-top: 26px;
+  --c-ink: 56, 52, 49;              /* #383431, the page's text color */
+  --c-accent: 56, 52, 49;           /* chosen and focused parts: same tone as the text */
+  --c-line: 56, 52, 49;             /* thin lines and soft fills */
+  --c-strong: #383431;
+  --c-on: #ffffff;
+  --c-raised: #ffffff;
+  --c-box: #f5f3ee;
+  position: fixed;
+  inset: auto 0 var(--sheet-top);   /* floats: the same gap below as above */
+  margin: 0 auto;
+  width: min(720px, 100vw - 2 * var(--sheet-top));
+  height: auto;
+  max-height: calc(100dvh - 2 * var(--sheet-top));
+  border: 0;
+  border-radius: 12px;
+  background: #fbfaf7;   /* a few points off white */
+}
+[data-version="1.4"] .consult::backdrop { background: rgba(58, 36, 14, 0.3); -webkit-backdrop-filter: none; backdrop-filter: none; }
+[data-version="1.4"][data-mode="dark"] .consult::backdrop { background: rgba(3, 8, 16, 0.5); }
+
+/* rising and sinking; browsers without these features simply show it */
+@media (prefers-reduced-motion: no-preference) {
+  [data-version="1.4"] .consult { translate: 0 calc(100% + var(--sheet-top)); transition: translate 0.5s cubic-bezier(0.5, 0, 0.75, 0.4), display 0.5s allow-discrete, overlay 0.5s allow-discrete; }
+  [data-version="1.4"] .consult[open] { translate: 0 0; transition-duration: 0.75s; transition-timing-function: cubic-bezier(0.2, 0.75, 0.25, 1); }
+  [data-version="1.4"] .consult::backdrop { opacity: 0; transition: opacity 0.5s ease, display 0.5s allow-discrete, overlay 0.5s allow-discrete; }
+  [data-version="1.4"] .consult[open]::backdrop { opacity: 1; }
+  @starting-style {
+    [data-version="1.4"] .consult[open] { translate: 0 calc(100% + var(--sheet-top)); }
+    [data-version="1.4"] .consult[open]::backdrop { opacity: 0; }
+  }
+}
+
+
+/* title block */
+[data-version="1.4"] .consult-head { position: relative; padding: 28px 36px 18px; border-color: rgba(var(--c-line), 0.16); }
+[data-version="1.4"] .consult-form .consult-head { padding-bottom: 20px; }
+[data-version="1.4"] .consult-bar { display: block; padding-right: 40px; }
+[data-version="1.4"] .consult-head h2 { font-size: 1.75rem; }
+[data-version="1.4"] .consult-close { position: absolute; top: 20px; right: 14px; z-index: 3; background: none; }
+[data-version="1.4"] .consult-close:hover { background: rgba(var(--c-line), 0.1); }
+
+/* the part that scrolls */
+[data-version="1.4"] .consult-body { padding: 24px 36px 30px; background: none; overscroll-behavior: contain; scrollbar-color: rgba(var(--c-line), 0.25) transparent; }
+[data-version="1.4"] :is(.gets-title, .consult .step legend) { font-family: "Merriweather", "Tiro Devanagari Hindi", Georgia, serif; font-weight: 600; letter-spacing: 0; }
+[data-version="1.4"] .gets-title { font-size: 17px; }
+
+/* each step is a plain box, a touch darker than the sheet */
+[data-version="1.4"] .consult .step { margin: 0 0 16px; padding: 24px; border: 1px solid rgba(var(--c-line), 0.1); border-radius: 12px; background: var(--c-box); box-shadow: none; }
+[data-version="1.4"] .consult .step legend { font-size: 18px; color: rgb(var(--c-ink)); }
+[data-version="1.4"] .consult .step legend::before { content: counter(step) "."; margin-right: 8px; color: rgb(var(--c-accent)); }
+[data-version="1.4"] .legend-note { font-family: "Geist", "Noto Sans Devanagari", system-ui, sans-serif; font-size: 13.5px; }
+
+/* fields are written on a line, as on an old form */
+[data-version="1.4"] .consult .field input { padding: 8px 2px 9px; border-width: 0 0 1px; border-color: rgba(var(--c-ink), 0.45); border-radius: 0; background: none; font-size: 16px; }
+[data-version="1.4"] .field > span { margin-bottom: 2px; }
+[data-version="1.4"] .consult textarea { border-color: rgba(var(--c-ink), 0.35); border-radius: 6px; background: var(--c-raised); }
+[data-version="1.4"] .consult ::placeholder { color: rgba(var(--c-ink), 0.5); }
+[data-version="1.4"] .consult .field input:focus { border-color: rgb(var(--c-accent)); background: none; outline: none; box-shadow: inset 0 -1px 0 rgb(var(--c-accent)); }
+[data-version="1.4"] .consult textarea:focus { border-color: rgb(var(--c-accent)); background: var(--c-raised); }
+[data-version="1.4"] .consult .check input { accent-color: rgb(var(--c-accent)); }
+[data-version="1.4"] .chips span { border-color: rgba(var(--c-ink), 0.35); background: var(--c-raised); }
+[data-version="1.4"] .chips input:checked + span { background: var(--c-strong); border-color: var(--c-strong); color: var(--c-on); }
+[data-version="1.4"] .speed { border-color: rgba(var(--c-ink), 0.3); border-radius: 8px; background: var(--c-raised); }
+[data-version="1.4"] .speed:has(input:checked) { border-color: rgb(var(--c-accent)); background: rgba(var(--c-line), 0.1); outline-color: rgb(var(--c-accent)); }
+[data-version="1.4"] :is(.check em, .q-second-head em) { color: rgb(var(--c-accent)); }
+[data-version="1.4"] .smart { border-color: rgba(var(--c-line), 0.16); border-radius: 8px; background: rgba(var(--c-line), 0.07); }
+[data-version="1.4"] .smart strong { color: rgb(var(--c-accent)); }
+[data-version="1.4"] .smart button { border-color: rgba(var(--c-ink), 0.3); border-radius: 6px; background: var(--c-raised); }
+[data-version="1.4"] .smart button:is(.strong, :hover) { border-color: rgb(var(--c-accent)); }
+[data-version="1.4"] :is(.privacy, .pay-note) { border-radius: 8px; background: rgba(var(--c-line), 0.07); }
+[data-version="1.4"] .gets li::before { border-color: rgb(var(--c-accent)); }
+[data-version="1.4"] .summary > div { border-color: rgba(var(--c-line), 0.16); }
+
+/* price and button */
+[data-version="1.4"] .consult-foot { padding: 8px 36px; border-top: 1px solid rgba(var(--c-line), 0.16); }
+[data-version="1.4"] .consult .btn-primary { background: var(--c-strong); color: var(--c-on); }
+[data-version="1.4"] .consult .btn-ghost { background: rgba(var(--c-line), 0.1); color: rgb(var(--c-ink)); }
+[data-version="1.4"] .consult .done-card { padding: 20px 22px; }
+
+@media (max-width: 760px) {
+  [data-version="1.4"] .consult { --sheet-top: 12px; }
+  [data-version="1.4"] .consult-head { padding: 20px 16px 14px; }
+  [data-version="1.4"] .consult-close { top: 12px; right: 8px; }
+  [data-version="1.4"] .consult-body { padding: 16px 16px 20px; }
+  [data-version="1.4"] .consult .step { margin-bottom: 12px; padding: 18px 16px; }
+  [data-version="1.4"] .consult-foot { padding: 8px 16px; }
+}
+/* order progress on the last screen */
+[data-version="1.4"] .track .now { color: rgb(var(--c-accent)); }
+[data-version="1.4"] .track .now::before { border-color: rgb(var(--c-accent)); background: none; }
+[data-version="1.4"] .track li:is(:not(.past), .now)::after { background: rgba(var(--c-ink), 0.2); }
+[data-version="1.4"] .track li:not(.past, .now)::before { background: rgba(var(--c-ink), 0.3); }
+[data-version="1.4"] .consult :is(.consult-close, .btn, .privacy button):focus-visible { outline: 2px solid rgb(var(--c-accent)); outline-offset: 2px; }
+:is(#consultTitle, #sheetTitle) { outline: none; }
+/* everything in the sheet starts at the same left edge */
+[data-version="1.4"] .consult :is(.done-body, .consult-note) { text-align: left; }
+[data-version="1.4"] .done-text { margin-inline: 0; }
+[data-version="1.4"] .gets ~ .consult-note { margin-top: 18px; }
+
+/* V1.4: two buttons side by side, the lighter "Ask a question" left of "Create my Kundali" */
+[data-version="1.4"] .hero .actions { flex-direction: row; flex-wrap: nowrap; gap: 10px; }
+[data-version="1.4"] .hero .ask14 {
+  height: 40px; padding: 0 16px; border: 0; box-shadow: none; white-space: nowrap; cursor: pointer; font-family: inherit;
+  background: rgba(255, 255, 255, 0.18); color: #ffffff;
+}
+[data-version="1.4"] .hero .ask14:hover { background: rgba(255, 255, 255, 0.26); transform: none; }
+[data-version="1.4"][data-mode="light"] .hero .ask14 { background: rgba(255, 255, 255, 0.45); color: #383431; }
+[data-version="1.4"][data-mode="light"] .hero .ask14:hover { background: rgba(255, 255, 255, 0.6); }
+[data-version="1.4"] #createKundali { white-space: nowrap; }
+[data-intro="wait"] .ask14 { opacity: 0; }
+[data-intro="play"] .ask14 { animation: intro-fade 1s cubic-bezier(0.2, 0.6, 0.3, 1) 1.2s both; }
+@media (max-width: 760px) { [data-version="1.4"] .hero .ask14 { height: 44px; } }
+@media (max-width: 360px) {
+  [data-version="1.4"] .hero .actions { gap: 8px; }
+  [data-version="1.4"] .hero .actions .btn { padding: 0 10px; font-size: 13px; }
+}
+/* slim price bar */
+[data-version="1.4"] .total { gap: 1px; line-height: 1.2; }
+[data-version="1.4"] .total strong { font-size: 1.15rem; }
+/* description on two lines (phones are too narrow for that and keep wrapping freely) */
+@media (min-width: 761px) { [data-version="1.4"] .lede { max-width: calc(var(--fit) * 0.68); text-wrap: balance; } }
+
+/* V1.4 form: the space around the cards equals the gap between them (--gap).
+   The scrollbar has a fixed width and counts as part of the right-hand space, so both sides match.
+   Titles, notes and the price bar line up with the text inside the cards (--edge). */
+[data-version="1.4"] .consult { --gap: 16px; --bar-w: 8px; --edge: calc(var(--gap) + 25px); }
+[data-version="1.4"] .consult .step { margin-bottom: var(--gap); }
+[data-version="1.4"] .consult-body { padding: 24px calc(var(--edge) - var(--bar-w)) 24px var(--edge); overflow-y: scroll; }
+[data-version="1.4"] #consultBody { padding: var(--gap) calc(var(--gap) - var(--bar-w)) var(--gap) var(--gap); }
+[data-version="1.4"] #consultNote { margin: 0; padding: 0 25px; }
+[data-version="1.4"] :is(.consult-head, .consult-foot) { padding-left: var(--edge); padding-right: var(--edge); }
+@supports selector(::-webkit-scrollbar) {
+  [data-version="1.4"] .consult-body { scrollbar-width: auto; scrollbar-color: auto; }
+  [data-version="1.4"] .consult-body::-webkit-scrollbar { width: var(--bar-w); }
+  [data-version="1.4"] .consult-body::-webkit-scrollbar-track { background: transparent; }
+  [data-version="1.4"] .consult-body::-webkit-scrollbar-thumb { border: 2px solid transparent; border-radius: 4px; background: rgba(56, 52, 49, 0.3) content-box; }
+}
+@media (max-width: 760px) { [data-version="1.4"] .consult { --gap: 12px; --edge: calc(var(--gap) + 17px); } [data-version="1.4"] #consultNote { padding: 0 17px; } }
+/* touch screens and phones: no permanent scrollbar */
+@media (max-width: 760px), (pointer: coarse) {
+  [data-version="1.4"] .consult { --bar-w: 0px; }
+  [data-version="1.4"] .consult-body { scrollbar-width: none; }
+}
+/* price bar: the same 8px on all four sides */
+[data-version="1.4"] .consult .consult-foot { padding: 8px; }
+
+/* "Not sure of the exact time" belongs to the time field, so it sits right under it */
+.time-col { margin-bottom: 20px; }
+.consult .step .time-col .field { margin-bottom: 10px; }
+/* title: the letters start as far from the left edge as from the top edge (--title).
+   The review and thank-you screens have no cards, so their text follows the title. */
+[data-version="1.4"] .consult { --title: 33px; }
+[data-version="1.4"] .consult .consult-head { padding-left: var(--title); padding-right: var(--title); }
+[data-version="1.4"] .consult-review .consult-body { padding-left: var(--title); padding-right: calc(var(--title) - var(--bar-w)); }
+@media (max-width: 760px) { [data-version="1.4"] .consult { --title: 25px; } }
+/* main headings share the card titles' weight */
+[data-version="1.4"] .consult :is(.consult-head h2, .done-body h2) { font-weight: 600; }
+
+/* V1.4: step headings sit above their cards, in line with the main title; only the fields are in the card */
+[data-version="1.4"] .consult fieldset.step { margin-bottom: 26px; padding: 0; border: 0; border-radius: 0; background: none; }
+[data-version="1.4"] .consult .step legend { margin-bottom: 12px; padding-left: calc(var(--title) - var(--gap)); }
+[data-version="1.4"] .step-card { padding: 24px; border: 1px solid rgba(var(--c-line), 0.1); border-radius: 12px; background: var(--c-box); }
+[data-version="1.4"] #consultBody { padding-top: 22px; }
+@media (max-width: 760px) { [data-version="1.4"] .step-card { padding: 18px 16px; } [data-version="1.4"] #consultBody { padding-top: 18px; } }
+
+/* step headings are buttons; only V1.4 uses them, as an accordion */
+.step-toggle { display: inline; margin: 0; padding: 0; border: 0; background: none; color: inherit; font: inherit; letter-spacing: inherit; text-align: left; }
+html:not([data-version="1.4"]) .step-toggle { pointer-events: none; }
+[data-version="1.4"] .consult .step legend::before { content: none; }
+[data-version="1.4"] .step-title::before { counter-increment: step; content: counter(step) "."; margin-right: 8px; }
+[data-version="1.4"] .step-toggle { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; padding: 6px 0; cursor: pointer; }
+[data-version="1.4"] .step-toggle::after {   /* Lucide chevron-down */
+  content: ""; flex: none; width: 18px; height: 18px; background: rgba(var(--c-ink), 0.6); transition: transform 0.35s ease;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+[data-version="1.4"] .step.is-open .step-toggle::after { transform: rotate(180deg); }
+[data-version="1.4"] .step-toggle:focus-visible { outline: 2px solid rgb(var(--c-ink)); outline-offset: 2px; border-radius: 4px; }
+[data-version="1.4"] .consult fieldset.step { margin-bottom: 6px; }
+[data-version="1.4"] .consult .step legend { margin-bottom: 0; padding-right: calc(var(--title) - var(--gap)); }
+[data-version="1.4"] #consultBody { padding-top: 10px; }
+/* closed: no height, and its fields cannot be reached with the keyboard */
+[data-version="1.4"] .step-fold { display: grid; grid-template-rows: 0fr; visibility: hidden; transition: grid-template-rows 0.35s ease, visibility 0s 0.35s; }
+[data-version="1.4"] .step.is-open .step-fold { grid-template-rows: 1fr; visibility: visible; transition: grid-template-rows 0.35s ease, visibility 0s; }
+[data-version="1.4"] .step-clip { min-height: 0; overflow: hidden; }
+[data-version="1.4"] .step-card { margin: 6px 0 14px; }
+[data-version="1.4"] #consultNote { margin-top: 10px; }
+
+/* V1.4 form: no card around a step; every answer box is a tile of its own, in line with the headings */
+[data-version="1.4"] .step-card { margin: 8px 0 18px; padding: 0 calc(var(--title) - var(--gap)); border: 0; border-radius: 0; background: none; }
+[data-version="1.4"] .consult .field > span { margin-bottom: 6px; }
+[data-version="1.4"] .consult :is(.field input, textarea),
+[data-version="1.4"] .consult :is(.chips span, .speed) { border: 1px solid rgba(var(--c-line), 0.12); border-radius: 10px; background: var(--c-box); }
+[data-version="1.4"] .consult .field input { height: 48px; padding: 0 14px; }
+[data-version="1.4"] .consult textarea { padding: 12px 14px; }
+[data-version="1.4"] .consult .chips label:hover span, [data-version="1.4"] .consult .speed:hover { border-color: rgba(var(--c-line), 0.4); }
+[data-version="1.4"] .consult .chips input:checked + span { background: var(--c-strong); border-color: var(--c-strong); }
+[data-version="1.4"] .consult .speed:has(input:checked) { border-color: rgb(var(--c-ink)); outline: 0; }
+[data-version="1.4"] .consult :is(.field input, textarea):focus { border-color: rgb(var(--c-ink)); background: var(--c-box); box-shadow: none; }
+[data-version="1.4"] .consult .consult-form.checked :is(.field input, textarea):invalid { border-color: #d14334; }
+[data-version="1.4"] #consultNote { padding: 0 calc(var(--title) - var(--gap)); }
+/* "Write your question." is only for an empty box; otherwise the suggestion below it says what to do */
+.consult-form.checked .q-block textarea:not(:placeholder-shown) ~ .field-error { display: none; }
+
+/* ---------- V1.4: date picker (script.js) ---------- */
+.picker-open { display: none; }
+[data-version="1.4"].own-pickers .has-picker { display: grid; grid-template-columns: 1fr 44px; align-content: start; }
+[data-version="1.4"].own-pickers .has-picker > * { grid-column: 1 / -1; }
+[data-version="1.4"].own-pickers .has-picker > input { grid-row: 2; min-width: 0; padding-right: 44px; }
+[data-version="1.4"].own-pickers .has-picker > input::-webkit-calendar-picker-indicator { display: none; }
+[data-version="1.4"].own-pickers .has-picker > .picker-open {
+  grid-row: 2; grid-column: 2; z-index: 1; display: flex; align-items: center; justify-content: flex-end;
+  padding: 0 14px; border: 0; border-radius: 10px; background: none; color: rgb(var(--c-ink)); cursor: pointer;
+}
+[data-version="1.4"].own-pickers.pick-anywhere .has-picker > .picker-open { grid-column: 1 / -1; }
+.picker-open .icon, .picker-step .icon { width: 18px; height: 18px; flex: none; }
+.picker {
+  position: fixed; inset: auto; margin: 0; width: 308px; max-width: calc(100vw - 24px); padding: 12px;
+  border: 1px solid rgba(var(--c-ink), 0.18); border-radius: 12px; background: #fbfaf7; color: rgb(var(--c-ink));
+  font: 400 14px/1.2 "Geist", "Noto Sans Devanagari", system-ui, sans-serif;
+}
+.picker button { font-family: inherit; }
+.picker-head { display: flex; align-items: center; gap: 4px; margin-bottom: 8px; }
+.picker-title { flex: 1; height: 36px; padding: 0 8px; border: 0; border-radius: 8px; background: none; color: inherit; text-align: left; font: 600 16px/1.2 "Merriweather", "Tiro Devanagari Hindi", Georgia, serif !important; cursor: pointer; }
+.picker-title:disabled { cursor: default; }
+.picker-step { display: flex; align-items: center; justify-content: center; width: 36px; height: 36px; padding: 0; border: 0; border-radius: 8px; background: none; color: inherit; cursor: pointer; }
+.picker-step:disabled { opacity: 0.25; cursor: default; }
+.picker-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; }
+.picker-day .picker-grid { grid-template-columns: repeat(7, 1fr); gap: 2px; }
+.picker-week { display: flex; align-items: center; justify-content: center; height: 24px; font-size: 12px; color: rgba(var(--c-ink), 0.6); }
+.picker-cell { height: 44px; padding: 0; border: 0; border-radius: 8px; background: none; color: inherit; font-size: 14px; font-variant-numeric: tabular-nums; cursor: pointer; }
+.picker-day .picker-cell { height: 37px; }
+.picker :is(.picker-cell, .picker-step, .picker-title):not(:disabled):hover { background: #efece5; }
+.picker-cell:disabled { opacity: 0.3; cursor: default; }
+.picker .picker-cell[aria-pressed="true"], .picker .picker-cell[aria-pressed="true"]:hover { background: #383431; color: #ffffff; }
+.picker button:focus-visible { outline: 2px solid rgb(var(--c-ink)); outline-offset: 1px; }
+
+/* always full height, with the same gap above and below; the steps stack from the top, so nothing jumps when one opens */
+[data-version="1.4"] .consult { height: calc(100dvh - 2 * var(--sheet-top)); }
+
+/* V1.4: form title and step titles share one size, and the header is tight around them.
+   Top padding is a little under --title, so the letters sit as far from the top edge as from the left */
+[data-version="1.4"] .consult { --title: 16px; }
+[data-version="1.4"] .consult :is(.consult-head h2, .step legend) { font-size: 18px; line-height: 1.25; }
+[data-version="1.4"] .consult .consult-head { padding-top: 13px; padding-bottom: 12px; }
+[data-version="1.4"] .consult .consult-head p { margin-top: 4px; }
+[data-version="1.4"] .consult .consult-close { top: 8px; right: 8px; }
+@media (max-width: 760px) {
+  [data-version="1.4"] .consult { --title: 14px; }
+  [data-version="1.4"] .consult .consult-head { padding-top: 11px; padding-bottom: 10px; }
+  [data-version="1.4"] .consult .consult-close { top: 5px; right: 5px; }
+}
+html[lang="hi"][data-version="1.4"] .consult .consult-head h2 { line-height: 1.4; }
+
+/* ---------- V1.4: progress suns ----------
+   One flat color: a disc with wavy rays growing out of it, broad at the base and pointed at the tip, turned so the connecting line passes between two of them. A step still to do is a plain neutral
+   disc; once done, the rays open and the line below turns golden down to the
+   next sun. --sun: size, --sun-gap: space between the sun and the text. */
+[data-version="1.4"] .consult { --sun: 20px; --sun-gap: 10px; --sun-fill: #ef8341; --sun-rest: #dcdad6; }
+.step-sun { display: none; }
+[data-version="1.4"] .step-sun { display: block; flex: none; width: 34px; height: 34px; margin: calc((var(--sun) - 34px) / 2); overflow: visible; }
+.sun-rays { fill: var(--sun-fill); opacity: 0; transform: scale(0.45) rotate(-45deg); transform-origin: 20px 20px; transition: opacity 0.4s ease, transform 0.8s cubic-bezier(0.2, 0.75, 0.25, 1); }
+.sun-disc { fill: var(--sun-rest); stroke: #fbfaf7; stroke-width: 2; transition: fill 0.5s ease; }   /* the form's own color, as a gap between a waiting disc and the line */
+.is-done .sun-rays { opacity: 1; transform: none; }
+.is-done .sun-disc { fill: var(--sun-fill); stroke-width: 0; r: 9.2px; }
+
+/* title and arrow line up with the sun, also when a title takes two lines */
+[data-version="1.4"] .step-toggle { align-items: flex-start; gap: var(--sun-gap); }
+[data-version="1.4"] .step-title { flex: 1; padding-top: calc((var(--sun) - 1.25em) / 2); }
+[data-version="1.4"] .step-toggle::after { margin-top: calc((var(--sun) - 18px) / 2); }
+[data-version="1.4"] .consult .step legend { position: relative; z-index: 1; }
+
+/* the line: from the middle of one sun to the middle of the next, behind both */
+[data-version="1.4"] .consult fieldset.step { position: relative; }
+[data-version="1.4"] .consult fieldset.step:not(:last-of-type)::before,
+[data-version="1.4"] .consult fieldset.step:not(:last-of-type)::after {
+  content: ""; position: absolute; width: 1.5px; pointer-events: none;
+  left: calc(var(--title) - var(--gap) + var(--sun) / 2 - 0.75px);
+  top: calc(6px + var(--sun) / 2); bottom: calc(-12px - var(--sun) / 2);
+  background: var(--sun-rest);
+}
+[data-version="1.4"] .consult fieldset.step:not(:last-of-type)::after { background: var(--sun-fill); transform: scaleY(0); transform-origin: top; transition: transform 0.8s ease; }
+[data-version="1.4"] .consult fieldset.step.is-done:not(:last-of-type)::after { transform: none; }
+
+/* the fields start to the right of the sun, under the step's title */
+[data-version="1.4"] .consult .step-card { padding-left: calc(var(--title) - var(--gap) + var(--sun) + var(--sun-gap)); }
+@media (max-width: 760px) { [data-version="1.4"] .consult { --sun-gap: 8px; } }
+@media (prefers-reduced-motion: reduce) { .sun-rays, .sun-disc, .consult fieldset.step::after { transition: none !important; } }
+[data-version="1.4"] .legend-note { white-space: nowrap; }   /* never breaks inside the brackets */
+
+/* ---------- V1.4: time of birth, typed (script.js) ---------- */
+.time-type { display: none; }
+[data-version="1.4"] .consult .field input[name="tob"] { display: none; }
+[data-version="1.4"] .time-type { display: flex; align-items: center; gap: 2px; height: 48px; padding-right: 6px; border: 1px solid rgba(var(--c-line), 0.12); border-radius: 10px; background: var(--c-box); }
+[data-version="1.4"] .time-type:focus-within { border-color: rgb(var(--c-ink)); }
+[data-version="1.4"] .consult .field .time-type input { flex: 1; width: 0; min-width: 0; height: 100%; border: 0; background: none; outline: 0; }
+.time-type button { flex: none; height: 34px; padding: 0 10px; border: 0; border-radius: 7px; background: none; color: rgba(var(--c-ink), 0.6); font: 500 13.5px/1 "Geist", system-ui, sans-serif; cursor: pointer; }
+.time-type button:hover { color: rgb(var(--c-ink)); }
+.time-type button[aria-pressed="true"] { background: var(--c-strong); color: var(--c-on); }
+.time-type button:focus-visible { outline: 2px solid rgb(var(--c-ink)); outline-offset: 1px; }
+[data-version="1.4"] :is(.time-wrong .time-type, .checked .field input:invalid + .time-type) { border-color: #d14334; }
+[data-version="1.4"] .time-wrong .field-error { display: block; }
+
+[data-version="1.4"] .consult fieldset.step:focus { outline: none; }
+/* fields the browser fills in keep the form's color instead of the browser's blue */
+[data-version="1.4"] .consult .field input:-webkit-autofill { -webkit-text-fill-color: rgb(var(--c-ink)); box-shadow: inset 0 0 0 60px var(--c-box) !important; }
+
+/* ---------- V1.4: the Kundli that draws itself (script.js) ----------
+   A panel inside the form from 900px up; narrower screens get it on the review screen. */
+.kundli { display: none; }
+.kundli svg { display: block; width: 100%; height: auto; overflow: visible; }
+.kundli :is(.k-ghost, .k-line) { fill: none; stroke: rgb(var(--c-ink)); stroke-linejoin: round; stroke-linecap: round; }
+.k-ghost { stroke-width: 1; opacity: 0.1; }
+.k-line { stroke-width: 1.4; opacity: 0; stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset 1.6s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.3s ease; }
+.has-name .k-square, .has-date .k-cross, .has-time .k-diamond { stroke-dashoffset: 0; opacity: 0.75; }
+.k-house { fill: var(--sun-fill); opacity: 0; transition: opacity 0.8s ease; }
+.k-house.is-on { opacity: 0.2; }
+.k-number { fill: rgba(var(--c-ink), 0.7); font: 500 11.5px/1 "Geist", system-ui, sans-serif; text-anchor: middle; opacity: 0; transition: opacity 0.6s ease calc(var(--i) * 0.06s); }
+.has-place .k-number { opacity: 1; }
+.k-clear { fill: #fbfaf7; }       /* the panel's color, so the lines stop short of the sun */
+.k-sun { opacity: 0; transform: scale(0.3) rotate(-90deg); transform-origin: 120px 120px; transition: opacity 0.8s ease, transform 1.4s cubic-bezier(0.2, 0.75, 0.25, 1); }
+.has-place .k-sun { opacity: 1; transform: none; }
+.kundli p { margin: 0; text-align: center; overflow-wrap: anywhere; font-size: 13.5px; line-height: 1.45; color: rgba(var(--c-ink), 0.72); }
+.kundli .k-note { margin-top: 8px; font-size: 12px; color: rgba(var(--c-ink), 0.6); }
+.kundli .k-note:empty { display: none; }
+.kundli .k-name { min-height: 1.35em; margin: 16px 0 4px; font: 600 18px/1.35 "Merriweather", "Tiro Devanagari Hindi", Georgia, serif; color: rgb(var(--c-ink)); }
+@media (prefers-reduced-motion: no-preference) {
+  .is-alive .k-sun > g > * { transform-origin: 20px 20px; animation: k-turn 60s linear infinite; }
+}
+@keyframes k-turn { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .kundli * { transition: none !important; } }
+
+@media (min-width: 900px) {
+  [data-version="1.4"] .consult { width: min(1040px, 100vw - 2 * var(--sheet-top)); }
+  /* the fields run the full height on the left; on the right the summary, with the price and button under it */
+  [data-version="1.4"] :is(.consult-form, #consultReview):not([hidden]) { display: grid; grid-template: "head head" auto "body side" minmax(0, 1fr) "body foot" auto / minmax(0, 1fr) clamp(250px, 32%, 320px); }
+  [data-version="1.4"] :is(.consult-form, #consultReview) > .consult-head { grid-area: head; }
+  [data-version="1.4"] :is(.consult-form, #consultReview) > .consult-body { grid-area: body; }
+  [data-version="1.4"] .kundli-side { grid-area: side; display: block; min-height: 0; overflow-y: auto; scrollbar-width: none; padding: 20px; border-left: 1px solid rgba(var(--c-line), 0.16); outline: 0; }
+  [data-version="1.4"] .kundli-side p { text-align: left; }
+  [data-version="1.4"] .consult :is(.consult-form, #consultReview) > .consult-foot { grid-area: foot; padding: 16px 20px 20px; border-left: 1px solid rgba(var(--c-line), 0.16); gap: 10px; }
+  [data-version="1.4"] .consult .consult-form > .consult-foot { flex-direction: column; align-items: stretch; gap: 12px; }
+  [data-version="1.4"] .consult-form .total { flex-direction: row; align-items: baseline; justify-content: space-between; }
+  [data-version="1.4"] .consult :is(.consult-form, #consultReview) > .consult-foot .btn { height: 46px; }
+  [data-version="1.4"] #consultReview > .consult-foot .btn { flex: 1; padding: 0 10px; }
+}
+.k-details { margin: 14px 0 0; font-size: 13.5px; line-height: 1.45; }
+.k-details > div { padding: 10px 0; border-top: 1px solid rgba(var(--c-ink), 0.1); animation: k-in 0.5s ease; }
+.k-details > div[hidden] { display: none; }
+.k-details dt { margin-bottom: 2px; font-size: 12.5px; color: rgba(var(--c-ink), 0.6); }
+.k-details dd { margin: 0; overflow-wrap: anywhere; color: rgb(var(--c-ink)); }
+.k-details .q-tag { font-size: 12.5px; color: rgba(var(--c-ink), 0.65); }
+.k-details .q-tag:not(:last-child) { margin-bottom: 6px; }
+.k-birth { display: grid; grid-template-columns: 1fr 1fr; margin-top: 12px; }
+.k-birth .k-place { grid-column: 1 / -1; }
+.k-birth + .k-details { margin-top: 0; }
+@keyframes k-in { from { opacity: 0; } }
+
+/* ---------- each question holds its own area of life ---------- */
+.q-area { margin-bottom: 14px; }
+.q-area .q-label { margin: 0 0 8px; font-size: 13px; line-height: 1.4; color: rgba(var(--c-ink), 0.8); }
+.q-area .legend-note { margin-left: 2px; font-size: inherit; }
+.consult .q-extra { margin-top: 26px; }
+.consult .q-second-head { margin-bottom: 10px; }
+.summary .q-tag { margin-bottom: 6px; font-size: 0.9em; font-weight: 400; opacity: 0.65; }
+.summary .q-tag:last-child { margin-bottom: 0; }
+
+/* ---------- V1.4 on phones: the two buttons at the bottom of the screen, full width, "Create my Kundali" last ----------
+   The chakra and text move up a little to make room; the "Powered by" line stays as the last line. */
+@media (max-width: 760px) {
+  [data-version="1.4"] { --screen: max(100svh, 540px); --cy: calc(var(--screen) / 2 - 24px); }
+  [data-version="1.4"] .temple { --w: max(100vw, calc((var(--screen) - var(--cy)) * 3.556)); }   /* still reaches the bottom edge */
+  [data-version="1.4"] .content { left: 0; top: 0; width: 100%; height: calc(2 * var(--cy)); padding: 0 7vw; box-sizing: border-box; justify-content: center; transform: none; pointer-events: none; }
+  [data-version="1.4"] .hero .actions {
+    position: absolute; left: 16px; right: 16px; top: calc(var(--screen) - 44px); width: auto; margin: 0; transform: translateY(-100%);
+    flex-direction: column; align-items: stretch; gap: 10px; pointer-events: auto;
+  }
+  [data-version="1.4"] .hero .actions :is(.btn, #createKundali) { width: 100%; height: 52px; padding: 0 16px; font-size: 16px; }
+  [data-version="1.4"] .nav14 .powered { top: calc(var(--screen) - 38px); font-size: 13px; }
+}
+
+/* V1.4 on phones: larger title and description, three lines each; both scale with the width so the lines never re-break */
+.phone-break { display: none; }
+@media (max-width: 760px) {
+  [data-version="1.4"] .phone-break { display: inline; }
+  [data-version="1.4"] .content { padding: 0 16px; }
+  [data-version="1.4"] .content h1 { font-size: min(9.8vw, 56px); }
+  [data-version="1.4"] .content .lede { max-width: none; margin-top: 18px; font-size: min(4.3vw, 22px); line-height: 1.5; text-wrap: balance; }
+}
+
+/* ---------- V1.4 on phones: the links sit in a menu at the top right (script.js) ---------- */
+.menu-toggle { display: none; }
+.nav14-links { display: contents; }
+@media (max-width: 760px) {
+  [data-version="1.4"] { --bar: 66px; }
+  [data-version="1.4"] .topbar { column-gap: 6px; }
+  [data-version="1.4"] .nav14 { order: 3; width: auto; margin: 0; }
+  [data-version="1.4"] .menu-toggle { display: inline-flex; }
+  .menu-toggle .icon-x, .menu-toggle[aria-expanded="true"] .icon-menu { display: none; }
+  .menu-toggle[aria-expanded="true"] .icon-x { display: block; }
+  [data-version="1.4"] .nav14-links { display: none; }
+  [data-version="1.4"] .menu-toggle[aria-expanded="true"] + .nav14-links {
+    display: flex; flex-direction: column; position: absolute; top: 70px; right: var(--edge); min-width: 190px; padding: 6px; border: 1px solid rgba(56, 52, 49, 0.12); border-radius: 12px; background: #fbfaf7;
+  }
+  [data-version="1.4"][data-mode] .nav14 .nav14-links a { display: flex; align-items: center; gap: 12px; padding: 14px 12px; border-radius: 8px; color: #383431; font-size: 15px; }
+  [data-version="1.4"][data-mode] .nav14 .nav14-links a:is(:hover, :focus-visible) { background: #f0eee8; }
+  .nav14-links .icon { display: block; flex: none; width: 17px; height: 17px; }
+}
+@media (max-width: 374px) {
+  [data-version="1.4"] .controls { gap: 3px; }
+  [data-version="1.4"] :is(.language .lang-button, .theme-toggle, .sound-toggle) { width: 33px; }
+}
+/* very narrow: the other controls drop to a second row, the menu stays at the top right */
+@media (max-width: 350px) {
+  [data-version="1.4"] { --bar: 104px; }
+  [data-version="1.4"] .nav14 { order: 2; margin-left: auto; }
+  [data-version="1.4"] .controls { order: 3; width: 100%; margin: 0; }
+}
+/* the Hindi description is shorter, so it is set a little larger to fill three lines too */
+@media (max-width: 760px) { html[lang="hi"][data-version="1.4"] .content .lede { font-size: min(4.9vw, 25px); } }
+
+/* ---------- V1.4 form header: icon above the suns, title and description above the fields ---------- */
+.title-icon { display: none; }
+[data-version="1.4"] .consult :is(.consult-form, #consultReview) > .consult-head { padding-left: calc(var(--title) + var(--sun) + var(--sun-gap)); }
+[data-version="1.4"] [data-mode="kundali"] .title-icon[data-for-mode="kundali"],
+[data-version="1.4"] [data-mode="question"] .title-icon[data-for-mode="question"] {
+  display: block; position: absolute; top: var(--icon-top, 14px); left: calc(var(--title) + var(--sun) / 2 - 10px); width: 20px; height: 20px; color: rgb(var(--c-ink));
+}
+@media (max-width: 760px) { [data-version="1.4"] .consult { --icon-top: 12px; } }
+
+.add-question {
+  display: block; width: 100%; height: 46px; margin-top: 16px; border: 1px solid rgba(var(--c-ink), 0.22); border-radius: 10px; background: none;
+  color: rgb(var(--c-ink)); font: 500 14px/1 "Geist", "Noto Sans Devanagari", system-ui, sans-serif; cursor: pointer; transition: border-color 0.2s ease;
+}
+.add-question[hidden] { display: none; }
+.add-question:hover { border-color: rgba(var(--c-ink), 0.55); }
+.add-question:focus-visible { outline: 2px solid rgb(var(--c-ink)); outline-offset: 2px; }
+
+/* ---------- V1.4: logos inside the WhatsApp and email fields, at the right end ---------- */
+.field-logos { display: none !important; }
+[data-version="1.4"] .consult .field > .field-logos { display: flex !important; align-items: center; justify-content: flex-end; gap: 8px; position: relative; top: -24px; height: 0; margin: 0; padding-right: 14px; pointer-events: none; }
+.field-logos svg { flex: none; width: 20px; height: 20px; }
+.field-logos .logo-gmail { height: 15px; }
+.field-logos .logo-mail { display: none; width: 18px; height: 18px; color: rgba(var(--c-ink), 0.5); }
+.field-logos:is([data-show="gmail"], [data-show="yahoo"], [data-show="outlook"], [data-show="mail"]) svg { display: none; }
+.field-logos[data-show="gmail"] .logo-gmail, .field-logos[data-show="yahoo"] .logo-yahoo, .field-logos[data-show="outlook"] .logo-outlook, .field-logos[data-show="mail"] .logo-mail { display: block; }
+[data-version="1.4"] .consult .field input:is([name="phone"], [name="email"]) { padding-right: 44px; }
+
+/* ---------- V1.4: 4-digit codes under the WhatsApp number and the email ---------- */
+.contact { min-width: 0; }
+.otp { margin-top: 12px; }
+.otp [hidden], .otp[hidden] { display: none; }
+.consult .otp .otp-send { width: 100%; height: 44px; }
+.consult .otp .otp-send:disabled { opacity: 1; background: rgba(var(--c-ink), 0.1); color: rgba(var(--c-ink), 0.5); cursor: not-allowed; transform: none; }
+.otp label { display: block; }
+.otp label > span { display: block; margin-bottom: 6px; font-size: 13px; color: rgba(var(--c-ink), 0.7); }
+.consult .otp input {
+  display: block; box-sizing: border-box; width: 100%; height: 48px; padding: 0 14px; border: 1px solid rgba(var(--c-ink), 0.12); border-radius: 10px;
+  background: var(--c-box); color: rgb(var(--c-ink)); font: 400 16px/1 "Geist", system-ui, sans-serif; letter-spacing: 0.4em;
+}
+.consult .otp input:focus { border-color: rgb(var(--c-ink)); outline: none; }
+.consult .consult-form.checked .otp input:invalid { border-color: #d14334; }
+.otp-error { display: none; margin: 5px 0 0; font-size: 12.5px; color: #c0392b; }
+.consult-form.checked .otp input:invalid ~ .otp-error { display: block; }
+.otp-ok { margin: 0; font-size: 13px; color: rgba(var(--c-ink), 0.7); outline: none; }
+
+/* ---------- V1.4: info icon beside the form's title; its description shows on hover, focus or tap ---------- */
+[data-version="1.4"] .consult .consult-form .consult-bar { display: flex; justify-content: flex-start; gap: 0; }
+[data-version="1.4"] .consult .consult-form .consult-bar h2 { flex: none; }
+.title-info { flex: none; margin-left: 4px; }
+#sheetInfo { display: grid; place-items: center; width: 28px; height: 28px; margin: -4px 0; padding: 0; border: 0; border-radius: 50%; background: none; color: rgba(var(--c-ink), 0.6); cursor: help; }
+#sheetInfo:is(:hover, :focus-visible) { color: rgb(var(--c-ink)); }
+#sheetInfo:focus-visible { outline: 2px solid rgb(var(--c-ink)); outline-offset: -2px; }
+#sheetInfo .icon { width: 16px; height: 16px; }
+#sheetIntro {
+  position: absolute; z-index: 5; top: calc(100% - 4px); left: calc(var(--title) + var(--sun) + var(--sun-gap)); width: max-content; max-width: min(340px, 100% - var(--title) * 2 - var(--sun) - var(--sun-gap));
+  padding: 10px 12px; border-radius: 10px; background: var(--c-strong); color: #fbfaf7; font-size: 13px; line-height: 1.45; pointer-events: none;
+  opacity: 0; visibility: hidden; transition: opacity 0.15s ease, visibility 0.15s;
+}
+#sheetInfo:is(:hover, :focus) + #sheetIntro { opacity: 1; visibility: visible; }
+@media (max-width: 760px) {
+  .field-row > .contact:first-child { margin-bottom: 18px; }
+  .step .field-row:last-child .contact .field { margin-bottom: 0; }
+}
+
+/* ---------- V1.4: info icon (Lucide "info") before the two hints of the question step ---------- */
+.consult { --info: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3Cpath d='M12 16v-4'/%3E%3Cpath d='M12 8h.01'/%3E%3C/svg%3E"); }
+[data-version="1.4"] .consult :is(.q-block:not(.q-extra) .q-hint, .add-question + .hint, .either-hint) { position: relative; padding-left: 20px; }
+[data-version="1.4"] .consult :is(.q-block:not(.q-extra) .q-hint, .add-question + .hint, .either-hint)::before {
+  content: ""; position: absolute; left: 0; top: calc((1lh - 14px) / 2); width: 14px; height: 14px; background: currentColor;
+  -webkit-mask: var(--info) center / contain no-repeat; mask: var(--info) center / contain no-repeat;
+}
+
+/* ---------- V1.4: price breakdown above the total ---------- */
+.breakdown { width: 100%; margin: 0; font-size: 13px; line-height: 1.35; font-variant-numeric: tabular-nums; }
+.breakdown[hidden] { display: none; }
+.breakdown > div { display: flex; justify-content: space-between; gap: 12px; }
+.breakdown > div + div { margin-top: 6px; }
+.breakdown dt { color: rgba(var(--c-ink), 0.65); }
+.breakdown dd { margin: 0; color: rgb(var(--c-ink)); }
+[data-version="1.4"] .consult .consult-form > .consult-foot:has(.breakdown:not([hidden])) { flex-wrap: wrap; row-gap: 10px; }
+@media (min-width: 900px) { [data-version="1.4"] .consult .consult-form > .consult-foot:has(.breakdown:not([hidden])) { flex-wrap: nowrap; } }
+
+/* ---------- V1.4: orange asterisk on whatever is required right now ---------- */
+[data-version="1.4"] .consult :is(
+  :not(.contact) > .field:has(> input:required:not(:disabled)) > span:first-child,
+  .none-yet .contact .field > span:first-child,
+  .otp label:has(input:required:not(:disabled)) > span,
+  .q-area:has(input:required) .q-label,
+  #questionLegend,
+  .check:has(input:required) > span
+)::after { content: " *"; content: " *" / ""; color: var(--sun-fill); }
+[data-version="1.4"] .consult .check em { display: none; }   /* the asterisk says it */
+[data-version="1.4"] .consult .step .contact .field { margin-bottom: 0; }   /* the hint below brings its own space */
+[data-version="1.4"] .consult .speed b { flex: none; max-width: 45%; font-size: 14px; text-align: right; }
+
+/* ---------- V1.4: Continue is inactive until everything required is filled in ---------- */
+[data-version="1.4"] .consult #consultSubmit:disabled { opacity: 1; background: rgba(var(--c-ink), 0.1); color: rgba(var(--c-ink), 0.5); cursor: not-allowed; transform: none; }
+/* so what is wrong shows on leaving a field, not only after Continue */
+[data-version="1.4"] .consult .consult-form :is(.field, .otp) input:user-invalid { border-color: #d14334; }
+[data-version="1.4"] .consult .consult-form :is(.field, .otp) input:user-invalid ~ :is(.field-error, .otp-error) { display: block; }
+
+/* ---------- V1.4: calmer suns: a smaller soft-orange disc, shorter pale rays and a pale line ---------- */
+[data-version="1.4"] .consult { --sun-soft: color-mix(in srgb, var(--sun-fill) 72%, #fbfaf7); --sun-pale: color-mix(in srgb, var(--sun-fill) 38%, #fbfaf7); }
+[data-version="1.4"] .consult .sun-rays { fill: var(--sun-pale); }
+[data-version="1.4"] .consult .is-done .sun-rays { transform: scale(0.84); }
+[data-version="1.4"] .consult .is-done .sun-disc { fill: var(--sun-soft); r: 7.6px; }
+[data-version="1.4"] .consult fieldset.step:not(:last-of-type)::after { background: var(--sun-pale); }
+
+/* ---------- V1.4 review: one full-width column in the form's lines (icon, title, content). Each part is edited in place.
+   Bottom row: the cost on the left, payment on the right ---------- */
+[data-version="1.4"] #consultReview:not([hidden]) { display: flex; }
+[data-version="1.4"] #consultReview .consult-body { flex: 1; padding: 22px var(--title) 24px calc(var(--title) + var(--sun) + var(--sun-gap)); }
+#reviewTitle { outline: none; }
+[data-version="1.4"] #consultReview .review-part { padding-bottom: 22px; }
+[data-version="1.4"] #consultReview #reviewSheet .review-part { margin-bottom: 22px; border-bottom: 1px solid rgba(var(--c-ink), 0.12); }
+[data-version="1.4"] #consultReview .review-part h3 { margin: 0 0 12px; font: 600 16px/1.35 "Merriweather", "Tiro Devanagari Hindi", Georgia, serif; color: rgb(var(--c-ink)); }
+.part-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 12px; }
+[data-version="1.4"] #consultReview .part-head h3 { margin: 0; }
+.facts { display: grid; grid-template-columns: 1fr 1fr; align-items: start; gap: 16px 28px; margin: 0; }
+.facts .whole { grid-column: 1 / -1; }
+.facts dt { margin-bottom: 3px; font-size: 12.5px; line-height: 1.4; color: rgba(var(--c-ink), 0.6); }
+.facts dd { margin: 0; font-size: 15px; line-height: 1.45; overflow-wrap: anywhere; color: rgb(var(--c-ink)); }
+.review-part .none { color: rgba(var(--c-ink), 0.6); }
+.asked { margin: 0; padding: 0; }
+ol.asked { padding: 0; list-style: none; counter-reset: asked; }
+.asked li { position: relative; padding-left: 20px; counter-increment: asked; }
+.asked li::before { content: counter(asked) "."; position: absolute; left: 0; font-size: 15px; line-height: 1.45; color: rgba(var(--c-ink), 0.6); }
+.asked > * + * { margin-top: 12px; }
+.asked p, .note-text { margin: 0; font-size: 15px; line-height: 1.45; overflow-wrap: anywhere; color: rgb(var(--c-ink)); }
+.asked small { display: block; margin-top: 2px; font-size: 12.5px; color: rgba(var(--c-ink), 0.6); }
+.edit-link { display: inline-flex; flex: none; align-items: center; gap: 6px; margin: -6px 0; padding: 6px 0; border: 0; background: none; font: 500 13.5px/1.3 "Geist", "Noto Sans Devanagari", system-ui, sans-serif; color: rgba(var(--c-ink), 0.75); cursor: pointer; }
+.edit-link .icon { flex: none; width: 15px; height: 15px; }
+.edit-link:hover { color: rgb(var(--c-ink)); }
+.is-editing .edit-link { visibility: hidden; }        /* one at a time */
+/* the borrowed fields */
+[data-version="1.4"] .consult .review-edit { display: block !important; margin: 0; padding: 0; border: 0; border-radius: 0; background: none; }
+[data-version="1.4"] .consult .review-edit .step-card { margin: 0; padding: 0; }
+[data-version="1.4"] .consult .review-edit .step-card + .step-card { margin-top: 18px; }
+.edit-actions { display: flex; gap: 8px; margin-top: 12px; }
+[data-version="1.4"] .consult .edit-actions .btn { height: 36px; padding: 0 16px; font-size: 14px; }
+/* the last point is a note, not something included */
+[data-version="1.4"] .gets li.info::before { left: 0; top: 7px; width: 16px; height: 16px; border: 0; transform: none; background: rgb(var(--c-accent)); -webkit-mask: var(--info) center / contain no-repeat; mask: var(--info) center / contain no-repeat; }
+/* bottom row */
+[data-version="1.4"] .consult #consultReview > .consult-foot { justify-content: flex-start; align-items: center; flex-wrap: nowrap; gap: 16px; padding: 14px var(--title) 14px calc(var(--title) + 6px); }
+[data-version="1.4"] #consultReview > .consult-foot .btn { flex: none; height: 46px; padding: 0 28px; }
+.review-price { flex: 1; min-width: 0; }
+.review-price .breakdown { display: flex; flex-wrap: wrap; gap: 2px 18px; margin: 0 0 4px; }
+.review-price .breakdown[hidden] { display: none; }
+.review-price .breakdown > div { display: flex; gap: 6px; margin: 0; }
+.review-price .total { flex-direction: row; align-items: baseline; justify-content: flex-start; gap: 10px; }
+.pay-ways { margin: 0; }
+@media (max-width: 760px) {
+  [data-version="1.4"] #consultReview .consult-body { padding: 18px var(--title); }
+  [data-version="1.4"] #reviewSheet .review-part:last-child .facts { grid-template-columns: 1fr; }   /* room for a long email */
+  [data-version="1.4"] .consult #consultReview > .consult-foot { flex-wrap: wrap; row-gap: 8px; padding: 12px var(--title); }
+  [data-version="1.4"] #consultReview > .consult-foot .btn { padding: 0 22px; }
+  .pay-ways { order: 1; width: 100%; text-align: right; }
+}
+
+/* ---------- V1.4: a thin line between the form's steps, starting under the titles, with the same space on both sides (--part) ---------- */
+[data-version="1.4"] .consult { --part: 12px; }
+[data-version="1.4"] .consult fieldset.step { margin-bottom: var(--part); }
+[data-version="1.4"] .consult .step-card { margin-bottom: 12px; }
+[data-version="1.4"] .consult fieldset.step ~ fieldset.step {
+  padding-top: var(--part);
+  background: linear-gradient(rgba(var(--c-ink), 0.12), rgba(var(--c-ink), 0.12)) right calc(var(--title) - var(--gap)) top / calc(100% - 2 * (var(--title) - var(--gap)) - var(--sun) - var(--sun-gap)) 1px no-repeat;
+}
+/* the line of suns still runs from the middle of one to the middle of the next */
+[data-version="1.4"] .consult fieldset.step:not(:last-of-type)::before,
+[data-version="1.4"] .consult fieldset.step:not(:last-of-type)::after { bottom: calc(-6px - 2 * var(--part) - var(--sun) / 2); }
+[data-version="1.4"] .consult fieldset.step ~ fieldset.step:not(:last-of-type)::before,
+[data-version="1.4"] .consult fieldset.step ~ fieldset.step:not(:last-of-type)::after { top: calc(var(--part) + 6px + var(--sun) / 2); }
+[data-version="1.4"] .step-sun .sun-rays { display: none; }   /* progress markers: circles only; the Kundli's sun keeps its rays */
+
+/* ---------- V1.4 contact step: the hint sits beside the title; a tick before a confirmed number or address ---------- */
+[data-version="1.4"] .consult .step-title .either-hint { display: inline-block; }
+.field-logos .field-tick, .field-logos[data-show] .field-tick { display: none; }
+[data-version="1.4"] .is-confirmed .field-logos .field-tick { display: block; width: 18px; height: 18px; margin: 0 auto 0 14px; color: var(--sun-fill); }
+[data-version="1.4"] .consult .is-confirmed .field input:is([name="phone"], [name="email"]) { padding-left: 40px; }
+
+/* ---------- V1.5: V1.4 with its links as floating tabs in the middle of the top bar, in the same glass as the controls.
+   Phones keep the menu at the top right ---------- */
+@media (min-width: 761px) {
+  [data-tabs="top"][data-version="1.4"] .nav14 { position: static; grid-column: 2; margin: 0; }
+  [data-tabs="top"][data-version="1.4"] .nav14-links {
+    display: flex; gap: 2px; height: 40px; padding: 3px; border: 1px solid var(--glass-edge); border-radius: 999px;
+    background: var(--glass); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  }
+  [data-tabs="top"][data-version="1.4"][data-mode] .nav14 .nav14-links a { display: flex; align-items: center; gap: 8px; margin: 0; padding: 0 14px; border-radius: 999px; color: var(--ink); font-size: 13.5px; transition: background 0.25s ease; }
+  [data-tabs="top"][data-version="1.4"][data-mode] .nav14 .nav14-links a:hover { color: var(--ink); background: rgba(255, 255, 255, 0.1); }
+  [data-tabs="top"][data-version="1.4"][data-mode] .nav14 .nav14-links a[aria-current] { color: var(--ink); background: rgba(255, 255, 255, 0.2); }   /* the page you are on */
+  /* light mode: bar and current tab each 40% white, text and icons dark */
+  [data-tabs="top"][data-version="1.4"][data-mode="light"]:not([data-view="blogs"]) .nav14-links { background: rgba(255, 255, 255, 0.4); }
+  [data-tabs="top"][data-version="1.4"][data-mode="light"]:not([data-view="blogs"]) .nav14 .nav14-links a { color: #383431; }
+  [data-tabs="top"][data-version="1.4"][data-mode="light"]:not([data-view="blogs"]) .nav14 .nav14-links a:hover { background: rgba(255, 255, 255, 0.2); }
+  [data-tabs="top"][data-version="1.4"][data-mode="light"]:not([data-view="blogs"]) .nav14 .nav14-links a[aria-current] { background: rgba(255, 255, 255, 0.4); }
+  /* white would not show on the white blog page */
+  [data-tabs="top"][data-version="1.4"][data-mode="light"][data-view="blogs"] .nav14 .nav14-links a:is(:hover, [aria-current]) { background: rgba(56, 52, 49, 0.1); }
+  /* blog page: nothing on the left any more, so the posts are centred */
+  [data-tabs="top"][data-version="1.4"][data-view="blogs"] .blog { padding-left: 48px; }
+}
+/* less room: text only */
+@media (min-width: 761px) and (max-width: 1100px) {
+  [data-tabs="top"][data-version="1.4"] .nav14-links .icon { display: none; }
+  [data-tabs="top"][data-version="1.4"][data-mode] .nav14 .nav14-links a { padding: 0 11px; }
+  [data-tabs="top"][data-version="1.4"][data-view="blogs"] .nav14 .powered { display: none; }
+}
+
+/* ---------- V1.4 privacy box: its points as bullets; the price note below lines up with the fields ---------- */
+[data-version="1.4"] .privacy li { position: relative; padding-left: 14px; }
+[data-version="1.4"] .privacy li + li { margin-top: 6px; }
+[data-version="1.4"] .privacy li::before { content: ""; position: absolute; left: 1px; top: calc((1lh - 4px) / 2); width: 4px; height: 4px; border-radius: 50%; background: currentColor; }
+[data-version="1.4"] #consultNote { padding-left: calc(var(--title) - var(--gap) + var(--sun) + var(--sun-gap)); }
+
+/* ---------- V1.4 thank-you screen: no tick, the title clear of the close button, the line under it at full width ---------- */
+[data-version="1.4"] .done-tick { display: none; }
+[data-version="1.4"] .consult .done-body h2 { margin-top: 0; padding-right: 40px; }
+[data-version="1.4"] .done-text { max-width: none; }
+[data-version="1.4"] .consult .demo-note { display: none; }       /* the "Preview version" line */
+
+/* ---------- V1.4 order tracker: dashed circle = waiting, dashed orange and turning = current, orange with a white tick = done ---------- */
+[data-version="1.4"] .track li { padding: 0 0 20px 30px; }
+[data-version="1.4"] .track li:last-child { padding-bottom: 0; }
+[data-version="1.4"] .track li::before { display: none; }
+[data-version="1.4"] .track .mark { position: absolute; left: 0; top: 1px; width: 18px; height: 18px; overflow: visible; }
+.mark circle { stroke: #aaa7a1; stroke-width: 1.6; stroke-dasharray: 1.15 0.85; }
+.now .mark circle { stroke: var(--sun-fill); stroke-width: 1.9; }
+.now .mark { animation: mark-turn 7s linear infinite; }
+.past .mark circle { fill: var(--sun-fill); stroke: none; }
+.mark path { stroke: #fff; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+[data-version="1.4"] .track li:not(:last-child)::after { left: 8.25px; top: 22px; bottom: 2px; width: 1.5px; }      /* between the circles, touching neither */
+[data-version="1.4"] .track .past::after { background: var(--sun-fill) !important; }
+@keyframes mark-turn { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .now .mark { animation: none; } }
+
+/* ---------- V1.4: the finished Kundli, in the form's colors, type and lines ----------
+   Portrait 3:4 pages, one under the other. Everything on a page is sized in em, and em is a share of the page's width,
+   so a page looks the same on a big screen and in the PDF (390 x 520). */
+[data-version="1.4"] .consult.reading { --title: 20px; width: min(100vw - 2 * var(--sheet-top), max(320px, (100dvh - 2 * var(--sheet-top) - 129px) * 0.75 + 16px)); }   /* a page fills the view */
+.reading .consult-head { display: flex; align-items: center; gap: 10px; }
+#readingTitle { outline: none; white-space: nowrap; }
+.r-tag { padding: 3px 9px; border-radius: 6px; background: rgba(var(--c-ink), 0.07); font-size: 12.5px; line-height: 1.4; white-space: nowrap; color: rgba(var(--c-ink), 0.72); }
+.r-count { margin: 0 34px 0 auto; font-size: 13px; line-height: 1.4; white-space: nowrap; font-variant-numeric: tabular-nums; color: rgba(var(--c-ink), 0.65); }
+[data-version="1.4"] .reading .consult-body { padding: 8px; background: #e9e7e1; scrollbar-width: none; }   /* separate sheets on a light grey */
+[data-version="1.4"] .reading .consult-body::-webkit-scrollbar { width: 0; }
+.reading .consult-body:focus-visible { outline: 2px solid rgb(var(--c-accent)); outline-offset: -2px; }
+[data-version="1.4"] .reading .consult-foot { justify-content: space-between; gap: 10px; padding: 10px; }
+.reading .consult-foot .btn { flex: 1; gap: 8px; height: 44px; padding: 0 10px; white-space: nowrap; }
+.reading .consult-foot .icon { flex: none; width: 17px; height: 17px; }
+
+.r-page { position: relative; container-type: inline-size; aspect-ratio: 3 / 4; overflow: hidden; border-radius: 12px; background: #fbfaf7; }
+.r-page + .r-page { margin-top: 8px; }
+.r-in { position: absolute; inset: 0; box-sizing: border-box; padding: 2.1em 2.2em 3em; font-size: calc(100cqw / 36); line-height: 1.5; color: rgba(var(--c-ink), 0.85); }
+.r-in :is(h1, h2, h3, p, ol, ul, figure) { margin: 0; }
+/* three clear levels: H1 the page's main title, H2 a section, H3 a point inside it */
+.r-in h1 { font: 300 2em/1.25 "Merriweather", "Tiro Devanagari Hindi", Georgia, serif; letter-spacing: -0.01em; color: rgb(var(--c-ink)); text-shadow: none; text-wrap: balance; }
+.r-in h2 { font: 600 1.4em/1.3 "Merriweather", "Tiro Devanagari Hindi", Georgia, serif; color: rgb(var(--c-ink)); }
+.r-in h3 { font: 600 1.05em/1.4 "Geist", "Noto Sans Devanagari", system-ui, sans-serif; color: rgb(var(--c-ink)); }
+.r-in > * + h2 { margin-top: 1.4em; }
+.r-in h2 + * { margin-top: 0.6em; }
+.r-in p + h3 { margin-top: 1em; }
+.r-in h3 + p { margin-top: 0.2em; }
+.r-meta + h1 { margin-top: 0.2em !important; }
+.r-meta, .r-small, .r-in figcaption, .r-foot { font-size: 0.86em; line-height: 1.5; color: rgba(var(--c-ink), 0.7); }
+.r-in .r-gap { margin-top: 0.8em; }
+.r-foot { position: absolute; left: 2.56em; right: 2.56em; bottom: 1.3em; display: flex; justify-content: space-between; }
+.r-box { padding: 0.9em 1.1em; border: 1px solid rgba(var(--c-line), 0.1); border-radius: 0.75em; background: var(--c-box); }
+.r-big { font-size: 1.1em; line-height: 1.5; color: rgb(var(--c-ink)); }
+.r-steps { padding: 0; list-style: none; counter-reset: r; }
+.r-in h3 + .r-steps { margin-top: 0.4em; }
+.r-steps li { position: relative; padding: 0 0 0 1.5em; counter-increment: r; }
+.r-steps li + li { margin-top: 0.3em; }
+.r-steps li::before { content: counter(r) "."; position: absolute; left: 0; font-weight: 600; color: #b9541a; }
+/* chart, as wide as the page, with its sutra below */
+.r-in figure svg { display: block; width: 100%; height: auto; overflow: visible; }
+.r-line { fill: none; stroke: rgb(var(--c-ink)); stroke-width: 1.2; stroke-linejoin: round; opacity: 0.75; }
+.r-house { fill: #fceae0; }        /* the two houses the sutra counts between */
+.r-in svg text { text-anchor: middle; font-family: "Geist", "Noto Sans Devanagari", system-ui, sans-serif; }
+.r-planet { font-size: 13px; font-weight: 600; fill: rgb(var(--c-ink)); }
+.r-asc { fill: #b9541a; }
+.r-sign { font-size: 10px; fill: rgba(var(--c-ink), 0.7); }
+.r-in figcaption { margin-top: 0.6em; }
+.r-in figure + h3 { margin-top: 1em; }
+.r-list { padding-left: 1.2em; }
+.r-in h3 + .r-list { margin-top: 0.4em; }
+.r-list li + li { margin-top: 0.3em; }
+.r-in .r-box + h3 { margin-top: 1.4em; }
+/* timeline */
+.r-time { padding: 0; list-style: none; }
+.r-time li { position: relative; padding: 0 0 0.8em 1.5em; }
+.r-time li:last-child { padding-bottom: 0; }
+.r-time li::before { content: ""; position: absolute; left: 0; top: 0.42em; width: 0.66em; height: 0.66em; border-radius: 50%; background: #c9c6c0; }
+.r-time li:not(:last-child)::after { content: ""; position: absolute; left: 0.28em; top: 1.4em; bottom: -0.1em; width: 0.1em; background: rgba(var(--c-ink), 0.14); }
+.r-time .r-best::before { background: var(--sun-fill); }
+.r-time h3 { display: inline; }
+.r-in .r-mark { display: inline; margin-left: 0.5em; font-size: 0.95em; font-weight: 600; color: #b9541a; }
+.r-in .r-days { display: inline-block; margin-top: 0.4em; padding: 0.2em 0.6em; border-radius: 0.4em; background: #fceae0; font-weight: 500; line-height: 1.4; color: rgb(var(--c-ink)); }
+/* closing line */
+.r-in .r-close { margin-bottom: 0.3em; font: 300 2em/1.3 "Merriweather", "Tiro Devanagari Hindi", Georgia, serif; color: rgb(var(--c-ink)); text-wrap: balance; }
+/* cover: background, chakra, title and description as in the light hero on phones */
+.r-cover { background: #f7c978 url("assets/golden-light.webp") center / cover no-repeat; }
+.reading .r-cover .r-wheel.chakra { --wheel-ink: 74, 44, 12; display: block; position: absolute; z-index: 0; left: 50%; top: 50%; width: 148cqw; height: 148cqw; transform: translate(-50%, -50%); -webkit-mask-image: none; mask-image: none; opacity: 1; animation: none; }
+.r-wheel .chakra-ring { animation: none; will-change: auto; }
+.r-cover .r-in { font-size: calc(100cqw / 24.4); display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 0 1em; text-align: center; color: #383431; }
+.r-cover img { display: block; width: 7em; height: auto; margin-bottom: 1.25em; }
+.r-cover .r-in h1 { font-size: 2.15em; line-height: 1.14; letter-spacing: -0.015em; }
+html[lang="hi"] .r-cover .r-in h1 { letter-spacing: 0; }
+.r-in .r-lede { margin-top: 0.8em; font-size: 1em; line-height: 1.5; color: #383431; }
+.r-in .r-for { margin-top: 1.7em; font-size: 0.88em; color: #383431; }
+.r-in .r-name { margin: 0.05em 0 0.1em; font: 600 1.4em/1.45 "Merriweather", "Tiro Devanagari Hindi", Georgia, serif; white-space: nowrap; color: #383431; }
+.r-cover .r-small { color: #383431; }
+
+/* on a phone's screen the pages after the cover let go of the 3:4 shape, so the text stays easy to read; the PDF keeps it */
+@media screen and (max-width: 760px) {
+  .r-page:not(.r-cover) { container-type: normal; aspect-ratio: auto; }
+  .r-page:not(.r-cover) .r-in { position: static; padding: 24px 18px; font-size: 15px; }
+  .r-in :is(h1, .r-close) { font-size: 1.75em; }
+  .r-page:not(.r-cover) .r-foot { position: static; margin-top: 1.6em; }
+}
+
+/* printing, and tools/make-kundli-pdf.js: with the Kundli open, only its pages, each on a sheet of its own */
+@page kundli { size: 390px 520px; margin: 0; }
+@media print {
+  html:has(#reading[open]), html:has(#reading[open]) body { height: auto !important; min-height: 0 !important; margin: 0 !important; overflow: visible !important; background: none !important; }
+  html:has(#reading[open]) body > :not(#reading), #reading[open] > :is(.consult-head, .consult-foot) { display: none !important; }
+  #reading[open], #reading[open] .consult-body { display: block !important; position: static !important; width: 390px !important; max-width: none !important; height: auto !important; max-height: none !important; margin: 0 !important; padding: 0 !important; border: 0 !important; border-radius: 0 !important; overflow: visible !important; translate: none !important; transition: none !important; box-shadow: none !important; }
+  #reading[open] .r-page { page: kundli; break-after: page; break-inside: avoid; width: 390px; height: 520px; margin: 0; border-radius: 0; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  #reading[open] .r-page:last-child { break-after: auto; }
+  #reading[data-blank] .r-name { visibility: hidden; }        /* the name is written into the PDF when it is downloaded */
+}
+
+/* editing the delivery on the review screen: Save and Cancel clear of the "Send code" buttons */
+[data-version="1.4"] .review-edit:has(.contact) .edit-actions { margin-top: 22px; }
+
+/* ---------- V1.4 thank-you screen: only as big as what is in it, in the middle of the screen (at the bottom on phones) ---------- */
+[data-version="1.4"] .consult:has(> #consultDone:not([hidden])) { height: fit-content; }
+@media (min-width: 761px) {
+  [data-version="1.4"] .consult:has(> #consultDone:not([hidden])) { inset: 0; width: fit-content; min-width: 440px; max-width: 640px; margin: auto; }   /* wide enough for the message on one line */
+  [data-version="1.4"] .consult:has(> #consultDone:not([hidden])):not([open]) { translate: 0 100dvh; }   /* from the middle it has further to go when it closes */
+}
+[data-version="1.4"] .consult .done-body { padding-bottom: 16px; }
+[data-version="1.4"] .consult .done-body .done-card { margin-bottom: 0; }
+
+/* ---------- V1.4 thank-you screen: success animation, once, about 2.5 seconds ----------
+   The order's own tick draws itself large in the middle of the box with one ripple, settles into its place in the list,
+   the line runs down from it and the next steps follow. Nothing is left behind, and the buttons work all along. */
+.mark .ripple { display: none; }
+@media (prefers-reduced-motion: no-preference) {
+  [data-version="1.4"] .consult:has(> #consultDone:not([hidden])) { animation: done-open 0.4s cubic-bezier(0.2, 0.75, 0.25, 1); }
+  [data-version="1.4"] #consultDone :is(#doneTitle, #doneText) { animation: done-rise 0.6s ease 0.15s backwards; }
+  [data-version="1.4"] #consultDone #doneText { animation-delay: 0.27s; }
+  [data-version="1.4"] #consultDone .past .mark { z-index: 1; animation: done-tick-in 0.5s cubic-bezier(0.25, 1.35, 0.45, 1) 0.2s backwards, done-tick-home 1.2s 0.7s; }
+  [data-version="1.4"] #consultDone .past .mark path { stroke-dasharray: 1; animation: done-draw 0.35s ease-out 0.55s backwards; }
+  [data-version="1.4"] #consultDone .mark .ripple { display: block; fill: none; stroke: var(--sun-fill); stroke-width: 0.8; stroke-dasharray: none; opacity: 0; transform-origin: 9px 9px; animation: done-ripple 0.9s ease-out 0.6s; }
+  [data-version="1.4"] #consultDone .past { animation: done-ink 0.45s ease 1.7s backwards; }
+  [data-version="1.4"] #consultDone .past::after { transform-origin: top; animation: done-line 0.3s ease 1.85s backwards; }
+  [data-version="1.4"] #consultDone :is(#doneOrder, .track li:not(.past)) { animation: done-rise 0.5s ease 1.65s backwards; }
+  [data-version="1.4"] #consultDone .track li:nth-child(2) { animation-delay: 2s; }
+  [data-version="1.4"] #consultDone .track li:nth-child(3) { animation-delay: 2.12s; }
+  [data-version="1.4"] #consultDone .track li:nth-child(4) { animation-delay: 2.24s; }
+}
+@keyframes done-open { from { opacity: 0; transform: scale(0.96); } }
+@keyframes done-rise { from { opacity: 0; transform: translateY(8px); } }
+@keyframes done-tick-in { from { opacity: 0; transform: translate(var(--from-x), var(--from-y)) scale(0.8); } to { opacity: 1; transform: translate(var(--from-x), var(--from-y)) scale(3.6); } }
+@keyframes done-tick-home { from, 50% { transform: translate(var(--from-x), var(--from-y)) scale(3.6); animation-timing-function: cubic-bezier(0.6, 0, 0.2, 1); } }
+@keyframes done-draw { from { stroke-dashoffset: 1; opacity: 0; } 15% { opacity: 1; } to { stroke-dashoffset: 0; } }
+@keyframes done-ripple { from { opacity: 0.55; transform: scale(1); } to { opacity: 0; transform: scale(1.8); } }
+@keyframes done-ink { from { color: transparent; } }
+@keyframes done-line { from { transform: scaleY(0); } }
+
+/* ---------- V1.5 on phones, without the version selector: language, light and sound sit right beside the menu button ---------- */
+@media (max-width: 760px) { .version[hidden] ~ .version { margin-left: 0; } [data-version="1.4"] .controls:has(.version[hidden]) { margin-left: auto; margin-right: 5px; gap: 5px; } }
+
+/* ---------- language: the button's own list, in the same light panel as the phone menu ---------- */
+.version select[hidden] { display: none; }
+.lang-button { overflow: hidden; white-space: nowrap; text-align: left; }
+.version .lang-button:focus-visible { outline: 1.5px solid var(--ink); outline-offset: 2px; }
+.version::after { transition: transform 0.2s ease, margin 0.2s ease; }
+.version:has([aria-expanded="true"])::after { margin-top: -1px; transform: rotate(225deg); }
+.lang-list { position: absolute; z-index: 30; top: calc(100% + 8px); right: 0; min-width: max(100%, 150px); box-sizing: border-box; margin: 0; padding: 6px; border: 1px solid rgba(56, 52, 49, 0.12); border-radius: 12px; background: #fbfaf7; list-style: none; outline: none; }
+.lang-list[hidden] { display: none; }
+.lang-list li { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 10px 12px; border-radius: 8px; color: #383431; font: 500 14px/1.4 "Geist", "Noto Sans Devanagari", system-ui, sans-serif; white-space: nowrap; cursor: pointer; }
+.lang-list li + li { margin-top: 2px; }
+.lang-list li.is-on { background: #f0eee8; }      /* pointed at, or reached with the arrow keys */
+.lang-list svg { flex: none; width: 16px; height: 16px; color: #ef8341; visibility: hidden; }
+.lang-list [aria-selected="true"] svg { visibility: visible; }
+@media (prefers-reduced-motion: no-preference) {
+  .lang-list { animation: lang-open 0.16s ease-out; }
+}
+@keyframes lang-open { from { opacity: 0; transform: translateY(-4px); } }
+@media (max-width: 350px) { .lang-list { left: 0; right: auto; } }   /* the button is at the left edge there */
+/* the version selector beside it */
+.site-version .lang-list { min-width: 120px; }
+@media (max-width: 420px) { .site-version .lang-button { padding: 0 24px 0 11px; } }
+@media (max-width: 350px) { .site-version .lang-list { left: 0; right: auto; } }
+/* phones: the version, language, light, sound and menu buttons all fit in one row */
+@media (max-width: 760px) { [data-version="1.4"] .controls.controls:has(.site-version) { margin-right: 0; } }
+@media (max-width: 420px) { [data-version="1.4"] .controls.controls:has(.site-version) { gap: 4px; } }
+@media (max-width: 374px) { [data-version="1.4"] .controls.controls:has(.site-version) { gap: 3px; } .site-version .lang-button { padding: 0 20px 0 9px; } .site-version::after { right: 9px; } }

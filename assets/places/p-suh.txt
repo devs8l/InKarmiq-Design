@@ -1,0 +1,435 @@
+|Sohela|SAS Nagar Mohali|Teonthar|Adhartal|Zamania|Jind|Sohawal|Sirsa|Soso|Bihar|Khatarshnong Laitkroh|Majitha|Nagod|Ghosi|Deosar|Mandal|Bari|Tarn Taran|Peepalkhoont|Sohagpur|Barpali|Bhatgaon|Akhnoor|Bahu|Jammu West|Shamli|Dhami|Barara|Kalpi|Khargapur|Ramchandrapur|Pedda Adesherlapally|Piploda|Majholi|Karnal|Nathusari Chopta|Narwana|Nilokheri|Bagshad|Kupwara|Chhatri|Ani|Shimla Rural|Nirmand|Nither|Pachhad|Mandawar|Alwar|Firozpur Jhirka|Vikas Nagar|Bijnor|Rajgarh|Muzaffarnagar|Chhindwara Nagar|Mohkhed|Gogunda|Badgaon|Jhalrapatan|Jagraon|Roorkee|Hardwar|Delhi Cantonment|Dadri|Modinagar|Meerut|Gautam Budh Nagar|Badnor|Sangrur|Dhampur|Rampur|Bisauli|Asnawar|Sarwar|Hapur|Bulandshahr|Devkar|Murar|Khamanon|Patiala|Deeg|Mat|Kawardha|Purna|Patharia|Damoh|Shahpura|Panagar|Koil|Gohad|Agra|Shahabad|Sawayajpur|Ashoknagar|Kasganj|Maudaha|Machhlishahr|Mauranipur|Martinganj|Khaknar|Nasrullaganj|Sadar|Rehatgaon|Chandauli|Durgawati|Shahpur|Betul|Chainpur|Kargahar|Kochas|Robertsganj|Bhander|Meral Pipra Kalan|Chandla|Banda|Atarra|Kandi|Naigarhi|Ramnagar|Jamai|Baberu|Shahganj|Gunnor|Amanganj|Unchahara|Raghurajnagar Nagareey|Lakhnadon|Jabalpur|Mirzapur|Pindra|Lalganj|Ghorawal|Satnali ST|Loharu|Mada|Singrauli|Meja|Hasanganj|Sarojani Nagar|Purwa|Kerakat|Dhaurahara|Laharpur|Biswan|Mahmudabad|Mahasi|Bahraich|Ikauna|Payagpur|Bhinga|Colonelganj|Adhaura|Nawabganj|Ramsanehighat|Maharajganj|Rae Bareli|Kaiserganj|Powayan|Unchahar|Dalmau|Gonda|Mau|Mankapur|Tarabganj|Itwa|Tulsipur|Domariyaganj|Bansi|Bikapur|Baldirai|Sultanpur|Jawa|Harraiya|Phulpur|Bhanpur|Khalilabad|Azamgarh|Jalalpur|Campierganj|Pharenda|Mehdawal|Khajni|Sagri|Bansgaon|Gola|Gorakhpur|Kaptanganj|Hata|Deoria|Ramban|Kasya|Padrauna|Ghazipur|Bahoriband|Doda|Hiranagar|Pathankot|Allahabad|Koraon|Balod|Gurur|Zira|Firozpur|Matlauda|Batala|Khatauli|Gurdaspur|Nakodar|Shahkot|Adampur|Tanda|Pithampur|Baloda|Korba|Pithora|Sitapur|Sidhauli|Pakhanjur|Bajag|Beawar|Baijnath|Jogindarnagar|Suhela|Baroh|Rakkar|Mandi|Dehar|Darlaghat|Namhol|Fatehgarh Sahib|Kasauli|Bindranavagarh Gariyaband|Nerwa|Hasanpur|Anupshahr|Nanpara|Fatehpur|Karakat|Kaler|Baniapur|Biaora|Garhani|Haspura|Tamkuhi Raj|Katiya|Pach Deuri|Bhatpar Rani|Guthani|Bhagwanpur Hat|Basantpur|Chakia Pipra|Ballia|Bisalpur|Ratni Faridpur|Karpi|Makhdumpur|Barun|Nabinagar|Kutumba|Siswan|Obra|Jagdishpur|Aurangabad|Imamganj|Nilambar Pitambarpur Lesliganj|Goh|Amas|Kunda|Ariari|Harlakhi|Bibhutpur|Mansurchak|Muhra|Rajauli|Mayur Hand|Nawada|Madhubani|Alinagar|Babubarhi|Jhanjharpur|Tardih|Bakhri|Dandari|Bithan|Alauli|Saur Bazar|Amritsar II|Ajitmal|Bidhuna|Deo|Chhatapur|Sikti|Palasi|Terhagachh|Goalpokhar II|Rajaun|Sonhaula|Falka|Saraiya|Vaishali|Jehanabad|Hilsa|Kadwa|Karandighi|Murarai I|Murarai II|Hajipur|Islampur|Mohammdi|Hardoi|Mitauli|Jandaha|Barkagaon|Namkum|Peterwar|Shaligram Ram Narayanpur Hunterganj|Lawalaung|Simaria|Latehar|Bariyatu|Lapung|Thethaitangar|Saraikela|Patana|Khandapada|Kishanpur|Lakshmipur|Pirtanr|Shohratgarh|Sohiong|Satbarwa
+Sohag|EG||5
+Sohar|OM||5
+Sohna|225||4||सोहना
+Sohagpur|216||4
+Sheohar|420||4
+Seohara|301||4
+Suhl|DE||4
+Suhum|GH||4
+Shoham|IL||4
+Suehbaatar|MN||4
+Sohela|534|1|3
+Sohana|521|2|3
+Sohagi|78|3|3
+Suhagi|210|4|3
+Soha Circle|28||3|T
+Soho|GB||3
+Suhuwal|236|5
+Suahya|195|6
+Sohwal|248|7
+Sohuwala Chak Rohi|49|8
+Sohso|179|9
+Soh Sarai|123|10
+Sohrarim|177|11
+Sohian Kalan|342|12
+Sohawal|65|13
+Sohar|466|14
+Sohar|622|15
+Sohanjna|202|16
+Sohan|440|17
+Sohal|524|18
+Sohagpura|497|19
+Sohagpur|61|20
+Sohagpur|392|21
+Sohagpur|755|22
+Sohal|202|23
+Suhaora|202|24
+Suhaura|202|25
+Sauhanjni|699|26
+Sohal|53|27
+Sohata|344|28
+Sohrapur Ata|206|29
+Suhagi|29|30
+Suharitola|651|31
+Shuhkishala|122|32
+Sohangarh|80|33
+Sohela (Community Development Block)|534|1
+Suhajani|210|34
+Sohanpura|181|35
+Sohuwala|49|36
+Suhlara|195|37
+Sohlan|181|38
+Shuhlu|143|39
+Suhari|143|39
+Sohniali Forest|641|40
+Sohniali|641|40
+Shohda|143|41
+Shohda|163|42
+Suhja|163|42
+Shohya|53|43
+Sohach|163|44
+Shohchh|163|45
+Sohal|51|46
+Sohana|344|28
+Suharka Ka Bas|345|47
+Suheta|345|48
+Sohalpur|626|49
+Sohan|569|50
+Suaheri Khurd|301|51
+Suhaga ki Dhani|280|52
+Sohana|181|35
+Sohanjani|129|53
+Sohpur|285|54
+Sohagpur|285|55
+Suhawat ka Gurha|23|56
+Sohna ka Gurha|23|57
+Sohankheri|198|58
+Sohian|153|59
+Sohalpur Gara|531|60
+Sohalpur Sakrauda|531|61
+Suheri|129|53
+Sohal Sarai|514|62
+Soharkha|563|63
+Sohana|237|64
+Soharka|136|65
+Suheri Mahiuddinpur|563|66
+Sohanpura|308|67
+Sohian|67|68
+Sohagpur|301|69
+Suhag Nagla|82|70
+Suhawar Khera|295|71
+Sohanpura|198|72
+Sohanpura|351|73
+Sohanpur|701|74
+Sohanpur|294|75
+Sohagpur|655|76
+Sohli|224|77
+Sohavi|477|78
+Suhlar|104|79
+Suhera|312|80
+Suhagpur|139|81
+Sohagpur|412|82
+Suhagaon|106|83
+Suhav|274|84
+Suhela|274|85
+Suhujani|210|86
+Sohajana|210|87
+Suhas|210|34
+Sohawali|349|88
+Suhans|307|89
+Sohalla|353|90
+Suhalla Garhio|353|90
+Sohagpur|220|91
+Sohepur|220|92
+Sohedi|220|91
+Sohat|542|93
+Sohbat Bhur|612|94
+Seohi|223|95
+Sohansa|200|96
+Suhagpura|197|97
+Sohauli|337|98
+Sohanpura|533|99
+Sohan Kheri|63|100
+Sohni Barthara|13|101
+Sohagpur|535|102
+Shohadwar|566|103
+Shohpur|544|104
+Sohagpurdhana|315|105
+Sohagpur|315|106
+Sohawal|544|107
+Sohwalia Khurd|76|108
+Sohwalia Kalan|76|108
+Sohbalia|76|109
+Sohdaul|624|110
+Sohdag|624|110
+Sohasa|544|70
+Sohara|544|70
+Sohan|270|111
+Sohwariya|458|112
+Suhai|286|113
+Sohana|330|114
+Seohad Dungri|330|115
+Sohgara|458|116
+Sohai|78|117
+Suhaula|65|118
+Suhila|65|118
+Sohagi|285|119
+Seohat|330|120
+Shauhmau|200|121
+Suhajani|107|122
+Sohagi|107|123
+Sohowla|65|124
+Sohass|65|125
+Sohagpur|62|126
+Sohar|210|127
+Sohta|135|128
+Sohani|13|129
+Sohagia|135|130
+Sohadwal|624|131
+Sohari|148|132
+Sohansra|306|133
+Suhira|622|134
+Suhira|622|135
+Sohas Mahawan|348|136
+Soharamau|20|137
+Sohawa|154|138
+Soho|20|139
+Sohni|200|140
+Sohria|175|141
+Soharia|47|142
+Sohelia|47|143
+Sohelia|47|142
+Sohuria|47|142
+Sohela|47|143
+Soharia|47|144
+Suharu Khera|47|144
+Sohela|47|144
+Soharua|47|144
+Soharwa|47|144
+Sohna|336|145
+Soharwa|336|146
+Sohupara|336|146
+Suharwa|358|147
+Sohni|336|148
+Sohbatganj|336|148
+Soharwa|358|149
+Sohrat Purwa|233|150
+Sohdag|544|151
+Sohagpur|325|152
+Soharapur|325|153
+Sohalpur|325|152
+Suhagmati|92|154
+Sohelia|92|155
+Sohras|336|156
+Sohrianwan|336|148
+Sohelwa|336|148
+Suheli|60|157
+Suhapar|92|158
+Sohwal|92|159
+Sohelwa|358|149
+Sohnsa|233|160
+Suhelwa|233|160
+Suheli|233|160
+Suhel|565|161
+Sohans|233|162
+Sohni|233|163
+Sohnan|233|163
+Shohrat Singh|233|163
+Sohans Dih|233|160
+Sohans|233|160
+Sohni|233|162
+Sohnan|359|164
+Sohelwa|359|164
+Sohnan|463|165
+Suhia|359|164
+Sohelwa|359|166
+Suhelwa|359|164
+Suhai|359|167
+Sohrat Singh|233|163
+Suhaul Saloni|248|168
+Suhagapur|38|169
+Suhgauli|38|170
+Sohawal|78|171
+Suhagia|319|172
+Suheli|233|162
+Suhela|233|162
+Suhelwa|319|172
+Suhail|337|173
+Suhi|319|174
+Sohawi|634|175
+Sohra Mafi|634|175
+Sohwal|337|176
+Sohgupur|461|177
+Sohtahwa|231|178
+Sohraulia Khurd|465|179
+Sohraulia|465|179
+Sohas|465|154
+Sohrauna|465|154
+Sohraulia|634|180
+Sohulakhor|231|181
+Sohnag|231|181
+Sohila|337|176
+Sohari|337|182
+Sohra|231|181
+Sohupar|231|181
+Sohradih|231|183
+Sohgaura|231|183
+Sohrabir|231|184
+Sohanpur|465|154
+Sohwal|465|154
+Sohsa|231|185
+Sohrauna|360|186
+Sohsa Banspar|465|154
+Sohanpur|360|187
+Sohsa|269|188
+Suhar|613|189
+Sohli|613|189
+Sohanpur|360|190
+Sohasapatti Mathia|360|190
+Sohasapatti Gausi|360|190
+Sohanpatti|360|191
+Sohrauna|360|191
+Sohnaria|360|191
+Sohilpur|236|192
+Sohas|543|193
+Sohand|581|194
+Suhgi|400|86
+Sohal|180|195
+Soharwa|78|3
+Sohaora Khurd|523|196
+Sohaora Kalan|523|196
+Sohbatibagh|348|197
+Sohagi|348|198
+Sohtara|653|199
+Sohpur|653|200
+Sohtara|653|200
+Sohava|524|18
+Sohriwala|244|201
+Sohwanwali|244|202
+Shohdapur|616|203
+Sohadpur|226|204
+Sohjani|129|205
+Sohal|226|206
+Sohal|193|207
+Sohal Jagir|193|208
+Sohnda Chak|193|209
+Sohalpur|193|209
+Sohian|215|210
+Suhagpura|266|211
+Sohanpur|408|212
+Suhidhonra|392|213
+Sohagpur|417|214
+Suhe Tara|47|215
+Sohara|47|216
+Sohngaon|394|217
+Soharantola|400|218
+Suhawa|351|219
+Sohbapura|351|219
+Sohru|188|220
+Suhi Garh|143|221
+Suhela|652|222
+Sohran|188|223
+Sohari|188|224
+Suhra|143|225
+Shohar|143|226
+Sohra|45|227
+Suhni|45|227
+Sohri|298|228
+Sohagheri|477|229
+Sohta|45|230
+Sohagpur|656|231
+Suhali|53|232
+Soharkha|562|233
+Soharkha|294|234
+Sohbatia|336|235
+Sohai|325|236
+Sohi|325|118
+Sohari|325|153
+Sohagpur|97|130
+Sohda|76|237
+Sohsa|639|238
+Suhai Gajan|66|239
+Suaheri|86|240
+Sohari|305|241
+Sohar Bigha|338|242
+Sohsa|105|118
+Sohang|360|243
+Sohnaria|232|244
+Sohagpur|232|245
+Sohanpar|269|246
+Sohanpur|269|246
+Sohagra|46|247
+Sohrai|46|247
+Suhpur|46|248
+Sohil Patti|46|249
+Sohanpur|95|250
+Sohna Ram|322|152
+Suhva|332|251
+Sohrai|332|251
+Sohela|101|252
+Sohas|101|252
+Sohraiya|406|253
+Sohsa|639|254
+Sohraigoptola|406|255
+Shohda|338|256
+Suhai|338|257
+Suhi|338|258
+Suahi|46|259
+Sohia Bigha|338|260
+Suhiya|305|105
+Sohawantola|305|261
+Sohai Bigha|338|256
+Sohraiya|338|262
+Sohai|238|263
+Sohgara|110|264
+Sohalpura|338|265
+Sohrai Bigha|238|266
+Soharlat|589|267
+Sohdi|459|268
+Suhpur|152|269
+Sauhara Purwa|330|120
+Sohdih|123|10
+Sohbandi|69|270
+Sohilwara|318|271
+Sohjana|238|236
+Sohari|238|272
+Sohda|119|273
+Suhai|589|274
+Sohjana|119|275
+Shohrahi|152|276
+Sohat|273|277
+Sohanpur|152|278
+Sohpur|152|279
+Sohrai|273|280
+Sohi|69|233
+Sohagi|318|281
+Sohilpur|318|282
+Sohma|69|283
+Soharwa|413|284
+Sohobi Mahyam|71|285
+Suhath|71|285
+Sohian Khurd|342|286
+Shohri Gadhia|462|287
+Sohni|462|288
+Suhi|338|289
+Sohta|371|290
+Sohagmara|373|291
+Sohdi|373|291
+Sohagpur|373|292
+Sohadi|373|292
+Suhia|414|293
+Suhia|504|294
+Sohaili|550|295
+Sohael|314|296
+Sohtha|411|297
+Sohilapatti|128|298
+Sohai|15|299
+Sohi|406|300
+Shohrapur|123|301
+Sohi Chak|406|300
+Sohasa|411|302
+Sohar|504|303
+Sohar Chhota|504|303
+Sohar|504
+Sohjana|406|255
+Suhura|296|304
+Suhu Dighi|296|305
+Suhai|15|306
+Sohjana|123|307
+Sohandar|373|292
+Sohak|175|308
+Sohona|175|308
+Sohauna|220|309
+Suhela|175|310
+Soharthi|15|311
+Sohadih|218|312
+Sohdag|81|313
+Sohandih|446|314
+Shohad|589|315
+Sohawan|589|316
+Sohar|589|317
+Sohar Kalan|589|317
+Sohdag|398|318
+Soharwatanrtoli|398|319
+Sohagi|81|320
+Sohraitoli|395|321
+Sohandih|455|322
+Sohagpur|179|323
+Sohapokhari|555|324
+Sohagpur|371|325
+Suhia|549|326
+Sohnabad|235|327
+Shohratgarh|359|328
+Sohiong|177|329
+Sohri|110|330

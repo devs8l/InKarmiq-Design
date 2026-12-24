@@ -1,0 +1,307 @@
+|Ujiarpur|Nakodar|Kolayat|Vadodara Rural|Dambuk ADC|Angara|Mohol|Sarmathura|Perinthalmanna|Davanagere|Mandi|Yeldurthy|Ponneri|Tikamgarh|Madhogarh|Tirwa|Rasulabad|Derapur|Lhungtin|Baloda|Kalakote|Bijnor|Kesli|Saikheda|Udaipura|Baraut|Sheopur|Dehradun|Rampur|Khanpur|Chennur|Gohad|Partur|Parbhani|Kaij|Nasurullabad|Majholi|Shikohabad|Mahavan|Kiraoli|Agra|Makthal|Aliganj|Sangareddy|Sabalgarh|Shahabad|Etah|Chandur|Pedda Adesherlapally|Bhognipur|Charkhari|Bijawar|Nizamabad|Kerakat|Ater|Jakhania|Amravati|Bindki|Farooqnagar|Mainpuri|Fatehpur|Badlapur|Chhindwara|Bhadohi|Pindra|Mohanlalganj|Mahmudabad|Kaiserganj|Colonelganj|Ramsanehighat|Tiloi|Boniyar|Jaspur|Rae Bareli|Gonda|Utraula|Sultanpur|Jaisinghpur|Mahore|Akbarpur|Jalalpur|Pahalgam|Bhopalpattnam|Bhalessa|Kakira|Yevla|Sirohi|Balod|Dhamtari|Batala|Marwar Junction|Chopda|Jharbandha|Laharpur|Biswan|Churah|Kurkheda|Bhattiyat|Dindori|Mohla|Dharwala|Nawabganj|Jawalamukhi|Sirsi|Devipatnam|Rikhanikhal|Moradabad|Kundapura|Mahasi|Gauriganj|Chengalpattu|Tirukalukundram|Tenali|Serango|Kothuru|Kavali|Biaora|Bageshwar|Budaun|Dataganj|Faridpur|Karpi|Suryapura|Jagdishpur|Piro|Daudnagar|Patan|Konch|Pratappur|Ipur|Chewara|Pathalgora|Simaria|Byadgi|Hirekerur|Hoovina Hadagalli|Magadi|Gauribidanur|Chik Ballapur|Bangalore (East)|Hosanagara|Tirthalli|Beltangady|Mudigere|Manjeswaram|Nardiganj|Sirdala|Arsikere|Heggadadevanakote|Hunsur|Krishnarajpet|Alur|Tirur|Auraiya|Gangawati|Sulya|Sakleshpur|Belagavi|Karwara|Yellapura|Kumta|Ankola|Honavar|Siddhapura|Dobhi|Bodh Gaya|Baisa|Harischandrapur I|Pakuria|Hiranpur|Mulug|Jokihat|Hardoi|Chandel|Sidlaghatta|Channapatna|Malavalli|Ramanagaram|Kanakapura|Kollegal|Brahmamgarimattam|Thamballapalle|Mulakalacheruvu|Kurabalakota|Mulbagal|Chowdepalle|Malur|Hosakote|Palakkodu|Gudupalle|Kuppam|Bargur|Pochampalli|Tirupathur|Lingasamudram|Rajampet|Chittoor|K V B Puram|Kilpennathur|Kandachipuram|Gingee|Tindivanam|Walajabad|Sulthanbathery|Alathur|Anaimalai|Adoor|Gobichettipalayam|Tiruppurnorth|Bhavani|Dharapuram|Udayarpalayam|Ariyalur|Thiruvarur|Karambakudi|Orathanadu|Barkagaon|Murhu|Churchu|Peterwar|Bandgaon|Lawalaung|Palojori|Chandwa|Manapparai|Viralimalai|Lalgudi|Alangudi|Madurai East|Devakottai|Eral|Ulundurpettai|Sendurai|Viluppuram|Panruti|Musiri|Tantnagar|Majhgaon|Kumardungi|Champua|Raruan|Nuagaon|Sarankul|Satgawan|Pirtanr|Rairakhol|Naktideul|Chandiposh|Kishorenagar|Angjangyang
+Angeles City|PH||6
+Angra dos Reis|BR||5
+Angers|FR||5
+Angoche|MZ||5
+Angono|PH||5
+Angarsk|RU||5
+Ang Mo Kio New Town|SG||5
+Angren|UZ||5
+Angul|553||4||अंगुल
+Angamali|251||4
+Angatuba|BR||4
+Anage|BR||4
+Angol|CL||4
+Anguo|CN||4
+Angouleme|FR||4
+Anglet|FR||4
+Angyalfoeld|HU||4
+Angri|IT||4
+Angat|PH||4
+AEngelholm|SE||4
+Angar|69|1|3
+Angjangyang|133||3|T
+Angermuende|DE||3
+Angk Tasaom|KH||3
+Angleton|US||3
+Angi Kiri|193|2|2
+Angnao|300|3
+Anghad|16|4
+Angatsi|623|5
+Angara|81|6
+Angar|44|7
+Angai|440|8
+Angadipram|145|9
+Anagodu|438|10
+Anganpathri|611|11
+Angaikor|780
+Angripet|137|12
+Angadu|422|13
+Angara|29|14
+Angdela ki Marhaiyan|206|15
+Angadpur|471|16
+Angadpur|464|17
+Angadpur|464|18
+Angem|711|19
+Angharkhar|408|20
+Angari|87|21
+Angakheri|301|22
+Anghori|73|23
+Anghori|120|24
+Anghora|88|25
+Angadpur|561|26
+Angarh Balaji|421|27
+Angila|569|28
+Anga|82|29
+Anghora|198|30
+Angaraipalli|683|31
+Angnu ka Pura|307|32
+Angalgaon|362|33
+Angalgaon|106|34
+Anegaon|297|35
+Angol|685|36
+Angol Tanda|685|36
+Anghora|210|37
+Angadpur|470|38
+Angai|139|39
+Anganpura|353|40
+Anguthi|353|41
+Anganapalli|726|42
+Angaia Gahgain|250|43
+Angraia Gangain|250|43
+Angraia Jamnain|250|43
+Angadpur|250|43
+Angadpet|678|44
+Angad ka Pura|131|45
+Anagpur|220|46
+Angadpur|250|47
+Angadipeta|122|48
+Angadipeta Tanda|122|49
+Angadipeta|122|49
+Angadpur|464|50
+Anghaura|564|51
+Angaur|286|52
+Angariya|337|53
+Anegpur|200|54
+Angad ka Pura|307|55
+Angurpur|236|56
+Angora|479|57
+Angadpur|245|58
+Angaligundala Tanda|376|59
+Angautha|146|60
+Anganpur|245|61
+Angrah|200|62
+Anghori|285|63
+Anegpur|467|64
+Angnaiya|13|65
+Anghemau|154|66
+Angthuwa|47|67
+Angnapara|336|68
+Angad Singh Purwa|233|69
+Angadpur|325|70
+Anguri|700|71
+Anguri Paohhim|700|71
+Angan Pathri|324|72
+Angadpur|452|73
+Anguri|92|74
+Angat Purwa|92|74
+Angad Purwa|325|61
+Anegi|233|75
+Angad Dih|463|76
+Angna Kol|38|77
+Anganwa|38|78
+Angrala|614|79
+Angwal|461|80
+Angrauli|461|81
+Angahdan|340|82
+Anganpalli|586|83
+Angnol|581|84
+Angela|288|85
+Angangaon|482|86
+Angor|50|87
+Angari|653|88
+Angara|393|89
+Angarh|226|90
+Angdosh|109|91
+Angurni|205|92
+Angul|534|93
+Angetha|47|94
+Angrasi|47|95
+Angrauja Dakhli|47|95
+Angrasi|47|94
+Angheta|47|95
+Angriala|288|96
+Angara|366|97
+Angela|288|98
+Angwar|400|99
+Angara|747|100
+Angari|288|101
+Angu Purwa|325|102
+Angreh|188|103
+Angrer|188|103
+Angodkop|18|104
+Anguluru|734|105
+Angni|240|106
+Angapur|132|107
+Anagalli|494|108
+Angni Purwa|47|95
+Angraura Dubha|336|109
+Angraon|700|110
+Angur|718|111
+Angamampattu|718|112
+Angalakuduru Malepalle|227|113
+Angarasingi|526|114
+Anguru|40|115
+Annagaripalem|118|116
+Angadpur|86|117
+Angari|450|118
+Anguia|295|119
+Angadpur|295|120
+Angadpur Khamaria|322|121
+Angani|322|121
+Angari|639|122
+Angari Chak|639|122
+Angrer Kalan|76|123
+Angrer Khurd|76|123
+Angarua|305|124
+Angra|305|125
+Angrahi|338|126
+Angra|110|127
+Angra|238|128
+Angarah|589|129
+Angaluru|752|130
+Angpur|459|131
+Angara Khurd|589|132
+Angara Kalan|589|132
+Angara|589|133
+Angargatti|475|134
+Angargatti|475|135
+Anguru|761|136
+Angajanhalli|495|137
+Anagattahalli|491|138
+Angatta|491|139
+Angalpur|328|140
+Anegadde|58|141
+Anegerasu|58|142
+Angadibettu|276|143
+Angala Kodagi|58|142
+Angal|284|144
+Angadi|284|144
+Angadimograr|515|145
+Ange|119|146
+Angaha|119|147
+Angrahatti|219|148
+Anagatta|127|149
+Angatahalli|127|150
+Anegola|140|151
+Angasakallu|162|152
+Angakaran Kshetram|145|153
+Anghora|206|15
+Anguthia|462|154
+Anegundi|415|155
+Angadimajalu|276|156
+Anegudda|219|157
+Angol|317|158
+Angadi|18|159
+Angod|18|160
+Anegundi|18|161
+Angdibail|18|162
+Angalmane|18|104
+Angdibail|18|161
+Angar|18|161
+Anegadde|18|163
+Angal|18|164
+Angra|238|165
+Anganj|238|166
+Angarh|94|167
+Angia|504
+Angarmani|144|168
+Angargaria|457|169
+Anguthia|457|170
+Anganuti|677|171
+Angia|373|172
+Angne Purwa|220|46
+Aneg Behta|220|173
+Angbrashu|592|174
+Angarekhanhalli|491|139
+Angattatti|491|175
+Angurhalli|495|176
+Anagalli|140|177
+Angarhalli|495|178
+Angarpalya|495|178
+Angarahalli|495|179
+Anganapuram|493|180
+Anagalli|493|180
+Angampalle|278|181
+Angajarivandlapalle|736|182
+Annagaripalle|736|182
+Anegalavandlapalle|736|182
+Angadivandlapalle|736|183
+Angajalapalle|736|183
+Angallu|736|184
+Angondahalli|170|185
+Angutotapalle|281|186
+Angisettipalli|170|187
+Angondhalli|329|188
+Angandahalli|265|189
+Anagarapalli|281|190
+Anganamalakotturu|281|191
+Anginayanipalli|487|192
+Angampatti|487|193
+Anganadavalasai|722|194
+Angirekulapadu|118|195
+Annagaripalli|736|196
+Anagallu|281|197
+Angericheruvu|759|198
+Angunan|430|199
+Angarayanattam|432|200
+Angarayanallur|432|201
+Anganikuppam|432|202
+Angambakkam|431|203
+Angadicchari|356|204
+Angara|357|205
+Angalakurichchi|279|206
+Angadikkal Tekkekara|468|207
+Angamuttanpudur|489|208
+Angalipalaiyam|629|209
+Angappakavundanpudur|489|210
+Angittoluvu|629|211
+Angarayanallur|486|212
+Angiyanur|486|213
+Angudi|437|214
+Anganvidudi|96|215
+Angudi|31|216
+Ango|218|217
+Angrabari|618|218
+Ango|218|219
+Angwali|446|220
+Angria|52|221
+Angara|589|222
+Angbali|557|223
+Angara|398|224
+Anagamkonappatti|27|225
+Angurakulattupatti|96|226
+Angarai|27|227
+Angaranpatti|96|228
+Angadimangalam|151|229
+Angalankottai|434|230
+Angamangalam|378|231
+Anganur|719|232
+Anganur|486|233
+Anagur|432|234
+Angichettippalaiyam|433|235
+Angiyam|27|236
+Angardiha|52|237
+Angarpada|52|238
+Angardiha|52|239
+Angudi|179|240
+Angarpara|138|241
+Angsingh|555|242
+Angsingh|555|243
+Angar|594|244
+Angaia|235|245
+Angarapada|68|246
+Angabira|68|247
+Angrapara|37|248
+Angapara|553|249
+Angphang|133|250

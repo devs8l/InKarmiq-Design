@@ -1,0 +1,382 @@
+|Nainital|Bhim|Wardha|Hasanparthy|Baghmara Cum Katras|Shahapur|Bheemgal|Kanpur|Sujangarh|Gadhada|Kangti|Chotila|Barwala|Birsa|Jujomura|Jodiya|Khed|Rapar|Marriguda|Heggadadevanakote|Bhimadole|Zunheboto Sadar|Sardarshahar|Kangan|Budgam|Kargil|Vikas Nagar|Thiruvallur|Mandawa|Basantpur|Saidpur|Baytoo|Salepur|Dharuhera ST|Tohana|Sidhmukh|Viratnagar|Pavta|Chakrata|Malsisar|Bassi|Gadarwara|Tamia|Sausar|Pindwara|Girwa|Kanod|Dhanaulti|Aonla|Sironcha|Khanpur|Bheemaram|Hapur|Bhawanigarh|Iglas|Koil|Mat|Kalburgi|Marri Bangla Dewri|Dondi Luhara|Dondi|Narharpur|Deglur|Homnabad|Chitapur|Shikohabad|Sedam|Mathura|Ambah|Chhapara|Zari Jamani|Ramtek|Bairad|Sikandra Rao|Kesamudram|Pedda Adesherlapally|Sikandra|Ron|Seoni Malwa|Amravati|Meral Pipra Kalan|Aurad|Farooqnagar|Kethepally|Madugulapally|Chivemla|Ghatanji|Adilabad Rural|Mauganj|Jamai|Harrai|Warud|Pandhurna|Ajaigarh|Bhadohi|Rajatalab|Dhanora|Lalganj|Ghorawal|Bindki|Mohanlalganj|Haidergarh|Moradabad|Amethi|Mankapur|Narsingi|Tulsipur|Medipalli|Harraiya|Azamgarh|Kadipur|Phulpur|Nizamabad|Burhanpur|Gola|Gool|Shangus|Pogal Paristan|Wajedu|Shahpura|Kishtwar|Thandla|Pithampur|Nainpur|Baihar|Bichhiya|Sultanpur Lodhi|Rani|Marwar Junction|Beltara|Ajgarbahar|Sitapur|Kasdol|Bagbahra|Atholi Paddar|Aundhi|Korchi|Rajsamand|Pushparajgarh|Bajag|Udaipur|Baddi|Sanganer|Hindoli|Jahazpur|Jhalod|Sajjangarh|Khariar|Agar|Maredumilli|Y Ramavaram|Rampachodavaram|Devipatnam|Dewas Nagar|Sarangarh|Rishikesh|Pauri|Hasanpur|Debai|Bargarh Sadar|Ukhimath|Binika|Attabira|Burla|Mangapet|Usur|Ramsanehighat|Gauriganj|Hukumpeta|Addateegala|Samalkota|Koyyuru|Vemsoor|Rolugunta|Kotananduru|Sattenapalle|S Rayavaram|Butchayyapeta|Sadar|Kalyanasingpur|Mathili|Jeypore|Yerrupalem|Munchingi Puttu|Peda Bayalu|Gudari|Nandapur|G Konduru|Paderu|Makkuva|Ananthagiri|Pachipenta|Badangi|Merakamudidam|Laveru|Kasinagar|Dammapeta|Devarapalle|Sabbavaram|Anandapuram|Jami|Lakkavarapukota|Inkollu|Dewas|Kherwara|Jagdishpur|Bali|Kotra|Mavli|Jaitaran|Goh|Almora|Sardarpur|Garud|Badnor|Hurda|Rashmi|Tamkuhi Raj|Kekri|Dulhin Bazar|Medininagar Daltonganj|Shahpur|Khategaon|Pratappur|Hungund|Sagar|Madakasira|Tadimarri|Madhugiri|Tumakuru|Gauribidanur|Doddaballapura|Hosakote|Channagiri|Tirthalli|Karkal|Pombhurna|Bheemini|Mohanpur|Chitradurga|Challakere|Kudligi|Chiknayakanhalli|Gollapalli|Holenarsipur|Nagamangala|Malavalli|Peddavadugur|Pavagada|Gogri|Khaira|Lingapur|Bheemadevarpalli|Koppal|Rangra Chowk|Meherma|Modanganj|Chandi|B Pochampally|Palasi|Chik Ballapur|Kunigal|Maddur|Bangalore (South)|Ramanagaram|Kanakapura|Denkanikottai|Peddamudium|Koilkuntla|Duvvur|Srinivaspur|Mulbagal|Punganur|Shoolagiri|Krishnagiri|Bangarapet|Anaicut|Vaniyambadi|Chengam|Thandrampet|Vemula|Mundlamuru|Ulavapadu|Kondapuram|Dakkili|Chandragiri|Srikalahasti|Narayanavanam|Pellakur|Naidupet|Sriperumbudur|Gundlupet|Mannarkad|Lapung|Jagannathpur|Mansi|Manora|Ghaghra|Chandwa|Bhandra|Kunkuri|Jashpur|Kurdeg|Kersai|Kamdara|Laikera|Kolabira|Thovala|Pethanaickanpalayam|Majhgaon|Kumardungi|Kamarposh Balang|N T P C|Telkoi|Domchanch|Jamua|Gande|Charamal|Debagarh|Phiringia|Jarapada
+Bhimavaram|7||5
+Bayamo|CU||5
+Bima|ID||5
+Bayamon|PR||5
+Baia Mare|RO||5
+Bhimunipatnam|11||4
+Beimeng|CN||4
+Baimajing|CN||4
+Baima|CN||4
+Baie-Mahault|GP||4
+Bhimdatta|NP||4
+Bim Son|VN||4
+Bhim Tal|124|1|3
+Bhim|443|2|3
+Bhimnagar|9|3|3
+Bhimavaram|693|4|3
+Bhim Kanari|267|5|3
+Bhimarayanagudi|496|6|3
+Bhimadole|741||3|T
+Baymak|RU||3
+Bimgal|115|7
+Bhimsen|186|8
+Bhimsar|280|9
+Bhimrad|666|10
+Bhimra|678|11
+Bhimora|35|12
+Bhimnath|666|13
+Bhimlat|335|14
+Bhimkhoj|68|15
+Bhimkatta|201|16
+Bhimashankar|484|17
+Bhimasar|191|18
+Bhimanapalli|122|19
+Bhimanahalli|127|20
+Bhimadolu|741|21
+Baimho|0|22
+Bhimsar|280|23
+Baimlun|640|24
+Bimun|584|25
+Beyama|617|26
+Bhimawala|569|27
+Bhimunitope|422|28
+Bhimsar|196|29
+Bhimnagar|371|30
+Bhimtal|773||||भिमताल
+Bhimanpar|236|31
+Bhimda|321|32
+Bhimdaspur|277|33
+Bhimnagar|571|34
+Bhimanwala|572|35
+Bhimsana|280|36
+Bhimsingh ki Dhani|208|37
+Bhimkala ki Dhani|208|37
+Bhimji ki Dhani|208|38
+Baimu|569|39
+Bhimsariya Bas|196|40
+Bimalpura|208|41
+Bhimkheri|120|42
+Bhim Kheri|285|43
+Bhimalghondi|285|44
+Bhimania|50|45
+Bimla|23|46
+Bhimakhera|23|47
+Bhaim|33|48
+Bhimlaur|322|49
+Bhimaram|366|50
+Bhimkhera|198|51
+Bhimaram|683|52
+Bhimyari|701|53
+Bimari|67|54
+Bimwar|67|54
+Bhaiyamil|349|55
+Bhaimti|349|56
+Bhim|139|57
+Bhimhalli|229|58
+Bhimkanhar|653|59
+Bhimdo|653|60
+Bhimatola|653|61
+Bhimadih|394|62
+Bhimnayik Tanda|229|58
+Bimra|121|63
+Bhimalkhed|303|64
+Bhimanahalli|229|65
+Bhimsen|470|66
+Bhimsagar|229|67
+Bhimgarhi|349|56
+Bhimnagar|139|68
+Bhimsen ka Pura|131|69
+Bhimgarh|62|70
+Bhimnada|1|71
+Bhimaltola|481|72
+Bhimlath|57|73
+Bhimgarhi|602|74
+Bimlagu Tanda|684|75
+Bhimanpalli|122|76
+Bhaiyamau|464|77
+Bhimnagar|307|78
+Bhimgaon|216|79
+Bhimnagar|479|80
+Bhimkhar|458|81
+Bhimra|303|82
+Bhimawaram|376|83
+Bhimwaram|122|84
+Bhimanpalli|122|85
+Bhimal Tanda|675|86
+Bhimkund|1|87
+Bhimsari|354|88
+Bimara|78|89
+Bhimkund|285|90
+Bhimsendhana|285|90
+Bhimalbhata|285|90
+Bhimalgarh|285|91
+Bhimdi|479|92
+Bhimkheri|285|93
+Bimtaha|107|94
+Bhimsenpur|467|95
+Bimauri|13|96
+Bhimchandi|13|96
+Bhimkund|62|97
+Bimauria|135|98
+Bimauri|624|99
+Bhiamau|245|100
+Bhimrauni|154|101
+Bimiamau|325|102
+Bhiamau|325|102
+Bhimather|132|103
+Bhimamau|325|102
+Bhimi Purab|700|104
+Bhimi Pachchhim|700|104
+Bimgal Buzurg|115|7
+Bhaiya Man Singh|233|105
+Bhimaraopalli|137|106
+Bimha|463|107
+Bhimaram|690|108
+Bhimlapur|319|109
+Bhimal Jot Misr|319|109
+Bhimal Jot Tiwari|319|109
+Bhimsenpur|337|110
+Bhimalpur|38|111
+Bhimalpur|337|112
+Bhimal Patti|337|113
+Bhimaura|97|98
+Bhima Kol|337|114
+Bimti|231|115
+Bhimdasa|613|116
+Bimar|340|117
+Bhimi Chamhal|613|118
+Bhimrihal|613|118
+Bhimavaram|727|119
+Bhimdongri|400|120
+Bimarnag|585|121
+Bhimkun|199|122
+Bhimgarh|266|123
+Bhimkhind|142|124
+Bhima|335|14
+Bhimjhori|335|125
+Bhima|142|126
+Bhimdongri|142|126
+Bhim Qadim|185|127
+Bhimji ka Gurha|109|128
+Bhimli|109|129
+Bhimdongri|335|14
+Baima|299|130
+Bimalta|392|131
+Bhimri|47|132
+Bhimori|652|133
+Bhimkhoj|417|134
+Bai Muthal|585|135
+Bhimantekri|747|136
+Bhimankhoji|366|137
+Bhimela|443|138
+Bhimatola|653|60
+Bhimori|142|126
+Bhimkundi|582|139
+Bhimkundi|400|140
+Bima|159|141
+Bhai Mandi|45|142
+Bimalpura|208|143
+Bhimganj|292|144
+Bhim-ka-Khera|308|145
+Biamari|409|146
+Bhimkhura|326|147
+Bhimakhol|525|148
+Bhimlod|669|149
+Bhimavaram|734|150
+Bhimagadda|734|151
+Bhimavaram|734|152
+Bhimanapalle|734|153
+Bhimsi|268|154
+Bhimsendih|755|155
+Bhimet|569|156
+Bhimli Talla|240|157
+Bhimli Malla|240|157
+Bhima Thikri|562|158
+Bhimgarhi|294|159
+Baimantikra|534|160
+Bhim Wadiyar|527|161
+Bhimtikra|635|162
+Baimantikra|534|163
+Baimantikra|68|164
+Bhimavaram|727|165
+Bhimaram|586|166
+Bai Misr|325|167
+Bhimagarh|700|168
+Bhimaram|734|169
+Bhimavaram|734|170
+Bhimudupakalu|734|170
+Bhimavaram|756|171
+Bhimavaram|734|172
+Bhimavaram|178|173
+Bhimudupatnam|735|174
+Bhimavarapukota|756|175
+Bhimavaram|752|176
+Bhimavaram|735|177
+Bhimavaram|735|178
+Bhimdonga|190|179
+Bhimaguda|404|180
+Bhimanaguda|403|181
+Bhimanapalle|403|181
+Bhimanguda|168|182
+Bhimavaram Madegudem|164
+Bhimavaram|178|183
+Bimdivaddu|734|184
+Bhimarugudi|734|185
+Bhimanpanka|404|186
+Bhimaruputtu|168|187
+Bhimavarappadu|750|188
+Bhimosingi|734|189
+Bhimaguda|404|186
+Bhimanavalasa|753|190
+Bhimupolu|734|191
+Bhimandoravalasa|753|192
+Bhimavaram|734|191
+Bhimavaram Agraharam|377|193
+Bimondoravalasa|753|190
+Bhimavaram|377|194
+Bhimunipalem|40|195
+Bhimanguda|526|196
+Bhimavaram|178
+Bhimavarigudem|689|197
+Bhimavaram|735|198
+Bhimavaram|735|199
+Bhimandorapalem|11|200
+Bhimali|377|201
+Bhimareddipalem|377|202
+Bhimavaram|738|203
+Bhimakheri|268|204
+Baim|23|205
+Bhimgarh|326|147
+Bimawan|305|206
+Bhimana Uparla|109|207
+Bhimatalai|23|208
+Bhimal|23|209
+Bimalkhet|124|1
+Bhimgarh|109|210
+Bhimliatola|338|211
+Bimola Malla|346|212
+Bimola Talla|346|212
+Bhimrol|266|213
+Bimola Nawa Hat|450|214
+Bhimar|308|215
+Bhimlat|308|216
+Bhimgarh|282|217
+Bhim Dube|360|218
+Bhimrawas|351|219
+Bhimni Chak|103|220
+Bhimgarh|110|221
+Bimari|305|222
+Bhimiahitola|305|206
+Bhimtal|268|223
+Bhimdamar|589|224
+Bhaiyamau|773
+Bhimangad|492|225
+Bhimaneri|58|226
+Bhimanakone|58|226
+Bhimarayanapalle|758|227
+Bhimrampalle|758|228
+Bhimanakunta|24|229
+Bhimasandra|24|230
+Bhimedevarpalya|24|230
+Bhimanahalli|491|231
+Bhimaravatanhalli|329|232
+Bhimesvara|491|231
+Bhimakanhalli|329|233
+Bimaneri|438|234
+Bhimankatte|58|235
+Bhimaguttu|494|236
+Bhimni|587|237
+Bhimni|683|238
+Bhim Chak|238|239
+Bhimasamudra|283|240
+Bhimagondanahalli|283|241
+Bhimasamudra|761|242
+Bhimanakere|283|241
+Bhimasamudra|24|243
+Bhimrazpalli|690|244
+Bhimanahalli|219|245
+Bhimanahalli|140|246
+Bhimanahalli|140|247
+Bimunipalle|341|248
+Bhimanakunte|24|249
+Bhimri|413|250
+Bhimain|549|251
+Bhimanagudem|707|252
+Bhimannagudi|707|252
+Bhimadevarpalli|693|253
+Bhimanuru|415|254
+Bhimdastola|314|255
+Bhim Chak|396|256
+Bhimalpur|406|257
+Bhimsen Bigha|123|258
+Bhimanpalli|694|259
+Bhima|373|260
+Bimmanakalahalli|491|261
+Bhimanpura|24|262
+Bhimankere|140|263
+Bhimankuppe|328|264
+Bhimanhalli|495|265
+Bhimasandra|495|266
+Bhimamarandoddi|495|266
+Bhimagourdoddi|495|266
+Bimsandiram|487|267
+Bhimavaram|775
+Bhimagundam|278|268
+Bhimunipadu|748|269
+Bhimanapadu|278|270
+Bhimaganipalli|775
+Bhimaguttapalli|170|271
+Bhimana Vaddu|170|272
+Bhimaganipalle|281|273
+Bimanappalli|487|274
+Bimandapalli|487|275
+Bhimaganapalli|170|276
+Bhimanadhapuram|429|277
+Bhimakulam|722|278
+Bimanandal|430|279
+Bimarapatti|430|280
+Bhimayyagaripalle|278|281
+Bhimavaram|98|282
+Bhimavaram|118|283
+Bhimavarappadu|118|284
+Bhimavaram|759|285
+Bhimavaram|759|286
+Bhimavaram|759|287
+Bimaneri|759|288
+Bhimavaram|759|289
+Bhimavaram|759|290
+Bimantangal|431|291
+Bhimankolli|127|20
+Bhimanbid|493|292
+Bhimanad|357|293
+Bhimatoli|81|294
+Bimasai|52|295
+Bhimtoli|413|296
+Bhimsila|454|297
+Bimarla|447|298
+Bhima|398|299
+Baimari|399|300
+Bhimra|454|301
+Baimtah|454|302
+Bhaimunda|395|303
+Bhimkoti|395|304
+Bhimatoli|447|305
+Bhimjor|401|306
+Bhimtikra|401|307
+Bhimjor|401|307
+Bhimanakari|187|308
+Bhimanayakkanpalaiyam|70|309
+Bimasai|52|310
+Bimasai|52|311
+Bimlagarh|37|312
+Bhimkand|553|313
+Bhimkand|179|314
+Bhimaidih|594|315
+Bhimatanr|235|316
+Bhimal|235|317
+Bhimmada|68|318
+Bhimganj|599|319
+Baimaha|402|320
+Baimunda|402|320
+Bimalbera|553|321

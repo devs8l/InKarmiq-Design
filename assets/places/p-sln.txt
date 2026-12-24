@@ -1,0 +1,388 @@
+|Bhavani|Sagbara|Nuh|Barauli|Roopangarh|Baghmara Cum Katras|Salanpur|Kaliabor|Haveli|Mankote|Ladwa|Amloh|Dudhan Sadhan|Rajpura|Banda|Budaun|Chhibramau|Kannauj|Bharthana|Saifai|Madhogarh|Jalaun|Bidhuna|Rasulabad|Maitha|Vivek Vihar|Dhand ST|Bali Chowki|Kulan ST|Rajouri|Bagshad|Karsog|Deha|Rohru|Pachhad|Rajgarh|Renuka|Sadhaura ST|Bilaspur|Chhachhrauli|Nakur|Rahuwas|Bijnor|Hardwar|Gangapur|Rampur Maniharan|Kairana|Dhamangaon Railway|Jhadol|Jagraon|Ludhiana West|Dhuri|Roorkee|Muzaffarnagar|Meerut|Sikandrabad|Khurja|Gautam Budh Nagar|Bhilwara|Dehradun|Joshimath|Mawana|Ludhiana East|Samrala|Chamkaur Sahib|Guhla|Patiala|Kharar|Mathura|Shikarpur|Bade Rajpur|Bodhan|Sadabad|Tundla|Agra|Fatehabad|Firozabad|Iglas|Jasrana|Sirsaganj|Kasganj|Aliganj|Jaswantnagar|Patiyali|Kurawali|Kaimganj|Farrukhabad|Baseri|Tilhar|Amritpur|Etah|Auraiya|Sikandra|Derapur|Bhognipur|Moth|Khaga|Lalganj|Sakaldiha|Chakia|Chandauli|Jakhania|Kasimabad|Mohammadabad|Mangrulpir|Chainpur|Rampur|Pandu|Karhal|Bhogaon|Rampur Baghelan|Kalan|Mariahu|Kerakat|Kunda|Sirathu|Meja|Handia|Deosar|Dhampur|Rasra|Mohanlalganj|Dhanaura|Ramsanehighat|Uri|Kanth|Dhoomakot|Rae Bareli|Fatehpur|Amroha|Sambhal|Sidhauli|Malihabad|Bakshi Ka Talab|Narwal|Ikauna|Gunnaur|Moradabad|Unchahar|Dalmau|Rudauli|Bisauli|Khansahib|Manjhanpur|Utraula|Sohawal|Sultanpur|Jaisinghpur|Harraiya|Kadipur|Tanda|Akbarpur|Shahganj|Basti|Azamgarh|Allapur|Sagri|Gorakhpur|Maharajganj|Ghazipur|Sleemnbad|Shahpura|Badwara|Drabshalla|Hiranagar|Gurdaspur|Billawar|Soraon|Manawar|Gangath|Palanpur|Balaghat|Sonipat|Sadak Arjuni|Salekasa|Mukerian|Jaijaipur|Lakhimpur|Laharpur|Biswan|Armori|Hoshiarpur|Churah|Saluni|Kurkheda|Dhanora|Sihunta|Rajsamand|Dharwala|Sulah|Nawabganj|Nawanshahr|Thural|Jogindarnagar|Padhar|Sundarnagar|Fatehgarh Sahib|Shimla Rural|Sarawati Nagar|Chaupal|Nerwa|Haripurdhar|Behat|Saharanpur|Makdon|Kotdwara|Chaubatta Khal|Anupshahr|Koil|Bheden|Mahasi|Ramnagar|Mudulipada|Munchingi Puttu|Sarubujjili|Bikramganj|Manjhi|Revelganj|Punasa|Dungarpur|Sult|Arrah|Koilwar|Sandesh|Dwarahat|Haspura|Goh|Almora|Ishupur|Dariapur|Garkha|Nainital|Garud|Narkatiaganj|Gaunaha|Bhanoli|Gangolihat|Pati|Champawat|Meerganj|Dataganj|Bhagwanpur Hat|Piprakothi|Sahebganj|Panapur|Faridpur|Ballia|Karpi|Tikari|Ratni Faridpur|Kurtha|Kako|Jehanabad|Barun|Raghunathpur|Dinara|Nawanagar|Nokha|Aurangabad|Rafiganj|Konch|Madanpur|Pratappur|Mudigere|Khanpur|Sarairanjan|Bachhwara|Tan Kuppa|Rajauli|Pakribarawan|Pandaul|Mysuru|Tetiha Bambor|Misrikh|Ajitmal|Kutumba|Paraiya|Gurua|Dobhi|Barachatti|Sameli|Kahalgaon|Pirpainti|Vaishali|Hajipur|Patna Rural|Karai Parsurai|Karandighi|Maheshpur|Bhagwanpur|Chehra Kalan|Sahdai Buzurg|Nagar Nausa|Bakhtiarpur|Tharthari|Tajpur|Rahui|Barh|Poornagiri|Shahabad|Bilgram|Kunigal|Pochampalli|Tirupathur|Konakanamitla|Tirukkoyilur|Tiruvannamalai|Kilpennathur|Gingee|Sriperumbudur|Maduranthakam|Nambiyur|Kangeyam|Modakkurichi|Pattukkottai|Burmu|Angara|Karur|Manmangalam|Vadipatti|Kalaiyarkoil|Pugalur|Aravakurichi|Paramathi Velur|Tiruchengode|Tikabali|Sikanderpur|Mahnar
+Slantsy|RU||4
+Salangaippalaiyam|489|1|3
+Selamba|573|2|3
+Salamba|626|3|3
+Salempur|269||3|T
+Seelam Pur|510||3|T
+Slany|CZ||3
+Sallanches|FR||3
+Selangau|MY||3
+Salempur|232|4
+Salemabad|351|5
+Salanpur|267|6
+Salanpur|709|7
+Salana|548|8
+Salamabad|611|9
+Salan|611|10
+Salempur|161|11
+Salana|477|12
+Salempur Balian|104|13
+Salempur|104|14
+Salampur|73|15
+Salempur|295|16
+Salempur|471|17
+Salempur|471|18
+Salempur Ramai|471|18
+Salempur Tara|471|18
+Salampur|249|19
+Salempur|249|20
+Salempur Kanar|206|21
+Salempur Kalpi|206|22
+Salempur|462|23
+Salempur Mahera|464|24
+Salempur|464|25
+Seelampur|660|26
+Salempur Madud|607|27
+Salen|143|28
+Salempuri|572|29
+Salani|87|30
+Salana|143|31
+Shalani|143|31
+Salana|143|32
+Salani|143|32
+Salana|53|33
+Shelan|53|34
+Salna|51|35
+Salana|51|36
+Salan|51|37
+Salempur|638|38
+Salempur|638|39
+Salempur|638|40
+Salempur|72|41
+Salempura|439|42
+Salmabad|301|43
+Salempur Mahdud|531|44
+Salempur|64|45
+Salempur|72|46
+Salempur|699|47
+Salnapur|479|48
+Selana|23|49
+Salempur|153|50
+Salempur|153|51
+Salempur|67|52
+Salempur|531|53
+Salempur|129|54
+Salempur|136|55
+Salempur|294|56
+Salempur Jat|294|56
+Salempur|294|57
+Salempur Gujar|563|58
+Salampura|308|59
+Salangaon|569|60
+Shelang|287|61
+Salempur Nagla|136|62
+Salempur|153|63
+Salana|153|64
+Salempur|75|65
+Salempur|607|66
+Salempur Jattan|607
+Salempur Brahmana|104|67
+Salempur Kolan|521|68
+Salempur|139|69
+Salempur|294|70
+Salna|654|71
+Salampad Camp|115|72
+Salampad|115|72
+Salempur|602|73
+Salempur|470|74
+Salemabad|353|75
+Salempur Mundia|353|76
+Salempur Kotla|470|77
+Salempur|349|78
+Salempur|470|79
+Salempur Karkha|470|80
+Salempur|612|81
+Salempura|250|82
+Salempur|249|83
+Salempur|612|84
+Salempur|146|85
+Salempur Dundemai|246|86
+Salempur|246|86
+Salempur|246|87
+Salempur Ratan|246|87
+Salempur|440|88
+Salempur Buzurg|60|89
+Salempur Khurd|60|89
+Salemabad Patti Gulohampa|60|89
+Salempur|246|90
+Salempur|250|91
+Salempur Anandipur|470|77
+Salempur Lala|612|81
+Salempur Pironda|612|81
+Salempur|462|92
+Salempur Vaina|464|93
+Salempur|464|94
+Salempur Sani|250|91
+Salempur Khutiana|470|79
+Salempur Aima|464|95
+Salemapur|197|96
+Salempur Goli|245|97
+Salempur|245|97
+Salempur|337|98
+Salempur Ghankar|353|76
+Salempur|566|99
+Salempur|566|100
+Salempur|566|101
+Salempur|236|102
+Salempur Khurd|566|101
+Salempur|236|103
+Salempur|236|104
+Shelampur|236|104
+Salambi|361|105
+Salempur|544|106
+Salempur|544|107
+Salhana|110|108
+Salempur|146|109
+Salempur|146|110
+Selhana|65|111
+Salempur Kabra|60|112
+Salempur|200|113
+Salempur|200|114
+Salempur Bauraha|97|115
+Salempur Maheshpur|558|116
+Salampur|348|117
+Salempur|348|118
+Salhan|622|119
+Salempur|301|120
+Salempur Lakhmi|236|103
+Salempur|332|121
+Salempur Achaka|154|122
+Salempur|154|122
+Salha Nagla|562|123
+Salempur|325|124
+Salamabad|324|125
+Salempur|132|126
+Salana Malla|240|127
+Salana Talla|240|127
+Salempur|92|128
+Salempur|245|129
+Salemabad|245|97
+Salempur|562|130
+Salempur Salar|702|131
+Salempur|47|132
+Salhenagar|154|133
+Salemabad|325|129
+Salempur|154|134
+Salempur|186|135
+Salempur|358|136
+Salempur|702|137
+Salempur Nawada|562|130
+Salempur Banjar|132|138
+Salempur Bhairon|92|139
+Salempur Bhur|702|137
+Salempur|92|140
+Salempur|248|141
+Salempur|295|142
+Shalanar|584|143
+Salempur|558|144
+Salempur|463|145
+Salempur|248|146
+Salempur|38|147
+Salempur Grant|38|148
+Salanti|38|148
+Salempur Kunwar|319|149
+Salempur Pande|319|149
+Salempur|38|150
+Salempur|461|151
+Salempur|461|152
+Salempur|200|153
+Salempur|319|154
+Salempur|337|155
+Salempur|461|156
+Salem Bhadari|97|98
+Salempur|337|157
+Salam Patti|337|157
+Salempur|231|158
+Salempur|465|159
+Salempur Gopal|236|160
+Salna|543|161
+Salenghari|400|162
+Salhna|543|163
+Salane|585|164
+Salan|180|165
+Salempur Afghanan|226|166
+Salempur Araiyan|226|166
+Sallan|180|167
+Salempur|348|168
+Salan|266|169
+Salana|188|170
+Selan|188|170
+Salampara|331|171
+Salangtola|335|172
+Salempur Turali|43|173
+Salangtola|365|174
+Salangtola|365|175
+Salempur|215|151
+Salangra|215|176
+Salani|754|177
+Salempur|175|178
+Salempur|47|179
+Salempur|47|180
+Salangtola|366|181
+Salempur|215|182
+Shalan|288|183
+Shalanoha|288|183
+Shalan|288|184
+Salangtola|366|185
+Salangtola|366|186
+Salanu|288|187
+Salampura|443|188
+Salned|288|189
+Salan Bari|188|190
+Salan Chhoti|188|190
+Salempur|325|129
+Salemabad|325|191
+Salempur Chak Katbi|325|191
+Salempur|522|192
+Salan|188|193
+Selhan|143|194
+Salhana|143|195
+Selnun|143|196
+Salempur|477|197
+Salana|53|198
+Shaln|53|199
+Salna|792
+Salan|53|200
+Shalanian|53|201
+Shalan|53|201
+Shalni|51|202
+Salempur Gada|72|203
+Salempur Bhokri|72|204
+Salnakheri|21|205
+Salni|240|206
+Salana|240|207
+Salempur Gosain|562|123
+Salempur|294|208
+Salempur|349|209
+Salempur|132|138
+Salna|534|210
+Salempur|336|211
+Salempur|325|212
+Salempur Sinki|92|128
+Salanpada|403|213
+Salemputtu|734|214
+Shalantri|40|215
+Salempur|76|216
+Salempur|66|217
+Salempur|66|218
+Selani|253|219
+Salampura|258|220
+Salan|346|221
+Salempur|305|222
+Salempur Jokta|305|223
+Salempur|305|224
+Salna|346|225
+Salempur|338|226
+Salempur|338|227
+Selani|346|228
+Salempur|66|229
+Salempur|66|230
+Salempur|66|231
+Salani|124|232
+Salani|450|233
+Salempur|105|234
+Salempur|105|235
+Salang|346|236
+Salan|100|237
+Salna|451|238
+Salna|451|239
+Sallannagar|295|16
+Salempur|322|240
+Salempur|295|241
+Salempur|46|242
+Salempur|95|243
+Salempur|128|244
+Salempur|66|245
+Salempur|322|246
+Salempur|332|247
+Salempur|639|248
+Salempur|238|249
+Salempur|406|250
+Salempur|639|251
+Salempur|406|252
+Salempur|406|253
+Salempur|338|254
+Salempur|46|255
+Salempur|76|256
+Salempur|407|257
+Salempur|76|258
+Salempur|338|259
+Salempur|338|260
+Salempur|238|261
+Salempur|338|262
+Salempur|589|263
+Salanmakkl|284|264
+Salempatti|69|265
+Salempur Eksila|69|266
+Salempur|318|267
+Salempur|238|268
+Salempur|119|269
+Salempur|119|270
+Salempur|152|271
+Salanahundi|127|272
+Salempur|130|273
+Salempur Kamalpur|47|274
+Salempur Nawal Singh|462|275
+Salhna|338|276
+Salempur|238|277
+Salempur|238|278
+Salempur|238|279
+Salempur|238|280
+Salempur|411|281
+Salandra|314|282
+Salempur Saini|314|282
+Salempur|314|283
+Salempur|15|284
+Salempur|15|285
+Salempur|103|286
+Salempur Lanjo|406|252
+Salempur|123|287
+Salembpur|123|287
+Salampur|504|288
+Salempur|457|289
+Salempur|15|290
+Salempur Dumaria|15|291
+Salempur|15|292
+Salempur|123|293
+Salempur|103|294
+Salempur|123|295
+Salempur|69|296
+Salempur|123|297
+Salmabad|123|297
+Salampur|103|298
+Salani Got|451|299
+Salempur|220|300
+Salempurior|220|300
+Salempur|220|301
+Salantripalya|24|302
+Sellampatti|487|303
+Selandampalli|722|304
+Selanutala|98|305
+Sellankuppam|719|306
+Sellaneri|430|307
+Sellankuppam|430|308
+Salantangal|432|309
+Sallanmattur|431|310
+Selantangal|718|311
+Selambarekavundanpalaiyam|489|312
+Selambakavundanpalaiyampudur|489|1
+Selambakavundanpalaiyam|489|1
+Salampalaiyam|629|313
+Selambakavudanpalaiyam|489|314
+Selambavelankadu|31|315
+Salhan|81|316
+Salhan|81|317
+Sellandipalaiyam|490|318
+Sellandipalaiyam|490|319
+Sellandipatti|490|318
+Sellanambatti|151|320
+Selambakavundanvalasu|629|313
+Selambattankanmay|434|321
+Selambakkaranpalaiyam|490|322
+Sellandiyammanpudur|490|323
+Selambakavundanpalaiyam|355|324
+Selambakavundanpalaiyam|355|325
+Salangia|402|326
+Salempur|332|327
+Salempur|15|328

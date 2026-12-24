@@ -1,0 +1,256 @@
+|Tardih|Fatehpur|Zanskar|Kursela|Durgkondal|Kursakatta|Holi|Gonda|Srinagar North|Vikas Nagar|Deoli|Chandigarh|Budaun|Jalalabad|Madhogarh|Bidhuna|Bagribari Pt|Sadabad|Chapar Pt|Bongaigaon Pt|Lakhipur|Nankhari|Shahzadpur ST|Udaipura|Un|Pipariya|Saikheda|Tamia|Gadarwara|Pandhurna|Katol|Mohkhed|Rampura Phul|Nakodar|Dhauj ST|Dadri|Palam|Chhata|Bulandshahr|Arang|Balod|Dondi|Antagarh|Arjunda|Durg|Kurud|Jabalpur|Koil|Amarwara|Gotegaon|Chhapara|Seoni|Barghat|Jaswantnagar|Bichhua|Ramtek|Kuhi|Shahabad|Shahjahanpur|Ragunathpally|Sadar|Chicholi|Bhabua|Kochas|Daryapur|Lakhani|Dudhi|Chimur|Basoda|Karhal|Bankhedi|Jamai|Savner|Kalameshwar|Bahoriband|Lakhnadon|Rajatalab|Dhanora|Keolari|Nainpur|Deosar|Lalganj|Nagina|Chitrangi|Kaiserganj|Maunath Bhanjan|Bhinga|Bhandara|Tirora|Umred|Samudrapur|Sultanpur|Sakri|Sidhauli|Payagpur|Jalalpur|Phulpur|Khalilabad|Ghanghata|Sahjanwa|Soraon|Bhaderwah|Vijayraghavgarh|Indora|Ghansaur|Mandla|Balaghat|Paraswada|Bichhiya|Baihar|Lalbarra|Khairlanji|Waraseoni|Amgaon|Sadak Arjuni|Lanji|Dongargarh|Adampur|Lalbahadur Nagar|Dongargaon|Birsa|Amalner|Khairagarh|Masturi|Pamgarh|Bilaigarh|Laharpur|Gadchiroli|Korchi|Ambagarh|Chhuriya|Mohla|Manpur|Bodla|Pushparajgarh|Mungeli|Thanakhamria|Pithora|Paikamal|Bindranavagarh Gariyaband|Chhura|Jhalod|Boden|Bagbahra|Komna|Siddhapura|Sarangarh|Rishikesh|Saraipali|Padmapur|Hemgir|Usur|Mahasi|Mahmudabad|Rudauli|Araku Valley|Machh Kund|Gummalakshmipuram|Buttayagudem|Akkalkuwa|Sikta|Thakrahan|Sahebganj|Itarhi|Shiggaon|Kagaznagar|Madhepur|Chintalamanepally|Chanan|Surajgarha|Banma Itahri|Kharagpur|Puraini|Kishni|Sirsi|Kundapura|Amas|Kadwa|Jokihat|Hardoi|Bilgram|Mohiuddinagar|Uthangarai|Mansahi|Karra|Patratu|Bandgaon|Shaligram Ram Narayanpur Hunterganj|Raidih|Peshrar|Lohardaga|Hat Gamharia|Saraikela|Chaibasa|Harbhanga
+Kurashiki|JP||6
+Kursk|RU||6
+Cursino|BR||5
+Kurseong|272||4
+Korschenbroich|DE||4
+Corsico|IT||4
+Korsakov|RU||4
+Corsicana|US||4
+Qorasuv|UZ||4
+Koersel|BE||3
+Korsimoro|BF||3
+Korsholm|FI||3
+Corsica|IT||3
+Korsun-Shevchenkivskyi|UA||3
+Kurson|273|1
+Kursi|325|2
+Kursha Goempa|617|3
+Kursela|411|4|||कुरसेला
+Kurse Korhi|394|5
+Kursakata|373|6
+Kuarsi|288|7
+Khurasa|233|8
+Kursu|39|9
+Kursil|569|10
+Kurasia|26|11
+Kursan|593|12
+Kurha Shahpur|295|13
+Khursaidnagar|60|14
+Kursenda|206|15
+Kursi|462|16
+Kursakati|389|17
+Kursanda|602|18
+Kursat|779
+Khursamari|384|19
+Kursamari|382|20
+Kursakati|234|21
+Khorasar|53|22
+Kurasan|344|23
+Khursuru|88|24
+Khorsama|699|25
+Khursakhapa|216|26
+Khursipar|120|27
+Kursidhana|285|28
+Khursuru|120|29
+Kursidhana|285|30
+Khursapar|481|31
+Kursidhana|285|32
+Koer Singhwala|310|33
+Khurshedpur|193|34
+Qureshipur|570|35
+Khurshaidpura|563|36
+Khoras|106|37
+Khursi|139|38
+Kora Shamsabad|294|39
+Korasi|89|40
+Khursipar|653|41
+Khursitikur|653|42
+Kursail|394|43
+Khursuni|653|44
+Khursul|257|45
+Khursidih|257|45
+Khursipar|653|44
+Khursul|653|44
+Khursipar|257|45
+Khursenga|393|46
+Khursi|210|47
+Kuarsi|349|48
+Kursidhana|285|49
+Khursipar|120|50
+Khursipar|62|51
+Khursipar|62|52
+Khursipar Khurd|62|53
+Khursipar Kalan|62|53
+Kursena|249|54
+Khursipar|285|55
+Khursapar|481|56
+Khursalpar|481|57
+Kursali|220|58
+Kurseli|60|59
+Khurshedganj|60|59
+Kursanda|60|59
+Kursapalli|688|60
+Kursiya|13|61
+Kursana|315|62
+Kurasan|544|63
+Kursa|76|64
+Khursanpur|479|65
+Khursipar|313|66
+Khursitola|624|67
+Khursapar|587|68
+Khurseni|12|69
+Kursara|146|70
+Kursidhana|216|71
+Kursidhana|285|72
+Kursidobra|285|28
+Khursan|285|28
+Kursi|285|28
+Khursapar|481|73
+Khursapar|481|74
+Khurasgaon|481|73
+Khursi|543|75
+Khursipar|285|49
+Khursipar|62|76
+Kursaton|13|77
+Khursipar|62|78
+Khursipar|62|79
+Khursipar Tola|62|79
+Khursipar|142|80
+Kursa|622|81
+Kursandi|92|82
+Khursedpur|301|83
+Kursar|622|84
+Kuraspara|336|85
+Kurasar|336|85
+Korsand|466|86
+Kursaha|358|87
+Khursipar|313|88
+Khursipar|365|89
+Khursapar|481|90
+Khursapar|9|91
+Khursalipur|38|92
+Kurasyada|262|93
+Kursi|47|94
+Kursanda|336|85
+Kursaha|336|95
+Kursi Tand|336|95
+Kurasi|233|8
+Khursari|233|8
+Kursaha|233|8
+Khurson Khas|337|82
+Khora Sispatti|461|96
+Khurason|337|97
+Khursanga|634|98
+Khursuri|634|99
+Kursa|231|100
+Kuresar|348|101
+Kursi|466|86
+Kursari|581|102
+Kursikola|543|103
+Kursand|348|101
+Kursanta|188|104
+Khursipar|62|105
+Khursipar|142|106
+Khursura|62|79
+Khursuratola|62|79
+Khursura|335|107
+Khursuratola|335|107
+Khursur|335|108
+Khursitola|335|108
+Khursitola|142|109
+Khursipar|335|110
+Khursipar|142|109
+Khursudi|335|111
+Khursitola|335|107
+Khursuri|335|107
+Khursipar|335|112
+Khursipa Tola|335|112
+Khursipar|335|113
+Khurseoni|335|107
+Khursipar|365|114
+Khursipar|365|115
+Khursitola|335|116
+Khursipar|84|117
+Kureshian|193|118
+Khursipar|84|119
+Khursipar|84|120
+Khursipar Marartola|774
+Khursipar|335|121
+Kurha Sim|205|122
+Khursipar|743|123
+Khorsi|299|124
+Khorsi|408|125
+Khursula|755|126
+Khurshedpur|47|127
+Kursanda|47|94
+Khursa|366|128
+Khursipar|366|129
+Khursitikur|747|130
+Khursipar|747|130
+Khursipar|84|131
+Khursipar|747|132
+Khursi Kalan|747|133
+Khursi Khurd|747|133
+Khursitikul|84|131
+Khursipar|412|134
+Khursitola|582|135
+Khursi|582|135
+Khursi|657|136
+Khurasbor|655|137
+Khursipahar|417|138
+Khursapali|534|139
+Kursipar|656|140
+Korasi|656|141
+Khorsal|409|142
+Khursikobha|525|143
+Khursipar|417|144
+Kuresar|525|145
+Kursi|18|146
+Khursi|755|147
+Kaursi|569|148
+Kuresingha|417|149
+Kurasingha|534|150
+Khursi|37|151
+Korsaguda|586|152
+Kursaha|336|153
+Khurshaidpur|47|154
+Kura Saadat|248|155
+Kursaliguda|734|156
+Korsapada|168|157
+Khurasingi|753|158
+Korsa Bodair|741|159
+Kurasankannappagudem|741|159
+Khursimal|370|160
+Kursi Barwa|105|161
+Kursaha|105|162
+Khursaida|128|163
+Kauresar|407|164
+Kauresari|407|164
+Khursapur|475|165
+Korsni Khurd|707|166
+Korsni|707|166
+Kurson|152|167
+Kursana|707|168
+Kurasi|416|169
+Korasi|416|170
+Khorasan|71|171
+Korasi|130|172
+Korsandi|372|173
+Kursanda|146|174
+Kursi|18|175
+Kurse|494|176
+Kurasin|238|177
+Kursail|411|178
+Kursail|373|179
+Kursela Bazar|411|4
+Kurseli|220|180
+Kursanda|220|58
+Kursat Khurd|220|181
+Kursat Buzurg|220|181
+Kursaha|69|182
+Kursampatti|487|183
+Kursail|411|184
+Kurse|618|185
+Kurse|632|186
+Kursi|52|187
+Kursel|589|188
+Kursonpur|790
+Khursuta|447|189
+Kursi|399|190
+Kurse|399|191
+Kuarsai|52|192
+Korasai|52|192
+Kursonpur|455|193
+Kursi|52|194
+Kursukhol|556|195

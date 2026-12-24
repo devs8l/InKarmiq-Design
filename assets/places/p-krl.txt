@@ -1,0 +1,423 @@
+|Charkhari|Kathumar|Atru|Bk Pora|Ratnagiri|Poo|Amla|Wadhwan|Jammu|Mundwa|Nandurbar|Mawal|Thuamul Rampur|Kesinga|Sadar|Gudari|Bodeli|Kupwara|Qaziabad|Marh|Nagrota|Ramgarh|Bishnah|Handwara|Vikas Nagar|Shrivardhan|Surajgarh|Kolayat|Rajpura|Budaun|Madhogarh|Rasulabad|Gossaigaon Pt|Haflong|Deogarh|Arkalgud|Karlapalem|Contai III|Raina I|Tilda|Madanpur Rampur|Khaprakhol|Bandipora|Pilibanga|Karsog|Kumarsain|Ani|Kotgarh|Jalog|Shimla Rural|Theog|Kotkhai|Nankhari|Rohru|Taklech|Rampur|Kalbog|Tikar|Pachhad|Kandaghat|Nahan|Dadahu|Kishangarh Bas|Malakhera|Reni|Kamrau|Firozpur Jhirka|Govindgarh|Naugaon|Lachhmangarh|Lalsot|Hardwar|Udaipura|Malarna Doongar|Bamanwas|Sapotra|Tendukheda|Mahwa|Nadoti|Wazeerpur|Karauli|Digod|Harrai|Narkhed|Mohkhed|Katol|Sausar|Babulgaon|Yavatmal|Pipalda|Jhadol|Nathdwara|Badoda|Kishanganj|Kanwas|Ramganj Mandi|Gangrar|Bhagwanpur|Gautam Budh Nagar|Beawar|Banera|Bhindar|Narwana|Khanpur|Bakani|Asnawar|Aklera|Khilchipur|Chhipabarod|Chhabra|Rajnandgaon|Dhamdha|Jalna|Partur|Parbhani|Chhata|Patiala|Ausa|Shahzadpur ST|Gangakhed|Tuljapur|Kaman|Pahari|Sikri|Julana|Aland|Bhimbhauri|Naigaon Khairgaon|Dharmabad|Biloli|Jalesar|Tundla|Wardha|Gotegaon|Jabalpur|Patiyali|Bichhua|Chand|Rupbas|Bari|Joura|Mania|Nagina ST|Bamori|Kumbhraj|Maksoodangarh|Raghogarh|Aron|Lateri|Moth|Raver|Rehti|Washim|Karanja|Betul|Manora|Anjangaon Surji|Chandur Railway|Chandurbazar|Murtijapur|Tumsar|Sarangpur|Rajnagar|Chhapara|Chitrangi|Palhawas ST|Ikauna|Mohanlalganj|Nawabganj|Chandpur|Jaspur|Pusad|Bisalpur|Sambhal|Chandausi|Khansahib|Thailisain|Chadoora|Devsar|Dooru|Khajni|Bansgaon|Banihal|Bhagwah|Chhatroo|Mohalla|Barhi|Samba|Dinanagar|Lohai Malhar|Allahabad|Mhow|Patan|Baihar|Bichhiya|Dharamkot|Kapurthala|Adampur|Tanda|Khairagarh|Korba|Biswan|Atholi Paddar|Bhattiyat|Shahpur|Dindori|Lad Bharol|Dera Gopipur|Khundian|Jawalamukhi|Padhar|Dehar|Mainpur|Boden|Komna|Sinapali|Palwal|Tonk Khurd|Chaubatta Khal|Sohela|Bijepur|Dunguripali|Rengali|Ambabhona|Bhatli|Lakhanpur|Kalluru|Lanjigarh|Biswanathpur|Kalyanasingpur|Muniguda|Doraguda|Lakshmipur|Rayagada|Bishamakatak|Paderu|Konta|Bandhugaon|Bastanar|Sukma|Gummalakshmipuram|Kurupam|Cheepurupalle|Kothuru|Gudluru|Vakadu|Kota|Pali|Ahore|Rani|Kathiwara|Badgaon|Kukshi|Gandhwani|Pushkar|Kafligair|Bhim|Kapkot|Bareilly|Sindkhede|Saundatti|Badami|Navalgund|Devanahalli|Hosakote|Harihara|Ranibennur|Mudigere|Belur|Vellarikkundu|Chitradurga|Hassan|Krishnagiri|Tirur|Belagavi|Piduguralla|Mukundapuram|Ottappalam|Palakkad|Channapatna|Malavalli|Magadi|Tanakal|Santhipuram|Pallipattu|K V B Puram|Tiruttani|Nilambur|Thalavadi|Aluva|Karunagappally|Sathyamangalam|Kilvelur|Keredari|Bandgaon|Basia|Palkot|Bano|Sasan|Jamankira|Kochinda|Kadavur|Kalvarayan Hills|Chakradharpur|Kuchai|Chaibasa|Jujomura|Mahulpalli|Turekela
+Karlsruhe|DE||5
+Carlsbad|US||5
+Carletonville|ZA||5
+Kheralu|147||4
+Karhal|146||4
+Kareli|120||4
+Karala|512||4
+Carlingford|AU||4
+Karlovo|BG||4
+Carlos Barbosa|BR||4
+Kralovske Vinohrady|CZ||4
+Kralovo Pole|CZ||4
+Karlovy Vary|CZ||4
+Karlshorst|DE||4
+Kaarela|FI||4
+Carlisle|GB||4
+Karlovac|HR||4
+Carlow|IE||4
+Karlowice-Rozanka|PL||4
+Kraljevo|RS||4
+Karlstad|SE||4
+Karlskrona|SE||4
+Karlskoga|SE||4
+Karlshamn|SE||4
+Karlova Ves|SK||4
+Carlsbad|US||4
+Kharela|564|1|3||खरेला
+Kherli|345|2|3
+Kherliganj|442|3|3
+Kralapur|584|4|3
+Carlos Casares|AR||3
+Carlton|AU||3
+Carlos Chagas|BR||3
+Kralupy nad Vltavou|CZ||3
+Karlstadt|DE||3
+Karlsfeld|DE||3
+Karlebo|DK||3
+Carlet|ES||3
+Carlos A. Carrillo|MX||3
+Carlisle|US||3
+Karle|79|5|2
+Karla|174|6
+Kherli|315|7
+Kherali|35|8
+Kharal|791
+Karlup|202|9
+Karlu|125|10
+Karli|370|11
+Karli|484|12
+Karlapat|190|13
+Karlapara|190|14
+Karlapara|190|15
+Karlaghati|404|16
+Karali|667|17
+Kralapur|641|18
+Kralapur|641|19
+Kralagund|641|19
+Karlun|202|20
+Karli|202|21
+Karali Kalan|597|22
+Karel|202|23
+Karalakot|641|24
+Karal Ganjar|569|25
+Karle|369|26
+Kherla ka Bas|196|27
+Kherla|196|27
+Khara Lohan|300|28
+Karali|104|29
+Karela|295|30
+Kharela|206|31
+Karlyabar|464|32
+Karlingpur|389|33
+Kerhlam|114|34
+Karelia|443|35
+Kerlapura|219|36
+Karlapalem|738|37
+Kerlakuta|774
+Karalda Nimak Bar|503|38
+Karalaghat|323|39
+Kareli|89|40
+Karlamunda|190|41
+Kharli|334|42
+Karalapur|583|43
+Kharliyan|460|44
+Karladhartu|143|45
+Karali|53|46
+Karal|163|47
+Karalti|53|48
+Karelti|53|49
+Kareli|53|50
+Karel|53|51
+Kareli|53|51
+Karali|53|51
+Kharel|53|52
+Kharela|53|53
+Kareli|53|53
+Karala|53|54
+Kareli|53|55
+Karali|53|56
+Karaltu|53|56
+Karaltu|53|57
+Karali|53|52
+Kharla|53|58
+Karalash|53|54
+Karala|51|59
+Karlog|51|59
+Karaltu|45|60
+Karlia|51|61
+Kharlog|51|62
+Kherla|345|63
+Kherli|345|64
+Kherli Ka Bas|345|64
+Kherla|345|65
+Kherli Saiyed|345|22
+Kharela|51|66
+Kherli Khurd|626|67
+Kherli|345|68
+Kherli|345|69
+Kherla|345|70
+Kherli Viran|345|70
+Khera Laganpur|345|70
+Kherli|345|70
+Kherla|439|71
+Kherli|531|72
+Kareli Kalan|88|73
+Karel|64|74
+Kherli|439|71
+Kharl|64|75
+Kherli|64|75
+Kherla|441|76
+Karhali|120|77
+Kherla|439|78
+Kherla|441|79
+Kherli|441|79
+Kherli|64|80
+Kharalta|441|81
+Kherla|64|80
+Kherli|167|82
+Kherli Ghata|167|82
+Kherli Mahadit|167|82
+Kareli|285|83
+Kharala|481|84
+Karla Kalan|285|85
+Karla|481|86
+Karli|285|87
+Karalgaon|1|88
+Karli|1|89
+Kherli|167|90
+Kherli Parasram|167|82
+Kherlidev|167|90
+Kharel|23|91
+Kherlio|443|92
+Kherli|421|93
+Kherla|442|94
+Kherli Kakuri|167|95
+Kherli Khodiya|167|95
+Kharlibavri|167|96
+Kherli|282|97
+Kherli Sakrauda|531|98
+Kherli Bhau|563|99
+Kherli Hafizpur|563|99
+Kharlakhera|351|100
+Kherlya|308|101
+Kherli|23|102
+Kharal|195|103
+Kherli|198|104
+Karlgaon|198|105
+Kherla|198|106
+Kherla|198|107
+Karela|86|108
+Kherli|442|3
+Kherli Rawan|442|3
+Kherli Dabka|442|3
+Kherli Nahariya|442|3
+Kherlivasla|442|3
+Kharli Gaddiyan|442|3
+Kherli|442|94
+Kherla|442|109
+Kherli|442|110
+Karela|84|111
+Kareli|257|112
+Karla|362|113
+Karala|362|114
+Karla|106|115
+Karhela|139|116
+Karhali|104|117
+Karla|367|118
+Karal Majra|344|119
+Karlewadi|106|120
+Karla|111|121
+Kherli Gumani|312|122
+Kherla Nawabad|312|123
+Kherla Chhajju|312|124
+Kherli Qazi|312|123
+Kherli Jalalu|312|122
+Karela|195|125
+Karalgi|229|126
+Kareli|655|127
+Karla|121|128
+Karhal|121|129
+Karla Khurd|121|130
+Karla Buzurg|121|130
+Karela Qasimpur|250|131
+Khera Langar|470|132
+Karla|9|133
+Kareli Khurd|120|134
+Kareli Kalan|120|134
+Kareli|210|135
+Kerl|612|136
+Karel|285|137
+Karlal|285|138
+Kherli|312|139
+Kherli|440|140
+Kherli|131|141
+Kherli|440|142
+Kherli Nuh|626|143
+Kherli Kalan|626|143
+Kherla Khurd|626|67
+Kherli Alimuddin|312|123
+Kherli Nanu|787
+Kharl|626|67
+Kherla Punahana|782
+Kharela|228|144
+Kherli|228|145
+Kherli Maidani|228|146
+Karela|228|146
+Kheral|228|147
+Kherli|228|148
+Kheral|228|148
+Kherli|228|146
+Kherli|12|149
+Kharela|197|150
+Karlanwan|779
+Kherale Khurd|205|151
+Kherale Buzurg|205|151
+Kharli|63|152
+Karli|361|153
+Karli|361|154
+Kherla|315|155
+Kherli|315|155
+Kharla|315|155
+Karli|361|156
+Karla|479|157
+Karla|479|158
+Kharal|479|159
+Karli|350|160
+Karli|313|161
+Karlawad|86|162
+Karla Bija|286|163
+Kareli|62|164
+Karlo|622|165
+Khera Alampur|571|166
+Kharela|358|167
+Karela|154|168
+Kherela|325|169
+Karal|301|170
+Khera Lakshmipur|452|171
+Karla|1|172
+Kareli|101|173
+Kareli|702|174
+Kareli|702|175
+Karela|702|175
+Karalaniu|584|176
+Kralapathar|584|176
+Kharal|240|177
+Kralawaer|584|178
+Karali Khurd|597|22
+Kralu|596|179
+Kralamar|340|180
+Karelabnari|231|181
+Karhal|231|182
+Kralohhal|613|183
+Kralan|581|184
+Kralahun|585|185
+Kareli|581|186
+Karela|543|187
+Karal|597|188
+Kharal|226|189
+Kharla|180|190
+Karelabagh|348|191
+Kherli|211|192
+Karela|257|193
+Kareli|335|194
+Kareli|142|195
+Karela|142|195
+Karelewala|518|196
+Karal|226|189
+Karhal Nauabad|185|197
+Karhal Khurd|185|197
+Karhal Kalan|185|197
+Kharl Kalan|193|198
+Kharl Khurd|215|199
+Karelagarh|743|200
+Karela|743|200
+Karela|392|201
+Kharela|47|202
+Karal|585|203
+Karali Uthar|288|204
+Karela|188|205
+Kareli|400|206
+Karal|143|207
+Karela|188|208
+Karal|188|209
+Karal Lahr|188|210
+Kharalang|143|211
+Kharal|143|212
+Kareli|656|213
+Karlajhar|656|213
+Karlapara|525|214
+Karlakot|525|215
+Karlakhamar|525|216
+Karlapani|525|216
+Kherla Fraserpur|609|217
+Khareli|268|218
+Kharala|240|219
+Karalmal|534|220
+Karle|534|221
+Karlamunda|534|221
+Karaljuri|635|222
+Karlabahali|401|223
+Karla|534|224
+Karlakhai|534|225
+Karlajhori|534|225
+Karlajori|401|226
+Karalpadu|178|227
+Karlakot|190|15
+Karlasuda|190|15
+Karlijodi|190|228
+Karli|190|15
+Karlaghati|190|15
+Karlakuppa|190|229
+Karlaguda|190|228
+Karlakuppa|190|228
+Karlaguda|404|230
+Karlapeta|404|231
+Karli|404|232
+Karli|168|233
+Karlakona|404|234
+Karli|404|234
+Karlakona|404|235
+Karli|404|235
+Karlaguda|404|16
+Karel|734|236
+Kerlapenda|658|237
+Karli|168|238
+Karlur|320|239
+Kerlapal|658|240
+Karlaguda|753|241
+Karlaganda|753|242
+Karlam|377|243
+Karalimma|40|244
+Karlapalem|118|245
+Karlapudi|759|246
+Karlapudi|759|247
+Kerla|109|248
+Keral|204|249
+Kerli|109|250
+Kareli Mahuri|580|251
+Karela ka Gurha|23|252
+Karla|351|100
+Kherli|266|253
+Kherli|266|254
+Karel|351|255
+Karala Palri|450|256
+Khera Lagaitan|443|257
+Karala|450|258
+Kareli|322|259
+Karla|262|260
+Karela|101|173
+Karalkatti Tanda|317|261
+Karalkatti|317|261
+Karalkop|492|262
+Karlavad|264|263
+Karhalli|329|264
+Karhalli|329|265
+Karalahalli|438|266
+Karalgi|475|267
+Karli|284|268
+Kerluru|219|269
+Karlath|515|270
+Karlahatti|283|271
+Karali|219|272
+Karalakunta|162|273
+Keraladhiswarapuram|145|274
+Karle|317|275
+Karalapadu|752|276
+Karalam|485|277
+Karalmanna|357|278
+Keralasseri|357|279
+Karlur|495|280
+Karhallidoddi|495|280
+Karalakatte|140|281
+Karalmangala|495|282
+Karalivaripalle|758|283
+Karlagatta|281|284
+Karlambakkam|422|285
+Karlapudi|759|286
+Karlambakkam|422|287
+Karalikkot|145|288
+Karalavadi|489|289
+Karlpasseri|251|290
+Keralassheri|357|279
+Karalam|472|291
+Karalayam|489|292
+Keralandan|380|293
+Karali|218|294
+Karla|52|295
+Karaloya|447|296
+Karelkocha|447|297
+Kharlatoli|395|298
+Karlabahal|68|299
+Karlaghati|68|300
+Karla Khaman|68|301
+Karalappanpatti|490|302
+Kerlambadi|719|303
+Karla|52|304
+Karalor|455|305
+Karlajori|52|306
+Karalibahal|68|307
+Karliadihi|68|308
+Karlakhaman|68|308
+Kharli|334|309

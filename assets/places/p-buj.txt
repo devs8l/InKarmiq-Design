@@ -1,0 +1,481 @@
+|Chandankiyari|Pichhore Or Dabra|Nellore Rural|Rampura|Pratappur|Mahendragarh|Mundra|Dumraon|Nanakmatta|Khilchipur|Kochinda|Bareilly|Umrala|Bhadra|Phalodi|Chikodi|Sridungargarh|Uri|Vikas Nagar|Indri|Rampur Maniharan|Hindoli|Surajgarh|Budaun|Kalan|Chhibramau|Jalalabad|Saifai|Etawah|Sanganer|Madhogarh|Kulpahar|Tirwa|Bidhuna|Rasulabad|Maitha|Rajgarh|Jaisalmer|Bhanipura|Sardarshahar|Ramgarh Shekawati|Lalganj|Nakhatrana|Pusad|Nising ST|Tijara|Suratgarh|Solan|Pajhota|Nohra|Kotputli|Kotkasim|Jagadhri|Saharanpur|Kamrau|Naugaon|Lachhmangarh|Mandawa|Najibabad|Nirjharna|Begamganj|Sapotra|Mangrol|Jhadol|Girwa|Jagraon|Muzaffarnagar|Modinagar|Badnor|Dhuri|Hisar|Atholi Paddar|Bhalessa|Nagina|Jirapur|Atru|Kumbhraj|Khair|Nabha|Samana|Chamkaur Sahib|Pahari|Gabhana|Khurja|Bilha|Devkar|Shankarampet A|Jalesar|Wardha|Etah|Patharia|Koil|Mathura|Sahawar|Patiyali|Gohad|Kheragarh|Kurawali|Masalpur|Ramtek|Dhaulpur|Farrukhabad|Pohri|Shahjahanpur|Maksoodangarh|Sironj|Sasni|Hathras|Atrauli|Mothkur|Fatehabad|Kasganj|Narsimhulapet|Jasrana|Maudaha|Buxwaha|Raniganj|Khandwa|Bada Malhera|Raisen|Saidpur|Sadar|Mugalsarai|Mehgaon|Badoni|Sakaldiha|Jhansi|Maunath Bhanjan|Kasimabad|Athner|Naugarh|Daryapur|Moth|Nagaruntari|Pauni|Brahmapuri|Parli|Mandawar|Bina|Banda|Baberu|Atarra|Talbehat|Talamadugu|Mainpuri|Kishni|Fatehpur|Savner|Ajaigarh|Patti|Mariahu|Handia|Mirzapur|Bhadohi|Rajatalab|Phulpur|Meja|Mohanlalganj|Kaiserganj|Jamunaha|Ikauna|Nawabganj|Maharajganj|Bhandara|Boniyar|Lansdowne|Rae Bareli|Gauriganj|Sultanpur|Rajapur|Colonelganj|Payagpur|Gunnaur|Chandausi|Sahaswan|Pratapgarh|Amethi|Bhinga|Bisauli|Tulsipur|Balrampur|Chadoora|Tarabganj|Bironkhal|Utraula|Jaisinghpur|Harraiya|Bhiti|Kadipur|Azamgarh|Mehnagar|Shahganj|Tanda|Khalilabad|Allapur|Jalalpur|Bansi|Campierganj|Ghanghata|Khajni|Banihal|Padrauna|Belthara Road|Barhi|Drabshalla|Chail|Indora|Bhattiyat|Akrani|Mhow|Pachora|Sillod|Mandla|Ajnala|Tarn Taran|Kalanaur|Batala|Marwar Junction|Dasua|Tatgarh|Chhuikhadan|Champa|Lakhimpur|Churah|Saho|Chamba|Dharwala|Sihunta|Rajsamand|Mohla|Udaipur|Palampur|Bakshi Ka Talab|Beawar|Bhim|Multhan|Baroh|Jogindarnagar|Kharar|Bagbahra|Fatepura|Behat|Chando|Dabhra|Tarana|Sarangarh|Dhanaura|Shikarpur|Bhatli|Moradabad|Tonk Khurd|Bheden|Nanpara|Mahasi|Salon|Tiloi|Dumbriguda|Dwarakatirumala|Kaikalur|Mudulipada|Rayagada|Bobbili|Dattirajeru|Koyyalagudem|Pachore|Narsinghgarh|Ichhawar|Kapadvanj|Balasinor|Lunawada|Dungarpur|Banswara|Ranikhet|Arwal|Bihta|Nainital|Garud|Kishangarh|Deogarh|Bhilwara|Hathua|Kuchaikote|Ganai Gangoli|Gopalganj|Dhariawad|Baheri|Milak|Meerganj|Aonla|Dataganj|Sidhwalia|Vadali|Faridpur|Bisalpur|Tilhar|Bansdih|Masaurhi|Bairia|Shahpur|Behea|Aurangabad|Hariharganj|Sherghati|Imamganj|Ariari|Giriak|Bihar|Warisaliganj|Khanpur|Bibhutpur|Wazirganj|Atri|Chhorahi|Garhpura|Nanjangud|Maddur|Chamrajnagar|Maddikera East|Khagaria|Khaira|Peddapalli|Ellandakunta|Tikari|Araria|Terhagachh|Goradih|Nalhati I|Raja Pakar|Sahdai Buzurg|Fatwah|Harnaut|Mohammdi|Hardoi|Bilgram|Mitauli|Gola Gokaran Nath|Bisfi|Gadivemula|Obuladevaracheruvu|Bagepalli|Chintamani|Sarairanjan|Denkanikottai|Pennagaram|Uthangarai|Gudiyatham|Rapur|Gangadhara Nellore|Gudipala|K V B Puram|Churchu|Bundu|Shaligram Ram Narayanpur Hunterganj|Chatra|Dumri|Bharno|Bano|Vedasandur|Alathur|Hat Gamharia|Khamar|Markacho|Deori|Pirtanr|Lakshmipur|Sono|Bengabad|Kiakata|Karhal
+Bozhou|CN||7
+Baoji|CN||7
+Bujumbura|BI||6
+Bhuj|191||5||भुज
+Bojnurd|IR||5
+Buzau|RO||5
+Bhojpur|305||4|D|भोजपुर
+Buzovna|AZ||4
+Bujaru|BR||4
+Bozoum|CF||4
+Baojia|CN||4
+Bojia|CN||4
+Buzhuang|CN||4
+Buzhake|CN||4
+Boujdour|EH||4
+Bojonegoro|ID||4
+Buzen|JP||4
+Bouznika|MA||4
+Buzuluk|RU||4
+Buezmeyin|TM||4
+Bozyazi|TR||4
+Bozueyuek|TR||4
+Bozova|TR||4
+Buzi|TW||4
+Bozeman|US||4
+Bhojudih|446|1|3
+Buzurg|224|2|3
+Bhuja Bhuja Nellore|118|3|3
+Boujniba|MA||3
+Buzi|MZ||3
+Buj|528|4
+Bojha|650|5
+Bojawas|148|6
+Bhuzas|780
+Bhujpur|191|7
+Bhojpur Kadim|407|8
+Bhojpur|452|9
+Bhojpur|86|10
+Bhojpur|68|11
+Bhojipura|322|12
+Bhojavadar|309|13
+Bhojasar|460|14
+Bhojasar|194|15
+Bhoj|317|16
+Bhojas|300|17
+Bujo Darga|324|18
+Bhojawala|569|19
+Bhaoji|181|20
+Bhojpur|72|21
+Bhojpura|292|22
+Bhoja ka Bas|196|23
+Bhojpur|295|24
+Bojhi|60|25
+Bhojpur Nigoh|471|26
+Bhojpur|471|26
+Bujhera|60|27
+Bojha|249|28
+Bhojpur Ramain|249|29
+Bhojawas|208|30
+Bhojapur|206|31
+Bhujpura|564|32
+Bojha|471|33
+Bojha|462|34
+Bhojhwa|464|35
+Bujhwa|464|36
+Bhojan|280|37
+Bhojasar|207|38
+Bhojasar Bara|280|39
+Bhojasar Chhota|280|39
+Bhojrasar|280|39
+Bhojusar Upadhiyan|280|40
+Bhojdesar|54|41
+Bhojpur|92|42
+Bhojraj|191|43
+Bhojak|207|38
+Bhojla|1|44
+Bhojpur|181|45
+Bhojawas|345|46
+Bojhla|460|14
+Bhojusar|242|47
+Bhojnagar|45|48
+Bhujal|51|49
+Bhujaund|51|50
+Bhojawas|208|51
+Bhojpur|345|52
+Bhojrajka|345|52
+Bhojrajka Ki Dhani|345|52
+Bhojpur|638|53
+Bhojpur|72|54
+Bhujon|51|55
+Bujaka|345|56
+Bhojapara|345|57
+Bhojasar ka Bas|196|58
+Bhojasar|196|58
+Bhojpur|301|59
+Bojara|439|60
+Bhojpur|88|61
+Bhojpura|441|62
+Bhojaheri|442|63
+Buja|23|64
+Bujra|23|65
+Buzurg|153|66
+Bhojaheri|129|67
+Bhojpur|237|68
+Bhojpura|308|69
+Bhojowali|67|70
+Bhojraj|217|71
+Buzuru|585|72
+Bhujari|581|73
+Bhojawala|301|74
+Bhojpur|86|75
+Bhojukheri|442|76
+Bhojpura|228|77
+Bhojaka|349|78
+Bhojo Majri|104|79
+Buzurg|104|80
+Bhoje Mazra|75|81
+Bhojpur|312|82
+Bhojpur Nayabas|312|82
+Bhojpur|349|83
+Bhojgarhi|294|84
+Bhojpuri|299|85
+Bhojepara|655|86
+Bujuranpalli|137|87
+Bhojpur|250|88
+Bhojankhera|9|89
+Bhojpur|250|90
+Bhojpur|274|91
+Bhojpur|349|92
+Bhojpur|139|93
+Bhujpura|612|94
+Bhojpura|612|95
+Bhoje ka Pura|307|96
+Bhojpura|353|97
+Bhujpura Bibamau|249|28
+Bhojpura|146|98
+Bhojpur|441|99
+Bhojapur|481|100
+Bhojpur|440|101
+Bhojpur|246|102
+Bhojaka|312|82
+Bhojapur|471|26
+Bhojpur|57|103
+Bujhera Husainpur|60|104
+Bhojpura|228|105
+Bhojukheri|12|106
+Bhojpur|12|106
+Bhojgarhi|602|107
+Bhojpur|602|108
+Bhojpur|349|109
+Bujilapuram|694|110
+Bhojpura|353|111
+Bhojpur|612|112
+Bojannapet|684|113
+Bhojpur|470|114
+Bhojpur|223|115
+Bhujpura|286|116
+Bhojaini|97|117
+Bhojakheri|253|118
+Bhojpura|286|119
+Bhojpura|88|120
+Bhujahuan|236|121
+Bhojupura|13|122
+Bhujwa|566|123
+Bhojpur|566|123
+Buzurg|307|124
+Buzurg|270|125
+Bhojapur|566|126
+Bhojna|794
+Bhojla|197|127
+Bhojauti|466|128
+Bhojbari|466|128
+Bhojapur|236|129
+Bhojpura|773
+Bhojidhana|315|130
+Bojh|566|131
+Bhujvad|479|132
+Bhujond|197|133
+Bhojpur|458|134
+Bhojapur|313|135
+Bhuj|587|136
+Bhojnakwadi|297|137
+Bojpur|345|138
+Bhojpur|73|139
+Bhujrakh|330|140
+Bhujauli|330|141
+Bhujbal Purwa|330|142
+Bhujupura|157|143
+Bujragpalsi|354|144
+Bhojpura|146|145
+Bojhi|146|146
+Bhojpur|245|147
+Bhojapur|481|148
+Bhojbai|107|149
+Bojhi|97|150
+Bhojemau|97|117
+Buzurga|200|151
+Bhojraja|348|152
+Bhojpatti|135|153
+Bhuajag|467|154
+Bhojupur|13|155
+Bhoj Kolhua|135|153
+Bhojpura|135|153
+Bhojubir|13|122
+Bhojapatti|348|156
+Bhojpurwa|348|157
+Bhujaini|467|154
+Bhujmermau|154|158
+Bhujang Kori|336|159
+Bhujang Bhujar|336|159
+Bhojang Purwa|358|160
+Bhojpur|358|161
+Bhujhania|154|122
+Bhoj Purwa|325|162
+Bhujai Khera|92|163
+Boja Muhammadnagar|325|162
+Bhojapur|313|164
+Bujathala|324|165
+Bojasera|240|166
+Bhujwan Khera|92|167
+Bojhepur|700|168
+Bhojpur|700|168
+Bhojpur|38|169
+Bhujauli|565|170
+Bhoji Purwa|233|171
+Bhojang Purwa|336|172
+Bhojjot|233|171
+Bhoja Purwa|336|172
+Bhojrajpur|702|173
+Bhojpur|702|173
+Bhojpur|702|174
+Bhojipura Pawai|295|175
+Bujhwa|97|176
+Bhoji|97|176
+Boji|700|177
+Bhojpur|700|177
+Bhujanga|358|178
+Bhojpur|295|179
+Bhujehra|463|180
+Bhojai Dih|463|181
+Buzagu|584|182
+Bhujpura Tappa Jamni|295|175
+Bhujwa|233|183
+Bhujket|240|184
+Bhojan Dih|463|185
+Bhojpur|463|185
+Bhojpur|463|180
+Bhujwa Baghia|233|183
+Bojhwa|38|186
+Bujhenan|97|150
+Bujhwapur|97|150
+Bhojapur|38|186
+Bhojpur|319|187
+Bujhawakpur|319|187
+Bhujapur|38|186
+Bhojpur|461|188
+Bhojpur|38|189
+Bhojpur|337|190
+Bhojpatti|337|191
+Bhojpur|337|42
+Bujhia|200|192
+Bhojapur|461|193
+Bhojpur|461|193
+Bhujaini|634|194
+Bhujahi|337|190
+Bhojpur|461|195
+Bhujgi|461|196
+Bhujrai|359|197
+Bujbujwa|359|197
+Bhojauli|231|198
+Bhoj Patti|634|199
+Bojha|231|200
+Bujlu|613|201
+Bhojauli|360|202
+Bhujaini|332|203
+Buj Buja|543|204
+Bhojja|581|73
+Bhuzuru|585|205
+Bhojpur|558|206
+Bhojpur|97|176
+Bojhwa|97|42
+Bojha|97|176
+Bojhi|97|176
+Bhojpur|348|156
+Bhojpur|188|207
+Bojur ka Basa|288|208
+Bhujgaon|370|209
+Bhoj Karariya|211|210
+Bhoja|205|211
+Bojgaon|480|212
+Bujbujia|142|213
+Bujarpura|342|214
+Bhojian|524|215
+Bhujraj|226|216
+Buzurgwal|226|216
+Bujinwali|226|217
+Bhoja|226|217
+Bujang Gawar|109|218
+Bhoja|215|219
+Bhujarel|351|220
+Bhojawas|109|218
+Bhujali|743|221
+Bhojpur|408|222
+Bhojpur|175|223
+Bojhora|288|224
+Bujju|288|224
+Bhujara|288|225
+Bhujja|288|226
+Bhujlun|288|227
+Bhujjal|288|228
+Bojela|443|229
+Bhojtola|747|230
+Bhujund|159|231
+Bhojal|188|232
+Bhujanga|154|233
+Bhojpura|351|234
+Bhoja ka Baria|443|235
+Bhujlang|188|236
+Bhujleta|188|237
+Bhujru|143|238
+Bujheri|521|239
+Bhujiapara|417|240
+Bhojela|409|241
+Bhojpur Taga|72|54
+Bhojpur|72|242
+Bhaujewala|72|242
+Bhojpur|651|243
+Bhojpur|754|244
+Bhojikheri|21|245
+Bhojpur|755|246
+Bhojpur|562|247
+Bhoj|294|248
+Bhojpur Marthal|349|83
+Bhojpur Lohgarh|349|109
+Bhojpuri|534|249
+Bhojpur|132|250
+Bujpur Asa|132|250
+Bujpur Man|132|250
+Bhojpura|268|251
+Bhojotikra|534|252
+Bhujangpurwa|336|253
+Bhojang Purwa|336|254
+Bhojag|336|254
+Bujhi Purwa|92|255
+Bojhi Bholamau|700|256
+Bojhi|97|42
+Bhojpur|97|42
+Bojhi|700|168
+Bujimara|734|257
+Bojipeta|741|258
+Bhujabalapatnam|741|259
+Bojaguda|403|260
+Bhujubala|404|261
+Bhojarajupuram|377|262
+Bojarajupuram|377|263
+Bojjarayudugudem|178
+Bujangaraopeta|741|264
+Bhojpura|86|265
+Bhojpuriya|86|266
+Bhojpura|63|267
+Bhoja Muwara|176|268
+Bhojia Kiari Muwara|662|269
+Bhoja|662|270
+Bhojata na Oda|258|271
+Bhojia|326|272
+Bujahi|346|273
+Bhoja Bigha|639|274
+Bhojchak|103|275
+Bhujyura|124|276
+Bhojgan|450|277
+Bhojiawas|351|278
+Bujra|443|279
+Bhojpura|308|280
+Bhoj Hata|232|281
+Bhoj Chhapar|232|282
+Bujar|100|283
+Bhojli|232|284
+Bhojpura|497|285
+Bhojpura|295|24
+Bhoj Dandi|322|286
+Bhojpur|322|286
+Bujhia|322|286
+Bhojupura|82|287
+Bujhia|322|288
+Bujhia Patti Shimali|322|162
+Bujhia Patti Janubi|322|162
+Bhojpur|322|289
+Bhojpur|295|290
+Bhojpurwa|232|291
+Bhujpara|74|292
+Bhojupura|322|286
+Bhojpur Jogither|322|286
+Bhojpur Sarabsukh|322|286
+Bhojpur Ramnath|322|293
+Bhojpur|101|294
+Bhojpur Osar|322|293
+Bhojpur|60|295
+Bhojpur|332|296
+Bhojpurwa|332|296
+Bhojpur Jadid|407|8
+Bhujaur|103|297
+Bhoj Chhapra|332|296
+Bhojapur|332|298
+Bujh Raidera|305|299
+Bhoja Chak|305|300
+Bhuja Bigha|338|301
+Bhojua|110|302
+Bhujaul|238|303
+Bojaino|238|304
+Bhojdih|459|305
+Bhojpur|123|306
+Bhojpur|123|307
+Bojhawa|119|308
+Buzurg Dwar|69|309
+Bojha|69|310
+Bhojpur|238|311
+Bhojpur|238|312
+Bhojatola|318|313
+Bhoja|318|313
+Buzurgabad|318|314
+Bhujagainahudi|127|315
+Bhujavalli|140|316
+Bhujaganapura|493|317
+Bojjunayanipeta|162|318
+Bojkhasga|413|319
+Bojhait|549|320
+Bhojpur|549|320
+Bujhwa|462|34
+Bojnapet|680|321
+Bhujanur|182|322
+Bhoja Bigha|238|323
+Bhojpur|373|324
+Bhojpur|414|325
+Bhojpur|314|326
+Bhojpur|103|297
+Bujang|296|327
+Bhojpatti|15|328
+Bhojpur|15|329
+Buzurg|103|330
+Bhojpur|123|331
+Bojhari|175|332
+Bojawa Purwa|220|333
+Bojawa|220|333
+Bojhbar|220|334
+Bujhia|175|335
+Bujhauna|175|336
+Bhoj Pandaul|152|337
+Bujanuru|748|338
+Bojjammapalle|758|339
+Bujavalapalli|491|340
+Bujangarayanakote|491|341
+Bhojpur|69|342
+Bojasandiram|487|343
+Bojjenahalli|265|344
+Bojjanur|487|345
+Bojanapuram|429|346
+Bojjanapalli|118|347
+Bojjinayanipalli|281|348
+Bojjuvaripalli|281|349
+Bojjayyakhandrika|759|350
+Buzurg Nano|218|351
+Bhojridih|81|352
+Bhojpur|589|353
+Bhojea|589|354
+Bhaujitoli|447|355
+Bhojatoli|447|356
+Bujga|395|357
+Bojakavundanpatti|488|358
+Bhujangarayanallur|379|359
+Bujusai|52|360
+Bhujupur|553|361
+Bhojpur|594|362
+Bhojpur|235|363
+Bhojedah|235|364
+Bhojaha|549|365
+Bujhaet|549|366
+Bhojdaha|235|367
+Bhujpur|553|368
+Bojha|146|369
+Bhoji|97|42

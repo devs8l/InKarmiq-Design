@@ -1,0 +1,42 @@
+|Huzurnagar|Huzurabad|Jangipara|Mehrauli|Kaiserganj|Sidlaghatta|Fazilka|Jagraon|Hauz Khas|Pahari|Jaunpur|Thakurdwara|Sirathu|Domariyaganj|Jaisinghpur|Khalilabad|Kahara|Indore|Sitapur|Saharanpur|Magadi|Holenarsipur|Vaishali|Ghatkesar|Kanke
+Huzhou|CN||7
+Hoji ya Henda|AO||6
+Hojai|647||4
+Huzhai|CN||4
+Huazhou|CN||4
+Houzhen|CN||4
+Haojiaqiao|CN||4
+Huajing|CN||4
+Hojo|JP||4
+Huejutla de Reyes|MX||4
+Huejotzingo|MX||4
+Hujra Shah Muqim|PK||4
+Huzur|78||3|T
+Huzur|304||3|T
+Huzur Nagar|78||3|T
+Huzurnagar|675|1
+Huzurabad|182|2
+Hujili|214|3
+Hauz Khas|508|4
+Huzurpur|336|5
+Hujagur|491|6
+Hauz Khas|520|7
+Hujra|153|8
+Hauz Rani|508|9
+Hauz Khas Enclave|508|4
+Hujara|312|10
+Hauz|200|11
+Hujra Milak|132|12
+Hujra|558|13
+Hujra|359|14
+Hujra|38|15
+Hujra Sohawi|634|16
+Hauju|581|17
+Huzurganj|211|18
+Huzur Purwa|47|19
+Hauz Kheri|72|20
+Hujigallu|495|21
+Hujekoppal|219|22
+Hauzpur|15|23
+Huzurgudem|682|24
+Hujir|81|25

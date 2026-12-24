@@ -1,0 +1,301 @@
+|Bhiwandi|Bhikhiwind|Daryapur|Bagbahra|Nagri|Nagaur|Becharaji|Rajouri|Phalodi|Vellarikkundu|Udumbanchola|Nedumangad|Abohar|Kalakote|Indri|Nakur|Rampur Maniharan|Malsisar|Ambala|Bina|Chhibramau|Tahrauli|Pokaran|Alot|Pathariya|Bawal|Taoru|Uklana ST|Koteranka|Kupwara|Nirmand|Pajhota|Renuka|Dadahu|Malakhera|Saharanpur|Behrawanda|Rajgarh|Udaipura|Gharaunda|Muzaffarnagar|Tamia|Faridkot|Girwa|Sheopur|Nasirabad|Bhim|Malerkotla|Nabha|Patiala|Guhla|Morinda|Kalayat|Hardibazar|Bodri|Dondi|Dhamtari|Narharpur|Bade Rajpur|Jasrana|Seoni|Bari|Shivpuri|Kurwai|Konch|Palera|Pichhore|Itarsi|Bhatkuli|Niwari|Khanpur|Pali|Banda|Hanumana|Beohari|Fatehpur|Kothi|Unchahara|Vijayraghavgarh|Najibabad|Bahraich|Surankote|Mendhar|Thana Mandi|Bisauli|Utraula|Mahore|Bhiti|Majholi|Lohai Malhar|Mahanpur|Kathua|Pathankot|Teonthar|Dharkalan|Nurpur|Kakira|Ghughari|Gunderdehi|Tarn Taran|Amritsar I|Baba Bakala|Khadur Sahib|Sultanpur Lodhi|Tirora|Salekasa|Gurdaspur|Batala|Mukerian|Dasua|Lalbahadur Nagar|Rengakharkala|Belgahana|Kota|Ratanpur|Rau|Dongargarh|Jalandhar I|Banga|Churah|Bhattiyat|Harchakian|Korchi|Mohla|Durgkondal|Dharwala|Nagrota Bagwan|Haripur|Kangra|Dera Gopipur|Baroh|Bhawarna|Jawalamukhi|Nadaun|Khundian|Padhar|Rewalsar|Bhadrota|Baldwara|Masuda|Baddi|Sawar|Susner|Raigarh|Lingapalem|Malkangiri|Chandrapur|Kakiriguma|Bade Bacheli|Bastanar|Chhindgarh|Bikramganj|Kaler|Amet|Betalghat|Guthani|Poornagiri|Kekri|Bareilly|Naraini|Baberu|Magadi|Koppa|Tirthalli|Sringeri|Laroka|Puttur|Tan Kuppa|Laukaha|Payyannur|Sakleshpur|Hassan|Khaira|Shehera|Majitha|Ajnala|Thamarassery|Tirur|Tirurangadi|Bidhuna|Khanapur|Belagavi|Udupi|Gaya Town|Kochadhamin|Kathikund|Bakhtiarpur|Malavalli|Bagepalli|Mulbagal|Pochampalli|Tirupathur|Vaniyambadi|Pakala|Yerravaripalem|Chandragiri|Sholinghur|Chengam|Tiruvannamalai|Arcot|Arani|Gingee|Cheyyar|Mananthavady|Panthalur|Ambalappuzha|Karunagappally|Nambiyur|Edappadi|Omalur|Sankari|Tiruchengode|Virudhachalam|Udayarpalayam|Mannargudi|Budalur|Silli|Jhalda I|Manora|Thiruvattar|Vedasandur|Marungapuri|Singampunari|Musiri|Kulithalai|Kulathur|Puducherry|Pethanaickanpalayam|Thottiyam|Perambalur|Sankarapuram|Lakshmipur|Khajuripada
+Clermont-Ferrand|FR||5
+Kelar|IQ||5
+Clearwater|US||5
+Clarksville|US||5
+Klerksdorp|ZA||5
+Khalari|81||4
+Kalleribhagam|472||4
+Clarence-Rockland|CA||4
+Calarca|CO||4
+Clermont|US||4
+Clarksville|US||4
+Keller|US||4
+Claremont|US||4
+Clearfield|US||4
+Clarines|VE||4
+Kalher|32|1|3
+Kalher|678||3|T
+Kelhari|746||3|T
+Keller|621||3|T
+Kallar Kahar|PK||3
+Clarksdale|US||3
+Claremore|US||3
+Clarksburg|US||3
+Clearlake|US||3
+Clark-Fulton|US||3
+Khalra|524|2
+Khallar|479|3
+Khalari|417|4
+Khalari|393|5
+Kelhari|779
+Kalri|125|6
+Kalri|147|7
+Kallar|87|8
+Kallar|194|9
+Kallar|515|10
+Kallar|212|11
+Kallar|473|12
+Kallar Khera|520|13
+Kalar|87|14
+Kalri|181|15
+Kalra|181|15
+Kalri Khalsa|181|15
+Kalarheri|72|16
+Kallarpur|72|17
+Kaleran ka Bas|196|18
+Kaleran|344|19
+Kalrauni|73|20
+Khalla Rup Mangadpur|471|21
+Khalar|197|22
+Kalera Nadi|207|23
+Kalleru|178
+Kalaria|80|24
+Kalarjewra|657|25
+Kalrawas|571|26
+Kalarpuri|626|27
+Kallarbhaini|217|28
+Kallar|87|29
+Kallar Gala|87|29
+Kalaruch|641|30
+Khaler|163|31
+Kalaras|163|31
+Kalar|51|32
+Kalrian|51|33
+Kalari|51|34
+Kalrwari|345|35
+Kalri|72|36
+Kalhari|51|34
+Kalri|439|37
+Kalari|280|38
+Kalheri Khurd|88|39
+Kalraun|181|40
+Kalheri|181|40
+Kalri|72|16
+Kallarpur|72|16
+Kallarpur Gujran|72|17
+Kallarpur|129|41
+Kalardhana|285|42
+Kaler|247|43
+Kalaroi|23|44
+Kalarna|421|45
+Kaleri|351|46
+Kalera|443|47
+Kaleran|745|48
+Kallar Majri|104|49
+Kalar Bhaini|104|50
+Kalar Majra|607|51
+Kalheri|75|52
+Kalheri|789
+Kelram|607|53
+Khalari|392|54
+Kalarpara|299|55
+Khalari|653|56
+Khalaritola|653|56
+Kalarbahra|393|57
+Kalartarai|393|57
+Khalari|394|58
+Khalari|654|59
+Kalari|470|60
+Kalarbanki|62|61
+Kalarka|440|62
+Khalara|57|63
+Kalarai|12|64
+Kelra|206|65
+Kalra|29|66
+Kalraya|57|67
+Kalarwa|57|67
+Kalaripat|216|68
+Khallar|479|69
+Kalru Deori|728|70
+Kalerera|198|71
+Kalra|157|72
+Kalraho|73|73
+Kalargama|78|74
+Kalhari|61|75
+Kalarwapur|245|76
+Kallari|65|77
+Kalhrior|65|78
+Kalhara|543|79
+Kalheri|301|80
+Khalra Hasan|336|81
+Kallar Katal|611|82
+Kallar Mohra|611|83
+Kallar|611|82
+Kallar|87|84
+Kalrawala|295|85
+Kalar Dih|463|86
+Kalar|614|87
+Khalaria|461|88
+Khalri|210|89
+Kalera|180|90
+Kalarua|180|90
+Kalhar|180|91
+Kalar|180|92
+Kalera|226
+Kalarwan|523|93
+Kalar Purwa|78|94
+Kalara|523|95
+Klarlan|188|96
+Kalera|188|96
+Khlarhi|288|97
+Khalri|142|98
+Khalari|653|99
+Kaler|524|100
+Khalera|342|101
+Kaler Bala And Pain|342|102
+Kaler|342|102
+Kaler|524|103
+Kalru|185|104
+Kalartola|365|105
+Kalartola|365|106
+Kaler Kalan|226|107
+Kaler Khurd|226|107
+Kaler|226|108
+Kaleran|215|109
+Khalri|215|110
+Kalra|215|110
+Khalrbana|84|111
+Kalarjhori|412|112
+Kalarpara|392|72
+Kalartarai|299|113
+Kalartarai|299|114
+Kalarpara|299|115
+Kalariya|211|116
+Khalari|84|117
+Kalra|193|118
+Kaleran|522|119
+Kalera|288|120
+Khalaru|288|121
+Kallar|188|122
+Kalru|188|122
+Kalartola|366|123
+Kalartola|747|124
+Kalartola|394|125
+Kalera|288|126
+Kaler|188|127
+Kalar|188|128
+Kalra Khurd|188|129
+Kalra Kalan|188|130
+Kallar|188|131
+Kalaru|188|131
+Kaler|188|132
+Kalri|188|130
+Kalru|188|133
+Kaleri|188|133
+Kallar|222|134
+Kalruhi|222|134
+Kalru|188|135
+Kalera|143|136
+Khaleri|143|137
+Kalar|143|138
+Kaleri|143|139
+Kalhari|351|140
+Kalhariwala|45|141
+Kalaranwali|45|141
+Kalera|351|142
+Kalariya|669|143
+Kalarmunda|90|144
+Kalarayanigudem|741|145
+Kalariguda|774
+Kalleruguda|403|146
+Kalarimma|404|147
+Kellaro|168|148
+Kalarpara|591|149
+Kalarpara|320|150
+Kalarpara|658|151
+Kalardoba|658|151
+Kalarpada|658|151
+Khalariya|76|152
+Kaler|639|153
+Kalrakhera|443|154
+Khalar|124|155
+Kalarwas|23|44
+Kelharua|46|156
+Kalar|451|157
+Kalera|351|158
+Kalara|322|159
+Kalari|322|159
+kalhra|330|160
+Khalariyan|330|161
+Kalari|495|162
+Kallarmane|284|163
+Kallarsuli|58|164
+Kelara|284|165
+Kalarkolagi|58|164
+Kallarasuli|284|163
+Kallar|87|166
+Kalleri|276|167
+Khalari|238|168
+Kalripatti|152|169
+Kallara|289|170
+Kallarhaill|219|171
+Kalerikoppal|219|172
+Khalari|549|173
+Kalaria Mota|108|174
+Kaler Mangat|342|175
+Kaler|342|176
+Kalarantiri|165|177
+Klari|145|178
+Klari|145|179
+Kalarpur|462|180
+Kallarvada|317|181
+Kallarkop|317|182
+Kelarkalabettu|494|183
+Kaler|238|184
+Kalaarin|414|185
+Khelari|397|186
+Kalra Bigha|103|187
+Kaleripalya|495|162
+Kallarepura|140|188
+Kallaravallapalli|491|189
+Kallarasanahalli|170|190
+Kalarpadi Kottayur|487|191
+Kallaraimodu|722|192
+Kalarapatti|722|193
+Kallaralavaripalli|759|194
+Kalarivallapalli|759|195
+Kalroddupalli|759|196
+Kalarkuppam|720|197
+Kallaraippadi|430|198
+Kalleri|430|199
+Kalarpalaiyampudunattam|720|200
+Kalar|720|200
+Kalleripattu|430|201
+Kalleri|432|202
+Kalleri|430|203
+Kallarapayi|356|204
+Kalleri|116|205
+Kallarmangalam|145|178
+Kalarkod|347|206
+Kallara|473|12
+Kalari|472|207
+Kalarvali|489|208
+Kallarpatti|70|209
+Kallarpatti|70|210
+Kalarvallipattipudur|70|209
+Kalleri|70|211
+Kalarangkutta|355|212
+Kalarkuppam|433|213
+Kalleri|486|214
+Kallar Embetti|437|215
+Kalarppatti|31|216
+Khalari|81|217
+Khalari|93|218
+Kalaru|454|219
+Kallar Kanikkudi|187|220
+Kalarampatti|488|221
+Kalarappatti|488|221
+Kallarpatti|27|222
+Kalarpatti|434|223
+Kalaravali|27|224
+Kallarpatti|490|225
+Kalarippatti|96|226
+Kallaraicheri|99|227
+Kalleripatti|70|228
+Kalarampatti|70|228
+Kalruppatti|27|229
+Kalarampatti|379|230
+Kallerikkuppam|719|231
+Khelar|549|232
+Kalrapaju|402|233

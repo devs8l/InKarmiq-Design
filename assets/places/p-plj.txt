@@ -1,0 +1,23 @@
+|Karjan|Gandhinagar|Sonepur|Taklech|Sangla|Bhokar|Phulpur|Pharenda|Kulgam|Manpur|Karkal|Kozhikode|Jiwati|Petlad|Pochampalli|Palojori|Fatehpur|Baudh Sadar
+Plaza de la Revolucion|CU||5
+Palej|16|1|3
+Pelezi|CI||3
+Palazzolo sull'Oglio|IT||3
+Pljevlja|ME||3
+Palaj|243|2|2
+Paleza|66|3
+Paljara|53|4
+Palja|174|5
+Palaj|121|6
+Palja Adai|337|7
+Pale Jot|465|8
+Paljan|596|9
+Paljha|559|10
+Palaje|494|11
+Palazhi|165|12
+Palejari|587|13
+Palaj|405|14
+Pallajogippatti|487|15
+Palajori|557|16
+Palajori|410|17
+Paljhari|556|18

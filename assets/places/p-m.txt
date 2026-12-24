@@ -1,0 +1,13 @@
+|Deha|Karanja|Mandawar|Qaimoh|Kathua|Mukerian|Barun|Panki|Patepur
+Mahe|768||4
+Mahe|149||3|T
+Mahe|160
+Meha|53|1
+Meha|361|2
+Ma|345|3
+Mah|596|4
+Mah|180|5
+Mahhe|215|6
+Meh|338|7
+Mahe|110|8
+Mahea|15|9

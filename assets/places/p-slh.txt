@@ -1,0 +1,115 @@
+|Patna Rural|Salhawas ST|Nuh|Bishnah|Kanjhawala|Tijara|Chachyot|Ashla|Karsog|Kandaghat|Mulana ST|Sadhaura ST|Nakur|Muzaffarnagar|Deoband|Roorkee|Meerut|Gautam Budh Nagar|Dhaulana|Siana|Chamkaur Sahib|Sakti|Sepau|Auraiya|Martinganj|Lalganj|Maunath Bhanjan|Bindki|Gairatganj|Patti|Jaunpur|Handia|Ghansaur|Obra|Mahmudabad|Colonelganj|Mohanlalganj|Bijnor|Bhandara|Tarabganj|Rudauli|Sohawal|Manjhanpur|Lambhua|Harraiya|Kadipur|Tanda|Jalalpur|Akbarpur|Khalilabad|Burhanpur|Kunda|Ghanghata|Nizamabad|Gorakhpur|Chauri Chaura|Ghazipur|Niwas|Sultanpur Lodhi|Gurdaspur|Shahkot|Mukerian|Kotla|Fatehpur|Nawabganj|Baroh|Dhira|Jawalamukhi|Nalagarh|Kupvi|Garhmukteshwar|Shikarpur|Atrauli|Banaharapali|Andar|Barharia|Kuchaikote|Bilaspur|Sidhwalia|Paroo|Ratni Faridpur|Jagalur|Chauparan|Hiriyur|Ghanshyampur|Singhia|Bithan|Misrikh|Falka|Sonepur|Masaurhi|Ekangarsarai|Chandi|Jharsuguda|Kolabira|Rengali|Sasan
+Salah Bey|DZ||4
+Salehieh|IR||4
+Salehpur Kasara|103|1|2
+Salahwas|606|2
+Salaheri|626|3
+Salehr|202|4
+Salahpur Majra|512|5
+Salahera|345|6
+Salahar|143|7
+Shalahr|143|8
+Shalehni|143|9
+Salahi|45|10
+Salehpur|344|11
+Salehpur|638|12
+Salehpur|72|13
+Salahkheri|129|14
+Salahpur|72|15
+Salehpur Shahpur|531|16
+Salehnagar|136|17
+Salehpur|563|18
+Salehpur Kotla|701|19
+Salehabad Dumhera|294|20
+Salehabad Dumhera ki Marhaiyan|294|20
+Salahpur|75|21
+Salehpur|75|21
+Salehabhata|754|22
+Salehpur|440|23
+Sallahpur|462|24
+Salahuddinpur|337|25
+Salehra|337|26
+Salehabad|466|27
+Salehpur|245|28
+Salehpur|88|29
+Salahpur|97|30
+Salahdipur|200|31
+Salehpur|348|32
+Salehpani|62|33
+Salehwa|624|34
+Salah Uldinpur|47|35
+Salahar Purwa|233|36
+Salahimau|154|37
+Sallahi Khera|154|37
+Salahi Khera|154|37
+Sallahpur|301|38
+Saleheti|313|39
+Salahra|233|36
+Salahjot|233|40
+Salahpur|248|41
+Salah Pande|233|40
+Salehpur Nimcha|248|42
+Salehpur|558|43
+Salahpur|38|44
+Salahpur|319|45
+Salahpur|38|46
+Salahdipur|319|45
+Salahpur Rajaur|461|47
+Salahuddinpur|461|47
+Salahpur Ikbalpur|461|48
+Salahpur Khurd|461|48
+Salahuddinpur|461|48
+Salahuddinpur|461|49
+Salehpur|634|50
+Salahra Patti|337|51
+Salehpur|97|52
+Salahabad|634|53
+Salehpur|337|54
+Salehpur Aurangabad|231|55
+Salahta|231|56
+Salahabad|236|57
+Salehpani|142|58
+Salehpur|185|59
+Salahpur|226|60
+Salehnagar|193|61
+Salehpur|193|61
+Salahpur|215|62
+Salehrian|215|62
+Slahr|188|63
+Salehpur|325|64
+Salehnagar|325|65
+Salehr|188|66
+Salehr|188|67
+Salehr|188|68
+Salehr|45|69
+Salah Dogri|53|70
+Salahabad|701|71
+Salehabad|294|72
+Salehpur|349|73
+Salehpali|401|74
+Salehpur|97|26
+Salahpur|46|75
+Salahpur|46|76
+Salehpur|232|77
+Salehpur|82|78
+Salehpur|232|79
+Salahpur|128|80
+Salehpur|406|81
+Salahalli|438|82
+Selahra Kalan|218|83
+Selahra Khurd|218|83
+Salahunase|283|84
+Salehpur Lagma|273|85
+Salehpur|69|86
+Salaha Buzurg|69|87
+Salaha Chandan|69|87
+Salahabad|47|88
+Salehpur|411|89
+Salehpur|66|90
+Saleh Chak|103|91
+Salehpur|123|92
+Salehpur|123|93
+Salehtikra|401|94
+Salehpali|401|95
+Salehpali|68|96
+Salehtikra|68|97

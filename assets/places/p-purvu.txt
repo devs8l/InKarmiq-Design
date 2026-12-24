@@ -1,0 +1,117 @@
+|Bidhuna|Derapur|Kannauj|Tirwa|Bhognipur|Lalganj|Dhaurahara|Biswan|Ramsanehighat|Haidergarh|Tiloi|Maharajganj|Baldirai|Musafirkhana|Payagpur|Rae Bareli|Amethi|Pratapgarh|Patti|Balrampur|Tarabganj|Mankapur|Gonda|Sohawal|Chadoora|Milkipur|Bikapur|Faizabad|Sultanpur|Jaisinghpur|Lambhua|Harraiya|Akbarpur|Bhiti|Kadipur|Basti|Shahganj|Rudhauli|Ghanghata|Allapur|Burhanpur|Sagri|Azamgarh|Nizamabad|Nawabganj|Fatehpur|Sirauli Gauspur|Taliparamba|Agastheeswaram|Bardez
+Purwokerto|ID||5
+Purwodadi|ID||5
+Porvoo|FI||4
+Purwa Umed|462|1
+Purwa Udai|462|1
+Purwa Umrao|464|2
+Purwa Uga|471|3
+Purwa Udai|471|4
+Purwa Umrai|464|5
+Purwa Audan|92|6
+Purwa Useri|92|6
+Purwa Ujagar Singh|92|6
+Purwa Ori|92|6
+Purwa Ojha|175|7
+Purwa Udaipur|175|7
+Purwa Ullaha|47|8
+Purwa Auri|325|9
+Purwa Umed|325|9
+Purwa Umar Khan|325|10
+Purwa Umethan|700|11
+Purwa Udit Lodh|325|9
+Purwa Udit Singh|325|10
+Purwa Umeda Singh|325|10
+Purwa Udat Singh|92|12
+Purwa Ausan Singh|700|11
+Purwa Udwat|700|11
+Purwa Udai Raj|92|12
+Purwa Upadhe|38|13
+Purwa Umran Singh|700|14
+Purwa Udheram|38|13
+Purwa Udhan|38|13
+Purwa Ausan|38|13
+Purwa Autar|38|13
+Purwa Aohli|38|13
+Purwa Auri Ahir|336|15
+Purwa Auri|92|16
+Purwa Umed|92|16
+Purwa Udnar Singh|700|17
+Purwa Upadhia|700|17
+Purwa Ojha|700|17
+Purwa Ausan Singh|700|17
+Purwa Utar|97|18
+Purwa Uderam|97|19
+Purwa Udhar|700|17
+Purwa Udra|700|17
+Purwa Udha Singh|700|17
+Purwa Upadhia|463|20
+Purwa Autar|233|21
+Purwa Ori|233|22
+Purwa Udit|233|22
+Purwa Ujagir Singh|233|23
+Purwa Umrao Singh|233|22
+Purwa Ori|233|23
+Purwa Udit Pande|233|21
+Purwa Ori|248|24
+Porawor|584|25
+Purwa Udit Narayan|248|24
+Purwa Uderaj|248|26
+Purwa Aulad|248|27
+Purwa Upadhia|248|27
+Purwa Auhdi|248|27
+Purwa Audan|248|27
+Purwa Oudhbihari|248|28
+Purwa Ori|248|28
+Purwa Urdahwa|248|27
+Purwa Autar|248|27
+Purwa Umanda|248|27
+Purwa Oudhi|248|27
+Purwa Upadhia|248|26
+Purwa Orthi|38|13
+Purwa Upadhia|38|29
+Purwa Ojha|38|13
+Purwa Ori|38|29
+Purwa Upadhiya|38|13
+Purwa Autar|38|30
+Purwa Umrau|248|27
+Purwa Ughai|38|30
+Purwa Autari|38|30
+Purwa Umanath|38|29
+Purwa Odai|38|31
+Purwa Udhiare|38|30
+Purwa Audan Singh|248|27
+Purwa Autari|248|27
+Purwa Ori Rai|248|28
+Purwa Ori Ral|319|32
+Purwa Ojha|248|28
+Purwa Udit|461|33
+Purwa Audan|461|34
+Purwa Ojha|38|30
+Purwa Ude Singh|38|30
+Purwa Upadhia|461|34
+Purwa Ori|461|33
+Purwa Upadhia|38|31
+Purwa Upadhia|97|19
+Purwa Upadhia|38|35
+Purwa Autar Kurmi|319|32
+Purwa Upadhia Jot|319|36
+Purwa Updhana|200|37
+Purwa Aonradiha|319|38
+Purwa Ausani|634|39
+Purwa Autar|461|40
+Purwa Utar|337|41
+Purwa Upadhia|461|40
+Purwa Autar|337|42
+Purwa Utar|337|43
+Purwa Osti|337|44
+Purwa Upadhia|337|42
+Purwa Upadhian|337|42
+Purwa Ori|97|6
+Purwa Uncha|325|45
+Purwa Usra|325|46
+Purwa Osra|325|46
+Purwa Ori|325|47
+Puravur|289|48
+Puravucheri|187|49
+Porvorim|577|50

@@ -1,0 +1,34 @@
+|Port Blair|Shyampur II|Shimla Rural|Kumarsain|Bhawanigarh|Ludhiana East|Sakaldiha|Tirodi|Mirzapur|Jaunpur|Laharpur|Manikpur|Sagri|Majholi|Sihora|Soraon|Phulpur|Semaria|Panchrukhi|Nawanshahr|Dhami|Kupvi|Fatehpur|Mahmudabad|Kushtagi|Jainagar|Jiwati|Bishungarh
+Garhchiroli|366||4
+Garacharma|339|1|3
+Garching|DE||3
+Garches|FR||3
+Garacherama|339|1
+Garhchumbak|221|2
+Garhech|53|3
+Garach|53|4
+Gharachon|67|5
+Garcha|153|6
+Gharchit|566|7
+Garrachauki|335|8
+Garh Charaincha|135|9
+Ghara Chak|200|10
+Garchapa|47|11
+Garh Chapa|565|12
+Garh Chaube|337|13
+Garchhapa|210|14
+Garchapa|210|15
+Garh Champa|348|16
+Gharchra|348|17
+Garchhura|78|18
+Garchandi|188|19
+Garcha|522|20
+Gharhechi|53|21
+Gharach|53|22
+Gharach Dogri|53|22
+Garh Chapa|325|23
+Garhchapa|47|24
+Gharchinti|415|25
+Garchanch|594|26
+Garchikli|587|27
+Gharchirua|218|28

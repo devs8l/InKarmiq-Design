@@ -1,0 +1,22 @@
+|Jaipur|Mainpuri|Sikanderpur|Ikauna|Maharajganj|Haidergarh|Kadipur|Mehnagar|Kunda|Padrauna|Fatehpur|Ramsanehighat|Someshwar|Chanpatia|Manjhi|Chauparan|Rampurhat II|Rahui
+Zhicheng|CN||5
+Zhicheng|CN||4
+Jiachuan|CN||4
+Jaichandpura|208|1
+Jichauli|146|2
+Jia Chak|332|3
+Jaichandpur Katghara|358|4
+Jaichandpur|92|5
+Jaichandpur|325|6
+Jaichandpur|38|7
+Jaichandpur|337|8
+Jaichandrapura|97|9
+Jai Chhapra|360|10
+Jaichandpur|325|11
+Jaichandpur|325|12
+Jaicholi|346|13
+Jiachha Tola|105|14
+Jai Chhapra|66|15
+Jia Chak|218|16
+Jaychandrapur|296|17
+Jia Chak|123|18

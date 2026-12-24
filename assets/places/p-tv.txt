@@ -1,0 +1,306 @@
+|Uthamapalayam|Lhou Circle|Sankari|Tuipang|Darlawn|N Thingdawl|Lunglei|Kushtagi|Hawai HQ|Bangalore (South)|Sira|Mandi|Beri Pattan|Jammu North|Bari Brahamana|Bangalore (North)|Ajitmal|Bali Chowki|Sainj|Aut|Nirmand|Narag|Sadhaura ST|Kesli|Baraut|Jansath|Ausa|Kalburgi|Loha|Gorakhpur|Lakhnadon|Kurai|Bairad|Shahabad|Sironj|Koil|Jalesar|Mattampally|Gulabganj|Kerakat|Itarsi|Babai|Ghoda Dongri|Khalwa|Bhainsdehi|Amravati|Lakhandur|Fatehpur|Lingsugur|Garhwa|Sindhagi|Multai|Sadar|Purwa|Bighapur|Lalganj|Payagpur|Ikauna|Bhandara|Samudrapur|Dhoomakot|Tiloi|Kaiserganj|Bilari|Manjhanpur|Thailisain|Bhiti|Akbarpur|Kadipur|Harraiya|Khalilabad|Sahjanwa|Campierganj|Sagri|Kaptanganj|Shahbad Bala|Raniganj|Nurpur|Sindkhede|Gunderdehi|Balaghat|Mhow|Chopda|Korba|Sidhauli|Misrikh|Bodla|Pendra Road Gorella|Chhura|Bindranavagarh Gariyaband|Siddhapura|Sorab|Hatta|Saharanpur|Bhandaria|Shikarpur|Mahmudabad|Mahasi|Ramnagar|Sirauli Gauspur|Revelganj|Baniapur|Kapadvanj|Sandesh|Pali|Kavant|Nainital|Kaler|Naubatpur|Tamkuhi Raj|Majhaulia|Harsidhi|Areraj|Shahade|Nawabganj|Simri|Nabinagar|Rafiganj|Madanpur|Sagar|Hanagal|Savanur|Hirekerur|Harpanahalli|Madhugiri|Tumakuru|Magadi|Nelamangala|Hosakote|Shivamogga|Koppa|Channagiri|Kasaragod|Itkhori|Arsikere|Hiriyur|Kannur|Holenarsipur|Nagamangala|Channarayapattana|Mandya|Mananthavady|Tirur|Ponnani|Chandgad|Koppal|Virajpet|Sherghati|Barachatti|Dhuraiya|Bilgram|Karunagappally|Chik Ballapur|Kunigal|Kanakapura|Denkanikottai|Nallacheruvu|Mulbagal|B Kothakota|Palamaner|Hosur|Bangarapet|Krishnagiri|Santhipuram|Porumamilla|Hanumanthuni Padu|Vontimitta|Chinnagottigallu|Thavanampalle|Tirukkoyilur|Vandavasi|Cheyyar|Vanur|Sulthanbathery|Udhagamandalam|Paravur|Pollachi|Pathanapuram|Kollam|Annur|Madukkari|Vaikom|Kottarakkara|Uthukuli|Avanashi|Anthiyur|Perundurai|Kodumudi|Andimadam|Papanasam|Valangaiman|Needamangalam|Kilvelur|Chitarpur|Latehar|Bishunpur|Chandwa|Bhandra|Bano|Cheranmahadevi|Agastheeswaram|Thottiyam|Gujiliamparai|Vadipatti|Manapparai|Marungapuri|Kangeyam|Kulathur|Iluppur|Thiruppathur|Sivaganga|Alangudi|Karaikkudi|Thiruppuvanam|Tiruchuli|Vilathikulam|Manamadurai|Kamuthi|Kalaiyarkoil|Paramakudi|Tiruvadanai|Devakottai|Chidambaram|Tharangambadi|Pugalur|Manmangalam|Musiri|Thuraiyur|Chinnasalem|Veppanthattai|Deori|Bengabad|Giridih|Thawe|T Vaichong
+Tawau|MY||6
+Tver|RU||6
+Twifu Praso|GH||5
+Tawang|636||4|D
+Tewulike|CN||4
+Tawakule|CN||4
+Taverny|FR||4
+Tewkesbury|GB||4
+Tawaramoto|JP||4
+Taveta|KE||4
+Twante|MM||4
+Tevragh Zeina|MR||4
+Tavda|RU||4
+Thawi Watthana|TH||4
+Tavsanli|TR||4
+The Villages|US||4
+The Woodlands|US||4
+Tewksbury|US||4
+Twentynine Palms|US||4
+Twin Falls|US||4
+Tevaram|435|1|3
+Tawang Town|636|2|3
+Thevur|70|3|3
+Tawang HQ|636||3|T
+Thavanampalle|281||3|T
+Tavernes de la Valldigna|ES||3
+Tavira|PT||3
+Tavares|US||3
+Twinsburg|US||3
+Tawngkalawng|633|4
+Tawkzawl|374|5
+Tawitaw|498|6
+Tawipui|375|7
+Tawargeri|415|8
+Tawai|590|9
+Tavarikere|328|10
+Tavarekere|24|11
+Tawia|611|12
+Tawala|87|13
+Tawa|202|14
+Tawela Mahin|597|15
+TV Station|328|16
+Tavarekere|328|10
+Tewarlalpur|462|17
+Thawanu|143|18
+Thawari|163|19
+Thawari|143|20
+Twar|163|21
+Tawa|51|22
+Tewar|638|23
+Thavri|73|24
+Tavelagarhi|561|25
+Tewra|129|26
+Tavsni Tad|367|27
+Tawargiri|229|28
+Thawara Tanda|121|29
+Tewar|210|30
+Thavri|62|31
+Tevnitola|62|32
+Tevni|62|32
+Thevla|57|33
+Tewar|220|34
+Tewarlya|12|35
+Twamai|349|36
+Tawalpur|250|37
+Tavurgani Tanda|675|38
+Tewari|12|39
+Tewaripur|200|40
+Tawa Colony|216|41
+Tawa Colony|216|42
+Tawanagar|216|41
+Tawakati|315|43
+Tavkheri|253|44
+Tavri|315|45
+Tawali|479|46
+Tavshi|313|47
+Thawai|245|48
+Tavag|91|49
+Tewarimarhatiya|458|50
+Tavarkhed|302|51
+Tawa|315|52
+Tewar|13|53
+Tewari Khera|20|54
+Tewaria|20|55
+Tewari Khera|92|56
+Tewaripur|92|56
+Tewaripur Khurd|92|56
+Thawai|336|57
+Thawai Purwa|358|58
+Tavepar|313|59
+Tawi|9|60
+Thawara|240|61
+Tewaripur Kalan|700|62
+Tewaripur Khurd|700|62
+Tawakalpur|336|63
+Tewar Patti|132|64
+Tewar Khas|132|64
+Tawaif ka Purwa|558|65
+Tewa|558|65
+Thewaliya|240|66
+Tewaripur|461|67
+Tewaripur|461|68
+Tawakkalpur|38|69
+Tawakkalpur Nagra|38|69
+Tawakkalganj|319|70
+Thawaipar|634|71
+Thawaipar|231|72
+Thawaicha|231|73
+Thawaipar|231|73
+Tawakkulpur|231|30
+Tawakkulpur|337|74
+Tawakkulpur|360|75
+Thawargaji|340|76
+Tawakkalpur|97|77
+Thawa|188|78
+Tavkheda|262|79
+Tawera|653|80
+Tawejhiri|335|81
+Tewri Kalan|335|81
+Tewri Khurd|335|81
+Thavlai|211|82
+Tavsa Khurd|205|83
+Tavsa Budrukh|205|83
+Tewanara|392|84
+Tewari Khera|47|85
+Tewari Purwa|47|86
+Tewaripur|47|85
+Thawarjhol|412|87
+Tawardabra|742|88
+Tewari|656|89
+Tawarbahera|656|90
+Tewari|656|90
+Tavarkeri|18|91
+Tavadkai|18|91
+Tavarti|58|92
+Tewariya|274|93
+Tawaia|72|94
+Tewali|458|95
+Tewar Buzurg|294|96
+Tewari Purwa|47|97
+Tewaripur|47|97
+Tewari Pruwa|336|98
+Tewaripur|325|99
+Tawakkalpur|325|100
+Tewaritola|66|101
+Tawakal Raitola|66|102
+Thawad|176|103
+Tewari Chak|305|104
+Tawali Kalan|109|105
+Tawa|667|106
+Tewar Khet|124|107
+Tavakla|639|108
+Tewari Chak|103|109
+Thawai|360|110
+Thawaia|105|111
+Tewari|95|112
+Tewar|95|113
+Tavlai|370|114
+Tewaria|322|115
+Tawakkal Raitola|407|116
+Tewaribigha|338|117
+Thawai|338|118
+Thawai|338|119
+Tavige|58|120
+Tevarteppa|58|92
+Tavanandi|58|92
+Thavarehalli|58|92
+Tavarekoppa|58|92
+Tavargop|475|121
+Tevar Melihalli|475|122
+Tavargi|475|123
+Tavaragundi|761|124
+Tavakadahalli|24|125
+Tavarkeri|24|126
+Tavarekere|495|127
+Tavarikere|329|128
+Tavathalli|329|129
+Tavarekere|329|129
+Tavarakoppa|58|130
+Tavalli|284|131
+Tavara Chetnahalli|58|130
+Tavarekere|438|132
+Thevunam|515|133
+Tavuduru|761|124
+Thawai|589|134
+Tavarahalli|219|135
+Tavandi|283|136
+Tavatt|289|137
+Tavanandi|219|138
+Tavarekere|140|139
+Tavarekere|219|140
+Tavaragere|140|141
+Tavarekere|140|141
+Tawakkulpur|47|85
+Tavinnal|356|142
+Tevalappuram|145|143
+Tavanur|145|144
+Tavravadi|169|145
+Tavargere|415|146
+Tavalageri|172|147
+Thewai|238|148
+Thawai Chak|238|148
+Tewari|238|149
+Tewa Chak|550|150
+Tawakkalpur|220|34
+Tawakkulabad|220|151
+Thevalakkara|472|152
+Tavadanhalli|491|153
+Tavarekere|24|154
+Tavakadhalli|328|10
+Thavarekattedodi|495|155
+Thevarabettam|487|156
+Tavalamarri|758|157
+Tavvapalle|758|157
+Tavarekere|170|158
+Tavalapalle|736|159
+Tavadapalle|281|160
+Tavarakarai|487|161
+Tavarakarai|487|156
+Tavarikere|170|162
+Tavalam|487|163
+Tavuttuganipalli|281|164
+Tavalapalle|278|165
+Tavulareddipalle|98|166
+Thavanthirampalli|278|167
+Tavvavandlapalli|759|168
+Tavanampalli|281|169
+Tevadiyakuppam|719|170
+Tavani|430|171
+Tavasi|430|172
+Tevadiyatangal|430|171
+Tevanandal|432|173
+Tevaramangalam|356|174
+Thavani|116|175
+Tevarkod|251|176
+Thavalam|279|177
+Tevalakara|472|178
+Thavalam|472|178
+Tavelikonam|472|179
+Tevampalaiyam|279|180
+Tavanamparai|279|181
+Tavana Kadavu|166|182
+Tevalapuram|472|183
+Tevalakara|472|152
+Tevallli Kottaram|472|179
+Tevampalaiyam|629|184
+Tevampalaiyam|629|185
+Tavittuppalaiyam|489|186
+Tevanampalaiyam|489|187
+Tevanapalaiyam|489|188
+Tevavanpudur|279|177
+Tavasikkuli|486|189
+Tavadanallur|486|189
+Tavarangudi|31|190
+Tevamangalam|437|191
+Tevankudi|437|192
+Tevur|380|193
+Tevangudi|31|190
+Tewardag|632|194
+Tewlahitola|398|195
+Tewarpanitoli|447|196
+Tewrahi|398|197
+Tawapanitoli|398|197
+Tewaritoli|399|198
+Tewaritoli|395|199
+Tevanappirai|469|200
+Tevarkulamcheri|187|201
+Tavuttuppalaiyam|27|202
+Tavasipatti|488|203
+Tevaseri|151|204
+Tavattupatti|27|205
+Tavasinattam|27|206
+Tevanampalaiyam|629|207
+Tevali|96|208
+Tevadiyakovilpatti|96|209
+Tevarambur|434|210
+Tavasipatti|434|211
+Tavalappallam|96|212
+Tevarippatti|434|213
+Tavaningavayal|434|213
+Tavattanendal|434|214
+Tevadiyal Karisalkulam|436|215
+Tavalingapuram|378|216
+Thavanappatti|434|211
+Tavalaikkulam|434|214
+Tevarendal|434|217
+Tavasikkurichchi|83|218
+Tavalaimantapam|434|219
+Tavalaikulam|83|220
+Tevarendal|83|221
+Tevayal|434|222
+Tevandatavu|434|222
+Tavartambattu|433|223
+Tevanur|723|224
+Tavittuppalaiyam|490|225
+Tavittuppalaiyam|490|226
+Tavuttuppatti|27|227
+Tavuttuppatti|27|228
+Tavadippattu|719|229
+Tevaiyur|379|230
+Tewaridih|235|231
+Tewaripahari|235|232
+Tewaridih|235|233
+Thawe|232|234
+T Vaichong|711|235

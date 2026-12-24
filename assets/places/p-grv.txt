@@ -1,0 +1,159 @@
+|Rohat|Mahasi|Ahwa|Naugarh|Pauri|Bangalore (South)|Garautha|Bilhaur|Rasulabad|Siwani|Gohana|Ghoda Dongri|Rishabhdeo|Kareda|Gangrar|Badnor|Dehradun|Dhampur|Bakani|Keskal|Thalakondapally|Sasni|Akbarpur|Derapur|Khaga|Mauranipur|Martinganj|Sadar|Bah|Chakia|Chunar|Datia|Maunath Bhanjan|Robertsganj|Kotar|Huzur|Jawa|Naigarhi|Mauganj|Rampur Naikin|Fatehpur|Machhlishahr|Badlapur|Mariahu|Unchahara|Pindra|Handia|Marihan|Ghorawal|Deosar|Chitrangi|Karchhana|Lalganj|Najibabad|Kaiserganj|Rae Bareli|Maharajganj|Manikpur|Kanpur|Colonelganj|Sambhal|Gonda|Bikapur|Patti|Lambhua|Mahore|Mau|Bhiti|Phulpur|Basti|Khalilabad|Allapur|Nizamabad|Mehdawal|Sagri|Gorakhpur|Gola|Bansgaon|Soraon|Bhamragad|Dhimarkheda|Hiranagar|Bara|Pratapgarh|Beltara|Korba|Sandila|Churah|Tikken|Anandpur Sahib|Jogindarnagar|Kotli|Bhadrota|Raigarh|Salon|Jagdalpur|Karakat|Manjhi|Kaladhungi|Rawti|Meghnagar|Almora|Petlawad|Darauli|Ramgarhwa|Paharpur|Ballia|Nabinagar|Manatu|Rafiganj|Tirthalli|Kasipet|Padma|Jainagar|Ghoghardiha|Misrikh|Sidhauli|Bidhuna|Yellapura|Deo|Kurhani|Patratu|Peterwar|Dobhi|Barwadih|Sisai|Tandwa
+Gravatai|BR||5
+Gravesend|US||5
+Garhwa|458||4
+Garhwal|240||4|D
+Gravata|BR||4
+Grevenbroich|DE||4
+Greven|DE||4
+Greve Strand|DK||4
+Gravesend|GB||4
+Gravina in Puglia|IT||4
+Gravina di Catania|IT||4
+Garwolin|PL||3
+Garwara|109|1
+Garwa|336|2
+Garvi|30|3
+Garhwa|566|4
+Garwari|240|5
+Garvi Bhavi Palya Hosur Road|328|6
+Garhwai|197|7
+Garhewa|186|8
+Garhewa|464|9
+Garwai|464|9
+Garawa|306|10
+Garhwal|43|11
+Gharawari|315|12
+Garawan|23|13
+Garwai ka Baria|308|14
+Garvarsinghji ka Khera|282|15
+Garwai|308|16
+Garhwali Colony|569|17
+Garhwawala|301|18
+Garwara|198|19
+Garawandi|654|20
+Garvipalli|376|21
+Garwa|602|22
+Gerhewa|464|9
+Garhewa|464|23
+Garhewa Thakuran|464|23
+Garhewa|464|24
+Garhwa|245|25
+Gharwasipur|245|25
+Garwan|197|26
+Garhwepur|337|27
+Garhwanpur|13|28
+Garhwar|353|29
+Garhwa|566|30
+Gharwah|135|31
+Gharawa|270|32
+Garwa|466|33
+Garhwa|773
+Garhwa|624|34
+Garhwa Khurd|65|35
+Garhwa Kalan|65|35
+Garhava|78|36
+Garhawa|78|37
+Garhwa|78|38
+Garwa|78|39
+Garhwa|78|36
+Garhwa|55|40
+Gharwansipur|245|41
+Garwa|200|42
+Gharwaspur|200|43
+Garwa Hemraj|200|44
+Garwa|65|45
+Garwa|13|46
+Garhwa|348|47
+Gharwaspur|135|31
+Garhwa|135|48
+Garhwa|624|49
+Garwani|622|50
+Garwani|622|51
+Gharwa Kalan|348|52
+Gharwas Khera|92|53
+Garhwala|301|54
+Gharwa|336|55
+Garwar Ahir Purwa|92|56
+Garwar Singh Purwa|92|57
+Garhwa|565|58
+Garhewa Mohsanpur|186|59
+Garhewa Manjhwan|186|59
+Garwar|233|60
+Garwara|702|61
+Gharwas Jot|233|62
+Garwapat|248|63
+Garwa|97|64
+Garwa|38|65
+Garhwas|614|66
+Garhwa|565|67
+Gharwanspur|461|68
+Gharwaspur Chaube|461|68
+Gharwaspur|38|65
+Gherwa|337|69
+Gharwar Jot|319|70
+Garwa|319|70
+Garhwa|634|71
+Gherwa|461|72
+Garhwa|337|73
+Gerwa|634|74
+Garwal|461|72
+Garwal|337|75
+Garhwa|231|76
+Gharawal|231|77
+Gerwa Khor|231|78
+Garhwa Akhairajpur|348|79
+Garewada|366|80
+Garhwas|543|81
+Gharwal|180|82
+Garhwa|348|83
+Garwara|97|84
+Garhwa Khurd|348|52
+Garhwa Kalan|348|52
+Garhwat|299|85
+Gerwani|392|86
+Gharwa|220|87
+Gharwan|288|88
+Garwara|143|89
+Gareval|75|90
+Garwahan|143|91
+Garwahan|143|92
+Garwaru|143|93
+Gerwani|90|94
+Garwa|92|95
+Garawand Khurd|320|96
+Gharwasdih|76|97
+Garhawa|66|98
+Garhwal Khatta|124|99
+Garwara|80|100
+Garwara|199|101
+Garhwali Lamtari|346|102
+Garwakheri|199|103
+Garhwa|794
+Garwar|46|104
+Garhwa|95|105
+Garhawa|95|106
+Garwar|332|107
+Garhwat|338|108
+Garhwat|110|109
+Garwa|338|110
+Garwat|110|109
+Gervalli|58|111
+Garwapur|683|112
+Garwa|218|113
+Garwatanr|594|114
+Garwatol|152|115
+Garwa|152|115
+Gharwas Para Kalan|47|116
+Gharwas Para Khurd|47|116
+Garwi|47|117
+Garhwana|462|118
+Gharvas|18|119
+Garwat|338|120
+Garhwa|128|121
+Garwatanrtoli|632|122
+Gharwatanr Baludih|446|123
+Garwaiya|238|124
+Garhwatanr|398|125
+Garwali|447|126
+Garhwaiatoli|589|127

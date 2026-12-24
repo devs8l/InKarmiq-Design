@@ -1,0 +1,24 @@
+|Girwa|Kotkhai|Jalna|Punahana|Iglas|Robertsganj|Pandu|Atarra|Biswan|Chenari|Mehnagar|Bhella|Barwaha|Pangi|Pauri|Chaubatta Khal|Komarada|Dhari|Paharpur|Budaun|Nawada|Alauli
+Niah|MY||4
+Nai|23|1
+Nay|53|2
+Nayha|362|3
+Nai|626|4
+Naya|349|5
+Nai|624|6
+Naiya|110|7
+Nai|330|8
+Naiya|47|9
+Naya|76|10
+Nai|337|11
+Nai|581|12
+Naya|529|13
+Nai|288|14
+Nai|240|15
+Nai|240|16
+Naya|753|17
+Nai|124|18
+Naya|95|19
+Nai|295|20
+Neya|119|21
+Naya|413|22

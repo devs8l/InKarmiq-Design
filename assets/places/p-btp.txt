@@ -1,0 +1,263 @@
+|Narayanpur|Gird|Mayabunder|Srinagar North|Kralpora|Wakoora|Narbal|Budgam|Khoie|Rafiabad|Danghiwacha|Langate|Handwara|Karnah|Pauri|Bhogaon|Kishni|Madhogarh|Rasulabad|Rajnagar|Sonawari|Kupwara|Nagar|Silwani|Nakur|Rampur Maniharan|Baghpat|Ballabgarh|Sikandrabad|Dhampur|Bilaspur|Manthani|Chhuikhadan|Jalna|Beltara|Barpali|Bodri|Marri Bangla Dewri|Rajnandgaon|Durg|Mukhed|Agra|Etah|Saifai|Etawah|Mandrayal|Shahjahanpur|Kailaras|Kaimganj|Chhibramau|Farrukhabad|Powayan|Sikandra Rao|Firozabad|Auraiya|Naraini|Martinganj|Morena|Ambah|Bah|Chandauli|Sirali|Harda|Chand|Nuaon|Robertsganj|Tahrauli|Fatehpur|Patti|Raniganj|Badlapur|Shahganj|Jaunpur|Aurai|Sadar|Pindra|Lalganj|Purwa|Dhaurahara|Mahmudabad|Biswan|Bahraich|Kaiserganj|Payagpur|Jamunaha|Ikauna|Colonelganj|Gonda|Nawabganj|Mohanlalganj|Ramsanehighat|Tirora|Maharajganj|Tiloi|Khaga|Dhanaura|Sandila|Amroha|Tilhar|Sirathu|Tarabganj|Pratapgarh|Chandausi|Bhinga|Balrampur|Tulsipur|Bisauli|Khansahib|Yergatla|Manjhanpur|Utraula|Mankapur|Domariyaganj|Bansi|Chadoora|Rajpora|Sohawal|Bikapur|Lambhua|Jaisinghpur|Sultanpur|D H Pora|Hermain|Zainapora|Kulgam|Sarangapur|Harraiya|Bhiti|Kadipur|Tanda|Akbarpur|Khalilabad|Phulpur|Pahloo|Anantnag|Mehdawal|Khajni|Sagri|Bansgaon|Gola|Kunda|Pahalgam|Bhamragad|Kutru|Marwah|Bara|Soraon|Shirpur|Charama|Marwahi|Sakri|Seepat|Baloda|Masturi|Akaltara|Janjgir|Nawagarh|Jaijaipur|Sakti|Adbhar|Bhatgaon|Mahasamund|Lakhimpur|Mungeli|Pendra Road Gorella|Bhawarna|Amanganj|Pathariya|Simga|Tilda|Kharora|Sinapali|Agar|Raigarh|Siana|Shikarpur|Rae Bareli|Musafirkhana|Gauriganj|Devarapalle|Koyyuru|Bhimavaram|Phirangipuram|Lanjigarh|Mangalagiri|Srungavarapukota|Bapatla|Biaora|Dungarpur|Bajpur|Pach Deuri|Bhatpar Rani|Champawat|Dinara|Manatu|Ghatampur|Yelbarga|Kagaznagar|Manigachhi|Devanakonda|Simri Bakhtiarpur|Lunawada|Misrikh|Bidhuna|Harlakhi|Nalhati I|Hardoi|Krishnagiri|Tirupathur|Donakonda|Yerravaripalem|Chakai|Subalaya|Phulabani|Ramhal|Shahoora
+Bhatpara|505||6||भाटपाड़ा
+Bhatapara|652||4
+Bhatpara Abhaynagar|BD||4
+Betafo|MG||4
+Bhatpar Rani|269||3|T
+Bethpage|US||3
+Bhatpal|630|1|2
+Bhatpura|224|2
+Betapur|627|3
+Batapura|39|4
+Batpur|39|4
+Batpur|641|5
+Batapur|640|6
+Batpur Kanyihom|584|7
+Batapur|584|8
+Batapur|324|9
+Batapur|324|10
+Batapur|324|11
+Batapur|641|12
+Batapur|641|13
+Bhatpura|641|14
+Bhatpura|792
+Betpani|240|15
+Bhatpura|146|16
+Batparao|146|17
+Bhatpura|206|18
+Bat Purwa|464|19
+Bhatapara|425|20
+Batapor|583|21
+Batapur|641|22
+Bhatpura|312|23
+Bhatpura ka Bas|312|23
+Bhatpura|88|24
+Bhatpura|72|25
+Bhatpura|72|26
+Bhatta Pilana|561|27
+Bhatpura|570|28
+Bhatpura|294|29
+Bhatpura|301|30
+Bhatpura Taran|82|31
+Bhatpura Chakarpan|82|31
+Bhatpalli|680|32
+Bhatapara|743|33
+Bhatepuri Tanda|362|34
+Bhatepuri|362|34
+Bhatapara|299|35
+Bhatapara|392|36
+Bhatapara|299|37
+Bhatapara|653|38
+Bhathapara|84|39
+Bhatapara|257|40
+Bhatapur|121|41
+Bhatpura|353|42
+Bhatpura|250|43
+Bhatpura|249|44
+Bhatpura|249|45
+Bhatpura|441|46
+Bheta Phatak|60|47
+Bhatpura|131|48
+Bhatpura|246|49
+Bhatpuri|471|50
+Bhatpura|246|51
+Bhatpura Rasulpur|60|52
+Bhatpura|602|53
+Bhatpura|470|54
+Bhatpura|462|55
+Bhat Purwa|330|56
+Bhatpura|337|57
+Bhatpura Nadi|131|58
+Bhattpura|131|59
+Bhatpura|353|60
+Bhat Purwa|566|61
+Bhatpura|535|62
+Bhatparetiya|535|63
+Bhat Purwa|544|64
+Bhat Purwa|544|65
+Bhat Purwa|624|66
+Bhatpura|197|67
+Bhatpurwa|245|68
+Bhat Purwa|97|69
+Bhat Purwa|97|70
+Bhatpura|200|71
+Bhatpura|200|72
+Bhatpur|200|73
+Bhatpura|467|74
+Bhatpurwa Kalan|13|75
+Bhatpurwa Khurd|13|76
+Bhat Purwa|135|77
+Bhatpurah|20|78
+Bhatpura|20|78
+Bhatpurwa|92|77
+Bhatpurwa Khurd|175|79
+Bhat Purwa|47|80
+Bhat Purwa|47|81
+Bhatpurwa|336|82
+Bhatpurwa|336|83
+Bhatpurwa|336|84
+Bhat Purwa|336|84
+Bhat Purwa|358|85
+Bhat Purwa|358|86
+Bhat Purwa|233|87
+Bhat Purwa|233|88
+Bhatpurwa|233|88
+Bhath Purwa|325|89
+Bhatpura|154|90
+Bhat Purwa|325|89
+Bhatpur|325|91
+Betepar|365|92
+Bhat Purwa|92|93
+Bhatpura|700|94
+Bhatt Purwa|245|95
+Bhatpura|562|96
+Bhatpurwa|220|97
+Bhatpura|562|98
+Bhatpura|60|99
+Bhatpura Misr|60|99
+Bhatpura|558|100
+Bhat Purwa|233|101
+Bhat Pura|233|101
+Bhat Purwa|97|102
+Bhatpura|702|103
+Bhatpurwa|358|104
+Bhatpurwa|463|105
+Bhatpurwa|463|106
+Bhatpura|295|107
+Batapur|584|108
+Bhattapuram|115|109
+Bhatpurwa Khurd|358|86
+Bhatpiu|233|88
+Bhatt Purwa|558|110
+Bhat Purwa|463|111
+Bhat Purwa|233|112
+Bhatpurwa|359|113
+Bhatpura|359|114
+Bhatpurwa|359|114
+Bhatpurwa|233|101
+Batpur|584|115
+Batpur|610|116
+Bhatpura|248|117
+Bhatpurwa|248|118
+Bhatpura|38|119
+Bhatpurwa|38|120
+Bhatpura|38|121
+Bhatpura|38|120
+Batapur|596|122
+Batapur Palapur|621|123
+Batapur|621|124
+Batapur|596|125
+Battapalli|690|126
+Bhat Purwa|319|127
+Bhatpurwa|233|112
+Bhatpurwa|319|127
+Bhatpura|461|128
+Bhat Purwa|38|120
+Bhat Puria|38|119
+Bhat Purwa|38|129
+Bhat Pura|38|129
+Bhatpurwa|461|130
+Bhatpura|461|131
+Bhat Purwa|461|130
+Bhat Pura|200|72
+Bhat Para|634|132
+Bhatpara|634|132
+Bhatpurwa|337|133
+Bhatpura|337|133
+Batapur Woyil|596|134
+Batapur|340|135
+Bhatpurwa|634|136
+Bhatpurwa|231|137
+Bhatpura|337|138
+Bhatpar|231|137
+Bhat Purwa|231|137
+Bhatpar|231|139
+Bhatpar|231|140
+Bhat Purwa|97|141
+Batpur|340|142
+Bhatpar|366|143
+Bhatpai|366|143
+Bhatparturri|586|144
+Bhatpor|585|145
+Bhatpura|348|146
+Bhat Purwa|348|147
+Bhatpur|262|148
+Bhatapara|394|149
+Bhathapara|742|150
+Bhatapara|299|151
+Bhatapara|299|152
+Bhatapara|408|153
+Bhatapara|299|154
+Bhatapara|408|155
+Bhatapara|408|156
+Bhatapara|408|157
+Bhatapara|754|158
+Bhatapara|754|159
+Bhatapara|754|160
+Bhatapara|755|161
+Bhatapara|417|162
+Bhatpurwa|175|163
+Bethapur|175|163
+Bhatpurwa|325|68
+Bhathapur|325|68
+Bhatapara|657|164
+Bhatapara|742|165
+Bhatpura|188|166
+Bhatpura|107|167
+Bhatapara|657|168
+Bhatapara|652|169
+Bhatapara|89|170
+Bhatapara|89|171
+Bhatapani|525|172
+Bhatpura|669|173
+Bhatpur|90|174
+Bhatpura|294|175
+Bhatpura|294|176
+Bhatpur|82|130
+Bhat Purwa|325|68
+Bhatpura|92|177
+Bhat Purwa|325|91
+Bhat Purwa|700|178
+Bhat Purwa|700|179
+Betapudi|735|180
+Battapanakulu|734|181
+Betapudi|7|182
+Betapudi|227|183
+Betpadar|190|184
+Betapudi|227|185
+Bhattapuram|377|186
+Betapudi|738|187
+Bhatpura Sondia|86|188
+Bhatpur|258|189
+Bhatpuri|452|190
+Bhatpoia|232|191
+Bhatpar|269|192
+Bhat Pinan|451|193
+Bhatpura|322|89
+Bhatpurwa|76|194
+Betapakhaltoli|110|195
+Bhatpurwa|186|196
+Bheta Purwa|773
+Batappanahalli|415|197
+Bhatpalli|707|198
+Bhatpura|273|199
+Betapalle|162|200
+Bhatpura|71|201
+Bhatpura|662|202
+Bhatpurwa|47|203
+Bhatpur|47|203
+Bhatpura|462|204
+Beta Parsa|152|205
+Bhatpara|296|206
+Bhatpurwa|220|207
+Bhat Purwa|220|207
+Bettepalli|487|208
+Batappanattam|722|209
+Battepadu|98|210
+Battapalli|759|211
+Batpar|549|212
+Bhatpadar|635|213
+Batapara|402|214
+Batapur|641|215
+Batapur|610|216
+Bhat Purwa|97|77

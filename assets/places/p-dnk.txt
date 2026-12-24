@@ -1,0 +1,179 @@
+|Gautam Budh Nagar|Ghatgaon|Phulidumar|Kadipur ST|Maulasar|Umarkhed|Lakhnadon|Upleta|Spiti|Deoli|Pathari|Jaipur|Radhapuram|Suwasara|Dhama|Bansada|Kupwara|Nahan|Ramgarh|Kamrau|Sapotra|Katol|Badoda|Sarada|Rishabhdeo|Bilaspur|Ambala Cantonment|Mathura|Hansi|Patiyali|Seoni|Karhal|Tilhar|Kheragarh|Joura|Ghatigaon|Firozabad|Jasrana|Raniganj|Sadar|Rehti|Sirali|Bhimpur|Akot|Tirodi|Dudhi|Naugarh|Gopadbanas|Kothi|Seoni Nagar|Handia|Dhaurahara|Laharpur|Rasra|Colonelganj|Mohanlalganj|Nawabganj|Maharajganj|Tiloi|Khaga|Hasanpur|Payagpur|Kunda|Tarabganj|Tulsipur|Domariyaganj|Jaisinghpur|Amethi|Lambhua|Jalalpur|Phulpur|Khalilabad|Allapur|Ghosi|Majholi|Kishtwar|Lohai Malhar|Karchhana|Gangath|Yevla|Sawer|Mandla|Ghughari|Bichhiya|Uchana|Mahasamund|Sihunta|Paikamal|Dabhra|Moman Badodiya|Pauri|Koil|Mahasi|Salon|Ananthagiri|Hussainganj|Machh Kund|Denkada|Narsinghgarh|Anandpuri|Dwarahat|Betalghat|Bagwalipokhar|Nainital|Girwa|Kaler|Ranikhet|Almora|Dhari|Garud|Narkatiaganj|Amet|Sikta|Majhaulia|Harsidhi|Baheri|Pilibhit|Makhdumpur|Sasaram|Dinara|Manatu|Ashta|Ghoswari|Ariari|Badami|Itkhori|Pandaul|Tardih|Teghra|Meghraj|Sabour|Meherma|Boarijor|Thakurgangti|Kasba|Haveli|Mayureswar I|Patepur|Mohammdi|Hardoi|Bilgram|Mitauli|Tiruvannamalai|Gania|Tarasingi|Gogri|Latehar|Bishunpur|Lapung|Nayagarh Sadar|Kiratpur|Jamui|Jhajha|Ainthapali|Chandiposh|Baudh Sadar|Chakapada
+Dhenkanal|263||4
+Denkanikota|487||4
+Dhankuta|NP||4
+Dankov|RU||4
+Dankaur|563|1|3||दंकौर
+Denkanikottai|487||3|T
+Dhenkanal Sadar|263||3|T
+Dan Khun Thot|TH||3
+Dhenkikot|179|2
+Dhankundia|550|3
+Dhankot|225|4
+Dhankoli|125|5
+Dhanki|1|6
+Dhankakri|62|7
+Dhank|85|8
+Dankhar Goempa|159|9
+Dhanna ka Jhonpara|26|10
+Dankheri|12|11
+Dhankia ki Dhani|208|12
+Dhankia|208|12
+Danakkarkulam|469|13
+Dhanakheda|141|14
+Dhankauda|68|15
+Dhanakuta|423|16
+Danha-ki-Baihk|641|17
+Dankawala|51|18
+Dhankhera|345|19
+Dane ka Bas|51|20
+Dankipura|441|21
+Dankra|441|21
+Dhankudo|481|22
+Dhan Khera|421|23
+Denkia|23|24
+Dhankawara ki Pal|23|25
+Dankari|82|26
+Dankara|82|26
+Dhankau|344|27
+Dhana Kheman|139|28
+Dhana Kalan|217|29
+Dhana Khurd|217|29
+Dhanakher|612|30
+Dhenka|62|31
+Dhankarpur|146|32
+Dhankpur|60|33
+Dankasa|353|34
+Dhana ka Pura|131|35
+Dhanna ka Pura|224|36
+Dhenka|470|37
+Dhankara|470|38
+Dhana ka Pura|97|39
+Dhankhawa|13|40
+Dhankot|63|41
+Dhankar|535|42
+Dhankna|315|43
+Dhanakwadi|350|44
+Dhankosa|335|45
+Dhankosatola|335|45
+Dhankhur|624|46
+Dhankuwari Khurd|566|47
+Dhankhori|55|48
+Dhankher|65|49
+Dhenki|62|50
+Dhankesra|348|51
+Dhanki Purwa|175|52
+Dhank Purwa|47|53
+Dhanka|332|54
+Dhankhar|233|55
+Dhankhua Khurd|154|56
+Dhankhua|154|56
+Dhankipur|154|56
+Dhankuti|325|57
+Dhankwa|92|58
+Dhankarpur|700|59
+Dhankamai|245|60
+Dhenkla|562|61
+Dhanqi|336|62
+Dhana ka Purwa|97|63
+Dhanak Purwa|233|64
+Dhankarpur|463|65
+Dhankharpur|359|66
+Dhenka|38|67
+Dhankahwa|700|68
+Dhankwa|38|69
+Dhankhapur|38|69
+Dhankha|461|70
+Dhankipur|337|71
+Dhankhari|465|58
+Dhankharia Titaria|634|72
+Dhanakpur|461|73
+Dhanakwara|466|74
+Dhana Khurd|210|75
+Dhankut|585|76
+Dankhun|180|77
+Dankukepura|348|78
+Denkwan|188|79
+Dhanakvadi|482|80
+Dhankheri|211|81
+Dhenko|142|82
+Dhenkotola|142|83
+Dhenko|142|83
+Dhanko|142|84
+Dhankhari|195|85
+Dhenka|299|26
+Dhank|417|86
+Dankoti|288|87
+Dhenkimunda|534|88
+Dhenkrapali|754|89
+Dhenka|59|90
+Dhanak|240|91
+Dhankora|349|92
+Dhankharwa|336|93
+Dhankesra|92|94
+Dankaput|734|95
+Dhankhar|46|96
+Denkisemili|168|97
+Danakota|734|95
+Denkada|377|98
+Dhankheri|86|99
+Dhanku|326|100
+Dhankol|346|101
+Dankuri|124|102
+Dhankholagaon|346|103
+Dhanak|124|104
+Dhenkli|23|105
+Danka Bigha|639|106
+Dhankoli|346|107
+Dhankanya|124|19
+Dhankholi|346|108
+Dhankhera|124|109
+Dank|450|110
+Dhankutwa|105|111
+Dhanakpura|443|112
+Dhankutwa|105|113
+Dhankutwa|105|114
+Dhankharaiya|95|115
+Dhanakpuri|322|116
+Dhankauni Arazi|101|117
+Dhankaunan|101|117
+Dhankauli|406|118
+Dhankarha|76|119
+Dhankutiya|76|120
+Dhankahi|110|121
+Dhankheri|63|122
+Dhanak Dobh|103|123
+Dhankaul|459|124
+Dhank Sirur|492|125
+Dhankheri|589|126
+Dhankitola|152|127
+Dhankaul|273|128
+Dhankaul|318|129
+Dhenkava|663|130
+Dhankar|314|131
+Dhankuria|396|132
+Dhankunda|396|133
+Dhankol|396|134
+Dhankhania|94|135
+Danna Kirni|611|136
+Dhankhera|296|137
+Dhankaul|15|138
+Dhankul Purwa|175|139
+Dhankapur|220|140
+Dhenkapur|220|141
+Dhankha|175|142
+Danakotipuram|430|143
+Dankarisahi|555|144
+Dhenkipadar|241|145
+Dhankheta|413|146
+Dhankara|398|147
+Dhankatoli|447|148
+Danekera|81|149
+Dhenkana|555|150
+Danka|273|151
+Dhenkdih|549|152
+Dhankatari|549|153
+Dhankaura|68|154
+Dhenkiam|37|155
+Danken|556|156
+Dhankalsahi|402|157

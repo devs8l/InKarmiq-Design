@@ -1,0 +1,363 @@
+|Mundwa|Kelapur|Runisaidpur|Suwasara|Badnagar|Hawai HQ|Valsad|Lahunipara|Betasing|Samanda|Rongram|Rongara|Demdema|Dambo Rongjeng|Diskit|Dadenggiri|Jeypore|Ron|Bhanjanagar|Nyoma|Payal|Sagri|Kharah Balli|Kargil|Uri|Muzaffarnagar|Hindoli|Malthon|Banda|Tirwa|Bidhuna|Chokpot|Parbatsar|Berasia|Ani|Theog|Kotkhai|Nerwa|Rohru|Solan|Morni ST|Pachhad|Nohra|Dadahu|Shalai|Kotkasim|Lachhmangarh|Mitrapura|Silwani|Sapotra|Nadoti|Nihal Singhwala|Badoda|Pachpahar|Gangrar|Jewar|Gautam Budh Nagar|Hoshiarpur|Bawani Khera|Reodar|Kalpa|Sironcha|Namchi|Dhamdha|Joura|Patiala|Deeg|Mathura|Khurja|Bharatpur|Sonakhan|Arjunda|Purna|Garhakota|Patera|Tendukheda|Patan|Jabalpur|Gotegaon|Gormi|Gohad|Kiraoli|Seoni Nagar|Lalitpur|Masalpur|Sabalgarh|Mania|Karahal|Farrukhabad|Chhibramau|Atrauli|Khirkiya|Mauranipur|Rajakhera|Jhiranya|Timarni|Lalganj|Bah|Sadar|Mugalsarai|Sakaldiha|Narwar|Ghazipur|Batiyagarh|Indergarh|Jhansi|Betul|Rajpur|Tumsar|Robertsganj|Dudhi|Amarpatan|Kothi|Jabera|Raghurajnagar Nagareey|Mirzapur|Handia|Gunnor|Meja|Koraon|Kaiserganj|Chandpur|Haidergarh|Dhoomakot|Sultanpur|Sakri|Colonelganj|Salon|Dalmau|Tarabganj|Sohawal|Moradabad|Bilsi|Bironkhal|Balrampur|Ramayampet|Bansi|Jaisinghpur|Bhiti|Rudhauli|Mehdawal|Pharenda|Allapur|Azamgarh|Gola|Bansgaon|Ghosi|Majholi|Bhaderwah|Kishtwar|Kathua|Kakira|Nurpur|Bhikangaon|Gangath|Bichhiya|Baihar|Firozpur|Salekasa|Rani|Amalner|Premnagar|Bagbahra|Sandila|Laharpur|Atholi Paddar|Churah|Pukhri|Chamba|Saho|Sihunta|Dhanora|Dharwala|Fatehpur|Raipur|Masuda|Pathariya|Mandi|Sunni|Jhalod|Palwal|Morang|Shikarpur|Tanda|Tonk Khurd|Bhatli|Bargarh|Attabira|Rae Bareli|Ramsanehighat|Gauriganj|Madhira|Anakapalle|Thuamul Rampur|Malkangiri|Mathili|Boipariguda|Munchingi Puttu|Koraput|Machh Kund|Nandapur|Gudari|Puttasing|Mentada|Salur|Ramabhadrapuram|Srikakulam|Laveru|Cheedikada|Pachore|Kalapipal|Artuna|Gangadtalai|Sojat|Bali|Jhabua|Nainital|Almora|Naubatpur|Bageshwar|Amber|Bareilly|Vijaynagar|Masaurhi|Bikramganj|Madanpur|Imamganj|Rompicherla|Ariari|Mohanpur|Akbarpur|Alauli|Misrikh|Chakarnagar|Tiryani|Guraru|Baisa|Barari|Thakurgangti|Kadwa|Rampurhat I|Srinivaspur|Varikuntapadu|Pennagaram|Karra|Murhu|Bundu|Torpa|Anandpur|Erki Tamar II|Champua|Bariyatu|Kuru|Kurdeg|Bolba|Barkagaon|Manoharpur|Saraikela|Mahulapada|Rairakhol|Raikia|Chakapada|Tarasingi|Diphu
+Rondonopolis|BR||5
+Rouen|FR||5
+Round Rock|US||5
+Roanoke|US||5
+Ron|476||4
+Ronse|BE||4
+Rondon do Para|BR||4
+Runan|CN||4
+Ronglong|CN||4
+Rongjiang|CN||4
+Rongxi|CN||4
+Ronnenberg|DE||4
+Ronda|ES||4
+Roanne|FR||4
+Runcorn|GB||4
+Romford|GB||4
+Rhondda|GB||4
+Rongo|KE||4
+Rongai|KE||4
+Rumphi|MW||4
+Rompin|MY||4
+Rundu|NA||4
+Rumbek|SS||4
+Ron Phibun|TH||4
+Ruangwa|TZ||4
+Round Lake Beach|US||4
+Run|125|1|3
+Ronhat|51||3|T
+Rongli|751||3|T
+Ronchin|FR||3
+Rhoon|NL||3
+Romblon|PH||3
+Roanoke Rapids|US||3
+Round Lake|US||3
+Ronkonkoma|US||3
+Rondebosch|ZA||3
+Runjha|1|2
+Runi Saiyadpur|48|3
+Runija|141|4
+Runija|21|5
+Rungarh|590|6
+Rumbak|160
+Ronvel|14|7
+Rontha|37|8
+Rongsanggiri|674|9
+Rongrenggiri|239|10
+Rongram|554|11
+Rongra|625|12
+Rongmachokgiri|554|13
+Rongjeng|239|14
+Rongdu|160|15
+Rongchugiri|554|16
+Rongat|777
+Rong|160
+Rondapolli|168|17
+Raun|307|18
+Rombha|241|19
+Roang|160
+Rhongo|160|20
+Rauni|153|21
+Raunapar|337|22
+Rumblan Pail|202|23
+Raung|617|24
+Rundan|324|25
+Roni Harjipur|129|26
+Ronija|292|27
+Ronda|73|28
+Ronra|73|29
+Raunsa|471|30
+Ronaha|462|31
+Rondapur|462|31
+Rongra Asimgiri|625|32
+Raondhi|125|33
+Runaha|304|34
+Runa|163|35
+Raon|163|35
+Roni|53|36
+Runreli|53|36
+Roni|53|37
+Raun|53|38
+Ronthi|53|39
+Runda|53|39
+Runan Godo|45|40
+Runja|516|41
+Runja|51|42
+Raundi|51|43
+Runja|51|44
+Runi|51|45
+Ronijo|345|46
+Ronpur|345|47
+Ronijapahar|345|47
+Ronija Jat|345|47
+Rungti|64|48
+Ronsara Ghati|88|49
+Ronsara|88|49
+Raundin|441|50
+Ronsi ka Barapura|441|51
+Ronsi|441|51
+Raonta|518|52
+Rundi|421|53
+Runji|198|54
+Rundiyan|282|55
+Raunija|563|56
+Roni|563|57
+Romblawala|215|58
+Runhat|306|59
+Raonakwara|50|60
+Runang|174|61
+Rompalli|366|62
+Rong|42|63
+Raunda|257|64
+Runipur|131|65
+Raungla|104|66
+Rauni|104|66
+Rund Khoh|312|67
+Ronchhi|139|68
+Ronda|294|69
+Rund Ikran|312|70
+Runjhuni|652|71
+Rauna|653|72
+Runj|106|73
+Runjha Tanda|1|2
+Ron|73|74
+Ronra|274|75
+Ronsra|274|76
+Raunsara|210|77
+Raunsara|210|78
+Ronsra|120|79
+Ronsri|120|79
+Rund ka Pura|307|80
+Rundh ka Pura|307|81
+Runkuta|353|82
+Runjhaitola|62|83
+Ronra|157|84
+Rundhpura|441|85
+Runghan|131|86
+Runghani|131|86
+Rundh ka Pura|440|87
+Raunri|421|88
+Runi Chursai|246|89
+Raunsa|471|90
+Runpan|349|91
+Rundha|462|31
+Raundhia|471|30
+Runjhun|535|92
+Roni|197|93
+Rundhpura|440|94
+Ronda|529|95
+Rundlai ki Dhani|535|96
+Roanpar|337|97
+Ronki ka Pura|353|98
+Raunan Khurd|13|99
+Rauna|566|100
+Raunsa|566|101
+Reonsa|566|100
+Rumpura Garhi|353|98
+Ronija|57|102
+Reonsa|236|103
+Ronsara|274|104
+Rundlai|535|96
+Rauni|270|105
+Ronija|197|106
+Rund Balaura|197|106
+Rondha|315|107
+Raundha|315|107
+Rauni|407|108
+Ronga|313|109
+Raump|624|110
+Raunakhari|624|111
+Rungawa|65|112
+Raunsara|120|76
+Raonta|65|113
+Reonjha|120|79
+Rond|274|114
+Rongwa|65|115
+Reona|135|116
+Rauni|348|117
+Rundh|107|118
+Roni|348|119
+Raunian|348|120
+Raundopur|336|121
+Rauniyan|301|122
+Rauni|325|123
+Rounderi Chhoti|240|124
+Raunderi Bari|240|124
+Ronian Dakhin|38|125
+Ronjan Pachchhim|38|125
+Ronian Purab|38|125
+Runmali|262|126
+Ruanri|233|127
+Runipur|92|128
+Raunsi|92|129
+Raunahi Manjha|233|130
+Raunahi|248|131
+Ronda|132|132
+Reonai|295|133
+Ruan|295|133
+Rauna Talla|240|134
+Rauna Malla|240|124
+Runwari|463|135
+Reonipalli|137|136
+Runwari|359|137
+Raunian|38|138
+Reonah|461|139
+Rauna|319|140
+Raunahi|319|140
+Rauna|634|141
+Runua|465|142
+Ronawe|461|143
+Ronpur|337|144
+Ronidiha|231|145
+Reaon|231|146
+Raundah Bhagwanpur|466|147
+Raunsra|210|148
+Reonjha|210|148
+Raunda|581|149
+Rund|585|150
+Ronambal Ler|180|151
+Rauni|288|152
+Raund|188|153
+Ronia|529|154
+Ronah|188|155
+Ronda|142|156
+Rondatola|335|157
+Raundiwala|244|158
+Rondha|365|159
+Rungatola|365|159
+Rungri|109|160
+Rundhati|205|161
+Rundla|650|162
+Ronra|417|163
+Raunagar|220|164
+Raunsipur|47|165
+Raun|585|166
+Rauni Got|288|167
+Runpal|288|167
+Raon|288|167
+Rundota|288|167
+Rundla|288|168
+Raun|288|169
+Rundla|288|170
+Rondi|288|169
+Rundega|288|169
+Rundhar|288|169
+Rundhera|288|171
+Rondawahi|366|172
+Runtha|288|170
+Rauni|288|170
+Raunl|288|173
+Rungri|288|173
+Raunaha|325|174
+Raonia|109|175
+Rundlai|351|176
+Raunakapa|657|177
+Runjh|143|178
+Raunri|53|179
+Rundi|409|180
+Rundhi|609|181
+Raunija|609|181
+Rongchil Dogri|174|182
+Runsi|294|183
+Raund Mazra|82|184
+Ronail Khurd|268|185
+Runipali|534|186
+Rungnia|534|187
+Runipali|534|188
+Raunsai Purwa|92|189
+Reondha|325|190
+Reunrhapur|700|191
+Rompimalla|178|192
+Rongalinayadupalem|735|193
+Raunpur|190|194
+Rongopiaguda|403|195
+Rongoniaguda|403|196
+Rongologuda|168|197
+Ronganiguda|734|198
+Rundiloputtu|734|198
+Ronganapuro|168|17
+Ronganiguda|168|17
+Rongomaliguda|168|199
+Ronginiguda|168|200
+Rongoguda|168|199
+Ronginiguda|168|201
+Rungudu|404|202
+Rumbatti|404|203
+Rompalle|377|204
+Rompalle|753|205
+Rongalivanivalasa|753|205
+Rompallevalasa|377|206
+Ronanki|40|207
+Rompivalasa|40|208
+Rongalinayudupalem|735|209
+Ronsala|86|210
+Ronsla|59|211
+Runia|326|212
+Ronwari|326|213
+Rundia|109|214
+Ronwara|109|215
+Rundkhera|199|216
+Runsi|124|217
+Raun|346|218
+Raunsil|124|217
+Raunia|103|219
+Runkhet|450|220
+Raundal|208|221
+Raundhi|322|222
+Ronmala|74|223
+Rauniya|103|224
+Rauni|76|225
+Runian|338|226
+Raunsa|238|227
+Rompicherla|752|228
+Raundi|459|229
+Raundaphar|459|229
+Raundawa|238|230
+Runnipur|119|231
+Raun|413|232
+Raundua|47|233
+Raunamau|47|233
+Raoni|249|234
+Rompalli|707|235
+Rauna|238|236
+Runki|94|237
+Rounia|411|238
+Runji|396|239
+Raunia|411|240
+Rongaipur|296|241
+Ronur|170|242
+Rompidodla|118|243
+Rompicherla|281|228
+Ronihalli|265|244
+Ronhe|618|245
+Ronhedih|618|245
+Runsilitoli|618|245
+Runju|618|245
+Rongo|618|246
+Rundai|632|145
+Ronredih|81|247
+Ronhe|618|248
+Rungikocha|52|249
+Runghi|52|249
+Romba|618|250
+Rungru|618|250
+Rundusai|179|251
+Ronhe|398|252
+Ronihatoli|399|253
+Ronrapani|395|254
+Rungudera|395|255
+Rontoli|395|255
+Ronhe|218|256
+Rongo|52|257
+Rundasai|455|258
+Ronjo|37|259
+Raun|68|260
+Rombha|402|261
+Rongomatia|402|262
+Runjagam|241|19
+Rombhapalli|241|19
+Ronogam|402|262
+Rongameru|241|263
+Rongkhelan|183|264
+Ronghang Arong|183|264

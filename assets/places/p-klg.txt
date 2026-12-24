@@ -1,0 +1,185 @@
+|Kalghatgi|Kotdwara|Dharampuri|Jaoli|Mahroni|Arsikere|Aurad|Chitapur|Digras|Hingoli|Kaij|Khejuri I|Gajwel|Mumbai|Buhana|Antagarh|Kalgachia|Bagshad|Theog|Deha|Tikar|Rohru|Solan|Saraswati Nagar ST|Tijara|Sapotra|Deogarh|Chomu|Dehradun|Gandai|Majalgaon|Ahmadpur|Tuljapur|Akkalkot|Bade Rajpur|Kalburgi|Muddebihal|Devadurga|Shahabad|Derapur|Sikandra|Malkapur|Khamgaon|Anjangaon Surji|Katangi|Mangawan|Bankhedi|Colonelganj|Uri|Maharajganj|Mahagaon|Rudhauli|Jabalpur|Shahpura|Sindkhede|Sillod|Paraswada|Kalanaur|Waraseoni|Churah|Durgkondal|Mahmudabad|Garhshankar|Lagru|Kotli|Sirsi|Siddhapura|Masuda|Krishangarh|Nagri|Jangla|Nalkheda|Sagar|Baramkela|Rikhanikhal|Raigarh|Mahasi|Vissannapet|Nekarikallu|Lanjigarh|Muniguda|Kashipur|Rayagada|Jami|Pusapatirega|Bhim|Pach Deuri|Bhorey|Kuchaikote|Bageshwar|Okhalkanda|Barun|Hanagal|Mundgod|Byadgi|Hirekerur|Koratagere|Doddaballapura|Bangalore (North)|Hosanagara|Karkal|Tirthalli|Sringeri|Mudigere|Chikmagalur|Chitradurga|Holalkere|Jagalur|Molakalmuru|Hunsur|Sulya|Hassan|Nagamangala|Piriyapatna|Pandavpura|Chandgad|Channarayapattana|Yemmiganur|Sakleshpur|Arkalgud|Somvarpet|Amritsar II|Madhogarh|Khanapur|Ankola|Honavar|Yellapura|Dighalbank|Kahalgaon|Channapatna|Kanakapura|Gangavaram|Shoolagiri|Nallampalli|Santhipuram|Tirupathur|Kanigiri|Balayapalle|Chamrajnagar|Bariyatu|Basia|Dindiguleast|Lalgudi|Peravurani|Kundurpi|Kudair|Bantala|Subalaya|Puruna Katak
+Calgary|CA||7
+Klagenfurt am Woerthersee|AT||5
+Kalgoorlie|AU||4
+Kalghatgi|264|1|3
+Kalagarh Project Colony|240|2|3
+Khalghat|266|3
+Kelghar|483|4
+Kelgawan|157|5
+Kallagundi|219|6
+Kalgupur|303|7
+Kalgi|229|8
+Kalgaon|1|9
+Kalgaon|363|10
+Kalegaon|297|11
+Kalagechhia|503|12
+Kalgur|677|13
+Kala Ghoda|615|14
+Kalgaon|196|15
+Kalgaon|394|16
+Kalgachia|381|17
+Khalgan|143|18
+Kalga|53|19
+Kalgaon|53|20
+Khalgar|53|21
+Kalgaon|53|22
+Kalaghat|45|23
+Kalgarh ka Majra|638|24
+Kalgaon|345|25
+Kalaguda|441|26
+Kalaghun|443|27
+Khalgan ki Dhani|208|28
+Khalagaon|569|29
+Kalagaon|569|29
+Kalegondia|743|30
+Kalegaonthadi|297|31
+Kalegaonwadi|367|32
+Kalegaon|111|33
+Kalegaon|44|34
+Kalgaon|654|35
+Kalagnur|229|36
+Kalagi Tanda|302|37
+Kalagi|302|37
+Kelagina Irabageri|91|38
+Kalgurki|229|8
+Kalgi Tanda|229|8
+Kalaganda|220|39
+Khalagaon|464|40
+Khalagaon|464|41
+Kalegaon|293|42
+Kalegaon|293|43
+Kalgohan|479|44
+Kalgaontola|335|45
+Kalgaon|335|45
+Kalgarh|78|46
+Kalgawan|216|47
+Kalhags Purwa|233|48
+Kalgai|324|49
+Khalgaon|92|50
+Kalgaon|1|51
+Khalga|319|52
+Khalgaia|319|52
+Kalgodi|210|53
+Kalgi Tola|400|54
+Kalgaon|262|55
+Kelgaon|480|56
+Kalegaon|335|57
+Kalgitola|400|54
+Kala Goraya|226|58
+Kalagota|335|59
+Kaleg|288|60
+Kalagaontola|394|61
+Kalagaon|394|61
+Khalgaon|47|62
+Kalgarh|215|63
+Khalag|188|64
+Kalag|143|65
+Kalgadde|18|66
+Kelgin Sarkuli|18|67
+Kelgin Kursi|18|66
+Kalgundikop|18|66
+Kalagira|351|68
+Khalag|45|69
+Khalgarh|393|70
+Kalgaon|53|71
+Kalgadde|18|67
+Kelgin Golgod|18|67
+Khelagaon|669|72
+Kelagina Golagodu|58|73
+Kalgar|18|67
+Kalgatar|755|74
+Kalgat|240|75
+Kalgamura|90|76
+Kalla Ganjauli|336|77
+Kalagara|750|78
+Kallagunta|752|79
+Kalaguda|190|80
+Khalguda|190|80
+Khalguda|404|81
+Kalagam|404|82
+Kalgam|404|83
+Kalagada|377|84
+Kalagayapeta|377|85
+Kalaguman ka Dhana|443|86
+Khalgaon|232|87
+Khalgaon|232|88
+Khalgaon|232|89
+Kalag|450|90
+Kalagar|124|91
+Khealganj|338|92
+Kalaguddi|475|93
+Kalgankop|18|94
+Kalgond|475|95
+Kalagond|475|96
+Kallaganhalli|24|97
+Kelginjuganhalli|329|98
+Kalgondanhalli|328|99
+Kelagina Besage|58|100
+Kelaginamane|494|101
+Kelagina Arasi|58|102
+Kelagina Kodagi|58|102
+Kalgudge|58|102
+Kalagodu|284|103
+Kalgod|284|104
+Kelagur|284|104
+Kelagul|284|104
+Kelaginahulavati|284|105
+Kelaganahalli|284|105
+Kelagur|284|105
+Kelgani|284|105
+Kalagere|283|106
+Kalagatta|283|107
+Kelagote|438|108
+Kelgote|283|106
+Kelaginahatti|283|109
+Kelaginakanave|283|109
+Kalegaudana Koppal|127|110
+Kelagina|276|111
+Kelaginachakote|276|111
+Kelaginabettangay|276|111
+Kelaganakoppal|219|112
+Kallagundi|140|113
+Kelagere|140|113
+Kelganhalli Koppal|127|114
+Kelganhalli|127|114
+Kalegaudanahalli|140|115
+Kalgandavadi|169|116
+Kallagere|219|117
+Kalagotla|162|118
+Kalgane|219|119
+Kelgalale|219|119
+Kelgalali|219|120
+Kalgalale|172|121
+Kala Ghanupur|342|122
+Kelga|206|123
+Kalgiri|317|124
+Kelgin Ben|18|125
+Kelginkeri|18|126
+Kalgadde|18|127
+Kalgar|18|66
+Kelgin Sasi|18|67
+Kalagachh|414|128
+Kalgiganj|314|129
+Kelgeri|495|130
+Kalegowdandoddi|495|130
+Kalegowdandoddi|495|131
+Kalegaudandoddi|495|131
+Kalagaturu|281|132
+Kallaguriki|487|133
+Kalegoundenur|265|134
+Kalaganuru|281|135
+Kalgudda|722|136
+Kalagotla|98|137
+Kalagunta|759|138
+Kallgana|493|139
+Kalgitoli|398|140
+Kelga|447|141
+Kalaganattampatti|488|142
+Kallagam|27|143
+Kalagam|31|144
+Kalagolimi|341|145
+Kalagalla|341|146
+Khalgan|553|147
+Kelgan|635|148
+Khalgadu|556|149

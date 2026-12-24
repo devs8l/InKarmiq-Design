@@ -1,0 +1,365 @@
+|Gohad|Kariapatti|Bhavnagar|Sankarankoil|Bilgram|Biswan|Thalavadi|Mulug|Koida|Kanksa|Bhuntar|Kashtigarh|Palanpur|Diamond Harbour I|Surankote|Vikas Nagar|Dhami|Narayanpur|Payal|Kannauj|Bagribari Pt|Sidli Pt|Haflong|Beltangady|Mhow|Aloosa|Kumarsain|Kotgarh|Gidderbaha|Narag|Junga|Kamrau|Rajgarh|Silwani|Bankhedi|Gadarwara|Chhindwara|Bhilwara|Khanpur|Choppadandi|Kotapally|Dera Bassi|Palari|Devadurga|Chhapara|Seoni|Kaddam Peddur|Bichhua|Kuhi|Palakurthy|Ajaigarh|Bah|Babai|Bhainsdehi|Bishrampur|Jinnaram|Narnoor|Sohagpur|Jamai|Jaunpur|Handia|Gunnor|Dhanaura|Bahraich|Payagpur|Colonelganj|Keolari|Dhanora|Rikhanikhal|Sakri|Papannapet|Awantipora|Mahore|Harraiya|Lambhua|Nautanwa|Khalilabad|Ghanghata|Burhanpur|Gorakhpur|Khajni|Soraon|Bhamragad|Badwara|Doda|Kathua|Billawar|Etapalli|Dhule|Fatehpur|Kanker|Zira|Jaijaipur|Sidhauli|Nawanshahr|Sihunta|Bichhiya|Nagrota Bagwan|Palampur|Panchrukhi|Baroh|Khundian|Yellapura|Panjehra|Bassi Pathana|Sirsi|Jhalod|Kirtinagar|Nanpara|Ramnagar|Salon|Ananthagiri|Golugonda|Rowthulapudi|Kalidindi|Tuni|Chodavaram|Nadendla|Sadar|Tadepalle|Bobbili|Badangi|Dewas|Kapadvanj|Meghraj|Santrampur|Bali|Arwal|Raipur|Almora|Parsa|Bhatpar Rani|Bhanoli|Bisauli|Budaun|Bilaspur|Pansemal|Sindkhede|Nawabganj|Bisalpur|Hussainabad|Laukaha|Mangalore|Sagar|Shikaripura|Ranibennur|Madhugiri|Tumakuru|Nelamangala|Magadi|Gauribidanur|Doddaballapura|Devanahalli|Kolar|Harihara|Channagiri|Tirthalli|Shivamogga|Narasimharajapura|Sringeri|Chikmagalur|Tarikere|Belur|Kasaragod|Asthawan|Davanagere|Holalkere|Chitradurga|Hiriyur|Holenarsipur|Krishnarajpet|Madhubani|Rajnagar|Kadur|Arsikere|Hassan|Hosdurga|Tribeniganj|Dandepally|Arkalgud|Channarayapattana|Nagamangala|Piriyapatna|Pandavpura|Mandya|Sawantwadi|Kowthalam|Guntakal|Devanakonda|Alur|Somvarpet|Dhone|Settur|Akkannapet|Amritsar II|Asifabad|Veenavanka|Shankarapatnam|Ellandakunta|Virajpet|Sulya|Ankola|Dobhi|Bahadurganj|Banmankhi|Amour|Pathargama|Godda|Farakka|Mayureswar I|Chinnasalem|Sidlaghatta|Maddur|Malavalli|Kanakapura|Channapatna|Kadiri|Mulbagal|Ramasamudram|Kuppam|Uthangarai|Polur|Vellore|Badvel|Chitvel|R K Pet|Nemili|Arakonam|Uthukkottai|Thiruvallur|Arani|Sankarapuram|Tiruvannamalai|Chetpet|Cheyyar|Kalavai|Melmalaiyanur|Kancheepuram|Maduranthakam|Vythiri|Sulthanbathery|Gundlupet|Talappilly|Gobichettipalayam|Uthukuli|Perundurai|Andimadam|Udayarpalayam|Kumbakonam|Mannargudi|Pattukkottai|Thiruvarur|Nagapattinam|Patratu|Tamar I|Palojori|Herhanj|Chandwa|Bhandra|Chanho|Lapung|Manur|Tiruvengadam|Palayamkottai|Natham|Marungapuri|Melur|Srirangam|Kulithalai|Iluppur|Ponnamaravathi|Thirumayam|Thiruppathur|Thirumangalam|Aruppukkottai|Ettayapuram|Sivaganga|Tiruchuli|Kamuthi|Kalaiyarkoil|Paramakudi|Kilakarai|Rajasingamangalam|Sathankulam|Aravakurichi|Tittakudi|Dindigulwest|Kattumannarkoil|Chidambaram|Mayiladuthurai|Sirkali|Manmangalam|Mohanur|Kalvarayan Hills|Telkoi|Gangavalli|Itamati|Supaul|Phulabani|Raikia|G. Udayagiri|Nayakote
+Malanje|AO||6
+Malang|ID||6
+Malambo|CO||5
+Malanville|BJ||4
+Malemba-Nkulu|CD||4
+Malemba|CD||4
+Melnik|CZ||4
+Malangawa|NP||4
+Malanday|PH||4
+Mlandizi|TZ||4
+Malanpur|307|1|3
+Mallankinar|436|2|3
+Malnate|IT||3
+Malanday|PH||3
+Melenki|RU||3
+Malango|SB||3
+Mlangali|TZ||3
+Malampaka|TZ||3
+Malanka|309|3|2
+Mel Nilidanallur|721|4
+Mallanwan|220|5
+Mallanpur|47|6
+Mallankuli|489|7
+Mallampalli|727|8
+Malhana|32
+Malangtoli|37|9
+Malandighi|709|10
+Malana|163|11
+Malan|581|12
+Malan|331|13
+Malancha|501|14
+Malhan|611|15
+Malangam|780
+Malhan|569|16
+Malangan|53|17
+Malaneddiguda|694|18
+Malanpur|153|19
+Malhan Purwa|471|20
+Malanduba|389|21
+Malandubi|546|22
+Malangpa|114|23
+Melantabettu|276|24
+Malendi|211|25
+Malangam|583|26
+Malendi|53|27
+Melan|53|28
+Mallan|478|29
+Malanon ki Ber|51|30
+Malan Shil|53|31
+Malani|51|32
+Malanabas Sankhu|280|33
+Malanwara|88|34
+Malhanwara|216|35
+Malhanwara|120|36
+Malhanwara|285|37
+Malan|308|38
+Malanwasa|198|39
+Mallannapalli|182|40
+Mallampet|683|41
+Malan|521|42
+Malani|652|43
+Malanayakanadoddi|91|44
+Malhanwara|62|45
+Malanjpur|62|46
+Mallannapet|691|47
+Malhanwara|285|48
+Malni|481|49
+Mallampalli|688|50
+Malhan Khera|107|51
+Malhan ka Pura|353|52
+Malhanwara|216|53
+Malni|315|54
+Mallantoli|110|55
+Mallampet|678|56
+Malangi|354|57
+Malni|216|58
+Malni|285|59
+Malhni|200|60
+Malhanpur|348|61
+Malhan|107|62
+Malangpura|562|63
+Mallanpur|336|64
+Mallanwan|336|65
+Malang Purwa|233|66
+Malhanwara|62|67
+Malhanwara|62|68
+Malangaon|240|69
+Malangaon Pada|262|70
+Mallampet|137|71
+Malangpur|610|72
+Malnar|614|73
+Malhni|319|74
+Malanga Khan|38|75
+Malhanipur|465|76
+Malend|634|77
+Malend|634|78
+Malnanpur Nathan Patti|337|79
+Malang Than|231|80
+Malhanpar|231|81
+Malang ka Takiya|348|82
+Malampodur|366|83
+Malanga|366|83
+Malhan|543|84
+Malnai|581|85
+Malani|180|86
+Malendi|180|87
+Malengatta|366|88
+Malane|262|89
+Malhania|188|90
+Malana|331|13
+Malanjkurum|394|91
+Malang Shahwala|244|92
+Malani|754|93
+Mallanpur|47|94
+Malna|522|95
+Malhangraon|288|96
+Malanjhola|142|97
+Malan|188|98
+Mallanwan|325|90
+Malnia|325|90
+Malenta|188|99
+Malnu|188|100
+Malana|188|101
+Malhan|188|102
+Malanjaddi|18|103
+Malheni|45|104
+Malanpur|477|105
+Malenhalli|18|106
+Malanji|18|106
+Melania|409|107
+Malana|33|108
+Malangshah|336|109
+Malne Chamar Purwa|47|6
+Mallanpur|325|110
+Malnarad Purwa|92|111
+Malampeta|734|112
+Mallampeta|735|113
+Mallampeta|756|114
+Mallampudi|741|115
+Mala Narasapuram|756|116
+Mallampeta|735|117
+Mallampad|752|118
+Melanda|190|119
+Mallampudi|227|120
+Mallammapeta|377|121
+Mallammapeta|377|122
+Mallempeta|178
+Malandia|268|123
+Melan Muwara|176|124
+Melana|663|125
+Malanpur|662|126
+Malnu|109|127
+Malangaganj|639|128
+Malni|109|129
+Malni ki Baria|109|129
+Malni|346|130
+Malnapur|66|131
+Malhni|269|132
+Malan|346|133
+Malampur|295|134
+Mallanpur|295|135
+Malan Khera|82|136
+Melan|532|137
+Melana|262|138
+Mallanpur|322|139
+Mallanpur|101|140
+Melanbandh|110|141
+Malantola|152|142
+Melangadi|276|143
+Melanduru|58|144
+Mallenahalli|58|145
+Malnaikanhalli|475|146
+Mallenahalli|24|147
+Malenhalli|24|148
+Mallanhalli|24|148
+Melangavimatta|329|149
+Mallanapalya|495|150
+Malenahalli|491|151
+Mallenhalli|329|152
+Mallanayakanpalya|329|152
+Mallenahalli|491|151
+Melnayakanhalli|329|152
+Mallenhalli|329|153
+Mallandhalli|170|154
+Mallanayakanahalli|438|155
+Melanaikankatte|438|156
+Malandur|58|157
+Malankira|276|24
+Malnadikoppa|58|158
+Malana Guddekoppa|58|157
+Malandur|284|159
+Mel Narasipur|284|159
+Malnadu|284|160
+Malenahalli|58|158
+Malanduru|284|161
+Mallenahalli|284|162
+Mallenahalli|219|163
+Mallampare|515|164
+Mallankadap|515|164
+Malenki|515|164
+Malanwan|123|165
+Mallenahalli|438|166
+Mallenahalli|283|167
+Mallenahalli|283|168
+Mallana Malige|283|169
+Mallenahalli|219|170
+Mallenahalli|140|171
+Malangia|152|172
+Malhanna|152|173
+Mallenahalli|284|174
+Mallenahalli|219|175
+Malenahalli|219|163
+Mallenahalli|219|176
+Mallanayakanahalli|219|176
+Mallenahalli|283|177
+Malhanwa|371|178
+Mallampet|683|179
+Malenahalli|219|176
+Mallenahalli|219|180
+Mallanayakanahalli|219|170
+Mallenahalli|219|181
+Mallanayakanahalli|140|182
+Mallenahalli|140|182
+Malangi|127|183
+Mallenahalli|140|184
+Mallenahalli|140|185
+Malenahalli|140|184
+Malanvadi|368|186
+Mallanathapura|140|182
+Mallanayakanakatte|140|185
+Mallanahattu|162|187
+Mallenipalle|341|188
+Mallenakunta|162|189
+Mallenhalli|219|190
+Mallenhalli|172|191
+Malambi|172|191
+Mallampalle|748|192
+Malanayukanahalli|341|193
+Mallampalli|677|194
+Malanwali|342|195
+Malangundi|707|196
+Mallannapalli|182|197
+Malangur|182|198
+Mallannapalli|182|199
+Mallambatti|172|200
+Melnad|276|201
+Mallani|18|202
+Malanpur|238|203
+Malani|414|204
+Malania|94|205
+Malhna|94|206
+Mal Nistara|396|207
+Malna Kita|396|208
+Malancha|418|209
+Malancha|296|210
+Melnariyappanur|719|211
+Mallenhalli|491|212
+Malanpalya|495|150
+Mallanayakanhalli|140|213
+Malnathpur|140|214
+Mallenhalli|495|215
+Malangeri|495|216
+Mallammapalle|758|217
+Mallandahalli|170|154
+Mallanayakanahalli|170|218
+Malenattam|736|219
+Mallanuru|281|220
+Mallampatti|487|221
+Melnambiyapattu|430|222
+Melninjamanthai|429|223
+Mallampeta|278|224
+Mallempalli|736|225
+Melandaparai|422|226
+Melanturai|720|227
+Melandaikhandigai|720|228
+Malandur|422|229
+Melnallattur|422|230
+Melanur|422|230
+Melnagar|430|231
+Melandal|719|232
+Melnakkarai|430|233
+Melanur|430|234
+Melnagarambedu|430|235
+Melnelli|720|236
+Melnemmilli|430|235
+Mallandi|432|237
+Melnemali|432|237
+Melnandivambadi|430|234
+Melambi|431|238
+Melnarama|430|235
+Melnattam|718|239
+Malankara|356|240
+Malankara|356|241
+Mallanhundi|493|242
+Malanga|485|243
+Malampadam|485|243
+Mallanayakkanpalaiyam|489|244
+Mallankattupudur|629|245
+Mallanayakkanur|629|245
+Mallanayakkanur|489|246
+Mel Neduvaynattam|486|247
+Melanikkuli|486|248
+Malangankudiyiruppu|486|248
+Mel Nagappadi|31|249
+Mel Nattam|437|250
+Mel Nammankurichchi|31|251
+Melanangarai|437|252
+Melenangudi|380|253
+Mel Nagore|380|253
+Melani|632|254
+Malhan Bhiuadih|81|255
+Malandih|557|256
+Malhantoli|398|257
+Malhan|398|258
+Malangtoli|399|259
+Melani|81|260
+Malangpur|81|261
+Mel Narikkudi|469|262
+Mel Nalantila|721|263
+Mel Nattam|469|264
+Mallanayakkanpatti|488|265
+Malampatti|27|266
+Mlampatti|151|267
+Malampatti|151|267
+Malangudi|27|268
+Mel Nangavaram|490|269
+Malampatti|96|270
+Melanilai|96|271
+Malampatti|96|271
+Malampatti|96|272
+Mallangudi|96|272
+Malampatti|434|273
+Melanilaipatti|96|272
+Mallampatti|151|274
+Mallampatti|436|275
+Mel Nambipuram|378|276
+Malampatti|434|277
+Mel Nedungulam|434|277
+Mel Endal|436|278
+Mel Nariyan|83|279
+Melandaikulam|434|280
+Melendal|83|281
+Malangudi|83|282
+Mel Endal|83|283
+Melanochikulam Sanarkudi|378|284
+Mallanattam|490|285
+Melnemali|433|286
+Mallanampatti|488|287
+Mel Nedumbur|433|288
+Mel Anuvambattu|433|289
+Mel Nallur|723|290
+Mel Nangur|723|291
+Mallampalaiyam|490|292
+Mallampalaiyam|355|293
+Mel Nilaiyur|719|294
+Melambur|719|294
+Malanda|179|295
+Mallankadu|70|296
+Melamba|555|297
+Malhani|371|298
+Malangipria|402|299
+Malhanaju|402|300
+Malangsuga|402|301
+Malangtoli|179|302

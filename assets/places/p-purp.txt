@@ -1,0 +1,659 @@
+|Jangipara|Bhind|Kheragarh|Sepau|Baseri|Dhaulpur|Phulpur|Raniganj|Fatehabad|Rajakhera|Ambah|Morena|Bah|Porsa|Sadar|Chandauli|Talbehat|Fatehpur|Patti|Machhlishahr|Aurai|Rajatalab|Koraon|Kaiserganj|Bahraich|Payagpur|Colonelganj|Ikauna|Tarabganj|Gonda|Maharajganj|Haidergarh|Sirauli Gauspur|Ramsanehighat|Rae Bareli|Tiloi|Musafirkhana|Gauriganj|Sultanpur|Amethi|Unchahar|Kanpur|Narwal|Kunda|Salon|Dalmau|Lalganj|Rudauli|Baldirai|Sohawal|Pratapgarh|Bhinga|Balrampur|Utraula|Mankapur|Domariyaganj|Faizabad|Harraiya|Bhiti|Akbarpur|Lambhua|Shahganj|Kadipur|Bhanpur|Basti|Tanda|Jalalpur|Rudhauli|Khalilabad|Mehdawal|Ghanghata|Burhanpur|Allapur|Martinganj|Nizamabad|Barhaj|Allahabad|Karchhana|Kasdol|Sinapali|Khariar|Saraipali|Ambabhona|Loisinga|Bargarh|Jharsuguda|Lakhanpur|Dhama|Bheden|Nanpara|Mahasi|Araku Valley|Samastipur|Chhorahi|Rampurhat I|Sakra|Ramsar|Maduranthakam|Uthiramerur|Modakkurichi|Udayarpalayam|Rengali|Kamuthi|Sankarapuram|Kallakkurichi|Motunga|Reamal|Phiringia|Tikabali
+Purepero de Echaiz|MX||4
+Phurphura|214|1
+Pura Peoli|307|2
+Pura Fateh|353|3
+Pura Pransukh|440|4
+Pura Prabo|440|5
+Pura Pataur|440|5
+Pura Patiram|440|6
+Pura Fauj Shah|348|7
+Pura Pande|348|7
+Pura Pande|97|8
+Pura Pachhan|353|9
+Pura Patiram|440|10
+Pura Prohtan|440|10
+Pura Paka|440|10
+Pura Palu|131|11
+Pura Parasar|131|12
+Pura Pakka|131|12
+Pura Parja|353|13
+Pura Phulsahai|131|14
+Pura Parohitan|131|14
+Pura Par|13|15
+Pura Para Saran|353|13
+Pura Pitam|353|13
+Pura Purtin|353|13
+Pura Paler|353|13
+Pura Panora|566|16
+Pura Pachauni|157|17
+Pura Parma|245|18
+Pura Panthuwa|245|18
+Pura Pataha|245|18
+Pura Pande|97|19
+Pura Pratap Shah|200|20
+Pura Partab|467|21
+Pura Pandit|13|22
+Pura Pande|348|23
+Pura Parag Gadaria|336|24
+Pura Pandit|336|24
+Pura Fateh Sheikh|336|24
+Pura Purai Murao|336|25
+Pura Parshad Chamar|336|25
+Pura Parag Chaudhri|336|25
+Pura Panchu|336|25
+Pura Pachasa|336|24
+Pura Pirthi Singh|336|24
+Pura Patesia Chain|336|24
+Pura Pasi|336|24
+Pura Parshad|336|24
+Pura Pahalwan|336|24
+Pura Panwaran|336|24
+Pura Paltan|336|24
+Pura Pathan|336|24
+Pura Parasan|336|24
+Pura Paltan Singh|336|24
+Pura Pachalki|336|24
+Pura Pande|336|24
+Pura Parwani Ahir|336|24
+Pura Pancha Ahir|336|24
+Pura Prem Das|336|24
+Pura Firoz Shahpur|336|24
+Pura Parag|336|24
+Pura Pahlad|336|24
+Pura Paidami|336|26
+Pura Partab|336|26
+Pura Paragi Lunia|336|24
+Pura Pasian|233|27
+Pura Pande|233|27
+Pura Parag|233|27
+Pura Pathak|233|27
+Pura Parag Ahir|233|27
+Pura Patab|233|27
+Pura Pirthi Singh|336|26
+Pura Pathab|336|26
+Pura Piparia|336|26
+Pura Patraha|336|26
+Pura Paltan Singh|336|26
+Pura Pande|336|26
+Pura Param Ahir|336|25
+Pura Pargas Kurmi|336|26
+Pura Fatu|336|25
+Pura Pachperwa|336|26
+Pura Pandit|336|26
+Pura Pusu|336|26
+Pura Parag Ahir|336|26
+Pura Parag|336|25
+Pura Fateh Singh|336|24
+Pura Pathanan|336|26
+Pura Parao|336|24
+Pura Pahalwan Ahir|336|24
+Pura Pashajit|336|24
+Pura Fakir Mahto|336|24
+Pura Parshadi|336|24
+Pura Parshad Murao|336|25
+Pura Fateh Bahaduh|336|25
+Pura Parbhunath|336|26
+Pura Pathan|336|26
+Pura Parag Ahir|336|25
+Pura Paragdat|336|24
+Pura Pahia Chak|336|24
+Pura Pilank Singh|336|25
+Pura Panda Chak|336|24
+Pura Parag|358|28
+Pura Puran|233|27
+Pura Fakir Khan|233|27
+Pura Paidani|233|27
+Pura Parahian|233|27
+Pura Palhai|233|27
+Pura Parsan|233|27
+Pura Pachchhim|233|29
+Pura Patan Din|233|29
+Pura Pirahia|233|30
+Pura Parag Tiwari|233|30
+Pura Pathan|233|30
+Pura Fakir|233|27
+Pura Parsan Pande|233|27
+Pura Pasi|233|27
+Pura Pandit|233|27
+Pura Panchu|233|29
+Pura Parsi|233|30
+Pura Paltan|233|30
+Pura Palan|233|30
+Pura Palia|92|31
+Pura Panun|325|32
+Pura Pathak|325|33
+Pura Pir|325|33
+Pura Pharma|325|34
+Pura Patal|325|32
+Pura Pandit|325|32
+Pura Parag Dat|92|35
+Pura Puran Ram Ahir|92|35
+Pura Fateh Bahadur Singh|92|35
+Pura Pandit|92|35
+Pura Puran|92|35
+Pura Puranganj|92|31
+Pura Parshad|92|31
+Pura Pande|92|31
+Pura Parmal|92|35
+Pura Pheru|92|35
+Pura Palja|92|35
+Pura Fursat Singh|92|31
+Pura Pandit|92|31
+Pura Pahalwan|92|31
+Pura Pheru|92|31
+Pura Parshad|92|35
+Pura Paturia|92|35
+Pura Pehar Shah|700|36
+Pura Pandi|700|36
+Pura Parshad|700|36
+Pura Pran|700|36
+Pura Fateh Singh|700|36
+Pura Pahlwan|700|37
+Pura Pemshah|700|37
+Pura Parwani|700|37
+Pura Pande|700|37
+Pura Prag|700|37
+Pura Phatak|700|38
+Pura Pandit|700|38
+Pura Pandit|700|37
+Pura Panwar|38|39
+Pura Pandit|38|39
+Purepur|38|39
+Pura Pem|38|39
+Pura Pande|700|40
+Pura Pahi|38|39
+Pura Pande|38|39
+Pura Parauti|38|39
+Pura Fida|38|39
+Pura Parshad|92|41
+Pura Pahilwar|186|42
+Pura Pasi|186|43
+Pura Pase|186|42
+Pura Pirthi Singh|233|27
+Pura Parsain|233|27
+Pura Patkhan|233|27
+Pura Pahlad Singh|233|27
+Pura Parwan Singh|336|26
+Pura Parag|336|26
+Pura Pakri|336|26
+Pura Pal|336|26
+Pura Paltan|336|26
+Pura Paragi|336|26
+Pura Paltan|233|27
+Pura Phali|233|27
+Pura Pirthi|233|27
+Pura Pathak|233|30
+Pura Pandit|233|30
+Pura Pasi|336|26
+Pura Pujera|336|26
+Pura Purai|336|26
+Pura Pande|358|28
+Pura Panchu|233|27
+Pura Pancham|336|26
+Pura Pasi|358|28
+Pura Pande|325|34
+Pure Pitambar Pande|92|41
+Pure Parbat|92|41
+Pure Pande|92|41
+Pure Pirgulam|97|44
+Pure Farjulal|92|45
+Pura Fateh Bahadur|92|35
+Pura Partab Singh|92|35
+Pura Panchi|92|46
+Pura Pande|92|46
+Pura Paran Singh|92|46
+Pura Paharpur|92|46
+Pura Paragi|92|47
+Pura Pahar Singh|92|46
+Pura Parshadi Ahir|92|46
+Pura Pasin|92|46
+Pura Fateh Bahadur Anba|92|46
+Pura Aftabnagar|92|46
+Pura Fursat|92|46
+Pura Pechkhara|92|46
+Pura Phuddi|245|18
+Pura Fateh|245|18
+Pura Parasrampur|92|46
+Pura Fazal Ali|92|46
+Pura Pandaria|92|46
+Pura Pandit|92|46
+Pura Puran|92|46
+Pura Pindor|92|35
+Pura Pasi|92|35
+Pura Pawaran|92|35
+Pura Pirthi Singh|92|35
+Pura Paran Tiwari|92|35
+Pura Pirthi Lal|92|46
+Pura Parshad|92|46
+Pura Fakira|92|46
+Pura Pancham Singh|92|35
+Pura Patkan|92|35
+Pura Pir Muhammad|92|47
+Pura Patai|92|35
+Pura Pandit|325|34
+Pura Pahalwan|325|34
+Pura Parbat Rai|248|48
+Pura Palharan|325|32
+Pura Fakir Shah|325|32
+Pura Parag Tiwari|325|32
+Pura Parshad|325|32
+Pura Pathan|700|37
+Pura Fursat Singh|325|32
+Pura Parag Dat|325|32
+Pura Fakir Chand|700|37
+Pura Pasi|325|32
+Pura Pasi|700|36
+Pura Partab|700|37
+Pura Paha|700|37
+Pura Paran Chaudhri|248|48
+Pura Pahli Goria|700|37
+Pura Paroti Gadaria|700|37
+Pura Pitai|700|37
+Pura Fateh|700|37
+Pura Parshad Gadaria|700|37
+Pura Phallu|700|37
+Pura Parag Tiwari|700|37
+Pura Panchu Das|700|37
+Pura Patti|700|37
+Pura Paturia|700|37
+Pura Fateh Singh|700|37
+Pura Fakiri|700|37
+Pura Paroti|700|37
+Pura Pande|38|49
+Pura Parsan Ahir|248|48
+Pura Fursat|248|48
+Pura Pandit|248|48
+Pura Fursat Awasthi|248|48
+Pura Patan Dih|248|48
+Pura Poni|248|48
+Pura Purbian|233|27
+Pura Pargash Singh|233|27
+Pura Parichhan|233|27
+Pura Pimani|248|48
+Pura Putlian|233|27
+Pura Pande|233|29
+Pura Pandit|233|29
+Pura Pargas|233|29
+Pura Pandit Balesar|233|29
+Pura Palwar|233|29
+Pura Pokhai Tiwari|233|29
+Pura Parmod Singh|233|29
+Pura Pandit|248|50
+Pura Fakir|233|29
+Pura Pande|700|38
+Pura Phalha|700|38
+Pura Parsi|700|40
+Pura Padmi|700|40
+Pura Pandit|700|40
+Pura Pode|700|40
+Pura Pim|700|40
+Pura Pahde|700|40
+Pura Parmeshar|97|51
+Pura Pitambar|700|40
+Pura Fakir|700|40
+Pura Parshad|358|52
+Pura Puran Kahar|358|28
+Pura Pandit|463|53
+Pura Pasi|463|53
+Pura Panchu Ahir|463|53
+Pura Pujeru|358|28
+Pura Pilai|233|30
+Pura Pande|233|30
+Pura Pasi|233|30
+Pura Parbhu|233|30
+Pura Pan Patti|233|30
+Pura Pan|233|30
+Pura Padri|233|30
+Pura Pemai|233|30
+Pura Pera Tal|233|30
+Pura Panchu|233|30
+Pura Parsan|233|30
+Pura Pandit Bindraban|233|30
+Pura Pachhim|233|30
+Pura Purania|233|30
+Pura Pandit|463|54
+Pura Phulwari|233|30
+Pura Parshadl|233|30
+Pura Pargas Singh|233|30
+Pura Patraj|233|30
+Pura Puran|233|30
+Pura Palgi|233|30
+Pura Pardani|233|30
+Pura Parmeshar Singh|233|29
+Pura Parauti|233|29
+Pura Pasi|233|29
+Pura Paidami|233|29
+Pura Paltan Singh|233|29
+Pura Panai|233|30
+Pura Parag|233|30
+Pura Phenku|233|30
+Pura Pahlipar|233|30
+Pura Parag Singh|233|55
+Pura Paltan|233|29
+Pura Fateh Singh|233|29
+Pura Palal|233|30
+Pura Parwani|233|30
+Pura Paltu|233|30
+Pura Pal|233|30
+Pura Phul Singh|233|30
+Pura Pathan|233|55
+Pura Pathan|233|29
+Pura Paltu|233|29
+Pura Pande|463|54
+Pura Fakir Muhammad|463|54
+Pura Prag|463|54
+Pura Fakir|463|54
+Pura Paltan|463|54
+Pura Pande Jot|359|56
+Pura Pachperwa|463|54
+Pura Panchu Ahir|463|54
+Pura Pipri|463|54
+Pura Patkauli|463|54
+Pura Pachai|233|55
+Pura Pasi|233|55
+Pura Pande|233|55
+Pura Pandit|233|55
+Pura Purab|463|54
+Pura Patli|463|54
+Pura Fakir Khatik|463|54
+Pura Fateh Chaudhri|463|54
+Pura Fajil|463|54
+Pura Parsha Bhar|463|54
+Pura Panchu|463|54
+Pura Pawar|463|54
+Pura Pasi|463|54
+Pura Pukhram|233|55
+Pura Pitambar|463|54
+Pura Pahli|233|29
+Pura Piasi|233|29
+Pura Paroti|233|29
+Pura Patak|233|29
+Pura Palai Murao|233|29
+Pura Padan Ahir|233|29
+Pura Patan|233|29
+Pura Parshadi Kanaujian|233|29
+Pura Patan Ahir|233|29
+Pura Pasian|248|57
+Pura Panchan|233|29
+Pura Paragi|233|29
+Pura Pokhai|233|29
+Pura Parsan Pande|233|29
+Pura Puroti|233|29
+Pura Patadin Murao|233|29
+Pura Parag Murao|233|29
+Pura Padaral|233|29
+Pura Paltan Pasi|233|29
+Pura Parsaha|233|29
+Pura Paitar Thakur|233|29
+Pura Parmodh Singh|233|29
+Pura Parwani|233|29
+Pura Patan Murao|233|29
+Pura Fatehpur|233|29
+Pura Pausala|233|29
+Pura Pancham|233|29
+Pura Patai|38|49
+Pura Farman|97|19
+Pura Fakir|38|39
+Pura Pheru|319|58
+Pura Palai|319|58
+Pura Pahlad Das|319|58
+Pura Pargas|461|59
+Pura Phali|461|59
+Pura Pran|461|59
+Pura Prag|461|59
+Pura Pakaria|461|59
+Pura Parmodh|461|59
+Pura Pande|461|59
+Pura Pande|461|60
+Pura Pande|38|61
+Pura Pandit|38|61
+Pura Fakir|97|19
+Pura Patak|200|62
+Pura Partab Shah|38|63
+Pura Pandit|200|62
+Pura Pachchhim|38|63
+Pura Pande|200|62
+Pura Patan Kurmi|319|58
+Pura Pakardihwa|319|58
+Pura Pipra Kazi|319|58
+Pura Fakir|319|58
+Pura Patesar Misr|319|58
+Pura Pipra Zabti|319|64
+Pura Paltan|319|65
+Pura Pabhunath|319|65
+Pura Pande|319|58
+Pura Parag|461|66
+Pura Phagu|461|66
+Pura Fazilpur|461|66
+Pura Pasian|461|66
+Pura Pandit|461|60
+Pura Punthar|461|66
+Pura Pande|461|66
+Pura Pathania|461|66
+Pura Pitam|461|66
+Pura Pachai|319|65
+Pura Parshad|319|65
+Pura Parao|319|65
+Pura Parshao|461|60
+Pura Patan|461|60
+Pura Palchhan|461|60
+Pura Pahli|461|60
+Pura Pidhia|461|67
+Pura Padarath|461|67
+Pura Pandit|461|67
+Pura Parag|461|67
+Pura Pitambar|461|66
+Pura Fazal Husain|461|66
+Pura Parsan|461|66
+Pura Pandit|461|66
+Pura Pande|461|67
+Pura Pandit|38|63
+Pura Pathan|200|62
+Pura Palwaran|200|62
+Pura Pathak|200|62
+Pura Paran|337|7
+Pura Paturia|38|63
+Pura Pandit|337|7
+Pura Pande|337|7
+Pura Purab|337|7
+Pura Pachchhim|337|7
+Pura Painda Kharahra|319|68
+Pura Parsohia|634|69
+Pura Pajra Baheri|634|70
+Pura Pipra Gobind|634|69
+Pura Pachpokharia|634|69
+Pura Pachpera|634|69
+Pura Parsawa|634|69
+Pura Pardeswa|634|69
+Pura Pathak|319|65
+Pura Palti|319|65
+Pura Pathak|461|66
+Pura Pausala|319|65
+Pura Parag|319|65
+Pura Fakir|319|65
+Pura Pande|319|65
+Pura Panchu|319|65
+Pura Purab|319|65
+Pura Pirtha Rai|319|65
+Pura Pandit|319|65
+Pura Paltan|634|71
+Pura Phalu|634|71
+Pura Pande|634|71
+Pura Pal|634|71
+Pura Panchu|634|69
+Pura Pandit|337|72
+Pura Pande|337|72
+Pura Pachchhim|461|73
+Pura Pachehhim|337|7
+Pura Paturia|337|7
+Pura Paturia|337|74
+Pura Pheran|337|7
+Pura Pathan|337|7
+Pura Pande|337|75
+Pura Padarath|337|75
+Pura Parsu|337|72
+Pura Pachchhim|337|75
+Pure Pandit|92|45
+Pure Pran|97|44
+Pure Fatehsingh|97|47
+Pure Polaha|97|47
+Pure Prashan|97|44
+Pura Patu Ahir|269|76
+Pure Pangal|97|51
+Pure Pitai|97|51
+Pura Parayo|348|77
+Pura Pande|348|78
+Pura Fateh Muhammad|348|77
+Phurphundi|652|79
+Porapadar|525|80
+Porapali Khurd|525|81
+Purapali|417|82
+Purapali|534|83
+Purapadar|334|84
+Purpali|534|85
+Purapali|401|86
+Purhapali|401|87
+Purapara|68|88
+Purapali|534|89
+Pura Pandit|336|90
+Pura Pasi|336|90
+Pura Parshadi|336|90
+Pura Pandit|336|91
+Pura Parshad Singh|336|91
+Pura Patail|336|91
+Pura Pathak|336|91
+Pura Fakir|336|91
+Pura Pirthipal Singh|336|91
+Pura Parman|336|91
+Pura Patna|336|91
+Pura Pathanan|336|91
+Pura Piag|336|91
+Pura Pahili|92|35
+Pura Parsa|92|41
+Pura Fateh Bahadur|92|41
+Pura Pandit|92|41
+Pura Pandi|92|41
+Pura Phui Singh|92|41
+Pura Parshad Singh|92|41
+Pura Parasrampur|92|45
+Pura Parag|92|45
+Pura Apta|92|41
+Pura Parhari|92|45
+Pura Purai|92|35
+Pura Pir Khan|92|45
+Pura Pirthi|92|45
+Pura Fursat|92|45
+Pura Pandit|92|45
+Pura Paim Singh|92|45
+Pura Puran Ahir|92|45
+Pura Palmer Sahib|92|45
+Pura Parj|92|45
+Pura Patkan|92|45
+Pura Paithan|700|36
+Pura Patarwan|92|45
+Pura Pasi|92|45
+Pura Parshad Upadhia|92|45
+Pura Pathak|92|45
+Pura Pindwa|92|45
+Pura Pathai|92|45
+Pura Pande|325|33
+Pura Pathan|700|36
+Pura Phawanidin Pande|700|36
+Pura Pandit|700|36
+Pura Pirzade|700|36
+Pura Pasai Misr|700|37
+Pura Pahalwan|700|36
+Pura Pukrihar|700|36
+Pura Pancham Singh|700|38
+Pura Pheru Dikhit|700|38
+Pura Paliharan|700|36
+Pura Patkhan|700|38
+Pura Fakir Shah|700|37
+Pura Fursal Barhai|700|38
+Pura Pachak|700|38
+Pura Parshad Lodh|700|38
+Pura Purauli|700|38
+Pura Pashad Singh|700|38
+Pura Paltan|700|38
+Pura Parag Pande|700|38
+Pura Palwaran|700|38
+Pura Parshad Misr|700|38
+Pura Pancha Ahir|700|37
+Pura Parsan Bais|700|37
+Pura Pirthi Pal Singh|700|37
+Pura Pudai Upadhia|700|38
+Pura Pudai Ahir|700|38
+Pura Palwar|700|38
+Pura Pathak|700|38
+Pura Paragdat Diwan|700|38
+Pura Pahlad Pasi|700|37
+Pura Fateh|700|38
+Pura Pirthi|700|37
+Pura Pancham Pasi|700|37
+Pura Pasian|700|37
+Pura Pinditan|700|38
+Pura Pitai|92|45
+Pura Pande|92|45
+Pura Pancham Singh|92|45
+Pura Palwar|92|45
+Pura Faujdar|92|45
+Pura Parag Singh|92|45
+Pura Parshad|92|45
+Pura Pran Singh|97|47
+Pura Fateh Singh|92|45
+Pura Pir Bakhsh|97|47
+Pura Pipri|97|47
+Pura Pandit|97|47
+Pura Pahalwan|97|47
+Pura Fursat Singh|92|45
+Pura Parag Pande|92|45
+Pura Partab Singh|97|47
+Pura Paltan|97|47
+Pura Pancham Sing|97|47
+Pura Pande|97|47
+Pura Prem|700|38
+Pura Fazil|700|38
+Pura Fakir|700|38
+Pura Purab|97|47
+Pura Purandar|97|47
+Pura Puntt Lal|97|47
+Pura Fateh|97|47
+Pura Pathak|97|47
+Pura Purkha|700|38
+Pura Pal|700|38
+Pura Parshad Singh|700|38
+Pura Pandit Udairaj|700|38
+Pura Pran|97|47
+Pura Parsbad|97|47
+Pura Piasi|97|47
+Pura Parag Shukul|97|47
+Pura Pran Nath|700|38
+Pura Passian|700|40
+Pura Parmodhi|700|38
+Pura Fakiran|700|38
+Pura Parag|700|38
+Pura Parag Tiwari|700|38
+Pura Pukhai|700|40
+Pura Pudai Pathak|700|40
+Pura Pirthi Bais|97|47
+Porpuja|734|92
+Forpura|69|93
+Purpathar|318|94
+Purapara|296|95
+Purpri|128|96
+Purpuriya|321|97
+Porpanankaranai|718|98
+Porpandal|431|99
+Purapallikattuvalasu|489|100
+Porpatinjanallur|486|101
+Purhapara|68|102
+Purappanappatti|83|103
+Porppalampattu|719|104
+Porpadakurichchi|719|105
+Porapara|263|106
+Porapara|599|107
+Purapara|402|108
+Purapara|402|109
+Pura Parshad|700|37
+Pura Fateh|700|36

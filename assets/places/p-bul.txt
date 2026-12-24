@@ -1,0 +1,794 @@
+|Bolani|Bhulath|Bhalwal|Nakodar|Boleng ADC|Saiha|Dehradun|Hoshiarpur|Pathalgaon|N Thingdawl|Nandgaon|Jharda|Kasom Khullen|Sunel|Lanji|Bolba|Malkajgiri|Bolagad|Bhilwara|Talala|Meerut|Bakshi Ka Talab|Dhrangadhra|Sardarshahar|Suchetgarh|Handwara|Nowshera|Vikas Nagar|Shankarpalle|Bhongir|Khanna|Talbehat|Chhibramau|Kaimganj|Sawayajpur|Kannauj|Etawah|Ajitmal|Tirwa|Gossaigaon Pt|Hailakandi|Kollapur|Khandala|Korisapadu|Rewari|Kotkasim|Taoru|Thachi|Kupwara|Malout|Muktsar|Firozpur|Theog|Nankhari|Solan|Morni ST|Raipur Rani|Renuka|Nahan|Alwar|Sadhaura ST|Jagadhri|Chhachhrauli|Dadahu|Ronhat|Kishangarh Bas|Firozpur Jhirka|Kathumar|Chakrata|Kalsi|Chirawa|Khandar|Todabhim|Nakur|Karauli|Baraut|Umreth|Faridkot|Pindwara|Bathinda|Kotra|Ludhiana West|Ludhiana East|Vivek Vihar|Dadri|Gautam Budh Nagar|Amargarh|Dhuri|Moonak|Chhabra|Manohar Thana|Etapalli|Palwal|Khair|Namchi|Bayana|Joura|Samrala|Fatehgarh Sahib|Iglas|Rup Nagar|Patiala|Chakur|Hodal|Kaman|Mat|Tuljapur|Aland|Khurja|Dondi Luhara|Antagarh|Muddebihal|Shahapur|Durg|Manvi|Tanoor|Umri|Biloli|Pitlam|Sadabad|Kalburgi|Agra|Kodangal|Ranjhi|Sirsaganj|Koil|Kosgi|Maddur|Ambah|Aliganj|Parseoni|Sepau|Farrukhabad|Amritpur|Punahana|Weepangandla|Kolaras|Raghogarh|Etah|Lateri|Gundlapally|Kattangur|Fatehabad|Khila Warangal|Jajireddygudem|Nekkonda|Gurrampode|Bidhuna|Rasulabad|Chandla|Khaga|Machhlishahr|Martinganj|Pandhana|Nasrullaganj|Kerakat|Dharni|Chandauli|Rajnagar|Chakia|Chicholi|Datia|Maunath Bhanjan|Karanja|Chainpur|Darwha|Naugarh|Manora|Chikhaldara|Ramna|Dandai|Basoda|Garhwa|Bishrampur|Kinwat|Neemrana|Yacharam|Achampet|Sangod|Rahatgarh|Pali|Atarra|Huzur|Mauganj|Gurh|Beohari|Rampur Naikin|Pandhurna|Fatehpur|Ralegaon|Patti|Nagod|Badlapur|Mariahu|Jaunpur|Chhindwara|Kunda|Bhadohi|Pindra|Rajatalab|Sadar|Chunar|Gunnor|Pawai|Lakhnadon|Handia|Purwa|Lalganj|Biswan|Mahmudabad|Bahraich|Jamunaha|Colonelganj|Gonda|Nawabganj|Mohanlalganj|Maharajganj|Haidergarh|Sirauli Gauspur|Tanda|Sultanpur|Gauriganj|Sandila|Sidhauli|Kaiserganj|Hasanpur|Unchahar|Dalmau|Chandausi|Rudauli|Tarabganj|Amethi|Nagireddypet|Ikauna|Balrampur|Manjhanpur|Syalde|Utraula|Mankapur|Domariyaganj|Bhanpur|Milkipur|Bikapur|Thuroo|Vemulawada Rural|Jaisinghpur|Kadipur|Phulpur|Shahganj|Khalilabad|Mehnagar|Mehdawal|Tral|Campierganj|Kulgam|Anantnag|Ghanghata|Khajni|Rudrapur|Kaptanganj|Barhaj|Ramban|Salempur|Belthara Road|Ghazipur|Zamania|Sleemnbad|Doda|Chiralla|Kahara|Samba|Ramkote|Gurdaspur|Dinanagar|Billawar|Lohai Malhar|Bani|Pratapgarh|Pathankot|Allahabad|Kushalgarh|Nurpur|Bhattiyat|Parola|Sanawad|Gangath|Jawali|Ajnala|Keolari|Sirohi|Gurur|Tarn Taran|Shahpura|Zira|Ganaur|Fatehgarh Churian|Batala|Dera Baba Nanak|Majitha|Baba Bakala|Sultanpur Lodhi|Beas|Kapurthala|Jalandhar II|Dongargarh|Mukerian|Khairagarh|Kasrawad|Korba|Hasanganj|Laharpur|Phillaur|Phagwara|Banga|Churah|Bhalai|Pukhri|Saho|Chamba|Sihunta|Chhuriya|Shahpur|Haripur|Bodla|Pandariya|Bajag|Holi|Jawalamukhi|Pathariya|Majheen|Tira Sujanpur|Naina Devi|Basna|Jogindarnagar|Tikken|Mandi|Bilaspur Sadar|Amloh|Shimla Rural|Sajjangarh|Sinapali|Sarawati Nagar|Nerwa|Kupvi|Ramanujganj|Behat|Y Ramavaram|Rampachodavaram|Rikhanikhal|Pusour|Sariya|Siana|Atrauli|Gulana|Rengali|Rampur|Lakhanpur|Sasan|Dhaurahara|Mahasi|Rae Bareli|Salon|Musafirkhana|Kamavarapukota|Kaikalur|Muppalla|Raghunathpur|Ambadala|Malkangiri|Kundura|Boipariguda|Kalyanasingpur|Vuyyuru|Martur|Karlapalem|Vakadu|Daudnagar|Jalalpur|Awantipur Badodiya|Bayad|Balasinor|Dungarpur|Meghraj|Kadana|Kapkot|Bhikiasain|Amet|Jhabua|Rama|Ramnagar|Kosya Kutauli|Haspura|Petlawad|Almora|Ramgarh|Someshwar|Tamkuhi Raj|Kasya|Rashmi|Bhatpar Rani|Guthani|Kanda|Kafligair|Ganai Gangoli|Harsidhi|Hatpiplya|Bisauli|Bilaspur|Baheri|Meerganj|Shahade|Ballia|Karpi|Kurtha|Ratni Faridpur|Jehanabad|Nawanagar|Barhampur|Bairia|Jagdishpur|Piro|Barun|Obra|Rafiganj|Aurangabad|Banke Bazar|Lawalaung|Ghoswari|Naraini|Laukaha|Karkal|Mangalore|Bantwal|Kalghatgi|Kundgol|Hirekerur|Honnali|Madhugiri|Madakasira|Nelamangala|Devanahalli|Harihara|Davanagere|Channagiri|Hosanagara|Koppa|Sringeri|Shivamogga|Beltangady|Bhadravathi|Puttur|Barbigha|Shekhopur Sarai|Dalsinghsarai|Sirdala|Jagalur|Hunsur|Nawada|Warisaliganj|Jainagar|Sulya|Arkalgud|Pandavpura|Krishnarajpet|Halaharvi|Raichur|Ghattu|Saur Bazar|Kallur|Bommanahal|Sonbarsa|Sikandra|Lunawada|Bharthana|Tekumatla|Koppal|Saundatti|Karwara|Yellapura|Sirsi|Siddhapura|Kundapura|Tikari|Gaya Town|Sherghati|Basopatti|Sikti|Dighalbank|Thakurganj|Baisa|Kochadhamin|Kahalgaon|Dhanarua|Karandighi|Kadwa|Amdabad|Azamnagar|Harischandrapur II|Chanchal II|Modanganj|Suti II|Nalhati I|Niwali|Rajpur|Islampur|Ben|Jalgaon|Chandampeta|Bollapalle|Medchal|Hardoi|Shahabad|Bilgram|Mitauli|Sidlaghatta|Magadi|Nandikotkur|Gadivemula|Proddatur|Mahanandi|Ardhaveedu|Simhadripuram|T Sundupalle|Mulakalacheruvu|Thamballapalle|Kurabalakota|Denkanikottai|Palakkodu|Gandlapenta|Pullampeta|Pakala|Manihari|Pollachi|Madathukulam|Dasapalla|Peterwar|Silli|Palojori|Peshrar|Chandwa|Raidih|Palkot|Basia|Thelkoloi|Badmal|Laikera|Katarbaga|Oddanchatram|Barkot|Samal Barrage|Turumunga|Ghatgaon|Patana|Kawakol|Satgawan|Tisri|Jhajha|Dhama|Charamal|Chandiposh|Tikaetpali|Kundheigola|Biramaharajpur|Gochhapada|Phulabani|Nuagaon|Harbhanga
+Bologna|IT||6
+Bulawayo|ZW||6
+Bulandshahr|294||5||बुलंदशहर
+Bole|CN||5
+Boulogne-Billancourt|FR||5
+Bolton|GB||5
+Bolzano|IT||5
+Bulaon|PH||5
+Bolu|TR||5
+Boulder|US||5
+Bao Loc|VN||5
+Buldana|293||4
+Bolpur|296||4||बोलपुर
+Baola|352||4
+Bolarum|678||4
+Bholav|311||4
+Bulqize|AL||4
+Bula Atumba|AO||4
+Baulkham Hills|AU||4
+Bhola|BD||4
+Boulsa|BF||4
+Bolton|CA||4
+Bulungu|CD||4
+Bolobo|CD||4
+Bolenge|CD||4
+Bulle|CH||4
+Buelach|CH||4
+Baoluan|CN||4
+Boli|CN||4
+Bulaq Abu al 'Ila|EG||4
+Boulogne-sur-Mer|FR||4
+Bolgatanga|GH||4
+Bulakamba|ID||4
+Bollate|IT||4
+Buluan|PH||4
+Bulan|PH||4
+Bulacan|PH||4
+Boleslawiec|PL||4
+Bol'shaya Setun'|RU||4
+Bologoye|RU||4
+Bol'soj Kamen'|RU||4
+Bol|TD||4
+Boldumsaz|TM||4
+Bulanik|TR||4
+Bolvadin|TR||4
+Bulancak|TR||4
+Bolingbrook|US||4
+Bullhead City|US||4
+Bulung'ur Shahri|UZ||4
+Bultfontein|ZA||4
+Bolanikhodan|179|1|3
+Bhulath Gharbi|185|2|3
+Bhulwal|202|3|3
+Boleng ADC|645||3|T
+Bhulath|185||3|T
+Bolagad|426||3|T
+Bolani|179||3|T
+Bolpur Sriniketan|296||3|T
+Boali|CF||3
+Baolong|CN||3
+Beolgyo|KR||3
+Bulgan|MN||3
+Bulolo|PG||3
+Bolotnoye|RU||3
+Buulobarde|SO||3
+Bu'aale|SO||3
+Bolhrad|UA||3
+Boulder City|US||3
+Bulanda|193|4|2
+Bhullar|193|4|2
+Boleng|645|5|2
+Bualpui NG ?E?|633|6|2
+Bullawala|569|7
+Bulhowal|215|8
+Buldega|454|9
+Bualpui|498|10
+Bolung|763
+Bolthan|482|11
+Bolkheri|21|12
+Bolkhera|21|12
+Boljang|714|13
+Bolia Kalan|198|14
+Bolegaon|335|15
+Bolba|395|16
+Bolarum|682|17
+Bolagarh|426|18
+Bholi|308|19
+Bholawat|665|20
+Bholahat|784
+Bhola|136|21
+Bhauli|154|22
+Baoli|35|23
+Bholusar|280|24
+Bulli Chak|202|25
+Bolnigund|641|26
+Baoli Begh|87|27
+Bulaqiwala|569|28
+Bulkapur|376|29
+Bollepalli|694|30
+Bulipur|153|31
+Baulai|157|32
+Bholanagaria|471|33
+Bhulbhulapur|246|34
+Bhulbhulaiaganj|220|35
+Bhulbhulaiapur|471|36
+Bulaki Purwa|471|36
+Bulakipur Lodhpura|249|37
+Bhole ki Marhaiyan|462|38
+Bhulbhuliapur|471|39
+Bhaulaguri|389|40
+Boldakgiri|763
+Boalipar|386|41
+Bhulsi|779
+Bollaram|681|42
+Bholi|483|43
+Bollavarappadu|738|44
+Bolni|571|45
+Bholu ki Dhani|345|46
+Baola|626|47
+Boal|143|48
+Bulandkai|641|49
+Bhuleryan|478|50
+Bhullar|478|51
+Bholuwala|244|52
+Bolari|53|53
+Bolana|53|53
+Boala|53|54
+Bauli|45|55
+Bhola Kheri|516|56
+Bhaoli|516|57
+Bhulri|51|58
+Bolion|51|59
+Bhulla Ka Bas|345|60
+Bholiwala|638|61
+Bhole ka Majra|638|62
+Bhul Kheri|638|63
+Bulich|51|64
+Baol|51|65
+Bolni|345|66
+Bholabas|626|67
+Bulaheri|345|68
+Baulika|569|69
+Bulgaon|569|70
+Baulon ki Dhani|196|71
+Bholanpur|64|72
+Bholikothi|441|73
+Bulewala|72|74
+Bholupura|441|75
+Baoli|561|76
+Bhuli|285|77
+Bholuwala|247|78
+Bhula|50|79
+Bhuladewala|310|80
+Bhula|23|81
+Bholwara|23|81
+Bholewal Jadid|153|82
+Bul|153|83
+Bulara|153|82
+Bholapur|153|83
+Bholanathnagar|660|84
+Bhola Rawal|563|85
+Bulandkhera|563|86
+Bhulran|745|87
+Bhullarheri|67|88
+Bhulan|67|89
+Bulat|569|7
+Bhulon|442|90
+Bhulankheri|198|91
+Bolepalli|366|92
+Bholra|609|93
+Bulaqipur|349|94
+Bul|42|95
+Bholapura|312|96
+Bholu ka Pura|131|97
+Bulewal|153|98
+Bulebas|477|99
+Bolla|349|100
+Bholo|75|101
+Bolar Kalan|104|102
+Bolari|104|102
+Bolegaon Khurd|367|103
+Bolegaon Buzurg|367|103
+Bhulwana|609|104
+Bolkhera|312|105
+Bulakpur|139|106
+Bulandpur|139|106
+Bolegaon|111|107
+Bolni|229|108
+Bhulangarhi|294|109
+Bullutola|653|110
+Bulawand|394|111
+Bolavad|302|112
+Bolari|496|113
+Baoli|257|114
+Bullapur|91|115
+Bolsa|691|116
+Bolsa Buzurg|121|117
+Bolsa Khurd|121|117
+Bolegaon|121|118
+Bolakpalli|685|119
+Baoli|602|120
+Bolewar|229|121
+Bholai Muhammadpur|353|122
+Bholpura|353|122
+Bulkapur|676|123
+Bholagarh|139|106
+Bhulan|210|124
+Bhaoli|470|125
+Bulaqgarh|349|126
+Bolavanpalli|726|127
+Bolvanpalli|726|128
+Bholaram ka Pura|131|129
+Bulakipur Lahrua|249|37
+Bulaqinagar|250|130
+Bhulewadi|481|131
+Bholpur|440|132
+Bhulanpur|246|133
+Bholepur|246|133
+Bhola|246|134
+Bhola Nath|246|134
+Bholabas|626|135
+Bollawaram|692|136
+Bholani|471|33
+Bolaj|57|137
+Bholapur|228|138
+Baoli|250|139
+Bhulnipura|12|140
+Bollanpalli|122|141
+Bollepalli|122|142
+Bholapura|353|143
+Bollikunta|10|144
+Bolampalli|675|145
+Bollikonda|10|146
+Bolaram|122|147
+Bhulahar|462|148
+Bholapur|464|149
+Bhulbhulia|286|150
+Bhula Khera|779
+Bhula|245|151
+Bhulna|200|152
+Bhulan Dih|337|153
+Bulyakheri|253|154
+Bholaram ika Pura|131|129
+Baolikhera|63|155
+Bhulan Dih|200|156
+Bhulori|479|157
+Bholanathpur|566|158
+Bhulera|286|159
+Bolawar Mafi|566|160
+Boladongari|315|161
+Bhula|270|162
+Bhualpur|466|163
+Bhuloda|361|164
+Bulumgowhan|479|157
+Bhualpur|544|165
+Bhulai|1|166
+Bhulahi|566|167
+Bhuli|361|168
+Bhulori|479|169
+Bulka|458|170
+Baulia|458|171
+Bholadamartola|458|171
+Bauli|12|172
+Bauliya|458|173
+Bulbuliya|110|174
+Bhulija|121|175
+Buli|345|176
+Bolligutta Tanda|376|177
+Bolligutta Tanda|681|178
+Bhulahera|167|179
+Bhulaheri|167|179
+Bulanhera|167|179
+Bhulnabhangarh|73|180
+Bulandpura|157|181
+Bhaulad Purwa|330|182
+Bol ka Purwa|286|150
+Bholgarh|78|183
+Bholra|78|184
+Bholaiya|78|184
+Bauliha|78|185
+Bholhara|61|186
+Bholgarh|55|187
+Bhuli|285|188
+Bheoli|245|189
+Bulbulaganj|246|34
+Bhulgad|1|190
+Bhulaipura|97|191
+Bholni|65|192
+Bhula|200|193
+Bhula|97|191
+Bhulaipur|200|194
+Bhualapatti|200|195
+Bhula|285|196
+Bulaqipur|97|197
+Bholaipur|467|198
+Bauli|13|199
+Baulia|13|199
+Bhualpur|13|200
+Baulia|13|201
+Bhulanpur|13|201
+Bhualpur|135|202
+Bhualpur|13|201
+Bhulgawan|107|203
+Bolia|107|204
+Baoli|62|205
+Bhulend|348|206
+Bhaulia Khera|20|207
+Bhaulia|20|207
+Bholain Khera|92|208
+Bholapurwa|245|189
+Bhulaganj|47|209
+Bulbul Purwa|47|209
+Bhauli|47|209
+Bhulbhuliapur|47|209
+Bhulbhuliapur|47|210
+Bhulbbhuliapur|47|210
+Bhulbhulaiyapur|47|210
+Bhulwahi|47|210
+Bulaki Purwa|336|211
+Bhola Singh Purwa|358|212
+Bhulaiya Patti|336|211
+Bulha|336|211
+Bhola Purwa|233|213
+Bhole Purwa|233|214
+Bhole Pandit Purwa|233|214
+Bhulbhulia|233|213
+Bhola Purwa|233|214
+Bhulbhuliapur|154|22
+Bhulbhuliapur|325|215
+Bhulbhulpur|325|215
+Bhola Khera|154|216
+Bhola Khera|92|217
+Bholaganj|325|218
+Bhulipur|325|215
+Bhulbhulia|325|219
+Bulbuliha|325|219
+Bhulsa|92|217
+Bhola Nagla|82|220
+Bholaipur|38|221
+Bholanpur|700|222
+Bhola Purwa|220|223
+Bhulbhulaganj|47|224
+Bhauli|336|225
+Bhuliapur|233|213
+Bhola Purwa|325|219
+Bhulbehar|233|213
+Bhaoli|562|226
+Bhulbhuliapur|325|219
+Bhulai Diha|233|214
+Bholajot|233|214
+Bhualpur|92|227
+Bhulapur|245|151
+Bholesingh ka Purwa|97|197
+Baulia Bazyaft|97|197
+Bholapur|92|228
+Bhulaei|702|229
+Bholaman|248|230
+Bhauli|248|230
+Bulha|233|231
+Bhola Singh|233|213
+Bulha Pura Sheoram|700|232
+Baulha|700|232
+Bolarum|685|233
+Bhulwa|358|234
+Bhulbhulia|463|235
+Bhulai Diha|233|231
+Bholanath ka Purwa|558|236
+Baoli|558|236
+Bauligaon|346|237
+Bholan Dih|463|238
+Bholai Purwa|463|238
+Bhola Bhar Purwa|233|239
+Bhola Dih|359|240
+Bholapur|319|241
+Bhulwahi|359|240
+Bholai Dih|233|231
+Bhulanpur urf Sadaknagar|248|242
+Bhulaipur|248|243
+Bhulki|38|221
+Bulldan|614|244
+Bolaram|679|245
+Bhulaipur|38|246
+Bhulia|38|247
+Bhulanpur|337|248
+Bhulnia|200|249
+Bhulesara|337|248
+Baulia|634|250
+Bhulepur|461|220
+Bhualpur|337|251
+Bhulki|634|252
+Buli|610|253
+Bulanagar|231|254
+Baulia Raja|465|217
+Baulia Babu|465|217
+Bolus|596|255
+Bulbul Naugam|340|256
+Beoli|97|208
+Bhualpatti|634|257
+Bhulan Chak|231|258
+Bulaki Chak|231|258
+Bhola Singh|269|259
+Baulia|360|260
+Bhulsa|97|197
+Bhola ka Purwa|97|197
+Bhulha|269|259
+Bhulaipura|269|261
+Baoli|613|262
+Bheoli|269|263
+Baul Dih|332|264
+Bhulandarpur|236|265
+Bhual Chak|236|266
+Bhula|543|267
+Beoli|581|268
+Boli|581|269
+Bhole|581|270
+Bulor|597|271
+Bul|180|272
+Bhulla|226|273
+Bhola|226|274
+Bhulla Chak|226|273
+Bulur|180|275
+Bulodara|180|276
+Bhulrian|180|277
+Bhulri|180|277
+Bolu|180|277
+Bhualpur|97|278
+Bhul Chak|523|279
+Bhola ka Pura|348|280
+Bauliapara|326|281
+Bhol Thakran|188|282
+Bholga|288|283
+Bholane|205|284
+Bhulgaon|529|285
+Bholan-ka-Talu|188|286
+Bhol|188|287
+Bhullar|342|288
+Baoli|62|289
+Bauli|50|290
+Bhulandabri|653|291
+Baoli|342|288
+Bhullar|524|292
+Bulda|400|293
+Bullohke|244|294
+Bulandpur|43|295
+Bholeke|226|296
+Bullohwal|226|297
+Bhullar|226|298
+Bhular|226|297
+Bhullar Hans|342|299
+Bolara|342|300
+Bulpur|185|301
+Bula|244|294
+Bolewal|226|273
+Bule Nangal|342|302
+Bolewal|226|297
+Bhullar|185|303
+Bulpur Jadid|185|301
+Bhulana|185|303
+Bhulaipur|185|303
+Bolewal|215|220
+Bola|215|220
+Bhulpur|215|220
+Bhulath Sharki|185|2
+Bula|193|304
+Bhulwatola|84|305
+Bhol Kalota|215|306
+Bhol Badmarian|215|306
+Bhulatola|743|307
+Bulgaon|529|308
+Bola|205|284
+Bhulsidih|392|309
+Buland Khera|220|223
+Bhulbhula|220|223
+Bhulbhula Khera|20|310
+Bulipur|47|311
+Bhulbhulia|47|311
+Bhulbhulia|47|209
+Bulbulha|47|224
+Bhuela Kalan|47|209
+Bhulbulapur|47|224
+Bhuela Khurd|47|209
+Bhulbula Purwa|47|209
+Bhuela|47|209
+Bhular|193|312
+Bhularai|185|313
+Bulagipur|522|314
+Bulwas|288|315
+Bauli|288|315
+Beula|288|316
+Bhulu|288|317
+Baula|288|318
+Bulue|288|319
+Bholi|288|320
+Bholapur|84|321
+Bholra|188|322
+Bhol|188|323
+Bhulain|288|315
+Baoli|84|321
+Bolda Kalan|412|324
+Bolda Khurd|412|324
+Bholapara|412|325
+Baolitola|400|326
+Baoli|400|326
+Baola|288|327
+Bhola|188|328
+Bhulankapa|657|329
+Baoli|657|329
+Bulli|188|330
+Bulhi|222|331
+Bholan|298|332
+Bhulka|417|333
+Bhol Dog|143|334
+Bulang|143|335
+Bhoal|143|336
+Bolna|143|336
+Bholi|298|337
+Bholia|477|338
+Beola|53|339
+Baolipara|326|340
+Bhuliabhata|525|341
+Bhular|53|342
+Bholala|53|343
+Bholali|53|344
+Bulgaon|651|345
+Bholni|72|346
+Bulari|569|69
+Bulozupalem|734|347
+Bolagonda|734|348
+Bulindawala Nagla|569|7
+Bulekha|240|349
+Bulaki|90|350
+Bulga|90|350
+Bhulumura|755|351
+Bholia|294|352
+Bulapur|349|353
+Bolai|59|354
+Bhuliadera|401|355
+Bolanpali|635|356
+Bholamal|401|357
+Bhualpali|68|358
+Bulakipurwa|175|359
+Bhulbhulaia|325|189
+Bholan Purwa|336|360
+Bhulbhulaia|325|215
+Bhola Purwa|92|361
+Bhuluin Purwa|92|362
+Beoli|92|362
+Bulbulpur|248|230
+Bhulinagar|700|363
+Bolinavarigudem|741|364
+Bolleneni Agraharam|741|365
+Bollavaram|752|366
+Bhulli Chakri|46|367
+Bulugam|404|368
+Bollalambai|403|369
+Bullamarriguda|168|370
+Boliguda|168|371
+Bolidhiya|404|372
+Boliapadu|164|373
+Bollapalle|738|374
+Bolayapalem|738|375
+Bullavaripalem|759|376
+Bulaki Bigha|338|377
+Bolapalle|178
+Boldina|66|378
+Bolda|59|379
+Bolel|663|380
+Baola Muwara|662|381
+Bhuali Pal|258|382
+Boali|663|383
+Bhul|662|384
+Bhulyurha|450|385
+Bhulbagar|346|386
+Bholikhera|443|387
+Bauli|346|386
+Baoli|199|388
+Bolahatti|199|389
+Bolanti|124|390
+Bhuliur|124|391
+Bhola Bigha|338|392
+Bolasa|199|393
+Bult|346|394
+Bhulmaria|124|395
+Bhul|346|396
+Bhualpatti|360|397
+Bhulan Chhapra|360|398
+Baolas|282|399
+Baulia Pande|269|400
+Bhulauli|46|401
+Bhulgaon|450|402
+Bholna Naghar|450|403
+Bhuli Agarwa|360|397
+Bolagarha|100|404
+Bolha|95|405
+Baulia|268|406
+Beoli|295|407
+Bholapur Jadid|82|408
+Bholapur Kadim|82|408
+Bhola Nabipur|322|409
+Bholapur|322|410
+Bhulana|370|411
+Bhola Bholanian|322|409
+Bulapur|332|412
+Bhultola|639|413
+Bhola Bigha|639|414
+Bhuali Bigha|406|415
+Bulaki Bigha|406|416
+Bholatola|407|417
+Bhuli|332|412
+Bholapande|407|418
+Bhual Chapra|332|419
+Baulitola|305|420
+Bhulkua|305|421
+Bulli Bigha|338|422
+Bulaki Bigha|338|423
+Bhauli|338|424
+Bhola Bigha|338|425
+Bhuluhartola|238|426
+Bulbul|589|427
+Bulbuldag|589|197
+Bholipakar|103|428
+Bulakipur|330|429
+Bholapur|245|189
+Bholapur|152|430
+Bola|494|431
+Boluru|276|432
+Boliyar|276|432
+Boliyar|276|433
+Bulnayakan Hulikatti|264|434
+Bullappankop|264|435
+Bullapur|475|436
+Bullapura|438|437
+Bullasamudram|24|438
+Bullasamudram|758|439
+Bolamaranhalli|329|440
+Bullasandra|775
+Bullahalli|329|441
+Bullapura|438|442
+Bullapura|438|443
+Bullesagara|438|444
+Bolakoppa|58|445
+Boladatta|494|431
+Bolanje|494|431
+Bollai|276|432
+Bollottu|494|431
+Bulepura|284|446
+Bolur|284|447
+Bolikoppa|58|448
+Bolle|276|449
+Bullapura|58|450
+Bollayi|276|433
+Bolanturu|276|433
+Bulekar|276|449
+Boliadi|276|433
+Buleri|276|449
+Bollavu|276|451
+Bolanbuda|276|451
+Bolame|276|451
+Bolther|276|449
+Bula Chak|459|452
+Bulchan Bigha|459|453
+Bulakipur|69|454
+Bhola Kurha|119|455
+Bhol Kurha|119|455
+Bullanahalli|438|456
+Bolanahalli|127|457
+Bhola Bigaha|119|458
+Bhual Chak|119|459
+Bhualdih|594|460
+Bolugallu|276|461
+Bololi|276|451
+Bolakyatanahalli|219|462
+Bolenahalli|140|463
+Bolamaranhalli|140|464
+Bolarekoppal|140|128
+Bolagoti|162|465
+Bullapur|91|466
+Bualgudem|686|467
+Bhauli|71|468
+Bhulia|71|468
+Bollavaram|162|469
+Bollanagudda|341|470
+Bulha|71|471
+Bhullo|549|472
+Bhula Khant Mota|662|473
+Bhulpur|249|474
+Bhulaipur|462|148
+Bulmallayapalli|687|475
+Bullapur|415|476
+Bol Kadbi|317|477
+Bolshitta|18|478
+Bolave Jug|18|478
+Bolla|18|478
+Bulsi|18|478
+Bolmane|18|479
+Bolgadde|18|479
+Bol Matha|18|480
+Bolgadde|18|480
+Bolsut|18|481
+Bolamballi|494|482
+Bhulinagar|238|483
+Baul Bigha|238|484
+Bauli|238|485
+Bulekhartola|152|486
+Bhulani|373|487
+Boaldaha|414|488
+Bhaulmara|414|489
+Baulan|94|490
+Boaldah|414|491
+Bholsar|314|492
+Bhola Chak|103|493
+Bulaki Bigha|103|493
+Bhulki|504|494
+Bholadangi|411|495
+Bholamari|411|496
+Baula|411|497
+Boalmari Chandpur|144|498
+Boalia|144|499
+Bhola Bigha|406|500
+Bholanathpur|418|501
+Bhola|296|502
+Bhulgaon|532|503
+Bhulgaon|532|504
+Bhola Bigha|123|505
+Bula Bigha|123|506
+Bholana|205|507
+Bolaram|122|508
+Bollapalle|752|509
+Bolarum|682|510
+Baoli|220|511
+Bhulai Purwa|220|512
+Bularpur|220|511
+Bhul Bhawanipur|220|513
+Bhulbhuliapur|220|513
+Bhulai Khera|175|514
+Bulugalaganpalli|491|515
+Bolenhalli|495|516
+Bollavaram|748|517
+Bollavaram|748|518
+Bollavaram|278|519
+Bollavaram|748|520
+Bollupalle|98|521
+Bulayapalle|278|522
+Bolluvallapalle|736|523
+Bollavaripalle|736|524
+Bolakavandlapalle|736|525
+Bolikavaripalle|736|526
+Bolahola|487|527
+Bolabaguthanapalli|265|528
+Bollugutlapalle|758|529
+Bollachennayagaripalli|736|530
+Bolineniramannagaripalli|759|531
+Baulia|411|532
+Bolipur|411|532
+Bolikavundanpalaiyam|279|533
+Bolarappatti|629|534
+Bulunda|555|535
+Bhulan Khetko|446|536
+Bhuli|81|537
+Bhuli|557|538
+Bulbul|399|539
+Bulhu|398|540
+Bhulkutoli|447|541
+Bholitoli|447|542
+Bholwatoli|447|543
+Bhuliapali|68|544
+Bhuliapara|401|545
+Bhuliadihi|401|546
+Bhuliadihi|68|355
+Bhuliadihi|68|547
+Bolanayakkanvalasu|488|548
+Bolanda|599|549
+Bulajhar|553|550
+Bulda|179|551
+Bhulbera|179|552
+Bhulpara|179|553
+Bhualtanr|119|554
+Bhuladih|594|555
+Bolbali|235|556
+Bholadih|549|557
+Bulbunga|68|558
+Bholkajholi|68|559
+Bhulikocha|37|560
+Bolang|37|561
+Bolani|599|549
+Bhulukabahal|599|562
+Bolipali|635|563
+Bhuliapadar|635|563
+Bulungi|402|564
+Bulungi|402|565
+Baulpara|402|566
+Bulura|556|567
+Bholewal|153|82

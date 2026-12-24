@@ -1,0 +1,55 @@
+|Deldar|Chintamani|Churu|Kundrathur|Dabhoi|Civil Lines|Satakha|Khed|Chakrata|Niwai|Shamli|Sardhana|Baraily|Digod|Kishanganj|Budhlada|Loha|Shivpuri|Chanderi|Parasia|Handia|Dhampur|Kunda|Sahaswan|Bunjwah|Bari Brahamana|Samalkha|Nakodar|Marwar Junction|Prathipadu|Danta|Nainital|Khategaon|Kudligi|Thiruvallur|Melmalaiyanur|Panthalur|Perundurai|Palladam|Ponnamaravathi|Pattukkottai
+Kyiv|UA||7
+Kyivskyi|UA||5
+Kyivskyi|UA||5
+Civitanova Marche|IT||4
+Civitavecchia|IT||4
+Caivano|IT||4
+Kiwira|TZ||4
+Key West|US||4
+Kiyawa|NG||3
+Kivsharivka|UA||3
+Kivarli|50|1
+Kaiwara|491|2
+Khiwasar|280|3
+Kivalur|431|4
+Kayavarohan|16|5
+Civil Lines|506|6
+Kivikhu|0|7
+Kiv|79|8
+Kyawa|569|9
+Kiwara ki Dhani|26|10
+Kiwara|26|10
+Kiwana|699|11
+Khiwai|136|12
+Kivli|88|13
+Khiavada|167|14
+Khyawada|442|15
+Khiwa Mihan Singhwala|517|16
+Civil Line|506|6
+Kivla|121|17
+Khyawada Khurd|57|18
+Khyavda|542|19
+Kiwari|285|20
+Kiwai Buzurg|348|21
+Kiwar|301|22
+Kiawan|97|23
+Kyawti|295|24
+Kiwa|585|25
+Kivli|597|26
+Kiwana|616|27
+Khiwa|193|28
+Kiawala|109|29
+Kayavaripalem|227|30
+Kivvaka|178
+Khaivad|331|31
+Ciwali Khet|124|32
+Khivani Khurd|268|33
+Kaivalyapuram|761|34
+Kaivandur|422|35
+Kaividantangal|432|36
+Kayvattachal|116|37
+Kaivettimallanayakkanur|489|38
+Kaivichchurangappanayakkanpudur|629|39
+Kaivellppatti|96|40
+Kayavur|31|41

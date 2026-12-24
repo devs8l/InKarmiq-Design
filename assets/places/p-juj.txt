@@ -1,0 +1,156 @@
+|Zanskar|Jujomura|Khuntpani|Nohar|Rajarhat|Panchla|Shahabad|Garautha|Marwar Junction|Bhinmal|Dadri|Nirmand|Nohra|Tijara|Jaisinagar|Tendukheda|Nakur|Ghoda Dongri|Badgaon|Gangrar|Etapalli|Joura|Khetri|Indergarh|Nagri|Narayankhed|Damoh|Shahpura|Majholi|Porsa|Patiyali|Tilhar|Farrukhabad|Sawayajpur|Lateri|Atrauli|Koil|Chennaraopet|Kusumanchi|Buxwaha|Bah|Itarsi|Karera|Shahpur|Kasimabad|Ramgarh|Nuaon|Gaurihar|Aurad|Gairatganj|Malthon|Gotegaon|Jamunaha|Chandpur|Dhampur|Amroha|Unnao|Hasanpur|Tarabganj|Basti|Sleemnbad|Bahoriband|Sihora|Kundam|Barwaha|Niwas|Narayanganj|Hoshiarpur|Dasua|Chhuikhadan|Pushparajgarh|Mungeli|Khundian|Dudhi|Dhanaura|Attabira|Sadar|Jagdalpur|Pamarru|Kashipur|Garhbor|Mandalgarh|Udainagar|Barwani|Goh|Seoni|Konch|Boarijor|Saraiya|Sampatchak|Karandighi|Dhanaau|Bilgram|Mahnar|Karra|Barkagaon|Namkum|Khunti|Rahe|Bundu|Erki Tamar II|Peterwar|Ichagarh|Tamar I|Murhu|Rania|Gudri|Bano|Manoharpur|Lawalaung|Bandgaon|Sonua|Noamundi|Kharsawan|Kuchai|Saraikela|Kumardungi|Kendujhar Sadar|Subalaya
+Zhuzhou|CN||7
+Zaozhuang|CN||7
+Juazeiro do Norte|BR||6
+Juazeiro|BR||5
+Zhujing|CN||5
+Zhuji|CN||5
+Zhaozhou|CN||5
+Juja|KE||5
+Jujuvadi|487||4
+Zouzhuang|CN||4
+Zhuzhai|CN||4
+Zhaozhuang|CN||4
+Zhujiajiao|CN||4
+Zhouzhuang|CN||4
+Zhoujia|CN||4
+Zhaojia|CN||4
+Zhoujiaba|CN||4
+Jozsefvaros|HU||4
+Zhuojiacun|MO||4
+Jauja|PE||4
+Zhuzilin|CN||3
+Jojutla|MX||3
+Jozefow|PL||3
+Zozar|617|1
+Jujomura|68|2
+Jojohatu|52|3
+Jojasar|460|4
+Jojera|505|5
+Jujarsaha|221|6
+Jujharpur|220|7
+Jujharpura|197|8
+Jojawar|109|9
+Jujana|204|10
+Jhojhu Kalan|668|11
+Jhojhu Khurd|668|11
+Jojhar|163|12
+Jujhawa|51|13
+Jojaka|345|14
+Jujharpura|73|15
+Jujhari|120|16
+Jujheri|72|17
+Juajhar|315|18
+Jojawat ki Bagal|23|19
+Jojron ka Khera|282|20
+Jujawundi|366|21
+Juju ka Pura|131|22
+Jhujharpur ki Dhani|196|23
+Jhujharpur|196|23
+Jujharpur|270|24
+Jhujrakasa|393|25
+Jujalpur|678|26
+Jujharghat|274|27
+Jujhar|274|27
+Jhojhi|210|28
+Jujharumariya|210|29
+Jujhki|131|30
+Jhaujor|612|31
+Jujharpur|60|32
+Jhujki|246|33
+Jujharpur|220|34
+Jhujrakhera|12|35
+Jhujharka|349|36
+Jujathal|349|36
+Jujharpur|349|37
+Jojipet|10|38
+Jujalraopet|178|39
+Jujharpura|286|40
+Jojlipura|353|41
+Jujharpur|216|42
+Jujadey|216|42
+Jujhai|57|43
+Jhujru|315|44
+Jujharpur|236|45
+Jojar|544|46
+Jujharpur|544|47
+Jujharnagar|286|48
+Jojna|303|49
+Jujharpur|88|50
+Jujharpura|73|51
+Jhojha|120|52
+Jhojhe Purwa|358|53
+Jujhela|301|54
+Jujhela ki Mandaiyan|301|54
+Jujhaila|301|55
+Jauzkhera|562|56
+Jaujhapur|20|57
+Jhujharpur|562|58
+Jujharipur|233|59
+Juajanta|319|60
+Jujhawal|543|61
+Jujhari|543|62
+Jujhari|210|63
+Jhoj|210|64
+Jujhari|210|64
+Jujiyakheri|529|65
+Jujhari|142|66
+Jujhari|142|67
+Jhojar|215|68
+Jujhar Chathiali|215|69
+Jujhara|743|70
+Jujhmetatola|582|71
+Jujharbhata|657|72
+Jujhpal|188|73
+Jhojwa|624|74
+Jujaila Chak|562|75
+Jujugaon|534|76
+Jhujakapeta|190|77
+Jojol|320|78
+Jujhavaram|164|79
+Jhojhapuri|452|80
+Joj|443|81
+Jojwa|308|82
+Jojaphpura|268|83
+Jojaphpur|532|84
+Jujharpur|338|85
+Jujharpur|62|86
+Jujharpura|206|87
+Jojo Simra|396|88
+Jujharpur|128|89
+Jujharpur|103|90
+Jujharpur|504|91
+Jojar sing ji Dhani|321|92
+Jujwamau|220|93
+Jaoj|15|94
+Jojodag|618|95
+Jojutoli|218|96
+Jujusiring|81|97
+Jojohatu|618|98
+Jojotoli|81|99
+Jojotoli|81|100
+Jojoda|81|100
+Jojohatu|618|101
+Jojodih|618|101
+Jhujhko|446|102
+Jojodih|455|103
+Jojodih|81|104
+Jojotoli|618|105
+Jojowalitoli|618|106
+Jojobir|52|107
+Jojoda|52|107
+Jojodatoli|395|108
+Jojotola|395|108
+Jojogutu|52|109
+Jojobari|589|110
+Jojoda|52|111
+Jojoda|52|112
+Jojosai|52|113
+Jojobera|618|101
+Jojokurma|455|114
+Jojotola|455|115
+Jojodih|455|114
+Jojo|455|116
+Jojohatu|52|117
+Jujaposi|179|118
+Jojeshtipur|635|119

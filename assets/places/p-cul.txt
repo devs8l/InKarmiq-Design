@@ -1,0 +1,303 @@
+|Sankarankoil|Trichur|Kumbakonam|Kargil|Maheshwar|Ponneri|Sadar|Gogamukh|Bishnupur II|Katra|Jammu|Lansdowne|Kotdwara|Farooqnagar|Tiruvottiyur|Bilgram|Bharthana|Jalaun|Dantan I|Nedumangad|Hajin|Sampla|Tijara|Adampur|Ani|Theog|Kotkhai|Kasauli|Dadahu|Chhachhrauli|Bilaspur|Gangapur|Nakodar|Bhagwanpur|Ludhiana West|Dadri|Dhanaulti|Joura|Deeg|Sikandrabad|Bulandshahr|Pithora|Kandhar|Dharmabad|Garhakota|Mahavan|Keshampet|Kumbhraj|Munugode|Tundla|Sikandra|Palera|Ghuwara|Burhanpur Nagar|Basoda|Yadagirigutta|Rampur Baghelan|Gopadbanas|Deori|Lakhnadon|Narayanganj|Lalganj|Sarai|Chitrangi|Purwa|Kaiserganj|Nawabganj|Haidergarh|Sirauli Gauspur|Tumsar|Uri|Manikpur|Gonda|Kalamnuri|Rae Bareli|Bilsi|Balrampur|Domariyaganj|Patti|Thuroo|Shahganj|Phulpur|Ghanghata|Chauri Chaura|Panchari|Kundam|Manpur|Karkeli|Dindori|Billawar|Nurpur|Akrani|Gurur|Patan|Bichhiya|Ghughari|Sultanpur Lodhi|Gondiya|Sidhauli|Biswan|Phillaur|Churah|Saluni|Saho|Chamba|Bhattiyat|Bharmour|Fatehpur|Pangi|Udaipur|Baijnath|Takhatpur|Rakkar|Shimla Rural|Nuapada|Ramkanda|Pauri|Rudraprayag|Satpuli|Attabira|Binika|Belpahar|Tiloi|Bakavand|Malkangiri|Mathili|Bade Bacheli|Katekalyan|Dhoomakot|Chaukhutiya|Ranapur|Haldwani|Jobat|Dhaulchhina|Aonla|Vadali|Masaurhi|Kurtha|Sanjhauli|Imamganj|Karwi|Saundatti|Badami|Roddam|Tumakuru|Madhugiri|Lepakshi|Bangalore (North)|Hosakote|Sringeri|Kasaragod|Hosdurg|Vellarikkundu|Asthawan|Chitradurga|Wazirganj|Neem Chak Bathani|Sirdala|Challakere|Hunsur|Nawada|Chiknayakanhalli|Tiptur|Arkalgud|Holenarsipur|Channarayapattana|Nagamangala|Sakleshpur|Alur|Kudair|Lunawada|Taliparamba|Kozhikode|Tikari|Azamnagar|Mohammdi|Hardoi|Alathur|Channapatna|Bangalore (South)|Racherla|Kolar|Mulbagal|Krishnagiri|Nallampalli|Karimangalam|Gopavaram|Atlur|Uthiramerur|Vythiri|Sulthanbathery|Panthalur|Nilambur|Chavakkad|Talappilly|Meenachil|Kanjirappally|Palakkad|Karunagappally|Kollam|Paramathi Velur|Madathukulam|Udayarpalayam|Papanasam|Orathanadu|Mannargudi|Gandarvakkottai|Kilvelur|Thiruvarur|Barkagaon|Ratu|Kanke|Ghaghra|Kuru|Gumla|Bano|Thovala|Manachanallur|Srirangam|Iluppur|Thirumayam|Thiruppathur|Budalur|Thiruverumbur|Madurai East|Kalligudi|Kariapatti|Sivaganga|Manamadurai|Kalaiyarkoil|Tirukkoyilur|Aravakurichi|Sendurai|Vikravandi|Viluppuram|Panruti|Mayiladuthurai|Salem|Sankarapuram|Chandil|Tantnagar|Badamba|Kamakshyanagar|Bagodar|Handapa|Islampur
+Cho Lon|VN||6
+Choloma|HN||5
+Cholula|MX||5
+Chula Vista|US||5
+Cholet|FR||4
+Cholargos|GR||4
+Chulucanas|PE||4
+Cholapuram|721|1|3
+Chulissheri|485|2|3
+Cholapuram|31|3|3
+Chulichang|617|4
+Chulati|617|4
+Choli|529|5
+Cholavaram|422|6
+Cholapur|13|7
+Chauldhoa Baligaon|383|8
+Chaulkhola|501|9
+Chulwal|614|10
+Choldian|202|11
+Cholusain|240|12
+Cheula|240|13
+Chaulpalli|376|14
+Choolai|428|15
+Choolai Medu|428|15
+Chauliapur|220|16
+Chhola|249|17
+Chholapur|206|18
+Chaulia|502|19
+Chullimanoor|473|20
+Chulamyar|583|21
+Chuliana|77|22
+Cholai|345|23
+Chuli Khurd|217|24
+Chuli Kalan|217|24
+Chuli Bagarian|217|24
+Chuel|163|25
+Chaula|163|25
+Chola|53|26
+Choli|53|26
+Chul|53|27
+Chaola|45|28
+Chheula|783
+Chuli|51|29
+Chulariya|51|29
+Chholli|638|30
+Chholi|638|31
+Chuli|64|32
+Chhaula|193|33
+Chauli|531|34
+Chhaola|153|35
+Chhaulas|563|36
+Chulistan|33|37
+Chhulawad|131|38
+Chaule ka Pura|131|38
+Chulehra|312|39
+Chola|294|40
+Chaoli|294|41
+Chhualipatra|417|42
+Choli Tanda|121|43
+Choluk|121|44
+Chhulla|73|45
+Chhauli|139|46
+Chaulapalli|376|47
+Chholia|228|48
+Cholled|122|49
+Chulhawali|470|50
+Chholapur|464|51
+Chhola|29|52
+Chhulla|286|53
+Chulkhan|533|54
+Chhuleta|12|55
+Cholleru|694|56
+Chulhi|65|57
+Chulhi|55|58
+Chheolaha|55|58
+Chheola|73|59
+Chulgaon|62|60
+Chheolia|142|61
+Chhulah|135|62
+Chhulhiya|622|63
+Cholar|622|64
+Chhulamau|20|65
+Chheolaha|92|62
+Chaulamha|336|66
+Chauliha|325|67
+Chhulapahi|325|68
+Chhauliha|325|69
+Chulhad|313|70
+Chulodoh|313|70
+Chhulan|324|71
+Chulhi Chak|565|72
+Chulhi|565|72
+Chholaiya|233|73
+Chol Purwa|233|73
+Chulwa|363|74
+Chhulamau|92|75
+Chholayan|295|76
+Chulaipurwa|233|73
+Chulhabhari|463|77
+Chhulaia|359|78
+Chholaha|97|79
+Chola Naka|614|80
+Chulamipur|200|81
+Chul Pura|337|82
+Cholkhari|634|83
+Chulahiya|231|84
+Chulna|22|85
+Chholaha Tola|210|86
+Chulha|559|87
+Chulghuli|559|88
+Chheoli Mighrodi|400|89
+Chaulerna|180|90
+Chuliana|188|91
+Chulvadi|370|92
+Cheola Tola|142|61
+Chulhapathra|653|93
+Chulgahan|257|94
+Choelatola|142|95
+Chheolatola|142|96
+Chauladda|185|97
+Chulod|365|98
+Chulang|193|24
+Chhola|47|99
+Cholhia Purwa|47|100
+Cheola Bahari|47|100
+Cholang|193|101
+Chholi|288|102
+Chhulan|288|102
+Chulera|288|103
+Chulla|288|104
+Chuliar|288|105
+Chula|288|106
+Chulari|288|106
+Chular|288|107
+Cholhia|325|108
+Chul|288|109
+Chuli|159|110
+Cholt|188|111
+Chulghat|299|112
+Chaoli|188|113
+Chaola|53|114
+Chulhabhat|525|115
+Cholhatwatoli|458|116
+Chulla|240|117
+Chaulan|527|118
+Choldari|240|119
+Chuldarha|534|120
+Chulimal|635|121
+Chhualiberna|401|122
+Chhulha|47|100
+Chholaha|325|108
+Chholamau|700|123
+Cholnar|320|124
+Cholanuguda|403|125
+Cholanuguda|403|126
+Cholnar|591|127
+Chollapadam|767
+Cholenpara|591|128
+Chulsia|240|129
+Chulera Sim|346|130
+Chulia|199|131
+Chaul Balutia|124|132
+Choli|580|133
+Chulia|580|133
+Chauleti|346|134
+Chulhra|322|135
+Chula|74|136
+Chulhai Chak|103|137
+Chulhan Bigha|639|138
+Chhulkai|76|139
+Chulhandih|238|140
+Chhulah Purwa|565|141
+Chulki|317|142
+Cholachagud|492|143
+Cholemari|758|144
+Cholenhalli|24|145
+Cholambi|24|145
+Cholapur|24|145
+Chaulahalli|24|146
+Chauluru|781
+Cholasamudram|758|147
+Cholnaikanhalli|328|148
+Cholappanhalli|329|149
+Cholarmane|284|150
+Chulikad|515|151
+Chulli|515|152
+Chulli|515|151
+Chullikaro|515|153
+Chuliari|123|154
+Chaulihalli|283|155
+Chulhai Bigha|238|156
+Chulhai Bigha|238|157
+Cholhari|119|158
+Chaulakere|283|159
+Chaulur|283|159
+Cholenahalli|127|160
+Chulukia Bigha|119|161
+Chaulukatte|24|162
+Chaulihalli|24|163
+Cholenahalli|219|164
+Cholenahalli|219|165
+Cholamballi|219|166
+Cholenahalli|140|167
+Cholenahalli|219|166
+Chollehanal|219|168
+Chaulgere|219|169
+Cholasamudram|341|170
+Chularia|662|171
+Cholai|289|172
+Chulur|165|173
+Chulhan Bigha|238|174
+Chaulhar|411|175
+Chholabari|175|176
+Chholi Baria|220|177
+Cholaha|220|177
+Chulanur|357|178
+Cholamaranhalli|495|179
+Cholnaikanhalli|328|180
+Chollavidu|98|181
+Cholaghatta|170|182
+Cholagatta|170|182
+Cholagunte|170|183
+Choulur|487|184
+Cholappadi|265|185
+Chaulipalli|265|186
+Choultry|278|187
+Choultry|278|188
+Cholanellur|431|189
+Cholavayal|356|190
+Cholambath|356|191
+Cholatipuzha|772
+Choladi|116|192
+Chulliote|356|191
+Cholamunda|145|193
+Chulliyot|145|193
+Chulpuram|485|194
+Chulpadam|485|195
+Cholad|166|196
+Cholatadam|166|197
+Chullimada|357|198
+Chola|472|199
+Chulimanchira|472|200
+Cholasiramani|355|201
+Cholamadevi|629|202
+Cholankurichchi|486|203
+Cholamadevi|486|203
+Cholanginattam|31|204
+Cholamaligar|31|3
+Cholagankudikkadu|31|205
+Cholagankarai|31|205
+Cholapandi|437|206
+Cholagampatti|96|207
+Cholapuram|31|205
+Cholapuram Valaitteruvu|31|205
+Cholavidyapuram|380|208
+Cholanganallur|437|209
+Chulidag|218|210
+Chauli|81|211
+Chauli|81|212
+Chulhamati|447|213
+Chulhapani|399|214
+Chauli|447|215
+Chulitoli|395|216
+Cholapuram|187|217
+Cholangangallur|27|218
+Cholanganllur|27|219
+Chulikkippatti|96|220
+Cholaikonpatti|96|220
+Cholanpatti|96|221
+Cholacheripatti|96|220
+Cholapuram|96|221
+Cholattakovil|96|221
+Cholampatti|434|222
+Cholagampatti|31|223
+Cholamadevi|27|224
+Cholaganpatti|96|207
+Chulaippatti|96|221
+Cholamathinattam|151|225
+Cholapuram|151|226
+Cholkkanendal|436|227
+Cholapuram|434|228
+Cholankulam|434|229
+Cholavandan|434|230
+Cholavandipuram|719|231
+Choladasanpatti|490|232
+Cholankudikkadu|486|233
+Cholampatti|486|233
+Cholankurichchi|486|233
+Cholaganur|432|234
+Cholampundi|432|235
+Cholavalli|433|236
+Cholanpettai|723|237
+Cholampallam|70|238
+Cholambattu|719|239
+Chaulibasa|455|240
+Cholebasa|52|241
+Chauli|277|242
+Chulia|263|243
+Chholabar|235|244
+Cholidih|235|59
+Chuliapur|553|245
+Chulhai Bigha|123|246

@@ -1,0 +1,131 @@
+|Harihara|Hassan|Gadag|Harlakhi|Chanditala I|Umling|Dadahu|Gohad|Risod|Kharar|Lohara|Loha|Sarmathura|Kailaras|Sawayajpur|Fatehabad|Bah|Bhabua|Garhwa|Kalan|Colonelganj|Gonda|Bikapur|Khajni|Gola|Nurpur|Birsa|Biswan|Bhawarna|Fatehgarh Sahib|Kasauli|Siddhapura|Khilchipur|Padmapur|Narsinghgarh|Virpur|Bajpur|Amber|Pati|Faridpur|Ballia|Tarari|Panki|Sagar|Ramdurg|Saundatti|Kundgol|Hanagal|Sorab|Haveri|Honnali|Tumakuru|Madhugiri|Devanahalli|Hosakote|Channagiri|Tirthalli|Chitradurga|Bodh Gaya|Meskaur|Nawada|Chandwara|Tarikere|Arsikere|Holenarsipur|Arkalgud|Nagamangala|Piriyapatna|Krishnarajpet|Hunsur|Channarayapattana|Maddur|Sakleshpur|Jamui|Pirpainti|Azamnagar|Godda|Sidlaghatta|Kollegal|Kanakapura|Kolar|Srinivaspur|Sarairanjan|Mandu|Gomia|Nawadih|Peterwar|Erki Tamar II|Fatehpur|Chandwa|Barkagaon|Daru|Gawan|Deori|Pirtanr|Lakshmipur|Chakai|Bengabad|Gande|Tundi
+Haarlem|NL||5
+Harlem|US||5
+Harelbeke|BE||4
+Harlow|GB||4
+Heerlen|NL||4
+Harlingen|US||4
+Harlog|298||3|T
+Harlesden|GB||3
+Harlingen|NL||3
+Haralapura|438|1|2
+Haralahalli|219|2|2
+Harlapur|476|3
+Harlakhi|152|4
+Harlpur|214|5
+Harlanga|774
+Harli Bagan|448|6
+Harlu|51|7
+Harlyapura|307|8
+Haral|361|9
+Harlalpur|521|10
+Harali|111|11
+Harlal Tanda|121|12
+Harlalpura|440|13
+Harlat ka Pura|131|14
+Haralyapur|220|15
+Harlai ki Garhi|353|16
+Harlalpura|353|17
+Harla|544|18
+Harala|458|19
+Hareli|60|20
+Harlal Purwa|233|21
+Harlat Purwa|233|22
+Harlaipura|248|23
+Harlalpur|248|23
+Harlila|231|24
+Harlal Pura|231|25
+Harel|226
+Haral Upparli|188|26
+Haral Jhikli|188|26
+Harlaltola|335|27
+Haraly|47|28
+Har Liungni|188|29
+Harlalpura|477|30
+Harli|45|31
+Harlikop|18|32
+Heralli|18|32
+Harali|86|33
+Harala|86|33
+Harlaguda|404|34
+Harlai|86|35
+Harlan Muwara|662|36
+Har Lalpur|452|37
+Harali|208|38
+Harla|532|39
+Hareli Alipur|322|40
+Harela|322|40
+Harlal Chapra|332|41
+Harla|305|42
+Harlaung|110|43
+Harlsosi|58|44
+Harlapur|317|45
+Harlapur|317|46
+Haralkatti|317|46
+Harlapur|264|47
+Haralkop|475|48
+Haralikoppa|58|49
+Haralagi|58|49
+Harlhalli|475|50
+Haralahalli|438|51
+Harlkatti|24|52
+Harlur|24|52
+Harlurpalya|24|52
+Haralapura|24|53
+Haraluru|329|54
+Harlur|329|55
+Harlipura|438|56
+Haralahalli|438|1
+Haralimatha|58|57
+Haralu|58|57
+Haralakatte|283|58
+Harli Kalan|238|59
+Harli Khurd|238|59
+Harla|119|60
+Harla|119|61
+Harli|594|62
+Haralahalli|284|63
+Haralahalli|219|64
+Haralakatte|219|64
+Haralahalli|219|65
+Haralahalli|219|66
+Haralahalli|140|67
+Haralhalli|127|68
+Haralahalli|140|69
+Harlahalli|127|70
+Haralabaragur|219|71
+Haralahalli|219|71
+Haralakere|140|67
+Haralakere|140|72
+Haralahalli|140|72
+Harhalli|219|73
+Harla|549|74
+Harla|314|75
+Harlaga|411|76
+Harlaltola|396|77
+Harlhalli|491|78
+Harlurnaganhalli|329|54
+Harale|493|79
+Haralagallu|495|80
+Haralukunte|170|81
+Haralakunte|170|82
+Harlochanpur|69|83
+Harli|632|84
+Harladih|446|85
+Harladih|446|86
+Harladih|446|87
+Haralma|618|88
+Harladangal|410|89
+Harla|398|90
+Harli|218|91
+Harli|218|92
+Harla|235|93
+Harlaghati|235|93
+Harla|235|94
+Harladih|235|95
+Harla|549|96
+Harlabar|549|96
+Harla|549|97
+Harlatanr|235|98
+Harladih|235|99
+Harladih|267|100

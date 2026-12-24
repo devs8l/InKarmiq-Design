@@ -1,0 +1,35 @@
+|Pachora|Lunkaransar|Tulail|Sahaswan|Rath|Phulpur|Amravati|Akot|Huzur Nagar|Handia|Bhadohi|Sengaon|Sultanpur|Sagri|Kunda|Goregaon|Deori|Salekasa|Bargarh|Ajmer|Gaunaha|Chanpatia|Bikram|Masaurhi|Mokameh|Hoovina Hadagalli|Bakhtiarpur|Jokihat|Cheyyar|Thiruvidaimarudur|Chakai|Gande
+Mahajanga|MG||5
+Mahajeran|IR||4
+Maheji|205|1
+Mahajan|300|2
+Mahzgund|583|3
+Mahazi|295|4
+Mahjauli|223|5
+Mahjudwa|348|6
+Mahajanpur|479|7
+Mahajanwadi|350|8
+Mahajantola|78|9
+Mahjanan|348|10
+Mahjuda|467|11
+Mahajhad|363|12
+Mahajitpur|38|13
+Mahazi Banjaria|337|14
+Mahajan ka Pura|97|15
+Mahajantola|365|16
+Mahajantola|365|17
+Mahajantola|365|18
+Mahajanband|534|19
+Mahjid|351|20
+Mahajogin|105|21
+Mahajara|105|22
+Mahajpura|103|23
+Mahaz Kuar|103|24
+Mahazi Mekra|103|25
+Mahajanadahalli|761|26
+Mahazi|103|27
+Mahjali|373|28
+Mahajanambakkam|430|29
+Mahajanakkudi|31|30
+Mahjori|549|31
+Mahjori|235|32

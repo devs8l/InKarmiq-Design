@@ -1,0 +1,49 @@
+|Keskal|Dahanu|Rohru|Pachhad|Pajhota|Rannod|Nai Sarai|Morena|Seondha|Seoni Malwa|Bodla|Dharmsala|Kangra|Nagrota Bagwan|Palampur|Kasauli|Chhura|Bagbahra|Sagar|Sadar|Kashipur|Lakshmipur|Sringeri|Narasimharajapura|Jainagar|Makhdumpur|Burmu|Mandar|Gumla|Suriya|Pipra|Birni|Pirtanr|Phulabani
+Cascavel|BR||6
+Xacmaz|AZ||4
+Cascavel|BR||4
+Xaxim|BR||4
+Cesky Tesin|CZ||4
+Ceske Budejovice|CZ||4
+Ceska Lipa|CZ||4
+Kesklinn|EE||4
+Casco Historico de Vallecas|ES||4
+Casco Historico de Vicalvaro|ES||4
+Cascina|IT||4
+Cascais|PT||4
+Keskin|TR||4
+Keskal|654|1|3
+Kasa Khurd|670|2
+Kheshkandi|53|3
+Khaska Dingar|51|4
+Kaskiser|51|5
+Khaskhera|57|6
+Khaskhera|542|7
+Khaskhera|131|8
+Kasha Ka Pura|270|9
+Kaskheri|216|10
+Kasakundi|412|11
+Khas Kanjilara|188|12
+Khas Kachhiar|188|13
+Khas Kawari|188|14
+Khas Khalet|188|15
+Keshki|45|16
+Kasekera|656|17
+Kasekera|417|18
+Kashak|792
+Kaskoppa|58|19
+Kasakendu|190|20
+Keshakar|404|21
+Keskapuri|168|22
+Kesakore|284|23
+Kesakki|284|24
+Kheskari|594|25
+Khaskhori|406|26
+Kaskoma|81|27
+Keskani|81|28
+Kaskotoli|447|29
+Khaskari|235|30
+Keskata|371|31
+Kaskutta|235|32
+Kasakend|235|33
+Kasakati|402|34

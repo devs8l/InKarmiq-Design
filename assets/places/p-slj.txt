@@ -1,0 +1,15 @@
+|Gossaigaon Pt|Nankhari|Muzaffarnagar|Bhattiyat|Mohla|Basna|Tirthalli|Gondpipri|Jujomura|Bantala
+Salzburg|AT||5
+Salzgitter|DE||5
+Seelze|DE||4
+Salzkotten|DE||4
+Saljuri|389|1
+Shalej|53|2
+Salajudi|129|3
+Sel Jhikla|288|4
+Salhe Jalhal|747|5
+Salhejhiria|417|6
+Salejanagallu|58|7
+Salejhari|587|8
+Salhejharan|68|9
+Saljhar|553|10

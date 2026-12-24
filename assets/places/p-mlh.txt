@@ -1,0 +1,121 @@
+|Thural|Maharajpur|Chenari|Qaziabad|Karsog|Theog|Nakur|Sikandrabad|Sirsa|Pahari|Agra|Fatehabad|Firozpur Jhirka|Sawayajpur|Auraiya|Sikandra|Akbarpur|Bhognipur|Rath|Naraini|Sadar|Sakaldiha|Mugalsarai|Bah|Porsa|Rajpur|Meral Pipra Kalan|Dandai|Huzur Nagar|Shahganj|Narsimhapur|Dharuhera ST|Mohanlalganj|Sambhal|Dalmau|Bansi|Jaisinghpur|Lambhua|Zainapora|Sahjanwa|Sagri|Khajni|Azamgarh|Gola|Pathankot|Meja|Nurpur|Indora|Zira|Jaswan|Sihunta|Kotla|Harchakian|Bhawarna|Saharanpur|Atrauli|Hasanpura|Haspura|Deoria|Bhorey|Nautan|Kuchaikote|Majhaulia|Harsidhi|Narkatia|Sahebganj|Nawabganj|Naubatpur|Ratni Faridpur|Dehri|Hussainabad|Goh|Koratagere|Karkal|Sringeri|Chikmagalur|Mudigere|Wazirganj|Molakalmuru|Kudligi|Krishnarajpet|Madhubani|Channagiri|Birpur|Bhagwanpur|Hasanpur|Hassan|Nagamangala|Piriyapatna|Nanjangud|Srirangapatna|Mysuru|Tirumakudalu Narasipura|Sherghati|Dariapur|Baisi|Chanchal II|Chandi|Noorsarai|Barh|Gudibanda|Sidlaghatta|Maddur|Yelandur|Ramanagaram|Anchetty|Kawakol|Dhira
+Malahide|IE||3
+Malehr|188|1
+Malahra|286|2
+Malahipur|76|3
+Malah Bagh|641|4
+Malahr|143|5
+Malehri|53|6
+Malah Mazra|72|7
+Malahpur|294|8
+Mallehka|49|9
+Mallahka|312|10
+Malahla|353|11
+Malahla Biju|353|11
+Malahla|353|12
+Mallahka|626|13
+Mallahan Purwa|220|14
+Mallahpura|353|12
+Mallah Ki Marhaiyan|462|15
+Mallahan Ka Purwa|464|16
+Mallahan Ka Dera|464|16
+Mallahan Purwa|464|17
+Mallahan Purwa|464|18
+Malehta|223|19
+Malehra|330|20
+Malahia|13|21
+Mallahtola|566|22
+Malahia|566|23
+Mallahpura|779
+Mallahpura|353|24
+Mallahpura|131|25
+Malahiatoli|13|21
+Malahipur|407|26
+Malahitola|458|27
+Mallahtoli|458|28
+Malahantola|78|29
+Mallahpura|200|30
+Mallah Piparia|120|31
+Malehra|571|32
+Malahar|76|3
+Malahai Purwa|154|21
+Mallahi Purwa|154|33
+Mallah Mustafabad|702|34
+Mallahanpur|92|35
+Malahan Dih|359|36
+Malahuti|38|37
+Mallah Purwa|38|38
+Melahur|621|39
+Mallah Tola|231|40
+Mallah Tola|337|41
+Mallah Tola|231|42
+Mallah Tola|337|43
+Mallahan|231|44
+Mallaharwan|523|45
+Mallahan Purwa|348|46
+Mallahon ka Mazra|348|46
+Malahri|188|47
+Malahri|188|48
+Mallahanwala|244|49
+Malehr|188|50
+Malahar|288|51
+Malahta|188|52
+Malahru|188|53
+Malahu|188|54
+Malaheri|72|55
+Malehpur|349|56
+Malahidih|46|57
+Malahra|338|58
+Mallahi|269|59
+Malahni|232|60
+Mallahi|105|61
+Malahi|232|62
+Malahi|105|61
+Malahi|105|63
+Malahi|95|64
+Malahi|95|65
+Mallahi|128|66
+Malahua|322|67
+Malahi Khandha|103|68
+Malah Chak|406|69
+Malah Bigha|76|70
+Malahtola|110|71
+Malahad|338|72
+Melehalli|24|73
+Malehitlu|494|74
+Malahalli|284|75
+Melaholagadde|284|76
+Melahulavati|284|76
+Malahalli|284|77
+Malah Bigha|238|78
+Malleharavu|283|79
+Malehalli|761|80
+Mellahalli|140|81
+Malahtola|152|82
+Malahalu|438|83
+Mallahidih|318|84
+Mallahtoli|318|85
+Mallahipur|69|86
+Mellahalli|219|87
+Mellahalli|140|88
+Melehalli|127|89
+Mallahalli|127|90
+Malehalli Koppal|140|91
+Melahalli|127|92
+Malehundi|127|93
+Malah Chak|238|94
+Malahi|66|95
+Mallahtoli|94|96
+Malahar|144|97
+Malahtoli|123|98
+Malahi Bigha|123|99
+Malahi Diara|103|100
+Malahi|103|100
+Mallehalli|491|101
+Mallahalli|491|102
+Melahalli|140|103
+Melahalli|493|104
+Melahalli|495|105
+Mallahalli|487|106
+Malahitola|119|107
+Malehr|188|108

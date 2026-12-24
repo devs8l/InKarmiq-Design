@@ -1,0 +1,407 @@
+|Basna|Sidhauli|Kalanaur|Bhesan|Shahnagar|Hingoli|Narharpur|Basantpur|Araria|Bamebari|Basanti|Basantgarh|Pushparajgarh|Jangipara|Amta I|Vikas Nagar|Tiruvottiyur|Shahbad|Ron|Auraiya|Tahrauli|Luni|Palakurthy|Bilasipara Pt|Basta|Rohtak|Theog|Kalbog|Barara|Radaur|Mandawar|Budhana|Ghoda Dongri|Amla|Delhi Cantonment|Modinagar|Dadri|Hoshiarpur|Reodar|Sonipat|Dehradun|Meerganj|Atru|Dirba|Kalburgi|Rajnandgaon|Dhamdha|Chincholi|Patan|Jabalpur|Narayanpet|Kareli|Gotegaon|Sarmathura|Kaimganj|Farrukhabad|Pohri|Kolaras|Raghogarh|Aliganj|Koil|Kasganj|Bidhuna|Tirwa|Buxwaha|Gaurihar|Naraini|Handia|Nasrullaganj|Saidpur|Chakia|Chandauli|Seoni Malwa|Rehti|Ghazipur|Itarsi|Niwari|Nuaon|Bhainsdehi|Mohania|Mohammadabad|Rajpur|Kargahar|Kudra|Robertsganj|Bhagwanpur|Mohangarh|Chandla|Pailani|Bindki|Aurad|Umarkhed|Bhogaon|Fatehpur|Baberu|Rajapur|Raniganj|Mirzapur|Mariahu|Bhadohi|Aurai|Pindra|Rajatalab|Mohanlalganj|Purwa|Bighapur|Lalganj|Chandpur|Dhaurahara|Laharpur|Biswan|Mahmudabad|Mahasi|Kaiserganj|Rasra|Bhinga|Colonelganj|Rampur|Chenari|Maharajganj|Haidergarh|Tiloi|Dhampur|Rae Bareli|Sultanpur|Khaga|Malihabad|Payagpur|Gunnaur|Dalmau|Ikauna|Balrampur|Bilsi|Gonda|Tarabganj|Syalde|Thailisain|Itwa|Tulsipur|Bansi|Bikapur|Lambhua|Harraiya|Jaisinghpur|Bhiti|Akbarpur|Tanda|Allapur|Campierganj|Nautanwa|Kunda|Ghanghata|Khajni|Sagri|Sahjanwa|Gola|Gorakhpur|Kaptanganj|Hata|Deoria|Belthara Road|Moungri|Ramban|Pogal Paristan|Kasya|Bahoriband|Marwah|Drabshalla|Hiranagar|Mahanpur|Allahabad|Indora|Dahi|Hatod|Charama|Mandla|Bichhiya|Fatehgarh Churian|Raipur|Sojat|Marwar Junction|Pendra|Mukerian|Salhewara|Khargone Nagar|Dongargarh|Janjgir|Udaypur|Masturi|Adbhar|Bhattiyat|Shahpur|Jawali|Dindori|Bajag|Pandariya|Nawabganj|Hatta|Bemetara|Yellapura|Panjehra|Rajpura|Sunni|Hindoli|Haripurdhar|Makdon|Dabhra|Kharsia|Raigarh|Rishikesh|Yamkeshwar|Pusour|Dhanaura|Moradabad|Burla|Nanpara|Ramnagar|Salon|Sirauli Gauspur|Ramsanehighat|Gauriganj|Hasanpura|Ambadala|Boipariguda|Dantewada|Jiyyammavalasa|Chitrangi|Karakat|Jodhpur|Arrah|Haldwani|Amnour|Phulwari|Bagaha|Narkatiaganj|Mainatanr|Tamkuhi Raj|Raghunathpur|Lamgada|Bhanoli|Lauriya|Sikta|Jamwa Ramgarh|Champawat|Pati|Budaun|Baheri|Goriakothi|Ekma|Motihari|Baikunthpur|Sahebganj|Amariya|Faridpur|Pilibhit|Ballia|Dulhin Bazar|Paliganj|Sasaram|Nabinagar|Itarhi|Chaugain|Nawa Bazar|Akorhi Gola|Madanpur|Chewara|Katkamsandi|Laukaha|Shiggaon|Rahui|Khanpur|Warisnagar|Nardiganj|Settur|Kasaragod|Shankarpur|Hasanpur|Kahara|Ghailarh|Alamnagar|Sonbarsa|Sultanganj|Misrikh|Belagavi|Forbesganj|Rupauli|Purnia East|Kasba|Amour|Pirpainti|Kadwa|Borio|Barsoi|Azamnagar|Chanchal I|Poreyahat|Dhuraiya|Pakuria|Kako|Nalhati I|Khargram|Bidupur|Jandaha|Ben|Sakra|Dholi Moraul|Harnaut|Rajapeta|Sri Avadhutha Kasinayana|Kambhamvaripalle|Mansahi|Dasapalla|Mandu|Rahe|Bandgaon|Manika|Chainpur|Bero|Duldula|Kersai|Bolba|Pandapara|Narasinghpur|Fategarh|Parajang|Chakai|Bengabad|Baudh Sadar|Bashant Rai|Sandila
+Bashan|CN||5
+Besancon|FR||5
+Basni|125||4
+Basankusu|CD||4
+Bassano del Grappa|IT||4
+Besni|TR||4
+Basna|417|1|3||बसना
+Bashanet|TZ||3
+Basantpur|47|2|2
+Basana|77|3
+Bhesan|192|4
+Besani|107|5
+Basnamba|363|6
+Basanwahi|394|7
+Basantpur|46|8
+Basantpur|373|9
+Basantpur|179|10
+Basanti|501|11
+Basantgarh|22|12
+Basania|582|13
+Basantapur|214|14
+Basantapur|221|15
+Basantpur|569|16
+Besant Nagar|428|17
+Basantpur|161|18
+Basantpura|307|19
+Basantpur|462|20
+Bhasneh|197|21
+Basantpur|371|8
+Basni|194|22
+Basanth Nagar|680|23
+Bhasanigaon|384|24
+Basantapur|333|25
+Basantpur|77|26
+Bashnali|53|27
+Bashnal|53|28
+Basantpur|344|29
+Basantpur|638|30
+Basni|345|31
+Bhasana|129|32
+Basniya|315|33
+Basanya|315|34
+Basantgaon|514|35
+Basantpur|773
+Basantpur Saintli|237|36
+Basantpur|563|37
+Basantpur|215|38
+Basan|50|39
+Basandhi|43|40
+Basant Vihar|569|41
+Basantpur|322|42
+Basantpura|442|43
+Basantpur|67|44
+Basnalwadi|229|45
+Basantpur|84|46
+Basni|257|47
+Basantpur|229|48
+Basantpur Tanda|229|48
+Basan|210|49
+Basania|210|50
+Basanpalli|726|51
+Basendi|120|52
+Basanpani|120|53
+Basantpura|440|54
+Basantpur|246|55
+Basantpur|246|56
+Besni|57|57
+Basantpura|57|58
+Basantpura|228|59
+Basantpur|250|60
+Basant Nagla|349|61
+Basantnagar|612|62
+Basantpur|462|63
+Basan Purwa|471|64
+Basantpura|286|65
+Basantpur|779
+Basantpur|286|66
+Basantpur|330|67
+Basna Khas|348|68
+Basnaihta|348|68
+Basantpur|63|69
+Basant Chak|236|70
+Basanian|566|71
+Basantpur|566|72
+Basaniyadongar|216|73
+Basaniya Khurd|63|74
+Basaniya Kalan|63|74
+Basantpatti|236|75
+Basaniya|216|73
+Basniya|216|76
+Basantpura|728|77
+Basanpur|544|78
+Basner Khurd|315|79
+Basner Kalan|315|79
+Basantpur|544|80
+Basnian|236|81
+Basantpur|407|82
+Basantpur|76|83
+Basantpur|544|84
+Basantpur|624|85
+Basantpur|544|86
+Basnera|29|87
+Basantpur|286|88
+Besan Dera|330|89
+Basant Khera|245|90
+Basantikhera|245|90
+Basnal|303|91
+Basantkhedi|1|92
+Basantpur|146|93
+Besandi|245|94
+Besandi|330|95
+Basantpur|565|96
+Basantpatti|97|97
+Basanpani|210|50
+Basantpatti|135|98
+Basantpatti|200|99
+Basantpur|467|100
+Basantapur|467|101
+Basni|13|102
+Basantpur|13|103
+Basantpatti|13|103
+Bhasanda|154|104
+Bashnauha|20|105
+Basant Khera|20|106
+Basant Khera|92|107
+Basantpur|301|108
+Basantapur|175|109
+Basantpur|47|110
+Basant Purwa|47|111
+Basantpur|47|112
+Basantipur|47|112
+Basantpur|336|113
+Basantpur|336|114
+Basanwar|332|115
+Basantapur|358|116
+Basantpur|233|117
+Basantpur Harseh Patti|233|117
+Basantpur|544|118
+Basni|544|118
+Basantpur|76|119
+Basant Khera|92|120
+Basant Kunr Khera|92|120
+Basantpur|325|121
+Basantpur|92|120
+Basantpur|700|122
+Basantpur Mafi|301|123
+Basant Purwa|92|124
+Basant Purwa|700|122
+Basantpur|38|125
+Basantpur|245|126
+Basantpur|154|127
+Basant Purwa|336|114
+Basant Singh|233|117
+Basant Purwa|336|128
+Basnera|336|128
+Basant Tepra|336|128
+Basantpur|702|129
+Basantpur Kathaiya|92|130
+Basant Purwa|358|131
+Basantpur Parshadi|463|132
+Basantpur|463|132
+Basantnagar|295|133
+Basantpur Raja|233|134
+Bhasampur|233|134
+Basantpur Tiwari|233|134
+Bhasampur|233|135
+Basantpur|233|134
+Basnalgaon|346|136
+Basani|240|137
+Basantpur|359|138
+Basantpur|463|139
+Basantpur Mafi|359|140
+Bhasendha Purwa|233|135
+Basampur|233|135
+Basantapur|248|141
+Basantipur|248|141
+Basantpur|38|142
+Basand Purwa|319|143
+Basantpur|319|143
+Basantpur|38|144
+Basantpur|461|145
+Basantpur|461|146
+Bhasmapur|461|147
+Basantpur|461|147
+Basant Patti|461|148
+Basantpur|231|149
+Basantpur|465|150
+Basantpur Raja|465|120
+Basantpur|465|120
+Bhasana|97|151
+Basantpur|634|152
+Basantpur|461|148
+Basantpur|231|153
+Basantpur|337|154
+Basantpur|231|155
+Basantpur|231|156
+Basantpur|231|157
+Basantpur|360|158
+Basantpur|360|159
+Basni ka Purwa|97|151
+Basantpur|269|160
+Basantpur|332|161
+Basnot|22|162
+Bashni|613|163
+Basan|613|164
+Basantpur|360|165
+Basnahi|332|161
+Basantpur|236|75
+Basendi|543|166
+Basnan|585|167
+Basan|585|168
+Basantpur|180|169
+Basantpur|789
+Basnor|180|170
+Basantpur|348|171
+Basantpur|188|172
+Basnali|266|173
+Basandra|211|174
+Basanwahi|394|175
+Basania|142|176
+Basania|142|177
+Bashniwal|226|178
+Basni Kabia Nos|109|179
+Basni|109|179
+Basni Tiwarian|109|180
+Basni Chapaoton|109|180
+Basni Jodhraj|109|180
+Basni Narsingh|109|180
+Bhesana|109|180
+Basna|109|180
+Basnijojawar|109|181
+Basantpur|742|182
+Basantpur|215|183
+Basantpur|743|184
+Bhasner|529|185
+Basantpur|84|186
+Basantpur|408|187
+Basan|34|188
+Basantpur|299|189
+Basantpur|754|190
+Basna Har|154|127
+Basantipur|47|110
+Basantpur|47|111
+Basantpuri|288|191
+Basnur|188|192
+Basantpur|188|193
+Basania|400|194
+Basania|400|195
+Basni|142|177
+Basantpur|582|13
+Basni|412|196
+Basaniatola|582|13
+Basantpur|325|197
+Basantpur|325|94
+Basan|274|198
+Basni|655|199
+Basangundi|18|200
+Basantpura|45|201
+Basantpura|104|202
+Basantpur|53|203
+Basni|292|204
+Bashnach|51|205
+Bashankheri|21|206
+Basantpur|754|207
+Basnajhar|90|208
+Basanpali|90|208
+Basantpur|90|209
+Basantpur|569|210
+Basanikhal|240|211
+Basanpali|90|212
+Basantpur|562|213
+Basantpur Shahpur|132|214
+Basantpur|68|215
+Basantapur|336|216
+Beshambar Lal Purwa|47|112
+Basantpur|325|217
+Basantpur|92|218
+Basaniganj|92|218
+Basant Ganj|325|219
+Besan|325|220
+Basantpur|325|220
+Basantpur|700|221
+Basantnagar|46|222
+Basen|404|223
+Basniguda|168|224
+Basanpur|591|225
+Basangi|753|226
+Basaniya|622|227
+Basant Bigha|76|228
+Basni Baghelan|194|229
+Basni Bedan|194|229
+Basantpur|305|230
+Basni Suraitan|109|180
+Basani|124|231
+Basantpur|66|232
+Basan Chak|103|233
+Basantpur|124|231
+Basantpur|105|234
+Basantpur|105|235
+Basantpur|105|236
+Basantpur Raja|360|237
+Basantpur|46|238
+Basan|346|239
+Basan|346|240
+Basantpur|105|241
+Basantpur|105|242
+Basna|208|243
+Basan|451|244
+Basan|451|245
+Basantnagar|295|246
+Basenga|322|247
+Basantpur|46|248
+Basantpur|66|249
+Basantpur Tola Banra|95|250
+Basantpur|95|250
+Basantpur Tola Babu|95|250
+Basant Chapra|232|251
+Basantpur Chainpur|128|252
+Basantnagar Jagir|322|247
+Basenga|322|197
+Basantpur|101|253
+Basantpur|322|254
+Basantapur|101|255
+Basantpur|332|256
+Basantpur|103|257
+Basant Bigha|103|258
+Basantpur|76|259
+Basanh|338|260
+Basanbigha|338|260
+Basantpur|407|261
+Basantpur|407|262
+Basna|110|263
+Basantpur|76|264
+Basant|338|265
+Basant|459|266
+Basantpur|218|267
+Basania|152|268
+Basnal|475|269
+Basantpur|123|270
+Basantpur|69|271
+Basantpur Raman|69|272
+Basni Bigha|119|273
+Basampalle|341|274
+Basanagundi|515|275
+Basantpur|372|276
+Basantpur|69|277
+Basantpur Murli|71|278
+Basantpatti|372|279
+Basanwara|372|280
+Basnahi|71|281
+Basantpur|314|282
+Basantpur|47|283
+Basankol|317|284
+Basantpur|373|285
+Basantpur|94|286
+Basantpur|94|287
+Basnatoli|94|287
+Basantpur|94|288
+Basantpur|94|289
+Basantpur|314|290
+Basanta|15|107
+Basanta Jahanabad|15|107
+Basant Jagannath|15|107
+Basantpur|411|291
+Basnia|456|292
+Basandah|411|291
+Basantpur|411|293
+Basantpur|411|294
+Basantpur|144|295
+Basantpur|396|296
+Basantpur|550|297
+Basantpur|457|298
+Basantpur Harahar|406|299
+Basanta|296|300
+Basantapur|418|301
+Basantpur Kakrahta|15|302
+Basantpur|15|303
+Basant Bigha|123|304
+Basantpur Jhiktahi|128|305
+Basantpur Bakhri|128|306
+Basantpur Ghaus|128|305
+Basniwan|123|307
+Basantapur|694|308
+Basanapalle|278|309
+Basannagaripalli|736|310
+Basantpur|411|311
+Basantapur|555|312
+Basantpur|632|313
+Basantpur|81|314
+Basangiri|52|315
+Besnatola|398|316
+Besna|447|317
+Bhasnanda|81|318
+Basantuka|454|319
+Basantoli|395|320
+Basan|395|320
+Basanbahar|395|321
+Basantpur|179|322
+Basantapur|277|323
+Basantpur|555|324
+Basantpora|263|325
+Basantpur|549|326
+Basanbari|235|327
+Basantabahal|556|328
+Bashant Rai|396|329
+Basantpur|220|330

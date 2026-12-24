@@ -1,0 +1,132 @@
+|Pendra Road Gorella|Dasamantapur|Gokak|Rampura|Kharah Balli|Payal|Pauri|Abdullapurmet|Bibinagar|Yacharam|Dataganj|Jaipur|Sinapali|Nither|Chaupal|Bamanwas|Digod|Badi|Pandhurna|Rampura Phul|Meerganj|Vemanpally|Arjunda|Rehli|Yadgir|Makthal|Maddur|Keolari|Boath|Badarwas|Babai|Chikhaldara|Amravati|Sawali|Untari Road|Pipariya|Ramnagar|Jamai|Sirathu|Laharpur|Nawabganj|Chandrapur|Kalamnuri|Hadgaon|Unchahar|Narayanaraopet|Gola|Bhopalpattnam|Gurdaspur|Ajnala|Bichhiya|Zira|Chandvad|Tanda|Mahasamund|Saho|Nathdwara|Mahmudabad|Dadasiba|Dera Gopipur|Thural|Phooliya Kalan|Bindranavagarh Gariyaband|Turekela|Sarangarh|Satpuli|Hukumpeta|Pedavegi|Gudem Kotha Veedhi|Dummugudem|Butchayyapeta|Rolugunta|Atchutapuram|Munchingi Puttu|Peda Bayalu|Paderu|Mentada|Komarada|Bondapalle|Gurla|Nellimarla|Jiyyammavalasa|Laveru|Ranastalam|Garhbor|Rajsamand|Mavli|Bhilwara|Nargund|Yelbarga|Puttaparthi|Bagepalli|Challakere|Hiriyur|Piriyapatna|Shambhuganj|Mohammdi|Sidlaghatta|Rayachoti|Nallacheruvu|Srinivaspur|Shoolagiri|Krishnagiri|Pendlimarri|Konakanamitla|Yadamarri|Udhagamandalam|Erki Tamar II|Bhasma|Badmal|Laikera|Kharsawan|Saraikela
+Gaurella Pendra Marwahi|742||4|D
+Goerlitz|DE||4
+Gorlice|PL||4
+Gorelovo|RU||4
+Goerele|TR||4
+Gurlan|UZ||4
+Gaurela|742|1|3
+Gurligumma|168|2
+Gurlapur|317|3
+Gurla|528|4
+Ghurla|202|5
+Ghaurala|153|6
+Gorli|240|7
+Gorelli|376|8
+Gurraldandi|694|9
+Gaurelli|376|10
+Ghurela Nagla|295|11
+Gurhlio|208|12
+Gorla|525|13
+Gaurella|742|1
+Ghurla|163|14
+Gorli|53|15
+Gurla|64|16
+Gurla|167|17
+Ghurela|88|18
+Gorlikhapa|285|19
+Ghureli|310|20
+Gora Loknathpur|322|21
+Gorlapalli|683|22
+Gurela|653|23
+Goralpura|73|24
+Guralgunta|496|25
+Gurlapalli|726|26
+Gurlonbhavi|726|27
+Ghurlatola|62|28
+Gorla Tanda|354|29
+Gurhal|57|30
+Gurla|216|31
+Ghuralghat|479|32
+Gorala|479|33
+Gaurala Chak|587|34
+Gaurletwa|110|35
+Ghurela|216|36
+Gurhal|65|37
+Ghorela|285|38
+Gaura Allahabad|558|39
+Gurela|47|40
+Gurela|325|41
+Gurela Purwa|325|41
+Gorala|587|42
+Gorlegaon|363|43
+Gorlegaon|121|44
+Gaura Lakhmi|92|45
+Guralgundi|677|46
+Ghoralotan|231|47
+Gorala|586|48
+Ghurala|226|49
+Gorala|342|50
+Gurli|142|51
+Gurali|244|52
+Gurhale|482|53
+Gurala|215|54
+Gorelabhata|417|55
+Ghuralni|288|56
+Gurli|443|57
+Gurela|47|58
+Gurhala|188|59
+Gural|188|60
+Ghurala|188|61
+Gurlakhera|308|62
+Goralwai|656|63
+Gurlaudar|334|64
+Ghurla|53|15
+Gureli|755|65
+Gorligaon|240|66
+Gaurelapur|325|37
+Gurralaguda|734|67
+Gorlamadugu|741|68
+Goraleva|734|69
+Gorlagondi|734|69
+Gurralabayalu|689|70
+Gorlapalem|735|71
+Gurrelapalem|735|72
+Gorle Dharmavaram|735|73
+Guralmetta|734|74
+Guralbayalu|734|74
+Gurralu Metta|734|75
+Gurralatotam|734|67
+Gurralgandi|734|76
+Gorlagudi|404|42
+Gurlatammirajupeta|377|77
+Gurla|377|77
+Gorlemma|753|78
+Gurlapeta|377|79
+Gurla|377|80
+Gurlapeta|377|81
+Gorli|753|82
+Gurallapalem|40|83
+Gurlape|40|84
+Gurlia|443|85
+Gurla|443|86
+Gurali|23|87
+Gurla|308|88
+Gurlakatti|476|89
+Gorlukop|415|90
+Gurralugutlapalle|758|91
+Gurraladinne|491|92
+Gorlakatte|283|93
+Gorlattu|283|93
+Gorladaku|283|94
+Gorhalli|127|95
+Geora Lakhanpur|550|96
+Gurela|175|97
+Gorla Gummanahalli|491|98
+Gorlavandlapalle|736|99
+Gorlavaripalle|758|100
+Guralukunte|170|101
+Gorladoddi|487|102
+Goralnattam|487|103
+Gurralachintalapalle|278|104
+Gorlamudivedu|736|99
+Gurralamadugu|98|105
+Gurralamitta|281|106
+Gurralpatti|116|107
+Gurlupiri|618|108
+Gurhalimal|37|109
+Gurlakheli|401|110
+Gurlabahal|401|111
+Gurlupada|455|112
+Ghoralang|455|113
+Gaurelli|775

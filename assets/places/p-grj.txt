@@ -1,0 +1,44 @@
+|Ramnagar|Porbandar|Chhatri|Kumarsain|Nahan|Kherwara|Bhitarwar|Kaman|Mohammadabad|Ghansaur|Tarabganj|Surankote|Balaghat|Dasua|Vaijapur|Bhatgaon|Saho|Pushparajgarh|Nalagarh|Raigarh|Lalganj|Rajam|Chaukhutiya|Nainital|Kapkot|Barhi|Kadur|Khanpur|Bailahongal|Guraru|Mahua|Bishungarh|Simdega|Nayakote|Odagaon|Dhanwar
+Graz|AT||6
+Grajau|BR||6
+Grajau|BR||4
+Garzon|CO||4
+Grajewo|PL||4
+Grzegorzki|PL||4
+Grazhdanka|RU||4
+Garjia|124|1
+Garej|560|2
+Garjob|143|3
+Garajubar|53|4
+Gharjara|51|5
+Garaja|23|6
+Garajar|224|7
+Garh Ajan|312|8
+Gharjurl|236|9
+Garh Jamunia|62|10
+Garjanand Purwa|233|11
+Garjala|611|12
+Garjantola|335|13
+Garjali|215|14
+Garaj|480|15
+Gharjara|755|16
+Garjan|288|17
+Garjanbija|582|18
+Garjewal|45|19
+Garajhiria|90|20
+Garjan|97|21
+Garraju Chipurupalle|377|22
+Garjia|346|23
+Garjauli|124|24
+Garjila Kharak|450|25
+Garjamu|218|26
+Garji|284|27
+Garjuva|662|28
+Garjur|317|29
+Garju Bigha|238|30
+Garjaul|15|31
+Garjhutola|218|32
+Garja|395|33
+Garjantoli|179|34
+Garjani|555|35
+Garjasaran|235|36

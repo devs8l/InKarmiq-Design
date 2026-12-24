@@ -1,0 +1,421 @@
+|Hamirpur|Hameergarh|Pattan|Kalka|Serchhip|Reiek|West Bunghmun|Khawzawl|Hemtabad|Pali|Jaisalmer|Zanskar|Goh|Sridungargarh|Kangan|Rafiabad|Villgam|Sopore|Khour|Pargwal|Sardarshahar|Behat|Narnaul|Shamshabad|Bangalore (North)|Bhanpura|Malsisar|Mandawa|Gudhagorji|Jhunjhunun|Surajgarh|Kolayat|Pehowa|Babain ST|Chhibramau|Madhogarh|Ratangarh|N Thingdawl|Mandvi|Koduru|Hemgir|Aibawk|Harsaru ST|Karsog|Pachhad|Kandaghat|Mulana ST|Barara|Naraingarh|Tijara|Kalsi|Nangal Rajawatan|Lalsot|Bijnor|Rajgarh|Chirawa|Ramgarh Pachwara|Silwani|Baraily|Gadarwara|Nakur|Rampura Phul|Jhalrapatan|Gangrar|Barnala|Alipur|Sikandrabad|Ratia|Reodar|Patran|Narwana|Dhampur|Meerganj|Bamori|Khair|Buhana|Manwath|Guhla|Mat|Khurja|Surapur|Devadurga|Nasurullabad|Tundla|Arvi|Samudrapur|Jasrana|Patiyali|Porsa|Bhogaon|Farrukhabad|Kaimganj|Ramtek|Amritpur|Firozpur Jhirka|Pandhana|Shahabad|Guna|Aron|Mainpuri|Ashoknagar|Atrauli|Firozabad|Etah|Rasulabad|Kannauj|Tirwa|Mellachervu|Gaurihar|Nasrullaganj|Chhatarpur Nagar|Mugalsarai|Chunar|Ron|Seoni Malwa|Pichhore|Jakhania|Datia Nagar|Datia|Chand|Kasimabad|Zamania|Ramgarh|Betul Nagar|Mohammadabad|Kargahar|Tirodi|Chinia|Kandi|Haidernagar|Tyonda|Bachupally|Khairatabad|Behror|Hungund|Jaunpur|Lakhnadon|Pindra|Sarojani Nagar|Purwa|Bighapur|Lalganj|Najibabad|Lakhimpur|Mahasi|Kaiserganj|Haidergarh|Sirauli Gauspur|Jaspur|Tiloi|Dalmau|Amroha|Sidhauli|Bakshi Ka Talab|Gonda|Tilhar|Rae Bareli|Sahaswan|Pratapgarh|Bilari|Charar E Shrief|Chassana|Utraula|Faizabad|Jaisinghpur|Akbarpur|Azamgarh|Kadipur|Tanda|Jalalpur|Shahganj|Phulpur|Allapur|Burhanpur|Sagri|Khajni|Gorakhpur|Gola|Kunda|Rudrapur|Ghosi|Shangus|Pogal Paristan|Shahbad Bala|Bhamragad|Kaptanganj|Doda|Marheen|Pathankot|Fazilka|Gurdaspur|Barwaha|Narayanganj|Majitha|Zira|Kapurthala|Dasua|Bhim|Jalandhar I|Atholi Paddar|Saluni|Pukhri|Ambagarh|Pangi|Durgkondal|Udaipur|Haripur|Tikken|Yellapura|Kushalgarh|Siddhapura|Shajapur|Moradabad|Kundapura|Salon|Gauriganj|Tuni|Seskhal|Akorhi Gola|Kapadvanj|Banswara|Suar|Karpi|Jaitaran|Petlawad|Bagaha|Mandal|Bageshwar|Hatpiplya|Bilaspur|Bareilly|Kesaria|Baikunthpur|Paliganj|Ratni Faridpur|Medininagar Daltonganj|Dawath|Obra|Mundargi|Madhugiri|Magadi|Tirthalli|Karkal|Mangalore|Narasimharajapura|Mudigere|Chikmagalur|Belur|Chitradurga|Mohanpur|Wazirganj|Fatehpur|Sirdala|Hiriyur|Amarapuram|Mysuru|Warisaliganj|Roh|Hassan|Tribeniganj|Bakhri|Begusarai|Matihani|Halsi|Piriyapatna|Krishnarajpet|Hunsur|Nanjangud|Dharhara|Mandya|Simri Bakhtiarpur|Alur|Somvarpet|Sultanganj|Puraini|Amritsar II|Bidhuna|Sulya|Khanapur|Sagar|Kutumba|Amas|Sursand|Thakurganj|Banmankhi|Goradih|Sonhaula|Patna Rural|Dinapur Cum Khagaul|Naubatpur|Karandighi|Kako|Khizirsarai|Mohammad Bazar|Pakaur|Murarai I|Rampurhat I|Nalhati II|Chandi|Khusrupur|Sidlaghatta|Maddur|Channapatna|Tirumakudalu Narasipura|Bangalore (South)|Mohiuddinagar|Hosakote|Tandwa|Khunti|Erki Tamar II|Murhu|Kanha Chatti|Palojori|Noamundi|Majhgaon|Bantala|Dhanwar|Charamal|Rairakhol|Thakurgarh|Rashmi
+Hamilton|CA||6
+Hamadan|IR||6
+Hamamatsu|JP||6
+Hamhung|KP||6
+Hamah|SY||6
+Hami|CN||5
+Hamm|DE||5
+Hamilton|NZ||5
+Hammamet|TN||5
+Hammanskraal|ZA||5
+Hamirpur|223||4
+Hamren|648||4
+Hamme|BE||4
+Hemer|DE||4
+Hamminkeln|DE||4
+Hamm|DE||4
+Hameln|DE||4
+Hammamet|DZ||4
+Hammam Bou Hadjar|DZ||4
+Haemeenlinna|FI||4
+Hemel Hempstead|GB||4
+Hamilton|GB||4
+Hamidiyeh|IR||4
+Hamanoichi|JP||4
+Hamakita|JP||4
+Hamada|JP||4
+Hamura|JP||4
+Hmaw Bi|MM||4
+Heemstede|NL||4
+Heemskerk|NL||4
+Hamar|NO||4
+Hammam Sousse|TN||4
+Hammam-Lif|TN||4
+Hammond|US||4
+Hamilton|US||4
+Hamden|US||4
+Hammond|US||4
+Hamtramck|US||4
+Hemet|US||4
+Ham Ninh|VN||4
+Hamirpur|222|1|3
+Hamirgarh|308|2|3
+Hameergarh|308||3|T
+Hemmingen|DE||3
+Hamina|FI||3
+Hem|FR||3
+Hamilton East|NZ||3
+Ham Lake|US||3
+Hamre|324|3|2
+HMT Pinjore|516|4|2
+Hmuntha|536|5
+Hmunpui|474|6
+Hmundo|375|7
+Hmawngzawl|732|8
+Hemis|160
+Hemtabad|504|9
+Hemawas|109|10
+Hamir|207|11
+Hamiling|617|12
+Hamidnagar|338|13
+Hemasar|300|14
+Hamdalau|640|15
+Hamam|324|16
+Hamla|641|17
+Hamilun|324|18
+Hamirpur Colony|202|19
+Hamirpur Sidhar|202|20
+Hemranwas|280|21
+Hamirpur|72|22
+Hamidpur|148|23
+Hamidullahnagar|376|24
+HMT Layout|328|25
+Hamirgarh|141|26
+Hamirkhan ka Bas|196|27
+Hamirwas|196|27
+Hamirwas|196|28
+Hamirwas|196|29
+Hamiri ki Dhani|196|30
+Hamiri Khurd|196|27
+Hamiri|196|27
+Hamiri ka Bas|196|30
+Hamirwas|196|31
+Hamirsingh ki Dhani|300|32
+Hemsingh ki Dhani|300|32
+Hamiri Farm|161|33
+Hamidpur|161|34
+Hamirpur|471|35
+Hamidpur|206|36
+Hamirwali Nadi|207|11
+Hamusar|280|37
+Hhmen|498|38
+Hmunsam|498|38
+Hamla|191|39
+Hamsaladevi|164|40
+Hemgir|37|41
+Hmuifang|374|42
+Hamirpur|225|43
+Hamora|143|44
+Haman|51|45
+Hamri|45|46
+Hamidpur|344|47
+Hemun Majra|344|48
+Hamidpur|344|49
+Hamlaka|345|50
+Hamiraka|345|50
+Hamrau|569|51
+Hamawas|439|52
+Hamirpura|439|53
+Hemrajpur Colony|301|54
+Hamirwas|280|55
+Hamirwas Lamba|196|56
+Hemliwala|439|57
+Hamirpura|439|57
+Hamirpur|88|58
+Hamidganj|88|59
+Hemra|120|60
+Hamzagarh|72|61
+Hamirgarh|310|62
+Hemra|198|63
+Hamirpura|282|64
+Hamidi|519|65
+Hamidpur|507|66
+Hamidpur|294|67
+Hamzapur|572|68
+Hamirpur|50|69
+Hamur|780
+Hamjheri|104|70
+Hamirgarh|195|71
+Hamidpur|301|72
+Hem Rajpur|322|73
+Hamirpur|228|74
+Hamidpur|349|75
+Hamirbas|196|76
+Hamdapur|106|77
+Hemun Majra|607|78
+Hamzapur|139|79
+Hamirpur|294|80
+Hemanur|496|81
+Hemanur|91|82
+Hamli|685|83
+Hemrajpur|470|84
+Hamdapur|9|85
+Hamdapur|9|86
+Hamirpur|470|87
+Hamirpur|612|88
+Hamirpura|131|89
+Hamirpur|146|90
+Hamirpur|246|91
+Hamirpur|246|92
+Hamlapuri|481|93
+Hamirpur Sombansi|246|94
+Hamzapur|626|95
+Hemgir|253|96
+Hamzapur|220|97
+Hammatpura|228|98
+Hamirgarh|228|99
+Hamirpur|146|100
+Hamidpur|542|101
+Hamirpur|349|102
+Hamirpur|470|103
+Hamirgarh|250|104
+Hamirpur|464|105
+Hemnapur|471|106
+Hamirpur|471|107
+Hemla Tanda|675|108
+Haman Khera|286|109
+Hamidganj|63|110
+Hama|286|111
+Hamirpur|131|89
+Hamidpur|566|112
+Hamidpur|135|113
+Hamirpura|307|114
+Hamidpur|216|115
+Hamirpur|57|116
+Hamzapur|236|117
+Hamirpur|270|118
+Hamirpur|270|119
+Hamirpura|57|116
+Hamirpur|544|120
+Hamirpur|236|121
+Hamidpur|236|122
+Hamzapur|544|123
+Hamlapur|315|124
+Hemrajpur|236|125
+Hamirpur|76|126
+Hameshatola|335|127
+Hamartoli|458|128
+Hemrajitola|458|129
+Hemja|110|130
+Hamidpur|12|131
+HMT Quarters|682|132
+Hemavatinagar|213|133
+Hamzapur|345|134
+Hamidpur|345|134
+Hemvadgi|492|135
+Hamirpur Qazi|246|92
+Haminpura|200|136
+Hamzapur|200|136
+Hamzapur Bazar|200|136
+Hamirgarh|62|137
+Hamirapur|13|138
+Hamirpur|154|139
+Hemin Khera|20|140
+Hamirpur|20|141
+Hamirgaon|92|142
+Hamidpur Makhan|301|143
+Hemi Purwa|175|144
+Hemria|336|145
+Hamirpur|336|146
+Hamidpur|325|147
+Hamidpur|325|148
+Hamidnagar|325|148
+Hama Nagli|301|72
+Hamirawala|452|149
+Hamid Khan Purwa|700|150
+Hamirmau|92|151
+Hamidpura|562|152
+Hamirpur|47|153
+Hemi|154|154
+Hemajot|233|155
+Hamzapur|60|156
+Hamirmau|92|157
+Hamidpur|349|102
+Hamunpur Chamarpura|295|158
+Hamraj|97|159
+Hamjapur|132|160
+Hamakhal|584|161
+Hamunpur|295|158
+Hamoshan|614|162
+Hamirpur|463|163
+Hamchipur|584|161
+Hamzapur|248|164
+Hamzabad|38|165
+Hamzapur Pande|461|166
+Hemjapur|337|167
+Hamidpur|38|168
+Hamzapur Pathan|38|168
+Hamzapur|38|168
+Hamir Jot|461|169
+Hamzapur|461|170
+Hamzapur|200|171
+Hamirpur|337|172
+Hamzahpur|337|172
+Hamza Patti|461|173
+Hemaipur|337|172
+Hamidpur|337|174
+Hamirpur|337|175
+Hemchaura|231|176
+Hamidpur|337|167
+Hamidpur|231|177
+Hamidpur|231|178
+Hemdhapur|231|177
+Hemchhapar|231|177
+Haminpur|97|179
+Hemai|269|180
+Hemai|466|181
+Hamtrag|340|182
+Hamar|613|183
+Hamandu|340|184
+Hemalkasa|366|185
+Hamumanganj|360|186
+Hamirpur|581|187
+Hamirpur|180|188
+Hamza|523|189
+Hamid Saideke|520|190
+Hemrajpur|226|191
+Hamirpura|529|192
+Hamnapur Tola|142|193
+Hamza|342|194
+Hamidwala Hithar|244|195
+Hamidwala|244|195
+Hamira|185|196
+Hamza|215|197
+Hamela ki Bir|443|198
+Hamiri Khera|193|199
+Hamirlaun|585|200
+Hamail|288|201
+Hamal|288|202
+Hamlog|288|202
+Hemalkoro|747|203
+Hamir Kund|288|204
+Hamatwahi|394|205
+Hami|159|206
+Hameli|188|207
+Hamjolang|143|208
+Hemadi|18|209
+Hamirpura|326|210
+Hemgani|18|211
+Hemadbail|18|211
+Hemgar|18|211
+Hemtemane|18|211
+Hemantpur|59|212
+Hamirpur|82|169
+Hamirpur|132|213
+Hemunje|494|214
+Hemmadi|494|214
+Hamiri Patti|92|215
+Hemgarh|700|216
+Hamsavaram|756|217
+Hamsa|404|218
+Hamiradih|76|219
+Hamirpura|176|220
+Hamipara|326|221
+Hamirpur|82|222
+Hamidpur|639|223
+Hemrhi|109|224
+Hamirgarh|199|225
+Hamira|105|226
+Hamipura|308|227
+Hamshyarkot|450|228
+Hamirkheri|268|229
+Hamidabad|82|230
+Hamidnagar|82|230
+Hamirpur|322|231
+Hamidpur|95|232
+Hamidpur|232|233
+Hemu Chhapra|232|233
+Hemanpur|103|234
+Hamidpur|406|235
+Hamidganj|110|236
+Hamir Dehri|76|237
+Hemza|338|238
+Hemmakki|494|214
+Hamgi|476|239
+Hamsandra|24|240
+Hemagiripalya|495|241
+Hemmane|58|242
+Hemmane|494|243
+Hammar|494|243
+Hemolpari|276|244
+Hemja|276|244
+Hemmur|284|245
+Hemmakki|58|242
+Hemmakki|284|246
+Hemmalgere|284|247
+Hemarhalli|284|247
+Hamadhalli|284|247
+Hemmadi|284|246
+Hemmadiganahalli|219|248
+Hemmanagatte|283|249
+Hamzapur|238|250
+Hamja|238|251
+Hematpur|238|252
+Hemaddih|238|250
+Hemza Dewpal|119|253
+Hemza Bharath|119|253
+Hemadalu|283|254
+Hemavati|758|255
+Hemmanhalli|127|256
+Hemda|119|257
+Hamza Chak|119|258
+Hemmagaudanahalli|219|259
+Hamadganj|371|260
+Hemanpur|318|261
+Hemra|318|262
+Hemarpur|318|263
+Hemanchaldih|416|264
+Hammige|127|265
+Hemmanahalli|140|266
+Hemmadihalli|140|266
+Hammige|127|267
+Hammadihalli|140|266
+Hemmeragala|127|268
+Hemzapur|130|269
+Hemmige|140|270
+Hamidpur|71|271
+Hemmige|219|272
+Hemmige|172|273
+Hemmane|172|273
+Hemra|314|274
+Hamidpur|372|275
+Hamidpura|342|276
+Hamirpur Ruru|462|277
+Hamanur|276|278
+Hemadge|317|279
+Hammatkodla|494|214
+Hemure|58|280
+Hamzatola|338|281
+Hamzapur|238|282
+Hamumannagar|48|283
+Hamla|414|284
+Hemnagar|94|285
+Hemra|314|286
+Hamza Chak|314|287
+Hamidpur|103|288
+Hamidpur Shanari|103|289
+Heman Chak|103|290
+Hemanpur|504|291
+Hamidnagar|406|292
+Hemara|238|293
+Hamidpur|296|294
+Hamrol|457|295
+Hamidpur|296|296
+Hamedpur|296|297
+Hamidpur|296|298
+Hemnarayan Chak|123|299
+Hemzapur|103|300
+Hemaranhalli|491|301
+Hemmanahalli|140|302
+Hammahallidoddi|495|303
+Hemmige|127|304
+Hemagipur|328|305
+Hemanpur|69|306
+Hemandhalli|329|307
+Hemandagtoli|589|308
+Hematoli|618|309
+Hemrumtoli|618|309
+Hematpur|632|178
+Hemrum|618|310
+Hemromdih|618|311
+Hemraluta|589|312
+Hemladih|557|313
+Hamsada|52|314
+Hamsada|52|315
+Hamamira|553|316
+Hemrodih|235|317
+Hemantakhol|68|318
+Hemamura|68|319
+Hemamura|553|320
+Hamirpura|282|321

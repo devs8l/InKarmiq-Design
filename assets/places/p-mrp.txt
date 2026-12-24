@@ -1,0 +1,122 @@
+|West Phaileng|Kotra|Aheri|Golaghat|Marpalle|Chhibramau|Auraiya|Garautha|Etapalli|Thimmajipet|Sakri|Madnoor|Chincholi|Regode|Rehli|Patan|Kondapur|Karhal|Narsimhapur|Aliganj|Bhogaon|Farrukhabad|Gundala|Maharajpur|Seondha|Mehgaon|Bhander|Lahar|Moth|Bindki|Sirmour|Gopadbanas|Deori|Lakhnadon|Chunar|Koraon|Sultanpur|Bakshi Ka Talab|Sidhauli|Amethi|Vemulawada|Kondapak|Ghanghata|Bhamragad|Manikpur|Kanker|Manpur|Mohla|Bichhiya|Kawardha|Basna|Pottangi|A Konduru|Devarapalle|Kashipur|Aswaraopeta|Dammapeta|Kuchaikote|Bairia|Mangalore|Sira|Chik Ballapur|Holalkere|Mulchera|Dharhara|Manthani|Sulya|Barari|Boarijor|Dhuraiya|Hayathnagar|Ghatkesar|Bagepalli|Sidlaghatta|Chintamani|Punganur|Nallampalli|Kuppam|Pochampalli|Harur|Ambur|Vedurukuppam|Gudalur|Coonoor|Anaimalai|Avanashi|Anthiyur|Bhavani|Erode|Perundurai|Paramathi Velur|Kodumudi|Pugalur|Dharapuram|Palani|Gumla|Katarbaga|Karur|Gujiliamparai|Tiruchengode|Mohanur|Ichak|Tati Jhariya|Kawakol|Dhanwar
+Meerpet|376||4
+Marapanim|BR||4
+Marpole|CA||4
+Marfil|MX||4
+Merefa|UA||4
+Marapong|ZA||4
+Marpalle|676||3|T
+Marpara North|474|1|2
+Merpur|23|2
+Merpalli|366|3
+Merapani|385|4
+Marpalli Kalan|676|5
+Marpalli|366|3
+Merapur|471|6
+Marhapur|462|7
+Marpura|197|8
+Marpalli|366|9
+Marepalli Colony|681|10
+Merpar|299|11
+Marepalli|685|12
+Marpalli|229|13
+Marpalli|137|14
+Marpani|73|15
+Marh Pipariya|210|16
+Marepalli|678|17
+Marhapur|146|18
+Marhpipariya|120|19
+Marhpura|250|20
+Merapur|146|21
+Merapur|246|22
+Marpadga|694|23
+Marapurwa|286|24
+Merpura|270|25
+Marhepura|307|26
+Marhpura|270|27
+Marpura|307|28
+Marpura|197|29
+Marhfa|245|30
+Merepalli|681|10
+Merapur Gujrati|146|21
+Marpha|78|31
+Marapani|55|32
+Mar Piparia|73|33
+Marhpura|62|34
+Marpina|135|35
+Marpha Kalan|348|36
+Marpha Khurd|348|36
+Marapa|773
+Marha Faizullah|38|37
+Marpa|154|38
+Marhapur|47|39
+Marfapur|700|40
+Marpak|679|41
+Marpadiga|677|42
+Marpauna|634|43
+Merpalli|366|44
+Marpha|565|45
+Marrapi|394|46
+Marapitola|747|47
+Marapitola|747|48
+Marpha|142|49
+Marpa|412|50
+Merhapali|417|51
+Marapadu|168|52
+Marepalle|750|53
+Marepalle|735|54
+Marapas|404|55
+Marappagudem|689|56
+Marappagudem|689|57
+Marpatia|232|58
+Marpadwa|105|59
+Marpadi|276|60
+Marappanhalli|24|61
+Marappanahalli|491|62
+Marapura|283|63
+Marpalli|366|64
+Marpa|130|65
+Mare Potaram|680|66
+Marpadibail|276|67
+Marpa Balua|411|68
+Marpa|396|69
+Marpa|550|70
+Marrepalli|376|71
+Marpalliguda|682|72
+Marappagaripalli|491|73
+Marpalli|491|74
+Marpalli|491|75
+Marepalle|281|76
+Marappanhalli|265|77
+Marapalli|281|78
+Marappanayakkanpatti|487|79
+Marappanayakkampatti|265|80
+Marapet|722|81
+Marepalli|281|82
+Marappalam|116|83
+Marapalam|116|83
+Marappalam|116|84
+Marappakavundanur|279|85
+Marappampalaiyam|629|86
+Marappanpalaiyam|629|86
+Marappalaiyam|489|87
+Marappakavundanur|489|88
+Marappanpalaiyam|489|88
+Marappampalaiyam|489|89
+Marappanayakkanpalaiyam|489|90
+Marappanpalaiyam|355|91
+Marappanpalaiyam|489|92
+Marappakavundappudur|490|93
+Marappakavundanpalaiyam|629|94
+Marappakavundanvalasu|488|95
+Marapanitoli|447|96
+Marapatra|68|97
+Marappakkavundanpudur|490|98
+Marappampatti|488|99
+Marapparai|355|100
+Marappampalaiyam|355|100
+Marappakavundanpudur|355|101
+Marpa|218|102
+Marpa|218|103
+Marpo|119|104
+Marpoka|235|105

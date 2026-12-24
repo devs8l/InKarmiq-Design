@@ -1,0 +1,2144 @@
+|Behat|Fatehpur|Mawana|Jamuria|Dinanagar|Mukerian|Tinsukia|Chandigarh|Nakodar|Ujiarpur|Darbhanga|Niwai|Surapur|Bilsi|Hardoi|Banda|Kalapipal|Bairad|Khandar|Barghat|Mahasi|Narwar|Bharatpur|Jharsuguda|Dolvan|Tansen|Kelhari|Gandhwani|Biswanath|Thakurpukur Mahestola|Pokaran|Rania|Bahoriband|Matenhail|Surgana|Sillod|Pushparajgarh|Farrukhnagar|Rampur|Padhar|Bahal ST|Ajra|Dehgam|Baheri|Benipur|Lanji|Sirsa|Baharagora|Jalalabad|Bahalda|Chalisgaon|Alwar|Sapotra|Bahadurpur|Parola|Longtharai Valley|Hardwar|Sankheda|Haripal|Uluberia I|Budge Budge II|Jaynagar I|Guruharsahai|Srinagar North|Watergam|Nowshera|Taryath|Nagrota|Thanesar|Arnia|Karnah|Kupwara|Vikas Nagar|Ladwa|Indri|Nakur|Bundi|Panipat|Hayathnagar|Gandimaisamma Dundigal|Khanna|Dudhan Sadhan|Panchkula|Dera Bassi|Barwala ST|Khurai|Tikamgarh|Budaun|Kalan|Bhogaon|Chhibramau|Kishni|Sawayajpur|Shahabad|Amritpur|Kannauj|Karhal|Saifai|Bharthana|Etawah|Ron|Madhogarh|Kulpahar|Tirwa|Rasulabad|Maitha|Nilambazar|Jakhania|Chhatna|Tendukheda|Gharghoda|Gopadbanas|Soro|Purusottampur|Dibrugarh West|Sindhekela|Burdenp S|Odagaon|Safidon|Karnal|Rohtak|Kalanaur|Bawal|Manesar|Tapukara|Mandi|Chachyot|Thunag|Fatehabad|Barwala|Bhadra|Assandh|Nigdu ST|Ateli|Nihri|Pangna|Bagshad|Lalpora|Karsog|Ashla|Chhatri|Ani|Kotgarh|Fazilka|Malout|Abohar|Bathinda|Theog|Deha|Nirmand|Rohru|Taklech|Morni ST|Radaur|Pachhad|Nahan|Kishangarh Bas|Ramgarh|Reni|Chhachhrauli|Saharanpur|Jagadhri|Kamrau|Govindgarh|Naugaon|Pratap Nagar ST|Paonta Sahib|Lachhmangarh|Kathumar|Kalsi|Jansath|Mandawa|Laksar|Najibabad|Bijnor|Rahatgarh|Gyaraspur|Gairatganj|Malarna Doongar|Deori|Todabhim|Gharaunda|Shamli|Budhana|Rampur Maniharan|Deoband|Muzaffarnagar|Babai|Amla|Bankhedi|Jamai|Gadarwara|Mohkhed|Warud|Karanja|Arvi|Ner|Sardhana|Sheopur|Dharamkot|Moga|Shahbad|Jagraon|Sangrur|Bhagwanpur|Roorkee|Rai ST|Ludhiana West|Loni|Defence Colony|Ghaziabad|Dadri|Dayalpur ST|Meerut|Gautam Budh Nagar|Hoshiarpur|Nasirabad|Beawar|Talwandi Sabo|Kulan ST|Nahar ST|Samalkha|Dehradun|Dhampur|Meerganj|Aonla|Aklera|Atru|Kumbhraj|Gandai|Rajnandgaon|Joura|Murar|Gird|Datia|Ludhiana East|Samana|Chamkaur Sahib|Morinda|Samrala|Patiala|Rup Nagar|Kharar|Parli|Ambala|Shahzadpur ST|Bahin ST|Chhata|Jind|Julana|Sikandrabad|Khurja|Gabhana|Kiraoli|Pali|Baradwar|Masturi|Marri Bangla Dewri|Narharpur|Nagri|Kalburgi|Bemetara|Nawagarh|Dharsiwa|Kandhar|Sadabad|Chitapur|Agra|Jalesar|Mat|Iglas|Etah|Damoh|Gotegaon|Gorakhpur|Jabalpur|Shikohabad|Kasganj|Patiyali|Koil|Ghiror|Sirsaganj|Narsimhapur|Harrai|Amarwara|Mahavan|Sahawar|Jaswantnagar|Chanderi|Aliganj|Kaimganj|Dataganj|Mainpuri|Mandrayal|Nagpur Rural|Farrukhabad|Kurai|Kheragarh|Kailaras|Sepau|Shahjahanpur|Shamshabad|Pangal|Pohri|Shivpuri|Vijaypur|Tilhar|Bilgram|Kolaras|Rannod|Guna|Lateri|Maksoodangarh|Nai Sarai|Sasni|Hathras|Atrauli|Auraiya|Bidhuna|Sikandra|Derapur|Bhognipur|Akbarpur|Jasrana|Garautha|Maudaha|Rath|Naraini|Ajaigarh|Kannod|Khategaon|Khaga|Raniganj|Machhlishahr|Phulpur|Tahrauli|Ghuwara|Lalganj|Burhanpur Nagar|Raisen|Rehti|Hanumana|Sihawal|Kerakat|Saidpur|Porsa|Mugalsarai|Sadar|Sakaldiha|Bijawar|Gormi|Mau|Seondha|Chakia|Chunar|Chandauli|Karera|Ghazipur|Malkapur|Rehatgaon|Chand|Indergarh|Shahpur|Bhatkuli|Murtijapur|Jhansi|Maunath Bhanjan|Kasimabad|Rajnagar|Panna|Sevrai|Zamania|Bhainsdehi|Bhimpur|Durgawati|Mohania|Bhabua|Kudra|Mohammadabad|Rajpur|Kochas|Kargahar|Sheosagar|Robertsganj|Chikhaldara|Chandurbazar|Akola|Barshitakli|Obra|Dudhi|Kharaundhi|Ramchandrapur|Mahoba|Adhaura|Mohangarh|Moth|Bhawnathpur|Ramna|Meral Pipra Kalan|Laundi|Chandla|Gaurihar|Pailani|Bindki|Gangakhed|Kandi|Haidernagar|Pandu|Chainpur|Bahadurpura|Gulabganj|Niwari|Sultanpur|Khaniyadhana|Bina|Dhoolmitta|Alair|Atarra|Madawara|Ghatanji|Zari Jamani|Sagar Nagar|Huzur|Semaria|Malthon|Sagar|Teonthar|Mangawan|Naigarhi|Mauganj|Koraon|Amarpatan|Beohari|Kusmi|Shahnagar|Majhgawan|Patti|Nagod|Badlapur|Jaunpur|Shahganj|Mariahu|Jabera|Pawai|Lakhnadon|Sirathu|Handia|Gyanpur|Bhadohi|Mirzapur|Aurai|Marihan|Pindra|Rajatalab|Bapoli|Ghorawal|Bhiwani|Deosar|Bahari|Chitrangi|Sarai|Maham|Purwa|Bighapur|Pataudi|Chandpur|Dhaurahara|Laharpur|Biswan|Mahmudabad|Sidhauli|Bahraich|Ikauna|Kaiserganj|Payagpur|Belthara Road|Rasra|Bhinga|Colonelganj|Gonda|Tarabganj|Keolari|Nawabganj|Mohanlalganj|Maharajganj|Haidergarh|Ramsanehighat|Tiloi|Tirora|Nagina|Kanth|Thakurdwara|Jaspur|Rae Bareli|Moradabad|Baldirai|Maihar|Dhanaura|Hasanpur|Naugawan Sadat|Malihabad|Bakshi Ka Talab|Narwal|Sambhal|Gunnaur|Amroha|Bilari|Unchahar|Kunda|Chandausi|Dalmau|Musafirkhana|Rudauli|Gauriganj|Amethi|Balrampur|Bisauli|Sahaswan|Manjhanpur|Mankapur|Utraula|Domariyaganj|Bhanpur|Itwa|Bansi|Mehdawal|Faizabad|Chadoora|Sohawal|Jaisinghpur|Bikapur|Lambhua|Jawa|Harraiya|Bhiti|Kadipur|Azamgarh|Mehnagar|Tanda|Basti|Jalalpur|Muhammadabad Gohna|Allapur|Burhanpur|Naugarh|Campierganj|Pharenda|Nautanwa|Dooru|Khalilabad|Sahjanwa|Ghanghata|Khajni|Sagri|Bansgaon|Chauri Chaura|Gola|Hata|Rudrapur|Ghosi|Barhaj|Deoria|Madhuban|Kaptanganj|Padrauna|Kasya|Majholi|Niwas|Barhi|Chandia|Bandhogarh|Nowrozabad|Drabshalla|Marheen|Ramkote|Kathua|Pathankot|Chail|Soraon|Pratapgarh|Allahabad|Karchhana|Birsinghpur|Bhattiyat|Niphad|Maheshwar|Barwaha|Erandol|Kannad|Gangath|Jawali|Palanpur|Ajnala|Nainpur|Lalbarra|Bhikhiwind|Vadgam|Mandla|Bichhiya|Birsa|Tarn Taran|Shahpura|Dindori|Zira|Ghughari|Firozpur|Baihar|Dera Baba Nanak|Batala|Khadur Sahib|Sadak Arjuni|Gurdaspur|Kapurthala|Shahkot|Adampur|Marwahi|Jaswan|Dasua|Rengakharkala|Belgahana|Sakri|Bilaspur|Amalner|Bhagwanpura|Pamgarh|Kasdol|Jaijaipur|Bagbahra|Sandila|Pithora|Sitapur|Phillaur|Jalandhar I|Garhshankar|Banga|Churah|Pukhri|Chamba|Saho|Sihunta|Kangra|Ambagarh|Bodla|Dharwala|Jaithari|Dharmsala|Dhira|Nagrota Bagwan|Mungeli|Palampur|Panchrukhi|Pendra Road Gorella|Amb|Takhatpur|Kawardha|Tilda|Arang|Nawanshahr|Baroh|Khundian|Tira Sujanpur|Nadaun|Jawalamukhi|Panjehra|Nalagarh|Anandpur Sahib|Jogindarnagar|Makridi|Katoula|Balh|Bhadrota|Baldwara|Sundarnagar|Harlog|Dehar|Bilaspur Sadar|Namhol|Bassi Pathana|Fatehgarh Sahib|Rajpura|Vijaynagar|Jharbandha|Dhami|Chhura|Bindranavagarh Gariyaband|Komna|Jonk|Chaupal|Nerwa|Ranka|Tyuni|Chando|Bhandaria|Makdon|Palwal|Kharsia|Raigarh|Sarangarh|Saraipali|Baramkela|Ambabhona|Garhmukteshwar|Siana|Shikarpur|Sohela|Bhatli|Melchhamunda|Hemgir|Bheden|Bargarh Sadar|Rajgarh|Dunguripali|Badmal|Lakhanpur|Burla|Attabira|Ulunda|Gaisilet|Mihinpurwa Motipur|Nanpara|Ramnagar|Sirauli Gauspur|Salon|Raghunathpur|Junagarh|Tumudibandha|Kashipur|Bade Bacheli|Tarari|Ashta|Biaora|Bichiwara|Simalwara|Danta|Bairia|Arrah|Udwant Nagar|Barhara|Koilwar|Bajpur|Garhani|Sahar|Bhikiasain|Sondawa|Kaladhungi|Nainital|Daudnagar|Haspura|Arwal|Karpi|Marhaura|Chapra|Bihta|Bageshwar|Bagaha|Narkatiaganj|Lauriya|Mainatanr|Gaunaha|Kukarmunda|Pach Deuri|Bijaipur|Bhatpar Rani|Guthani|Sikanderpur|Ganai Gangoli|Jogapatti|Chanpatia|Tamkuhi Raj|Bhanoli|Sikta|Majhaulia|Sugauli|Raxaul|Nandurbar|Nautan|Paharpur|Areraj|Bagli|Bareilly|Barharia|Sidhwalia|Goriakothi|Lahladpur|Lakri Nabiganj|Mashrakh|Adapur|Turkaulia|Pansemal|Shahade|Sindkhede|Baikunthpur|Kalyanpur|Ishupur|Taraiya|Faridpur|Amariya|Pilibhit|Ballia|Bansdih|Bisalpur|Paliganj|Naubatpur|Belaganj|Kurtha|Tilouthu|Akorhi Gola|Dehri|Barun|Hussainabad|Kutumba|Itarhi|Bikramganj|Dawath|Jagdishpur|Aurangabad|Hariharganj|Manatu|Dumaria|Rafiganj|Banke Bazar|Amas|Gurua|Imamganj|Panki|Lawalaung|Ariari|Chewara|Katkamsandi|Khajauli|Hosanagara|Ballarpur|Katrisarai|Bihar|Asthawan|Chitradurga|Samastipur|Dalsinghsarai|Bibhutpur|Bachhwara|Mohanpur|Tan Kuppa|Itkhori|Meskaur|Nardiganj|Sirdala|Chauparan|Gobindpur|Warisaliganj|Koderma|Domchanch|Jainagar|Kaluahi|Pandaul|Manigachhi|Phulparas|Lakhnaur|Madhepur|Pipra|Singheshwar|Shankarpur|Tribeniganj|Shivaji Nagar|Singhia|Biraul|Begusarai|Barahiya|Halsi|Khagaria|Alauli|Bithan|Bakhri|Dharhara|Kharagpur|Salkhua|Banma Itahri|Sonbarsa|Kishanganj|Khaira|Misrikh|Amritsar II|Chakarnagar|Takha|Ajitmal|Karwara|Deo|Madanpur|Guraru|Gaya Town|Sherghati|Dobhi|Barachatti|Pupri|Kochadhamin|Goalpokhar II|Rupauli|Kharik|Banmankhi|Sabour|Dhamdaha|Purnia East|Krityanand Nagar|Korha|Boarijor|Amour|Dagarua|Parsa|Paterhi Belsar|Sampatchak|Patna Rural|Punpun|Masaurhi|Dhanarua|Karai Parsurai|Taljhari|Karandighi|Azamnagar|Harischandrapur I|Barsoi|Ratua I|Godda|Bashant Rai|Litipara|Amrapara|Khizirsarai|Mohammad Bazar|Shikaripara|Murarai I|Suti I|Suti II|Samserganj|Maheshpur|Nalhati I|Raghunathganj I|Burwan|Goraul|Sakra|Chehra Kalan|Mahua|Hajipur|Raghopur|Jandaha|Sahdai Buzurg|Bakhtiarpur|Harnaut|Chandi|Parbalpur|Neem Chak Bathani|Rajgir|Patepur|Tajpur|Pusa|Athmalgola|Barh|Gogaon|Balapur|Araria|Jokihat|Palasi|Phulambri|Mohammdi|Powayan|Mitauli|Magadi|Ramanagaram|Anekal|Mahnar|Patori|Mohiuddinagar|Vidyapati Nagar|Sarairanjan|Rajampet|Srikalahasti|Manihari|Purunakot|Gania|Burmu|Tandwa|Chanho|Mandar|Itki|Mandu|Patratu|Ormanjhi|Gomia|Dulmi|Rahe|Sonahatu|Bundu|Bishungarh|Peterwar|Jaridih|Torpa|Bandgaon|Anandpur|Erki Tamar II|Shaligram Ram Narayanpur Hunterganj|Chatra|Goilkera|Sonua|Noamundi|Bariarpur|Sarath|Palojori|Barwadih|Dumri|Latehar|Garu|Bishunpur|Gumla|Kisko|Kuru|Lohardaga|Ghaghra|Balumath|Bariyatu|Khelari|Chandwa|Lapung|Raidih|Simdega|Bolba|Basia|Kamdara|Bano|Laikera|Hazaribag|Churchu|Majhgaon|Lahunipara|Palalahada|Rengali Damsite|Kankadahad|Narasinghpur|Kanpur|Fategarh|Itamati|Nayagarh Sadar|Islamnagar Aliganj|Satgawan|Markacho|Suriya|Birni|Kusheshwar Asthan Purbi|Kusheshwar Asthan|Mahishi|Tisri|Pirtanr|Barhat|Chakai|Jamua|Bengabad|Giridih|Dhama|Jujomura|Biramaharajpur|Baunsuni|Baudh Sadar|Phiringia|Kiakata|Puruna Katak|Tikabali|Athmallik|Harbhanga|Banigochha|Tarasingi
+Bahir Dar|ET||6
+Bahawalpur|PK||6
+Bahcelievler|TR||6
+Bahraigh|336||5
+Baharampur|418||5||बहरमपुर
+Bahadurgarh|606||5||बहादुरगढ़
+Bahia Blanca|AR||5
+Baharkah|IQ||5
+Behbahan|IR||5
+Baharestan|IR||5
+Bahawalnagar|PK||5
+Bahawalnagar|PK||5
+Behror|345||4||बेह्रोर
+Bahjoi|702||4||बहज़ोई
+Baheri|322||4
+Bahadurganj|414||4
+Baharak|AF||4
+Bahrenfeld|DE||4
+Bahia de Caraquez|EC||4
+Behshahr|IR||4
+Bahar|IR||4
+Bahau|MY||4
+Bahla'|OM||4
+Bah-Bah|PH||4
+Baeherden|TM||4
+Behat|72|1|3||बेहत
+Bahua|245|2|3
+Bahsuma|136|3|3
+Bahula|709|4|3
+Bahrampur|226|5|3
+Behjoga|215|6|3
+Bahbari Gaon|391|7|3
+Behlana|593|8|3
+Bahour|99||3|T
+Bahu|202||3|T
+Bahal ST|306||3|T
+Behrawanda|439||3|T
+Bahin ST|609||3|T
+Bahe-Blaon|CI||3
+Bahia Honda|CU||3
+Bahacheve|UA||3
+Behar|193|9|2
+Bahadura|69|10|2
+Bahadurpur|273|11|2
+Bahar|26|12
+Bahirapur|496|13
+Behta Gusain|295|14
+Behta Gokul|220|15
+Behrol|73|16
+Behrawal|59|17
+Behrar|57|18
+Behraonda Khurd|64|19
+Behrai|62|20
+Behra|336|21
+Behgama|57|22
+Beherasi|746|23
+Beherapat|401|24
+Behera|567|25
+Behat|224|26
+Beharpur|746|27
+Beharda|266|28
+Behali|642|29
+Behala|501|30
+Bahla|207|31
+Bahya|49|32
+Bahuriband|543|33
+Bahur|772||||बाहूर
+Bahu|606|34
+Bahre|482|35
+Bahradi|480|36
+Bahpur|582|37
+Bahora Kalan|225|38
+Bahli|53|39
+Bahl|143|40
+Bahal|306|41
+Bahirevadi|169|42
+Bahiel|243|43
+Baheri|273|44
+Bahera|273|45
+Bahela|335|46
+Bahauddin|49|47
+Baharagora|445|48
+Bahamniwala|520|49
+Bahalda|138|50
+Bahal|205|51
+Bahadurpur|345|52
+Bahadurpur|441|53
+Bahadurpur|542|54
+Bahadarpur|205|55
+Bahadurpara|600|56
+Bahadrabad|531|57
+Bahadpur|188|2
+Bahadarpur|667|58
+Bahirkhanda|214|59
+Bahira|221|60
+Bahirkunji|501|61
+Baharu|501|62
+Bahadur|244|63
+Bahloujipura|39|64
+Bahrampur|324|65
+Bahiwala|87|66
+Baherari|87|67
+Behra|202|68
+Baholi|161|69
+Bahadurpur|202|70
+Bahadurkot|641|71
+Bahamur|641|72
+Bahadarpur|569|73
+Bahnan|161|74
+Bahlolpur|181|75
+Bahadurnagar|72|76
+Bahlolpur|72|76
+Bahadurpura|292|77
+Bahauli|616|78
+Bahmanlapalli|376|79
+Bahadurpalli|682|80
+Bahu Mazra|153|81
+Bahadurpur|104|82
+Bahlana|593|8
+Behar|516|83
+Bahora|521|84
+Bahori|521|84
+Bahbalpur|516|85
+Bahadurpur|161|69
+Bahrol|73|86
+Baharpur|73|86
+Bahadurpur|29|87
+Behta|295|88
+Behta Aiman|295|88
+Bahelia Nagla|60|89
+Bahangikhera|60|89
+Bahdinpur|146|90
+Bahadurpur Nigoh|471|91
+Bahadurpur|471|91
+Baharapur Bara|146|92
+Baharapur Chhota|146|92
+Bahramau|146|92
+Behta|471|91
+Baharia|60|89
+Bahadurpur|60|49
+Behrampur|220|93
+Bhahpur|220|94
+Behta|246|95
+Behta Lakhi|220|93
+Behtar|220|93
+Behta|220|93
+Bahelia Purwa|220|93
+Bahapur|471|96
+Bahadurpur|471|96
+Bahadurpur Ujena|471|96
+Bahadurpur|146|97
+Bahorayan|249|98
+Baholi|249|99
+Bahadurpur|249|100
+Bahoripura|307|101
+Bahalauli|206|102
+Bahrain|206|102
+Bahadurpur|206|102
+Bahadurpur Kalan|564|103
+Bahadurpur|471|104
+Bahosi|471|104
+Baha ka Purwa|464|105
+Baherapur|464|105
+Bahadurpur|464|105
+Bahaipur|464|106
+Bahal ki Dhani|306|41
+Bahadurpur|388|107
+Bahriabad|236|108
+Behraonda Kalan|64|19
+Bahara|327|109
+Bahoriband|543|33
+Baheriya Mal|274|110
+Bahirkela|90|111
+Bahera West|55|112
+Bahanaga|333|113
+Bahalapalli|241|114
+Behiating|260|115
+Beherabhata|334|116
+Beheratal|534|117
+Bahadajhola|555|118
+Bahadargarh|195|119
+Bahadarpur|195|119
+Bahlolpur|181|120
+Bahu Jamalpur|77|121
+Bahali Anandpur|77|122
+Bahmanwas|77|121
+Behrampur Bharangi|571|123
+Bahora Khurd|225|124
+Bahaduri|345|125
+Bahl|143|126
+Bahlidhar|143|126
+Bahi|143|127
+Baholi|143|127
+Bahwa|143|127
+Behri|143|127
+Bahela|143|128
+Bahal|143|128
+Bahbalpur|572|129
+Bahbalpur|217|130
+Bahinain|460|131
+Bahari|181|132
+Bahri|161|69
+Bahola|181|133
+Bahali|148|134
+Bahal|143|135
+Bahali|143|135
+Bahi|143|136
+Bahora|143|127
+Bahaul|143|137
+Bahol|143|137
+Bahli|143|137
+Bahsor|143|128
+Bahram Dor|641|72
+Bahram Chak Forest|641|138
+Behndu|143|139
+Bahn|143|139
+Bahdaun|143|140
+Behlj|143|140
+Bahua|143|141
+Bahnsh|163|142
+Bahut|143|140
+Behna|163|142
+Bahnana|53|143
+Bahlali|53|143
+Bahak Khas|520|144
+Bahgewala|520|144
+Bahmaniwala|478|145
+Bahadar Khera|520|146
+Bahadurgarh Jandwala|310|147
+Bahan|53|148
+Behlawag|53|149
+Bahan|163|150
+Bahla|163|150
+Bahwa|163|150
+Bahli|53|143
+Bahlun|53|151
+Bahl Bari|53|152
+Bahdari|163|150
+Behni|516|153
+Bahlon|516|153
+Bahna|516|153
+Bahlolpur|161|74
+Bahadurpur|638|154
+Bahel|51|155
+Bahol|51|155
+Behriwala|51|156
+Bahiari|345|157
+Bahala|345|158
+Bahali|345|159
+Bahrampur|638|160
+Bahlolpur|72|161
+Bahrampura|638|162
+Bahman Majra|638|160
+Behaldhar|51|163
+Bahadur Kherli|345|164
+Beharipur|345|165
+Bahadarpur|638|166
+Bahral|51|167
+Baharpuri|345|168
+Bahtu Kalan|345|169
+Bahtu Khurd|345|169
+Bahupara|345|168
+Bahadara Ka Bas|345|168
+Bahita|569|170
+Bahadurpur|129|171
+Bahadurwas|196|172
+Bahalpuri|531|173
+Bahadarabad|531|173
+Bahera|301|174
+Bahadurpur|301|175
+Bahadurpur|301|174
+Bahadurpur Khurd|531|57
+Bahadarpur Khadar|531|173
+Bahar Peli|531|57
+Bahadurpur Jat|531|57
+Behta Alinagar|73|176
+Behlot|12|177
+Bahadurpura|26|12
+Behra|88|178
+Bahter|64|179
+Baheria|73|180
+Behrda|64|19
+Bahadurpur|441|181
+Bahloipur|181|182
+Bahi Kheri|72|76
+Bahadurpur|72|76
+Bahrampur|72|76
+Bahbalpur|72|76
+Baharda|441|53
+Bahawari|699|183
+Bahlolpur|129|184
+Bahera|72|185
+Bahaila Khurd|72|186
+Bahadurpur|72|186
+Baheri|129|187
+Baharpur|216|188
+Baheri|315|189
+Bahrawan|216|190
+Baherakhera|285|191
+Bahra|120|192
+Behariya|285|193
+Bahada|479|194
+Baheradhana|285|191
+Behadi|9|195
+Bahadarpur|9|196
+Baheram Tekdi|1|197
+Bahadurpur|136|198
+Bahadurgarh|136|198
+Bahrawda|421|199
+Bahu Sibian|310|147
+Bahu Jatri|310|147
+Bahman Diwana|310|147
+Bahramke|518|200
+Bahona|518|201
+Behrai|442|202
+Bahadurwala|518|200
+Bahadurke|153|203
+Bahadurpur|67|204
+Bahbalpur|531|205
+Baherki Saidabad|531|205
+Bahadurpur Saini|531|206
+Bahadurpur|129|187
+Bahera Thuru|129|171
+Bahupura|129|171
+Bahalgarh|43|207
+Bahadurke|153|208
+Behta Hajipur|237|209
+Behlolpur Bangar|659|210
+Behrampur|237|211
+Bahiolpur|563|212
+Bahora|563|212
+Bahadurpur|237|211
+Bahadorpur|570|213
+Bahrampur Morna|136|214
+Bahrampur Khas|136|214
+Bahadurpur|136|214
+Bahmanpur Gujrala|563|215
+Bahadurpur|215|216
+Bahad|215|216
+Baheran|351|217
+Beharkhera|351|218
+Behar Ratanpura|351|218
+Bahman Koer Singh|310|219
+Bahman Jassa Singh|310|219
+Bahunro|572|220
+Baharjaohh|787
+Bahala|571|221
+Bahapura|616|222
+Bahmanwala|569|223
+Bahadurpur|301|224
+Bahadurganj|82|39
+Bahadurgarh|82|39
+Bahrauli|322|225
+Bahjuia|322|226
+Behta Chauhan|322|226
+Behta Junun|322|226
+Bahura Khera|322|226
+Behri Kalan|198|227
+Behri Khurd|198|227
+Bahalawan|442|228
+Bahadurganj|442|228
+Baherabeh|228|229
+Bahlolpur|136|3
+Behrora|136|3
+Behroli|136|3
+Baherabhata|743|230
+Baherabhata|84|231
+Bahadurgarh|131|232
+Bahadurpur|224|233
+Behta|224|234
+Behta ka Pura|224|233
+Bahruka|270|235
+Bahadurpur|153|236
+Bahmna|104|237
+Bahadurgarh|104|237
+Bahrampur|75|238
+Bahbelpur|75|239
+Bahlolpur|153|240
+Bahal|104|241
+Bahrampur|75|242
+Bahalpur Taprian|521|243
+Bahlolpur|796
+Bahadurwadi|297|244
+Behvalpur|344|245
+Bahloli|344|246
+Bahin|609|247
+Behta|139|248
+Bahrauli|139|248
+Bahbalpur|195|249
+Bahmanwas|195|250
+Bahorabas|294|251
+Bahanpur|294|252
+Baharpur|349|253
+Bahan|294|252
+Bahrawati|353|254
+Baherabhata|392|255
+Bahia|754|256
+Bahtara|299|257
+Beherabhata|653|258
+Bahanapani|394|259
+Bahigaon|393|260
+Bahat Saradgi|229|261
+Baharsari|655|262
+Baharbor|655|263
+Bahesar|89|264
+Bahadurpura|121|265
+Bahadurpur|602|266
+Bahmanhalli|229|267
+Baheta|353|268
+Bahadurpur Qasimpur|250|269
+Bahoranpur|250|269
+Bahadin|139|270
+Bahad|139|270
+Bahadurpur|349|271
+Behrampur|349|271
+Baha-ud-din Nagar|250|272
+Baheta|250|272
+Bahadurpur|250|272
+Bahadurgarh|250|272
+Bahera|274|273
+Bahrora|120|274
+Bahdan|210|275
+Bahoripar|210|276
+Bahoranpur|470|277
+Bahora|295|88
+Bahadurnagar|612|278
+Bahrozpur|612|279
+Bahadurgarhi|349|280
+Behsi|146|281
+Behngai|146|97
+Bahadurpur|470|282
+Bahoripar|120|283
+Behradhana|285|284
+Baheriya|285|285
+Bahadurpur|139|286
+Baharpur|612|287
+Bahadurnagar|612|279
+Bahota|612|279
+Bahoranpur|612|279
+Bahanpur|250|272
+Bahoripur|249|288
+Bahadurpur|249|288
+Bahori|249|100
+Behti|542|289
+Bahaura|612|279
+Bahlol|250|290
+Bahara|250|290
+Bahbalpur|246|291
+Behti|295|292
+Bahadurganj|250|290
+Bahadurpur|146|293
+Baheta|250|290
+Behrda|441|294
+Bahadur|481|295
+Bahirgaon|481|295
+Bahramnagar|246|296
+Behiriya|62|297
+Behra|353|298
+Bahadursingh ka Pura|131|232
+Bahere ka Pura|131|299
+Bahri|131|299
+Bahrabati|440|300
+Bahurna|246|296
+Bahadurpur|246|296
+Bahadurpur|246|95
+Behta Rampura|220|93
+Bahilia|246|95
+Bahadurpur|60|301
+Behti|220|93
+Bhahpur|220|93
+Behta Kula|220|94
+Bahadurguda|376|302
+Bahadurgudem|692|303
+Bahora|246|296
+Behta|246|296
+Bahorakpur|246|296
+Bahbalpur|471|91
+Bahalian|471|91
+Bahbalpur|246|296
+Beharda|57|18
+Behti|57|304
+Behta|57|304
+Behat|57|305
+Behta|421|306
+Bahargaman|57|18
+Beharipur Mundia|60|307
+Bhahsundi|60|301
+Bahlalpur|60|301
+Behti|60|301
+Bahauddinpur|220|93
+Behtahari|220|93
+Bahurwapur|220|15
+Bahadurnagar|220|308
+Baheti Chiraghpur|220|308
+Bahilia Purwa|471|96
+Behta|57|309
+Bahawan|57|310
+Bahukheri|228|229
+Behta|228|311
+Baherakhera|12|312
+Bahadurpur|228|313
+Bahadurpur|12|312
+Bahadura|57|310
+Behta|542|314
+Bahta|602|315
+Bahanpur|602|316
+Bahadurpur|349|317
+Bahadurpur Renchol|349|317
+Bahrampur|349|280
+Bahadurpur|349|280
+Bahrampur|612|278
+Bahedia|612|278
+Bahadurpur|612|278
+Bahta|612|287
+Bahadurpur Inguthia|462|318
+Bahadurpur|462|319
+Bahlolpur|462|319
+Bahadurpur|462|318
+Behari|462|318
+Bahera|464|320
+Bahbalpur|464|320
+Bahadurpur|464|320
+Bahorapur|464|320
+Behmal|464|320
+Behrin|471|96
+Bahsora|471|104
+Behta|471|104
+Bahadurapur|471|104
+Bahsuia|471|104
+Bahuraj|464|105
+Bahamnota|464|105
+Bahri Umri|464|321
+Bahrai|464|322
+Bahbalpur|464|323
+Baheri Ata Husain|464|322
+Baheri Khurd|464|322
+Bahlolpur|250|272
+Bahampur|470|324
+Bahlolpur|470|324
+Bahat|470|324
+Behtar|197|325
+Bahdina Achhpura|223|326
+Bahpur|223|327
+Behgaon|223|327
+Behsar|330|328
+Bahendar Kalan|107|329
+Bahendar Khurd|107|329
+Bahadurpur|330|328
+Bahirawad|268|330
+Behari|268|331
+Bahlolpur Ahlai|245|332
+Behdawal Khurd|97|333
+Behdawal Kalan|97|333
+Bahorikpur|200|334
+Baharia|348|335
+Bahadurgarh|348|335
+Bahoriya ka Pura|200|334
+Bahurikpur|348|335
+Bahadurganj|197|336
+Bahadurpur|286|337
+Bahadurpur|337|338
+Bahadarpur|533|339
+Baher|88|340
+Baheriya|88|340
+Baheriya|88|178
+Bahrkal|63|341
+Bahiyari|78|342
+Bahera|55|343
+Bahiri|200|344
+Bahura|236|345
+Bahadia|236|345
+Baheri|236|345
+Bahlolpur|337|338
+Bahorpur|131|346
+Bahadurpur|566|347
+Bahadurpur|13|348
+Bahrampur|13|348
+Bahwalpur|566|349
+Baharganj|286|350
+Bahori Danda|470|277
+Bahera|307|351
+Bahera|307|352
+Bahadurpur|270|353
+Bahadurpur|566|354
+Bahuara|566|354
+Bahadurpur|135|355
+Bahera|566|356
+Baheliapur|566|354
+Bahuwar|135|355
+Bahora|566|354
+Bahadurpura|307|101
+Baherakheri|63|341
+Bahera|57|357
+Bahadura|236|345
+Bahrampur|236|108
+Bahera|236|108
+Bahadipur|236|358
+Bahapura|293|359
+Bahmanpur|566|349
+Baharwani|566|349
+Bahorikpur|566|349
+Baheri|566|349
+Bahora Chandil|566|356
+Bahragaon|535|360
+Baheria|544|361
+Bahuara|544|361
+Bahadura|544|361
+Bahera|270|362
+Baherapura|315|363
+Bahadarpur|479|364
+Bahadarpur|350|365
+Bahilolpur|479|364
+Bahadurpur|270|235
+Behta|197|366
+Behta Palar|197|366
+Baharwar|466|367
+Bahadurganj|236|368
+Bahripur|466|367
+Bahutara|236|368
+Bahrampur|466|367
+Bahrampur|236|368
+Bahraich|236|368
+Baharpura|286|369
+Baharganj|107|370
+Bahuwara|236|371
+Bahadurpur|236|372
+Bahpura|544|158
+Behra|315|373
+Behra|315|374
+Behradhana|315|374
+Bahera|544|375
+Bahdura|544|376
+Baheri|544|377
+Bahera|544|377
+Bahuwara|544|377
+Bahuwan|544|377
+Bahera|544|378
+Bahoranpur|544|205
+Bahoranpah|236|379
+Bahuara|407|380
+Bahuwara|407|380
+Bahuara|76|381
+Bahoranpur|76|381
+Bahuara|76|382
+Bahuara|544|378
+Baheri|76|382
+Bahera|76|382
+Bahuwara|76|383
+Baherwa|624|384
+Bahuara|624|384
+Bahadarpur|479|385
+Behali|479|385
+Bahramghat|479|386
+Bahirkhed|350|387
+Bahirkhed|350|388
+Bahadarpur|350|387
+Baheri|624|384
+Bahuwar|624|384
+Bahuwara|624|384
+Baheratola|624|384
+Bahera|624|384
+Bahoriyatola|624|389
+Baheradol|624|390
+Baherwa|458|391
+Bahuara|624|389
+Baheratola|651|392
+Bahuri|544|205
+Bahrela|223|326
+Bahera|544|39
+Bahinga|564|393
+Baheri|544|39
+Bahadag|544|394
+Bahadurpur|29|395
+Bahadurpur|197|396
+Baherawa Khari|458|397
+Bahiyar Khurd|458|398
+Bahiyar Kalan|458|398
+Baherwa|458|399
+Behta Sant|197|396
+Behta|286|400
+Beheta|286|401
+Bahadurpur|286|402
+Bahundri|330|403
+Baharia|330|328
+Baheri ka Purwa|330|328
+Baheri|330|328
+Behta|245|404
+Bahadurpur|245|404
+Bahanajichiwadi|106|405
+Bahirpur Tanda|496|13
+Baherwa|458|406
+Baharpura|110|407
+Bahera|458|406
+Baherwakhala|110|408
+Bahuraha|458|399
+Bahera|110|409
+Bahera Khurd|110|409
+Bahadurpura|213|410
+Behata|12|411
+Bahera|728|412
+Bahra|88|413
+Baheria|88|413
+Baharra|57|414
+Behrana|73|415
+Bahadurpur|330|16
+Bahranpalli|677|416
+Bahadurpet|694|417
+Bahrol|73|176
+Bahadurpur|73|176
+Bahora Purwa|330|418
+Bahadurpur|157|419
+Baheriya Gond|73|86
+Bahattar|1|420
+Bahilampur|1|421
+Bahmanpur|146|92
+Baheria|73|16
+Baheria|73|422
+Bahadurganj|107|329
+Bahelia|78|423
+Baheria|78|424
+Baheria|73|425
+Baheria|73|426
+Bahuri Bandh|78|423
+Bahera|78|427
+Bahera|78|428
+Bahera|78|429
+Baheri|78|430
+Bahraicha|78|427
+Baharicha|78|427
+Bahoripurwa|348|431
+Bahuti|78|429
+Bahar|78|342
+Bahari|78|342
+Bahuti|78|342
+Baheradabar|78|430
+Bahelia Bhat|65|432
+Baheria|61|433
+Baharwar|55|434
+Baheradol|55|434
+Baherdha|55|112
+Baharia|55|112
+Bahadurpur|245|2
+Bahalolpur|245|2
+Bahrampur|245|2
+Bahla|245|2
+Bahbalpur|245|2
+Behti|60|89
+Behta Ballu|246|291
+Bahadurpur|107|329
+Bahirwara|107|329
+Bahera|107|370
+Behiria|107|435
+Beharpur|65|436
+Bahinpur|97|333
+Bahota|97|437
+Baheliapur|97|437
+Bahupur|97|437
+Behai|65|438
+Behata|97|437
+Baharpatti|97|437
+Bahripur|200|439
+Baharpur|200|439
+Bahorikpur|200|439
+Bahauddinpur|200|439
+Bahauddinpur|200|440
+Baharpatti|200|439
+Bahur|200|439
+Bahra|200|439
+Baharipur Kalan|200|439
+Bahripur|200|441
+Bahadurpur|200|441
+Baheria|274|110
+Baharpur|200|440
+Behraicha|200|442
+Bahri|200|442
+Bahadurpatti|200|442
+Bahadurpur|200|440
+Baharia|200|344
+Beharia|274|443
+Beharkher|107|444
+Beharia|62|445
+Bahuan|558|446
+Bahoranpur|348|447
+Behaspur|467|448
+Bahraicha|467|449
+Bahraichi|467|449
+Bahuta Sujangir|467|449
+Bahuta Chak Dahi|467|449
+Baharia|467|449
+Bahuta Sardar|467|449
+Bahuti Chak|135|450
+Bahuti|135|450
+Bahra|135|450
+Behasra Kalan|135|450
+Behasra Khurd|135|450
+Bahman Kuian|348|335
+Baheruwa|200|442
+Bahadurpur|467|451
+Bahora Chak|467|451
+Bahutra Khurd|467|451
+Bahri Khas|467|449
+Bahraicha|135|450
+Bahorna|135|450
+Bahwaripur|135|452
+Bahuti|135|452
+Bahotra|13|453
+Baharkunda|13|453
+Bahuapur|13|454
+Bahra|13|454
+Bahoripur|13|453
+Bahlolpur|13|348
+Bahripur|13|453
+Baherwa|13|454
+Baharpur|348|447
+Bahupur|348|447
+Bahramganj|135|355
+Bahadurpur|13|454
+Bahoranpur|13|454
+Baheliya Chak|135|355
+Baheri|135|355
+Bahera|135|355
+Baherwa|65|438
+Baharia|348|431
+Behrampur|616|455
+Baharchhat|135|452
+Baharpera|135|452
+Bahorika|624|456
+Baheradand|624|389
+Bahamniwali|306|457
+Baheraha|622|458
+Bahari|55|459
+Bahera|622|460
+Baherwadand|622|458
+Beheraha|622|461
+Baheraha|622|461
+Bahalbah|77|462
+Bahu Akbarpur|77|121
+Bahalgarh|606|34
+Bahpura|467|448
+Behdipatti|348|431
+Baharpur Kalan|200|334
+Bahaddirpur|200|334
+Bahuta Chak|200|442
+Behta|20|463
+Behta Khera|20|463
+Bahawe|20|463
+Behta|20|464
+Bahadur Khera|92|338
+Behta Satanpur|92|338
+Bahutia Kalan|20|463
+Bahutia Khurd|20|463
+Baharheri Rahnwan|225|465
+Bahripur|200|440
+Bahori|200|344
+Bahuaon|13|348
+Bahupura|301|174
+Bahupur|92|338
+Bahadurpur|92|338
+Behta Kalan|92|338
+Bahadurganj|92|338
+Bahai|92|338
+Bahrampur|92|338
+Bahpur|301|466
+Bahari|622|460
+Baheri|624|456
+Behta|175|467
+Bahainsi|47|468
+Bahira Purwa|47|469
+Bahardaha|47|468
+Behta|47|468
+Behta Pakauri|47|468
+Bahadur Purwa|47|469
+Behti|47|470
+Bahadurpur|47|469
+Behnapur|47|470
+Behti Mansah|47|470
+Behman|47|471
+Bahirwa|47|470
+Bahadurpur|47|470
+Bahera|47|470
+Behda|47|470
+Behta|47|470
+Baha Purwa|47|470
+Bahbulia|336|472
+Bahadurpur|336|472
+Bahnan Purwa|336|472
+Behta|336|472
+Bahadur Chak|336|472
+Bahnan Purwa|358|473
+Bahelia|336|21
+Bahunta|336|474
+Behri|336|475
+Baharpur|332|476
+Behrar|236|368
+Behnra|336|475
+Bahorapur|332|477
+Bahrailia|336|475
+Behra|336|475
+Bahraicha|336|474
+Bahnauni|358|478
+Bahdaura|358|473
+Bahawalpur|358|478
+Bahargawan Tiwari|233|479
+Bahure Goshain|233|479
+Behna Purwa|233|479
+Behra Chaube|233|480
+Bahti Purwa|233|479
+Bahrai Purwa|233|480
+Bahadur Purwa|233|481
+Bahera|544|394
+Behra Tola|62|482
+Behna Tola|62|482
+Baheri|76|383
+Bahadurpur|325|483
+Bahadurpur|154|348
+Bahlolpur|325|483
+Behtri|325|483
+Bahadurpur Bhandauli|325|483
+Bahadur Khera|154|484
+Bahadurnagar|92|485
+Bahuda Kalan|92|485
+Bahuda Khurd|92|485
+Bahrauli|154|484
+Behta|325|486
+Behari Lal Khera|154|484
+Behta|325|483
+Bahadurpur|325|486
+Bahrela|325|487
+Bahmanshora|301|466
+Bahawalpur|301|466
+Bahadurpur|301|466
+Bahlimpur|325|486
+Bahuta|325|486
+Bahadurganj|700|488
+Bahrampur|325|486
+Bahadurnagar|325|486
+Behiria|365|489
+Baheri|301|490
+Bahlolpur|301|224
+Bahadurpur Khadar|132|491
+Bahadurnagar|132|492
+Bahapur Mustahkam|132|492
+Bahpur|132|492
+Baheri|452|493
+Bahadurpur|452|493
+Bahadur Khera|92|494
+Bahadurpur|92|485
+Baheri|132|495
+Bahadurganj|132|492
+Bahelia Purwa|92|485
+Bahadurnagar|92|494
+Bahoranpur|132|495
+Bahadarpur|700|488
+Bahadurpur Patti|132|495
+Bahmarpur|38|413
+Baheri|38|496
+Bahlolpur|38|413
+Bahili|65|497
+Behtapar|245|332
+Bahadurpur Khaga|245|332
+Bahera Sadat|245|332
+Bahadurpur Nagla|562|498
+Bahadurpur|562|499
+Bahadurpur Khurd|562|500
+Behnan Purwa|565|352
+Behlampur|154|501
+Bahraura|154|501
+Bahadurpur|154|502
+Bahadurganj|154|502
+Bahadurpur|47|471
+Bahar Para|325|2
+Behta|325|2
+Bahrahna|154|502
+Behta Sikat|186|503
+Behta|233|479
+Bahadur Singh|233|479
+Bahai|233|479
+Behari|336|474
+Baha Purwa|233|479
+Bahrampur Mandaiyan|702|504
+Bahrampur Bazurg|702|504
+Bahra Tajuddin|702|504
+Bahori Pande|233|479
+Baherekuian|336|475
+Bahlampur|336|475
+Bahatkaran|702|505
+Bahloipur|702|505
+Bahipur|702|505
+Bahmanpuri|562|506
+Bahlolpur|562|506
+Bahlolpur|132|495
+Bahadurpur Rajput|132|507
+Bahri Basantpur|60|307
+Bahera|60|307
+Bahadurpur Khurd|60|307
+Bahauddinpur|702|504
+Baharpur|92|508
+Bahmanpur|92|508
+Baherwa|92|508
+Bahramai|97|509
+Bahragipur|97|509
+Bahadurpur|97|509
+Behra|92|508
+Behrauli Taharpur|702|510
+Behta Jaisingh|702|510
+Behta Sahu|702|510
+Bahpur|702|510
+Bahadurnagar|702|510
+Bahrampur|92|511
+Bahadurganj|92|511
+Bahadurpur|92|511
+Baheria|92|511
+Bahadurpur|92|494
+Bahirpur|700|512
+Bahanpur|248|513
+Baharpur|700|512
+Bahdilmau|700|512
+Bahras|248|513
+Behari Lodh|233|479
+Bahadurpur Manjha|233|481
+Bahadurpur|233|481
+Behtah|700|514
+Bahanpur|700|514
+Bahdipur|700|515
+Bahadurpur|700|515
+Bahpur|132|507
+Bahranipur|700|515
+Bahadurpur|132|507
+Bahauranpur|132|507
+Bahoranpur|702|510
+Bahpuri|82|39
+Bahkatwa|358|478
+Bahadurpur|358|478
+Bahadurganj|463|516
+Bahti|358|473
+Behta Pathak|295|517
+Behta|702|510
+Behtra|295|517
+Bahbalpur|295|518
+Bahadurpur|463|516
+Bahoripur|233|480
+Bahlolpur|233|480
+Bahadurpur Khurd|463|516
+Bahadurpur Kalan|463|516
+Baheri Kuinyan|463|516
+Bahlia Jot|233|480
+Baher Kunwan|233|480
+Bahiolpur|233|480
+Bahmaicha|233|480
+Bahadurpur|558|519
+Bahauddinpur|558|519
+Behan Purwa|558|519
+Bahman Kanti|558|519
+Bahrozpur|558|519
+Behta Halbal|233|520
+Behta Kharai|233|520
+Behlanian|233|520
+Behla|233|481
+Bahadurpur|463|521
+Bahir Kunwan|463|521
+Bahpatwa|463|521
+Bhahran Purwa|233|520
+Bhahrain|233|520
+Behron|233|520
+Bahmni Buzurg|233|520
+Baheria|359|522
+Bahadurpur|319|523
+Bahadurpur|359|524
+Baherwa|359|525
+Bahera Mafi|634|526
+Bahadurpur|359|525
+Bahjahni|359|525
+Bahbol Ama|359|525
+Bahadurganj|248|527
+Behra Purwa|233|481
+Beharipur|233|481
+Bahadura|233|481
+Bahuwa|233|481
+Bahan Kuita|248|527
+Bahrampur|584|528
+Bahadurpur|248|529
+Bahmangawan|248|529
+Bahoranpur|248|527
+Bahmangawan|38|413
+Bahadurpur|38|413
+Bahira|38|413
+Bahria|38|530
+Bahrampur|248|531
+Bahmalpur|38|530
+Bahrauli|38|413
+Bahwapur|38|532
+Bahauddinpur|38|530
+Bahrauli|38|532
+Bahauddinpur|97|437
+Bahil Purwa|78|533
+Bahora Purwa|319|534
+Behariganj|319|534
+Bahman Jotia|233|520
+Baheri|319|534
+Baharpur|248|531
+Bahta|248|527
+Behti|461|535
+Bahli|38|530
+Baharpur|38|530
+Bahorikpur|38|530
+Bahbhot|38|530
+Bahri|461|535
+Bahlolpur|461|535
+Bahri|38|530
+Baharpur|461|535
+Bahorikpur|461|323
+Bahawapur|461|323
+Bahlolpur|461|323
+Bahmangawan|38|536
+Bahorikpur|461|535
+Bahona|461|535
+Behta|337|537
+Baharia|38|530
+Bahlolpur|337|538
+Bahorapur Bhidur|337|538
+Bahurwa|236|108
+Bahorikpur|337|538
+Bahauddinpur|38|536
+Bahua|38|536
+Baheri|233|520
+Bahadurpur|319|534
+Behra Bazar|319|534
+Behra|319|534
+Bahadur Purwa|319|534
+Bahmanganwan|319|534
+Baheria|319|523
+Bahrampur|319|523
+Behar|319|534
+Bahadurpur|461|539
+Bahtua|461|539
+Bahadurpur|319|540
+Bahadurpur Bazar|319|540
+Bahorapur|461|539
+Behashpara|461|323
+Bahaupur|461|323
+Baharia|461|541
+Bahapur|461|541
+Bahadurpur|461|541
+Bahirwa|461|541
+Bahorapur|38|536
+Bahadipur|38|536
+Behra Bhari|38|536
+Bahoranpur|200|441
+Bahrapara|337|335
+Bahria|38|536
+Bahelia|38|536
+Bahlorwa|319|540
+Bahrahia Purwa|319|540
+Behra Purwa|319|540
+Behra|319|540
+Bahadinpur|319|540
+Behil|319|540
+Bahauddinpatti|337|537
+Bahlolpur|466|542
+Bahlolpur Tanti|236|368
+Bahlolpur|236|108
+Bahlolpur|461|543
+Bahangwa Jogipur|461|543
+Baharpur|461|543
+Bahrampur|461|543
+Bahera|337|544
+Behra Buzurg|337|544
+Bahiarpur|337|544
+Bahzadpur|461|541
+Bahauddinpur|337|335
+Behta|337|335
+Behliana|337|335
+Bahra Kothi|337|544
+Baharia|337|544
+Baherwa|359|545
+Bahbolia|231|546
+Baherwa|465|547
+Bahaduri|465|547
+Bahorpur|465|548
+Bahadurgarh|465|547
+Baherwa|465|485
+Bahai|340|549
+Bahadurpur|97|338
+Behlamai|97|509
+Bahurikpur|97|509
+Bahilpar|634|550
+Behar|634|550
+Bahilpar|231|551
+Bahatpura|634|552
+Bahuripar Khurd|231|553
+Bahuripar|231|553
+Bahadurpur|634|552
+Bahorikhpur|461|543
+Bahadurpur Urf Andupur|461|543
+Bahra Dandi|634|552
+Bahadurpur Buzurg|231|553
+Bahauddinpur|337|554
+Bahadurpur|231|546
+Bahadur Ali Jungle|231|275
+Bahrampur|465|485
+Bahelia Purwa|465|485
+Bahi Dandi|231|555
+Bahora|231|555
+Bahrampur|231|556
+Bahadurabad|231|557
+Baharia|231|275
+Bahuwas|360|558
+Baheliyana|97|509
+Baharia|97|509
+Bahora Dalpatpur|269|559
+Bahadurpur|466|560
+Bahsua|231|557
+Bahasua|269|561
+Bahbauli|269|559
+Bahorwa|269|562
+Bahrampur|466|560
+Bahlolpur|466|560
+Bahrampur|466|563
+Bahoranpur|466|563
+Bahraich|332|476
+Bahorwa|332|476
+Bahadurapur|466|563
+Behuli Shimali|360|564
+Bahra|360|565
+Bahadurganj|360|565
+Bahorapur|360|566
+Bahuta|332|476
+Bahrampur|236|358
+Bahlolpur|236|372
+Bahadurpur Jagjiwan|236|371
+Bahoranpur|236|368
+Bahadurpur|236|379
+Behar|210|567
+Bahar|142|568
+Bahirghata|543|569
+Baharghata|559|570
+Baharwar|559|570
+Baheraha|559|571
+Baherdian|559|572
+Bahat|585|573
+Behari|180|574
+Bahawanun|180|575
+Behor|180|576
+Bahadurpur|523|577
+Bahadurpur|558|578
+Bahungari|558|578
+Bahungara|558|578
+Bahlolpur|226|5
+Bahmni|226|5
+Bahdo Chak|523|577
+Bahadurpur|226|5
+Bahadurpur|348|579
+Bahlolpur|97|338
+Bahrapur|97|580
+Bahlolpur|97|580
+Bahonchra|97|580
+Behra|97|580
+Bahmanpur|348|579
+Baharpur|348|579
+Behna ka Pura|348|579
+Bahrana|348|579
+Bahorikpur|348|579
+Bahmarpur|348|581
+Baheri Buzurg|523|577
+Bahlolpur|523|577
+Bahadur Lahri|523|577
+Bahrana|348|581
+Bahadurpur|348|335
+Bahapar|348|582
+Baharicha|348|431
+Baheri|348|582
+Bahera|65|583
+Baheri|226|5
+Bahi da Bagh|288|584
+Behed|482|585
+Behklya|529|586
+Behgaon|529|586
+Bahegaon|529|587
+Bahmna|205|588
+Bahirgaon|480|589
+Behroti|188|590
+Behi|188|2
+Bahlun|188|591
+Bahuli|480|36
+Bahadargad|331|592
+Bahrwal|342|593
+Bahara|142|594
+Bahegaon|335|595
+Bahadurnagar|524|596
+Bahadarpur|331|597
+Bahanga|142|598
+Bahanga Tola|142|598
+Bahera|142|599
+Baherakhar|335|600
+Bahla|524|601
+Bahmaniwala|524|601
+Bahmaniwala|524|437
+Bahadur|400|602
+Bahera|400|603
+Baheratola|400|603
+Bahojoke|524|437
+Baharwal|244|604
+Bahratola|142|605
+Baheratola|142|599
+Bahadurwala|244|606
+Bahurian|244|606
+Bahitola|335|607
+Bahjolpur|226|608
+Bahlolpur Khurd|226|608
+Bahadurpur|226|609
+Behrai|335|595
+Bahadurpurgarhi|129|184
+Bahrampura|524|601
+Bahadurpur|524|610
+Bahawalpur|244|604
+Behalitola|365|611
+Bahbal Chak|226|612
+Behluwal|226|609
+Bahian|226|612
+Bahoi|185|613
+Bahmanian|193|614
+Bahadurpur|215|539
+Behram|193|615
+Beharkhadi|742|616
+Bah Mawa|215|6
+Bahera|215|6
+Bah Lakhan|215|6
+Bah Kito|215|6
+Bah Ranga|215|6
+Bah Nangal|215|6
+Bah Ata|215|6
+Bah Chuhar|215|6
+Bah Dariya|215|6
+Bah Khuahala|215|6
+Bah Fattu|215|6
+Bah Badis|215|6
+Behr|188|617
+Bahtiwala|215|618
+Bahera|215|216
+Bah Dulo|215|6
+Bahrabhata|335|600
+Baherakhar|412|619
+Baheramunda|299|620
+Bahtarai|299|621
+Bahtarai|299|622
+Bahadarvadi|205|623
+Bahadarpura|529|624
+Bahuta|205|55
+Baheradih|408|625
+Baherabhata|652|626
+Baheradih|754|627
+Bahardih|417|628
+Bahanpur|417|628
+Baharia|220|629
+Bahadurpur|417|630
+Bahadur Khera|220|629
+Bahir|154|501
+Bahsari|220|629
+Bahia|47|468
+Bahrampur|47|468
+Bahadurpur|47|468
+Behra|47|468
+Bahrawan|47|468
+Bahronpur|47|468
+Beharwan|47|468
+Bahadurpur Kalan|47|468
+Behara|47|631
+Bahadurpur|47|631
+Behari Purwa|47|631
+Behra|47|631
+Baholi|47|471
+Bhahur|47|471
+Bahrimau|47|471
+Bahera|47|471
+Baherwa|47|471
+Behti|47|469
+Bahrwa Khurd|47|469
+Bahrwa|47|469
+Baher|47|471
+Bahnipur|47|469
+Bahlolpur|193|632
+Bahandinpur|193|633
+Bahbalpur|215|634
+Bahram|522|635
+Bahua|522|635
+Baharwal|522|635
+Behra|288|636
+Bahali|288|636
+Bahi|288|637
+Behi|288|638
+Bahar|288|638
+Behi|288|639
+Behal|288|584
+Behi|288|640
+Bheheta|288|640
+Bahnala|188|363
+Bahi|188|641
+Bahoran Bheri|747|642
+Baharmunda|142|599
+Bahnakhodra|412|643
+Bahratola|582|37
+Bahoritola|582|37
+Bahog|288|644
+Baheratola|582|37
+Bahnadobra|582|645
+Bahpuri|582|37
+Bahgni|188|646
+Bahl|188|646
+Behl|188|647
+Behra Banjar|188|648
+Bahera|325|2
+Bahapur|325|2
+Behta Chak Jairam Das|325|483
+Behta Qazi|325|2
+Behad Khemkaran|325|2
+Baharmunda|657|649
+Baharpur|657|649
+Bahutadand|582|645
+Bahli|188|650
+Bahru|188|651
+Behar|188|651
+Beharwara|286|350
+Baheliapara|742|652
+Baherajhap|742|652
+Bahra|299|620
+Bahal|444|653
+Bahurta|299|654
+Baharmura|412|655
+Baharbor|655|262
+Bahera|655|262
+Bahlah|522|635
+Bahesar|89|656
+Baheradih|89|656
+Bahnakari|89|657
+Bahadurpur|522|658
+Bahlor|522|658
+Bahd|188|659
+Bahl|188|660
+Bahal|222|661
+Behal|222|662
+Bahna|188|663
+Behli|789
+Bahn|45|664
+Behndu|45|664
+Bahan|45|664
+Bahera|45|665
+Bahman Majra|75|666
+Bahman Majra|45|665
+Bahadurpur|75|242
+Bahmanbeli|45|665
+Bahl|143|667
+Bahi|143|668
+Bahldhar|143|669
+Bahi|143|40
+Bahla Tarf|143|126
+Bahna|143|670
+Bahl|143|671
+Bahnun|143|672
+Bahot|143|673
+Bahal|298|674
+Bahl|143|670
+Bahl|143|673
+Bahn|298|674
+Bahl|298|674
+Bahna|143|675
+Bahi|143|673
+Bahli|143|673
+Bahl|143|135
+Bahatar|298|674
+Bahind|143|675
+Bahot|298|676
+Behri Ghat|298|676
+Bahlu|298|676
+Bahli|298|677
+Bahal|298|676
+Bahrampur|477|678
+Bahadurgarh|477|679
+Baher|477|678
+Bahlolpur|477|679
+Bahpal|104|680
+Bahadurpura|351|681
+Bahradabri|534|682
+Bahdu|53|683
+Baherabhata|656|684
+Baherabura|656|685
+Baherabhata|417|628
+Bahabal|525|686
+Beheradih|525|687
+Bahktari Dogri|53|688
+Behrog|53|689
+Baherakhar|651|516
+Bahrampur|72|1
+Bahadura|72|161
+Bahera|72|161
+Bahera Kalan|72|161
+Bahahara|458|690
+Behlambatoli|458|690
+Bahin|569|691
+Baheratoli|651|692
+Baherakhartoli|458|693
+Bahadurpur|136|3
+Behzadka|136|3
+Bahorupur|136|3
+Bahadurkhera|21|694
+Bahraula|609|695
+Bahmanpali|90|696
+Bahadrapali|90|697
+Baherachua|755|698
+Baherapali|417|699
+Bahmnipali|755|700
+Beherapali|534|701
+Bahlolpur|562|498
+Bahmanwali|562|498
+Bahilidih|755|700
+Behna Sadarpur|701|702
+Bahadurgarh|701|702
+Baheri|132|492
+Behar|294|703
+Baherikhera|294|703
+Bahlolpur|294|704
+Behmangarhi|349|253
+Behrampur|349|280
+Bahadurpur Kota|349|253
+Bahrawad|349|317
+Beherapali|534|705
+Beherabahal|755|700
+Behrapali|534|706
+Bahadur Mazra|82|539
+Bahoranpur Kalan|132|495
+Bahadurpur|82|539
+Beherapali|534|707
+Beherabahal|534|707
+Bahalbahal|534|705
+Behrapali|90|697
+Beheramunda|37|708
+Behera|534|701
+Bahmni|534|701
+Bahalpali|534|709
+Behera|534|710
+Bahadurpura|86|711
+Baheramal|635|712
+Bahubasa|635|712
+Beherapali|401|713
+Beheramal|401|714
+Baheratikra|68|715
+Bahiamunda|534|716
+Beherapali|534|709
+Beheramal|635|717
+Beheramunda|534|718
+Behna|336|719
+Bahorkapur|336|720
+Bahlora|336|719
+Bahadurpur|336|720
+Bahduria|336|21
+Bahirpur|336|21
+Bahloia|336|21
+Baherapur|336|21
+Bahorakpur|336|21
+Bahal|336|472
+Behta|336|21
+Bahadur Singh|336|21
+Bahwal Purwa|336|21
+Bahadurganj|47|470
+Behta Churaman|336|21
+Bahorwa|336|21
+Baharwa|336|21
+Behta|325|721
+Bahamau|325|721
+Bahunpur|325|722
+Bah Bichla|325|721
+Bahlolpur|325|721
+Behta|92|494
+Bahadurpur|92|723
+Baharia Purwa|92|723
+Bahlana|325|487
+Bahsam|325|487
+Bahram Khan|248|513
+Bahadur Khan|248|513
+Bahrauli|325|487
+Bahorikhpur|248|513
+Bahroli|325|487
+Bahuwa|700|488
+Bahlolpur|700|488
+Bahadurpur|700|514
+Bahinpur|92|723
+Behta Nizam|700|488
+Behta Murtaza|700|488
+Bahorikpur|700|514
+Bahelia|46|724
+Beherguda|190|348
+Beheraguda|190|725
+Behalama|402|726
+Bahar Muchkuni|404|727
+Behnar|591|728
+Bahadurpur|305|729
+Bahadarpura|63|730
+Bahadurpura|86|731
+Bhehana|258|732
+Bhehala|258|733
+Beheda|331|734
+Bahadurgarhi Khatta|124|721
+Baharangir Mathiya|332|735
+Behra|305|736
+Behra Sabalpur|305|737
+Bahmangawan|305|738
+Bahiyara|305|739
+Bahiro|305|736
+Bahadurganj|452|740
+Bahri|305|741
+Bahuara|305|742
+Bahadurpur|305|741
+Bahnali|346|743
+Behron|580|744
+Baheri Chaur|124|745
+Bahloti|124|746
+Bahadurpur|338|747
+Bahadur Bigha|338|748
+Bahadurpur|639|749
+Bahar Bigha|639|750
+Bahuarapatti|66|751
+Bahuara|66|751
+Bahorantola|66|752
+Bahartoli|305|739
+Bahiara|305|739
+Bahpura|103|753
+Baheri|450|754
+Bahuli|450|754
+Bahuari|105|721
+Bahuarwa|105|755
+Bahuarwa|105|756
+Bahuarwa|105|757
+Bahuwarwa|105|756
+Bahuarwa|105|758
+Bahuarwa Tilangahi|105|758
+Behri|105|758
+Bahuarwa|105|759
+Bahurupa|567|760
+Baherwa|232|761
+Baherwa|232|762
+Bahlolwa|269|763
+Bahirwa|269|763
+Bahiari Baghel|269|763
+Bahelia|46|764
+Bahadura|332|765
+Bahadarban|100|766
+Bahuatwa|105|767
+Bahuarwa|105|767
+Bahuarwa|105|768
+Bahadurganj|360|769
+Bahirabari|360|769
+Bahali|346|770
+Bahadurpur|360|769
+Behra|105|771
+Bahuarwa|105|771
+Bahuarwa Tola Chak Thawaia|105|772
+Bahurupia|95|773
+Bahuarwa|105|772
+Bahuari|95|774
+Behri Bankatwa|105|771
+Bahyana|370|775
+Bahuarwa|105|776
+Bahor Raut|95|777
+Bahadurpur|95|778
+Behat|322|226
+Behri|268|779
+Bahadurpur|322|44
+Bahadurganj|82|622
+Bahpur|82|622
+Behat|452
+Bahadurpur|322|225
+Bahudanpur|322|44
+Behta Buzurg|322|226
+Bahanpur|322|226
+Behti|322|780
+Bahjaiya Jagir|322|780
+Behta Lalach|322|226
+Bahadurganj|295|88
+Bahraulia|295|88
+Behta Madhau|295|292
+Bahadurpur|46|781
+Behari Rai|232|782
+Bahadura|232|782
+Bahopur|46|783
+Bahadurpur|46|783
+Bahadurpur|66|784
+Bahor Rai|46|785
+Bahuara|66|786
+Baholia|322|44
+Bahirua|322|44
+Bahuari|95|773
+Bahadurpur|95|787
+Bahrupia|95|788
+Behadiya|532|789
+Bahirpur|370|790
+Behed|262|791
+Bahrampur|232|792
+Bahuara Harbans|95|793
+Bahlolpur Sarqi|95|793
+Bahlolpur Garbi|95|793
+Bahadurpur|66|786
+Bahrauli|66|786
+Bahora|66|794
+Bahora|66|795
+Bahadurganj|322|44
+Bahadurganj Khurd|322|44
+Bahor Nagla|322|483
+Bahadurpur Karor|322|796
+Bahgulpur|322|796
+Bahadurpur|322|796
+Bahanpur|322|796
+Behra|322|796
+Bahanpur|60|307
+Behta Khas|60|307
+Behta Mirzapur|60|307
+Bahadurpur Tisua|322|796
+Baher|60|307
+Bahrua|101|797
+Bahadurganj|101|797
+Behri|101|798
+Bahanpur|101|798
+Baheri|332|765
+Bahadurpur|332|799
+Baheri|332|799
+Bahalia|332|800
+Bah Pujama|332|800
+Bahar Jagir|322|483
+Bahanpur|101|801
+Behti|101|801
+Behta|101|801
+Bahadurpur Hukmi|101|801
+Bahadurganj|103|802
+Bahuara|103|803
+Bahadurpur|103|802
+Bahanpur|238|804
+Bahbalpur|639|805
+Bahera|76|806
+Bahoranpur|76|807
+Bahoranpur|76|808
+Bahuriya Bigha|338|809
+Bahuara|338|809
+Bahera|110|810
+Bahornabigha|110|810
+Bahora|338|811
+Bahuara|338|811
+Bahuara|407|812
+Bahuara|76|813
+Bahuara|332|800
+Bahduri|305|363
+Bahuara|332|735
+Bahoranpur|332|735
+Bahoranpur|305|363
+Bahaura|76|814
+Baheratola|305|815
+Bahuwara|305|815
+Bahuti|338|809
+Bahadur Bigha|338|389
+Bahuara|338|816
+Baherwadih|110|817
+Baheratanr|110|818
+Bahadurpur|238|819
+Bahu Bigha|338|820
+Bahadurpur|338|820
+Baheratola|238|821
+Bahera|238|822
+Baheri|238|823
+Baherwadih|238|824
+Bahuara|238|824
+Bahera|238|824
+Baherwatanr|110|825
+Bahera|110|825
+Baheradih|589|826
+Bahadurpur|459|827
+Bahuwara|459|828
+Bahjhia|218|829
+Bahadurpur|779
+Behta|152|830
+Bahuwa|245|2
+Bahiyapur|245|332
+Behalli|58|831
+Bahmini|587|832
+Bahadurganj|123|833
+Bahuwara|123|834
+Bahauddin Bigha|123|835
+Bahadurpur|123|835
+Bahadurgatte|283|836
+Bahadurpur|69|837
+Bahapartoli|69|838
+Bahlampur Khambhar|69|839
+Bahrampur|318|840
+Bahera|238|841
+Baherwa|238|841
+Bahadura|238|842
+Bahsa Pipra|238|842
+Bahera|238|842
+Bahera Chak|589|843
+Bahadurpur|119|844
+Bahadurganj|119|845
+Bahera|238|2
+Bahbalpur|119|846
+Bahuara|119|846
+Bahera|218|847
+Bahimar|218|829
+Bahiara|119|848
+Bahargawan|119|848
+Bahera Bhelwa|119|849
+Beherwatanr|594|850
+Baheradih|594|850
+Baherabad|218|569
+Baheradih|594|851
+Behradih|594|852
+Baherwadih|594|852
+Baharban|152|853
+Behrauna|273|44
+Bahengra|152|854
+Bahuarwa|273|855
+Bahurwa|152|856
+Behat|152|857
+Bahera|152|858
+Bahorwa|371|859
+Behri|372|860
+Bahrari|372|861
+Baherwa|371|862
+Bahadurpur|69|863
+Bahadura|69|864
+Bahadurpatti|273|865
+Bahattar|69|499
+Bahdarpur|318|866
+Bahadurpur|416|867
+Bahrawan|416|868
+Bahlim Chak|413|869
+Bahuara|413|869
+Bahorwa|413|870
+Baherwa|69|871
+Bahor Chak|318|872
+Bahachauki|130|873
+Bahratari|130|874
+Bahuara|71|875
+Baharwa|71|876
+Behta|71|877
+Bahira|130|874
+Behratanr|130|874
+Behbe|130|874
+Bahwanandpur|372|878
+Bahadurpur|549|320
+Bahrama|549|320
+Baherataritola|549|879
+Bahaunti|47|880
+Behra Muafi|47|880
+Bahadurpur|47|880
+Behat|47|880
+Bahoranpur|47|880
+Behra|47|880
+Behra Kalan|47|880
+Bahoru|342|881
+Bahadurpur Ghar|249|882
+Bahera|249|99
+Behta|773
+Bahbalpura|206|102
+Bahorpur|462|319
+Bahadurpur Ruru|462|319
+Bahadurpura|249|883
+Bahadurpur Pachar|249|883
+Baharpur|249|99
+Bahadurpur Uncha|462|884
+Bahol|18|885
+Bahadurpur|338|811
+Bahoribigha|338|811
+Bahera|338|811
+Bahadurdih|338|886
+Bahuara|338|886
+Bahlola|338|887
+Bahabalpur|238|888
+Bahera|238|888
+Bahbalpur|238|889
+Bahadur Bigha|238|889
+Baheliya Bigha|238|890
+Baheri|238|890
+Behra Bhurkunda|238|891
+Bahargara|238|892
+Bahilwara|48|893
+Bahmantola|414|894
+Beharia|504|895
+Bahuti|94|896
+Bahadura|94|896
+Bahatra|314|897
+Bahoraghat|94|898
+Bahdpur|314|899
+Bahora|94|898
+Bahadurpur Rangpura|94|900
+Bahadurpur|94|901
+Bahadurpur|94|902
+Bahadurpur Khanjahan|94|901
+Baha Khal|411|903
+Bahelia Chak|396|904
+Bahora|94|905
+Bahadurpur|94|906
+Bahadurpur|94|905
+Bahlolpur Jalaluddin|66|907
+Bahlolpur Kalu|66|907
+Bahar Manrar|66|907
+Bahorkhan|15|908
+Bahuwara|103|909
+Bahadurpur|103|910
+Behrawan Chak|103|911
+Behrawan|103|911
+Bahadurganj|103|912
+Bahrampur|103|913
+Bahori Chak Milki|103|913
+Bahauddinpur|123|914
+Behera|456|915
+Behra|456|915
+Bahangaon|504|916
+Baharkhal|411|917
+Bahar|144|918
+Bahrakhar|411|919
+Bahrakhartola|411|919
+Bahirkap|144|920
+Bahoria|396|921
+Baharampur|396|922
+Bahara|457|923
+Bahabandila|457|923
+Bahara|457|924
+Bahbaipur|238|925
+Baharakunri|296|926
+Bahadurganj|296|926
+Behrapahari|397|927
+Baharagachi|296|928
+Bahutal|418|929
+Bahagalpur|418|930
+Baharagachi|418|931
+Bahadurpur|296|928
+Bahapur|457|932
+Bahadurpur|296|933
+Bahera|296|933
+Beherapara|296|933
+Bahatidanga|418|934
+Bahara|418|935
+Bahadurpur|15|936
+Bahlolpur|15|205
+Bahadurpur|128|937
+Bahbalpur Chhaurahi|15|938
+Bahori|15|939
+Bahwara|15|940
+Bahrampur|15|941
+Bahsi|15|942
+Behzadi|15|943
+Bahapar|123|914
+Bahadurpur|103|944
+Bahapur|103|944
+Bahra Bigha|123|945
+Bahadurpur|123|946
+Bahurbana|123|947
+Bahauara|238|948
+Bahera|123|949
+Bahlampur|15|950
+Bahuara|15|950
+Bahadurnagar|69|951
+Bahauddinpur Chiknauta|15|950
+Bahrampur|128|937
+Bahadura|69|952
+Bahadurpur|103|953
+Bahrawan|103|954
+Bahirampur|529|955
+Bahadurguda|376|956
+Bahgi|373|957
+Baharbari|373|958
+Behari|373|959
+Bahkol|414|894
+Bahalgaon Tart|480|960
+Bahera|220|94
+Baharman|220|94
+Behda|175|961
+Behti Afghan|175|961
+Bahadurpur Buzurg|60|962
+Bahadurnagar|175|961
+Behta|175|961
+Baharman Hashimpur|220|94
+Behta Dhira|220|15
+Behti|220|94
+Bahera|220|15
+Behta Sadhi|220|15
+Behta Purwa|220|15
+Bahadurpur|220|15
+Behta Chand|220|15
+Bahar|220|15
+Behti|220|15
+Bahadurpur Takia|220|15
+Behta Murtaza Bakhsh|220|15
+Behta Buzurg|220|308
+Behti Khurd|220|308
+Bahraichmau|220|308
+Bahadurnagar|175|963
+Bahera|175|963
+Bahua|117
+Bahtarkuppi|495|964
+Bahamandoddi|495|965
+Bahadarpur|328|966
+Bahlolpur|15|967
+Bahadurpur Patori|69|968
+Bahadur Chak|69|969
+Bahadurpur|69|970
+Bahadurpur Amauli|69|971
+Bahirazipalli|736|972
+Bahadurvenkatapuram|759|973
+Bahadurpur|411|974
+Beherasahi|553|975
+Bahalli|555|976
+Bahadapitha|555|118
+Baherapatratoli|81|977
+Bahera|589|978
+Baheratoli|81|979
+Baheratoli|81|980
+Baheratoli|81|981
+Behratoli|632|982
+Behratoli|632|983
+Bahrakot|81|984
+Baheratoli|446|985
+Bahatu|632|986
+Baheraberatoli|81|987
+Baherajaratoli|81|988
+Bahadih|81|989
+Baherwatanrtoli|218|990
+Baheraberatoli|446|991
+Bahadurpur|446|992
+Baheratoli|618|993
+Bahburu|52|994
+Bahda|52|995
+Bahamba|618|996
+Bahonda|618|996
+Bahera|589|997
+Bahera|238|891
+Baharwabad|238|891
+Baheradih|238|892
+Bahtola|589|998
+Bahagara|589|826
+Behra|52|999
+Beherabindha|52|1000
+Bahada|52|1001
+Bahadurpur|130|1002
+Bahinga|557|1003
+Behra|557|1003
+Bahadurpur|557|1004
+Beheradangal|410|2
+Bahadurpur|557|1003
+Baheratanr|398|1005
+Bahwariatola|398|1005
+Bahuartanr|398|1005
+Bahmandipa|447|1006
+Baheratoli|447|1006
+Baheratola|398|1005
+Baherakhartoli|398|1007
+Baherwatola|398|1008
+Bahilatoli|447|1009
+Baheratanr|398|1007
+Bahar Serka|447|1009
+Bahagara|447|1009
+Baheratoli|447|409
+Baheratoli|447|1010
+Bahman Herua|398|1007
+Bahabar|399|1011
+Baheratoli|399|1012
+Baheratoli|399|1013
+Bahadura|447|1014
+Baharatoli|447|1010
+Bahoratoli|447|1010
+Bahera|398|1015
+Baheratanrtoli|398|1016
+Baherakochatoli|81|1017
+Baheratanr|81|1017
+Baheratoli|81|1017
+Baheratanrtoli|398|1018
+Baheratoli|398|1018
+Bahartoli|81|1019
+Behratoli|447|1020
+Behratoli|395|1021
+Behrainbasa|395|1022
+Bahiratoli|447|1023
+Baheratoli|447|1024
+Bahiratoli|395|1025
+Bahmantoli|395|1025
+Beheramal|401|24
+Beheramal|401|1026
+Bahari|218|1027
+Bahoranpur|218|1027
+Bahera|218|1028
+Baharia|52|1029
+Bahirkola|37|1030
+Bahadaposi|553|1031
+Beherabhuin|553|1032
+Bahadapal|263|1033
+Bahada|277|1034
+Bahali|277|1035
+Beharaponga|555|976
+Bahara|555|1036
+Bahadurpur Sasan|555|1037
+Baharapatna|555|1038
+Bahar Bigwa|549|1039
+Bahchha|549|1039
+Bahaltoli|594|1040
+Bahadurpur|594|1041
+Baheratanr|235|1042
+Behrabad|235|1043
+Bahera|273|1044
+Bahorwa|273|1045
+Behna|273|1044
+Bahrampur|71|1046
+Bahirwabank|235|1047
+Bahilwatanr|235|1006
+Bahadurpur|235|1006
+Baheradih|235|1048
+Bahadurpur|235|1048
+Bahera|549|1049
+Behara|549|1050
+Behradih|235|1051
+Bahuriadih|235|1051
+Bahadurpur|235|1052
+Behrabad|235|1053
+Beherapali|68|1054
+Baham|68|348
+Beheramal|68|1055
+Baholpadar|635|1056
+Bahira|556|1057
+Baharipara|556|1057
+Bahalpara|556|1058
+Bahalpaki|402|1059
+Bahalberapali|553|1060
+Bahalbera|553|1060
+Beherapara|553|1060
+Bahali|556|1061
+Baharsai|402|1062
+Beharagam|402|1062
+Baharapoda|402|1062
+Bahali|553|1063
+Bahali|556|1064
+Beherasahi|555|1065
+Beherasahi|556|1064
+Bahukopalli|241|1066
+Bahadurpur|249|98
+Bahera|55|112
+Behar|325|2
+Behti|325|2
+Bahadurpur|413|870
+Bahadurpur|175|961

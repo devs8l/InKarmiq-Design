@@ -1,0 +1,12 @@
+|Mandi|Masturi|Garhwa|Colonelganj|Lalganj|Gola|Shahpur|Babubarhi|Jamui|Mohammdi|Bariyatu
+Bata Chhari|611|1
+Bhatchaura|299|2
+Betchampa|458|3
+Bhata Charje|233|4
+Batha Chak|337|5
+Bhat Chak|231|6
+Bhatech|188|7
+Bhat Chaura|152|8
+Bhat Chak|549|9
+Bhatachandar|175|10
+Bhat Chatra|398|11

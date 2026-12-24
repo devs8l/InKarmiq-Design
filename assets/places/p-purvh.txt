@@ -1,0 +1,246 @@
+|Tirwa|Bidhuna|Rasulabad|Derapur|Sawayajpur|Auraiya|Bilhaur|Kannauj|Mahoba|Atarra|Lalganj|Dhaurahara|Laharpur|Mahmudabad|Biswan|Colonelganj|Sadar|Nawabganj|Ramsanehighat|Haidergarh|Maharajganj|Tiloi|Rae Bareli|Musafirkhana|Baldirai|Sultanpur|Bakshi Ka Talab|Kanpur|Kaiserganj|Payagpur|Sohawal|Tarabganj|Amethi|Pratapgarh|Patti|Bhinga|Balrampur|Gonda|Manjhanpur|Mankapur|Utraula|Bikapur|Milkipur|Faizabad|Jaisinghpur|Lambhua|Harraiya|Bhiti|Tanda|Akbarpur|Azamgarh|Kadipur|Shahganj|Basti|Bhanpur|Jalalpur|Burhanpur|Phulpur|Nizamabad|Bansi|Mehdawal|Campierganj|Ghanghata|Khalilabad|Khajni|Allapur|Sagri|Bansgaon|Gorakhpur|Gola|Lakhimpur|Sitapur|Sidhauli|Fatehpur|Nanpara|Mahasi|Misrikh|Bilgram
+Purwa Hirola|471|1
+Purwa Hiraman|462|2
+Purwa Hirde|462|2
+Purwa Hari|464|3
+Purwa Ahiran|464|3
+Purwa Hetsingh|464|4
+Purwa Ahiran|220|5
+Purwa Hema|462|2
+Purwa Hira|462|6
+Purwa Hulasi|464|4
+Purwa Hari|186|7
+Purwa Ahiran|471|8
+Purwa Hauka|186|7
+Purwa Hema|471|1
+Purwa Hari|471|1
+Purwa Ahir|564|9
+Purwa Harju|330|10
+Purwa Hathgaon|92|11
+Purwa Haji|92|11
+Purwa Ahiran|175|12
+Purwa Hadeo|175|12
+Purwa Hira Lal|175|12
+Purwa Ahiran|47|13
+Purwa Ahir|47|13
+Purwa Hulas|175|12
+Purwa Hatwa|175|12
+Purwa Hari|175|12
+Purwa Hudin|47|14
+Purwa Hata|47|14
+Purwa Haraiya|47|14
+Purwa Hira|47|14
+Purwa Hira Singh|47|15
+Purwa Ahmad Ali|233|16
+Purwa Hardayal|233|16
+Purwa Haidar|154|17
+Purwa Hogi|325|18
+Purwa Ahendi|325|19
+Purwa Ahir|325|19
+Purwa Ahindai|325|19
+Purwa Ahiran|325|19
+Purwa Harkishun|325|20
+Purwa Ahlad|325|20
+Purwa Hari Bakhsh Singh|325|20
+Purwa Ahiad|325|20
+Purwa Ahiran|92|21
+Purwa Hem Dube|92|21
+Purwa Hardi|700|22
+Purwa Hindu|700|22
+Purwa Hiwanchal|325|19
+Purwa Ahlad Singh|325|19
+Purwa Ahbaran|325|20
+Purwa Hasnapur|92|23
+Purwa Hanwant Singh|92|21
+Pura Wahid Khan|92|23
+Purwa Hindu Singh|700|24
+Purwa Hatlal|38|25
+Purwa Harbhan|38|25
+Purwa Harinan|38|25
+Purwa Hargobind|700|24
+Purwa Hubdar|700|24
+Purwa Hubba|38|25
+Purwa Hariram|38|25
+Purwa Harbans|38|25
+Purwa Hubdar|38|25
+Purwa Husain Bakhsh|700|24
+Purwa Hazari|38|25
+Purwa Haulman|38|25
+Purwa Hem Singh|38|25
+Purwa Harihar|38|26
+Purwa Horilal|38|26
+Purwa Hiralal|38|26
+Purwa Hansa|154|27
+Purwa Hidani|186|28
+Purwa Hindu Singh|336|29
+Purwa Hulas Gadaria|336|29
+Purwa Hardan Singh|233|16
+Purwa Harparshad|336|30
+Purwa Hardas|248|31
+Purwa Hanuman Singh|233|32
+Purwa Har Dayal|233|32
+Purwa Hanuman|700|33
+Purwa Ahir|700|33
+Purwa Hardat|700|33
+Purwa Ahiran|700|33
+Purwa Harbans|700|33
+Purwa Ahiran|97|11
+Purwa Ahir|97|34
+Purwa Ahiran|97|34
+Purwa Harlal|97|34
+Purwa Hanuman|97|34
+Purwa Ahir|97|35
+Purwa Ahiran|97|35
+Purwa Harlal|700|33
+Purwa Hariram|700|33
+Purwa Hari|358|36
+Purwa Ahiran|463|37
+Purwa Hari Ram|233|38
+Purwa Hardat|233|38
+Purwa Hanumant|233|38
+Purwa Ahir|233|32
+Purwa Harcharan|233|32
+Purwa Ahiran|233|38
+Purwa Ahir|233|38
+Purwa Hira Lal|233|38
+Purwa Himanchal|558|39
+Purwa Harbnagat Singh|233|32
+Purwa Ehagwandat|233|32
+Purwa Harparshad|233|40
+Purwa Harda Singh|463|41
+Purwa Hanuman Singh|233|38
+Purwa Harnarayan|233|40
+Purwa Hazaria|233|32
+Purwa Ahiran|233|32
+Purwa Hardiha|233|32
+Purwa Ahladi|233|32
+Purwa Hariharpur|233|32
+Purwa Hansa|233|32
+Purwa Hata|233|32
+Purwa Hem|233|32
+Purwa Hazari Mal|233|32
+Purwa Husaindin|248|42
+Purwa Hulas|248|31
+Purwa Hanuman|248|31
+Purwa Hatlal|248|43
+Purwa Ahiran|248|31
+Purwa Havaldar|248|31
+Purwa Hanuwant|248|31
+Purwa Hardin|248|43
+Purwa Hatwa|248|43
+Purwa Hubba|248|43
+Purwa Hari|248|43
+Purwa Harbans|248|42
+Purwa Hitlal|248|42
+Purwa Hanuman|248|42
+Purwa Ahir|248|43
+Purwa Halbal|248|43
+Purwa Hola|248|43
+Purwa Hulas|248|42
+Purwa Hanuwant|248|42
+Purwa Ahiran|248|42
+Purwa Hubdar|248|42
+Purwa Hari|248|42
+Purwa Hirau|248|42
+Purwa Hargobind|248|42
+Purwa Harpal|248|42
+Purwa Hamni|248|31
+Purwa Hemraj|248|31
+Purwa Ahiran|248|44
+Purwa Husen|248|44
+Purwa Hir|248|44
+Purwa Hulas|248|44
+Purwa Hanuman|248|44
+Purwa Harcharan|248|42
+Purwa Haripur|248|42
+Purwa Hubba|248|42
+Purwa Hamai|248|42
+Purwa Ahrawan|248|42
+Purwa Hardat|248|42
+Purwa Hanuman|38|25
+Purwa Harhaura|38|25
+Purwa Ahir|38|45
+Purwa Harsaran|38|45
+Purwa Hariarlal|248|42
+Purwa Ahir|248|42
+Purwa Hulas|38|26
+Purwa Harital|248|42
+Purwa Hanuwant Singh|248|42
+Purwa Haripal|38|45
+Purwa Ahiran|38|25
+Purwa Hatmala|38|25
+Purwa Ahir|38|26
+Purwa Hardir|38|26
+Purwa Himmat|97|35
+Purwa Ahiran|38|46
+Purwa Hulasi|319|47
+Purwa Hardat Ram|248|44
+Purwa Harparshad|248|44
+Purwa Harbhajan|248|42
+Purwa Hichai|248|42
+Purwa Harbakhsh|248|42
+Purwa Hajahra|248|42
+Purwa Hala|248|44
+Purwa Ahiran|461|48
+Purwa Harsingh|461|48
+Purwa Ahiran|461|49
+Purwa Het Lal|461|49
+Purwa Hubdar|248|44
+Purwa Hinsa|461|50
+Purwa Hinde|461|48
+Purwa Hichai|38|45
+Purwa Harbhajan|461|50
+Purwa Ahiran|461|50
+Purwa Ahir|461|48
+Purwa Ahir|461|50
+Purwa Hirdenarayan|461|48
+Purwa Hemraj|337|51
+Purwa Ahmad Khan|97|35
+Purwa Ahir|38|52
+Purwa Ahir|38|46
+Purwa Ahiran|38|52
+Purwa Ahir|200|53
+Purwa Ahiran|319|47
+Purwa Hanuman|319|54
+Purwa Ahiran|319|55
+Purwa Ahir|319|54
+Purwa Ahir|461|56
+Purwa Ahir|337|57
+Purwa Ahiran|337|58
+Purwa Ahiran|337|59
+Purwa Hanumantar|337|59
+Purwa Ahiran|359|60
+Purwa Ahir|634|61
+Purwa Ahir|231|62
+Purwa Ahiran|634|61
+Purwa Ahiran|231|62
+Purwa Ahir|634|63
+Purwa Ahir|634|64
+Purwa Ahir|231|65
+Purwa Ahir|461|66
+Purwa Hori|461|66
+Purwa Ahir|337|67
+Purwa Ahiran|337|67
+Purwa Hannu|337|67
+Purwa Hansraj|337|67
+Purwa Harbans|337|67
+Purwa Hori|337|59
+Purwa Ahir|231|68
+Purwa Hira Lal|231|69
+Purwa Ahir|231|70
+Purwa Haraya|175|71
+Purwa Ahiran|175|71
+Purwa Hardaspur|175|71
+Purwa Haji|47|72
+Purwa Hardi|47|73
+Purwa Har Dayal|325|18
+Purwa Ahiran|325|18
+Purwa Holi Chamar|325|18
+Purwa Holi|325|74
+Purwa Hulas|336|75
+Purwa Harcharan|336|76
+Purwa Ahiran|325|74
+Purwa Ahiran|92|23
+Purwa Hirapur|47|77
+Purwa Ahiran|220|78
+Purwa Ahir|220|78

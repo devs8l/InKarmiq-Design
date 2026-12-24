@@ -1,0 +1,864 @@
+|Ahwa|Ahore|Sainthia|Aheri|Rau|Sabarmati|Sidhauli|Ambegaon|Dhar|Burhanpur|Jorhat West|Kronli Arzoo Circle|Shyampur|Shikarpur|Pasan|Bhikangaon|Mangalpur|Majuli|Ratia|Etmadpur|Anupshahr|Girwa|Zachaldara|Handwara|Kawarhama|Wakoora|Tulail|Shamli|Keesara|Gajwel|Thanesar|Baldeogarh|Budaun|Dataganj|Bhogaon|Farrukhabad|Chhibramau|Kishni|Jalalabad|Kannauj|Takha|Etawah|Loharu|Barnagar Pt|Bhind|Marigaon|Bandipora|Dhand ST|Fatehpur Pundri|Israna|Gohana|Thunag|Sardulgarh|Fatehabad|Nigdu ST|Badhra|Manethi ST|Rajouri|Fazilka|Abohar|Faridkot|Naraingarh|Kotkasim|Alwar|Malakhera|Bilaspur|Saharanpur|Firozpur Jhirka|Paonta Sahib|Lachhmangarh|Jansath|Hardwar|Baraily|Gangapur|Kairana|Nakur|Baghpat|Katol|Arvi|Sardhana|Sonipat|Mohna ST|Hapur|Dhaulana|Sarwar|Malerkotla|Suar|Rampur|Bisauli|Jirapur|Kishanganj|Chhabra|Jewar|Sironcha|Mawana|Bulandshahr|Garhmukteshwar|Jorethang|Buhana|Khetri|Selu|Khair|Iglas|Guhla|Mat|Chhata|Mathura|Govardhan|Khurja|Sindhagi|Dhamdha|Hathras|Etah|Damoh|Shahpura|Sirsaganj|Patiyali|Atrauli|Koil|Karhal|Aliganj|Kaimganj|Zari Jamani|Joura|Amritpur|Sawayajpur|Shahabad|Pohri|Vijaypur|Bairad|Shahjahanpur|Khalwa|Raghogarh|Sironj|Kasganj|Tirwa|Maitha|Jasrana|Bhognipur|Garautha|Test|Baberu|Khaga|Machhlishahr|Kulpahar|Batiyagarh|Lalganj|Kheragarh|Raver|Khandwa|Vidisha|Saidpur|Sadar|Ater|Babai|Bodvad|Jakhania|Ghazipur|Khaniyadhana|Sakaldiha|Timarni|Bhander|Zamania|Kasimabad|Mohania|Mohammadabad|Rajpur|Nuaon|Ramgarh|Kudra|Chikhaldara|Daryapur|Robertsganj|Dudhi|Moth|Nagaruntari|Mahoba|Chandla|Bindki|Banda|Gaurihar|Fatehpur|Haidernagar|Chainpur|Bhalki|Gulabganj|Sirmour|Raipur Karchuliyan|Amarpatan|Gurh|Karwi|Rajapur|Panna|Badlapur|Shahganj|Jaunpur|Mariahu|Harrai|Raghurajnagar Nagareey|Sirathu|Dhanora|Aurai|Bhadohi|Pindra|Mirzapur|Rajatalab|Handia|Chunar|Ghorawal|Meja|Sarojani Nagar|Mohanlalganj|Purwa|Jhajjar|Palhawas ST|Kerakat|Chandpur|Dhaurahara|Laharpur|Biswan|Mahmudabad|Bahraich|Mahasi|Rasra|Jamunaha|Bhinga|Ikauna|Colonelganj|Tarabganj|Gonda|Adhaura|Keolari|Sheosagar|Nawabganj|Maharajganj|Haidergarh|Ramsanehighat|Dhanaura|Kanth|Birsinghpur|Maihar|Jaspur|Rae Bareli|Wani|Tiloi|Baldirai|Naugawan Sadat|Amroha|Manikpur|Mau|Bakshi Ka Talab|Kanpur|Ramnagar|Kaiserganj|Hasanpur|Payagpur|Sambhal|Bilari|Dalmau|Chandausi|Rudauli|Gunnaur|Amethi|Pratapgarh|Balrampur|Bilsi|Manjhanpur|Utraula|Tulsipur|Mankapur|Itwa|Domariyaganj|Bhanpur|Bansi|Lambhua|Bikapur|Jaisinghpur|Sultanpur|Harraiya|Akbarpur|Bhiti|Nizamabad|Mehnagar|Patti|Kadipur|Tanda|Jalalpur|Phulpur|Rudhauli|Khalilabad|Basti|Azamgarh|Maunath Bhanjan|Allapur|Mehdawal|Pharenda|Campierganj|Sahjanwa|Ghanghata|Khajni|Sagri|Gorakhpur|Gola|Bansgaon|Rudrapur|Hata|Chauri Chaura|Kunda|Soraon|Ghosi|Madhuban|Kaptanganj|Kasya|Padrauna|Belthara Road|Rithi|Chail|Allahabad|Koraon|Karchhana|Niphad|Maheshwar|Narayanganj|Kannad|Paraswada|Vadgam|Mandla|Bichhiya|Bhikhiwind|Ghughari|Ganaur|Firozpur|Matlauda|Batala|Jind|Pillukhera ST|Khadur Sahib|Sultanpur Lodhi|Kapurthala|Dharangaon|Lawan|Palari|Malihabad|Sandila|Sitapur|Hoshiarpur|Jawali|Bajag|Dareeni|Pendra Road Gorella|Rup Nagar|Padhar|Kasauli|Chinia|Agar|Behat|Palwal|Thakurdwara|Moradabad|Lakhanpur|Mihinpurwa Motipur|Unchahar|Salon|Gauriganj|Barharia|Burja|Karakat|Daudnagar|Agiaon|Sandesh|Arwal|Haspura|Chapra|Bihta|Gaunaha|Mainatanr|Tamkuhi Raj|Deoria|Bijaipur|Bhatpar Rani|Guthani|Sikanderpur|Thakrahan|Kuchaikote|Paharpur|Harsidhi|Bareilly|Ramgarhwa|Kotwa|Sahebganj|Kalyanpur|Baikunthpur|Mashrakh|Panapur|Ishupur|Baheri|Faridpur|Bisalpur|Pilibhit|Bansdih|Ballia|Buxar|Simri|Dumraon|Naubatpur|Sonbhadra Banshi Suryapur|Kurtha|Makhdumpur|Sasaram|Akorhi Gola|Dehri|Hussainabad|Padwa|Nilambar Pitambarpur Lesliganj|Dinara|Dawath|Aurangabad|Obra|Dumaria|Panki|Banke Bazar|Pratappur|Barbigha|Sheikhpura|Atarra|Naraini|Tumakuru|Rajura|Pombhurna|Samastipur|Bachhwara|Chauparan|Benipur|Arsikere|Ghanshyampur|Biraul|Bakhri|Alauli|Sahebpur Kamal|Khaira|Misrikh|Chakarnagar|Madhogarh|Bidhuna|Bharthana|Kutumba|Deo|Amas|Raniganj|Forbesganj|Araria|Jalalgarh|Maker|Patna Rural|Dhanarua|Hilsa|Punpun|Amdabad|Dhuraiya|Gopikandar|Ghoshi|Bhagwanpur|Hajipur|Islampur|Noorsarai|Patepur|Tajpur|Bind|Belchhi|Athmalgola|Ramannapet|Hardoi|Bilgram|Mitauli|Suti I|Denkanikottai|Simhadripuram|Sarairanjan|Palladam|Burmu|Kanke|Peterwar|Chatra|Sonua|Gumla|Simdega|Basia|Bano|Iluppur|Pudukkottai|Bodinayakanur|Telkoi|Kendujhar Sadar|Patana|Gawan|Domchanch|Gora Bauram|Dumri|Gande
+Ahmedabad|352||7||अहमदाबाद
+Ahilyanagar|364||6||अहिल्यानगर
+Ahvaz|IR||6
+Ahuntsic-Cartierville|CA||5
+Ahar|IR||5
+Ahmadpur East|PK||5
+Ahraura|135||4
+Ahmadpur|367||4
+Ahiwara|257||4
+Ahmedgarh|745||4
+Ahmadnagar|364||4|D|अहमदनगर
+Ahouanou|CI||4
+Ahu|CN||4
+Ahrensburg|DE||4
+Ahlen|DE||4
+Ahaus|DE||4
+Ahmed Bel Hadj|DZ||4
+Ahwiaa|GH||4
+Ahfir|MA||4
+Ahlone|MM||4
+Ah Lel|MM||4
+Ahmadpur Sial|PK||4
+Ahuachapan|SV||4
+Ahlat|TR||4
+Ahwatukee Foothills|US||4
+Ahwa|30|1|3
+Ahor|204|2|3
+Ahmadpur|296|3|3
+Ahiri|366|4|3
+Ahirkheri|211|5|3
+Ahmadabad Cantonment|352|6|3
+Aheri|366||3|T
+Ahmadbayli|AZ||3
+Ahigbe Koffikro|CI||3
+Ahwiaa|GH||3
+Ahram|IR||3
+Ahualulco de Mercado|MX||3
+Ahal|TM||3
+Ahmadpurjat|47|7|2
+Ahupe|484|8
+Ahu|266|9
+Ahraula|337|10
+Ahomgaon|387|11
+Aholin|261|12
+Ahmadpur|63|13
+Ahmadgarh|294|14
+Ahirpara|392|15
+Ahirkheda|529|16
+Ahias|579|17
+Ahataguri|708|18
+Aharwan|572|19
+Aharan|353|20
+Ahar|294|21
+Ahar|23|22
+Ahagam|641|23
+Ahadio|641|24
+Ahmadpur|324|25
+Ahan|640|26
+Ahweiba|583|27
+Ahmadpur|699|28
+Ahmadguda|682|29
+Ahmadipur|677|30
+Ahmadpur|161|31
+Ahar|29|32
+Aharwara|295|33
+Ahmadganj|295|34
+Ahmadpur Karuamai|146|35
+Ahimalapur|246|36
+Ahirwa Rajarampur|471|37
+Ahmalpur|146|38
+Ahinkaripur|146|38
+Ahmadganj|60|39
+Ahiwaran ki Madaiyan|60|39
+Ahmadpur Rauni|471|40
+Ahliaranpura|249|41
+Ahladpur|249|42
+Ahroli|773
+Ahamad ki Dhani|306|43
+Ahompathar|381|44
+Ahreri|779
+Aheti|307|45
+Ahaturi Natua Gaon|545|46
+Aham Sharif|583|47
+Ahun|607|48
+Ahmadpur|607|49
+Ahar|616|50
+Ahulana|43|51
+Ahuni|143|52
+Ahlupur|517|53
+Ahli Musa|572|54
+Ahli Kariyan|572|54
+Ahli Nurki|572|54
+Ahli Chugha|572|54
+Ahbali|181|55
+Ahbala|181|55
+Ahiron ki Dhani|668|56
+Ahrod|571|57
+Ahiti|87|58
+Ahal|520|59
+Ahmadpur|520|60
+Ahal and Chaksema|247|61
+Ahmadpur|344|62
+Ahir Basna|345|63
+Ahmadabas|345|64
+Ahmadpur|345|65
+Aharwala|638|66
+Ahari|72|67
+Ahmadbas Firozpur|626|68
+Ahirpur|51|69
+Ahmda Ka Bas|345|70
+Ahmadwala|129|71
+Ahmadpur Grant|531|72
+Ahmadpur|88|73
+Ahmadpur|64|74
+Ahmadgarh|699|75
+Ahmadpur Sadat|72|76
+Ahmadpur Brahman|72|76
+Ahmadpur Gathina|561|77
+Ahmadnagar|481|78
+Ahirvada|9|79
+Ahmadnagar|9|79
+Ahandabad|136|80
+Ahraura|129|71
+Ahmedgarh|129|71
+Ahmedpur|43|81
+Ahmadshahpur Padra|561|77
+Ahera|561|77
+Ahmadpur|570|82
+Ahmadnagar|701|83
+Ahmadpur|701|84
+Aheran|351|85
+Ahnon|745|86
+Ahmadnagar|82|87
+Ahraula|82|88
+Ahmadnagar|82|88
+Ahmadnagar|82|66
+Ahmadnagar Tarana|82|88
+Ahmadnagar Jagir|82|88
+Ahmadabad|82|88
+Ahroli|295|89
+Ahrola|295|89
+Ahilyapura|86|90
+Ahmadi|442|91
+Ahmada|442|91
+Ahmadpura|442|92
+Ahmadpur Charauli|563|93
+Ahmad Ali|366|94
+Ahmadpuri|136|95
+Ahmadnagar|294|96
+Ahmadpur|701|97
+Ahale|42|98
+Ahir ki Lambi|196|99
+Ahiran ki Dhani|196|100
+Aher Borgaon|106|101
+Ahrola|349|102
+Ahlad|349|103
+Ahmadpurgarh|607|104
+Ahmadpur|139|105
+Ahuri|139|106
+Ahilyaganj|139|107
+Ahmal Kalan|139|108
+Ahrauli|294|109
+Aheri|302|110
+Aheri|257|111
+Ahaido|349|103
+Ahrai|602|112
+Ahmadnagar|250|113
+Aharmai|250|113
+Aharmai Khurd|250|113
+Ahrora|274|114
+Ahmadpur|210|115
+Ahrora|210|115
+Ahmadpur|470|116
+Ahmad Deonagar|612|117
+Ahmadpura|349|118
+Ahrauli|349|119
+Ahmadpur Umar Khan|349|119
+Ahmadpur|146|120
+Ahladpur|146|120
+Ahmadpur|250|121
+Ahiapur|246|122
+Ahiran|246|122
+Ahrai Bichanpur|250|121
+Aherweli|1|123
+Ahmedpur|146|35
+Ahlau|773
+Ahrauli|131|124
+Ahiran|246|36
+Ahmadpur Deoria|246|36
+Ahmadpur Pamaran|246|125
+Ahiran|246|125
+Ahlamai|246|125
+Ahmadpur|220|126
+Ahmadpur|220|127
+Ahiran|471|37
+Ahiran Purwa|471|37
+Ahera|57|128
+Aherwani|421|129
+Ahalyapur|57|130
+Ahmadpur|60|131
+Ahmadnagar|60|131
+Ahmadnagar|253|132
+Ahmadpur|228|133
+Ahirkheri|228|133
+Ahmadabad Khilli|12|134
+Ahbaranpur|602|112
+Ahirpura|353|54
+Ahrauli|612|135
+Aher|471|136
+Ahirani|464|137
+Ahmadpur Marha|470|138
+Ahrauli Shekh|464|139
+Ahraulighat|464|139
+Ahrora|197|140
+Ahmadpur|779
+Aharaon|330|141
+Ahiran ka Purwa|330|142
+Ahmadganj|245|143
+Ahmadpur Kusambha|245|143
+Ahmadpur|200|144
+Ahraura|564|145
+Aharora|274|146
+Ahirauli|337|147
+Ahibaranpur|337|147
+Ahirpura|353|148
+Ahirwadi|205|149
+Ahmadpur Khaigaon|253|150
+Ahmadpur|12|151
+Ahladpur|236|152
+Ahirauli|236|152
+Ahirabir|13|153
+Ahroli Kali|307|154
+Ahroli Ghat|307|154
+Aharkhera|216|155
+Ahmadgaon|205|156
+Ahiyain|236|157
+Ahirpura|236|157
+Ahirpura|236|158
+Ahar|57|159
+Ahikaura|566|160
+Ahalwara|535|161
+Ahrora|270|162
+Ahroni|270|162
+Ahimanpur|236|163
+Ahrauli|236|164
+Ahinaura|544|165
+Ahrauli|236|166
+Ahiapur|407|167
+Ahranlia|544|168
+Ahiwans|544|169
+Ahraulia|544|170
+Ahar|479|171
+Ahamadpur|479|172
+Ahei Purab|624|173
+Ahei Pashchim|624|173
+Ahirantola|624|174
+Ahirburwa|624|174
+Ahirawan|544|88
+Ahrauli|197|175
+Ahirpurwa|458|176
+Ahiron ka Khor|564|177
+Ahiran ka Purwa|286|178
+Ahlad Dera|245|179
+Ahiran ka Purwa|330|180
+Ahiran Purwa|286|181
+Ahirankhera|245|182
+Ahir Bigha|110|183
+Ahirtoli|110|184
+Ahmadabad|303|185
+Ahmadpur Semra|12|186
+Ahar|330|142
+Ahiri|78|187
+Ahirgaon|78|188
+Ahirgaon|65|189
+Ahari|65|189
+Aharipur|78|190
+Ahewa|245|182
+Ahir Purwa|565|191
+Ahir Pura|565|191
+Ahirpur|565|191
+Ahir Purwa|565|192
+Ahmadganj|246|122
+Ahirgawa|107|193
+Ahirauli|200|194
+Ahupur|200|194
+Ahladpur|200|144
+Ahrauli|200|194
+Ahiyapur|200|194
+Ahirana|200|195
+Ahirauli|200|196
+Ahirauli|200|197
+Ahmadpur|200|197
+Ahiyai|200|196
+Ahmadpur|200|196
+Aherwara|285|198
+Ahrgam|65|199
+Ahirahra|558|200
+Ahargondi|62|201
+Ahira|467|202
+Ahimanpur|467|202
+Ahopur|467|203
+Ahirani|13|204
+Ahmalpur|135|205
+Ahirabir|13|204
+Ahopur|13|206
+Ahiran|13|153
+Ahmadpur|13|153
+Ahrak|13|204
+Ahrauli|13|153
+Ahri|348|207
+Ahi|135|205
+Ahrupur|135|208
+Ahugi Kalan|135|147
+Ahugi Khurd|135|147
+Ahraura|624|209
+Ahamadwas|306|43
+Ahupur|348|210
+Ahmad Khera|154|211
+Ahmad Khera|154|212
+Ahmadabad|20|213
+Ahesa|20|213
+Ahri|606|214
+Ahmadpur Partal|571|215
+Ahan|200|216
+Ahraula|301|217
+Ahandpur|175|218
+Ahrori|47|219
+Ahiran Tola|175|218
+Ahiran Purwa|47|220
+Ahmadabad|47|220
+Ahirori|47|220
+Ahrori Bazar|47|220
+Ahmadnagar|47|219
+Ahmadabad|47|219
+Ahewa|47|221
+Ahiran|47|220
+Ahiran Purwa|336|222
+Ahir Purwa|336|223
+Ahmad Purwa|336|223
+Ahiran Purwa|336|223
+Ahir Purwa|336|222
+Ahmadnagar|336|222
+Ahra Tand|336|222
+Ahrora|336|222
+Ahirpura|332|224
+Ahira|358|225
+Ahiran Purwa|358|226
+Ahiran Purwa|358|227
+Ahraghasi|358|227
+Ahiran Purwa|233|228
+Ahiran Purwa|233|229
+Ahir Purwa|233|229
+Ahir Purwa|233|228
+Ahir Purwa|233|230
+Ahiran Purwa|233|230
+Ahirtola|544|231
+Ahiratoli|544|231
+Ahirtoli|544|231
+Aharwara|62|232
+Aharalitola|76|233
+Ahladpur|76|233
+Ahmanmau|154|211
+Ahmadpur|154|212
+Ahirwara|325|234
+Ahmadpur Khalsa|154|212
+Ahiran Khera|154|212
+Ahalwar|154|212
+Ahladgarh|92|235
+Ahmadali Khan|154|212
+Ahiran Purwa|154|212
+Ahiran Purwa|325|236
+Ahiran Purwa|325|234
+Ahmadpur|325|237
+Ahraula Mafi|562|238
+Ahirpur|301|217
+Ahirgaon|325|236
+Ahmadpur Nigaun|132|239
+Ahari|65|240
+Ahari|65|241
+Ahmadnagar|452|242
+Ahmadnagar|132
+Ahir Dulariganj|92|243
+Ahmadabad|92|235
+Ahmadpur|92|235
+Ahari|1|244
+Ahilwar|92|243
+Ahdali Khan Purwa|92|243
+Ahdali Karim Ali Purwa|92|243
+Ahmadganj|92|243
+Ahorwa|700|245
+Ahmadabad|700|245
+Ahiran Purwa|38|246
+Ahthi Purwa|38|246
+Ahmadpur|245|143
+Ahmadabad|245|143
+Ahira|565|192
+Ahiyanpur|562|247
+Ahmadgarh|562|248
+Ahri|565|249
+Ahiran Purwa|565|250
+Ahiran|565|250
+Ahladpur|47|7
+Ahmadpur Khera|154|251
+Ahewa|47|7
+Ahmadnagar|325|182
+Ahirwan|186|252
+Ahraura|233|228
+Ahir Purwa|325|253
+Ahiran Purwa|336|254
+Ahiran|336|254
+Ahata Baba|233|228
+Ahir Baldan|233|228
+Ahir|233|228
+Ahata|233|228
+Ahraula Ahmadyarkhan|562|255
+Ahiran Purwa|336|256
+Ahroi|562|248
+Ahraula|702|257
+Ahmadabad Kasaura|132|258
+Ahmadpur Chehta|92|259
+Ahmadnagar Pachtaura|702|260
+Ahmadnagar Tharaisa|702|260
+Ahmadpur|92|243
+Ahiapur|92|243
+Ahlana|248|261
+Ahrauli|248|261
+Ahirauli|248|261
+Ahet|233|228
+Ahiran Pura|233|229
+Ahata Ramesar Singh|233|229
+Ahrola Nawazi|702|262
+Ahrawal|700|263
+Ahrauli|97|264
+Ahladpur Khem|132|258
+Ahraula|132|258
+Ahmadnagar|132|258
+Ahladpur Karar|132|258
+Ahladnagar|358|226
+Ahladnagar|463|265
+Ahmadnagar|82|127
+Ahmadnagar|295|266
+Ahmadganj|295|89
+Ahlawa|463|265
+Ahladnagar|233|230
+Ahraulia|233|230
+Ahmatiya|558|267
+Ahiran Purwa|463|268
+Ahir Purwa|463|268
+Ahiran Dih|463|268
+Ahiraula Nagwa|463|268
+Ahrauli|463|269
+Ahraula|463|268
+Ahir Purwa|233|270
+Ahrauli|463|268
+Ahirauli Padri|359|271
+Ahirauli|359|271
+Ahrauli|233|270
+Ahiraula|359|272
+Ahiradiha|359|272
+Ahirauli|319|273
+Ahiraula|319|273
+Ahirauli Lala|359|274
+Ahirauli Tiwari|359|274
+Ahirauli|359|274
+Ahirana|38|246
+Ahrauli|38|275
+Ahrani|248|276
+Ahrani|38|277
+Ahmani|38|278
+Ahiran Purwa|38|278
+Ahirauli|38|275
+Ahiraulia|38|275
+Ahiran|38|275
+Ahiran Purwa|38|275
+Ahiranpur|38|275
+Ahir Purwa|319|279
+Ahraula|319|279
+Ahiran Purwa|319|279
+Ahrauli|319|279
+Ahiran|233|270
+Ahrauli Nain|319|279
+Ahiyar|461|280
+Ahrauli|461|280
+Ahbaranpur|38|277
+Ahrauli|38|277
+Ahda|38|277
+Ahira Dih|461|281
+Aheta|461|280
+Ahethia Kishunipur|461|280
+Ahiyai|337|282
+Ahiyai|337|283
+Ahmadpur|337|147
+Ahupur|97|284
+Ahraula|38|275
+Ahiran Purwa|38|285
+Ahiran Purwa|97|284
+Ahar|319|273
+Ahata|461|286
+Ahraulia|319|279
+Aharia|461|280
+Ahirauti|461|287
+Ahirauti|38|285
+Ahirana|461|280
+Ahirana|337|288
+Ahirana|38|285
+Ahri|38|285
+Ahiran|38|285
+Ahiran|200|195
+Ahiyai|200|195
+Aharpur|200|195
+Ahirauti|200|195
+Ahir Purwa|319|273
+Ahrauli|319|289
+Ahirauli|634|290
+Ahrauni Sagarpatti|461|286
+Ahaujipur|461|286
+Ahrauli|319|291
+Ahopur|337|292
+Ahirauli|337|292
+Ahlad|466|293
+Ahirupur|461|294
+Ahrauli Gobind Sahib|461|294
+Ahrauli|461|287
+Ahripur|337|282
+Ahirwat|337|10
+Ahmadabad|337|282
+Ahiahi|337|282
+Ahmadpur|337|10
+Ahirauli|634|295
+Ahirawal|465|296
+Ahirauli|231|297
+Ahirauli|465|296
+Ahranighat|465|296
+Ahladia Mahdewa|465|296
+Ahirauli|465|235
+Ahirauti|634|290
+Ahirauti|231|298
+Ahra|634|299
+Ahmadpur|231|300
+Ahrauli|231|300
+Ahrauli Khurd|231|300
+Ahirauli|231|300
+Ahirauti|634|299
+Ahrauli|461|294
+Ahmadpur|461|294
+Ahirauti|231|300
+Ahirauti|337|301
+Ahirauti Chak|231|300
+Ahyai|337|282
+Ahiranpur|337|292
+Ahibranpur|337|292
+Ahyai|337|292
+Aho Patti|337|292
+Ahirauli|231|302
+Ahirauli Patkhauli|231|302
+Ahirauti|231|303
+Ahirauli|231|303
+Ahir Tola|231|304
+Ahirauli|231|304
+Ahiran|231|304
+Ahiran Tola|231|304
+Ahir Tola|269|305
+Ahirauli|360|306
+Ahirauli|231|307
+Ahladganj Ghusiyana|97|308
+Ahladganj|348|309
+Ahiranpur|97|308
+Ahmadpur|348|309
+Ahibi ka Purwa|348|309
+Ahirauli|269|305
+Ahirani Buzurg|466|310
+Ahmadpur Asna|466|310
+Ahrauli Kharchalpur|466|311
+Ahirauli|360|312
+Ahirauli|360|313
+Ahirauli Raja|360|313
+Ahirauli|360|314
+Ahirupur|332|315
+Ahirupur|466|311
+Ahirauli|332|315
+Ahirupur|236|164
+Ahmadpur|236|166
+Ahiragawan|543|316
+Ahladpur|558|317
+Ahmadpur Pawan|348|318
+Ahmadpur Asrauli|348|318
+Ahina|97|264
+Ahbipur|348|309
+Ahirain|348|288
+Ahiran Mazra|348|319
+Ahiran|348|320
+Ahergaon|482|321
+Ahilyapura|529|322
+Aharwara|142|323
+Ahmadabad|480|324
+Ahmadpur|335|325
+Ahmadpur|331|326
+Ahamdar|142|327
+Ahirtola|335|325
+Ahirtola|142|328
+Ahmadpur|142|328
+Ahmadpura|524|329
+Ahmadpur|142|330
+Ahulana|43|331
+Ahmadwala|244|332
+Ahmadpur Majra|616|333
+Ahmadabad|226|334
+Ahirka|195|335
+Ahian Khera|195|336
+Ahmadpura|524|337
+Ahli Kalan|185|338
+Ahli Khurd|185|338
+Ahluwal|185|338
+Ahmadpur|185|339
+Ahia|185|339
+Ahira Budrukh|205|340
+Ahilda|652|341
+Ahmadpur|652|342
+Ahmadpur|154|343
+Ahindar|154|343
+Ahiran Khera|220|344
+Ahmadpur Kanja|47|345
+Ahmadnagar|47|345
+Ahmadpur|47|220
+Ahmadpur|47|345
+Ahir Tali|47|7
+Ahmadpur|47|7
+Ahrana|215|346
+Ahar|188|347
+Ahirtola|400|348
+Ah Got|188|349
+Ahata|325|182
+Ahmadnagar|325|234
+Ahiran Purwa|47|221
+Ahirpara|742|350
+Ahmadpur|75|351
+Ahlang|143|352
+Ahni|45|353
+Ahirtola|458|354
+Ahir Barariya|669|355
+Ahsanpur|72|67
+Ahmadnagar|72|356
+Ahmadnagar Badhla|136|95
+Aharwan|609|357
+Ahraula Tejban|562|238
+Ahsanpur|701|97
+Ahmadnagar|562|255
+Ahmadbas|294|14
+Ahak|349|119
+Ahmadpur|132|358
+Ahmedpur|82|286
+Ahmedabad|82|286
+Ahmednagar Kalan|82|286
+Ahmadpur|132|359
+Ahelapara|401|360
+Ahladgaon|336|361
+Ahlad Purwa|336|223
+Ahmadpur|325|182
+Ahata|336|254
+Ahiran Purwa|92|362
+Ahiran Purwa|700|245
+Ahal|92|363
+Ahir Purwa|92|363
+Ahiran Purwa|92|363
+Ahmadabad|248|261
+Ahiran Purwa|325|237
+Ahir Purwa|248|261
+Ahuri|700|245
+Ahad|700|364
+Ahora Rampur|92|363
+Aharbihar|97|147
+Ahladpur|700|364
+Ahirni|46|365
+Ahobalacharyulupeta|40|366
+Ahan|76|367
+Ahir Bigha|338|368
+Ahila|305|369
+Ahpura|305|370
+Ahiyapur|639|371
+Ahiyapur Khurd|639|371
+Ahiyapur|338|372
+Ahirtola|66|373
+Ahiapur|103|374
+Ahrar|105|375
+Ahiraulia|105|376
+Ahira Siswa|105|376
+Ahladpur|360|377
+Ahirar|269|378
+Ahirauli Raja|360|377
+Ahirauli Misir|360|377
+Ahirauli|360|377
+Ahirauli Sadho|360|377
+Ahiapur|232|379
+Ahrauli Tiwari|269|380
+Ahirauli Raghe|269|380
+Ahiranpura|269|380
+Ahir|269|380
+Ahibaranrai Tola|269|380
+Ahir|46|381
+Ahir Tola|332|382
+Ahir|105|383
+Ahiran|360|377
+Ahirauli|794
+Ahirauli Dubauli|232|384
+Ahiyapur|232|384
+Ahirauliya|95|385
+Ahiranliya Sonwal|95|385
+Ahir|95|386
+Ahi!r|95|386
+Ahruia|295|33
+Ahoramai|295|33
+Aharamai|295|33
+Ahmadnagar Ratanpur|295|33
+Ahro|82|66
+Ahmadabad|82|66
+Ahraula|82|66
+Ahiran|322|387
+Ahladpur|322|387
+Aheraula|322|387
+Ahmadnagar|295|34
+Ahirauliya|95|388
+Ahirgaon|95|386
+Ahirauliya|95|389
+Ahir|128|390
+Ahimanwan|95|391
+Ahir|232|392
+Ahir|66|393
+Ahir|66|394
+Ahir|66|395
+Ahirtoli|66|394
+Ahraula|322|234
+Ahmadabad|322|234
+Ahmadnagar|322|396
+Ahraula|322|397
+Ahir Sukutia|322|397
+Aharwara|101|398
+Ahmadnagar|101|399
+Ahiraula|332|382
+Ahera|332|400
+Ahirauli|332|400
+Ahirauli|332|382
+Ahir|332|401
+Ahirauli|407|402
+Ahirpura|101|398
+Ahirdera|407|403
+Ahirbaranraitola|407|404
+Ahuara|103|405
+Ahirtola|639|406
+Ahirtola|639|407
+Ahmadpur Hama|639|407
+Ahmad Bigha|406|408
+Ahrawan|76|409
+Ahibaran Bigha|76|410
+Ahirawan|76|411
+Ahibaranpur|76|411
+Ahmadnagar|110|412
+Ahori|110|413
+Ahirtola|110|414
+Ahirawan|76|415
+Ahir Chaunri|76|416
+Ahmadabad|338|417
+Ahir Bigha|338|418
+Ahirari|338|418
+Ahyaganj|238|419
+Ahirgurha|110|420
+Ahirtola|238|421
+Ahirpurwa|589|422
+Ahiapur|459|423
+Ahiapur|459|424
+Ahiran ka Purwa|330|425
+Ahiran ka Purwa|330|426
+Ahiran ka Purwa|565|191
+Ahiran Purwa|330|142
+Ahobalagrahar|24|427
+Ahiri|587|428
+Ahirgaon|587|429
+Ahsinpur|69|430
+Ahiapur|318|431
+Ahiyapur|238|182
+Ahri|218|432
+Ahiapur|273|433
+Ahmadpura|219|434
+Ahiran|273|435
+Ahilwara|273|436
+Ahilwara|69|255
+Ahmadpur|318|437
+Ahuna|413|438
+Ahuna Siswa|413|438
+Aho|318|439
+Aho Ghat Kirtitola|318|439
+Aharadih|549|440
+Ahidano|47|441
+Ahmadpur|47|441
+Ahmadnagar|47|441
+Ahmadpur|249|442
+Aheto|206|443
+Ahalwaru|462|444
+Aheripur|249|445
+Ahirbigha|338|446
+Ahira Bhandari|338|447
+Ahuri|238|448
+Ahmadpur Pahi|373|449
+Ahmadpur|373|450
+Ahmadpur|373|451
+Ahilgaon|94|452
+Ahir|66|453
+Ahratola|103|454
+Ahmadganj|103|455
+Ahrapar|123|456
+Ahia Chak|103|457
+Ahuta|411|265
+Ahmadabad|411|458
+Ahiro|550|459
+Ahirichua|397|460
+Ahiasa|406|461
+Ahirpur|15|462
+Ahmadpur Lakhni|15|463
+Ahmadabad|123|464
+Ahiapur|123|465
+Ahmadpur|15|466
+Ahal Tagma|69|467
+Ahar|69|467
+Ahia Chak|123|468
+Ahranwan|103|469
+Ahijantola|103|470
+Ahmadpur|694|471
+Ahemi|220|127
+Ahiran Purwa|220|127
+Ahmadi|220|472
+Ahsangaon|220|472
+Ahrapur|220|472
+Ahmadpur|220|472
+Ahmadpur|220|473
+Ahiri|175|474
+Ahiran|418|475
+Ahumanakkali|487|476
+Ahobilapuram|278|477
+Ahmadpur|69|478
+Ahilandapuram|629|479
+Ahirtoli|81|480
+Ahir Marwa|81|480
+Ahirtoli|81|481
+Aharghuttu|446|482
+Ahuri|589|483
+Aherbera|52|484
+Ahirahirtola|110|184
+Ahirpurwa|447|485
+Ahirtoli|395|486
+Ahirtoli|447|487
+Ahirtoli|395|488
+Aharappatti|96|489
+Aharappatti|96|490
+Ahilandapuram|435|491
+Ahigola|179|492
+Aharposi|179|493
+Aharpara|179|494
+Ahrae|235|495
+Ahrai|594|496
+Ahisa|273|497
+Ahdardih|235|498
+Ahardih|235|499
+Ahilapur|235|499
+Ahir Purwa|92|243

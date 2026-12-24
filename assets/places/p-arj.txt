@@ -1,0 +1,386 @@
+|Arjyapalli Marine|Arjunda|Baloda Bazar|Kasdol|Sadak Arjuni|Dongargaon|Arjuni Morgaon|Ambagarh|Lunkaransar|Kishni|Garautha|Tirwa|Jaisalmer|Berasia|Bagshad|Dadahu|Chhachhrauli|Behat|Silwani|Sagar|Kesli|Todabhim|Gadarwara|Mohkhed|Yavatmal|Ellenabad|Deogarh|Defence Colony|Bhilwara|Dhampur|Aonla|Manohar Thana|Gabhana|Dondi|Dhamtari|Nagri|Gunderdehi|Biloli|Chitapur|Jalesar|Maregaon|Etah|Sahawar|Saifai|Aliganj|Kaimganj|Farrukhabad|Kurai|Sawayajpur|Sikandra|Kannauj|Khaga|Bada Malhera|Sultanpur|Lalganj|Bah|Sakaldiha|Ater|Gormi|Chunar|Jakhania|Chakia|Ghoda Dongri|Maunath Bhanjan|Rajnagar|Betul|Tirodi|Katangi|Tirora|Bhadravati|Warora|Naraini|Mauranipur|Dhoolmitta|Ramannapet|Indi|Afzalpur|Madawara|Gadiguda|Bhogaon|Sagar Nagar|Mauganj|Deori|Majhgawan|Patti|Badlapur|Shahganj|Jaunpur|Bhadohi|Mirzapur|Aurai|Mariahu|Rajatalab|Meja|Handia|Hanumana|Hasanganj|Mahasi|Ikauna|Rasra|Jamunaha|Colonelganj|Keolari|Nawabganj|Maharajganj|Bhandara|Thakurdwara|Rajapur|Bakshi Ka Talab|Powayan|Bilari|Chandausi|Tarabganj|Pratapgarh|Bhinga|Balrampur|Tulsipur|Khansahib|Gonda|Itwa|Utraula|Lambhua|Jaisinghpur|Harraiya|Bhiti|Mehnagar|Kadipur|Bhanpur|Basti|Akbarpur|Muhammadabad Gohna|Burhanpur|Nizamabad|Bansi|Kunda|Campierganj|Khalilabad|Khajni|Allapur|Sagri|Azamgarh|Gorakhpur|Bansgaon|Hata|Deoria|Soraon|Rudrapur|Kasya|Ghazipur|Mohammadabad|Bhopalpattnam|Hiranagar|Dinanagar|Phulpur|Gurur|Kanker|Paraswada|Baba Bakala|Gondiya|Gurdaspur|Akaltara|Pithora|Sidhauli|Dhanora|Chhuriya|Dondi Luhara|Bemetara|Jawalamukhi|Bhinay|Boden|Raipura|Sakti|Kharsia|Saraipali|Sohela|Hemgir|Bheden|Biswan|Gauriganj|Ravikamatham|Cheedikada|Siswan|Hasanpura|Rayagada|Katekalyan|Ranastalam|Tanda|Haldwani|Peesangan|Tamkuhi Raj|Katiya|Kuchaikote|Bhorey|Mairwa|Guthani|Andar|Jogapatti|Kotri|Bairia|Majhaulia|Paharpur|Harsidhi|Bhagwanpur Hat|Ramgarhwa|Motihari|Kalyanpur|Sahebganj|Chakia Pipra|Ishupur|Pilibhit|Bisalpur|Amariya|Buxar|Simri|Dehri|Tumakuru|Nelamangala|Mohanpur|Kudligi|Krishnarajanagara|Biraul|Cheria Bariarpur|Surajgarha|Kunigal|Patarghat|Misrikh|Kutumba|Bodh Gaya|Chausa|Rupauli|Pirpainti|Hajipur|Harischandrapur II|Maheshpur|Rampurhat I|Baisa|Allagadda|Anaicut|Kanakapura|R K Pet|Mandu|Sonahatu|Bishungarh|Peterwar|Jhalda I|Sonua|Watrap|Gobindpur Rajnagar|Lahunipara|Turumunga|Raruan|Gande|Reamal|Handapa|Thakurgarh
+Arjawinangun|ID||5
+Arezzo|IT||5
+Arzamas|RU||5
+Arjona|CO||4
+Arzew|DZ||4
+Arzignano|IT||4
+Arzano|IT||4
+Arjyapalli Marine|241|1|3
+Arjuni Morgaon|365||3|T
+Arzgir|RU||3
+Arjunda|653|2|2
+Arjuni|652|3
+Arjuni|652|4
+Arjuni|365|5
+Arjuni|84|6
+Arjuni|365|7
+Arajkund|747|8
+Arjansar|300|9
+Arjunpur|146|10
+Arjara|197|11
+Arjunpur|471|12
+Arjaniar|207|13
+Arjunkhedi|304|14
+Arjot|143|15
+Arji|51|16
+Arjon Majra|638|17
+Arazi Jhuri|72|18
+Arjani|88|19
+Arjuna|73|20
+Arjuni|73|21
+Arej|441|22
+Arjungaon|120|23
+Arjunvari|285|24
+Arjuna|1|25
+Arjumanpura|49|26
+Arjungarh|443|27
+Arjunnugar|659|28
+Arjya|308|29
+Arazi Kandla|301|30
+Arazi Beondhan Buzurg|322|31
+Arjunpura|198|32
+Arjangutta|366
+Arjunpur|349|33
+Arjunpura|782
+Arjuni|653|2
+Arejhar|653|34
+Arjal|653|34
+Arjuni|393|35
+Arjuni|393|36
+Arjuni|653|37
+Arjapur|121|38
+Arjamga|229|39
+Arazi Birhar|250|40
+Arjuni|1|41
+Arjunpur|250|42
+Arjunpur Nauabad|612|43
+Arjunpur Qadim|612|43
+Arazi Heonra|249|44
+Arjunai Simri|250|45
+Arjunnagar|246|46
+Arjunpur|246|47
+Arjuni|62|48
+Arjan|246|47
+Arjunpur|220|49
+Araji|464|50
+Arjun Purwa|471|51
+Arazi Zabti|471|12
+Arjunpur|245|52
+Arjun Kund|286|53
+Arjani|88|54
+Arazi Bagahi|337|55
+Arjunpura|353|56
+Arazi Sarahwa|566|57
+Arjunpura|307|58
+Arjunsingh ka Pura|307|59
+Arazi Chak Burhia|135|60
+Arazi Lijhri|135|60
+Arazi Muafi Padri|236|61
+Arazi Inglish|236|61
+Arazi Krishnarpan|794
+Arazi Khurd|566|62
+Arazi Kalan|566|62
+Arjunghondi|315|63
+Arazi Taufir|466|64
+Arjunyai|286|65
+Arjunwari|315|66
+Arjuntola|335|67
+Arjunitola|335|68
+Arjunnalatola|335|68
+Arjunnala|335|68
+Arjuni|335|68
+Arjuni|365|69
+Arjuni|587|70
+Arjuni Tukum|587|71
+Arjunah|330|72
+Arjar|197|73
+Arjunapatla|677|74
+Arjunwada|694|75
+Arjungi Budrukh|302|76
+Arjangi|229|77
+Arjunkhiria|157|78
+Arjoni|354|79
+Arjunpur Garhi|146|80
+Arjuni|73|81
+Arjunkahuwa|78|82
+Arjundeh|73|83
+Arjanpur|65|84
+Arjunpur|97|85
+Arazi Gaddopur|200|86
+Arazi Sawansa|200|86
+Arjunpur|200|86
+Arazi Anusar|200|86
+Arjanpur|200|87
+Arazi Dariba|200|88
+Arjunpur|467|89
+Arjunpur|135|90
+Arjunpatti|467|91
+Arjunpur|467|91
+Arazi Debui|467|89
+Arazi Bhonda|200|92
+Arazi Karaundi|200|92
+Arazi Muafi|200|92
+Arjunpur|13|93
+Arazi Fateh Bagh|348|94
+Arjunpatti|348|95
+Arazi Line|13|93
+Arazi Line|135|60
+Arjunpur Suklan|78|96
+Arjunpur Pakan|78|96
+Arjunamau|20|97
+Arazi Gopal Jat|301|30
+Arjun Purwa|336|98
+Arazi Purkhipur Dihwa|358|99
+Arazi Inglisa|332|100
+Arazi Takha|332|100
+Arazi|358|99
+Arazi|358|101
+Arjun Purwa|233|102
+Arjunjhir|62|103
+Arjan Chak|325|104
+Arjunganj|92|105
+Arjuni|313|106
+Arjumpur|92|105
+Arazi Ganjhera|132|107
+Arazi Pal|245|52
+Arjunpur|565|108
+Arjunpur|154|109
+Arjan Singh|233|102
+Arjunpur|60|110
+Arjunpur|132|111
+Arjunpur|702|112
+Arjan Purwa|233|113
+Arjunpur|97|114
+Arazi Motipur|358|115
+Arazi Hatwa|358|115
+Arazi Gabbapur|358|115
+Arazi Dhonrpurwa|358|115
+Arazi Phulaiya|358|115
+Arazi Haraiya|358|115
+Arazi Jankinagar|358|115
+Arazi Raghunathpur|463|116
+Arazi Partabpur|463|116
+Arazi Burantpur|463|117
+Arazi Lalia|463|116
+Arazi Dhama Chauri|463|116
+Arazi Gangapur|463|116
+Arazi Dingur Jot|358|99
+Arzal|584|118
+Arjunpur|233|119
+Arazi Kondri|463|116
+Arazi Bhatta|463|116
+Arazi Muhammadpur|463|116
+Arazi Munda Dih|463|117
+Arjunpur|233|113
+Arjun Singh|233|119
+Arjanpur|359|120
+Arazi Bharatpur|463|121
+Arazi Ganeshpur|463|121
+Arazi Intahia|463|121
+Arazi Achalpur|463|121
+Arjun Singh Purwa|233|113
+Arjunpur|38|122
+Arjunpur|38|123
+Arzanipur|319|124
+Arjunpur|319|124
+Arazi Marauti|319|124
+Arjunpur|461|125
+Arjanaipur|38|123
+Arazi Marukpur|337|126
+Arju|38|122
+Arzanipur|38|127
+Arjun Bhiro|319|128
+Arjundiha|319|124
+Arazi Bankat|319|129
+Arzanipur|461|130
+Arazi Saraunda|466|131
+Arjun Patti|337|132
+Arazi Sankalp|337|132
+Arazi Kanaitha|337|133
+Arazi Bichhia|359|134
+Arazi Jhunria|359|134
+Arji|359|134
+Arazi Ainchni|359|134
+Arjunpur|97|55
+Arjun Ateru|97|135
+Arazi Thakurapar|231|136
+Arazi Zabti|634|137
+Arjun|231|138
+Arazi Dewara|461|139
+Arazi Mallah Purwa|337|140
+Arazi Purainian|337|140
+Arazi Gangapur|337|140
+Arazi Nawaz Singh|337|140
+Arazi Khalanga|337|140
+Arazi Pargas Singh|337|140
+Arazi Ghulam Rasul|337|140
+Arazi Baghwa|337|140
+Arazi Shankar Jot|337|140
+Arazi Kheru Jot|337|140
+Arazi Nakib Ali|337|140
+Arazi Hathiagarh|337|140
+Arazi Tiwaripur|337|140
+Arazi Raghunath Tiwari|337|140
+Arazi Machhrihwa Roshan Bibi|337|140
+Arazi Harbans Tiwari|337|140
+Arazi Dewara|337|140
+Arazi Hukania|337|140
+Arazi Amani|337|140
+Arazi Dewara Karkhia|337|140
+Arazi Khonkhar Jot|337|140
+Arazi Baghmati|337|141
+Arazi Baghat|337|141
+Arazi Unaula Jungle Number Two|231|142
+Arazi Chauri|231|142
+Arazi Barua|231|142
+Arazi Bankat|231|142
+Arazi Unaula Jungle Number One|231|142
+Arazi Paltan|231|142
+Arazi Mahuapar|231|138
+Arazi Jangal Bisrampur|231|142
+Arazi Cheria|231|142
+Arazi Jangal Bansi Jaiswar|231|142
+Arazi Naubarar Karkhia Number One|337|140
+Arazi Dewara Nainijor|337|140
+Arazi Naubarar Ajgara Maghrabi|337|140
+Arazi Naubarar Ajgara Mashriki|337|140
+Arazi Hariharsir Khurd|231|143
+Arazi Hariharsir Buzurg|231|143
+Arazi Sankhapar|360|144
+Arjundiha|269|145
+Arjanpur|348|146
+Arazi Amoni|269|147
+Arazi Kachhuia|360|148
+Arjunha|360|148
+Arazi Parsauni|360|148
+Arazi Ora Sand|236|149
+Arzanipur|236|150
+Arjunalli|586|151
+Arjan Chak|180|152
+Arjo Chak|226|153
+Arjunpur|348|146
+Arazi Dih|348|154
+Arajgudra|653|34
+Arjuni|653|155
+Arjuni|394|156
+Arjun Tola|335|157
+Arjan Manga|342|158
+Arjuni|365|159
+Arjanpur|226|160
+Arjuni|408|161
+Arjuni|417|162
+Arjanpur|47|163
+Arjuni|366|164
+Arejhar|747|8
+Arajkund|84|165
+Arjuni|653|166
+Arajpuri|653|166
+Arajkund|655|167
+Arjuni|655|167
+Arjan Naga|188|168
+Arjan Lahr|188|168
+Arjanpura|351|169
+Arjunapara|525|170
+Arjunpura|107|171
+Arjuni|754|172
+Arajhar|90|173
+Arjunda|417|174
+Arjunda|534|175
+Arjundarha|37|176
+Arjunda|534|177
+Arazi Kondar Chauba|47|178
+Arjunpur|700|179
+Arjanapuram|735|180
+Arjanagiri Agraharam|735|181
+Arjanipur|46|182
+Arjal|46|183
+Arjunaguda|404|184
+Arjalpara|591|185
+Arjunavalasa|40|186
+Arazi Mahua Khera|82|187
+Arjanpur|124|188
+Arjunpura|351|189
+Arazi Bundelgir|360|190
+Arazi Khap Pachamwa Dube|232|191
+Arazipur|232|192
+Arazi Math Hankar|232|192
+Arazi Gadaipatti|360|190
+Arazi Taliwand Rai|360|190
+Arazi Korea|232|193
+Arazi Motipur|232|193
+Arazi Husepur|232|193
+Arazi Inglish|46|194
+Arazi Inglish|46|195
+Arazi Barwa|46|196
+Arazi Nankar|105|197
+Arjankheri|308|198
+Arazi Bandobasti|105|199
+Arazi Bhagwanpur|360|190
+Arazi Nankar|105|200
+Arazi Tikuliya|95|201
+Arazi Nankar|95|202
+Arazi Inglish|95|202
+Arazi Balaha|46|203
+Arazi Nagwa|46|203
+Arzanagar|95|204
+Arazi Sirsia Tola Machhaha|95|205
+Arazi Dewpur Nankar|95|206
+Arazi Madhopur|128|207
+Arazi Nawa Nagar|128|207
+Arazi Jagdispur|128|207
+Arazi Bandobasti|128|207
+Arazi Sariatpur|95|208
+Arazi Murwa|66|209
+Arazi Nand|101|210
+Arjunpur|101|211
+Arazi Dinnagar|101|212
+Arazi Dahagla|101|210
+Arazi Rampuria|101|210
+Arazi Jadaunpur Ihtamali|101|210
+Arazi Chant|101|210
+Arjunpur|407|213
+Arjanpur|101|211
+Arazi Kondri|101|211
+Arjunpur|407|214
+Arjun Bigha|76|215
+Arjerangiahnapalya|24|216
+Arjunbettahalli|329|217
+Arjuna|238|218
+Arjunachinnayyanahalli|761|219
+Arjunahalli|127|220
+Arjuna Bijulia|273|221
+Arjuntoli|318|222
+Arazi Majhiawan|416|223
+Arjunahalli|24|224
+Arjunapar|71|225
+Arjunpur|47|226
+Arjunbigha|338|227
+Arjun Bigha|238|228
+Arajpur|372|229
+Arazi Khalsa|94|230
+Arazi Bisal|314|231
+Arazi Shahbazpur|15|232
+Arjuna|144|233
+Arjungachi|457|234
+Arjuni|296|235
+Arjunbhita|94|236
+Arjunapuram|748|237
+Arjadi|429|238
+Arjonhalli|495|239
+Arajunapuram|422|240
+Arjuntanr|632|241
+Arjuntoli|81|242
+Arjari|218|243
+Arjua|446|244
+Arjundih|93|245
+Arjanpur|52|246
+Arjunapuram|436|247
+Arjunbila|455|248
+Arjunchua|37|249
+Arjunpur|179|250
+Arjunbila|138|251
+Arjanbad|235|252
+Arjunjhari|599|253
+Arjundara|553|254
+Arjundhara|553|255

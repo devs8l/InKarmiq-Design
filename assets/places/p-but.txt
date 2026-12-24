@@ -1,0 +1,633 @@
+|Thovala|Bhota|Chikhaldara|Tushura|Khalwa|Bhoothpur|Gangapur|Gohana|Nafra EAC|Gharghoda|Mangrol|Boath|Sangamner|Dhorimanna|Jaisalmer|Jorhat West|Magarlod|Pangi|Donka|Tulail|Ladwa|Shamshabad|Jhunjhunun|Kurwai|Khurai|Mahroni|Chhibramau|Etawah|Takha|Jaipur|Tirwa|Arnia|Eturunagaram|Sanjhu|Gogunda|Sandeshkhali II|Kanpur|Bandipora|Dangarpora|Pillukhera ST|Churu|Nilokheri|Indri|Neemrana|Karsog|Ashla|Kumarsain|Ani|Gidderbaha|Zira|Theog|Deha|Kotkhai|Nither|Kotgarh|Nankhari|Rohru|Jagadhri|Nohra|Chaupal|Bilaspur|Renuka|Kamrau|Ronhat|Lachhmangarh|Jansath|Malsisar|Lawan|Nadoti|Sapotra|Beerpur|Shamli|Jamai|Gadarwara|Multai|Amla|Karanja|Pandhurna|Mohkhed|Yavatmal|Kotra|Girwa|Sarada|Moga|Tapa|Ludhiana East|Sikandrabad|Fatehabad|Reodar|Bunjwah|Dehradun|Dhanaulti|Dhampur|Suar|Rampur|Aheri|Khurja|Kalimpong I|Rajnandgaon|Khairagarh|Joura|Ghansawangi|Khamanon|Morinda|Patiala|Kharar|Chakur|Gangakhed|Mat|Mathura|Kartala|Bhatapara|Suhela|Balod|Bhanupratappur|Nagri|Dhamtari|Jevargi|Sahaspur Lohara|Dongargaon|Durg|Saja|Berla|Patan|Gobra Navapara|Kandhar|Umri|Deglur|Sadabad|Etmadpur|Chincholi|Arvi|Seloo|Zari Jamani|Maregaon|Samudrapur|Patharia|Vatpally|Jasrana|Budaun|Narsimhapur|Seoni|Kinwat|Farrukhabad|Ramtek|Kheragarh|Mania|Bamori|Burhanpur|Shahabad|Aron|Hathras|Jalesar|Tundla|Derapur|Akbarpur|Harsud|Lalganj|Goharganj|Muktainagar Edlabad|Khamgaon|Bhainsdehi|Betul|Athner|Darwha|Dharni|Mohadi|Waraseoni|Tirodi|Dhurki|Kuhi|Bhiwapur|Lakhandur|Brahmapuri|Chimur|Chandrapur|Sawali|Bansur|Sindkhed Raja|Tharigoppula|Bina|Ghatanji|Bazarhatnoor|Jawa|Mangawan|Amarpatan|Churhat|Dasturabad|Jaunpur|Chaurai|Surajgarh|Obra|Bighapur|Dhanaura|Mahasi|Colonelganj|Gonda|Keolari|Chandpur|Hingna|Nagpur Rural|Umred|Rikhanikhal|Kashipur|Thakurdwara|Nagbhid|Musafirkhana|Kaiserganj|Mahagaon|Moradabad|Havelighanapur|Bhinga|Ikauna|Mankapur|Balrampur|Utraula|Harraiya|Rajpora|Phulpur|Ghanghata|Tral|Nautanwa|Kokernag|Chauri Chaura|Bhamragad|Warwan|Katni Nagar|Bhaderwah|Ghagwal|Teonthar|Malegaon|Palanpur|Jafrabad|Lalbarra|Dondi|Gunderdehi|Gurur|Charama|Kurud|Firozpur|Faridkot|Baba Bakala|Shahade|Khadur Sahib|Goregaon|Sadak Arjuni|Chandvad|Kirnapur|Amgaon|Lanji|Gurdaspur|Kapurthala|Bhulath|Birsa|Mukerian|Adampur|Lalbahadur Nagar|Sakri|Masturi|Chhuikhadan|Akaltara|Bilaigarh|Jaijaipur|Malkharoda|Basna|Sandila|Sidhauli|Gadchiroli|Hoshiarpur|Churah|Saho|Bhattiyat|Sihunta|Nurpur|Kangra|Haripur|Mohla|Korchi|Ambagarh|Dhanora|Dondi Luhara|Bodla|Dharwala|Holi|Bajag|Lormi|Takhatpur|Bemetara|Nandghat|Simga|Arang|Nawanshahr|Khanna|Chandigarh|Krishangarh|Deoli|Mainpur|Bagbahra|Fatepura|Jonk|Paikamal|Chirgaon|Boden|Raghunathnagar|Kupvi|Ramkanda|Tyuni|Samri Kusmi|Sarangarh|Saraipali|Tonk Khurd|Sonkatch|Khujner|Banaharapali|Sambalpur M|Dhanupali|Bheden|Gaisilet|Nanpara|Salon|Dwarakatirumala|Dummugudem|Sattenapalle|Thuamul Rampur|Orkel|Boipariguda|Paparmetla|Jeypore|Gunupur|Gummalakshmipuram|Kotagarh|Brahmanigaon|Usur|Salur|Makkuva|Pachipenta|Parvathipuram|Chhindgarh|Padmanabham|Kurupam|Ponduru|Kasinagar|Seethampeta|Lakshminarsupeta|Jeelugu Milli|Chitrangi|Buttayagudem|Koyyalagudem|Kapadvanj|Balasinor|Santrampur|Singvad|Abapura|Ahore|Dohad|Rama|Ranapur|Delwara|Vallabhnagar|Goh|Raipur|Gandhwani|Parbatsar|Gaunaha|Sahara|Darauli|Kapkot|Bhanoli|Nautan|Lasadiya|Dhari|Bareilly|Dataganj|Idar|Akorhi Gola|Rafiganj|Kunda|Karwi|Ladania|Madhugiri|Amadagur|Asifabad|Pombhurna|Vellarikkundu|Kannepally|Tan Kuppa|Krishnarajanagara|Sulya|Tarikere|Sakleshpur|Piriyapatna|Tirumakudalu Narasipura|Simri Bakhtiarpur|Chautham|Dhone|Amritsar II|Satari|Bidhuna|Dharmaram|Athmakur|Belagavi|Khanapur|Canacona|Sherghati|Bodh Gaya|Sikti|Bahadurganj|Goalpokhar I|Dhamdaha|Krityanand Nagar|Taljhari|Baisi|Khizirsarai|Nalhati I|Murarai I|Khargram|Nagar Nausa|Veldurthi|Masaipet|Pusad|Bagepalli|Kollegal|Peddamudium|Thamballapalle|Mulakalacheruvu|B Kothakota|Punganur|Somala|Mohanpur|Denkanikottai|Krishnagiri|Palakkodu|Tirupathur|Galiveedu|Lakkireddipalle|Rayachoti|Podili|Pamur|Darsi|Kanigiri|Atlur|Penagalur|Obulavaripalle|Atmakur|Chinnagottigallu|Penumuru|Vedurukuppam|Gangadhara Nellore|Buchinaidu Kandriga|Udhagamandalam|Sathyamangalam|Omalur|Dasapalla|Gania|Torpa|Kanke|Namkum|Khunti|Mandu|Angara|Nawadih|Gola|Erki Tamar II|Sonua|Ghagarbeda|Masalia|Fatehpur|Chandwa|Senha|Simaria|Thethaitangar|Raidih|Laikera|Singampunari|Budalur|Vilathikulam|Dindiguleast|Pappireddipatti|Lahunipara|Baria|Nayagarh|Bishungarh|Dhanwar|Sono|Deori|Jujomura|Mahulpalli|Reamal|Debagarh|Subalaya|Biramaharajpur|Baudh Sadar|Botsa
+Baotou|CN||7
+Butuan|PH||6
+Botshabelo|ZA||6
+Botad|666||5
+Botucatu|BR||5
+Butanta|BR||5
+Butembo|CD||5
+Bottrop|DE||5
+Butterworth|MY||5
+Butwal|NP||5
+Botevgrad|BG||4
+Butia|BR||4
+Botafogo|BR||4
+Buta|CD||4
+Botou|CN||4
+Bauta|CU||4
+Butzbach|DE||4
+Bothfeld|DE||4
+Bautzen|DE||4
+Bou Tlelis|DZ||4
+Butarque|ES||4
+Butajira|ET||4
+Bootle|GB||4
+Butha-Buthe|LS||4
+Butel|MK||4
+Buthidaung Town|MM||4
+Botataung|MM||4
+Boutilimitt|MR||4
+Botolan|PH||4
+Botosani|RO||4
+Buturlinovka|RU||4
+Butare|RW||4
+Butaleja|UG||4
+Butte|US||4
+Bothell|US||4
+Butterworth|ZA||4
+Bothaville|ZA||4
+Boothapandi|187|1|3
+Butchayyapeta|735||3|T
+Baoutifla|CI||3
+Butterfly|HK||3
+Butiama|TZ||3
+Butemba|UG||3
+Butunduzi|UG||3
+Bothell West|US||3
+Bhota|222|2|2
+Butram|479|3
+Butiarbal|334|4
+Buti|253|5
+Buthpur|150|6
+Bute Wadgaon|480|7
+Butana|43|8
+But|6|9
+Boturakachar|90|10
+Both|442|11
+Both|354|12
+Bote|364|13
+Boot|321|14
+Bhutyabahal|334|4
+Bhuttewala|207|15
+Bhutiagaon|387|16
+Bhothidih|393|17
+Bhotaor|288|18
+Baut Bazar|648|19
+Butimali|583|20
+Bhut Majra|161|21
+Botuguda|376|22
+Bhutiya Bas|196|23
+Bothi|12|24
+Bhutai|73|25
+Buti|157|26
+Bhutha|471|27
+Butha|249|28
+Bhuta|249|29
+Buthariya|208|30
+Bhuta Nagla|471|27
+Bhutia|471|31
+Bhotte|202|32
+Buttayyagudem|727|33
+Butati|125|34
+Butala|23|35
+Bouthakurani|505|36
+Bhautipratappur|186|37
+Buth|583|38
+Botiung|324|39
+Butani|195|40
+Butiya|280|41
+Butana|181|42
+Butan Kheri|181|43
+Butana|345|44
+Bhuthi|143|45
+Bhaot|143|45
+Bhuthi|143|46
+Bhuth|53|47
+Bhuthi|163|48
+Butidhar|163|48
+Buttar Sharinh|478|49
+Buttar Bakuha|478|49
+Bhuttiwala|478|49
+Botianwala|244|50
+Bhaut|53|51
+Bhuthli|53|52
+Bhot|53|53
+Bhot|53|51
+Bhoti|163|54
+Bhutti|53|55
+Beoth|53|56
+Buttidhar|53|55
+Bhot|53|57
+Bhut Majra|638|58
+Bhutli|51|59
+Buti|51|59
+Botewari|51|59
+Bhot|53|60
+Butgarh|638|61
+Bhuter|51|62
+Bauta|51|63
+Bauthali|51|64
+Bhotabas|787
+Butiyana|345|65
+Butrari|129|66
+Bhutiya Bas|196|67
+Bhutpura|439|68
+Bhut ka Pura|441|69
+Bhutiyapura|441|70
+Bhut ka Chho|421|71
+Butrari|699|72
+Butrara|699|72
+Bhutaha|285|73
+Bhutkhera|120|74
+Bothiya|315|75
+Bothiyadhana|315|76
+Bothiya|315|76
+Bhutaikheri|315|75
+Botona|9|77
+Bothiya|285|78
+Bhutai|285|79
+Bothiya|285|79
+Both|1|80
+Boti|23|81
+Bhutia|23|82
+Butel|23|83
+Buttar Khurd|518|84
+Buttar|518|84
+Bhutna|519|85
+Buthgarh Banjara|153|86
+Bhutta|153|86
+Botena|294|87
+Butwa|23|83
+Bauthi|23|83
+Bhutan Kalan|572|88
+Bhutan Khurd|572|88
+Butri|50|89
+Buttu|585|90
+Bauta|569|91
+Bhutsi|33|92
+Butan|33|92
+Bhutpuri|301|93
+Bhutnapur|82|94
+Bhot Bakkal|82|94
+Bhot|82|95
+Botlacheru|366|96
+Bhutgarhi|294|97
+Bhutan Darbar|703|98
+Botepar|84|99
+Bhothi|743|100
+Buta ka Pura|131|101
+Buthgarh|153|86
+Bhutegaon|362|102
+Bhuta|477|103
+Buthgarh|75|104
+Buta Singhwala|104|105
+Buthgarh|521|106
+Bothicha Tanda|367|107
+Bothi|106|108
+Bhutgarhi|139|109
+Bhutpura|139|110
+Bhutiya|139|109
+Bothli|392|111
+Bhothidih|652|112
+Bhothadih|652|113
+Bhothli|653|114
+Botechang|394|115
+Bhotha|393|116
+Bhothli|393|117
+Bhotha|393|17
+Butnal|229|118
+Botesur|412|119
+Bhotipar Khurd|84|99
+Bhotipar Kalan|84|99
+Bhothli|84|120
+Bhothli|257|121
+Botka|655|122
+Botka|655|123
+Bhothli|257|124
+Bhothidih|89|125
+Bhutewadi|121|126
+Bothi|121|127
+Bhutan Hipparga|121|128
+Bhut Nagaria|602|129
+Bhut Nagaria|353|130
+Buthpur|229|131
+Bothli|9|132
+Bothli|9|133
+Botoni|1|134
+Botoni|1|135
+Bothuda|9|136
+Botrai|274|137
+Butkur|678|138
+Bothari|470|139
+Butla Daulat|295|140
+Bhutpupariya|120|74
+Bhutpipariya|120|141
+Bhauti|120|141
+Bothiya|62|142
+Boty Tanda|121|143
+Both|121|143
+Bhut Kurri|246|144
+Bothiya|481|145
+Bhutpura|353|146
+Bothpura|440|147
+Bhotipura|228|148
+Bhota|533|149
+Butamau|220|150
+Bhut Marhi|228|151
+Bhutpura|602|152
+Butpura|250|153
+Bhutnagaria|470|154
+Bhutha|464|155
+Bhutan Purwa|464|156
+Bothiya Kalan|253|157
+Bothiya Khurd|253|157
+Bhautar Chak Bhautar|337|158
+Bhutpalasi|88|159
+Bhota|205|160
+Both|293|161
+Butida|479|3
+Bothia|315|162
+Bothi Sihar|315|163
+Bothiya|315|162
+Bothi|315|164
+Both|1|165
+Bothra|479|166
+Bothia|315|164
+Bothli|313|167
+Botejharitola|335|168
+Botejhari|335|168
+Bothwa|335|169
+Butberwa|790
+Butahtiyatola|458|170
+Bothli|481|171
+Botejhari|481|172
+Bothli|313|173
+Bothli Chak|587|174
+Bothli|587|175
+Botejhari|587|176
+Bothli|587|177
+Bhuthpuri|345|178
+Buth|293|179
+Bottalaparre|688|180
+Bhut|73|181
+Botha|1|182
+Buthi Buzurg|354|183
+Buthi Khurd|354|183
+Bhauta|78|184
+Butitola|78|184
+Bhothi|78|185
+Bhautara|65|186
+Bhutarai|55|187
+Butenarah|285|73
+Bhutkur|691|188
+Buttapuram|691|188
+Bhutaha|200|189
+Bhutehra|285|190
+Bhaothari|196|191
+Buti|624|192
+Bhot Kherwa|20|193
+Bhutpura|562|194
+Botal Purwa|336|195
+Botin Purwa|233|196
+Botan Purwa|233|196
+Bot Purwa|233|196
+Bhutta Purwa|233|197
+Bothia|62|198
+Bhutpuri|301|199
+Bothli|481|200
+Bothli Khurd|481|201
+Bothli|9|136
+Bothli|481|202
+Buthanagar|240|203
+Bhut Kheri|452|204
+Bhutkhera|132|205
+Bothli|587|206
+Bhuti Purwa|700|207
+Bot Purwa|336|208
+Bhutai|233|196
+Botha|1|209
+Bhutkhera|132|210
+Butpuram|137|211
+Butahar|358|212
+Bhutaha|358|213
+Bhutaya|233|214
+Butahwa|233|197
+Buthiwa|463|215
+Butauha|463|216
+Butha|233|214
+Bhutoha|463|216
+Buthu Murao|319|217
+Butmaran|610|218
+Butkaiya|337|219
+Bhutaha|634|220
+Bhut Satehta|337|219
+Buts|610|221
+Bhotaha|465|222
+Buts|340|223
+Bautha|231|224
+Botanphundi|366|225
+Bot|585|226
+Butaram|727|33
+Bhuta|543|227
+Bhutan|581|228
+Botiyan|597|229
+Bhothi|78|230
+Bhutan Mahalwan|226
+Buthpada|482|231
+Bhutadi|331|232
+Butkhed|362|233
+Butta|335|234
+Bhutipara|653|235
+Bhothipar|653|236
+Bhothli|653|237
+Bhotha|394|238
+Bhothipar|393|117
+Bhothli|393|239
+Butewala|244|50
+Butewali|244|240
+Butewala|244|240
+Butar|247|241
+Butari|342|242
+Bothangarh|342|242
+Bhuta|370|243
+Bhutwind|524|244
+Bhutiwala|244|50
+Bote|365|245
+Bothli|365|246
+Bhutyane|482|247
+Bhutahatola|335|248
+Bothli|365|249
+Bothli|335|250
+Buttar Kalan|226|251
+Buttar Savia|342|242
+Butala|342|242
+Botala|185|252
+Butewal|185|253
+Bhutna|335|254
+But|185|252
+Bhutanabad|185|252
+Boti Shah|215|255
+Butran|193|256
+Bhothli|84|257
+Butena|299|258
+Butapara|299|61
+Bothidih|299|259
+Bhothli|743|260
+Butrabhanwar|408|261
+Bhothidih|755|262
+Bhutidih|754|263
+Bhutia|754|263
+Bhutha|754|264
+Butipali|417|265
+Bhauti|220|266
+Bhauti Khurd|220|266
+Bautha|47|267
+Bothera|366|268
+Buthgarh|215|269
+Bhutwani|288|270
+Beotan|288|270
+Bhotun|288|271
+Bhutru Adwar|288|270
+Bot|288|272
+Bhutala|288|273
+Bhuthar|288|273
+Bhutal|188|274
+Botekasa|774
+Bhutehr|188|275
+Bhutehr|188|276
+Botejhar|747|277
+Botejhari|366|278
+Bhutua|288|270
+Butekasa|747|279
+Botehur|366|280
+Bhutatola|653|281
+Bhothidih|412|282
+Beota|288|283
+Beoti|288|284
+Buttitola|400|285
+Bhutkachhar|657|286
+Butena|299|287
+Bhothidih|655|288
+Botabor|655|289
+Bhothidih|652|290
+Bothli|89|291
+Bhut|522|292
+Buthgarh|153|293
+Buterla|593|294
+Beothi|45|295
+Bhotunda|26|296
+Bhotala|26|296
+Bhothli|393|116
+Bhutbera|656|297
+Bhotha|417|298
+Butela|409|299
+Bhotha|525|300
+Bhutamunda|534|301
+Buthi Dogri|53|302
+Butpali|525|303
+Bhauti|651|304
+Bhut|53|60
+Bauth|53|305
+Bhotmahua|458|306
+Bhut|569|307
+Bhutahi|651|308
+Bhothli|755|309
+Bhotaldih|417|310
+Bhotia|417|310
+Bhutiya Buzurg|268|311
+Bhutia Khurd|268|312
+Bhuteshwar|268|311
+Bhutiabeh|86|313
+Bhutia|401|314
+Butitikra|68|315
+Butipara|68|316
+Bhutlod|534|317
+Bhuthapali|534|317
+Bhutibahal|534|318
+Botnia|336|319
+Bhotahj|92|320
+Buttayagudem|741|321
+Buttayagudem|689|322
+Botlapalem|752|323
+Butiriguda|190|324
+Butiguda|403|325
+Buttiyaguda|168|326
+Botara|403|327
+Bottachinchi|168|328
+Botangi|404|329
+Botidi|753|330
+Buteli|402|331
+Bhutedi|402|332
+Botetongu|586|333
+Buttiganavalasa|753|334
+Botivalasa|753|335
+Buthalikarivalasa|753|334
+Butadivalasa|753|336
+Buttivalasa|753|337
+Butapara|658|338
+Botsapeta|11|339
+Botaras|658|338
+Bottili|753|340
+Bottalapeta|40|341
+Bottava|526|342
+Bhutalaguda|753|343
+Bottadasingi|40|344
+Buttayagudem|178
+Bottappagudem|741|345
+Butawa|622|346
+Buttayagudem|741|347
+Bottappagudem|741|347
+Bottappagudem|741|348
+Bhutia|176|349
+Bothala|662|350
+Bhotwa|662|351
+Bhutkheri|409|352
+Bhutpura|326|353
+Bhuti|204|354
+Bhutori|409|355
+Bhuteri|199|356
+Bhutberla|199|357
+Bhutkheri|199|357
+Butia|443|358
+Buthpura|23|359
+Bhauthahi|338|360
+Buti|109|361
+Bhutia|266|362
+Bhutiapur|266|362
+Bhutiawas|125|363
+Botgaon|105|364
+Bhutela|308|365
+Bhothia|46|366
+Bhutidhar|450|367
+Bhotan|346|368
+Bot|346|368
+Bhutia Parao|346|368
+Butia|105|369
+Bhutia|23|370
+Bhut Khat|124|371
+Bautapur|322|372
+Botharia|295|373
+Bothra|295|373
+Bhutia|74|374
+Butai Bigha|76|375
+Bhutaulitola|338|376
+Butkuia|589|377
+Bhautipar Purwa|565|378
+Bhutaha|152|379
+Bhutanahalli|24|380
+Butakulavandlapalle|758|381
+Bhutongura|707|382
+Bhutari|587|383
+Bhuthagana|515|384
+Botaipalli|683|385
+Bhutu Bigha|238|386
+Butler Koppal|127|387
+Bhutakalic|276|388
+Bhutanahalli|284|389
+Buthalli|219|390
+Bhutanhalli|127|391
+Butagahalli|127|392
+Bhotia|71|393
+Bhutwali|413|394
+Botiri|219|390
+Bottiralla|748|395
+But|342|396
+Botvado|577|397
+Bautham|471|27
+Bhuta|462|398
+Botla Wanparti|680|399
+Botalapalli|693|400
+Bhutramhatti|317|401
+Bhutevadi|317|402
+Butpal|578|403
+Bhutaulitola|238|404
+Boti Bigha|238|405
+Bhutha|373|406
+Bhuta|414|407
+Bhotar|504|408
+Bhutia|94|409
+Butahatola|94|410
+Botri|456|411
+Butsi|456|411
+Bhotha|94|412
+Botakpur|238|413
+Bautia|296|414
+Bothia|296|415
+Baotipara|418|416
+Bhuthakhar|123|417
+Botukulapaya|752|418
+Botanshetpalli|137|419
+Bhutaiya Purwa|220|150
+Buti|1|420
+Buttivaripalli|491|421
+Buthithittu|493|422
+Bhutamapuram|278|423
+Botakindapalle|736|424
+Botikindapalle|736|424
+Botukavaripalle|736|425
+Buttulavandlapalle|736|426
+Butanatenadinne|281|427
+Butakapalle|281|428
+Bhotanderi|69|429
+Butikottai|487|430
+Butimutlu|487|431
+Bottitimanahalli|265|432
+Bothanur|722|433
+Buttavandlapalle|736|434
+Bottinivanipalle|736|435
+Botlacheruvu|736|436
+Butchannapalem|98|437
+Botlaguduru|98|438
+Botlapalem|98|439
+Botikarlapadu|98|440
+Butehiramamagaripalli|278|441
+Butreddipalli|736|442
+Botumidipalli|736|443
+Botikalapadu|118|444
+Butamvandlapalli|759|445
+Bottavaripalli|281|446
+Butreddikhandriga|281|447
+Buttajangampalli|281|448
+Butchinayudikhandrika|759|449
+Buthinatham|116|450
+Butt Maidan|116|450
+Bhutalapuram|489|451
+Bottiyampatti|70|452
+Bhutupalli|555|453
+Butibari|555|454
+Botlo|618|455
+Buti|81|456
+Butiyo|81|457
+Butandih|618|458
+Bhut|618|458
+Bhutahitoli|632|459
+Butakharitoli|81|460
+Butpaniatoli|446|461
+Butgoratoli|632|462
+Boatoli|618|463
+Bhutnasa|52|464
+Butisai|138|465
+Butbathan|397|466
+Butbari|410|467
+Bhutaha|398|468
+Buti|399|469
+Bhuthatoli|589|470
+Butkudar|395|471
+Butuatoli|447|472
+Bhotpara|401|473
+Butupali|401|473
+Bhutiadihi|401|473
+Buthakudipatti|434|474
+Bhutarayanallur|31|475
+Bhutalapuram|378|476
+Bhutampatti|488|477
+Bothanattam|265|478
+Bothakkadu|265|478
+Butisal|138|465
+Bhutura|37|479
+Bautiapoda|179|480
+Bhutadih|555|481
+Bhutahi Murgaon|218|482
+Bhutaha|235|483
+Bautha|549|484
+Buturwatar|235|485
+Butuberni|68|486
+Butidihi|68|487
+Butipara|68|487
+Bhutel|599|488
+Butiadihi|599|489
+Buttukhaman|635|490
+Bhutiapali|635|491
+Bhutmundi|556|492
+Butupali|556|492
+Botsa|171|493

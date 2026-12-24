@@ -1,0 +1,197 @@
+|Nakodar|Mehatpur|Jawar|Baba Bakala|Bommalaramaram|Tiruvottiyur|Bangalore (North)|Taranagar|Dudhan Sadhan|Etawah|Madhogarh|Neemrana|Fazilka|Dadahu|Chirawa|Laksar|Nadoti|Multai|Bathinda|Tapa|Sikandrabad|Majalgaon|Purna|Chamkaur Sahib|Dharur|Rajpura|Saha ST|Bharatpur|Mudkhed|Kalamb|Iglas|Ghiror|Karauli|Nawabpet|Ghatigaon|Sawayajpur|Auraiya|Sikandra|Bhikangaon|Nowgong|Rajnagar|Bhimpur|Chikhaldara|Akola|Darwha|Chainpur|Chinia|Chandla|Nellikudur|Sirmour|Nagod|Majhgawan|Aurai|Mariahu|Handia|Ghansaur|Laharpur|Rasra|Sadar|Maharajganj|Sandila|Hadgaon|Navipet|Chandausi|Rudauli|Tarabganj|Gonda|Domariyaganj|Faizabad|Raikal|Mankapur|Basti|Ghanghata|Khalilabad|Sahjanwa|Bansgaon|Gola|Panchari|Teonthar|Mukerian|Nurpur|Bhattiyat|Jhiranya|Gangath|Dera Baba Nanak|Ajnala|Baihar|Deori|Khadur Sahib|Poundi Uproda|Phagwara|Hoshiarpur|Sihunta|Dadasiba|Jonk|Sarangpur|Tiloi|Barwaha|Udwant Nagar|Bajpur|Chaukhutiya|Gadarpur|Ranikhet|Dhari|Pach Deuri|Bageshwar|Kanda|Mandalgarh|Harsidhi|Budaun|Bilaspur|Dataganj|Pilibhit|Faridpur|Barun|Obra|Islamnagar Aliganj|Basopatti|Ladania|Giriak|Chandwara|Ichak|Domchanch|Tardih|Ghanshyampur|Bibhutpur|Ghailarh|Lunawada|Konch|Bhargama|Sendhwa|Tharthari|Nagar Nausa|Patepur|Vontimitta|Kanke|Tamar I|Gomia|Bermo|Jhalda I|Bano|Anandpur|Bandgaon|Jagannathpur|Sarath|Palojori|Gumla|Kisko|Sisai|Bharno|Kersai|Simdega|Pakar Tanr|Bolba|Thethaitangar|Raidih|Palkot|Basia|Kamdara|Kolebira|Jaldega|Thelkoloi|Badamba|Gawan|Dhanwar|Birni|Chalkusa|Giridih|Chakai|Bengabad|Gande|Rairakhol
+Mahates|CO||4
+Mehatpur|193|1|3
+Mehatpur Basdehra|444|2|3
+Mehatpur|444||3|T
+Mehtar Lam|AF||3
+Mehatwara|63|3
+Mahta|342|4
+Mehtarpalli|694|5
+Mehtanagar|428|6
+Mahatma Gandhi Rd|328|7
+Mahatma|280|8
+Mahtabgarh|104|9
+Mahtua|249|10
+Mahtoli|206|11
+Mahtawas|345|12
+Mahtamnagar|520|13
+Mahet|51|14
+Mahati ki Dhani|196|15
+Mahtauli|531|16
+Mahte ki Dhani|441|17
+Mahatpur|315|18
+Mahta|310|19
+Mahta|519|20
+Mahtabnagar|294|21
+Mahatpuri|297|22
+Mahatpuri|106|23
+Mahtot|75|24
+Mhatargaon|297|25
+Mahtabgarh|104|26
+Mahtabgarh|344|27
+Mahtoli|312|28
+Mahati|121|29
+Mahetapur|1|30
+Mehtapur|349|31
+Mahtauli|146|32
+Mehtonpura|441|33
+Mahtabkhanguda|676|34
+Mahtia Khera|224|35
+Mahtapur|220|36
+Mahtapur ka Purwa|220|36
+Mahtepur|462|37
+Mahtauli|464|38
+Mahetyakheri|529|39
+Mahtol|286|40
+Mahaton ka Purwa|286|41
+Mahatpur|315|42
+Mhat|479|43
+Mhatodi|350|44
+Mahatoli|1|45
+Mahtoian|544|46
+Mahtawaitola|458|47
+Mahta Purwa|286|48
+Mehtarajpalli|684|49
+Mahat|78|50
+Mahtolwa|65|51
+Mahatain|65|52
+Mahathwa|467|53
+Mahathia|200|54
+Mahtikar|348|55
+Mehta|62|56
+Mehtipur|47|57
+Mahatwar|332|58
+Mahtu|154|59
+Mahta Khera|92|60
+Mahetha|220|61
+Mahtala|121|62
+Mahatam|115|63
+Mehtra|702|64
+Mehtra Dharampur|702|64
+Mehtra Alpur|702|64
+Mahta|248|65
+Mahatbar Singh|233|66
+Mahton Dih|233|67
+Mahtinian|359|68
+Mahtinian Buzurg|359|68
+Mahtab Bagh|248|69
+Mahtapuram|690|70
+Mahtnian|233|71
+Mahta|319|72
+Mahtauli|319|72
+Mahthi|634|73
+Mahathan|634|74
+Maheta|231|75
+Mahtha|231|76
+Mahtopar|231|77
+Mahta|22|78
+Mahathiya|78|79
+Mahtabpur|215|80
+Maheti|188|81
+Mehtar|288|82
+Mehta Khedi|529|83
+Maheta|188|84
+Mehta|226|85
+Mehta Nangal|342|86
+Mahtola|335|87
+Mahtakhera|365|88
+Mahtab Kot|524|89
+Mahtpur|215|80
+Mahtonpara|392|90
+Meht|185|91
+Maehatpur|215|92
+Mehtiana|215|92
+Mehtoli|288|93
+Mehtiari|288|93
+Mahtara|188|94
+Mahtera|188|94
+Mahtamtora|525|95
+Mehtabpura|86|96
+Mahtab Khan|700|97
+Mehtakheri|529|98
+Mahatwaniya|305|99
+Mahtaban|452|100
+Mahatgaon|346|101
+Mahtosh|452|102
+Mahatgaon|346|103
+Mahata|124|104
+Mahathwa|232|105
+Mahatgaon|450|106
+Mahatgaon|450|107
+Mehtaji ka Khera|308|108
+Mahtha Tola|95|109
+Mahtabnagar|295|110
+Mahtos|82|111
+Mahatabpur|295|112
+Mahtabnagar|101|113
+Mehtarpur Karor|322|114
+Mehtarpur Tija Singh|322|114
+Mahtha|338|115
+Mahthu|338|116
+Mahtha|338|116
+Mahatpur|549|117
+Mahtawan Purwa|65|52
+Mehtarpatti|152|118
+Mahtha|152|119
+Mahatpura|123|120
+Mahathadih|594|121
+Mahatotoli|218|122
+Mahthadih|594|123
+Mahthor|273|124
+Mahathwar|273|125
+Mahthi|69|126
+Mahtabmarar|372|127
+Mehetana Chaklia|662|128
+Mahatwani|206|129
+Mahathua|373|130
+Mehatgaon|532|131
+Mehtarwan|123|132
+Mahton Chak|123|133
+Mahthi Dharamchand|15|134
+Mahtapampalli|278|135
+Mahatatoli|81|136
+Mahatodih|81|137
+Mahtotola|446|138
+Mahtotoli|446|138
+Mahtotoli|446|139
+Mahatamara|93|140
+Mahtotoli|395|141
+Mahtoli|395|141
+Mahtotoli|52|142
+Mahato Deogaon|52|143
+Mahtisai|52|144
+Mahatoa|557|145
+Mahatodih|557|146
+Mahtotoli|447|147
+Mahatotoli|399|148
+Mahtotoli|447|149
+Mahatotoli|447|149
+Mahtotoli|447|150
+Mahthotoli|395|151
+Mahthotoli|395|152
+Mahthotoli|395|153
+Mahthotoli|395|154
+Mahthotoli|395|155
+Mahthotoli|447|156
+Mahthotoli|447|157
+Mahthotoli|447|158
+Mahthotoli|447|159
+Mahthotoli|395|141
+Mahthotoli|395|160
+Mahthotoli|395|161
+Mahathupara|68|162
+Mahtotoli|81|137
+Mahatabandha|277|163
+Mahathpur|549|117
+Mahatpur|235|164
+Mahatotoli|235|165
+Mahthasar|235|165
+Mahthadih|235|166
+Mahthodih|218|167
+Mahtodharan|235|88
+Mahthadih|235|168
+Mahtodih|549|169
+Mahtodih|235|170
+Mahthadih|235|171
+Mahthodih|235|168
+Mahatpur|68|172

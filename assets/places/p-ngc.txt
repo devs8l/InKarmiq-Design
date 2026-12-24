@@ -1,0 +1,9 @@
+|Khandwa Nagar|Manjhanpur|Kota|Ponneri|Chik Ballapur|Budalur|Paramakudi
+Nagchun|253|1
+Nagchaura ka Purwa|558|2
+Nagchua|299|3
+Nagchuhi|299|3
+Nagacheri|422|4
+Nagachandra|491|5
+Nagachcheri|31|6
+Nagachchi|83|7

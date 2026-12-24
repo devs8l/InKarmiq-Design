@@ -1,0 +1,964 @@
+|Mangalore|Gadag|Dharapuram|Nanguneri|Mavli|Zira|Ludhiana West|Kharar|Singarayakonda|Molakalmuru|Sriperumbudur|Chavakkad|Kalkulam|Chandigarh|Arani|Bheemunipatnam|Warwan|Basavana Bagevadi|Mulug|Badnawar|Kasrawad|Pamgarh|Chawngte|Barrackpur I|Kalavad|Muli|Baglan|Kanakapura|Bicholim|Vagra|Salcete|Gundlupet|Kodinar|Shaker Chiktan|Bhatli|Umarkhed|Mulana ST|Singngat|N Thingdawl|Lunglei|S Bungtlang|Kamjong|Tuli|Mualnuam|Ghansali|Dharbandora|Nadiad|Quepem|Bikaner|Alur|Maulasar|Keesara|Churu|Magrahat II|Srinagar North|Beerwah|Mandi|Bhalwal|Jammu|Shamli|Thurkapally|Uran|Tiruvottiyur|Tambaram|Nabha|Dudhan Sadhan|Barwala ST|Dataganj|Etawah|Mumbai Suburban|Neyyattinkara|Jaisalmer|Pokaran|Lakhipur|Kovvur|Jodamba|Kolayat|Aibawk|Dhand ST|Dharuhera ST|Kotkasim|Nuh|Jalalabad|Fazilka|Shimla Rural|Sunni|Solan|Dadahu|Renuka|Kotputli|Nagina ST|Lachhmangarh|Bijnor|Mandawa|Rajgarh|Sapotra|Pipariya|Sausar|Babulgaon|Bathinda|Jhadol|Nathdwara|Dhuri|Bhagwanpur|Roorkee|Gurugram|Loni|Badkhal|Meerut|Sikandrabad|Vallabhnagar|Patran|Dehradun|Joshimath|Suar|Bilaspur|Rampur|Vemanpally|Bakani|Jirapur|Kumbhraj|Sironcha|Mutharam Mahadevpur|Jewar|Joura|Amargarh|Gangakhed|Fatehgarh Sahib|Guhla|Ahmadpur|Mat|Balod|Bhanupratappur|Magarlod|Nagri|Narharpur|Chitapur|Bemetara|Kubeer|Biloli|Banswada|Yellareddy|Fatehabad|Shikohabad|Gohad|Gadwal|Patiyali|Zari Jamani|Kheragarh|Tilhar|Kailaras|Sawayajpur|Shahjahanpur|Keshampet|Kodair|Neredugommu|Hathras|Inavole|Bidhuna|Gurrampode|Chandampeta|Khategaon|Bada Malhera|Martinganj|Lalganj|Sadar|Sakaldiha|Bijawar|Seondha|Jakhania|Maunath Bhanjan|Maripeda|Armori|Surapur|Gummadidala|Neemrana|Mandawar|Bahadurpur|Amrabad|Nalkheda|Talbehat|Kinwat|Huzur Nagar|Patti|Raniganj|Badlapur|Shahganj|Jaunpur|Tendukheda|Sirathu|Chail|Aurai|Mariahu|Mirzapur|Chunar|Dudhi|Machhlishahr|Sarojani Nagar|Kerakat|Pindra|Fatehpur|Nagina|Mahmudabad|Bahraich|Kaiserganj|Bhinga|Colonelganj|Sirauli Gauspur|Chandpur|Thakurdwara|Tanda|Baldirai|Unchahar|Gonda|Gunnaur|Makloor|Nizamabad North|Balrampur|Chandausi|Khansahib|Manjhanpur|Utraula|Itwa|Ibrahimpatnam|Shopian|Sultanpur|Harraiya|Akbarpur|Mehnagar|Kadipur|Phulpur|Muhammadabad Gohna|Azamgarh|Jalalpur|Allapur|Burhanpur|Nizamabad|Maharajganj|Khalilabad|Ghanghata|Sagri|Gorakhpur|Kunda|Rudrapur|Madhuban|Thuroo|Gool|Anantnag East|Ramban|Belthara Road|Mohammadabad|Eturunagaram|Mughalmaidan|Chhatroo|Majholi|Samba|Marheen|Lohai Malhar|Soraon|Kathua|Bara|Mukerian|Kukshi|Akkalkuwa|Nandgaon|Narayanganj|Ajnala|Amritsar II|Firozpur|Kurud|Bichhiya|Baihar|Batala|Muzaffarnagar|Sultanpur Lodhi|Deori|Gurdaspur|Shahkot|Badnagar|Bagbahra|Sandila|Laharpur|Phagwara|Garhshankar|Churah|Saluni|Pukhri|Sihunta|Korchi|Ambagarh|Masuda|Palampur|Multhan|Baroh|Nadaun|Padhar|Balh|Sirsi|Bassi Pathana|SAS Nagar Mohali|Nuapada|Sanjeli|Rohru|Sarawati Nagar|Nerwa|Saharanpur|Behat|Tyuni|Polavaram|Devipatnam|Y Ramavaram|Rampachodavaram|Gangavaram|Tarana|Chaubatta Khal|Saraipali|Pauri|Laldhang|Satpuli|Siana|Shajapur|Moradabad|Lakhanpur|Rae Bareli|Pottangi|Hukumpeta|Tiruporur|Chengalpattu|Tirukalukundram|Lingapalem|Addateegala|Rajavommangi|Mandavalli|Chintapalle|Koyyuru|Rowthulapudi|Bantumilli|Penuballi|Dummugudem|Mulkalapally|Vissannapet|Pedakurapadu|Golugonda|Nathavaram|Narasaraopet|Paderu|Devarapalle|Yelamanchili|Rambilli|Anakapalle|Yerrupalem|Belaghar|Bakavand|Mathili|Boipariguda|Mylavaram|Munchingi Puttu|Bishamakatak|Gudari|Peda Bayalu|Jeypore|Nandapur|Similiguda|Kollipara|Thotlavalluru|Pamidimukkala|Gummalakshmipuram|Gunupur|Puttasing|Bade Bacheli|Gadiras|Salur|Makkuva|Pachipenta|Mentada|Ramabhadrapuram|Srungavarapukota|Ananthagiri|Bondapalle|Tokapal|Darbha|Kurupam|Regidi Amadalavalasa|Bhamini|Kothuru|Amadalavalasa|Sabbavaram|Jeelugu Milli|Chinaganjam|Bapatla|Konta|Venkatachalam|Muthukur|Vakadu|Ponneri|Koyyalagudem|Biaora|Ashta|Ichhawar|Sehore|Dewas|Santrampur|Danta|Rohat|Udwant Nagar|Petlawad|Bajpur|Konch|Maner|Bihta|Narkatiaganj|Badnor|Lauriya|Harsidhi|Pati|Kekri|Budaun|Basantpur|Amnour|Pilibhit|Sikanderpur|Kurtha|Ratni Faridpur|Aurangabad|Dumaria|Rafiganj|Madanpur|Hamirpur|Ariari|Udupi|Karkal|Manjeswaram|Ramdurg|Shiggaon|Kundgol|Hanagal|Peddavadugur|Shikaripura|Tumakuru|Pavagada|Parigi|Bagepalli|Gorantla|Tirthalli|Narasimharajapura|Beltangady|Shivamogga|Mudigere|Bhadravathi|Kasaragod|Puttur|Vellarikkundu|Asthawan|Holalkere|Kudligi|Hisua|Atri|Challakere|Settur|Hunsur|Pakribarawan|Baheri|Tarikere|Hassan|Mulchera|Taliparamba|Cheria Bariarpur|Arkalgud|Nagamangala|Sawantwadi|Holenarsipur|Channarayapattana|Dodamarg|Mandya|Nanjangud|Tirumakudalu Narasipura|Aspari|Chigurumamidi|Sakleshpur|Somvarpet|Kharagpur|Kambadur|Thalassery|Hajipur|Anthergaon|Mananthavady|Amritsar I|Koyilandi|Peddapalli|Yelbarga|Sulya|Dharwad|Karwara|Honavar|Ankola|Yellapura|Siddhapura|Kundapura|Guraru|Belaganj|Gaya Town|Bodh Gaya|Dighalbank|Barhara|Sameli|Pirpainti|Barari|Phulwari|Barsoi|Azamnagar|Chanchal II|Harischandrapur I|Bakhtiarpur|Islampur|Rajgir|Bihar|Champawat|Mohammdi|Bilgram|Mitauli|Chengannur|Mulakalacheruvu|Pugalur|Maddur|Channapatna|Kollegal|Nandyal|Komarolu|Sri Avadhutha Kasinayana|Pulivendla|Talupula|Nallacheruvu|B Kodur|Tanakal|Thamballapalle|Hosur|Pennagaram|Shoolagiri|Krishnagiri|Palakkodu|Dharmapuri|Karimangalam|Kuppam|Pappireddipatti|Tirupathur|Jamunamarathoor|Vellore|Denkanikottai|Ramapuram|Rayachoti|Kanigiri|Ponnaluru|Pedacherlo Palle|Nuzendla|Rajampet|Nellore Rural|Sydapuram|Pulicherla|Chandragiri|Pakala|Yadamarri|Srirangarajapuram|Karvetinagar|Katpadi|R K Pet|Yerpedu|Renigunta|Arakonam|Chittamur|Arcot|Vandavasi|Gingee|Kancheepuram|Cheyyar|Tindivanam|Maduranthakam|Uthiramerur|Sulthanbathery|Perinthalmanna|Heggadadevanakote|Gudalur|Nilambur|Kundah|Kotagiri|Mettupalayam|Pattambi|Trichur|Ottappalam|Talappilly|Alathur|Kanayannur|Kothamangalam|Ambalappuzha|Meenachil|Kottarakkara|Varkala|Avanashi|Annur|Kunnathunad|Muvattupuzha|Palakkad|Perur|Karunagappally|Karthikappally|Kollam|Sathyamangalam|Nambiyur|Gobichettipalayam|Uthukuli|Mettur|Anthiyur|Bhavani|Erode|Perundurai|Kangeyam|Sankari|Kumarapalayam|Tiruchengode|Kodumudi|Sulur|Kinathukadavu|Pollachi|Madathukulam|Ulundurpettai|Sendurai|Kumbakonam|Thiruvidaimarudur|Valangaiman|Needamangalam|Kudavasal|Orathanadu|Vedaranyam|Nannilam|Manoharpur|Dobhi|Jagannathpur|Ainthapali|Katarbaga|Srivilliputhur|Radhapuram|Agastheeswaram|Karur|Gujiliamparai|Vedasandur|Kadavur|Dindiguleast|Madurai North|Natham|Thottiyam|Manapparai|Melur|Palani|Kodaikanal|Srirangam|Iluppur|Ponnamaravathi|Thirumayam|Lalgudi|Budalur|Pudukkottai|Karaikkudi|Tiruchuli|Sivaganga|Manamadurai|Kamuthi|Kadaladi|Devakottai|Ilayangudi|Mudukulathur|Rajasingamangalam|Tiruvadanai|Kilakarai|Tisayanvilai|Tiruchendur|Thoothukkudi|Aravakurichi|Kunnam|Viluppuram|Panruti|Kattumannarkoil|Mayiladuthurai|Ozhukarai|Kadayanallur|Andipatti|Kadayampatti|Yercaud|Karambakudi|Rasipuram|Mohanur|Kolli Hills|Harur|Attur|Pethanaickanpalayam|Kalvarayan Hills|Uravakonda|Kharsawan|Tiring|Lahunipara|Gangavalli|Patana|Narasinghpur|Rairakhol|Baunsuni|Baudh Sadar|Khajuripada|Mulshi|Chamrajnagar
+Multan|PK||7
+Mulenvos|AO||6
+Mulugu|727||5
+Muelheim|DE||5
+Mulhouse|FR||5
+Multai|315||4||मुल्ताई
+Mulbagal|170||4
+Muluppilagadu|289||4
+Mul|587||4
+Molarband|659||4
+Mulavukad|251||4
+Mulamthuruthy|251||4
+Maulavi Bazar|BD||4
+Molenbeek-Saint-Jean|BE||4
+Mol|BE||4
+Molepolole|BW||4
+Mulongo|CD||4
+Mulchen|CL||4
+Molina|CL||4
+Muling|CN||4
+Muelheim|DE||4
+Molina de Segura|ES||4
+Mollet del Valles|ES||4
+Molins de Rei|ES||4
+Moulins|FR||4
+Meulaboh|ID||4
+Mulia|ID||4
+Molfetta|IT||4
+Mola di Bari|IT||4
+Molo|KE||4
+Mulleriyawa|LK||4
+Mullaittivu|LK||4
+Moulay Ali Cherif|MA||4
+Molde|NO||4
+Mollendo|PE||4
+Molave|PH||4
+Moelndal|SE||4
+Moulares|TN||4
+Molodizhne|UA||4
+Moldavanka|UA||4
+Mauldin|US||4
+Moline|US||4
+Moloto South|ZA||4
+Mulki|276|1|3
+Mulgund|476|2|3
+Mulanur|629|3|3
+Mulaikkaraippatti|469|4|3
+Maoli|23|5|3
+Mullanwala|244|6|3
+Mullanpur|153|7|3
+Mulanpur|521|8|3
+Mulaguntapadu|98|9|3
+Molakalumuru|283|10|3
+Molasur|431|11|3
+Mullassheri|485|12|3
+Mulakumud|187|13|3
+Mauli Jagran|593|14|3
+Mulur|276|1|3
+Molakalmuru|283||3|T
+Mulana ST|344||3|T
+Mulkalapally|689||3|T
+Mulgrave|AU||3
+Maullin|CL||3
+Mullheim|DE||3
+Moelln|DE||3
+Mula|ES||3
+Mulanje|MW||3
+Moelnlycke|SE||3
+Mullippattu|430|15|2
+Mulakuddu|11|16|2
+Mul Warwan|585|17
+Mulvad|302|18
+Mulug|727|19
+Multhan|266|20
+Multhan|529|21
+Mulmula|408|22
+Mullianpui|576|23
+Mullahjor|505|24
+Mulila|201|25
+Muli|35|26
+Mulher|482|27
+Mulhalli|495|28
+Mulgao|577|29
+Muler|311|30
+Mulem|578|31
+Mulahalli|493|32
+Mul Dwarka|665|33
+Mulbekh|617|34
+Mulbar|534|35
+Mulawa|1|36
+Mulana|344|37
+Mulam|575|38
+Mualvum|498|39
+Mualthuam|375|40
+Mualbu Kawnpui|576|41
+Molvailup|714|42
+Molungyimsen|134|43
+Molnom|575|44
+Molnau|33|45
+Molem|578|46
+Molel|176|47
+Molcornem|578|48
+Molania|300|49
+Molagavalli|162|50
+Maulinguem|577|29
+Maulasar|125|51
+Maula Ali|682|52
+Molisar Bara|280|53
+Multi|501|54
+Mulphak|39|55
+Mulashul|584|56
+Molsar|611|57
+Mulwar Chhapri|202|58
+Moali|202|59
+Mullung|617|34
+Mullapur|699|60
+Mulug|677|19
+Mulkalpalli|694|61
+Mulakhandpada|369|62
+Mullam|428|63
+Moolakadai|428|63
+Mulacheri|718|64
+Molgawara|104|65
+Molgarh|104|66
+Mauli|787
+Mauli|516|67
+Molu Nagla|295|68
+Mulu ka Nagla|249|69
+Mulund|230|70|||मुलुंड
+Mulund West|230|70
+Mulloor|473|71
+Mullan ka Toba|207|72
+Mule ki Talai|207|73
+Molong|291|74
+Mulakallanka|255|75
+Mulaputtu|403|76
+Mole|775
+Molawat|300|77
+Muallungthu|374|78
+Meoli|607|79
+Molhawas|571|80
+Meoli|345|81
+Meoli Khurd|626|82
+Meoli Kalan|626|82
+Molisar Chhota|280|53
+Mol|520|83
+Mulanwali|520|84
+Mulkoti|53|85
+Mulbhaji|53|86
+Molu|45|87
+Molar|51|88
+Molana|51|89
+Molashan|51|89
+Molahera|208|90
+Multhan|626|91
+Multhan Ka Bas|626|91
+Mauliya|345|92
+Molharpur|301|93
+Molsara ka Bas|196|94
+Moluram ki Dhani|280|95
+Mulapura|441|96
+Moal|216|97
+Moldhari|285|98
+Mularakpur|1|99
+Multania|310|100
+Mauli|23|101
+Molera|443|102
+Mulowal|67|103
+Mulewala|531|104
+Moldaspur|531|105
+Mullahera|225|106
+Meola Bhatti|237|107
+Meola Maharajpur|570|108
+Multannagar|136|109
+Maulabad|294|110
+Mauli|23|111
+Maulviwala|104|112
+Mauli|569|113
+Molta|287|114
+Maulagarh|82|115
+Mulla Khera|82|116
+Maulagarh|82|117
+Mulukalpet|683|118
+Molgiya Kalan|198|119
+Moli|86|120
+Moli Ka Chak|228|121
+Muliala|366|122
+Mulugupalli|687|123
+Meola Gopalgarh|563|124
+Muli ka Pura|131|125
+Mulabada|745|126
+Muli|106|127
+Mulepur|477|128
+Mullaka|773
+Mullapur|607|129
+Moloia|593|14
+Molwanwadi|367|130
+Molwan|367|130
+Maoli|139|131
+Mulle|653|132
+Mullegura|653|132
+Mulla|394|133
+Mulgaon|393|134
+Mulapara|393|135
+Maolipara|394|136
+Maulali Tanda|229|137
+Mulmula|655|138
+Mola|691|139
+Mauli|121|140
+Maulanpalli|685|141
+Molankhed|685|142
+Mulkod|229|137
+Meoli Khurd|353|143
+Meuli|470|144
+Mule ka Pura|307|145
+Mulkalapalli|686|146
+Mullu|612|147
+Mulgawhan|1|148
+Meola|353|149
+Meoli|353|149
+Mulaim Nagla|60|150
+Mulikachhi ka Pura|131|151
+Mula ki Khirkari|131|125
+Molhanpur|220|152
+Maulaganj|60|153
+Mollavapu|376|154
+Molhaka|626|91
+Mulamaduta Tanda|681|155
+Mulavagu Tanda|122|156
+Meoli|602|157
+Mulkalagudem|693|158
+Mule Ka Purwa|462|159
+Mulkalapalli|122|160
+Mula Tanda|122|161
+Mola|268|162
+Mauli|286|163
+Molnapur|337|164
+Maulanipur|337|165
+Molnapur|13|166
+Mulnapur|566|167
+Maulapurwa|286|168
+Meoli|270|169
+Molnapur|236|170
+Molnapur|466|171
+Mulamarri Tanda|684|172
+Mulur Chak|366|173
+Mulahalli|496|174
+Mollagudem|678|175
+Molaria|345|176
+Molawas|345|177
+Mauli|542|178
+Mulkamamidi|681|179
+Moliyakheri|669|180
+Maolen|157|181
+Mulkagiwari|121|182
+Molaiyatola|78|183
+Mullah Nagla|295|68
+Mulani|97|184
+Mullapur|97|185
+Mulnapur|97|184
+Mulnapur|200|186
+Maulanipur|200|187
+Mullapur|200|186
+Molnapur|200|187
+Molnapur|200|188
+Mulra|274|189
+Maulvipu|558|190
+Moli|558|191
+Mulapur|467|192
+Mulnapur|200|193
+Meoli|135|194
+Molhwa|135|194
+Maulvibagh|13|166
+Mulnuddinpur|135|195
+Molainsot|624|196
+Molnapur|200|197
+Maulvi Khera|154|198
+Molanapur|200|199
+Mulka|13|200
+Meoli Buzurg|245|201
+Molarwala|301|202
+Mollawala|301|202
+Molhepur|47|203
+Maulvipur|47|203
+Mullagaon|336|204
+Mulhai Purwa|336|205
+Maulai Purwa|358|206
+Mulhipur|233|207
+Maulaabad|325|208
+Maulawala|301|209
+Mullabahan|132|210
+Meola Dharu|82|211
+Meola Kalan|82|211
+Muli Purwa|38|212
+Muli|38|212
+Mulkanpur|92|213
+Maulaganj|233|214
+Molanpur|702|215
+Mulangi|115|216
+Mulampalli|115|216
+Mulangi|115|217
+Maulviganj|92|165
+Maul Jot|463|218
+Maulagarh Sunrasi|702|219
+Mulhau Purwa|463|218
+Mulanor|584|220
+Mulaimpur|558|221
+Maulani Rahimpur|558|221
+Mauli|463|222
+Mulia|359|223
+Maula Rampuram|690|224
+Mul|621|225
+Mulnanpur|38|226
+Mulganwan|319|227
+Molnapur|461|228
+Molnapur|337|229
+Mauli|337|229
+Mulanpur|461|228
+Mullapur|38|230
+Molnapur Madar Bakhsh|337|231
+Mulanipur|337|231
+Mulna Chak|466|232
+Mulnapur|337|233
+Maulia|337|229
+Mulnanpur|461|234
+Mulempur|461|235
+Mulnapur|337|231
+Molnapur|337|236
+Molnapur|337|237
+Maulaganj|465|238
+Mulna|634|239
+Molnan Chak|634|240
+Molnanpur|634|240
+Mulnapur|461|235
+Mulrajpur|337|237
+Mulnapur|337|237
+Molnapur Mafi|337|233
+Molnapur Pirthipal Singh|337|241
+Maula Khor|231|242
+Mulanpur|337|241
+Mauli|97|243
+Maula|269|244
+Molnapur|466|245
+Mula|614|246
+Mul Kot|613|247
+Mulus|340|248
+Mulmula Gad|613|249
+Mulanapur|332|250
+Mulnan Khizr Chak|236|251
+Mullikota|727|252
+Mulchhitar|585|253
+Mular|585|254
+Mulahna|210|255
+Multh|597|256
+Mulk|180|257
+Mular|180|258
+Multanipur|97|165
+Molwi ka Pura|348|259
+Mulhapur|348|231
+Mulu|180|260
+Molai ka Pura|348|261
+Molla|215|262
+Molkhad|266|263
+Maulipura|266|263
+Mulgi|370|264
+Mulane|482|27
+Muldongri|482|265
+Muldongri|142|266
+Mula Kot|342|267
+Mulla Bahram|342|268
+Mule ki Jhuggian|244|269
+Mulle|393|270
+Mualasani|142|271
+Muala|142|271
+Moala|335|272
+Molowal|226|273
+Maulaheri|129|274
+Mullanbaha|185|275
+Mullan Kala|185|275
+Mulla|365|276
+Mulianwala|226|277
+Moliwal Brahmanan|193|278
+Moliwal Raian|193|278
+Mauli|215|262
+Mullanwala|226|277
+Molakheri|21|279
+Mulana|21|279
+Maulimura|417|280
+Maulvi Khera|220|281
+Mulaimpur|47|282
+Mauli Jamalpur|185|283
+Mularwal|215|284
+Mulwas Uparli|288|285
+Mulwas Jikhli|288|285
+Mulkiar|288|286
+Mulki|288|287
+Mulan|288|287
+Mular|288|288
+Muletitola|366|289
+Muletitola|747|290
+Maulaabad|325|201
+Muladi|351|291
+Moli Chak|188|292
+Multhan|188|293
+Moalkar|188|294
+Mulan Ghat|222|295
+Mulsu|143|296
+Mulwana|143|297
+Mulanpur Kalan|477|128
+Mulanpur Khurd|477|128
+Mulemane|18|298
+Mulanpur|477|299
+Mauli|521|300
+Maulibhata|525|301
+Moli Bhaman|409|302
+Muluwari|53|303
+Multi Dogri|53|304
+Mulshak|53|305
+Mullapur Qadim|72|306
+Mulan|72|307
+Molta|569|308
+Mulagalagudem|741|309
+Mulapadu|734|310
+Mulagalagudem|734|310
+Mulasalapalem|734|311
+Mulapadu|734|312
+Molleru|734|313
+Molga|21|314
+Molkhal|240|315
+Maulikhar|417|316
+Molkhandi|240|317
+Molti|240|317
+Maulapuri|531|318
+Molkandi|240|319
+Moli|240|319
+Mullani|294|320
+Mulikhera|59|321
+Mullakheri|59|321
+Maulakhera|132|322
+Mulagarh|132|322
+Mauliberna|401|323
+Mulhiamau|92|324
+Muliaputtu|168|325
+Molvalasa|168|325
+Muliabdonkar|168|325
+Mulkayiput|734|326
+Mulapatam|734|326
+Mullipakkam|718|327
+Mullalinattam|718|328
+Mullikolattur|718|329
+Mulagalampadu|741|330
+Mulakkayala Bhimavaram|734|331
+Mullimetla|734|332
+Molleru|734|332
+Mulapeta|741|333
+Mulakarayabayalu|734|334
+Mulagalametta|734|335
+Mulagapudi|756|336
+Mulaparru|164|337
+Mullayal|178|338
+Mulakapalle|689|339
+Mulakanapalle|689|339
+Mulakalapalle|689|340
+Mulakalapatigudem|750|341
+Muliapalem|752|342
+Mulapeta|735|343
+Mulagapudi Bennavaram|735|344
+Mulagapudi|735|344
+Mulakaluru|752|345
+Mulagalapalem|734|346
+Mulakapalle|735|347
+Mulakalapalle|735|348
+Mulajampa|735|349
+Mulapeta|735|350
+Mulakotturu|735|349
+Molugumadu|178|351
+Mulimunda|402|352
+Muli|320|353
+Maolibhata|320|353
+Molloliguda|403|354
+Mauli|168|355
+Mulakalapenta|750|356
+Mulaputtu|734|357
+Mulaga|404|358
+Muliguda|404|359
+Mullalu|734|360
+Molebhatta|168|361
+Muliaputtu|168|362
+Mullumetta|734|326
+Mullimetta|734|326
+Muliaput|734|326
+Mulsuba|734|326
+Mulavalasa|168|363
+Mulakalapallelanka|227|364
+Mulakalapalle|164|365
+Mullapudi|164|366
+Muliguda|767
+Muliguda|753|367
+Mulang|404|368
+Muliguda|404|368
+Mulliputtu|404|359
+Muliguda|404|369
+Molasnar|591|370
+Muler|591|370
+Mulkamipara|658|371
+Mulakayivalasa|753|372
+Mulavalasa|753|373
+Mulapadu|753|374
+Molapadu|753|374
+Mulapadu|377|375
+Mulachalagam|377|376
+Mulaboddavara|377|377
+Mulapadu|734|378
+Mulapadu|377|379
+Mulagalapadu|753|373
+Mulakkayavalasa|753|373
+Maulibhata|320|380
+Maulipader|320|381
+Mulaguda|753|382
+Mulakalavalasa|377|383
+Mulaguda|753|384
+Mulladiguda|40|385
+Mulapeta|40|386
+Mullunayudupalem|735|387
+Mulagalampalle|741|388
+Mulaganipalem|738|389
+Mulapalem|738|390
+Mulakisolipadu|658|391
+Molakalapudi|118|392
+Molluru|118|393
+Molaganuru|759|394
+Mulathangal|422|395
+Mulluru|178
+Mulakapalle|178
+Mulakanapalle|178
+Mullola|741|396
+Multanpura|86|397
+Molukheri|63|398
+Mullani Mangalpur|63|398
+Molga|63|399
+Molakheri|63|399
+Mullani|63|400
+Mola|268|401
+Molara|662|402
+Moliala|331|403
+Muliawas|109|404
+Mulna Chak|305|405
+Molthania|199|406
+Mauli Khatta|452|407
+Mauli|452|407
+Maulaganj|238|408
+Maulanipur|103|409
+Maula|103|409
+Moulanagar|103|409
+Maulahimpur|103|410
+Muli|105|411
+Moala|308|412
+Maulanagar|105|413
+Molahi|95|414
+Mulakot|451|415
+Molna|451|415
+Molkia|351|416
+Mullanpur Faridpur|295|417
+Molnapur|46|418
+Molnapur|66|419
+Maulaganj|101|420
+Meoli Kanaspur|332|421
+Molna Chak|639|422
+Maulna Chak|406|423
+Maulanagar|338|424
+Maulewa|238|425
+Maulviganj|338|426
+Maulvi Bigha|338|427
+Maulaganj|790
+Molihatal|223|428
+Maulanagar|459|429
+Mulur|494|430
+Mulkadu|494|431
+Mulladka|494|431
+Muluru|276|1
+Mulinja|515|432
+Mulapur|317|433
+Mulgi|475|434
+Mullur|317|433
+Mulhalli|264|435
+Mulkeri|475|434
+Multhalli|475|436
+Molakatalla|341|437
+Mulukoppa|58|438
+Mulkunti|24|439
+Mullinayakahalli|24|440
+Mullumothukapalle|758|441
+Mulangichettapalli|491|442
+Molkacheruvu|491|442
+Molasamudram|758|443
+Mulkevi|58|444
+Mulbagal|58|444
+Mulluru|494|431
+Mulikar|494|431
+Mulluvalli|284|445
+Mulijodi|276|446
+Mulkere|58|447
+Mulagadde|284|445
+Mulrahalli|284|448
+Mullukere|58|449
+Muliyar|515|450
+Mulimaradka|276|451
+Mulleri|515|450
+Molehannur|515|452
+Mullagode|515|450
+Molna Bigha|123|453
+Molenahalli|283|454
+Molachinta|761|455
+Molunuru|761|455
+Maulanagar|119|456
+Muli Bigha|238|457
+Mullurahatti|283|458
+Mulakaledu|341|459
+Mulur|127|460
+Moulanagar|119|461
+Mauli|273|462
+Mulenahalli|284|463
+Mulumanahalli|219|464
+Mulchera|366|465
+Mullur|289|466
+Molna|318|467
+Mule Hoshalli|219|468
+Mulakatte|140|469
+Mulvandvadi|368|470
+Mule Kalenahalli|219|471
+Mollenahalli|219|472
+Mulas|368|473
+Mole|140|474
+Molekoppal|140|474
+Mole|127|475
+Mole|127|476
+Mulagundam|162|477
+Mulkanur|182|478
+Mollepura|219|479
+Mulur|172|480
+Muluktanr|130|481
+Mulakanuru|341|482
+Mulur|289|483
+Molukallu|683|484
+Mulkapur|680|485
+Mulapadi|356|486
+Molu Chak|342|487
+Mulad|165|488
+Mulasal|680|489
+Multhalu|415|490
+Mullubagilu|276|491
+Mulgar|276|491
+Mulmuttal|264|492
+Mulukan|18|493
+Molegadde|18|494
+Mulemane|18|495
+Molsol|18|496
+Mulepal|18|496
+Muletot|18|298
+Mulgond|18|497
+Mulligadde|494|498
+Mulhar Bigha|238|499
+Maulvi Chak|238|500
+Maulvi Chak|238|501
+Maula Bigha|238|501
+Maula Bigha|238|502
+Maulanagar|238|502
+Mulabari|414|503
+Mulkia|94|504
+Maulanagar Chakla|411|505
+Multola|314|506
+Maulachak Gurmaila|411|507
+Mullah Budhu Chak|103|508
+Molnapara|411|509
+Mulabari|411|510
+Molikan|144|511
+Mullabari|144|512
+Mulrajpur|103|513
+Molna Chak|123|514
+Molnadih|123|515
+Maulanagar|123|516
+Maula|451|517
+Mullanpur|175|518
+Mullah Purwa|220|519
+Multanpur Grant|175|520
+Mulakuzha|347|521
+Mulakalacheruvu|736|522
+Moolimangalam|490|523
+Mulahallidoddi|140|524
+Moley|495|525
+Mullur|493|526
+Muleaigundi|495|28
+Mulasagaram|748|527
+Mulapalle|98|528
+Mulapalle|278|529
+Mulanutalapalle|278|530
+Mulapalle|758|531
+Mulakalapalle|758|532
+Mulavaripalle|278|533
+Mulluvandlapalle|758|534
+Molurivandlapalle|736|535
+Muligevandlapalle|736|522
+Moleru|281|313
+Muluvanapalli|487|536
+Mulaibellur|265|537
+Mulluvadi|265|537
+Mulukalpalli|487|538
+Mulukalapalli|487|539
+Mulla Hosahalli|265|540
+Mullampattipudur|265|541
+Mulakadu|265|541
+Molapanahalli|265|542
+Mulakalapalli|281|543
+Mullanur|265|542
+Mullippatti|265|544
+Mulandiyur|722|545
+Molagaranpatti|722|545
+Molalai|722|545
+Molainur|430|546
+Mullavadi|429|547
+Mullipatti|430|546
+Mulanui|429|547
+Muldoddi|495|28
+Muluvanapalli|487|548
+Mulapalle|736|549
+Mulapalle|736|550
+Mulavandlapalle|98|551
+Mulavallapalem|98|552
+Mulevandlapalem|98|552
+Mulevandlapalle|98|553
+Mulakaluru|752|554
+Mulakkayalapalli|736|555
+Mulumudi|118|556
+Molakalapundla|118|557
+Mullangivaripalli|281|558
+Mulapalli|759|559
+Mulavandlapalli|759|560
+Molakamadugu|281|561
+Muluru|281|562
+Mulakhandriga|281|563
+Mulugakuppam|429|564
+Mulagakuppam|429|564
+Mulluru|422|565
+Mollampalli|759|566
+Molagamudi|759|567
+Mulluvay|720|568
+Molakalapudi|759|569
+Mullandram|430|15
+Mulluvadi|720|570
+Molugampundi|430|15
+Molapattu|430|571
+Mullur|432|572
+Mulapattu|431|573
+Mulllapalaiyam|431|573
+Mulakarippattu|430|574
+Molkuttapakkam|432|572
+Mullapalaiyam|432|575
+Molasur|432|575
+Mulli|718|576
+Molaginimeni|431|577
+Mulathara|356|486
+Molakkolli|356|578
+Mulliyakurisshi|145|579
+Mullur|127|580
+Moleyur|127|580
+Mulavayal|116|581
+Mulamvayal|768
+Mullayekalpad|145|582
+Mulligur|116|583
+Molaipalaiyam|116|584
+Mulatturai|279|585
+Molaipalaiyam|279|585
+Mulagangal|768
+Mullukkara|357|586
+Mullur|485|587
+Mulagunnathukavu|485|587
+Mulannur|357|588
+Mullurkara|485|589
+Mullakara|485|587
+Mulayam|485|587
+Mulangod|357|590
+Mulampilli|251|591
+Mullaringad|251|592
+Mullaikkalbhagam|347|593
+Mulakukotiyani|166|594
+Mulayakkonam|472|595
+Mulankatukuzhi|472|595
+Mullaramkod|473|596
+Mulakurumbapalaiyam|629|597
+Molapalaiyam|279|598
+Mulamkuzhi|251|599
+Mulavur|251|600
+Mulakad|251|592
+Mulampilli|357|601
+Molaipalaiyam|279|602
+Mullikala|472|603
+Mulangodi|472|603
+Mulayilvattam|347|604
+Mulavana|472|605
+Mulakadambur|489|606
+Molapalaiyam|489|607
+Molakavundanpaalyam|489|608
+Molakkuttai|629|609
+Molaparai|70|610
+Mulagapottai|70|610
+Muliyanur|489|611
+Molapalaiyam|489|612
+Mulappalaiyam|489|613
+Mullampatti|489|614
+Molakavundanvalasu|489|613
+Mulakkarai|489|613
+Molakkavundanpalaiyam|489|614
+Molaitevanakavundanvalasu|629|615
+Mullipuram|629|615
+Mulluvadippalaiyam|629|615
+Molangattupalaiyam|629|615
+Mulakkadu|70|610
+Mulakkadu|265|541
+Mulakkattanur|70|616
+Mulakavundanpalaiyam|355|617
+Molippalli|355|618
+Molasi|355|618
+Molaippalaiyam|489|619
+Molakavundanpudur|629|615
+Mulanur|279|620
+Mullippadi|279|621
+Mulanur|279|622
+Molavalasu|629|3
+Molarappatti|629|3
+Mullangivalasu|629|623
+Mulasamudram|719|624
+Mullukkurichchi|486|625
+Mulalainattam|31|626
+Mullangudi|31|627
+Mulalwanseri|437|628
+Mullippallam|437|629
+Mulaiyur|31|626
+Mulangudi|437|630
+Mullaivasal|437|629
+Mullur|31|631
+Mulakkarai|380|632
+Mulangudi|437|633
+Muldiha|52|634
+Maulanagar|238|635
+Muldiha|52|636
+Molshimunda|68|637
+Molarmali|68|638
+Mullikkulam|436|639
+Mulachel|187|13
+Mulaikkadu Sanarkudi|469|640
+Mulakkudiyiruppu|187|641
+Mulakkattanur|490|642
+Molakkavundanur|490|642
+Molakkavundanur|488|643
+Molaiyakkavundanur|488|644
+Mullampatti|488|644
+Molaippatti|490|645
+Molaippadiyur|488|644
+Mullippadi|488|646
+Mulakkurichchi|151|647
+Mulaiyur|488|648
+Mullippadi|27|649
+Moluganur|27|650
+Mullippadi|490|645
+Mullippadi|27|650
+Molangadu|629|615
+Molaikavundanvalasu|629|615
+Molapalaiyam|629|615
+Mulappalaiyam|629|3
+Mulaiyampundi|629|3
+Molakavundanvalasu|629|3
+Molakkavundanpudur|629|3
+Muliandippatti|151|651
+Mollampatti|488|652
+Mulaiyur|488|653
+Mullikkarumbur|27|654
+Mullaiyur|96|655
+Mulippatti|96|655
+Mullippatti|96|656
+Mulangudi|96|656
+Mullippatti|96|657
+Mullal|27|658
+Mullapadukudi|27|658
+Mullikkudi|31|659
+Mullur|96|660
+Mullangadu|434|661
+Molumbur|434|661
+Mulakaranai|151|647
+Mulakkaraipatti|436|662
+Mullaikkulam|434|663
+Mullikkulam|434|664
+Mullikkudi|436|662
+Mullikkulam|83|665
+Mulaikkampatti|83|665
+Mulakkaraippatti|83|666
+Mulakudi|434|667
+Mulakarai|434|668
+Mulliyanendalnattambadi|434|668
+Mulliyanendal|434|668
+Mullappankuttam|83|669
+Mullikundu|434|667
+Mulavayal|83|670
+Mullimunaikudi|83|671
+Mullikkudi|83|670
+Mullivadi|83|672
+Mulaikara|469|673
+Mulappalli|378|674
+Mulaikkarai|378|674
+Mullakkadu|378|675
+Molappalaiyam|490|523
+Mulappatti|490|676
+Mullampatti|629|3
+Molaiyandipatti|490|676
+Molaikkavundanur|488|644
+Mulakunattam|379|677
+Mullaiyur|486|625
+Molappakkam|432|678
+Mulakaikuppam|433|679
+Mullikirambattu|433|679
+Mullangudi|433|680
+Mullukkudi|31|627
+Molaiyur|723|681
+Mulakkulam|99|682
+Mullikkulam|721|683
+Mullaiyampatti|435|684
+Molaikarattur|70|685
+Muliyur|70|686
+Moludayanpatti|96|687
+Mullangurichchi|96|687
+Mulappalaiyam|355|688
+Molakavundanpudur|355|689
+Mulaikattu Rajampalaiyam|355|689
+Mullikkadu|265|544
+Molaiyanur|265|544
+Mulaipallippatti|355|688
+Mulaikkadu|355|690
+Mulaichcholai|355|690
+Mulaikkurichchi|355|688
+Mullukurichchi|355|688
+Mulakkulli|355|690
+Mulavalavu|355|690
+Mullikkad|265|544
+Mullikkad|265|691
+Mulai Sittilingi|265|691
+Mulaipogadi|70|692
+Molanur|70|693
+Mulluvadi|70|692
+Mulakkadu|719|694
+Muligiripalle|341|695
+Moladih|455|696
+Mulda|138|697
+Maolata|37|698
+Mulappudur|70|699
+Mullikkulam|70|699
+Moliposi|179|700
+Muliapada|277|701
+Maulabhanja|68|702
+Maulimunda|556|703
+Maulsingha|556|704
+Mula Gudari|402|705
+Mulshi|484|706
+Molnapur|337|231
+Mole|493|707

@@ -1,0 +1,204 @@
+|Hoshiarpur|Phillaur|Chohtan|Mankote|Haveli|Ranbir Singh Pura|Bishnah|Hindoli|Surajgarh|Dudhan Sadhan|Karhal|Tirwa|Hajipur|Dhand ST|Tapukara|Bagachnogi|Thachi|Sundarnagar|Kupwara|Fazilka|Kotgarh|Chaupal|Kandaghat|Morni ST|Bilaspur|Chhachhrauli|Malarna Doongar|Dharamkot|Moga|Barnala|Ludhiana West|Baghpat|Gautam Budh Nagar|Sikandrabad|Sardulgarh|Sangrur|Chamkaur Sahib|Patiala|Iglas|Samana|Gabhana|Mahasamund|Nagri|Saja|Etmadpur|Mat|Rehli|Harrai|Sadabad|Agra|Seoni|Bhogaon|Shahjahanpur|Ghatigaon|Sadar|Barshitakli|Bhainsdehi|Akot|Obra|Gaurihar|Mainpuri|Naigarhi|Mauganj|Hanumana|Rampur Naikin|Majhauli|Fatehpur|Raniganj|Jaunpur|Sirathu|Mariahu|Mirzapur|Ghorawal|Gopadbanas|Deosar|Nagina|Dhampur|Colonelganj|Rae Bareli|Musafirkhana|Dhanaura|Gonda|Sambhal|Tarabganj|Sahaswan|Mankapur|Sultanpur|Harraiya|Jaisinghpur|Azamgarh|Basti|Allapur|Madhuban|Nowrozabad|Ramkote|Majalta|Soraon|Pathankot|Mukerian|Gurdaspur|Indora|Jawali|Balaghat|Fatehgarh Churian|Tarn Taran|Zira|Firozpur|Batala|Amritsar I|Alewa|Jalandhar II|Nakodar|Dasua|Tanda|Sakola|Salhewara|Ajgarbahar|Sandila|Jalandhar I|Ludhiana East|Dharwala|Bodla|Holi|Dharmsala|Baijnath|Nawanshahr|Baroh|Dera Gopipur|Thural|Jawalamukhi|Nalagarh|Mandi|Kharar|Kalka|Jharbandha|Mainpur|Jonk|Paikamal|Nuapada|Chinia|Behat|Raigarh|Shajapur|Moradabad|Melchhamunda|Rengali|Banaharapali|Mahasi|Ramsanehighat|Rudauli|Gauriganj|Kanadiya|Karpi|Mainatanr|Phulwaria|Bhatpar Rani|Chanpatia|Lamgada|Sarmera|Sakleshpur|Khaira|Misrikh|Chhibramau|Benipatti|Sameli|Gumla|Raidih|Katarbaga|Kishanpur|Manamunda|Baudh Sadar
+Chaohu|CN||5
+Chuhar Kana|PK||4
+Chuhuyiv|UA||4
+Chuhal|215|1|3
+Chuhar Jamali|PK||3
+Chuheki|193|2|2
+Chauhtan|321|3
+Chohi|611|4
+Chohana Seri|611|5
+Chohala|202|6
+Chuhe Chak|202|7
+Chauhada|292|8
+Chauhanon ki Dhani|196|9
+Chuhat|104|10
+Chauhanpura|146|11
+Chauhanapur|471|12
+Chauhatta|15|13
+Chuhar Majra|607|14
+Choharpur|345|15
+Choht|143|16
+Chohri|143|17
+Chuhani|143|18
+Chohan Baihk|641|19
+Chuharanwali|520|20
+Chuhriwala Dhanna|520|20
+Chohan|53|21
+Chohag|53|22
+Chohra|45|23
+Chuharpur|516|24
+Chuharpur|638|25
+Chuharpur|638|26
+Chuharpur Kalan|638|26
+Chuharpur Khurd|638|26
+Chauhanpura Ibra|64|27
+Chuhar Chak|518|28
+Chuhar Singhwala|518|28
+Chuhr Chak|518|29
+Chohanke Khurd|519|30
+Chohanke Kalan|519|30
+Chuharpura|153|31
+Chauhalda|561|32
+Chuharpur Khadar|563|33
+Chuharpur Bangar|563|33
+Chuharpur|294|34
+Chohana|215|1
+Chuharya|517|35
+Chohar Majra|67|36
+Chuhar Mazra|75|37
+Chuharpur Kalan|104|38
+Chuharpur Miraslan|104|38
+Chuhar Majri|104|38
+Chuharpur Kinwansa|349|39
+Chauhat|104|40
+Chuharpur Jattan|104|38
+Chuharpur|349|41
+Chuhri|417|42
+Chhuhi|393|43
+Chuhka|655|44
+Chuharpur|353|45
+Chauhari|139|46
+Chuhra|349|39
+Chuhra|73|47
+Chhuhatola|285|48
+Chauhatta|602|49
+Chauhatna|353|50
+Chhuhai|62|51
+Chuharpur|146|52
+Chauhanapur|60|53
+Chuhi|224|54
+Chuharpur|13|55
+Chohogaon|350|56
+Chohta|315|57
+Chohata|350|58
+Chhuhiyamati|624|59
+Chauhani Bari|286|60
+Chauhani Chhoti|286|60
+Chauhanpur|146|52
+Chauhanpur|146|61
+Chhuhiya|78|62
+Chhuhiya|78|63
+Chauhana|78|64
+Chauhani|55|65
+Chhuhi|55|66
+Chauhatta|245|67
+Chauharjan Devi|97|68
+Chauhan Purwa|200|69
+Chuha Piran|558|70
+Chauhanpura|200|71
+Chauhanpatti|135|72
+Chauhata|624|73
+Chhuhiya|55|74
+Chhauhani|622|75
+Chuharpur Nanon|301|76
+Chauhra|301|77
+Choharpur|301|77
+Chauhan|624|73
+Chauhan Purwa|233|78
+Choharia Bazpai|233|78
+Chauhania|92|79
+Chohana Purwa|92|79
+Chohan Purwa|92|79
+Chohan Purwa|700|80
+Chuharpur Muafi|562|81
+Chauhatta|233|82
+Chuharpur|702|83
+Chuha Kuti|233|84
+Chohan Purwa|233|84
+Chauhanpur|295|85
+Chauhanpur|233|86
+Chauhan Purwa|233|84
+Chuhka|38|87
+Chuhar|779
+Chauharia|319|88
+Chauhanpur|38|89
+Chuharpur|337|90
+Chuhulia|319|91
+Chuharpur|461|92
+Chauhanpur|466|93
+Chuhai|559|94
+Chohara|180|95
+Chohr|22|96
+Chauhan ka Pura|348|97
+Chuhan|523|98
+Cheohian|215|99
+Chuharpur|226|100
+Chuharpur|188|101
+Chaohinyan|188|102
+Chhuhitola|335|103
+Chuhrianwala|226|104
+Chohla|524|105
+Chuhiwala|244|106
+Chuhimar|244|107
+Chuhar Khilchi|244|107
+Chuhewal|226|108
+Chohan|342|109
+Chuharpur|195|110
+Chohla|244|106
+Chohar|193|111
+Chohar|193|112
+Chuhan|215|113
+Chuhan|215|114
+Choh Kotba|215|114
+Chohak|215|113
+Chhuhaitola|742|115
+Chuhri|743|116
+Chuhrapara|392|117
+Cheohri|220|118
+Chohan|193|119
+Chuharwala|153|120
+Chohari|288|121
+Chhuhi|412|122
+Chaohun|288|123
+Chohla|188|124
+Chauhut|188|125
+Chuharpur|522|126
+Chuher|188|127
+Chohar|188|128
+Chuhla|188|129
+Chohar|188|130
+Chuhuwal|45|131
+Chohla|143|132
+Chuhar Mazra|521|133
+Chohiowal|516|134
+Chuhri|534|135
+Chuhia|656|136
+Chuhuri|525|137
+Chuhura|525|137
+Chuharipara|534|138
+Chohakpara|525|139
+Chhuhiatoli|458|140
+Chuharpur|72|141
+Chhuhipali|90|142
+Chuharpur Bagad|562|81
+Chauhani|59|143
+Chuha Nagla|132|144
+Chuhanpali|534|145
+Chhuhipali|401|146
+Chuhurimunda|401|147
+Chohan Purwa|336|148
+Chohanpur|325|149
+Chohan|248|150
+Chuhan Purwa|325|149
+Chauhanapur|700|151
+Chauhan Kheri|211|152
+Chauhar|639|153
+Chauhatta|105|154
+Chauhan Patti|232|155
+Chuhia|269|156
+Chuhari|105|157
+Chuhna|346|158
+Chuhar Chak|123|159
+Chauhalli|219|160
+Chauhandih|549|161
+Chauhanan Purwa|47|162
+Chauhatta|471|163
+Chohata|152|164
+Chhohar|411|165
+Chuharu|447|166
+Chuhatoli|447|167
+Chuhukitikra|68|168
+Chauhata|371|169
+Chuhuranali|556|170
+Chuhurkan|556|171

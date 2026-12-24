@@ -1,0 +1,128 @@
+|Piprakothi|Kalburgi|Deosar|Vikas Nagar|Jhunjhunun|Buhana|Lalitpur|Sawayajpur|Jaipur|Jawar|Kanjhawala|Tapukara|Narayanpur|Mandawa|Barnala|Talawara|Wazeerpur|Baraut|Kotakpura|Talwandi Sabo|Gangrar|Ludhiana East|Sarwar|Milak|Etapalli|Majalgaon|Deeg|Bulandshahr|Basavana Bagevadi|Chitapur|Basheerabad|Gormi|Barghat|Keolari|Aliganj|Bhogaon|Bidhuna|Tirumalagiri Sagar|Mugalsarai|Zamania|Rajpur|Amravati|Achalpur|Kuhi|Nagbhid|Pailani|Nalkheda|Bikaner|Mirzapur|Robertsganj|Palhawas ST|Najibabad|Mahmudabad|Amroha|Tilhar|Gandhari|Atrauli|Bironkhal|Domariyaganj|Bansi|Sultanpur|Mehnagar|Basti|Jalalpur|Chail|Rudrapur|Maunath Bhanjan|Pogal Paristan|Vijayraghavgarh|Gurdaspur|Dinanagar|Jawali|Firozpur|Baba Bakala|Alewa|Rani|Mukerian|Palampur|Nawanshahr|Fatehgarh Sahib|Doiwala|Siana|Bhairamgarh|Ramsanehighat|Lalganj|Kasinagar|Kota|Kapadvanj|Bayad|Meghraj|Karpi|Deogarh|Badnor|Vijaynagar|Kotri|Saundatti|Madhugiri|Bangalore (North)|Raghopur|Gamharia|Khudabandpur|Saur Bazar|Madhepura|Kutumba|Chhatapur|Harnaut|Kochadhamin|Kanakapura|Gangadhara Nellore|Tandwa|Manamadurai|Jiwati|Supaul
+Jiawang|CN||5
+Jyvaeskylae|FI||5
+Jiwanpur|773||4
+Jiawang Zhen|CN||4
+Ziway|ET||4
+Jiwani|PK||4
+Zywiec|PL||4
+Jiwdhara|95|1
+Jiwangi|229|2
+Jiawan|622|3
+Jiwangarh Grant|569|4
+Jivaram ki Dhani|196|5
+Jiwanniwas|196|6
+Jaiwara|157|7
+Jiwan Purwa|220|8
+Jiwan Patel ki Dhani|208|9
+Jivapur Mahodia|63|10
+Jhiwarpura|512|11
+Jhiwania|345|12
+Jiwa ki Dhani|345|13
+Jiwan ka Bas|196|14
+Jiwat Ki Jhonpri|64|15
+Jiwat|64|16
+Jiwali|64|17
+Jiwana|561|18
+Jiwanwala|247|19
+Jiwan Singhwala|310|20
+Jiwanayak ka Khera|282|21
+Jiwanpura|153|22
+Jiwanpura|351|23
+Jiwai Jadid|82|24
+Jivangadda|366|25
+Jivanapur|297|26
+Jiwanbas|312|27
+Jiwant|294|28
+Jayavadgi|302|29
+Jivangi|229|30
+Jiwangi|676|31
+Jiwaram ka Pura|307|32
+Jivnara|62|33
+Jivnara|62|34
+Jiwanabad|250|35
+Jiwanpur|146|36
+Jiwasirsani|462|37
+Jiwakhera|462|37
+Jivichettu Tanda|122|38
+Jiwanpur|566|39
+Jivpur|236|40
+Jivopur|407|41
+Jaivad|479|42
+Jiwanpura|479|43
+Jiwnapur|481|44
+Jivnapur Chak|587|45
+Jivnapur|587|45
+Jiwia Dera|330|46
+Jiwanapani|669|47
+Jiwansingh ki Dhani|300|48
+Jiwati|135|49
+Jiwar|624|50
+Jiwara|571|51
+Jiwanandpur|301
+Jiwan Sarai|301|52
+Jiwanpur|47|53
+Jiwai|562|54
+Jiwan|60|55
+Jiwadi|685|56
+Jiwaram ka Nagla|349|57
+Jiwai|240|58
+Jiwarai|359|59
+Jiwa|359|60
+Jhiwa|38|61
+Jiwanpur|337|62
+Jiwadhara Purwa|319|63
+Jiwadhara|319|63
+Jiwatpur|461|64
+Jiwanganj|558|65
+Jiawan|269|66
+Jiwat Ahir|466|67
+Zaiwan|613|68
+Jiwara|543|69
+Jiwanwal|226|70
+Jiwan Chak|226|71
+Jiwar|188|72
+Jiwa Bhedi|244|73
+Jiwan Bhander|342|74
+Jiwanpur|195|75
+Jiwand Kalan|109|76
+Jiwand Khurd|109|76
+Jiwanwal|215|77
+Jiwan|188|78
+Jiwadi Chhan|522|79
+Jiwanpura|477|80
+Jiwanwala|569|81
+Jiwanpura|294|82
+Jaivaram|586|83
+Jiwal|325|84
+Jiawan|97|85
+Jivandasuguda|526|86
+Jivajikhandrika|759|87
+Jiwanpura Muwara|176|88
+Jiwa Kalal Muwara|663|89
+Jiwanpur|663|90
+Jiwan Bigha|639|91
+Jiwakhera|443|92
+Jiwar|308|93
+Jiwana|351|94
+Jiwanpura|308|95
+Jiwakhera|308|95
+Jiwan Nagra|60|55
+Jivapur|317|96
+Jivagondanahalli|24|97
+Jivanhalli|328|98
+Jiwachhpur|371|99
+Jiwachhpur|372|100
+Jiwan|318|101
+Jiwachhpur|71|102
+Jiwachpur|372|103
+Jiwabigha|338|104
+Jiwachhpur|371|105
+Jiwanpur|123|106
+Jiwanpur|414|107
+Jivanamandoddi|495|108
+Jivipalli|281|109
+Jiwantaritoli|589|110
+Jivangulam|434|111
+Jiwati|587|112
+Jiwachhpur|371|113

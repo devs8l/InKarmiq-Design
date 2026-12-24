@@ -1,0 +1,132 @@
+|Deoria|Nyoma|Ambad|Karjat|Osmanabad|Akkalkot|Afzalpur|Jat|Haveri|Bundi|Jinnaram|Bharthana|Chhibramau|Nennel|Kupwara|Drugmulla|Naraingarh|Kotkasim|Bijnor|Warud|Morshi|Narsan|Modinagar|Rishabhdeo|Bhopalsagar|Dahegoan|Patiala|Rajpura|Ausa|Pali|Chincholi|Shikohabad|Patiyali|Etawah|Raver|Chunar|Sakaldiha|Chainpur|Betul|Kargahar|Darwha|Savner|Dataganj|Obra|Bahraich|Bhandara|Kaiserganj|Rudhauli|Muhammadabad Gohna|Khalilabad|Bansgaon|Nagseni|Dahi|Kukshi|Depalpur|Barwaha|Amirgadh|Palanpur|Gurur|Bichhiya|Shahade|Sadak Arjuni|Lanji|Birsa|Chalisgaon|Vaijapur|Sandila|Sirsi|Siddhapura|Makdon|Morang|Moman Badodiya|Raigarh|Pusour|Lakshmipur|Kurupam|Srikakulam|Bagidora|Barhara|Kavant|Sondawa|Dohad|Bagaha|Bhatpar Rani|Rashmi|Mairwa|Guthani|Shahpur|Barun|Rafiganj|Udupi|Sorab|Karkal|Alur|Bantwal|Kagaznagar|Khanpur|Mohanpur|Chintalamanepally|Nagamangala|Simri Bakhtiarpur|Shehera|Sulya|Vaishali|Masaurhi|Ben|Athmalgola|Khed|Chintamani|Ojili|Kersai|Pakar Tanr|Bano|Khuntpani|Palalahada|Kankadahad|Debagarh
+Karaj|IR||7
+Karjat|369||4||कर्जत
+Karjan|16||4
+Carazinho|BR||4
+Krzyki-Partynice|PL||4
+Cerejeiras|BR||3
+Karaj|269|1|2
+Karzok Goempa|160|2
+Karjat|362|3
+Karjat|364|4
+Karaj Khed|111|5
+Karajgi|44|6
+Karajgi|229|7
+Karajgi|598|8
+Karajgi|475|9
+Karjana|292|10
+Karjarla Khurd|678|11
+Kharjit ka Nagla|249|12
+Khera Jaispur|471|13
+Karji|683|14
+Karjhom|641|15
+Karjmi Baihk|641|15
+Kharaj Sab|641|16
+Kher Jattan|344|17
+Khera Jonal|345|18
+Khera Azizpura|301|19
+Karajgaon|479|20
+Karajgaon|479|21
+Khera Jat|531|22
+Kharjiwanpur|237|23
+Kharji|23|24
+Karjeli|282|25
+Karji|707|26
+Khera Jattan|104|27
+Kharajpur|104|28
+Karajgaon|367|29
+Karjal|44|6
+Kerajhiria|392|30
+Kharajkhed|229|31
+Kherja Shikmi Farida|470|32
+Khera Janak|612|33
+Khera Ajab Singh|249|34
+Karjot|205|35
+Karji|135|36
+Karjaunra|566|37
+Karji|544|38
+Karjav|544|38
+Karajgaon|315|39
+Kharej|76|40
+Karajgaon|1|41
+Karajghat|481|42
+Khera Jalalpur|295|43
+Karji|624|44
+Kharjahni Tal|336|45
+Karajkhera|313|46
+Kharjaha|336|47
+Karjhana|319|48
+Karjauli|466|49
+Kharjahna|634|50
+Karjahi|231|51
+Karjalli|774
+Krazile|585|52
+Karajvani|266|53
+Kharajna|266|54
+Karjoda|211|55
+Khera Jamniya|529|56
+Karja|331|57
+Karjoda|331|58
+Karrajhar|653|59
+Kharrajhir|142|60
+Karjai|370|61
+Kharjritola|365|62
+Kareja|335|63
+Kerjhari|335|64
+Karajgaon|205|65
+Kharaj|480|66
+Kharjai|205|65
+Khera Jajmau|220|67
+Karjgimane|18|68
+Karjagi|18|69
+Kherajamunia|21|70
+Karzang|174|71
+Karju|59|72
+Kerajhar|90|73
+Karrajor|90|74
+Karajolla|168|75
+Karja|753|76
+Karajada|40|77
+Karji|326|78
+Karja|305|79
+Kharajwat|667|80
+Karajwani|580|81
+Kharaj Moti|409|82
+Kharaj Nani|409|82
+Karjania|105|83
+Karjanian|269|84
+Karjiakhera|282|85
+Karjania|46|86
+Kareji|46|87
+Karjod|370|61
+Karja|305|88
+Kharjama|338|89
+Karjara|338|90
+Karje|494|91
+Karjikoppa|58|92
+Kerjebail|494|93
+Karjavalli|219|94
+Karaje|276|95
+Karji Bhimpur|707|96
+Kharaj|69|97
+Karjara|238|98
+Karjalli|707|99
+Karajirahalli|140|100
+Karjhil|71|101
+Khera Juna|108|102
+Karja|276|103
+Karjipane|276|103
+Kharjgaulia|15|104
+Kharjawan|103|105
+Karjara|123|106
+Karjan|103|107
+Karji|79|108
+Karjanapalli|491|109
+Karjamedu|759|110
+Karrajharia|395|111
+Karzidanr|395|112
+Karrajara|395|113
+Karjoli|52|114
+Kerjanga|553|115
+Kerjori|263|116
+Kharjanadhipa|599|117

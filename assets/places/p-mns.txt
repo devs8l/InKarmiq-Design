@@ -1,0 +1,322 @@
+|Ramtek|Mansurchak|Dharwad|Chandaka|Mansahi|Majalta|Sadar|Udaynarayanpur|Srinagar North|Kondapur|Maheshwaram|Andole|Ambala|Dataganj|Kalan|Sawayajpur|Takha|Etawah|Chakarnagar|Jaipur|Sanganer|Karsog|Muktsar|Zira|Solan|Radaur|Saraswati Nagar ST|Jagadhri|Saharanpur|Naugaon|Bijnor|Deori|Sikrai|Kairana|Yavatmal|Sadulshahar|Jhadol|Maur|Gangrar|Jansath|Ludhiana West|Khekada|Meerut|Bhalessa|Dehradun|Dhampur|Rampur|Aonla|Hapur|Lava|Sengaon|Khamanon|Rup Nagar|Kaithal|Bulandshahr|Khurja|Jevargi|Devadurga|Kandhar|Mukhed|Fatehabad|Munipally|Majholi|Jabalpur|Raichur|Mahavan|Porsa|Gandeed|Patiyali|Sepau|Farrukhabad|Shahjahanpur|Shahabad|Maksoodangarh|Etah|Akbarpur|Gaurihar|Phulpur|Nasrullaganj|Bah|Chakia|Dharni|Saidpur|Shahpur|Maunath Bhanjan|Durgawati|Bindki|Pathari|Narmetta|Jaisinagar|Rahatgarh|Fatehpur|Hinganghat|Raniganj|Jaunpur|Gyanpur|Bhadohi|Pindra|Tosham|Mohanlalganj|Purwa|Nagina|Laharpur|Bahraich|Mahasi|Kasimabad|Ikauna|Colonelganj|Gonda|Maharajganj|Haidergarh|Kaiserganj|Hasanpur|Sambhal|Dalmau|Bilari|Mankapur|Thailisain|Utraula|Keller|Harraiya|Jalalpur|Muhammadabad Gohna|Allapur|Pharenda|Gola|Kaptanganj|Soraon|Madhuban|Padrauna|Ghazipur|Nagseni|Dinanagar|Dharkalan|Firozpur|Khatauli|Gurdaspur|Batala|Kapurthala|Mukerian|Sitapur|Phillaur|Churah|Sihunta|Garhbor|Bhawarna|Sulah|Nadaun|Balh|Deoli|Siddhapura|Nalkheda|Makdon|Sagar|Thakurdwara|Sonkatch|Ukhimath|Nawabganj|Ramsanehighat|Tiloi|Musafirkhana|Gauriganj|Biswanathpur|Manjhi|Suar|Charpokhari|Kotra|Nainital|Hatpiplya|Udainagar|Bilaspur|Meerganj|Baheri|Sugauli|Nabinagar|Dinara|Bairia|Basopatti|Laukaha|Ron|Hosanagara|Ranibennur|Tumakuru|Koratagere|Doddaballapura|Hindupur|Sringeri|Chikmagalur|Mudigere|Vidyapati Nagar|Bhagwanpur|Hosdurga|Gora Bauram|Balia|Tirumakudalu Narasipura|Mantralayam|Khagaria|Sakleshpur|Somvarpet|Misrikh|Kozhikode|Ajitmal|Khanapur|Sirsi|Kutumba|Sherghati|Dobhi|Sabour|Mahagama|Pirpainti|Vaishali|Fatwah|Pranpur|Kako|Ekangarsarai|Hiranpur|Raja Pakar|Chehra Kalan|Hajipur|Nagar Nausa|Khusrupur|Chandi|Ben|Sakra|Jandaha|Bellamkonda|Mulug|Balapur|Bachannapet|Hardoi|Bilgram|Pusad|Maddur|Channapatna|Anekal|Shoolagiri|Yerpedu|Naidupet|Polur|Palladam|Angara|Torpa|Shaligram Ram Narayanpur Hunterganj|Barachatti|Jagannathpur|Balumath|Thethaitangar|Nanguneri|Kawakol|Dhanwar|Tisri|Bengabad|Baunsuni
+Ma'anshan|CN||6
+Mansilingan|PH||6
+Mansfield|GB||5
+Manas|KG||5
+Mansa|ZM||5
+Mansa|517||4
+Mansa|243||4
+Manasa|528||4
+Manesar|225||4
+Mansourah|DZ||4
+Mansoura|DZ||4
+Mansalay|PH||4
+Mansehra|PK||4
+Mansfield|US||4
+Manassas|US||4
+Mansfield City|US||4
+Mansfield|US||4
+Mansfield|US||4
+Mansar|481|1|3
+Mansur Chak|318|2|3
+Manshiyat al Qanatir|EG||3
+Mansfield Woodhouse|GB||3
+Manassas Park|US||3
+Menasha|US||3
+Mansur|264|3
+Mansingpatana|426|4
+Manshahi|411|5
+Mansar|22|6
+Manesar|68|7
+Mansuka|221|8
+Mansgam|39|9
+Mansanpalli|678|10
+Mansanpalli|376|11
+Mansanpalli|678|12
+Mansurpur|344|13
+Mansa Nagla|295|14
+Mansa Nagla|60|15
+Mansurpur|220|16
+Mansingh ka Nagla|249|17
+Mansingh ka Nagla|249|18
+Manse ka Pura|249|19
+Mansarampura|208|20
+Mansarovar|208|21
+Mansarpur|794
+Manshana|143|22
+Man Singhwala|478|23
+Mansurwal|244|24
+Mansar|45|25
+Mansurpur|638|26
+Mansurpur|638|27
+Mansapur|638|28
+Mansurpur|72|29
+Manshirpur|345|30
+Manshahpur|301|31
+Mansurbawari|73|32
+Mena Semla|439|33
+Mansura|699|34
+Mansingh Kotha|1|35
+Mansa Dhani|242|36
+Mansurdewa|244|24
+Manas|23|37
+Mansa Kalan|310|38
+Mansa Khurd|310|38
+Mansingh ka Khera|282|39
+Mansurpur|129|40
+Mansuran|153|41
+Mansurpur|561|42
+Mansabgarh|136|43
+Manhas|581|44
+Mansinghwala|569|45
+Mansurpur|301|46
+Mansurpur|82|47
+Mansa Rampur|322|48
+Mansurpur|701|49
+Mansong|703|50
+Mansyapura|773
+Mannas Pimpri|363|51
+Mansurpur|477|52
+Mansali|75|53
+Mansa Devi|75|53
+Manas|607|54
+Mansagarhi|294|55
+Mansurpur|294|56
+Manasungi|229|57
+Manasagal|91|58
+Mansinghwadi|121|59
+Manaspuri|121|59
+Manshakarga|121|60
+Mansapura|353|61
+Mansanpalli|678|62
+Mansakra|210|63
+Mansinghtola|210|64
+Manslapur|91|65
+Mansa|139|66
+Mansingh ka Pura|131|67
+Mansurpura|131|67
+Mansurpalli|150|68
+Mansa|612|69
+Mansuk|612|69
+Mansingh|612|69
+Mansurpura|440|70
+Mansa Nagla|246|71
+Mansurpur|60|72
+Mansurpur|220|73
+Mansakheri|228|74
+Mansurnagar|250|75
+Mansurpura|353|61
+Mansukh Purwa|464|76
+Mansukhpur|250|75
+Mansukh Purwa|286|77
+Mansurpur|348|78
+Manasa|63|79
+Mansukhpura|353|80
+Mansurpura|353|80
+Manshapur|566|81
+Mansudhaori|479|82
+Mansukhwa|236|83
+Mansinghpura|315|84
+Mansur Chak|466|85
+Mansurpur|544|86
+Mansurpur|245|87
+Manesa|12|88
+Mansing Tanda|688|89
+Maneshiya|73|90
+Manesia|73|91
+Mansurpur Shukrullah|245|92
+Mansurpur|245|92
+Mansurpurwa|245|92
+Mansinghpurwa|245|92
+Mansawli|9|93
+Mansaram ka Pura|97|94
+Manshahpur|200|95
+Mansajati Chak|200|95
+Manshahpur|467|96
+Manshahpur|467|97
+Mansapur|13|98
+Mansar Bas|306|99
+Mansab Khera|154|100
+Mansur Khera|20|101
+Mansa Khera|20|101
+Mansuri|301|102
+Mansab Purwa|47|103
+Mansa Purwa|336|104
+Mansa Purwa|336|105
+Mansurpur|336|104
+Mansab Purwa|336|104
+Mansiha|236|106
+Mansukha|358|107
+Mansa Dube|233|108
+Mansapur|233|109
+Mansa Khera|92|110
+Mansara|325|111
+Mansur Sarai|301|46
+Mansu Purwa|336|112
+Mansa Goshain|233|108
+Mansa Purwa|233|108
+Mansurpur|562|113
+Mansurpur|702|114
+Mansukhmau|92|115
+Mansurpur|132|116
+Mansaram Purwa|233|117
+Mansari|240|118
+Mansur Jot|463|119
+Mansa Dih|463|119
+Mansukhpur|233|117
+Manshiwar|621|120
+Mansapur|461|76
+Mansurnagar|319|121
+Mansurpur|461|76
+Mansurpur|461|122
+Mansara Buzurg|466|123
+Mansara Khurd|466|123
+Mansari|466|85
+Mansurganj|461|124
+Mansabgarh|465|125
+Mansurganj|465|110
+Mansur Chak|231|126
+Mansurganj|360|127
+Mansurabad|348|128
+Mansurpur|466|129
+Mansa Chhapra|360|130
+Mansapura|236|131
+Manas Dhumu|585|132
+Mansurah|226|133
+Mansa ka Purwa|348|128
+Mansaita|348|128
+Mansu|523|134
+Mana Singhwala|244|135
+Mansurpur|129|136
+Mansur Manj|226|137
+Mansurke|226|138
+Mansurwal|185|139
+Mansurpur|215|140
+Mansurpur|47|141
+Mansur Purwa|47|141
+Mansurpur|193|142
+Mansa|288|143
+Mansa Devi|288|144
+Mansinghji ka Gura|443|145
+Mansimbal|188|146
+Mansha Purwa|325|92
+Mansimbal|188|147
+Mansoli|222|148
+Mansai|143|149
+Mansinghpura|26|150
+Mensi|18|151
+Manasa|669|152
+Manshapur|72|29
+Manasa|21|153
+Mansara|58|154
+Menasagaru|58|154
+Mansurpur|132|155
+Manasa|268|156
+Mansuna|527|157
+Mansa|336|105
+Mansa Dih|336|105
+Mansari|336|105
+Mansapur|336|105
+Mansapur|325|158
+Mansaram|325|159
+Mansahipur|700|160
+Man Shahipur|700|161
+Mansaram|700|162
+Manska|190|163
+Manastara|190|7
+Mansath|66|164
+Mansar|66|122
+Mansurpur|82|165
+Mansagar|305|166
+Manasi|23|167
+Manswar|124|168
+Manasa|268|169
+Mansinghpura|268|170
+Mansurpur|82|171
+Mansurganj|322|172
+Mansurganj|322|173
+Mansingha|95|174
+Mansara|338|175
+Mansabigha|338|175
+Mansinha Dehri|76|176
+Man Singh Chhapra|332|177
+Mansinghpatti|152|178
+Mansapur|152|179
+Menasgi|476|180
+Menase|58|181
+Mensinhal|475|182
+Mensandra|24|183
+Mansandra|24|184
+Menashi|329|185
+Manesamudram|758|186
+Menaskodagi|284|187
+Menase|284|187
+Menasinamalledevarahalli|284|188
+Mensumakki|284|189
+Mansinghpur|69|190
+Mansarpur|318|191
+Menasinadu|283|192
+Mansara|273|193
+Manserpur|318|194
+Menasi Kyatharahalli|127|195
+Mansala|162|196
+Mansi|413|197
+Menasmakki|219|198
+Menasa|172|199
+Mansurnagar|47|200
+Manassheri|165|201
+Mansukhpur|462|202
+Manasapur|317|203
+Mensigadde|18|204
+Mansara|338|205
+Mansa Bigha|238|206
+Mansidih|238|207
+Mansarpur|314|208
+Mansura|396|209
+Mansarpur|314|210
+Mansurpur|15|211
+Mansinghpur|103|212
+Mansuka|411|213
+Mansur Chak|406|214
+Mansinghpur|123|215
+Mansingpur|457|216
+Mansurpur|15|191
+Mansinghpur|15|217
+Mansurpur Halia|15|218
+Mansinghpur Rajauli|15|219
+Mansurpur|15|217
+Mansinghpur|123|220
+Mansurpur|103|221
+Manshapur|123|222
+Mansa Bigha|123|223
+Mansurpur|128|224
+Mansinghpur Bijrauli|15|225
+Mannesultanpalem|752|226
+Mansharabad|677|227
+Mansurabad|376|228
+Mansanpalli|688|229
+Mansurnagar|220|73
+Mansaram Purwa|220|230
+Mansa Khera|220|231
+Mansala|1|232
+Menasigeri|140|233
+Menasinhalli|495|234
+Menasiganhalli|328|235
+Menasandoddi|487|236
+Mannasamudram|759|237
+Menskura|759|238
+Mansurabad|430|239
+Manasipalaiyam|629|240
+Mansu|81|241
+Mansatoli|618|242
+Mansa Chak|589|243
+Mansadih|238|244
+Manasai|52|245
+Mansingha|398|246
+Mansatoli|395|247
+Manshola|469|248
+Mansagar|119|249
+Mansadih|235|250
+Mansadih|235|251
+Mansinghdih|235|252
+Manesar|556|253

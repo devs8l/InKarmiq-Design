@@ -1,0 +1,146 @@
+|Vikas Nagar|Ferrargunj|Harbhanga|Dehradun|Khurai|Sanganer|Bidhuna|Phagi|Naraingarh|Mandawa|Niwai|Barnala|Joura|Samrala|Mathura|Loha|Kandhar|Aliganj|Sarmathura|Chhibramau|Tirwa|Tilhar|Sawayajpur|Sikandra|Phulpur|Bah|Sadar|Durgawati|Zamania|Pailani|Bindki|Fatehpur|Rahatgarh|Gopadbanas|Ajaigarh|Jaunpur|Kothi|Narayanganj|Mirzapur|Purwa|Nanpara|Ikauna|Gonda|Adhaura|Mohanlalganj|Nagina|Rae Bareli|Tiloi|Khaga|Kanpur|Unchahar|Tarabganj|Amethi|Balrampur|Tulsipur|Mankapur|Itwa|Domariyaganj|Bikapur|Faizabad|Harraiya|Bhiti|Akbarpur|Ghanghata|Jalalpur|Pharenda|Sagri|Gola|Bansgaon|Kunda|Ghosi|Ghazipur|Mohammadabad|Shahnagar|Soraon|Bichhiya|Paraswada|Birsa|Poundi Uproda|Saragaon|Bagbahra|Sitapur|Alampur|Majheen|Jogindarnagar|Sundarnagar|Fatehgarh Sahib|Hindoli|Siana|Atrauli|Ramsanehighat|Colonelganj|Lalganj|Punasa|Garud|Tamkuhi Raj|Chainpur|Dinara|Rajpur|Nawadiha Bazar Nawadiha|Rafiganj|Tirthalli|Belur|Lakhnaur|Kumarkhand|Sakleshpur|Chanan|Dharhara|Shambhuganj|Bhatkal|Sagar|Baisa|Masaurhi|Hilsa|Islampur|Bhagwanpur|Ben|Powayan|Namkum|Angara|Tamar I
+Harbin|CN||7
+Harburg|DE||5
+Herborn|DE||4
+Harbu|ET||4
+Herblay-sur-Seine|FR||4
+Harbel|LR||4
+Harbatpur|569|1|3
+Herbertabad|339|2
+Harbhanga|556|3
+Harbhajwala|569|4
+Harbanswala|569|4
+Harbanspur|73|5
+Harbanspura|208|6
+Harbanspur|462|7
+Harbanspura|208|8
+Harbon|344|9
+Har Bhar|196|10
+Harbavta|26|11
+Harbanspura|519|12
+Harbansi|131|13
+Harbanspura|153|14
+Harbal Ka Nagla|139|15
+Harbal|121|16
+Harbal|121|17
+Harbeh Garhia|250|18
+Harbhul ka Pura|440|19
+Harbhanpur|471|20
+Harbatiapur|471|21
+Harbhanpur|471|21
+Harbhanpur|60|22
+Harbanspur|220|23
+Harbanspur|464|24
+Harbhanpur|348|25
+Harbaks Gurja|353|26
+Harbanspur|13|27
+Harbanspur|353|26
+Harballabhpur|544|28
+Harballampur|236|29
+Harbanspur|330|30
+Harbanspur|245|31
+Harbanspur|245|32
+Harbanspura|73|33
+Harbaro|55|34
+Harbanspur|107|35
+Harbaspur|200|36
+Harbatpur|65|37
+Harbanspur|142|38
+Harbanspatti|135|39
+Harballampur|13|27
+Harbans Khera|20|40
+Harbaspur|336|41
+Harbanspur|358|42
+Harbans Purwa|233|43
+Harbhog|544|44
+Harbans Khera|154|45
+Harbanswala|301|46
+Harbans Khera|92|47
+Harbans Lal Purwa|700|48
+Harballampur Ghuri|245|49
+Harbaspur|186|50
+Harbanspur|233|43
+Harbandhanpur|92|51
+Harbanspur|92|51
+Harbans Singh|233|52
+Harbanspur|700|53
+Harbans Dih|463|54
+Harbaspur|463|55
+Harbaspur|463|54
+Harbanspur Wiran|233|43
+Harbanspur|463|55
+Harbhajan Purwa|233|56
+Harbandhanpur|359|57
+Harbandanpur|359|58
+Harbanspur|233|52
+Harbaspur|248|59
+Harbas|248|60
+Harbans Purwa|319|61
+Harbaspur|461|62
+Harbanspur|319|61
+Harbanspur Buzurg|319|61
+Harbanspur Khurd|319|61
+Harbaspur|461|63
+Harbanspur|634|64
+Harbaria|461|65
+Harbanspur|465|66
+Harbalampur|337|67
+Harbanspur|231|68
+Harhabhar|231|69
+Harbanspur|97|70
+Harbanspur|466|71
+Harbailampur|236|72
+Harballampur|236|73
+Harbanspura|107|74
+Harbanspur|348|75
+Harrabhat|142|76
+Harrabhat|335|77
+Harrabhattola|335|78
+Harrabhat|335|78
+Harrabhata|392|79
+Harrabhata|408|80
+Harabandh|417|81
+Harbanspur|47|82
+Harbas Purwa|325|32
+Harbaapur|325|32
+Har Balakrupi|188|83
+Harbah|188|84
+Hara Bagh|143|85
+Harabagh|143|86
+Harbanspur|477|87
+Harabgarh|292|88
+Harbhanpur|294|89
+Harbanspur|349|90
+Harbanspur|325|91
+Harbariya Purwa|233|92
+Harbanspur|97|93
+Harbanspura|253|94
+Harbagar|450|95
+Harbar|450|95
+Harbanspatti|360|96
+Harbhonga|110|97
+Harbanspur|76|98
+Harbanspur|76|99
+Harbe|110|100
+Harbansa|338|101
+Herbailu|58|102
+Harabihalli|219|103
+Harbhanga|152|104
+Harbola|372|105
+Harbidikeri|219|106
+Harbanspur|416|107
+Harbanskita|130|108
+Harbanspur|550|109
+Herbudki|18|110
+Herbettu|58|111
+Harbhanga|94|112
+Harbanspur|103|113
+Harbanspur Koniapar|123|114
+Harbanspur|123|115
+Harbanspur Banthu|15|116
+Harbans Bigha|123|117
+Harballabpur|60|118
+Harbul|81|119
+Harrabera|81|120
+Harbagarh|81|121
+Harba|81|121

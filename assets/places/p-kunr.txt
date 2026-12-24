@@ -1,0 +1,263 @@
+|Konark|Barhi|Bhuj|Kanjipani|Raidih|Sainthia|Kuwaria|Kishni|Amritpur|Etawah|Bidhuna|Shahgarh|Alampur|Naraingarh|Pavta|Kamrau|Gogunda|Sangrur|Sikandrabad|Choppadandi|Eligaid|Kiraoli|Palari|Durg|Garhakota|Damoh|Patan|Shahpura|Bahoriband|Sirsaganj|Farrukhabad|Shahabad|Maksoodangarh|Phulpur|Kulpahar|Mugalsarai|Sakaldiha|Karera|Sheosagar|Obra|Bhagwanpur|Ketar|Lakhani|Arjuni Morgaon|Pandu|Khurai|Bahari|Fatehpur|Kareli|Raniganj|Jabera|Nagod|Ghorawal|Machhlishahr|Mariahu|Kerakat|Dhaurahara|Chenari|Boniyar|Kaiserganj|Sahaswan|Bilsi|Tarabganj|Gonda|Medak|Konaraopet|Domariyaganj|Bansi|Chinnakodur|Mankapur|Akbarpur|Bhiti|Nizamabad|Naugarh|Campierganj|Pharenda|Lalganj|Mehdawal|Khalilabad|Ghanghata|Khajni|Gorakhpur|Rudrapur|Bansgaon|Gola|Barhaj|Ghosi|Salempur|Teonthar|Bara|Pamgarh|Sitapur|Biswan|Atholi Paddar|Mohla|Pangi|Dongargaon|Pandariya|Nandghat|Tilda|Bindranavagarh Gariyaband|Chhura|Mainpur|Bhandaria|Meerut|Nanpara|Mahasi|Ramsanehighat|Tiruporur|Mentada|Seskhal|Gummalakshmipuram|Manjhi|Jagdishpur|Arrah|Sahar|Udwant Nagar|Mavli|Kosya Kutauli|Garud|Ramnagar|Phulwaria|Guthani|Kanda|Jogapatti|Gangolihat|Chanpatia|Majhaulia|Budaun|Dataganj|Bhagwanpur Hat|Raxaul|Sugauli|Chakia Pipra|Kesaria|Sasaram|Barun|Dinara|Dumaria|Rafiganj|Lawalaung|Katkamsandi|Belur|Payyannur|Itkhori|Ghoghardiha|Biraul|Alur|Khaira|Misrikh|Koyilandi|Bharthana|Srirampur|Bhatkal|Hajipur|Harischandrapur I|Khargram|Hardoi|Badvel|Shoolagiri|Denkanikottai|Santhipuram|Natrampalli|Vellore|Polur|Galiveedu|Chandra Sekhara Puram|Vontimitta|Tindivanam|Anthiyur|Edappadi|Sankari|Thiruvaiyaru|Kuthalam|Ratu|Torpa|Kanke|Namkum|Angara|Rania|Chainpur|Bishunpur|Latehar|Peshrar|Senha|Sisai|Bero|Bharno|Basia|Thethaitangar|Palkot|Gumla|Laikera|Thottiyam|Krishnarayapuram|Dharapuram|Melur|Sivaganga|Mudukulathur|Kilakarai|Kadaladi|Devakottai|Tiruvadanai|Ariyalur|Villianur|Peraiyur|Kadayampatti|Rasipuram|Musiri|Perambalur|Saraikela|Gangavalli|Baria|Barkatha|Dhanwar|Markacho|Pirtanr|Manamunda|Banigochha
+Kunri|PK||5
+Konarak|IR||4
+Conroe|US||4
+Coon Rapids|US||4
+Konarka|427|1|3
+Konra|218|2|3
+Kunria|191|3
+Kuanr|179|4
+Konrra|447|5
+Konri|296|6
+Kuanria|443|7
+Kunri|146|8
+Konria|246|9
+Kunera|249|10
+Konrai|462|11
+Khonra|73|12
+Koneru|686|13
+Kaunr Majra|344|14
+Kuner|208|15
+Kuner|51|16
+Konrau|23|17
+Kunran|67|18
+Kaonra|294|19
+Konerpalli|182|20
+Konraopet|680|21
+Kaunrai|353|22
+Konari|652|23
+Konari|257|24
+Kunrai|73|25
+Konrasa|274|26
+Kunra|274|26
+Kunra|210|27
+Kunra|210|28
+Kunra|543|29
+Kunran|210|27
+Khonrai Ajnaura|470|30
+Kaunrapur|246|31
+Kaunharia|220|32
+Kunrai Maru|228|33
+Kunri|228|33
+Konar|348|34
+Khonaria|564|35
+Konrah Khurd|566|36
+Konhrapur|566|37
+Kunr|57|38
+Kaunrua|566|37
+Konar|76|39
+Kunrwa|624|40
+Kunrwa|544|41
+Khonhar|458|42
+Khunari|313|43
+Konhargaon|365|44
+Kunrwa Khurd|110|45
+Kunrwa Kalan|110|45
+Konrasa|73|46
+Kunri|55|47
+Kaunrerwa|245|48
+Kunri|120|49
+Keonra Kalan|97|50
+Konrta|274|51
+Konrar|65|52
+Konhartha|624|53
+Kaunraha|200|54
+Kunarpur|200|54
+Kunhara|200|55
+Kunriapur|200|56
+Kunr|200|56
+Kaunrapur|175|57
+Kunrwa|76|58
+Kounrali|324|59
+Kunari|336|60
+Kunari Bangla|336|60
+Kunri Kamsahay|295|61
+Kunri|295|62
+Kunria|233|63
+Kaunrahi|233|64
+Konraopet|137|65
+Konaraopet|679|66
+Konari|359|67
+Konhri|359|68
+Kunharwa|233|63
+Konraopalli|677|69
+Kunropur|233|70
+Konrhia|461|71
+Konrhia|461|72
+Kaunra|461|71
+Konhraura|337|73
+Kunrja|359|68
+Kunria|359|74
+Kunrighat|231|75
+Kunri|231|75
+Kunharpurwa|465|76
+Kaunra|97|77
+Kunri Munmun|634|78
+Kunri Mafi|634|79
+Kunria|634|80
+Konraicha|634|80
+Kunarpar|231|81
+Kunrwa|231|82
+Kunra Bharat|231|81
+Konrha|231|81
+Konrar|269|83
+Konhra|231|84
+Konrar Tiwari|231|85
+Konrar Nilkanth|231|85
+Konrar Pande|231|85
+Khunra|269|86
+Konarhi Tal|466|87
+Kunrawar Tara|269|88
+Kunrhi|78|89
+Konri|348|90
+Konar|408|91
+Konrari|47|92
+Konrasa|47|93
+Kunhar|585|94
+Khunera|747|95
+Kunar|288|96
+Konari|84|97
+Konrapuri|412|98
+Kunra|655|99
+Konari|89|100
+Konaribahra|656|101
+Konradadar|656|102
+Konari|656|103
+Koenartanr|458|104
+Kunrka|136|105
+Kunharki|336|106
+Kunri|336|107
+Kunrsanra|325|108
+Konerikkuppam|718|109
+Kuneru|377|110
+Kuneru|767
+Kuneruvalasa|404|111
+Kuneru|753|112
+Kaunru Dhaunru|66|113
+Kaunra|305|114
+Kunriya|305|115
+Kunrwa|305|116
+Konhara|305|117
+Kunri|23|118
+Kuanrab|124|119
+Kunarkhal|450|120
+Kunriya|105|121
+Kunar Bhatua|232|122
+Kunresar|46|123
+Kunera|450|124
+Konhra|105|125
+Kunari|100|126
+Kuanr|105|127
+Konhradih|105|128
+Kunria|105|128
+Kunar|295|129
+Kaunr|295|130
+Konrar|46|131
+Khonrwa|95|132
+Khonra|95|133
+Kunarpur|95|134
+Kunar|95|134
+Kunrwa|95|135
+Kunriya|95|134
+Kunrwa|76|136
+Kunrwa|338|137
+Kunrwa|110|27
+Kunr|76|138
+Kunria|238|139
+Kunar Bigha|338|140
+Keonratanr|589|141
+Konhar|218|142
+Konerlu|219|143
+Kunnariyam|289|144
+Koenra|589|145
+Konrya|238|48
+Khonra Ahar|218|2
+Konratoli|218|2
+Kunrwa|218|2
+Konar|152|146
+Konrhli|273|147
+Kunarhalli|219|148
+Konratanr|549|149
+Kunera|47|150
+Kunnaramvelli|165|151
+Kunra|249|152
+Konaram|680|153
+Konar|18|154
+Kunara Ghat|15|155
+Konar|144|156
+Kunrepara|418|157
+Konhar|220|158
+Konara|220|158
+Konarajupalle|278|159
+Koneripalli|487|160
+Koneriagraharam|487|161
+Konerikuppam|281|162
+Konerikuppam|722|163
+Konerikavundankottayi|429|164
+Kunrani|429|164
+Konerikudisai|430|165
+Konareddigaripalle|736|166
+Konarajupalle|98|167
+Konarajupalli|278|168
+Konerikuppam|432|169
+Konerinatham|432|169
+Konareddipalaiyam|489|170
+Konerippatti|70|171
+Konerippatti|70|172
+Konerirajapuram|31|173
+Konerirajapuram|723|174
+Koenartoli|81|175
+Konhratoli|618|176
+Koenartoli|81|177
+Koenartoli|81|178
+Koenribera|81|178
+Koenardih|632|85
+Koenardih|81|179
+Koenara|618|180
+Kunrkel|447|181
+Koenartoli|447|182
+Koenartoli|447|5
+Khonrhatoli|447|181
+Koenaritoli|398|183
+Koenartoli|399|184
+Koenartoli|399|185
+Konritoli|447|186
+Konrekera|447|186
+Konrhatoli|81|187
+Konrekera|447|188
+Konharatoli|447|189
+Konretoli|395|190
+Konrekera|447|191
+Konarkitoli|447|191
+Koenara|447|192
+Koenartoli|447|189
+Kunarmal|401|193
+Kunrakkampatti|27|194
+Konerippatti|490|195
+Koneripatti|629|196
+Kunnarampatti|151|197
+Kunarankudipatti|151|197
+Konerinattam|434|198
+Koneriyendal|83|199
+Koneri|83|200
+Koneri Marakkayarpattanam|83|201
+Konerivayal|434|202
+Konerikkottai|83|203
+Koneriendal|83|203
+Konerirayapuram|486|204
+Konerikuppam|99|205
+Kunnarpatti|151|206
+Konreddiyur|70|207
+Konerippatti|355|208
+Koneripatti|27|209
+Koneripalaiyam|379|210
+Kuanrdahi|455|211
+Konerippatti|70|212
+Kaonrikora|179|213
+Kunhara Kalan|218|214
+Kunhara Khurd|218|214
+Konraranr|235|215
+Konradih|594|216
+Koenartoli|235|217
+Kuanrpara|556|218
+Konari|555|219

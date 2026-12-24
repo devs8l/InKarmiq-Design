@@ -1,0 +1,61 @@
+|Parajang|Nagrota|Bangalore (North)|Chhatri|Nakodar|Derapur|Kasimabad|Ner|Kurwai|Raniganj|Bhadohi|Mirzapur|Sadar|Najibabad|Sakri|Sandila|Umarkhed|Tilhar|Utraula|Lambhua|Mehnagar|Maharajganj|Ghanghata|Samba|Bhokardan|Shahkot|Kannad|Rengakharkala|Krishangarh|Salon|Musafirkhana|Andar|Boipariguda|Kashipur|Chhindgarh|Jiyyammavalasa|Beltangady|Bantwal|Puttur|Chauparan|Benipatti|Madikeri|Barari|Jokihat|Kolar|Sulthanbathery|Fatehpur|Bishungarh
+Ferraz de Vasconcelos|BR||5
+Pherzawl|715||4
+Perez|AR||4
+Frejus|FR||4
+Przemysl|PL||4
+Przedmiescie Olawskie|PL||4
+Przymorze Wielkie|PL||4
+Przeworsk|PL||3
+Przasnysz|PL||3
+Parjang|263|1
+Parjgirain|202|2
+FrazerTown|328|3
+Pharaj|143|4
+Parjian Bihari|193|5
+Parjani|464|6
+Parjipah|236|7
+Parjana|1|8
+Perjakheri|12|9
+Prajapatpur|97|10
+Prajapatpur|467|11
+Parjapatpur|135|12
+Parjanpur|13|13
+Farzpur|301|14
+Perajpur|262|15
+Praji Khera|220|16
+Parjan|1|17
+Para Jharsa|60|18
+Farzand Chaudhri|463|19
+Parjun Patti|38|20
+Parjapatpur|337|21
+Farzand Ali Jangal|465|22
+Parjapatpur|634|23
+Parjani|597|24
+Perjapur|362|25
+Parjian Kalan|193|26
+Parjian Khurd|193|26
+Parjra Khurd|480|27
+Parjhujhola|412|28
+Parjli|45|29
+Parj|92|30
+Parezpur|700|31
+Pareji|46|32
+Parjaguda|168|33
+Parjaguda|404|34
+Parjapada|658|35
+Parajupadu|753|36
+Perjinaya|276|37
+Peraje|276|38
+Perji|276|39
+Parjabad|218|40
+Parjuar|152|41
+Peraje|768
+Peraje|172|42
+Perze|276|39
+Parjaili|411|43
+Parhejpur|373|44
+Perjanahalli|170|45
+Parjimmolu|356|46
+Prajapatia|410|47
+Par Joriatoli|218|48

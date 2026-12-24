@@ -1,0 +1,277 @@
+|Pennagaram|Udupi|Silonijan|Penagalur|Hnahthial|Sungro|Sinnar|Parli|Barshi|Kalpa|Zemithang Circle|Dapoli|Renapur|Kanksa|Pattan|Akhnoor|Jammu|Dhami|Kalan|Nainital|Tamenglong|Morangi|Pebbair|Chandrugonda|Vasmath|Margherita|Bhandari Pokhari|Chachyot|Pangna|Nirmand|Gadarwara|Gangrar|Ghanari|Sindkhed Raja|Ludhiana East|Ghansawangi|Mantha|Gangakhed|Lawan|Kalburgi|Gunderdehi|Purna|Loha|Nanded|Bhainsa|Kandhar|Dharmabad|Arni|Ghatanji|Yavatmal|Pangal|Chhibramau|Nalgonda|Anumula|Bijawar|Nasrullaganj|Ichhawar|Rehti|Malegaon|Betul|Bhabua|Bhainsdehi|Tumsar|Karanja|Barshitakli|Dhurki|Kinwat|Gairatganj|Badi|Lonar|Bazarhatnoor|Jainoor|Sirmour|Mauganj|Nagod|Unchahara|Kothi|Tendukheda|Majhgawan|Sindewahi|Sakri|Washim|Hingoli|Aundha Nagnath|Pusad|Nizamabad Rural|Kunda|Thana Mandi|Bhopalpattnam|Bhamragad|Usur|Bhalessa|Samba|Dinga Amb|Allahabad|Jalalabad|Billawar|Pathankot|Dharkalan|Bhavra|Basohli|Akkalkuwa|Sanawad|Sillod|Buldana|Bichhiya|Patti|Gondiya|Kirnapur|Amgaon|Salekasa|Pasan|Vaijapur|Korba|Pamgarh|Lakhimpur|Pukhri|Ambagarh|Chhuriya|Thural|Lad Bharol|Sarawati Nagar|Pauri|Pottangi|Dwarakatirumala|Pachrukhi|Butchayyapeta|Chilakaluripet H O Purushotha Patnam|Sadar|Lanjigarh|Ambadala|Mathili|Kalyanasingpur|Rayagada|Bhairabsingipur|Machh Kund|Padua|Sunabeda|Seskhal|Gummalakshmipuram|Kotagarh|Brahmanigaon|Gunupur|Janakavarampanguluru|Ponneri|Jangareddigudem|Betalghat|Jobat|Ramgarh|Harsidhi|Hatpiplya|Kannod|Satwas|Ashta|Puttur|Sulya|Lakhisarai|Chautham|Tiryani|Tekumatla|Kamalapur|Tikari|Borio|Hardoi|Srinivaspur|Nallampalli|Gudiyatham|Yerpedu|Renigunta|Kalavai|Gingee|Sriperumbudur|Sulthanbathery|Tirur|Perinthalmanna|Chavakkad|Talappilly|Varkala|Nedumangad|Thiruvananthapuram|Kodumudi|Kangeyam|Thirukkuvalai|Bundu|Murhu|Raidih|Thethaitangar|Jaldega|Bano|Natham|Devakottai|Manjhari|Parajang|Sarankul|Barhat|Gochhapada|Phiringia|Daringbadi|Tikabali|Tarasingi|Pangchao SDO|Fatehpur
+Fengxiang|CN||7
+Pengze|CN||6
+Fenghuang|CN||6
+Fengshan|TW||6
+Panguila|AO||5
+Pengpu|CN||5
+Fengcheng|CN||5
+Fengcheng|CN||5
+Fengcheng|CN||5
+Fangchenggang|CN||5
+Pangkalpinang|ID||5
+Pangkalanbuun|ID||5
+Panagar|210||4
+Pangin|645||4
+Fengolo|CI||4
+Panguipulli|CL||4
+Pengcheng|CN||4
+Panghai|CN||4
+Fengyi|CN||4
+Fengrun|CN||4
+Fengkou|CN||4
+Fengjia|CN||4
+Fenggao|CN||4
+Fenggang|CN||4
+Fangshan|CN||4
+Fangcun|CN||4
+Fangcheng|CN||4
+Fenghua|CN||4
+Fengping|CN||4
+Pena Grande|ES||4
+Pangururan|ID||4
+Pangkalan Brandan|ID||4
+Panglong|MM||4
+Pangil|PH||4
+Peng Siang|SG||4
+Pennagaram|265|1|3
+Pangi|288||3|T
+Penagalur|736||3|T
+Pangchao SDO|706||3|T
+Pangin EAC|645||3|T
+Pango Aluquem|AO||3
+Panagyurishte|BG||3
+Fengling|CN||3
+Fengping|CN||3
+Fengle|CN||3
+Pangkham|MM||3
+Pangtara|MM||3
+Pengerang|MY||3
+Pangala|494|2|2
+Phangchogaon|183|3
+Penagaluru|736|4
+Pangzawl|733|5
+Pangti|3|6
+Pangri|482|7
+Pangri|297|8
+Pangri|44|9
+Pangi|174|10
+Pangchen|636|11
+Pangari|79|12
+Pangaon|367|13
+Pangaon|44|9
+Panagarh|709|14
+Pangandpur|324|15
+Pangiari|202|16
+Panghal|202|17
+Pangloha|53|18
+Pangaha Nagla|60|19
+Pangot|124|20
+Pangkibot|538|21
+Phangchagaon|385|22
+Pangara|779
+Pangal|692|23
+Penagadapa|689|24
+Pangra|363|25
+Pengri|391|26
+Pengree|391|26
+Pangira|423|27
+Pangliur|143|28
+Phangwar|143|28
+Pangna|143|29
+Panagli|163|30
+Pangiana|787
+Panagar|120|31
+Phangniya|282|32
+Pango Rajput|444|33
+Pangarkhed|293|34
+Panglian|153|35
+Pangra|362|36
+Pangra Tanda|362|36
+Pangri Gosai|362|37
+Pangri|106|38
+Pangaon|652|39
+Panegaon|229|40
+Pangri|653|41
+Pangra Lasina|106|42
+Pangri|121|43
+Pangri|121|44
+Pangra|691|45
+Pangri|691|45
+Pangra|121|46
+Pangri|121|47
+Pangri|1|48
+Pangdi|1|49
+Pangdi|1|50
+Pangal|692|51
+Pangawan|471|52
+Pangal|122|53
+Panguvankunta Tanda|122|54
+Panguvankunta|122|54
+Panagar ka Purwa|286|55
+Panagar|286|55
+Pangri|63|56
+Phangia|63|57
+Pangara|63|58
+Pangur|361|59
+Pangra|315|60
+Pangaiyan|544|61
+Phangra|315|62
+Pangdi|313|63
+Pangri Navghare|361|59
+Pangri Tanda|361|59
+Pangri Akhand|361|59
+Pangavhan|361|64
+Pangri|350|65
+Panghatwa|458|66
+Pangarhpanad|121|67
+Pengawan|88|68
+Panagar|88|69
+Pangri|293|34
+Pangar|293|70
+Pangdi|354|71
+Pangri|707|72
+Pangarhi Khurd|78|73
+Pangarhi Kalan|78|73
+Pangawan|78|74
+Pangarru|65|75
+Pangara|65|76
+Pangari|65|76
+Pangarra|65|77
+Panagar|274|78
+Panghati|65|79
+Pangri|587|80
+Pangan|262|81
+Pangarkhed|361|82
+Pangri|363|83
+Pangra|363|83
+Pangra|363|84
+Pangarwadi|1|85
+Pangra|115|86
+Pangaon|97|87
+Pangai|87|88
+Pengunda|586|89
+Pengundatola|586|89
+Pengunda|366|90
+Panganpalli|586|91
+Panglanar|581|92
+Pangdaur|597|93
+Phengiyari|597|93
+Paengiyari|180|94
+Panghat|348|95
+Phangianwala|520|96
+Panghah|180|97
+Phangoli|523|98
+Phango|523|99
+Pangura|580|100
+Panagar|180|101
+Pangala|523|99
+Pangrapani|370|102
+Phangaon|529|103
+Pangri|480|104
+Pangarkheda|293|105
+Pangri|142|106
+Pangota|524|107
+Pangri|365|108
+Pangaon|335|109
+Pangaon|365|110
+Pangaon|365|111
+Pangaontola|365|110
+Pangawa|392|112
+Pangavhan|480|113
+Pengchula|392|114
+Pangaon|408|115
+Pangi Kalan|175|116
+Pangi Khurd|175|116
+Panglon|288|117
+Pangri|747|118
+Pangri Kalan|84|119
+Pangri Khurd|84|119
+Phangair|188|120
+Pangun|143|121
+Pangula Dogri|53|122
+Pang|240|123
+Pangavalasa|168|124
+Pangidigudem|741|125
+Pengwara|46|126
+Pangidi|735|127
+Pangulurvaripalem|752|128
+Pengsur|190|129
+Pengsur|190|130
+Pangadi|404|131
+Pangamu|403|132
+Pangali|404|133
+Pangali|404|134
+Pangiguda|168|135
+Pangiputtu|168|136
+Pangiputtu|168|137
+Pangiputtu|168|138
+Pangurbai|404|139
+Pengava|753|140
+Pangama|402|141
+Pangama|402|142
+Pangavada|404|143
+Panguluru|738|144
+Pangambedu|422|145
+Pangidigudem|741|146
+Pang|124|147
+Pangola|580|148
+Pangrari|124|149
+Phanghata|95|150
+Phangti|268|151
+Pangara|268|152
+Pangari|268|153
+Pangri|63|154
+Pangali|276|155
+Panegundi|276|156
+Panghara|416|157
+Phango|413|158
+Pangri Madra|707|159
+Pangadipalli|687|160
+Pangadipalli|693|161
+Fenagi|238|162
+Pangdo|456|163
+Peng|220|164
+Pengasandra|170|165
+Pennaganahalli|265|166
+Pangunattam|265|166
+Pangarasikuppam|429|167
+Panguru|759|168
+Pennagadam|759|169
+Pennagaram|720|170
+Pennagar|432|171
+Pangalapattu|431|172
+Pangaleri|356|173
+Panganniyur|145|174
+Panga|145|175
+Penagam|485|176
+Pangarapilli|485|177
+Pangampovika|473|178
+Pangod|473|179
+Pangapara|473|180
+Pengulam|473|178
+Pangalakattur|489|181
+Pangampalaiyam|629|182
+Pangal|380|183
+Pangura|81|184
+Pangula|618|185
+Pangutoli|447|186
+Panginpahar|395|187
+Pangurtoli|395|188
+Pangur|395|189
+Pangu Servaikkaranpatti|488|190
+Pangkattankudi|434|191
+Pangur|432
+Panga|52|192
+Pangatira|263|193
+Pangaon|555|194
+Penghi|549|195
+Pangapaju|402|196
+Penagiri|402|197
+Pangamaha|402|197
+Pangamaha|402|198
+Pennagobiri|402|199
+Pengujhola|241|200
+Pangchau|706|201
+Pang|188|202
+Pangri|775

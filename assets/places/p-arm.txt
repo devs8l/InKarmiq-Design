@@ -1,0 +1,90 @@
+|Chhatargarh|Gharsana|Armori|Okhamandal|Sardarshahar|Srinagar North|Raipur Rani|Jirapur|Dondi|Muddebihal|Shikohabad|Bhogaon|Kalan|Kaiserganj|Tarabganj|Shahoora|Banihal|Gurur|Patan|Dongargaon|Laharpur|Sitapur|Korchi|Mohla|Marwahi|Sinapali|Siddhapura|Gummidipoondi|Jhabua|Petlawad|Baberu|Harpanahalli|Ranibennur|Hosanagara|Beltangady|Mudigere|Kanha Chatti|Jainagar|Surajgarha|Arkalgud|Virajpet|Sagar|Dhanarua|Rayachoti|Srinivaspur|Bangarapet|Tirupathur|Gandlapenta|Vythiri|Sankari|Kinathukadavu|Ariyalur|Patratu|Bermo|Gumla|Lapung|Thiruvattar|Gujiliamparai|Dindiguleast|Vedasandur|Oddanchatram|Budalur|Karaikkudi|Thirumayam|Ilayangudi|Devakottai|Tirukkoyilur|Yercaud|Rasipuram
+Armenia|CO||6
+Ar Ramtha|JO||5
+Armavir|RU||5
+Armavir|AM||4
+Armidale|AU||4
+Armacao dos Buzios|BR||4
+Arame|BR||4
+Armant|EG||4
+Armilla|ES||4
+Armentieres|FR||4
+Aramoko-Ekiti|NG||4
+Ar Ram wa Dahiyat al Barid|PS||4
+Armyansk|UA||4
+Armoor|115||3|T
+Armdale|CA||3
+Aramil|RU||3
+4 Arm (Kharwali)|300|1|2
+7 Arm|242|2|2
+11 Arm|242|2|2
+1 Arm (Surjanwali)|300|1|2
+Armori|366|3
+Aramda|661|4
+Armalsar|280|5
+Aramwar|39|6
+Armala|516|7
+Aramti|86|8
+Armurkasa|653|9
+Are Mural|302|10
+Armarajat|470|11
+Aram|146|12
+Aram Nagla|60|13
+Arhmalpur|336|14
+Arhmalpur|233|15
+Aramul|610|16
+Armiun|780
+Aramdaki|613|17
+Armari Kalan|653|18
+Armari Khurd|257|19
+Aram|84|20
+Armalpur Parsia|47|21
+Armi|47|22
+Armurkasa|366|23
+Armagondi|747|24
+Armantola|742|25
+Armela|525|26
+Aremane|18|27
+Aramai|422|28
+Aramtia|199|29
+Aramtia|199|30
+Armar|330|31
+Aremajigeri|761|32
+Aremallapur|475|33
+Aramanekoppa|58|34
+Aramane|276|35
+Aramanetalagur|284|36
+Armedag|589|37
+Aramurgotoli|594|38
+Arma|416|39
+Aremadanahalli|219|40
+Aramane Bane|172|41
+Armanekap|58|42
+Armar|103|43
+Aramativandlapalle|736|44
+Aremakalahalli|170|45
+Armanhalli|170|46
+Aramalampatti|722|47
+Aramadakavaripalle|758|48
+Aramangalam|356|49
+Aramanaikkadu|70|50
+Aramanaippudur|279|51
+Aramanaikkurichchi|486|52
+Armadag|632|53
+Armo|446|54
+Armai|447|55
+Armalatdag|81|56
+Aramannam|187|57
+Aramanaiyur|488|58
+Aramanaiyur|488|59
+Aramanaipatti|488|60
+Aramanaivalasu|488|61
+Aramundampatti|31|62
+Aramanaippatti|434|63
+Aramanaippatti|96|64
+Aramanaivayal|434|63
+Aramanaikkarai|434|65
+Aramavayal|434|66
+Aramedu|719|67
+Aramanaikkadu|70|68
+Aramattanpalaiyam|355|69

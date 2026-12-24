@@ -1,0 +1,550 @@
+|Kannauj|Chakarnagar|Tirwa|Bidhuna|Bilhaur|Rasulabad|Derapur|Maitha|Akbarpur|Sawayajpur|Kalpi|Mauranipur|Baldeogarh|Karera|Gaurihar|Atarra|Lalganj|Fatehpur|Rae Bareli|Dhaurahara|Lakhimpur|Laharpur|Biswan|Mahmudabad|Bahraich|Gonda|Bakshi Ka Talab|Nawabganj|Sadar|Mohanlalganj|Ramsanehighat|Sirauli Gauspur|Haidergarh|Maharajganj|Tiloi|Baldirai|Musafirkhana|Gauriganj|Sultanpur|Sidhauli|Kanpur|Unnao|Kaiserganj|Colonelganj|Payagpur|Tarabganj|Sohawal|Amethi|Pratapgarh|Patti|Bhinga|Ikauna|Balrampur|Bisauli|Mankapur|Utraula|Rudhauli|Naugarh|Faizabad|Bikapur|Milkipur|Lambhua|Jaisinghpur|Bhiti|Tanda|Harraiya|Kadipur|Basti|Jalalpur|Shahganj|Bhanpur|Nizamabad|Bansi|Mehdawal|Campierganj|Pharenda|Khalilabad|Ghanghata|Khajni|Allapur|Burhanpur|Sagri|Azamgarh|Gorakhpur|Bansgaon|Gola|Nanpara|Mahasi|Ramnagar|Rudauli|Misrikh|Hardoi|Bilgram
+Purwakarta|ID||5
+Purwa Kesari|471|1
+Purwa Katrauli|249|2
+Purwa Kanik|471|3
+Purwa Kathela|471|3
+Purwa Kund|471|3
+Purwa Kachhian|471|3
+Purwa Kanhai|471|3
+Purwa Khem|471|3
+Purwa Khundiapur|471|3
+Purwa Kaharan|471|3
+Purwa Kusal|462|4
+Purwa Kanhal|471|3
+Purwa Kindar|462|4
+Purwa Kamal Singh|462|4
+Purwa Khagan|462|4
+Purwa Khote|462|4
+Purwa Kabri|462|4
+Purwa Kothi|186|5
+Purwa Kassa|186|5
+Purwa Kusal|464|6
+Purwa Kanalcha|464|6
+Purwa Kuturhuru|464|6
+Purwa Kishora|464|7
+Purwa Kerisingh|464|7
+Purwa Kachhiyan|464|7
+Purwa Kasturi|464|7
+Purwa Kashiran|464|8
+Purwa Kurin|464|9
+Purwa Kalyani|464|7
+Purwa Khuman|464|9
+Purwa Kumharan|220|10
+Purwa Kanahi|462|4
+Purwa Kamlapat|464|7
+Purwa Kothi|464|7
+Purwa Khala|471|1
+Purwa Khala|471|3
+Purwa Khausa|186|5
+Purwa Khale|186|5
+Purwa Khuman|471|3
+Purwa Kehari|471|3
+Purwa Kanai|471|3
+Purwa Khanga|471|3
+Purwa Kamle|471|3
+Purwa Kachh|471|3
+Purwa Kunwar|186|5
+Purwa Kesri|186|5
+Purwa Kehri|186|5
+Purwa Kherwan|464|7
+Purwa Kunehta|206|11
+Purwa Kunwarpura|197|12
+Purwakannapur|29|13
+Purwa Kherla|57|14
+Purwa Kaharon|286|15
+Purwa Khumanpur|330|16
+Purwa Kode Ahir|92|17
+Purwa Khote Ahir|92|17
+Purwa Kanai|245|18
+Purwa Keotan|245|18
+Purwa Kumedan|92|17
+Purwa Akbar Singh|92|17
+Purwa Kurmi|92|17
+Purwa Kachhi|92|17
+Purwa Kali Pasi|92|17
+Purwa Kumharan|92|17
+Purwa Kumedar|92|19
+Purwa Kaledewan|92|17
+Purwa Khara|92|17
+Purwa Kus|92|17
+Purwa Kali Parshad|92|17
+Purwa Kakrai|92|17
+Purwa Kirparan|175|20
+Purwa Kirhi|175|20
+Purwa Kandho|175|20
+Purwa Kirhawan|175|20
+Purwa Kahar|175|20
+Purwa Kandra|175|20
+Purwa Kurmi|175|20
+Purwa Kori|175|21
+Purwa Kundri|175|20
+Purwa Kodi|47|22
+Purwa Kabarian|175|20
+Purwa Kathra|175|20
+Purwa Kurtaiha|175|20
+Purwa Kheri|175|20
+Purwa Kurania|175|20
+Purwa Khaincha|175|20
+Purwa Katuwa|175|20
+Purwa Kumhar|175|20
+Purwa Katraha|175|20
+Purwa Khajuran|47|23
+Purwa Kurmian|175|20
+Purwa Kaharan|47|23
+Purwa Kaharan|47|24
+Purwa Kori|47|24
+Purwa Kishan|47|24
+Purwa Kor|47|24
+Purwa Kari|47|23
+Purwa Kamali|336|25
+Purwa Kali Singh|233|26
+Purwa Khoja|154|27
+Purwa Kashi|325|28
+Purwa Kumaran|154|29
+Purwa Kanjhera|154|30
+Purwa Kazi|325|28
+Purwa Kot|325|31
+Purwa Kalwaron|325|31
+Purwa Konti|325|32
+Purwa Kalwaron|325|32
+Purwa Kamil Tiwari|325|31
+Purwa Kari|325|33
+Purwa Kumer|325|33
+Purwa Khushli|325|33
+Purwa Karim|325|33
+Purwa Kaharan|325|33
+Purwa Khanda Rai|325|33
+Purwa Koriani|325|33
+Purwa Kachhua|92|34
+Purwa Kalian Singh|92|34
+Purwa Kurmi|92|34
+Purwa Kakula Singh|92|34
+Purwa Khushhal|700|35
+Purwa Kalandar Singh|700|35
+Purwa Kumhar|700|35
+Purwa Kumedan|700|35
+Purwa Kharthu|700|35
+Purwa Kumedan|325|33
+Purwa Kherwa|325|33
+Purwa Kunwar|325|33
+Purwa Kachar|325|31
+Purwa Khale|325|33
+Purwa Karam|700|35
+Purwa Khushhal Das|700|35
+Purwa Kalidin|325|33
+Purwa Kalka Singh|325|33
+Purwa Kuber|325|33
+Purwa Kushhal|325|33
+Purwa Kandhia|92|17
+Purwa Kachhohan|92|19
+Purwa Kalandar|92|34
+Purwa Khem|92|34
+Purwa Kalu|700|35
+Purwa Kali Bakhsh|700|35
+Purwa Kesri Singh|700|35
+Purwa Khushal|700|35
+Purwa Kirpal|38|36
+Purwa Kazim Ali|700|37
+Purwa Kurmi|700|38
+Purwa Kulfat|38|36
+Purwa Kirpa|38|36
+Purwa Kishndat|38|36
+Purwa Kasamall|38|36
+Purwa Kunjra|700|37
+Purwa Kashiram|700|37
+Purwa Kalka|38|36
+Purwa Kataiya|38|36
+Purwa Khushhal|38|36
+Purwa Kasgi|38|36
+Purwa Kalpu|38|36
+Purwa Kanpta|38|36
+Purwa Keoli|38|36
+Purwa Kanpa|38|36
+Purwa Kharakpan|38|36
+Purwa Khatik|38|36
+Purwa Kumedan|38|39
+Purwa Kaledin|38|39
+Purwa Kanpor|38|36
+Purwa Kumharan|47|40
+Purwa Kakraha|325|18
+Purwa Kalyani|186|41
+Purwa Khanna|20|42
+Purwa Kanhia Singh|336|43
+Purwa Kerhi|336|43
+Purwa Karju Singh|233|44
+Purwa Kirpa Shukul|233|44
+Purwa Kali Parshad|336|45
+Purwa Kishan Lodh|233|46
+Purwa Kali Din Ahir|248|47
+Purwa Kesri|700|48
+Purwa Kalka|700|48
+Purwa Keori|700|48
+Purwa Khansi|700|48
+Purwa Kalidin|700|48
+Purwa Khushhal|700|48
+Purwa Kolwa|700|48
+Purwa Kamta|700|48
+Purwa Kalka|97|17
+Purwa Kurmian|700|48
+Purwa Kangraha|700|48
+Purwa Kahchran|97|49
+Purwa Khatau|97|49
+Purwa Kalidin|97|49
+Purwa Kaika|97|49
+Purwa Khale|97|49
+Purwa Kushhal|97|49
+Purwa Kurmian|97|49
+Purwa Khetai|97|49
+Purwa Khunu|700|48
+Purwa Kurmi|97|50
+Purwa Khuda Bakhsh|700|48
+Purwa Kalu Singh|700|48
+Purwa Khanjha Singh|700|48
+Purwa Kali|97|49
+Purwa Kanjal|700|48
+Purwa Kalandar|700|48
+Purwa Keotan|358|51
+Purwa Karyati|358|51
+Purwa Kazi|358|51
+Purwa Kori|358|51
+Purwa Kesho|358|51
+Purwa Kali|358|51
+Purwa Khargupur|358|52
+Purwa Kandra Ahir|463|53
+Purwa Kaharan|463|53
+Purwakhera|295|54
+Purwa Kothar|358|52
+Purwa Kahar|358|52
+Purwa Kori|233|26
+Purwa Kalhua Rani|233|26
+Purwa Karia Misr|233|26
+Purwa Kurmi|233|26
+Purwa Kabiraj|233|26
+Purwa Kali Parshad|233|26
+Purwa Khatik|233|26
+Purwa Kandu|233|26
+Purwa Karwapara|233|26
+Purwa Akbar Ali|233|26
+Purwa Katharia|233|26
+Purwa Kahar|233|26
+Purwa Kurmian|233|26
+Purwa Kazi|233|26
+Purwa Kewal|233|26
+Purwa Karam|233|46
+Purwa Kanjaha|233|26
+Purwa Kharsara Mahadeo|233|26
+Purwa Kali Nath|233|26
+Purwa Kalap|233|55
+Purwa Kumhar|233|26
+Purwa Kumharan|233|26
+Purwa Kundurkha|233|26
+Purwa Kumhar|233|55
+Purwa Khakrs Bhari|233|55
+Purwa Kodai|233|55
+Purwa Kori|233|55
+Purwa Kedar|233|46
+Purwa Kali|233|46
+Purwa Kalwar|233|26
+Purwa Kalicharan|233|26
+Purwa Kalandra|233|26
+Purwa Kashi|233|26
+Purwa Kall|463|56
+Purwa Karia|233|55
+Purwa Kurmi|463|56
+Purwa Kali|233|55
+Purwa Kurmi|233|55
+Purwa Kanhai Lal|233|55
+Purwa Khuda Bakhsh|233|46
+Purwa Kusauna|319|57
+Purwa Kedtalia|359|58
+Purwa Khajohi|233|46
+Purwa Kewal|233|46
+Purwa Kunjan Tiwari|233|46
+Purwa Kurwa|233|46
+Purwa Khale|233|46
+Purwa Kanhai|233|46
+Purwa Khema|233|46
+Purwa Kulfat|233|46
+Purwa Kham|233|46
+Purwa Kishan Pande|233|46
+Purwa Kuti Gopal Das|233|46
+Purwa Karam Ali|248|59
+Purwa Kachhua|233|46
+Purwa Kaharan|233|46
+Purwa Kashiram|248|60
+Purwa Kolahal|248|61
+Purwa Khadra Urf Benimadho|248|47
+Purwa Kari Singh|248|47
+Purwa Kalka|248|47
+Purwa Kishunanand|248|61
+Purwa Khanzada|248|61
+Purwa Kanchan|248|47
+Purwa Kumedan|248|47
+Purwa Kalidin|248|60
+Purwa Kashi|248|61
+Purwa Kesho|248|61
+Purwa Kurauli|248|60
+Purwa Keotahia|248|61
+Purwa Kharbhare|248|61
+Purwa Khasli|248|61
+Purwa Kumdan|248|61
+Purwa Kashiram|248|61
+Purwa Kumar|248|60
+Purwa Kali|248|60
+Purwa Kunjbihari|248|60
+Purwa Keotahia|248|60
+Purwa Kewat|248|60
+Purwa Kharai|248|60
+Purwa Kalwant|248|60
+Purwa Aklas Singh|248|60
+Purwa Kulahal|248|60
+Purwa Karaundhia|248|60
+Purwa Kera|248|60
+Purwa Kewatia|248|60
+Purwa Kaipdhar|248|60
+Purwa Kerajot|248|60
+Purwa Kohta|248|60
+Purwa Khamai|248|60
+Purwa Kalka|248|60
+Purwa Koilsa|248|60
+Purwa Khushal|248|60
+Purwa Kalka Singh|248|60
+Purwa Kunj Bihari|248|47
+Purwa Kirpal|248|47
+Purwa Kalandar|248|47
+Purwa Kanhai|248|59
+Purwa Kolai|248|59
+Purwa Kurmi|248|47
+Purwa Khaderu|248|60
+Purwa Kasehi|248|60
+Purwa Keotaria|248|60
+Purwa Kalpi|248|60
+Purwa Kalicharan|248|60
+Purwa Kiryaram|248|60
+Purwa Kunjan|248|60
+Purwa Kewal|248|60
+Purwa Kurmi|248|60
+Purwa Kolahal|248|60
+Purwa Kalyan|248|60
+Purwa Kadi|248|60
+Purwa Kama|38|36
+Purwa Karkat|38|36
+Purwa Kali|38|36
+Purwa Kashi|38|36
+Purwa Kuber|38|39
+Purwa Kalka|38|39
+Purwa Kansa|38|39
+Purwa Kumhar|38|39
+Purwa Kundai|38|62
+Purwa Khale|38|62
+Purwa Khanzada|38|63
+Purwa Kurmin|38|63
+Purwa Kumhar|38|63
+Purwa Kurmi|38|39
+Purwa Kaubhik|38|63
+Purwa Kali|38|39
+Purwa Kishni|38|39
+Purwa Khali|38|39
+Purwa Kanathi|248|60
+Purwa Kalpu Singh|248|60
+Purwa Kurkut|248|60
+Purwa Kaithan|248|60
+Purwa Kashi|248|60
+Purwa Kaika|248|60
+Purwa Kanwa|248|60
+Purwa Kolu|248|60
+Purwa Kunjala Singh|248|60
+Purwa Kudairam|248|60
+Purwa Kunjal Singh|248|60
+Purwa Kesaria|248|60
+Purwa Kewat|461|64
+Purwa Kali|38|63
+Purwa Kurmian|38|63
+Purwa Kalandar|38|63
+Purwa Kodai|38|36
+Purwa Kandhai|38|63
+Purwa Kesho|38|36
+Purwa Kandhai|38|39
+Purwa Karesi|38|63
+Purwa Kewat|38|63
+Purwa Kalu|38|39
+Purwa Kudai|38|39
+Purwa Kharbind|38|39
+Purwa Kashiram|38|39
+Purwa Kesoram|38|39
+Purwa Khushhal|38|39
+Purwa Kapsa|38|62
+Purwa Khanzada|38|62
+Purwa Khudauli|38|62
+Purwa Kalfat|38|63
+Purwa Khanai|38|63
+Purwa Kewat|248|59
+Purwa Kalwanta|248|59
+Purwa Kalwa|248|60
+Purwa Kunwardahi|248|60
+Purwa Kirpal|248|60
+Purwa Karya|248|59
+Purwa Kitai|248|59
+Purwa Khedu|248|59
+Purwa Kurmi|461|64
+Purwa Khaira|461|65
+Purwa Kurmian|461|9
+Purwa Kumharan|461|9
+Purwa Khuman|461|9
+Purwa Kanghusra|319|66
+Purwa Kharga|248|60
+Purwa Keotali|248|60
+Purwa Keshoram|38|63
+Purwa Kirtani|38|63
+Purwa Kalidin|461|64
+Purwa Kurmi|38|63
+Purwa Khichar|38|63
+Purwa Kumar|38|63
+Purwa Khajia|461|64
+Purwa Kunda|461|64
+Purwa Kalia Singh|461|64
+Purwa Kharika|38|63
+Purwa Kablaj Katahri|461|9
+Purwa Kalyan Singh|461|64
+Purwa Kurmin|461|9
+Purwa Kotwa|461|9
+Purwa Kumhar|461|64
+Purwa Kurmin|461|64
+Purwa Kewat|461|9
+Purwa Kanjar|461|9
+Purwa Kandharpur|461|9
+Purwa Kotwa|38|67
+Purwa Khayapar|461|9
+Purwa Kunbian|38|62
+Purwa Kumhar|38|62
+Purwa Khanzade|97|50
+Purwa Keotan|97|50
+Purwa Kurmi|38|67
+Purwa Kewat|38|67
+Purwa Kalwar|38|62
+Purwa Kewat|38|62
+Purwa Kharai|38|62
+Purwa Kewat|97|50
+Purwa Kurmian|38|62
+Purwa Khatghara|38|67
+Purwa Kumharan|38|63
+Purwa Kallu Ahir|319|66
+Purwa Kurmi|319|66
+Purwa Kakrahwa|319|66
+Purwa Keotahia|319|66
+Purwa Karta Jot|319|66
+Purwa Kandhai|319|66
+Purwa Kuti|319|66
+Purwa Khakri|319|66
+Purwa Kaharan|319|66
+Purwa Kusumbhiti|319|68
+Purwa Kachi Jot|319|68
+Purwa Kewatali|319|68
+Purwa Karonji|319|68
+Purwa Kalkatwa|319|68
+Purwa Kian|319|66
+Purwa Khurram Ali|461|69
+Purwa Kumhar|38|67
+Purwa Kori|200|70
+Purwa Kudrat|200|70
+Purwa Kandahi|319|71
+Purwa Kurmi|319|68
+Purwa Keotan|337|72
+Purwa Khairua|359|73
+Purwa Kewat|359|73
+Purwa Koeri|634|74
+Purwa Kamali|634|74
+Purwa Komar|231|75
+Purwa Koeri|465|76
+Purwa Kuti|231|75
+Purwa Kalut|231|75
+Purwa Kurmi|634|77
+Purwa Kurmiana|634|78
+Purwa Kharkwa|634|77
+Purwa Khatkan|634|77
+Purwa Kanhai|634|74
+Purwa Kurmi|634|78
+Purwa Koeri|231|79
+Purwa Kewal|231|79
+Purwa Kewat|634|78
+Purwa Kot|461|80
+Purwa Kewat|461|80
+Purwa Kumhar|461|80
+Purwa Kurmi|337|81
+Purwa Karkhana|337|81
+Purwa Kalli|461|80
+Purwa Kurmi|461|80
+Purwa Khatik|337|81
+Purwa Kewat|337|81
+Purwa Kumhar|337|81
+Purwa Kori|634|78
+Purwa Kali|231|79
+Purwa Kamta Singh|231|79
+Purwa Kori|231|79
+Purwa Kurmian|231|79
+Purwa Kurmi|337|82
+Purwa Kewat|337|82
+Purwa Kurmin|337|81
+Purwa Kori|337|81
+Purwa Kurmian|337|81
+Purwa Karia|337|82
+Purwa Kaliparshad|337|82
+Purwa Kon|231|79
+Purwa Khilawan|337|82
+Purwa Kashi|337|82
+Purwa Kolahal|337|82
+Purwa Kirpa|337|72
+Purwa Kori|337|72
+Purwa Kalha|337|72
+Purwa Kurmi|337|72
+Purwa Kori|337|83
+Purwa Keotahia|337|72
+Purwa Kori|337|82
+Purwa Kurmi|337|83
+Purwa Kahar|231|84
+Purwa Kori|231|84
+Purwa Kori|465|34
+Purwa Khatik|231|84
+Purwa Kanwar|231|79
+Purwa Koeri|231|85
+Purwa Kanla|231|84
+Purwa Kishun|231|84
+Purwa Kori|231|86
+Purwa Kewat|231|85
+Purwa Kori|231|85
+Purwa Keotan|231|85
+Purwa Kali|175|21
+Purwa Kaharan|175|21
+Purwa Kulai|175|21
+Purwa Kiri|175|21
+Purwa Khajuri|47|22
+Purwa Kuti|47|22
+Purwa Kurmian|47|22
+Purwa Khushhal Tewari|47|23
+Purwa Karan Singh|47|23
+Purwa Khera|47|40
+Purwa Kham|325|18
+Purwa Katkan|325|18
+Purwa Kasturi|325|28
+Purwa Kallu|325|18
+Purwa Khaita|325|18
+Purwa Kalian Chamar|325|18
+Purwa Kurmian|336|87
+Purwa Kandu|336|87
+Purwa Kormian|47|23
+Purwa Khali|336|88
+Purwa Akbar Singh|336|88
+Purwa Kuber Pande|336|88
+Purwa Kinhauli|325|89
+Purwa Karmulapur|325|89
+Purwa Kumar Singh|92|19
+Purwa Kurmi|248|90
+Purwa Kalyan Singh|47|91
+Purwa Katra|47|91
+Purwa Kail|47|40
+Purwa Kachhian|249|2
+Purwa Khuman|462|4
+Purwa Kanehan|462|4
+Purwa Karaila Shah|220|92
+Purwa Karwa|220|93

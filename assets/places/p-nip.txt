@@ -1,0 +1,256 @@
+|Niphad|Chhabra|Bhatapara|Rani|Goharganj|Kulpahar|Tirwa|Derapur|Baldeogarh|Buxwaha|Gossaigaon Pt|Ichhawar|Narayangarh|Sapotra|Khandar|Sohagpur|Jansath|Ghaziabad|Dehradun|Milak|Jirapur|Atru|Masalpur|Joura|Selu|Majalgaon|Khurja|Bilha|Chitapur|Saja|Sagar|Porsa|Etawah|Mandrayal|Baseri|Kailaras|Sepau|Mania|Ghatigaon|Chhibramau|Kurwai|Fatehabad|Rasulabad|Auraiya|Sikandra|Kalpi|Bhognipur|Garautha|Batiyagarh|Khategaon|Handiya|Phulpur|Gulabganj|Raisen|Sultanpur|Nasrullaganj|Sadar|Bah|Bhind|Budni|Itarsi|Malkapur|Khamgaon|Akola|Seoni Malwa|Durgawati|Bhainsdehi|Robertsganj|Sakoli|Chandla|Sawali|Fatehpur|Sangod|Rahatgarh|Nalkheda|Sarangpur|Bheempur|Huzur Nagar|Panna|Beohari|Kothi|Kerakat|Jaunpur|Amanganj|Mirzapur|Aurai|Rajatalab|Pindra|Meja|Machhlishahr|Chandpur|Mahmudabad|Bahraich|Jamunaha|Payagpur|Gonda|Nawabganj|Haidergarh|Khaga|Dhanaura|Amroha|Sirauli Gauspur|Colonelganj|Kalamnuri|Kunda|Rudauli|Musafirkhana|Bilsi|Rudhauli|Tarabganj|Sohawal|Harraiya|Bikapur|Tanda|Basti|Akbarpur|Khalilabad|Allapur|Pharenda|Anantnag|Lalganj|Khajni|Burhanpur|Azamgarh|Nizamabad|Gorakhpur|Hata|Maharajganj|Kaptanganj|Barhaj|Salempur|Bahoriband|Panagar|Sihora|Barhi|Karkeli|Nowrozabad|Soraon|Allahabad|Karchhana|Petlawad|Kukshi|Indore|Pachora|Erandol|Balod|Patan|Kannad|Seepat|Biswan|Mungeli|Siddhapura|Susner|Tarana|Dewas|Tonk Khurd|Moman Badodiya|Shajapur|Polaykala|Bijapur|Ramnagar|Pachore|Sonkatch|Biaora|Narsinghgarh|Kalapipal|Ashta|Khudel|Barwaha|Bajpur|Rama|Meghnagar|Ishupur|Haldwani|Raipur|Sikanderpur|Bagli|Udainagar|Satwas|Teghra|Mansurchak|Deo|Barhara|Dagarua|Ekangarsarai|Taljhari|Amrapara|Litipara|Rampurhat I|Shikaripara|Silao|Rajgir|Shahabad|Hardoi|Bilgram|Uthangarai|Chengam|Chimakurthi|Uthukkottai|Thiruvallur|Polur|Cherthala|Tandwa|Pugalur|Sirkali|Telkoi|Rairakhol|Chakapada|Nyapin ADC|Mihinpurwa Motipur
+Nay Pyi Taw|MM||6
+Nippes|DE||5
+Nipani|764||4
+Nayf|AE||4
+Nyapin ADC|620||3|T
+Niapidou|CI||3
+Nipomo|US||3
+Niphad|482|1
+Nipani Dongri|779
+Nipaniya|442|2
+Nipania|652|3
+Nipal|109|4
+Naiapura|88|5
+Naipura|564|6
+Naya Purwa|471|7
+Naya Purwa|464|8
+Nipbal|29|9
+Nipaniya|286|10
+Nayapara|389|11
+Nipaniya|63|12
+Nayapukur|502|13
+Nayapura|441|14
+Naipur|64|15
+Nayapura|216|16
+Naipura|129|17
+Naiphal|237|18
+Naya Purwa|569|19
+Nipanjan|82|20
+Nayapura|86|21
+Nayapura|442|22
+Nipani|442|2
+Nayapura|441|23
+Nayapura|131|24
+Nipani Takli|106|25
+Nipani Takli|297|26
+Naiphal|294|27
+Nipania|299|28
+Nipani|229|29
+Nayapara|655|30
+Nipaniya|73|31
+Nayapura|131|32
+Naipura|249|33
+Nayapura|441|34
+Nayapura|440|35
+Naipri|131|36
+Nayapura|440|37
+Nayapura|440|38
+Nayapura|224|39
+Naipalpur|471|40
+Nipaniya|12|41
+Nayapura|353|42
+Naya Purwa|464|43
+Naya Purwa|462|44
+Naipalapur|464|45
+Nipanian|206|46
+Naya Purwa|464|47
+Nipan|197|48
+Naipar|274|49
+Nayapura|268|50
+Nayapura|535|51
+Nayapur|268|50
+Nayapura|348|52
+Nayapura|782
+Nipaniyan|12|53
+Nayapura|88|54
+Nayapura|88|55
+Niapura|63|12
+Niapura|63|56
+Nayapura|13|57
+Nayapur|13|57
+Naipura|353|58
+Nayapura|307|59
+Nipaniya|63|56
+Nayapura|63|60
+Nayapura|216|61
+Nipan|293|62
+Nipan|293|63
+Nipana|350|64
+Nipaniya|216|65
+Nayapura|216|65
+Nipran|544|66
+Nipania|315|67
+Nipraj|624|68
+Nipanian|624|68
+Nipartola|313|69
+Nipnia|624|68
+Naya Purwa|286|70
+Niphandra|587|71
+Naya Purwa|245|72
+Nayapura|167|73
+Nayapura|73|74
+Nipanyakhenchi|669|75
+Nipanyatrula|86|76
+Nipani|354|77
+Nipama|78|78
+Nayapura|107|79
+Nipanian|61|80
+Nipania|65|81
+Naipura|200|82
+Nayepur|200|83
+Nayapura|107|84
+Niphra|135|85
+Naipura|467|86
+Nayapura|13|87
+Nai Purwa|13|88
+Nai Purwa|13|87
+Naipura|13|87
+Naipura|13|88
+Nayapura|13|88
+Naya Pura|348|89
+Naipura|13|57
+Naya Pura|200|90
+Nayapurwa|245|72
+Naipura|301|91
+Naiya Purwa|47|92
+Naya Purwa|47|92
+Naipal|336|93
+Naipura|358|94
+Naipur|336|93
+Nipanian|336|95
+Naipal Purwa|233|96
+Nia Purwa|325|97
+Naya Purwa|325|98
+Naipura|325|98
+Naya Purwa|245|99
+Nipanian|562|100
+Naipura|562|101
+Naipura|325|102
+Naya Purwa|233|103
+Naya Purwa Ganga|233|103
+Nipani Gaula|363|104
+Naya Purwa|97|105
+Naya Purwa|248|106
+Nipcha|700|107
+Naya Pura|248|106
+Nai Pokhar|248|106
+Nai Pindri|295|108
+Nipania Khurd|319|109
+Naipur|233|110
+Nipuria|233|110
+Naipura|248|111
+Nipanian|319|112
+Naipara|248|113
+Nipania|319|112
+Naipura|461|114
+Naipurwa|319|115
+Naipura|461|116
+Naipurwa|461|116
+Nipahia Kalan|319|109
+Nipanian|634|117
+Nipanta|319|115
+Naipura|461|118
+Naipal Jot|465|119
+Nipor|340|120
+Naya Purwa|97|121
+Naipura|231|122
+Nai Purwa|461|118
+Nai Pura|337|123
+Nai Pura|337|124
+Naipur|337|125
+Naiyapar Buzurg|231|126
+Naiyapar Khurd|231|126
+Naipura|360|127
+Nipania|465|128
+Nipania|360|129
+Naipura|269|130
+Nipania|269|131
+Nipania|543|132
+Nipania|210|133
+Nipania|210|134
+Nipania|543|135
+Nipania|559|136
+Nipania|559|137
+Nayapura Sarsa|348|138
+Nayapura|348|139
+Naya Purwa|348|140
+Naiapara|199|141
+Nipnabari|266|142
+Nipanya|211|143
+Nipana|205|144
+Nipani|205|145
+Nipani|653|146
+Nipani|257|147
+Nipani|480|148
+Nipania|299|149
+Nipania Mafi|47|150
+Nipania|47|150
+Nipania|657|151
+Nipli|18|152
+Nipaniya|669|153
+Nipania Siddipur|21|154
+Nipania|268|155
+Nipania|268|156
+Nipaniya|59|157
+Naipura|562|100
+Naipura Khurd|562|100
+Nipania|59|158
+Nipania|59|159
+Nipanya Bika|86|76
+Nayipara|586|160
+Naya Purwa|325|161
+Nipaniya|86|162
+Nipania Hurhur|268|163
+Nayapura|86|164
+Nipanyagarhi|86|165
+Nipaniyachetan|86|165
+Nipaniyabela|86|165
+Nipaniya Khurd|59|166
+Nipaniya Kalan|63|167
+Nayapura|211|168
+Nayapura|529|169
+Naipura|452|170
+Naiapara|199|171
+Niapara|199|172
+Naipara|199|141
+Nipanian|66|173
+Nayapaon|124|174
+Naya Fatehpura|308|175
+Nipanian|332|176
+Nayapura|268|177
+Nayapura|268|178
+Nayapura|268|179
+Nipania Diara|318|180
+Nipania|318|180
+Naipur|318|181
+Nayapur|338|182
+Nipwa|338|182
+Nipania|94|183
+Nifatpur|94|184
+Naipar|123|185
+Nipania|456|186
+Nipania|457|187
+Nipania|457|188
+Nayapara|296|189
+Nayapara|397|190
+Naipura|123|191
+Nai Pokhar|123|192
+Nipanian|220|193
+Naya Purwa|220|194
+Naya Purwa|220|195
+Nayperampatti|487|196
+Nippatturai|430|197
+Nippatlapadu|98|198
+Nayappakkum|422|199
+Nayappakkam|422|200
+Nipalampatti|430|201
+Neyippillibhagam|347|202
+Naiparam|589|203
+Nayappalaiyam|490|204
+Neyppattur|723|205
+Nipinda|179|206
+Nayapali|68|207
+Nipania|402|208
+Nyapin|620|209
+Nayapurwa|336|210

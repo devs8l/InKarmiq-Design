@@ -1,0 +1,168 @@
+|Basheerabad|Athani|Kolkata|Basirhat I|Alibag|Surajgarh|Tahrauli|Kezocha|Rapar|Bandipora|Tapukara|Malsisar|Wazeerpur|Khandar|Pindwara|Defence Colony|Dadri|Dehradun|Dhampur|Nabha|Devadurga|Shankarampet A|Koil|Ramtek|Farrukhabad|Shivpuri|Etah|Bhind|Malegaon|Bhimpur|Karhal|Koraon|Dhanaura|Najibabad|Biswan|Mahmudabad|Bahraich|Rasra|Tarabganj|Nawabganj|Maharajganj|Sirauli Gauspur|Kanth|Fatehpur|Colonelganj|Mankapur|Akbarpur|Allapur|Lalganj|Kunda|Bansgaon|Bharath Bagla|Allahabad|Waraseoni|Baba Bakala|Yellapura|Siddhapura|Tonk Khurd|Ukhimath|Chintapalle|Thuamul Rampur|Narala|Kosagumuda|Bishamakatak|Bade Bacheli|Gummidipoondi|Jehanabad|Hosanagara|Manjeswaram|Badami|Sirsi|Shikaripura|Sagar|Ramagiri|Pavagada|Tumakuru|Davanagere|Tirthalli|Tarikere|Mohanpur|Chitradurga|Challakere|Kadur|Hosdurga|Chiknayakanhalli|Puttur|Malpur|Misrikh|Koppal|Ballari|Udupi|Parsa|Harischandrapur II|Nalhati I|Hiranpur|Shahabad|Kalasapakkam|Viluppuram|Uthiramerur|Ernad|Paravur|Aluva|Kunnathunad|Ambalappuzha|Kuttanad|Varkala|Kollam|Palladam|Mavelikkara|Kunnathur|Nambiyur|Udayarpalayam|Papanasam|Thiruvarur|Nagapattinam|Chainpur|Agastheeswaram|Alangulam|Manapparai|Melur|Viralimalai|Pudukkottai|Kadaladi|Thiruppuvanam|Kamuthi|Mudukulathur|Devakottai|Tiruvadanai|Tharangambadi|Thottiyam|Kalvarayan Hills|Sankarapuram|Goilkera|Chakradharpur|Khuntpani|Debagarh|Tikabali|Sivaganga
+Cidade Dutra|BR||5
+Cidade Lider|BR||5
+Cidade Ademar|BR||5
+Cidade Tiradentes|BR||5
+Kidarakulam|473||4
+Cidade Ocidental|BR||4
+Caidian|CN||4
+Kidsgrove|GB||4
+Kidderminster|GB||4
+Qidar|IR||4
+Kidal|ML||4
+Kidapawan|PH||4
+Cidade Universitaria|PT||4
+Kidodi|TZ||4
+Kidatu|TZ||4
+Kiadgira|676|1|3
+Cidreira|BR||3
+Kidgedi|317|2
+Kidderpore|290|3
+Khidirpur|505|4
+Khidkikhar|369|5
+Kidhwana|196|6
+Khidarpura|197|7
+Kidzematuma|171|8
+Kidianagaru|191|9
+Kidappurinattam|786
+Khidar|583|10
+Khidarpur|345|11
+Khidarpur Banati|345|11
+Khidarsar|196|12
+Khidarpur|64|13
+Khidarpur|64|14
+Kaidara|50|15
+Kidwainagar|659|16
+Kidara|668|17
+Kidduwala|569|18
+Kidarpur|301|19
+Kaidupur|104|20
+Kyadgeri|91|21
+Kiadampalli|137|22
+Kidhara|349|23
+Khidki|481|24
+Kidarpur|246|25
+Khyada|57|26
+Khidarpur|250|27
+Khidarpura|307|28
+Kayaddari|361|29
+Kiding|315|30
+Khidarpur|146|31
+Kidwar|348|32
+Kai Dehra|562|33
+Khidripur|301|34
+Kidaskal Purwa|47|35
+Kidarpur|47|36
+Kidwai Purwa|336|37
+Khidra|332|38
+Kidarhath Purwa|233|39
+Khidra Khola|325|40
+Kidarnath Khera|92|41
+Khidrapur|325|42
+Khidmatpur|132|43
+Kidatikur|325|44
+Kidarpur|233|45
+Kia Datt Chaube|233|46
+Khidarpur|461|47
+Khidirpur|461|48
+Kidaura Harbanspur|97|49
+Kidhauli|97|50
+Kaidaha Khurd|231|51
+Kaidaha Buzurg|231|51
+Caidar|581|52
+Kydganj|348|53
+Khaide|482|29
+Kaidi|335|54
+Kaidi Tola|335|54
+Khiddowali|342|55
+Kyadgihotla|18|56
+Kyadgi|18|57
+Khidrakheri|268|58
+Kidarnath|527|59
+Kidari|734|60
+Kiding|190|61
+Kiditiguda|190|61
+Kiding|190|62
+Kidingipadar|551|63
+Kidimatti|404|64
+Kidindul|591|65
+Kaiyadai|422|66
+Khidirpura|406|67
+Kyadgepur|58|68
+Kiduru|515|69
+Khyad|492|70
+Kyadikop|18|71
+Kyadikoppa|58|72
+Kyadikoppa|58|73
+Kyadigakunta|758|74
+Kyadigunte|24|75
+Kyadikoppa|58|68
+Kaidal|24|76
+Kaidale|438|77
+Kyadigibailu|58|78
+Kyadigehalli|284|79
+Kaidar Bigha|238|80
+Kyadigere|283|81
+Kyadigunte|283|82
+Kyadigere|284|83
+Kyadigere|283|84
+Kidakanahalli|24|85
+Kaidar|276|86
+Kidiad|663|87
+Khidarban|47|88
+Kidadhalu|415|89
+Kyadigihalu|316|90
+Kidiyur|494|91
+Khidirpura|66|92
+Khidirpur|144|93
+Khidirpur|296|94
+Khidirpur|457|95
+Kidar Purwa|220|96
+Kidampalaiyam|430|97
+Kidar|432|98
+Kidangarai|431|99
+Kidangazhi|145|100
+Kidamangalam|251|101
+Kidangur|251|102
+Kaidakkad|251|103
+Kaidavana|347|104
+Kidankara|347|105
+Kidagattuvila|473|106
+Kaidakkad|472|107
+Kidatturai|629|108
+Kaida Vadakku|347|109
+Kaida Tekku|347|109
+Kidangayara Naduvil|472|110
+Kidangayara Kannimel|472|110
+Kidangayara Vadakku|472|110
+Kaidavila|472|110
+Kaidakkuli|472|107
+Kidarakai|489|111
+Kidaramkondan|486|112
+Kidanganattam|31|113
+Kidaramangalam|437|114
+Kidamangalam|380|115
+Kidlatola|110|116
+Kidangaravila|187|117
+Kaidayadi Paracheri|187|117
+Kidarangulam|721|118
+Kidangadinayakkanur|27|119
+Kidarippatti|151|120
+Kidavangudi|96|121
+Kidarampatti|96|122
+Kidakkulam|83|123
+Kidakkuli|434|124
+Kidarikulam|83|125
+Kidattirukkai|83|126
+Kidukatti|434|127
+Kidangur|83|128
+Kidarankondan|723|129
+Kidaram|27|130
+Kidar|719|131
+Kidangudaiyambattu|719|132
+Kaida|52|133
+Kaida|52|134
+Kaida|52|135
+Kaidanta|599|136
+Kidibata|402|137
+Kidappurinattam|434|138

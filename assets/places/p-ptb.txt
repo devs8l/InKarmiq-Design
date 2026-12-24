@@ -1,0 +1,34 @@
+|Dangarpora|Debra|Nirmand|Katol|Talwandi Sabo|Chimur|Anantnag|Bhopalpattnam|Firozpur|Koyyuru|Lanjigarh|Konta|Seethanagaram|Gajapathinagaram|Jami|Jobat|Haldwani|Kuchaikote|Barauli|Dharmavaram|Bagepalli|Rayadurg|Thakurganj|Poreyahat|Tiruttani|Srinivaspur|Kanigiri|Nagalapuram|Khunti|Palalahada|Jhumpura|Kankadahad|Sadar
+Pethabug|324|1
+Fatebar|502|2
+Pat Bangla|163|3
+Peth Budhwara|481|4
+Fatta Balo|310|5
+Peth Bhansuli|587|6
+Pethabug|340|7
+Petaboguda|586|8
+Fatta Bura|244|9
+Pata Balavaram|734|10
+Patbali|190|11
+Pata Bheji|658|12
+Pata Bobbili|753|13
+Patabaggam|377|14
+Pata Bhimasingi|377|15
+Patbarli|580|16
+Fattabangar|124|17
+Petbharia|232|18
+Peth Biraicha|232|19
+Patabattulapalle|758|20
+Patabagepalli|491|21
+Patabhavivanka|341|22
+Petbhari|414|23
+Patbi|396|24
+Pattabiramapuram|422|25
+Pataballapalli|170|26
+Pattabhiramapuram|98|27
+Patabirakuppam|759|28
+Patebera|618|29
+Patbera|553|30
+Patabila|179|31
+Patabedha|263|32
+Phatabahal|68|33

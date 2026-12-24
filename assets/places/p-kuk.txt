@@ -1,0 +1,965 @@
+|Brahmapur Sadar|Manasa|Kokernag|Cherthala|Kavathemahankal|Kullu|Gola Gokaran Nath|Kondapak|Yelbarga|Bhuj|Kodaikanal|Katlichara|Idar|Kukarmunda|Nevasa|Mundra|Paranda|Kuakonda|Rawatbhata|Kokasara|Moga|Dhalbhumgarh|Deori|Tanakal|Payyannur|Majuli|Vaibhavvadi|Tantnagar|Chhindgarh|Athani|Lahul|Janjgir|Gondal|Bagora|Marauna|Shirur Kasar|Kalapipal|Devarakadra|Kawakol|Sutahata|Indri|Rampur Maniharan|Matlauda|Kotdwara|Chevella|Kowdipally|Mulug|Yeldurthy|Bangalore (North)|Etawah|Orai|Hoshiarpur|Shaker Chiktan|Nandurbar|Ratlam|Jaora|Manora|Sarthebari|Mohkhed|Kegaon|Attabira|Sirathu|Amber|Mandi|Fatehabad|Nathusari Chopta|Bhadra|Moonak|Fatehpur Pundri|Kupwara|Karsog|Muktsar|Theog|Banjar|Nirmand|Kotkhai|Chaupal|Alwar|Kalsi|Nangal Rajawatan|Begamganj|Nirjharna|Bamanwas|Kesli|Tendukheda|Kairana|Sohagpur|Umreth|Jamai|Gadarwara|Parasia|Chhindwara|Pandhurna|Ganganagar|Kalanwali|Dharamkot|Ramganj Mandi|Jhalrapatan|Bhim|Laksar|Khatauli|Jansath|Vallabhnagar|Hisar|Kanina|Dhanaulti|Rampur|Aklera|Jirapur|Ramadugu|Todaraisingh|Chhuikhadan|Khairagarh|Bayana|Rupbas|Kheragarh|Joura|Samrala|Partur|Nabha|Patiala|Chamkaur Sahib|Khair|Nilanga|Masturi|Bhatapara|Palari|Baloda Bazar|Dondi|Bhanupratappur|Nagri|Chhura|Dhamdha|Durg|Dharsiwa|Patan|Raipur|Arang|Deglur|Naigaon Khairgaon|Sadabad|Sedam|Agra|Yelal|Hingna|Hinganghat|Mahavan|Hathras|Patharia|Damoh|Gotegaon|Majholi|Raichur|Iglas|Narsimhapur|Harrai|Ambah|Seoni|Kiraoli|Seoni Nagar|Jaswantnagar|Bah|Aliganj|Ichoda|Sarmathura|Bichhua|Parseoni|Kaimganj|Chand|Sepau|Pahari|Chhibramau|Aron|Mainpuri|Lateri|Guna|Nai Sarai|Piprai|Bahadurpur|Maddirala|Kalpi|Akbarpur|Jasrana|Munagala|Gaurihar|Sirali|Nowgong|Jaunpur|Vidisha|Bahari|Lalganj|Porsa|Sadar|Narwar|Saidpur|Nandura|Patera|Harda|Betul|Shahpur|Betul Nagar|Datia|Maunath Bhanjan|Dharni|Bhainsdehi|Bhabua|Mohammadabad|Itarhi|Kargahar|Chikhaldara|Anjangaon Surji|Daryapur|Robertsganj|Bhandara|Dudhi|Kharaundhi|Kuhi|Tahrauli|Desaiganj Vadasa|Bhadravati|Sindewahi|Bindki|Pailani|Gangakhed|Jevargi|Rajendranagar|Mandawar|Chinthapally|Khurai|Sindhagi|Bela|Korpana|Mauganj|Rampur Baghelan|Amarpatan|Gopadbanas|Kusmi|Kalameshwar|Kalan|Patti|Nagod|Shahganj|Raipura|Handia|Meja|Bhadohi|Chunar|Koraon|Sarai|Deosar|Mada|Bighapur|Jhajjar|Kerakat|Dhampur|Bijnor|Ikauna|Rasra|Payagpur|Bhinga|Colonelganj|Adhaura|Keolari|Tiloi|Unchahara|Maharajganj|Moradabad|Pauni|Sultanpur|Khaga|Sakri|Washim|Hasanpur|Gonda|Tilhar|Chandausi|Amethi|Balrampur|Beerwah|Sahaswan|Vailpoor|Manjhanpur|Tarabganj|Bironkhal|Utraula|Itwa|Mankapur|D H Pora|Harraiya|Mehnagar|Kadipur|Bhanpur|Tanda|Phulpur|Allapur|Burhanpur|Yaripora|Naugarh|Nautanwa|Khalilabad|Kunda|Campierganj|Sagri|Gola|Bansgaon|Kaptanganj|Rudrapur|Bhamragad|Padrauna|Marwah|Sihora|Jabalpur|Kundam|Doda|Drabshalla|Pathankot|Dinanagar|Gurdaspur|Lohai Malhar|Mahanpur|Etapalli|Karchhana|Alirajpur|Dharkalan|Nurpur|Akrani|Shahade|Malegaon|Dharampuri|Narayanganj|Ghansaur|Nainpur|Indora|Fatehpur|Bhokardan|Balaghat|Mandla|Kanker|Keskal|Kurud|Bichhiya|Paraswada|Fatehgarh Churian|Shahpura|Baihar|Faridkot|Batala|Muzaffarnagar|Sultanpur Lodhi|Sadak Arjuni|Kirnapur|Bhulath|Kapurthala|Sojat|Chhuriya|Pasan|Poundi Uproda|Seepat|Amalner|Gogaon|Korba|Pamgarh|Kasdol|Arjuni Morgaon|Mahasamund|Sandila|Jharbandha|Sidhauli|Armori|Phillaur|Garhshankar|Pangi|Churah|Korchi|Sihunta|Dhanora|Dongargaon|Dharwala|Khadgaon|Dindori|Bajag|Pandariya|Kawardha|Dhira|Lormi|Baijnath|Multhan|Pathariya|Lagru|Majheen|Rakkar|Nalagarh|Kalka|Sanganer|Bindranavagarh Gariyaband|Mainpur|Bagbahra|Nuapada|Jhalod|Komna|Jonk|Sinapali|Nerwa|Ranka|Makdon|Mori|Tyuni|Chakrata|Devipatnam|Y Ramavaram|Shajapur|Kharsia|Morang|Sarangarh|Saraipali|Pusour|Raigarh|Sariya|Baramkela|Khilchipur|Badmal|Binika|Burdenp S|Bijapur|Salon|Hukumpeta|Tirukalukundram|Pedapadu|Eluru|G Madugula|Golugonda|Muppalla|Yelamanchili|Thuamul Rampur|Kalyanasingpur|Ambadala|Kosagumuda|Dabugan|Jagdalpur|Bakavand|Mathili|Kashipur|Boriguma|Rayagada|Jeypore|Nandapur|Koraput|Damonjodi|Makdi|Raighar|Gummalakshmipuram|Araku Valley|Ananthagiri|Gadiras|Vizianagaram|Darbha|Sukma|Naguluppala Padu|Kota|Gummidipoondi|Ponneri|Chitrangi|Danta|Narsinghgarh|Ashta|Sehore|Dewas|Meghraj|Sagwara|Artuna|Bajpur|Gadarpur|Thandla|Dhanpur|Meghnagar|Sondawa|Jhabua|Rajsamand|Arwal|Lamgada|Parbatsar|Ramgarh|Nainital|Bageshwar|Narkatiaganj|Pach Deuri|Bhatpar Rani|Chanpatia|Salumbar|Dhariawad|Jamwa Ramgarh|Dhari|Hatpiplya|Meerganj|Dataganj|Basantpur|Raxaul|Banjaria|Punasa|Kalyanpur|Pilibhit|Faridpur|Nanakmatta|Khatima|Ballia|Bisalpur|Makhdumpur|Dehri|Dinara|Nawanagar|Nawa Bazar|Padwa|Piro|Hariharganj|Nawadiha Bazar Nawadiha|Dumaria|Imamganj|Pratappur|Udupi|Karkal|Shirhatti|Hosanagara|Harihara|Doddaballapura|Obuladevaracheruvu|Davanagere|Tirthalli|Beltangady|Koppa|Harsud|Bantwal|Puttur|Hosdurg|Dalsinghsarai|Tan Kuppa|Mohanpur|Rajauli|Jhanjharpur|Sulya|Babubarhi|Tardih|Tribeniganj|Bejjur|Mysuru|Chandgad|Alauli|Simri Bakhtiarpur|Halaharvi|Devanakonda|Saur Bazar|Sakleshpur|Gwalpara|Palakurthy|Kadana|Koyilandi|Dodamarg|Bidhuna|Ajitmal|Kerameri|Virajpet|Khanapur|Sirsi|Siddhapura|Sikti|Dhamdaha|Srinagar|Meherma|Purnia East|Baisi|Saraiya|Karai Parsurai|Mandro|Goalpokhar II|Harischandrapur I|Litipara|Khizirsarai|Hulasganj|Ekangarsarai|Mohammad Bazar|Nalhati I|Fatwah|Desri|Nagar Nausa|Noorsarai|Pachora|Palasi|Badnapur|Manch|Mitauli|Dholka|Maddur|Channapatna|Tirumakudalu Narasipura|Kollegal|Chennur|Amadagur|Punganur|Pernambut|Shoolagiri|Pennagaram|Karimangalam|Gudupalle|Bargur|Pochampalli|Lakkireddipalle|Ballikurava|Vontimitta|Pulicherla|Puthalapattu|Yadamarri|Katpadi|Doravarisatram|Buchinaidu Kandriga|Arcot|Cheyyur|Gudalur|Kundah|Attappadi|Udhagamandalam|Mettupalayam|Ponnani|Chamrajnagar|Mettur|Kumarapalayam|Pugalur|Dharapuram|Palani|Ulundurpettai|Kurinjipadi|Srimushnam|Udayarpalayam|Papanasam|Valangaiman|Thiruthuraipoondi|Tandwa|Ratu|Mandar|Ormanjhi|Kanke|Gomia|Rahe|Tamar I|Jaridih|Silli|Jhalda I|Kukru|Ichagarh|Torpa|Bano|Bandgaon|Murhu|Gudri|Jagannathpur|Chainpur|Sarath|Barwadih|Bishunpur|Albert Ekka Jari|Ghaghra|Balumath|Kuru|Chanho|Bero|Kamdara|Kurdeg|Kersai|Raidih|Bolba|Thethaitangar|Kolebira|Jaldega|Tiruvengadam|Kalkulam|Palayamkottai|Karur|Madurai East|Thiruverumbur|Lalgudi|Madurai West|Kalligudi|Tiruchuli|Kadaladi|Tiruvadanai|Rajasingamangalam|Aravakurichi|Ariyalur|Panruti|Kuthalam|Tiruchengode|Namakkal|Pappireddipatti|Bisra|Chakradharpur|Kumardungi|Majhgaon|Khamar|Narasinghpur|Chakai|Sono|Bengabad|Sasan|Charamal|Laikera|Mahulpalli|Baudh Sadar|Rairakhol|Khajuripada|Tarasingi|Kuakhia
+Kukatpally|682||6||कुकातपल्ले
+Kukatpally|682||6||कुकातपल्ले
+Caucaia|BR||6
+Cucuta|CO||6
+Kuecuekcekmece|TR||6
+Cox's Bazar|BD||5
+Coquitlam|CA||5
+Coquimbo|CL||5
+Kukichuo|JP||5
+Kokubunji|JP||5
+Kokshetau|KZ||5
+Qo'qon|UZ||5
+Kukshi|266||4
+Kokrajhar|389||4||कोकराझाड़
+Kukes|AL||4
+Kucove|AL||4
+Caucete|AR||4
+Quakers Hill|AU||4
+Koksijde|BE||4
+Koekelberg|BE||4
+Kokologo|BF||4
+Cocal|BR||4
+Coxim|BR||4
+Cocalzinho de Goias|BR||4
+Coquitlam Town Centre|CA||4
+Coquitlam West|CA||4
+Cauquenes|CL||4
+Quxu|CN||4
+Caoqiao|CN||4
+Caucasia|CO||4
+Cuxhaven|DE||4
+Kokkola|FI||4
+Kokubu-matsuki|JP||4
+Koka|JP||4
+Cocula|MX||4
+Cukai|MY||4
+Kokopo|PG||4
+Kokhma|RU||4
+Kuacjok|SS||4
+Kuecuekcigli|TR||4
+Coconut Creek|US||4
+Coconut Grove|US||4
+Cockeysville|US||4
+Cookeville|US||4
+Kokomo|US||4
+Cocorote|VE||4
+Caucagueito|VE||4
+Caucagua|VE||4
+Kokstad|ZA||4
+Kukkudakhandi|241|1|3
+Kukdeshwar|528|2|3
+Kokernag|340|3|3
+Kokotamangalam South|347|4|3
+Kukunoor|741||3|T
+Kouka|BF||3
+Cocos|BR||3
+Cocal do Sul|BR||3
+Kokyar|CN||3
+Cucuyagua|HN||3
+Kukawa|NG||3
+Kukmor|RU||3
+Kocaali|TR||3
+Cocoa|US||3
+Kaukauna|US||3
+Kukunuru|178
+Kuktoli|598|5
+Kukri Ser|163|6
+Kukra|175|7
+Kuknurpalli|677|8
+Kuknur|415|9
+Kukma|191|10
+Kukkal|488|11
+Kukichara|386|12
+Kukdia|74|13
+Kukarmunda|567|14
+Kukana|364|15
+Kukadsar|191|16
+Kukadgaon|111|17
+Kuakonda|591|18
+Kuakhera|282|19
+Koksara|190|20
+Khokri Kalan|518|21
+Kokpara Narsinghgarh|445|22
+Kokpara|445|22
+Kokori|365|23
+Kokkanti|758|24
+Kokkanissheri|289|25
+Kokilamukh|708|26
+Kokesra|368|27
+Kokcho|52|28
+Kokavada|658|29
+Kokatnur|317|30
+Kokanar|658|29
+Khoksar|159|31
+Khokra|408|32
+Khokhri|85|33
+Khokha Ki Dhani|204|34
+Khokhaha|371|35
+Khokarmoho|297|36
+Khokara Kalan|59|37
+Kaukuntla|150|38
+Kaua Kol|119|39
+Kukrahali|503|40
+Khuknni|181|41
+Kua Khera|72|42
+Khukrana|616|43
+Kokariya|616|43
+Kukani|240|44
+Kaukuntla|376|45
+Kukatpalli|137|46
+Kokunda|677|47
+Kuknur|137|48
+Cox Town|328|49
+Kokpur|249|50
+Kukargaon|206|51
+Kokiladanga|784
+Kukanet|215|52
+Kuckarcha|617|53
+Kokni Pada|370|54
+Khokra|80|55
+Khokhara|80|56
+Khokhso|454|57
+Kukar Par|381|58
+Kukadi Khapa|285|59
+Kukuti|190|60
+Kuketira|534|61
+Kokhraj|558|62
+Kukas|208|63
+Kukra|143|64
+Kukranwali Dhani|572|65
+Kukarthana|49|66
+Khokron ki Dhani|460|67
+Kukranwali|572|65
+Khokhar|67|68
+Kukarkanda|607|69
+Kukursina|641|70
+Khokhan|143|71
+Khokhar|478|72
+Khokharana|518|21
+Kokli|53|73
+Kukhri|163|74
+Kuku|163|75
+Koku|53|76
+Koo Kufar|53|77
+Khoa Ka Bas|345|78
+Khokhta|569|79
+Kuklar|439|80
+Kokalpur|88|81
+Kokra|439|82
+Kukkara|64|83
+Kukwara|73|84
+Kukra|88|23
+Kukwara|120|85
+Khukshah|699|86
+Kukra|216|87
+Khukariya|285|88
+Kokat|285|89
+Kuklor|120|90
+Kukarmunda|285|91
+Kukra|285|92
+Kokadhana|285|93
+Kukrakhapa|285|59
+Kukrakikar|285|59
+Kukrachiman|285|59
+Kukara Dhani|242|94
+Khokar|49|95
+Khokri Heran|518|21
+Khokri Bhula Singh|518|21
+Khokri Butran|518|96
+Khokri Bhainiwal|518|96
+Kukra Kalan|167|97
+Khokhanda|198|98
+Kukarkhera|443|99
+Kuakhera|531|100
+Khokni|129|101
+Khokni|129|102
+Kukra|443|99
+Khokarwas|23|103
+Khokha|217|104
+Koka|148|105
+Kokliyalgaon|33|106
+Kukri Khera|82|107
+Khokhera|198|108
+Khokhri|86|109
+Khokhriya|86|109
+Kukalwara|198|108
+Kokkarakunta|182|110
+Kukar|26|111
+Kukurmura|743|112
+Kukarmura|743|113
+Kukhariya|312|114
+Khokhtan Ka Nagla|312|115
+Kukarson|353|116
+Kho ka Pura|131|117
+Koksingh ka Pura|131|117
+Khokhar|153|118
+Kokate Hadgaon|362|119
+Khokh|104|120
+Kuka|104|121
+Khokhar|75|122
+Kokola|349|123
+Kokalgaon|367|124
+Kokri|299|125
+Kukda|652|126
+Kukda|652|127
+Kokri|652|128
+Kukurdih|652|128
+Kokan|653|129
+Kokre|394|130
+Kukrel|393|131
+Kukda|656|132
+Kokri|257|133
+Kokri|257|134
+Kukera|89|135
+Kukda|257|136
+Kukripara|89|137
+Kukra|89|138
+Kokalgaon|121|139
+Koklegaon|121|140
+Kokna Khurd|602|141
+Kokna Kalan|602|141
+Kukargawan|602|141
+Kuktai|602|141
+Kokunda|229|142
+Kokanhalli|229|142
+Kaua Khera|353|143
+Kokta|676|144
+Kokardi|481|145
+Kuka Bardi|9|146
+Kukretiya|139|147
+Khokia|602|148
+Kuakheri|274|149
+Kuakhera|274|150
+Kuklah|120|151
+Kukarbhuka|210|136
+Kukrai|210|152
+Kuknur|91|153
+Kaua Khera|349|154
+Kukwara|120|155
+Kukrepani|285|156
+Kokanpipariya|285|156
+Kukthari|131|157
+Kuklah|62|158
+Kukthala|353|159
+Kukawar|353|116
+Kuklahtola|62|158
+Kokiwara|62|160
+Kukaoli|249|161
+Kukapur|353|162
+Kukpura|250|163
+Kukrayan Ratanpur|250|163
+Kokasmannaur|354|164
+Khokhala|440|165
+Kokiwara|285|166
+Kukada|481|167
+Kokapur|246|168
+Kukrai|285|169
+Kokiwara|285|169
+Kukra|440|170
+Kukrauli|131|117
+Kukandi|353|116
+Kukarpuri|312|171
+Kokapur|471|172
+Kokrai|228|173
+Kokamal|146|174
+Kokangarh|12|175
+Khokar|228|176
+Kukretha|542|177
+Khoksi Block|542|178
+Khoksi|542|178
+Khoksi Chak|542|178
+Kukawali|542|179
+Koka|602|148
+Kukkadam|675|180
+Kukuhunu|206|181
+Kukchi|464|182
+Khokhati|470|183
+Kokkireni|675|184
+Kokohi|286|185
+Kukrapani|535|186
+Kukrer|286|187
+Kukuhan|200|188
+Kuakheri|12|189
+Kukuraon|55|190
+Kukripur|337|191
+Kukthari|353|162
+Kokhpura|353|162
+Koksingh ka Pura|131|192
+Kukurha|13|193
+Kaukhoda|57|194
+Kukurha|236|195
+Kokalwari|293|196
+Kuakhera|274|197
+Kukrawad|535|198
+Khokhra|315|199
+Khokra|315|200
+Khokra|315|201
+Kuakhera|270|202
+Khukhundwa|466|203
+Kokmar|479|204
+Koka Dhana|315|205
+Kukrarh|544|206
+Kukurhi|544|206
+Kokilpur|236|207
+Kukurha|407|208
+Kauakhonch|76|209
+Koktu Parao|479|210
+Kukru|315|205
+Kokarda|479|211
+Kuksa|479|212
+Kukrahi|624|213
+Koka|313|214
+Khokha|624|215
+Kukhal|624|213
+Khokha|458|216
+Kukur Umri|481|217
+Khokaria|481|217
+Kukargaon|197|218
+Kukur|366|219
+Kokewada|587|220
+Kokewara|587|221
+Kukendi|245|222
+Kukuwa Purwa|330|223
+Khoklechiwadi|106|224
+Kuknur|229|225
+Kokapet|376|226
+Kokawas|345|227
+Kukariya|542|178
+Kokirala Tanda|122|228
+Kokalwara|73|229
+Kokatnur|302|230
+Kokdur|354|231
+Kukud Bori|587|232
+Kukahi|78|233
+Khukhura|65|234
+Khokham|65|235
+Kukurijhar|55|236
+Khokhala|55|236
+Khokhara|55|237
+Kukrikhapa|285|93
+Kokarda|481|238
+Kukanpur|60|239
+Kukwar|97|240
+Khukrounda|65|241
+Kokna|200|242
+Kukripur|200|188
+Kuakheri|274|85
+Kukurahwan|200|188
+Kuakhera|107|243
+Kukudha|348|244
+Kuku Dih|348|245
+Kokalmau|467|246
+Kukrauthi|467|246
+Kokaria|135|247
+Kukurhata|348|248
+Kukarheri|699|86
+Kukranv|622|249
+Kukranv|622|250
+Khokhri|622|251
+Kukar Katua|348|245
+Kukri|20|252
+Koka|606|253
+Kukraunha|200|254
+Kukripur|200|254
+Kukrola|606|253
+Kokapur|301|255
+Kukra Islampur|301|256
+Kokalwara|358|257
+Kukuraha|332|258
+Kukur Bhukwa|336|259
+Kokal|358|260
+Kokar Bhaunkwa|233|261
+Kukur Dewarwa|233|261
+Khukhuman|544|262
+Khoka|62|263
+Kukurha|544|107
+Khokarla|313|214
+Kokanagarh|313|214
+Kukha|700|264
+Khokhari|65|265
+Kokaria|92|266
+Khokri|587|220
+Kukar Jhundi|132|267
+Khokri Dhoraf|313|268
+Khukhipur|38|269
+Kukarheti|587|221
+Kukra|245|270
+Kukri|245|270
+Kokni Pada|262|271
+Kokalgaon|361|272
+Kokapur ki Mandaiyan|562|273
+Kokapur|562|273
+Kukur Bhukwa Bazar|233|274
+Kokah Mahmudpur|60|275
+Kokita|702|276
+Kukurpur|700|277
+Kokabans|702|276
+Kukar Bhukwa|358|260
+Kukarwa|358|260
+Kukur Bhukwa|463|278
+Kokarbagh|584|279
+Khukhanlan Jauje|295|280
+Kuknur|115|281
+Kukariha|233|274
+Kokrahiya|558|282
+Khukhia|233|283
+Kukarnaula|240|284
+Kokatwa|463|285
+Kukur Bhukwa|463|285
+Kaua Komar|463|285
+Kukurbhukwa|463|285
+Khukhuri|359|286
+Cooknagar Grant|233|287
+Khuuka|38|269
+Kukarhom|596|288
+Kukurha|319|289
+Kukripur Pakri Barwand|319|289
+Kukrahi|337|290
+Kukripur|38|291
+Cooknagar|319|292
+Cooknagar|319|289
+Khukhutara|461|293
+Kukraha|38|291
+Khukhura|38|291
+Kukuripur|337|294
+Kukrhipur|461|295
+Kukripur|337|296
+Kokargund|596|297
+Kukarbhukwa|359|298
+Khukripur|465|299
+Kukarghat|465|266
+Kukudand|634|300
+Khukhaund|634|300
+Kokar Garhiya|97|301
+Khokri|231|302
+Kukraunchhi|337|303
+Kukurha|231|304
+Kukraha|231|305
+Kokta|231|304
+Khokhia Mubarakpur|360|306
+Kukarha|269|307
+Kukametta|366|308
+Kukamettatola|366|308
+Kukurha|360|309
+Kokund|585|310
+Kukari|210|311
+Kukri Khera|210|312
+Khukham|210|313
+Kukras|581|314
+Kukrasu|581|314
+Kukri|585|315
+Kukras|585|315
+Khokhran|523|316
+Khukhial|180|131
+Kukar|226|317
+Khokhar|226|318
+Khokhar Kotli|523|316
+Kukhwai|180|319
+Kukrun|180|320
+Kukeli|366|321
+Kukurhi|348|322
+Koksand|348|322
+Kukawat|580|323
+Khukial|523|324
+Kukher|188|325
+Kuktad|370|326
+Kukaval|370|327
+Kukane|482|328
+Khokriya|266|329
+Kukra|142|330
+Kukri|142|330
+Kukra|62|331
+Kukri|62|331
+Kokiwara|142|332
+Kokrala|188|333
+Khukhniara|188|334
+Kukdi|362|335
+Kukra|335|336
+Khuksar|142|337
+Kokanpur|394|130
+Kokdri|394|338
+Kokpur|394|338
+Kukradah|654|339
+Kokri|393|340
+Khuksar|142|341
+Kukra|335|342
+Khokhar|226|343
+Kukarra|400|344
+Koko|142|341
+Kokarra|335|345
+Khokhar|247|346
+Khokhar|226|347
+Kukra|129|348
+Kuklot|370|326
+Kukdel|370|327
+Khokhar Jadid|185|349
+Koknatola|365|350
+Kokna|365|350
+Kokna|335|351
+Kokalpur|226|347
+Khokhowal|226|347
+Kokewal|185|352
+Khokharwal|226|347
+Khokrain|185|353
+Kokalpur|185|353
+Khokhra|109|354
+Khokhar Dawakhri|215|293
+Khokhar|215|293
+Kukritola|84|355
+Kukribaria|392|356
+Kokimuda|392|357
+Kukra|299|358
+Kukritola|743|112
+Kokajhori|743|112
+Khokarpat|205|359
+Kukdol|529|360
+Khoksa|408|32
+Kukricholi|392|361
+Kukurdi Khapri|299|125
+Kukurdi|299|125
+Khokhri|408|362
+Kukurdi Khurd|299|125
+Kukurdi Kalan|299|125
+Kukrikona|652|363
+Khokri|365|364
+Kukradih|417|365
+Kokri|417|365
+Kokri|220|366
+Kokra|220|366
+Kukripali|534|367
+Kokri|366|219
+Koknamau|47|368
+Kukuria|47|368
+Kukri|366|369
+Khokewal|193|370
+Kukar|215|371
+Kukuthau|288|372
+Kukroi|288|373
+Kukrel|366|374
+Kukroti Ghat|288|375
+Kokarkasa|366|376
+Kokpur|84|377
+Kokra|288|378
+Kukrel|747|379
+Kokometa|400|380
+Kukarramath|400|380
+Koko|400|380
+Kuktisarai|142|341
+Kukratola|400|381
+Kukdur|412|382
+Koko|412|383
+Khukhnera|188|384
+Kukri|325|334
+Kukarhatta|657|385
+Kukaina|188|386
+Kukargundha|188|387
+Kukripani|657|385
+Kukasda|657|388
+Kokari|657|388
+Khokhli|652|126
+Kukkar Mazara|215|371
+Kukrlana|188|389
+Koka|188|389
+Kukrer|188|390
+Kukahr|188|391
+Khokhra|45|392
+Khokara|516|393
+Kho ki Dhani|208|394
+Kokawas|208|394
+Kokri|656|395
+Kokri|656|396
+Koknajhar|417|397
+Kukrimura|525|398
+Kukratal|525|398
+Kokri|417|397
+Kokcha|409|399
+Kukrar|656|395
+Kokid|525|400
+Khoksa|525|398
+Kukrimuri|525|401
+Kukrimuri|525|398
+Kokpadar|525|402
+Khokhao|53|403
+Khokhaliya|107|243
+Kauakhotoli|458|404
+Khokariya|21|405
+Kukrera|17|406
+Kukaitai|569|407
+Kaukhra Khera|569|408
+Kokkeragudem|734|409
+Kokkotagundi|734|410
+Khokharia|59|411
+Kukrijharia|90|412
+Khokpa|174|413
+Khokhsipali|755|414
+Kukri|59|411
+Kukri|417|415
+Khokhepur|417|415
+Kukdi|417|415
+Khokhra|90|416
+Kokritarai|90|417
+Khokhepur|755|418
+Kokbahal|755|419
+Kukurda|90|417
+Kua Khera|86|420
+Kukurjangha|401|421
+Kukrajhuli|635|422
+Kukrimunda|534|423
+Kokidapara|586|424
+Kukha|92|425
+Kukargaon|97|191
+Kokkesi|734|426
+Kokkilimedu|718|427
+Kokkirapadu|741|428
+Kokkirayalanka|741|429
+Kokkirapalle|734|430
+Kokatipadu|734|430
+Kokilampadu|178
+Kukkalapad Jammaram|735|431
+Kokavaripalem|752|432
+Kokkirapalle|735|433
+Kukurbhursi|190|434
+Kukkurumandi|404|435
+Kukulima|404|436
+Kokadaguda|551|437
+Koka|551|438
+Kokhapal|320|439
+Kokodiguda|320|439
+Kokhapal|320|440
+Kukkurukonda|403|441
+Koka|404|442
+Kokraguda|168|443
+Khuakhallu|404|444
+Kokrahandi|168|445
+Kokkodaputtu|168|446
+Kokkodaputtu|168|447
+Kokkadara|168|448
+Kokodi|654|449
+Kokkurakuna|551|450
+Kukkidi|753|451
+Kokkittaguda|734|452
+Kukkulabanda|734|453
+Kokanar|658|454
+Kukalametta Lakshmipuram|377|455
+Kokaras|320|456
+Kokalpal|658|29
+Kokarpal|658|457
+Kukkalivaripalem|98|458
+Kokkupalem|759|459
+Kokkupalaiyam|422|460
+Kokkumedu|422|461
+Khokhawa|622|462
+Kokkiragudem|178
+Khokribil|331|463
+Kukaliyakheri|86|464
+Keukheri|63|465
+Khokri|63|466
+Koklakheri|268|467
+Khokria|268|467
+Khokharia|663|468
+Kokapur|258|469
+Khokarwa|326|470
+Kukdi|331|463
+Kokan Vatera|331|463
+Khukreta|452|471
+Kua Khera|452|472
+Kukripara|199|473
+Khokhra Nana|409|474
+Khokhbed|409|474
+Khokhra Mota|409|474
+Kukalveri|199|475
+Kukria|580|476
+Koklat|580|476
+Kokawad|199|477
+Koka|443|478
+Khokhri|639|479
+Khokhri|109|137
+Koklagaon|346|480
+Khokharia|125|481
+Kokol Banhan|124|482
+Kukuri Kanla|124|483
+Kukura|450|484
+Kukurha|105|485
+Kukur Bhunka|232|486
+Kukur Ghati|269|487
+Kukuragad|450|484
+Kukuroli|450|484
+Kokiladih|105|488
+Kukurbhuka|105|488
+Khokrala|370|54
+Kukra|23|489
+Kokri|497|490
+Kukas ki Dhani|208|491
+Kukna|124|492
+Khokaria|268|493
+Khauki Gauntia|322|494
+Khukri|295|495
+Kukumpur|46|496
+Kukudiya|95|497
+Kukurjari|95|498
+Kukarikhowa|253|499
+Khokhra Birit|95|500
+Khokhra|95|500
+Kukri Khera|101|501
+Kaua Khera|322|502
+Kua Khera|452|503
+Kua Khera|452|504
+Kukra|101|501
+Kukurthika|332|505
+Kokla|101|506
+Kokli|101|506
+Kukri Bigha|406|507
+Kaua Khonch|76|508
+Kukurha|76|509
+Kukur Bhuka|407|510
+Khokhma|110|511
+Kokarsa|110|512
+Kukrahan|305|513
+Kokro|110|514
+Kuku Kalan|110|515
+Kuku Khurd|110|515
+Kokna|238|516
+Kokil Khap|238|517
+Kukurman|589|518
+Kokkarani|494|519
+Kukanjaru|494|519
+Kukkuje|494|520
+Kukkundur|494|520
+Kokargundi|476|521
+Kukkahalli|58|522
+Kokkanur|438|523
+Kukanhallipalya|329|524
+Kukkanhalli|329|524
+Kukkalhalli|328|49
+Kokkantivandlapalle|758|525
+Kukkavada|438|526
+Kukkod|58|522
+Kokodu|58|527
+Kokkadti|58|527
+Kukujebail|494|520
+Kokradi|276|528
+Kukkerbet|276|528
+Kukiarbettu|276|528
+Kukkuje|276|528
+Kukkaje|494|520
+Kokkod|284|529
+Kuksi|253|530
+Kukkaje|276|531
+Kokala|276|531
+Kokkapuni|276|531
+Kukkipadi|276|531
+Kukkila|276|531
+Kukkala|276|528
+Kukkedi|276|528
+Kokkajimule|276|532
+Kokkal|515|533
+Kokkada|276|528
+Koukradi|276|532
+Khoksa|69|534
+Koktha|238|535
+Koae Kalan|238|536
+Koae Khurd|238|536
+Kauakol|119|537
+Kokna|152|538
+Kukkanur|276|539
+Kukrupatti|152|540
+Kokraha|273|541
+Kukur Dhari|371|542
+Kokkott Vayal|771
+Kukri|707|543
+Kokkala|276|532
+Kokkarahundi|127|544
+Kukarhalli|127|544
+Kokare|169|545
+Kokraha|413|546
+Kokraha|71|547
+Kokkarachedu|162|548
+Kukatikonda|162|549
+Khokhsaha|71|550
+Kaukudi|219|551
+Khokhsi Saranpur|372|552
+Kokalgudur|680|553
+Kukadvasa|662|554
+Kokkad|165|555
+Kokkallur|165|555
+Khokral|368|556
+Kukar Kat|462|557
+Khukhupur|462|558
+Kukudhatti|707|559
+Kukiur|172|560
+Koukradi|276|539
+Kokati|317|561
+Kokanda|18|562
+Kukri|18|562
+Koknalli|18|563
+Kukkude Kurdu|494|519
+Kauakoh|373|564
+Kukraun|94|565
+Khokha|94|566
+Kukraha Khas|396|567
+Kukraha Milik|396|567
+Khuksibagh|94|568
+Khoksa|94|569
+Kukrahia|128|570
+Khokhna|123|571
+Kukdar|456|572
+Khoksa|504|573
+Khokhra|144|574
+Kukurdoba|457|575
+Khokhna Bigha|238|576
+Kokarsa|406|577
+Kukurwa|123|578
+Kukradih|296|579
+Kukura|296|580
+Khokhna|103|581
+Khoksa Kalyan|15|582
+Khoksa Buzurg|15|582
+Kukaria|123|583
+Koklak Chak|123|584
+Kokadi|205|585
+Kukarua|373|586
+Khokadwadi|362|587
+Kukrauni|451|588
+Kukargoti|175|589
+Kauka|352|590
+Kukkedasandoddi|140|591
+Kukkuru|495|592
+Kukkuru|127|593
+Kokkubarai|493|594
+Kokkarayapalle|278|595
+Kokkantivandlapalle|758|596
+Kukkalapalle|281|597
+Kukkaldoddi|775
+Kokkalur|429|598
+Kukkalpalli|487|599
+Kukutamaradahalli|265|600
+Kokilapalli|487|599
+Kokkandiyur|265|601
+Kokirapalli|281|602
+Kokkanur|487|603
+Kokkachanur|487|604
+Kokkantavandlapalle|736|605
+Kukutlapalle|738|606
+Kokallapalli|278|607
+Kokkuvandlapalli|281|608
+Kokavandlapalli|281|609
+Kukkalapalli|281|610
+Kokkaripalli|429|611
+Kukkanur|429|611
+Kukkapalem|759|612
+Kukkambakkam|759|613
+Kukkundi|720|614
+Kokkarantangal|718|615
+Kukadi|116|616
+Kokkalada|116|617
+Kukampalaiyam|357|618
+Kukaltorai|116|619
+Kukal|116|619
+Kukiyur|279|620
+Kokkur|145|621
+Kokanhalli|493|622
+Kokotamangalam North|347|4
+Kokalpatti|70|623
+Kokkarayanpettai|355|624
+Kokkanipalaiyam|490|625
+Kokkampalaiyam|629|626
+Kokkarakkalvalasu|488|627
+Kokkampalaiyam|719|628
+Kokkankuppam|433|629
+Kokkarasanpettai|433|630
+Kokkaranai|486|631
+Kokkeri|31|632
+Kokkaladi|437|633
+Kokkaladi|437|634
+Khokawatartoli|589|635
+Kokretanr|81|636
+Kokatoli|81|637
+Kukui|81|638
+Kokdaro|81|639
+Kokar|81|639
+Kokartangwatoli|446|640
+Khokha|632|304
+Kokrodih|81|641
+Kokadih|81|642
+Kukurtopatoli|446|643
+Kokrana|81|644
+Kuki|93|645
+Kukru|455|646
+Khokhro|455|647
+Kokea|618|648
+Kokatoli|395|649
+Kokorbo|52|650
+Kukruburu|52|650
+Kokorkocha|618|651
+Kukrubaru|52|652
+Kukurbhuka|52|653
+Kukwa|110|654
+Kukraha|557|655
+Kokaru|110|654
+Kukrapat|454|57
+Kuku|398|656
+Kokotoli|447|657
+Kokdih|447|658
+Khukhradih|447|659
+Kukurunja|447|654
+Kukurmukhatoli|398|660
+Kokar|399|661
+Koko|81|662
+Kokrah|81|663
+Kokemunda|447|664
+Kokrachhera|395|665
+Kokotjor|395|666
+Kukurduba|447|667
+Kukarbhukatoli|395|668
+Kokelegatoli|395|669
+Kucumtoli|395|670
+Koketoli|395|671
+Kokkukulam|721|672
+Kokkod|187|673
+Kokkarakulam|469|674
+Kokkampatti|490|675
+Kokkumuttaipatti|151|676
+Kokkarasampettai|27|677
+Kukur|27|678
+Kokkalappi|151|679
+Kokkulam|151|680
+Kokkulam|436|681
+Kokkadi|83|682
+Kokkarankottai|83|682
+Kukkudi|83|683
+Kokkurani|83|684
+Kukkalpatti|490|685
+Kokku Madappalaiyam|490|625
+Kokkattipatti|490|685
+Kokkudi|486|686
+Kokkangadu|719|628
+Kokkupalaiyam|433|687
+Kokkur|723|688
+Kokkalai|355|689
+Kokkarasellipudur|355|690
+Kokkarappatti|265|691
+Kukattippatti|265|691
+Kokerama|37|692
+Koco Rama|52|650
+Kukradih|52|650
+Kokroburu|52|693
+Kukarkata|52|694
+Kukrusud|52|695
+Kukuria|553|696
+Kokalaba|277|697
+Kokahara|549|698
+Kukurbhento|549|699
+Kokarchi|235|700
+Khokhlu|549|698
+Kokharia Khurd|235|700
+Kukrapali|68|701
+Kuakhol|68|702
+Kukerama|401|703
+Kukum|68|704
+Kuakumura|556|705
+Kukudabahal|68|706
+Kukurkumpa|402|707
+Kukkuluba|241|708
+Kuakhia|579|709

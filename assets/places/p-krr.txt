@@ -1,0 +1,277 @@
+|Ghatal|Manjhanpur|Kreeri|Dadra And Nagar Haveli|Kalavad|Jhansi|Kargahar|Nokha|Anuppur|Raniwara|Makdon|Kareda|Pichhore|Adhaura|Thanesar|Radaur|Hindoli|Bagshad|Khurai|Jalalabad|Rajgarh|Berasia|Tapukara|Mandi|Bali Chowki|Narwana|Kumarsain|Theog|Rampur|Taklech|Kandaghat|Narag|Nahan|Chaupal|Dadahu|Viratnagar|Malakhera|Jagadhri|Niwai|Lalsot|Silwani|Khandar|Todabhim|Wazeerpur|Digod|Budhana|Tamia|Mohkhed|Sadulshahar|Gangrar|Rampura Phul|Jansath|Ghaziabad|Hisar|Kanina|Atru|Manohar Thana|Kumbhraj|Joura|Bass|Nawagarh|Jabera|Damoh|Patan|Lalitpur|Kaimganj|Amritpur|Nagina ST|Bairad|Atrauli|Sikandra Rao|Jalesar|Firozabad|Tirwa|Nowgong|Gaurihar|Vidisha|Gulabganj|Datia|Durgawati|Seoni Malwa|Maunath Bhanjan|Bhabua|Robertsganj|Obra|Chinia|Arjuni Morgaon|Bindki|Mohammad Ganj|Tyonda|Karwi|Sagar|Sirmour|Rahatgarh|Raipur Karchuliyan|Mangawan|Beohari|Raniganj|Nagod|Badlapur|Handia|Mirzapur|Pindra|Kalanaur|Machhlishahr|Bahadurgarh|Sheosagar|Sadar|Nawabganj|Bhandara|Naugawan Sadat|Majhgawan|Maharajganj|Kanpur|Unnao|Bilari|Sahaswan|Balrampur|Harraiya|Bhiti|Sahjanwa|Allapur|Khajni|Panchari|Bahoriband|Samba|Ramkote|Bara|Lohai Malhar|Hatod|Sawer|Sirohi|Marwar Junction|Pithampur|Mhow|Barpali|Sarangarh|Malihabad|Armori|Garhshankar|Churah|Chamba|Dharwala|Bhattiyat|Rajsamand|Jawali|Bharmour|Dareeni|Dharmsala|Rajpura|Kharar|Dhami|Bindranavagarh Gariyaband|Agar|Tyuni|Tonk Khurd|Shikarpur|Debai|Gulana|Fatehpur|Ramsanehighat|Katekalyan|Manjhi|Abu Road|Shujalpur|Sehore|Aspur|Arrah|Bali|Dohad|Phulwaria|Gopalganj|Sonkatch|Udainagar|Kotwa|Tilhar|Paliganj|Naubatpur|Nabinagar|Nawadiha Bazar Nawadiha|Satwas|Panki|Banke Bazar|Ghoswari|Jainagar|Ladania|Beltangady|Gondpipri|Baheri|Bachhwara|Rajauli|Padma|Benipur|Madhepur|Tribeniganj|Biraul|Salkhua|Beldaur|Bariarpur|Sultanganj|Shambhuganj|Harrai|Hariharganj|Tikari|Sherghati|Kumarkhand|Dhuraiya|Goradih|Sonhaula|Modanganj|Bhagwanpur|Araria|Sulthanbathery|Attappadi|Peerumade|Purunakot|Dasapalla|Nuagaon|Peshrar|Bano|Kuchai|Nayagarh Sadar|Sarankul|Kawakol|Mahishi|Giridih|Jhajha|Chakai|Kasauli|Dobhi
+Kharar|521||4||खरड़
+Karera|57||4
+Carrara|IT||4
+Kharar|502|1|3
+Karari|558|2|3
+Kreeri|324||3|T
+Krar|324|3
+Kherarbari|595|4
+Khareri|201|5
+Karari|197|6
+Kharari|76|7
+Kharari|76|8
+Kerar|582|9
+Karara|204|10
+Kareri|21|11
+Karera|308|12
+Kararkhera|57|13
+Karar|544|14
+Karar Majra|161|15
+Karhera|638|16
+Kararkheri|292|17
+Karer|143|18
+Kharera|73|19
+Karheran ki Madaiyan|60|20
+Karhara|779
+Kareri|86|21
+Karariya|304|22
+Kareriwas|345|23
+Karar|143|24
+Kareri|143|25
+Khararwal|195|26
+Kararu|53|27
+Karer|53|28
+Kareri|53|29
+Kareri|53|30
+Kharar|45|31
+Kharar|51|32
+Karar|51|33
+Kararti|53|34
+Kharar|51|35
+Kharari|51|35
+Kherar|51|35
+Karar|208|36
+Kharera|345|37
+Karhera Khurd|638|38
+Karera Buzurg|26|39
+Kharara|26|39
+Karari|439|40
+Khareri|88|41
+Kararki|64|42
+Kareri|441|43
+Kharera|64|44
+Karariya|167|45
+Kharar|129|46
+Karer|285|47
+Kararkhera|285|47
+Karer|285|48
+Kararwala|242|49
+Kareriya|282|50
+Kararwala|310|51
+Karhera|129|52
+Karera|237|53
+Kharar|217|54
+Karera|148|55
+Karariya|442|56
+Khareriya|198|57
+Karariya|228|58
+Karera ka Pura|131|59
+Khera Rangharan|217|60
+Kharari|655|61
+Kherar|274|62
+Kharera|274|63
+Karari|210|64
+Kharera|157|65
+Karar|246|66
+Karhar|246|67
+Karheri|626|68
+Kherara|57|69
+Khareri Mastipur|349|70
+Kararmai|602|71
+Kherara|250|72
+Khareria|470|73
+Karhera|471|74
+Karara|286|75
+Karara Khurdkhera|286
+Karhari|286|76
+Karariya|12|77
+Karariya|12|78
+Karari Khurd|270|79
+Karari|544|80
+Kharar|216|81
+Kharargarj|466|82
+Kharharia|544|83
+Kharhari|76|7
+Kharhari|624|84
+Karari|624|84
+Kharar|624|85
+Kharartoli|458|86
+Karargaon|365|87
+Karera|245|88
+Kararia|110|89
+Kharari|12|90
+Karhari|12|90
+Karari|157|65
+Karari|565|91
+Kharera Belkhadar|73|92
+Kharera|73|92
+Karariya|78|93
+Kerariya Hazari|73|94
+Kharhari|78|95
+Karari|78|96
+Kharhari|78|93
+Kharhara|61|97
+Kharhar|97|98
+Kharera|65|99
+Karerepur|200|100
+Karari|348|101
+Karerua|135|102
+Kharhara|135|102
+Karhar|135|102
+Khararia|13|103
+Khararia Khas|13|103
+Karari Bhadeli|348|101
+Kharariya|624|85
+Kherari|77|104
+Kharari|200|105
+Kharhar|606|106
+Kararipatti Sharki|76|107
+Kararipatti Gharbi|76|107
+Kharara|154|108
+Kareri Purwa|325|109
+Kharari|313|110
+Kararnagar|562|111
+Karariya|65|112
+Kharhara|92|113
+Karari|186|114
+Karer Pathari|20|115
+Karaear|132|116
+Karara|295|117
+Kharhar Garhi|463|118
+Kararaunhi|779
+Karhar|319|119
+Kharera|461|120
+Kararia|231|121
+Kharhara|461|122
+Kararia|465|113
+Kharhari|231|123
+Kareri|22|124
+Karares|22|124
+Kharera|22|124
+Kharara|543|125
+Karar|597|126
+Kharara|180|127
+Karari|180|127
+Khararal|180|127
+Karari|348|128
+Karera|180|129
+Karariya|211|130
+Kareriya|211|131
+Karara|50|132
+Karari|109|133
+Karariya|266|134
+Karariya|211|135
+Kharari|392|136
+Kerar|755|137
+Khera Rusena|154|138
+Karari|366|139
+Kharar|215|140
+Karari|288|141
+Kararpari|288|142
+Kareri|288|143
+Karer|288|144
+Karera|443|145
+Kararial|188|146
+Kareri|288|147
+Kareri|188|148
+Karariana|188|149
+Kharara|325|109
+Karara|104|150
+Karar Uparli|521|151
+Karar|521|151
+Kararan|521|151
+Karara|53|152
+Kharhari|656|153
+Karariya|669|154
+Kararu|569|155
+Kerari|569|155
+Kararia Tonk|268|156
+Karera|294|157
+Kareri|294|158
+Kararia|59|159
+Karera|86|21
+Kherera|325|160
+Karheri|325|161
+Keraripara|591|162
+Khararahia|66|163
+Kharari|50|164
+Khera Raipur|59|165
+Kararia|86|21
+Karariyaatta|63|166
+Karariyabhil|63|166
+Kareria|258|167
+Karari|305|168
+Kararewao|109|169
+Khareri|409|170
+Kararia Bhitari|232|171
+Kararia|232|172
+Kararia Ganda|268|173
+Karari|268|174
+Karariya Jagir|95|175
+Karariya|95|175
+Khera Rath|60|176
+Karhara|103|177
+Karariya|103|178
+Karhari|338|179
+Karhara|338|179
+Karar Kalan|110|64
+Karar Khurd|110|64
+Kharar|110|180
+Kharari|268|181
+Karar|110|182
+Kharar|238|183
+Karara|103|184
+Khararotola|152|185
+Karharwa|152|185
+Karharwa Sunpatha|152|186
+Kerernane|276|187
+Khararpet|587|188
+Kharari|273|189
+Karari Dularpur|318|190
+Kharharatola|238|160
+Karhara|119|191
+Karar|218|192
+Karhari|273|193
+Karhara|152|194
+Karharwa|371|195
+Karhari|273|196
+Karhara|71|197
+Kharari|413|198
+Karharia|130|199
+Karharia|314|200
+Karharia|550|201
+Karer|285|202
+Karerdhana|285|202
+Kararmlewa|110|203
+Karhara|238|204
+Karera|238|204
+Kharar|238|205
+Kararia|372|206
+Karharia|550|207
+Karharia|314|208
+Karharia|314|209
+Karhara|406|210
+Karhari|15|211
+Kharhar|373|212
+Kareri Kunnu|356|213
+Kararai|357|214
+Karara|212|215
+Kararapara|553|216
+Kararasingha|553|216
+Kararapara|555|217
+Kararapalli|555|218
+Kerar|399|219
+Kararadamar|395|220
+Karerango|455|221
+Kararabani|555|222
+Karara Sasan|555|223
+Karhari|119|224
+Karhara|71|225
+Karhari|235|226
+Karhara|549|227
+Karharia|549|228
+Karharbari|235|226
+Kharar|45|229
+Karhara|238|230
+Kararapalli|555|222

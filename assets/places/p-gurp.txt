@@ -1,0 +1,157 @@
+|Mangalore|Sadar|Mumbai|Panthachowk|Bk Pora|Bhalwal|Kargil|Dhami|Bangalore (South)|Etawah|Bandipora|Lachhmangarh|Silwani|Gadarwara|Umreth|Dhamdha|Rup Nagar|Kharsia|Nagri|Mungeli|Yelal|Kamptee|Barghat|Thipparthy|Madugulapally|Neredugommu|Bhognipur|Tahrauli|Saidpur|Rajnagar|Bhimpur|Mohadi|Dhurki|Inderavelly|Kareli|Harrai|Mariahu|Rajatalab|Handia|Dhaurahara|Laharpur|Bahraich|Rasra|Bhinga|Colonelganj|Ramsanehighat|Haidergarh|Baldirai|Payagpur|Hadgaon|Rae Bareli|Rudauli|Gonda|Bironkhal|Mallapur|Bansi|Faizabad|D H Pora|Harraiya|Ghanghata|Khalilabad|Mehdawal|Khajni|Gola|Kathua|Hiranagar|Phulpur|Bara|Balod|Sidhauli|Durgkondal|Pandariya|Baijnath|Jharbandha|Nuapada|Padmapur|Rikhanikhal|Bhatli|Ambabhona|Belpahar|Lakhanpur|Dhama|Mihinpurwa Motipur|Dumbriguda|Jaggampeta|Rambilli|Peda Bayalu|Paderu|Kuakonda|Salur|Pendurthi|Buttayagudem|Pali|Udwant Nagar|Agiaon|Mainatanr|Salempur|Budaun|Jehanabad|Nabinagar|Ekma|Rafiganj|Baberu|Haveri|Gauribidanur|Channagiri|Bachhwara|Hunsur|Kishanganj|Bihariganj|Sulthanabad|Palakurthy|Narpatganj|Masaurhi|Dandkhora|Amrapara|Litipara|Chandi|Hardoi|Pusad|Veeraballe|Uthangarai|Yerragondapalem|Nuzendla|Ballikurava|Pakala|Thottambedu|Nindra|Dasapalla|Khandapada|Karra|Bishunpur|Ghaghra|Laikera|Sasan|Kolabira|Palalahada|Jashipur|Nayagarh Sadar|Lakshmipur|Baunsuni|Khajuripada|Baudh Sadar
+Guarapuava|BR||5
+Guarapari|BR||5
+Guerpinar|TR||4
+Gurpur|276|1
+Gourpali|68|2
+Ghorapdeo|615|3
+Gorpur|39|4
+Gorpur|584|5
+Gurapatan|202|6
+Gorpung|617|7
+Ghorap|53|8
+Gurappanapalya|328|9
+Gaurapur|249|10
+Gurpal|583|11
+Gorpahari|345|12
+Ghurpur|88|13
+Ghurpur|120|14
+Gourpani|285|15
+Gorpa|257|16
+Gurpura|75|17
+Gorepar|90|18
+Gurrapara|393|19
+Ghorpura|657|20
+Gorepalle|676|21
+Ghorpur|481|22
+Gurrapara|62|23
+Gurappagudem|122|24
+Gurappagudem|122|25
+Gurrapu Tanda|122|26
+Gaur Pathak|464|27
+Gorpura|197|28
+Ghurepur|236|29
+Gaurpara|236|29
+Ghurepur|13|2
+Gurpara|286|30
+Ghorapurwa|286|30
+Ghorpar|315|31
+Ghorpar|313|32
+Ghurpathar|458|33
+Gaurapur|354|34
+Ghurpur|120|35
+Gaurpani|285|36
+Gaurapatti|200|37
+Gaurapur|13|38
+Ghurepur|348|39
+Gur Purwa|175|40
+Gurh Purwa|47|41
+Gaura Purwa|336|42
+Gurpura|332|43
+Gurpurwa|358|44
+Gurparshad Singh|233|45
+Gorpur|325|46
+Gorpurwa|325|47
+Gaura Patani|38|48
+Ghor Purwa|336|49
+Gurphali|121|50
+Ghure Patti|92|51
+Gurpurwa|248|52
+Ghorpurwa|233|53
+Gurphali|240|54
+Gorapalli|690|55
+Gaura Pachperwa|359|56
+Gaura Pakar|359|56
+Gaura Patti|248|57
+Gurpathar|596|58
+Guerpathar|596|58
+Gaura Pande|319|59
+Gaurapar Goshain|634|60
+Gaurapar|634|61
+Ghura Pali|634|62
+Gaurapar|231|63
+Gaurpar|231|64
+Gura Panditha|180|65
+Gura Prai|180|66
+Gorapur|348|67
+Ghurpur|348|68
+Gorpal|653|69
+Ghurapara|47|41
+Gaura Pande|47|70
+Gurpher|394|71
+Ghorpendri|412|72
+Ghorpith|188|73
+Ghor Pith|188|73
+Gaurpali|534|74
+Gorphula|525|75
+Gaurpali|534|76
+Ghorpala|240|77
+Gaurpali|534|78
+Gaurpali|534|79
+Gaurpara|401|80
+Gaurpara|401|81
+Gaurpali|68|82
+Gaurpurwa|336|83
+Gorapahado|734|84
+Gurappalem|756|85
+Gorapudi|735|86
+Gaurapalle|734|87
+Gurapalle|734|88
+Gorrapara|591|89
+Gurrapuvalasa|753|90
+Gorapalle|11|91
+Gurappagudem|741|92
+Gura Partabsingh|109|93
+Ghorpokhar|305|94
+Gorpa|305|95
+Ghorpakri|105|96
+Gaura Pande|269|97
+Gurpuri Binaik|295|98
+Gurpuri Chandan|295|98
+Gaurapur|406|99
+Ghura Purandar|338|100
+Ghorapali|66|101
+Gaura Pokhar|338|102
+Gaura Purwa|330|103
+Gaurapur|475|104
+Gurappanahalli|491|105
+Gaurapur|438|106
+Gorapur|318|107
+Gurpur|127|108
+Gorpara|372|109
+Gorpara|372|110
+Gurrapalli|680|111
+Gurpalli|680|112
+Goarpuchhri|373|113
+Gurpati Chak|103|114
+Gurpahar|411|115
+Gaurpara|457|116
+Gurapahar|457|117
+Gorhapar|123|118
+Gaurapur|220|119
+Gaurpur|220|119
+Gurphali|1|120
+Gurrappagaripalle|736|121
+Gourappanayampatti|487|122
+Gurrapusala|98|123
+Gurappanayanipalem|752|124
+Gorrepadu|738|125
+Gorpadu|759|126
+Gurappanayudikandigai|759|127
+Gurappanayudukhandigai|281|128
+Gourpankalsahi|555|129
+Gourpatna|555|130
+Ghorpinda|618|131
+Gorapahartoli|447|132
+Ghorapathartoli|447|133
+Gaurpara|401|134
+Gaurpali|68|135
+Gaurpara|401|136
+Gorapada|553|137
+Gorapalsa|138|138
+Gurpangi|555|139
+Ghorpanrar|549|140
+Gaurpara|556|141
+Gaurpara|402|142
+Gurpara|556|143
+Ghorapathar|402|142

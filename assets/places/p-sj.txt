@@ -1,0 +1,265 @@
+|Saja|Bantwal|Nagseni|Bhavra|Una|Sayla|Lunglei|Malegaon|Anklesvar|Sanjhauli|Ghatampur|Ganganagar|Pargwal|Bhalwal|Ramgarh|Jammu South|Kotdwara|Mauranipur|Rasulabad|Bahal ST|Sajjangarh|Sardarshahar|Mairang|Barpali|Farsabahar|Aloosa|Thana Mandi|Fazilka|Theog|Tikar|Pachhad|Barara|Lachhmangarh|Hardwar|Silwani|Tamia|Umreth|Betul|Hoshiarpur|Sangrur|Manohar Thana|Kumbhraj|Chhipabarod|Rangpo|Khair|Kaithal|Pali|Sakti|Kharsia|Arang|Lingsugur|Raipur|Patan|Damargidda|Ghiror|Karhal|Harrai|Amarwara|Chand|Rupbas|Joura|Rannod|Shadhora|Sikandra Rao|Kalpi|Naraini|Palera|Sultanpur|Sihawal|Bah|Babai|Karera|Pichhore|Rajnagar|Mohammadabad|Kargahar|Chikhaldara|Barghat|Robertsganj|Obra|Dudhi|Moth|Darwha|Gyaraspur|Mungaoli|Banda|Jaisinagar|Beohari|Rampur Naikin|Pandhurna|Jaunpur|Lakhnadon|Rajatalab|Chunar|Dhanora|Deosar|Sarai|Badli|Koraon|Machhlishahr|Dhampur|Mohanlalganj|Haidergarh|Rae Bareli|Tiloi|Baldirai|Nandurbar|Fatehpur|Narwal|Kanpur|Sohawal|Darhal|Lingampet|Tarabganj|Rajpora|Mahore|Jaisinghpur|Lambhua|Tanda|Basti|Kadipur|Phulpur|Naugarh|Sahjanwa|Bansgaon|Kunda|Deoria|Kaptanganj|Salempur|Badwara|Doda|Nowrozabad|Vijaypur|Soraon|Alirajpur|Barwani|Mhow|Maheshwar|Kasrawad|Pachora|Gunderdehi|Tirora|Gondiya|Shahkot|Dasua|Sakri|Seepat|Akaltara|Depalpur|Bhatgaon|Biswan|Sidhauli|Chamba|Bichhiya|Kota|Balachaur|Nawanshahr|Saraipali|Rajim|Chaupal|Shajapur|Sirauli Gauspur|Lalganj|Tanuku|Mylavaram|Kalyanasingpur|Narayanpatana|Dewas|Simalwara|Luni|Dhanpur|Jhabua|Ranapur|Haspura|Dariapur|Dhari|Kukarmunda|Padrauna|Ziradei|Bhagwanpur Hat|Shirpur|Nawabganj|Behea|Shaligram Ram Narayanpur Hunterganj|Lawalaung|Santhamaguluru|Ghat Kusumbha|Barahiya|Anantapur|Warisnagar|Mohanpur|Chitradurga|Benipur|Hassan|Kosigi|Asarganj|Chhatapur|Bhikangaon|Ramsar|Cooch Behar II|Tadpatri|Talupula|Bagepalli|Denkanikottai|Nellore Rural|Chatra|Bansjor|Itamati|Lahunipara|Gochhapada|Harbhanga
+Sejong|KR||6
+Szczecin|PL||6
+Shajing|CN||5
+Szeged|HU||5
+Szekesfehervar|HU||5
+Shajapur|59||4||शाजापुर
+Shajahanpur|60||4|D|शाहजहांपुर
+Shaji|CN||4
+Shajing Town|CN||4
+Szolnok|HU||4
+Szentes|HU||4
+Szombathely|HU||4
+Szigetszentmiklos|HU||4
+Szentendre|HU||4
+Szekszard|HU||4
+Shazand|IR||4
+Szczytno|PL||4
+Szczecinek|PL||4
+Saja|655|1|3
+Sajipanadu|276|2|3
+Shajing Residential|CN||3
+Szarvas|HU||3
+Szigethalom|HU||3
+Szazhalombatta|HU||3
+Sezze|IT||3
+Szamotuly|PL||3
+Szczepin|PL||3
+Shazal|585|3
+Sejawara|580|4
+Sejalia|665|5
+Sejakpur|35|6
+Saza|375|7
+Sajvahal|482|8
+Sajod|311|9
+Sajhauli|76|10
+Sajeti|186|11
+Sajawalpur|242|12
+Sajwal|202|13
+Sajwal|202|14
+Shajadpur|597|15
+Sajadpur Gujran|202|16
+Sajura Bhel|240|17
+Saja ka Sain|240|17
+Sajera|197|18
+Sazawarpur|464|19
+Sejatpur ki Dhani|306|20
+Sajjangarh|326|21
+Sajansar|280|22
+Sajrang|740|23
+Sajapani|392|24
+Sajbahar|454|25
+Shajimarg|583|26
+Saj|87|27
+Shajrana|520|28
+Shajini|53|29
+Sejar|53|30
+Sej|51|31
+Sajan Majri|344|32
+Sajanpuri|345|33
+Sajanpur|531|34
+Sajkhera|88|35
+Sajkuhi|285|36
+Sajba|285|37
+Sajpur|315|38
+Sejewala|215|39
+Sajan|215|39
+Sajuma|67|40
+Sajarkha|198|41
+Sheajipura|228|42
+Sejanpur|442|43
+Sajong|751|44
+Sajnan|349|45
+Sajuma Sadhan|607|46
+Sajabahri|392|47
+Sajadera|754|48
+Sajapali|90|49
+Seja|89|50
+Sajjalgudda|91|51
+Sejbahar|89|52
+Sajpani|210|53
+Sajanapur|726|54
+Sazawarpur|146|55
+Saj Hajipur|146|56
+Sajwa|285|57
+Sejwara|285|58
+Seja|285|58
+Sejwara|285|57
+Sajpani|285|59
+Sajjanwas|312|60
+Sejpura|131|61
+Sajai|57|62
+Seji|542|63
+Sajawalpur|602|64
+Sajidanagar|206|65
+Sajera|206|65
+Sajjar Nagar|330|66
+Sajara|197|18
+Sajanpura|29|67
+Sajauli|88|68
+Sajmani|55|69
+Sajheti|353|70
+Sajwaripura|353|70
+Sejpura|216|71
+Sajor|57|72
+Sajapur|57|73
+Seja|286|74
+Sajnan|236|75
+Sajjan Dihra|76|76
+Sajajbaldi|479|77
+Sajanwara|62|78
+Sajaur|624|79
+Sajwatola|624|80
+Sajohawan|624|81
+Sajauni|197|82
+Sajokhri|197|82
+Sajegaon|1|83
+Sajankheri|12|84
+Sajanmau Khurd|542|85
+Sajanmau Kalan|542|85
+Saji|73|86
+Saji|73|87
+Sejhari|61|88
+Sajaha|55|89
+Sajba|285|58
+Sajpani|285|90
+Sejadnagar|200|91
+Sajpani|62|92
+Sajoi|13|93
+Sajhauli|135|94
+Sajpani|62|95
+Sajhar|622|96
+Sajapani|622|97
+Sajabara|624|80
+Shajipura|606|98
+Saji|348|99
+Sajai Khurd and Kalan|200|100
+Sajauli|301|101
+Sejan Purwa|154|102
+Saja Khera|325|103
+Sajhaura Purwa|92|104
+Sajia Khera|700|105
+Sajahua|38|106
+Shejva|370|107
+Sajidnagar|325|108
+Sajia Jhal|186|109
+Sajari|186|110
+Sajhaura|92|104
+Sajaura|248|111
+Saji Bagla|87|112
+Sajanpalli|685|113
+Sajanwan Purwa|233|114
+Sajia|233|114
+Shaji Marg|610|115
+Sajaiya|38|68
+Shajru|614|116
+Sajwan|38|117
+Sajanpur|38|118
+Shajaura|461|119
+Sajawalpur|319|120
+Sajampur|38|121
+Sajnakhor|319|120
+Sajahra|319|120
+Sajni|337|122
+Sajni|359|123
+Sajnapar|231|124
+Sajiwan|231|125
+Saja|97|126
+Sajhwa|269|127
+Sajar Chhapra|360|128
+Sajaon|269|129
+Sejha|543|130
+Seja|581|131
+Sajania|559|132
+Sajani|597|133
+Shajipur|348|134
+Sejgaon|580|135
+Seja|580|135
+Sajwani|532|136
+Sejgarh|211|137
+Sejgaon|529|138
+Sejla|529|139
+Sajgaon|205|140
+Saja|653|141
+Sejgaon|365|142
+Sejgaon|365|143
+Sajanwala|193|144
+Sajan|215|145
+Sajanpara|299|146
+Sajapali|299|147
+Sajapali|408|148
+Sejwani|211|149
+Sajapali|755|150
+Sajanpur|47|151
+Sajidpur|47|152
+Sajla|288|153
+Sajalinghan|142|154
+Sajapali|299|155
+Sajawalpur|522|156
+Sajawalpur|522|157
+Sajapali|417|158
+Sajapali|656|159
+Sajjanhath|326|21
+Sajnara|53|160
+Sajod|59|161
+Sajni|325|162
+Shazipur|97|163
+Sajjapuram|7|164
+Sajjapadu|750|165
+Sajja|404|166
+Sajamarri|168|167
+Sajnod Khera|268|168
+Sajanpur|258|169
+Sajjaro|194|170
+Sajwan Para|409|171
+Sajoi|409|171
+Sajidongar|199|172
+Sajwani|199|173
+Sajwani|199|172
+Sajiwan Bigha|338|174
+Sajanpur Mathihan|66|175
+Sajagaja|124|176
+Shajipur|567|177
+Sajanpura|308|52
+Sajhaulia|360|178
+Sajna|46|179
+Sajot|46|180
+Sajvani|532|136
+Sajgar|262|181
+Sajaulia|322|182
+Sajhauli Math|76|10
+Sajhauli|305|183
+Sajni|589|184
+Sajiwar|589|185
+Sazzapuram|738|186
+Sajawalpur|459|187
+Sajhain|416|188
+Sejhari|330|66
+Sajjalakalavapalle|341|189
+Sajanpur|69|190
+Sajan Bigha|238|191
+Sajjanakere|283|192
+Sajanpura|273|193
+Sajhwar|273|193
+Sajjenahalli|219|194
+Sajjalagudda|162|195
+Sajua|130|196
+Sajua Milik|130|196
+Sejpur|371|197
+Sejla|529|198
+Sajjan ka Par|321|199
+Sajan ka Par|321|199
+Sajerpar Ghoramara|173|200
+Sazzaladinne|341|201
+Sajjalakuntapalle|758|202
+Sajjaravaripalli|491|203
+Sajjalahalli|487|204
+Sajjapuram|118|205
+Sajna|589|206
+Shajbahar|395|207
+Sajanapara|555|208
+Sajbahal Upar|37|209
+Sajbahal|37|209
+Sejinipadar|402|210
+Sajalgunda|556|211

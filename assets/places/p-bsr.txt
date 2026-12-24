@@ -1,0 +1,244 @@
+|Makrana|Kundapura|Aonla|Rajnagar|Badwara|Mandya|Basar|Kowdipally|Malsisar|Khurai|Budaun|Etawah|Tahrauli|Kulpahar|Jaisalmer|Piprai|Harsaru ST|Bali Chowki|Balsamand ST|Rajgarh|Rampur|Kandaghat|Kishangarh Bas|Laksar|Kotkhawda|Mitrapura|Jhadol|Kanwas|Muzaffarnagar|Kishangarh Renwal|Khanpur|Todaraisingh|Khair|Buhana|Patiala|Muddebihal|Rajim|Etmadpur|Agra|Garhakota|Munipally|Gadwal|Pali|Kamptee|Shahjahanpur|Kurawali|Sironj|Thipparthy|Kalpi|Sarila|Mauranipur|Lalganj|Nepanagar|Mugalsarai|Chakia|Maunath Bhanjan|Talbehat|Banda|Chandla|Naraini|Basoda|Meral Pipra Kalan|Bansur|Bina|Sangod|Malthon|Atarra|Jawa|Mangawan|Rampur Naikin|Rajapur|Badlapur|Machhlishahr|Jaunpur|Mirzapur|Chunar|Kairana|Satnali ST|Koraon|Mohanlalganj|Rikhanikhal|Dhampur|Musafirkhana|Sakri|Dhanaura|Hasanpur|Bisalpur|Powayan|Bilari|Papannapet|Mau|Syalde|Bhikiasain|Akbarpur|Tanda|Azamgarh|Mehnagar|Kasimabad|Gorakhpur|Gool|Bhomag|Dhimarkheda|Bilaspur|Phulpur|Pathankot|Karchhana|Kakira|Gangath|Bhikhiwind|Batala|Jalandhar II|Bhattiyat|Fatehpur|Yellapura|Panjehra|Mainpur|Chinia|Nerwa|Tyuni|Kotdwara|Satpuli|Rae Bareli|Salon|Jagdalpur|Musunuru|Chhindgarh|Narsinghgarh|Tharali|Dhoomakot|Suar|Dwarahat|Almora|Chapra|Roopangarh|Kapkot|Majhaulia|Pati|Phooliya Kalan|Bansdih|Hussainabad|Ballia|Tarari|Panki|Rafiganj|Kunda|Simaria|Saundatti|Ron|Hoovina Hadagalli|Hirekerur|Tirthalli|Koppa|Belur|Dalsinghsarai|Bibhutpur|Bodh Gaya|Muhra|Sirdala|Chauparan|Barkatha|Chintalamanepally|Siruguppa|Ballari|Adoni|Amritsar II|Chandgad|Bidhuna|Hagaribommanahalli|Belagavi|Bailahongal|Deo|Paraiya|Kumarkhand|Vaishali|Raja Pakar|Mohammdi|Gola Gokaran Nath|Dhanbad Cum Kenduadih Cum Jagata|Keredari|Burmu|Dadi|Bundu|Peterwar|Kasmar|Shaligram Ram Narayanpur Hunterganj|Chainpur|Ghaghra|Senha|Balumath|Bariyatu|Chandwa|Khelari|Lohardaga|Thethaitangar|Bolba|Daru|Bishungarh|Suriya|Dumri|Phiringia
+Basrah|IQ||7
+Basar|730||4
+Bsharri|LB||4
+Bassar|TG||4
+Beshariq|UZ||4
+Baseri|440||3|T
+Basheerabad|676||3|T
+Basar ADC|730||3|T
+Besroli|125|1
+Basrur|494|2
+Basharatganj|322|3
+Baseri|773
+Basari|286|4
+Basari|543|5
+Basaralu|140|6
+Basar|691|7
+Basarampel|137|8
+Basri|196|9
+Basari|73|10
+Bhasrara|295|11
+Basrehar|249|12
+Basari|197|13
+Basaria Panwari|564|14
+Basaria Jaitpur|564|14
+Baseri Talai|207|15
+Besra|542|16
+Basharya|225|17
+Bashrairi|143|18
+Basra|217|19
+Bas Rarsana|280|20
+Besari|53|21
+Bashara|53|21
+Basar|45|22
+Basra|345|23
+Baseri|531|24
+Basera|531|24
+Basra|208|25
+Basra|64|26
+Basar|23|27
+Baseri|167|28
+Basera|129|29
+Bhasarheri|129|29
+Baseri|129|29
+Basri|208|30
+Basar|198|31
+Basra|26|32
+Basera|349|33
+Basri|196|34
+Basar|104|35
+Basarakod|302|36
+Bhasera|656|37
+Bas Risal|353|38
+Bas Ratna|353|38
+Bas Randhir|353|39
+Basari|73|40
+Basreddipalli|678|41
+Basracheruvu|686|42
+Besra|157|43
+Bhasara|481|44
+Basra|60|45
+Basra Sultanpur|146|46
+Besra|12|47
+Basreddigudem|122|48
+Basrehi|206|49
+Basarah|206|49
+Basaria|223|50
+Basari|197|51
+Basariya|197|51
+Baserwa|337|52
+Basargaon|533|53
+Basratia|566|54
+Basarhi|566|55
+Basarikpur|466|56
+Baesarai|286|4
+Basara|157|57
+Bashari|330|58
+Basraha|286|59
+Bhasraund|330|60
+Basariya|12|61
+Basaria|458|62
+Basra|345|63
+Besra|73|64
+Baseri|330|58
+Besar|198|31
+Besar|167|65
+Besra|73|66
+Basrehi|330|67
+Basrehi|78|68
+Basera|78|69
+Baser|55|70
+Bashar|565|71
+Besar|200|72
+Basrahi|200|73
+Basra|200|72
+Basharatpur|200|74
+Basari|135|75
+Basharatpur|135|76
+Basarhi|135|76
+Basera|135|52
+Basera|699|77
+Basri|148|78
+Basri|348|79
+Baserhwa|200|73
+Baserwa|200|73
+Basrahia|154|80
+Basra|240|81
+Basera Kot|301|82
+Basrampur|700|83
+Basar|262|84
+Basera Kanjar|562|85
+Basera Khurd|562|86
+Basara|101|87
+Basari|60|88
+Basera Khas|132|89
+Basaram|137|90
+Basrehi Muafi|565|91
+Baseri Basnal|346|92
+Baseri Purani|346|93
+Basraha|461|94
+Bhasra|461|95
+Basharikpur|337|96
+Basarikpur|337|97
+Basharikhpur|236|98
+Basharatpur|231|99
+Basharatpur|466|56
+Basra|613|100
+Basar Kot|614|101
+Bhasera|543|102
+Basari|559|103
+Basrahi|348|104
+Basrup|523|105
+Basera|789
+Basaria|348|106
+Basa Ralwala|288|107
+Bashar|188|108
+Basarke|524|109
+Basarpur|226|110
+Basrai|226|110
+Basrampur|193|111
+Basrera|288|112
+Basara|325|113
+Besra|325|113
+Basrijaddi|18|114
+Bhasra|45|115
+Bhasra Bawaian|45|115
+Besrajhar|656|116
+Besri|458|117
+Basra|53|118
+Bashar Khera|569|119
+Besrikatal|240|120
+Basar|240|121
+Basari|325|113
+Basar|92|122
+Basera|92|123
+Besraguda|320|124
+Basaripadu|741|125
+Basaras|658|126
+Basarti|86|127
+Basar|287|128
+Baseri|240|129
+Basharatnagar|82|130
+Basera|346|131
+Basar|346|132
+Besra|346|132
+Basarhi|66|133
+Basra Meronka|351|134
+Basarin|450|135
+Basara|105|136
+Basari|451|137
+Basera|308|138
+Basharatnagar|82|103
+Bhesari|532|137
+Baseram|332|139
+Basria|110|140
+Basarikpah|332|141
+Basra|305|142
+Basaria|110|143
+Basar Bigha|338|144
+Besra|589|145
+Basaria|589|146
+Basriberu|494|2
+Basargi|317|147
+Basarkod|476|148
+Basarahalli|761|149
+Basarihalli|475|150
+Basarukodu|761|149
+Basaravalli|58|151
+Basarikatte|284|152
+Basra|219|153
+Basaria|69|154
+Basraj Mahato|69|155
+Basari|238|156
+Basar|238|157
+Basariya|238|113
+Basria|119|158
+Basaria|218|159
+Basramo|218|160
+Basaram|707|161
+Besharamole|140|6
+Basaravalli|316|162
+Basarakodu|316|163
+Basarakodul|162|164
+Basarke Bhaini|342|165
+Basarke Gillan|342|165
+Basarge|169|166
+Besarmau|462|167
+Basarakodu|761|168
+Basrikatti|317|169
+Basarkhod|317|170
+Basri|338|171
+Basrajpur|238|172
+Besarh|372|173
+Basarh|15|174
+Basra|15|174
+Basarha|15|175
+Basara|175|176
+Basara Khera|175|177
+Basaria|267|178
+Basaria|218|179
+Basari|81|180
+Basaria|218|181
+Besradih|81|182
+Basaria|446|183
+Basaria|446|184
+Basariya|589|185
+Basaria Khurd|110|186
+Basaria Kalan|110|186
+Basartoli|447|187
+Basaritoli|399|188
+Basriatoli|398|189
+Besra|398|190
+Basriatoli|398|191
+Basriagarha|398|189
+Basriatoli|81|192
+Basri|399|193
+Basartoli|395|194
+Basartoli|395|195
+Basaria|218|196
+Basaria|218|160
+Basaria|218|197
+Basariadhab|235|198
+Basaritoli|235|199
+Basermunda|402|200

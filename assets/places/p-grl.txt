@@ -1,0 +1,77 @@
+|Azara|Pragpur|Peapally|Garladinne|Talbehat|Kalan|Rajouri|Karsog|Kotgarh|Nankhari|Rohru|Kasauli|Dadahu|Raichur|Dharoor|Piprai|Itikyala|Kamptee|Karahal|Pohri|Chhibramau|Guna|Badarwas|Ashoknagar|Vidisha|Chakia|Adhaura|Dinga Amb|Pushparajgarh|Sulah|Jaswan|Balachaur|Baroh|Khundian|Jawalamukhi|Mandi|Dehar|Sundarnagar|Nalkheda|Tonk Khurd|Bantumilli|Kakumanu|Pachipenta|Hiramandalam|Seethampeta|Lakkavarapukota|Kushalgarh|Sajjangarh|Delwara|Peddapappur|Tumakuru|Nelamangala|Chik Ballapur|Hosakote|Tiryani|Yemmiganur|Karwara|Yellapura|Bollapalle|Garla|Magadi|Kanakapura|Konakanamitla|Marripudi|Korisapadu|Pullampeta|Rompicherla|Jujomura
+Garland|US||5
+Greeley|US||5
+Geraldton|AU||4
+Gherla|RO||4
+Gerlingen|DE||3
+Garal|608|1|2
+Garli|188|2
+Garladinne|748|3
+Garladinne|341|4
+Garla|157|5
+Gareli|60|6
+Garhala|87|7
+Gharlol|143|8
+Gharal|53|9
+Gerli|53|10
+Garali|53|10
+Garhal|53|11
+Gharlana|45|12
+Garla|51|13
+Garaldinni|91|14
+Garlapadu|686|15
+Garhla|542|16
+Garlapadu|686|17
+Garla|481|18
+Garhla|421|19
+Garhla|57|20
+Garhala|471|21
+Garhla|228|22
+Garela Chak|57|23
+Garhla|542|24
+Garhla|12|25
+Garla|566|26
+Garle|544|27
+Gharalan da Tera|180|28
+Gerhlam|582|29
+Garladai|188|30
+Garla Sarkari|188|30
+Garal Dhar|188|31
+Garle|522|32
+Ghar Lahr|188|33
+Ghar Lahr|188|34
+Ghar Lahr|188|35
+Garl|143|36
+Garlwar|143|37
+Gharloh|143|38
+Gareli|669|39
+Garlakheri|268|40
+Garlagunta|164|41
+Garlapadu|227|42
+Garlavalasa|753|43
+Garlapadu|40|44
+Garlapadu|753|45
+Garlevanipalem|377|46
+Garli Chhoti|326|47
+Garli Bari|326|48
+Garli|443|49
+Garladinne|341|50
+Gerhalli|24|51
+Gerhalli|329|52
+Gerhalli|491|53
+Gerhalli|329|54
+Garalpalli|707|55
+Garladinne|162|56
+Geral|18|57
+Geral|18|58
+Garladinne|752|59
+Garla|684|60
+Gerhalli|495|61
+Gerhalli|495|62
+Garlapura|495|62
+Garladinne|98|63
+Garlapeta|98|64
+Garlapadu|738|65
+Garalamadugu|736|66
+Gerlapalli|281|67
+Garhloisingh|68|68

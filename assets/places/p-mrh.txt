@@ -1,0 +1,34 @@
+|Etah|Lakhnadon|Jammu|Kulpahar|Chachyot|Nihri|Deori|Silwani|Khair|Mat|Jabalpur|Derapur|Chakia|Rajpur|Lalganj|Colonelganj|Chandpur|Mankapur|Bijbehara|Bhomag|Fatehpur|Hasanpura|Lauriya|Karkal|Chamrajnagar|Misrikh|Mulbagal|Vontimitta|Chainpur
+Marahra|250|1|3
+Marahti|62|2
+Marahchi|250|1
+Marahi|202|3
+Marahiyan|564|4
+Marahwala|143|5
+Marehra|143|6
+Marahl|73|7
+Marahati|88|8
+Marehati|88|8
+Marehla|349|9
+Marahla|139|10
+Marahapatha|210|11
+Marahna|464|12
+Marahi|566|13
+Marahi|407|14
+Merahra|135|15
+Marahati|337|15
+Marahi|233|16
+Marahat|301|17
+Maraha Buzurg|233|18
+Maraha Khurd|233|18
+Marahom|340|19
+Marehol|614|20
+Marehni|188|21
+Merahi|46|22
+Marahia|105|23
+Marahitlu|494|24
+Marahalli Mole|493|25
+Marehli|47|26
+Maraheru|170|27
+Marahalipalli|278|28
+Marahi|110|29
