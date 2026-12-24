@@ -2659,14 +2659,14 @@ html[data-tabs="top"][data-version="1.4"][data-mode][data-site="1.2"]:has(#consu
 html[data-tabs="top"][data-version="1.4"][data-mode][data-site="1.2"]:has(#consult[open]) :is(.content, .blog, .topbar .controls, .topbar a.powered) { opacity: 0; visibility: hidden; transition: opacity 0.2s ease, visibility 0s 0.2s; }
 html[data-tabs="top"][data-version="1.4"][data-mode][data-site="1.2"]:has(#consult[open]) .panel { inset: var(--ft) var(--m) calc(var(--screen) - 100dvh + var(--fb)); }
 html[data-tabs="top"][data-version="1.4"][data-mode][data-site="1.2"]:has(#consult[open]) .topbar { top: var(--ft); }
-html[data-tabs="top"][data-version="1.4"][data-mode][data-site="1.2"]:has(#consult[open] > :is(#consultReview, #consultDone):not([hidden])) { --ft: max(var(--m), 100dvh - var(--m) - var(--nav-h) - var(--fh, 400px)); }
+html[data-tabs="top"][data-version="1.4"][data-mode][data-site="1.2"]:has(#consult[open] > :is(#consultReview, #consultDone, #consultSign, #consultMine):not([hidden])) { --ft: max(var(--m), 100dvh - var(--m) - var(--nav-h) - var(--fh, 400px)); }
 
 html[data-tabs="top"][data-version="1.4"][data-mode][data-site="1.2"] #consult {
   --title: var(--pad); --gap: var(--pad);   /* in line with the logo */
   --sheet-top: 8px; inset: calc(var(--ft) + var(--nav-h)) 0 auto; margin: 0 auto; box-sizing: border-box; min-width: 0; max-width: none; width: calc(100vw - 2 * var(--m));
   height: calc(100dvh - 2 * var(--m) - var(--nav-h)); max-height: calc(100dvh - 2 * var(--m) - var(--nav-h)); border-radius: 0 0 12px 12px; animation: none;
 }
-html[data-tabs="top"][data-version="1.4"][data-mode][data-site="1.2"] #consult:has(> :is(#consultReview, #consultDone):not([hidden])) { height: fit-content; }
+html[data-tabs="top"][data-version="1.4"][data-mode][data-site="1.2"] #consult:has(> :is(#consultReview, #consultDone, #consultSign, #consultMine):not([hidden])) { height: fit-content; }
 html[data-tabs="top"][data-version="1.4"][data-mode][data-site="1.2"] #consult::backdrop { background: none; }
 html[data-tabs="top"][data-version="1.4"][data-mode][data-site="1.2"] #consult #consultDone > .consult-foot { padding: 10px; }
 @media (prefers-reduced-motion: no-preference) {
@@ -2711,11 +2711,11 @@ html[data-tabs="top"][data-version="1.4"][data-mode][data-site="1.2"][data-resiz
   html[data-tabs="top"][data-version="1.4"][data-mode][data-site="1.2"]:has(#consult[open]) .hero > .chakra { translate: calc(50vw - var(--cx)) 0; scale: var(--fk, 1); }
   html[data-tabs="top"][data-version="1.4"][data-mode][data-site="1.2"]:has(#consult[open]) .temple { translate: calc(50vw - var(--cx)) 0; }
   html[data-tabs="top"][data-version="1.4"][data-mode][data-site="1.2"] #consult { width: var(--fw); }
-  html[data-tabs="top"][data-version="1.4"][data-mode][data-site="1.2"]:has(#consult[open] > :is(#consultReview, #consultDone):not([hidden])) { --fw: var(--panel); --ft: max(var(--m), (100dvh - var(--nav-h) - var(--fh, 400px)) / 2); --fb: var(--ft); }
+  html[data-tabs="top"][data-version="1.4"][data-mode][data-site="1.2"]:has(#consult[open] > :is(#consultReview, #consultDone, #consultSign, #consultMine):not([hidden])) { --fw: var(--panel); --ft: max(var(--m), (100dvh - var(--nav-h) - var(--fh, 400px)) / 2); --fb: var(--ft); }
 }
 /* tablets and phones: the chakra stays in the middle of the space left above the container */
 @media (max-width: 999px) {
-  html[data-tabs="top"][data-version="1.4"][data-mode][data-site="1.2"]:has(#consult[open] > :is(#consultReview, #consultDone):not([hidden])) .hero > .chakra { translate: 0 calc(var(--ft) / 2 - var(--cy)); }
+  html[data-tabs="top"][data-version="1.4"][data-mode][data-site="1.2"]:has(#consult[open] > :is(#consultReview, #consultDone, #consultSign, #consultMine):not([hidden])) .hero > .chakra { translate: 0 calc(var(--ft) / 2 - var(--cy)); }
 }
 
 /* phones: the description has the same space above it as below it, down to the line; the container is only as tall as needed.
@@ -2734,7 +2734,7 @@ html[data-tabs="top"][data-version="1.4"][data-mode][data-site="1.2"][data-resiz
   html[data-tabs="top"][data-version="1.4"][data-mode][data-site="1.2"] { --m: 0px; --fb: 0px; }
   html[data-tabs="top"][data-version="1.4"][data-mode][data-site="1.2"] .panel { border-radius: 12px 12px 0 0; }
   html[data-tabs="top"][data-version="1.4"][data-mode][data-site="1.2"] #consult { height: calc(100vh - var(--ft) - var(--nav-h)); height: calc(100dvh - var(--ft) - var(--nav-h)); max-height: calc(100vh - 8px - var(--nav-h)); max-height: calc(100dvh - 8px - var(--nav-h)); border-radius: 0; }
-  html[data-tabs="top"][data-version="1.4"][data-mode][data-site="1.2"]:has(#consult[open] > :is(#consultReview, #consultDone):not([hidden])) { --ft: max(8px, 100dvh - var(--nav-h) - var(--fh, 400px)); }
+  html[data-tabs="top"][data-version="1.4"][data-mode][data-site="1.2"]:has(#consult[open] > :is(#consultReview, #consultDone, #consultSign, #consultMine):not([hidden])) { --ft: max(8px, 100dvh - var(--nav-h) - var(--fh, 400px)); }
   html[data-tabs="top"][data-version="1.4"][data-mode][data-site="1.2"][data-view="blogs"] :is(.panel, .topbar) { border-radius: 0; }
 }
 
@@ -2797,8 +2797,8 @@ html[data-tabs="top"][data-version="1.4"][data-mode][data-site="1.3"] .posts { g
 
 /* order summary: only as wide and as tall as its content needs, in the middle of the screen */
 @media (min-width: 761px) {
-  [data-version="1.4"] .consult:has(> #consultReview:not([hidden])) { inset: 0; width: 530px; height: fit-content; max-height: calc(100dvh - 2 * var(--sheet-top)); margin: auto; }
-  [data-version="1.4"] .consult:has(> #consultReview:not([hidden])):not([open]) { translate: 0 100dvh; }
+  [data-version="1.4"] .consult:has(> :is(#consultReview, #consultSign, #consultMine):not([hidden])) { inset: 0; width: 530px; height: fit-content; max-height: calc(100dvh - 2 * var(--sheet-top)); margin: auto; }
+  [data-version="1.4"] .consult:has(> :is(#consultReview, #consultSign, #consultMine):not([hidden])):not([open]) { translate: 0 100dvh; }
 }
 
 /* V1.2 and V1.3, page opened on the blog: the chakra beside it does not wait for the home page's opening sequence */
@@ -2830,3 +2830,105 @@ html[data-tabs="top"][data-version="1.4"][data-mode][data-site] .topbar .site-ve
 .q-about { background: rgba(239, 131, 65, 0.14); font-size: 13.5px; }
 .q-about.is-new { background-color: rgba(239, 131, 65, 0.14); }
 .q-about strong { display: block; font-weight: 600; color: #a8480f; }
+
+/* ---------- identity: the account line at the bottom of the container, sign in, the people in an account, My Kundali ---------- */
+.badge { display: inline-flex; flex: none; align-items: center; justify-content: center; width: 36px; height: 36px; overflow: hidden; border-radius: 50%; background: #fbdcc6; color: #8f3c0b; font: 600 15px/1 "Geist", "Noto Sans Devanagari", system-ui, sans-serif; }
+.badge img { width: 100%; height: 100%; object-fit: cover; }
+.google-btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 44px; box-sizing: border-box; padding: 0 18px; border: 1px solid rgba(56, 52, 49, 0.22); border-radius: 12px; background: #ffffff; color: #383431; font: 600 14.5px/1.3 "Geist", "Noto Sans Devanagari", system-ui, sans-serif; cursor: pointer; transition: border-color 0.2s ease; }
+.google-btn:hover { border-color: rgba(56, 52, 49, 0.5); }
+.google-btn .g-logo { flex: none; width: 18px; height: 18px; }
+.sign-link { min-height: 40px; padding: 0 8px; border: 0; border-radius: 8px; background: none; color: rgba(56, 52, 49, 0.75); font: 500 13.5px/1.3 "Geist", "Noto Sans Devanagari", system-ui, sans-serif; text-decoration: underline; text-decoration-color: rgba(56, 52, 49, 0.3); text-underline-offset: 3px; cursor: pointer; }
+.sign-link:hover { color: #383431; }
+.sign-link[data-sure] { color: #a8480f; }
+:is(.google-btn, .sign-link, .person, .mine-open, .account-me):focus-visible { outline: 2px solid #383431; outline-offset: 2px; }
+
+.account { display: none; }
+html[data-tabs="top"][data-version="1.4"][data-mode][data-site="1.2"] .account { --acc: 68px; display: flex; order: 3; flex: none; align-items: center; justify-content: center; gap: 8px; box-sizing: border-box; height: var(--acc); margin: 0 calc(-1 * var(--side, var(--pad))); padding: 0 var(--pad); border-top: 1px solid #e6e3dc; }
+.account-me { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 48px; padding: 0 6px 0 0; border: 0; border-radius: 12px; background: none; color: #383431; font: 400 14px/1.35 "Geist", "Noto Sans Devanagari", system-ui, sans-serif; text-align: left; cursor: pointer; }
+.account-me > span:not(.badge) { flex: 1; min-width: 0; }
+.account-me strong, .account-me small { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.account-me strong { font-weight: 600; }
+.account-me small { font-size: 12.5px; color: rgba(56, 52, 49, 0.7); }
+.account-me .icon { flex: none; width: 18px; height: 18px; opacity: 0.6; }
+[data-intro="wait"] .account { opacity: 0; }
+[data-intro="play"] .account { animation: intro-fade 1s cubic-bezier(0.2, 0.6, 0.3, 1) 1.5s both; }
+
+/* sign in */
+#consult .sign-body { display: flex; flex-direction: column; align-items: center; padding: 36px var(--title) 26px; text-align: center; }
+.seat { position: relative; flex: none; width: 132px; height: 132px; margin-bottom: 26px; color: #383431; }
+.seat svg:first-child { display: block; width: 100%; height: 100%; overflow: visible; }
+.seat path { fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.seat-ghost { opacity: 0.14; }
+.seat-line { opacity: 0; stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset 1.1s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.3s ease; }
+.sign:is([data-stage="turn"], [data-stage="hello"]) .seat-line { opacity: 0.75; stroke-dashoffset: 0; }
+.seat-line:nth-child(3) { transition-delay: 0.35s; }
+.seat-line:nth-child(4) { transition-delay: 0.7s; }
+.sign[data-stage="hello"] .seat-line { transition-duration: 0.5s; transition-delay: 0s; }
+.seat-spot { position: absolute; left: calc(50% - 26px); top: calc(50% - 26px); display: flex; align-items: center; justify-content: center; width: 52px; height: 52px; border-radius: 50%; background: #fbfaf7; opacity: 0; }
+.seat-spot::before { content: ""; }
+.seat-spot.is-on { opacity: 1; }
+.seat-spot .g-logo { width: 30px; height: 30px; }
+.seat-spot .g-logo path { stroke: none; }
+.seat-spot .g-logo path:nth-child(1) { fill: #ea4335; } .seat-spot .g-logo path:nth-child(2) { fill: #4285f4; } .seat-spot .g-logo path:nth-child(3) { fill: #fbbc05; } .seat-spot .g-logo path:nth-child(4) { fill: #34a853; }
+.seat-spot .badge { width: 52px; height: 52px; font-size: 21px; }
+.sign[data-stage="hello"] .seat-spot .badge { animation: seat-in 0.55s cubic-bezier(0.25, 1.35, 0.45, 1); }
+@keyframes seat-in { from { opacity: 0; transform: scale(0.5); } }
+#signTitle { margin: 0; outline: none; font: 300 28px/1.3 "Merriweather", "Tiro Devanagari Hindi", Georgia, serif; letter-spacing: -0.01em; color: #383431; text-wrap: balance; }
+html[lang="hi"] #signTitle { letter-spacing: 0; }
+.sign-text { max-width: 32em; min-height: 1.5em; margin: 8px 0 24px; font-size: 15px; line-height: 1.5; color: rgba(56, 52, 49, 0.75); text-wrap: balance; }
+.sign-ways { display: flex; flex-direction: column; align-items: center; gap: 8px; width: 100%; max-width: 360px; transition: opacity 0.25s ease; }
+.sign:is([data-stage="turn"], [data-stage="hello"]) :is(.sign-ways, .sign-note) { opacity: 0; }
+.sign-ways > * { display: none; }
+.sign[data-stage="start"] :is(#signGoogle, #signOther), .sign:is([data-stage="turn"], [data-stage="hello"]) :is(#signGoogle, #signOther) { display: inline-flex; align-items: center; }
+.sign[data-stage="mail"] :is(#signMail, #signBack), .sign[data-stage="code"] :is(.sign-code, #signBack) { display: block; }
+#signGoogle { width: 100%; min-height: 54px; font-size: 16px; }
+#signGoogle .g-logo { width: 22px; height: 22px; }
+#signMail, .sign-code { width: 100%; text-align: left; }
+#signMail label > span, .sign-code > span { display: block; margin-bottom: 6px; font-size: 13.5px; line-height: 1.4; color: rgba(56, 52, 49, 0.8); overflow-wrap: anywhere; }
+#signMail input, .sign-code input { width: 100%; height: 50px; box-sizing: border-box; padding: 0 14px; border: 1px solid rgba(56, 52, 49, 0.16); border-radius: 10px; background: #f3f2ed; color: #383431; font: 400 16px/1.3 "Geist", "Noto Sans Devanagari", system-ui, sans-serif; }
+:is(#signMail, .sign-code) input:focus { border-color: #383431; outline: 0; }
+.sign-code > span { text-align: center; }
+.sign-code input { font-size: 24px; letter-spacing: 0.5em; text-indent: 0.5em; text-align: center; font-variant-numeric: tabular-nums; }
+.sign-code input::placeholder { color: rgba(56, 52, 49, 0.25); }
+#consult #signMail .btn { justify-content: center; width: 100%; height: 50px; margin-top: 10px; font-size: 16px; }
+.sign-error:not(:empty) { display: block; margin: 0; font-size: 13.5px; line-height: 1.45; color: #b3261e; }
+.sign-note { max-width: 34em; margin: 14px 0 0; font-size: 12.5px; line-height: 1.5; color: rgba(56, 52, 49, 0.68); text-wrap: balance; transition: opacity 0.25s ease; }
+
+/* whose birth details: above the steps */
+.people { display: flex; flex-wrap: wrap; gap: 8px; padding: 14px calc(var(--title) - var(--gap)) 18px; }
+.people[hidden] { display: none; }
+.people-label { width: 100%; margin: 0; font-size: 13.5px; line-height: 1.4; color: rgba(var(--c-ink), 0.75); }
+.person { min-height: 42px; max-width: 100%; padding: 0 16px; overflow: hidden; border: 1px solid rgba(var(--c-line), 0.14); border-radius: 10px; background: var(--c-box); color: rgb(var(--c-ink)); font: 500 14px/1.3 "Geist", "Noto Sans Devanagari", system-ui, sans-serif; text-overflow: ellipsis; white-space: nowrap; cursor: pointer; }
+.person:hover { border-color: rgba(var(--c-line), 0.4); }
+.person[aria-checked="true"] { border-color: var(--c-strong); background: var(--c-strong); color: var(--c-on); }
+
+/* My Kundali */
+#consult .mine .consult-body { padding: 8px var(--title) 18px; }
+.mine-none { margin: 14px 0; font-size: 15px; color: rgba(var(--c-ink), 0.75); }
+.mine-list { margin: 0; padding: 0; list-style: none; }
+.mine-list li { display: flex; align-items: center; gap: 6px; border-bottom: 1px solid rgba(var(--c-line), 0.14); }
+.mine-open { display: flex; flex: 1; align-items: center; gap: 14px; min-width: 0; min-height: 72px; padding: 8px 0; border: 0; border-radius: 8px; background: none; color: rgb(var(--c-ink)); font: 400 14px/1.4 "Geist", "Noto Sans Devanagari", system-ui, sans-serif; text-align: left; cursor: pointer; }
+.mine-open .mini { flex: none; width: 34px; height: 34px; color: #d9691f; }
+.mine-open > span { flex: 1; min-width: 0; }
+.mine-open strong, .mine-me strong { display: block; font-size: 15.5px; font-weight: 600; overflow-wrap: anywhere; }
+.mine-open small, .mine-me small { display: block; font-size: 13px; line-height: 1.45; color: rgba(var(--c-ink), 0.7); overflow-wrap: anywhere; }
+.mine-open em { flex: none; font-style: normal; font-weight: 600; }
+.mine-me { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; margin-top: 16px; font: 400 14px/1.4 "Geist", "Noto Sans Devanagari", system-ui, sans-serif; color: rgb(var(--c-ink)); }
+.mine-me > span:not(.badge) { flex: 1 1 calc(100% - 60px); min-width: 0; }
+.mine-me .sign-link:first-of-type { margin-left: 40px; }
+#consult #consultMine > .consult-foot { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding: 10px; }
+#consult #consultMine > .consult-foot .btn { width: 100%; min-width: 0; height: auto; min-height: 46px; margin: 0; padding: 6px 10px; justify-content: center; text-align: center; }
+#mineTitle { outline: none; }
+/* room for the account line in the container on phones and tablets */
+@media (min-width: 761px) and (max-width: 999px) { html[data-tabs="top"][data-version="1.4"][data-mode][data-site="1.2"] { --sheet: 548px; } }
+@media (max-width: 760px) {
+  html[data-tabs="top"][data-version="1.4"][data-mode][data-site="1.2"] { --sheet: calc(2.44 * var(--h) + var(--lines) * 22px + 356px + 62px); }
+  html[data-tabs="top"][data-version="1.4"][data-mode][data-site="1.2"] .account { --acc: 62px; }
+  #consult .sign-body { padding: 24px var(--title) 20px; }
+  .seat { width: 112px; height: 112px; margin-bottom: 20px; }
+  #signTitle { font-size: 24px; }
+  .sign-ways { max-width: none; }
+}
+@media (prefers-reduced-motion: reduce) { .seat-line { transition: none; } .sign[data-stage="hello"] .seat-spot .badge, .account { animation: none !important; } }
+/* the smallest phones: the sign-in line stays on one line */
+@media (max-width: 380px) { .account .google-btn { padding: 0 12px; font-size: 13.5px; } .account .sign-link { padding: 0 2px; font-size: 13px; } .account :is(.google-btn, .sign-link) { white-space: nowrap; } }

@@ -221,7 +221,7 @@ var tap = (function () {
         e.preventDefault();
         if (a.dataset.go === 'blog') { select(tabs[1]); window.scrollTo(0, 0); }
         else if (a.dataset.go === 'home') select(tabs[0]);
-        else document.getElementById('createKundali').click();
+        else window.myKundali(a);
       });
     });
     document.querySelector('.brand').addEventListener('click', function (e) {
@@ -237,7 +237,7 @@ var tap = (function () {
      Continuing shows a review screen where the payment step will go. Nothing is stored or sent
      anywhere yet. Prices come from the monetization brief; change them here. */
   (function () {
-    var PRICES = { kundali: 1499, first: 99, second: 79, bundle: 299, urgentFee: 150 };   // second: each further question; urgentFee: once per order, however many questions
+    var PRICES = { kundali: 0, first: 99, second: 79, bundle: 299, urgentFee: 150 };   // second: each further question; urgentFee: once per order, however many questions
     var BUNDLE = 4;             // this many questions together cost PRICES.bundle; any further one costs PRICES.second again
     var MAX_QUESTIONS = 5;      // in one order
     var MIN_AGE = 18;
@@ -252,9 +252,9 @@ var tap = (function () {
     var extras = [];            // questions after the first: { block, field, box, label }
 
     var COPY = {
-      kundali: { title: 'Create my Kundali', intro: 'Your complete chart: 30+ pages on every area of life, with one follow-up question included.',
+      kundali: { title: 'Create my Kundali', intro: 'Your birth chart, free. Make one for everyone you care about.',
         note: 'Your details are used only for your chart.', ready: 'Your Kundali is ready to order',
-        gets: ['30+ pages covering every area of life', 'One follow-up question included'] },
+        gets: [] },
       question: { title: 'Ask one question', intro: 'Ask in your own words. An answer with dates and remedies within 48 hours.',
         note: 'From abroad: $5 per question \u00B7 Your details are used only for your chart.', ready: 'Your question is ready',
         gets: ['A direct answer, in the very first line', 'A dated timeline: when to move, when to wait', 'The sutra from your chart, with the math', '3 simple remedies, no gemstones or expense'] }
@@ -278,15 +278,15 @@ var tap = (function () {
     var PRIVACY = {
       en: {
         title: 'Your privacy',
-        question: 'We keep your question and answer for 90 days, then delete them automatically. Your birth details are saved only if you choose to save your chart, and you can delete them any time from the app.',
-        kundali: 'Your birth details are saved only if you choose to save your chart, and you can delete them any time from the app.',
+        question: 'We keep your question and answer for 90 days, then delete them automatically. Your birth details stay in your account for next time, and you can delete them any time.',
+        kundali: 'Your birth details stay in your account for next time, and you can delete them any time.',
         use: 'Your details are used only for your chart.',
         other: '\u0939\u093F\u0928\u094D\u0926\u0940 \u092E\u0947\u0902 \u092A\u0922\u093C\u0947\u0902'
       },
       hi: {
         title: 'आपकी गोपनीयता',
-        question: 'हम आपका सवाल और जवाब 90 दिन तक रखते हैं, फिर वे अपने आप मिट जाते हैं। आपके जन्म विवरण तभी सेव होते हैं जब आप अपनी कुंडली सेव करना चुनें, और आप उन्हें ऐप से कभी भी मिटा सकते हैं।',
-        kundali: 'आपके जन्म विवरण तभी सेव होते हैं जब आप अपनी कुंडली सेव करना चुनें, और आप उन्हें ऐप से कभी भी मिटा सकते हैं।',
+        question: 'हम आपका सवाल और जवाब 90 दिन तक रखते हैं, फिर वे अपने आप मिट जाते हैं। आपके जन्म विवरण अगली बार के लिए आपके अकाउंट में रहते हैं, और आप उन्हें कभी भी मिटा सकते हैं।',
+        kundali: 'आपके जन्म विवरण अगली बार के लिए आपके अकाउंट में रहते हैं, और आप उन्हें कभी भी मिटा सकते हैं।',
         use: 'आपका विवरण सिर्फ़ आपकी कुंडली के लिए इस्तेमाल होता है।',
         other: 'Read in English'
       }
@@ -354,7 +354,9 @@ var tap = (function () {
       function ready() { needs(); return !!contact.value.trim() && contact.validity.valid; }
       var code = { contact: contact, input: input, send: send, sent: false, value: '', show: showCode };
       function showCode() {
-        var confirmed = ready() && /^[0-9]{4}$/.test(input.value);
+        var account = window.Identity.me(), trusted = c[0] === 'email' && !!account && contact.value.trim().toLowerCase() === account.email;
+        input.required = !trusted;                        // the address signed in with needs no code
+        var confirmed = ready() && (trusted || /^[0-9]{4}$/.test(input.value));
         var asked = code.sent || !!input.value;
         box.hidden = !accordion() || !contact.value.trim();       // the button shows from the first character, and works once the number or address is complete
         send.hidden = asked || confirmed;
@@ -363,7 +365,7 @@ var tap = (function () {
         ask.hidden = !asked || confirmed;
         name.textContent = T(c[1]);
         error.textContent = T('Enter the 4-digit code.');
-        if (confirmed && !ok.textContent && dialog.open) tap.done();
+        if (confirmed && !trusted && !ok.textContent && dialog.open) tap.done();
         ok.textContent = confirmed ? T('Confirmed') : '';
         ok.hidden = !confirmed;
         wrap.classList.toggle('is-confirmed', confirmed && accordion());
@@ -442,7 +444,7 @@ var tap = (function () {
     function apart(n) { return PRICES.first + (n - 1) * PRICES.second; }
     function cost(n) { return n < BUNDLE ? apart(n) : PRICES.bundle + (n - BUNDLE) * PRICES.second; }
     function price() {
-      if (mode === 'kundali') return { label: T('Full Kundali'), total: PRICES.kundali };
+      if (mode === 'kundali') return { label: T('Your Kundali'), total: PRICES.kundali };
       var urgent = el.speed.value === 'urgent';
       var total = cost(extras.length + 1) + (urgent ? PRICES.urgentFee : 0);
       return { label: T(COUNT[extras.length] || '{n} questions', { n: extras.length + 1 }) + ' \u00B7 ' + T(urgent ? 'urgent' : 'standard'), total: total };
@@ -450,7 +452,7 @@ var tap = (function () {
     function showPrice() {
       showCost($('breakdown'), $('totalCount'), $('totalAmount'));
       $('urgentPrice').textContent = '+' + rupees(PRICES.urgentFee);
-      $('consultSubmit').textContent = T('Continue \u00B7 {price}', { price: rupees(price().total) });
+      $('consultSubmit').textContent = price().total ? T('Continue \u00B7 {price}', { price: rupees(price().total) }) : T('Create my free Kundali');
       if (!review.hidden) showPay();
     }
     function showPay() {                                  // on the review screen
@@ -474,7 +476,7 @@ var tap = (function () {
         d.appendChild(make('dd', '', rupees(line[1])));
       });
       label.textContent = split ? T('Total') : p.label;
-      var sum = rupees(p.total), changed = amount.textContent && amount.textContent !== sum;
+      var sum = p.total ? rupees(p.total) : T('Free'), changed = amount.textContent && amount.textContent !== sum;
       amount.textContent = sum;
       // a new total: orange for a moment, so the price is seen to follow the choice
       if (changed && dialog.open && amount.animate) amount.animate([{ color: '#d9691f' }, { color: '#d9691f', offset: 0.4 }, { color: getComputedStyle(amount).color }], { duration: 900 });
@@ -784,6 +786,7 @@ var tap = (function () {
       rising = risen = null;
       asks.reset();
       allSteps.forEach(function (s) { setStep(s, false); delete s.dataset.seen; delete s.dataset.completed; delete s.dataset.touched; });
+      shownSteps().forEach(function (s) { if (completed(s)) s.dataset.completed = ''; });      // filled in from the account: opens nothing after it
       openDue();
     }
     // bring a newly opened step into view, but never push the field being used out of sight
@@ -1344,7 +1347,7 @@ var tap = (function () {
       function valid() { input.setCustomValidity(!input.value.trim() || broken || chosen() ? '' : 'choose'); }
       function tell() { valid(); ['input', 'change'].forEach(function (t) { input.dispatchEvent(new Event(t, { bubbles: true })); }); }
       function load() {
-        if (ready) return;
+        if (ready) { restore(); return; }
         // a very slow or broken connection must not stop anyone: then the place can simply be typed
         var late = setTimeout(function () { broken = true; close(); tell(); }, 15000);
         Places.load().then(function () { ready = true; broken = false; clearTimeout(late); valid(); restore(); if (document.activeElement === input) search(); },
@@ -1671,7 +1674,7 @@ var tap = (function () {
         detail(0, extras.length ? 'Questions' : 'Question', ask ? questionLines() : []);
         detail(1, 'Answer', ask && q ? [T(el.speed.value === 'urgent' ? 'Urgent, within 6 hours' : 'Standard, within 48 hours')] : []);
         detail(2, 'Your note', !ask && el.note.value.trim() ? [el.note.value.trim()] : []);
-        detail(3, 'Send to', [el.phone.value.trim(), el.email.value.trim()].filter(Boolean));
+        detail(3, 'Send to', ask ? [el.phone.value.trim(), el.email.value.trim()].filter(Boolean) : []);
       }
 
       function update() {
@@ -1707,7 +1710,7 @@ var tap = (function () {
 
     /* ----- review ----- */
     var done = $('consultDone');
-    function showForm() { endEdit(); review.hidden = done.hidden = true; form.hidden = false; }
+    function showForm() { endEdit(); review.hidden = done.hidden = $('consultSign').hidden = $('consultMine').hidden = true; form.hidden = false; }
     // V1.4: the order under headings, in the order the form asked for it
     Array.prototype.forEach.call(form.querySelectorAll('.title-icon'), function (icon) { review.querySelector('.consult-head').appendChild(icon.cloneNode(true)); });
     function showSheet() {
@@ -1803,6 +1806,7 @@ var tap = (function () {
     function finishEdit() {
       var key = editing.key;
       endEdit();
+      if (key === 'birth' && window.Identity.me()) people.save();
       showReview(true);
       review.querySelector('[data-edit="' + key + '"]').focus({ preventScroll: true });
     }
@@ -1904,7 +1908,8 @@ var tap = (function () {
       tap.done();
       var asked = mode === 'question', two = asked && extras.length > 0, first = el.name.value.trim().split(/\s+/)[0];
       orderedBy = el.name.value.trim();
-      $('doneTitle').textContent = T('Thank you, {name}', { name: first });
+      $('doneTitle').textContent = T(asked ? 'Thank you, {name}' : '{name}\u2019s Kundali is ready', { name: first });
+      doneLabels();
       var text = $('doneText');
       text.textContent = '';
       if (asked) {
@@ -1912,16 +1917,16 @@ var tap = (function () {
         var line = T(sentTo(two ? 'Your answers will reach you by {when}, on WhatsApp and email.' : 'Your answer will reach you by {when}, on WhatsApp and email.')).split('{when}');
         text.append(line[0], make('strong', '', due.toLocaleDateString(T.locale(), { weekday: 'long', day: 'numeric', month: 'long' }) + ', ' +
           due.toLocaleTimeString(T.locale(), { hour: 'numeric', minute: '2-digit', hour12: true }).toUpperCase()), line[1]);
-      } else text.append(T(sentTo('We\u2019ll send your Kundali on WhatsApp and email as soon as it is ready.')));
+      } else text.append(T('It is saved in My Kundali, free. Come back to it any time.'));
       // one question as a quote; several as a numbered list, each on its own line
-      $('doneOrder').textContent = two ? '' : asked ? '\u201C' + el.question.value.trim() + '\u201D' : T('Full Kundali');
+      $('doneOrder').textContent = two ? '' : asked ? '\u201C' + el.question.value.trim() + '\u201D' : el.name.value.trim();
       if (two) {
         var asking = $('doneOrder').appendChild(make('ol', 'done-questions'));
         questions().forEach(function (q) { asking.appendChild(make('li', '', q.text)); });
       }
       $('doneTrack').textContent = '';
-      [(asked ? (two ? 'Questions' : 'Question') : 'Order') + ' received \u00B7 {price}', 'Building your chart',
-        'Reading and review', (asked ? (two ? 'Answers' : 'Answer') : 'Kundali') + sentTo(' sent on WhatsApp and email')].forEach(function (t, i) {
+      (!asked ? ['Saved in My Kundali'] : [(two ? 'Questions' : 'Question') + ' received \u00B7 {price}', 'Building your chart',
+        'Reading and review', (two ? 'Answers' : 'Answer') + sentTo(' sent on WhatsApp and email')]).forEach(function (t, i) {
         var li = make('li', i === 0 ? 'past' : i === 1 ? 'now' : '', T(t, { price: rupees(price().total) }));
         if (i === 1) li.setAttribute('aria-current', 'step');
         // V1.4's circle: dashed while waiting, dashed orange and turning for the current step, filled with a tick once done
@@ -1929,7 +1934,7 @@ var tap = (function () {
           ? '<circle class="ripple" cx="9" cy="9" r="9"/><circle cx="9" cy="9" r="9"/><path pathLength="1" d="M5.2 9.3 7.8 11.8 13 6.4"/>' : '<circle cx="9" cy="9" r="8" pathLength="20"/>') + '</svg>');
         $('doneTrack').appendChild(li);
       });
-      review.hidden = true;
+      form.hidden = review.hidden = true;
       done.hidden = false;
       done.querySelector('.consult-body').scrollTop = 0;
       // V1.4's success animation (styles.css) starts in the middle of the box: how far that is from the tick's own place
@@ -1938,6 +1943,12 @@ var tap = (function () {
       tick.style.setProperty('--from-y', b.top + b.height / 2 - a.top - a.height / 2 + 'px');
       $('doneTitle').focus();
     }
+    function doneLabels() {
+      var asked = mode === 'question';
+      $('doneAgain').textContent = T(asked ? 'Ask a new question' : 'Create another');
+      $('doneClose').textContent = T(asked ? 'Done' : 'Open Kundali');
+    }
+    window.addEventListener('inkarmiq:lang', function () { if (!done.hidden) doneLabels(); });
     // a finished order clears the form, consent included
     function clearForm() {
       form.reset();
@@ -1946,6 +1957,7 @@ var tap = (function () {
       el.dob.parentNode.querySelector('.field-error').textContent = T(MESSAGES.dob);
       el.tob.required = true;
       clearQuestions();
+      picked = '';
     }
     $('reviewPay').addEventListener('click', pay);
     $('doneClose').addEventListener('click', function () {
@@ -1962,7 +1974,8 @@ var tap = (function () {
       $('readingBody').scrollTop = 0;
       $('readingTitle').focus();
     }
-    function closeReading() { reading.close(); }
+    function closeReading() { reading.close(); viewing = ''; }
+    reading.addEventListener('cancel', function () { viewing = ''; });
     // the cover's chakra is the hero's own, without its ink texture (that would turn into a picture in the PDF)
     var ring = document.querySelector('.chakra-ring').cloneNode(true);
     ring.querySelector('defs').remove();
@@ -1980,6 +1993,7 @@ var tap = (function () {
     $('readingAsk').addEventListener('click', function () {
       closeReading();
       if (!dialog.open) setTimeout(function () { $('askQuestion14').click(); }, 450);   // else the form is still open behind it
+      else if (!$('consultMine').hidden) begin('question');
     });
     document.addEventListener('keydown', function (e) {
       if (!accordion() || !(e.ctrlKey || e.metaKey) || e.altKey || e.shiftKey || (e.code !== 'KeyK' && e.key.toLowerCase() !== 'k')) return;
@@ -1989,7 +2003,8 @@ var tap = (function () {
     });
     /* the name on the cover: whoever ordered last, or is filling in the form now; else the sample's */
     var orderedBy = '';
-    function readerName() { return (el.name.value.trim() || orderedBy).replace(/\s+/g, ' ') || T('Ankit ji'); }
+    var viewing = '';                   // a Kundali opened from My Kundali
+    function readerName() { var a = window.Identity.me(); return (viewing || el.name.value.trim() || orderedBy || a && a.people[0] && a.people[0].name || '').replace(/\s+/g, ' ') || T('Ankit ji'); }
     function nameFont(px) { return '600 ' + px + 'px "Merriweather", "Tiro Devanagari Hindi", "Noto Sans Devanagari", Georgia, serif'; }
     // one line: 1.4em, smaller for a long name, and cut with dots only when it is extremely long. The page is 24.4em wide.
     function nameFit() {
@@ -2089,7 +2104,7 @@ var tap = (function () {
     }
     window.addEventListener('inkarmiq:lang', showPlanets);
     showPlanets();
-    $('doneAgain').addEventListener('click', function () { clearForm(); showForm(); setMode('question'); resetSteps(); el.dob.focus(); });
+    $('doneAgain').addEventListener('click', function () { var which = mode; clearForm(); swap(function () { begin(which); }); });
     dialog.addEventListener('close', function () {
       stopPaying();
       // V1.4 slides the sheet away, so wait until it is gone before emptying it
@@ -2103,21 +2118,358 @@ var tap = (function () {
         e.preventDefault();
         opener = button;
         if (!done.hidden) clearForm();
-        showForm();
-        if (inCard) window.scrollTo(0, 0);
-        dialog.showModal();
-        where.load();
-        setMode(which);
-        if (accordion()) typed.show();
-        resetSteps();
-        kundli.update();
-        $(document.documentElement.dataset.version === '1.4' ? 'sheetTitle' : 'consultTitle').focus();   // start at the title, so no button opens with a focus ring
+        enter(which);
       });
     }
+    // every way in: known visitors go straight on, others sign in first and then arrive at the same place
+    function enter(which) {
+      if (window.Identity.me()) go(which); else sign.show(which);
+      if (dialog.open) return;
+      if (inCard) window.scrollTo(0, 0);
+      dialog.showModal();
+      $(!$('consultSign').hidden ? 'signTitle' : !$('consultMine').hidden ? 'mineTitle' : accordion() ? 'sheetTitle' : 'consultTitle').focus();   // start at the title, so no button opens with a focus ring
+    }
+    function go(which) {
+      if (which === 'mine' && window.Identity.me().people.length) mine.show(); else begin(which === 'mine' ? 'kundali' : which);
+    }
+    // the form, with whatever is known about the person already filled in
+    function begin(which, person) {
+      showForm();
+      setMode(which);
+      if (accordion()) typed.show();
+      people.start(person);
+      where.load();
+      resetSteps();
+      people.fold();
+      kundli.update();
+      if (dialog.open) $(accordion() ? 'sheetTitle' : 'consultTitle').focus();
+    }
+    // one screen fades into the next while the container changes its size
+    function swap(change) {
+      if (!dialog.animate || matchMedia('(prefers-reduced-motion: reduce)').matches) return change();
+      dialog.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 180, easing: 'ease-in', fill: 'forwards' }).onfinish = function () {
+        change();
+        this.cancel();
+        dialog.animate([{ opacity: 0 }, { opacity: 0, offset: 0.4 }, { opacity: 1 }], { duration: 850, easing: 'ease-out' });
+      };
+    }
+
+    /* ----- the people in the account ----- */
+    var picked = '';                    // whose birth details are in the form: an id, or '' for somebody new
+    function placeName(p) {
+      try { if (p.place) return p.place.name || Places.full(p.place.row, T.lang()); } catch (e) {}
+      return p.place && p.place.full || p.pob || '';
+    }
+    function badge(cls, account) {      // a round picture, or the first letter
+      var b = make('span', 'badge ' + (cls || ''));
+      if (account.photo) {
+        var img = b.appendChild(make('img'));
+        img.alt = '';
+        img.referrerPolicy = 'no-referrer';
+        img.onerror = function () { b.textContent = Array.from(account.name || account.email)[0].toUpperCase(); };
+        img.src = account.photo;
+      } else b.textContent = Array.from(account.name || account.email)[0].toUpperCase();
+      return b;
+    }
+    var people = (function () {
+      var box = $('people');
+      function all() { var a = window.Identity.me(); return a ? a.people : []; }
+      function find(id) { return all().filter(function (p) { return p.id === id; })[0]; }
+      function put(p) {                 // p: a person, or null for empty fields
+        picked = p ? p.id : '';
+        el.name.value = p ? p.name : '';
+        el.dob.value = p ? p.dob : '';
+        el.tob.value = p ? p.tob : '';
+        el.tobUnsure.checked = !!(p && p.unsure);
+        el.pob.value = p && !p.place ? p.pob || '' : '';
+        typed.input.value = '';
+        if (el.tob.value) typed.show(); else fire(typed.input);
+        where.bring(p && p.place);
+        ['name', 'dob', 'pob', 'tobUnsure'].forEach(function (n) { fire(el[n]); });
+        where.load();
+      }
+      // fills in the account's address, and the birth details of the person asked for, or of the one it is most likely about
+      function start(person) {
+        var a = window.Identity.me();
+        if (a && !el.email.value.trim() && !el.phone.value.trim()) { el.email.value = a.email; fire(el.email); }
+        if (person !== undefined) put(person);
+        else {
+          var typedIn = el.dob.value || el.tob.value || el.pob.value || el.name.value;
+          var has = mode === 'kundali' && find(picked) && find(picked).kundali;
+          if (!typedIn || has) put(mode === 'kundali' ? all().filter(function (p) { return !p.kundali; })[0] || null : all()[0] || null);
+        }
+        if (a && !all().length && !el.name.value && a.name) { el.name.value = a.name; fire(el.name); }
+        draw();
+      }
+      // birth details that are known stay closed, so the first thing to do is the question
+      function fold() {
+        if (!find(picked) || !accordion()) return;
+        setStep(allSteps[0], false);
+        markSuns();
+      }
+      function draw() {
+        box.textContent = '';
+        box.hidden = !all().length;
+        if (box.hidden) return;
+        box.appendChild(make('p', 'people-label', T(mode === 'question' ? 'Who is this question for?' : 'Whose Kundali is this?'))).id = 'peopleLabel';
+        all().concat(null).forEach(function (p) {
+          var b = box.appendChild(make('button', 'person', p ? p.name : T('Someone else'))), on = picked === (p ? p.id : '');
+          b.type = 'button';
+          b.setAttribute('role', 'radio');
+          b.setAttribute('aria-checked', on ? 'true' : 'false');
+          b.addEventListener('click', function () {
+            if (picked === (p ? p.id : '')) return;
+            put(p);
+            draw();
+            box.querySelector('[aria-checked="true"]').focus({ preventScroll: true });
+            setStep(allSteps[0], !p);
+            resume();
+          });
+        });
+      }
+      function resume() { markSuns(); showReady(); kundli.update(); }
+      function save(kundali) {
+        var p = { name: el.name.value.trim(), dob: el.dob.value, tob: el.tob.value, unsure: el.tobUnsure.checked, place: where.keep(), pob: el.pob.value.trim() };
+        if (kundali) p.kundali = new Date().toISOString();
+        picked = window.Identity.savePerson(p, picked);
+      }
+      window.addEventListener('inkarmiq:lang', draw);
+      return { start: start, fold: fold, save: save, draw: draw };
+    })();
+
+    /* ----- sign in -----
+       The pressed button's own G flies into the empty chart, the big chakra turns faster while Google answers, the chart's lines
+       are drawn, and the G becomes the visitor. Then on to where they were going. */
+    var sign = (function () {
+      var box = $('consultSign'), spot = $('signSpot'), heading = $('signTitle'), text = $('signText'), error = $('signError');
+      var email = $('signEmail'), code = $('signCode'), ways = box.querySelector('.sign-ways');
+      var stage = 'start', next = '', run = 0, hello = null, calm = matchMedia('(prefers-reduced-motion: reduce)');
+      var WORDS = {
+        question: ['First, who is asking?', 'Sign in once. Next time, your birth details are already here.', 'Now, your question.'],
+        kundali: ['Where should we keep your Kundali?', 'It\u2019s free. Sign in once and it stays with you.', 'Now, your Kundali.'],
+        '': ['Sign in to InKarmiq', 'Your Kundalis and birth details, in one place.', 'Your place here is ready.']
+      };
+      WORDS.mine = WORDS.kundali;
+      function write() {
+        if (box.hidden) return;
+        var w = WORDS[next], a = window.Identity.me();
+        heading.textContent = stage === 'turn' ? T('Just a moment') : stage === 'hello' && a ? (a.name ? T(hello ? 'Welcome back, {name}' : 'Welcome, {name}', { name: a.name.split(/\s+/)[0] }) : T(hello ? 'Welcome back' : 'Welcome')) : T(w[0]);
+        text.textContent = stage === 'turn' ? T('Recognising you\u2026') : stage === 'hello' && a ? T(hello && a.people.length ? 'Your birth details are right where you left them.' : w[2]) : T(w[1]);
+        $('signSent').textContent = T('4-digit code sent to {email}', { email: email.value.trim() });
+        $('signNote').textContent = T('By continuing, you let us keep your name, email and birth details for next time. You can delete them any time.') +
+          (stage === 'start' && window.Identity.sample ? ' ' + T('Preview version: Google opens a sample account.') : stage === 'code' ? ' ' + T('Preview version: any 4 digits work.') : '');
+      }
+      function set(s) {
+        stage = box.dataset.stage = s;
+        ways.inert = s === 'turn' || s === 'hello';
+        error.textContent = '';
+        write();
+      }
+      // the big chakra speeds up while we wait, and slows down again
+      function wheel(rate, ms) {
+        var ring = document.querySelector('.hero > .chakra .chakra-ring'), a = ring && ring.getAnimations && ring.getAnimations()[0];
+        if (!a || calm.matches) return;
+        var from = a.playbackRate, t0 = performance.now(), id = wheel.id = (wheel.id || 0) + 1;
+        (function step(now) {
+          if (id !== wheel.id) return;
+          var t = Math.min(1, Math.max(0, now - t0) / ms), e = t * t * (3 - 2 * t);
+          a.updatePlaybackRate(from + (rate - from) * e);
+          if (t < 1) requestAnimationFrame(step);
+        })(t0);
+      }
+      // what was pressed flies into the middle of the chart
+      function fly(node, from) {
+        spot.textContent = '';
+        spot.appendChild(node);
+        spot.classList.add('is-on');
+        if (!spot.animate || calm.matches || !from.width) return;
+        var to = spot.getBoundingClientRect();
+        spot.animate([{ transform: 'translate(' + (from.left + from.width / 2 - to.left - to.width / 2) + 'px,' + (from.top + from.height / 2 - to.top - to.height / 2) + 'px) scale(' + from.width / to.width + ')' }, { transform: 'none' }],
+          { duration: 800, easing: 'cubic-bezier(0.3, 0, 0.15, 1)' });
+      }
+      function show(which) {
+        run++;
+        next = which === 'none' ? '' : which;
+        form.hidden = review.hidden = done.hidden = $('consultMine').hidden = true;
+        box.hidden = false;
+        spot.textContent = '';
+        spot.classList.remove('is-on');
+        code.value = '';
+        set('start');
+        window.Identity.load();
+      }
+      function welcome(who) {
+        var me = run;
+        hello = window.Identity.signIn(who);
+        set('hello');
+        wheel(1, 1800);
+        tap.done();
+        spot.textContent = '';
+        spot.appendChild(badge('', window.Identity.me()));
+        setTimeout(function () {
+          if (me !== run || !dialog.open) return;
+          var to = next;
+          run++;
+          if (!to) { opener = null; return close(); }
+          swap(function () { go(to); });
+        }, 2100);
+      }
+      function google() {
+        if (stage === 'turn' || stage === 'hello') return;
+        var me = ++run, logo = $('signGoogle').querySelector('svg'), from = logo.getBoundingClientRect();
+        var asked = window.Identity.google();             // first, while the browser still counts it as the visitor's own tap
+        set('turn');
+        fly(logo.cloneNode(true), from);
+        wheel(26, 900);
+        asked.then(function (who) { if (me === run) welcome(who); }, function (e) {
+          if (me !== run) return;
+          wheel(1, 900);
+          spot.classList.remove('is-on');
+          set('start');
+          error.textContent = T(e.message === 'blocked' ? 'Your browser blocked the Google window. Allow pop-ups for this page, or use email.' : e.message === 'closed' ? 'Google sign-in was closed. Try again, or use email.' : 'Google could not be reached. Try again, or use email.');
+          $('signGoogle').focus({ preventScroll: true });
+        });
+      }
+      function mail() { set('mail'); email.focus({ preventScroll: true }); }
+      $('signGoogle').addEventListener('click', google);
+      $('signOther').addEventListener('click', mail);
+      $('signBack').addEventListener('click', function () {
+        if (stage === 'code') { code.value = ''; mail(); } else { set('start'); $('signGoogle').focus({ preventScroll: true }); }
+      });
+      $('signMail').addEventListener('submit', function (e) {
+        e.preventDefault();
+        var v = email.value.trim();
+        if (!email.validity.valid || !/^[^\s@]+@[^\s@]+\.[^\s.@]{2,}$/.test(v)) { error.textContent = T('Enter a valid email address.'); return email.focus({ preventScroll: true }); }
+        set('code');
+        code.focus({ preventScroll: true });
+      });
+      email.addEventListener('input', function () { error.textContent = ''; });
+      code.addEventListener('input', function () {
+        code.value = code.value.replace(/[^0-9]/g, '').slice(0, 4);
+        if (code.value.length < 4 || stage !== 'code') return;
+        var me = ++run, from = code.getBoundingClientRect(), who = { email: email.value.trim(), via: 'email' };
+        set('turn');
+        fly(badge('', { email: who.email }), { left: from.left + from.width / 2 - 20, top: from.top, width: 40, height: from.height });
+        wheel(26, 700);
+        setTimeout(function () { if (me === run) welcome(who); }, 1100);      // the code is checked here once there is a server
+      });
+      function stop() { if (box.hidden) return; run++; wheel(1, 900); }
+      $('signClose').addEventListener('click', close);
+      window.addEventListener('inkarmiq:lang', write);
+      return { show: show, google: google, mail: mail, stop: stop };
+    })();
+    dialog.addEventListener('close', function () { sign.stop(); });
+
+    /* ----- My Kundali: one account, many people, one Kundali each ----- */
+    var mine = (function () {
+      var box = $('consultMine'), body = $('mineBody');
+      var MINI = '<svg class="mini" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" aria-hidden="true"><path d="M2 2H22V22H2ZM2 2 22 22M22 2 2 22M12 2 22 12 12 22 2 12Z"/></svg>';
+      // a small button that deletes only when it is pressed a second time
+      function twice(b, sure, act) {
+        var plain = b.textContent, timer = 0;
+        b.addEventListener('click', function () {
+          if (b.dataset.sure) { clearTimeout(timer); return act(); }
+          b.dataset.sure = '1';
+          b.textContent = sure;
+          timer = setTimeout(function () { delete b.dataset.sure; b.textContent = plain; }, 4000);
+        });
+      }
+      function draw() {
+        var a = window.Identity.me();
+        body.textContent = '';
+        if (!a) return;
+        $('mineNew').textContent = T(a.people.length ? 'Create another Kundali' : 'Create my Kundali');
+        if (!a.people.length) body.appendChild(make('p', 'mine-none', T('No Kundali here yet. It\u2019s free.')));
+        var list = body.appendChild(make('ul', 'mine-list'));
+        a.people.forEach(function (p) {
+          var li = list.appendChild(make('li')), b = li.appendChild(make('button', 'mine-open')), words;
+          b.type = 'button';
+          b.innerHTML = MINI;
+          words = b.appendChild(make('span'));
+          words.appendChild(make('strong', '', p.name));
+          words.appendChild(make('small', '', [new Date(p.dob + 'T00:00').toLocaleDateString(T.locale(), { day: 'numeric', month: 'long', year: 'numeric' }), placeName(p)].filter(Boolean).join(' \u00B7 ')));
+          b.appendChild(make('em', '', T(p.kundali ? 'Open' : 'Create free')));
+          b.addEventListener('click', function () {
+            if (!p.kundali) return swap(function () { begin('kundali', p); });
+            viewing = p.name;
+            openReading();
+          });
+          var x = li.appendChild(make('button', 'sign-link', T('Remove')));
+          x.type = 'button';
+          x.setAttribute('aria-label', T('Remove') + ': ' + p.name);
+          twice(x, T('Tap again to remove'), function () {
+            if (picked === p.id) clearForm();
+            window.Identity.removePerson(p.id);
+            draw();
+            heading.focus();
+          });
+        });
+        var who = body.appendChild(make('div', 'mine-me')), name = who.appendChild(badge('', a)) && who.appendChild(make('span'));
+        if (a.name) name.appendChild(make('strong', '', a.name));
+        name.appendChild(make('small', '', a.email));
+        var out = who.appendChild(make('button', 'sign-link', T('Sign out'))), del = who.appendChild(make('button', 'sign-link', T('Delete my account')));
+        out.type = del.type = 'button';
+        out.addEventListener('click', function () { leave(window.Identity.signOut, 'Signed out'); });
+        twice(del, T('Tap again: this deletes everything'), function () { leave(window.Identity.erase, 'Your account and birth details are deleted'); });
+      }
+      var heading = $('mineTitle');
+      function leave(act, said) { clearForm(); act(); close(); toast(T(said)); }
+      function show() {
+        form.hidden = review.hidden = done.hidden = $('consultSign').hidden = true;
+        box.hidden = false;
+        draw();
+        body.scrollTop = 0;
+        if (dialog.open) heading.focus();
+      }
+      $('mineClose').addEventListener('click', close);
+      $('mineAsk').addEventListener('click', function () { swap(function () { begin('question'); }); });
+      $('mineNew').addEventListener('click', function () { swap(function () { begin('kundali'); }); });
+      window.addEventListener('inkarmiq:lang', function () { if (!box.hidden) draw(); });
+      return { show: show };
+    })();
+
+    /* ----- the last line of the container: sign in, or the account ----- */
+    (function () {
+      var box = $('account');
+      function draw() {
+        var a = window.Identity.me();
+        box.textContent = '';
+        if (a) {
+          var b = box.appendChild(make('button', 'account-me')), n = a.people.filter(function (p) { return p.kundali; }).length, words;
+          b.type = 'button';
+          b.appendChild(badge('', a));
+          words = b.appendChild(make('span'));
+          words.appendChild(make('strong', '', a.name || a.email));
+          words.appendChild(make('small', '', T(n === 0 ? 'No Kundali yet' : n === 1 ? '1 Kundali' : '{n} Kundalis', { n: n })));
+          b.insertAdjacentHTML('beforeend', '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>');
+          b.addEventListener('click', function () { opener = b; if (!done.hidden) clearForm(); mine.show(); if (!dialog.open) { window.scrollTo(0, 0); dialog.showModal(); heading(); } });
+          return;
+        }
+        var g = box.appendChild(make('button', 'google-btn')), m = box.appendChild(make('button', 'sign-link', T('or use email')));
+        g.type = m.type = 'button';
+        g.appendChild($('signGoogle').querySelector('svg').cloneNode(true));
+        g.appendChild(make('span', '', T('Sign in with Google')));
+        g.addEventListener('click', function () { opener = g; enter('none'); sign.google(); });
+        m.addEventListener('click', function () { opener = m; enter('none'); sign.mail(); });
+      }
+      function heading() { $('mineTitle').focus(); }
+      window.addEventListener('inkarmiq:account', draw);
+      window.addEventListener('inkarmiq:lang', draw);
+      draw();
+    })();
+    window.myKundali = function (link) { opener = link; if (!done.hidden) clearForm(); enter('mine'); };
     open($('createKundali'), 'kundali');
     open($('askQuestion'), 'question');
     open($('askQuestion14'), 'question');   // V1.4's own button
-    function close() { dialog.close(); if (opener) (opener.offsetParent ? opener : $('menuToggle')).focus(); }   // a closed phone menu hides its link
+    function close() {
+      dialog.close();
+      // back to where the visitor came from; the home page's buttons can take the focus only once they have faded in, and signing in replaces some
+      setTimeout(function () {
+        if (dialog.open || $('reading').open || document.activeElement !== document.body) return;
+        var to = [opener, document.querySelector('#account button'), $('menuToggle'), $('askQuestion14')].filter(function (b) { return b && b.isConnected && b.offsetParent; })[0];     // a closed phone menu hides its link
+        if (to) to.focus({ preventScroll: true });
+      }, 420);
+    }
     $('consultClose').addEventListener('click', close);
     $('reviewClose').addEventListener('click', close);
     $('doneCross').addEventListener('click', close);
@@ -2182,12 +2534,13 @@ var tap = (function () {
     }
     new MutationObserver(again).observe(document.documentElement, { attributes: true, attributeFilter: ['data-mode'] });
     new MutationObserver(again).observe($('soundToggle'), { attributes: true, attributeFilter: ['aria-pressed'] });
-    // a link of the navbar, clicked while the form is open: Home and Blog leave the form (it is saved), My Kundali turns to that form
+    // a link of the navbar, clicked while the form is open: Home and Blog leave the form (it is saved), My Kundali turns to that screen
     function follow(link) {
       showMenu(false);
       if (link.id === 'seeSky') return;                        // has no page yet
-      if (link.dataset.go !== 'kundali' || form.hidden) { close(); setTimeout(function () { link.click(); }, 0); }
-      else if (mode !== 'kundali') { setMode('kundali'); resetSteps(); kundli.update(); }
+      if (link.dataset.go !== 'kundali') { close(); setTimeout(function () { link.click(); }, 0); }
+      else if (window.Identity.me()) { if (!done.hidden) clearForm(); endEdit(); swap(function () { go('mine'); }); }
+      else sign.show('mine');
     }
     dialog.addEventListener('click', function (e) { if (!menu.hidden && e.target !== dialog && e.composedPath().indexOf(menu) < 0) showMenu(false); });   // the path as it was at the tap: changing a preference redraws the menu, so the button tapped may be gone by now
     dialog.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !menu.hidden) { e.preventDefault(); showMenu(false); } });
@@ -2227,7 +2580,7 @@ var tap = (function () {
     var KEEP = 'inkarmiq-form', PLAIN = ['name', 'dob', 'tob', 'question', 'note', 'phone', 'email'], keepSoon = 0;
     function keep() {
       clearTimeout(keepSoon);
-      var d = { unsure: el.tobUnsure.checked, speed: el.speed.value, place: where.keep(), more: extras.map(function (q) { return [q.field.value]; }) };
+      var d = { who: picked, unsure: el.tobUnsure.checked, speed: el.speed.value, place: where.keep(), more: extras.map(function (q) { return [q.field.value]; }) };
       PLAIN.forEach(function (n) { d[n] = el[n].value; });
       var some = d.place || PLAIN.some(function (n) { return d[n]; });
       try { if (some) sessionStorage.setItem(KEEP, JSON.stringify(d)); else sessionStorage.removeItem(KEEP); } catch (e) {}
@@ -2242,6 +2595,7 @@ var tap = (function () {
       try { d = JSON.parse(sessionStorage.getItem(KEEP)); } catch (e) {}
       if (!d) return;
       PLAIN.forEach(function (n) { if (d[n]) el[n].value = d[n]; });
+      picked = d.who || '';
       el.tobUnsure.checked = !!d.unsure;
       if (d.speed) el.speed.value = d.speed;
       (d.more || []).forEach(function (q) { addQuestion(q[0]); });
@@ -2270,7 +2624,8 @@ var tap = (function () {
         }
         return;
       }
-      showReview();
+      if (window.Identity.me()) people.save(mode === 'kundali');
+      if (mode === 'kundali') swap(showDone); else showReview();        // the Kundali is free: nothing to check or pay
     });
 
     // language changed: write everything again (the pop-up is closed then, so nothing jumps)

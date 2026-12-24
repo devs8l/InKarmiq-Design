@@ -225,6 +225,9 @@
       <button class="ask-link v14-hide" type="button" id="askQuestion" aria-haspopup="dialog">Have a specific question? <span>Ask</span></button>
     </div>
 
+    <!-- who is here: sign in, or the account; written by script.js -->
+    <div class="account" id="account"></div>
+
   </div>
 
   <!-- stat icons: Lucide sparkles, orbit, calendar-range, map-pin -->
@@ -312,6 +315,8 @@
     </header>
 
     <div class="consult-body" id="consultBody" role="tabpanel" aria-labelledby="mode-kundali">
+      <!-- people whose birth details are in the account: built by script.js -->
+      <div class="people" id="people" role="radiogroup" aria-labelledby="peopleLabel" hidden></div>
       <!-- changes with the selected tab: see COPY in script.js -->
       <div class="form-intro v14-hide">
         <h3 id="formTitle"></h3>
@@ -380,14 +385,14 @@
         </div></div></div>
       </fieldset>
 
-      <fieldset class="step" data-only="kundali">
+      <fieldset class="step" data-only="none">   <!-- hidden for now: the free Kundali asks only for birth details -->
         <legend><button class="step-toggle" type="button" aria-expanded="true"><svg class="step-sun" viewBox="0 0 40 40" role="img"><path class="sun-rays" d="M20.98 11.1C22.93 9.52 24.21 8.54 24.42 6.46C24.64 4.61 26.35 3.36 28.44 2.5C27.37 3.78 26.65 5 26.4 6.63C26.04 9.08 25.52 10.6 25.6 13.01ZM26.99 14.4C29.48 14.67 31.08 14.87 32.7 13.55C34.17 12.4 36.25 12.73 38.34 13.59C36.67 13.74 35.3 14.09 33.98 15.08C31.99 16.55 30.55 17.25 28.9 19.02ZM28.9 20.98C30.48 22.93 31.46 24.21 33.54 24.42C35.39 24.64 36.64 26.35 37.5 28.44C36.22 27.37 35 26.65 33.37 26.4C30.92 26.04 29.4 25.52 26.99 25.6ZM25.6 26.99C25.33 29.48 25.13 31.08 26.45 32.7C27.6 34.17 27.27 36.25 26.41 38.34C26.26 36.67 25.91 35.3 24.92 33.98C23.45 31.99 22.75 30.55 20.98 28.9ZM19.02 28.9C17.07 30.48 15.79 31.46 15.58 33.54C15.36 35.39 13.65 36.64 11.56 37.5C12.63 36.22 13.35 35 13.6 33.37C13.96 30.92 14.48 29.4 14.4 26.99ZM13.01 25.6C10.52 25.33 8.92 25.13 7.3 26.45C5.83 27.6 3.75 27.27 1.66 26.41C3.33 26.26 4.7 25.91 6.02 24.92C8.01 23.45 9.45 22.75 11.1 20.98ZM11.1 19.02C9.52 17.07 8.54 15.79 6.46 15.58C4.61 15.36 3.36 13.65 2.5 11.56C3.78 12.63 5 13.35 6.63 13.6C9.08 13.96 10.6 14.48 13.01 14.4ZM14.4 13.01C14.67 10.52 14.87 8.92 13.55 7.3C12.4 5.83 12.73 3.75 13.59 1.66C13.74 3.33 14.09 4.7 15.08 6.02C16.55 8.01 17.25 9.45 19.02 11.1Z"/><circle class="sun-disc" cx="20" cy="20" r="7.6"/></svg><span class="step-title">Anything on your mind? <span class="legend-note">(optional)</span></span></button></legend>
         <div class="step-fold"><div class="step-clip"><div class="step-card">
           <textarea name="note" rows="2" maxlength="500" aria-label="Anything on your mind?" placeholder="A few lines about what you would like us to look at closely"></textarea>
         </div></div></div>
       </fieldset>
 
-      <fieldset class="step">
+      <fieldset class="step" data-only="question">
         <legend><button class="step-toggle" type="button" aria-expanded="true"><svg class="step-sun" viewBox="0 0 40 40" role="img"><path class="sun-rays" d="M20.98 11.1C22.93 9.52 24.21 8.54 24.42 6.46C24.64 4.61 26.35 3.36 28.44 2.5C27.37 3.78 26.65 5 26.4 6.63C26.04 9.08 25.52 10.6 25.6 13.01ZM26.99 14.4C29.48 14.67 31.08 14.87 32.7 13.55C34.17 12.4 36.25 12.73 38.34 13.59C36.67 13.74 35.3 14.09 33.98 15.08C31.99 16.55 30.55 17.25 28.9 19.02ZM28.9 20.98C30.48 22.93 31.46 24.21 33.54 24.42C35.39 24.64 36.64 26.35 37.5 28.44C36.22 27.37 35 26.65 33.37 26.4C30.92 26.04 29.4 25.52 26.99 25.6ZM25.6 26.99C25.33 29.48 25.13 31.08 26.45 32.7C27.6 34.17 27.27 36.25 26.41 38.34C26.26 36.67 25.91 35.3 24.92 33.98C23.45 31.99 22.75 30.55 20.98 28.9ZM19.02 28.9C17.07 30.48 15.79 31.46 15.58 33.54C15.36 35.39 13.65 36.64 11.56 37.5C12.63 36.22 13.35 35 13.6 33.37C13.96 30.92 14.48 29.4 14.4 26.99ZM13.01 25.6C10.52 25.33 8.92 25.13 7.3 26.45C5.83 27.6 3.75 27.27 1.66 26.41C3.33 26.26 4.7 25.91 6.02 24.92C8.01 23.45 9.45 22.75 11.1 20.98ZM11.1 19.02C9.52 17.07 8.54 15.79 6.46 15.58C4.61 15.36 3.36 13.65 2.5 11.56C3.78 12.63 5 13.35 6.63 13.6C9.08 13.96 10.6 14.48 13.01 14.4ZM14.4 13.01C14.67 10.52 14.87 8.92 13.55 7.3C12.4 5.83 12.73 3.75 13.59 1.66C13.74 3.33 14.09 4.7 15.08 6.02C16.55 8.01 17.25 9.45 19.02 11.1Z"/><circle class="sun-disc" cx="20" cy="20" r="7.6"/></svg><span class="step-title">Where should we send it? <span class="legend-note either-hint v14-only">One of the two is required.</span></span></button></legend>
         <div class="step-fold"><div class="step-clip"><div class="step-card">
           <p class="hint either-hint v14-hide">One of the two is required.</p>
@@ -413,7 +418,6 @@
               <label class="check"><input type="checkbox" name="consentUse" required><span><span id="consentUseText"></span> <em>Required</em></span></label>
               <p class="field-error">Please tick this so we can use your details.</p>
             </div>
-            <label class="check"><input type="checkbox" name="consentSave"><span>Save my chart for future answers and updates.</span></label>
             <label class="check"><input type="checkbox" name="consentNews"><span>Send me offers and news on WhatsApp and email.</span></label>
           </div>
           <div class="privacy">
@@ -461,6 +465,42 @@
       <button class="btn btn-ghost v14-hide" type="button" id="reviewBack">Edit details</button>
       <p class="hint v14-only pay-ways">UPI · Card · Netbanking</p>
       <button class="btn btn-primary" type="button" id="reviewPay"><span id="payLabel"></span></button>
+    </footer>
+  </section>
+
+  <!-- comes before both flows for a visitor who is not signed in; its words are written by script.js, the accounts are in identity.js -->
+  <section class="consult-review sign" id="consultSign" data-stage="start" hidden>
+    <button class="consult-close" type="button" id="signClose" aria-label="Close"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    <div class="consult-body sign-body">
+      <!-- the visitor's place in the chart: Google's G or the first letter of the email flies into it, and becomes them -->
+      <div class="seat" aria-hidden="true">
+        <svg viewBox="9 9 222 222"><path class="seat-ghost" d="M10 10H230V230H10ZM10 10 230 230M230 10 10 230M120 10 230 120 120 230 10 120Z"/><path class="seat-line" pathLength="1" d="M10 10H230V230H10Z"/><path class="seat-line" pathLength="1" d="M10 10 230 230M230 10 10 230"/><path class="seat-line" pathLength="1" d="M120 10 230 120 120 230 10 120Z"/></svg>
+        <span class="seat-spot" id="signSpot"></span>
+      </div>
+      <h2 id="signTitle" tabindex="-1"></h2>
+      <p class="sign-text" id="signText" role="status"></p>
+      <div class="sign-ways">
+        <button class="google-btn" id="signGoogle" type="button"><svg class="g-logo" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.500c3.540 0 6.710 1.220 9.210 3.600l6.850-6.850C35.900 2.380 30.470 0 24 0 14.620 0 6.510 5.380 2.560 13.220l7.980 6.190C12.430 13.720 17.740 9.500 24 9.500z"/><path fill="#4285F4" d="M46.980 24.550c0-1.570-.150-3.090-.380-4.550H24v9.020h12.940c-.580 2.960-2.260 5.480-4.780 7.180l7.730 6c4.510-4.180 7.090-10.360 7.090-17.650z"/><path fill="#FBBC05" d="M10.530 28.590c-.480-1.450-.760-2.990-.760-4.590s.270-3.140.760-4.590l-7.980-6.190C.920 16.460 0 20.120 0 24c0 3.880.920 7.540 2.560 10.780l7.970-6.190z"/><path fill="#34A853" d="M24 48c6.480 0 11.930-2.130 15.890-5.810l-7.730-6c-2.150 1.450-4.920 2.300-8.160 2.300-6.260 0-11.570-4.220-13.470-9.910l-7.980 6.190C6.510 42.620 14.620 48 24 48z"/></svg><span>Continue with Google</span></button>
+        <button class="sign-link" id="signOther" type="button">Use email instead</button>
+        <form id="signMail" novalidate>
+          <label><span>Email</span><input type="email" id="signEmail" autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false" placeholder="name@example.com"></label>
+          <button class="btn btn-primary" type="submit">Send code</button>
+        </form>
+        <label class="sign-code"><span id="signSent"></span><input type="text" id="signCode" inputmode="numeric" autocomplete="one-time-code" maxlength="4" placeholder="0000"></label>
+        <button class="sign-link" id="signBack" type="button">Back</button>
+        <p class="sign-error" id="signError" role="alert"></p>
+      </div>
+      <p class="sign-note" id="signNote"></p>
+    </div>
+  </section>
+
+  <!-- everybody in the account, each with one Kundali; built by script.js -->
+  <section class="consult-review mine" id="consultMine" hidden>
+    <header class="consult-head"><h2 id="mineTitle" tabindex="-1">My Kundali</h2><button class="consult-close" type="button" id="mineClose" aria-label="Close"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></header>
+    <div class="consult-body" id="mineBody"></div>
+    <footer class="consult-foot">
+      <button class="btn btn-ghost" type="button" id="mineAsk">Ask my question</button>
+      <button class="btn btn-primary" type="button" id="mineNew">Create another Kundali</button>
     </footer>
   </section>
 
@@ -550,7 +590,7 @@
       <h2>Want to see all of 2027?</h2>
       <p class="r-box">Year Ahead 2027 covers career, money and relationships for every month. Launch price ₹299 (then ₹399).</p>
       <h2>Your privacy</h2>
-      <p>We keep your question and this answer for 90 days, then delete them automatically. Please download this PDF if you want to keep it. Your birth details are saved only if you chose to save your chart, and you can delete them any time from the app.</p>
+      <p>We keep your question and this answer for 90 days, then delete them automatically. Please download this PDF if you want to keep it. Your birth details stay in your account, and you can delete them any time.</p>
       <p class="r-small r-gap">Astrology is guidance, not a guarantee.</p>
       <p class="r-foot"><span>Sample answer</span><span>5 / 5</span></p>
     </div></section>
@@ -564,6 +604,7 @@
 <script src="i18n.js"></script>
 <script src="question-check.js"></script>
 <script src="places.js"></script>
+<script src="identity.js"></script>
 <script src="script.js"></script>
 </body>
 </html>
