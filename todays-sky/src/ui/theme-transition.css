@@ -1,0 +1,57 @@
+@layer reset, tokens, base, legacy, components, pages, utilities;
+/* The day / night switch (theme-transition.js): the new theme opens as a circle from the pressed button, a halo in
+   the new accent rides its edge. Only while html[data-theme-switch] is set. */
+
+@layer components {
+  html[data-theme-switch]::view-transition-old(root),
+  html[data-theme-switch]::view-transition-new(root) {
+    mix-blend-mode: normal;
+  }
+  html[data-theme-switch]::view-transition-old(root) {
+    animation: none;
+  }
+  html[data-theme-switch]::view-transition-new(root) {
+    animation: tt-open var(--tt-duration, 650ms) cubic-bezier(0.65, 0, 0.35, 1) both;
+  }
+  html[data-theme-switch]::view-transition-new(theme-halo) {
+    animation: tt-halo var(--tt-duration, 650ms) cubic-bezier(0.65, 0, 0.35, 1) both;
+  }
+  html[data-theme-switch]::view-transition-old(theme-halo) { display: none; }
+
+  .ui-theme-halo {
+    position: fixed;
+    top: calc(var(--tt-y) - var(--tt-r));
+    left: calc(var(--tt-x) - var(--tt-r));
+    z-index: var(--z-popover);
+    width: calc(var(--tt-r) * 2);
+    height: calc(var(--tt-r) * 2);
+    border-radius: 50%;
+    box-shadow:
+      inset 0 0 0 1px color-mix(in srgb, var(--accent) 70%, transparent),
+      inset 0 0 48px 8px color-mix(in srgb, var(--accent) 22%, transparent);
+    pointer-events: none;
+    view-transition-name: theme-halo;
+  }
+  /* The transition's view of the halo is live, so it is hidden only once its fade has finished. */
+  .ui-theme-halo.is-done { opacity: 0; }
+
+  @keyframes tt-open {
+    from { clip-path: circle(0 at var(--tt-x) var(--tt-y)); }
+    to { clip-path: circle(var(--tt-r) at var(--tt-x) var(--tt-y)); }
+  }
+  @keyframes tt-halo {
+    from { transform: scale(0); opacity: 1; }
+    75% { opacity: 1; }
+    to { transform: scale(1); opacity: 0; }
+  }
+}
+
+/* During the switch the new view must already be in its final colours; the page's own colour fades would
+   otherwise play inside the opening circle. */
+@layer utilities {
+  html[data-theme-switch] *,
+  html[data-theme-switch] *::before,
+  html[data-theme-switch] *::after {
+    transition: none;
+  }
+}

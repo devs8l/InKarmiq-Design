@@ -229,6 +229,9 @@ var tap = (function () {
       e.preventDefault();
       select(tabs[0]);
     });
+    // links on the Today's sky page that open something here: /#kundali, /#signin, /#account
+    var opens = { '#kundali': '[data-go="kundali"]', '#signin': '#topSign', '#account': '#meButton' }[location.hash];
+    if (opens) window.addEventListener('load', function () { setTimeout(function () { document.querySelector(opens).click(); }, 0); });
     select(location.hash === '#blogs' ? tabs[1] : tabs[0]);
   })();
 
@@ -244,7 +247,7 @@ var tap = (function () {
     var dialog = document.getElementById('consult');
     var form = document.getElementById('consultForm');
     var review = document.getElementById('consultReview');
-    if (!dialog || !dialog.showModal || !form || !window.checkQuestion) return;
+    if (!dialog || !dialog.showModal || !form || !window.readQuestion) return;
 
     var el = form.elements, mode = 'kundali', opener = null;
     var $ = function (id) { return document.getElementById(id); };
@@ -443,11 +446,18 @@ var tap = (function () {
     // what n questions cost, without the urgent fee, and what they would cost one by one
     function apart(n) { return PRICES.first + (n - 1) * PRICES.second; }
     function cost(n) { return n < BUNDLE ? apart(n) : PRICES.bundle + (n - BUNDLE) * PRICES.second; }
+    // how many questions are paid for: one for each field, or the ticked ones where a text holds several
+    function wanted() {
+      return known ? questionFields().reduce(function (n, f) {
+        var r = stateOf(f) === 'several' && readingOf(f), on = r && r.items ? r.items.filter(function (i) { return i.on; }).length : 1;
+        return n + (on || 1);
+      }, 0) : 1;
+    }
     function price() {
       if (mode === 'kundali') return { label: T('Your Kundali'), total: PRICES.kundali };
       var urgent = el.speed.value === 'urgent';
-      var total = cost(extras.length + 1) + (urgent ? PRICES.urgentFee : 0);
-      return { label: T(COUNT[extras.length] || '{n} questions', { n: extras.length + 1 }) + ' \u00B7 ' + T(urgent ? 'urgent' : 'standard'), total: total };
+      var n = wanted(), total = cost(n) + (urgent ? PRICES.urgentFee : 0);
+      return { label: T(COUNT[n - 1] || '{n} questions', { n: n }) + ' \u00B7 ' + T(urgent ? 'urgent' : 'standard'), total: total };
     }
     function showPrice() {
       showCost($('breakdown'), $('totalCount'), $('totalAmount'));
@@ -462,7 +472,7 @@ var tap = (function () {
     function showCost(list, label, amount, always) {     // always: the parts are listed even when there is only one
       var p = price();
       // V1.4: with more than one question or the urgent fee, what each part costs, above the total
-      var urgent = el.speed.value === 'urgent', more = extras.length, split = always || accordion() && mode === 'question' && (more > 0 || urgent);
+      var urgent = el.speed.value === 'urgent', more = wanted() - 1, split = always || accordion() && mode === 'question' && (more > 0 || urgent);
       list.hidden = !split;
       list.textContent = '';
       if (split) (mode === 'kundali' ? [[T('Full Kundali'), PRICES.kundali]] : [
@@ -504,16 +514,35 @@ var tap = (function () {
     function questions() {
       return [{ field: el.question }].concat(extras).map(function (q) {
         var text = q.field.value.trim();
-        return { field: q.field, text: text, area: areaOf(text) };
+        return { field: q.field, text: text, area: areaOf(q.field) };
       });
     }
-    // The area of life is never asked for: it is a tag for InKarmiq, taken from the question itself. Empty while there is nothing to go by:
-    // no words that fit an area and the question still short, or a text that is not accepted or has to be split first
-    function areaOf(text) {
-      var result = window.checkQuestion(text);
-      if (!text || result.blocked || result.questions.length > 1) return '';
-      return result.area !== window.checkQuestion.general || /\?$/.test(text) || text.split(/\s+/).length > 4 ? result.area : '';
+    /* A question is read once, when the visitor presses Confirm, never while they type: with an AI model each reading costs money.
+       What was found is remembered for that exact text, so going back to it, or confirming it again, costs nothing. */
+    var known = {};
+    function readingOf(field) { return known[field.value.trim()]; }
+    // where one text field stands: '' (empty), unread, none (no question in it), blocked, several, repeat (asked in an earlier field), ok
+    function stateOf(field) {
+      var r = readingOf(field), q = r && r.questions;
+      if (!field.value.trim()) return '';
+      if (!r) return 'unread';
+      if (!q.length) return 'none';
+      if (q.every(function (x) { return x.blocked; })) return 'blocked';
+      if (q.length > 1 || q[0].also.length) return 'several';
+      return !r.apart && repeatOf(q[0], field, true) >= 0 ? 'repeat' : 'ok';
     }
+    // the place of another question of this order that asks the same, or -1
+    function repeatOf(q, field, before) {
+      var all = questionFields(), end = before ? all.indexOf(field) : all.length;
+      for (var i = 0; i < end; i++) {
+        var r = all[i] !== field && readingOf(all[i]);
+        if (r && r.questions.length === 1 && window.readQuestion.same(r.questions[0], q)) return i;
+      }
+      return -1;
+    }
+    function questionFields() { return [el.question].concat(extras.map(function (q) { return q.field; })); }
+    // The area of life is never asked for: it is a tag for InKarmiq, taken from the question itself, once that is confirmed
+    function areaOf(field) { return stateOf(field) === 'ok' ? readingOf(field).questions[0].area : ''; }
     // shown under the question, with its house in the chart
     var HOUSE = {
       'Career / Job': 'In a Kundali, this is the 10th house: work and reputation.', 'Business': 'In a Kundali, this is the 7th house: trade and partners.',
@@ -523,7 +552,7 @@ var tap = (function () {
       'Abroad': 'In a Kundali, this is the 12th house: faraway places.', 'Life in general': 'In a Kundali, this is the 1st house: you and your life as a whole.'
     };
     function showArea(field) {
-      var p = field.parentNode.querySelector('.q-about'), area = areaOf(field.value.trim()), key = area && T.lang() + area;
+      var p = field.closest('.q-block').querySelector('.q-about'), area = areaOf(field), key = area && T.lang() + area;
       if ((p.dataset.area || '') === key) return;
       p.dataset.area = key;
       p.textContent = '';
@@ -539,19 +568,18 @@ var tap = (function () {
     function addQuestion(text) {
       var id = ++made, block = make('div', 'q-block q-extra');
       var head = block.appendChild(make('div', 'q-second-head')), label = head.appendChild(make('span')), remove = head.appendChild(make('button'));
-      var field = block.appendChild(el.question.cloneNode(false));
+      var holder = block.appendChild(make('div', 'q-box')), field = holder.appendChild(el.question.cloneNode(false)), bar = holder.appendChild(make('div', 'q-bar'));
+      bar.appendChild(make('span', 'q-count'));
+      bar.appendChild(make('button', 'q-confirm')).type = 'button';
       block.appendChild(make('p', 'field-error', T('Write your question.')));
       block.appendChild(make('p', 'said q-about')).setAttribute('role', 'status');
-      var hint = block.appendChild(make('p', 'hint q-hint'));
-      hint.appendChild(make('span'));
-      hint.appendChild(make('span', 'q-count'));
       var box = make('div', 'smart');
       box.id = 'smartCheck' + id;
       box.setAttribute('aria-live', 'polite');
       label.id = 'questionLabel' + id;
       field.name = 'question' + id;
       field.rows = 2;
-      field.value = (text || '').slice(0, 200);
+      field.value = (text || '').slice(0, field.maxLength);
       field.setAttribute('aria-labelledby', label.id);
       field.setAttribute('aria-describedby', box.id);
       remove.type = 'button';
@@ -562,7 +590,7 @@ var tap = (function () {
       remove.addEventListener('click', function () {
         var at = extras.indexOf(extra);
         dropQuestion(extra);
-        questions()[at].field.focus();                    // the question before it
+        questions()[at].field.focus({ preventScroll: true });     // the question before it
       });
       extras.push(extra);
       return extra;
@@ -587,7 +615,7 @@ var tap = (function () {
         q.label.textContent = T('Question {n}', { n: i + 2 }) + ' ';
         q.label.appendChild(make('em', '', bundled && i + 2 <= BUNDLE ? T('in the bundle') : plus));
       });
-      $('addQuestion').textContent = T('Add another question') + ' \u00B7 +' + rupees(cost(n + 1) - cost(n));
+      offerOne($('addQuestion'), n);
       if (mode === 'question') showTitle();
       checkAll();
       showPrice();
@@ -601,12 +629,62 @@ var tap = (function () {
       extra.block.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
     });
 
-    function smart(field, box) {
-      var result = window.checkQuestion(field.value), n = result.questions.length;
-      var count = field.parentNode.querySelector('.q-count');
-      count.textContent = field.value.length + '/200';
+    // one more question than n, and how much less it costs than the first
+    function offerOne(button, n) {
+      var more = cost(n + 1) - cost(n);
+      button.textContent = '';
+      button.appendChild(make('span', '', T('Ask one more question for {price}', { price: rupees(more) })));
+      button.appendChild(make('em', '', T(n + 1 === BUNDLE ? 'Bundle price, {price} less' : '{price} less', { price: rupees(PRICES.first - more) })));
+    }
+    // what can be said while somebody types: only how long it is, and that it still has to be confirmed
+    function mark(field) {
+      var block = field.closest('.q-block'), state = stateOf(field), button = block.querySelector('.q-confirm'), busy = 'busy' in block.dataset;
+      block.querySelector('.q-count').textContent = field.value.length + '/' + field.maxLength;
+      button.textContent = T(busy ? 'Reading\u2026' : 'Confirm');
+      button.disabled = busy || !state;
+      button.hidden = !busy && !!state && state !== 'unread';
+      field.setCustomValidity(state === 'ok' ? '' : state);
+      block.querySelector('.field-error').textContent = T('error' in block.dataset ? 'We could not read it. Please press Confirm again.' : state === 'unread' ? 'Press Confirm when you have finished writing.' : 'Write your question.');
+      block.classList.toggle('is-missing', !state || state === 'unread');
       showArea(field);
-      field.setCustomValidity('');
+      grow(field);
+    }
+    // the box grows with the text up to the height styles.css allows, then the text scrolls inside it
+    function grow(field) {
+      if (!field.offsetWidth) return;
+      field.style.height = 'auto';
+      field.style.height = field.scrollHeight + 'px';
+    }
+    window.addEventListener('resize', function () { questionFields().forEach(grow); });
+
+    function confirmQuestion(field) {
+      var block = field.closest('.q-block'), text = field.value.trim();
+      if (!text) { field.focus(); return Promise.resolve(); }
+      if ('busy' in block.dataset) return Promise.resolve();
+      block.dataset.busy = '';
+      delete block.dataset.error;
+      field.readOnly = true;
+      mark(field);
+      return Promise.all([known[text] || window.readQuestion(text), new Promise(function (ok) { setTimeout(ok, 450); })]).then(function (r) { known[text] = r[0]; }, function () { block.dataset.error = ''; })
+        .then(function () {
+          delete block.dataset.busy;
+          field.readOnly = false;
+          checkAll();
+          field.dispatchEvent(new Event('change', { bubbles: true }));       // steps and summary follow
+          if (!block.isConnected || !dialog.open) return;
+          var state = stateOf(field), box = field === el.question ? $('smartCheck') : extras.filter(function (q) { return q.field === field; })[0].box;
+          if (phone.matches) field.blur(); else field.focus({ preventScroll: true });            // the phone's keyboard would cover what was found
+          if (state === 'ok') tap.done();
+          (box.hidden ? block : box).scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        });
+    }
+    // for Continue and Save: whatever is still unread. Gives false if something could not be read
+    function unread() { return questionFields().filter(function (f) { return stateOf(f) === 'unread'; }); }
+    function readAll() { return Promise.all(unread().map(confirmQuestion)).then(function () { return !unread().length; }); }
+
+    function smart(field, box) {
+      var state = stateOf(field), found = readingOf(field);
+      mark(field);
       box.textContent = '';
       box.hidden = true;
       box.className = 'smart';
@@ -615,69 +693,114 @@ var tap = (function () {
         var b = make('button', strong ? 'strong' : '', label);
         b.type = 'button';
         b.addEventListener('click', act);
-        box.appendChild(b);
+        return box.appendChild(b);
       }
-
-      if (result.blocked) {
+      if (state === 'blocked') {
+        var why = BLOCKED[found.questions[0].blocked];
         box.classList.add('stop');
-        say(T(BLOCKED[result.blocked][0]), T(BLOCKED[result.blocked][1]));
-        field.setCustomValidity('blocked');
-      } else if (n > 1) {
-        say(T('This looks like {n} questions', { n: n }), T('So each one gets full attention, we split them:'));
-        // what was found: each question on its own line, with the area of life it is about
-        var list = box.appendChild(make('ol', 'found'));
-        result.questions.forEach(function (q) {
-          list.appendChild(make('li', '', q)).appendChild(make('small', '', T(window.checkQuestion(q).area)));
-        });
-        choice(T('Keep only the first'), function () { field.value = result.questions[0]; checkAll(); field.focus(); });
-        var add = Math.min(n - 1, MAX_QUESTIONS - 1 - extras.length);
-        var now = extras.length + 1;
-        // the questions found become questions of their own
-        var spread = function () {
-          field.value = result.questions[0];
-          return result.questions.slice(1, add + 1).map(addQuestion);
-        };
-        if (add > 0) {
-          choice(T(add < n - 1 ? 'Ask the first {n} \u00B7 +{price}' : n === 2 ? 'Ask both \u00B7 +{price}' : 'Ask all {n} \u00B7 +{price}', { n: add + 1, price: rupees(cost(now + add) - cost(now)) }), function () {
-            var last = spread().pop();
-            showQuestions();
-            last.field.focus();
-          }, true);
-        }
-        // fewer than a bundle: offer it, with empty questions to make up the number
-        if (now + add < BUNDLE) {
-          var offer = box.appendChild(make('button', 'bundle'));
-          offer.type = 'button';
-          offer.appendChild(make('span', '', T('Ask {n} questions for {price}', { n: BUNDLE, price: rupees(PRICES.bundle) })));
-          offer.appendChild(make('em', '', T('Save {price}', { price: rupees(apart(BUNDLE) - PRICES.bundle) })));
-          offer.addEventListener('click', function () {
-            spread();
-            var empty;
-            while (extras.length + 1 < BUNDLE) { var q = addQuestion(); empty = empty || q; }
-            showQuestions();
-            form.dispatchEvent(new Event('change'));
-            empty.field.focus({ preventScroll: true });
-            empty.block.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        say(T(why[0]), T(why[1]));
+      } else if (state === 'none') say(T('Please write a full question'), T('For example: "When will I get a government job?"'));
+      else if (state === 'repeat') {
+        say(T('This is the same as question {n}', { n: repeatOf(found.questions[0], field, true) + 1 }), T('You only need to ask it once. Remove it here, or write something else.'));
+        choice(T('Remove this question'), function () { field.closest('.q-block').querySelector('.q-second-head button').click(); }, true);
+        choice(T('Ask it anyway'), function () { found.apart = true; checkAll(); field.dispatchEvent(new Event('change', { bubbles: true })); });
+      } else if (state === 'several') pickQuestions(field, box, found, say, choice);
+    }
+
+    /* Several questions in one text, or one asked twice: the visitor ticks what to ask, and the price follows. Repeats are named under
+       the question they repeat and not charged; if we got that wrong, "Ask separately" makes one a question of its own. */
+    function pickQuestions(field, box, found, say, choice) {
+      var others = extras.length, room = MAX_QUESTIONS - others;
+      if (!found.items) found.items = found.questions.map(function (q) { return { q: q, on: !q.blocked && repeatOf(q, field) < 0 }; });
+      var items = found.items, twice = items.reduce(function (n, i) { return n + i.q.also.length; }, 0);
+      function on() { return items.filter(function (i) { return i.on; }); }
+      on().slice(room).forEach(function (i) { i.on = false; });
+      say(items.length === 1 ? T('You asked the same question twice') : T('We found {n} different questions', { n: items.length }),
+        items.length === 1 ? T('We count it as one, so you pay only once.') : twice ? T('What you wrote twice is counted once. Tick the ones you want answered.') : T('Tick the ones you want answered.'));
+      var list = box.appendChild(make('ul', 'found')), checks = [];
+      items.forEach(function (item, at) {
+        var li = list.appendChild(make('li')), label = li.appendChild(make('label')), check = label.appendChild(make('input')), words = label.appendChild(make('span', '', item.q.text)), twin = repeatOf(item.q, field);
+        check.type = 'checkbox';
+        checks.push(check);
+        words.appendChild(make('small', '', item.q.blocked ? T(BLOCKED[item.q.blocked][0]) : twin >= 0 ? T('Same as question {n}', { n: twin + 1 }) : T(item.q.area)));
+        check.addEventListener('change', function () { item.on = check.checked; show(); });
+        item.q.also.forEach(function (q) {
+          var again = li.appendChild(make('p', 'found-again', T('Also written as') + ' \u201C' + q.text + '\u201D ')), apart = again.appendChild(make('button', '', T('Ask separately')));
+          apart.type = 'button';
+          apart.addEventListener('click', function () {
+            item.q.also.splice(item.q.also.indexOf(q), 1);
+            items.splice(at + 1, 0, { q: q, on: on().length < room });
+            checkAll();
+            box.querySelectorAll('.found input')[at + 1].focus({ preventScroll: true });
           });
-        }
-        field.setCustomValidity('several');
+        });
+      });
+      var total = box.appendChild(make('div', 'found-total')), what = total.appendChild(make('span')), sum = total.appendChild(make('b'));
+      var keep = choice('', function () { take(); form.dispatchEvent(new Event('change', { bubbles: true })); }, true);
+      var all = choice('', function () { items.forEach(function (i) { i.on = !i.q.blocked; }); on().slice(room).forEach(function (i) { i.on = false; }); take(); form.dispatchEvent(new Event('change', { bubbles: true })); });
+      var more = choice('', function () {
+        take();
+        var extra = addQuestion();
+        showQuestions();
+        form.dispatchEvent(new Event('change', { bubbles: true }));
+        extra.field.focus({ preventScroll: true });
+        extra.block.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+      });
+      more.classList.add('bundle');
+      function show() {
+        var n = on().length, sumOf = others + n, able = Math.min(room, items.filter(function (i) { return !i.q.blocked; }).length), saved = n ? apart(sumOf) - cost(sumOf) : 0;
+        items.forEach(function (i, at) { checks[at].checked = i.on; checks[at].disabled = !!i.q.blocked || !i.on && n >= room; });
+        what.textContent = n ? T(sumOf === 1 ? 'One question' : '{n} questions', { n: sumOf }) + (saved ? ' \u00B7 ' + T('Save {price}', { price: rupees(saved) }) : '') : T('Tick at least one');
+        sum.textContent = n ? rupees(cost(sumOf)) : '';
+        keep.textContent = n === 1 ? T('Keep this question') : n === items.length ? T('Keep all {n}', { n: n }) : T('Keep these {n}', { n: n });
+        keep.disabled = !n;
+        all.textContent = T('Keep all {n}', { n: able });
+        all.hidden = n >= able;
+        more.hidden = !n || sumOf >= MAX_QUESTIONS;
+        if (n) offerOne(more, sumOf);
+        showPrice();
       }
+      // the ticked ones become questions of their own; they were read already
+      function take() {
+        var kept = on().map(function (i) {
+          var q = Object.assign({}, i.q, { also: [] });
+          known[q.text] = { questions: [q], apart: true };
+          return q.text;
+        });
+        field.value = kept[0];
+        kept.slice(1).forEach(addQuestion);
+        showQuestions();
+        field.closest('.q-block').scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+      }
+      show();
     }
     function checkAll() {
       smart(el.question, $('smartCheck'));
       extras.forEach(function (q) { smart(q.field, q.box); });
-      // no further question while one text still holds several: that choice comes first
-      $('addQuestion').hidden = extras.length + 1 >= MAX_QUESTIONS || questions().some(function (q) { return q.field.validationMessage === 'several'; });
+      // one more question is offered once those there are confirmed
+      $('addQuestion').hidden = extras.length + 1 >= MAX_QUESTIONS || !questionFields().every(function (f) { return stateOf(f) === 'ok'; });
       showReady();
     }
-    var wait = 0;
-    function checkSoon(e) {
-      e.target.parentNode.querySelector('.q-count').textContent = e.target.value.length + '/200';
-      clearTimeout(wait);
-      wait = setTimeout(checkAll, 450);           // once typing pauses
-    }
     [form, $('reviewSheet')].forEach(function (place) {        // the review screen borrows these fields for editing
-      place.addEventListener('input', function (e) { if (/^question/.test(e.target.name)) checkSoon(e); });
+      place.addEventListener('input', function (e) { if (!/^question/.test(e.target.name)) return;
+        var f = e.target, block = f.closest('.q-block');
+        delete block.dataset.error;
+        if (readingOf(f)) checkAll();
+        else {
+          var box = f === el.question ? $('smartCheck') : block.nextElementSibling;
+          if (!box.hidden) { box.hidden = true; box.textContent = ''; }
+          mark(f);
+          showPrice();
+          $('addQuestion').hidden = true;
+        }
+      });
+      place.addEventListener('click', function (e) { var b = e.target.closest('.q-confirm'); if (b) confirmQuestion(b.closest('.q-box').querySelector('textarea')); });
+      // on a computer Enter confirms and Shift+Enter starts a new line; not while a Hindi or Marathi keyboard is still composing a word
+      place.addEventListener('keydown', function (e) {
+        if (e.key !== 'Enter' || e.shiftKey || e.isComposing || e.keyCode === 229 || phone.matches || !/^question/.test(e.target.name)) return;
+        e.preventDefault();
+        if (stateOf(e.target) === 'unread') confirmQuestion(e.target);
+      });
       place.addEventListener('change', function (e) {
         if (e.target.name === 'speed') showPrice();
       });
@@ -741,6 +864,7 @@ var tap = (function () {
       step.classList.toggle('is-open', on);
       if (on) step.dataset.seen = '';            // has been opened
       step.querySelector('.step-toggle').setAttribute('aria-expanded', on || !accordion() ? 'true' : 'false');
+      if (on && step.contains(el.question)) questionFields().forEach(grow);
     }
     // the sun beside each heading: rays once the step is done. A step that needs no answer counts as done when it
     // holds one the visitor has seen, or when they have moved on and filled the step after it
@@ -1747,7 +1871,7 @@ var tap = (function () {
         questions().forEach(function (q) {
           var item = list.appendChild(make(many ? 'li' : 'div'));
           item.appendChild(make('p', '', q.text));
-          item.appendChild(make('small', '', T(q.area || window.checkQuestion.general)));
+          item.appendChild(make('small', '', T(q.area || 'Life in general')));
         });
       } else {
         var note = el.note.value.trim();
@@ -1811,8 +1935,8 @@ var tap = (function () {
       review.querySelector('[data-edit="' + key + '"]').focus({ preventScroll: true });
     }
     function saveEdit() {
+      if (editing.key === 'question' && unread().length) { readAll().then(function (ok) { if (ok && editing) saveEdit(); }); return; }
       var box = editing.box, key = editing.key;
-      clearTimeout(wait);
       Array.prototype.forEach.call(box.querySelectorAll('input[type="text"], textarea'), function (f) { if (!f.value.trim()) f.value = ''; });
       if (key === 'question') checkAll();
       if (key === 'birth') { typed.finish(); where.finish(); }
@@ -1826,7 +1950,6 @@ var tap = (function () {
     }
     function undoEdit() {
       var old = editing.old;
-      clearTimeout(wait);
       if (editing.key === 'question') {
         clearQuestions();
         el.question.value = old[0].text;
@@ -1914,6 +2037,7 @@ var tap = (function () {
       text.textContent = '';
       if (asked) {
         var due = new Date(Date.now() + hours() * 3600000);
+        questions().slice().reverse().forEach(function (q) { window.Identity.addQuestion({ text: q.text, who: orderedBy, asked: Date.now(), due: due.getTime() }); });
         var line = T(sentTo(two ? 'Your answers will reach you by {when}, on WhatsApp and email.' : 'Your answer will reach you by {when}, on WhatsApp and email.')).split('{when}');
         text.append(line[0], make('strong', '', due.toLocaleDateString(T.locale(), { weekday: 'long', day: 'numeric', month: 'long' }) + ', ' +
           due.toLocaleTimeString(T.locale(), { hour: 'numeric', minute: '2-digit', hour12: true }).toUpperCase()), line[1]);
@@ -2122,15 +2246,15 @@ var tap = (function () {
       });
     }
     // every way in: known visitors go straight on, others sign in first and then arrive at the same place
-    function enter(which) {
-      if (window.Identity.me()) go(which); else sign.show(which);
+    function enter(which, person) {
+      if (window.Identity.me()) go(which, person); else sign.show(which);
       if (dialog.open) return;
       if (inCard) window.scrollTo(0, 0);
       dialog.showModal();
       $(!$('consultSign').hidden ? 'signTitle' : !$('consultMine').hidden ? 'mineTitle' : accordion() ? 'sheetTitle' : 'consultTitle').focus();   // start at the title, so no button opens with a focus ring
     }
-    function go(which) {
-      if (which === 'mine' && window.Identity.me().people.length) mine.show(); else begin(which === 'mine' ? 'kundali' : which);
+    function go(which, person) {
+      if (which === 'mine' && window.Identity.me().people.length) mine.show(); else begin(which === 'mine' ? 'kundali' : which, person);
     }
     // the form, with whatever is known about the person already filled in
     function begin(which, person) {
@@ -2173,6 +2297,7 @@ var tap = (function () {
     }
     var people = (function () {
       var box = $('people');
+      var asking = false;               // a new Kundali: first choose the member, then the form follows
       function all() { var a = window.Identity.me(); return a ? a.people : []; }
       function find(id) { return all().filter(function (p) { return p.id === id; })[0]; }
       function put(p) {                 // p: a person, or null for empty fields
@@ -2190,39 +2315,51 @@ var tap = (function () {
       }
       // fills in the account's address, and the birth details of the person asked for, or of the one it is most likely about
       function start(person) {
+        asking = false;
         var a = window.Identity.me();
         if (a && !el.email.value.trim() && !el.phone.value.trim()) { el.email.value = a.email; fire(el.email); }
         if (person !== undefined) put(person);
         else {
           var typedIn = el.dob.value || el.tob.value || el.pob.value || el.name.value;
           var has = mode === 'kundali' && find(picked) && find(picked).kundali;
-          if (!typedIn || has) put(mode === 'kundali' ? all().filter(function (p) { return !p.kundali; })[0] || null : all()[0] || null);
+          if (!typedIn || has || mode === 'kundali' && picked) {
+            asking = mode === 'kundali' && all().length > 0;
+            put(asking ? null : all()[0] || null);
+          }
         }
         if (a && !all().length && !el.name.value && a.name) { el.name.value = a.name; fire(el.name); }
         draw();
       }
       // birth details that are known stay closed, so the first thing to do is the question
       function fold() {
-        if (!find(picked) || !accordion()) return;
+        if (!find(picked) || !find(picked).place || !accordion()) return;      // saved without a place from the list: that has to be chosen first
         setStep(allSteps[0], false);
         markSuns();
       }
       function draw() {
         box.textContent = '';
         box.hidden = !all().length;
-        if (box.hidden) return;
+        if (box.hidden) { form.removeAttribute('data-choose'); return; }
         box.appendChild(make('p', 'people-label', T(mode === 'question' ? 'Who is this question for?' : 'Whose Kundali is this?'))).id = 'peopleLabel';
+        form.toggleAttribute('data-choose', asking);
         all().concat(null).forEach(function (p) {
-          var b = box.appendChild(make('button', 'person', p ? p.name : T('Someone else'))), on = picked === (p ? p.id : '');
+          var b = box.appendChild(make('button', 'person' + (p ? '' : ' is-new'))), on = !asking && picked === (p ? p.id : ''), words;
+          if (p) b.appendChild(badge('', p));
+          else b.insertAdjacentHTML('beforeend', '<span class="badge"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg></span>');
+          words = b.appendChild(make('span', 'person-name', p ? p.name : T('New member')));
+          words.appendChild(make('small', '', T(!p ? 'Add birth details' : mode === 'kundali' && p.kundali ? 'Open Kundali' : 'Details saved')));
           b.type = 'button';
           b.setAttribute('role', 'radio');
           b.setAttribute('aria-checked', on ? 'true' : 'false');
           b.addEventListener('click', function () {
-            if (picked === (p ? p.id : '')) return;
+            if (mode === 'kundali' && p && p.kundali) { viewing = p.name; openReading(); return; }      // has one already
+            if (!asking && picked === (p ? p.id : '')) return;
+            asking = false;
             put(p);
             draw();
             box.querySelector('[aria-checked="true"]').focus({ preventScroll: true });
-            setStep(allSteps[0], !p);
+            setStep(allSteps[0], !p || !p.place);
+            openDue();
             resume();
           });
         });
@@ -2245,18 +2382,18 @@ var tap = (function () {
       var email = $('signEmail'), code = $('signCode'), ways = box.querySelector('.sign-ways');
       var stage = 'start', next = '', run = 0, hello = null, calm = matchMedia('(prefers-reduced-motion: reduce)');
       var WORDS = {
-        question: ['First, who is asking?', 'Sign in once. Next time, your birth details are already here.', 'Now, your question.'],
-        kundali: ['Where should we keep your Kundali?', 'It\u2019s free. Sign in once and it stays with you.', 'Now, your Kundali.'],
-        '': ['Sign in to InKarmiq', 'Your Kundalis and birth details, in one place.', 'Your place here is ready.']
+        question: ['Sign in or sign up', 'Your birth details stay saved, so you fill them in only once.', 'Taking you to your question\u2026'],
+        kundali: ['Sign in or sign up', 'Your Kundali is free and stays saved in your account.', 'Taking you to your Kundali\u2026'],
+        '': ['Sign in or sign up', 'Your Kundalis and birth details stay saved in your account.', 'You\u2019re signed in.']
       };
       WORDS.mine = WORDS.kundali;
       function write() {
         if (box.hidden) return;
         var w = WORDS[next], a = window.Identity.me();
-        heading.textContent = stage === 'turn' ? T('Just a moment') : stage === 'hello' && a ? (a.name ? T(hello ? 'Welcome back, {name}' : 'Welcome, {name}', { name: a.name.split(/\s+/)[0] }) : T(hello ? 'Welcome back' : 'Welcome')) : T(w[0]);
-        text.textContent = stage === 'turn' ? T('Recognising you\u2026') : stage === 'hello' && a ? T(hello && a.people.length ? 'Your birth details are right where you left them.' : w[2]) : T(w[1]);
+        heading.textContent = stage === 'turn' ? T('Signing you in') : stage === 'hello' && a ? (a.name ? T(hello ? 'Welcome back, {name}' : 'Welcome, {name}', { name: a.name.split(/\s+/)[0] }) : T(hello ? 'Welcome back' : 'Welcome')) : T(w[0]);
+        text.textContent = stage === 'turn' ? T('Just a moment\u2026') : stage === 'hello' && a ? T(hello && a.people.length ? 'Your saved details are ready.' : w[2]) : T(w[1]);
         $('signSent').textContent = T('4-digit code sent to {email}', { email: email.value.trim() });
-        $('signNote').textContent = T('By continuing, you let us keep your name, email and birth details for next time. You can delete them any time.') +
+        $('signNote').textContent = T('By continuing, you agree that we save your name, email and birth details. You can delete them any time.') +
           (stage === 'start' && window.Identity.sample ? ' ' + T('Preview version: Google opens a sample account.') : stage === 'code' ? ' ' + T('Preview version: any 4 digits work.') : '');
       }
       function set(s) {
@@ -2374,10 +2511,14 @@ var tap = (function () {
           timer = setTimeout(function () { delete b.dataset.sure; b.textContent = plain; }, 4000);
         });
       }
+      var page = 'kundali', TITLES = { kundali: 'My Kundali', profile: 'My profile', settings: 'Settings', privacy: 'Privacy', terms: 'Terms & conditions' };
       function draw() {
         var a = window.Identity.me();
         body.textContent = '';
+        heading.textContent = T(TITLES[page]);
+        box.dataset.page = page;
         if (!a) return;
+        if (page !== 'kundali') return pages[page](a);
         $('mineNew').textContent = T(a.people.length ? 'Create another Kundali' : 'Create my Kundali');
         if (!a.people.length) body.appendChild(make('p', 'mine-none', T('No Kundali here yet. It\u2019s free.')));
         var list = body.appendChild(make('ul', 'mine-list'));
@@ -2404,17 +2545,72 @@ var tap = (function () {
             heading.focus();
           });
         });
-        var who = body.appendChild(make('div', 'mine-me')), name = who.appendChild(badge('', a)) && who.appendChild(make('span'));
-        if (a.name) name.appendChild(make('strong', '', a.name));
-        name.appendChild(make('small', '', a.email));
-        var out = who.appendChild(make('button', 'sign-link', T('Sign out'))), del = who.appendChild(make('button', 'sign-link', T('Delete my account')));
-        out.type = del.type = 'button';
-        out.addEventListener('click', function () { leave(window.Identity.signOut, 'Signed out'); });
-        twice(del, T('Tap again: this deletes everything'), function () { leave(window.Identity.erase, 'Your account and birth details are deleted'); });
       }
+      function row(label, value) {
+        var d = body.appendChild(make('div', 'set-row'));
+        d.appendChild(make('span', '', T(label)));
+        return d.appendChild(typeof value === 'string' ? make('strong', '', value) : value);
+      }
+      // two choices side by side; the change itself is done by the button at the bottom of the page, which also shows the message
+      function either(label, names, at, act) {
+        var two = make('div', 'set-two');
+        two.setAttribute('role', 'group');
+        two.setAttribute('aria-label', T(label));
+        names.forEach(function (n, i) {
+          var b = two.appendChild(make('button', '', n));
+          b.type = 'button';
+          b.setAttribute('aria-pressed', i === at ? 'true' : 'false');
+          b.addEventListener('click', function () { if (i !== at) act(i); });
+        });
+        row(label, two);
+      }
+      var pages = {
+        profile: function (a) {
+          var top = body.appendChild(make('div', 'set-me'));
+          top.appendChild(badge('', a));
+          var f = top.appendChild(make('form', 'set-name')), l = f.appendChild(make('label')), i, b;
+          l.appendChild(make('span', '', T('Your name')));
+          i = l.appendChild(make('input'));
+          i.type = 'text';
+          i.maxLength = 80;
+          i.autocomplete = 'name';
+          i.value = a.name;
+          b = f.appendChild(make('button', 'btn btn-ghost', T('Save')));
+          b.disabled = true;
+          i.addEventListener('input', function () { b.disabled = !i.value.trim() || i.value.trim() === a.name; });
+          f.addEventListener('submit', function (e) { e.preventDefault(); if (b.disabled) return; window.Identity.rename(i.value.trim()); draw(); toast(T('Name saved')); });
+          row('Email', a.email);
+          row('Signed in with', a.via === 'google' ? 'Google' : T('Email code'));
+          row('Members', String(a.people.length));
+          row('Questions asked', String(window.Identity.questions().length));
+          var del = body.appendChild(make('button', 'sign-link set-delete', T('Delete my account')));
+          del.type = 'button';
+          twice(del, T('Tap again: this deletes everything'), function () { leave(window.Identity.erase, 'Your account and birth details are deleted'); });
+        },
+        settings: function () {
+          either('Language', ['English', '\u0939\u093f\u0928\u094d\u0926\u0940'], T.lang() === 'hi' ? 1 : 0, function (i) { var s = $('langSelect'); s.value = i ? 'hi' : 'en'; s.dispatchEvent(new Event('change', { bubbles: true })); });
+          either('Appearance', [T('Light'), T('Dark')], document.documentElement.dataset.mode === 'dark' ? 1 : 0, function () { $('themeToggle').click(); });
+          either('Background music', [T('On'), T('Off')], $('soundToggle').getAttribute('aria-pressed') === 'true' ? 0 : 1, function () { $('soundToggle').click(); });
+        },
+        privacy: function () { text(['We save your name, email, birth details and the questions you ask, so you do not have to fill them in again.', 'We use them only to make your Kundali and to answer your questions.', 'Questions and answers are deleted after 90 days.', 'You can remove a member in My Kundali, or delete your whole account in My profile, at any time.']); },
+        terms: function () { text(['You need to be 18 or older to order.', 'Astrology is guidance, not a guarantee.', 'We don\u2019t take questions about health, death, court cases or stock investments.', 'Answers arrive within 48 hours, or within 6 hours if you choose urgent. If we\u2019re late, you get a full refund automatically.', 'Add someone else\u2019s birth details only if they agree to it.']); }
+      };
+      function text(lines) {
+        var ul = body.appendChild(make('ul', 'set-text'));
+        lines.forEach(function (l) { ul.appendChild(make('li', '', T(l))); });
+        body.appendChild(make('p', 'hint', T('This is a short summary for the preview version. The full text will be added before launch.')));
+      }
+      function again() { if (!box.hidden && page === 'settings') setTimeout(function () {
+        var at = Array.prototype.indexOf.call(body.querySelectorAll('button'), document.activeElement);
+        draw();
+        if (at >= 0) body.querySelectorAll('button')[at].focus({ preventScroll: true });
+      }); }
+      new MutationObserver(again).observe(document.documentElement, { attributes: true, attributeFilter: ['data-mode'] });
+      new MutationObserver(again).observe($('soundToggle'), { attributes: true, attributeFilter: ['aria-pressed'] });
       var heading = $('mineTitle');
       function leave(act, said) { clearForm(); act(); close(); toast(T(said)); }
-      function show() {
+      function show(which) {
+        page = which || 'kundali';
         form.hidden = review.hidden = done.hidden = $('consultSign').hidden = true;
         box.hidden = false;
         draw();
@@ -2425,7 +2621,7 @@ var tap = (function () {
       $('mineAsk').addEventListener('click', function () { swap(function () { begin('question'); }); });
       $('mineNew').addEventListener('click', function () { swap(function () { begin('kundali'); }); });
       window.addEventListener('inkarmiq:lang', function () { if (!box.hidden) draw(); });
-      return { show: show };
+      return { show: show, signOut: function () { leave(window.Identity.signOut, 'Signed out'); } };
     })();
 
     /* ----- the last line of the container: sign in, or the account ----- */
@@ -2453,6 +2649,145 @@ var tap = (function () {
         m.addEventListener('click', function () { opener = m; enter('none'); sign.mail(); });
       }
       function heading() { $('mineTitle').focus(); }
+      $('topSign').addEventListener('click', function () { opener = $('topSign'); enter('none'); });
+      window.addEventListener('inkarmiq:account', draw);
+      window.addEventListener('inkarmiq:lang', draw);
+      draw();
+    })();
+    /* ----- the visitor's picture in the navbar, and the menu under it ----- */
+    var me = (function () {
+      var button = $('meButton'), card = make('div', 'me-menu'), ICON = '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">';
+      // icons: Lucide user, settings-2, shield, file-text, log-out
+      var ITEMS = [['profile', 'View my profile', '<path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>'], ['settings', 'Settings', '<path d="M14 17H5"/><path d="M19 7h-9"/><circle cx="17" cy="17" r="3"/><circle cx="7" cy="7" r="3"/>'],
+        ['privacy', 'Privacy', '<path d="M20 13c0 5-3.500 7.500-7.660 8.950a1 1 0 0 1-.67-.01C7.500 20.500 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.500-1.200 6.240-2.720a1.170 1.170 0 0 1 1.520 0C14.510 3.810 17 5 19 5a1 1 0 0 1 1 1z"/>'], ['terms', 'Terms & conditions', '<path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8l6 6v12a2 2 0 0 1-2 2z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/>'],
+        ['out', 'Sign out', '<path d="m16 17 5-5-5-5"/><path d="M21 12H9"/><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/>']];
+      card.id = 'meMenu';
+      card.setAttribute('role', 'menu');
+      card.hidden = true;
+      function write() {
+        var a = window.Identity.me();
+        button.textContent = card.textContent = '';
+        if (!a) return set(false);
+        button.appendChild(badge('', a));
+        button.setAttribute('aria-label', T('My account'));
+        var top = card.appendChild(make('div', 'me-top')), name;
+        top.appendChild(badge('', a));
+        name = top.appendChild(make('span'));
+        if (a.name) name.appendChild(make('strong', '', a.name));
+        name.appendChild(make('small', '', a.email));
+        ITEMS.forEach(function (i) {
+          var b = card.appendChild(make('button', i[0] === 'out' ? 'me-out' : ''));
+          b.type = 'button';
+          b.setAttribute('role', 'menuitem');
+          b.innerHTML = ICON + i[2] + '</svg>';
+          b.appendChild(make('span', '', T(i[1])));
+          b.addEventListener('click', function () {
+            set(false);
+            if (i[0] === 'out') return mine.signOut();
+            endEdit();
+            if (!done.hidden) clearForm();
+            if (dialog.open) return swap(function () { mine.show(i[0]); });
+            opener = button;
+            mine.show(i[0]);
+            window.scrollTo(0, 0);
+            dialog.showModal();
+            $('mineTitle').focus();
+          });
+        });
+      }
+      function set(on) {
+        if (on) {
+          var r = button.getBoundingClientRect();
+          (dialog.open ? dialog : document.body).appendChild(card);       // an open form takes all clicks, so the menu has to be inside it
+          card.style.top = r.bottom + 8 + 'px';
+          var wide = document.documentElement.clientWidth;
+          card.style.right = Math.max(8, Math.min(wide - r.right, wide - 288)) + 'px';          // 280px wide, and never over the left edge
+        }
+        card.hidden = !on;
+        button.setAttribute('aria-expanded', on ? 'true' : 'false');
+      }
+      function toggle() { set(card.hidden); if (!card.hidden) card.querySelector('button').focus({ preventScroll: true }); }
+      button.addEventListener('click', toggle);
+      document.addEventListener('mousedown', function (e) {
+        var r = button.getBoundingClientRect(), on = e.clientX >= r.left && e.clientX <= r.right && e.clientY >= r.top && e.clientY <= r.bottom;
+        if (!card.hidden && !card.contains(e.target) && !on) set(false);
+      });
+      document.addEventListener('keydown', function (e) {
+        if (card.hidden) return;
+        var all = Array.prototype.slice.call(card.querySelectorAll('button')), at = all.indexOf(document.activeElement);
+        if (e.key === 'Escape') { set(false); if (!dialog.open) button.focus(); }
+        else if (e.key === 'ArrowDown' || e.key === 'ArrowUp') all[(at + (e.key === 'ArrowDown' ? 1 : -1) + all.length) % all.length].focus();
+        else return;
+        e.preventDefault();
+        e.stopPropagation();
+      }, true);
+      window.addEventListener('resize', function () { set(false); });
+      dialog.addEventListener('close', function () { set(false); });
+      window.addEventListener('inkarmiq:account', write);
+      window.addEventListener('inkarmiq:lang', write);
+      write();
+      return { toggle: toggle };
+    })();
+    /* ----- Home once signed in: what to do next, the Kundalis and the questions of this account ----- */
+    (function () {
+      var box = $('dash');
+      function when(ms, time) {
+        var d = new Date(ms);
+        return d.toLocaleDateString(T.locale(), { day: 'numeric', month: 'long' }) + (time ? ', ' + d.toLocaleTimeString(T.locale(), { hour: 'numeric', minute: '2-digit', hour12: true }).toUpperCase() : '');
+      }
+      function draw() {
+        var a = window.Identity.me();
+        box.textContent = '';
+        if (!a) return;
+        var inner = box.appendChild(make('div', 'dash-inner')), first = a.name.split(/\s+/)[0], asked = window.Identity.questions();
+        var top = inner.appendChild(make('header', 'dash-top')), hello = top.appendChild(make('div'));
+        hello.appendChild(make('h1', '', first ? T('Namaste, {name}', { name: first }) : T('Namaste')));
+        hello.appendChild(make('p', 'dash-lead', T('What would you like to know today?')));
+        // opens the form; for a Kundali it starts with the choice of member
+        function button(home, cls, icon, words, which, person) {
+          var b = home.appendChild(make('button', cls));
+          b.type = 'button';
+          if (icon) b.appendChild(icon);
+          b.appendChild(make('span', '', T(words)));
+          b.addEventListener('click', function () { opener = b; if (!done.hidden) clearForm(); enter(which, person); });
+        }
+        function icon(id) { var s = $(id).querySelector('svg').cloneNode(true); s.setAttribute('class', 'icon'); return s; }
+        var row = top.appendChild(make('div', 'dash-do'));
+        button(row, 'btn btn-primary', icon('askQuestion14'), 'Ask my question', 'question');
+        button(row, 'btn btn-ghost', icon('createKundali'), 'Create a Kundali', 'kundali');
+        var parts = inner.appendChild(make('div', 'dash-parts'));
+        function part(cls, title, count, none, list, fill) {
+          var s = parts.appendChild(make('section', cls)), h = s.appendChild(make('div', 'dash-head'));
+          h.appendChild(make('h2', '', T(title)));
+          h.appendChild(make('span', 'dash-count', count));
+          if (list.length) {
+            var ul = s.appendChild(make('ul'));
+            list.forEach(function (x) { fill(ul.appendChild(make('li')), x); });
+          } else s.appendChild(make('p', 'dash-none', T(none)));
+          return s;
+        }
+        function count(n, one, many) { return T(n === 1 ? one : many, { n: n }); }
+        part('dash-questions', 'My questions', count(asked.length, '1 question', '{n} questions'), 'Questions you ask will show here, with the time your answer is due.', asked, function (li, q) {
+          li.appendChild(make('strong', '', q.text));
+          li.appendChild(make('small', '', T('For {name}', { name: q.who }) + ' \u00B7 ' + T('Answer by {when}', { when: when(q.due, true) })));
+        });
+        var members = part('dash-members', 'Members', count(a.people.length, '1 member', '{n} members'), 'Save the birth details of your family once, and use them for every Kundali and question.', a.people, function (li, p) {
+          var b = li.appendChild(make('button', 'dash-member')), words;
+          b.type = 'button';
+          b.appendChild(badge('', p));
+          words = b.appendChild(make('span'));
+          words.appendChild(make('strong', '', p.name));
+          words.appendChild(make('small', '', [new Date(p.dob + 'T00:00').toLocaleDateString(T.locale(), { day: 'numeric', month: 'short', year: 'numeric' }), placeName(p)].filter(Boolean).join(' \u00B7 ')));
+          b.appendChild(make('em', '', T(p.kundali ? 'Open Kundali' : 'Create Kundali')));
+          b.addEventListener('click', function () {
+            if (p.kundali) { viewing = p.name; openReading(); return; }
+            opener = b;
+            if (!done.hidden) clearForm();
+            enter('kundali', p);
+          });
+        });
+        button(members, 'dash-add', null, 'Add a member', 'kundali', null);
+      }
       window.addEventListener('inkarmiq:account', draw);
       window.addEventListener('inkarmiq:lang', draw);
       draw();
@@ -2464,10 +2799,12 @@ var tap = (function () {
     function close() {
       dialog.close();
       // back to where the visitor came from; the home page's buttons can take the focus only once they have faded in, and signing in replaces some
-      setTimeout(function () {
+      var tries = 6;
+      setTimeout(function back() {
         if (dialog.open || $('reading').open || document.activeElement !== document.body) return;
-        var to = [opener, document.querySelector('#account button'), $('menuToggle'), $('askQuestion14')].filter(function (b) { return b && b.isConnected && b.offsetParent; })[0];     // a closed phone menu hides its link
+        var to = [opener, document.querySelector('#dash button'), document.querySelector('#account button'), $('menuToggle'), $('askQuestion14')].filter(function (b) { return b && b.isConnected && b.offsetParent; })[0];     // a closed phone menu hides its link
         if (to) to.focus({ preventScroll: true });
+        if (document.activeElement !== to && --tries) setTimeout(back, 200);      // still fading in on a slow device
       }, 420);
     }
     $('consultClose').addEventListener('click', close);
@@ -2534,10 +2871,9 @@ var tap = (function () {
     }
     new MutationObserver(again).observe(document.documentElement, { attributes: true, attributeFilter: ['data-mode'] });
     new MutationObserver(again).observe($('soundToggle'), { attributes: true, attributeFilter: ['aria-pressed'] });
-    // a link of the navbar, clicked while the form is open: Home and Blog leave the form (it is saved), My Kundali turns to that screen
+    // a link of the navbar, clicked while the form is open: Home, Today's sky and Blog leave the form (it is saved), My Kundali turns to that screen
     function follow(link) {
       showMenu(false);
-      if (link.id === 'seeSky') return;                        // has no page yet
       if (link.dataset.go !== 'kundali') { close(); setTimeout(function () { link.click(); }, 0); }
       else if (window.Identity.me()) { if (!done.hidden) clearForm(); endEdit(); swap(function () { go('mine'); }); }
       else sign.show('mine');
@@ -2552,6 +2888,7 @@ var tap = (function () {
         if (e.target !== dialog || !over(bar, e)) return;
         var hit = Array.prototype.find.call(bar.querySelectorAll('a, button'), function (b) { return getComputedStyle(b).visibility === 'visible' && over(b, e); });
         if (hit === menuButton) showMenu(menu.hidden);
+        else if (hit === $('meButton')) { showMenu(false); me.toggle(); }
         else if (hit) follow(hit);
       });
       // sizes styles.css cannot work out: the height of the summary and thank-you screens, and the chakra's scale
@@ -2582,6 +2919,8 @@ var tap = (function () {
       clearTimeout(keepSoon);
       var d = { who: picked, unsure: el.tobUnsure.checked, speed: el.speed.value, place: where.keep(), more: extras.map(function (q) { return [q.field.value]; }) };
       PLAIN.forEach(function (n) { d[n] = el[n].value; });
+      d.known = {};                                           // so nothing is read, or paid for, twice
+      questionFields().forEach(function (f) { if (readingOf(f)) d.known[f.value.trim()] = readingOf(f); });
       var some = d.place || PLAIN.some(function (n) { return d[n]; });
       try { if (some) sessionStorage.setItem(KEEP, JSON.stringify(d)); else sessionStorage.removeItem(KEEP); } catch (e) {}
     }
@@ -2594,6 +2933,7 @@ var tap = (function () {
       var d = null;
       try { d = JSON.parse(sessionStorage.getItem(KEEP)); } catch (e) {}
       if (!d) return;
+      known = d.known || {};
       PLAIN.forEach(function (n) { if (d[n]) el[n].value = d[n]; });
       picked = d.who || '';
       el.tobUnsure.checked = !!d.unsure;
@@ -2608,9 +2948,11 @@ var tap = (function () {
 
     form.addEventListener('submit', function (e) {
       e.preventDefault();
-      clearTimeout(wait);
       Array.prototype.forEach.call(form.querySelectorAll('input[type="text"], textarea'), function (f) { if (!f.value.trim()) f.value = ''; });
-      if (mode === 'question') checkAll();
+      if (mode === 'question') {
+        if (unread().length) { readAll().then(function (ok) { if (ok) form.dispatchEvent(new Event('submit', { cancelable: true })); }); return; }
+        checkAll();
+      }
       if (accordion()) { typed.finish(); where.finish(); }
       form.classList.add('checked');
       showCodes();
@@ -2662,11 +3004,12 @@ var tap = (function () {
     var audio = null, on = !phone, fade = 0, waiting = false;
     try { var saved = localStorage.getItem('inkarmiq-sound'); if (saved) on = saved === 'on'; } catch (e) {}
 
-    function fadeTo(target, done) {
+    function fadeTo(target, done, ms) {
+      var step = LEVEL * 40 / (ms || 700);
       clearInterval(fade);
       fade = setInterval(function () {
-        var v = audio.volume + (target > audio.volume ? 0.02 : -0.02);
-        if (Math.abs(target - v) < 0.02) v = target;
+        var v = audio.volume + (target > audio.volume ? step : -step);
+        if (Math.abs(target - v) < step) v = target;
         audio.volume = Math.max(0, Math.min(1, v));
         if (v === target) { clearInterval(fade); if (done) done(); }
       }, 40);
@@ -2702,10 +3045,21 @@ var tap = (function () {
       });
       fadeTo(LEVEL);
     }
-    function stop() {
+    function stop(ms) {
       if (!audio) return;
-      fadeTo(0, function () { audio.pause(); });
+      fadeTo(0, function () { audio.pause(); }, ms);
     }
+    // signing in is entering InKarmiq: the music fades out slowly and stays off, until the visitor turns it on again
+    var inside = !!window.Identity.me();
+    window.addEventListener('inkarmiq:account', function () {
+      var now = !!window.Identity.me(), entered = now && !inside;
+      inside = now;
+      if (!entered || !on) return;
+      on = false;
+      try { localStorage.setItem('inkarmiq-sound', 'off'); } catch (e) {}
+      stop(4000);
+      show();
+    });
 
     button.addEventListener('click', function () {
       on = !on;
@@ -3003,15 +3357,6 @@ var tap = (function () {
   }
 })();
 
-/* Today's sky (was Transit Map) has no page yet, so the link stays put for now.
-   Remove this block and set the link's href in index.html when the page exists. */
-(function () {
-  ['openTransit', 'seeSky'].forEach(function (id) {
-    var link = document.getElementById(id);
-    if (link) link.addEventListener('click', function (e) { e.preventDefault(); });
-  });
-})();
-
 /* ----- V1.4 on phones: the menu at the top right ----- */
 (function () {
   var button = document.getElementById('menuToggle'), nav = button.closest('nav');
@@ -3105,16 +3450,22 @@ var tap = (function () {
   ];
   var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var text = demo.querySelector('.demo-text'), run = 0, n = 0;
-  function held() { return document.hidden || root.dataset.view === 'blogs' || !!document.querySelector('dialog[open]'); }
+  function held() { return document.hidden || root.dataset.view === 'blogs' || root.hasAttribute('data-in') || !!document.querySelector('dialog[open]'); }
 
   // one span per word, so the words can come into focus one after another
   function write(english) {
     text.textContent = '';
-    T(english).split(' ').forEach(function (word, at) {
+    // always two lines, broken where they come out most equal
+    var words = T(english).split(' '), split = 1, least = Infinity;
+    for (var i = 1; i < words.length; i++) {
+      var longer = Math.max(words.slice(0, i).join(' ').length, words.slice(i).join(' ').length);
+      if (longer < least) { least = longer; split = i; }
+    }
+    words.forEach(function (word, at) {
       var span = document.createElement('span');
       span.textContent = word;
       span.style.setProperty('--n', at);
-      if (at) text.appendChild(document.createTextNode(' '));
+      if (at) text.appendChild(at === split ? document.createElement('br') : document.createTextNode(' '));
       text.appendChild(span);
     });
     text.offsetWidth;                  // so they start from hidden

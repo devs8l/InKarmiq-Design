@@ -1,0 +1,25 @@
+/* Transits page: every stylesheet the page needs, in cascade order, as one file. Pages link only this file:
+   Vite would otherwise split stylesheets shared between pages into separate files and could load them in a
+   different order in the build than in dev (see docs/design-system/tokens.md). */
+@import '../../design/tokens/app.css';
+@import '../../design/tokens/base.css';
+@import '../../ui/ui.css';
+@import '../../design/motion.css';
+@import '../../ui/theme-transition.css';
+@import '../../design/pages/transits.css';
+@import '../../design/pages/about-maker.css';
+@import '../../styles/design-system.css';
+@import '../../styles/wheel-focus.css';
+@import '../../styles/calm.css';
+@import '../../components/celestial-wheel/wheel.css';
+@import '../../design/pages/wheel.css';
+@import '../../components/delta-card/delta-card.css';
+@import '../../features/sky-today/sky-today.css';
+@import '../../features/start-guide/start-guide.css';
+@import '../../features/transit-play/transit-play.css';
+@import '../../features/toast/toast.css';
+@import '../../features/positions-table/positions-table.css';
+@import '../../features/orrery/orrery.css';
+@import '../../features/app-shell/loading.css';
+@import '../../features/site-bar/site-bar.css';
+@import '../../design/site.css';

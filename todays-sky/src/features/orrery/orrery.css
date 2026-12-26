@@ -1,0 +1,184 @@
+@layer reset, tokens, base, legacy, components, pages, utilities;
+/* The 3D view: a transparent canvas on the page surface, one quiet pill of controls at the bottom, a hint at the
+   top that fades away, and a details card for the picked planet. */
+
+@layer pages {
+  .or-view {
+    background: none;
+    border: 0;
+    box-shadow: none;
+    touch-action: none;
+    user-select: none;
+  }
+  .or-view[hidden] { display: none; }
+  .or-view.is-over-planet { cursor: pointer; }
+  .or-canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+
+  .or-card {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    z-index: 3;
+    width: min(280px, calc(100% - 24px));
+    padding: 12px 14px;
+    border: 1px solid var(--b2);
+    border-radius: var(--r-card);
+    background: var(--s1);
+    box-shadow: var(--shadow-pop);
+    color: var(--t1);
+    font: 400 13px/18px var(--font);
+    cursor: default;
+    transform-origin: top left;
+    animation: or-card-in var(--motion-base) var(--ease-out);
+  }
+  .or-card[hidden] { display: none; }
+  .or-card-head { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .or-card-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--c, var(--accent)); }
+  .or-card-title { flex: 1; margin: 0; font: 400 18px/24px var(--font-display); }
+  .or-card-close {
+    width: 28px;
+    height: 28px;
+    border: 0;
+    border-radius: 50%;
+    background: transparent;
+    color: var(--t2);
+    font: 400 20px/1 var(--font);
+    cursor: pointer;
+    transition: background-color var(--motion-fast) var(--ease-out), color var(--motion-fast) var(--ease-out);
+  }
+  .or-card-close:hover { background: var(--s2); color: var(--t1); }
+  .or-card-close:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .or-card-rows {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 8px 12px;
+    margin: 0;
+  }
+  .or-card-rows dt { color: var(--t3); font-size: 12px; }
+  .or-card-rows dd { margin: 0; color: var(--t1); }
+  .or-card-rows dd span { display: block; color: var(--t3); font-size: 12px; }
+  @keyframes or-card-in {
+    from { opacity: 0; transform: translateY(-4px) scale(0.98); }
+  }
+
+  .oc-bar {
+    position: absolute;
+    bottom: 12px;
+    left: 50%;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    max-width: calc(100% - 24px);
+    padding: 4px;
+    border: 1px solid var(--b2);
+    border-radius: 999px;
+    background: var(--s1);
+    box-shadow: var(--shadow-sm);
+    transform: translateX(-50%);
+    cursor: default;
+  }
+  .oc-presets { display: flex; gap: 2px; }
+  .oc-preset,
+  .oc-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 32px;
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    color: var(--t2);
+    font: 500 13px/1 var(--font);
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background-color var(--motion-fast) var(--ease-out), color var(--motion-fast) var(--ease-out),
+      transform var(--motion-fast) var(--ease-out);
+  }
+  .oc-preset { padding: 0 12px; }
+  .oc-btn { width: 32px; }
+  .oc-icon { display: block; width: 16px; height: 16px; }
+  .oc-preset:hover,
+  .oc-btn:hover { background: var(--s2); color: var(--t1); }
+  .oc-preset:active,
+  .oc-btn:active { transform: scale(0.96); }
+  .oc-preset:focus-visible,
+  .oc-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .oc-preset[aria-pressed='true'],
+  .oc-turn[aria-pressed='true'] {
+    background: var(--s3);
+    color: var(--t1);
+  }
+  .oc-sep {
+    width: 1px;
+    height: 20px;
+    margin: 0 4px;
+    background: var(--b2);
+  }
+
+  .oc-hint {
+    position: absolute;
+    top: 12px;
+    left: 50%;
+    z-index: 2;
+    max-width: calc(100% - 24px);
+    margin: 0;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: var(--s1);
+    box-shadow: var(--shadow-xs);
+    color: var(--t2);
+    font: 400 12px/16px var(--font);
+    text-align: center;
+    pointer-events: none;
+    opacity: 0;
+    transform: translate(-50%, -4px);
+    transition: opacity var(--motion-slow) var(--ease-out), transform var(--motion-slow) var(--ease-out);
+  }
+  .oc-hint.is-shown { opacity: 1; transform: translate(-50%, 0); }
+
+  /* Focus mode: the 3D view takes the whole screen, so zooming in never cuts it off. */
+  .visual-pane.is-fullscreen #wheel-chart-slot.is-3d {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+  .visual-pane.is-fullscreen #wheel-chart-slot.is-3d .wheel-3d-container {
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    max-height: none;
+    aspect-ratio: auto;
+    margin: 0;
+    border-radius: 0;
+  }
+
+  /* On desktop the 3D view uses the whole wheel area, so its hint and controls are never cut off. */
+  @media (min-width: 1025px) {
+    .visual-pane:not(.is-fullscreen) #wheel-chart-slot.is-3d { align-self: stretch; width: 100%; height: 100%; }
+    .visual-pane:not(.is-fullscreen) #wheel-chart-slot.is-3d .wheel-3d-container {
+      width: 100%;
+      height: 100%;
+      max-width: none;
+      max-height: none;
+      aspect-ratio: auto;
+      border-radius: 0;
+    }
+  }
+
+  .wheel-3d-container:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+
+  @media (max-width: 520px) {
+    .oc-preset { padding: 0 8px; font-size: 12px; }
+    .oc-btn { width: 30px; }
+    .oc-sep { margin: 0 2px; }
+  }
+  @media (max-width: 520px) {
+    .or-card { top: auto; bottom: 64px; left: 50%; transform: translateX(-50%); animation: none; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .oc-hint { transform: translate(-50%, 0); }
+    .or-card { animation: none; }
+  }
+}

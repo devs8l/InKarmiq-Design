@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <!-- Brought in from devs8l/astrology-inkarmiq, transits/index.html, commit 5382ab5. The files under src/ keep the
+       same places as there. There is no build step: the browser loads them as they are. -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Today's sky — InKarmiq</title>
+  <meta name="description" content="Where the nine grahas are today, with the Panchang for your city.">
+  <link rel="icon" type="image/png" href="/todays-sky/assets/icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Merriweather:wght@300;600&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
+  <style>@font-face { font-family: "Merriweather 120"; font-weight: 300; font-display: block; src: url("/assets/fonts/merriweather-120-light.woff") format("woff"); }</style>
+  <script>/* Theme before first paint: the visitor's choice, day theme on a first visit (src/core/theme.js). */try{document.documentElement.dataset.theme=localStorage.getItem('inkarmiq-mode')==='dark'?'dark':'light'}catch(e){document.documentElement.dataset.theme='light'}</script>
+  <link rel="stylesheet" href="/todays-sky/src/design/entries/transits.css">
+  <script type="importmap">
+  { "imports": {
+    "astronomy-engine": "/todays-sky/vendor/astronomy-engine.js",
+    "@tanstack/query-core": "/todays-sky/vendor/query-core/index.js"
+  } }
+  </script>
+</head>
+<body class="mobile-tab-map"><!-- the default tab, set before the script so phones show the wheel area (and its skeleton) at once -->
+  <!-- ── The site's top bar (src/features/site-bar/) ── -->
+  <header class="site-bar">
+    <a class="site-brand" href="/" aria-label="InKarmiq home">
+      <img class="on-light" src="/assets/logo-black.svg" alt="InKarmiq" width="153" height="36">
+      <img class="on-dark" src="/assets/logo-white.svg" alt="InKarmiq" width="153" height="36">
+    </a>
+    <nav class="site-links" id="site-links" aria-label="Main">
+      <a class="only-in" href="/" data-site-word="home">Home</a>
+      <a href="/todays-sky/" aria-current="page" data-site-word="sky">Today's sky</a>
+      <a href="/#kundali" data-site-word="kundali">My Kundali</a>
+      <a href="/#blogs" data-site-word="blog">Blog</a>
+      <a class="only-phone only-out" href="/#signin" data-site-word="signin">Sign in</a>
+      <a class="only-phone only-in" href="/#account" data-site-word="account">My account</a>
+    </nav>
+    <div class="site-tools">
+      <select id="lang-select" class="lang-select">
+        <option value="en">English</option>
+        <option value="hi">हिन्दी</option>
+        <option value="ta">தமிழ்</option>
+        <option value="te">తెలుగు</option>
+        <option value="kn">ಕನ್ನಡ</option>
+        <option value="bn">বাংলা</option>
+        <option value="pa">ਪੰਜਾਬੀ</option>
+        <option value="mr">मराठी</option>
+        <option value="gu">ગુજરાતી</option>
+      </select>
+      <button id="btn-theme-toggle" class="site-icon" type="button" title="Light or dark" aria-label="Light or dark"></button>
+      <a class="site-sign" href="/#signin" data-site-word="signin">Sign in</a>
+      <a class="site-me" id="site-me" href="/#account" data-site-word="account" aria-label="My account"></a>
+      <!-- icons: Lucide menu, x -->
+      <button class="site-icon site-menu" id="site-menu" type="button" aria-expanded="false" aria-controls="site-links" aria-label="Menu"><svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg><svg class="icon-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+  </header>
+
+  <h1 class="site-title">Today's sky</h1>
+  <div class="app-container split-layout-container revealed">
+
+    <!-- ── Left Pane: Visuals & Planet Picker ────────────────── -->
+    <aside class="visual-pane">
+      <div class="visual-pane-header">
+        <!-- ── Top Left Logo & Location ── -->
+        <div class="global-logo" style="display: flex; align-items: center; gap: 16px;">
+          <div class="location-search-container" style="position: relative; margin-left: 10px;">
+            <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input type="text" id="header-location-input" class="location-select" placeholder="Your city" aria-label="Your city" title="Your city: sunrise, the rising sign and the Panchang follow it" role="combobox" aria-autocomplete="list" aria-controls="location-suggestions" value="Ujjain" autocomplete="off" spellcheck="false">
+            <button id="btn-set-location" class="btn-set-location" style="display:none;">Set</button>
+            <div id="location-suggestions" class="suggestions-dropdown" role="listbox" aria-label="Places"></div>
+          </div>
+        </div>
+
+        <!-- Visual Pane Actions (3D, Fullscreen & Restore) -->
+        <div class="visual-pane-actions">
+          <button id="btn-3d-toggle" class="btn-3d-toggle" title="Toggle 3D View">
+            <span class="mode-label">3D</span>
+          </button>
+          <button id="btn-fullscreen-toggle" class="btn-fullscreen-toggle" title="Wheel only: hide all data" aria-pressed="false">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M8 3H5a2 2 0 0 0-2 2v3M21 8V5a2 2 0 0 0-2-2h-3M3 16v3a2 2 0 0 0 2 2h3M16 21h3a2 2 0 0 0 2-2v-3"/>
+            </svg>
+            Focus
+          </button>
+        </div>
+      </div>
+
+      <div class="section-intro section-intro-compact" data-section-intro></div>
+
+      <div class="visual-chart-container" style="position: relative;">
+        <!-- Floating Controls Panel (Zoom, Naadi) -->
+        <div id="floating-controls-panel" class="floating-controls-panel"></div>
+
+        <div id="wheel-chart-slot"></div>
+        <div id="kundali-chart-slot" style="display:none;"></div>
+      </div>
+
+      <!-- Controls docked near Transit Wheel -->
+      <div class="transit-controls-dock">
+        <div id="timeline-controller-slot"></div>
+      </div>
+
+      <!-- Unified Premium Footer -->
+      <footer class="visual-pane-footer">
+        <span>Powered by <a href="https://inquantic.ai" target="_blank" rel="noopener">InQuantic.ai</a></span>
+      </footer>
+    </aside>
+
+    <!-- ── Right Pane: Controls, Data & Insights ───────────── -->
+    <main class="content-pane">
+      
+      <!-- Header inside content pane -->
+      <header class="header">
+        <div class="section-intro" data-section-intro></div>
+        <nav class="nav-tabs" role="tablist">
+          <button id="tab-visual" class="tab-btn active" role="tab">Sky map</button>
+          <button id="tab-kundali" class="tab-btn"      role="tab">Sky chart</button>
+          <button id="tab-panchang" class="tab-btn"      role="tab">Panchang</button>
+          <button id="tab-insights" class="tab-btn"      role="tab">Data</button>
+          <button id="tab-about" class="tab-btn tab-btn-about" role="tab">About</button>
+        </nav>
+      </header>
+
+      <div class="content-scroll-area">
+
+
+        <!-- Views -->
+        <section id="view-visual" class="dashboard-view active" role="tabpanel">
+          <!-- Wheel was moved to left pane, insights stay here -->
+          <div id="start-guide-slot"></div>
+          <div id="delta-slot"></div>
+          <div id="insights-slot"></div>
+        </section>
+
+        <section id="view-panchang" class="dashboard-view" role="tabpanel">
+          <div id="panchang-slot"></div>
+        </section>
+
+        <section id="view-data" class="dashboard-view" role="tabpanel">
+          <div id="data-explorer-slot"></div>
+        </section>
+
+        <section id="view-about" class="dashboard-view" role="tabpanel">
+          <div class="about-creator-shell">
+            <div class="about-orbit" aria-hidden="true"></div>
+            <div class="about-hero">
+              <div class="about-copy">
+                <div class="about-eyebrow-row">
+                  <span class="about-kicker">About me</span>
+                </div>
+                <h2>Harshit Pandey</h2>
+                <p class="about-lede">Engineer, builder, and seeker. Harshit blends deep systems thinking with a lifelong pull toward mathematics, physics, astrology, and product craft.</p>
+                <p>InKarmiq's Today's sky is his living canvas: a precise transit engine shaped with devotion to Mahavatar Babaji, gratitude toward his Guru, and guidance from Shri Dabral Babaji.</p>
+                <div class="about-actions">
+                  <a class="about-primary-link" href="https://www.linkedin.com/in/pandeyharshit/" target="_blank" rel="noopener noreferrer">Find me on LinkedIn</a>
+                  <span class="about-company">InQuantic.ai</span>
+                </div>
+              </div>
+              <div class="about-portrait-panel">
+                <div class="about-avatar" aria-hidden="true">
+                  <img src="/todays-sky/assets/harshit-pandey-profile.png" alt="Harshit Pandey — Creator of InKarmiq Vedic Astrology Transit Engine, InQuantic.ai">
+                </div>
+                <div class="about-signature">
+                  <span>Harshit Pandey</span>
+                  <strong>Building agentic tools with soul and precision.</strong>
+                </div>
+              </div>
+            </div>
+            <div class="about-grid">
+              <div class="about-card">
+                <span>Engineering</span>
+                <strong>Top engineering leadership</strong>
+                <p>Experience leading product systems, technical teams, and ambitious agentic builds.</p>
+              </div>
+              <div class="about-card">
+                <span>Obsession</span>
+                <strong>Math, physics, astrology</strong>
+                <p>A lifelong fascination with patterns, causality, time, motion, and symbolic intelligence.</p>
+              </div>
+              <div class="about-card">
+                <span>Company</span>
+                <strong>InQuantic.ai</strong>
+                <p>Agentic systems and product intelligence for people who build with precision and intent.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="app-footer">
+          <nav class="app-footer-links" aria-label="More">
+            <a href="/#kundali" data-my-kundali>My Kundali</a>
+            <a href="/#blogs">Blog</a>
+            <button type="button" id="footer-about">About the maker</button>
+          </nav>
+          <p>Powered by <a href="https://inquantic.ai" target="_blank" rel="noopener">InQuantic.ai</a></p>
+        </footer>
+      </div>
+    </main>
+
+  </div>
+
+  <!-- ── Mobile Bottom Navigation Bar ── -->
+  <nav class="mobile-bottom-nav">
+    <button class="mobile-nav-btn active" data-tab="visual">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/>
+      </svg>
+      <span>Sky map</span>
+    </button>
+    <button class="mobile-nav-btn" data-tab="kundali">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="3" y="3" width="18" height="18" rx="1.5"/><path d="M3 3l18 18M21 3L3 21M12 3l9 9-9 9-9-9z"/>
+      </svg>
+      <span>Sky chart</span>
+    </button>
+    <button class="mobile-nav-btn" data-tab="panchang">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="3" y="4.5" width="18" height="16.5" rx="2.5"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/><path d="M14.6 17.6a3.4 3.4 0 1 1-1.2-5.6 2.8 2.8 0 0 0 1.2 5.6Z"/>
+      </svg>
+      <span>Panchang</span>
+    </button>
+    <button class="mobile-nav-btn" data-tab="data">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M2 20h.01M7 20v-4M12 20v-8M17 20V4M22 20h.01"/>
+      </svg>
+      <span>Data</span>
+    </button>
+    <button class="mobile-nav-btn" data-tab="about">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="8" r="4"/><path d="M4 21c1.8-5 4.5-7 8-7s6.2 2 8 7"/>
+      </svg>
+      <span>Creator</span>
+    </button>
+    <a class="mobile-nav-btn mobile-nav-birth" href="/#kundali">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="7.5" r="4"/><path d="M4.5 21c.6-4.6 3.5-7 7.5-7s6.9 2.4 7.5 7"/>
+      </svg>
+      <span data-my-kundali>My Kundali</span>
+    </a>
+  </nav>
+
+
+  <script>
+    // Header Auto-Hide on Scroll Logic
+    let lastScrollY = window.scrollY;
+    const header = document.querySelector('.header');
+    
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 100 && window.scrollY > lastScrollY) {
+        header.classList.add('header-hidden');
+      } else {
+        header.classList.remove('header-hidden');
+      }
+      lastScrollY = window.scrollY;
+    }, { passive: true });
+
+    // Typewriter effect for loader credits (only typing Powered by inquantic.ai)
+    document.addEventListener('DOMContentLoaded', () => {
+      const line4 = { id: 'typewriter-line-4', text: 'Powered by inquantic.ai', delay: 600, showWrapper: 'typewriter-powered-wrapper' };
+      
+      const el = document.getElementById(line4.id);
+      if (!el) return;
+      el.textContent = ''; // ensure clean start
+      
+      // Create cursor element
+      const cursor = document.createElement('span');
+      cursor.className = 'typing-cursor';
+      cursor.textContent = '█';
+      cursor.style.display = 'none';
+      el.appendChild(cursor);
+      
+      setTimeout(() => {
+        const wrapper = document.getElementById(line4.showWrapper);
+        if (wrapper) {
+          wrapper.style.opacity = '1';
+          wrapper.style.transition = 'opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1)';
+        }
+        
+        cursor.style.display = 'inline-block';
+        el.classList.add('typing-active');
+        let index = 0;
+        
+        function typeChar() {
+          if (index < line4.text.length) {
+            cursor.insertAdjacentText('beforebegin', line4.text.charAt(index));
+            index++;
+            
+            let delay = 35 + Math.random() * 30; // 35ms to 65ms
+            const char = line4.text.charAt(index - 1);
+            if (char === ' ') {
+              delay += 50;
+            } else if (char === '.' || char === ',') {
+              delay += 100;
+            }
+            
+            setTimeout(typeChar, delay);
+          } else {
+            el.classList.remove('typing-active');
+            setTimeout(() => {
+              cursor.style.display = 'none';
+            }, 800);
+          }
+        }
+        
+        typeChar();
+      }, line4.delay);
+    });
+  </script>
+  <div id="recalc-loader" class="recalc-loader hidden">
+    <div class="recalc-content">
+      <!-- Blazing Gear Spinner -->
+      <div class="gear-spinner-wrap">
+        <svg class="gear-outer" viewBox="0 0 100 100" width="100" height="100">
+          <path d="M43.5,5l-2,8.5a36,36,0,0,0-8.5,3.5L25,13l-12,12,4,8A36,36,0,0,0,13.5,41.5L5,43.5v13l8.5,2a36,36,0,0,0,3.5,8.5L13,75l12,12,8-4A36,36,0,0,0,41.5,86.5l2,8.5h13l2-8.5a36,36,0,0,0,8.5-3.5L75,87l12-12-4-8a36,36,0,0,0,3.5-8.5L94.5,56.5v-13L86,41.5a36,36,0,0,0-3.5-8.5L87,25,75,13l-8,4A36,36,0,0,0,58.5,13.5Z" stroke="var(--accent)" stroke-width="2" fill="none" opacity="0.4"/>
+          <circle cx="50" cy="50" r="18" stroke="var(--accent)" stroke-width="2.5" fill="none"/>
+          <circle cx="50" cy="50" r="6" fill="var(--accent)" opacity="0.8"/>
+        </svg>
+        <svg class="gear-inner" viewBox="0 0 60 60" width="60" height="60">
+          <path d="M26.5,3l-1.2,5.1a21.6,21.6,0,0,0-5.1,2.1L15.6,7.8,7.8,15.6l2.4,4.8a21.6,21.6,0,0,0-2.1,5.1L3,26.5v7l5.1,1.2a21.6,21.6,0,0,0,2.1,5.1L7.8,44.4l7.8,7.8,4.8-2.4a21.6,21.6,0,0,0,5.1,2.1L26.5,57h7l1.2-5.1a21.6,21.6,0,0,0,5.1-2.1l4.8,2.4,7.8-7.8-2.4-4.8a21.6,21.6,0,0,0,2.1-5.1L57,33.5v-7L51.9,25.3a21.6,21.6,0,0,0-2.1-5.1l2.4-4.8-7.8-7.8-4.8,2.4a21.6,21.6,0,0,0-5.1-2.1Z" stroke="var(--gold)" stroke-width="1.5" fill="none" opacity="0.6"/>
+          <circle cx="30" cy="30" r="9" stroke="var(--gold)" stroke-width="1.5" fill="none"/>
+        </svg>
+        <!-- Blazing particles -->
+        <div class="blaze-ring"></div>
+      </div>
+      <div class="recalc-label">Recalculating Positions</div>
+      <div class="typing-subtext">Powered by Inquantic.ai</div>
+    </div>
+  </div>
+
+  <noscript><p>Please turn on JavaScript to see today's sky.</p></noscript>
+
+  <script type="module" src="/todays-sky/src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,124 @@
+/* The top bar shared with the rest of the site. Sizes and colours follow .topbar in the site's styles.css. */
+@layer pages {
+  .site-bar {
+    position: relative;
+    z-index: 1400;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    align-items: center;
+    gap: 16px;
+    box-sizing: border-box;
+    height: var(--site-bar);
+    padding: 0 clamp(28px, 28px + (100vw - 1550px) * 0.07, 56px);
+    border-bottom: 1px solid var(--b2);
+    background: var(--s0);
+    color: var(--t1);
+    font: 500 13.5px/1.3 var(--font);
+  }
+  body.fullscreen-active .site-bar { display: none; }
+
+  .site-brand { justify-self: start; display: block; }
+  .site-brand img { display: block; width: auto; height: 36px; }
+  .site-brand .on-dark, [data-theme="dark"] .site-brand .on-light { display: none; }
+  [data-theme="dark"] .site-brand .on-dark { display: block; }
+
+  .site-links { display: flex; gap: 2px; }
+  .site-links a {
+    display: flex;
+    align-items: center;
+    height: 40px;
+    padding: 0 10px;
+    border-radius: 999px;
+    color: inherit;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background-color var(--motion-fast) var(--ease-standard);
+  }
+  .site-links a:hover, .site-links a[aria-current] { background: var(--s2); }
+  .site-links .only-phone, html:not([data-in]) .site-links .only-in, html[data-in] .site-links .only-out { display: none; }
+
+  .site-tools { display: flex; align-items: center; justify-self: end; gap: 4px; }
+  .site-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: none;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: none;
+    color: inherit;
+    cursor: pointer;
+    transition: background-color var(--motion-fast) var(--ease-standard);
+  }
+  .site-icon:hover { background: var(--s2); }
+  .site-icon svg { width: 18px; height: 18px; }
+  .site-menu { display: none; }
+  .site-menu .icon-x, .site-menu[aria-expanded="true"] .icon-menu { display: none; }
+  .site-menu[aria-expanded="true"] .icon-x { display: block; }
+
+  .site-tools .ui-select-lang .ui-select-btn { height: 40px; min-height: 40px; border: 0; border-radius: 999px; background: none; }
+  .site-tools .ui-select-lang .ui-select-btn:hover { background: var(--s2); }
+
+  .site-sign {
+    display: inline-flex;
+    align-items: center;
+    height: 40px;
+    margin-left: 8px;
+    padding: 0 18px;
+    border-radius: 12px;
+    background: var(--s3);
+    color: inherit;
+    font-size: 14px;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .site-me {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: none;
+    width: 40px;
+    height: 40px;
+    margin-left: 8px;
+    overflow: hidden;
+    border-radius: 50%;
+    background: #fbdcc6;
+    color: #8f3c0b;
+    font: 600 15px/1 var(--font);
+    text-decoration: none;
+  }
+  .site-me img { width: 100%; height: 100%; object-fit: cover; }
+  html[data-in] .site-sign, html:not([data-in]) .site-me { display: none; }
+
+  .site-bar :is(a, button):focus-visible { outline: 2px solid var(--t1); outline-offset: 2px; }
+
+  @media (max-width: 900px) and (min-width: 761px) { .site-bar { padding: 0 20px; gap: 8px; } }
+
+  @media (max-width: 760px) {
+    .site-bar { display: flex; justify-content: space-between; gap: 8px; padding: 0 14px; }
+    .site-brand img { height: 30px; }
+    .site-tools { gap: 0; }
+    .site-menu { display: inline-flex; }
+    .site-sign, .site-me { display: none !important; }
+    .site-tools .ui-select-lang .ui-select-btn { padding: 0 8px; }
+    .site-links {
+      display: flex;
+      position: absolute;
+      top: calc(var(--site-bar) - 4px);
+      right: 12px;
+      flex-direction: column;
+      min-width: 190px;
+      padding: 6px;
+      border: 1px solid var(--b2);
+      border-radius: 12px;
+      background: var(--s1);
+    }
+    .site-bar:has(.site-menu[aria-expanded="false"]) .site-links { display: none; }
+    .site-links a { height: 46px; padding: 0 12px; border-radius: 8px; font-size: 15px; }
+    html:not([data-in]) .site-links .only-phone.only-out, html[data-in] .site-links .only-phone.only-in { display: flex; }
+  }
+  @media (max-width: 350px) { .site-brand img { height: 25px; } .site-bar { padding: 0 10px; } }
+}

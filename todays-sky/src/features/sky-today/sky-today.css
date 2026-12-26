@@ -1,0 +1,304 @@
+@layer reset, tokens, base, legacy, components, pages, utilities;
+/* "Today's sky" panel (sky-today.js). Quiet surfaces and hairlines; the colour lives in the planet dots and the
+   brass progress line of the Moon's journey. Spacing on a 4 px grid; motion from src/design/motion.css. */
+
+@layer components {
+  .st {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    width: 100%;
+    color: var(--t1);
+    font-family: var(--font);
+  }
+
+  .st-sr {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  .st-num { font-variant-numeric: tabular-nums; }
+  .st-muted { color: var(--t3); }
+
+  /* ── The Moon now (the one rich moment of the panel) ── */
+  .st-hero {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 24px;
+    border: 1px solid var(--hairline);
+    border-radius: 16px;
+    background: var(--s1);
+    box-shadow: var(--highlight);
+  }
+
+  .st-eyebrow {
+    margin: 0;
+    font-size: 13px;
+    line-height: 20px;
+    color: var(--t3);
+  }
+
+  .st-title {
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: 30px;
+    line-height: 1.15;
+    font-weight: 400;
+    color: var(--t2);
+    letter-spacing: 0;
+  }
+
+  .st-title-strong { color: var(--t1); }
+
+  .st-lede {
+    margin: 0;
+    font-size: 15px;
+    line-height: 22px;
+    color: var(--t2);
+  }
+
+  .st-journeys {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px 32px;
+    margin-top: 16px;
+  }
+
+  .st-journey-head {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    font-size: 13px;
+    line-height: 20px;
+    color: var(--t2);
+  }
+
+  .st-journey-head .st-num { color: var(--accent-text); }
+
+  /* Signature: a thin brass orbit line with a lamp-like dot where the Moon is now. */
+  .st-orbit {
+    position: relative;
+    height: 2px;
+    margin-top: 8px;
+    border-radius: 2px;
+    background: var(--b2);
+  }
+
+  .st-orbit-fill {
+    position: absolute;
+    inset: 0 auto 0 0;
+    width: 100%;
+    border-radius: inherit;
+    background: var(--accent);
+    transform-origin: left center;
+    transform: scaleX(var(--p, 0));
+  }
+
+  .st-orbit-dot {
+    position: absolute;
+    top: 50%;
+    left: calc(var(--p, 0) * 100%);
+    width: 8px;
+    height: 8px;
+    margin: -4px 0 0 -4px;
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 0 3px var(--accent-muted);
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .st-orbit-fill { animation: st-grow var(--motion-slow) var(--ease-out); }
+    .st-hero:not(.st-hero-skel) { animation: st-rise var(--motion-slow) var(--ease-out); }
+  }
+
+  @keyframes st-grow { from { transform: scaleX(0); } }
+  @keyframes st-rise { from { opacity: 0; transform: translateY(6px); } }
+
+  /* ── Sections ── */
+  .st-pair {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 32px;
+  }
+
+  .st-section {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    min-width: 0;
+  }
+
+  .st-head h3 {
+    margin: 0;
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 500;
+    color: var(--t1);
+    letter-spacing: 0;
+    text-transform: none;
+  }
+
+  .st-head p {
+    margin: 0;
+    font-size: 13px;
+    line-height: 20px;
+    color: var(--t3);
+  }
+
+  .st-list {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    border-top: 1px solid var(--hairline);
+  }
+
+  .st-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 44px;
+    padding: 8px 4px;
+    border-bottom: 1px solid var(--hairline);
+    font-size: 14px;
+    line-height: 20px;
+    color: var(--t2);
+    transition: background-color var(--motion-fast) var(--ease-standard);
+  }
+
+  .st-row:hover { background: var(--accent-muted); }
+  .st-row strong { color: var(--t1); font-weight: 500; }
+  .st-row-text { flex: 1; min-width: 0; }
+  .st-row-end { color: var(--t1); white-space: nowrap; }
+  .st-row-quiet { color: var(--t3); }
+
+  .st-dot {
+    flex: none;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--dot, var(--t3));
+  }
+
+  /* ── Where each planet is: a calm table, not ten cards ── */
+  .st-planets-head,
+  .st-planet {
+    display: grid;
+    grid-template-columns: minmax(140px, 1.1fr) minmax(130px, 1fr) minmax(160px, 1.3fr) minmax(120px, 1fr);
+    align-items: center;
+    gap: 16px;
+  }
+
+  .st-planets-head {
+    padding: 0 4px 8px;
+    border-bottom: 1px solid var(--hairline);
+    font-size: 12px;
+    line-height: 16px;
+    color: var(--t3);
+  }
+
+  .st-planets {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .st-planet {
+    min-height: 52px;
+    padding: 8px 4px;
+    border-bottom: 1px solid var(--hairline);
+    font-size: 14px;
+    line-height: 20px;
+    color: var(--t2);
+    transition: background-color var(--motion-fast) var(--ease-standard);
+  }
+
+  .st-planet:hover { background: var(--accent-muted); }
+
+  .st-planet-name {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .st-planet-name strong { color: var(--t1); font-weight: 500; }
+  .st-hint { margin-left: 4px; font-size: 12px; color: var(--t3); }
+
+  .st-planet-nak {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .st-planet-nak .st-muted { font-size: 12px; line-height: 16px; }
+
+  .st-planet-notes {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .st-motion { font-size: 12px; }
+
+  .st-tag {
+    padding: 2px 8px;
+    border: 1px solid var(--b2);
+    border-radius: 6px;
+    font-size: 12px;
+    line-height: 16px;
+    color: var(--t2);
+    cursor: default;
+  }
+
+  .st-tag-combust,
+  .st-tag-retrograde { color: var(--accent-text); border-color: color-mix(in srgb, var(--accent) 40%, transparent); }
+
+  /* ── Skeleton: the panel's shape while the first positions are calculated ── */
+  .st-skel {
+    border-radius: 8px;
+    background: var(--skeleton-base);
+  }
+
+  .st-skel-eyebrow { width: 180px; height: 16px; }
+  .st-skel-title { width: 60%; height: 32px; margin-top: 4px; }
+  .st-skel-line { width: 100%; height: 12px; margin-top: 12px; }
+  .st-skel-short { width: 45%; }
+  .st-skel-row { height: 44px; }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .st-skel {
+      background: linear-gradient(90deg, var(--skeleton-base) 0%, var(--skeleton-shine) 50%, var(--skeleton-base) 100%);
+      background-size: 200% 100%;
+      animation: st-shimmer 1.4s ease-in-out infinite;
+    }
+  }
+
+  @keyframes st-shimmer { from { background-position: 100% 0; } to { background-position: -100% 0; } }
+
+  /* ── Small screens: rows stack, the table becomes two lines per planet ── */
+  @media (max-width: 720px) {
+    .st { gap: 24px; }
+    .st-hero { padding: 20px; }
+    .st-title { font-size: 26px; }
+    .st-planets-head { display: none; }
+
+    .st-planet {
+      grid-template-columns: 1fr auto;
+      grid-template-areas: "name sign" "nak notes";
+      gap: 4px 12px;
+      padding: 12px 4px;
+    }
+
+    .st-planet-name { grid-area: name; }
+    .st-planet-sign { grid-area: sign; text-align: right; }
+    .st-planet-nak { grid-area: nak; padding-left: 20px; }
+    .st-planet-notes { grid-area: notes; justify-content: flex-end; }
+    .st-motion { display: none; }
+  }
+}

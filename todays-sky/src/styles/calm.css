@@ -1,0 +1,351 @@
+@layer reset, tokens, base, legacy, components, pages, utilities;
+/* Today's sky (the transit app): the calm dusk look, section intros and the
+   phone, tablet and laptop layout. Loaded last. The older phone rules in
+   design-system.css use !important, so the ones that replace them must too. */
+
+/* ── Colour: moonlight blue marks today's sky; gold stays with the brand ── */
+/* Layer order for the whole site: see docs/architecture/decisions/0002-css-cascade-layers-and-tokens.md.
+   Everything written before the design system existed lives in `legacy`; new code goes in later layers. */
+@layer legacy {
+
+/* html:not([data-theme="light"]): moved to src/design/tokens/ */
+/* [data-theme="light"]: moved to src/design/tokens/ */
+
+/* ── Brand ── */
+.global-logo .logo-text h1.cinzel-font,
+[data-theme="dark"] .logo-text h1.cinzel-font {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  background: none !important;
+  -webkit-text-fill-color: currentColor !important;
+  color: var(--t1);
+  filter: none !important;
+  animation: none;
+  font-size: 22px !important;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  line-height: 1 !important;
+}
+.logo-text h1 b { font-weight: 400; color: var(--gold); }
+.brand-mark { flex: none; display: block; }
+[data-theme="light"] .brand-mark { content: url('/todays-sky/assets/logo-mark-light.svg'); }
+.global-logo { opacity: 1; transform: none; transition: none; }
+
+/* ── What am I looking at? ── */
+.section-intro { display: grid; gap: 2px; min-width: 0; }
+.section-intro strong { font: 400 21px/1.2 'Marcellus', 'Noto Sans Devanagari', serif; color: var(--t1); }
+.section-intro span { font-size: 13.5px; line-height: 1.45; color: var(--t2); }
+.section-intro a { color: var(--birth); font-weight: 600; text-underline-offset: 3px; }
+.section-intro-compact { display: none; }
+
+/* ── Header: intro and settings on the first row, tabs on the second ── */
+.content-pane > .header {
+  display: grid;
+  grid-template: "intro actions" auto "tabs tabs" auto / minmax(0, 1fr) auto;
+  gap: 12px 16px;
+  padding: 16px clamp(16px, 2vw, 28px) 12px;
+  border-bottom: 1px solid var(--b1);
+  background-image: none !important;
+}
+.content-pane > .header .section-intro { grid-area: intro; }
+.content-pane > .header .header-actions { grid-area: actions; }
+.content-pane > .header .nav-tabs {
+  grid-area: tabs;
+  justify-self: start;
+  max-width: 100%;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding: 4px;
+  background: var(--s1);
+  border-color: var(--b1);
+  box-shadow: none;
+}
+.content-pane > .header .tab-btn {
+  display: inline-flex;
+  align-items: center;
+  flex: 0 0 auto;
+  min-height: 38px;
+  padding: 6px clamp(9px, 1vw, 15px);
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  text-decoration: none;
+  color: var(--t2);
+}
+.content-pane > .header .tab-btn.active {
+  background: var(--accent);
+  color: var(--active-ink);
+  border: 0;
+  box-shadow: none;
+}
+.content-pane > .header .tab-btn-patrika { margin-left: 8px; color: var(--birth); }
+
+/* ── Softer surfaces ── */
+.transit-controls-dock { box-shadow: none; }
+.visual-pane-footer {
+  padding: 10px 18px;
+  border-top: 1px solid var(--b1);
+  font-size: 12px;
+  color: var(--t3);
+}
+.visual-pane-footer a, .app-footer a { color: var(--t2); }
+.app-footer {
+  display: grid;
+  gap: 14px;
+  justify-items: center;
+  margin-top: 40px;
+  padding: 28px 20px 40px;
+  border-top: 1px solid var(--b1);
+  color: var(--t3);
+  font-size: 13px;
+  text-align: center;
+}
+.app-footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; }
+.app-footer-links a, .app-footer-links button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 14px;
+  border: 0;
+  background: none;
+  color: var(--t1);
+  font: 600 14px/1 var(--font);
+  text-decoration: none;
+  cursor: pointer;
+}
+.app-footer-links a:hover, .app-footer-links button:hover { color: var(--accent); }
+:where(.app-container, .mobile-bottom-nav) :is(a, button, select, input):focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* The city changes the Panchang and the rising sign, so keep it at hand there too */
+body.view-nonvisual-active:is([data-tab="tab-kundali"], [data-tab="tab-panchang"]) .global-logo .location-search-container { display: flex; }
+
+/* ── Desktop: wheel and chart use the pane they have ── */
+@media (min-width: 1025px) {
+  .visual-pane:not(.is-fullscreen) #wheel-chart-slot { width: 100%; }
+  .visual-pane:not(.is-fullscreen) #wheel-svg { width: min(100%, calc(100svh - 360px)); max-width: none; }
+  .visual-pane:not(.is-fullscreen) .kundali-canvas-container { min-height: 0; height: 100%; flex-direction: column; gap: 8px; }
+  .visual-pane:not(.is-fullscreen) .kundali-zoom-controls { position: static; }
+  .visual-pane:not(.is-fullscreen) #kundali-svg { width: min(100%, calc(100svh - 420px)) !important; height: min(100%, calc(100svh - 420px)) !important; }
+  .visual-pane:not(.is-fullscreen) .floating-controls-panel { top: auto; bottom: 8px; left: 8px; right: 8px; }
+  .visual-pane:not(.is-fullscreen) .floating-controls-wrapper { display: flex !important; flex-direction: row !important; flex-wrap: nowrap; justify-content: center; align-items: center; gap: 8px; }
+  .visual-pane:not(.is-fullscreen) .floating-controls-wrapper > * { width: auto; flex: 0 0 auto; }
+  .visual-pane:not(.is-fullscreen) .visual-chart-container:has(#floating-controls-panel:not(:empty)) { padding-bottom: 60px; }
+  .content-pane { min-width: 0; }
+}
+#view-data { grid-template-columns: minmax(0, 1fr); }
+#view-data #data-explorer-slot { min-width: 0; max-width: 100%; }
+
+/* ── Tablets and small laptops: one column ── */
+@media (max-width: 1024px) {
+  .content-pane > .header { position: static; }
+  .visual-pane .btn-fullscreen-toggle { white-space: nowrap; }
+  .content-pane, .content-scroll-area { min-width: 0; max-width: 100%; }
+}
+
+/* Tabs above the wheel, and the wheel only on the two sky screens */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .visual-pane:not(.is-fullscreen), .content-pane { display: contents; }
+  .visual-pane:not(.is-fullscreen) .visual-pane-header { order: -3; background: none; }
+  .content-pane > .header { order: -2; }
+  .content-pane > .content-scroll-area { order: 2; }
+  .visual-pane:not(.is-fullscreen) .visual-pane-footer { display: none; }
+  .visual-pane:not(.is-fullscreen) .visual-chart-container { height: auto; min-height: 420px; }
+  .visual-pane:not(.is-fullscreen) .kundali-canvas-container { min-height: 0; }
+  .visual-pane:not(.is-fullscreen) #kundali-svg { width: min(72vw, 560px) !important; height: min(72vw, 560px) !important; max-height: none !important; }
+  .transit-controls-dock { border-top: 0; }
+  body:is([data-tab="tab-panchang"], [data-tab="tab-insights"], [data-tab="tab-about"]) .visual-pane :is(.visual-chart-container, .transit-controls-dock) { display: none; }
+}
+
+/* ── Phones ── */
+@media (max-width: 768px) {
+  .visual-pane-header {
+    display: flex !important;
+    flex-wrap: wrap;
+    gap: 8px !important;
+    padding: 10px 14px !important;
+    box-shadow: none !important;
+    background: var(--s1) !important;
+    border-bottom: 1px solid var(--b1) !important;
+  }
+  .global-logo { display: contents !important; }
+  .global-logo .logo-text { order: 1; flex: 1 1 auto; justify-content: center; }
+  .visual-pane-actions { order: 2; gap: 6px !important; }
+  .global-logo .location-search-container {
+    order: 3;
+    flex: 1 0 100% !important;
+    width: 100%;
+    margin: 0 !important;
+    padding: 0 14px;
+    border-radius: 12px;
+    background: var(--s2) !important;
+    box-shadow: none;
+    pointer-events: auto;
+  }
+  .global-logo .location-select { width: 100%; min-height: 42px; font-size: 16px; }
+  .global-logo .suggestions-dropdown { left: 0; right: 0; width: auto; max-width: none; }
+
+  .visual-pane-actions > :is(select, button),
+  [data-theme="dark"] .visual-pane-actions > :is(select, button) {
+    height: 40px !important;
+    min-width: 40px !important;
+    border-radius: 12px !important;
+    border: 1px solid var(--b1) !important;
+    background: var(--s2) !important;
+    color: var(--t1) !important;
+    box-shadow: none !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+  }
+  .visual-pane-actions > .mobile-lang-select { width: 54px !important; padding: 0 6px !important; font-size: 16px !important; text-align: center; }
+  html .visual-pane:not(.is-fullscreen) .visual-pane-actions > .btn-fullscreen-toggle { font-size: 0 !important; width: 40px !important; padding: 0 !important; justify-content: center; }
+  .visual-pane.is-fullscreen .visual-pane-actions .btn-fullscreen-toggle { width: auto !important; font-size: 13px !important; padding: 0 16px !important; }
+
+  .visual-pane:not(.is-fullscreen) .btn-fullscreen-toggle { gap: 0 !important; }
+  .visual-pane:not(.is-fullscreen) .btn-fullscreen-toggle svg { flex: none; width: 17px !important; height: 17px !important; }
+
+  .section-intro-compact { display: grid; padding: 14px 16px 10px; }
+  .visual-pane.is-fullscreen .section-intro-compact { display: none; }
+
+  /* Wheel and chart: fill the width, no dead space above or below */
+  body.mobile-tab-map .visual-pane:not(.is-fullscreen),
+  body.mobile-tab-kundali .visual-pane:not(.is-fullscreen) { height: auto !important; flex: none !important; justify-content: flex-start; }
+  body.mobile-tab-map .visual-pane:not(.is-fullscreen) .visual-chart-container,
+  body.mobile-tab-kundali .visual-pane:not(.is-fullscreen) .visual-chart-container { padding: 4px 8px 14px !important; }
+  body.mobile-tab-map .visual-pane:not(.is-fullscreen) #wheel-svg {
+    width: min(94vw, 60svh) !important;
+    height: min(94vw, 60svh) !important;
+    max-width: none !important;
+    max-height: none !important;
+  }
+  body.mobile-tab-kundali .visual-pane:not(.is-fullscreen) #kundali-chart-slot { height: auto !important; }
+  .visual-pane:not(.is-fullscreen) .kundali-canvas-container { min-height: 0; flex-direction: column; gap: 10px; }
+  .visual-pane:not(.is-fullscreen) #kundali-svg { width: min(92vw, 58svh) !important; height: min(92vw, 58svh) !important; }
+  .visual-pane:not(.is-fullscreen) .kundali-zoom-controls { position: static; }
+
+  /* The date card sits in the page flow, under the intro */
+  .visual-pane:not(.is-fullscreen) .transit-controls-dock {
+    position: static !important;
+    inset: auto !important;
+    width: auto !important;
+    margin: 0 12px 10px !important;
+    padding: 0 !important;
+    transform: none !important;
+    border: 0;
+    background: none !important;
+  }
+  .visual-pane:not(.is-fullscreen) .section-intro-compact { order: 0; }
+  .visual-pane:not(.is-fullscreen) .visual-pane-header { order: -1; }
+  .visual-pane:not(.is-fullscreen) .transit-controls-dock { order: 1; }
+  .visual-pane:not(.is-fullscreen) .visual-chart-container { order: 2; }
+  .visual-pane:not(.is-fullscreen) .visual-pane-footer { display: none !important; }
+
+  /* The date card used to float over the page; it is now part of it */
+  .visual-pane .transit-controls-dock > #timeline-controller-slot { width: 100%; }
+  .visual-pane .gochara-nav,
+  [data-theme="light"] .visual-pane .gochara-nav {
+    position: static !important;
+    padding: 10px !important;
+    border: 1px solid var(--b1) !important;
+    border-radius: 14px;
+    background: var(--s2) !important;
+    box-shadow: none !important;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+  .visual-pane .gnav-header-row { padding: 0 !important; grid-row-gap: 8px !important; }
+  .visual-pane .gnav-header-row .gnav-date-group { padding: 2px 4px 2px 8px !important; border: 0 !important; background: none !important; }
+  .visual-pane .gnav-date-display { font-size: 17px !important; color: var(--t1) !important; }
+  .visual-pane .gnav-calendar-trigger { width: 40px; height: 40px; align-items: center; justify-content: center; color: var(--accent) !important; }
+  .visual-pane .gnav-today { flex: 0 0 auto !important; width: auto !important; min-height: 36px; margin-left: auto; font-size: 13px !important; letter-spacing: 0 !important; text-transform: none !important; color: var(--accent-text) !important; background: var(--accent-muted) !important; border-color: transparent !important; }
+  .visual-pane .gnav-today::before { background: var(--accent) !important; box-shadow: none !important; }
+  .visual-pane .gnav-btn { width: 40px !important; height: 40px !important; flex-basis: 40px !important; color: var(--t1) !important; }
+  .visual-pane .gnav-btn.gnav-btn-play { background: var(--accent) !important; color: var(--active-ink) !important; box-shadow: none !important; }
+  .visual-pane .gnav-speeds { width: 144px !important; }
+  .visual-pane .gnav-speed { min-height: 36px; display: flex !important; align-items: center; justify-content: center; font-size: 13px !important; }
+  .visual-pane .gnav-speed.on { background: var(--accent) !important; color: var(--active-ink) !important; }
+
+  /* What changed since yesterday: under the wheel, and only on the sky screens */
+  .visual-pane:not(.is-fullscreen) .dl-in-wheel-pane { order: 3; padding: 0 12px 20px; }
+  body:not(.mobile-tab-map):not(.mobile-tab-kundali) .visual-pane .dl-in-wheel-pane { display: none; }
+  body:not(.mobile-tab-map):not(.mobile-tab-kundali) .visual-pane { flex: none !important; }
+
+  /* Wheel controls on one quiet row */
+  .visual-pane:not(.is-fullscreen) .floating-controls-wrapper { display: flex !important; width: 100% !important; gap: 8px !important; padding: 0 !important; background: none !important; border: 0 !important; box-shadow: none !important; }
+  .visual-pane:not(.is-fullscreen) .floating-controls-wrapper > * { width: auto !important; min-height: 40px; align-items: center; box-sizing: border-box; }
+  .floating-controls-wrapper > #zoom-level { display: none !important; }
+  .wheel-version-toggle button { min-height: 34px; font-size: 13px; }
+  .cw-zoom-btn { min-width: 38px; min-height: 36px; }
+  .visual-pane:not(.is-fullscreen) #kundali-chart-slot .kundali-canvas-container { padding: 0 !important; }
+  #wheel-chart-slot .wheel-canvas-container { padding: 0 !important; }
+  .cw-naadi-toggle { min-height: 40px; font-size: 13px; }
+
+  /* Bottom menu: five items, whole words */
+  .mobile-bottom-nav {
+    left: 0;
+    right: 0;
+    bottom: 0 !important;
+    height: auto;
+    padding: 6px 6px max(6px, env(safe-area-inset-bottom));
+    border-radius: 0;
+    border-width: 1px 0 0;
+    border-color: var(--b1);
+    background: var(--s1);
+    box-shadow: none;
+  }
+  .mobile-nav-btn { height: 50px; font-size: 11px; font-weight: 600; text-decoration: none; color: var(--t2); }
+  .mobile-nav-btn svg { stroke: currentColor; }
+  .mobile-nav-btn.active { background: var(--accent-muted); color: var(--accent); }
+  .mobile-nav-btn.active svg { stroke: var(--accent); }
+  .mobile-nav-btn[data-tab="about"] { display: none !important; }
+  .mobile-nav-birth, .mobile-nav-birth svg { color: var(--birth); stroke: currentColor; }
+  .split-layout-container { padding-bottom: calc(64px + env(safe-area-inset-bottom)); overflow-y: auto !important; overflow-x: hidden !important; }
+  body.fullscreen-active .split-layout-container { padding-bottom: 0; }
+
+  .app-footer { padding-bottom: 28px; }
+}
+@media (max-width: 359px) {
+  .mobile-nav-btn { font-size: 10.5px; }
+  .section-intro-compact { padding-inline: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .app-container *, .app-container *::before { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+}
+
+/* ── Details that differ by theme ── */
+.wheel-version-toggle button[aria-pressed="true"], .wheel-version-toggle button.active, .wheel-version-toggle button.is-active { background: var(--accent) !important; color: var(--active-ink) !important; }
+@media (max-width: 768px) {
+  body.mobile-tab-data #view-data { background: none !important; color: var(--t1) !important; padding: 12px !important; border-radius: 0 !important; }
+  body:not(.mobile-tab-map):not(.mobile-tab-kundali) .visual-pane:not(.is-fullscreen) .visual-pane-actions > .btn-fullscreen-toggle { display: none !important; }
+}
+/* Primary buttons inside today's sky follow its colour in both themes */
+.app-container .btn-primary { background: var(--accent) !important; color: var(--active-ink) !important; }
+.app-container .gnav-btn-play, .app-container .gnav-btn-play.playing, .app-container .gnav-btn-play:hover { background: var(--accent); color: var(--active-ink); border-color: transparent; box-shadow: none; }
+
+/* The city field gives way before the buttons beside it do */
+.visual-pane-header { gap: 12px; }
+.global-logo { flex: 1 1 auto; min-width: 0; }
+.global-logo .location-search-container { flex: 0 1 260px; min-width: 0; }
+.global-logo .location-select { min-width: 0; flex: 1 1 auto; }
+.visual-pane-actions { flex: none; }
+
+@media (max-width: 768px) {
+  html .visual-pane .visual-pane-actions > .mobile-lang-select { font-size: 16px !important; }
+  .visual-pane .wheel-version-toggle button, .visual-pane .cw-zoom-btn, .visual-pane .kundali-zoom-btn { min-height: 40px; min-width: 40px; }
+  .visual-pane .wheel-version-toggle, .visual-pane .cw-zoom-group { padding: 2px; }
+  #view-data input[type="date"] { min-height: 44px; font-size: 16px !important; }
+  #view-data #btn-copy-json, .hud-reset-today { min-height: 40px; padding-inline: 14px; }
+}
+
+/* Parts turned off from /admin (src/settings/site-settings.js, OFF_CLASSES). */
+/* Data tab: its desktop tab, mobile button and view. */
+html.data-tab-off :is(#tab-insights, .mobile-nav-btn[data-tab="data"], #view-data) { display: none !important; }
+/* Daily Delta card on the Sky map. */
+html.daily-delta-off #delta-slot { display: none !important; }
+
+/* A transit wheel zoomed past 100% stays inside the chart area instead of painting over the page around it: the
+   whole screen in Focus mode, the chart's own section otherwise (is-zoomed-in is set by
+   src/components/celestial-wheel/zoom.js, for both wheels). clip-path, not overflow: it never changes the layout. */
+.visual-chart-container:has(.wheel-canvas-container.is-zoomed-in) { clip-path: inset(0); }
+} /* @layer legacy */

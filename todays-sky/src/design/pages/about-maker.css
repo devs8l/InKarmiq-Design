@@ -1,0 +1,130 @@
+@layer reset, tokens, base, legacy, components, pages, utilities;
+/* "About the maker" tab on the transits page (TP-86). The only styles for it: one calm surface, the portrait beside
+   the text (above it on phones), sentence case, the brass accent on the one link. */
+
+@layer pages {
+  .about-creator-shell {
+    padding: 32px;
+    border: 1px solid var(--b1);
+    border-radius: 16px;
+    background: var(--s1);
+  }
+
+  .about-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 200px;
+    gap: 32px;
+    align-items: start;
+  }
+
+  .about-kicker {
+    font: 500 13px/20px var(--font);
+    color: var(--accent-text);
+  }
+
+  .about-copy h2 {
+    margin: 4px 0 16px;
+    font: 400 40px/1.1 var(--font-display);
+    color: var(--t1);
+  }
+
+  .about-copy p {
+    max-width: 56ch;
+    margin: 0 0 12px;
+    font: 400 15px/24px var(--font);
+    color: var(--t2);
+  }
+
+  .about-copy .about-lede { font-size: 17px; line-height: 26px; color: var(--t1); }
+
+  .about-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    align-items: center;
+    margin-top: 24px;
+  }
+
+  .about-primary-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 40px;
+    padding: 0 14px;
+    border-radius: 8px;
+    background: var(--accent);
+    color: var(--active-ink);
+    font: 500 14px/20px var(--font);
+    text-decoration: none;
+    transition: transform var(--motion-fast) var(--ease-out);
+  }
+
+  .about-primary-link::after { content: '↗'; }
+  .about-primary-link:active { transform: scale(0.97); }
+
+  .about-company { font: 400 13px/20px var(--font); color: var(--t3); }
+
+  .about-portrait-panel { display: grid; gap: 12px; }
+
+  .about-avatar {
+    aspect-ratio: 0.82;
+    overflow: hidden;
+    border: 1px solid var(--b1);
+    border-radius: 12px;
+    background: var(--s2);
+  }
+
+  .about-avatar img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 14%;
+  }
+
+  .about-signature span {
+    display: block;
+    font: 500 13px/20px var(--font);
+    color: var(--t1);
+  }
+
+  .about-signature strong { font: 400 13px/20px var(--font); color: var(--t2); }
+
+  .about-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 32px;
+  }
+
+  .about-card {
+    padding: 20px;
+    border: 1px solid var(--b1);
+    border-radius: 12px;
+    background: var(--s2);
+  }
+
+  .about-card span {
+    display: block;
+    margin-bottom: 8px;
+    font: 400 12px/16px var(--font);
+    color: var(--t3);
+  }
+
+  .about-card strong {
+    display: block;
+    margin-bottom: 8px;
+    font: 500 15px/22px var(--font);
+    color: var(--t1);
+  }
+
+  .about-card p { margin: 0; font: 400 13px/20px var(--font); color: var(--t2); }
+
+  @media (max-width: 768px) {
+    .about-creator-shell { padding: 20px 16px 92px; }
+    .about-hero { grid-template-columns: 1fr; gap: 20px; }
+    .about-portrait-panel { order: -1; width: min(200px, 60vw); }
+    .about-copy h2 { font-size: 32px; }
+    .about-grid { grid-template-columns: 1fr; margin-top: 24px; }
+  }
+}

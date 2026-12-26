@@ -25,6 +25,9 @@
   // signed in or out in another tab
   window.addEventListener('storage', function (e) { if (e.key === KEY) { memory = read(); window.dispatchEvent(new Event('inkarmiq:account')); } });
 
+  // <html data-in>: signed in. styles.css then lets the container fill the whole screen
+  function mark() { document.documentElement.toggleAttribute('data-in', !!me()); }
+  window.addEventListener('inkarmiq:account', mark);
   function me() { return memory.me && memory.accounts[memory.me] || null; }
   // returns true for somebody who has been here before
   function signIn(who) {
@@ -52,9 +55,22 @@
     write();
     return old.id;
   }
+  function rename(name) { var account = me(); if (account) { account.name = name; write(); } }
   function removePerson(id) {
     var account = me();
     if (account) account.people = account.people.filter(function (p) { return p.id !== id; });
+    write();
+  }
+
+  // a question that was asked and paid for; forgotten after 90 days, as the privacy note says
+  function questions() {
+    var account = me(), since = Date.now() - 90 * 86400000;
+    return (account && account.questions || []).filter(function (q) { return q.asked > since; });
+  }
+  function addQuestion(q) {
+    var account = me();
+    if (!account) return;
+    account.questions = [q].concat(questions());
     write();
   }
 
@@ -92,5 +108,7 @@
       });
   }
 
-  window.Identity = { me: me, signIn: signIn, signOut: signOut, erase: erase, savePerson: savePerson, removePerson: removePerson, google: google, load: load, sample: !GOOGLE_CLIENT_ID };
+  if (me() && me().questions) { me().questions = questions(); try { localStorage.setItem(KEY, JSON.stringify(memory)); } catch (e) {} }
+  mark();
+  window.Identity = { me: me, signIn: signIn, signOut: signOut, erase: erase, savePerson: savePerson, removePerson: removePerson, rename: rename, questions: questions, addQuestion: addQuestion, google: google, load: load, sample: !GOOGLE_CLIENT_ID };
 })();

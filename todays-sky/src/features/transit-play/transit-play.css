@@ -1,0 +1,51 @@
+@layer reset, tokens, base, legacy, components, pages, utilities;
+/* While the dates play: a quiet note at the top of the details, and the details dimmed until play stops. */
+
+@layer pages {
+  .tp-note {
+    position: sticky;
+    top: 8px;
+    z-index: 5;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    /* Floats over the top of the details instead of pushing them down (its own height is taken back). */
+    margin: 12px 24px -68px;
+    min-height: 56px;
+    padding: 10px 12px 10px 16px;
+    border: 1px solid var(--b2);
+    border-radius: 12px;
+    background: var(--s2);
+    box-shadow: var(--shadow-pop);
+  }
+  .tp-note[hidden] { display: none; }
+  .tp-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+  .tp-text { display: grid; gap: 2px; flex: 1; min-width: 0; font-size: 14px; }
+  .tp-text strong { font-weight: 500; color: var(--t1); }
+  .tp-text span { color: var(--t2); font-size: 13px; }
+  .tp-pause {
+    min-height: 36px;
+    padding: 0 14px;
+    border: 0;
+    border-radius: var(--r-control);
+    background: var(--accent);
+    color: var(--active-ink);
+    font: 500 14px var(--font);
+    cursor: pointer;
+    transition: transform var(--motion-fast) var(--ease-out);
+  }
+  .tp-pause:active { transform: scale(0.97); }
+
+  .is-transit-playing .content-pane .dashboard-view { opacity: 0.45; transition: opacity var(--motion-base) var(--ease-standard); }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .tp-note:not([hidden]) { animation: tp-in var(--motion-base) var(--ease-out); }
+    .tp-dot { animation: tp-pulse 1.4s ease-in-out infinite alternate; }
+  }
+  @keyframes tp-in { from { opacity: 0; transform: translateY(-6px); } }
+  @keyframes tp-pulse { from { opacity: 0.35; } }
+
+  @media (max-width: 768px) {
+    .tp-note { margin: 8px 12px -64px; }
+  }
+}

@@ -1,0 +1,141 @@
+@layer reset, tokens, base, legacy, components, pages, utilities;
+/* Wheel-only "Focus" mode (the fullscreen toggle): hide every panel and control,
+   keep just the wheel at the largest size that fits, plus a floating Exit button.
+   Loaded after design-system.css so these rules win over the older fullscreen ones. */
+
+/* Available on every screen size, including phones. */
+/* Layer order for the whole site: see docs/architecture/decisions/0002-css-cascade-layers-and-tokens.md.
+   Everything written before the design system existed lives in `legacy`; new code goes in later layers. */
+@layer legacy {
+
+.visual-pane-actions .btn-fullscreen-toggle { display: inline-flex !important; align-items: center; gap: 6px; }
+@media (max-width: 768px) {
+  .visual-pane-actions .btn-fullscreen-toggle { padding: 0 12px !important; }
+}
+
+body.fullscreen-active { overflow: hidden; }
+
+body .visual-pane.is-fullscreen {
+  height: 100dvh;
+  padding: 0;
+  justify-content: center;
+  background: radial-gradient(80% 70% at 50% 50%, var(--s1) 0%, var(--s0) 70%); /* theme tokens: day stays day (TP-86) */
+}
+
+/* Hide all data and controls. */
+.visual-pane.is-fullscreen .global-logo,
+.visual-pane.is-fullscreen .visual-pane-actions > :not(#btn-fullscreen-toggle),
+.visual-pane.is-fullscreen #floating-controls-panel,
+.visual-pane.is-fullscreen .transit-controls-dock,
+.visual-pane.is-fullscreen .visual-pane-footer,
+body.fullscreen-active .mobile-bottom-nav {
+  display: none !important;
+}
+
+/* Floating Exit button. */
+.visual-pane.is-fullscreen .visual-pane-header {
+  position: fixed;
+  top: max(12px, env(safe-area-inset-top));
+  right: max(12px, env(safe-area-inset-right));
+  left: auto;
+  z-index: 10;
+  width: auto;
+  padding: 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+.visual-pane.is-fullscreen #btn-fullscreen-toggle {
+  min-height: 40px;
+  padding: 0 16px !important;
+  background: var(--s1) !important;
+  border-color: var(--b2) !important;
+  color: var(--t1) !important;
+  box-shadow: var(--shadow-sm);
+}
+
+/* The wheel fills the screen. */
+.visual-pane.is-fullscreen .visual-chart-container {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 0;
+  padding: 0;
+}
+.visual-pane.is-fullscreen #wheel-svg,
+.visual-pane.is-fullscreen #kundali-svg {
+  width: min(96vw, 92dvh) !important;
+  height: min(96vw, 92dvh) !important;
+  max-width: min(96vw, 92dvh) !important;
+  max-height: min(96vw, 92dvh) !important;
+  margin: auto !important;
+}
+
+/* Phone styles in design-system.css use !important on layout, so focus mode must too. */
+body .visual-pane.is-fullscreen {
+  position: fixed !important;
+  inset: 0 !important;
+  z-index: 9999 !important;
+  width: 100vw !important;
+  height: 100dvh !important;
+  display: flex !important;
+  flex-direction: column !important;
+  padding: 0 !important;
+}
+.visual-pane.is-fullscreen .visual-pane-header {
+  position: fixed !important;
+  width: auto !important;
+  height: auto !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: none !important;
+  box-shadow: none !important;
+}
+.visual-pane.is-fullscreen .visual-chart-container,
+.visual-pane.is-fullscreen #wheel-chart-slot,
+.visual-pane.is-fullscreen #kundali-chart-slot,
+.visual-pane.is-fullscreen .wheel-canvas-container,
+.visual-pane.is-fullscreen .kundali-canvas-container {
+  padding: 0 !important;
+  margin: 0 !important;
+}
+.visual-pane.is-fullscreen .visual-chart-container { flex: 1 1 auto !important; height: auto !important; }
+body .visual-pane.is-fullscreen .visual-chart-container {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+/* Tablets (769–1024px): the design system fixes the wheel pane at 400px, which
+   crushed the wheel to a sliver. Let the pane grow to fit the wheel instead. */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .visual-pane:not(.is-fullscreen) { height: auto; }
+  .visual-pane:not(.is-fullscreen) .visual-chart-container { flex: 0 0 auto; min-height: 0; }
+  .visual-pane:not(.is-fullscreen) #wheel-svg { width: min(72vw, 560px); max-width: none; }
+}
+
+/* Phones: the date card covers the floating wheel controls, so show them under the wheel. */
+@media (max-width: 768px) {
+  .visual-pane:not(.is-fullscreen) .visual-chart-container { flex-direction: column !important; align-items: center !important; }
+  .visual-pane:not(.is-fullscreen) .floating-controls-wrapper { flex-direction: row !important; flex-wrap: wrap; justify-content: center !important; }
+  .visual-chart-container > #floating-controls-panel {
+    order: 2;
+    position: relative !important;
+    inset: auto !important;
+    transform: none !important;
+    width: 100% !important;
+    margin: 6px 0 0 !important;
+    z-index: 2;
+  }
+}
+@media (max-width: 1024px) {
+  .visual-pane:not(.is-fullscreen) .floating-controls-wrapper > * { width: auto !important; flex: 0 0 auto !important; }
+}
+@media (max-width: 768px) {
+  .visual-pane:not(.is-fullscreen) .visual-chart-container { height: auto !important; flex: 0 0 auto !important; overflow: visible !important; }
+}
+} /* @layer legacy */

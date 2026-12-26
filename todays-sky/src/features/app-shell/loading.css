@@ -1,0 +1,81 @@
+@layer reset, tokens, base, legacy, components, pages, utilities;
+/* Loading skeletons for the transits page. Each one fills an empty slot while the page's script loads and
+   disappears by itself as soon as the slot gets its content (:empty stops matching), so no script has to
+   remove them. Slots that may stay empty on purpose only show one until the page is ready (page-ready.js). */
+
+@layer pages {
+  #wheel-chart-slot:empty,
+  #timeline-controller-slot:empty,
+  [data-section-intro]:empty,
+  html:not([data-ready]) :is(#start-guide-slot, #delta-slot, #insights-slot):empty,
+  :is(#panchang-slot, #data-explorer-slot):empty {
+    animation: ld-breathe 1.4s var(--ease-standard) infinite alternate;
+  }
+
+  /* The wheel: a ring of signs, an inner line and the centre disc. */
+  #wheel-chart-slot:empty {
+    display: grid;
+    place-items: center;
+    width: 100%;
+  }
+  #wheel-chart-slot:empty::before {
+    content: '';
+    width: min(88%, 560px, calc(100svh - 300px));
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: radial-gradient(circle closest-side,
+      var(--skeleton-base) 0 22%, transparent 22.5% 61%,
+      var(--skeleton-base) 61.5% 62.5%, transparent 63% 80%,
+      var(--skeleton-base) 80.5% 100%, transparent 100%);
+  }
+
+  /* The date bar. */
+  #timeline-controller-slot:empty::before {
+    content: '';
+    display: block;
+    height: 72px;
+    border-radius: var(--r-card);
+    background: var(--skeleton-base);
+  }
+
+  /* Page heading: a title and one line under it. */
+  [data-section-intro]:empty {
+    min-height: 48px;
+    background:
+      linear-gradient(var(--skeleton-base) 0 0) 0 2px / min(180px, 50%) 22px no-repeat,
+      linear-gradient(var(--skeleton-base) 0 0) 0 34px / min(360px, 80%) 12px no-repeat;
+  }
+
+  /* Cards on the right: the guide, the daily change bar and today's sky. */
+  html:not([data-ready]) #start-guide-slot:empty::before,
+  html:not([data-ready]) #insights-slot:empty::before,
+  html:not([data-ready]) #delta-slot:empty::before,
+  #panchang-slot:empty::before,
+  #data-explorer-slot:empty::before {
+    content: '';
+    display: block;
+    border-radius: var(--r-card);
+    background: var(--skeleton-base);
+  }
+  html:not([data-ready]) #start-guide-slot:empty::before { height: 228px; margin-bottom: 24px; }
+  html:not([data-ready]) #delta-slot:empty::before { height: 46px; margin-bottom: 24px; }
+  html:not([data-ready]) #insights-slot:empty::before { height: 196px; }
+  #panchang-slot:empty::before { height: 420px; }
+  #data-explorer-slot:empty::before { height: 520px; }
+
+  @media (max-width: 768px) {
+    [data-section-intro]:empty { background-position: 16px 12px, 16px 44px; min-height: 64px; }
+  }
+
+  @keyframes ld-breathe {
+    from { opacity: 1; }
+    to { opacity: 0.55; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    #wheel-chart-slot:empty,
+    #timeline-controller-slot:empty,
+    [data-section-intro]:empty,
+    html:not([data-ready]) :is(#start-guide-slot, #delta-slot, #insights-slot):empty,
+    :is(#panchang-slot, #data-explorer-slot):empty { animation: none; }
+  }
+}

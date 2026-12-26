@@ -1,0 +1,53 @@
+@layer reset, tokens, base, legacy, components, pages, utilities;
+/* Motion: the one place for animation speed and easing (rule 9.3), shared by every page.
+   - Tokens: use var(--motion-*) and var(--ease-*) in new CSS instead of writing durations and curves.
+   - UI motion stays under ~300 ms and animates only opacity/transform.
+   - Visitors who ask their device for less motion get it everywhere (the safety net at the end).
+   See docs/design-system/motion.md. */
+
+@layer tokens {
+  :root {
+    --motion-fast: 150ms;   /* hover, press, small state changes */
+    --motion-base: 220ms;   /* panels, dropdowns, tab changes */
+    --motion-slow: 300ms;   /* the longest UI motion allowed */
+    --ease-out: cubic-bezier(0.16, 1, 0.3, 1);      /* things arriving */
+    --ease-standard: cubic-bezier(0.2, 0, 0, 1);    /* things moving or changing */
+    --focus-ring: 2px solid currentColor;
+  }
+}
+
+@layer components {
+  /* A quiet fade when a tab's panel appears (opacity only, so nothing shifts or blurs). */
+  @media (prefers-reduced-motion: no-preference) {
+    .dashboard-view.active {
+      animation: ink-view-in var(--motion-base) var(--ease-out);
+    }
+  }
+
+  @keyframes ink-view-in {
+    from { opacity: 0; }
+  }
+}
+
+@layer utilities {
+  /* Keyboard users can always see where they are. Mouse clicks don't show it (:focus-visible); text fields and
+     menus keep their own focus styles. */
+  :where(button, a[href], summary, [role="tab"], [tabindex]:not([tabindex="-1"])):focus-visible {
+    outline: var(--focus-ring);
+    outline-offset: 2px;
+  }
+
+  /* Reduced motion: animations and transitions finish at once (their end events still fire, so nothing waits). */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 1ms;
+      animation-delay: 0ms;
+      animation-iteration-count: 1;
+      transition-duration: 1ms;
+      transition-delay: 0ms;
+      scroll-behavior: auto;
+    }
+  }
+}

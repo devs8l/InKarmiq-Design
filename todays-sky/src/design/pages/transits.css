@@ -1,0 +1,294 @@
+@layer reset, tokens, base, legacy, components, pages, utilities;
+/* Transits page layout and chrome (TP-86). In the `pages` layer, so it refines the legacy styles without
+   !important. The wheel is the hero: it gets more room, and its advanced controls wait behind "More options".
+   Chrome stays quiet (surface steps, hairlines, one brass accent); motion comes from src/design/motion.css. */
+
+@layer pages {
+  body { font-family: var(--font); }
+
+  /* ── The wheel is the hero ── */
+  @media (min-width: 1025px) {
+    .visual-pane:not(.is-fullscreen) { flex: 0 0 50%; max-width: 760px; }
+    .visual-pane:not(.is-fullscreen) #wheel-svg { width: min(100%, calc(100svh - 316px)); }
+    .visual-pane:not(.is-fullscreen):not(.is-options-open) .visual-chart-container { padding-bottom: 0; }
+    .visual-pane:not(.is-options-open) .gnav-drawer { display: none; }
+  }
+
+  .visual-pane:not(.is-options-open) #floating-controls-panel { display: none; }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .visual-pane.is-options-open #floating-controls-panel,
+    .visual-pane.is-options-open .gnav-drawer { animation: ink-options-in var(--motion-base) var(--ease-out); }
+  }
+
+  @keyframes ink-options-in { from { opacity: 0; transform: translateY(4px); } }
+
+  /* Hint + "More options" row under the wheel */
+  .transit-controls-dock { display: flex; flex-direction: column; }
+
+  @media (min-width: 769px) {
+    .wo-bar { order: -1; }
+  }
+
+  .wo-hint-short { display: none; }
+
+  @media (max-width: 768px) {
+    .wo-bar { padding: 4px 16px 0; }
+    .wo-hint { font-size: 12px; line-height: 16px; }
+    .wo-hint-long { display: none; }
+    .wo-hint-short { display: inline; }
+    .visual-pane:not(.is-options-open) .visual-chart-container { padding-top: 0; }
+  }
+
+  .wo-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 8px 20px 12px;
+  }
+
+  .wo-hint {
+    margin: 0;
+    font-size: 13px;
+    line-height: 20px;
+    color: var(--t3);
+  }
+
+  .wo-toggle {
+    flex: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 32px;
+    padding: 0 12px;
+    border: 1px solid var(--b2);
+    border-radius: 8px;
+    background: var(--s1);
+    color: var(--t2);
+    font: 500 13px/1 var(--font);
+    cursor: pointer;
+    transition: background-color var(--motion-fast) var(--ease-standard), color var(--motion-fast) var(--ease-standard), transform var(--motion-fast) var(--ease-standard);
+  }
+
+  .wo-toggle:hover { background: var(--s2); color: var(--t1); }
+  .wo-toggle:active { transform: scale(0.97); }
+
+  .wo-chevron {
+    width: 14px;
+    height: 14px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    transition: transform var(--motion-base) var(--ease-out);
+  }
+
+  .wo-toggle[aria-expanded="true"] .wo-chevron { transform: rotate(180deg); }
+
+  /* ── Header and tabs: quiet, one selection state ── */
+  .content-pane > .header .nav-tabs {
+    background: transparent;
+    border: 1px solid var(--hairline);
+    border-radius: 12px;
+  }
+
+  .content-pane > .header .tab-btn {
+    border-radius: 8px;
+    font-weight: 500;
+    font-size: 14px;
+    color: var(--t2);
+    transition: background-color var(--motion-fast) var(--ease-standard), color var(--motion-fast) var(--ease-standard);
+  }
+
+  .content-pane > .header .tab-btn:hover:not(.active) { background: var(--s2); color: var(--t1); }
+
+  .content-pane > .header .tab-btn.active {
+    background: var(--s3);
+    color: var(--t1);
+    box-shadow: var(--highlight);
+  }
+
+  .content-pane > .header .tab-btn-patrika { color: var(--accent-text); }
+
+  /* ── Small feedback on every button: a quick colour change, a tiny press ── */
+  :is(.tab-btn, .gnav-btn, .gnav-jump-btn, .gnav-today, .cw-zoom-btn, .wheel-version-toggle button,
+      .btn-3d-toggle, .btn-fullscreen-toggle, .theme-toggle, .mobile-theme-toggle, .mobile-nav-btn):active {
+    transform: scale(0.97);
+  }
+
+  /* ── Planet tooltip on the wheel: tokens instead of fixed colours ── */
+  .cw-tooltip {
+    border-color: var(--b2);
+    background: var(--surface-translucent);
+    color: var(--t2);
+    font-family: var(--font);
+    box-shadow: var(--shadow-md);
+  }
+
+  /* ── The recalculation overlay becomes a thin brass line at the top, not a spinning gear ── */
+  .recalc-loader { background: transparent; backdrop-filter: none; pointer-events: none; }
+  .recalc-loader .recalc-content { display: none; }
+
+  .recalc-loader:not(.hidden)::before {
+    content: "";
+    position: fixed;
+    inset: 0 0 auto 0;
+    height: 2px;
+    background: var(--accent);
+    transform-origin: left center;
+    animation: ink-progress 350ms var(--ease-out) forwards;
+  }
+
+  /* ── Date panel under the wheel (desktop; the phone layout keeps its own mini player) ── */
+  @media (min-width: 769px) {
+    .gochara-nav {
+      background: var(--s1);
+      border-color: var(--hairline);
+      box-shadow: var(--highlight);
+      backdrop-filter: none;
+      transition: none;
+    }
+
+    .visual-pane:not(.is-options-open) .gnav-header-row { border-bottom: 0; padding-bottom: 0; }
+
+    .gnav-date-display {
+      font-family: var(--font-display);
+      font-size: 20px;
+      font-weight: 400;
+      letter-spacing: 0;
+    }
+
+    .gnav-today {
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0;
+      text-transform: none;
+      color: var(--accent-text);
+      opacity: 1;
+    }
+
+    .gnav-today::before { box-shadow: none; }
+    .gnav-jump-btn { text-transform: none; letter-spacing: 0; font-weight: 500; }
+  }
+
+  /* ── Panchang: calm cards, one meaning per colour (green = good time, brass = take care) ── */
+  .hud-hero-card,
+  .hud-pillar-card,
+  .hud-muhurat-card,
+  .hud-context-card,
+  .hud-good-windows {
+    background: var(--s1);
+    border: 1px solid var(--hairline);
+    box-shadow: var(--highlight);
+    backdrop-filter: none;
+  }
+
+  .hud-hero-card { border-radius: 16px; }
+  .hud-hero-card::before { display: none; }
+  .hud-pillar-card { border-radius: 14px; transition: border-color var(--motion-fast) var(--ease-standard); }
+  .hud-pillar-card:hover { transform: none; border-color: var(--b2); }
+  :is(.hud-accent-cyan, .hud-accent-gold, .hud-accent-purple, .hud-accent-orange) { border-top: 1px solid var(--hairline); }
+  .hud-icon { display: none; }
+
+  .hud-label,
+  .hud-time-label,
+  .hud-muhurat-card span,
+  .hud-context-card span,
+  .hud-good-windows > span,
+  .hud-tithi-insight span,
+  .hud-location-text,
+  .hud-paksha-label,
+  .hud-transit-calendar-month,
+  .hud-transit-day-weekday {
+    text-transform: none;
+    letter-spacing: 0;
+    font-weight: 500;
+    font-size: 13px;
+  }
+
+  .hud-pillars-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  @media (max-width: 560px) { .hud-pillars-grid { grid-template-columns: 1fr; } }
+
+  .hud-illumination,
+  .hud-reset-today {
+    text-transform: none;
+    letter-spacing: 0;
+    font-weight: 500;
+    font-size: 13px;
+  }
+
+  .hud-phase-title { font-family: var(--font-display); font-weight: 400; }
+  .hud-date-text { font-weight: 500; }
+  .hud-moon-icon.glow-pulse { animation: none; }
+
+  .hud-term { margin-left: 4px; color: var(--t3); font-weight: 400; }
+  .hud-value { font-weight: 500; }
+  .hud-time-val { font-variant-numeric: tabular-nums; }
+
+  .hud-muhurat-card { border-top: 1px solid var(--hairline); position: relative; padding-left: 24px; }
+
+  .hud-muhurat-card::before {
+    content: "";
+    position: absolute;
+    top: 20px;
+    left: 12px;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--t3);
+  }
+
+  .hud-muhurat-card.is-good::before { background: var(--green); }
+  .hud-muhurat-card.is-caution::before { background: var(--accent); }
+
+  .hud-transit-calendar-title { font-family: var(--font-display); font-weight: 400; color: var(--t1); }
+  .hud-transit-day-cell { transition: border-color var(--motion-fast) var(--ease-standard); }
+  .hud-transit-day-cell:hover { transform: none; box-shadow: none; border-color: var(--b2); }
+
+  @keyframes ink-progress { from { transform: scaleX(0); } to { transform: scaleX(0.85); } }
+
+  /* The logo leads back to the home page */
+  .global-logo .brand-home {
+    display: inline-flex;
+    align-items: center;
+    gap: inherit;
+    color: inherit;
+    text-decoration: none;
+    pointer-events: auto;
+  }
+  /* The logo row ignores the pointer (it sits over the wheel); the city search inside it must not */
+  .global-logo .location-search-container { pointer-events: auto; }
+
+
+  /* Header language dropdown (shared ui select, sized for the header) */
+  .ui-select-lang { width: auto; }
+  .ui-select-lang .ui-select-btn {
+    min-height: 36px;
+    padding: 0 10px 0 12px;
+    border-color: var(--b1);
+    background: var(--s2);
+    font-size: 13px;
+    font-weight: 500;
+  }
+  .ui-select-lang .ui-select-btn:hover { border-color: var(--b2); background: var(--s3); }
+
+  /* City suggestions: the one picked with the arrow keys */
+  .suggestions-dropdown { padding: 4px; border-color: var(--b2); border-radius: 12px; box-shadow: var(--shadow-pop); }
+  .suggestions-dropdown .suggestion-item {
+    flex-shrink: 0;
+    align-items: baseline;
+    min-height: 40px;
+    padding: 10px 12px;
+    border: 0;
+    border-radius: var(--r-control);
+    font-size: 14px;
+    transition: background-color var(--motion-fast) var(--ease-standard);
+  }
+  .suggestions-dropdown .suggestion-item small { font-size: 12px; font-weight: 400; }
+  .suggestions-dropdown .suggestion-item:hover { padding-left: 12px; color: var(--t1); background: var(--s2); }
+  .suggestions-dropdown .suggestion-item.is-active { background: var(--s3); }
+  .global-logo .location-select:focus { outline: none; }
+
+}

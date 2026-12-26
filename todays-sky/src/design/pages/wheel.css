@@ -1,0 +1,43 @@
+@layer reset, tokens, base, legacy, components, pages, utilities;
+/* The celestial wheel, calmer (TP-86): the sign band in two quiet shades instead of four tints, softer rings, sign
+   names in the display face, and planets that glide while the dates play. Overrides the legacy rules in
+   src/components/celestial-wheel/wheel.css. */
+
+@layer pages {
+  /* Sign band: odd signs (fire, air) one shade lighter than even signs (earth, water), so twelve sectors read at
+     a glance without colour noise. */
+  .cw-fire, .cw-air { fill: var(--t1); fill-opacity: 0.045; }
+  .cw-earth, .cw-water { fill: var(--t1); fill-opacity: 0.015; }
+  .cw-nak { fill: var(--t1); fill-opacity: 0.01; }
+  .cw-nak-alt { fill-opacity: 0.03; }
+
+  .cw-ring { stroke: var(--t3); stroke-opacity: 0.35; }
+  .cw-sign-line { stroke: var(--accent); stroke-opacity: 0.4; stroke-width: 1; }
+  .cw-nak-line { stroke-opacity: 0.22; }
+  .cw-tick { stroke: var(--t3); stroke-opacity: 0.5; }
+  .cw-tick-5 { stroke-opacity: 0.65; }
+  .cw-tick-10 { stroke: var(--accent); stroke-opacity: 0.7; }
+  .cw-lane { stroke-opacity: 0.14; }
+  .cw-core { stroke: var(--accent); stroke-opacity: 0.3; }
+
+  .cw-sign-name { font: 400 13px/1 var(--font-display); letter-spacing: 0.01em; }
+  .cw-sign-meta { fill: var(--accent-text); font: 500 7px/1 var(--font); letter-spacing: 0.04em; opacity: 0.8; }
+  .cw-nak-name { fill: var(--t3); font: 500 6.2px/1 var(--font); }
+  .cw-svg.is-zoomed .cw-nak-name { fill: var(--t2); }
+
+  /* Planets: quieter glow, crisper outline */
+  .cw-halo { fill-opacity: 0.1; }
+  .cw-orb-ring { stroke-opacity: 0.35; }
+
+  /* 3D view: no box of its own, it sits on the pane like the flat wheel */
+  .wheel-3d-container { background: transparent; border: 0; border-radius: 0; box-shadow: none; }
+
+  /* Playing through time: each step retargets a short linear glide, so planets move continuously instead of
+     jumping every step (one step every 0.4 s, see src/components/date-controller.js). */
+  @media (prefers-reduced-motion: no-preference) {
+    .is-transit-playing .cw-animated .cw-planet,
+    .is-transit-playing .cw-animated .cw-orb,
+    .is-transit-playing .cw-animated .cw-face,
+    .is-transit-playing .cw-animated .cw-zodiac { transition: transform 400ms linear; }
+  }
+}

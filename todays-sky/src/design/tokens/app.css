@@ -1,0 +1,316 @@
+@layer reset, tokens, base, legacy, components, pages, utilities;
+/* Design tokens for the transits app: dark (default) and light themes.
+   The one place for these values (rule 5.1). Blocks keep their original order: later ones override earlier ones.
+   See docs/design-system/tokens.md. */
+@layer tokens {
+/* from design-system.css */
+:root {
+  /* Surfaces — warm obsidian-charcoal, not green */
+  --s0: #101829;
+  --s1: #182238;
+  --s2: #202C47;
+  --s3: #2B3858;
+
+  /* Global background mappings */
+  --bg-primary: var(--s0);
+  --bg-secondary: var(--s1);
+  --bg-surface: var(--s2);
+
+  /* Text — warm whites with high contrast */
+  --t1: #F2F1EE;
+  --t2: #B6C0D4;
+  --t3: #93A0BA;
+
+  /* Accent — warm amber-gold */
+  --accent: #DDB878;
+  --accent-muted: rgba(221, 184, 120, 0.14);
+  --accent-text: #E6C88F;
+  --accent-rgb: 221, 184, 120;
+
+  /* Sacred Gold */
+  --gold: #DDB878;
+  --gold-muted: rgba(221, 184, 120, 0.12);
+  --gold-rgb: 221, 184, 120;
+
+  /* Semantic */
+  --red: #E07575;
+  --green: #7EBF96;
+  --blue: #7EA8D4;
+  --indigo: #9A8FC7;
+
+  /* Borders — warm charcoal */
+  --b1: #263351;
+  --b2: #364564;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.5);
+  --shadow-sm: 0 4px 16px rgba(0, 0, 0, 0.55);
+  --shadow-md: 0 12px 40px rgba(0, 0, 0, 0.65);
+  --shadow-glow: 0 0 40px rgba(221, 184, 120, 0.12);
+
+  /* Radius */
+  --r-sm: 8px;
+  --r-md: 12px;
+  --r-lg: 16px;
+  --r-xl: 20px;
+
+  /* Typography */
+  --font: 'Space Grotesk', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-deva: 'Noto Sans Devanagari', sans-serif;
+
+  /* Planet colors — warm-balanced */
+  --col-sun: #E8B14D;
+  /* ruby-gold */
+  --col-moon: #D8D4CE;
+  /* pearl */
+  --col-mars: #D86F57;
+  /* red coral */
+  --col-mercury: #46B883;
+  /* emerald */
+  --col-jupiter: #E4BF5E;
+  /* yellow sapphire */
+  --col-venus: #F0E7D8;
+  /* diamond */
+  --col-saturn: #5D7FA8;
+  /* blue sapphire */
+  --col-rahu: #B98242;
+  /* hessonite */
+  --col-ketu: #9F9A75;
+  /* cat's eye */
+  --col-ascendant: #6BB8D4;
+
+  /* Planet muted fills */
+  --col-sun-muted: rgba(232, 177, 77, 0.14);
+  --col-moon-muted: rgba(216, 212, 206, 0.14);
+  --col-mars-muted: rgba(216, 111, 87, 0.14);
+  --col-mercury-muted: rgba(70, 184, 131, 0.14);
+  --col-jupiter-muted: rgba(228, 191, 94, 0.14);
+  --col-venus-muted: rgba(240, 231, 216, 0.14);
+  --col-saturn-muted: rgba(93, 127, 168, 0.14);
+  --col-rahu-muted: rgba(185, 130, 66, 0.14);
+  --col-ketu-muted: rgba(159, 154, 117, 0.14);
+  --col-ascendant-muted: rgba(107, 184, 212, 0.14);
+
+  /* Component backgrounds */
+  --glass-bg: #182238;
+  --glass-border: #263351;
+  --mobile-item-bg: #182238;
+  --mobile-item-border: #263351;
+  --meta-tag-bg: #202C47;
+  --meta-tag-border: #364564;
+  --header-bg: #101829;
+  --surface-translucent: rgba(24, 34, 56, 0.82);
+  --glass-card-bg: rgba(24, 34, 56, 0.88);
+  --glass-card-border: rgba(255, 255, 255, 0.08);
+
+  /* Grain */
+  --grain-opacity: 0.03;
+}
+
+/* from design-system.css */
+[data-theme="light"] {
+  /* Surfaces — warm ivory / buttery cream (inspired by Antigravity IDE) */
+  --s0: #FDF8ED;
+  /* Highly readable warm base, reduces blue-light strain */
+  --s1: #FFFFFF;
+  /* Clean contrast for elevated cards/widgets */
+  --s2: #F2EBDB;
+  /* Secondary surfaces and subtle depth */
+  --s3: #E6DCC8;
+  /* Interactive states and tertiary surfaces */
+
+  /* Global background mappings */
+  --bg-primary: var(--s0);
+  --bg-secondary: var(--s1);
+  --bg-surface: var(--s2);
+
+  /* Text — rich warm charcoal */
+  --t1: #1C1917;
+  --t2: #78716C;
+  --t3: #A8A29E;
+
+  /* Accent — warm amber-gold (matching the brand) */
+  --accent: #B8860B;
+  --accent-muted: rgba(184, 134, 11, 0.08);
+  --accent-text: #A0750A;
+  --accent-rgb: 184, 134, 11;
+
+  /* Sacred gold */
+  --gold: #C4960C;
+  --gold-muted: rgba(196, 150, 12, 0.08);
+  --gold-rgb: 196, 150, 12;
+
+  /* Semantic */
+  --red: #DC4A3D;
+  --green: #2D8E54;
+  --blue: #2D6DB0;
+  --indigo: #6C60B8;
+
+  /* Borders — warm taupe */
+  --b1: #E4DFD5;
+  --b2: #D4CFC4;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(28, 25, 23, 0.04);
+  --shadow-sm: 0 4px 16px rgba(28, 25, 23, 0.06);
+  --shadow-md: 0 12px 40px rgba(28, 25, 23, 0.08);
+  --shadow-glow: 0 0 40px rgba(184, 134, 11, 0.06);
+
+  /* Planet colors for light */
+  --col-sun: #C9851E;
+  --col-moon: #747B78;
+  --col-mars: #B95C45;
+  --col-mercury: #258B62;
+  --col-jupiter: #B28725;
+  --col-venus: #9F8F7A;
+  --col-saturn: #42658B;
+  --col-rahu: #9B6A35;
+  --col-ketu: #817C53;
+  --col-ascendant: #3090B8;
+
+  /* Muted fills for light */
+  --col-sun-muted: rgba(201, 133, 30, 0.08);
+  --col-moon-muted: rgba(116, 123, 120, 0.08);
+  --col-mars-muted: rgba(185, 92, 69, 0.08);
+  --col-mercury-muted: rgba(37, 139, 98, 0.08);
+  --col-jupiter-muted: rgba(178, 135, 37, 0.08);
+  --col-venus-muted: rgba(159, 143, 122, 0.08);
+  --col-saturn-muted: rgba(66, 101, 139, 0.08);
+  --col-rahu-muted: rgba(155, 106, 53, 0.08);
+  --col-ketu-muted: rgba(129, 124, 83, 0.08);
+  --col-ascendant-muted: rgba(48, 144, 184, 0.08);
+
+  /* Component backgrounds */
+  --glass-bg: #FFFFFF;
+  --glass-border: #E4DFD5;
+  --mobile-item-bg: #FFFFFF;
+  --mobile-item-border: #E4DFD5;
+  --meta-tag-bg: #F0ECE4;
+  --meta-tag-border: #E4DFD5;
+  --header-bg: #FEFCF8;
+  --surface-translucent: rgba(255, 255, 255, 0.9);
+  --glass-card-bg: rgba(255, 252, 248, 0.88);
+  --glass-card-border: rgba(232, 223, 211, 0.5);
+
+  --grain-opacity: 0.015;
+}
+
+/* from design-system.css */
+[data-theme="dark"] {
+  --s0: #101829;
+  --s1: #182238;
+  --s2: #202C47;
+  --s3: #2B3858;
+
+  --t1: #F2F1EE;
+  --t2: #B6C0D4;
+  --t3: #93A0BA;
+
+  --accent: #DDB878;
+  --accent-muted: rgba(221, 184, 120, 0.14);
+  --accent-text: #E6C88F;
+  --accent-rgb: 221, 184, 120;
+
+  --gold: #DDB878;
+  --gold-muted: rgba(221, 184, 120, 0.12);
+  --gold-rgb: 221, 184, 120;
+
+  --red: #E07575;
+  --green: #7EBF96;
+  --blue: #7EA8D4;
+  --indigo: #9A8FC7;
+
+  --b1: #263351;
+  --b2: #364564;
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.5);
+  --shadow-sm: 0 4px 16px rgba(0, 0, 0, 0.55);
+  --shadow-md: 0 12px 40px rgba(0, 0, 0, 0.65);
+  --shadow-glow: 0 0 40px rgba(221, 184, 120, 0.12);
+
+  --glass-bg: #182238;
+  --glass-border: #263351;
+  --mobile-item-bg: #182238;
+  --mobile-item-border: #263351;
+  --meta-tag-bg: #202C47;
+  --meta-tag-border: #364564;
+  --header-bg: #101829;
+
+  --grain-opacity: 0.03;
+}
+
+/* from calm.css */
+html:not([data-theme="light"]) {
+  --accent: #A9C3EA;
+  --accent-text: #BFD3F0;
+  --accent-rgb: 169, 195, 234;
+  --accent-muted: rgba(169, 195, 234, 0.13);
+  --shadow-sm: 0 4px 16px rgba(7, 12, 26, 0.28);
+  --shadow-md: 0 12px 32px rgba(7, 12, 26, 0.34);
+  --birth: #EDBE9B;
+  --active-ink: #14203A;
+}
+
+/* from calm.css */
+[data-theme="light"] {
+  --s0: #F6F7FB;
+  --s2: #E9EDF5;
+  --s3: #DCE3EF;
+  --t1: #1D2740;
+  --t2: #505C77;
+  --t3: #66728C;
+  --b1: #DCE2ED;
+  --b2: #C9D2E2;
+  --accent: #3D659F;
+  --accent-text: #34588C;
+  --accent-rgb: 61, 101, 159;
+  --accent-muted: rgba(61, 101, 159, 0.1);
+  --gold: #8A6420;
+  --header-bg: #FBFCFE;
+  --birth: #9A5630;
+  --active-ink: #FFFFFF;
+}
+
+/* ── Night temple (TP-86): the app's names for the shared palette in src/design/tokens/base.css ──────────────
+   Surfaces stay near-neutral so the wheel and planets carry the colour. Brass is the one accent: the selection,
+   the primary action and the one figure that matters. Later blocks win, so this one sets the current palette. */
+:root,
+[data-theme="dark"],
+html:not([data-theme="light"]) {
+  --bg-primary: var(--s0);
+  --bg-secondary: var(--s1);
+  --bg-surface: var(--s2);
+  --gold: #d6b06c;
+  --gold-rgb: 214, 176, 108;
+  --gold-muted: rgba(214, 176, 108, 0.12);
+  --glass-bg: #10141e;
+  --glass-border: #1e2432;
+  --mobile-item-bg: #10141e;
+  --mobile-item-border: #1e2432;
+  --meta-tag-bg: #161b27;
+  --meta-tag-border: #2a3142;
+  --header-bg: #0b0e16;
+  --surface-translucent: rgba(16, 20, 30, 0.86);
+  --glass-card-bg: rgba(16, 20, 30, 0.9);
+  --glass-card-border: rgba(236, 238, 243, 0.07);
+}
+
+[data-theme="light"] {
+  --bg-primary: var(--s0);
+  --bg-secondary: var(--s1);
+  --bg-surface: var(--s2);
+  --gold: #8a5d17;
+  --gold-rgb: 138, 93, 23;
+  --gold-muted: rgba(138, 93, 23, 0.09);
+  --glass-bg: #fdfbf7;
+  --glass-border: #e4dccf;
+  --mobile-item-bg: #fdfbf7;
+  --mobile-item-border: #e4dccf;
+  --meta-tag-bg: #efe9de;
+  --meta-tag-border: #e4dccf;
+  --header-bg: #fbf8f2;
+  --surface-translucent: rgba(253, 251, 247, 0.9);
+  --glass-card-bg: rgba(253, 251, 247, 0.92);
+  --glass-card-border: rgba(31, 27, 22, 0.08);
+}
+} /* @layer tokens */

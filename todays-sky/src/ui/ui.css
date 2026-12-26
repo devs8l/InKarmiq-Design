@@ -1,0 +1,247 @@
+@layer reset, tokens, base, legacy, components, pages, utilities;
+/* Shared controls (src/ui/): dropdown, date picker, time picker, city picker and their floating panels.
+   One look everywhere: quiet surface, hairline border, brass for the chosen value and the focus ring. */
+
+@layer components {
+  .ui-native {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  .ui-select,
+  .ui-date,
+  .ui-place { position: relative; min-width: 0; }
+
+  /* Trigger buttons and the city input share one field look */
+  .ui-select-btn,
+  .ui-field-btn,
+  .ui-input {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    min-height: 44px;
+    padding: 0 12px;
+    border: 1px solid var(--b2);
+    border-radius: var(--r-control);
+    background: var(--s1);
+    color: var(--t1);
+    font: 400 15px/20px var(--font);
+    text-align: left;
+    cursor: pointer;
+    transition: border-color var(--motion-fast) var(--ease-out), background-color var(--motion-fast) var(--ease-out);
+  }
+
+  .ui-input { cursor: text; padding-left: 40px; }
+  .ui-input::placeholder { color: var(--t3); }
+
+  .ui-select-btn:hover,
+  .ui-field-btn:hover,
+  .ui-input:hover { border-color: var(--t3); }
+
+  .ui-select-btn:focus-visible,
+  .ui-field-btn:focus-visible,
+  .ui-input:focus,
+  .ui-icon-btn:focus-visible,
+  .ui-day:focus-visible,
+  .ui-seg button:focus-visible {
+    outline: none;
+    border-color: var(--accent);
+    box-shadow: var(--focus-ring);
+  }
+
+  .ui-select-btn[aria-expanded="true"],
+  .ui-field-btn[aria-expanded="true"] { border-color: var(--accent); }
+
+  .ui-select-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+  .ui-select-text { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .ui-select-text.is-placeholder { color: var(--t3); }
+
+  .ui-chevron,
+  .ui-field-icon {
+    flex: none;
+    width: 16px;
+    height: 16px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    color: var(--t3);
+    transition: transform var(--motion-base) var(--ease-out);
+  }
+
+  [aria-expanded="true"] > .ui-chevron { transform: rotate(180deg); }
+
+  .ui-place .ui-field-icon {
+    position: absolute;
+    top: 50%;
+    left: 12px;
+    transform: translateY(-50%);
+    pointer-events: none;
+  }
+
+  /* Quiet variant: inside the calendar header */
+  .ui-select-quiet .ui-select-btn {
+    min-height: 36px;
+    border-color: transparent;
+    background: transparent;
+    font-weight: 500;
+  }
+
+  .ui-select-quiet .ui-select-btn:hover { background: var(--s2); border-color: transparent; }
+
+  /* Floating panel (moved to <body> while open, placed by popover.js) */
+  .ui-pop {
+    position: fixed;
+    top: var(--ui-pop-top, 0);
+    left: var(--ui-pop-left, 0);
+    z-index: var(--z-popover);
+    width: var(--ui-pop-w, auto);
+    border: 1px solid var(--b2);
+    border-radius: 12px;
+    background: var(--s1);
+    box-shadow: var(--shadow-pop);
+    color: var(--t1);
+    font-family: var(--font);
+    opacity: 0;
+    transform: translateY(-4px);
+    transition: opacity var(--motion-fast) var(--ease-out), transform var(--motion-fast) var(--ease-out);
+  }
+
+  .ui-pop[data-side="top"] { transform: translateY(4px); }
+  .ui-pop.is-open { opacity: 1; transform: none; }
+
+  .ui-list {
+    max-height: min(320px, 50vh);
+    margin: 0;
+    padding: 4px;
+    overflow-y: auto;
+    list-style: none;
+    outline: none;
+    overscroll-behavior: contain;
+  }
+
+  .ui-list [role="option"] {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    min-height: 36px;
+    padding: 0 10px;
+    border-radius: 8px;
+    font-size: 14px;
+    color: var(--t1);
+    cursor: pointer;
+  }
+
+  .ui-list [role="option"].is-active { background: var(--s3); }
+  .ui-list [role="option"][aria-selected="true"] { color: var(--accent-text); font-weight: 500; }
+  .ui-list [role="option"][aria-disabled="true"] { color: var(--t3); cursor: default; }
+
+  .ui-list-note { padding: 10px; font-size: 13px; line-height: 20px; color: var(--t2); }
+
+  .ui-place-city { font-weight: 500; }
+  .ui-place-country { color: var(--t3); font-size: 13px; }
+
+  /* Loading row: a calm shimmer line under the text while the city list arrives */
+  .ui-loading { position: relative; overflow: hidden; }
+
+  .ui-loading::after {
+    content: '';
+    display: block;
+    height: 6px;
+    margin-top: 8px;
+    border-radius: 3px;
+    background: var(--skeleton-base);
+  }
+
+  /* Calendar */
+  .ui-cal { padding: 12px; }
+
+  .ui-cal-head { display: flex; align-items: center; gap: 4px; margin-bottom: 8px; }
+  .ui-cal-selects { display: flex; flex: 1; gap: 4px; min-width: 0; }
+  .ui-cal-selects .ui-select:first-child { flex: 1.4; }
+  .ui-cal-selects .ui-select:last-child { flex: 1; }
+
+  .ui-icon-btn {
+    display: inline-grid;
+    place-items: center;
+    flex: none;
+    width: 36px;
+    height: 36px;
+    border: 0;
+    border-radius: 8px;
+    background: transparent;
+    color: var(--t2);
+    cursor: pointer;
+    transition: background-color var(--motion-fast) var(--ease-out), transform var(--motion-fast) var(--ease-out);
+  }
+
+  .ui-icon-btn:hover { background: var(--s2); color: var(--t1); }
+  .ui-icon-btn:active { transform: scale(0.94); }
+  .ui-icon-btn:disabled { opacity: 0.35; cursor: default; }
+
+  .ui-cal-week,
+  .ui-cal-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 2px; }
+
+  .ui-cal-week span { padding: 4px 0; font-size: 12px; text-align: center; color: var(--t3); }
+
+  .ui-day {
+    aspect-ratio: 1;
+    min-height: 36px;
+    border: 0;
+    border-radius: 8px;
+    background: transparent;
+    color: var(--t1);
+    font: 400 14px/1 var(--font);
+    font-variant-numeric: tabular-nums;
+    cursor: pointer;
+    transition: background-color var(--motion-fast) var(--ease-out), transform var(--motion-fast) var(--ease-out);
+  }
+
+  .ui-day:hover { background: var(--s3); }
+  .ui-day:active { transform: scale(0.94); }
+  .ui-day.is-today { box-shadow: inset 0 0 0 1px var(--b2); }
+  .ui-day[aria-pressed="true"] { background: var(--accent); color: var(--active-ink); font-weight: 500; }
+  .ui-day:disabled { color: var(--t3); opacity: 0.4; cursor: default; }
+
+  /* Time: hour : minute  AM|PM */
+  .ui-time { display: flex; align-items: center; gap: 8px; }
+  .ui-time .ui-select { flex: 1; }
+  .ui-time-sep { color: var(--t3); }
+
+  .ui-seg {
+    display: inline-flex;
+    flex: none;
+    padding: 3px;
+    border: 1px solid var(--b2);
+    border-radius: var(--r-control);
+    background: var(--s1);
+  }
+
+  .ui-seg button {
+    min-width: 44px;
+    min-height: 36px;
+    padding: 0 10px;
+    border: 0;
+    border-radius: 6px;
+    background: transparent;
+    color: var(--t2);
+    font: 500 13px/1 var(--font);
+    cursor: pointer;
+    transition: background-color var(--motion-fast) var(--ease-out), color var(--motion-fast) var(--ease-out);
+  }
+
+  .ui-seg button[aria-pressed="true"] { background: var(--s3); color: var(--t1); box-shadow: var(--highlight); }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .ui-loading::after { animation: ui-pulse 1.2s var(--ease-standard) infinite alternate; }
+  }
+
+  @keyframes ui-pulse { from { opacity: 0.45; } }
+}
