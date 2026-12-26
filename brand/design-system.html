@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>InKarmiq brand and design system</title>
+<!-- Source of InKarmiq-Design-System.pdf. After a change run: node tools/make-brand-pdf.js (with the local preview running) -->
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Merriweather:wght@300;600&family=Noto+Sans+Devanagari:wght@400;500;600&family=Tiro+Devanagari+Hindi&family=Gotu&display=block" rel="stylesheet">
+<style>
+@font-face { font-family: "Merriweather 120"; font-weight: 300; src: url("/assets/fonts/merriweather-120-light.woff") format("woff"); }
+@page { size: 794px 1123px; margin: 0; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #ddd; color: #383431; font: 400 12.5px/1.5 "Geist", "Noto Sans Devanagari", system-ui, sans-serif; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.pg { position: relative; width: 794px; height: 1123px; overflow: hidden; padding: 52px 56px 60px; background: #fbfaf7; break-after: page; }
+.pg:last-of-type { break-after: auto; }
+.ft { position: absolute; left: 56px; right: 56px; bottom: 26px; display: flex; justify-content: space-between; font-size: 11px; color: #706c68; }
+h1 { margin: 0 0 6px; font: 300 32px/1.22 "Merriweather 120", "Merriweather", serif; letter-spacing: -0.01em; }
+.lead { margin: 0 0 20px; font-size: 13.5px; color: #5f5b57; max-width: 600px; }
+h2 { margin: 22px 0 8px; font: 600 17px/1.35 "Merriweather", serif; }
+h3 { margin: 14px 0 4px; font: 600 13px/1.4 "Geist", sans-serif; }
+p { margin: 0 0 8px; } ul, ol { margin: 0; padding-left: 18px; } li { margin: 0 0 4px; }
+code, pre { font-family: Consolas, "Courier New", monospace; font-size: 11px; }
+pre { margin: 0; padding: 12px 14px; border: 1px solid #e6e3dc; border-radius: 10px; background: #f5f3ee; line-height: 1.45; white-space: pre-wrap; overflow-wrap: anywhere; }
+table { width: 100%; border-collapse: collapse; font-size: 12px; line-height: 1.4; }
+th { padding: 5px 10px 5px 0; text-align: left; font-weight: 600; border-bottom: 1px solid #dcd8cf; }
+td { padding: 5px 10px 5px 0; vertical-align: top; border-bottom: 1px solid #eceae4; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; } .two > * { min-width: 0; }
+.card { padding: 14px 16px; border: 1px solid #e6e3dc; border-radius: 16px; background: #fff; }
+.card h2, .card h3 { margin-top: 0; }
+.sw { display: inline-block; width: 26px; height: 18px; border: 1px solid rgba(56,52,49,.16); border-radius: 5px; vertical-align: -4px; }
+.small { font-size: 11.5px; color: #706c68; }
+.prop { padding: 1px 7px; border-radius: 6px; background: #fceae0; font: 600 11px/1.5 "Geist", sans-serif; }
+img.shot { display: block; width: 100%; border: 1px solid #e6e3dc; border-radius: 10px; }
+figure { margin: 0; } figcaption { margin-top: 5px; font-size: 11.5px; color: #706c68; }
+/* cover */
+.cover { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; background: #f7c978 url("/assets/golden-light.webp") center / cover; }
+.cover > *:not(.chakra) { position: relative; } .cover h1 { font-size: 50px; line-height: 1.14; letter-spacing: -.015em; margin: 28px 0 14px; }
+.chakra { position: absolute; width: 1080px; height: 1080px; left: 50%; top: 50%; transform: translate(-50%,-50%); --w: 74,44,12; opacity: .58; }
+.chakra.in { position: static; width: 250px; height: 250px; transform: none; opacity: .8; margin: 0 auto; }
+.chakra-om { display: none; } .chakra svg { width: 100%; height: 100%; }
+.chakra circle, .chakra path { fill: none; stroke: rgba(var(--w), .72); stroke-width: .9; stroke-linecap: round; stroke-linejoin: round; }
+.c-petal { fill: rgba(var(--w), .1); stroke: rgba(var(--w), .78); stroke-width: .9; stroke-linejoin: round; } .c-solid { fill: rgba(var(--w), .7); stroke: none; } .c-fine { fill: none; stroke: rgba(var(--w), .66); stroke-width: .7; stroke-linecap: round; } .c-hair { fill: none; stroke: rgba(var(--w), .5); stroke-width: .65; stroke-linecap: round; }
+.chakra .c-hair { stroke: rgba(var(--w), .5); stroke-width: .65; } .chakra .c-fine { stroke: rgba(var(--w), .6); stroke-width: .7; } .chakra .c-pearls { stroke: rgba(var(--w), .5); stroke-width: 2.2; }
+.chakra text { fill: rgba(var(--w), .78); font: 400 17px "Tiro Devanagari Hindi", serif; text-anchor: middle; dominant-baseline: central; }
+/* components */
+.btn { display: inline-flex; align-items: center; justify-content: center; height: 40px; padding: 0 18px; border-radius: 12px; font: 500 14px/1 "Geist", sans-serif; }
+.b1 { background: #383431; color: #fff; font-weight: 600; } .b2 { background: #efeee9; } .b3 { background: #fff; border: 1px solid #e6e3dc; font-weight: 600; } .b0 { background: rgba(56,52,49,.1); color: rgba(56,52,49,.55); }
+.fld { height: 46px; padding: 0 14px; display: flex; align-items: center; border: 1px solid rgba(56,52,49,.12); border-radius: 10px; background: #f5f3ee; font-size: 16px; }
+/* chart */
+.k { display: block; width: 100%; overflow: visible; } .k text { text-anchor: middle; font-family: "Geist", "Noto Sans Devanagari", sans-serif; }
+.k .l { fill: none; stroke: #383431; stroke-width: 1.2; stroke-linejoin: round; opacity: .75; } .k .h { fill: #fceae0; }
+.k .s { font-size: 10px; fill: rgba(56,52,49,.7); } .k .p { font-size: 13px; font-weight: 600; fill: #383431; } .k .a { fill: #b9541a; } .k .n { font-size: 11px; font-weight: 500; fill: #383431; }
+</style>
+</head>
+<body>
+
+<section class="pg cover">
+  <div class="chakra" data-chakra></div>
+  <img src="/assets/logo-black.svg" alt="InKarmiq" width="250">
+  <h1>Brand and<br>design system</h1>
+  <p style="font-size:16px">Fonts, colors, lines, shapes and layouts<br>for the website and the Kundali</p>
+  <p style="margin-top:22px">Version 1.4 · December 2026</p>
+</section>
+
+<section class="pg">
+  <h1>How to use this with Claude</h1>
+  <p class="lead">Attach this PDF to the chat or project, then paste the text below. Every value here was read from the InKarmiq V1.4 code.</p>
+  <h2 style="margin-top:0">Text to paste</h2>
+  <pre>Use the attached InKarmiq brand and design system for everything you make.
+- Copy the tokens on the "CSS tokens" page exactly. Do not invent colors, fonts, radii or shadows.
+- For a Kundali, copy the chart SVG and the house positions exactly. Only the sign numbers, planets and highlighted houses change.
+- Never invent planet positions. Use only the data I give you. If any is missing, ask, or label the chart "Example chart, sample planet positions."
+- Design for a 390px phone first, then 1440px.
+- Before you finish, go through the "Final check" list and fix what does not match.</pre>
+  <h2>The idea in one paragraph</h2>
+  <p>InKarmiq is Vedic astrology in plain language. It feels calm, warm and trustworthy: warm off-white paper, dark brown-grey ink, a light serif for headings, one orange used sparingly. Richness comes from the golden background and the chakra behind the content. The content itself stays plain.</p>
+  <div class="two" style="margin-top:18px">
+    <div class="card"><h2>Always</h2><ul>
+      <li>Off-white page, dark ink, one orange accent</li><li>Light serif headings, Geist for everything else</li><li>Normal mixed case for all text</li><li>Thin 1px lines and flat surfaces</li><li>Large, well separated tap targets</li><li>Plain words that anyone can follow</li><li>Sample content labeled as a sample</li><li>English and Hindi both fit</li></ul></div>
+    <div class="card"><h2>Never</h2><ul>
+      <li>All-caps text or wide letter spacing</li><li>Shadows on text or buttons</li><li>Dark boxes inside pages, pop-ups or the Kundali</li><li>Ornaments, double frames, dividers with diamonds, lotus icons</li><li>Gradients on text, buttons or cards</li><li>Purple, neon or "mystic" colors, stars, crystal balls, emoji</li><li>Glass or blur effects on cards</li><li>Fear, guarantees or absolute predictions</li></ul></div>
+  </div>
+  <h2>How to read this document</h2>
+  <p>Everything is in the product today unless it carries the label <span class="prop">Proposed</span>. Proposed items fill gaps, such as crowded houses, and still need the InKarmiq team's approval.</p>
+  <div class="ft"></div>
+</section>
+
+<section class="pg">
+  <h1>Logo and name</h1>
+  <p class="lead">A hexagon mark with a folded corner, followed by the wordmark.</p>
+  <div class="two">
+    <figure><div class="card" style="display:grid;place-items:center;height:150px;background:#fbfaf7"><img src="/assets/logo-black.svg" width="240"></div><figcaption>On light: <code>assets/logo-black.svg</code></figcaption></figure>
+    <figure><div class="card" style="display:grid;place-items:center;height:150px;background:#0b0f18;border-color:#0b0f18"><img src="/assets/logo-white.svg" width="240"></div><figcaption>On dark: <code>assets/logo-white.svg</code></figcaption></figure>
+  </div>
+  <h2>Use</h2>
+  <table><tr><th style="width:170px">Item</th><th>Rule</th></tr>
+  <tr><td>Proportion</td><td>2000 × 471, always scaled evenly</td></tr>
+  <tr><td>Logo colors</td><td><span class="sw" style="background:#ef8341"></span> #ef8341 mark &nbsp; <span class="sw" style="background:#cb6e35"></span> #cb6e35 fold &nbsp; <span class="sw" style="background:#383430"></span> #383430 wordmark on light</td></tr>
+  <tr><td>Size in the top bar</td><td>119 × 28px on desktop</td></tr>
+  <tr><td>Position</td><td>Top left in the top bar. Centered only on the Kundali cover</td></tr>
+  <tr><td>Clear space <span class="prop">Proposed</span></td><td>At least half the height of the mark on all sides</td></tr>
+  <tr><td>Smallest size <span class="prop">Proposed</span></td><td>20px high</td></tr>
+  <tr><td>If the file is missing</td><td>Write the name "InKarmiq" as text. Never redraw or imitate the logo</td></tr></table>
+  <h2>Name</h2>
+  <p>Always <b>InKarmiq</b>: capital I, capital K, the rest small. The line under it is "Powered by InQuantic AI".</p>
+  <h2>Main lines</h2>
+  <div class="card"><p style="font:300 27px/1.25 'Merriweather 120',serif;letter-spacing:-.01em;margin-bottom:8px">Astrology that remembers, explains and learns.</p><p style="margin:0">Vedic astrology that answers your questions in plain language.</p></div>
+  <h2>Don't</h2>
+  <ul><li>Recolor, outline, rotate or add effects to the logo</li><li>Put the dark logo on a dark background, or the white one on a light background</li><li>Use the logo's orange #ef8341 for text. It is too light to read (see Colors)</li></ul>
+  <div class="ft"></div>
+</section>
+
+<section class="pg">
+  <h1>Colors, light</h1>
+  <p class="lead">Light is the default. The Kundali is always light, even when the site is dark.</p>
+  <table id="light"></table>
+  <h2>Orange, by job</h2>
+  <table id="orange"></table>
+  <h2>Contrast on the page color #fbfaf7</h2>
+  <p>Text needs at least 4.5 to 1. Main text 11.8, secondary 6.5, small print 5.0, dark orange #b9541a 4.6. The logo orange #ef8341 has 2.5, so use it only for dots, fills and marks.</p>
+  <h2>Balance</h2>
+  <div style="display:flex;height:34px;border:1px solid #e6e3dc;border-radius:10px;overflow:hidden"><i style="flex:70;background:#fbfaf7"></i><i style="flex:15;background:#f5f3ee"></i><i style="flex:12;background:#383431"></i><i style="flex:3;background:#ef8341"></i></div>
+  <p class="small" style="margin-top:6px">A guide for the eye: about 70% page, 15% soft tiles, 12% ink, 3% orange. <span class="prop">Proposed</span></p>
+  <div class="ft"></div>
+</section>
+
+<section class="pg">
+  <h1>Colors, dark and planets</h1>
+  <p class="lead">On the home page, dark mode changes only the background and the chakra: the container stays light. Today's sky and other full pages use the dark set below.</p>
+  <div class="two"><div><table id="dark"></table></div>
+  <div><h3 style="margin-top:0">Backgrounds behind the container</h3>
+    <div class="two" style="gap:10px"><figure><div style="height:120px;border-radius:12px;background:#f7c978 url(/assets/golden-light.webp) center/cover"></div><figcaption>Light: <code>golden-light.webp</code>, base #f7c978</figcaption></figure><figure><div style="height:120px;border-radius:12px;background:#0b0f18 url(/assets/deep-night.webp) center/cover"></div><figcaption>Dark: <code>deep-night.webp</code></figcaption></figure></div>
+    <h3>Chakra line color</h3><p>Light: rgb(74, 44, 12). Dark: rgb(255, 240, 212). Both are drawn see-through; see the chakra page.</p>
+    <h3>No image files?</h3><p>Use a flat #f7c978 for light and #0b0f18 for dark.</p></div></div>
+  <h2>Planet colors</h2>
+  <p>Only for the Today's sky wheel and planet data. In the Kundali chart, planets are written in ink, not in these colors.</p>
+  <table id="planets"></table>
+  <div class="ft"></div>
+</section>
+
+<section class="pg">
+  <h1>Fonts</h1>
+  <p class="lead">Two families in English and two in Hindi. Gotu is only for the Om in the chakra. All are free under the Open Font License and are in the "fonts" folder next to this PDF.</p>
+  <div class="card" style="margin-bottom:12px"><p style="font:300 40px/1.2 'Merriweather 120',serif;letter-spacing:-.01em;margin-bottom:6px">Will I settle abroad?</p><p style="margin:0"><b>Merriweather 120pt Light</b>, weight 300. Page titles, questions, cover and closing lines. Letter spacing -0.01em, on the cover -0.015em.</p></div>
+  <div class="card" style="margin-bottom:12px"><p style="font:600 22px/1.3 Merriweather,serif;margin-bottom:6px">What the chart shows</p><p style="margin:0"><b>Merriweather SemiBold</b>, weight 600. Section titles, card titles, form step titles, the person's name.</p></div>
+  <div class="card" style="margin-bottom:12px"><p style="font-size:20px;margin-bottom:6px">Jupiter's transit connects with the house of karma. <span style="font-weight:600">14–28 May 2027</span></p><p style="margin:0"><b>Geist</b>, weights 400, 500 and 600. Body text, buttons, labels, forms, numbers, chart text. Never 700 or more.</p></div>
+  <div class="card" style="margin-bottom:12px"><p style="font:400 26px/1.45 'Tiro Devanagari Hindi',serif;margin-bottom:6px" lang="hi">मेरी कुंडली क्या कहती है?</p><p style="margin:0"><b>Tiro Devanagari Hindi</b>, weight 400. Hindi headings and the sign names on the chakra.</p></div>
+  <div class="card"><p style="font:400 20px/1.5 'Noto Sans Devanagari',sans-serif;margin-bottom:6px" lang="hi">अपनी जन्म तारीख, समय और जगह लिखें।</p><p style="margin:0"><b>Noto Sans Devanagari</b>, weights 400, 500 and 600. Hindi body text, buttons and labels.</p></div>
+  <h2>Loading them</h2>
+  <pre>&lt;link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&amp;family=Merriweather:wght@300;600&amp;family=Noto+Sans+Devanagari:wght@400;500;600&amp;family=Tiro+Devanagari+Hindi&amp;display=swap" rel="stylesheet"&gt;</pre>
+  <p style="margin-top:8px">Load "Merriweather 120" from <code>merriweather-120-light.woff</code> with @font-face. If a tool blocks font links, embed the files as base64. The last fallbacks are Georgia for serif and system-ui for sans.</p>
+  <div class="ft"></div>
+</section>
+
+<section class="pg">
+  <h1>Text sizes</h1>
+  <p class="lead">Sizes in the website. The Kundali has its own scale, shown on the report pages.</p>
+  <table id="type"></table>
+  <h2>Hindi</h2>
+  <ul><li>Letter spacing is always 0, headings included</li><li>Give lines more height: at least 1.45 for headings, 1.6 for body <span class="prop">Proposed</span></li><li>Hindi is often longer. Let buttons grow or wrap, never cut text off</li><li>Set <code>lang="hi"</code> on Hindi text so the right font and shapes are used</li></ul>
+  <h2>Text rules</h2>
+  <ul><li>Never use uppercase, small caps or wide tracking, not even for small labels</li><li>Balance headings over two or three lines with <code>text-wrap: balance</code></li><li>Text in form fields is 16px or larger, so phones do not zoom in. The question box is the one exception today, at 15px on desktop</li><li>Prices, times and counters use <code>font-variant-numeric: tabular-nums</code></li><li>Prices are written ₹99, with no space and no ".00"</li><li>Dates are written 26 December 2026 or 26 Dec 2026. Ranges use an en dash: 14–28 May 2027</li></ul>
+  <div class="ft"></div>
+</section>
+
+<section class="pg">
+  <h1>Lines, shapes and spacing</h1>
+  <p class="lead">Flat surfaces, thin warm lines, soft corners.</p>
+  <h2 style="margin-top:0">Lines</h2>
+  <table><tr><th>Line</th><th>Value</th><th>Where</th></tr>
+  <tr><td><div style="width:120px;border-top:1px solid #eceae4;margin-top:8px"></div></td><td>1px #eceae4</td><td>Between rows in a list</td></tr>
+  <tr><td><div style="width:120px;border-top:1px solid #e6e3dc;margin-top:8px"></div></td><td>1px #e6e3dc</td><td>Card edges, under the top bar, above the bottom bar</td></tr>
+  <tr><td><div style="width:120px;border-top:1px solid rgba(56,52,49,.12);margin-top:8px"></div></td><td>1px ink at 12%</td><td>Form fields</td></tr>
+  <tr><td><div style="width:120px;border-top:1px solid #383431;margin-top:8px"></div></td><td>1px #383431</td><td>Field in use</td></tr>
+  <tr><td><div style="width:120px;border-top:2px solid #383431;margin-top:8px"></div></td><td>2px #383431, 2px away</td><td>Keyboard focus ring</td></tr>
+  <tr><td><div style="width:120px;border-top:1.2px solid rgba(56,52,49,.75);margin-top:8px"></div></td><td>1.2 units, ink at 75%</td><td>Kundali chart</td></tr></table>
+  <h2>Corners</h2>
+  <div style="display:grid;grid-template-columns:repeat(6,1fr);gap:12px;text-align:center" id="radii"></div>
+  <p class="small" style="margin-top:8px">Buttons use 12px. Browsers that support <code>corner-shape: squircle</code> get 18px with that shape, which looks about the same.</p>
+  <h2>Shadows</h2>
+  <p>None on text, buttons, fields or cards. Only a menu that floats above the page has one: <code>0 12px 32px rgba(56, 52, 49, 0.16)</code>.</p>
+  <h2>Spacing</h2>
+  <table><tr><th style="width:230px">Where</th><th>Value</th></tr>
+  <tr><td>Basic steps</td><td>4, 8, 12, 16, 20, 24, 28, 36px</td></tr>
+  <tr><td>Between buttons in a group</td><td>10px</td></tr><tr><td>Between cards</td><td>20px on desktop, 14px on phones</td></tr>
+  <tr><td>Inside dashboard cards</td><td>8px top and bottom, 22px sides; 6px and 16px on phones</td></tr>
+  <tr><td>Container sides</td><td>28px on desktop and tablet, 16px on phones</td></tr>
+  <tr><td>Container to screen edge</td><td>8px</td></tr></table>
+  <h2>Icons</h2>
+  <p>Lucide style outline icons: 24 × 24 box, 2px line, round ends and corners, no fill, <code>currentColor</code>. Shown at 17 to 20px. The only colored icon is Google's G.</p>
+  <div class="ft"></div>
+</section>
+
+<section class="pg">
+  <h1>Components</h1>
+  <p class="lead">Drawn here with the real values.</p>
+  <h2 style="margin-top:0">Buttons</h2>
+  <div style="display:flex;gap:10px;margin-bottom:12px"><span class="btn b1">Ask my question</span><span class="btn b2">Create my Kundali</span><span class="btn b3">Sign in with Google</span><span class="btn b0">Not ready yet</span></div>
+  <table><tr><th>Type</th><th>Fill</th><th>Text</th><th>Hover</th></tr>
+  <tr><td>Main, one per screen</td><td>#383431</td><td>#ffffff, 600</td><td>#4a4541</td></tr><tr><td>Second</td><td>#efeee9</td><td>#383431, 500</td><td>#e6e4dd</td></tr><tr><td>Google</td><td>#ffffff</td><td>#383431, 600</td><td></td></tr><tr><td>Not ready</td><td>Ink at 10%</td><td>Ink at 55%</td><td>None</td></tr></table>
+  <p style="margin-top:8px">Height 40px on desktop, 46px in the dashboard and form, 52px on phones. No shadow. Icon 17px, 8px before the text.</p>
+  <div class="two">
+    <div><h2>Field</h2><h3 style="margin-top:0">Place of birth</h3><div class="fld">Pune, Maharashtra</div><p class="small" style="margin-top:5px">Type the nearest city if yours is not listed.</p><p>Label above the field, help below it. Fill #f5f3ee, corners 10px. Error line #d14334 and error text #c0392b, saying what to do.</p></div>
+    <div><h2>Card</h2><div class="card"><h2>Members</h2><p style="border-top:1px solid #eceae4;padding-top:10px;margin:0"><b style="font-size:15px;font-weight:600">Asha Kulkarni</b><br><span style="font-size:13px;color:#706c68">Kundali ready</span></p></div><p style="margin-top:8px">White, 1px #e6e3dc, corners 16px, no shadow.</p></div>
+  </div>
+  <div class="two">
+    <div><h2>Highlight box</h2><div style="padding:12px 15px;border:1px solid rgba(56,52,49,.1);border-radius:10px;background:#f5f3ee;font-size:14px">April to August 2027 is your strongest window.</div><p style="margin-top:8px">The strongest highlight allowed for content. Never dark.</p></div>
+    <div><h2>Date tag</h2><span style="display:inline-block;padding:3px 9px;border-radius:6px;background:#fceae0;font-weight:500">Best days: 14–28 May 2027</span><p style="margin-top:8px">Fill #fceae0, ink text, corners 6px.</p></div>
+  </div>
+  <div class="two">
+    <div><h2>Short message</h2><span style="display:inline-block;padding:11px 16px;border:1px solid rgba(56,52,49,.18);border-radius:12px;background:#fff;font:500 14px/1.3 Geist,sans-serif">Dark mode is on</span><p style="margin-top:8px">Top center, 12px from the edge. After any change of a setting. The menu stays open.</p></div>
+    <div><h2>Text link</h2><p style="font-size:14px"><span style="color:#a94a0f;text-decoration:underline;text-underline-offset:3px">See your earlier answer</span></p><p>#a94a0f with a 1px underline, 3px below the text.</p></div>
+  </div>
+  <div class="ft"></div>
+</section>
+
+<section class="pg">
+  <h1>Layout, home page</h1>
+  <p class="lead">One light container floats over the golden background, with the chakra behind it.</p>
+  <figure><img class="shot" data-shot="home"><figcaption>Desktop, 1440 × 900</figcaption></figure>
+  <div style="display:grid;grid-template-columns:178px 1fr;gap:26px;margin-top:18px">
+    <figure><img class="shot" data-shot="phone"><figcaption>Phone, 390 × 844</figcaption></figure>
+    <div><table><tr><th style="width:150px">Part</th><th>Desktop</th></tr>
+      <tr><td>Container</td><td>Centered, <code>max(40.5vw, 640px)</code> wide, 8px from top and bottom, #fbfaf7, corners 12px</td></tr>
+      <tr><td>Top bar</td><td>76px high, 60px on phones. Logo left, links in the middle, Sign in right, line below</td></tr>
+      <tr><td>Question</td><td>38px light serif, centered, two lines, small line above it</td></tr>
+      <tr><td>Buttons</td><td>456 × 40px in one column, 10px apart</td></tr>
+      <tr><td>Bottom bar</td><td>"Powered by InQuantic AI" left; language, light/dark and sound right</td></tr>
+      <tr><td>Chakra</td><td>Centered behind the container, larger than it</td></tr></table>
+      <h3>Phone</h3><p>The artwork is on top with the whole chakra. The container fills the bottom, edge to edge, with only its top corners rounded. Links move into a menu.</p>
+      <h3>Screen widths</h3><p>Phone up to 760px, tablet 761 to 999px, desktop from 1000px. Also check 320px. Nothing may scroll sideways.</p></div>
+  </div>
+  <div class="ft"></div>
+</section>
+
+<section class="pg">
+  <h1>Layout, other screens</h1>
+  <p class="lead">Signed in, the container fills the whole screen.</p>
+  <div class="two">
+    <figure><img class="shot" data-shot="dash"><figcaption>Dashboard: 960px column, title and two buttons on top, then two cards at 1.25 to 1</figcaption></figure>
+    <figure><img class="shot" data-shot="form"><figcaption>Form: steps on the left, 340px summary with chart, price and button on the right</figcaption></figure>
+    <figure><img class="shot" data-shot="sky"><figcaption>Today's sky: wheel left, cards right, 76px top bar</figcaption></figure>
+    <figure><img class="shot" data-shot="dark"><figcaption>Dark home page: only the background changes</figcaption></figure>
+  </div>
+  <h2>Forms</h2>
+  <ul><li>Ask one thing at a time: date, then time, then place, then name</li><li>Show each finished step as a short line that can be opened again</li><li>Places are always "City, State", never coordinates</li><li>Ask morning or evening only after the time is typed</li><li>Only the cross closes a form. A tap outside does nothing</li><li>The price is always visible next to the main button</li></ul>
+  <h2>Touch and feedback</h2>
+  <ul><li>Tap targets are at least 44px high on phones, with 10px or more between them</li><li>Every tap answers: an 18 ms vibration and a soft orange flash, rgba(239, 131, 65, 0.34), fading in 480 ms</li><li>After a choice, show a short reply, and show the chosen thing landing in its place</li></ul>
+  <h2>Movement</h2>
+  <p>Slow and quiet. Small changes take 0.15 to 0.35 s, the container moves in 0.75 s with <code>cubic-bezier(0.3, 0.1, 0.2, 1)</code>, and the chakra turns once in 240 s. Switch movement off when <code>prefers-reduced-motion</code> is set.</p>
+  <div class="ft"></div>
+</section>
+
+<section class="pg">
+  <h1>Kundali chart, how it is built</h1>
+  <p class="lead">North Indian style. The houses never move; the sign numbers do. Do not use a South Indian or circular chart for the Kundali.</p>
+  <div style="width:560px;margin:0 auto"><svg class="k" viewBox="9 9 310 222" id="houses"></svg></div>
+  <p class="small" style="text-align:center;margin-top:8px">House numbers, to show the order only. Never print them in a real chart.</p>
+  <h2>Order of the houses</h2>
+  <p>House 1 is the top middle diamond. Count to the left and down (counterclockwise): 1 top, 4 left, 7 bottom, 10 right.</p>
+  <h2>Sign numbers</h2>
+  <p>The number in each house is the zodiac sign, 1 for Aries to 12 for Pisces. House 1 holds the rising sign (ascendant). Then:</p>
+  <pre>sign in house h = ((risingSign + h - 2) mod 12) + 1
+house of a planet = ((planetSign - risingSign + 12) mod 12) + 1
+
+Example, Pisces rising (12): house 1 = 12, house 2 = 1, house 3 = 2 … house 12 = 11
+Saturn in Aquarius (11): ((11 - 12 + 12) mod 12) + 1 = house 12</pre>
+  <h2>Checks before drawing</h2>
+  <ul><li>All 12 sign numbers appear once, in order</li><li>Nine planets: Su, Mo, Ma, Me, Ju, Ve, Sa, Ra, Ke. Plus "Asc" in house 1</li><li>Rahu and Ketu are always in opposite houses, six apart</li><li>Mercury is never more than one sign from the Sun, Venus never more than two</li><li>Positions come from a real calculation (sidereal zodiac). If they do not, print "Example chart, sample planet positions."</li></ul>
+  <div class="ft"></div>
+</section>
+
+<section class="pg">
+  <h1>Kundali chart, exact drawing</h1>
+  <p class="lead">Copy this. Change only the numbers, the planets and the highlighted houses.</p>
+  <div class="two" style="grid-template-columns:330px 1fr;align-items:start">
+    <div><svg class="k" viewBox="9 9 310 222" id="real"></svg><p class="small" style="margin-top:8px">Example chart, sample planet positions. Numbers mark the zodiac signs.</p>
+    <h3>Style</h3><table><tr><td>Lines</td><td>#383431, 1.2 units, 75%</td></tr><tr><td>Background</td><td>None, the page shows through</td></tr><tr><td>Highlighted house</td><td>#fceae0, only houses the text talks about, two at most</td></tr><tr><td>Planets</td><td>Geist 600, 13 units, #383431</td></tr><tr><td>Asc</td><td>Same, #b9541a</td></tr><tr><td>Sign numbers</td><td>Geist 400, 10 units, ink at 70%</td></tr></table></div>
+    <div><h3 style="margin-top:0">Center of each text, by house</h3><table id="pos"></table></div>
+  </div>
+  <h2>SVG code</h2>
+  <pre id="svgcode" style="font-size:9.6px;line-height:1.42"></pre>
+  <div class="ft"></div>
+</section>
+
+<section class="pg">
+  <h1>Kundali chart, crowded houses</h1>
+  <p class="lead"><span class="prop">Proposed</span> The product's sample chart has at most two planets in a house. Real charts can have more. These rules keep them readable.</p>
+  <div class="two" style="grid-template-columns:380px 1fr;align-items:start"><div><svg class="k" viewBox="9 9 310 222" id="busy"></svg><p class="small" style="margin-top:8px">Layout test with invented positions, not a possible birth chart.</p></div>
+  <div><table><tr><th>Houses</th><th>Per line</th><th>Lines</th></tr><tr><td>1, 4, 7, 10<br>large diamonds</td><td>3</td><td>up to 3</td></tr><tr><td>2, 6, 8, 12<br>top and bottom</td><td>3</td><td>up to 2</td></tr><tr><td>3, 5, 9, 11<br>sides</td><td>2</td><td>up to 3</td></tr></table>
+  <ul style="margin-top:12px"><li>Up to two planets: 13 units, one line, as in the product</li><li>Three or more: 11 units, lines 13 units apart, the group centered on the planet position</li><li>One space between planets, no commas</li><li>Order: Asc, Su, Mo, Ma, Me, Ju, Ve, Sa, Ra, Ke</li></ul></div></div>
+  <h2>Extra details</h2>
+  <table><tr><th style="width:180px">Detail</th><th>Rule <span class="prop">Proposed</span></th></tr>
+  <tr><td>Retrograde</td><td>A small "R" after the planet, 8 units, #b9541a. Leave it off Rahu and Ketu</td></tr>
+  <tr><td>Degrees, nakshatra, quarter</td><td>Never inside the chart. Put them in the table below it</td></tr>
+  <tr><td>Navamsa (D9) and others</td><td>Same drawing, with its name as a small title above. Two side by side only from 700px, otherwise one under the other</td></tr>
+  <tr><td>Small charts</td><td>Never narrower than 280px, so the sign numbers stay readable</td></tr></table>
+  <h2>Planet table</h2>
+  <table><tr><th>Planet</th><th>Sign</th><th>House</th><th>Degree</th><th>Nakshatra</th></tr><tr><td><b style="font-weight:600">Saturn</b></td><td>Aquarius</td><td>12</td><td>14° 20′</td><td>Shatabhisha, quarter 3</td></tr><tr><td><b style="font-weight:600">Mercury</b></td><td>Gemini</td><td>4</td><td>8° 05′</td><td>Ardra, quarter 1</td></tr></table>
+  <p class="small" style="margin-top:6px">Sample rows. Lines #eceae4, no vertical lines, no striped rows, no filled header. <span class="prop">Proposed</span></p>
+  <h2>Dasha periods</h2>
+  <p>Use the timeline from the report: one dot per period, the current one in orange #ef8341, the others #c9c6c0. Write the dates in words. <span class="prop">Proposed</span></p>
+  <div class="ft"></div>
+</section>
+
+<section class="pg">
+  <h1>Kundali report, pages</h1>
+  <p class="lead">Upright 3:4 pages, five in all. As a PDF each page is 390 × 520px.</p>
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:14px" id="rep"><figure><img class="shot" data-shot="r0"><figcaption>1. Cover</figcaption></figure><figure><img class="shot" data-shot="r1"><figcaption>2. Question and direct answer</figcaption></figure><figure><img class="shot" data-shot="r2"><figcaption>3. Chart and reason</figcaption></figure><figure><img class="shot" data-shot="r3"><figcaption>4. Timeline and what to do</figcaption></figure><figure><img class="shot" data-shot="r4"><figcaption>5. Closing and privacy</figcaption></figure>
+  <div style="font-size:12px"><h3 style="margin-top:0">Order matters</h3><p>The answer comes first, then the reason, then the dates, then what to do. Someone who reads only page 2 has the answer.</p><p>One idea per page. If a page is full, shorten the text. Do not shrink it.</p></div></div>
+  <div class="ft"></div>
+</section>
+
+<section class="pg">
+  <h1>Kundali report, sizes</h1>
+  <p class="lead">Everything scales with the page width. On inner pages 1em is the page width ÷ 36, so 10.8px on a 390px page. On the cover it is the width ÷ 24.4, so 16px.</p>
+  <table id="rtype"></table>
+  <h2>Shapes in the report</h2>
+  <table><tr><th style="width:150px">Part</th><th>Value</th></tr>
+  <tr><td>Page</td><td>#fbfaf7, padding 2.1em top, 2.2em sides, 3em bottom. Corners 12px on screen, 0 in the PDF</td></tr>
+  <tr><td>Answer box</td><td>#f5f3ee, 1px ink at 10%, corners 0.75em, padding 0.9em 1.1em</td></tr>
+  <tr><td>Timeline</td><td>Dots 0.66em, #c9c6c0, best period #ef8341. Line 0.1em, ink at 14%. "Most favorable" in #b9541a, weight 600</td></tr>
+  <tr><td>Numbered list</td><td>Numbers "1." in #b9541a, weight 600</td></tr>
+  <tr><td>Best days tag</td><td>#fceae0, corners 0.4em, padding 0.2em 0.6em</td></tr>
+  <tr><td>Last line</td><td>Label left, page number right as "3 / 5", 0.86em, ink at 70%</td></tr>
+  <tr><td>Space between parts</td><td>1.4em above a title, 0.6em below it</td></tr></table>
+  <h2>Cover</h2>
+  <p>The golden background over the whole page, the chakra centered at 148% of the page width and cut off by the edges. Centered on top, in this order: logo 7em wide, title, "Vedic astrology in plain language.", "Kundali report for", the person's name.</p>
+  <h2>On a phone</h2>
+  <p>Inner pages stop being 3:4 and become as long as their text, with 24px top, 18px sides and 15px text. The cover stays 3:4.</p>
+  <h2>Every page needs</h2>
+  <ul><li>The page number, and "Sample answer" until real results are used</li><li>On the last page: "Astrology is guidance, not a guarantee."</li><li>The source of the rule used, for example "Source: Bhrigu Nandi Nadi tradition"</li></ul>
+  <div class="ft"></div>
+</section>
+
+<section class="pg">
+  <h1>Chakra</h1>
+  <p class="lead">The brand's one rich drawing. It is always a background, never an icon or a button.</p>
+  <div class="two" style="align-items:center"><div class="chakra in" data-chakra></div>
+  <div><table><tr><td>Drawing area</td><td>600 × 600, center 300, 300</td></tr><tr><td>Circles</td><td>Radius 295, 285, 248.5, 245.5 and 196</td></tr><tr><td>Petals</td><td>27, one per nakshatra, 13.333° apart, with 27 small buds between them</td></tr><tr><td>Signs</td><td>12 names in Hindi, 30° apart, from 15°, Tiro Devanagari Hindi 17 units</td></tr><tr><td>Lines</td><td>0.65 to 0.9 units, 50 to 78% see-through ink</td></tr><tr><td>Whole drawing</td><td>58% opacity on the home page</td></tr><tr><td>Center</td><td>Plain Om in the font Gotu, 14 to 16% opacity, on the home page only</td></tr></table></div></div>
+  <p style="margin-top:12px">Take the drawing from <code>index.html</code> (<code>&lt;div class="chakra"&gt;</code>). If you do not have it, use the plain background. Do not draw your own mandala.</p>
+  <h2>Signs and planets</h2>
+  <div class="two"><div><table id="signs"></table></div><div><table id="names"></table><p class="small" style="margin-top:8px">In running text write planets in full: "Saturn is in the 12th house". Short forms are only for the chart.</p></div></div>
+  <div class="ft"></div>
+</section>
+
+<section class="pg">
+  <h1>Words and tone</h1>
+  <p class="lead">Like a kind, experienced jyotish who explains things simply.</p>
+  <table><tr><th style="width:50%">Write</th><th>Not</th></tr>
+  <tr><td>April to August 2027 is your strongest window.</td><td>You will definitely get the job in May.</td></tr>
+  <tr><td>Results will feel slow. Keep applying.</td><td>A terrible period is coming.</td></tr>
+  <tr><td>Saturn stands for work and duty.</td><td>Shani as karmakaraka influences the bhava.</td></tr>
+  <tr><td>Ask my question</td><td>SUBMIT</td></tr>
+  <tr><td>Pick a date to go on.</td><td>Error: invalid input</td></tr></table>
+  <h2>Rules</h2>
+  <ul><li>Give the answer first, then the reason</li><li>Short sentences and everyday words. Explain a Sanskrit word the first time it appears</li><li>Be specific about time: months and dates, not "soon"</li><li>Remedies are simple, free or cheap, and harmless. Never sell fear, gems or rituals</li><li>No predictions of death, serious illness or disaster. For health, law and money, suggest a professional <span class="prop">Proposed</span></li><li>Buttons say what happens: "Create my Kundali", "Download PDF"</li><li>Always spell it <b>Kundali</b> in English and <span lang="hi">कुंडली</span> in Hindi</li></ul>
+  <h2>Names of things</h2>
+  <table><tr><th>Name</th><th>What it is</th></tr><tr><td>My Kundali</td><td>A person's birth chart and report</td></tr><tr><td>Today's sky</td><td>Where the planets are now. Do not call it "Transit map"</td></tr><tr><td>Panchang</td><td>The day's tithi, nakshatra, yoga and timings</td></tr><tr><td>Members</td><td>Family and friends saved in an account</td></tr></table>
+  <h2>Pictures</h2>
+  <p>Use the golden and night backgrounds, the chakra and the chart. No stock photos of fortune tellers, no zodiac cartoons, no pictures of gods made by AI, no glowing galaxies behind text. <span class="prop">Proposed</span></p>
+  <div class="ft"></div>
+</section>
+
+<section class="pg">
+  <h1>CSS tokens</h1>
+  <p class="lead">Paste this at the top of any new page or artifact.</p>
+  <pre id="css" style="font-size:10px;line-height:1.42">@font-face {
+  font-family: "Merriweather 120"; font-weight: 300; font-display: swap;
+  src: url("fonts/merriweather-120-light.woff") format("woff");
+}
+:root {
+  /* surfaces */
+  --page: #fbfaf7;  --card: #ffffff;  --tile: #f5f3ee;  --button-2: #efeee9;
+  /* text */
+  --ink: #383431;  --ink-2: #5f5b57;  --ink-3: #706c68;
+  /* lines */
+  --line: #e6e3dc;  --line-soft: #eceae4;  --field-line: rgba(56, 52, 49, 0.12);
+  /* orange */
+  --orange: #ef8341;       /* dots and marks, never text */
+  --orange-text: #b9541a;  /* Kundali text */
+  --link: #a94a0f;  --peach: #fceae0;
+  /* states */
+  --button-hover: #4a4541;  --button-2-hover: #e6e4dd;
+  --error-line: #d14334;  --error-text: #c0392b;
+  /* fonts */
+  --title: "Merriweather 120", "Merriweather", "Tiro Devanagari Hindi", Georgia, serif;
+  --heading: "Merriweather", "Tiro Devanagari Hindi", Georgia, serif;
+  --body: "Geist", "Noto Sans Devanagari", system-ui, sans-serif;
+  /* shapes */
+  --r-tag: 6px;  --r-field: 10px;  --r-button: 12px;  --r-container: 12px;  --r-card: 16px;
+  --float-shadow: 0 12px 32px rgba(56, 52, 49, 0.16);  /* floating menus only */
+}
+[data-theme="dark"] {      /* full pages such as Today's sky, never the Kundali */
+  --page: #0b0f18;  --card: #111622;  --tile: #181e2b;  --button-2: #222938;
+  --ink: #f2f0ec;  --ink-2: #b9bbc4;  --ink-3: #9093a0;
+  --line: #2a3140;  --line-soft: #1f2533;  --link: #f5ab7b;
+}
+body { margin: 0; background: var(--page); color: var(--ink); font: 400 16px/1.5 var(--body); }
+h1 { font: 300 clamp(30px, 3vw, 44px)/1.25 var(--title); letter-spacing: -0.01em; text-wrap: balance; }
+h2 { font: 600 18px/1.35 var(--heading); }
+:lang(hi) { letter-spacing: 0; }
+.card { padding: 8px 22px; border: 1px solid var(--line); border-radius: var(--r-card); background: var(--card); }
+.button { min-height: 46px; padding: 6px 20px; border: 0; border-radius: var(--r-button);
+  background: #383431; color: #ffffff; font: 600 15px/1.3 var(--body); }
+.button.second { background: var(--button-2); color: var(--ink); font-weight: 500; }
+[data-theme="dark"] .button:not(.second) { background: #f2f0ec; color: #1d1a18; }
+:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }</pre>
+  <p class="small" style="margin-top:8px">The names of the variables were made for this document. The values are the site's own.</p>
+  <div class="ft"></div>
+</section>
+
+<section class="pg">
+  <h1>Final check</h1>
+  <p class="lead">Go through this list before handing over a page, artifact or Kundali.</p>
+  <div class="two"><div><h2 style="margin-top:0">Look</h2><ul><li>Page is #fbfaf7, text is #383431</li><li>Only the listed fonts and weights are used</li><li>No uppercase text anywhere</li><li>No shadow on text, buttons or cards</li><li>No dark content boxes</li><li>Orange text is #b9541a or #a94a0f, never #ef8341</li><li>One main button per screen</li><li>No decoration that nobody asked for</li></ul>
+  <h2>Use</h2><ul><li>Works at 320, 390, 820 and 1440px, with no sideways scroll</li><li>Tap targets are 44px or more on phones</li><li>Keyboard focus is visible</li><li>Hindi fits and is not cut off</li><li>Every input has a label</li></ul></div>
+  <div><h2 style="margin-top:0">Kundali</h2><ul><li>North Indian chart, 308 × 220, drawn from the exact code</li><li>House 1 at the top, counting counterclockwise</li><li>Sign numbers follow from the rising sign</li><li>All nine planets and Asc are there once</li><li>Rahu and Ketu are opposite each other</li><li>No text touches a line</li><li>At most two houses are highlighted, and the text explains why</li><li>The text and the chart say the same thing</li><li>The answer is on the first page after the cover</li><li>Positions are real, or labeled as a sample</li><li>"Astrology is guidance, not a guarantee." is there</li></ul></div></div>
+  <h2>Files</h2>
+  <table><tr><th style="width:330px">File in the InKarmiq-Design project</th><th>What it is</th></tr>
+  <tr><td><code>assets/logo-black.svg</code>, <code>logo-white.svg</code></td><td>Logo for light and dark</td></tr><tr><td><code>assets/golden-light.webp</code>, <code>deep-night.webp</code></td><td>Light and dark backgrounds</td></tr><tr><td><code>assets/fonts/merriweather-120-light.woff</code></td><td>Heading font for the web</td></tr><tr><td><code>index.html</code></td><td>Home page, chakra drawing, Kundali report pages</td></tr><tr><td><code>styles.css</code></td><td>All site styles. Report styles start with <code>.r-</code></td></tr><tr><td><code>todays-sky/src/design/site.css</code></td><td>Light and dark colors for Today's sky</td></tr><tr><td><code>assets/inkarmiq-kundali-en.pdf</code>, <code>-hi.pdf</code></td><td>Finished sample report in English and Hindi</td></tr></table>
+  <div class="ft"></div>
+</section>
+
+<script>
+const $ = s => document.querySelector(s), sw = c => `<span class="sw" style="background:${c}"></span>`;
+const rows = (id, head, list) => $(id).innerHTML = '<tr>' + head.map(h => `<th>${h}</th>`).join('') + '</tr>' + list.map(r => '<tr>' + r.map(c => `<td>${c}</td>`).join('') + '</tr>').join('');
+const col = (id, list) => rows(id, ['', 'Value', 'Use'], list.map(([c, u]) => [sw(c), `<code>${c}</code>`, u]));
+col('#light', [['#fbfaf7', 'Page, container and report pages'], ['#ffffff', 'Cards, Google button, text on dark buttons'], ['#f5f3ee', 'Form fields and highlight boxes'], ['#efeee9', 'Second button, soft fills'], ['#383431', 'Main text, main button, chart lines'], ['#5f5b57', 'Secondary text'], ['#706c68', 'Small print, about the same as ink at 70%'], ['#e6e3dc', 'Card edges and main dividers'], ['#eceae4', 'Lines between rows'], ['#c9c6c0', 'Inactive timeline dots'], ['#d14334', 'Error line'], ['#c0392b', 'Error text']]);
+col('#orange', [['#ef8341', 'Logo, best timeline dot, tap flash. Never text'], ['#b9541a', 'Orange text in the Kundali: Asc, list numbers, "Most favorable"'], ['#a94a0f', 'Text links'], ['#fceae0', 'Highlighted houses and date tags']]);
+col('#dark', [['#0b0f18', 'Page'], ['#111622', 'Cards'], ['#181e2b', 'Fields, soft tiles'], ['#222938', 'Second button'], ['#f2f0ec', 'Main text, main button'], ['#1d1a18', 'Text on main button'], ['#b9bbc4', 'Secondary text'], ['#9093a0', 'Small print'], ['#2a3140', 'Card edges'], ['#1f2533', 'Lines between rows'], ['#f0935a', 'Orange accents'], ['#f5ab7b', 'Orange text']]);
+rows('#planets', ['Planet', 'Light', 'Dark', 'Planet', 'Light', 'Dark'], [['Sun', '#C9851E', '#E8B14D', 'Venus', '#9F8F7A', '#F0E7D8'], ['Moon', '#747B78', '#D8D4CE', 'Saturn', '#42658B', '#5D7FA8'], ['Mars', '#B95C45', '#D86F57', 'Rahu', '#9B6A35', '#B98242'], ['Mercury', '#258B62', '#46B883', 'Ketu', '#817C53', '#9F9A75'], ['Jupiter', '#B28725', '#E4BF5E', '', '', '']].map(r => r.map(c => c[0] === '#' ? sw(c) + ' <code>' + c + '</code>' : c)));
+rows('#type', ['Use', 'Font', 'Size / line', 'Weight'], [['Home page question', 'Merriweather 120', '38 / 47px on desktop', '300'], ['Dashboard title', 'Merriweather 120', '30 to 44px / 1.25', '300'], ["Today's sky title", 'Merriweather 120', '26px / 1.3', '300'], ['Card and step titles', 'Merriweather', '18px / 1.35', '600'], ['Form fields', 'Geist', '16 / 22px', '400'], ['Body', 'Geist', '15px / 1.5', '400'], ['Names in lists', 'Geist', '15px / 1.45', '600'], ['Buttons', 'Geist', '14px on the home page, 15px in the dashboard', '500 or 600'], ['Top bar links', 'Geist', '13.5px', '500'], ['Counters, details', 'Geist', '13px / 1.45', '400'], ['Help under fields, smallest size', 'Geist', '12.5px / 1.5', '400']]);
+rows('#rtype', ['Text', 'Font', 'Size', 'On a 390px page'], [['Cover title', 'Merriweather 120, 300', '2.15em / 1.14', '34px'], ["Person's name", 'Merriweather, 600', '1.4em / 1.45', '22px'], ['Question, closing line', 'Merriweather 120, 300', '2em / 1.25', '21.7px'], ['Section title', 'Merriweather, 600', '1.4em / 1.3', '15.2px'], ['Small title', 'Geist, 600', '1.05em / 1.4', '11.4px'], ['Direct answer', 'Geist, 400', '1.1em / 1.5', '11.9px'], ['Body', 'Geist, 400, ink at 85%', '1em / 1.5', '10.8px'], ['Small print', 'Geist, 400, ink at 70%', '0.86em / 1.5', '9.3px']]);
+$('#radii').innerHTML = [['6px', 'Tags', 6], ['10px', 'Fields', 10], ['12px', 'Buttons, container', 12], ['16px', 'Cards', 16], ['999px', 'Top bar links', 999], ['50%', 'Icon buttons, pictures', 999]].map(([v, u, r], i) => `<div><div style="height:54px;${i === 5 ? 'width:54px;margin:auto;' : ''}border:1px solid #cfcac0;background:#fff;border-radius:${r}px"></div><b style="font-weight:600">${v}</b><br><span class="small">${u}</span></div>`).join('');
+rows('#signs', ['No.', 'Sign', 'Hindi'], [['Aries', 'मेष'], ['Taurus', 'वृषभ'], ['Gemini', 'मिथुन'], ['Cancer', 'कर्क'], ['Leo', 'सिंह'], ['Virgo', 'कन्या'], ['Libra', 'तुला'], ['Scorpio', 'वृश्चिक'], ['Sagittarius', 'धनु'], ['Capricorn', 'मकर'], ['Aquarius', 'कुंभ'], ['Pisces', 'मीन']].map(([e, h], i) => [i + 1, e, h]));
+rows('#names', ['Name', 'Chart', 'Hindi', 'Chart'], [['Ascendant', 'Asc', 'लग्न', 'लग्न'], ['Sun', 'Su', 'सूर्य', 'सू'], ['Moon', 'Mo', 'चंद्र', 'चं'], ['Mars', 'Ma', 'मंगल', 'मं'], ['Mercury', 'Me', 'बुध', 'बु'], ['Jupiter', 'Ju', 'गुरु', 'गु'], ['Venus', 'Ve', 'शुक्र', 'शु'], ['Saturn', 'Sa', 'शनि', 'श'], ['Rahu', 'Ra', 'राहु', 'रा'], ['Ketu', 'Ke', 'केतु', 'के']]);
+
+// chart. Positions 6, 8 and 11 have no planet in the product's sample: they mirror the houses opposite
+const S = [[164, 97], [87, 51], [66, 65], [133.2, 120], [66, 175], [87, 190], [164, 143], [241, 190], [262, 175], [194.8, 120], [262, 65], [241, 51]];
+const P = [[164, 60], [87, 29], [33.8, 65], [77.2, 120], [33.8, 175], [87, 211], [164, 182], [241, 211], [294.2, 175], [250.8, 120], [294.2, 65], [241, 29]];
+const T = '10 10', H = ['164 10 241 65 164 120 87 65', '10 10 164 10 87 65', '10 10 87 65 10 120', '87 65 164 120 87 175 10 120', '10 120 87 175 10 230', '10 230 87 175 164 230', '164 120 241 175 164 230 87 175', '164 230 241 175 318 230', '318 230 241 175 318 120', '241 65 318 120 241 175 164 120', '318 120 241 65 318 10', '318 10 241 65 164 10'];
+const LINES = '<path class="l" d="M10 10H318V230H10ZM10 10 318 230M318 10 10 230M164 10 318 120 164 230 10 120Z"/>';
+rows('#pos', ['House', 'Sign number', 'Planets'], S.map((s, i) => [i + 1, s.join(', '), P[i].join(', ')]));
+$('#houses').innerHTML = LINES + P.map((p, i) => { const q = H[i].split(' ').map(Number), n = q.length / 2; let x = 0, y = 0; for (let j = 0; j < n; j++) { x += q[2 * j] / n; y += q[2 * j + 1] / n; } return `<text class="n" x="${x}" y="${y}" dy="0.36em">House ${i + 1}</text>`; }).join('');
+const signs = rise => S.map((s, i) => `<text class="s" x="${s[0]}" y="${s[1]}" dy="0.36em">${(rise + i - 1) % 12 + 1}</text>`);
+const planets = { 1: 'Asc', 2: 'Ve', 3: 'Su', 4: 'Me Ke', 5: 'Ma', 7: 'Mo', 9: 'Ju', 10: 'Ra', 12: 'Sa' };
+const hot = [4, 12].map(h => `<polygon class="h" points="${H[h - 1]}"/>`);
+const pt = Object.entries(planets).map(([h, t]) => `<text class="p${h === '1' ? ' a' : ''}" x="${P[h - 1][0]}" y="${P[h - 1][1]}" dy="0.36em">${t}</text>`);
+$('#real').innerHTML = hot.join('') + LINES + signs(12).join('') + pt.join('');
+const pair = l => l.reduce((o, x, i) => (i % 2 ? o[o.length - 1] += ' ' + x : o.push('  ' + x), o), []).join('\n');
+$('#svgcode').textContent = `<svg viewBox="9 9 310 222" role="img" aria-label="North Indian chart">
+  <style>
+    text { text-anchor: middle; font-family: Geist, "Noto Sans Devanagari", system-ui, sans-serif }
+    .l { fill: none; stroke: #383431; stroke-width: 1.2; stroke-linejoin: round; opacity: .75 }  .h { fill: #fceae0 }
+    .p { font-size: 13px; font-weight: 600; fill: #383431 }  .a { fill: #b9541a }  .s { font-size: 10px; fill: rgba(56,52,49,.7) }
+  </style>
+  <!-- highlighted houses 4 and 12, then lines, sign numbers for house 1 to 12, planets -->
+${hot.map(x => '  ' + x).join('\n')}
+  ${LINES}
+${pair(signs(12))}
+${pair(pt)}
+</svg>`;
+// the crowded test: every kind of house filled to its limit
+const busy = { 1: ['Asc Su Mo', 'Ma Me Ju', 'Ve Sa Ra'], 2: ['Su Mo Ma', 'Me Ju Ve'], 3: ['Su Mo', 'Ma Me', 'Ju Ve'], 4: ['Su Mo Ma', 'Me Ju Ve', 'Sa Ra Ke'], 6: ['Su Mo Ma', 'Me Ju Ve'], 7: ['Su Mo Ma', 'Me Ju Ve', 'Sa Ra Ke'], 8: ['Su Mo Ma', 'Me Ju Ve'], 9: ['Su Mo', 'Ma Me', 'Ju Ve'], 10: ['Su Mo Ma', 'Me Ju Ve', 'Sa Ra Ke'], 11: ['Sa Ra'], 12: ['Su Mo Ma', 'Me Ju Ve'] };
+$('#busy').innerHTML = LINES + signs(12).join('') + Object.entries(busy).map(([h, l]) => l.map((t, i) => `<text class="p" data-h="${h}" style="${l.length > 1 ? 'font-size:11px' : ''}" x="${P[h - 1][0]}" y="${P[h - 1][1] + (i - (l.length - 1) / 2) * 13}" dy="0.36em">${t}</text>`).join('')).join('') + '<text class="p" x="33.8" y="175" dy="0.36em">Ju<tspan class="a" style="font-size:8px" dx="1.5">R</tspan></text>';
+document.querySelectorAll('.pg').forEach((p, i, a) => { const f = p.querySelector('.ft'); if (f) f.innerHTML = `<span>InKarmiq brand and design system</span><span>${i + 1} / ${a.length}</span>`; });
+// the real chakra, straight from the home page
+window.ready = fetch('/index.html').then(r => r.text()).then(t => {
+  const c = new DOMParser().parseFromString(t, 'text/html').querySelector('.hero .chakra, .chakra');
+  c.querySelectorAll('[filter]').forEach(e => e.removeAttribute('filter'));
+  document.querySelectorAll('[data-chakra]').forEach((e, i) => e.innerHTML = c.innerHTML.replace(/(id="|#)ck/g, `$1c${i}k`));
+});
+</script>
+</body>
+</html>
